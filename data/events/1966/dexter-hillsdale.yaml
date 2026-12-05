@@ -18,6 +18,7 @@ members:
     - rpt-1966-03-16or17-milan
     - rpt-1966-03-21-hillsdale-police
     - rpt-1966-03-24-holland
+    - rpt-1966-03-scio-huron-river
     - rpt-1966-ypsilanti-bag
     - rpt-1966-03-chelsea-police
     - rpt-1966-03-hillsdale-child-witness
@@ -49,6 +50,19 @@ members:
     - doc-aanews-1966-06-03-sightings-called-misinterpretations
     - doc-aanews-1966-12-13-hynek-news-session-circus
     - doc-aanews-1967-02-17-flying-objects-reported
+    - doc-aanews-1966-03-23-u-scientists-suggest-explanations
+    - doc-aanews-1966-03-24-saucer-reports-big-news-day
+    - doc-aanews-1966-03-29-many-groups-studying-mystery
+    - doc-aanews-1966-03-30-air-force-denies-hushing
+    - doc-aanews-1966-03-31-officials-take-hard-look
+    - doc-aanews-1966-04-04-superior-twp-report
+    - doc-aanews-1966-04-09-sightings-diminish
+    - doc-aanews-1966-04-12-hynek-urges-study
+    - doc-aanews-1966-04-13-losh-stars
+    - doc-aanews-1966-04-18-portage-county-chase
+    - doc-aanews-1966-04-23-garden-city-group
+    - doc-aanews-1966-05-16-hillsdale-official-report
+    - doc-aanews-1966-05-21-treml-moseley
     - doc-midaily-1966-03-22-county-asks-aid
     - doc-midaily-1966-03-23-news-wire-ufo-investigation
     - doc-midaily-1966-03-24-explanations-grow
@@ -122,6 +136,7 @@ members:
     - person:rep-hutchinson
     - group:hillsdale-1966-students
     - group:holland-1966-03-24-civilians
+    - group:scio-1966-03-civilian
     - group:selfridge-1966-03-14-observers
     - witness:hillsdale-1966-01
     - witness:hillsdale-1966-02
@@ -145,6 +160,9 @@ members:
     - ana-bb-investigators-1966-willow-run-check
     - ana-bidelman-1966-radio-telescope
     - ana-rosenau-1966-balloon-flares
+    - ana-saunders-1966-will-o-wisp
+    - ana-losh-1966-bright-stars
+    - ana-moseley-1966-05-critique
     - ana-sab-1966-bluebook-review
     - ana-hynek-1966-milan-photos
     - ana-press-1966-ypsilanti-bag
@@ -300,6 +318,22 @@ timeline:
     start: "1966-03-28"
     what: Ford release and letter to Reps. Miller and Rivers - calls swamp gas "flippant", requests hearings.
     sources: [{ref: doc-ford-1966-ufo-press-releases, strength: verified_primary}]
+  - when: Mar 23
+    start: "1966-03-23"
+    what: UM scientists quoted - Bidelman (radio-telescope reflections) and Saunders (will-o'-the-wisps at Hillsdale).
+    records: [ana-bidelman-1966-radio-telescope, ana-saunders-1966-will-o-wisp]
+    sources: [{ref: doc-aanews-1966-03-23-u-scientists-suggest-explanations, strength: verified_primary}]
+  - when: Mar 25
+    start: "1966-03-25"
+    what: Ann Arbor News front page - AP marsh-gas banner; a Scio Twp man's report of a disc over the Huron River (undated), to which deputies took Hynek.
+    records: [rpt-1966-03-scio-huron-river]
+    sources: [{ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation, strength: verified_primary}]
+  - when: Mar 31
+    start: "1966-03-31"
+    what: McNamara tells Congress there are no flying saucers; an Ann Arbor News round-up says Hynek's initial report put Hillsdale down to pranksters because flares were found.
+    sources:
+      - {ref: doc-aanews-1966-03-31-officials-take-hard-look, strength: verified_primary}
+      - {ref: doc-aanews-1966-03-30-air-force-denies-hushing, text: "30 Mar - Air Force denies suppressing reports; Ford's probe request bounced between committees", strength: verified_primary}
   - when: Apr 5
     start: "1966-04-05"
     what: House Armed Services Committee hearing; Air Force statement on Dexter/Hillsdale entered.
@@ -312,6 +346,25 @@ timeline:
     sources:
       - {text: press, strength: secondary_only}
       - {ref: doc-hres-866-1966-05-24, strength: located}
+  - when: Apr 12-13
+    start: "1966-04-12"
+    what: Hynek urges a quiet scientific study (about 20 cases he cannot explain); UM astronomer Hazel Losh suggests Arcturus, Vega and Venus for some reports.
+    records: [ana-losh-1966-bright-stars]
+    sources:
+      - {ref: doc-aanews-1966-04-12-hynek-urges-study, strength: verified_primary}
+      - {ref: doc-aanews-1966-04-13-losh-stars, strength: verified_primary}
+  - when: May 16
+    start: "1966-05-16"
+    what: AP and UPI report Van Horn's 24-page report (he and 17 girls watched; Hynek spent two hours 45 minutes and never visited the site; Cambria photo dated July 1965).
+    records: [ana-vanhorn-1966-05-rebuttal]
+    sources:
+      - {ref: doc-aanews-1966-05-16-hillsdale-official-report, strength: verified_primary}
+      - {ref: doc-upi-1966-05-16-hillsdale-official-blasts, strength: verified_primary}
+  - when: May 1966
+    start: 1966-05
+    what: Saucer News editor James Moseley, at the Engineering Society of Detroit, accepts Moon and Venus for the Milan photos but disputes marsh gas for the Mannor sighting.
+    records: [ana-moseley-1966-05-critique]
+    sources: [{ref: doc-aanews-1966-05-21-treml-moseley, strength: verified_primary}]
   - when: Jul 30
     start: "1966-07-30"
     what: Hynek's written report (cover letter date).
@@ -407,11 +460,11 @@ conflicts:
   - id: cf-hillsdale-coed-count
     record: bluebook-1966-03-21-hillsdale
     field: witnesses.count
-    description: The March wire stories say 87 coeds (plus their housemother); the UPI story on Van Horn's May report says he watched with 17. Could be a typo on either side, or 17 could be only the students at his window; nothing yet decides it.
+    description: The March wire stories say 87 coeds (plus their housemother); the UPI and AP stories on Van Horn's May report both say he watched with 17. Could be a typo on either side, or 17 could be only the students at his window; nothing yet decides it.
     status: open
     candidates:
       - {value: "87 (+ housemother)", refs: [doc-upi-1966-03-22-flying-object-sightings-continue, doc-nyt-1966-03-23-87-coeds], note: "UPI the day after; NYT headline"}
-      - {value: "17", refs: [doc-upi-1966-05-16-hillsdale-official-blasts], note: "UPI, 16 May, summarising Van Horn's report"}
+      - {value: "17", refs: [doc-upi-1966-05-16-hillsdale-official-blasts, doc-aanews-1966-05-16-hillsdale-official-report], note: "UPI and AP, 16 May, both summarising Van Horn's report (AP: he and 17 girls in the dormitory watched); two wire services agreeing makes a single typo less likely"}
     next_step: Read Van Horn's report itself (CUFON transcription or the original) and the Hillsdale Daily News for 22 Mar.
   - id: cf-windmill-photo-date
     record: doc-collegian-2016-hillsdale-windmill-photo
@@ -419,9 +472,9 @@ conflicts:
     description: The 2016 reproduction captions the windmill photo "Hillsdale 1966"; the 1966 UPI Telephoto caption says it shows an object over Hillsdale County in July 1965.
     status: open
     candidates:
-      - {value: July 1965, refs: [doc-upi-1966-05-16-hillsdale-official-blasts], note: "Contemporary wire caption (\"reportedly\"), written when Van Horn released it"}
+      - {value: July 1965, refs: [doc-upi-1966-05-16-hillsdale-official-blasts, doc-aanews-1966-05-16-hillsdale-official-report], note: "Contemporary wire caption (\"reportedly\"), written when Van Horn released it; the AP story the same day says his report included a photo of a round, whitish object taken near Cambria by an unnamed resident in July 1965 (assumed to be the same photo)"}
       - {value: "1966", refs: [doc-collegian-2016-hillsdale-windmill-photo], note: Caption 50 years later; its basis is not given}
-    next_step: Leaning July 1965 (contemporary, specific, from the person who released it) but it rests on one caption; look for the photographer or Van Horn's report.
+    next_step: Leaning July 1965 (contemporary, specific, from the person who released it; UPI and AP agree) but both rest on Van Horn; look for the photographer or Van Horn's report.
   - id: cf-ypsilanti-bag-date
     record: rpt-1966-ypsilanti-bag
     field: observed.start
@@ -627,6 +680,11 @@ narrative_drift:
     later: 'more than an hour; Hillsdale "70 miles" away; press conference "March 26" (AA News 1983)'
     refs: [doc-aanews-1966-03-26-findings-draw-sharp-reactions, doc-aanews-1983-02-17-dexter-man-passing]
     note: Retellings by the original reporter still drift.
+  - topic: Hillsdale prank attribution
+    earliest: 'Hynek, 25 Mar: marsh gas possible for Hillsdale; flare pranksters tracked on the night of 23 Mar (AA News 24 Mar)'
+    later: 'Hynek''s initial report said to put the 21 Mar Hillsdale College sightings down to pranksters, since flares were found nearby (AA News 31 Mar 1966, paraphrased)'
+    refs: [doc-aanews-1966-03-24-pranksters-busy, doc-aanews-1966-03-31-officials-take-hard-look]
+    note: Within a week the later flare prank was being reported as Hynek's explanation for the 21 Mar sighting itself; his report and press statement say marsh gas.
   - topic: Hearing date
     earliest: '"April 5, 1966" (govinfo)'
     later: '"April 6" (archive.org OCR; some secondary accounts)'

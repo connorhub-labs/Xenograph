@@ -423,6 +423,7 @@ Contemporary police logs and press describe at least five more report clusters f
 | `rpt-1966-03-16or17-milan` | Mar 16 3–7 a.m. **or** Mar 17 4:25 a.m.; Milan | Deputy David Fitzpatrick, Sgt. Nuel Schneider | Press; Hillsdale Daily News 25 Mar 1966 (photo) | **Date conflict**; photographs exist |
 | `rpt-1966-03-21-hillsdale-police` | Mar 21; Hillsdale | Officers Harold Hess & Jerry Wise | Press | Reported radio interference; three squad cars could not see the light from the road |
 | `rpt-1966-03-24-holland` | Mar 24, 6:15 p.m.; Holland area | Two civilians | Press | ~200 ft altitude, crossing a highway |
+| `rpt-1966-03-scio-huron-river` | Undated (printed 25 Mar); Huron River Dr near W. Delhi Rd, Scio Twp | One civilian | Press (AA News 25 Mar p.1) | Disc with an iridescent glow and red end lights over the river, under 40 yards away, rippling the water; blower-like noise as it rose. Deputies took Hynek to the spot |
 | `rpt-1966-ypsilanti-bag` | Mar 1966; Ypsilanti | — | Press | Reported object identified as a dry-cleaning bag carrying lit candles |
 
 **Enrichments to the two core reports** (as press-origin values, alongside whatever the case file says):
@@ -529,6 +530,14 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Ann Arbor News, 6 Apr 1966, "Air Force May Expand Investigation Of UFOs" | AADL Old News (scan only) | **verified.** Brown to HASC (5 Apr): outside scientific group possible. Sheriff's spokesman: Hynek came with one corporal and one private; "three days" in the county (vs four, 13 Dec). Sheriff holds a 1960 press photo of the A.V. Roe saucer-shaped aircraft. |
 | Ann Arbor News, 3 Jun 1966, "UFO Sightings Called 'Misinterpretations'" | AADL Old News (scan only) | **verified.** Col. Covell to Vivian: the swamp-gas evaluation "applied only to Hillsdale and Dexter"; lights only seemed intense to dark-adapted eyes (the Hillsdale women kept rooms dark); swamp gas = cold luminescence that goes out and reappears. |
 | Ann Arbor News, 13 Dec 1966, "Hynek Calls News Session 'A Circus' (He's Right!)" (Treml) | AADL Old News (clipping scan) | **verified.** The 25 Mar conference an hour late and chaotic; Hynek with a single AF corporal; "a four-day visit". |
+| Ann Arbor News, 23 Mar 1966, "'U' Scientists Suggest 'Saucer' Explanations" | Newspapers.com image 1178932372 (paywalled) | **verified** (page image). Bidelman: aurora reflecting off the Peach Mountain radio telescope; zoologist George W. Saunders: will-o'-the-wisps for Hillsdale (analysis `ana-saunders-1966-will-o-wisp`). |
+| Ann Arbor News, 25 Mar 1966, p.1 (AP "'Saucers' Are Labeled Marsh Gas" + "Saucer Pictures Intrigue Nation") | Newspapers.com image 1178933002 | **verified** (page image). Hynek "cannot prove in a court of law"; photos 17 Mar near Milan (the photo caption says 16 Mar); a Scio Twp man's disc over the Huron River (`rpt-1966-03-scio-huron-river`); Detective Kerr on call; troopers' light between Ann Arbor and Jackson. |
+| Ann Arbor News, 24 and 29 Mar 1966, editorials (+ 29 Mar letters) | Newspapers.com images 1178932711, 1178933690 | **verified** (page images). Context: national attention; a letter's crimson light on Fuller Rd near the VA Hospital (about 25 Mar), the same light as the 4 Apr "'U' Professor" story. |
+| Ann Arbor News, 30 and 31 Mar 1966 (AP/UPI round-ups) | Newspapers.com images 1178933920, 1178934484 | **verified** (page images). Air Force denies suppressing reports (646 of 10,147 unexplained); Ford's probe request moves between committees; McNamara: no flying saucers. 31 Mar says Hynek's initial report put Hillsdale down to pranksters because flares were found (drift, §13). |
+| Ann Arbor News, 4, 9, 18, 23 Apr 1966 (local follow-on reports) | Newspapers.com images 1178510735, 1178511695, 1178512744, 1178513548 | **verified** (page images). Superior Twp light (3 Apr), Frankfort report and more pranksters at the Mannor farm (9 Apr), Portage County chase (wire), Garden City group over Ann Arbor (23 Apr). Context only. |
+| Ann Arbor News, 12–13 Apr 1966 (Hynek study call; Hazel Losh) | Newspapers.com images 1178512019, 1178512155 | **verified** (page images). Hynek wants a quiet scientific study, ~20 cases he can't explain; Losh: Arcturus, Vega, Venus (`ana-losh-1966-bright-stars`). |
+| Ann Arbor News, 16 May 1966, AP "Report Backs Belief In UFOs" | Newspapers.com image 1178466860 | **verified** (page image, key lines rechecked). AP agrees with UPI: Van Horn and **17** girls watched; Hynek spent two hours and 45 minutes and "never stepped his foot into" the area; Cambria photo July 1965. |
+| Ann Arbor News, 21 May 1966, Treml, "UFO Publication Editor Raps Official Reports" | Newspapers.com image 1178467954 | **verified** (page image). James Moseley (Saucer News) accepts Moon + Venus for the photos but disputes marsh gas for the Mannors (`ana-moseley-1966-05-critique`). |
 | Ann Arbor News, 21 Apr 1966, "Area UFO Followed By Trouble" | AADL Old News (OCR) | **verified.** Harassment of the Mannors; shotguns; shape now "pyramid-shaped" with red, blue, white lights (drift, §13). |
 | Ann Arbor News, 17 Feb 1983, "Dexter Man's Passing Recalls UFO Sighting" (Treml) | AADL Old News (OCR) | **verified.** ~8:30 p.m.; brown "quilted" sphere-like object; Hunawill at Quigley-Brand; errors vs 1966: Hillsdale "70 miles", binoculars "more than an hour", press conference "March 26" (§13). |
 | Ann Arbor News, 31 Mar 1966, "Saucer Theories Swamping Sheriff's Office"; 17 Feb 1967, "Flying Objects Reported" | AADL Old News (OCR) | **verified.** Context only: theories mailed in (flares on balloons, kites, a fraternity "spaceport"); a separate Feb 1967 flap at EMU with lighted balloons, the setting of the candle-bag photo. |
@@ -646,6 +655,11 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | Mar 28–29 | 50+ new reports overnight; officers watch a light from the County Jail 75+ min | ✔ AA News 29 Mar |
 | Jun 3 | AF letter (Covell): swamp gas "applied only to Hillsdale and Dexter" | ✔ AA News 3 Jun |
 | Feb 17, 1983 | Ann Arbor News retrospective on Frank Mannor's death | ✔ AADL |
+| Mar 23 | UM's Bidelman (radio telescope) and Saunders (will-o'-the-wisps) quoted | ✔ AA News 23 Mar |
+| Mar 31 | McNamara to Congress: no flying saucers; AA News round-up says Hynek blamed pranksters for Hillsdale | ✔ AA News 31 Mar |
+| Apr 12–13 | Hynek calls for a scientific study; Hazel Losh suggests bright stars and Venus | ✔ AA News 12, 13 Apr |
+| May 16 | AP and UPI on Van Horn's report: he and 17 girls watched | ✔ AA News 16 May; ✔ Detroit News 16 May |
+| May 1966 | Moseley (Saucer News) in Detroit disputes marsh gas for the Mannors | ✔ AA News 21 May |
 
 ## 12. Claims ledger (selected)
 
@@ -657,7 +671,7 @@ Independence counts, not repetition. "Independent" means a separate first-hand o
 | Selfridge tracked the objects on radar | **Contradicted** by the same-day report; unresolved until the sheriff's log is read | 0 primary | See §8 |
 | "40 persons, including 12 policemen" saw the Dexter object | **Single source** | 1 (UPI 21 Mar) | Not the same as "40+ police searched" (AA News). Counted as one source however many papers reprinted it |
 | 12 law-enforcement witnesses, ~60 total at Dexter | **Secondary only** | — | Wikipedia's figures; primary source not identified |
-| 87 Hillsdale witnesses | **Single source** (headline) | 1 (NYT 23 Mar, headline only) | "More than 80" elsewhere; the counts are consistent |
+| 87 Hillsdale witnesses | **Conflicting** | NYT/UPI March (87) vs. AP and UPI 16 May on Van Horn's report (17) | "More than 80" elsewhere; 17 may be only the girls at his window (`cf-hillsdale-coed-count`) |
 | Milan photo shows Moon + Venus | **Supported by the photo itself** | AF statement; AA News 25 Mar print measured against astronomy (⚙, §14b) | Geometry fits 17 Mar ~5:45 a.m., not 16 Mar; sources still disagree on the date |
 | The Dexter lights were marsh gas | **Contested** | Hynek (Mar & Jul 1966), AF statement, Blue Book card vs. Selfridge teletype, Van Horn, Hynek's own 1972 retraction | Kept as competing analyses |
 | Flare pranks at Hillsdale | **Disputed date** | AF statement (implies Mar 21) vs. Van Horn (Mar 23) | Van Horn's version is secondary only |
@@ -679,6 +693,7 @@ Independence counts, not repetition. "Independent" means a separate first-hand o
 | Mannor sighting time | ~7:30 p.m. (Mannor via UPI); 8:30 p.m. (deputies, AA News 24 Mar) | ~8:30 p.m. (1983) | Complaint logged 20:35 fits the police time, not necessarily the family's first sighting |
 | Hunawill's car on 20 Mar | parked near the Mannors' road, object over it (AA News 29 Mar 1966) | parked at Quigley-Brand (1983) | |
 | 1983 retrospective | Van Horn's binoculars "more than three hours"; conference 25 Mar (1966) | "more than an hour"; Hillsdale "70 miles"; conference "March 26" | The original reporter's own retelling drifts |
+| Hillsdale prank attribution | Flare pranksters tracked on the night of 23 Mar (AA News 24 Mar); Hynek 25 Mar: marsh gas possible | 31 Mar AA News: Hynek's initial report said to put the 21 Mar sightings down to pranksters because flares were found | Within a week the later prank was reported as the explanation of the sighting itself |
 | Milan sighting time | "about 4:25 a.m. on March 17" = time of the Milan radio call (Fitzpatrick, AA News 25 Mar) | 4:25 repeated without its source; sometimes merged with the 5:30 photo time | Resolved to its primary source 5 Dec 2026 |
 | Hearing date | "April 5, 1966" (govinfo) | "April 6" (archive.org OCR; some secondary accounts) | OCR misreading spreads |
 
