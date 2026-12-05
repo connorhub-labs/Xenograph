@@ -1,5 +1,7 @@
 # Worked example: Dexter–Hillsdale, Michigan, March 1966
 
+> **Narrative:** the chronology as the sources tell it, including how the stories shifted, is in [dexter-hillsdale-1966-narrative.md](dexter-hillsdale-1966-narrative.md).
+
 The case behind the "swamp gas" explanation. Chosen because it exercises nearly every part of the design:
 
 - two reports a day apart, part of a wider wave
