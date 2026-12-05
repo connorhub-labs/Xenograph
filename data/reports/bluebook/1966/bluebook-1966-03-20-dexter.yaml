@@ -28,6 +28,13 @@ observed:
         ref: doc-aanews-1966-03-21-landing-saucer-reported
         verification: verified
         note: Time at which a person reported the sighting, per the article.
+      - value: 1966-03-20T19:30-05:00
+        as_written: about 7:30 last night
+        verbatim: true
+        origin: press
+        ref: doc-upi-1966-03-21-scores-see-ufo-landing
+        verification: verified
+        note: Frank Mannor's first-person account (UPI, 21 Mar), when he first saw a streak cross the sky; an hour before the 8:30 report.
   duration: {status: not_stated}
 reported_at:
   as_written: 8:35 p.m.
@@ -88,6 +95,14 @@ witnesses:
         ref: doc-wikipedia-dexter-hillsdale
         verification: secondary_only
         note: Primary source for this figure not identified.
+      - value: 60
+        as_written: At least 60 persons ... Twelve witnesses were policemen.
+        verbatim: true
+        precision: lower_bound
+        origin: press
+        ref: doc-upi-1966-03-21-scores-see-ufo-landing
+        verification: verified
+        note: UPI, 21 Mar (Oakland Tribune p.1), attributed to police; the earliest source found for 60. The 40 in Ford's release is also UPI, so the wire gave both figures.
   law_enforcement_count:
     as_written: including 12 policemen
     value: 12
@@ -112,9 +127,9 @@ witnesses:
       origin: source_text
       source: doc-bb-teletype-1966-03-23-af-in-6714
       verification: verified_ocr
-    - {ref: person:david-fitzpatrick, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
-    - {ref: person:officer-hunawill, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
-    - {ref: person:chief-taylor, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
+    - {ref: person:david-fitzpatrick, role: responding_officer, origin: press, source: doc-upi-1966-03-21-scores-see-ufo-landing, verification: verified, note: "Went into the swamp with McFadden (UPI, 21 Mar)."}
+    - {ref: person:officer-hunawill, role: responding_officer, origin: press, source: doc-upi-1966-03-21-scores-see-ufo-landing, verification: verified, note: "Patrolman Robert Hunawill of Dexter (UPI, 21 Mar)."}
+    - {ref: person:chief-taylor, role: responding_officer, origin: press, source: doc-upi-1966-03-21-scores-see-ufo-landing, verification: verified, note: "Dexter police chief Robert Taylor (UPI, 21 Mar)."}
     - {ref: person:n-g-lee, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
     - ref: person:david-severance
       role: drawing_maker
@@ -126,9 +141,10 @@ features:
   shape:
     - term: football
       source_term: football-shaped
-      detail: with a textured surface
+      detail: "about the length of a car, grayish-yellow and pitted like coral rock"
       origin: press
-      ref_status: not_identified
+      ref: doc-upi-1966-03-21-scores-see-ufo-landing
+      verification: verified
       attributed_to: person:frank-mannor
     - term: dome_on_flat_base
       as_written: flat bottom, cone top
@@ -157,10 +173,12 @@ features:
       verification: verified
   sound:
     - term: other
-      as_written: like a ricocheting bullet
-      detail: Sound on departure, described by the Mannors.
+      as_written: a kind of a whoofing sound like one of those new police sirens
+      detail: Sound on departure, after the lights went out; lasted a few seconds (Frank Mannor).
       origin: press
-      ref_status: not_identified
+      ref: doc-upi-1966-03-21-scores-see-ufo-landing
+      verification: verified
+      attributed_to: person:frank-mannor
   size:
     as_written: the size of a small house, kind of pushed down flat
     status: known
@@ -199,6 +217,30 @@ details:
     ref: doc-aanews-1966-03-21-landing-saucer-reported
     verification: verified
     note: Verified from headline/snippet. Searchers, not necessarily witnesses.
+  - text: Frank Mannor and his son walked to within about 500 yards; a pulsating blue light at the rear and white at the front, each with a halo, and a kind of fog underneath; the lights went out when his son spoke.
+    origin: press
+    ref: doc-upi-1966-03-21-scores-see-ufo-landing
+    verification: verified
+    attributed_to: person:frank-mannor
+  - text: Officers said four other lights hovered in a quarter-circle above the object on the ground; Hunawill said one passed over his car and seemed to join the other four; six police cars chased the formation.
+    origin: press
+    ref: doc-upi-1966-03-21-scores-see-ufo-landing
+    verification: verified
+    attributed_to: person:officer-hunawill
+  - text: Dexter police chief Robert Taylor watched from the Mannors' home on a knoll overlooking the 300-acre swamp and through binoculars saw a pulsating red glow with a light at each end.
+    origin: press
+    ref: doc-upi-1966-03-21-scores-see-ufo-landing
+    verification: verified
+    attributed_to: person:chief-taylor
+  - text: McFadden described a red and a green light, one on each side, with a white-reddish glow in the center, rising to treetop level and going down again.
+    origin: press
+    ref: doc-upi-1966-03-21-scores-see-ufo-landing
+    verification: verified
+    attributed_to: person:deputy-mcfadden
+  - text: Selfridge AFB said the objects were not picked up on radar (UPI, 21 Mar).
+    origin: press
+    ref: doc-upi-1966-03-21-scores-see-ufo-landing
+    verification: verified
   - text: Selfridge AFB relayed McFadden's account by teletype on 23 Mar.
     origin: source_text
     ref: doc-bb-teletype-1966-03-23-af-in-6714
