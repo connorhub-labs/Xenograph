@@ -39,6 +39,7 @@ members:
     - doc-aadl-1966-n037-0423-002-fitzpatrick-print
     - doc-dailynews-1966-03-27-spotters-insist
     - doc-ap-1966-03-25-deputys-photo-flurry
+    - doc-upi-1966-03-22-flying-object-sightings-continue
     - doc-ap-1966-3-ufos-explained-find-flares
     - doc-ford-1966-ufo-press-releases
     - doc-hres-866-1966-05-24
@@ -341,6 +342,15 @@ conflicts:
       - {value: 23 Mar, refs: [doc-vanhorn-1966-report], note: secondary only}
     related_analyses: [ana-usaf-1966-statement, ana-vanhorn-1966-05-rebuttal]
     next_step: Locate Van Horn's report; check the AP "3 UFOs Explained" article date.
+  - id: cf-hillsdale-weather
+    record: bluebook-1966-03-21-hillsdale
+    field: conditions (weather)
+    description: The UPI story of 22 Mar says thunderstorms lashed the area while Van Horn and the students watched; the nearest hourly record found so far (Selfridge, 104 mi away) shows overcast with a light ESE wind and no storm noted.
+    status: open
+    candidates:
+      - {value: thunderstorms, refs: [doc-upi-1966-03-22-flying-object-sightings-continue]}
+      - {value: "overcast, light ESE wind (Selfridge)", refs: [], note: ctx-wx-1966-03-21-hillsdale (104 mi away)}
+    next_step: Read the Hillsdale cooperative observer form and the Weather Bureau surface forms for 21-22 Mar (doc-hillsdale-coop-observer-1966-03, doc-weather-bureau-1966-03-surface-forms).
   - id: cf-hynek-arrival
     record: evt-dexter-hillsdale-1966
     field: timeline (Hynek arrival)
@@ -369,6 +379,10 @@ conflicts:
     next_step: Confirm via H. Res. 866 material at the Ford Library.
 
 open_questions:
+  - id: oq-hillsdale-airport-beacon
+    question: Where was the airport beacon the Hillsdale students said the object kept stopping short of (UPI, 22 Mar), and was it in line with the swamp from the dormitory?
+    records: [bluebook-1966-03-21-hillsdale]
+    next_sources: [doc-upi-1966-03-22-flying-object-sightings-continue, doc-usgs-1959-hillsdale-quad]
   - id: oq-milan-original-time
     question: What time did the Milan officers first report seeing lights? The 4:25 a.m. figure is secondary only.
     records: [rpt-1966-03-16or17-milan]
