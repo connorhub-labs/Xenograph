@@ -11,6 +11,7 @@ source_ref:
     - {ref: doc-bb-letter-1966-03-25-mtvernon-quintanilla}
     - {ref: doc-dailynews-1966-03-27-spotters-insist, pages: case file p.162}
     - {ref: doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo}
+    - {ref: doc-aanews-1966-03-17-flying-saucers-return, pages: "29"}
     - {ref: doc-aanews-1966-03-25-deputy-recounts-filming}
     - {ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions}
   note: >-
@@ -61,6 +62,18 @@ observed:
         ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
         verification: verified
         note: Article body on the same page as the caption above; exposures 5:30-6:15 a.m.
+      - value: 1966-03-17T04:00-05:00
+        time_as_written: today at 4 a.m.
+        precision: approx_minute
+        origin: press
+        ref: doc-aanews-1966-03-17-flying-saucers-return
+        pages: "29"
+        verification: verified
+        note: >-
+          Same-day report, published the afternoon of 17 March: deputies at a
+          traffic accident on US-12 near Dell Rd saw three objects; Schneider and
+          Fitzpatrick then watched one from Arkona and Carpenter Rds until after
+          6:30 a.m. The earliest source found, and it fixes the date.
       - value: 1966-03-17T04:25-05:00
         time_as_written: about 4:25 a.m. on March 17
         precision: approx_minute
@@ -77,7 +90,9 @@ observed:
         ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions
         verification: verified
     note: >-
-      Sources disagree on 16 vs 17 March, sometimes on the same page. The deputy's
+      The Ann Arbor News of 17 March reported the sighting the same day ("today
+      at 4 a.m."), which settles 17 March. Later sources disagree on 16 vs 17
+      March, sometimes on the same page. The deputy's
       own account (Ann Arbor News, 25 Mar) gives 17 March at about 4:25 a.m.; the
       16 March dates are all in captions, a letter and a UPI caption. The
       photo-geometry analysis (ana-xenograph-2026-milan-photo-geometry) bears on
@@ -93,6 +108,17 @@ location:
   ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
   note: Camera position per the 25 Mar article body. Coordinate is Milan as used in context/sky.py, not the camera site.
   attestations:
+    - as_written: Arkona and Carpenter Rds just north of Milan, York Twp
+      verbatim: false
+      origin: press
+      ref: doc-aanews-1966-03-17-flying-saucers-return
+      verification: verified
+      note: Same-day position of Schneider and Fitzpatrick; the 25 Mar account says Arkona Rd about half a mile west of US-23.
+    - as_written: US-12 near Dell Rd, Saline Twp (traffic accident, first seen)
+      verbatim: false
+      origin: press
+      ref: doc-aanews-1966-03-17-flying-saucers-return
+      verification: verified
     - as_written: US-12 about 3 miles east of Saline, Pittsfield Twp (first seen)
       verbatim: false
       origin: press
@@ -124,6 +150,9 @@ features:
       verification: verified
       attributed_to: person:david-fitzpatrick
   light:
+    - {color: yellow, as_written: top yellow and green, origin: press, ref: doc-aanews-1966-03-17-flying-saucers-return, verification: verified}
+    - {color: green, as_written: top yellow and green, origin: press, ref: doc-aanews-1966-03-17-flying-saucers-return, verification: verified}
+    - {color: red, as_written: bottom of bright red, origin: press, ref: doc-aanews-1966-03-17-flying-saucers-return, verification: verified}
     - {color: blue_green, as_written: blue-green light on top, origin: press, ref: doc-aanews-1966-03-25-deputy-recounts-filming, verification: verified, attributed_to: person:david-fitzpatrick}
     - {color: yellow, as_written: yellowish-white lights along the body, origin: press, ref: doc-aanews-1966-03-25-deputy-recounts-filming, verification: verified, attributed_to: person:david-fitzpatrick}
   motion:

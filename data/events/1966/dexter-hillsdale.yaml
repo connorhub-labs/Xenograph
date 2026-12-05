@@ -31,6 +31,7 @@ members:
     - doc-usaf-1966-statement-dexter-hillsdale
     - doc-hasc-1966-04-05-hearing
     - doc-aanews-1966-03-14-strange-flying-objects
+    - doc-aanews-1966-03-17-flying-saucers-return
     - doc-aanews-1966-03-21-landing-saucer-reported
     - doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
     - doc-aanews-1966-03-28-sightings-continue
@@ -53,6 +54,7 @@ members:
     - doc-midaily-1966-03-26-ap-swamp-gas
     - doc-midaily-1966-03-27-news-wire-controversy
     - doc-midaily-1966-03-30-news-wire-reports-continue
+    - doc-pontiac-press-1966-03-ufo-coverage
     - doc-aadl-1966-n037-0423-002-fitzpatrick-print
     - doc-dailynews-1966-03-27-spotters-insist
     - doc-ap-1966-03-25-deputys-photo-flurry
@@ -213,6 +215,7 @@ timeline:
     what: Milan police radio call reaches Fitzpatrick and Schneider on US-12 about 4:25 a.m.; they watch from Arkona Rd, York Twp, and Fitzpatrick makes about a dozen time exposures; lights last seen about 7:05 a.m.
     records: [rpt-1966-03-16or17-milan]
     sources:
+      - {ref: doc-aanews-1966-03-17-flying-saucers-return, text: "same-day report: today at 4 a.m.", strength: verified_primary}
       - {ref: doc-aanews-1966-03-25-deputy-recounts-filming, text: "17th, ~4:25 a.m. (deputy's own account)", strength: verified_primary}
       - {ref: doc-usaf-1966-statement-dexter-hillsdale, text: 17th, strength: verified_primary}
       - {ref: doc-aanews-1966-03-28-sightings-continue, text: 17th, strength: verified_primary}
@@ -337,16 +340,16 @@ conflicts:
     record: rpt-1966-03-16or17-milan
     field: observed.start
     description: Primary sources disagree on whether the Milan sighting and photos were on 16 or 17 March; the Ann Arbor News of 25 Mar gives both on one page (caption vs body). The AP story of 25 Mar (Daily Oklahoman p.1) says only "nine days ago", which fits 15 or 16 Mar depending on the day counted from.
-    status: open
+    status: resolved_by_primary
     candidates:
       - value: "1966-03-17"
-        refs: [doc-usaf-1966-statement-dexter-hillsdale, doc-aanews-1966-03-28-sightings-continue, doc-bb-trip-log-1966-03, doc-aanews-1966-03-25-saucer-pictures-intrigue-nation]
+        refs: [doc-aanews-1966-03-17-flying-saucers-return, doc-usaf-1966-statement-dexter-hillsdale, doc-aanews-1966-03-28-sightings-continue, doc-bb-trip-log-1966-03, doc-aanews-1966-03-25-saucer-pictures-intrigue-nation]
         note: AF statement, AA News 28 Mar, trip log p.52, AA News 25 Mar article body
       - value: "1966-03-16"
         refs: [doc-bb-letter-1966-03-25-mtvernon-quintanilla, doc-dailynews-1966-03-27-spotters-insist, doc-aanews-1966-03-25-saucer-pictures-intrigue-nation]
         note: Letter to Quintanilla, UPI caption (case file p.162), AA News 25 Mar caption
     related_analyses: [ana-xenograph-2026-milan-photo-geometry, ana-usaf-1966-statement]
-    next_step: "Lean: 17 March. The deputy's own account (Ann Arbor News, 25 Mar) and the 26 Mar article body give 17 March; every 16 March source is a caption or a letter. Kept open because no police log has been seen. Next: A Washtenaw sheriff's or Milan police log of the radio call would settle it."
+    next_step: "Resolved 5 Dec 2026: the Ann Arbor News of 17 March reported the sighting that same day (\"today at 4 a.m.\"). The 16 March dates in captions and a letter are errors. A police log would still be welcome."
   - id: cf-milan-time
     record: rpt-1966-03-16or17-milan
     field: observed.start (time)
