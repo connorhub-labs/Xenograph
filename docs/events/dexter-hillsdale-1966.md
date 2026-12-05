@@ -424,6 +424,9 @@ Contemporary police logs and press describe at least five more report clusters f
 | `rpt-1966-03-21-hillsdale-police` | Mar 21; Hillsdale | Officers Harold Hess & Jerry Wise | Press | Reported radio interference; three squad cars could not see the light from the road |
 | `rpt-1966-03-24-holland` | Mar 24, 6:15 p.m.; Holland area | Two civilians | Press | ~200 ft altitude, crossing a highway |
 | `rpt-1966-03-scio-huron-river` | Undated (printed 25 Mar); Huron River Dr near W. Delhi Rd, Scio Twp | One civilian | Press (AA News 25 Mar p.1) | Disc with an iridescent glow and red end lights over the river, under 40 yards away, rippling the water; blower-like noise as it rose. Deputies took Hynek to the spot |
+| `rpt-1966-03-24-independence-twp` | Mar 24, just before midnight, ~1 h; Independence Twp, Oakland Co. | Deputies Fred Olsen, John R. Davis + residents | Press (Pontiac Press 25 Mar, staff) | Red, blue and white lights that hovered, changed colour, faded and reappeared, drifting NW; the paper says Selfridge tracked it on radar (no Air Force source yet) |
+| `rpt-1966-03-26-independence-twp` | Mar 26, night; Independence Twp | Two deputies, two state troopers, a resident | Press (Pontiac Press 28 Mar, staff) | Red and green lights turning white, blinking, hovering with slight movement |
+| `rpt-1966-03-30-avon-twp` | Mar 30, night; Avon Twp | A couple | Press (Pontiac Press 31 Mar, staff) | Football-shaped object with flashing red, green, white lights; later a red light from the Selfridge direction until ~4 a.m. |
 | `rpt-1966-ypsilanti-bag` | Mar 1966; Ypsilanti | — | Press | Reported object identified as a dry-cleaning bag carrying lit candles |
 
 **Enrichments to the two core reports** (as press-origin values, alongside whatever the case file says):
@@ -542,7 +545,7 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Ann Arbor News, 17 Feb 1983, "Dexter Man's Passing Recalls UFO Sighting" (Treml) | AADL Old News (OCR) | **verified.** ~8:30 p.m.; brown "quilted" sphere-like object; Hunawill at Quigley-Brand; errors vs 1966: Hillsdale "70 miles", binoculars "more than an hour", press conference "March 26" (§13). |
 | Ann Arbor News, 31 Mar 1966, "Saucer Theories Swamping Sheriff's Office"; 17 Feb 1967, "Flying Objects Reported" | AADL Old News (OCR) | **verified.** Context only: theories mailed in (flares on balloons, kites, a fraternity "spaceport"); a separate Feb 1967 flap at EMU with lighted balloons, the setting of the candle-bag photo. |
 | The Michigan Daily, 22–30 Mar 1966 (6 items: Heffer 22 Mar; news briefs 23, 27, 30 Mar; Glebe 24 Mar; AP 26 Mar) | Bentley Historical Library, Michigan Daily Digital Archives (free, OCR) | **verified** (OCR). 22 Mar: students drove to the farm, one fiddled in the swamp; Harvey found no burnt or flattened grass and nothing on a Geiger counter; similar Dexter-area sightings "the previous Tuesday and Thursday" (15, 17 Mar); a report near the same spot over five years earlier; Hunawill: object ~1,000 ft above his car, joined by four others. 23 Mar: Vivian spoke with Harvey Monday night (21 Mar); AF said on 22 Mar it was calling in Hynek. 24 Mar: Prof. Bidelman's Peach Mountain radio-telescope reflection idea (`ana-bidelman-1966-radio-telescope`); Det. Capt. Rosenau's balloons-with-railroad-flares idea (`ana-rosenau-1966-balloon-flares`); Hynek HQ at Selfridge "yesterday" (23 Mar, vs UPI's 22 Mar). 26 Mar (AP): Hynek interviewed "almost a week"; study limited to the two mass sightings. 27 Mar: the Fuller Rd light of 25 Mar (Grenier). |
-| The Pontiac Press, 14 Mar – 6 Apr 1966 | Oakland University, OUR@Oakland (free issue PDFs) | **located.** Issues downloaded and text-searched: UFO items on 14, 21–26, 28–31 Mar, 1, 4, 6 Apr; mostly wire, some Oakland County reports. Not yet read item by item. |
+| The Pontiac Press, 14 Mar – 31 May 1966 | Oakland University, OUR@Oakland (free issue PDFs; text kept in the archive copy) | **verified_ocr** (text layer). Nearly all wire; staff stories on Oakland County sightings 25, 28, 31 Mar (`rpt-1966-03-24-independence-twp`, `-26-`, `rpt-1966-03-30-avon-twp`). 25 Mar: first claim in the wave of a Selfridge radar track (Independence Twp, 24 Mar); same page dates the Milan photo 16 Mar and gives Mannor as 46 (47 elsewhere). 26 Mar AP: Van Horn says no flares were involved; Mrs. Mannor says Hynek is "all wrong". 16 May AP: 17 girls. |
 | Ford press releases and letters, Mar–Oct 1966 | Ford Library, Box D9 | **verified.** 28 Mar release calls swamp gas "flippant" and requests hearings; cites UPI report of 40 witnesses incl. 12 police. |
 
 ### Located (exact copy known, not yet read in full)
@@ -656,6 +659,8 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | Jun 3 | AF letter (Covell): swamp gas "applied only to Hillsdale and Dexter" | ✔ AA News 3 Jun |
 | Feb 17, 1983 | Ann Arbor News retrospective on Frank Mannor's death | ✔ AADL |
 | Mar 23 | UM's Bidelman (radio telescope) and Saunders (will-o'-the-wisps) quoted | ✔ AA News 23 Mar |
+| Mar 24, ~23:45 | Oakland County deputies watch lights over Independence Twp ~1 h; Pontiac Press says Selfridge radar tracked it | ○ Pontiac Press 25 Mar (OCR) |
+| Mar 26–30 | More Oakland County reports (Independence Twp officers, Pontiac Twp, Avon Twp) | ○ Pontiac Press 28, 31 Mar (OCR) |
 | Mar 31 | McNamara to Congress: no flying saucers; AA News round-up says Hynek blamed pranksters for Hillsdale | ✔ AA News 31 Mar |
 | Apr 12–13 | Hynek calls for a scientific study; Hazel Losh suggests bright stars and Venus | ✔ AA News 12, 13 Apr |
 | May 16 | AP and UPI on Van Horn's report: he and 17 girls watched | ✔ AA News 16 May; ✔ Detroit News 16 May |
@@ -668,7 +673,7 @@ Independence counts, not repetition. "Independent" means a separate first-hand o
 | Claim | Status | Independent sources | Notes |
 |---|---|---|---|
 | Selfridge saw the March 14 objects but had no radar contact | **Supported** | 1 (AA News same day) | The "tracked on radar" version traces to a compiler's bracketed insertion |
-| Selfridge tracked the objects on radar | **Contradicted** by the same-day report; unresolved until the sheriff's log is read | 0 primary | See §8 |
+| Selfridge tracked the objects on radar | **Contradicted** for 14 Mar by the same-day report; unresolved until the sheriff's log is read | 0 primary | See §8. A contemporary radar claim does exist, for a different sighting: the Pontiac Press says Selfridge tracked the Independence Twp lights of 24 Mar (no Air Force source found); whether later radar retellings drew on it is not known |
 | "40 persons, including 12 policemen" saw the Dexter object | **Single source** | 1 (UPI 21 Mar) | Not the same as "40+ police searched" (AA News). Counted as one source however many papers reprinted it |
 | 12 law-enforcement witnesses, ~60 total at Dexter | **Secondary only** | — | Wikipedia's figures; primary source not identified |
 | 87 Hillsdale witnesses | **Conflicting** | NYT/UPI March (87) vs. AP and UPI 16 May on Van Horn's report (17) | "More than 80" elsewhere; 17 may be only the girls at his window (`cf-hillsdale-coed-count`) |

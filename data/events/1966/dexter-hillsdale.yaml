@@ -19,6 +19,9 @@ members:
     - rpt-1966-03-21-hillsdale-police
     - rpt-1966-03-24-holland
     - rpt-1966-03-scio-huron-river
+    - rpt-1966-03-24-independence-twp
+    - rpt-1966-03-26-independence-twp
+    - rpt-1966-03-30-avon-twp
     - rpt-1966-ypsilanti-bag
     - rpt-1966-03-chelsea-police
     - rpt-1966-03-hillsdale-child-witness
@@ -63,6 +66,10 @@ members:
     - doc-aanews-1966-04-23-garden-city-group
     - doc-aanews-1966-05-16-hillsdale-official-report
     - doc-aanews-1966-05-21-treml-moseley
+    - doc-pontiac-press-1966-03-25-independence-radar
+    - doc-pontiac-press-1966-03-26-ufo-expert-rebuff
+    - doc-pontiac-press-1966-03-28-more-ufos-sighted
+    - doc-pontiac-press-1966-03-31-avon-twp
     - doc-midaily-1966-03-22-county-asks-aid
     - doc-midaily-1966-03-23-news-wire-ufo-investigation
     - doc-midaily-1966-03-24-explanations-grow
@@ -137,6 +144,11 @@ members:
     - group:hillsdale-1966-students
     - group:holland-1966-03-24-civilians
     - group:scio-1966-03-civilian
+    - person:fred-olsen
+    - person:john-r-davis
+    - group:independence-1966-03-24-residents
+    - group:independence-1966-03-26-officers
+    - group:avon-1966-03-30-couple
     - group:selfridge-1966-03-14-observers
     - witness:hillsdale-1966-01
     - witness:hillsdale-1966-02
@@ -328,6 +340,18 @@ timeline:
     what: Ann Arbor News front page - AP marsh-gas banner; a Scio Twp man's report of a disc over the Huron River (undated), to which deputies took Hynek.
     records: [rpt-1966-03-scio-huron-river]
     sources: [{ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation, strength: verified_primary}]
+  - when: Mar 24, ~23:45
+    start: "1966-03-24T23:45"
+    what: Oakland County deputies Olsen and Davis watch colour-changing lights over Independence Twp for about an hour; the Pontiac Press says Selfridge AFB tracked it on radar (first such claim in the wave).
+    records: [rpt-1966-03-24-independence-twp]
+    sources: [{ref: doc-pontiac-press-1966-03-25-independence-radar, strength: verified_ocr_or_transcription}]
+  - when: Mar 26-30
+    start: "1966-03-26"
+    what: More Oakland County reports - deputies and troopers over Independence Twp (26 Mar), a Pontiac Twp light (27 Mar), an Avon Twp couple (30 Mar).
+    records: [rpt-1966-03-26-independence-twp, rpt-1966-03-30-avon-twp]
+    sources:
+      - {ref: doc-pontiac-press-1966-03-28-more-ufos-sighted, strength: verified_ocr_or_transcription}
+      - {ref: doc-pontiac-press-1966-03-31-avon-twp, strength: verified_ocr_or_transcription}
   - when: Mar 31
     start: "1966-03-31"
     what: McNamara tells Congress there are no flying saucers; an Ann Arbor News round-up says Hynek's initial report put Hillsdale down to pranksters because flares were found.
@@ -534,6 +558,10 @@ open_questions:
     question: Does the original 14 Mar sheriff's log mention radar?
     records: [rpt-1966-03-14-selfridge]
     next_sources: [doc-washtenaw-sheriff-log-00967, doc-bb-casefile-1966-03-14-sought]
+  - id: oq-independence-radar
+    question: Is there an Air Force or Selfridge record of the radar track the Pontiac Press reported for the Independence Twp lights on 24 Mar? Did Blue Book log the Oakland County reports?
+    records: [rpt-1966-03-24-independence-twp]
+    next_sources: [doc-pontiac-press-1966-03-25-independence-radar]
   - id: oq-nara-reference
     question: What is the NARA catalog item or T1206 roll for Project 10073?
     next_sources: [doc-nara-bb-casefiles-catalog]
