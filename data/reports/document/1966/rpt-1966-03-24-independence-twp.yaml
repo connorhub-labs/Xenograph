@@ -62,16 +62,19 @@ features:
       verification: verified_ocr
 sensors:
   - kind: radar
-    status: known
-    refs: [{ref: doc-pontiac-press-1966-03-25-independence-radar}]
-    note: The paper says it was the first object of the recent Michigan sightings tracked on radar by Selfridge AFB; no Air Force source for the track has been found yet.
+    status: conflicting
+    candidates:
+      - {value: tracked by Selfridge AFB radar, origin: press, ref: doc-pontiac-press-1966-03-25-independence-radar, verification: verified_ocr, note: "Pontiac Press staff story, 25 Mar; source of the claim not named"}
+      - {value: not picked up, origin: press, ref: doc-dfp-1966-03-26-just-marsh-gas, verification: verified, note: "Hynek at his 25 Mar press conference denied that Selfridge radar picked up something near Milford that Thursday night (Detroit Free Press, 26 Mar)"}
+    note: See cf-independence-radar.
 summary: >-
   Two Oakland County sheriff's deputies, answering a call just before midnight
   on 24 Mar, watched red, blue and white lights that hovered, changed colour,
   faded and reappeared high over Independence Township for about an hour, with
   a crowd of residents out on the road; through binoculars the lights drifted
   northwest and the deputies followed toward Springfield Township. The Pontiac
-  Press says Selfridge AFB tracked the object on radar.
+  Press says Selfridge AFB tracked the object on radar; Hynek denied a
+  Selfridge radar contact near Milford that night.
 privacy:
   names_removed: true
   note: Deputies named (official role); residents as a group.

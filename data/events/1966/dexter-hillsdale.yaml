@@ -22,6 +22,8 @@ members:
     - rpt-1966-03-24-independence-twp
     - rpt-1966-03-26-independence-twp
     - rpt-1966-03-30-avon-twp
+    - rpt-1966-03-18-ann-arbor-southwest
+    - rpt-1966-03-18-monroe-photo
     - rpt-1966-ypsilanti-bag
     - rpt-1966-03-chelsea-police
     - rpt-1966-03-hillsdale-child-witness
@@ -74,6 +76,12 @@ members:
     - doc-aanews-1966-04-02-ford-raps-criticisms
     - doc-aanews-1966-04-letters-saucers
     - doc-cbs-1966-05-10-ufo-friend-foe-fantasy
+    - doc-dfp-1966-04-03-ball-of-fire
+    - doc-dfp-1966-03-26-just-marsh-gas
+    - doc-detnews-1966-03-21-objects-elude-pursuers
+    - doc-detnews-1966-03-23-photo-adds-wrinkle
+    - doc-detnews-1966-03-14-7-police-officers
+    - doc-lsj-1966-03-26-gas-theory-belittled
     - doc-midaily-1966-03-22-county-asks-aid
     - doc-midaily-1966-03-23-news-wire-ufo-investigation
     - doc-midaily-1966-03-24-explanations-grow
@@ -153,6 +161,8 @@ members:
     - group:independence-1966-03-24-residents
     - group:independence-1966-03-26-officers
     - group:avon-1966-03-30-couple
+    - group:ann-arbor-sw-1966-03-18-family
+    - group:monroe-1966-03-18-family
     - group:selfridge-1966-03-14-observers
     - witness:hillsdale-1966-01
     - witness:hillsdale-1966-02
@@ -179,6 +189,7 @@ members:
     - ana-saunders-1966-will-o-wisp
     - ana-losh-1966-bright-stars
     - ana-moseley-1966-05-critique
+    - ana-adsec-faa-1966-radar-flights
     - ana-sab-1966-bluebook-review
     - ana-hynek-1966-milan-photos
     - ana-press-1966-ypsilanti-bag
@@ -334,6 +345,18 @@ timeline:
     start: "1966-03-28"
     what: Ford release and letter to Reps. Miller and Rivers - calls swamp gas "flippant", requests hearings.
     sources: [{ref: doc-ford-1966-ufo-press-releases, strength: verified_primary}]
+  - when: Mar 18, evening
+    start: "1966-03-18"
+    what: A family southwest of Ann Arbor sees a zig-zagging green-red light (~8:30 p.m.); a Monroe-area family watches four glowing shapes and a teenager makes a time exposure (~10:30-11:30 p.m.).
+    records: [rpt-1966-03-18-ann-arbor-southwest, rpt-1966-03-18-monroe-photo]
+    sources:
+      - {ref: doc-dfp-1966-04-03-ball-of-fire, strength: verified_primary}
+      - {ref: doc-detnews-1966-03-23-photo-adds-wrinkle, strength: verified_primary}
+  - when: Mar 20, ~23:15
+    start: "1966-03-20T23:15"
+    what: Deputy Bushroe chases bluish-green, red and white lights five miles through Dexter (~1,500 ft, ~100 mph); they vanish near Island Lake and Wylie Rds.
+    records: [bluebook-1966-03-20-dexter]
+    sources: [{ref: doc-detnews-1966-03-21-objects-elude-pursuers, strength: verified_primary}]
   - when: Mar 23
     start: "1966-03-23"
     what: UM scientists quoted - Bidelman (radio-telescope reflections) and Saunders (will-o'-the-wisps at Hillsdale).
@@ -349,6 +372,11 @@ timeline:
     what: Oakland County deputies Olsen and Davis watch colour-changing lights over Independence Twp for about an hour; the Pontiac Press says Selfridge AFB tracked it on radar (first such claim in the wave).
     records: [rpt-1966-03-24-independence-twp]
     sources: [{ref: doc-pontiac-press-1966-03-25-independence-radar, strength: verified_ocr_or_transcription}]
+  - when: Mar 25
+    start: "1966-03-25"
+    what: At the press conference Hynek denies that Selfridge radar picked up anything near Milford the night before (Free Press, 26 Mar).
+    records: [rpt-1966-03-24-independence-twp]
+    sources: [{ref: doc-dfp-1966-03-26-just-marsh-gas, strength: verified_primary}]
   - when: Mar 26-30
     start: "1966-03-26"
     what: More Oakland County reports - deputies and troopers over Independence Twp (26 Mar), a Pontiac Twp light (27 Mar), an Avon Twp couple (30 Mar).
@@ -451,6 +479,7 @@ conflicts:
     candidates:
       - {value: no radar contact, refs: [doc-aanews-1966-03-14-strange-flying-objects, doc-ap-1966-03-14-objects-sighted-selfridge-confirms], note: "AP same day: Selfridge confirmed seeing them but could not pick them up on radar; the headline still says 'Selfridge AFB Confirms'"}
       - {value: radar contact (compiler insertion only), refs: [doc-fufor-nicap-sheriff-log-reproduction]}
+      - {value: no radar mention in the 1966 printed log excerpt, refs: [doc-dfp-1966-04-03-ball-of-fire, ana-adsec-faa-1966-radar-flights], note: "The Free Press (3 Apr 1966) quotes the sheriff's official reports for 14 Mar, 3:50-5:30 a.m., with no radar mention (an excerpt, not the whole log), and says the Detroit Air Defense Sector saw nothing unusual"}
     related_analyses: [ana-compiler-sheriff-log-radar-insertion]
     next_step: Read the original log (doc-washtenaw-sheriff-log-00967). If it mentions radar the conflict is real; if not, the radar claim came from the compiler.
   - id: cf-lima-duration
@@ -461,6 +490,8 @@ conflicts:
     candidates:
       - {value: 2.5-3 h, refs: [], note: write-up section 8 table (log or article not specified)}
       - {value: ~1 h 40 min (03:50 to ~05:30), refs: [doc-aanews-1966-03-14-strange-flying-objects]}
+      - {value: "~1 h 40 min by the sheriff's reports (3:50 call to 5:30 last report)", refs: [doc-dfp-1966-04-03-ball-of-fire], note: "Official reports as quoted by the Free Press, 3 Apr"}
+      - {value: "about 2 h (about 3:30 to about 5:30 a.m.)", refs: [doc-detnews-1966-03-14-7-police-officers], note: "AP in the Detroit News, 14 Mar"}
       - {value: "~1.5 h (about 4 a.m. to about 5:30 a.m.)", refs: [doc-ap-1966-03-14-objects-sighted-selfridge-confirms], note: "AP same day: second object joined about 4 a.m., four flew off about 5:30"}
     next_step: Re-read the Ann Arbor News of 14 Mar and find the log.
   - id: cf-flare-prank-date
@@ -531,6 +562,24 @@ conflicts:
       - {value: three days, refs: [doc-aanews-1966-04-06-air-force-may-expand]}
       - {value: four days, refs: [doc-aanews-1966-12-13-hynek-news-session-circus], note: "fits 21 or 22 to 25 Mar counted inclusively"}
     next_step: Hynek's own travel dates (his report or Northwestern records).
+  - id: cf-independence-radar
+    record: rpt-1966-03-24-independence-twp
+    field: sensors.radar
+    description: The Pontiac Press (25 Mar) says Selfridge AFB tracked the Independence Twp lights on radar on the night of 24 Mar; at his press conference the next day Hynek denied that Selfridge radar picked up anything near Milford that night.
+    status: open
+    candidates:
+      - {value: tracked, refs: [doc-pontiac-press-1966-03-25-independence-radar], note: Staff story; who at Selfridge said so is not given}
+      - {value: not tracked, refs: [doc-dfp-1966-03-26-just-marsh-gas], note: "Hynek's denial, reported by the Free Press"}
+    next_step: "Lean: none yet; the claim's source is unnamed and the denial comes from Hynek rather than Selfridge. Next: the Detroit News of 25 Mar p.1 (unread) and any Selfridge or Blue Book record for 24-25 Mar."
+  - id: cf-bushroe-first-name
+    record: person:deputy-bushroe
+    field: display (first name)
+    description: The Detroit News (21 Mar) names him BuFord Bushroe in a photo caption and the text; the Detroit Free Press (3 Apr) gives Robert Bushroe twice.
+    status: open
+    candidates:
+      - {value: BuFord, refs: [doc-detnews-1966-03-21-objects-elude-pursuers]}
+      - {value: Robert, refs: [doc-dfp-1966-04-03-ball-of-fire]}
+    next_step: "Lean: BuFord (an unusual spelling under his own photo is less likely to be a slip than a common name). Next: county payroll or a later obituary."
   - id: cf-hearing-date
     record: doc-hasc-1966-04-05-hearing
     field: date
@@ -701,12 +750,13 @@ narrative_drift:
   - topic: Mannor sighting time
     earliest: 'about 7:30 p.m. (Mannor via UPI); 8:30 p.m. (deputies, AA News 24 Mar)'
     later: about 8:30 p.m. (AA News 1983)
-    refs: [doc-aanews-1966-03-24-pranksters-busy, doc-aanews-1983-02-17-dexter-man-passing]
-    note: The sheriff's complaint was logged at 20:35, which fits the later time for the police response, not necessarily for the family's first sighting.
+    refs: [doc-aanews-1966-03-24-pranksters-busy, doc-detnews-1966-03-21-objects-elude-pursuers, doc-aanews-1983-02-17-dexter-man-passing]
+    note: The Detroit News (21 Mar) also gives 7:30 p.m. for his first sight of the lights, and the police arriving shortly after 9. The sheriff's complaint was logged at 20:35, which fits the later time for the police response, not necessarily for the family's first sighting.
   - topic: Hunawill's position on 20 Mar
-    earliest: 'patrol car parked near the Mannors'' road, object hovering over it (AA News 29 Mar 1966)'
+    earliest: 'one passed over his car and joined four others (UPI 21 Mar); patrol car parked near the Mannors'' road, object hovering over it (AA News 29 Mar 1966)'
     later: parked at Quigley-Brand (AA News 1983)
-    refs: [doc-aanews-1966-03-29-sightings-persist, doc-aanews-1983-02-17-dexter-man-passing]
+    refs: [doc-aanews-1966-03-29-sightings-persist, doc-dfp-1966-04-03-ball-of-fire, doc-aanews-1983-02-17-dexter-man-passing]
+    note: Detroit Free Press 3 Apr 1966 has him with his wife watching four objects over the farm, and one later passing over their house.
   - topic: 1983 retrospective errors
     earliest: 'Van Horn: binoculars for more than three hours (AA News 26 Mar 1966); press conference 25 Mar'
     later: 'more than an hour; Hillsdale "70 miles" away; press conference "March 26" (AA News 1983)'
