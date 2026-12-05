@@ -7,6 +7,8 @@ An open archive of UFO/UAP records, the links between them, and analyses of them
 - **Documents** are the case files, articles, letters and books the records cite. Each has an availability status (see [SOURCING.md](SOURCING.md)).
 - **Context facts** record what else was in the sky or the weather at that time and place, with the method and inputs used to compute them. They do not explain anything.
 
+Bulk tables (Parquet, one per record type) are published to Hugging Face at [xenograph-org/xenograph](https://huggingface.co/datasets/xenograph-org/xenograph), rebuilt from this repository on every commit.
+
 The design is in [DESIGN.md](DESIGN.md). Rules for AI readers are in [AGENTS.md](AGENTS.md) (also served as `llms.txt`).
 
 ## Layout

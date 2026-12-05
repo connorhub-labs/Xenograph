@@ -1,17 +1,83 @@
 ---
-# DRAFT dataset card for Hugging Face. Not published.
 license: cc-by-4.0
 language: [en]
 pretty_name: Xenograph
 tags: [ufo, uap, archives, provenance, historical-records]
 size_categories: [n<1K]
 configs:
-  - config_name: default
+  - config_name: reports
     data_files:
-      - {split: reports, path: parquet/reports.parquet}
+      - split: train
+        path: parquet/reports.parquet
+  - config_name: report_features
+    data_files:
+      - split: train
+        path: parquet/report_features.parquet
+  - config_name: value_candidates
+    data_files:
+      - split: train
+        path: parquet/value_candidates.parquet
+  - config_name: links
+    data_files:
+      - split: train
+        path: parquet/links.parquet
+  - config_name: link_members
+    data_files:
+      - split: train
+        path: parquet/link_members.parquet
+  - config_name: analyses
+    data_files:
+      - split: train
+        path: parquet/analyses.parquet
+  - config_name: analysis_targets
+    data_files:
+      - split: train
+        path: parquet/analysis_targets.parquet
+  - config_name: analysis_points
+    data_files:
+      - split: train
+        path: parquet/analysis_points.parquet
+  - config_name: context
+    data_files:
+      - split: train
+        path: parquet/context.parquet
+  - config_name: context_about
+    data_files:
+      - split: train
+        path: parquet/context_about.parquet
+  - config_name: sources
+    data_files:
+      - split: train
+        path: parquet/sources.parquet
+  - config_name: documents
+    data_files:
+      - split: train
+        path: parquet/documents.parquet
+  - config_name: document_items
+    data_files:
+      - split: train
+        path: parquet/document_items.parquet
+  - config_name: people
+    data_files:
+      - split: train
+        path: parquet/people.parquet
+  - config_name: events
+    data_files:
+      - split: train
+        path: parquet/events.parquet
+  - config_name: event_members
+    data_files:
+      - split: train
+        path: parquet/event_members.parquet
+  - config_name: event_timeline
+    data_files:
+      - split: train
+        path: parquet/event_timeline.parquet
 ---
 
-# Xenograph (draft card)
+# Xenograph
+
+Generated from the source repository [connorhub-labs/Xenograph](https://github.com/connorhub-labs/Xenograph) on every new commit; the repository is the source of truth and this card names the commit each upload was built from.
 
 An open archive of UFO/UAP records, the links between them, and analyses of
 them, built so that people and AI systems can search the record without
