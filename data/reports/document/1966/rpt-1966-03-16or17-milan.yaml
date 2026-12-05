@@ -11,7 +11,12 @@ source_ref:
     - {ref: doc-bb-letter-1966-03-25-mtvernon-quintanilla}
     - {ref: doc-dailynews-1966-03-27-spotters-insist, pages: case file p.162}
     - {ref: doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo}
-  note: The write-up names press and the Hillsdale Daily News of 25 Mar as sources; the Ann Arbor News of 25 Mar is the clearest primary reproduction found.
+    - {ref: doc-aanews-1966-03-25-deputy-recounts-filming}
+    - {ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions}
+  note: >-
+    The Ann Arbor News of 25 Mar carries both the clearest photo reproduction
+    (Saucer Pictures Intrigue Nation) and the deputy's own step-by-step account
+    (Deputy Recounts "Saucer" Filming).
 category: aerial
 observed:
   start:
@@ -57,15 +62,24 @@ observed:
         verification: verified
         note: Article body on the same page as the caption above; exposures 5:30-6:15 a.m.
       - value: 1966-03-17T04:25-05:00
-        time_as_written: 4:25 a.m.
-        verbatim: false
+        time_as_written: about 4:25 a.m. on March 17
         precision: approx_minute
-        origin: secondary
-        ref_status: not_identified
-        verification: secondary_only
-        note: Sighting time in later secondary accounts; specific sources not identified in the write-up.
+        origin: press
+        ref: doc-aanews-1966-03-25-deputy-recounts-filming
+        verification: verified
+        note: >-
+          Deputy Fitzpatrick's own account: the Milan police radio call reached him and Sgt.
+          Schneider at this time while they waited for a wrecker on US-12. This is
+          the primary source behind the 4:25 a.m. in later accounts.
+      - value: "1966-03-17"
+        time_as_written: early on the morning of March 17
+        origin: press
+        ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions
+        verification: verified
     note: >-
-      Sources disagree on 16 vs 17 March, sometimes on the same page. The
+      Sources disagree on 16 vs 17 March, sometimes on the same page. The deputy's
+      own account (Ann Arbor News, 25 Mar) gives 17 March at about 4:25 a.m.; the
+      16 March dates are all in captions, a letter and a UPI caption. The
       photo-geometry analysis (ana-xenograph-2026-milan-photo-geometry) bears on
       the photo's date; it does not decide the date of the visual sighting.
 location:
@@ -79,6 +93,12 @@ location:
   ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
   note: Camera position per the 25 Mar article body. Coordinate is Milan as used in context/sky.py, not the camera site.
   attestations:
+    - as_written: US-12 about 3 miles east of Saline, Pittsfield Twp (first seen)
+      verbatim: false
+      origin: press
+      ref: doc-aanews-1966-03-25-deputy-recounts-filming
+      verification: verified
+      note: Where the officers were when the radio call came; they then drove south to Arkona Rd, York Twp.
     - as_written: ~15 mi SE of Ann Arbor
       verbatim: false
       origin: press
@@ -86,14 +106,42 @@ location:
       verification: verified
       note: Photo caption.
 witnesses:
-  count: {status: not_stated}
+  count:
+    status: not_stated
+    note: >-
+      The deputy names Saline and Milan police and two state troopers from the
+      Erie post as also watching; no total is given.
   kind: [law_enforcement]
   people:
     - {ref: person:david-fitzpatrick, role: photographer, origin: press, source: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation, verification: verified}
-    - {ref: person:nuel-schneider, role: witness, origin: press, note: Source article not identified in the write-up.}
+    - {ref: person:nuel-schneider, role: witness, origin: press, source: doc-aanews-1966-03-25-deputy-recounts-filming, verification: verified}
 features:
   shape:
-    - {status: not_stated, origin: manual, ref_status: not_identified}
+    - term: top
+      as_written: like a child's top
+      origin: press
+      ref: doc-aanews-1966-03-25-deputy-recounts-filming
+      verification: verified
+      attributed_to: person:david-fitzpatrick
+  light:
+    - {color: blue_green, as_written: blue-green light on top, origin: press, ref: doc-aanews-1966-03-25-deputy-recounts-filming, verification: verified, attributed_to: person:david-fitzpatrick}
+    - {color: yellow, as_written: yellowish-white lights along the body, origin: press, ref: doc-aanews-1966-03-25-deputy-recounts-filming, verification: verified, attributed_to: person:david-fitzpatrick}
+  motion:
+    - term: hovering
+      detail: One lighted object hovering when first seen.
+      origin: press
+      ref: doc-aanews-1966-03-25-deputy-recounts-filming
+      verification: verified
+    - term: descending
+      detail: Two others seen diving.
+      origin: press
+      ref: doc-aanews-1966-03-25-deputy-recounts-filming
+      verification: verified
+    - term: ascending
+      detail: Last seen about 7:05 a.m. above US-23 and I-94, climbing until only specks; the 26 Mar article says they rose in daylight.
+      origin: press
+      ref: doc-aanews-1966-03-25-deputy-recounts-filming
+      verification: verified
 sensors:
   - kind: photo
     status: known
@@ -108,6 +156,24 @@ sensors:
       - {ref: doc-dailynews-1966-03-27-spotters-insist, pages: case file p.162, note: unreadable halftone}
       - {ref: doc-fitzpatrick-1966-milan-negatives, note: originals sought}
 details:
+  - text: >-
+      Sequence in the deputy's account: radio call about 4:25 a.m. on US-12 east
+      of Saline; drove south and stopped on Arkona Rd about half a mile west of
+      US-23 (York Twp); first exposure about 10 minutes at f/3.5, a later one
+      about 12 minutes at dawn, about a dozen pictures in all; lights last seen
+      about 7:05 a.m.
+    origin: press
+    ref: doc-aanews-1966-03-25-deputy-recounts-filming
+    verification: verified
+    attributed_to: person:david-fitzpatrick
+  - text: >-
+      Hynek's explanation (25 Mar): the trails are the rising crescent Moon and
+      Venus in 10- and 12-minute exposures; the paper notes he did not explain
+      why other stars in the pictures are not also streaked, nor the reported
+      darting movements.
+    origin: press
+    ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions
+    verification: verified
   - text: Exposures made 5:30-6:15 a.m. from Arkona Rd west of US-23.
     origin: press
     ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
@@ -117,9 +183,10 @@ details:
     ref: doc-aanews-1966-03-28-sightings-continue
     verification: verified
 summary: >-
-  Two law-enforcement officers reported lights before dawn near Milan, and one of them
-  made two time-exposure photographs. Sources disagree on whether this was 16 or
-  17 March 1966.
+  Two sheriff's officers, alerted by a Milan police radio call about 4:25 a.m.,
+  watched lights before dawn and one of them made time-exposure photographs from
+  Arkona Rd; other police officers also watched until about 7:05 a.m. The
+  deputy's own account gives 17 March 1966; some captions and a letter say 16 March.
 privacy:
   names_removed: false
   note: Both people named are officials acting in their role.

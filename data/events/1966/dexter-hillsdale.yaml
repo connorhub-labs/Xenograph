@@ -36,6 +36,17 @@ members:
     - doc-aanews-1966-03-28-sightings-continue
     - doc-aanews-1966-vivian-research-craft
     - doc-aanews-1966-04-area-ufo-followed-by-trouble
+    - doc-aanews-1966-03-24-pranksters-busy
+    - doc-aanews-1966-03-25-deputy-recounts-filming
+    - doc-aanews-1966-03-26-findings-draw-sharp-reactions
+    - doc-aanews-1966-03-26-congressional-probe-asked
+    - doc-aanews-1966-03-29-sightings-persist
+    - doc-aanews-1966-03-31-saucer-theories-swamping-sheriff
+    - doc-aanews-1966-04-04-u-professor-marsh-gas
+    - doc-aanews-1966-04-06-air-force-may-expand
+    - doc-aanews-1966-06-03-sightings-called-misinterpretations
+    - doc-aanews-1966-12-13-hynek-news-session-circus
+    - doc-aanews-1967-02-17-flying-objects-reported
     - doc-aadl-1966-n037-0423-002-fitzpatrick-print
     - doc-dailynews-1966-03-27-spotters-insist
     - doc-ap-1966-03-25-deputys-photo-flurry
@@ -188,10 +199,12 @@ timeline:
     what: Flint weather balloon launch (approximate; nominal 12Z).
     records: [ctx-balloon-flint-1966-03]
     sources: [{ref: ctx-balloon-flint-1966-03, strength: computed}]
-  - when: Mar 16 or 17, pre-dawn
-    what: Milan sighting by Fitzpatrick and Schneider; Fitzpatrick's time-exposure photos.
+  - when: Mar 17 (some sources 16), ~04:25-07:05
+    start: 1966-03-17T04:25-05:00
+    what: Milan police radio call reaches Fitzpatrick and Schneider on US-12 about 4:25 a.m.; they watch from Arkona Rd, York Twp, and Fitzpatrick makes about a dozen time exposures; lights last seen about 7:05 a.m.
     records: [rpt-1966-03-16or17-milan]
     sources:
+      - {ref: doc-aanews-1966-03-25-deputy-recounts-filming, text: "17th, ~4:25 a.m. (deputy's own account)", strength: verified_primary}
       - {ref: doc-usaf-1966-statement-dexter-hillsdale, text: 17th, strength: verified_primary}
       - {ref: doc-aanews-1966-03-28-sightings-continue, text: 17th, strength: verified_primary}
       - {ref: doc-bb-letter-1966-03-25-mtvernon-quintanilla, text: 16th, strength: verified_ocr_or_transcription}
@@ -234,15 +247,25 @@ timeline:
     what: Selfridge teletype AF IN 6714 calls McFadden's account a factual report of an unidentified flying object.
     records: [ana-selfridge-1966-03-23-teletype]
     sources: [{ref: doc-bb-teletype-1966-03-23-af-in-6714, strength: verified_ocr_or_transcription}]
-  - when: Mar 23-24
-    what: Hynek arrives (sources differ on the date).
-    sources: [{text: Bentley Library / Edmonton Journal, strength: secondary_only}]
+  - when: Mar 21-22
+    what: Hynek called in and on site; interviews about a dozen people including deputies on 22 Mar (later sources say 23 or 24).
+    sources:
+      - {ref: doc-aanews-1966-vivian-research-craft, text: "interviews on 22 Mar", strength: verified_primary}
+      - {ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions, text: "called in four days before 25 Mar", strength: verified_primary}
+      - {ref: doc-upi-1966-03-23-dean-87-coeds, strength: verified_primary}
+      - {text: Bentley Library / Edmonton Journal, strength: secondary_only}
+  - when: Mar 23
+    start: "1966-03-23"
+    what: Hynek walks the Mannor swamp in the afternoon; that night teenagers plant a homemade foil 'saucer' in Northfield Twp, and Van Horn says he and assistants tracked flare pranksters near Hillsdale College.
+    sources: [{ref: doc-aanews-1966-03-24-pranksters-busy, strength: verified_primary}]
   - when: Mar 25
     start: "1966-03-25"
     what: Hynek press conference, Detroit Press Club - marsh gas; Milan photo = Moon + Venus.
     records: [ana-hynek-1966-marsh-gas, ana-hynek-1966-milan-photos]
     sources:
       - {ref: doc-aanews-1966-03-28-sightings-continue, strength: verified_primary}
+      - {ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions, text: "yesterday afternoon, 60+ reporters", strength: verified_primary}
+      - {ref: doc-aanews-1966-12-13-hynek-news-session-circus, text: an hour late, strength: verified_primary}
       - {text: other press, strength: secondary_only}
   - when: Mar 25
     start: "1966-03-25"
@@ -307,18 +330,18 @@ conflicts:
         refs: [doc-bb-letter-1966-03-25-mtvernon-quintanilla, doc-dailynews-1966-03-27-spotters-insist, doc-aanews-1966-03-25-saucer-pictures-intrigue-nation]
         note: Letter to Quintanilla, UPI caption (case file p.162), AA News 25 Mar caption
     related_analyses: [ana-xenograph-2026-milan-photo-geometry, ana-usaf-1966-statement]
-    next_step: The photo geometry bears on the photo's date only. The visual sighting time (4:25 a.m. in later accounts) needs the original report.
+    next_step: "Lean: 17 March. The deputy's own account (Ann Arbor News, 25 Mar) and the 26 Mar article body give 17 March; every 16 March source is a caption or a letter. Kept open because no police log has been seen. Next: A Washtenaw sheriff's or Milan police log of the radio call would settle it."
   - id: cf-milan-time
     record: rpt-1966-03-16or17-milan
     field: observed.start (time)
     description: Later secondary accounts give 4:25 a.m.; the AF statement says just before sunrise; the photos were exposed 5:30-6:15 a.m.
     status: open
     candidates:
-      - {value: "04:25", refs: [], note: secondary accounts (not identified)}
+      - {value: "04:25", refs: [doc-aanews-1966-03-25-deputy-recounts-filming], note: "deputy's own account: time of the Milan police radio call; this is the source of the later 4:25"}
       - {value: just before sunrise, refs: [doc-usaf-1966-statement-dexter-hillsdale]}
       - {value: "05:30-06:15 (exposures)", refs: [doc-aanews-1966-03-25-saucer-pictures-intrigue-nation, doc-ap-1966-03-25-deputys-photo-flurry], note: "AP: photos taken at 5:30 a.m."}
     related_analyses: [ana-xenograph-2026-milan-photo-geometry]
-    next_step: Find the original report time; at 04:25 neither the Moon nor Venus had risen (ctx-astro-1966-03-17-milan-0425).
+    next_step: "Lean: Not a real conflict once read together: the radio call came about 4:25, the officers watched until about 7:05, and the exposures were made in between (the AP 5:30 and the caption times sit inside that span). \"Just before sunrise\" fits the photos, not the first sighting. Next: At 04:25 neither the Moon nor Venus had risen (ctx-astro-1966-03-17-milan-0425); compare the exposure times with the Moon/Venus rising times."
   - id: cf-selfridge-radar
     record: rpt-1966-03-14-selfridge
     field: sensors.radar
@@ -347,9 +370,10 @@ conflicts:
     candidates:
       - {value: 21 Mar (implied), refs: [doc-usaf-1966-statement-dexter-hillsdale]}
       - {value: 23 Mar, refs: [doc-vanhorn-1966-report], note: secondary only}
+      - {value: "night of 23 Mar", refs: [doc-aanews-1966-03-24-pranksters-busy], note: "Ann Arbor News 24 Mar: Van Horn says he and assistants tracked pranksters with flares last night near Hillsdale College, and that what he saw on 21 Mar was not marsh gas"}
       - {value: "flare remains reported by 23-24 Mar", refs: [doc-ap-1966-03-24-two-more-saucers-flares], note: "AP, Thursday 24 Mar: Van Horn reported finding the remains of several flares near the college, alongside Wednesday-night (23 Mar) reports; fits a prank after 21 Mar but does not date the flares themselves"}
     related_analyses: [ana-usaf-1966-statement, ana-vanhorn-1966-05-rebuttal]
-    next_step: Locate Van Horn's report; check the AP "3 UFOs Explained" article date.
+    next_step: "Lean: The flares were seen on the night of 23 Mar, two days after the 21 Mar watch; Van Horn kept them separate from what the women saw (26 Mar, \"no flares involved\"). Next: Locate Van Horn's report; check the AP \"3 UFOs Explained\" article date."
   - id: cf-hillsdale-weather
     record: bluebook-1966-03-21-hillsdale
     field: conditions (weather)
@@ -392,10 +416,19 @@ conflicts:
     description: Later sources differ on whether Hynek arrived on 23 or 24 March; a UPI story filed on Tuesday 22 March already has him at Selfridge and at the Mannor farm.
     status: open
     candidates:
-      - {value: "1966-03-22", refs: [doc-upi-1966-03-23-dean-87-coeds], note: "UPI filed Tue 22 Mar (morning papers 23 Mar): set up headquarters at Selfridge, went immediately to the Mannor farm. Wire copy may anticipate; check a second paper's wording."}
+      - {value: "1966-03-22", refs: [doc-upi-1966-03-23-dean-87-coeds, doc-aanews-1966-vivian-research-craft], note: "UPI filed Tue 22 Mar: headquarters at Selfridge, went to the Mannor farm. Ann Arbor News 23 Mar: interviewed about a dozen people, including deputies, 'yesterday'. Harvey (26 Mar): called in four days before 25 Mar."}
       - {value: "1966-03-23", refs: [], note: Bentley Library or Edmonton Journal (which says which not recorded)}
       - {value: "1966-03-24", refs: [], note: Bentley Library or Edmonton Journal (which says which not recorded)}
-    next_step: Confirm with an evening paper of 22 Mar or the trip log (doc-bb-trip-log-1966-03); record which secondary source gives 23 vs 24.
+    next_step: "Lean: On site by 22 Mar (two independent 1966 sources); 23 and 24 Mar appear only in later secondary sources. Next: Check the trip log (doc-bb-trip-log-1966-03); record which secondary source gives 23 vs 24."
+  - id: cf-hynek-visit-length
+    record: evt-dexter-hillsdale-1966
+    field: timeline (length of Hynek's visit)
+    description: The Ann Arbor News calls Hynek's visit three days (6 Apr 1966) and four days (13 Dec 1966).
+    status: open
+    candidates:
+      - {value: three days, refs: [doc-aanews-1966-04-06-air-force-may-expand]}
+      - {value: four days, refs: [doc-aanews-1966-12-13-hynek-news-session-circus], note: "fits 21 or 22 to 25 Mar counted inclusively"}
+    next_step: Trip log dates (doc-bb-trip-log-1966-03).
   - id: cf-hearing-date
     record: doc-hasc-1966-04-05-hearing
     field: date
@@ -421,7 +454,7 @@ open_questions:
     records: [bluebook-1966-03-21-hillsdale]
     next_sources: [doc-upi-1966-03-22-flying-object-sightings-continue, doc-usgs-1959-hillsdale-quad]
   - id: oq-milan-original-time
-    question: What time did the Milan officers first report seeing lights? The 4:25 a.m. figure is secondary only.
+    question: Is there a police log of the Milan radio call (about 4:25 a.m. per the deputy, Ann Arbor News 25 Mar)? Who in Milan first saw the lights?
     records: [rpt-1966-03-16or17-milan]
   - id: oq-sheriff-log
     question: Does the original 14 Mar sheriff's log mention radar?
@@ -554,6 +587,25 @@ narrative_drift:
     later: Both dates in later accounts
     refs: [doc-bb-trip-log-1966-03, doc-dailynews-1966-03-27-spotters-insist]
     note: The wire caption is the earliest 16 March source found; the log's description of the photo fits 17 March better.
+  - topic: Mannor object shape
+    earliest: '"football-shaped" (UPI 21 Mar) and "flat bottom, cone top" (AA News 21 Mar)'
+    later: 'pyramid-shaped with red, blue and white lights (AA News 21 Apr 1966); brown, quilted, sphere-like (AA News 1983)'
+    refs: [doc-upi-1966-03-21-scores-see-ufo-landing, doc-aanews-1966-03-21-landing-saucer-reported, doc-aanews-1966-04-area-ufo-followed-by-trouble, doc-aanews-1983-02-17-dexter-man-passing]
+    note: The same newspaper describes the shape three different ways over 17 years.
+  - topic: Mannor sighting time
+    earliest: 'about 7:30 p.m. (Mannor via UPI); 8:30 p.m. (deputies, AA News 24 Mar)'
+    later: about 8:30 p.m. (AA News 1983)
+    refs: [doc-aanews-1966-03-24-pranksters-busy, doc-aanews-1983-02-17-dexter-man-passing]
+    note: The sheriff's complaint was logged at 20:35, which fits the later time for the police response, not necessarily for the family's first sighting.
+  - topic: Hunawill's position on 20 Mar
+    earliest: 'patrol car parked near the Mannors'' road, object hovering over it (AA News 29 Mar 1966)'
+    later: parked at Quigley-Brand (AA News 1983)
+    refs: [doc-aanews-1966-03-29-sightings-persist, doc-aanews-1983-02-17-dexter-man-passing]
+  - topic: 1983 retrospective errors
+    earliest: 'Van Horn: binoculars for more than three hours (AA News 26 Mar 1966); press conference 25 Mar'
+    later: 'more than an hour; Hillsdale "70 miles" away; press conference "March 26" (AA News 1983)'
+    refs: [doc-aanews-1966-03-26-findings-draw-sharp-reactions, doc-aanews-1983-02-17-dexter-man-passing]
+    note: Retellings by the original reporter still drift.
   - topic: Hearing date
     earliest: '"April 5, 1966" (govinfo)'
     later: '"April 6" (archive.org OCR; some secondary accounts)'

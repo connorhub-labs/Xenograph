@@ -517,6 +517,19 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | UPI, "'Saucer' at Hillsdale: Flying Object Sightings Continue", 22 Mar 1966 | Kalamazoo Gazette p.32 (Newspapers.com image 1147199478, paywalled) | **verified** (page image). Earliest wire account of Hillsdale: 87 coeds + housemother; Van Horn watched by binoculars ~3 h from a 2nd-floor window, left ~1:30 a.m.; wavering orange/red/white lights hovering over the swamp 1,000–1,500 yd away; **thunderstorms** during the watch (conflicts with the Selfridge record); 3 squad cars couldn't see it from the road; the coeds said it kept stopping short of **the glow of a nearby airport beacon**; Van Horn saw three objects on Fri 18 Mar. |
 | UPI, "Hillsdale Official Blasts Air Force Saucer Probe", 16 May 1966 | Detroit News p.3-A (Newspapers.com image 1382556769, paywalled) | **verified** (page image). Van Horn issues his 24-page report "today" (16 May): sighting by himself and **17** co-eds (vs 87 in March); radiation the day after and boron, tested by two teenage amateur chemists (minors, not named); wind tables + temperature charts against marsh gas; Hynek's probe 2 h 45 min, never visited the site; "convex surface between lights". Hynek still backs marsh gas. Carries the windmill photo, dated July 1965 (§14b). |
 | AP, "Deputy's Photo Spurs New Flying Saucer Flurry", 25 Mar 1966 | Daily Oklahoman p.1 (Newspapers.com image 451537620, paywalled) | **verified** (page image). Clean wirephoto of a Milan photo (§14b); 5:30 a.m., Minox model B; Holland-area couple's sighting. |
+| Ann Arbor News, 25 Mar 1966, "Deputy Recounts 'Saucer' Filming" | AADL Old News (`aa_news_19660325-deputy_recounts`, scan only, open access) | **verified** (page scan). **Fitzpatrick's own account of Milan:** he and Sgt. Schneider were on US-12 ~3 mi east of Saline, waiting for a wrecker, when Milan police radioed "about 4:25 a.m. on March 17"; drove south to Arkona Rd ~½ mi west of US-23 (York Twp); one object hovering, two diving; about a dozen exposures, the first ~10 min at f/3.5, a ~12-min one at dawn; shape like a child's top, blue-green light on top, yellowish-white lights along it; last seen ~7:05 a.m. climbing over US-23/I-94; Saline and Milan police and two troopers from the Erie post also watched. **The primary source for 4:25 a.m. and 17 March.** |
+| Ann Arbor News, 24 Mar 1966, "Pranksters Busy After UFO Talk" (Treml) | AADL Old News (scan + OCR) | **verified.** Hynek walked the Mannor swamp on the afternoon of 23 Mar; the deputies' time for the Mannor sighting is 8:30 p.m.; vandalism and crank calls at the farm; teenagers (minors, not named) planted a foil "saucer" in Northfield Twp on 23 Mar; Van Horn and helpers "tracked pranksters last night" (23 Mar) with flares near the college, and says what he saw on 21 Mar was not marsh gas; Schneider flying to New York for TV; 20+ taped statements. |
+| Ann Arbor News, 23 Mar 1966, "Vivian Says 'Saucers' May Be Research Craft" | AADL Old News (OCR) | **verified.** Vivian names turbine helicopters, vertical-lift aircraft, flying platforms; no service admits testing. **Hynek interviewed about a dozen people, deputies included, on 22 Mar**, expected at Hillsdale 23 Mar. New report by a 12-year-old in Bridgewater Twp the night of 22 Mar (not named). |
+| Ann Arbor News, 26 Mar 1966, "Findings On 'Saucers' Draw Sharp Reactions" (Treml) | AADL Old News (scan only) | **verified.** Press conference "yesterday afternoon", 60+ reporters, Detroit Press Club; Milan photos "early on the morning of March 17", 10- and 12-min exposures = Moon + Venus (paper notes other stars aren't streaked); youths "playing with flares" at Hillsdale. Harvey: Hynek called in four days earlier, and got a call from Washington Thursday night (24 Mar) to make a statement. Van Horn: binoculars for more than three hours, "no flares involved". Ferguson (Hillsdale College): "a whitewash". Four new reports that night incl. 40 Concordia College students at 8:30 p.m. |
+| Ann Arbor News, 26 Mar 1966, "Congressional Probe of UFO Reports Asked" | AADL Old News (scan only) | **verified.** Ford proposes hearings with executive-branch officials and witnesses. |
+| Ann Arbor News, 29 Mar 1966, "'Saucer' Sightings Persist Unabated" | AADL Old News (scan only) | **verified.** 50+ new reports overnight 28–29 Mar (16 in Washtenaw), incl. county and city officers watching a light from the County Jail for 75+ min from ~1:45 a.m.; Mannor rejects swamp gas (seen it in four southern states); Hunawill: on the Mannor night an object hovered over his car parked near the Mannors' road (1983 says Quigley-Brand); Harvey orders patrols not to chase reports. |
+| Ann Arbor News, 4 Apr 1966, "'U' Professor Now Attributes UFO He Saw To Marsh Gas" | AADL Old News (scan + OCR) | **verified.** A UM research associate's crimson light near the VA Hospital (night of 25 Mar), now attributed by him to marsh gas. |
+| Ann Arbor News, 6 Apr 1966, "Air Force May Expand Investigation Of UFOs" | AADL Old News (scan only) | **verified.** Brown to HASC (5 Apr): outside scientific group possible. Sheriff's spokesman: Hynek came with one corporal and one private; "three days" in the county (vs four, 13 Dec). Sheriff holds a 1960 press photo of the A.V. Roe saucer-shaped aircraft. |
+| Ann Arbor News, 3 Jun 1966, "UFO Sightings Called 'Misinterpretations'" | AADL Old News (scan only) | **verified.** Col. Covell to Vivian: the swamp-gas evaluation "applied only to Hillsdale and Dexter"; lights only seemed intense to dark-adapted eyes (the Hillsdale women kept rooms dark); swamp gas = cold luminescence that goes out and reappears. |
+| Ann Arbor News, 13 Dec 1966, "Hynek Calls News Session 'A Circus' (He's Right!)" (Treml) | AADL Old News (clipping scan) | **verified.** The 25 Mar conference an hour late and chaotic; Hynek with a single AF corporal; "a four-day visit". |
+| Ann Arbor News, 21 Apr 1966, "Area UFO Followed By Trouble" | AADL Old News (OCR) | **verified.** Harassment of the Mannors; shotguns; shape now "pyramid-shaped" with red, blue, white lights (drift, §13). |
+| Ann Arbor News, 17 Feb 1983, "Dexter Man's Passing Recalls UFO Sighting" (Treml) | AADL Old News (OCR) | **verified.** ~8:30 p.m.; brown "quilted" sphere-like object; Hunawill at Quigley-Brand; errors vs 1966: Hillsdale "70 miles", binoculars "more than an hour", press conference "March 26" (§13). |
+| Ann Arbor News, 31 Mar 1966, "Saucer Theories Swamping Sheriff's Office"; 17 Feb 1967, "Flying Objects Reported" | AADL Old News (OCR) | **verified.** Context only: theories mailed in (flares on balloons, kites, a fraternity "spaceport"); a separate Feb 1967 flap at EMU with lighted balloons, the setting of the candle-bag photo. |
 | Ford press releases and letters, Mar–Oct 1966 | Ford Library, Box D9 | **verified.** 28 Mar release calls swamp gas "flippant" and requests hearings; cites UPI report of 40 witnesses incl. 12 police. |
 
 ### Located (exact copy known, not yet read in full)
@@ -524,12 +537,9 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Document | Where | Next step |
 |---|---|---|
 | Ann Arbor News, 21 Mar 1966, "Landing of 'Saucer' Reported" | AADL Old News; clipping also in the case file p.89 | **verified** (page image read). Wagner reported at 8:30 p.m.; landing at Quigley & Brand Rds; brown, "quilted", flat bottom, cone top; Severance drawing. Spelling variant **"Manner"** for Mannor (alias). |
-| Ann Arbor News, "Vivian Says 'Saucers' May Be Research Craft" | AADL Old News | Read; source for analysis I. |
 | Blue Book trip log (investigators' narrative, Mar 1966) | Case file p.52 | **verified.** Milan photos "taken on 17 March 1966"; Moon/Venus layout; Chelsea police sighting judged an aircraft. |
 | Daily News, ~27 Mar 1966, "UFO Spotters Insist 'Saucer's' Not Gas" | Case file p.162 | **verified** (caption). UPI wirephoto of the Milan photo, captioned 16 Mar; photo unreadable in this copy. |
 | AP, "3 UFOs Explained; Find Flares" (Hillsdale) | Case file p.87 | **verified.** Child witness's drawing (made by her mother); flare remains near Hillsdale College per Van Horn. |
-| Ann Arbor News, Apr 1966, "Area UFO Followed By Trouble" | AADL Old News | Read (later Mannor interview). |
-| Ann Arbor News, 17 Feb 1983, "Dexter Man's Passing Recalls UFO Sighting" (Treml) | AADL Old News | Read; later testimony from Mannor and McFadden. |
 | H. Res. 866 (Hutchinson), 24 May 1966, plus clipping on Van Horn's report | Ford Library digital collections | Retry fetch (failed); confirm report dates. |
 | *Symposium on Unidentified Flying Objects*, House Science & Astronautics, 29 Jul 1968 | govinfo.gov CHRG-90hhrg97818 | Retry fetch (failed). Find Hynek's swamp-gas remark; note he testified "as a private citizen" (changes `acting_for`). |
 | Hynek, *The UFO Experience* (Regnery, 1972) | Library holdings (WorldCat; Smithsonian, MSU) | Borrow or check Internet Archive lending; find the swamp-gas passage + page. |
@@ -604,7 +614,7 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | Mar 14, ~04:56 | Sheriff's log quotes Selfridge: "objects over Lake Erie" (radar reading is a later compiler's insertion) | ○ FUFOR/NICAP reproduction |
 | Mar 14 | Selfridge observers "able to see" the objects; no radar contact; no government aircraft in area | ✔ Ann Arbor News 14 Mar |
 | Mar 14, ~06:00 | Flint weather balloon launch (approx.) | ⚙ IGRA (nominal 12Z) |
-| Mar 16 or 17, pre-dawn | Milan: Fitzpatrick & Schneider sighting; Fitzpatrick time-exposure photos | ✔ AF statement / ✔ AA News 28 Mar (17th); ◐ case-file letter (16th) |
+| Mar 17 (some say 16), ~04:25–07:05 | Milan: police radio call reaches Fitzpatrick & Schneider on US-12 ~04:25; they watch from Arkona Rd; ~a dozen time exposures; last seen ~07:05 | ✔ Fitzpatrick, AA News 25 Mar; ✔ AF statement / AA News 26 & 28 Mar (17th); ◐ case-file letter (16th) |
 | Mar 20, ~20:29–20:41 | Echo 1 and Echo 2 cross high overhead, sunlit | ⚙ SGP4, ±~4 min |
 | Mar 20, ~20:30 | Mannor family sees lights in swamp | ○ press accounts |
 | Mar 20, 20:35 | Sheriff's complaint received | ◐ Blue Book case file |
@@ -613,8 +623,10 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | Mar 21, ~21:00 | Hillsdale students' watch begins; Echo 1 passes nearly overhead ~21:00 | ○ press / ⚙ SGP4 |
 | Mar 21, 22:32 | Call to Hillsdale civil defense logged | ○ Van Horn report (1986 transcription) |
 | Mar 23 | Selfridge teletype AF IN 6714 calls McFadden's account "a factual report of an unidentified flying object" | ◐ Blue Book case file |
-| Mar 23–24 | Hynek arrives (sources differ on date) | ○ Bentley Library / Edmonton Journal |
-| Mar 25 | Hynek press conference, Detroit Press Club: marsh gas; Milan photo = Moon + Venus | ✔ AA News 28 Mar; ○ others |
+| Mar 21–22 | Hynek called in (Harvey: "four days ago" on 25 Mar); on site 22 Mar, interviews ~a dozen people incl. deputies | ✔ AA News 23 Mar; ✔ UPI filed 22 Mar; ○ later sources say 23 or 24 |
+| Mar 23, afternoon | Hynek walks the Mannor swamp | ✔ AA News 24 Mar |
+| Mar 23, night | Teenagers plant a foil "saucer" in Northfield Twp; Van Horn tracks flare pranksters near Hillsdale College | ✔ AA News 24 Mar |
+| Mar 25, afternoon | Hynek press conference, Detroit Press Club (an hour late, 60+ reporters): marsh gas; Milan photo = Moon + Venus | ✔ AA News 26 & 28 Mar, 13 Dec |
 | Mar 25 | Ford release: national inquiry would be worthwhile | ✔ Ford Library |
 | Mar 25 | Letter to Maj. Quintanilla dates Milan photo to March 16 | ◐ Blue Book case file |
 | Mar 28 | Ford release + letter to Reps. Miller and Rivers: calls swamp gas "flippant," requests hearings | ✔ Ford Library |
@@ -624,7 +636,10 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | Oct 7 | Air Force selects University of Colorado (Condon) study | ✔ Ford Library |
 | Jul 29, 1968 | House Science & Astronautics symposium; Hynek testifies as a private citizen | located (govinfo) |
 | 1972 | Hynek, *The UFO Experience* | located |
-| Feb 17, 1983 | Ann Arbor News retrospective on Frank Mannor's death | located (AADL) |
+| Mar 26 | Ford proposes congressional hearings (AA News) | ✔ AA News 26 Mar |
+| Mar 28–29 | 50+ new reports overnight; officers watch a light from the County Jail 75+ min | ✔ AA News 29 Mar |
+| Jun 3 | AF letter (Covell): swamp gas "applied only to Hillsdale and Dexter" | ✔ AA News 3 Jun |
+| Feb 17, 1983 | Ann Arbor News retrospective on Frank Mannor's death | ✔ AADL |
 
 ## 12. Claims ledger (selected)
 
@@ -654,6 +669,11 @@ Independence counts, not repetition. "Independent" means a separate first-hand o
 | Mannor's name | "Manner" (AA News 21 Mar 1966) | "Mannor" (most later sources); "Manor [sic]" (NICAP chronology) | Kept as aliases |
 | McFadden's description | "red-green lights … movements which could not possibly be made by any aircraft" and "the size of a small house, kind of pushed down flat" (both already in 1966 AA News coverage) | Repeated in the 1983 retrospective | **Corrected 5 Dec 2026:** not drift. The "small house" detail is contemporary, not a 1983 addition |
 | Milan photo date | AF trip log (case file p.52): photos "taken on 17 March 1966"; UPI caption (Daily News clipping, p.162): "Mar. 16 near Milan" | Both dates in later accounts; the AP story of 25 Mar says only "nine days ago" (15 or 16 Mar, depending on the day counted from) | The wire caption is the earliest 16 March source found; the log's description of the photo fits 17 March better (§14a) |
+| Mannor object shape | "football-shaped" (UPI 21 Mar); "flat bottom, cone top" (AA News 21 Mar) | "pyramid-shaped" with red, blue, white lights (AA News 21 Apr 1966); brown "quilted" sphere-like (AA News 1983) | Same paper, three shapes over 17 years |
+| Mannor sighting time | ~7:30 p.m. (Mannor via UPI); 8:30 p.m. (deputies, AA News 24 Mar) | ~8:30 p.m. (1983) | Complaint logged 20:35 fits the police time, not necessarily the family's first sighting |
+| Hunawill's car on 20 Mar | parked near the Mannors' road, object over it (AA News 29 Mar 1966) | parked at Quigley-Brand (1983) | |
+| 1983 retrospective | Van Horn's binoculars "more than three hours"; conference 25 Mar (1966) | "more than an hour"; Hillsdale "70 miles"; conference "March 26" | The original reporter's own retelling drifts |
+| Milan sighting time | "about 4:25 a.m. on March 17" = time of the Milan radio call (Fitzpatrick, AA News 25 Mar) | 4:25 repeated without its source; sometimes merged with the 5:30 photo time | Resolved to its primary source 5 Dec 2026 |
 | Hearing date | "April 5, 1966" (govinfo) | "April 6" (archive.org OCR; some secondary accounts) | OCR misreading spreads |
 
 ## 14. Media provenance
