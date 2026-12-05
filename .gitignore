@@ -1,0 +1,26 @@
+# Build outputs (regenerated from data/ by build/build.py)
+build/*.sqlite
+build/*.sqlite-journal
+build/parquet/
+build/out/
+
+# Local environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw fetched material never goes in git (scans, PDFs, images, raw orbit data)
+cache/
+raw/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.gif
+*.bsp
+*.tle
+*.3le

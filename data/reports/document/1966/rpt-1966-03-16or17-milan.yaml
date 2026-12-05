@@ -1,0 +1,129 @@
+id: rpt-1966-03-16or17-milan
+record_type: report
+source: document
+source_ref:
+  document: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+  pages: {status: not_stated}
+  also:
+    - {ref: doc-usaf-1966-statement-dexter-hillsdale, pages: "5993"}
+    - {ref: doc-aanews-1966-03-28-sightings-continue}
+    - {ref: doc-bb-trip-log-1966-03, pages: case file p.52}
+    - {ref: doc-bb-letter-1966-03-25-mtvernon-quintanilla}
+    - {ref: doc-dailynews-1966-03-27-spotters-insist, pages: case file p.162}
+    - {ref: doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo}
+  note: The write-up names press and the Hillsdale Daily News of 25 Mar as sources; the Ann Arbor News of 25 Mar is the clearest primary reproduction found.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: "1966-03-17"
+        time_as_written: just before sunrise
+        origin: source_text
+        ref: doc-usaf-1966-statement-dexter-hillsdale
+        pages: "5993"
+        verification: verified
+      - value: "1966-03-17"
+        time_as_written: early on the morning of
+        origin: press
+        ref: doc-aanews-1966-03-28-sightings-continue
+        verification: verified
+      - value: "1966-03-16"
+        origin: source_text
+        ref: doc-bb-letter-1966-03-25-mtvernon-quintanilla
+        verification: verified_ocr
+      - value: "1966-03-17"
+        time_as_written: early in the morning
+        origin: source_text
+        ref: doc-bb-trip-log-1966-03
+        pages: case file p.52
+        verification: verified
+      - value: "1966-03-16"
+        origin: press
+        ref: doc-dailynews-1966-03-27-spotters-insist
+        pages: case file p.162 (UPI caption)
+        verification: verified
+      - value: "1966-03-16"
+        time_as_written: left at 5:30 a.m., right 45 min later
+        verbatim: false
+        origin: press
+        ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+        verification: verified
+        note: Photo caption.
+      - value: "1966-03-17"
+        time_as_written: early on the morning of March 17
+        origin: press
+        ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+        verification: verified
+        note: Article body on the same page as the caption above; exposures 5:30-6:15 a.m.
+      - value: 1966-03-17T04:25-05:00
+        time_as_written: 4:25 a.m.
+        verbatim: false
+        precision: approx_minute
+        origin: secondary
+        ref_status: not_identified
+        verification: secondary_only
+        note: Sighting time in later secondary accounts; specific sources not identified in the write-up.
+    note: >-
+      Sources disagree on 16 vs 17 March, sometimes on the same page. The
+      photo-geometry analysis (ana-xenograph-2026-milan-photo-geometry) bears on
+      the photo's date; it does not decide the date of the visual sighting.
+location:
+  as_written: Arkona Rd west of US-23
+  verbatim: false
+  lat: 42.0853
+  lon: -83.6822
+  precision: city
+  status: known
+  origin: manual
+  ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+  note: Camera position per the 25 Mar article body. Coordinate is Milan as used in context/sky.py, not the camera site.
+  attestations:
+    - as_written: ~15 mi SE of Ann Arbor
+      verbatim: false
+      origin: press
+      ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+      verification: verified
+      note: Photo caption.
+witnesses:
+  count: {status: not_stated}
+  kind: [law_enforcement]
+  people:
+    - {ref: person:david-fitzpatrick, role: photographer, origin: press, source: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation, verification: verified}
+    - {ref: person:nuel-schneider, role: witness, origin: press, note: Source article not identified in the write-up.}
+features:
+  shape:
+    - {status: not_stated, origin: manual, ref_status: not_identified}
+sensors:
+  - kind: photo
+    status: known
+    detail: >-
+      Two time exposures (~10-12 min each per AP) with a subminiature camera on
+      a tripod; left at 5:30 a.m., right 45 min later (caption). Left: two short
+      parallel streaks rising to the upper right above a row of ground lights.
+      Right: brightening sky, one faint streak. No image stored here.
+    refs:
+      - {ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}
+      - {ref: doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo, note: AP exposure length; transcription only}
+      - {ref: doc-dailynews-1966-03-27-spotters-insist, pages: case file p.162, note: unreadable halftone}
+      - {ref: doc-fitzpatrick-1966-milan-negatives, note: originals sought}
+details:
+  - text: Exposures made 5:30-6:15 a.m. from Arkona Rd west of US-23.
+    origin: press
+    ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+    verification: verified
+  - text: Willow Run and Fort Custer radar saw nothing during later Milan sightings.
+    origin: press
+    ref: doc-aanews-1966-03-28-sightings-continue
+    verification: verified
+summary: >-
+  Two law-enforcement officers reported lights before dawn near Milan, and one of them
+  made two time-exposure photographs. Sources disagree on whether this was 16 or
+  17 March 1966.
+privacy:
+  names_removed: false
+  note: Both people named are officials acting in their role.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md sections 7.1, 8, 13, 14, 14b

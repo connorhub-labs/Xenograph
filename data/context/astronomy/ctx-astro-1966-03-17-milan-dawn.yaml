@@ -1,0 +1,40 @@
+id: ctx-astro-1966-03-17-milan-dawn
+record_type: context
+layer: astronomy
+about: [rpt-1966-03-16or17-milan]
+site: {name: Milan, lat: 42.0853, lon: -83.6822}
+time_window: {start: 1966-03-17T05:00-05:00, end: 1966-03-17T06:43-05:00, as_written: just before sunrise (AF statement), timezone: EST (UTC-5)}
+fact: >-
+  A 19-20%-lit crescent Moon rose at 05:03 in the ESE and was 9-12 deg up in
+  the SE by 06:15-06:33. Venus rose at 04:38 in the ESE and was 13-18 deg up in
+  the ESE-SE. Sunrise 06:43.
+values:
+  moon_rise: "05:03"
+  moon_rise_direction: ESE
+  moon_alt_deg_0615_0633: [9, 12]
+  moon_illuminated_pct: [19, 20]
+  venus_rise: "04:38"
+  venus_rise_direction: ESE
+  venus_alt_deg: [13, 18]
+  sunrise: "06:43"
+method: >-
+  Skyfield with JPL DE421; topocentric apparent alt/az. Rise times include
+  standard refraction; altitudes do not.
+inputs:
+  - "Site Milan 42.0853, -83.6822"
+  - "17 Mar 1966, ~05:00-06:43 EST"
+  - JPL DE421 ephemeris (skyfield-data)
+data_source:
+  - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
+generated_by:
+  script: context/sky.py
+  script_status: in_repo
+  run_on: "2026-12-04"
+limitations: >-
+  A waning crescent Moon and Venus were rising low in the ESE-SE before sunrise
+  on both 16 and 17 March (see ctx-astro-1966-03-16-milan), so this alone does
+  not decide the date.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.1

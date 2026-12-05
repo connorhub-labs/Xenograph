@@ -1,0 +1,25 @@
+id: ctx-geo-selfridge-lakeerie
+record_type: context
+layer: geography
+about: [rpt-1966-03-14-selfridge]
+fact: "Selfridge AFB (station) to Western Lake Erie (off Monroe, approx): 54 mi, initial bearing 204 deg (SSW)."
+values:
+  from: {name: "Selfridge AFB (station)", lat: 42.608, lon: -82.818}
+  to: {name: "Western Lake Erie (off Monroe, approx)", lat: 41.9, lon: -83.25}
+  distance_mi: 53.7
+  distance_km: 86.4
+  bearing_deg: 204
+  bearing_compass: SSW
+method: Haversine great-circle distance and initial bearing, mean Earth radius 3958.8 mi.
+inputs:
+  - "Selfridge AFB (station): 42.608, -82.818"
+  - "Western Lake Erie (off Monroe, approx): 41.9, -83.25"
+generated_by:
+  script: context/geo.py
+  script_status: in_repo
+  run_on: "2026-12-05"
+limitations: One or both points are approximate (+/-2 mi); distances are good to a few miles.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.4

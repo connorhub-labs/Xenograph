@@ -1,0 +1,39 @@
+id: ctx-astro-1966-03-17-milan-0425
+record_type: context
+layer: astronomy
+about: [rpt-1966-03-16or17-milan]
+site: {name: Milan, lat: 42.0853, lon: -83.6822}
+time_window: {start: 1966-03-17T04:25-05:00, end: 1966-03-17T04:25-05:00, as_written: 4:25 a.m. (time in later secondary accounts), timezone: EST (UTC-5)}
+fact: >-
+  At 04:25 neither the Moon nor Venus had risen: Venus rose at 04:38 (13 minutes
+  later) and the Moon at 05:03 (38 minutes later). No bright planets were up.
+values:
+  moon_above_horizon: false
+  moon_rise: "05:03"
+  venus_above_horizon: false
+  venus_rise: "04:38"
+  minutes_to_venus_rise: 13
+  minutes_to_moon_rise: 38
+  bright_planets_up: false
+method: >-
+  Skyfield with JPL DE421; topocentric apparent alt/az. Rise times include
+  standard refraction.
+inputs:
+  - "Site Milan 42.0853, -83.6822"
+  - "17 Mar 1966 04:25 EST (time given in secondary accounts)"
+  - JPL DE421 ephemeris (skyfield-data)
+data_source:
+  - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
+generated_by:
+  script: context/sky.py
+  script_status: in_repo
+  run_on: "2026-12-04"
+  note: sky.py's checks list includes 17 Mar at 4.42 h (04:25).
+limitations: >-
+  The 04:25 time comes from secondary sources, and the Venus margin is small
+  (13 minutes). This bears on the visual sighting time, not on what the photo
+  shows.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.1

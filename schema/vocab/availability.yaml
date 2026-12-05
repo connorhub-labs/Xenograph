@@ -1,0 +1,34 @@
+# Document availability statuses (SOURCING.md section 1).
+vocab: availability
+terms:
+  - id: verified
+    definition: The primary document (scan or reliable transcription) was read and the cited passage says what we claim.
+    fact_can_rest_on_it: "yes"
+    claim_verification: verified
+  - id: verified_ocr
+    definition: Read via machine OCR of a scan; meaning is clear but exact wording is not checked against the page image.
+    fact_can_rest_on_it: "yes for the substance; check the image before quoting"
+    claim_verification: verified_ocr
+  - id: located
+    definition: Exact location known (catalog entry, archive box, paywalled URL) but not read.
+    fact_can_rest_on_it: "no; fact stays unverified"
+    claim_verification: unverified
+  - id: known_unlocated
+    definition: Secondary sources show it exists; no copy found yet.
+    fact_can_rest_on_it: "no"
+    claim_verification: unverified
+  - id: sought
+    definition: Suspected to exist; not yet confirmed.
+    fact_can_rest_on_it: "no"
+    claim_verification: unverified
+  - id: secondary_only
+    definition: The only available account is secondary; flagged as such.
+    fact_can_rest_on_it: "only as origin: secondary"
+    claim_verification: secondary_only
+access:
+  - {id: open, definition: Freely readable online.}
+  - {id: free_account, definition: Readable with a free registration.}
+  - {id: library, definition: Through a library subscription or loan.}
+  - {id: paywalled, definition: Behind a commercial paywall.}
+  - {id: archive_visit, definition: Needs an in-person archive visit or a records request.}
+  - {id: unknown, definition: Access route not known.}

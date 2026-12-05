@@ -1,0 +1,217 @@
+id: bluebook-1966-03-20-dexter
+record_type: report
+source: bluebook
+source_ref:
+  document: doc-bb-casefile-1966-southern-michigan
+  pages: {status: not_stated, note: Case-file pages for the Dexter witness material not yet recorded.}
+  also:
+    - {ref: doc-bb-sheriff-complaint-1966-03-20-dexter}
+    - {ref: doc-aanews-1966-03-21-landing-saucer-reported}
+  note: One Blue Book case file (Project 10073) covers both Dexter and Hillsdale.
+category: surface
+observed:
+  start:
+    as_written: around 8:30 p.m.
+    verbatim: false
+    value: 1966-03-20T20:30-05:00
+    precision: approx_quarter_hour
+    status: known
+    origin: secondary
+    ref_status: not_identified
+    verification: secondary_only
+    note: The write-up's timeline attributes the ~20:30 start to press accounts (secondary).
+    attestations:
+      - value: 1966-03-20T20:30-05:00
+        as_written: 8:30 p.m.
+        verbatim: false
+        origin: press
+        ref: doc-aanews-1966-03-21-landing-saucer-reported
+        verification: verified
+        note: Time at which a person reported the sighting, per the article.
+  duration: {status: not_stated}
+reported_at:
+  as_written: 8:35 p.m.
+  verbatim: false
+  value: 1966-03-20T20:35-05:00
+  precision: minute
+  status: known
+  origin: source_text
+  ref: doc-bb-sheriff-complaint-1966-03-20-dexter
+  verification: verified_ocr
+  note: Time the sheriff's complaint was received.
+location:
+  as_written: swamp near the Mannor farm, northwest of Dexter, Michigan
+  verbatim: false
+  lat: 42.38
+  lon: -83.95
+  precision: locality
+  uncertainty_mi: 2
+  status: known
+  origin: manual
+  note: >-
+    Approximate coordinate used by context/sky.py and context/geo.py. The case-file
+    sketch map (p.148) puts the spot south of the Quigley/Brand corner past two
+    creeks; the 1965 Pinckney topo shows mapped marsh about a quarter to half a
+    mile from the corner (read off a crop; not yet measured).
+  attestations:
+    - as_written: Quigley & Brand Rds
+      verbatim: false
+      origin: press
+      ref: doc-aanews-1966-03-21-landing-saucer-reported
+      verification: verified
+      note: Landing place given in the article.
+    - as_written: south of the Quigley/Brand corner, past the creeks (sketch map)
+      verbatim: false
+      origin: source_text
+      ref: doc-bb-casefile-1966-southern-michigan
+      pages: "148"
+      verification: verified_ocr
+witnesses:
+  count:
+    as_written: at least 40 persons, including 12 policemen
+    value: 40
+    precision: lower_bound
+    status: known
+    origin: press
+    ref: doc-ford-1966-ufo-press-releases
+    verification: verified
+    note: >-
+      UPI report of 21 Mar quoted in Ford's 28 Mar release; counted as one source
+      however many papers reprinted it. Not the same as "40+ police officers"
+      joining the search (Ann Arbor News). Case-file witness count not yet read.
+    attestations:
+      - value: 60
+        as_written: about 60 total
+        verbatim: false
+        precision: approx
+        origin: secondary
+        ref: doc-wikipedia-dexter-hillsdale
+        verification: secondary_only
+        note: Primary source for this figure not identified.
+  law_enforcement_count:
+    as_written: including 12 policemen
+    value: 12
+    precision: exact
+    status: known
+    origin: press
+    ref: doc-ford-1966-ufo-press-releases
+    verification: verified
+    attestations:
+      - {value: 12, origin: secondary, ref: doc-wikipedia-dexter-hillsdale, verification: secondary_only}
+  kind: [civilian, law_enforcement]
+  people:
+    - {ref: person:frank-mannor, role: witness, origin: press}
+    - {ref: person:ronald-mannor, role: witness, origin: press}
+    - ref: person:robert-wagner
+      role: reporting_person
+      origin: press
+      source: doc-aanews-1966-03-21-landing-saucer-reported
+      verification: verified
+    - ref: person:deputy-mcfadden
+      role: witness
+      origin: source_text
+      source: doc-bb-teletype-1966-03-23-af-in-6714
+      verification: verified_ocr
+    - {ref: person:david-fitzpatrick, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
+    - {ref: person:officer-hunawill, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
+    - {ref: person:chief-taylor, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
+    - {ref: person:n-g-lee, role: responding_officer, origin: press, note: Listed as present (press; article not identified).}
+    - ref: person:david-severance
+      role: drawing_maker
+      origin: press
+      source: doc-aanews-1966-03-21-landing-saucer-reported
+      verification: verified
+      note: Drew "How 'It' Looks" from descriptions by about six witnesses.
+features:
+  shape:
+    - term: football
+      source_term: football-shaped
+      detail: with a textured surface
+      origin: press
+      ref_status: not_identified
+      attributed_to: person:frank-mannor
+    - term: dome_on_flat_base
+      as_written: flat bottom, cone top
+      origin: press
+      ref: doc-aanews-1966-03-21-landing-saucer-reported
+      verification: verified
+  light:
+    - {color: red, origin: source_text, ref_status: not_identified}
+    - {color: blue, origin: source_text, ref_status: not_identified}
+    - {color: white, origin: source_text, ref_status: not_identified}
+    - {color: red, as_written: red-green lights, origin: press, ref_status: not_identified, attributed_to: person:deputy-mcfadden}
+    - {color: green, as_written: red-green lights, origin: press, ref_status: not_identified, attributed_to: person:deputy-mcfadden}
+  motion:
+    - term: disappearing_reappearing_reported
+      detail: reappeared in a different part of the swamp
+      origin: source_text
+      ref_status: not_identified
+    - term: passing_over_observer_reported
+      detail: One officer reported the object passing over his car.
+      origin: press
+      ref_status: not_identified
+    - term: landing_reported
+      as_written: saw an object land
+      origin: press
+      ref: doc-ford-1966-ufo-press-releases
+      verification: verified
+  sound:
+    - term: other
+      as_written: like a ricocheting bullet
+      detail: Sound on departure, described by the Mannors.
+      origin: press
+      ref_status: not_identified
+  size:
+    as_written: the size of a small house, kind of pushed down flat
+    status: known
+    origin: press
+    ref_status: not_identified
+    note: Deputy McFadden's description, already in 1966 Ann Arbor News coverage (article not identified); repeated in 1983.
+sensors:
+  - kind: drawing
+    status: known
+    detail: >-
+      Three pictures from testimony: the Severance drawing (Ann Arbor News 21 Mar;
+      case file p.89, reprinted p.101); an unsigned drawing matching the Mannors'
+      description (p.147); a witness sketch map of the site (p.148). No photographs.
+    refs:
+      - {ref: doc-aanews-1966-03-21-landing-saucer-reported}
+      - {ref: doc-bb-casefile-1966-southern-michigan, pages: "89, 101, 147, 148"}
+details:
+  - text: Object described as brown with a "quilted" surface.
+    as_written: quilted
+    origin: press
+    ref: doc-aanews-1966-03-21-landing-saucer-reported
+    verification: verified
+  - text: Drawing lettering reads "QUILTED TYPE SURFACE / BROWN COLOR", with lights at both ends and a largest light between them.
+    origin: source_text
+    ref: doc-bb-casefile-1966-southern-michigan
+    pages: "147"
+    verification: verified_ocr
+  - text: McFadden described movements no aircraft could make.
+    as_written: movements which could not possibly be made by any aircraft
+    origin: press
+    ref_status: not_identified
+    attributed_to: person:deputy-mcfadden
+    note: Already in 1966 Ann Arbor News coverage; article not identified in the write-up.
+  - text: More than 40 police officers joined the search of the swamp (20-21 Mar).
+    origin: press
+    ref: doc-aanews-1966-03-21-landing-saucer-reported
+    verification: verified
+    note: Verified from headline/snippet. Searchers, not necessarily witnesses.
+  - text: Selfridge AFB relayed McFadden's account by teletype on 23 Mar.
+    origin: source_text
+    ref: doc-bb-teletype-1966-03-23-af-in-6714
+    verification: verified_ocr
+summary: >-
+  A family reported colored lights (red, then blue and white) in a swamp near
+  their farmhouse. The lights were reported to disappear and reappear elsewhere
+  in the swamp. Local police responded; officers and family members described an
+  object, and press reported that some witnesses saw it land.
+privacy:
+  names_removed: true
+  note: Names of private witnesses stay in the source documents; public witnesses and officials are named per DESIGN 4.9.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md sections 2, 8, 9, 14a

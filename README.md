@@ -1,0 +1,47 @@
+# Xenograph
+
+An open archive of UFO/UAP records, the links between them, and analyses of them. It is built so that people and AI systems can search and analyze the record without conclusions built into the data.
+
+- **Reports** record what was reported, with the source wording kept apart from normalized values.
+- **Analyses** hold interpretations (identification hypotheses, official evaluations, reassessments, data-quality notes). Each one is attributed, has a method, and ties every claim to evidence.
+- **Documents** are the case files, articles, letters and books the records cite. Each has an availability status (see [SOURCING.md](SOURCING.md)).
+- **Context facts** record what else was in the sky or the weather at that time and place, with the method and inputs used to compute them. They do not explain anything.
+
+The design is in [DESIGN.md](DESIGN.md). Rules for AI readers are in [AGENTS.md](AGENTS.md) (also served as `llms.txt`).
+
+## Layout
+
+```
+schema/                 JSON Schemas (one per record type) + schema/vocab/*.yaml controlled vocabulary
+data/
+  sources/              datasheets for each source
+  events/<yyyy>/        event snapshots: members, timeline, conflicts, open questions
+  reports/<source>/<yyyy>/<id>.yaml
+  documents/<yyyy>/<id>.yaml
+  people/<id>.yaml      public people by name; everyone else under a pseudonymous ID
+  links/<yyyy>/<id>.yaml
+  analyses/<yyyy>/<id>.yaml
+  context/<layer>/<id>.yaml
+context/                scripts that compute context facts (astronomy, distances)
+validate/validate.py    schema, reference, conflict, neutrality and privacy checks
+build/build.py          builds build/xenograph.sqlite and build/parquet/*.parquet (gitignored)
+docs/events/            human-readable write-ups; the records win if the two disagree
+```
+
+Phase 0 contains one worked event: Dexter-Hillsdale, Michigan, March 1966 ([write-up](docs/events/dexter-hillsdale-1966.md), [event record](data/events/1966/dexter-hillsdale.yaml)).
+
+## Using it
+
+```
+pip install jsonschema pyyaml pyarrow
+python validate/validate.py      # must report 0 errors
+python build/build.py            # writes build/xenograph.sqlite and build/parquet/
+```
+
+## Citing
+
+Cite a record as `xenograph:<id>@<release>`, for example `xenograph:bluebook-1966-03-20-dexter@v0.1.0`. Cite the underlying documents too: every record names the document and page it rests on, and its verification status.
+
+## Licences
+
+Code: Apache-2.0 ([LICENSE](LICENSE)). Our own data contributions: CC BY 4.0 ([DATA_LICENSE](DATA_LICENSE)). Source material keeps its own licence, recorded per document; scans, photographs and full texts are not stored here, only pointers, measurements and short quotations.

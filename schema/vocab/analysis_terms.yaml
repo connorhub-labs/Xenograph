@@ -1,0 +1,56 @@
+# Terms for analyses. Official verdicts are never mapped to these: they stay
+# verbatim in evaluation_as_written.
+vocab: analysis_terms
+kinds:
+  - id: identification_hypothesis
+    definition: Proposes a specific identification (a natural phenomenon, astronomical body, aircraft, object) and gives points for it.
+    examples: ["marsh gas proposed for some of the lights", "Moon and Venus proposed for the Milan photo"]
+    not_to_be_confused_with: [context_review]
+  - id: corroboration
+    definition: Assesses whether accounts or records support each other or the report's factual basis.
+    examples: ["Selfridge teletype assessing a deputy's account as factual"]
+    not_to_be_confused_with: [witness_account_review]
+  - id: context_review
+    definition: Reviews context facts (sky, weather, terrain) against a report without proposing an identification.
+    examples: []
+    not_to_be_confused_with: [identification_hypothesis]
+  - id: data_quality
+    definition: Notes on the reliability of a record's values (transcription, OCR, editorial insertions).
+    examples: []
+    not_to_be_confused_with: []
+  - id: witness_account_review
+    definition: Reviews how a witness account was taken or reported.
+    examples: []
+    not_to_be_confused_with: [corroboration]
+  - id: reassessment
+    definition: Responds to an earlier analysis (another author's or the same author's).
+    examples: ["Hynek 1972 on his 1966 explanation", "Van Horn's report responding to Hynek"]
+    not_to_be_confused_with: []
+  - id: program_review
+    definition: Reviews a whole source or programme (scope), not a single report.
+    examples: ["USAF Scientific Advisory Board review of Project Blue Book"]
+    not_to_be_confused_with: []
+  - id: compiler_interpretation
+    definition: An interpretation inserted by a later compiler or transcriber into a reproduction of a source (e.g. bracketed words), filed apart from the report.
+    examples: ["\"[presumably on radar]\" in a reproduction of the sheriff's log"]
+    not_to_be_confused_with: [data_quality]
+  - id: other
+    definition: Any other analysis; explain in the title and method.
+    examples: []
+    not_to_be_confused_with: []
+bearing:
+  - id: supports
+    definition: The point supports the analysis's own hypothesis.
+  - id: complicates
+    definition: The point weakens or conflicts with the analysis's own hypothesis (or, for a reassessment, the analysis it responds to).
+  - id: neutral
+    definition: The point bears on neither side.
+verification:
+  - {id: verified, definition: Rests on a verified primary document.}
+  - {id: verified_ocr, definition: Rests on OCR of a scan; recheck wording against the image before quoting.}
+  - {id: unverified, definition: "Rests on a located, known_unlocated or sought document not yet read."}
+  - {id: secondary_only, definition: Rests only on secondary accounts.}
+evidence_status:
+  - {id: cited, definition: Evidence list gives the supporting records.}
+  - {id: not_identified, definition: The write-up gives the claim but not the specific source document (e.g. "per contemporary press").}
+  - {id: pending, definition: The source is known but the passage has not yet been read.}

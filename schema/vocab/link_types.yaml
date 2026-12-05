@@ -1,0 +1,30 @@
+vocab: link_types
+terms:
+  - id: possible_same_occurrence
+    definition: Two or more reports may describe the same thing seen at the same time by different observers.
+    examples: ["Lima Twp. deputies and Selfridge AFB observers, 14 Mar 1966"]
+    not_to_be_confused_with: [part_of_wave]
+  - id: part_of_wave
+    definition: Reports grouped by a time window and region; different nights or places, not the same occurrence.
+    examples: ["SE Michigan, 14-24 Mar 1966"]
+    not_to_be_confused_with: [possible_same_occurrence]
+  - id: same_witness
+    definition: The same person appears as a witness in several reports. Requires a person id.
+    examples: ["Deputy Fitzpatrick at Milan and at Dexter"]
+    not_to_be_confused_with: []
+  - id: same_location
+    definition: Reports from the same site on different occasions.
+    examples: []
+    not_to_be_confused_with: [possible_same_occurrence]
+  - id: follow_up_report
+    definition: A later report by the same source or witness about the same sighting.
+    examples: []
+    not_to_be_confused_with: [cites]
+  - id: cites
+    definition: One record cites another.
+    examples: []
+    not_to_be_confused_with: [mentioned_in_document]
+  - id: mentioned_in_document
+    definition: A report is described or reproduced in a document that is not its source record.
+    examples: ["Dexter sighting in the Ann Arbor News, 21 Mar 1966"]
+    not_to_be_confused_with: [cites]

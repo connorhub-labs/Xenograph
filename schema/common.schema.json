@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:common",
+  "title": "Xenograph shared definitions",
+  "$defs": {
+    "date": {
+      "description": "ISO 8601 date or partial date (YYYY, YYYY-MM, YYYY-MM-DD), or date-time with offset.",
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2}([T ]\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)?)?)?)?$"
+    },
+    "recordId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9:._-]*$"
+    },
+    "personId": {
+      "type": "string",
+      "pattern": "^(person|witness|group|anon):[a-z0-9][a-z0-9-]*$"
+    },
+    "status": {
+      "enum": ["known", "unknown", "not_stated", "redacted", "conflicting"]
+    },
+    "origin": {
+      "description": "Where a value came from. source_field: structured source field; source_text: wording in the primary document; press: contemporary press; secondary: later secondary account; normalized: derived from an as_written value; extracted: machine extraction from text (needs extractor); manual: set by a maintainer (e.g. a coordinate read off a map); computed: produced by a script.",
+      "enum": ["source_field", "source_text", "press", "secondary", "normalized", "extracted", "manual", "computed"]
+    },
+    "verification": {
+      "description": "Inherited from the cited documents (SOURCING.md section 1). verified_ocr is kept distinct so quoted wording can be rechecked against the page image.",
+      "enum": ["verified", "verified_ocr", "unverified", "secondary_only"]
+    },
+    "precision": {
+      "type": "string",
+      "description": "Term from schema/vocab/precision.yaml"
+    },
+    "evidenceRef": {
+      "type": "object",
+      "description": "Pointer to a record (report, document, analysis, context fact, person) with optional anchor.",
+      "required": ["ref"],
+      "additionalProperties": false,
+      "properties": {
+        "ref": {"$ref": "#/$defs/recordId"},
+        "pages": {"type": "string"},
+        "item": {"type": "string"},
+        "field": {"type": "string"},
+        "note": {"type": "string"},
+        "verification": {"$ref": "#/$defs/verification"}
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "description": "One version of a conflicting value, with its own source. ref may be omitted only with ref_status: not_identified.",
+      "required": ["origin"],
+      "additionalProperties": false,
+      "properties": {
+        "value": {},
+        "as_written": {"type": "string"},
+        "time_as_written": {"type": "string"},
+        "verbatim": {"type": "boolean"},
+        "precision": {"$ref": "#/$defs/precision"},
+        "origin": {"$ref": "#/$defs/origin"},
+        "ref": {"$ref": "#/$defs/recordId"},
+        "ref_status": {"enum": ["not_identified"]},
+        "pages": {"type": "string"},
+        "item": {"type": "string"},
+        "verification": {"$ref": "#/$defs/verification"},
+        "note": {"type": "string"}
+      },
+      "anyOf": [
+        {"required": ["ref"]},
+        {"required": ["ref_status"]}
+      ]
+    },
+    "valueObject": {
+      "type": "object",
+      "description": "DESIGN 4.2 value object. as_written is verbatim source wording unless verbatim: false (paraphrase).",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "as_written": {"type": "string"},
+        "verbatim": {"type": "boolean"},
+        "value": {},
+        "unit": {"type": "string"},
+        "precision": {"$ref": "#/$defs/precision"},
+        "status": {"$ref": "#/$defs/status"},
+        "origin": {"$ref": "#/$defs/origin"},
+        "extractor": {"type": ["string", "null"]},
+        "ref": {"$ref": "#/$defs/recordId"},
+        "ref_status": {"enum": ["not_identified"]},
+        "pages": {"type": "string"},
+        "verification": {"$ref": "#/$defs/verification"},
+        "candidates": {"type": "array", "items": {"$ref": "#/$defs/candidate"}},
+        "attestations": {
+          "description": "Other sources that give a consistent value (not a conflict).",
+          "type": "array", "items": {"$ref": "#/$defs/candidate"}
+        },
+        "note": {"type": "string"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "conflicting"}}},
+          "then": {"required": ["candidates"], "properties": {"candidates": {"minItems": 2}}}
+        },
+        {
+          "if": {"properties": {"status": {"const": "known"}}},
+          "then": {"anyOf": [{"required": ["value"]}, {"required": ["as_written"]}]}
+        },
+        {
+          "if": {"properties": {"origin": {"const": "extracted"}}, "required": ["origin"]},
+          "then": {"required": ["extractor"], "properties": {"extractor": {"type": "string"}}}
+        }
+      ]
+    },
+    "textOrUnstated": {
+      "description": "Free text, or a value object (e.g. {status: not_stated}).",
+      "oneOf": [
+        {"type": "string"},
+        {"$ref": "#/$defs/valueObject"}
+      ]
+    },
+    "dateOrValue": {
+      "oneOf": [
+        {"$ref": "#/$defs/date"},
+        {"$ref": "#/$defs/valueObject"}
+      ]
+    },
+    "author": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["person", "organization", "model", "group", "unknown"]},
+        "ref": {"$ref": "#/$defs/recordId"},
+        "name": {"type": "string"},
+        "version": {"type": "string"},
+        "note": {"type": "string"}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"const": "person"}}}, "then": {"anyOf": [{"required": ["ref"]}, {"required": ["name"]}]}},
+        {"if": {"properties": {"type": {"const": "organization"}}}, "then": {"required": ["name"]}},
+        {"if": {"properties": {"type": {"const": "model"}}}, "then": {"required": ["name"]}}
+      ]
+    },
+    "recordMeta": {
+      "type": "object",
+      "required": ["created"],
+      "additionalProperties": false,
+      "properties": {
+        "created": {"$ref": "#/$defs/date"},
+        "updated": {"$ref": "#/$defs/date"},
+        "created_by": {"type": "string"},
+        "extractor": {"type": "string"},
+        "derived_from": {"type": "string", "description": "e.g. the write-up section a hand-written record encodes"},
+        "schema_version": {"type": "string"}
+      }
+    }
+  }
+}

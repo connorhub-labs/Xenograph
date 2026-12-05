@@ -1,0 +1,23 @@
+id: ctx-wx-1966-03-17-milan
+record_type: context
+layer: weather
+about: [rpt-1966-03-16or17-milan]
+site: {name: Selfridge AFB weather station (ISD 725377-14804), lat: 42.608, lon: -82.818}
+time_window: {start: 1966-03-17T04:00-05:00, end: 1966-03-17T07:00-05:00, timezone: EST (UTC-5)}
+fact: "Selfridge observations: calm to ~2 mph; ~30-33 F; mostly cloudy (about 9/10 cover)."
+values: {wind_mph: [0, 2], temp_f: [30, 33], sky: mostly cloudy, cloud_cover_tenths_approx: 9}
+method: Hourly observations read from NOAA Integrated Surface Database (ISD-Lite) for the station, converted to EST.
+inputs:
+  - "Station 725377-14804 (Selfridge AFB), hourly, 17 Mar 1966 04:00-07:00 EST"
+data_source:
+  - {name: NOAA Integrated Surface Database (ISD-Lite), identifier: 725377-14804, license: public domain (NOAA)}
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: "2026-12-04"
+  note: Fetch/parse script not committed; to be added under context/.
+limitations: Selfridge is 57 mi from Milan; regional pattern only.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.2

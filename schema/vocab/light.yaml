@@ -1,0 +1,52 @@
+# Light terms: colour and appearance of reported lights.
+vocab: light
+colors:
+  - id: red
+    definition: Reported as red.
+    examples: ["red light"]
+    not_to_be_confused_with: [orange_yellow]
+  - id: green
+    definition: Reported as green.
+    examples: ["red-green lights (split into red and green)"]
+    not_to_be_confused_with: [blue_green]
+  - id: blue
+    definition: Reported as blue.
+    examples: ["blue and white"]
+    not_to_be_confused_with: [blue_green]
+  - id: blue_green
+    definition: Reported as blue-green (single colour term in the source).
+    examples: ["red, yellow, blue-green (USAF statement)"]
+    not_to_be_confused_with: [blue, green]
+  - id: white
+    definition: Reported as white.
+    examples: ["white light"]
+    not_to_be_confused_with: []
+  - id: yellow
+    definition: Reported as yellow.
+    examples: []
+    not_to_be_confused_with: [orange_yellow]
+  - id: orange_yellow
+    definition: Reported as orange-yellow (single colour term in the source).
+    examples: ["red, green and orange-yellow lights (Chelsea police, trip log p.52)"]
+    not_to_be_confused_with: [yellow, red]
+behaviors:
+  - id: glow
+    definition: Diffuse glowing light, without a stated point source.
+    examples: ["glowing lights near the ground"]
+    not_to_be_confused_with: [steady]
+  - id: steady
+    definition: Light reported as constant.
+    examples: []
+    not_to_be_confused_with: [glow]
+  - id: flashing
+    definition: Light reported as flashing or blinking on and off.
+    examples: ["lights flashing red, white and green"]
+    not_to_be_confused_with: [pulsing]
+  - id: pulsing
+    definition: Light reported as brightening and dimming without going out.
+    examples: []
+    not_to_be_confused_with: [flashing]
+  - id: color_change
+    definition: Light reported as changing colour.
+    examples: ["red, then blue and white"]
+    not_to_be_confused_with: []

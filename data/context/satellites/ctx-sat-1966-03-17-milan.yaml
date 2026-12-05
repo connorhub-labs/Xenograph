@@ -1,0 +1,35 @@
+id: ctx-sat-1966-03-17-milan
+record_type: context
+layer: satellites
+about: [rpt-1966-03-16or17-milan]
+site: {name: Milan, lat: 42.0853, lon: -83.6822}
+time_window: {start: 1966-03-17T03:30-05:00, end: 1966-03-17T06:45-05:00, timezone: EST (UTC-5)}
+fact: >-
+  Echo 2 possibly passed at 06:37, low in the ENE (21 deg), at sunrise, but the
+  forward and backward runs disagree, so this is unresolved. No Echo 1 pass.
+rows:
+  - {satellite: Echo 2, time: "06:37", direction: ENE, max_alt_deg: 21, note: at sunrise, agreement: runs disagree (unresolved)}
+  - {satellite: Echo 1, pass: none, agreement: both runs agree}
+method: >-
+  SGP4 predictions with Skyfield from Space-Track historical element sets
+  (gp_history), run forward from the last February 1966 set and backward from
+  the first April 1966 set (no sets exist in between). Passes listed if the
+  satellite rose above 10 deg.
+inputs:
+  - "Echo 1 and Echo 2 element sets: last before and first after the March 1966 gap (Space-Track gp_history)"
+  - "Site Milan 42.0853, -83.6822; window 03:30-06:45 EST, 17 Mar 1966"
+data_source:
+  - name: Space-Track.org gp_history
+    url: https://www.space-track.org/
+    license: Space-Track user agreement (raw element sets not redistributable)
+    retrieved: "2026-12-05"
+    stored: Raw element sets kept in the archive copy only; never committed.
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: "2026-12-05"
+limitations: Any pass would have been at sunrise in a bright sky. Element sets about a month from the date.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.3

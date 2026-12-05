@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:analysis",
+  "title": "Analysis",
+  "description": "An attributed interpretation made of points that cite evidence (DESIGN 4.6). There is no verdict field; official verdicts are kept verbatim in evaluation_as_written.",
+  "type": "object",
+  "required": ["id", "record_type", "kind", "title", "author", "method", "points", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^ana-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "analysis"},
+    "kind": {"type": "string", "description": "Term from schema/vocab/analysis_terms.yaml (kinds)"},
+    "title": {"type": "string"},
+    "about": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
+    "responds_to": {"type": "array", "items": {"type": "string", "pattern": "^ana-"}},
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+        "collection": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}
+      },
+      "minProperties": 1
+    },
+    "author": {"$ref": "urn:xenograph:schema:common#/$defs/author"},
+    "acting_for": {
+      "oneOf": [
+        {"$ref": "urn:xenograph:schema:common#/$defs/author"},
+        {"$ref": "urn:xenograph:schema:common#/$defs/valueObject"}
+      ]
+    },
+    "extractor": {"type": "string", "description": "Model that produced the analysis text or measurements, when machine-assisted."},
+    "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+    "method": {"$ref": "urn:xenograph:schema:common#/$defs/textOrUnstated"},
+    "evidence_docs": {"type": "array", "items": {"type": "string", "pattern": "^doc-"}},
+    "evaluation_as_written": {"type": "string"},
+    "record_card": {
+      "type": "object",
+      "additionalProperties": {"type": ["string", "integer"]}
+    },
+    "points_status": {"enum": ["complete", "partial", "pending"]},
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim"],
+        "additionalProperties": false,
+        "properties": {
+          "claim": {"type": "string"},
+          "as_written": {"type": "string"},
+          "evidence": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/evidenceRef"}},
+          "evidence_status": {"enum": ["cited", "not_identified", "pending"]},
+          "evidence_note": {"type": "string"},
+          "bearing": {"enum": ["supports", "complicates", "neutral"]},
+          "bearing_relative_to": {"type": "string"},
+          "about_also": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
+          "measurements": {"type": "object"},
+          "verification": {"$ref": "urn:xenograph:schema:common#/$defs/verification"},
+          "note": {"type": "string"}
+        },
+        "anyOf": [
+          {"required": ["evidence"], "properties": {"evidence": {"minItems": 1}}},
+          {"required": ["evidence_status", "evidence_note"], "properties": {"evidence_status": {"enum": ["not_identified", "pending"]}}}
+        ]
+      }
+    },
+    "limitations": {"type": "string"},
+    "verification": {"$ref": "urn:xenograph:schema:common#/$defs/verification"},
+    "note": {"type": "string"},
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  },
+  "anyOf": [
+    {"required": ["about"], "properties": {"about": {"minItems": 1}}},
+    {"required": ["responds_to"], "properties": {"responds_to": {"minItems": 1}}},
+    {"required": ["scope"]}
+  ],
+  "allOf": [
+    {"if": {"properties": {"points": {"maxItems": 0}}}, "then": {"required": ["points_status"], "properties": {"points_status": {"const": "pending"}}}}
+  ]
+}

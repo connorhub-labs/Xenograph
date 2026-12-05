@@ -1,0 +1,30 @@
+id: ctx-blimp-goodyear-1966
+record_type: context
+layer: aviation
+about: [doc-hillsdale-1966-photo-blimp, bluebook-1966-03-21-hillsdale]
+fact: >-
+  Goodyear's blimps in 1966 were the Mayflower (wintering at Miami's Watson
+  Island base) and the Columbia (Los Angeles), with home operations at Wingfoot
+  Lake near Akron, Ohio, about 180 mi from Hillsdale. No day-by-day blimp log
+  for March 1966 has been found.
+values:
+  blimps: [{name: Mayflower, base: "Watson Island, Miami (winter)"}, {name: Columbia, base: Los Angeles}]
+  home_operations: Wingfoot Lake, near Akron, Ohio
+  distance_wingfoot_lake_to_hillsdale_mi: 180
+method: Compiled from historical references on Goodyear blimp operations (as given in the write-up).
+inputs:
+  - Write-up section 10.2 (sources for blimp bases not itemized there)
+data_source:
+  - {name: "Goodyear Wingfoot Clan / Akron Beacon Journal (sought)", ref: doc-goodyear-1966-03-blimp-records}
+generated_by:
+  script: null
+  script_status: manual
+  run_on: "2026-12-05"
+  note: The 180 mi distance is not in context/geo.py.
+limitations: >-
+  Where each blimp was in March 1966 is not established; a blimp over southern
+  Michigan in March would be unusual but is not ruled out by this record.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 10.2

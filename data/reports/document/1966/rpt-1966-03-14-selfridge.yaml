@@ -1,0 +1,84 @@
+id: rpt-1966-03-14-selfridge
+record_type: report
+source: document
+source_ref:
+  document: doc-aanews-1966-03-14-strange-flying-objects
+  pages: {status: not_stated}
+  also:
+    - {ref: doc-fufor-nicap-sheriff-log-reproduction, note: Later compilation of the sheriff's log (secondary).}
+    - {ref: doc-washtenaw-sheriff-log-00967, note: Original log; not located.}
+category: aerial
+observed:
+  start:
+    as_written: about 4:56 a.m.
+    verbatim: false
+    value: 1966-03-14T04:56-05:00
+    precision: approx_minute
+    status: known
+    origin: secondary
+    ref: doc-fufor-nicap-sheriff-log-reproduction
+    verification: secondary_only
+    note: Time of the sheriff's call from Selfridge per the log reproduction. The same-day article gives the date; no time is recorded from it in the write-up.
+location:
+  as_written: Selfridge AFB; objects described over Lake Erie
+  verbatim: false
+  lat: 42.608
+  lon: -82.818
+  precision: site
+  status: known
+  origin: manual
+  note: >-
+    Coordinate is the Selfridge AFB weather station (observer location, as in
+    context/geo.py). The object location is given only as "some objects over
+    Lake Erie" in the log reproduction.
+witnesses:
+  count: {status: not_stated}
+  kind: [military]
+  people:
+    - {ref: group:selfridge-1966-03-14-observers, role: witness, origin: press, source: doc-aanews-1966-03-14-strange-flying-objects, verification: verified}
+sensors:
+  - kind: radar
+    status: conflicting
+    candidates:
+      - value: no_contact
+        as_written: unable to pick them up on their radar
+        origin: press
+        ref: doc-aanews-1966-03-14-strange-flying-objects
+        verification: verified
+        note: Same-day article.
+      - value: contact
+        as_written: "[presumably on radar]"
+        origin: secondary
+        ref: doc-fufor-nicap-sheriff-log-reproduction
+        verification: secondary_only
+        note: >-
+          Rests only on a bracketed insertion by a later compiler, filed as
+          ana-compiler-sheriff-log-radar-insertion. The reproduction's quoted log
+          text ("some objects over Lake Erie") does not itself mention radar.
+    note: Open until the original log is read. If the log mentions radar the conflict is real; if not, the radar reading came from the compiler.
+details:
+  - text: Selfridge observers were able to see the objects.
+    as_written: able to see
+    origin: press
+    ref: doc-aanews-1966-03-14-strange-flying-objects
+    verification: verified
+  - text: The base was quoted as having objects over Lake Erie.
+    as_written: some objects over Lake Erie
+    origin: secondary
+    ref: doc-fufor-nicap-sheriff-log-reproduction
+    verification: secondary_only
+  - text: Selfridge denied scrambling jets.
+    origin: press
+    ref: doc-aanews-1966-03-28-sightings-continue
+    verification: verified
+    note: Reported on 28 Mar; which night the denial refers to is not stated in the write-up.
+summary: >-
+  Selfridge AFB personnel reported seeing objects during the Lima Township
+  sighting. Sources disagree on whether the base had radar contact.
+privacy:
+  names_removed: true
+  note: No individual observer is named in the sources used.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md sections 8, 11, 12, 13

@@ -1,0 +1,364 @@
+#!/usr/bin/env python3
+"""Build Xenograph outputs from data/.
+
+Writes (all gitignored):
+  build/xenograph.sqlite
+  build/parquet/<table>.parquet
+
+Tables (DESIGN section 9, "AI access"):
+  reports, report_features, value_candidates, links, link_members,
+  analyses, analysis_targets, analysis_points, context, context_about,
+  sources, documents, document_items, people, events, event_members,
+  event_timeline
+
+Every table that holds a record also has a `json` column with the full record,
+so nothing in the YAML is lost. Run `python validate/validate.py` first; the
+builder assumes valid data.
+
+Dependencies: pyyaml, pyarrow (Parquet). SQLite uses the standard library.
+Usage: python build/build.py [--data DIR] [--out DIR] [--no-parquet]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sqlite3
+import sys
+
+import yaml
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+FOLDER_TYPES = {"reports": "report", "documents": "document", "people": "person", "links": "link",
+                "analyses": "analysis", "context": "context", "events": "event", "sources": "source"}
+
+
+class XenoLoader(yaml.SafeLoader):
+    """Keep dates as ISO strings (same loader as validate/validate.py)."""
+
+
+XenoLoader.yaml_implicit_resolvers = {
+    k: [(tag, rx) for tag, rx in v if tag != "tag:yaml.org,2002:timestamp"]
+    for k, v in yaml.SafeLoader.yaml_implicit_resolvers.items()
+}
+
+
+def load_records(data_root):
+    recs = {t: [] for t in FOLDER_TYPES.values()}
+    for dirpath, _d, files in os.walk(data_root):
+        for fn in sorted(files):
+            if not fn.endswith((".yaml", ".yml")):
+                continue
+            rel = os.path.relpath(os.path.join(dirpath, fn), data_root)
+            t = FOLDER_TYPES.get(rel.split(os.sep)[0])
+            if not t:
+                continue
+            with open(os.path.join(dirpath, fn), encoding="utf-8") as fh:
+                doc = yaml.load(fh, Loader=XenoLoader)
+            doc["_path"] = "data/" + rel.replace(os.sep, "/")
+            recs[t].append(doc)
+    for t in recs:
+        recs[t].sort(key=lambda r: r.get("id", ""))
+    return recs
+
+
+def js(x):
+    return None if x is None else json.dumps(x, ensure_ascii=False, sort_keys=True)
+
+
+def sval(x):
+    """Scalar or JSON text, so every column has one type."""
+    if x is None:
+        return None
+    if isinstance(x, (dict, list)):
+        return js(x)
+    return str(x)
+
+
+def vo(v):
+    """Flatten a value object into (value, status, precision, as_written, origin)."""
+    if not isinstance(v, dict):
+        return (sval(v), "known" if v is not None else None, None, None, None)
+    return (sval(v.get("value")), v.get("status"), v.get("precision"), v.get("as_written"), v.get("origin"))
+
+
+def author_fields(a):
+    a = a or {}
+    return a.get("type"), a.get("ref"), a.get("name")
+
+
+def full(doc):
+    d = {k: v for k, v in doc.items() if k != "_path"}
+    return js(d)
+
+
+# --------------------------------------------------------------------------- table builders
+def build_tables(recs):
+    T = {name: [] for name in ["reports", "report_features", "value_candidates", "links", "link_members",
+                               "analyses", "analysis_targets", "analysis_points", "context", "context_about",
+                               "sources", "documents", "document_items", "people", "events",
+                               "event_members", "event_timeline"]}
+
+    def candidates(record_id, field, node):
+        if isinstance(node, dict):
+            for kind in ("candidates", "attestations"):
+                for i, c in enumerate(node.get(kind) or []):
+                    T["value_candidates"].append({
+                        "record_id": record_id, "field": field, "kind": kind, "idx": i,
+                        "value": sval(c.get("value")), "as_written": c.get("as_written"),
+                        "time_as_written": c.get("time_as_written"), "precision": c.get("precision"),
+                        "origin": c.get("origin"), "ref": c.get("ref"), "pages": c.get("pages"),
+                        "verification": c.get("verification"), "note": c.get("note")})
+
+    for r in recs["source"]:
+        T["sources"].append({"id": r["id"], "name": r.get("name"), "url": r.get("url"),
+                             "license": r.get("license"), "storage_mode": r.get("storage_mode"),
+                             "datasheet_status": r.get("datasheet_status"), "path": r["_path"], "json": full(r)})
+
+    for r in recs["report"]:
+        obs = r.get("observed") or {}
+        sv, ss, sp, sa, so = vo(obs.get("start"))
+        dv, ds, dp, da, _ = vo(obs.get("duration"))
+        loc = r.get("location") or {}
+        wit = r.get("witnesses") or {}
+        cv, cs, cp, ca, co = vo(wit.get("count"))
+        src = r.get("source_ref") or {}
+        T["reports"].append({
+            "id": r["id"], "source": r.get("source"), "source_document": src.get("document"),
+            "category": r.get("category"),
+            "start_value": sv, "start_status": ss, "start_precision": sp, "start_as_written": sa, "start_origin": so,
+            "duration_value": dv, "duration_status": ds,
+            "location_as_written": loc.get("as_written"), "lat": loc.get("lat"), "lon": loc.get("lon"),
+            "location_precision": loc.get("precision"), "location_uncertainty_mi": loc.get("uncertainty_mi"),
+            "witness_count_value": cv, "witness_count_status": cs, "witness_count_precision": cp,
+            "witness_kind": js(wit.get("kind")),
+            "witness_people": js([p.get("ref") for p in wit.get("people") or []]),
+            "sensors": js([s.get("kind") + ":" + s.get("status") for s in r.get("sensors") or []]),
+            "summary": r.get("summary"), "minor_involved": bool((r.get("privacy") or {}).get("minor_involved")),
+            "path": r["_path"], "json": full(r)})
+        feats = r.get("features") or {}
+        for fname in ("shape", "light", "motion", "sound"):
+            for i, it in enumerate(feats.get(fname) or []):
+                T["report_features"].append({
+                    "report_id": r["id"], "feature": fname, "idx": i, "term": it.get("term"),
+                    "status": it.get("status"), "color": it.get("color"), "behavior": it.get("behavior"),
+                    "source_term": it.get("source_term"), "as_written": it.get("as_written"),
+                    "detail": it.get("detail"), "origin": it.get("origin"), "ref": it.get("ref"),
+                    "attributed_to": it.get("attributed_to"), "verification": it.get("verification")})
+        for fname in ("size", "altitude", "object_count"):
+            if fname in feats:
+                v, s, p, a, o = vo(feats[fname])
+                T["report_features"].append({
+                    "report_id": r["id"], "feature": fname, "idx": 0, "term": None, "status": s, "color": None,
+                    "behavior": None, "source_term": None, "as_written": a, "detail": v, "origin": o,
+                    "ref": feats[fname].get("ref"), "attributed_to": None,
+                    "verification": feats[fname].get("verification")})
+        candidates(r["id"], "observed.start", obs.get("start"))
+        candidates(r["id"], "observed.duration", obs.get("duration"))
+        candidates(r["id"], "reported_at", r.get("reported_at"))
+        candidates(r["id"], "location", loc)
+        candidates(r["id"], "witnesses.count", wit.get("count"))
+        candidates(r["id"], "witnesses.law_enforcement_count", wit.get("law_enforcement_count"))
+        for s in r.get("sensors") or []:
+            candidates(r["id"], "sensors." + s.get("kind", ""), s)
+
+    for r in recs["link"]:
+        T["links"].append({"id": r["id"], "type": r.get("type"), "person": r.get("person"),
+                           "basis": js(r.get("basis")), "method": r.get("method"), "author": r.get("author"),
+                           "confidence": r.get("confidence"), "created": r.get("created"),
+                           "path": r["_path"], "json": full(r)})
+        for i, m in enumerate(r.get("members") or []):
+            T["link_members"].append({"link_id": r["id"], "idx": i, "member_id": m})
+
+    for r in recs["analysis"]:
+        at, ar, an = author_fields(r.get("author"))
+        af = r.get("acting_for")
+        acting = (af.get("name") or af.get("ref")) if isinstance(af, dict) and "type" in af else sval(af)
+        method = r.get("method")
+        T["analyses"].append({
+            "id": r["id"], "kind": r.get("kind"), "title": r.get("title"),
+            "author_type": at, "author_ref": ar, "author_name": an, "acting_for": acting,
+            "extractor": r.get("extractor"), "date": sval(r.get("date") if not isinstance(r.get("date"), dict)
+                                                          else r["date"].get("value")),
+            "method": method if isinstance(method, str) else js(method),
+            "evaluation_as_written": r.get("evaluation_as_written"),
+            "verification": r.get("verification"), "points_status": r.get("points_status"),
+            "scope_source": (r.get("scope") or {}).get("source"), "limitations": r.get("limitations"),
+            "path": r["_path"], "json": full(r)})
+        for rel in ("about", "responds_to"):
+            for t in r.get(rel) or []:
+                T["analysis_targets"].append({"analysis_id": r["id"], "relation": rel, "target_id": t})
+        for k, v in (r.get("scope") or {}).items():
+            T["analysis_targets"].append({"analysis_id": r["id"], "relation": "scope_" + k, "target_id": v})
+        for i, p in enumerate(r.get("points") or []):
+            T["analysis_points"].append({
+                "analysis_id": r["id"], "idx": i, "claim": p.get("claim"), "as_written": p.get("as_written"),
+                "bearing": p.get("bearing"), "bearing_relative_to": p.get("bearing_relative_to"),
+                "verification": p.get("verification"), "evidence_status": p.get("evidence_status") or
+                ("cited" if p.get("evidence") else None),
+                "evidence": js(p.get("evidence")), "evidence_refs": js([e.get("ref") for e in p.get("evidence") or []]),
+                "about_also": js(p.get("about_also")), "measurements": js(p.get("measurements")),
+                "note": p.get("note") or p.get("evidence_note")})
+
+    for r in recs["context"]:
+        site = r.get("site") or {}
+        tw = r.get("time_window") or {}
+        gb = r.get("generated_by") or {}
+        T["context"].append({
+            "id": r["id"], "layer": r.get("layer"), "fact": r.get("fact"), "site_name": site.get("name"),
+            "lat": site.get("lat"), "lon": site.get("lon"), "window_start": tw.get("start"), "window_end": tw.get("end"),
+            "method": r.get("method"), "inputs": js(r.get("inputs")), "data_source": js(r.get("data_source")),
+            "script": gb.get("script"), "script_status": gb.get("script_status"), "run_on": gb.get("run_on"),
+            "values": js(r.get("values")), "rows": js(r.get("rows")), "limitations": r.get("limitations"),
+            "path": r["_path"], "json": full(r)})
+        for t in r.get("about") or []:
+            T["context_about"].append({"context_id": r["id"], "record_id": t})
+
+    for r in recs["document"]:
+        av = r.get("availability") or {}
+        at, ar, an = author_fields(r.get("author"))
+        d = r.get("date")
+        T["documents"].append({
+            "id": r["id"], "title": r.get("title"), "kind": r.get("kind"),
+            "date": d.get("value") if isinstance(d, dict) else d,
+            "date_status": d.get("status") if isinstance(d, dict) else ("known" if d else None),
+            "author_type": at, "author_ref": ar, "author_name": an, "publication": r.get("publication"),
+            "holder": r.get("holder"), "url": r.get("url"), "published_in": r.get("published_in"),
+            "pages": r.get("pages"), "page_count": r.get("page_count"), "license": r.get("license"),
+            "availability_status": av.get("status"), "access": av.get("access"),
+            "checked_by": av.get("checked_by"), "checked_on": av.get("checked_on"),
+            "locations": js(av.get("locations")), "next_step": av.get("next_step"),
+            "media_provenance": (r.get("media") or {}).get("provenance"),
+            "path": r["_path"], "json": full(r)})
+        for i, it in enumerate(r.get("items") or []):
+            T["document_items"].append({
+                "document_id": r["id"], "idx": i, "page": it.get("page"), "copy_page": it.get("copy_page"),
+                "kind": it.get("kind"), "description": it.get("description"), "made_by": it.get("made_by"),
+                "made_by_ref": it.get("made_by_ref"), "provenance": it.get("provenance"),
+                "item_document": it.get("document"), "status": it.get("status")})
+
+    for r in recs["person"]:
+        T["people"].append({
+            "id": r["id"], "kind": r["id"].split(":", 1)[0], "display": r.get("display") if r.get("public") else None,
+            "label": r.get("label"), "role": r.get("role"), "public": bool(r.get("public")),
+            "basis": r.get("basis"), "minor": bool(r.get("minor")), "count": sval((r.get("count") or {}).get("value")),
+            "path": r["_path"], "json": full(r)})
+
+    for r in recs["event"]:
+        p = r.get("period") or {}
+        T["events"].append({"id": r["id"], "title": r.get("title"), "start": p.get("start"), "end": p.get("end"),
+                            "region": r.get("region"), "write_up": r.get("write_up"),
+                            "conflicts": js(r.get("conflicts")), "open_questions": js(r.get("open_questions")),
+                            "path": r["_path"], "json": full(r)})
+        for group, lst in (r.get("members") or {}).items():
+            for m in lst or []:
+                T["event_members"].append({"event_id": r["id"], "member_type": group, "member_id": m})
+        for i, t in enumerate(r.get("timeline") or []):
+            T["event_timeline"].append({"event_id": r["id"], "idx": i, "when_as_written": t.get("when"),
+                                        "start": t.get("start"), "what": t.get("what"),
+                                        "records": js(t.get("records")), "sources": js(t.get("sources"))})
+    return T
+
+
+# --------------------------------------------------------------------------- writers
+def columns_of(rows):
+    cols = []
+    for row in rows:
+        for k in row:
+            if k not in cols:
+                cols.append(k)
+    return cols
+
+
+def sql_type(rows, col):
+    """One type per column: BOOL, INTEGER, REAL or TEXT (anything mixed with text is TEXT)."""
+    kinds = set()
+    for row in rows:
+        v = row.get(col)
+        if v is None:
+            continue
+        kinds.add("BOOL" if isinstance(v, bool) else "INTEGER" if isinstance(v, int)
+                  else "REAL" if isinstance(v, float) else "TEXT")
+    if not kinds or "TEXT" in kinds:
+        return "TEXT"
+    if kinds == {"BOOL"}:
+        return "BOOL"
+    if "BOOL" in kinds:
+        return "TEXT"
+    return "REAL" if "REAL" in kinds else "INTEGER"
+
+
+def coerce(v, t):
+    if v is None:
+        return None
+    if t == "TEXT":
+        return v if isinstance(v, str) else (js(v) if isinstance(v, (dict, list)) else str(v))
+    if t == "REAL":
+        return float(v)
+    return v
+
+
+def write_sqlite(T, path):
+    if os.path.exists(path):
+        os.remove(path)
+    con = sqlite3.connect(path)
+    for name, rows in T.items():
+        cols = columns_of(rows) or ["id"]
+        types = {c: sql_type(rows, c) for c in cols}
+        coldefs = ", ".join(f'"{c}" {"INTEGER" if types[c] == "BOOL" else types[c]}' for c in cols)
+        con.execute(f'CREATE TABLE "{name}" ({coldefs})')
+        if rows:
+            ph = ", ".join("?" for _ in cols)
+            con.executemany(f'INSERT INTO "{name}" VALUES ({ph})',
+                            [tuple(coerce(r.get(c), types[c]) for c in cols) for r in rows])
+    for tbl, col in [("reports", "id"), ("report_features", "report_id"), ("link_members", "member_id"),
+                     ("analysis_targets", "target_id"), ("analysis_points", "analysis_id"),
+                     ("context_about", "record_id"), ("documents", "id"), ("people", "id"),
+                     ("value_candidates", "record_id"), ("event_members", "member_id")]:
+        con.execute(f'CREATE INDEX "ix_{tbl}_{col}" ON "{tbl}" ("{col}")')
+    con.commit()
+    con.close()
+
+
+def write_parquet(T, outdir):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    os.makedirs(outdir, exist_ok=True)
+    for name, rows in T.items():
+        cols = columns_of(rows)
+        types = {c: sql_type(rows, c) for c in cols}
+        arrow = {"BOOL": pa.bool_(), "INTEGER": pa.int64(), "REAL": pa.float64(), "TEXT": pa.string()}
+        schema = pa.schema([pa.field(c, arrow[types[c]]) for c in cols])
+        data = {c: [coerce(r.get(c), types[c]) for r in rows] for c in cols}
+        table = pa.table(data, schema=schema) if cols else pa.table({"id": pa.array([], pa.string())})
+        pq.write_table(table, os.path.join(outdir, name + ".parquet"))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--data", default=os.path.join(REPO, "data"))
+    ap.add_argument("--out", default=os.path.join(REPO, "build"))
+    ap.add_argument("--no-parquet", action="store_true")
+    args = ap.parse_args()
+
+    recs = load_records(args.data)
+    T = build_tables(recs)
+    os.makedirs(args.out, exist_ok=True)
+    db = os.path.join(args.out, "xenograph.sqlite")
+    write_sqlite(T, db)
+    print(f"wrote {os.path.relpath(db, REPO)}")
+    if not args.no_parquet:
+        try:
+            write_parquet(T, os.path.join(args.out, "parquet"))
+        except ImportError:
+            print("ERROR: pyarrow is not installed; Parquet not written (pip install pyarrow)", file=sys.stderr)
+            return 1
+        print(f"wrote {os.path.relpath(os.path.join(args.out, 'parquet'), REPO)}/*.parquet")
+    for name, rows in T.items():
+        print(f"  {name:18s} {len(rows):5d} rows")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

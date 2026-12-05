@@ -1,0 +1,97 @@
+id: bluebook-1966-03-21-hillsdale
+record_type: report
+source: bluebook
+source_ref:
+  document: doc-bb-casefile-1966-southern-michigan
+  pages: {status: not_stated, note: Case-file pages for the Hillsdale witness material not yet recorded.}
+  note: One Blue Book case file (Project 10073) covers both Dexter and Hillsdale.
+category: surface
+observed:
+  start:
+    as_written: about 9 p.m.
+    verbatim: false
+    value: 1966-03-21T21:00-05:00
+    precision: approx_hour
+    status: known
+    origin: press
+    ref_status: not_identified
+    verification: secondary_only
+    note: The write-up's timeline marks this time as press, secondary only. Case-file time not yet read.
+  duration:
+    as_written: over three hours
+    verbatim: false
+    value: PT3H
+    precision: lower_bound
+    status: known
+    origin: press
+    ref_status: not_identified
+reported_at:
+  as_written: "22:32"
+  verbatim: false
+  value: 1966-03-21T22:32-05:00
+  precision: minute
+  status: known
+  origin: secondary
+  ref: doc-cufon-1986-vanhorn-transcription
+  verification: secondary_only
+  note: Call to Hillsdale civil defense logged, per Van Horn's report as transcribed in 1986.
+location:
+  as_written: near the arboretum, Hillsdale College, Hillsdale, Michigan
+  verbatim: false
+  lat: 41.9354
+  lon: -84.6278
+  precision: site
+  status: known
+  origin: manual
+  note: >-
+    Arboretum point used for the 1959 topo reading (context/topography). The
+    astronomy and distance scripts use the Hillsdale College coordinate
+    41.935, -84.635.
+witnesses:
+  count:
+    as_written: more than 80 students
+    value: 80
+    precision: lower_bound
+    status: known
+    origin: press
+    ref_status: not_identified
+    attestations:
+      - value: 87
+        as_written: 87 coeds
+        origin: press
+        ref: doc-nyt-1966-03-23-87-coeds
+        verification: unverified
+        note: Headline only; article not yet read. Consistent with "more than 80".
+  kind: [civilian, official]
+  people:
+    - {ref: group:hillsdale-1966-students, role: witness, origin: press}
+    - ref: person:william-van-horn
+      role: witness
+      origin: press
+      note: Came to investigate as county civil defense director and also reported observing lights; used binoculars.
+features:
+  shape:
+    - {status: not_stated, origin: manual, ref_status: not_identified}
+  light:
+    - {behavior: glow, as_written: glowing lights, origin: press, ref_status: not_identified}
+  sound:
+    - {status: not_stated, origin: manual, ref_status: not_identified}
+details:
+  - text: Students were at a women's dormitory; the lights were near a swampy area by the campus arboretum.
+    origin: press
+    ref_status: not_identified
+  - text: Van Horn watched with binoculars.
+    origin: press
+    ref_status: not_identified
+    attributed_to: person:william-van-horn
+summary: >-
+  Students at a women's dormitory reported glowing lights near a swampy area by
+  the campus arboretum. The county civil defense director came to investigate
+  and also reported observing lights.
+privacy:
+  names_removed: true
+  note: Students are a pseudonymous group; no individual is named.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md sections 2, 8, 11

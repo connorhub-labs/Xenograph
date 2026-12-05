@@ -1,0 +1,23 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r validate/requirements.txt
+      - name: Validate data
+        run: python validate/validate.py
+      - name: Bad fixtures must fail
+        run: python validate/validate.py --data validate/fixtures/bad --expect-errors -q

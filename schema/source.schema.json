@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:source",
+  "title": "Source datasheet",
+  "description": "DESIGN 4.3. Describes a source factually; sources are never ranked.",
+  "type": "object",
+  "required": ["id", "record_type", "name", "storage_mode", "collection", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+    "record_type": {"const": "source"},
+    "name": {"type": "string"},
+    "url": {"type": "string"},
+    "license": {"type": "string"},
+    "storage_mode": {"enum": ["pointer", "summary", "full"]},
+    "collection": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {"type": "string"},
+        "vetting": {"type": "string"},
+        "coverage_time": {"type": "string"},
+        "coverage_geo": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    },
+    "known_biases": {"type": "array", "items": {"type": "string"}},
+    "datasheet_status": {"enum": ["complete", "draft", "pending"]},
+    "ingested_at": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+    "ingest_version": {"type": "string"},
+    "note": {"type": "string"},
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  }
+}

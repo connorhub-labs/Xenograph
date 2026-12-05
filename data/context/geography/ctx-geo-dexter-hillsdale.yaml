@@ -1,0 +1,25 @@
+id: ctx-geo-dexter-hillsdale
+record_type: context
+layer: geography
+about: [bluebook-1966-03-20-dexter, bluebook-1966-03-21-hillsdale]
+fact: "Dexter (Mannor farm, approx) to Hillsdale College: 47 mi, initial bearing 229 deg (SW)."
+values:
+  from: {name: "Dexter (Mannor farm, approx)", lat: 42.38, lon: -83.95}
+  to: {name: "Hillsdale College", lat: 41.935, lon: -84.635}
+  distance_mi: 46.7
+  distance_km: 75.1
+  bearing_deg: 229
+  bearing_compass: SW
+method: Haversine great-circle distance and initial bearing, mean Earth radius 3958.8 mi.
+inputs:
+  - "Dexter (Mannor farm, approx): 42.38, -83.95"
+  - "Hillsdale College: 41.935, -84.635"
+generated_by:
+  script: context/geo.py
+  script_status: in_repo
+  run_on: "2026-12-05"
+limitations: One or both points are approximate (+/-2 mi); distances are good to a few miles.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.4

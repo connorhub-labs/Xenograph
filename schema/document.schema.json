@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:document",
+  "title": "Document",
+  "description": "Citable material that is not itself a report (DESIGN 4.8), with an availability block (SOURCING.md 1). Media and scans are never stored; only pointers.",
+  "type": "object",
+  "required": ["id", "record_type", "title", "kind", "availability", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^doc-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "document"},
+    "title": {"type": "string", "description": "As written (exempt from the neutrality lint)."},
+    "title_status": {"enum": ["as_written", "descriptive", "approximate"], "description": "descriptive = our label, the document has no title or it is not known"},
+    "kind": {
+      "enum": ["case_file", "record_card", "investigation_report", "trip_log", "letter", "teletype", "statement",
+               "hearing_transcript", "resolution", "press_release", "newspaper_article", "wire_photo", "book",
+               "encyclopedia_article", "web_page", "transcription", "complaint_log", "map", "photograph",
+               "drawing", "film", "catalog_entry", "data_record", "newsletter", "other"]
+    },
+    "author": {"$ref": "urn:xenograph:schema:common#/$defs/author"},
+    "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+    "publication": {"type": "string"},
+    "holder": {"type": "string"},
+    "url": {"type": "string"},
+    "published_in": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+    "pages": {"type": "string", "description": "Pages within published_in, or the document's own page range"},
+    "page_count": {"type": "integer"},
+    "license": {"type": "string"},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "summary": {"type": "string"},
+    "availability": {
+      "type": "object",
+      "required": ["status", "checked_by", "checked_on", "access"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["verified", "verified_ocr", "located", "known_unlocated", "sought", "secondary_only"]},
+        "checked_by": {"type": "string"},
+        "checked_on": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "access": {"enum": ["open", "free_account", "library", "paywalled", "archive_visit", "unknown"]},
+        "locations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["holder"],
+            "additionalProperties": false,
+            "properties": {
+              "holder": {"type": "string"},
+              "url": {"type": "string"},
+              "identifier": {"type": "string"},
+              "form": {"type": "string"},
+              "pages": {"type": "string"},
+              "retrieved": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+              "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "note": {"type": "string"}
+            }
+          }
+        },
+        "leads": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["title"],
+            "additionalProperties": false,
+            "properties": {
+              "title": {"type": "string"},
+              "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+              "url": {"type": "string"},
+              "says": {"type": "string"}
+            }
+          }
+        },
+        "places_checked": {"type": "array", "items": {"type": "string"}},
+        "next_step": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    },
+    "items": {
+      "description": "Page-level items inside a case file or compilation.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "page": {"type": "string"},
+          "copy_page": {"type": "string"},
+          "kind": {"type": "string"},
+          "description": {"type": "string"},
+          "made_by": {"type": "string"},
+          "made_by_ref": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+          "readable": {"type": "string"},
+          "provenance": {"enum": ["original", "composite_from_testimony", "witness_sketch", "reprint", "recreation", "context", "text", "unknown"]},
+          "document": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+          "status": {"type": "string"},
+          "open_questions": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "media": {
+      "description": "Provenance of pictures in or represented by this document (no files stored).",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "provenance": {"enum": ["original", "composite_from_testimony", "witness_sketch", "reprint", "recreation", "context", "unknown"]},
+        "description": {"type": "string"},
+        "dimensions_px": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    },
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  }
+}

@@ -1,0 +1,59 @@
+---
+# DRAFT dataset card for Hugging Face. Not published.
+license: cc-by-4.0
+language: [en]
+pretty_name: Xenograph
+tags: [ufo, uap, archives, provenance, historical-records]
+size_categories: [n<1K]
+configs:
+  - config_name: default
+    data_files:
+      - {split: reports, path: parquet/reports.parquet}
+---
+
+# Xenograph (draft card)
+
+An open archive of UFO/UAP records, the links between them, and analyses of
+them, built so that people and AI systems can search the record without
+conclusions built into the data. This release (Phase 0) holds one worked event:
+Dexter-Hillsdale, Michigan, March 1966.
+
+## What is in it
+
+| Table | One row per |
+|---|---|
+| `reports` | reported observation (what was reported; no verdicts) |
+| `report_features` | shape / light / motion / sound term, size, altitude (long format) |
+| `value_candidates` | candidate or attestation for a fuzzy value; `kind = candidates` means the sources conflict |
+| `links`, `link_members` | judged connection between records (wave, possible same occurrence, same witness) |
+| `analyses`, `analysis_targets`, `analysis_points` | attributed interpretation, what it is about or responds to, and each claim with its evidence and `bearing` |
+| `context`, `context_about` | computed fact about the sky, weather, satellites, balloons, terrain or distances, with method and inputs |
+| `documents`, `document_items` | cited source document with availability status; page-level items in case files |
+| `sources` | source datasheet |
+| `people` | public people by name; everyone else pseudonymous (no name column) |
+| `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions |
+
+Every record table has a `json` column with the full record from the repository.
+
+## How to use it responsibly
+
+- **Observation is separate from interpretation.** Reports describe; analyses interpret. Official findings (e.g. Project Blue Book's "Other (MARSH GAS)") are analyses authored by an organization, kept verbatim in `evaluation_as_written`.
+- **Analyses are not ranked.** Opposing analyses have the same structure. `bearing` is relative to each analysis's own hypothesis.
+- **Unknown, not stated and conflicting are different.** Conflicting values keep every candidate with its source and verification.
+- **Verification** (`verified`, `verified_ocr`, `unverified`, `secondary_only`) comes from the cited documents' availability. Surface it.
+- **Privacy.** Do not attempt to re-identify pseudonymous witnesses. One record involves a child witness; she has a pseudonymous ID only.
+- **Cite** as `xenograph:<id>@<release>`.
+
+See `AGENTS.md` (also `llms.txt`) for the full rules.
+
+## Provenance and licensing
+
+- Generated from the Xenograph GitHub repository by `build/build.py`; the repository is the source of truth.
+- Our contributions: CC BY 4.0. Source documents keep their own licences (recorded per document). No scans, photographs or full texts are included; records point to holders by URL or identifier, with short quotations only.
+- Satellite pass times are derived values; raw Space-Track element sets are not included (Space-Track terms).
+
+## Limitations
+
+- Phase 0 is one hand-encoded event; it is a worked example of the model, not a sample of UFO reports.
+- Several values rest on press accounts whose specific article is not yet identified (`ref_status: not_identified`).
+- Weather context comes from a single station 57-104 mi from the sites; satellite predictions use element sets about a month away from the dates.

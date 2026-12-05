@@ -1,0 +1,25 @@
+id: ctx-geo-milan-willowrun
+record_type: context
+layer: geography
+about: [rpt-1966-03-16or17-milan]
+fact: "Milan to Willow Run Airport: 13 mi, initial bearing 37 deg (NE)."
+values:
+  from: {name: "Milan", lat: 42.0853, lon: -83.6822}
+  to: {name: "Willow Run Airport", lat: 42.237, lon: -83.53}
+  distance_mi: 13.1
+  distance_km: 21.0
+  bearing_deg: 37
+  bearing_compass: NE
+method: Haversine great-circle distance and initial bearing, mean Earth radius 3958.8 mi.
+inputs:
+  - "Milan: 42.0853, -83.6822"
+  - "Willow Run Airport: 42.237, -83.53"
+generated_by:
+  script: context/geo.py
+  script_status: in_repo
+  run_on: "2026-12-05"
+limitations: Point coordinates are site-level; great-circle distance, not travel distance.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.4

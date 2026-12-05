@@ -1,0 +1,38 @@
+id: ctx-astro-1966-03-14-lima
+record_type: context
+layer: astronomy
+about: [rpt-1966-03-14-lima-twp, rpt-1966-03-14-selfridge]
+site: {name: "Lima Twp. (Waters/Lima Center, approx)", lat: 42.26, lon: -83.96, uncertainty_mi: 2}
+time_window: {start: 1966-03-14T03:50-05:00, end: 1966-03-14T06:15-05:00, timezone: EST (UTC-5)}
+fact: >-
+  The Moon was up the whole time, low in the SE, rising from 8 to 20 deg
+  altitude, 46% lit (it had risen at 02:42). Venus rose at 04:42 in the ESE and
+  was 15 deg up by 06:15. Sunrise 06:50.
+values:
+  moon_rise: "02:42"
+  moon_alt_deg: [8, 20]
+  moon_direction: SE
+  moon_illuminated_pct: 46
+  venus_rise: "04:42"
+  venus_rise_direction: ESE
+  venus_alt_deg_at_0615: 15
+  sunrise: "06:50"
+method: >-
+  Skyfield with JPL DE421; topocentric apparent alt/az. Rise times include
+  standard refraction; altitudes do not.
+inputs:
+  - "Site 42.26, -83.96 (approximate, +/-2 mi)"
+  - "Times 03:50-06:15 EST, 14 Mar 1966"
+  - JPL DE421 ephemeris (skyfield-data)
+data_source:
+  - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
+generated_by:
+  script: context/sky.py
+  script_status: in_repo
+  run_on: "2026-12-04"
+  note: Some times were run with the same functions outside the script's fixed checks list.
+limitations: Site approximate (+/-2 mi), which changes sky positions by well under 0.1 deg.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.1

@@ -1,0 +1,40 @@
+id: ctx-balloon-flint-1966-03
+record_type: context
+layer: balloons
+about:
+  - rpt-1966-03-14-lima-twp
+  - rpt-1966-03-16or17-milan
+  - bluebook-1966-03-20-dexter
+  - bluebook-1966-03-21-hillsdale
+site: {name: Flint Bishop Airport upper-air station, note: "~42 mi N of Dexter, ~60 mi N of Milan (per write-up)"}
+time_window: {start: "1966-03-13", end: "1966-03-23", timezone: EST (UTC-5)}
+fact: >-
+  Of the nearby upper-air stations (Flint, Detroit Metro, Toledo), only Flint
+  has soundings on file for 13-23 Mar 1966: two a day at the standard 00Z and
+  12Z times, every day. Release times are not recorded; standard practice of
+  release about an hour early gives roughly 06:00 and 18:00 EST.
+values:
+  stations_checked: [Flint, Detroit Metro, Toledo]
+  stations_with_soundings: [Flint]
+  nominal_times_utc: ["00Z", "12Z"]
+  approx_release_est: ["06:00", "18:00"]
+  timing_notes:
+    - Morning launches on 14, 16 and 17 Mar fall after the Lima Twp. sighting (03:50-05:30) ended and inside the Milan "just before sunrise" window (~06:00-06:43).
+    - Evening launches (~18:00) were about 2.5 hours before the Dexter and Hillsdale sightings.
+method: Station inventory and sounding list read from the NOAA Integrated Global Radiosonde Archive (IGRA) for 13-23 Mar 1966.
+inputs:
+  - "IGRA station records for Flint, Detroit Metro and Toledo, 13-23 Mar 1966"
+data_source:
+  - {name: NOAA Integrated Global Radiosonde Archive (IGRA), license: public domain (NOAA)}
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: "2026-12-05"
+limitations: >-
+  Release times are approximate. Whether a Flint balloon could have been visible
+  from Milan at dawn depends on its drift (upper winds, in the archive) and on
+  whether it carried a light; neither is checked yet.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 10.1

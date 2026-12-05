@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:context",
+  "title": "Context fact",
+  "description": "What else was present at that time and place (DESIGN 4.7). States facts with method and inputs; never says what anything was.",
+  "type": "object",
+  "required": ["id", "record_type", "layer", "about", "fact", "method", "inputs", "generated_by", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^ctx-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "context"},
+    "layer": {"enum": ["astronomy", "weather", "satellites", "balloons", "topography", "geography", "aviation", "launches", "meteors", "other"]},
+    "about": {"type": "array", "minItems": 1, "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
+    "site": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string"},
+        "lat": {"type": "number"},
+        "lon": {"type": "number"},
+        "uncertainty_mi": {"type": "number"},
+        "note": {"type": "string"}
+      }
+    },
+    "time_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "start": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "end": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "as_written": {"type": "string"},
+        "timezone": {"type": "string"}
+      }
+    },
+    "fact": {"type": "string"},
+    "values": {"type": "object", "description": "Structured results; units in key names (e.g. alt_deg, wind_mph)."},
+    "rows": {"type": "array", "items": {"type": "object"}, "description": "Tabular results (e.g. per-pass satellite predictions)."},
+    "offset": {"type": "object"},
+    "method": {"type": "string"},
+    "inputs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "data_source": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "url": {"type": "string"},
+          "identifier": {"type": "string"},
+          "license": {"type": "string"},
+          "retrieved": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+          "stored": {"type": "string", "description": "Where raw inputs are kept (never in git if terms forbid)."},
+          "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}
+        }
+      }
+    },
+    "generated_by": {
+      "type": "object",
+      "required": ["script", "script_status"],
+      "additionalProperties": false,
+      "properties": {
+        "script": {"type": ["string", "null"]},
+        "script_status": {"enum": ["in_repo", "not_in_repo", "manual"]},
+        "run_on": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "note": {"type": "string"}
+      }
+    },
+    "limitations": {"type": "string"},
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  }
+}

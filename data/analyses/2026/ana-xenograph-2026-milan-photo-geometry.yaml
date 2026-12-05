@@ -1,0 +1,95 @@
+id: ana-xenograph-2026-milan-photo-geometry
+record_type: analysis
+kind: identification_hypothesis
+title: Geometry of Fitzpatrick's left Milan photo compared with Moon and Venus on 16 and 17 March 1966
+about: [rpt-1966-03-16or17-milan]
+responds_to: [ana-usaf-1966-statement, ana-hynek-1966-milan-photos]
+author: {type: organization, name: xenograph}
+extractor: claude
+date: "2026-12-05"
+method: >-
+  Measured by eye on the Ann Arbor News scan of 25 Mar 1966 (4322x5072 px):
+  level reference from the row of ground lights; angle of the line from the
+  brighter streak to the thinner one; altitudes scaled from the streak
+  separation; trail lengths in pixels. Compared with Moon and Venus positions
+  for Milan computed with Skyfield and JPL DE421 (context/sky.py) for
+  5:30-6:00 a.m. EST on 16 March and about 5:45 a.m. EST on 17 March, and with
+  trail lengths expected for a 10-12 minute exposure (AP).
+evidence_docs:
+  - doc-aanews-1966-03-25-saucer-pictures-intrigue-nation
+  - doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo
+  - doc-bb-trip-log-1966-03
+points:
+  - claim: The ground lights are level, so the camera was level.
+    evidence: [{ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}]
+    bearing: neutral
+  - claim: >-
+      The thinner streak sits up and to the left of the brighter one, and both
+      streaks are parallel, as stars and planets trail together in a time
+      exposure. Hypothesis tested: thinner streak = Venus, brighter = Moon.
+    evidence: [{ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}]
+    bearing: supports
+  - claim: >-
+      The line from Moon to Venus rises about 28 deg above horizontal; computed
+      27-28 deg for 17 March about 5:45 a.m., and -1 to +3 deg for 16 March
+      5:30-6:00 a.m. (Venus level with or lower than the Moon).
+    evidence:
+      - {ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}
+      - {ref: ctx-astro-1966-03-milan-photo-layout}
+    measurements: {photo_angle_deg: 28, computed_17mar_deg: [27, 28], computed_16mar_deg: [-1, 3]}
+    bearing: supports
+  - claim: >-
+      Altitudes scaled from the separation are Moon ~6 deg, Venus ~11.5 deg;
+      computed for 17 March Moon 5.5-6.2 deg, Venus 10.8-11.6 deg. On 16 March
+      the photo's layout would need Venus ~20 deg up; it was 8-13 deg.
+    evidence:
+      - {ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}
+      - {ref: ctx-astro-1966-03-milan-photo-layout}
+    measurements:
+      photo_moon_alt_deg: 6
+      photo_venus_alt_deg: 11.5
+      computed_17mar_moon_alt_deg: [5.5, 6.2]
+      computed_17mar_venus_alt_deg: [10.8, 11.6]
+      required_16mar_venus_alt_deg: 20
+      computed_16mar_venus_alt_deg: [8, 13]
+    bearing: supports
+  - claim: >-
+      The trail is about 72 px long; a 10-12 minute exposure gives 55-66 px for
+      17 March and 31-37 px for 16 March, so the measured length is much closer
+      to the 17 March values.
+    evidence:
+      - {ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}
+      - {ref: doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo, note: exposure length per AP (transcription only)}
+    measurements: {photo_trail_px: 72, computed_17mar_px: [55, 66], computed_16mar_px: [31, 37]}
+    bearing: supports
+  - claim: The measured trail length (~72 px) is longer than the computed 17 March range (55-66 px).
+    evidence: [{ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}]
+    bearing: complicates
+    note: Arithmetic comparison of the write-up's own figures; a longer exposure than the AP's 10-12 min, or measuring error on the halftone, would account for it, but neither is checked.
+  - claim: >-
+      The investigators' trip log describes the crescent Moon low in the east and
+      rising, with Venus a little to the left and slightly higher; computed, this
+      fits 17 March (Venus ~10 deg left, 4-6 deg higher, Moon just rising) better
+      than 16 March (Venus ~20 deg left, level with or below the Moon until about
+      5:45 a.m.).
+    evidence:
+      - {ref: doc-bb-trip-log-1966-03, pages: case file p.52}
+      - {ref: ctx-astro-1966-03-milan-photo-layout}
+    bearing: supports
+  - claim: The caption printed with these photos dates them to March 16 (the article body on the same page says March 17).
+    evidence: [{ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}]
+    bearing: complicates
+    bearing_relative_to: the 17 March date
+limitations: >-
+  Measured by eye on a printed halftone that is cropped (about half the Minox's
+  ~40 deg field). The photo still has to be read from a clean copy (negatives or
+  a first-generation print are sought). It bears on what the photo shows and on
+  its date; it does not speak to what the officers saw by eye at 4:25 a.m. (the
+  time in later accounts), when neither the Moon nor Venus had risen
+  (ctx-astro-1966-03-17-milan-0425).
+verification: verified
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  extractor: claude
+  derived_from: docs/events/dexter-hillsdale-1966.md sections 8 (conflicts), 14a, 14b

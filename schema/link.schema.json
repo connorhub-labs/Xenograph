@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:link",
+  "title": "Link",
+  "description": "A judged connection between records (DESIGN 4.5). Never a merge.",
+  "type": "object",
+  "required": ["id", "record_type", "type", "members", "basis", "method", "author", "created"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^lnk-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "link"},
+    "type": {"type": "string", "description": "Term from schema/vocab/link_types.yaml"},
+    "members": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
+    "person": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+    "basis": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["kind", "detail"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {"type": "string"},
+          "detail": {"type": "string"},
+          "evidence": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/evidenceRef"}}
+        }
+      }
+    },
+    "method": {"type": "string"},
+    "confidence": {"type": ["number", "null"]},
+    "author": {"type": "string"},
+    "reviewed_by": {"type": "array", "items": {"type": "string"}},
+    "created": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+    "note": {"type": "string"}
+  },
+  "if": {"properties": {"type": {"const": "same_witness"}}},
+  "then": {"required": ["person"]}
+}

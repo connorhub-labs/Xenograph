@@ -1,0 +1,29 @@
+id: ctx-astro-1966-03-21-hillsdale
+record_type: context
+layer: astronomy
+about: [bluebook-1966-03-21-hillsdale, rpt-1966-03-21-hillsdale-police]
+site: {name: Hillsdale College, lat: 41.935, lon: -84.635}
+time_window: {start: 1966-03-21T21:00-05:00, end: 1966-03-22T00:30-05:00, timezone: EST (UTC-5)}
+fact: >-
+  The Moon was 0% lit (new moon). Venus was not up. Jupiter was in the W,
+  moving to the WNW and setting.
+values:
+  moon_illuminated_pct: 0
+  venus_above_horizon: false
+  jupiter_direction: W to WNW, setting
+method: Skyfield with JPL DE421; topocentric apparent alt/az; altitudes without refraction.
+inputs:
+  - "Site Hillsdale College 41.935, -84.635"
+  - "21 Mar 1966 21:00 to 22 Mar 00:30 EST"
+  - JPL DE421 ephemeris (skyfield-data)
+data_source:
+  - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
+generated_by:
+  script: context/sky.py
+  script_status: in_repo
+  run_on: "2026-12-04"
+limitations: Both the Dexter and Hillsdale nights were moonless; Jupiter was the brightest object in the western sky.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.1

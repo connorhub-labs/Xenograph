@@ -1,0 +1,25 @@
+id: ctx-geo-hillsdale-selfridge
+record_type: context
+layer: geography
+about: [bluebook-1966-03-21-hillsdale]
+fact: "Hillsdale College to Selfridge AFB (station): 104 mi, initial bearing 63 deg (ENE)."
+values:
+  from: {name: "Hillsdale College", lat: 41.935, lon: -84.635}
+  to: {name: "Selfridge AFB (station)", lat: 42.608, lon: -82.818}
+  distance_mi: 103.9
+  distance_km: 167.2
+  bearing_deg: 63
+  bearing_compass: ENE
+method: Haversine great-circle distance and initial bearing, mean Earth radius 3958.8 mi.
+inputs:
+  - "Hillsdale College: 41.935, -84.635"
+  - "Selfridge AFB (station): 42.608, -82.818"
+generated_by:
+  script: context/geo.py
+  script_status: in_repo
+  run_on: "2026-12-05"
+limitations: Point coordinates are site-level; great-circle distance, not travel distance.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.4

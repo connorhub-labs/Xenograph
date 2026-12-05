@@ -1,0 +1,462 @@
+#!/usr/bin/env python3
+"""Xenograph validator.
+
+Checks every record under data/ against its JSON Schema and runs the
+cross-record checks that a schema cannot express:
+
+  * schema validation (schema/*.schema.json, JSON Schema 2020-12)
+  * record_type matches folder; file name matches id; ids unique
+  * every referenced id exists (refs, members, about, responds_to, ...)
+  * every value with status: conflicting carries >= 2 candidates
+  * vocabulary terms exist in schema/vocab/*.yaml
+  * verification claimed on a reference matches the cited document's availability
+  * neutrality lint: banned words in our own text, verdict-like fields
+  * privacy lint: no name fields on non-public people; minors never public
+  * media lint: no images/PDFs/ephemeris/raw orbit element sets in the repo
+
+Usage:
+  python validate/validate.py                       # validate data/
+  python validate/validate.py --data DIR            # validate another data root
+  python validate/validate.py --data validate/fixtures/bad --expect-errors
+        # succeeds only if EVERY fixture file produces at least one error
+
+Dependencies: Python 3.9+, jsonschema (>=4.18), pyyaml. Nothing else.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+from collections import defaultdict
+
+import yaml
+from jsonschema import Draft202012Validator
+from referencing import Registry, Resource
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCHEMA_DIR = os.path.join(REPO, "schema")
+VOCAB_DIR = os.path.join(SCHEMA_DIR, "vocab")
+
+FOLDER_TYPES = {
+    "reports": "report",
+    "documents": "document",
+    "people": "person",
+    "links": "link",
+    "analyses": "analysis",
+    "context": "context",
+    "events": "event",
+    "sources": "source",
+}
+
+
+# --------------------------------------------------------------------------- YAML
+class XenoLoader(yaml.SafeLoader):
+    """SafeLoader that keeps dates and timestamps as strings (schemas expect ISO strings)."""
+
+
+XenoLoader.yaml_implicit_resolvers = {
+    k: [(tag, rx) for tag, rx in v if tag != "tag:yaml.org,2002:timestamp"]
+    for k, v in yaml.SafeLoader.yaml_implicit_resolvers.items()
+}
+
+
+def load_yaml(path):
+    with open(path, encoding="utf-8") as fh:
+        return yaml.load(fh, Loader=XenoLoader)
+
+
+# --------------------------------------------------------------------------- lint config
+# Banned in all of our own text (DESIGN 1.2, 5, 10).
+BANNED_ALL = [
+    r"\bdebunk\w*", r"\bhoax\w*", r"\bexplained away\b", r"\bcrackpot\w*", r"\bkooks?\b",
+    r"\banti-?gravity\b", r"\bcraft\b", r"\bevasive\b", r"\bgenuine\b", r"\bcredible\b",
+    r"\bnutcases?\b", r"\bcase closed\b", r"\bmystery solved\b",
+]
+# Additionally banned in report summaries and report detail text (descriptive only).
+BANNED_REPORT_TEXT = [
+    r"\bexplained\b", r"\bsolved\b", r"\bspaceships?\b", r"\bspacecraft\b", r"\bships?\b",
+    r"\bvehicles?\b", r"\baliens?\b", r"\bextraterrestrial\w*\b", r"\bmisidentif\w*",
+    r"\bintelligent\w*\b", r"\bpropulsion\b",
+]
+# Forbidden as vocabulary term ids (DESIGN 5).
+FORBIDDEN_TERMS = {"craft", "ship", "vehicle", "anti_gravity", "antigravity", "propulsion", "evasive",
+                   "intelligent", "debunked", "explained", "hoax", "genuine", "credible"}
+# Verdict-like keys that must never appear in records (DESIGN 1.3).
+BANNED_KEYS = {"credibility", "strangeness", "resolved", "verdict", "explanation", "solved",
+               "debunked", "hoax", "is_explained", "explained", "genuine", "credible_score"}
+# Keys whose string values are source wording or identifiers, exempt from the neutrality lint.
+LINT_EXEMPT_KEYS = {"as_written", "time_as_written", "evaluation_as_written", "source_term",
+                    "date_as_written", "location_as_written", "identifier", "url", "aliases",
+                    "id", "ref", "refs", "document", "members", "about", "responds_to",
+                    "evidence_docs", "published_in", "records", "derived_from", "next_sources",
+                    "made_by_ref", "about_also", "person", "attributed_to", "source",
+                    "status_as_written", "earliest", "later", "write_up"}
+# Name-like fields that must not appear on non-public people.
+NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
+# Files that must never be in the repo.
+MEDIA_EXT = {".jpg", ".jpeg", ".png", ".gif", ".tif", ".tiff", ".webp", ".bmp", ".pdf", ".bsp",
+             ".tle", ".3le", ".mp4", ".mov", ".avi"}
+TLE_LINE1 = re.compile(r"^1 \d{5}[A-Z ] \d{5}[A-Z ]{0,3} *\d{5}\.\d+ ", re.M)
+TLE_LINE2 = re.compile(r"^2 \d{5} +\d{1,3}\.\d{4} +\d{1,3}\.\d{4} \d{7} ", re.M)
+
+# Keys holding references to other record ids.
+REF_KEYS_SCALAR = {"ref", "document", "published_in", "person", "made_by_ref", "attributed_to", "record"}
+REF_KEYS_LIST = {"members", "about", "responds_to", "evidence_docs", "about_also", "records", "refs",
+                 "next_sources", "related_analyses"}
+# Subtrees that hold free-form data, not references.
+NO_WALK_KEYS = {"record_card", "values", "rows", "measurements", "offset"}
+
+WARN_QUOTE_WORDS = 15
+READ_STATUSES = {"verified", "verified_ocr"}
+UNREAD_STATUSES = {"located", "known_unlocated", "sought"}
+
+
+# --------------------------------------------------------------------------- helpers
+class Report:
+    def __init__(self):
+        self.errors = defaultdict(list)
+        self.warnings = defaultdict(list)
+
+    def err(self, path, msg):
+        self.errors[path].append(msg)
+
+    def warn(self, path, msg):
+        self.warnings[path].append(msg)
+
+
+def walk(node, path=()):
+    """Yield (path, key, value) for every dict entry in a nested structure."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            yield path, k, v
+            if k in NO_WALK_KEYS:
+                continue
+            yield from walk(v, path + (k,))
+    elif isinstance(node, list):
+        for i, v in enumerate(node):
+            yield from walk(v, path + (i,))
+
+
+ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|bluebook|person|witness|group|anon)[-:][a-z0-9:.-]+")
+
+
+def strings_for_lint(node, key=None):
+    """Yield (key, string) for strings in our own text (exempt keys skipped).
+    Record ids quoted inside prose (e.g. ana-vivian-1966-research-craft) are removed first."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k in LINT_EXEMPT_KEYS:
+                continue
+            yield from strings_for_lint(v, k)
+    elif isinstance(node, list):
+        for v in node:
+            yield from strings_for_lint(v, key)
+    elif isinstance(node, str):
+        yield key, ID_TOKEN.sub(" ", node)
+
+
+def fmt_path(p):
+    return "/".join(str(x) for x in p) or "(root)"
+
+
+def load_vocab():
+    v = {}
+    for fn in os.listdir(VOCAB_DIR):
+        if fn.endswith(".yaml"):
+            v[fn[:-5]] = load_yaml(os.path.join(VOCAB_DIR, fn))
+    ids = lambda lst: {t["id"] for t in (lst or [])}
+    return {
+        "shape": ids(v["shape"]["terms"]),
+        "motion": ids(v["motion"]["terms"]),
+        "sound": ids(v["sound"]["terms"]),
+        "light_colors": ids(v["light"]["colors"]),
+        "light_behaviors": ids(v["light"]["behaviors"]),
+        "link_types": ids(v["link_types"]["terms"]),
+        "analysis_kinds": ids(v["analysis_terms"]["kinds"]),
+        "bearing": ids(v["analysis_terms"]["bearing"]),
+        "precision": ids(v["precision"]["terms"]),
+        "availability": ids(v["availability"]["terms"]),
+        "_raw": v,
+    }
+
+
+def build_validators():
+    resources = []
+    schemas = {}
+    for fn in sorted(os.listdir(SCHEMA_DIR)):
+        if fn.endswith(".schema.json"):
+            with open(os.path.join(SCHEMA_DIR, fn), encoding="utf-8") as fh:
+                s = json.load(fh)
+            resources.append((s["$id"], Resource.from_contents(s)))
+            schemas[fn[: -len(".schema.json")]] = s
+    registry = Registry().with_resources(resources)
+    out = {}
+    for name, s in schemas.items():
+        Draft202012Validator.check_schema(s)
+        out[name] = Draft202012Validator(s, registry=registry)
+    return out
+
+
+# --------------------------------------------------------------------------- main checks
+def collect_files(data_root):
+    files = []
+    for dirpath, _dirs, fnames in os.walk(data_root):
+        for fn in sorted(fnames):
+            if fn.endswith((".yaml", ".yml")):
+                files.append(os.path.join(dirpath, fn))
+    return sorted(files)
+
+
+def media_lint(rep, scan_root):
+    for dirpath, dirs, fnames in os.walk(scan_root):
+        dirs[:] = [d for d in dirs if d not in {".git", ".venv", "venv", "__pycache__", "node_modules"}]
+        rel_dir = os.path.relpath(dirpath, scan_root)
+        if rel_dir == os.path.join("build", "parquet") or rel_dir.startswith(os.path.join("build", "parquet") + os.sep):
+            continue  # gitignored build output
+        for fn in fnames:
+            ext = os.path.splitext(fn)[1].lower()
+            p = os.path.relpath(os.path.join(dirpath, fn), scan_root)
+            if ext in MEDIA_EXT:
+                rep.err(p, f"media/binary file type {ext} must not be committed (store a pointer instead)")
+
+
+def validate(data_root, scan_media=True):
+    rep = Report()
+    vocab = load_vocab()
+    validators = build_validators()
+
+    records = {}     # id -> (path, type, doc)
+    by_path = {}
+    for path in collect_files(data_root):
+        rel = os.path.relpath(path, data_root)
+        top = rel.split(os.sep)[0]
+        rtype = FOLDER_TYPES.get(top)
+        if rtype is None:
+            rep.err(rel, f"unknown data folder '{top}'")
+            continue
+        try:
+            doc = load_yaml(path)
+        except yaml.YAMLError as e:
+            rep.err(rel, f"YAML parse error: {e}")
+            continue
+        with open(path, encoding="utf-8") as fh:
+            raw = fh.read()
+        if TLE_LINE1.search(raw) or TLE_LINE2.search(raw):
+            rep.err(rel, "looks like raw two-line orbital element data; never commit raw TLEs")
+        if not isinstance(doc, dict):
+            rep.err(rel, "record must be a mapping")
+            continue
+        by_path[rel] = (rtype, doc)
+
+        # schema
+        for e in sorted(validators[rtype].iter_errors(doc), key=lambda e: list(e.absolute_path)):
+            rep.err(rel, f"schema: {fmt_path(e.absolute_path)}: {e.message[:300]}")
+
+        rid = doc.get("id")
+        if not isinstance(rid, str):
+            continue
+        if doc.get("record_type") != rtype:
+            rep.err(rel, f"record_type '{doc.get('record_type')}' does not match folder '{top}' ({rtype})")
+        if rid in records:
+            rep.err(rel, f"duplicate id '{rid}' (also in {records[rid][0]})")
+        records[rid] = (rel, rtype, doc)
+
+        # file name matches id
+        base = os.path.splitext(os.path.basename(rel))[0]
+        expected = rid.replace(":", ".")
+        if rtype != "event" and base != expected:
+            rep.err(rel, f"file name '{base}' should be '{expected}'")
+        if rtype == "report":
+            parts = rel.split(os.sep)
+            if len(parts) >= 3 and parts[1] != doc.get("source"):
+                rep.err(rel, f"report is under reports/{parts[1]}/ but source is '{doc.get('source')}'")
+
+    ids = set(records)
+
+    for rel, (rtype, doc) in by_path.items():
+        # ---------------------------------------------------------- references
+        for path, k, v in walk(doc):
+            if k in REF_KEYS_SCALAR and isinstance(v, str):
+                if v not in ids:
+                    rep.err(rel, f"{fmt_path(path + (k,))}: unknown id '{v}'")
+            elif k in REF_KEYS_LIST and isinstance(v, list):
+                for x in v:
+                    if isinstance(x, str) and x not in ids:
+                        rep.err(rel, f"{fmt_path(path + (k,))}: unknown id '{x}'")
+            elif k == "source" and isinstance(v, str):
+                # report.source -> source datasheet; people[].source and scope.source -> any record
+                if v not in ids:
+                    rep.err(rel, f"{fmt_path(path + (k,))}: unknown id '{v}'")
+                elif path == () and rtype == "report" and records[v][1] != "source":
+                    rep.err(rel, f"source '{v}' is not a source datasheet")
+            elif k == "author" and isinstance(v, dict) and isinstance(v.get("ref"), str):
+                pass  # covered by 'ref'
+        if rtype == "event":
+            for group, lst in (doc.get("members") or {}).items():
+                for x in lst or []:
+                    if x not in ids:
+                        rep.err(rel, f"members/{group}: unknown id '{x}'")
+                    else:
+                        want = {"reports": "report", "documents": "document", "people": "person",
+                                "links": "link", "analyses": "analysis", "context": "context"}[group]
+                        if records[x][1] != want:
+                            rep.err(rel, f"members/{group}: '{x}' is a {records[x][1]}, not a {want}")
+
+        # ---------------------------------------------------------- conflicts carry candidates
+        for path, k, v in walk(doc):
+            if k == "status" and v == "conflicting":
+                parent = doc
+                for p in path:
+                    parent = parent[p]
+                cands = parent.get("candidates") if isinstance(parent, dict) else None
+                if not isinstance(cands, list) or len(cands) < 2:
+                    rep.err(rel, f"{fmt_path(path)}: status conflicting needs >= 2 candidates")
+
+        # ---------------------------------------------------------- verification vs document availability
+        for path, k, v in walk(doc):
+            if isinstance(v, dict) and isinstance(v.get("ref"), str) and "verification" in v:
+                target = records.get(v["ref"])
+                if target and target[1] == "document":
+                    st = target[2].get("availability", {}).get("status")
+                    ver = v["verification"]
+                    if ver in READ_STATUSES and st in UNREAD_STATUSES:
+                        rep.err(rel, f"{fmt_path(path + (k,))}: verification '{ver}' but {v['ref']} is '{st}' (not read)")
+                    if ver in READ_STATUSES and st == "secondary_only":
+                        rep.err(rel, f"{fmt_path(path + (k,))}: verification '{ver}' but {v['ref']} is secondary_only")
+                    if ver == "verified" and st == "verified_ocr":
+                        rep.warn(rel, f"{fmt_path(path + (k,))}: 'verified' claimed on an OCR-only document {v['ref']}")
+
+        # ---------------------------------------------------------- vocabulary
+        if rtype == "report":
+            feats = doc.get("features") or {}
+            for name, key in (("shape", "shape"), ("motion", "motion"), ("sound", "sound")):
+                for i, item in enumerate(feats.get(name) or []):
+                    t = item.get("term")
+                    if t is not None and t not in vocab[key]:
+                        rep.err(rel, f"features/{name}/{i}: term '{t}' not in schema/vocab/{key}.yaml")
+            for i, item in enumerate(feats.get("light") or []):
+                c, b = item.get("color"), item.get("behavior")
+                if c is not None and c not in vocab["light_colors"]:
+                    rep.err(rel, f"features/light/{i}: color '{c}' not in light.yaml colors")
+                if b is not None and b not in vocab["light_behaviors"]:
+                    rep.err(rel, f"features/light/{i}: behavior '{b}' not in light.yaml behaviors")
+            if doc.get("source") == "document" and "source_ref" not in doc:
+                rep.warn(rel, "document-sourced report has no source_ref (source document not yet identified)")
+        if rtype == "link" and doc.get("type") not in vocab["link_types"]:
+            rep.err(rel, f"link type '{doc.get('type')}' not in link_types.yaml")
+        if rtype == "analysis":
+            if doc.get("kind") not in vocab["analysis_kinds"]:
+                rep.err(rel, f"analysis kind '{doc.get('kind')}' not in analysis_terms.yaml")
+            if not doc.get("author") or doc.get("method") in (None, ""):
+                rep.err(rel, "analysis needs an author and a method (neutrality rule)")
+            author = doc.get("author") or {}
+            own = author.get("type") == "model" or str(author.get("name", "")).lower() == "xenograph"
+            if own and not any(p.get("bearing") == "complicates" for p in doc.get("points") or []):
+                # Third-party analyses are encoded as their authors wrote them; the guard binds our own.
+                rep.err(rel, "Xenograph-authored analysis must record what complicates its hypothesis (bearing: complicates)")
+        for path, k, v in walk(doc):
+            if k == "precision" and isinstance(v, str) and "location" not in path and v not in vocab["precision"]:
+                rep.err(rel, f"{fmt_path(path + (k,))}: precision '{v}' not in precision.yaml")
+
+        # ---------------------------------------------------------- neutrality lint
+        for path, k, v in walk(doc):
+            if isinstance(k, str) and k.lower() in BANNED_KEYS:
+                rep.err(rel, f"{fmt_path(path + (k,))}: verdict-like field '{k}' is not allowed")
+        exempt_doc_title = dict(doc)
+        if rtype == "document":
+            exempt_doc_title.pop("title", None)
+        for key, s in strings_for_lint(exempt_doc_title):
+            for rx in BANNED_ALL:
+                m = re.search(rx, s, re.I)
+                if m:
+                    rep.err(rel, f"neutrality: banned word '{m.group(0)}' in '{key}': {s[:80]!r}")
+        if rtype == "report":
+            texts = [("summary", doc.get("summary") or "")]
+            texts += [("details.text", d.get("text", "")) for d in doc.get("details") or []]
+            for key, s in texts:
+                for rx in BANNED_REPORT_TEXT:
+                    m = re.search(rx, s, re.I)
+                    if m:
+                        rep.err(rel, f"neutrality: '{m.group(0)}' not allowed in report {key}: {s[:80]!r}")
+        for path, k, v in walk(doc):
+            if k == "as_written" and isinstance(v, str) and len(v.split()) > WARN_QUOTE_WORDS:
+                rep.warn(rel, f"{fmt_path(path + (k,))}: as_written is {len(v.split())} words (keep quotes under ~{WARN_QUOTE_WORDS})")
+
+        # ---------------------------------------------------------- privacy lint
+        if rtype == "person":
+            if doc.get("public") is False:
+                for f in NAME_FIELDS:
+                    if f in doc:
+                        rep.err(rel, f"privacy: non-public person has name field '{f}'")
+            if doc.get("minor") is True and doc.get("public") is not False:
+                rep.err(rel, "privacy: a minor must never be public")
+            if doc.get("public") is True and not doc.get("basis"):
+                rep.err(rel, "privacy: public person needs a stated basis")
+
+    # people referenced from reports must exist and be person records
+    for rel, (rtype, doc) in by_path.items():
+        if rtype == "report":
+            for i, p in enumerate((doc.get("witnesses") or {}).get("people") or []):
+                r = p.get("ref")
+                if r in records and records[r][1] != "person":
+                    rep.err(rel, f"witnesses/people/{i}: '{r}' is not a person record")
+
+    # vocabulary self-check
+    raw = vocab["_raw"]
+    for fname, content in raw.items():
+        for section, terms in content.items():
+            if isinstance(terms, list):
+                for t in terms:
+                    if isinstance(t, dict) and str(t.get("id", "")).lower() in FORBIDDEN_TERMS:
+                        rep.err(f"schema/vocab/{fname}.yaml", f"forbidden vocabulary term '{t['id']}'")
+
+    if scan_media:
+        media_lint(rep, REPO)
+
+    return rep, records, by_path
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--data", default=os.path.join(REPO, "data"), help="data root (default: data/)")
+    ap.add_argument("--expect-errors", action="store_true",
+                    help="succeed only if every file under --data produces at least one error (for bad fixtures)")
+    ap.add_argument("-q", "--quiet", action="store_true", help="do not print warnings")
+    args = ap.parse_args()
+
+    data_root = os.path.abspath(args.data)
+    rep, records, by_path = validate(data_root, scan_media=not args.expect_errors)
+
+    n_err = sum(len(v) for v in rep.errors.values())
+    n_warn = sum(len(v) for v in rep.warnings.values())
+
+    for path in sorted(rep.errors):
+        for m in rep.errors[path]:
+            print(f"ERROR   {path}: {m}")
+    if not args.quiet:
+        for path in sorted(rep.warnings):
+            for m in rep.warnings[path]:
+                print(f"warning {path}: {m}")
+
+    counts = defaultdict(int)
+    for _rel, (t, _d) in by_path.items():
+        counts[t] += 1
+    summary = ", ".join(f"{counts[t]} {t}" for t in sorted(counts))
+    print(f"\n{len(by_path)} files checked ({summary}); {n_err} errors, {n_warn} warnings")
+
+    if args.expect_errors:
+        clean = [p for p in by_path if p not in rep.errors]
+        unparsed = [p for p in rep.errors if p not in by_path]
+        if clean:
+            for p in clean:
+                print(f"FIXTURE PASSED UNEXPECTEDLY: {p}")
+            return 1
+        print(f"all {len(by_path) + len(unparsed)} bad fixtures were rejected, as expected")
+        return 0
+    return 1 if n_err else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

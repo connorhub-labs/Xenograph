@@ -1,0 +1,36 @@
+id: ctx-astro-1966-03-16-milan
+record_type: context
+layer: astronomy
+about: [rpt-1966-03-16or17-milan]
+site: {name: Milan, lat: 42.0853, lon: -83.6822}
+time_window: {start: 1966-03-16T03:00-05:00, end: 1966-03-16T07:00-05:00, as_written: pre-dawn, timezone: EST (UTC-5)}
+fact: >-
+  A 27%-lit crescent Moon rose at 04:23 in the SE and was 13 deg up by 06:15.
+  Venus rose at 04:39 in the ESE and was 15 deg up by 06:15. Sunrise 06:45.
+values:
+  moon_rise: "04:23"
+  moon_rise_direction: SE
+  moon_alt_deg_at_0615: 13
+  moon_illuminated_pct: 27
+  venus_rise: "04:39"
+  venus_rise_direction: ESE
+  venus_alt_deg_at_0615: 15
+  sunrise: "06:45"
+method: >-
+  Skyfield with JPL DE421; topocentric apparent alt/az. Rise times include
+  standard refraction; altitudes do not.
+inputs:
+  - "Site Milan 42.0853, -83.6822"
+  - "16 Mar 1966, 03:00-07:00 EST"
+  - JPL DE421 ephemeris (skyfield-data)
+data_source:
+  - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
+generated_by:
+  script: context/sky.py
+  script_status: in_repo
+  run_on: "2026-12-04"
+limitations: Coordinate is the town of Milan, not the camera site on Arkona Rd (a few miles at most).
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: docs/events/dexter-hillsdale-1966.md section 7.1
