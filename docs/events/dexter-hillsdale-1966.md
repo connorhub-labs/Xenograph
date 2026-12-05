@@ -537,7 +537,7 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Document | Where | Next step |
 |---|---|---|
 | Ann Arbor News, 21 Mar 1966, "Landing of 'Saucer' Reported" | AADL Old News; clipping also in the case file p.89 | **verified** (page image read). Wagner reported at 8:30 p.m.; landing at Quigley & Brand Rds; brown, "quilted", flat bottom, cone top; Severance drawing. Spelling variant **"Manner"** for Mannor (alias). |
-| Blue Book trip log (investigators' narrative, Mar 1966) | Case file p.52 | **verified.** Milan photos "taken on 17 March 1966"; Moon/Venus layout; Chelsea police sighting judged an aircraft. |
+| Blue Book trip reports, TSgt David N. Moody and A3C William Elmer, 23–25 Mar 1966 | Case file pp.52–55 | **verified** (p.52 page image; pp.53–55 OCR). Team reached Ypsilanti ~23:30 on 23 Mar. 24 Mar: UM infra-red lab at Willow Run no night missions for two months; Conductron no night activity 20–22 Mar (counter to the Willow Run idea, `ana-bb-investigators-1966-willow-run-check`); McFadden: ~8:30 p.m. to 12:05, light ~¾ mile off, "size of the back end of a truck"; Hynek had already interviewed him, missed a 12:40 meeting, met them at Chelsea 16:15; Chelsea officers' sighting was **Sunday night (20 Mar)**, judged an aircraft ("jet w/ afterburner?"); swamp glow "generally agreed" marsh gas; Milan photos "taken on 17 March 1966". Left 11:00 on 25 Mar. Hynek's own report: walked the deputies' path "Wednesday, 23 March" with Fitzpatrick and Airman Kelley. |
 | Daily News, ~27 Mar 1966, "UFO Spotters Insist 'Saucer's' Not Gas" | Case file p.162 | **verified** (caption). UPI wirephoto of the Milan photo, captioned 16 Mar; photo unreadable in this copy. |
 | AP, "3 UFOs Explained; Find Flares" (Hillsdale) | Case file p.87 | **verified.** Child witness's drawing (made by her mother); flare remains near Hillsdale College per Van Horn. |
 | H. Res. 866 (Hutchinson), 24 May 1966, plus clipping on Van Horn's report | Ford Library digital collections | Retry fetch (failed); confirm report dates. |
@@ -624,7 +624,9 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | Mar 21, 22:32 | Call to Hillsdale civil defense logged | ○ Van Horn report (1986 transcription) |
 | Mar 23 | Selfridge teletype AF IN 6714 calls McFadden's account "a factual report of an unidentified flying object" | ◐ Blue Book case file |
 | Mar 21–22 | Hynek called in (Harvey: "four days ago" on 25 Mar); on site 22 Mar, interviews ~a dozen people incl. deputies | ✔ AA News 23 Mar; ✔ UPI filed 22 Mar; ○ later sources say 23 or 24 |
-| Mar 23, afternoon | Hynek walks the Mannor swamp | ✔ AA News 24 Mar |
+| Mar 20, 23:30–23:45 | Chelsea police (Meyers, Sharpe): red, green and orange-yellow lights; judged an aircraft on 24 Mar | ✔ trip report p.52 |
+| Mar 23, afternoon | Hynek walks the Mannor swamp (his report: with Fitzpatrick and Airman Kelley) | ✔ AA News 24 Mar; ◐ Hynek report |
+| Mar 23–25 | Air Force team (Moody, Elmer) in the area: Willow Run checks, McFadden and Chelsea interviews, meets Hynek 24 Mar 16:15 | ◐ trip reports pp.52–55 |
 | Mar 23, night | Teenagers plant a foil "saucer" in Northfield Twp; Van Horn tracks flare pranksters near Hillsdale College | ✔ AA News 24 Mar |
 | Mar 25, afternoon | Hynek press conference, Detroit Press Club (an hour late, 60+ reporters): marsh gas; Milan photo = Moon + Venus | ✔ AA News 26 & 28 Mar, 13 Dec |
 | Mar 25 | Ford release: national inquiry would be worthwhile | ✔ Ford Library |

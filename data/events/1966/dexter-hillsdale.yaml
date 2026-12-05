@@ -133,6 +133,7 @@ members:
     - ana-vanhorn-1966-05-rebuttal
     - ana-vivian-1966-research-craft
     - ana-press-1966-willow-run-aircraft
+    - ana-bb-investigators-1966-willow-run-check
     - ana-sab-1966-bluebook-review
     - ana-hynek-1966-milan-photos
     - ana-press-1966-ypsilanti-bag
@@ -254,10 +255,16 @@ timeline:
       - {ref: doc-aanews-1966-03-26-findings-draw-sharp-reactions, text: "called in four days before 25 Mar", strength: verified_primary}
       - {ref: doc-upi-1966-03-23-dean-87-coeds, strength: verified_primary}
       - {text: Bentley Library / Edmonton Journal, strength: secondary_only}
+  - when: Mar 23-25
+    start: "1966-03-23"
+    what: Air Force team (TSgt Moody, A3C Elmer) arrives Ypsilanti 23:30 on 23 Mar; on 24 Mar checks Willow Run (no night flights), interviews McFadden and the Chelsea officers, meets Hynek at Chelsea 16:15; leaves 11:00 on 25 Mar.
+    sources: [{ref: doc-bb-trip-log-1966-03, strength: verified_ocr_or_transcription}]
   - when: Mar 23
     start: "1966-03-23"
     what: Hynek walks the Mannor swamp in the afternoon; that night teenagers plant a homemade foil 'saucer' in Northfield Twp, and Van Horn says he and assistants tracked flare pranksters near Hillsdale College.
-    sources: [{ref: doc-aanews-1966-03-24-pranksters-busy, strength: verified_primary}]
+    sources:
+      - {ref: doc-aanews-1966-03-24-pranksters-busy, strength: verified_primary}
+      - {ref: doc-hynek-1966-dexter-hillsdale-report, text: "walked the deputies' path on Wednesday 23 March with Fitzpatrick and an airman", strength: verified_ocr_or_transcription}
   - when: Mar 25
     start: "1966-03-25"
     what: Hynek press conference, Detroit Press Club - marsh gas; Milan photo = Moon + Venus.
@@ -419,7 +426,7 @@ conflicts:
       - {value: "1966-03-22", refs: [doc-upi-1966-03-23-dean-87-coeds, doc-aanews-1966-vivian-research-craft], note: "UPI filed Tue 22 Mar: headquarters at Selfridge, went to the Mannor farm. Ann Arbor News 23 Mar: interviewed about a dozen people, including deputies, 'yesterday'. Harvey (26 Mar): called in four days before 25 Mar."}
       - {value: "1966-03-23", refs: [], note: Bentley Library or Edmonton Journal (which says which not recorded)}
       - {value: "1966-03-24", refs: [], note: Bentley Library or Edmonton Journal (which says which not recorded)}
-    next_step: "Lean: On site by 22 Mar (two independent 1966 sources); 23 and 24 Mar appear only in later secondary sources. Next: Check the trip log (doc-bb-trip-log-1966-03); record which secondary source gives 23 vs 24."
+    next_step: "Lean: On site by 22 Mar (two independent 1966 sources); 23 and 24 Mar appear only in later secondary sources. The trip log fits: the Air Force team itself only arrived late on 23 Mar and found Hynek had already interviewed McFadden. Next: record which secondary source gives 23 vs 24."
   - id: cf-hynek-visit-length
     record: evt-dexter-hillsdale-1966
     field: timeline (length of Hynek's visit)
@@ -428,7 +435,7 @@ conflicts:
     candidates:
       - {value: three days, refs: [doc-aanews-1966-04-06-air-force-may-expand]}
       - {value: four days, refs: [doc-aanews-1966-12-13-hynek-news-session-circus], note: "fits 21 or 22 to 25 Mar counted inclusively"}
-    next_step: Trip log dates (doc-bb-trip-log-1966-03).
+    next_step: Hynek's own travel dates (his report or Northwestern records).
   - id: cf-hearing-date
     record: doc-hasc-1966-04-05-hearing
     field: date
