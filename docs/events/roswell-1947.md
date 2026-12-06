@@ -5,24 +5,24 @@
 The best-known UFO case in the world, built in four phases, each a release:
 
 1. **July 1947**: the contemporary record, newspapers, wire stories, Army and FBI documents. *Done (v0.3.0).*
-2. **The revival, 1978-1990s**: Jesse Marcel's 1978 interview, the books, witness affidavits, and the accounts of bodies, each attributed and dated by its first appearance. *Done (v0.4.0, this release).*
-3. **The official reviews**: the 1994 and 1995 Air Force reports (Project Mogul), the 1995 GAO search, the 1997 Air Force report on the body accounts, AARO 2024. *Planned.*
-4. **Later claims**: readings of the paper in Ramey's hand, the 1995 "autopsy" film and its makers' 2006 statement, the 2002 Haut affidavit, the 2026 releases. *Planned.*
+2. **The revival, 1978-1990s**: Jesse Marcel's 1978 interview, the books, witness affidavits, and the accounts of bodies, each attributed and dated by its first appearance. *Done (v0.4.0).*
+3. **The official reviews**: the 1994 and 1995 Air Force reports (Project Mogul), the 1995 GAO search, the 1997 Air Force report on the body accounts, AARO 2024. *Done (v0.5.0).*
+4. **Later claims**: readings of the paper in Ramey's hand, the 1995 "autopsy" film and its makers' 2006 statement, the 2002 Haut affidavit, the 2026 releases. *Done (v0.5.0).*
 
 > **Records are authoritative.** This is the readable companion to `data/events/1947/roswell.yaml` (`evt-roswell-1947`); where they disagree, the records win. Times: MST (UTC-7) in New Mexico, CST in Fort Worth; neither kept summer time in 1947.
 
 <!-- xenograph:counts evt-roswell-1947 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 11 | 0 Project Blue Book, 11 from other documents |
-| Documents | 43 | 17 verified, 16 verified_ocr, 5 known_unlocated, 3 secondary_only, 2 located |
-| People | 25 | 20 named (public role or publicly tied to the case), 2 groups, 3 pseudonymous individuals |
-| Analyses | 13 | 12 different authors |
+| Reports | 13 | 0 Project Blue Book, 13 from other documents |
+| Documents | 81 | 47 verified, 18 verified_ocr, 8 known_unlocated, 6 secondary_only, 2 located |
+| People | 42 | 36 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
+| Analyses | 35 | 31 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
-| Conflicts | 10 | 9 open, 1 resolved_by_primary |
-| Open questions | 6 |  |
-| Timeline entries | 31 |  |
+| Conflicts | 15 | 14 open, 1 resolved_by_primary |
+| Open questions | 10 |  |
+| Timeline entries | 59 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -125,3 +125,50 @@ Phase 2 records the accounts that surfaced after Jesse Marcel's 1978 phone calls
 ### 7.5 Drift
 
 The event's `narrative_drift` rows trace six topics from 1947 to the revival: what the debris was, when it came down, bodies, the number of sites, Haut's view, and Dennis's caskets. The narrative's "what changed" table sets them side by side.
+
+## 8. Phase 3: the official reviews, 1994-2024
+
+### 8.1 Sources
+
+- **Read on the page image:** Cavitt's statement of 24 May 1994 (`doc-cavitt-1994-05-24-statement`), Moore's statement of 8 June 1994 (`doc-moore-1994-06-08-statement`), Newton's statement of 21 July 1994 (`doc-newton-1994-07-21-statement`), Crary's journal for late May to 5 June 1947 (`doc-crary-1947-journal`), and McAndrew's summary of NYU flights 1-6 (`doc-mcandrew-1995-balloon-synopsis`), all in the Air Force's 1995 volume (`doc-usaf-1995-roswell-report-fact-vs-fiction`, SMU scans).
+- **Read from OCR or text:** Weaver's 1994 report (`doc-usaf-1994-07-weaver-report`), the GAO report (`doc-gao-1995-07-28-nsiad-95-187`), the 1997 report (`doc-usaf-1997-case-closed`, Gutenberg text), AARO's 2024 report (`doc-aaro-2024-historical-record-vol1`), and responses: Schiff's release, AP and the Washington Post in 1997, Skeptical Inquirer (1995, 1998), Randle (2007, 2024), Printy (2008), Aldrich (undated).
+- **Known only second-hand:** Trakowski's 1994 interview (`doc-trakowski-1994-06-29-interview`), Pflock's 1994 report (`doc-pflock-1994-roswell-in-perspective`).
+
+### 8.2 Interpretations
+
+| Analysis | Who | Says | Responds to |
+|---|---|---|---|
+| `ana-usaf-1994-mogul-flight-4` | Weaver (Air Force) | most likely a Project MOGUL balloon train, Flight 4 | partly agrees with Ramey/Newton; disagrees with Marcel 1979, Randle-Schmitt, Friedman-Berliner |
+| `ana-newton-1994-rawin-target-restated` | Newton | balloon and RAWIN target; Marcel argued for alien writing | agrees with Ramey/Newton 1947 |
+| `ana-gao-1995-records-search` | GAO | two 1947 records found; RAAF records destroyed, authority unrecorded | |
+| `ana-schiff-1995-destroyed-messages` | Schiff | destroyed without proper authority | partly agrees with GAO |
+| `ana-moore-1995-flight-4-trajectory` | Moore (via Thomas) | computed path ends near the ranch | agrees with the Air Force |
+| `ana-usaf-1997-dummies-and-accidents` | McAndrew (Air Force) | 1950s test dummies, a 1956 crash, a 1959 balloon mishap, merged in memory | disagrees with the body-account analyses |
+| `ana-friedman-1997-dummies-too-late`, `ana-pflock-1997-dummies-stretch` | Friedman; Pflock | the dummy work came years later | disagree with 1997 |
+| `ana-gildenberg-thomas-1998-time-gap` | Gildenberg and Thomas | the gap is small beside forty years | agrees with 1997 |
+| `ana-randle-2007-no-flight-4` | Randle | Flight 4 never flew | disagrees with the Air Force and Moore |
+| `ana-printy-2008-flight-4-defended` | Printy | Moore's path stands | disagrees with Randle |
+| `ana-aaro-2024-roswell-review` | AARO | restates the Air Force and GAO findings | agrees |
+| `ana-randle-2024-aaro-rejected` | Randle | no new investigation | disagrees with AARO |
+
+`rpt-1994-cavitt-debris-account` records Cavitt's own account of the debris site as a report.
+
+### 8.3 Conflicts added
+
+| ID | About | Status |
+|---|---|---|
+| `cf-rw-flight-4` | launched 4 June (Air Force) vs "No balloon flights again on account of clouds" plus a sonobuoy in a cluster of balloons (Crary, as written) vs "June 2nd or 3rd" (Moore) | open |
+| `cf-rw-field-size` | about 200 yards (Brazel) vs three-quarters of a mile (Marcel) vs about 20 feet square (Cavitt) | open |
+
+## 9. Phase 4: later claims, 1995-2026
+
+| Claim | First appearance | Records | What complicates it |
+|---|---|---|---|
+| Autopsy film | London screening, 5 May 1995 | `ana-santilli-1995-autopsy-film`, `cf-rw-autopsy-date` | its presenters called it a staged reconstruction in 2006 (`ana-santilli-2006-restoration`) |
+| Metal from the disc | anonymous letters to Art Bell, April 1996 | `ana-arts-parts-1996-roswell-metal` | found terrestrial by Oak Ridge in 2024 (`ana-ornl-aaro-2024-specimen-terrestrial`); AARO's paper does not name Roswell |
+| The paper in Ramey's hand | readings from 1980; Johnson and Regehr 1998 | `ana-johnson-regehr-1998-memo-reading`, `ana-rudiak-2015-victims-of-the-wreck`, `cf-rw-memo-text` | a 2002 experiment (`ana-houran-randle-2002-memo-suggestion`) and a 2022 review (`ana-randle-2022-memo-not-legible`) |
+| Haut saw an object and bodies | sealed affidavit signed 2002, published 2007 | `rpt-2002-haut-sealed-affidavit`, `cf-rw-haut-saw` | drafted by Schmitt; differs from Haut's 1993 affidavit and his 1997 remarks |
+| Slides of a body | Mexico City, 5 May 2015 | `ana-roswell-slides-2015-placard` | the placard was read within a week |
+| Government releases | war.gov/UFO, 8 May 2026 | `doc-abc-2026-05-08-pentagon-ufo-files`, `doc-ibtimes-2026-10-28-roswell-affidavit` | the October file is the 2002 affidavit, public since 2007, inside a 2008 contractor plan |
+
+Also recorded: the 26 July 2023 House hearing, where Roswell came up only in members' remarks (`doc-house-2023-07-26-uap-hearing`). Two drift rows (Haut's account; physical evidence offered) and open questions `oq-rw-haut-2002-text` and `oq-rw-memo-scan` close the event. Items from the 2026 releases rest on news reports: the war.gov files themselves could not be opened from here.

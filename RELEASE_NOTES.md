@@ -1,10 +1,11 @@
-Roswell, phase 2 of 4: the revival, 1978-2003. Adds the accounts that surfaced after Jesse Marcel's 1978 phone calls,
-each recorded as what one person said, dated by its earliest statement found, with later versions and the evidence that
-complicates it: Marcel (1978-79), the second-hand Plains of San Agustin story (1980), Glenn Dennis and the nurse (1989-91),
-Jesse Marcel Jr. (1989-91), Gerald Anderson and Frank Kaufmann (1990), Jim Ragsdale (1993) and Brazel's daughter (1990s).
-New: 8 reports, 24 documents (transcribed affidavits and interviews, MUFON and IUR articles, the 2002 Kaufmann papers;
-the books are recorded but not read), 12 people, 7 analyses (Marcel 1979, Berlitz-Moore 1980, Friedman-Berliner 1992,
-Haut 1993, Randle-Schmitt 1994, the Anderson phone bill, the 2002 Kaufmann withdrawal), 4 new conflicts plus two new
-candidates for the find date, 2 open questions, 6 narrative-drift rows and part 2 of the narrative. Brazel's daughter,
-named in the sources, stays pseudonymous because the 1947 record names her as a child. Next: the official reviews.
-Includes Dexter-Hillsdale 1966, Florence 1954 and Roswell phase 1.
+Roswell, phases 3 and 4 of 4: the event is complete. Phase 3 (official reviews, 1994-2024): the Air Force's 1994 Project
+MOGUL report and its 1995 volume (Cavitt, Moore, Newton statements and Crary's 1947 journal, read on the page images),
+the GAO's 1995 records search and Rep. Schiff's response, the 1997 report on the body accounts, AARO's 2024 review, and
+published responses (Moore's Flight 4 trajectory, Randle's "no Flight 4" case and Printy's reply, the 1997 objections to
+the dummy dates and the 1998 answer, Randle on AARO). Phase 4 (later claims, 1995-2026): the autopsy film and its
+presenters' 2006 statement, the 1996 metal samples and the 2024 Oak Ridge analysis, readings of the paper in Ramey's hand,
+Haut's 2002 sealed affidavit and its reappearance in a 2026 government release, the 2015 slides, the 2023 House hearing.
+New: 2 reports, 37 documents, 15 people, 22 analyses, 7 conflicts (Flight 4, field size, Haut, memo text, autopsy date
+among them), 4 open questions, 4 drift rows, and narrative parts 3 and 4. Schema: document kind magazine_article.
+The 2026 items rest on news reports (the war.gov files could not be opened). Includes Dexter-Hillsdale 1966 and
+Florence 1954.
