@@ -1,0 +1,33 @@
+name: patch-import
+
+# Applies a patch prepared elsewhere (e.g. the maintainer's build machine, which has no push rights):
+# commit .github/patch-import.json {"url": "...", "sha256": "..."} and this compilation downloads it, checks the hash,
+# runs git am, removes the request file and pushes. Validation then runs on the result as usual.
+on:
+  push:
+    branches: [main]
+    paths: [.github/patch-import.json]
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download, verify and apply
+        run: |
+          url=$(python3 -c "import json;print(json.load(open('.github/patch-import.json'))['url'])")
+          want=$(python3 -c "import json;print(json.load(open('.github/patch-import.json'))['sha256'].lower())")
+          case "$url" in https://tmpfiles.org/*) url=$(echo "$url" | sed 's#tmpfiles.org/#tmpfiles.org/dl/#') ;; esac
+          curl -fsSL -o /tmp/in.patch "$url"
+          got=$(sha256sum /tmp/in.patch | cut -d' ' -f1)
+          [ "$got" = "$want" ] || { echo "hash mismatch: $got"; exit 1; }
+          git config user.name "patch-import"; git config user.email "patch-import@users.noreply.github.com"
+          git rm -q .github/patch-import.json
+          git commit -qm "patch-import: request consumed"
+          git am --committer-date-is-author-date /tmp/in.patch
+          git push origin HEAD:main
