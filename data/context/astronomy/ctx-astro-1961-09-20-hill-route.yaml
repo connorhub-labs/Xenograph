@@ -1,0 +1,137 @@
+id: ctx-astro-1961-09-20-hill-route
+record_type: context
+layer: astronomy
+about:
+  - rpt-1961-09-20-hill-route-3
+  - rpt-1961-11-hill-dream-account
+site:
+  name: 'U.S. Route 3: Groveton and Indian Head (Lincoln), New Hampshire'
+  lat: 44.0855
+  lon: -71.6841
+  uncertainty_mi: 35
+time_window:
+  start: 1961-09-19T22:00-04:00
+  end: 1961-09-20T02:00-04:00
+  timezone: EDT (UTC-4)
+fact: The Moon, 75% lit and about ten days old (new Moon 10 Sep 02:49 UT), stood low in the SSW-SW with Jupiter about 3
+  deg and Saturn about 3-4 deg from it. At midnight EDT the Moon was 12 deg up (az 227), Jupiter 11 deg, Saturn 9 deg; by
+  01:00 all three were within 4.5 deg of the horizon in the SW-WSW. Over a flat horizon Saturn set about 01:02-01:05, Jupiter
+  01:21-01:23 and the Moon 01:31-01:33 EDT; mountains along the route would hide them earlier.
+values:
+  moon_illuminated_pct: 75
+  moon_age_days: 10.0
+  groveton_alt_az_deg:
+    '22:00':
+      moon:
+        - 23.6
+        - 200.7
+      jupiter:
+        - 22.1
+        - 197.8
+      saturn:
+        - 20.7
+        - 201.9
+    '23:00':
+      moon:
+        - 18.9
+        - 214.6
+      jupiter:
+        - 17.6
+        - 211.9
+      saturn:
+        - 15.6
+        - 215.6
+    00:00:
+      moon:
+        - 12.2
+        - 227.1
+      jupiter:
+        - 10.9
+        - 224.6
+      saturn:
+        - 8.4
+        - 227.9
+    01:00:
+      moon:
+        - 4.1
+        - 238.3
+      jupiter:
+        - 2.7
+        - 236.1
+      saturn:
+        - -0.2
+        - 239.0
+  indian_head_alt_az_deg:
+    '22:00':
+      moon:
+        - 24.2
+        - 200.6
+      jupiter:
+        - 22.6
+        - 197.7
+      saturn:
+        - 21.3
+        - 201.8
+    '23:00':
+      moon:
+        - 19.4
+        - 214.6
+      jupiter:
+        - 18.1
+        - 211.8
+      saturn:
+        - 16.1
+        - 215.5
+    00:00:
+      moon:
+        - 12.6
+        - 227.0
+      jupiter:
+        - 11.4
+        - 224.6
+      saturn:
+        - 8.9
+        - 227.8
+    01:00:
+      moon:
+        - 4.5
+        - 238.2
+      jupiter:
+        - 3.1
+        - 235.9
+      saturn:
+        - 0.2
+        - 238.8
+  moon_jupiter_separation_deg:
+    '22:00': 3.1
+    00:00: 2.7
+    01:00: 2.6
+  moonset_edt_flat_horizon:
+    groveton: 01:31
+    indian_head: 01:33
+  jupiter_set_edt:
+    groveton: 01:21
+    indian_head: 01:23
+  saturn_set_edt:
+    groveton: 01:02
+    indian_head: 01:05
+method: Skyfield with JPL DE421; topocentric apparent alt/az; altitudes without refraction or terrain; rise/set with standard
+  refraction over a flat horizon.
+inputs:
+  - Groveton 44.598, -71.511; Indian Head (NH marker 224) 44.0855, -71.6841
+  - 19-20 Sep 1961, 22:00-02:00 EDT (UTC-4)
+  - JPL DE421 ephemeris (skyfield-data), Skyfield 1.55
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_hill1961.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says what was in the sky, not what anyone saw. Mountain horizons along Route 3 (Franconia Notch especially)
+  would hide the low Moon and planets well before these flat-horizon set times. Webb (1961-65) gives Jupiter 3 deg south
+  of the Moon and a 10-day gibbous Moon, consistent with this; the FTD letter's "about 20 degrees elevation" fits about
+  22:30-23:00 rather than midnight; Sheaffer (1976) gives moonset about 1:50 a.m.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

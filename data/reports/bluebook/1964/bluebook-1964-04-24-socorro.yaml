@@ -1,0 +1,485 @@
+id: bluebook-1964-04-24-socorro
+record_type: report
+source: bluebook
+source_ref:
+  document: doc-bb-casefile-1964-04-24-socorro
+  pages: record card (NICAP docs01-25 p.1); statement copy (docs51-75 pp.6-8)
+  also:
+    - ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    - ref: doc-bb-1964-04-zamora-statement-typed-copy
+    - ref: doc-fbi-1964-04-25-albuquerque-teletype
+    - ref: doc-fbi-1964-05-08-lhm-byrnes
+    - ref: doc-moody-1964-04-26-socorro-information
+    - ref: doc-hynek-1964-04-socorro-trip-report
+    - ref: doc-usaf-1964-socorro-summary
+    - ref: doc-apro-1964-05-bulletin
+    - ref: doc-ap-1964-04-28-calgary-herald-flying-egg
+    - ref: doc-eldefensor-1964-04-28-zamora-reports-sighting
+  note: Zamora's own statement survives in two 1964 copies (FBI memorandum and the typed Blue Book copy) that differ
+    on the insignia size.
+category: surface
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 1964-04-24T17:45-07:00
+        as_written: About 5:45 P.M., April 24, 1964
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-fbi-1964-05-08-lhm-zamora-statement
+        verification: verified
+        note: Zamora's statement; same in the Blue Book copy, Quintanilla 1966 and Hynek 1977.
+      - value: 1964-04-24T17:45-07:00
+        as_written: Local 1745 ... GMT 25/0045Z
+        precision: minute
+        origin: source_field
+        ref: doc-bb-casefile-1964-04-24-socorro
+        pages: NICAP docs01-25 p.1
+        verification: verified_ocr
+        note: Record card (checked on the page image); 0045Z on the 25th is 17:45 at UTC-7 (MST).
+      - value: 1964-04-24T17:45-07:00
+        as_written: approximately 5:45 to 5:50 P.M.
+        precision: range
+        origin: source_text
+        ref: doc-fbi-1964-05-08-lhm-byrnes
+        verification: verified
+        note: When the radio operator brought Zamora's call into the State Police office (after the sighting).
+      - value: 1964-04-24T17:50-07:00
+        as_written: about five fifty PM MST
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-fbi-1964-04-25-albuquerque-teletype
+        verification: verified
+        note: When he noted the flame.
+      - value: 1964-04-24T18:00-07:00
+        as_written: about 1800 MST
+        precision: approx_hour
+        origin: source_text
+        ref: doc-bb-1964-04-25-phone-report
+        verification: verified_ocr
+        note: Phone relay of 25 Apr.
+      - value: 1964-04-24T17:05-07:00
+        as_written: Shortly after 1700
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-moody-1964-04-26-socorro-information
+        verification: verified_ocr
+        note: Chavez's and Zamora's retelling to Moody; "Shortly after 5 pm" later in the same report.
+      - value: 1964-04-24T17:55-07:00
+        as_written: shortly before 6 p.m. Friday
+        precision: approx_quarter_hour
+        origin: press
+        ref: doc-eldefensor-1964-04-28-zamora-reports-sighting
+        verification: secondary_only
+        note: Quoted by Harden 2008.
+      - value: 1964-04-24T18:50-07:00
+        as_written: At 6:50 p.m. on Friday evening
+        precision: minute
+        origin: press
+        ref: doc-apro-1964-05-bulletin
+        verification: verified
+      - as_written: late Saturday
+        precision: part_of_day
+        origin: press
+        ref: doc-ap-1964-04-28-calgary-herald-flying-egg
+        verification: verified_ocr
+        note: AP gives the wrong day (24 Apr 1964 was a Friday); no clock time.
+    note: New Mexico was on Mountain Standard Time (UTC-7); the FBI teletype says MST. See cf-soc64-start-time and cf-soc64-day.
+  duration:
+    status: conflicting
+    candidates:
+      - value: PT10M
+        as_written: Less than 10 minutes
+        precision: upper_bound
+        origin: source_field
+        ref: doc-bb-casefile-1964-04-24-socorro
+        pages: NICAP docs01-25 p.1
+        verification: verified_ocr
+        note: Record card (checked on the page image).
+      - value: PT10M
+        as_written: did not exceed 10 minutes
+        precision: upper_bound
+        origin: source_text
+        ref: doc-moody-1964-04-26-socorro-information
+        verification: verified_ocr
+        note: Sequence re-enacted at the site on 26 Apr.
+      - value: PT20S
+        as_written: possibly twenty seconds--just a guess
+        precision: approx
+        origin: source_text
+        ref: doc-fbi-1964-05-08-lhm-zamora-statement
+        verification: verified
+        note: The "close" time only, from leaving the car to the object vanishing.
+location:
+  as_written: about one mile south of Socorro, in a gully near the dynamite shack
+  verbatim: false
+  lat: 34.04
+  lon: -106.9
+  precision: locality
+  uncertainty_mi: 1
+  status: known
+  origin: source_text
+  ref: doc-fbi-1964-04-25-albuquerque-teletype
+  note: Coordinate set by hand south of Socorro's courthouse from the descriptions; approximate. Also "about one mile
+    southwest" (Byrnes memo), "a mile south of the courthouse" (Chieftain via Harden), "about 1/2 mile south of town"
+    (Hynek, the turn-off point). Hynek's photo notes put the shack about 500 ft west of the site.
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-usaf-1964-socorro-summary
+    verification: verified_ocr
+    as_written: No other witnesses to the object reported by Mr Zamora could be located.
+    verbatim: true
+    note: 'One witness to the object at the site. A tourist and two Dubuque travellers are separate reports (rpt-1964-04-24-socorro-us85-tourist,
+      rpt-1964-04-24-socorro-dubuque-travelers). Hynek: nine people saw the marks within hours.'
+  law_enforcement_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+  kind:
+    - law_enforcement
+  people:
+    - ref: person:lonnie-zamora
+      role: witness
+      origin: source_text
+      source: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+    - ref: person:sam-chavez
+      role: responding_officer
+      origin: source_text
+      source: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      note: Arrived about 3 minutes after the object left (Moody); saw burned brush and the marks, not the object.
+    - ref: person:james-luckie
+      role: responding_officer
+      origin: secondary
+      source: doc-harden-2008-08-02-socorro-ufo
+      verification: verified
+    - ref: person:ted-jordan
+      role: responding_officer
+      origin: secondary
+      source: doc-harden-2008-08-02-socorro-ufo
+      verification: verified
+    - ref: person:nep-lopez
+      role: other
+      origin: source_text
+      source: doc-bb-1964-04-zamora-statement-typed-copy
+      verification: verified
+      note: Radio operator who took Zamora's calls.
+    - ref: person:d-arthur-byrnes
+      role: investigator
+      origin: source_text
+      source: doc-fbi-1964-05-08-lhm-byrnes
+      verification: verified
+    - ref: person:richard-holder
+      role: investigator
+      origin: source_text
+      source: doc-fbi-1964-05-08-albuquerque-airtel
+      verification: verified_ocr
+    - ref: person:david-moody
+      role: investigator
+      origin: source_text
+      source: doc-moody-1964-04-26-socorro-information
+      verification: verified_ocr
+    - ref: person:maj-conner
+      role: investigator
+      origin: source_text
+      source: doc-moody-1964-04-26-socorro-information
+      verification: verified_ocr
+    - ref: person:j-allen-hynek
+      role: investigator
+      origin: source_text
+      source: doc-hynek-1964-04-socorro-trip-report
+      verification: verified_ocr
+    - ref: person:lonnie-zamora
+      role: drawing_maker
+      origin: source_text
+      source: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      note: Drew the insignia before Chavez arrived.
+features:
+  shape:
+    - term: egg
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: oval in shape
+      detail: Drawn as an oval in both statement copies; at first glance like a car turned upside down, standing on radiator
+        or trunk.
+    - term: football
+      origin: source_text
+      ref: doc-fbi-1964-04-25-albuquerque-teletype
+      verification: verified
+      as_written: OVAL SHAPED, SIMILAR TO FOOTBALL
+    - term: egg
+      origin: source_text
+      ref: doc-usaf-1964-socorro-summary
+      verification: verified_ocr
+      as_written: egg or oval-shaped
+      detail: On girder-like legs.
+    - term: football
+      origin: source_text
+      ref: doc-bb-1964-04-25-phone-report
+      verification: verified_ocr
+      as_written: foot-ball shaped
+    - term: egg
+      origin: press
+      ref: doc-tucson-citizen-1964-04-27-lorenzen
+      verification: verified_ocr
+      as_written: egg-shaped
+  light:
+    - color: blue
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: bluish and sort of orange too
+      detail: The flame seen from the road, funnel-shaped, narrower at the top.
+    - color: blue
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: light blue and at bottom was sort of orange color
+      detail: The flame under the object at take-off.
+    - color: orange
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: sort of orange color
+      detail: Lower part of the flame.
+    - color: white
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: like aluminum--it was whitish
+      detail: Colour of the object itself, not a light; "not chrome".
+    - color: blue
+      origin: source_text
+      ref: doc-moody-1964-04-26-socorro-information
+      verification: verified_ocr
+      as_written: a blue flame like an arc welder turning to yellow or orange
+    - color: blue
+      origin: press
+      ref: doc-apro-1964-05-bulletin
+      verification: verified
+      as_written: a blue flame of a particularly brilliant hue
+  motion:
+    - term: descending
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: Sort of motionless flame, slowly descending
+      detail: The flame seen from the road, before the object was seen.
+    - term: landing_reported
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      detail: Object seen on or near the ground with two slanted legs; four marks found afterwards.
+    - term: ascending
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: Object slowly rose straight up
+    - term: departure_reported
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: going away from me, in a southwest direction
+      detail: Level flight 10-15 ft up, cleared the dynamite shack by about 3 ft, then climbed and vanished over the
+        mountain.
+    - term: rapid_departure
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: Object was traveling very fast
+    - term: hovering
+      origin: source_text
+      ref: doc-moody-1964-04-26-socorro-information
+      verification: verified_ocr
+      as_written: hovered for not more than a few seconds
+    - term: hovering
+      origin: press
+      ref: doc-ap-1964-04-28-calgary-herald-flying-egg
+      verification: verified_ocr
+      as_written: rise and hover about 20 feet off the ground
+  sound:
+    - term: roar
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: Noise was a roar, not a blast
+      detail: First roar heard from the road for about 10 seconds, high to low.
+    - term: other
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: two or three loud "thumps,"
+      detail: Like hammering or doors shutting, just before the second roar.
+    - term: roar
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: very loud roar
+      detail: At take-off, rising from low to high.
+    - term: whine
+      origin: source_text
+      ref: doc-fbi-1964-05-08-lhm-zamora-statement
+      verification: verified
+      as_written: heard a sharp tone whine from high tone to low tone
+      detail: About a second at the end of the roar, then silence. Also in the Blue Book copy; absent from Hynek 1977
+        and NICAP's transcription.
+    - term: whine
+      origin: press
+      ref: doc-tucson-citizen-1964-04-27-lorenzen
+      verification: verified_ocr
+      as_written: fly off to the west whith a whining noise
+    - term: whine
+      origin: press
+      ref: doc-apro-1964-05-bulletin
+      verification: verified
+      as_written: a high-pitched "whining" sound
+    - term: roar
+      origin: source_text
+      ref: doc-moody-1964-04-26-socorro-information
+      verification: verified_ocr
+      as_written: a rumbling noise or rattling noise
+  size:
+    status: conflicting
+    candidates:
+      - as_written: like a car turned upside down
+        origin: source_text
+        ref: doc-fbi-1964-05-08-lhm-zamora-statement
+        verification: verified
+        note: Comparison only.
+      - as_written: POSSIBLY TWENTY FEET LONG
+        origin: source_text
+        ref: doc-fbi-1964-04-25-albuquerque-teletype
+        verification: verified
+      - as_written: about 15 feet long
+        origin: source_text
+        ref: doc-bb-1964-04-25-phone-report
+        verification: verified_ocr
+      - as_written: about the size of an auto
+        origin: source_text
+        ref: doc-moody-1964-04-26-socorro-information
+        verification: verified_ocr
+      - as_written: about the size of a car
+        origin: press
+        ref: doc-ap-1964-04-28-calgary-herald-flying-egg
+        verification: verified_ocr
+      - as_written: the size of a large automobile
+        origin: press
+        ref: doc-tucson-citizen-1964-04-27-lorenzen
+        verification: verified_ocr
+    note: See cf-soc64-object-size.
+  altitude:
+    status: known
+    as_written: possibly 10 to 15 feet from ground
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    verification: verified
+    note: Height of the level departure; it first rose to about car level, 20-25 ft (statement), 15-20 ft (Moody), 20
+      ft (AP, APRO).
+  object_count:
+    value: 1
+    status: known
+    origin: source_field
+    ref: doc-bb-casefile-1964-04-24-socorro
+    verification: verified_ocr
+    pages: NICAP docs01-25 p.1
+    as_written: one
+sensors:
+  - kind: radar
+    status: known
+    value: no unusual returns
+    refs:
+      - ref: doc-moody-1964-04-26-socorro-information
+        verification: verified_ocr
+      - ref: doc-cia-1966-quintanilla-investigation-of-ufos
+        pages: '18'
+        verification: verified
+    detail: Local radar carried no unidentified tracks (Moody); Holloman and Albuquerque radars saw nothing unusual,
+      but the down-range Holloman MTI radar had closed at 1600 (Quintanilla 1966).
+  - kind: photo
+    status: known
+    value: site photos only
+    refs:
+      - ref: doc-bb-casefile-1964-04-24-socorro
+        verification: verified_ocr
+      - ref: doc-harden-2008-08-02-socorro-ufo
+        verification: verified
+    detail: No photo of the object. Photos of the marks were taken by Chavez (Polaroid, per Moody), the Chieftain (Saturday
+      morning, per Harden), a state trooper (slides), Hynek and the Air Force.
+  - kind: drawing
+    status: known
+    value: insignia and object sketches by Zamora
+    refs:
+      - ref: doc-bb-casefile-1964-04-24-socorro
+        verification: verified_ocr
+    detail: Insignia drawing signed by Zamora; sketches "from approximately 150 yds" and "from my position at approximately
+      103 ft" (NICAP docs26-50 pp.24-25; thumbnails only).
+details:
+  - text: 'Insignia: red lettering about two and one-half feet high and about two feet wide (FBI copy); "about 21/4 inches
+      high and about 2inches wide" (typed Blue Book copy). See cf-soc64-insignia-size.'
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    verification: verified
+  - text: The insignia drawing shows an inverted V (or arc) with a vertical line and a bar beneath; Chavez told AP it
+      was an inverted V with three bars crossing it; the Air Force summary describes a crescent with a vertical arrow
+      and a horizontal line underneath. See cf-soc64-insignia-shape.
+    origin: source_text
+    ref: doc-bb-casefile-1964-04-24-socorro
+    verification: verified_ocr
+  - text: Two people in white coveralls seen once, for about two seconds, from 150-200 yards; "possibly they were small
+      adults or large kids"; not seen again.
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    verification: verified
+  - text: Four depressions about 16 x 6 inches and 2 inches deep, three burned clumps inside, one outside, and three
+      smooth circular marks about 4 inches across; rocks placed round them that night.
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-byrnes
+    verification: verified
+  - text: Brush burning in several places after the object left; Chavez found the charred parts cold to the touch with
+      no coals (Moody).
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    verification: verified
+  - text: Zamora radioed the dispatcher to look out of the window, saying it looked like a balloon; the window faced
+      north and could not have shown it.
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    verification: verified
+  - text: Wind strong from the south (Hynek); the object left at right angles to it or partly into it.
+    origin: source_text
+    ref: doc-hynek-1964-04-socorro-trip-report
+    verification: verified_ocr
+  - text: Sun to the west; green sun glasses over prescription glasses; the glasses fell off as he ran.
+    origin: source_text
+    ref: doc-fbi-1964-05-08-lhm-zamora-statement
+    verification: verified
+  - text: Hynek noted a few minor contradictions about where Zamora radioed from and how many calls he made; the first
+      call is "possible 10-44" in the statements, "10-74" in Moody's report and "10-40" in Hynek's 1977 book. See cf-soc64-radio-code.
+    origin: source_text
+    ref: doc-hynek-1964-04-socorro-trip-report
+    verification: verified_ocr
+  - text: Zamora later told the Lorenzens he had been told not to discuss the markings, naming Holder; AP quoted Chavez
+      that the Air Force had said the same.
+    origin: press
+    ref: doc-apro-1964-05-bulletin
+    verification: verified
+summary: A Socorro police officer chasing a speeder heard a roar and saw a bluish-orange flame to the southwest, drove
+  up a gravel hill and saw a whitish oval object in a gully with two small figures in white beside it. After he stopped
+  and got out he heard thumps and a loud roar; the object rose on a blue and orange flame, flew low and fast to the southwest
+  past a dynamite shack and disappeared over a mountain. Burned brush and four shallow marks were found. Sources differ
+  on the time, the distances, the size of a red insignia and the marks.
+privacy:
+  names_removed: true
+  minor_involved: true
+  note: The statement names the teenager Zamora thought was driving the chased car; he is not recorded. Tourists' names
+    and addresses in the Blue Book letters are omitted.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
