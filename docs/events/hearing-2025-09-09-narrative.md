@@ -25,7 +25,7 @@ Burlison thanked those earlier witnesses by name (p. 28).
 
 **The hearing.** The committee posted it for 10:00 a.m. in HVC-210 of the Capitol Visitor Center (`doc-oversight-2025-09-09-hearing-page`). The printed record has the task force meeting at 10:05 a.m. (`cf-hearing-2025-start`).
 
-**Who attended.** Nine task force members came. Seven other members of the full committee were waived on to ask questions, among them Tim Burchett, Andy Biggs and Jared Moskowitz, who had been prominent in the earlier hearings.
+**Who attended.** Nine task force members came. Tim Burchett, prominent at the earlier hearings, sat as a task force member, and seven other members of the full committee were waived on to ask questions, among them Andy Biggs and Jared Moskowitz.
 
 ## 2. The openings
 
@@ -146,7 +146,7 @@ Luna replayed the clip and asked each witness whether anything in the U.S. arsen
 - **Boebert** asked Wiggins whether known technology could explain what he saw ("It cannot, no") and Borland about the status of his complaint (pp. 26-27).
 - **Burlison** also entered statements he said Steven Greer had given him from several named witnesses (p. 30). These items, like Knapp's Soviet files, are not in hand: the committee repository page for the hearing was not found (`oq-hearing-2025-records-entered`).
 - **Crane** entered a July 2025 letter to the Secretary of Defense about Grusch (p. 33).
-- **Moskowitz**, as reported by The Hill, said he did not know what was true but was sure lawmakers were being lied to (`ana-moskowitz-2025-being-lied-to`).
+- **Moskowitz** said he did not know what was true on the subject but was sure lawmakers were being lied to (p. 17; `ana-moskowitz-2025-being-lied-to`).
 - **Perry and Biggs** pressed Nuccetelli on investigations and base logs (pp. 37, 39).
 - **Begich** asked Borland under what authority members could be kept from information. Borland suggested asking the Director of National Intelligence (p. 40). Knapp named a Lockheed scientist and a CIA official as people who had dealt with the subject.
 
