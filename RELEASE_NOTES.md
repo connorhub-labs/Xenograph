@@ -1,13 +1,13 @@
-Fixes to Grenada at the UN (v0.35.1): proceeding type relabelled "Parliamentary or assembly debate" with a definition that covers delegations' invited speakers; a conflict on the 35th meeting's start (scheduled 10.30, called to order 11); Gairy's whereabouts at the 1979 coup no longer asserted; Lords people removed from the UN record's people; Friedman's person record linked.
-
-New proceeding: Grenada's UFO proposal at the United Nations, 1978, and General Assembly decision 33/426
-(`evt-grenada-un-1978`, type parliamentary_debate; was a stub). From the UN records: the Special Political Committee's 35th and
-36th meetings of 27 November 1978 (verbatim and summary records) with Gairy, Friday, Hynek, Vallee, Coyne, Friedman and a letter
-from Gordon Cooper; the 47th meeting of 8 December (compromise adopted by consensus; draft L.20 not pressed); the committee report
-A/33/512 with the decision text (checked on the page image); the 87th plenary of 18 December (adopted without a vote; printed as
-"35/426"). Also the 1977 round (decision 32/424), a declassified U.S. Mission cable of 18 November 1978 ("very little interest";
-the mission worked in 1977 to water the resolution down), the September 1977 Carter-Gairy memorandum (FRUS) and Time on the 1979
-coup (located). Five analyses (Gairy; Hynek; Vallee, partly agreeing; Cooper and Friedman, disagreeing with Vallee; the U.S.
-Mission). Two conflicts, both resolved by the UN records (the misprinted decision number; the outcome as described in the House
-of Lords, where cf-hl79-grenada is now resolved too), a drift row, four open questions. New stubs: the 1973 Coyne helicopter
-encounter near Mansfield, Ohio, and the Cessna reported "abducted" in Australia in 1978.
+New collection: UK Ministry of Defence UFO files at The National Archives (`col-tna-mod-ufo-files`). The ten tranches of the
+2008-2013 release programme (14 May 2008 to 21 June 2013; 209 files in TNA's Discovery catalogue) plus the later openings found in
+the catalogue (13 files on 22 June 2017, then single files and reunited extracts in 2018-2025 and DEFE 24/2091 on 27 November
+2026): one document per released file (232 catalogue pointers, DEFE 24 and DEFE 31), each release with highlights, coverage and
+conflicts. Release documents: TNA's UFO page as archived release by release, David Clarke's background briefing, highlights and
+research guides and transcripts, TNA's 2012 and 2013 press releases, the MoD's page announcing that from 1 December 2009 it would
+withdraw its UFO hotline and stop investigating, Clarke's research guide and blog posts, and press coverage (BBC, ABC, Gizmodo,
+RIA Novosti, The Register, Al Jazeera). Four analyses (the MoD on closing the desk; Clarke on the Churchill letter, on the
+programme's completeness and on the withheld DI55 files). Six open conflicts (size and years of the first release, the March 2009
+date, page counts, the programme total 209/210/227, the 2017 count 13/15/18), three drift rows, four open questions.
+release_status is `ended` (no tranche planned) with a note that single files still open. New stubs: Rendlesham Forest (December
+1980), the Alitalia near miss over Lydd (21 April 1991), lights over central England and RAF Cosford (30-31 March 1993), a report
+near Belfast Airport (December 1989) and the crash of an RAF Lightning F6 (8 September 1970).
