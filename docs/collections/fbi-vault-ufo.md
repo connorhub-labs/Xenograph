@@ -21,12 +21,12 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Vault entry | Contents | Records |
 |---|---|---|
-| UFO, parts 1-16 | Memos, letters and teletypes, 1940s-1970s, mostly file 62-HQ-83894. Pages per part: 70, 80, 112, 78, 75, 130, 85, 67, 68, 57, 128, 143, 149, 142, 78, 170. That is 1,632 by pdfinfo; The Black Vault lists 1,616. | `doc-fbi-vault-ufo-part-01` ... `-16`; mirror page `doc-blackvault-2020-11-24-fbi-ufo-collection` |
-| Guy Hottel, part 1 of 1 | One-page memo of 22 March 1950 | `doc-fbi-1950-03-22-hottel-memo` |
+| UFO, parts 1-16 | Memos, letters and teletypes, 1940s-1970s, mostly file 62-HQ-83894 (years and file numbers in a delegated pass's scan of the text). Pages per part: 70, 80, 112, 78, 75, 130, 85, 67, 68, 57, 128, 143, 149, 142, 78, 170. That is 1,632 by pdfinfo; The Black Vault lists 1,616. | `doc-fbi-vault-ufo-part-01` ... `-16`; mirror page `doc-blackvault-2020-11-24-fbi-ufo-collection` |
+| Guy Hottel, part 1 of 1 | Memo of 22 March 1950 (one page per the FBI; The Black Vault lists two) | `doc-fbi-1950-03-22-hottel-memo` |
 | Roswell UFO | Dallas teletype, 8 July 1947 | `doc-fbi-1947-07-08-dallas-teletype` (also on the Roswell event) |
 | Majestic 12 | 24 pages | `doc-fbi-vault-majestic-12` |
 | Project Blue Book (UFO) | About 15 pages, 1969-1989 | `doc-fbi-vault-project-blue-book` |
-| Animal Mutilation | Three releases: 131, 10 and 41 pages | `doc-fbi-vault-animal-mutilation-release-1`, `-2`, `-3` |
+| Animal Mutilation | Three releases: 131, 10 and 41 pages (the first mainly 1974-78, the third 2000-2005) | `doc-fbi-vault-animal-mutilation-release-1`, `-2`, `-3` |
 
 The Vault's own pages refuse automated access. The files were taken from The Black Vault's mirrors and checked by page count, but not read page by page; they are image-only scans. FBI.gov's stories on the Vault launch (`doc-fbi-2011-04-01-vault-launch`), "The FBI and UFOs" (2010, `doc-fbi-2010-04-06-fbi-and-ufos`) and the 2021 podcast (`doc-fbi-2021-10-29-inside-the-fbi-ufos`) were read through a web fetch only. The 2013 Hottel story (`doc-fbi-2013-03-25-guy-hottel-memo-story`) is known through The Black Vault's reproduction and Live Science's quotes.
 
@@ -34,7 +34,7 @@ The Vault's own pages refuse automated access. The files were taken from The Bla
 
 - **What it says.** Guy Hottel, head of the Washington Field Office, told Director Hoover that an Air Force investigator had reported three "flying saucers" recovered in New Mexico. They were about 50 feet across, each held three small bodies in metallic cloth, and they were said to have come down because of a high-powered government radar.
 - **Source (2022).** The unredacted release to The Black Vault (FOIA 1555167-000) shows the information came from Special Investigator Karl Howe of the Metropolitan Police to FBI agent Robert H. Kurtzman (`doc-blackvault-2022-08-08-hottel-memo-unredacted`).
-- **2011.** Two weeks after the Vault's launch, headlines tied the memo to Roswell (`doc-cbs-2011-04-11-roswell-rumor-traffic`, `doc-theblaze-2011-04-10-vault-opens`). Benjamin Radford and Jesse Emspak traced it to the Aztec story told by Silas Newton and Leo GeBauer (`doc-livescience-2011-04-11-radford-hottel`, `doc-ibtimes-2011-04-11-emspak-hottel`).
+- **2011.** About ten days after the Vault's launch, headlines tied the memo to Roswell (`doc-cbs-2011-04-11-roswell-rumor-traffic`, `doc-theblaze-2011-04-10-vault-opens`). Benjamin Radford and Jesse Emspak traced it to the Aztec story told by Silas Newton and Leo GeBauer (`doc-livescience-2011-04-11-radford-hottel`, `doc-ibtimes-2011-04-11-emspak-hottel`).
 - **2013.** The FBI called it an uninvestigated second- or third-hand claim, not proof of UFOs and unconnected to Roswell. It said the memo had been viewed nearly a million times (`doc-livescience-2013-03-27-gannon-most-wanted`).
 
 ## 3. Interpretations
@@ -45,7 +45,7 @@ The Vault's own pages refuse automated access. The files were taken from The Bla
 | Benjamin Radford | echoes the Aztec story; informant probably Silas Newton | `ana-radford-2011-hottel-aztec` |
 | Jesse Emspak | repeats a January 1950 Wyandotte Echo story | `ana-emspak-2011-hottel-wyandotte` |
 | Jason Colavito | Howe passed on a garbled form of Newton's story | `ana-colavito-2022-howe-garbled` |
-| Air Force OSI (via the FBI file) | the Majestic 12 document is fabricated | `ana-afosi-majestic-12-fabricated` |
+| MuckRock (2017) | the FBI file records OSI calling the Majestic 12 document fabricated | `ana-muckrock-2017-majestic-12-file` |
 
 ## 4. Conflicts
 
@@ -59,7 +59,7 @@ All three are open.
 
 | Topic | Earliest | Later |
 |---|---|---|
-| The Hottel memo | an unverified report, filed and not investigated (1950; FBI 2013) | "proof" of Roswell or aliens (2011 headlines) |
+| The Hottel memo | an unverified report, filed and not investigated (1950 memo) | "proof" of Roswell or aliens (2011 headlines); an uninvestigated claim, no Roswell link (FBI, 2013) |
 
 ## 6. Open questions
 

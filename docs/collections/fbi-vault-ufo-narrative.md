@@ -21,7 +21,7 @@ The memo names no town. When the Vault posted it, the source's name was redacted
 
 The FBI launched the Vault on 1 April 2011. It replaced the older electronic reading room, with over 2,000 documents and more than 25 files never posted before. The UFO file appeared in 16 parts, which total 1,632 pages by the mirrored PDFs, or 1,616 by The Black Vault's listing (`doc-blackvault-2020-11-24-fbi-ufo-collection`, `cf-fbivault-ufo-pages`). They are image-only scans and have not been read page by page here.
 
-Around 10 April searchers found the Hottel memo. TheBlaze asked whether it proved aliens landed at Roswell (`doc-theblaze-2011-04-10-vault-opens`). CBS reported British tabloids running it as new and traffic surging at the FBI site; a spokesman said UFOs and Elvis Presley were the two most requested subjects (`doc-cbs-2011-04-11-roswell-rumor-traffic`). The headlines' "proof of Roswell" reading is the drift row "What the Hottel memo is".
+Around 10 April searchers found the Hottel memo. TheBlaze asked whether it proved aliens landed at Roswell (`doc-theblaze-2011-04-10-vault-opens`). CBS reported British tabloids running it as new and traffic surging at the FBI site; a spokesman said UFOs and Elvis Presley were the two most requested subjects (`doc-cbs-2011-04-11-roswell-rumor-traffic`). The headlines' "proof of Roswell" reading is the drift row "The Hottel memo".
 
 The answers came quickly:
 
@@ -48,7 +48,7 @@ In August 2022 John Greenewald of The Black Vault obtained the full memo under F
 
 ## 6. The other Vault entries
 
-- **Majestic 12** (`doc-fbi-vault-majestic-12`). A 24-page file opened after a copy of the purported 'Majestic 12' briefing reached the FBI. The Air Force Office of Special Investigations told the Bureau the document was fabricated, and the case was closed. MuckRock argued the FBI's own summary overstates what the file shows (`doc-muckrock-2017-06-05-fbi-majestic-12`; `ana-afosi-majestic-12-fabricated`).
+- **Majestic 12** (`doc-fbi-vault-majestic-12`). A 24-page file opened after a copy of the purported 'Majestic 12' briefing reached the FBI. The Air Force Office of Special Investigations told the Bureau the document was fabricated, and the case was closed. MuckRock argued the FBI's own summary overstates what the file shows (`doc-muckrock-2017-06-05-fbi-majestic-12`; `ana-muckrock-2017-majestic-12-file`).
 - **Project Blue Book** (`doc-fbi-vault-project-blue-book`). About 15 pages from 1969 to 1989.
 - **Animal Mutilation.** Three releases of 131, 10 and 41 pages (`doc-fbi-vault-animal-mutilation-release-1`, `-2`, `-3`), the first mainly 1974-78. They get a stub event for the 1970s reports (`evt-animal-mutilations-1970s`).
 
