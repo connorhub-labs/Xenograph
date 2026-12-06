@@ -1,8 +1,9 @@
-New proceeding: AARO's release on 11 July 2024 of Oak Ridge National Laboratory's synopsis and AARO's supplement on a
-layered magnesium-zinc-bismuth specimen (the 1996 'Art's Parts'), `evt-aaro-ornl-specimen-release-2024-07-11`. Added: the
-ORNL synopsis (pages for composition, layers, isotopes, conclusion), the Army's CRADA 19-15 close-out (October 2024), To The
-Stars' response, Black Vault, Gizmodo, Debrief and other coverage, 2019 Vice background on the $35,000 sale, the Coast to
-Coast show page, and 4 analyses (ORNL, AARO, Army, To The Stars). New stub: the Brazil magnesium fragments in ORNL's
-comparison. Two conflicts (when ORNL got the specimen; where the claimed crash was), two drift rows (what it probably is;
-who supplied it) and three open questions. Also: cold-reader fixes to the March 2024 historical report release (v0.17.0).
-Includes all earlier events, hearings, releases and collections.
+Two new proceedings for NASA's UAP independent study team: its public meeting of 31 May 2023
+(`evt-nasa-uap-public-meeting-2023-05-31`) and its report and briefing of 14 September 2023 (`evt-nasa-uap-report-2023-09-14`).
+The report record is enlarged (findings and recommendations with pages, the Middle East object, the extraterrestrial
+passages). Added: the 2022 announcement and team list, terms of reference, Federal Register notice, agenda, both third-party
+transcripts, NASA's videos (located), Release 23-106 naming Mark McInerney, the House Oversight briefing notice, about 35
+news and forum items, 10 statements (Evans, Kirkpatrick, Freie, Nelson, Spergel, Fox), 5 analyses (the study team, Kirkpatrick,
+Loeb, Impey, Burchett) and new people (Spergel, Evans, Fox, Nelson, McInerney, Freie, Drake, Kelly, Impey, Snead). Two
+conflicts (report length; the director's tenure), two drift rows and three open questions. Also: cold-reader fixes to the
+AARO/Oak Ridge specimen release (v0.18.0). Includes all earlier events, hearings, releases and collections.
