@@ -8,6 +8,8 @@ cross-record checks that a schema cannot express:
   * record_type matches folder; file name matches id; ids unique
   * every referenced id exists (refs, members, about, responds_to, ...); event and collection
     members have the right record type
+  * proceedings: proceeding type in schema/vocab/proceeding_type.yaml; participants, statements, topics
+    and related_events point at the right record types. Stubs say what references them
   * collections: release ids unique; member documents that none of the collection's events
     lists are a warning
   * every value with status: conflicting carries >= 2 candidates
@@ -96,7 +98,8 @@ LINT_EXEMPT_KEYS = {"as_written", "time_as_written", "evaluation_as_written", "s
                     "id", "ref", "refs", "document", "members", "about", "responds_to",
                     "evidence_docs", "published_in", "records", "derived_from", "next_sources",
                     "made_by_ref", "about_also", "person", "attributed_to", "source",
-                    "status_as_written", "earliest", "later", "write_up"}
+                    "status_as_written", "earliest", "later", "write_up", "related_events", "referenced_by",
+                    "by", "event", "transcript", "video"}
 # Name-like fields that must not appear on non-public people.
 NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
 # Files that must never be in the repo.
@@ -106,9 +109,10 @@ TLE_LINE1 = re.compile(r"^1 \d{5}[A-Z ] \d{5}[A-Z ]{0,3} *\d{5}\.\d+ ", re.M)
 TLE_LINE2 = re.compile(r"^2 \d{5} +\d{1,3}\.\d{4} +\d{1,3}\.\d{4} \d{7} ", re.M)
 
 # Keys holding references to other record ids.
-REF_KEYS_SCALAR = {"ref", "document", "published_in", "person", "made_by_ref", "attributed_to", "record", "collection"}
+REF_KEYS_SCALAR = {"ref", "document", "published_in", "person", "made_by_ref", "attributed_to", "record", "collection",
+                   "by", "event", "transcript", "video"}
 REF_KEYS_LIST = {"members", "about", "responds_to", "evidence_docs", "about_also", "records", "refs",
-                 "next_sources", "related_analyses"}
+                 "next_sources", "related_analyses", "related_events", "referenced_by"}
 # Subtrees that hold free-form data, not references.
 NO_WALK_KEYS = {"record_card", "values", "rows", "measurements", "offset", "stats"}
 
@@ -190,6 +194,7 @@ def load_vocab():
         "precision": ids(v["precision"]["terms"]),
         "availability": ids(v["availability"]["terms"]),
         "category": ids(v["category"]["terms"]),
+        "proceeding_type": ids(v["proceeding_type"]["terms"]),
         "_raw": v,
     }
 
@@ -209,6 +214,40 @@ def build_validators():
         Draft202012Validator.check_schema(s)
         out[name] = Draft202012Validator(s, registry=registry)
     return out
+
+
+def check_event_kinds(rep, rel, doc, records, vocab):
+    """Proceedings (who spoke, what they cited) and stubs (placeholders that must say what references them)."""
+    def want(path, rid, rtype):
+        if isinstance(rid, str) and rid in records and records[rid][1] != rtype:
+            rep.err(rel, f"{path}: '{rid}' is a {records[rid][1]}, not a {rtype}")
+
+    pr = doc.get("proceeding") or {}
+    if doc.get("event_kind") == "proceeding":
+        if pr.get("type") is not None and pr["type"] not in vocab["proceeding_type"]:
+            rep.err(rel, f"proceeding/type '{pr['type']}' not in schema/vocab/proceeding_type.yaml")
+        if not pr and doc.get("record_status") != "stub":
+            rep.warn(rel, "proceeding has no proceeding block (type, body, participants, statements ...)")
+    for i, e in enumerate(doc.get("related_events") or []):
+        want(f"related_events/{i}", e, "event")
+        if e == doc.get("id"):
+            rep.err(rel, "related_events names the event itself")
+    for i, x in enumerate(pr.get("participants") or []):
+        want(f"proceeding/participants/{i}/ref", x.get("ref"), "person")
+    for i, x in enumerate(pr.get("statements") or []):
+        want(f"proceeding/statements/{i}/by", x.get("by"), "person")
+        want(f"proceeding/statements/{i}/ref", x.get("ref"), "document")
+    for i, x in enumerate(pr.get("topics_cited") or []):
+        want(f"proceeding/topics_cited/{i}/event", x.get("event"), "event")
+        want(f"proceeding/topics_cited/{i}/by", x.get("by"), "person")
+        want(f"proceeding/topics_cited/{i}/ref", x.get("ref"), "document")
+    for k in ("transcript", "video"):
+        want(f"proceeding/{k}", pr.get(k), "document")
+    if doc.get("record_status") == "stub":
+        has_members = any(lst for lst in (doc.get("members") or {}).values())
+        if not has_members and not doc.get("referenced_by"):
+            rep.err(rel, "stub event needs referenced_by (the proceeding, collection or document that mentions it) "
+                         "or at least one member")
 
 
 # --------------------------------------------------------------------------- main checks
@@ -365,6 +404,8 @@ def validate(data_root, scan_media=True):
                 rep.warn(rel, "document-sourced report has no source_ref (source document not yet identified)")
         if rtype == "event" and "category" in doc and doc["category"] not in vocab["category"]:
             rep.err(rel, f"event category '{doc['category']}' not in schema/vocab/category.yaml")
+        if rtype == "event":
+            check_event_kinds(rep, rel, doc, records, vocab)
         if rtype == "link" and doc.get("type") not in vocab["link_types"]:
             rep.err(rel, f"link type '{doc.get('type')}' not in link_types.yaml")
         if rtype == "analysis":

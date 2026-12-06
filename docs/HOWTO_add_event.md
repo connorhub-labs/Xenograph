@@ -76,7 +76,33 @@ write-up counts or timelines that tidy would change.
 - To release: put the next version in `VERSION` (one minor version per new event: v0.2.0, v0.3.0...) and describe it in
   `RELEASE_NOTES.md`. On push, `release.yml` validates and creates the git tag and GitHub release. Records are cited as
   `xenograph:<id>@<version>`.
-- Add the event to the README's list of worked events.
+- Add the event to the README's list of worked events (stubs are not listed there).
 - The website regenerates from the records: nothing to edit by hand. `python site/build_site.py` builds it
   (its event page, narrative page, record pages, `llms.txt` and sitemap entries appear automatically) and
   `python site/check_site.py` must pass.
+
+## 5. Stubs
+
+When a proceeding, collection or document mentions an event that has no record yet, add a **stub** so the mention
+links somewhere, and fill it out later. Start from [docs/templates/events/1967/example-stub.yaml](templates/events/1967/example-stub.yaml).
+
+A stub needs only:
+
+| Field | Notes |
+|---|---|
+| `id`, `record_type: event`, `title` | as for any event |
+| `event_kind` | `encounter` or `proceeding` |
+| `record_status: stub` | |
+| `category` | encounters only |
+| `period.start` | a date at whatever precision is known, or a value object (`{status: not_stated}` is allowed); `end` is optional |
+| `description` | one paragraph: what the referencing record says, and that nothing else has been checked |
+| `referenced_by` | the record IDs that mention it (required unless the stub already has members) |
+
+`members` may be empty; `timeline`, `conflicts`, `open_questions` and a write-up are not needed, and tidy skips counts
+blocks for stubs. The website lists stubs with a "Stub" badge and gives each a short placeholder page listing what
+references it.
+
+**To promote a stub**, compile it like any event (sections 1-4): add `members`, `timeline`, `conflicts` and
+`open_questions`, give `period` an exact `start` and an `end`, then set `record_status: in_progress` while work
+continues, or drop it (absent means complete). Keep the id and `referenced_by`. Validation then applies the full event
+rules.

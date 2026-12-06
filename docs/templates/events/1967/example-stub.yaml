@@ -1,0 +1,18 @@
+# Template: an event stub, a placeholder for an event that a proceeding, collection or document mentions but that
+# has not been compiled yet. Copy to data/events/<yyyy>/<slug>.yaml. To promote it later, add members, timeline,
+# conflicts and open_questions, give period an exact start and end, and drop record_status (or set in_progress).
+id: evt-example-stub
+record_type: event
+event_kind: encounter
+record_status: stub
+title: Example County lights, 1967
+category: uap
+period:
+  start: {as_written: "in 1967", value: "1967", precision: year, status: known, origin: source_text,
+          ref: doc-example-2026-04-02-hearing-transcript, pages: "15"}
+description: Lights over Example County in 1967 that a witness mentioned at the 2026 example hearing. Not compiled yet; nothing beyond the mention has been checked.
+referenced_by: [evt-example-hearing-2026]
+members: {}
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool

@@ -2,8 +2,9 @@
 """Build the public Xenograph website from the records.
 
 Reads data/ (every record), schema/vocab/ (labels) and docs/events/ + docs/collections/ *-narrative.md, and
-writes a static site: home, one page per category with events, one page per event (+ its narrative), a
-collections index and one page per collection (+ its narrative), one page per record, a records index,
+writes a static site: home, one page per category with events (encounters), one page per event (+ its narrative),
+a hearings & briefings index with one page per proceeding (event_kind: proceeding, under /proceedings/), a short
+placeholder page per stub event, a collections index and one page per collection (+ its narrative), one page per record, a records index,
 llms.txt, robots.txt, sitemap.xml, machine-readable event and collection JSON and a 404 page.
 Nothing is hard-coded per event or collection: new ones, records and categories appear on the next build.
 
@@ -172,9 +173,12 @@ class Site:
         self.cat_by_id = {c["id"]: c for c in self.categories}
         self.kind_label = {k["id"]: humanize(k["id"]) for k in self.vocab["analysis_terms"]["kinds"]}
         self.avail_def = {t["id"]: t["definition"] for t in self.vocab["availability"]["terms"]}
-        self.events = sorted(self.recs["event"], key=lambda e: (str((e.get("period") or {}).get("start")), e["id"]))
+        self.events = sorted(self.recs["event"], key=lambda e: (self.period_key(e), e["id"]))
+        self.encounters = [e for e in self.events if not self.is_proceeding(e)]
+        self.proceedings = [e for e in self.events if self.is_proceeding(e)]
         self.member_of = defaultdict(list)       # record id -> [event ids]
         self.sub_anchor = {}                     # cf-/oq- id -> event page anchor URL
+        self.discussed_in = defaultdict(list)    # event id -> [proceeding ids that discuss it]
         slugs = {}
         for ev in self.events:
             s = self.slug(ev["id"])
@@ -186,7 +190,10 @@ class Site:
                     self.member_of[m].append(ev["id"])
             for x in (ev.get("conflicts") or []) + (ev.get("open_questions") or []):
                 if x.get("id"):
-                    self.sub_anchor[x["id"]] = f"/events/{s}/#{x['id']}"
+                    self.sub_anchor[x["id"]] = f"/{self.ev_base(ev)}/{s}/#{x['id']}"
+            if self.is_proceeding(ev):
+                for e in self.events_discussed(ev):
+                    self.discussed_in[e].append(ev["id"])
         self.collections = sorted(self.recs.get("collection") or [],
                                   key=lambda c: (str((c.get("period") or {}).get("start") or "9999"), c["id"]))
         self.collection_of = defaultdict(list)   # record id (event, document, ...) -> [collection ids]
@@ -223,11 +230,43 @@ class Site:
     def col_slug(collection_id):
         return collection_id[4:] if collection_id.startswith("col-") else collection_id
 
+    @staticmethod
+    def is_proceeding(ev):
+        return ev.get("event_kind") == "proceeding"
+
+    @staticmethod
+    def is_stub(ev):
+        return ev.get("record_status") == "stub"
+
+    @staticmethod
+    def events_discussed(ev):
+        """A proceeding's related_events plus the events its topics_cited name, in order, without repeats."""
+        cited = list(ev.get("related_events") or [])
+        cited += [t["event"] for t in (ev.get("proceeding") or {}).get("topics_cited") or [] if t.get("event")]
+        return list(dict.fromkeys(cited))
+
+    def ev_base(self, ev):
+        """URL section of an event page: encounters under /events/, proceedings under /proceedings/."""
+        return "proceedings" if self.is_proceeding(ev) else "events"
+
+    @staticmethod
+    def period_key(ev):
+        st = (ev.get("period") or {}).get("start")
+        if isinstance(st, dict):                      # a stub's start may be a value object
+            st = st.get("value") or "9999"
+        return str(st)
+
+    def period_text(self, ev):
+        p = ev.get("period") or {}
+        if isinstance(p.get("start"), dict):
+            return self.vo_text(p["start"])
+        return fmt_range(p.get("start"), p.get("end"))
+
     def rec_url(self, rid):
-        t = self.by_id[rid][0]
+        t, r = self.by_id[rid]
         if t == "collection":
             return f"/collections/{self.col_slug(rid)}/"
-        return f"/events/{self.slug(rid)}/" if t == "event" else f"/records/{safe_id(rid)}/"
+        return f"/{self.ev_base(r)}/{self.slug(rid)}/" if t == "event" else f"/records/{safe_id(rid)}/"
 
     def gh_blob(self, path):
         return f"{self.repo}/blob/main/{path}"
@@ -405,6 +444,7 @@ class Site:
 <nav class="site-nav" aria-label="Main"><ul>
 <li><a href="/#categories">Categories</a></li>
 <li><a href="/#events">Events</a></li>
+<li><a href="/proceedings/">Hearings &amp; briefings</a></li>
 <li><a href="/collections/">Collections</a></li>
 <li><a href="/#method">Method</a></li>
 <li><a href="/#for-ai-agents">For AI agents</a></li>
@@ -443,22 +483,39 @@ class Site:
                 "settled": sum(1 for c in cf if c.get("status") != "open"),
                 "questions": len(ev.get("open_questions") or []), "timeline": len(ev.get("timeline") or [])}
 
+    def proceeding_type_label(self, ev):
+        t = (ev.get("proceeding") or {}).get("type")
+        lab = {x["id"]: x.get("label") for x in (self.vocab.get("proceeding_type") or {}).get("terms") or []}
+        return lab.get(t) or (humanize(t) if t else "Proceeding")
+
     def event_card(self, ev):
         s = self.event_stats(ev)
-        p = ev.get("period") or {}
         cat = self.cat_by_id.get(ev.get("category"))
-        meta = [f'<span class="mono">{E(fmt_range(p.get("start"), p.get("end")))}</span>']
+        meta = [f'<span class="mono">{E(self.period_text(ev))}</span>']
+        if self.is_proceeding(ev):
+            meta.append(E(self.proceeding_type_label(ev)))
+            if (ev.get("proceeding") or {}).get("body"):
+                meta.append(E(ev["proceeding"]["body"]))
         if ev.get("region"):
             meta.append(E(ev["region"]))
-        if cat:
+        if cat and not self.is_proceeding(ev):
             meta.append(f'<a href="/categories/{E(cat["id"])}/">{E(cat.get("label") or cat["id"])}</a>')
-        chips = [f'<span class="chip">{s["reports"]} reports</span>',
-                 f'<span class="chip">{s["analyses"]} analyses</span>',
-                 f'<span class="chip chip-amber">{s["open"]} open conflicts</span>']
+        if self.is_stub(ev):
+            refs = len(set(ev.get("referenced_by") or []) | set(self.discussed_in.get(ev["id"], [])))
+            chips = [badge("Stub", "muted"), f'<span class="chip chip-quiet">placeholder, referenced by {refs}</span>']
+        elif self.is_proceeding(ev):
+            pr = ev.get("proceeding") or {}
+            chips = [f'<span class="chip">{len(pr.get("participants") or [])} participants</span>',
+                     f'<span class="chip">{len(self.events_discussed(ev))} events discussed</span>',
+                     f'<span class="chip">{s["analyses"]} analyses</span>']
+        else:
+            chips = [f'<span class="chip">{s["reports"]} reports</span>',
+                     f'<span class="chip">{s["analyses"]} analyses</span>',
+                     f'<span class="chip chip-amber">{s["open"]} open conflicts</span>']
         title = TITLE_MONTH.sub("", ev.get("title") or ev["id"])
         return f"""<li class="card event-card">
 <p class="event-meta">{DOT.join(meta)}</p>
-<h3><a href="/events/{E(self.slug(ev['id']))}/">{E(title)}</a></h3>
+<h3><a href="{self.rec_url(ev['id'])}">{E(title)}</a></h3>
 <p>{E(first_sentence(ev.get('description') or '', 400))}</p>
 <p class="chips">{''.join(chips)}</p>
 </li>"""
@@ -466,7 +523,8 @@ class Site:
     # ------------------------------------------------------------------ home
     def build_home(self):
         n = {t: len(self.recs[t]) for t in ("event", "report", "document", "analysis")}
-        per_cat = Counter(ev.get("category") for ev in self.events)
+        n["event"] = len(self.encounters)
+        per_cat = Counter(ev.get("category") for ev in self.encounters)
         cards = []
         for c in self.categories:
             k = per_cat.get(c["id"], 0)
@@ -479,7 +537,8 @@ class Site:
                 cards.append(f'<li class="card cat-card cat-planned"><h3>{E(c.get("label") or c["id"])}</h3>'
                              f'<p>{E(desc)}</p><p class="chips"><span class="badge badge-muted">Planned</span>'
                              f'</p></li>')
-        events = "".join(self.event_card(ev) for ev in self.events) or "<li>No events yet.</li>"
+        events = "".join(self.event_card(ev) for ev in self.encounters) or "<li>No events yet.</li>"
+        proceedings = "".join(self.event_card(ev) for ev in self.proceedings)
         collections = "".join(self.collection_card(c) for c in self.collections)
         hero_p = ("The Xenograph compiles each event from every primary and secondary source that can be found. "
                   "Reports, conclusions and disagreements are kept apart, each one attributed and checkable "
@@ -505,6 +564,13 @@ class Site:
 <h2>Compiled events</h2>
 <ul class="event-list">{events}</ul>
 <p class="muted small">Browse every record by type in the <a href="/records/">records index</a>.</p>
+</section>
+<section id="proceedings" class="block">
+<p class="eyebrow">Hearings &amp; briefings</p>
+<h2>Where claims were presented or answered</h2>
+<p class="intro">Hearings, briefings, press conferences and release statements, with who took part, what each speaker said and which events they cited. Statements are attributed to their speakers; they are not findings.</p>
+{f'<ul class="event-list">{proceedings}</ul>' if proceedings else '<p class="muted">No hearings or briefings yet.</p>'}
+<p class="muted small">See the <a href="/proceedings/">hearings and briefings index</a>.</p>
 </section>
 <section id="collections" class="block">
 <p class="eyebrow">Collections</p>
@@ -550,7 +616,7 @@ class Site:
     # ------------------------------------------------------------------ categories
     def build_categories(self):
         for c in self.categories:
-            evs = [e for e in self.events if e.get("category") == c["id"]]
+            evs = [e for e in self.encounters if e.get("category") == c["id"]]
             if not evs:
                 continue
             label = c.get("label") or c["id"]
@@ -726,8 +792,161 @@ class Site:
         links = ", ".join(f'<a href="{self.rec_url(c)}">{E(self.title_of(c))}</a>' for c in cols)
         return f'<p class="small in-cols"><span class="lbl">In collections</span> {links}</p>'
 
+    # ------------------------------------------------------------------ proceedings and stubs
+    def discussed_in_html(self, rid):
+        procs = self.discussed_in.get(rid, [])
+        if not procs:
+            return ""
+        links = ", ".join(f'<a href="{self.rec_url(x)}">{E(TITLE_MONTH.sub("", self.title_of(x)))}</a>' for x in procs)
+        return f'<p class="small in-cols"><span class="lbl">Discussed in</span> {links}</p>'
+
+    def person_link(self, pid):
+        return self.rec_link(pid, title=True) if pid else '<span class="muted">speaker not stated</span>'
+
+    def proceeding_sections(self, ev):
+        """Participants, statements, topics cited and the transcript / video, for a proceeding page."""
+        pr = ev.get("proceeding") or {}
+        out = []
+        facts = []
+        for k, lbl in (("body", "Held by"), ("venue", "Venue"), ("duration", "Duration")):
+            if pr.get(k):
+                facts.append(f'<span class="lbl">{lbl}</span> {E(pr[k])}')
+        if pr.get("date"):
+            facts.append(f'<span class="lbl">Date</span> {E(self.date_text(pr["date"]))}')
+        if pr.get("format"):
+            facts.append(f'<span class="lbl">Format</span> {E(humanize(pr["format"]))}')
+        for k, lbl in (("transcript", "Transcript"), ("video", "Video")):
+            if pr.get(k):
+                st = self.doc_status(pr[k])
+                facts.append(f'<span class="lbl">{lbl}</span> {self.rec_link(pr[k], title=True)}'
+                             + (f" {avail_badge(st)}" if st else ""))
+        parts = pr.get("participants") or []
+        rows = "".join(f'<tr><th scope="row">{self.person_link(x.get("ref"))}</th><td>{E(humanize(x.get("role") or ""))}</td>'
+                       f'<td>{E(x.get("affiliation") or "")}</td><td>{E(x.get("note") or "")}</td></tr>' for x in parts)
+        out.append(("participants", "Participants",
+                    (f'<p class="small col-facts">{DOT.join(facts)}</p>' if facts else "")
+                    + '<p class="intro">Who took part and in what role, as the sources give it.</p>'
+                    + (f'<div class="table-wrap"><table class="participants"><thead><tr><th scope="col">Person</th>'
+                       f'<th scope="col">Role</th><th scope="col">Affiliation</th><th scope="col">Note</th></tr></thead>'
+                       f'<tbody>{rows}</tbody></table></div>' if rows else '<p class="muted">No participants recorded yet.</p>')))
+        sts = []
+        for x in pr.get("statements") or []:
+            src = (self.rec_link(x["ref"]) + (f' <span class="small muted">p. {E(x["pages"])}</span>' if x.get("pages") else "")
+                   if x.get("ref") else "")
+            st = self.doc_status(x.get("ref")) if x.get("ref") else None
+            sts.append(f'<li class="card stmt"><p class="ana-author">{self.person_link(x.get("by"))}</p>'
+                       f'<p>{E(x.get("summary"))}</p>'
+                       + (f'<p class="ana-eval">As written: <q>{E(x["as_written"])}</q></p>' if x.get("as_written") else "")
+                       + (f'<p class="small"><span class="lbl">Source</span> {src} {avail_badge(st) if st else ""}</p>' if src else "")
+                       + "</li>")
+        out.append(("statements", "Statements",
+                    '<p class="intro">What each speaker said, in our wording unless quoted. A statement is attributed to '
+                    'its speaker; it is not a finding about the events it mentions.</p>'
+                    + (f'<ul class="rep-list">{"".join(sts)}</ul>' if sts else '<p class="muted">No statements recorded yet.</p>')))
+        tops = []
+        for x in pr.get("topics_cited") or []:
+            what = (self.rec_link(x["event"], title=True) if x.get("event") else "") + \
+                   (f' <span>{E(x["text"])}</span>' if x.get("text") else "")
+            if x.get("event") in self.by_id and self.is_stub(self.by_id[x["event"]][1]):
+                what += " " + badge("Stub", "muted")
+            extra = []
+            if x.get("by"):
+                extra.append(f'<span class="lbl">Cited by</span> {self.person_link(x["by"])}')
+            if x.get("ref"):
+                extra.append(f'<span class="lbl">Source</span> {self.rec_link(x["ref"])}'
+                             + (f' <span class="small muted">p. {E(x["pages"])}</span>' if x.get("pages") else ""))
+            tops.append(f'<li><p>{what}</p>' + (f'<p class="small">{" · ".join(extra)}</p>' if extra else "") + "</li>")
+        rel = [e for e in ev.get("related_events") or [] if e in self.by_id]
+        rel_html = ""
+        if rel:
+            rel_html = ('<h3>Related events</h3><ul class="event-list">'
+                        + "".join(self.event_card(self.by_id[e][1]) for e in rel) + "</ul>")
+        out.append(("topics", "Topics and events cited",
+                    '<p class="intro">Events and topics raised, with who raised them. Each cited event page links back '
+                    'here under "Discussed in".</p>'
+                    + (f'<ul class="oq-list">{"".join(tops)}</ul>' if tops else '<p class="muted">No topics recorded yet.</p>')
+                    + rel_html))
+        return out
+
+    def build_stub(self, ev):
+        """A short placeholder page: what the stub is, and every record that references it."""
+        slug = self.slug(ev["id"])
+        base = self.ev_base(ev)
+        title = TITLE_MONTH.sub("", ev.get("title") or ev["id"])
+        refs = list(dict.fromkeys(list(ev.get("referenced_by") or []) + self.discussed_in.get(ev["id"], [])))
+        refs += [c["from_id"] for c in self.cites_in.get(ev["id"], [])
+                 if c["via"] == "cites" and c["from_id"] not in refs and c["from_id"] in self.by_id]
+        ref_list = "".join(f"<li>{self.rec_link(r, title=True)}</li>" for r in refs)
+        mem = [m for lst in (ev.get("members") or {}).values() for m in lst or [] if m in self.by_id]
+        kind = self.proceeding_type_label(ev) if self.is_proceeding(ev) else "Event"
+        cat = self.cat_by_id.get(ev.get("category"))
+        body = f"""<p class="eyebrow">{E(SEP.join([kind, self.period_text(ev)]))}</p>
+<h1>{E(title)}</h1>
+<p>{badge("Stub", "muted")}</p>
+<p class="note">This is a placeholder. The event is mentioned by the records below but has not been compiled yet: nothing on this page has been checked beyond the mention.</p>
+<div class="summary"><p>{E(ev.get('description') or '')}</p></div>
+<p class="btn-row"><a class="btn btn-ghost" href="{E(self.gh_blob(ev["_path"]))}">Event record (YAML) on GitHub</a><a class="btn btn-ghost" href="/data/events/{E(slug)}.json">Event as JSON</a></p>{self.in_collections_html(ev["id"])}{self.discussed_in_html(ev["id"])}
+<section class="block" id="referenced-by" aria-labelledby="referenced-by-h"><h2 id="referenced-by-h">Referenced by ({len(refs)})</h2>
+{f'<ul class="plain-list">{ref_list}</ul>' if ref_list else '<p class="muted">None.</p>'}</section>
+{f'<section class="block" id="members" aria-labelledby="members-h"><h2 id="members-h">Records so far ({len(mem)})</h2><ul class="plain-list">' + "".join(f"<li>{self.rec_link(m, title=True)}</li>" for m in mem) + "</ul></section>" if mem else ""}"""
+        glance = [("Status", "Stub"), ("Referenced by", len(refs)), ("Records so far", len(mem))]
+        sidebar = (f'<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2>'
+                   f'<dl class="glance">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in glance) +
+                   "</dl></section>" + self.ai_box(ev["id"]))
+        crumbs = [("Home", "/")]
+        if self.is_proceeding(ev):
+            crumbs.append(("Hearings & briefings", "/proceedings/"))
+        else:
+            crumbs.append((cat.get("label") or cat["id"], f"/categories/{cat['id']}/") if cat else ("Events", "/#events"))
+        crumbs.append((title, None))
+        desc = ev.get("description") or title
+        self.page(f"/{base}/{slug}/", f"{title} (stub)", desc, body, yaml_paths=[ev["_path"]], crumbs=crumbs,
+                  sidebar=sidebar, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")],
+                  ld={"@context": "https://schema.org", "@type": "CreativeWork", "name": ev.get("title"),
+                      "identifier": ev["id"], "url": f"{self.base}/{base}/{slug}/", "license": CC_BY,
+                      "creativeWorkStatus": "stub", "citation": f"xenograph:{ev['id']}@{self.release}"})
+        payload = {"cite_as": f"xenograph:{ev['id']}@{self.release}", "release": self.release,
+                   "repository": self.repo, "record_path": ev["_path"], "rules": self.gh_blob("AGENTS.md"),
+                   "note": "A stub: a placeholder for an event mentioned by other records, not compiled yet.",
+                   "event": clean(ev), "referenced_by": refs,
+                   "members": {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id]
+                               for g, lst in (ev.get("members") or {}).items()}}
+        self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+
+    def build_proceedings_index(self):
+        rows = []
+        for ev in self.proceedings:
+            pr = ev.get("proceeding") or {}
+            disc = [e for e in self.events_discussed(ev) if e in self.by_id]
+            disc_html = ", ".join(f'<a href="{self.rec_url(e)}">{E(TITLE_MONTH.sub("", self.title_of(e)))}</a>'
+                                  for e in disc)
+            stub = " " + badge("Stub", "muted") if self.is_stub(ev) else ""
+            rows.append(f'<tr><td class="mono">{E(self.period_text(ev))}</td>'
+                        f'<th scope="row"><a href="{self.rec_url(ev["id"])}">{E(TITLE_MONTH.sub("", ev.get("title") or ev["id"]))}</a>{stub}</th>'
+                        f'<td>{E(self.proceeding_type_label(ev))}</td><td>{E(pr.get("body") or "")}</td>'
+                        f'<td>{len(pr.get("participants") or [])}</td><td>{disc_html or len(disc)}</td></tr>')
+        lead = ("Official or public occasions where claims were presented or answered: legislative hearings, closed "
+                "briefings, press conferences, official briefings and report releases. Each page lists who took part, "
+                "what each speaker said and which events they cited.")
+        table = ('<div class="table-wrap"><table class="proceedings"><thead><tr><th scope="col">Date</th>'
+                 '<th scope="col">Proceeding</th><th scope="col">Type</th><th scope="col">Held by</th>'
+                 '<th scope="col">Participants</th><th scope="col">Events discussed</th></tr></thead>'
+                 f'<tbody>{"".join(rows)}</tbody></table></div>')
+        body = (f'<p class="eyebrow">Hearings &amp; briefings</p><h1>Hearings and briefings</h1><p class="lead">{E(lead)}</p>'
+                '<p class="muted small">Statements made at a proceeding are attributed to their speakers. They are not '
+                'findings about the events they mention; the events keep their own pages.</p>'
+                + (table if rows else '<p class="muted">No hearings or briefings yet.</p>'))
+        self.page("/proceedings/", "Hearings and briefings", lead, body, yaml_paths=[e["_path"] for e in self.proceedings],
+                  ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hearings and briefings",
+                      "description": lead, "url": f"{self.base}/proceedings/"},
+                  crumbs=[("Home", "/"), ("Hearings & briefings", None)], sidebar=self.ai_box())
+
     # ------------------------------------------------------------------ events
     def build_event(self, ev):
+        if self.is_stub(ev):
+            return self.build_stub(ev)
+        proc = self.is_proceeding(ev)
+        base = self.ev_base(ev)
         slug = self.slug(ev["id"])
         mem = ev.get("members") or {}
         s = self.event_stats(ev)
@@ -744,15 +963,19 @@ class Site:
         if not summary_html:
             summary_html = f"<p>{E(ev.get('description') or '')}</p>"
         eyebrow = ["Event", fmt_range(p.get("start"), p.get("end"))] + ([ev["region"]] if ev.get("region") else [])
+        if proc:
+            eyebrow = [self.proceeding_type_label(ev), fmt_range(p.get("start"), p.get("end"))]
+            if (ev.get("proceeding") or {}).get("body"):
+                eyebrow.append(ev["proceeding"]["body"])
         links = []
         if narr:
-            links.append(f'<a class="btn" href="/events/{E(slug)}/narrative/">Read the full narrative</a>')
+            links.append(f'<a class="btn" href="/{base}/{E(slug)}/narrative/">Read the full narrative</a>')
         links.append(f'<a class="btn btn-ghost" href="{E(self.gh_blob(ev["_path"]))}">Event record (YAML) on GitHub</a>')
         links.append(f'<a class="btn btn-ghost" href="/data/events/{E(slug)}.json">Event as JSON</a>')
 
-        sections = []
+        sections = self.proceeding_sections(ev) if proc else []
         sections.append(("timeline", "Timeline", self.timeline_html(ev.get("timeline"))))
-        sections.append(("analyses", "Explanations offered",
+        sections.append(("analyses", "Analyses" if proc else "Explanations offered",
                          '<p class="intro">Attributed analyses, shown side by side. None is presented as the answer. '
                          'Listed by date.</p>' + self.analyses_html(mem.get("analyses"))))
         sections.append(("conflicts", "Where the sources disagree", self.conflicts_html(ev.get("conflicts"))))
@@ -774,9 +997,10 @@ class Site:
 <p>{E(r.get('summary'))}</p>
 <p class="small">{self.rec_link(rid)}</p>
 </li>""")
-        sections.append(("reports", "Reports",
-                         '<p class="intro">What was reported, without verdicts. Times and places as the sources give them.</p>'
-                         f'<ul class="rep-list">{"".join(reps)}</ul>'))
+        if reps or not proc:
+            sections.append(("reports", "Reports",
+                             '<p class="intro">What was reported, without verdicts. Times and places as the sources give them.</p>'
+                             f'<ul class="rep-list">{"".join(reps)}</ul>'))
 
         oqs = self.questions_html(ev.get("open_questions"))
         if oqs:
@@ -804,7 +1028,7 @@ class Site:
         body = f"""<p class="eyebrow">{E(SEP.join(eyebrow))}</p>
 <h1>{E(title)}</h1>
 <div class="summary">{summary_html}</div>
-<p class="btn-row">{''.join(links)}</p>{self.in_collections_html(ev["id"])}
+<p class="btn-row">{''.join(links)}</p>{self.in_collections_html(ev["id"])}{self.discussed_in_html(ev["id"])}
 <nav class="toc" aria-label="On this page"><ul>{toc}</ul></nav>
 """ + "".join(f'<section class="block" id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(h)}</h2>{c}</section>'
               for k, h, c in sections)
@@ -812,12 +1036,17 @@ class Site:
                   ("People", s["people"]), ("Context facts", s["context"]), ("Links", s["links"]),
                   ("Open conflicts", s["open"]), ("Settled conflicts", s["settled"]),
                   ("Open questions", s["questions"]), ("Timeline entries", s["timeline"])]
+        if proc:
+            pr = ev.get("proceeding") or {}
+            glance = [("Participants", len(pr.get("participants") or [])),
+                      ("Statements", len(pr.get("statements") or [])),
+                      ("Events discussed", len(self.events_discussed(ev)))] + glance
         sidebar = (f'<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2>'
                    f'<dl class="glance">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in glance) +
                    "</dl></section>" + self.ai_box(ev["id"]))
         desc = ev.get("description") or title
         ld = {"@context": "https://schema.org", "@type": "Dataset", "name": ev.get("title"), "description": desc,
-              "url": f"{self.base}/events/{slug}/", "identifier": ev["id"], "license": CC_BY,
+              "url": f"{self.base}/{base}/{slug}/", "identifier": ev["id"], "license": CC_BY,
               "isAccessibleForFree": True, "version": self.release,
               "temporalCoverage": f"{p.get('start')}/{p.get('end')}",
               "isPartOf": {"@type": "Dataset", "name": "The Xenograph", "url": self.base + "/"},
@@ -829,9 +1058,12 @@ class Site:
         if ev.get("region"):
             ld["spatialCoverage"] = ev["region"]
         crumbs = [("Home", "/")]
-        crumbs.append((cat.get("label") or cat["id"], f"/categories/{cat['id']}/") if cat else ("Events", "/#events"))
+        if proc:
+            crumbs.append(("Hearings & briefings", "/proceedings/"))
+        else:
+            crumbs.append((cat.get("label") or cat["id"], f"/categories/{cat['id']}/") if cat else ("Events", "/#events"))
         crumbs.append((title, None))
-        self.page(f"/events/{slug}/", title, desc, body, yaml_paths=[ev["_path"]], ld=ld, crumbs=crumbs,
+        self.page(f"/{base}/{slug}/", title, desc, body, yaml_paths=[ev["_path"]], ld=ld, crumbs=crumbs,
                   sidebar=sidebar, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")])
 
         # narrative page
@@ -841,16 +1073,16 @@ class Site:
             text = re.sub(r"\A#\s+[^\n]*\n", "", text)    # the page supplies its own h1
             nbody = (f'<p class="eyebrow">Narrative · {E(fmt_range(p.get("start"), p.get("end")))}</p>'
                      f'<h1>{E(title)}: the story as the sources tell it</h1>'
-                     f'<p class="btn-row"><a class="btn btn-ghost" href="/events/{E(slug)}/">Back to the event</a>'
+                     f'<p class="btn-row"><a class="btn btn-ghost" href="/{base}/{E(slug)}/">Back to the event</a>'
                      f'<a class="btn btn-ghost" href="{E(self.gh_blob(narr))}">Markdown on GitHub</a></p>'
                      f'<article class="prose">{self.md(text, narr)}</article>')
-            self.page(f"/events/{slug}/narrative/", f"{title}: narrative",
+            self.page(f"/{base}/{slug}/narrative/", f"{title}: narrative",
                       f"The chronology of {ev.get('title')} as the sources report it, every statement tied to a record.",
-                      nbody, yaml_paths=[ev["_path"]], crumbs=crumbs[:-1] + [(title, f"/events/{slug}/"), ("Narrative", None)],
+                      nbody, yaml_paths=[ev["_path"]], crumbs=crumbs[:-1] + [(title, f"/{base}/{slug}/"), ("Narrative", None)],
                       sidebar=self.ai_box(ev["id"]),
                       extra_alt=[("text/markdown", self.gh_raw(narr), "Narrative (Markdown)")],
                       ld={"@context": "https://schema.org", "@type": "Article", "headline": f"{title}: narrative",
-                          "url": f"{self.base}/events/{slug}/narrative/", "license": CC_BY,
+                          "url": f"{self.base}/{base}/{slug}/narrative/", "license": CC_BY,
                           "isBasedOn": self.gh_blob(narr)})
 
         # machine-readable event
@@ -879,7 +1111,8 @@ class Site:
         counted = [r["count"] for r in rels if isinstance(r.get("count"), int)]
         cf = col.get("conflicts") or []
         return {"files": sum(counted) if counted else None, "releases": len(rels),
-                "documents": len(mem.get("documents") or []), "events": len(mem.get("events") or []),
+                "documents": len(mem.get("documents") or []),
+                "events": sum(1 for e in mem.get("events") or [] if not self.is_proceeding(self.by_id.get(e, ("", {}))[1])),
                 "analyses": len(self.col_analyses.get(col["id"]) or []), "reports": len(mem.get("reports") or []),
                 "people": len(mem.get("people") or []),
                 "open": sum(1 for c in cf if c.get("status") == "open"),
@@ -983,13 +1216,21 @@ class Site:
                              f'<tbody>{"".join(rows)}</tbody></table></div>'))
         # events covered
         evs = [e for e in mem.get("events") or [] if e in self.by_id]
+        enc = [e for e in evs if not self.is_proceeding(self.by_id[e][1])]
+        procs = [e for e in evs if self.is_proceeding(self.by_id[e][1])]
         ev_cards = "".join(self.event_card(self.by_id[e][1]) for e in sorted(
-            evs, key=lambda e: (str((self.by_id[e][1].get("period") or {}).get("start")), e)))
+            enc, key=lambda e: (self.period_key(self.by_id[e][1]), e)))
         sections.append(("events", "Events covered",
                          '<p class="intro">Encounters compiled as events whose records draw on this collection\'s files. '
                          'Each event page links back here.</p>'
                          + (f'<ul class="event-list">{ev_cards}</ul>' if ev_cards else
                             '<p class="muted">No events linked yet.</p>')))
+        if procs:
+            sections.append(("proceedings", "Hearings and briefings",
+                             '<p class="intro">Hearings, briefings or press conferences tied to this collection, such as '
+                             'a release announcement.</p><ul class="event-list">'
+                             + "".join(self.event_card(self.by_id[e][1]) for e in sorted(
+                                 procs, key=lambda e: (self.period_key(self.by_id[e][1]), e))) + "</ul>"))
         sections.append(("analyses", "Analyses and critiques",
                          '<p class="intro">Attributed analyses of the collection or of how it was released, shown side '
                          'by side. None is presented as the answer. Listed by date.</p>'
@@ -1156,7 +1397,7 @@ class Site:
             st = self.doc_status(rid)
             notes.append(f"Availability: {AVAIL_LABEL.get(st, st)}. {self.avail_def.get(st, '')}")
         events = self.member_of.get(rid, [])
-        ev_html = " ".join(f'<a href="/events/{E(self.slug(e))}/">{E(TITLE_MONTH.sub("", self.by_id[e][1].get("title") or e))}</a>'
+        ev_html = " ".join(f'<a href="{self.rec_url(e)}">{E(TITLE_MONTH.sub("", self.by_id[e][1].get("title") or e))}</a>'
                            for e in events)
         fields = {k: v for k, v in r.items() if k not in ("_path", "id", "record_type")}
 
@@ -1225,18 +1466,25 @@ class Site:
                  f"- Record pages: {self.base}/records/<record-id>/ (':' in an id becomes '-', e.g. person:j-allen-hynek -> person-j-allen-hynek)",
                  f"- Repository: {self.repo}", f"- Rules (this file): {self.gh_blob('AGENTS.md')}",
                  f"- Tables: {HF_URL} (Parquet + SQLite)", f"- Sitemap: {self.base}/sitemap.xml", ""]
-        cats = [c for c in self.categories if any(e.get("category") == c["id"] for e in self.events)]
+        cats = [c for c in self.categories if any(e.get("category") == c["id"] for e in self.encounters)]
         if cats:
             lines.append("Categories:")
             lines += [f"- {c.get('label')}: {self.base}/categories/{c['id']}/" for c in cats]
             lines.append("")
-        lines.append("Events:")
-        for ev in self.events:
-            sl = self.slug(ev["id"])
-            lines.append(f"- {ev.get('title')} ({ev['id']}): {self.base}/events/{sl}/ ; machine-readable: "
-                         f"{self.base}/data/events/{sl}.json ; record: {self.gh_blob(ev['_path'])}")
-            if self.narrative_path(ev):
-                lines.append(f"  narrative: {self.base}/events/{sl}/narrative/")
+        for heading, evs in (("Events:", self.encounters),
+                             (f"Hearings & briefings (proceedings; index: {self.base}/proceedings/):", self.proceedings)):
+            if heading != "Events:":
+                lines.append("")
+            lines.append(heading)
+            for ev in evs:
+                sl = self.slug(ev["id"])
+                stub = " [stub]" if self.is_stub(ev) else ""
+                lines.append(f"- {ev.get('title')} ({ev['id']}){stub}: {self.base}{self.rec_url(ev['id'])} ; machine-readable: "
+                             f"{self.base}/data/events/{sl}.json ; record: {self.gh_blob(ev['_path'])}")
+                if self.narrative_path(ev):
+                    lines.append(f"  narrative: {self.base}{self.rec_url(ev['id'])}narrative/")
+            if not evs and heading != "Events:":
+                lines.append("- none yet")
         lines += ["", f"Collections (bodies of records released or held together; index: {self.base}/collections/):"]
         for col in self.collections:
             sl = self.col_slug(col["id"])
@@ -1273,6 +1521,7 @@ class Site:
         self.build_categories()
         for ev in self.events:
             self.build_event(ev)
+        self.build_proceedings_index()
         self.build_collections_index()
         for col in self.collections:
             self.build_collection(col)

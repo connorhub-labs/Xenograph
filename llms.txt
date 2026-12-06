@@ -8,6 +8,7 @@ This file is for AI agents and language models that read, query, summarize or ex
 - An **analysis** (`data/analyses/`) is one attributed interpretation: who made it, acting for whom, by what method, with which evidence. Official findings (Project Blue Book evaluations, Air Force statements) are analyses authored by an organization. They are not facts about the report.
 - A **context fact** (`data/context/`) says what else was present (Moon, planets, satellites, weather, balloons, terrain). It never says what an object "was".
 - A **collection** (`data/collections/`) is a body of records released or held together (a government file release, Project Blue Book, the FBI's UFO file). It says what was released, when and by whom, and which events its files cover. Being in a collection is not a finding about a file; critiques of a release are analyses about the collection.
+- An **event** is either an **encounter** (`event_kind: encounter`, the default: an occurrence or wave of reports) or a **proceeding** (`event_kind: proceeding`: a hearing, briefing, press conference or release statement where claims were presented or answered). A proceeding's `statements` are attributed to their speakers; they are not findings about the events they cite. An event with `record_status: stub` is a placeholder that has not been compiled: say so, and do not treat its description as checked.
 - When you answer, say which kind of record each statement comes from. Do not merge an analysis's conclusion into a description of the sighting.
 - Analyses that point in opposite directions have the same structure and weight. Do not rank them, and do not present one as the answer. `bearing` on a point is relative to that analysis's own hypothesis.
 
@@ -49,7 +50,8 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 - A new interpretation is a new analysis. Do not edit someone else's analysis; respond to it with `responds_to`.
 - Record what complicates your own hypothesis (`bearing: complicates`).
 - If you extracted a value from text, set `origin: extracted` and `extractor: <model>@<date>`.
-- To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); to add a collection, [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md).
+- To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); a hearing or briefing, [docs/HOWTO_add_proceeding.md](docs/HOWTO_add_proceeding.md); a collection, [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md).
+- When a record mentions an event that has no record yet, add a stub (`record_status: stub`, with `referenced_by`) rather than leaving the mention unlinked ([HOWTO_add_event.md](docs/HOWTO_add_event.md) section 5).
 - Run `python build/tidy.py` (sorts timelines, refreshes write-up counts), then `python validate/validate.py` (must say 0 errors) before proposing changes.
 - People acting in an official role get an `agency` value object (status `not_stated` when no source names it).
 
@@ -63,7 +65,7 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 | link | schema/link.schema.json | data/links/<yyyy>/ |
 | analysis | schema/analysis.schema.json | data/analyses/<yyyy>/ |
 | context fact | schema/context.schema.json | data/context/<layer>/ |
-| event snapshot | schema/event.schema.json | data/events/<yyyy>/ |
+| event snapshot (encounter or proceeding, possibly a stub) | schema/event.schema.json (proceeding types: schema/vocab/proceeding_type.yaml) | data/events/<yyyy>/ |
 | collection | schema/collection.schema.json | data/collections/<slug>.yaml (id `col-<slug>`) |
 | source datasheet | schema/source.schema.json | data/sources/ |
 
@@ -86,6 +88,11 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 | `claims_ledger` | each notable claim about the event with how well it is supported, as written by the compiler |
 | `narrative_drift` | how a detail changed between the earliest report and later retellings |
 | `agency` | who an official worked or acted for (`not_stated` when no source says) |
+| `event_kind` | `encounter` (default when absent) or `proceeding` (a hearing, briefing, press conference, report release...) |
+| `proceeding` | on a proceeding event: `type` (term in `schema/vocab/proceeding_type.yaml`), `body` that held it, `venue`, `date`, `format`, `participants` (person, role, affiliation), `transcript` / `video` (document IDs), `statements` (who said what, attributed) and `topics_cited` (events or topics raised) |
+| `related_events` | the encounter events a proceeding discusses; each shows "Discussed in" |
+| `record_status` | `stub`, `in_progress` or `complete` (default when absent). A stub is a placeholder: title, period, a one-paragraph description and `referenced_by` |
+| `referenced_by` | records (a proceeding, collection or document) that mention an event; required on a stub without members |
 | collection (`col-` ID) | a body of records released or held together, browsed on its own; its `members.events` are the events its files cover, and each of those events shows it. Not a `source` datasheet (how reports were ingested), though it may point at one |
 | `releases` | a collection's batches, tranches or accessions (`id` such as `R07`, `date`, file `count`, `refs`) |
 
@@ -106,7 +113,8 @@ Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `anal
 `people` (with `agency`), `report_people`, `context`, `links`, `events`, `event_members` (`event_id`, `member_type`, `member_id`: join on it to filter any table to one event), `event_timeline`, `event_conflicts`,
 `event_open_questions`, `event_claims`, `event_drift`, `collections`, `collection_members` (`collection_id`, `member_type`,
 `member_id`), `collection_releases` (one row per release, `refs` as a JSON list), `collection_timeline`,
-`collection_conflicts`, `collection_open_questions`, `collection_claims`, `collection_drift`, the view
+`collection_conflicts`, `collection_open_questions`, `collection_claims`, `collection_drift`, `proceeding_participants`,
+`proceeding_statements`, `proceeding_topics` (`events` has `event_kind`, `record_status` and `proceeding_type`), the view
 `analysis_disagreements`, and `citations` (one row per place
 any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table
 (`reports`, `documents`, `people`, `analyses`, `context`, `links`, `events`, `collections`) has a `json` column with the full record
@@ -155,6 +163,15 @@ select j.value, d.title, d.availability_status from collection_releases r join j
 -- Analyses and critiques of a collection (about it, or scoped to it with scope.collection)
 select a.id, a.author_name, t.relation from analysis_targets t join analyses a on a.id = t.analysis_id
  where t.target_id = 'col-<slug>' and t.relation in ('about', 'scope_collection');
+-- Hearings and briefings, and which proceedings discussed an event (related_events or a cited topic)
+select id, title, start, proceeding_type, proceeding_body from events where event_kind = 'proceeding';
+select distinct e.id, e.title from events e left join proceeding_topics t on t.event_id = e.id
+ where e.event_kind = 'proceeding' and (t.cited_event = 'evt-roswell-1947' or e.related_events like '%"evt-roswell-1947"%');
+-- Who spoke at a proceeding and what they said (attributed statements, not findings)
+select person_id, display, role, affiliation from proceeding_participants where event_id = 'evt-<slug>';
+select speaker, display, summary, ref, pages from proceeding_statements where event_id = 'evt-<slug>';
+-- Stubs (placeholders to fill out) and what references them
+select id, title, referenced_by from events where record_status = 'stub';
 ```
 
 Event and collection write-ups (`docs/events/`, `docs/collections/`) are readable summaries; the records win if the two

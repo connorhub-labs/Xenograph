@@ -11,6 +11,7 @@ Counts block: put these two lines in an event write-up (docs/events/*.md); tidy 
   <!-- xenograph:counts evt-dexter-hillsdale-1966 -->
   <!-- /xenograph:counts -->
 A collection write-up (docs/collections/*.md) takes the same block with the collection's id (col-...).
+Counts blocks naming a stub event (record_status: stub) are left as they are.
 """
 import argparse, glob, os, re, sys
 from collections import Counter
@@ -90,7 +91,11 @@ def tidy_timeline(path, doc):
     if not parts or len(parts[1]) != len(tl):
         return text, (["timeline layout not recognised; tidy it by hand"] if tl else [])
     before, items, after = parts
-    year = int(str((doc.get("period") or {}).get("start", "0"))[:4] or 0) or None
+    start = (doc.get("period") or {}).get("start", "0")
+    if isinstance(start, dict):                       # a stub's start may be a value object
+        start = start.get("value") or "0"
+    year = int(str(start)[:4]) if re.match(r"^\d{4}", str(start)) else None
+    year = year or None
     changes, keyed = [], []
     for i, (blk, it) in enumerate(zip(items, tl)):
         st = it.get("start")
@@ -138,6 +143,12 @@ def counts_table(ev, recs):
     rows.append(("Conflicts", len(cf), ", ".join(f"{n} {s}" for s, n in st.most_common())))
     rows.append(("Open questions", len(ev.get("open_questions") or []), ""))
     rows.append(("Timeline entries", len(ev.get("timeline") or []), ""))
+    if ev.get("event_kind") == "proceeding":
+        pr = ev.get("proceeding") or {}
+        rows.append(("Participants", len(pr.get("participants") or []), ""))
+        rows.append(("Statements", len(pr.get("statements") or []), ""))
+        rows.append(("Topics cited", len(pr.get("topics_cited") or []),
+                     f"{len(ev.get('related_events') or [])} related events"))
     out = ["| Kind | Count | Breakdown |", "|---|---|---|"]
     out += [f"| {k} | {n} | {b} |" for k, n, b in rows]
     return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
@@ -180,6 +191,8 @@ def tidy_doc(md_path, recs):
             changes.append(f"counts block names unknown record {eid}")
             return m.group(0)
         rec = recs[eid][1]
+        if rec.get("record_status") == "stub":       # stubs have no counts to keep up to date
+            return m.group(0)
         new = collection_counts_table(rec, recs) if eid.startswith("col-") else counts_table(rec, recs)
         if m.group(3) != new:
             changes.append(f"counts block for {eid} was out of date (regenerated)")

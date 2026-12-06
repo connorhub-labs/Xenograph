@@ -8,6 +8,8 @@ Checks:
   * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet, the collections index and one JSON file
     per event and per collection exist; every sitemap URL maps to a generated page
   * every collection page links to the events it lists, and each of those event pages links back
+  * the hearings & briefings index exists; every event a proceeding discusses links back to it ("Discussed in");
+    category pages list encounters only; stub pages say they are placeholders
   * no banned word (AGENTS.md section 2) in the page text. Source wording is exempt, as in validate.py:
     <q>, <cite> (document titles), <code>/<pre> (record IDs, raw JSON), <title>, scripts, record IDs and
     text in quotation marks
@@ -205,8 +207,30 @@ def check(out, site):
                 d = json.load(fh)
             if d.get("event", {}).get("id") != ev["id"]:
                 errors.append(f"data/events/{slug}.json does not hold {ev['id']}")
-        if not os.path.exists(os.path.join(out, "events", slug, "index.html")):
-            errors.append(f"missing events/{slug}/index.html")
+        page = os.path.join(site.ev_base(ev), slug, "index.html")
+        if page not in pages:
+            errors.append(f"missing {page}")
+            continue
+        if site.is_stub(ev) and "placeholder" not in "".join(pages[page].text):
+            errors.append(f"{page}: stub page does not say it is a placeholder")
+        # proceedings: every event they discuss links back ("Discussed in"), and they link to it
+        if site.is_proceeding(ev):
+            for e in site.events_discussed(ev):
+                if e not in site.by_id:
+                    continue
+                erel = os.path.join(site.ev_base(site.by_id[e][1]), site.slug(e), "index.html")
+                if erel in pages and site.rec_url(ev["id"]) not in {h for h, _ in pages[erel].anchors}:
+                    errors.append(f"{erel}: no 'Discussed in' link back to {ev['id']}")
+                if not site.is_stub(ev) and site.rec_url(e) not in {h for h, _ in pages[page].anchors}:
+                    errors.append(f"{page}: no link to discussed event {e}")
+    if not os.path.exists(os.path.join(out, "proceedings", "index.html")):
+        errors.append("missing proceedings/index.html")
+    # encounters only on category pages and in the home page's events list
+    for ev in site.proceedings:
+        for c in site.categories:
+            crel = os.path.join("categories", c["id"], "index.html")
+            if crel in pages and site.rec_url(ev["id"]) in {h for h, _ in pages[crel].anchors}:
+                errors.append(f"{crel}: lists proceeding {ev['id']} (category pages list encounters only)")
 
     if not os.path.exists(os.path.join(out, "collections", "index.html")):
         errors.append("missing collections/index.html")

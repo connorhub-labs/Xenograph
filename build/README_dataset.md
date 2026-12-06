@@ -73,6 +73,18 @@ configs:
     data_files:
       - split: train
         path: parquet/event_timeline.parquet
+  - config_name: proceeding_participants
+    data_files:
+      - split: train
+        path: parquet/proceeding_participants.parquet
+  - config_name: proceeding_statements
+    data_files:
+      - split: train
+        path: parquet/proceeding_statements.parquet
+  - config_name: proceeding_topics
+    data_files:
+      - split: train
+        path: parquet/proceeding_topics.parquet
   - config_name: collections
     data_files:
       - split: train
@@ -109,10 +121,11 @@ Dexter-Hillsdale, Michigan, March 1966.
 | `documents`, `document_items` | cited source document with availability status; page-level items in case files |
 | `sources` | source datasheet |
 | `people` | public people by name; everyone else pseudonymous (no name column) |
-| `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions |
+| `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions; `event_kind` (encounter / proceeding) and `record_status` (stub / in_progress / complete) |
 | `event_conflicts` | disagreement between sources recorded in an event, with candidates and status |
 | `event_open_questions`, `event_claims`, `event_drift` | an event's open questions, claims ledger, and how details changed between first report and retellings |
 | `collections`, `collection_members`, `collection_releases` | body of records released or held together (a file release, an archive, a database): its members (documents, the events its files cover, analyses about it) and each release with date, file count and records |
+| `proceeding_participants`, `proceeding_statements`, `proceeding_topics` | for proceedings (`events.event_kind = 'proceeding'`: hearings, briefings, press conferences): who took part, what each speaker said (attributed, not findings), and which events or topics they cited |
 | `collection_timeline`, `collection_conflicts`, `collection_open_questions`, `collection_claims`, `collection_drift` | a collection's timeline, source disagreements, open questions, claims ledger and narrative drift (same shapes as the event tables) |
 | `report_people` | person or group named in a report, with role |
 | `analysis_disagreements` (view, SQLite only) | analyses that disagree fully or partly with another analysis |

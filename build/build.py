@@ -12,7 +12,12 @@ Tables (DESIGN section 9, "AI access"):
   event_timeline, event_conflicts, event_open_questions, event_claims, event_drift,
   collections, collection_members, collection_releases, collection_timeline, collection_conflicts,
   collection_open_questions, collection_claims, collection_drift,
+  proceeding_participants, proceeding_statements, proceeding_topics,
   report_people, citations
+
+`events.event_kind` is encounter or proceeding (hearings, briefings, press conferences); `events.record_status`
+is stub, in_progress or complete. The proceeding_* tables hold who took part, what each speaker said, and which
+events or topics they cited.
 
 `citations` has one row for every place a record mentions another record's ID
 (from_id, field path, to_id, to_type): "what supports X" and "what cites X" are
@@ -57,6 +62,9 @@ EMPTY_COLUMNS = {
     "collection_open_questions": ["collection_id", "id", "question", "records", "next_sources"],
     "collection_claims": ["collection_id", "idx", "claim", "status_as_written", "independent_sources", "refs", "note"],
     "collection_drift": ["collection_id", "idx", "topic", "earliest", "later", "refs", "note"],
+    "proceeding_participants": ["event_id", "idx", "person_id", "display", "role", "affiliation", "note"],
+    "proceeding_statements": ["event_id", "idx", "speaker", "display", "summary", "as_written", "ref", "pages"],
+    "proceeding_topics": ["event_id", "idx", "cited_event", "text", "cited_by", "ref", "pages"],
 }
 
 
@@ -157,6 +165,7 @@ def build_tables(recs):
                                "event_claims", "event_drift", "collections", "collection_members",
                                "collection_releases", "collection_timeline", "collection_conflicts",
                                "collection_open_questions", "collection_claims", "collection_drift",
+                               "proceeding_participants", "proceeding_statements", "proceeding_topics",
                                "report_people", "citations"]}
     PEOPLE.clear()
     PEOPLE.update({r["id"]: r.get("display") for r in recs["person"] if r.get("public") and r.get("display")})
@@ -316,14 +325,35 @@ def build_tables(recs):
 
     for r in recs["event"]:
         p = r.get("period") or {}
-        T["events"].append({"id": r["id"], "title": r.get("title"), "start": p.get("start"), "end": p.get("end"),
+        st = p.get("start")
+        pr = r.get("proceeding") or {}
+        T["events"].append({"id": r["id"], "title": r.get("title"),
+                            "event_kind": r.get("event_kind") or "encounter",
+                            "record_status": r.get("record_status") or "complete",
+                            "start": sval(st.get("value") if isinstance(st, dict) else st), "end": p.get("end"),
                             "region": r.get("region"), "write_up": r.get("write_up"),
+                            "category": r.get("category"), "proceeding_type": pr.get("type"),
+                            "proceeding_body": pr.get("body"), "related_events": js(r.get("related_events")),
+                            "referenced_by": js(r.get("referenced_by")),
                             "conflicts": js(r.get("conflicts")), "open_questions": js(r.get("open_questions")),
                             "path": r["_path"], "json": full(r)})
         for group, lst in (r.get("members") or {}).items():
             for m in lst or []:
                 T["event_members"].append({"event_id": r["id"], "member_type": group, "member_id": m})
         group_children(T, "event", r)
+        for i, x in enumerate(pr.get("participants") or []):
+            T["proceeding_participants"].append({"event_id": r["id"], "idx": i, "person_id": x.get("ref"),
+                                                 "display": PEOPLE.get(x.get("ref")), "role": x.get("role"),
+                                                 "affiliation": x.get("affiliation"), "note": x.get("note")})
+        for i, x in enumerate(pr.get("statements") or []):
+            T["proceeding_statements"].append({"event_id": r["id"], "idx": i, "speaker": x.get("by"),
+                                               "display": PEOPLE.get(x.get("by")), "summary": x.get("summary"),
+                                               "as_written": x.get("as_written"), "ref": x.get("ref"),
+                                               "pages": x.get("pages")})
+        for i, x in enumerate(pr.get("topics_cited") or []):
+            T["proceeding_topics"].append({"event_id": r["id"], "idx": i, "cited_event": x.get("event"),
+                                           "text": x.get("text"), "cited_by": x.get("by"), "ref": x.get("ref"),
+                                           "pages": x.get("pages")})
 
     for r in recs["collection"]:
         p = r.get("period") or {}

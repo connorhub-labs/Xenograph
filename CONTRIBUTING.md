@@ -1,6 +1,6 @@
 # Contributing to Xenograph
 
-All changes go through a pull request. Run `python build/tidy.py`, then `python validate/validate.py`; CI runs the validator (which includes the tidy checks) and it must report zero errors. CI also checks that the deliberately broken examples in `validate/fixtures/bad/` are all rejected. For a whole new event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); for a collection (a file release, archive or database), [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md).
+All changes go through a pull request. Run `python build/tidy.py`, then `python validate/validate.py`; CI runs the validator (which includes the tidy checks) and it must report zero errors. CI also checks that the deliberately broken examples in `validate/fixtures/bad/` are all rejected. For a whole new event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md) (stubs in section 5); for a hearing, briefing or press conference, [docs/HOWTO_add_proceeding.md](docs/HOWTO_add_proceeding.md); for a collection (a file release, archive or database), [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md).
 
 ## Adding records
 
