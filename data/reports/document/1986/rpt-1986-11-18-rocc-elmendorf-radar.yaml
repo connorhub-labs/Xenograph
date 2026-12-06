@@ -1,0 +1,104 @@
+id: rpt-1986-11-18-rocc-elmendorf-radar
+record_type: report
+source: document
+source_ref:
+  document: doc-faa-1987-01-09-zan-transcription
+  also:
+    - ref: doc-faa-1986-12-18-zan-chronology
+    - ref: doc-faa-1986-11-17-zan-daily-record
+    - ref: doc-faa-1986-11-17-mickle-derry-crew-interview-notes
+    - ref: doc-faa-1987-01-09-zan-personnel-statements
+category: aerial
+observed:
+  start:
+    as_written: 0225:43 ... I am getting some surge primary return
+    value: 1986-11-17T17:25-09:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-transcription
+    verification: verified
+  end:
+    status: conflicting
+    candidates:
+      - value: 1986-11-17T17:42-09:00
+        as_written: I can't see him now I can't pick him out
+        precision: minute
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-transcription
+        verification: verified
+        note: 0242:24, the last ROCC report in the transcript.
+      - value: 1986-11-17T17:57-09:00
+        as_written: lost radar contact with unknown at a 7 o'clock position
+        precision: minute
+        origin: source_text
+        ref: doc-faa-1986-11-17-zan-daily-record
+        verification: verified
+        note: Facility log, 0257Z.
+location:
+  as_written: Elmendorf Regional Operations Command Center (military radar)
+  verbatim: false
+  lat: 61.25
+  lon: -149.8
+  precision: site
+  status: known
+  origin: manual
+  ref: doc-faa-1987-01-09-zan-transcription
+  note: Coordinate set by hand for Elmendorf AFB; the returns were reported near the 747.
+witnesses:
+  count:
+    status: not_stated
+    note: One or more ROCC operators ('one dash two') and 'my other radar man'.
+  kind:
+    - military
+  people:
+    - ref: group:rocc-elmendorf-1986-11-18-operators
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-transcription
+      verification: verified
+sensors:
+  - kind: radar
+    status: known
+    value: primary returns (no transponder code) reported near the 747 at intervals
+    detail: 0226:18 'about ten o'clock at about that range'; 0227:53-0228:04 lost; 0239:58 'flight size of two ...
+      one primary return only'; 0240:07 following; 0242:24 offset left, possibly fell back in trail, then not visible.
+    refs:
+      - ref: doc-faa-1987-01-09-zan-transcription
+        verification: verified
+      - ref: doc-faa-1986-12-18-zan-chronology
+        verification: verified
+      - ref: doc-faa-1986-11-17-zan-daily-record
+        verification: verified
+    note: Known only from the ROCC's words on the FAA recording; no ROCC record was found (doc-usaf-rocc-1986-11-18-radar-records).
+details:
+  - text: ROCC at 0225:43 first doubted the return ('I don't know if it's erroneous or whatever'); R/D15 answered
+      that it was not.
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-transcription
+    verification: verified
+  - text: At 0237:23 ROCC confirmed no military aircraft were working in the area.
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-transcription
+    verification: verified
+  - text: 'Derry''s memo: the NORAD duty officer, Capt. Stevens, said NORAD also showed two targets, one of them
+      JAL, and would give the data to Intelligence.'
+    origin: source_text
+    ref: doc-faa-1986-11-17-mickle-derry-crew-interview-notes
+    attributed_to: person:capt-stevens-norad
+    verification: verified
+  - text: 'Gates''s memo of 18 Dec 1986: Maj. Johnson of the ROCC was checking its records.'
+    origin: source_text
+    ref: doc-faa-1986-12-18-zan-chronology
+    attributed_to: person:maj-johnson-rocc
+    verification: verified
+summary: On the line to the Anchorage Center, the Air Force's Elmendorf regional operations centre reported a primary
+  return about 8 miles off the 747's 10 o'clock, then lost it a minute or two later; later, on 'some other equipment',
+  it reported 'a flight size of two' around the 747, one a primary return only, following it, and then an intermittent
+  primary in trail that it could no longer pick out. It said no military aircraft were up there.
+privacy:
+  names_removed: false
+  note: Crew and FAA staff are named in the FAA's public release and in the press, acting in their roles.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
