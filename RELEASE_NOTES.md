@@ -1,9 +1,8 @@
-Two new proceedings for NASA's UAP independent study team: its public meeting of 31 May 2023
-(`evt-nasa-uap-public-meeting-2023-05-31`) and its report and briefing of 14 September 2023 (`evt-nasa-uap-report-2023-09-14`).
-The report record is enlarged (findings and recommendations with pages, the Middle East object, the extraterrestrial
-passages). Added: the 2022 announcement and team list, terms of reference, Federal Register notice, agenda, both third-party
-transcripts, NASA's videos (located), Release 23-106 naming Mark McInerney, the House Oversight briefing notice, about 35
-news and forum items, 10 statements (Evans, Kirkpatrick, Freie, Nelson, Spergel, Fox), 5 analyses (the study team, Kirkpatrick,
-Loeb, Impey, Burchett) and new people (Spergel, Evans, Fox, Nelson, McInerney, Freie, Drake, Kelly, Impey, Snead). Two
-conflicts (report length; the director's tenure), two drift rows and three open questions. Also: cold-reader fixes to the
-AARO/Oak Ridge specimen release (v0.18.0). Includes all earlier events, hearings, releases and collections.
+A new collection: the National Archives' Unidentified Anomalous Phenomena Records Collection, Record Group 615
+(`col-nara-rg615`). Seven releases (April 2025 to September 2026) across nine agency series (FAA, OSD, ODNI, NRC, NSA, State,
+FBI, Air Force, CBP), with record counts from each agency's metadata file (about 725 records in all); NARA's collection,
+topic, FAQ and guidance pages, its three memos to agencies and its April 2025 press release; the FY2024 NDAA sections 1841-1843,
+the original Schumer-Rounds amendment, the December 2023 colloquy, the 2024 and 2025 disclosure-act amendments and the House's
+2026 Burlison amendment; coverage and trackers; 2 analyses; new people (Schumer, Rounds, Brewer, Fischer, Naylor). Four conflicts
+(the review deadline; the State, Air Force and FBI counts), two drift rows and three open questions. Also: cold-reader fixes to
+the NASA UAP study (v0.19.0). Includes all earlier events, hearings, releases and collections.
