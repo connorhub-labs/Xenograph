@@ -2,13 +2,14 @@ id: evt-roswell-1947
 record_type: event
 title: 'Roswell, New Mexico, 1947: the ''flying disc'' recovery and its retellings'
 description: In July 1947 Roswell Army Air Field announced it had recovered a 'flying disc' from a ranch near Corona;
-  within hours Eighth Air Force identified the debris as a weather balloon and radar target. Phase 1 of this event
-  records the July 1947 sources; the 1978 revival, the official reviews of the 1990s and later claims follow in
-  later releases.
+  within hours Eighth Air Force identified the debris as a weather balloon and radar target. Phase 1 records the
+  July 1947 sources; phase 2 the accounts of the 1978-2003 revival, each attributed and dated by first appearance;
+  the official reviews of the 1990s and later claims follow in later releases.
 period:
   start: '1947-06-14'
-  end: '1947-07-31'
-  note: Phase 1 covers June-July 1947; later phases extend the period.
+  end: '2003-12-31'
+  note: Events of June-July 1947 (phase 1) and the revival accounts of 1978-2003 (phase 2); later phases extend
+    the period.
 region: Lincoln and Chaves counties, New Mexico; Fort Worth, Texas
 category: uap
 write_up: docs/events/roswell-1947.md
@@ -17,6 +18,14 @@ members:
     - rpt-1947-06-foster-ranch-debris
     - rpt-1947-07-02-roswell-wilmot
     - rpt-1947-07-corona-blue-light
+    - rpt-1979-marcel-debris-account
+    - rpt-1980-barnett-san-agustin
+    - rpt-1989-dennis-mortuary-nurse
+    - rpt-1990-anderson-san-agustin
+    - rpt-1990-kaufmann-recovery
+    - rpt-1993-ragsdale-crash
+    - rpt-1991-marceljr-debris
+    - rpt-1993-brazel-daughter-debris
   documents:
     - doc-509th-1947-07-history
     - doc-abc-1947-07-08-radio-bulletin
@@ -37,6 +46,30 @@ members:
     - doc-up-1947-07-10-durham-navy-ray-winds
     - doc-uta-1947-07-08-star-telegram-photos
     - doc-vandenberg-1947-07-appointments-diary
+    - doc-stringfield-1989-02-status-report-v
+    - doc-stringfield-1978-status-report
+    - doc-farish-1980-04-muj
+    - doc-pratt-1979-12-08-marcel-interview
+    - doc-enquirer-1980-02-marcel
+    - doc-ufos-are-real-1979-film
+    - doc-berlitz-moore-1980-roswell-incident
+    - doc-stacy-1981-09-muj
+    - doc-unsolved-mysteries-1989-09-20-roswell
+    - doc-marceljr-1991-03-06-affidavit
+    - doc-dennis-1991-08-07-affidavit
+    - doc-haut-1993-05-14-affidavit
+    - doc-brazel-daughter-affidavit-1990s
+    - doc-randle-schmitt-1991-ufo-crash-at-roswell
+    - doc-friedman-berliner-1992-crash-at-corona
+    - doc-randle-schmitt-1994-truth-about
+    - doc-randle-1994-iur-anderson
+    - doc-randle-1995-universe-mackenzie
+    - doc-ap-1997-06-30-mendoza-roswell
+    - doc-iur-2002-kaufmann-reconsidered
+    - doc-randle-2015-04-22-ragsdale
+    - doc-larry-king-2003-07-01-dennis
+    - doc-usaf-1997-case-closed
+    - doc-carey-schmitt-2007-witness-to-roswell
   people:
     - person:mac-brazel
     - person:walter-haut
@@ -51,6 +84,18 @@ members:
     - anon:roswell-1947-wilmot-spouse
     - group:brazel-children-1947
     - group:corona-1947-ranch-neighbours
+    - person:jesse-marcel-jr
+    - person:glenn-dennis
+    - person:frank-kaufmann
+    - person:gerald-anderson
+    - person:jim-ragsdale
+    - person:stanton-friedman
+    - person:kevin-randle
+    - person:donald-schmitt
+    - person:leonard-stringfield
+    - person:mark-rodeghier
+    - anon:brazel-daughter-adult
+    - anon:grady-barnett-second-hand
   analyses:
     - ana-509th-history-1947-radar-balloon
     - ana-brazel-1947-not-weather-balloon
@@ -58,6 +103,13 @@ members:
     - ana-marcel-1947-not-army-or-navy
     - ana-raaf-1947-07-08-flying-disc-release
     - ana-ramey-newton-1947-07-08-rawin-target
+    - ana-marcel-1979-not-from-earth
+    - ana-berlitz-moore-1980-crash-coverup
+    - ana-friedman-berliner-1992-two-crashes
+    - ana-randle-schmitt-1994-impact-site
+    - ana-haut-1993-craft-from-space
+    - ana-randle-rodeghier-2002-kaufmann-withdrawn
+    - ana-randle-1994-anderson-phone-bill
   context:
     - ctx-astro-1947-07-02-roswell
     - ctx-wx-1947-06-07-roswell
@@ -207,6 +259,138 @@ timeline:
     sources:
       - ref: doc-509th-1947-07-history
         strength: verified_primary
+  - when: Jan/Feb 1978
+    start: '1978-01-15'
+    what: Stanton Friedman is told to call Jesse Marcel; on 7 April Marcel speaks to Leonard Stringfield by phone.
+    sources:
+      - ref: doc-stacy-1981-09-muj
+        strength: verified_ocr_or_transcription
+      - ref: doc-stringfield-1989-02-status-report-v
+        strength: verified_ocr_or_transcription
+  - when: '1979'
+    start: '1979-06-01'
+    what: The documentary 'UFOs Are Real' features the Marcel story.
+    sources:
+      - ref: doc-farish-1980-04-muj
+        strength: verified_ocr_or_transcription
+  - when: 8 Dec 1979
+    start: '1979-12-08'
+    what: 'Bob Pratt interviews Marcel: ''came to earth but not from earth''.'
+    records:
+      - rpt-1979-marcel-debris-account
+      - ana-marcel-1979-not-from-earth
+    sources:
+      - ref: doc-pratt-1979-12-08-marcel-interview
+        strength: verified_ocr_or_transcription
+  - when: Feb 1980
+    start: '1980-02-26'
+    what: National Enquirer runs Marcel's story.
+    sources:
+      - ref: doc-farish-1980-04-muj
+        strength: verified_ocr_or_transcription
+  - when: Oct 1980
+    start: '1980-10-01'
+    what: '''The Roswell Incident'' (Berlitz and Moore) introduces the second-hand San Agustin bodies story.'
+    records:
+      - rpt-1980-barnett-san-agustin
+      - ana-berlitz-moore-1980-crash-coverup
+    sources:
+      - ref: doc-berlitz-moore-1980-roswell-incident
+        strength: secondary_only
+  - when: 5 Aug 1989
+    start: '1989-08-05'
+    what: Glenn Dennis's earliest dated account (to Friedman).
+    records:
+      - rpt-1989-dennis-mortuary-nurse
+    sources:
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+  - when: 20 Sep 1989
+    start: '1989-09-20'
+    what: NBC's Unsolved Mysteries airs a Roswell segment; Jesse Marcel Jr. describes purple 'hieroglyphics'.
+    records:
+      - rpt-1991-marceljr-debris
+    sources:
+      - ref: doc-unsolved-mysteries-1989-09-20-roswell
+        strength: located
+  - when: '1990'
+    start: '1990-03-01'
+    what: Gerald Anderson calls in after the broadcast; Frank Kaufmann is introduced to Randle and Schmitt by Haut.
+    records:
+      - rpt-1990-anderson-san-agustin
+      - rpt-1990-kaufmann-recovery
+    sources:
+      - ref: doc-randle-schmitt-1994-truth-about
+        strength: secondary_only
+      - ref: doc-iur-2002-kaufmann-reconsidered
+        strength: verified_primary
+  - when: '1991'
+    start: '1991-03-06'
+    what: Affidavits of Jesse Marcel Jr. (6 Mar) and Glenn Dennis (7 Aug); Randle and Schmitt's first book.
+    records:
+      - rpt-1991-marceljr-debris
+      - rpt-1989-dennis-mortuary-nurse
+    sources:
+      - ref: doc-marceljr-1991-03-06-affidavit
+        strength: verified_ocr_or_transcription
+      - ref: doc-dennis-1991-08-07-affidavit
+        strength: verified_ocr_or_transcription
+  - when: '1992'
+    start: '1992-06-01'
+    what: '''Crash at Corona'' argues for two crash sites.'
+    records:
+      - ana-friedman-berliner-1992-two-crashes
+    sources:
+      - ref: doc-friedman-berliner-1992-crash-at-corona
+        strength: located
+  - when: '1993'
+    start: '1993-01-26'
+    what: Jim Ragsdale's first taped interview; Haut's affidavit (14 May); Brazel's daughter's affidavit.
+    records:
+      - rpt-1993-ragsdale-crash
+      - ana-haut-1993-craft-from-space
+      - rpt-1993-brazel-daughter-debris
+    sources:
+      - ref: doc-randle-2015-04-22-ragsdale
+        strength: secondary_only
+      - ref: doc-haut-1993-05-14-affidavit
+        strength: verified_ocr_or_transcription
+      - ref: doc-brazel-daughter-affidavit-1990s
+        strength: verified_ocr_or_transcription
+  - when: '1994'
+    start: '1994-06-01'
+    what: 'Randle and Schmitt''s second book: a 4 July crash, an impact site and bodies; Randle reports Anderson''s
+      altered phone bill.'
+    records:
+      - ana-randle-schmitt-1994-impact-site
+      - ana-randle-1994-anderson-phone-bill
+    sources:
+      - ref: doc-randle-schmitt-1994-truth-about
+        strength: secondary_only
+      - ref: doc-randle-1994-iur-anderson
+        strength: verified_ocr_or_transcription
+  - when: '1995'
+    start: '1995-06-01'
+    what: Ragsdale's 1995 affidavit moves the site and changes the weather.
+    records:
+      - rpt-1993-ragsdale-crash
+    sources:
+      - ref: doc-randle-2015-04-22-ragsdale
+        strength: secondary_only
+  - when: 30 Jun 1997
+    start: '1997-06-30'
+    what: 'AP before the 50th anniversary: Kaufmann describes five bodies; Haut says he never saw the object.'
+    sources:
+      - ref: doc-ap-1997-06-30-mendoza-roswell
+        strength: verified_primary
+  - when: '2002'
+    start: '2002-09-01'
+    what: Randle and Rodeghier withdraw Kaufmann after finding altered documents.
+    records:
+      - ana-randle-rodeghier-2002-kaufmann-withdrawn
+    sources:
+      - ref: doc-iur-2002-kaufmann-reconsidered
+        strength: verified_primary
 conflicts:
   - id: cf-rw-find-date
     record: rpt-1947-06-foster-ranch-debris
@@ -229,6 +413,12 @@ conflicts:
       - value: '''some days before'' (the sheriff)'
         refs:
           - doc-ap-1947-07-09-albuquerque-three-hours
+      - value: '''right around the Fourth'' (Brazel''s daughter, 1990s)'
+        refs:
+          - doc-brazel-daughter-affidavit-1990s
+      - value: 5 July, with a neighbour boy (Randle and Schmitt, 1994)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
     next_step: 'Lean: none; ''14 June'' and ''three weeks'' agree roughly, ''last week'' may refer to when he stored
       it. Next: the original release text and Marcel''s own 1947 statements.'
   - id: cf-rw-debris-size
@@ -308,6 +498,58 @@ conflicts:
       - value: 'shape unknown: torn up before he saw it (Brazel)'
         refs:
           - doc-rdr-1947-07-09-harassed-rancher
+  - id: cf-rw-friedman-contact
+    record: rpt-1979-marcel-debris-account
+    field: reported_at
+    description: When Friedman first got the Marcel lead.
+    status: open
+    candidates:
+      - value: January 1978
+        refs:
+          - doc-stacy-1981-09-muj
+      - value: February 1978 (per 'Crash at Corona', secondary)
+        refs:
+          - doc-friedman-berliner-1992-crash-at-corona
+  - id: cf-rw-ragsdale-site
+    record: rpt-1993-ragsdale-crash
+    field: location
+    description: Where, and in what weather, Ragsdale saw the crash.
+    status: open
+    candidates:
+      - value: '1993: north of Roswell near the gas pipeline, 30-40 miles out, in a lightning storm'
+        refs:
+          - doc-randle-2015-04-22-ragsdale
+      - value: '1995: near the Arabella turnoff, 53 miles out, perfect weather'
+        refs:
+          - doc-randle-2015-04-22-ragsdale
+  - id: cf-rw-dennis-nurse
+    record: rpt-1989-dennis-mortuary-nurse
+    field: details
+    description: Who the nurse was.
+    status: open
+    candidates:
+      - value: not named (1991 affidavit)
+        refs:
+          - doc-dennis-1991-08-07-affidavit
+      - value: a name given in interviews, not found in Army records
+        refs:
+          - doc-usaf-1997-case-closed
+      - value: the name was fictitious (Carey and Schmitt 2007)
+        refs:
+          - doc-carey-schmitt-2007-witness-to-roswell
+  - id: cf-rw-enquirer-date
+    record: doc-enquirer-1980-02-marcel
+    field: date
+    description: Issue date of the Enquirer article.
+    status: open
+    candidates:
+      - value: 26 Feb 1980
+        refs:
+          - doc-farish-1980-04-muj
+      - value: 28 Feb 1980 (Gross's note on the Pratt page)
+        refs:
+          - doc-pratt-1979-12-08-marcel-interview
+    next_step: See the issue itself.
 open_questions:
   - id: oq-rw-release-text
     question: What exactly did the original 8 July 1947 press release say? No original copy has been found; it survives
@@ -336,6 +578,17 @@ open_questions:
     question: What do the Fort Worth Star-Telegram negatives show in detail (debris, and the paper in Ramey's hand)?
     next_sources:
       - doc-uta-1947-07-08-star-telegram-photos
+  - id: oq-rw-books-unread
+    question: The 1980 Berlitz-Moore, 1991 Randle-Schmitt and 1992 Friedman-Berliner books are borrow-only and were
+      not read; which claims first appear in each?
+    next_sources:
+      - doc-berlitz-moore-1980-roswell-incident
+      - doc-randle-schmitt-1991-ufo-crash-at-roswell
+      - doc-friedman-berliner-1992-crash-at-corona
+  - id: oq-rw-1979-film
+    question: Does Marcel appear on film in 'UFOs Are Real' (1979), and what does he say?
+    next_sources:
+      - doc-ufos-are-real-1979-film
 claims_ledger:
   - claim: The Army announced it had captured a flying saucer.
     status_as_written: 'Yes: the base''s statement used ''flying disc'' / ''flying saucer''; Eighth Air Force identified
@@ -360,6 +613,67 @@ claims_ledger:
     status_as_written: Not in the 1947 sources read; Roswell logged thunder on 1 July but not 2-4 July.
     refs:
       - ctx-wx-1947-06-07-roswell
+  - claim: Bodies were recovered.
+    status_as_written: Not in any 1947 source; first appears second-hand in 1980 (San Agustin), then in accounts
+      from 1989-93 (Dennis, Anderson, Kaufmann, Ragsdale), of which Anderson's and Kaufmann's supporting papers
+      were found altered.
+    refs:
+      - doc-berlitz-moore-1980-roswell-incident
+      - doc-dennis-1991-08-07-affidavit
+      - doc-randle-1994-iur-anderson
+      - doc-iur-2002-kaufmann-reconsidered
+  - claim: The debris bore hieroglyph-like symbols and could not be burned or bent.
+    status_as_written: From Marcel in 1979 and his son from 1989; Brazel in 1947 described letters but no words,
+      and tape printed with flowers.
+    refs:
+      - doc-pratt-1979-12-08-marcel-interview
+      - doc-marceljr-1991-03-06-affidavit
+      - doc-rdr-1947-07-09-harassed-rancher
 record_meta:
   created: '2026-12-05'
   created_by: xenograph (claude)
+narrative_drift:
+  - topic: What the debris was
+    earliest: Rubber strips, tinfoil, tough paper, sticks, scotch tape and flowered tape, about five pounds (Brazel,
+      1947)
+    later: Balsa-like members that would not burn, with hieroglyph-like markings, over a field three-quarters of
+      a mile long (Marcel, 1979); metal I-beams with purple embossed symbols (Marcel Jr., 1989-91)
+    refs:
+      - doc-rdr-1947-07-09-harassed-rancher
+      - doc-pratt-1979-12-08-marcel-interview
+      - doc-marceljr-1991-03-06-affidavit
+  - topic: When it came down
+    earliest: Found 14 June (Brazel, 1947)
+    later: '''Right around the Fourth'' (his daughter, 1990s); found 5 July, after a radar target was lost on 4
+      July at 11:17 p.m. (Randle and Schmitt, 1994)'
+    refs:
+      - doc-rdr-1947-07-09-harassed-rancher
+      - doc-brazel-daughter-affidavit-1990s
+      - doc-randle-schmitt-1994-truth-about
+  - topic: Bodies
+    earliest: None mentioned (1947)
+    later: Second-hand at San Agustin (1980); a nurse's account via a mortician (1989-91); five bodies (Kaufmann,
+      1997)
+    refs:
+      - doc-berlitz-moore-1980-roswell-incident
+      - doc-dennis-1991-08-07-affidavit
+      - doc-ap-1997-06-30-mendoza-roswell
+  - topic: Number of sites
+    earliest: One debris field on the Foster ranch (1947)
+    later: Two sites, Corona and San Agustin (1992); a debris field plus an impact site north of Roswell (1994)
+    refs:
+      - doc-rdr-1947-07-09-harassed-rancher
+      - doc-friedman-berliner-1992-crash-at-corona
+      - doc-randle-schmitt-1994-truth-about
+  - topic: Haut's role and view
+    earliest: Issued the 'flying disc' release (1947)
+    later: Convinced it was "a craft from outer space", though he never saw it (1993 affidavit); no bodies mentioned
+    refs:
+      - doc-ap-1947-07-08-spokane-flying-disk-found
+      - doc-haut-1993-05-14-affidavit
+  - topic: Dennis's caskets
+    earliest: Small hermetically sealed caskets (1991 affidavit)
+    later: Infant caskets of 3.5-4 feet, nothing seen in them (2003)
+    refs:
+      - doc-dennis-1991-08-07-affidavit
+      - doc-larry-king-2003-07-01-dennis

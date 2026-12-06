@@ -1,10 +1,10 @@
 # Roswell, 1947: the story as the sources tell it
 
-*Narrative companion to the event record `evt-roswell-1947` and the write-up [roswell-1947.md](roswell-1947.md). This first part, written 5 Dec 2026, covers the July 1947 record only; later parts will add the 1978 revival, the official reviews and later claims. Every statement is attributed to its source; record IDs in `code` lead to the evidence. Where sources disagree, both versions are given and open conflicts are named by their `cf-` ID. Times are MST in New Mexico and CST in Fort Worth.*
+*Narrative companion to the event record `evt-roswell-1947` and the write-up [roswell-1947.md](roswell-1947.md). Part 1 (July 1947) and part 2 (the revival, 1978-2003) were written 5 Dec 2026; later parts will add the official reviews and later claims. Every statement is attributed to its source; record IDs in `code` lead to the evidence. Where sources disagree, both versions are given and open conflicts are named by their `cf-` ID. Times are MST in New Mexico and CST in Fort Worth.*
 
 ## Summary
 
-In the summer of 1947 the United States was gripped by reports of "flying discs". On Tuesday 8 July, Roswell Army Air Field, home of the 509th Bomb Group, announced that it had come into possession of a "flying disc", found on a ranch in the region and flown to "higher headquarters". Within hours Brig. Gen. Roger Ramey of the Eighth Air Force in Fort Worth said the object was a weather balloon and a tinfoil radar target, identified by his base weather forecaster, and let photographers take pictures of it. The rancher, W. W. "Mac" Brazel, told the Roswell Daily Record he had found a field of rubber, tinfoil, tough paper, sticks and flowered tape in mid-June, gathered it in early July and reported it after hearing of the discs; he insisted it was not a weather balloon like two he had found before. The base's own monthly history recorded that the object "turned out to be a radar tracking balloon". The July papers already disagree about when the debris was found, how big it was and who made the announcement; and an FBI teletype sent that evening shows the identification was not yet settled at Wright Field. The story then went quiet for three decades.
+In the summer of 1947 the United States was gripped by reports of "flying discs". On Tuesday 8 July, Roswell Army Air Field, home of the 509th Bomb Group, announced that it had come into possession of a "flying disc", found on a ranch in the region and flown to "higher headquarters". Within hours Brig. Gen. Roger Ramey of the Eighth Air Force in Fort Worth said the object was a weather balloon and a tinfoil radar target, identified by his base weather forecaster, and let photographers take pictures of it. The rancher, W. W. "Mac" Brazel, told the Roswell Daily Record he had found a field of rubber, tinfoil, tough paper, sticks and flowered tape in mid-June, gathered it in early July and reported it after hearing of the discs; he insisted it was not a weather balloon like two he had found before. The base's own monthly history recorded that the object "turned out to be a radar tracking balloon". The July papers already disagree about when the debris was found, how big it was and who made the announcement; and an FBI teletype sent that evening shows the identification was not yet settled at Wright Field. The story then went quiet for three decades. From 1978, beginning with Marcel himself, people connected with Roswell gave new accounts: debris that could not be burned and bore symbols, a second site, and small bodies. Of the accounts of bodies, one is second-hand from a man who had died, two rest on witnesses whose supporting papers were later shown to be altered, and one depends on a nurse whom the Air Force could not find in its records; the 1947 sources mention no bodies. Part 2 records each account as what its teller said, with its date of first appearance and what complicates it.
 
 ## 1. The summer of the discs
 
@@ -57,4 +57,68 @@ The weather record shows thunder at Roswell on 1 July but none on 2-4 July (`ctx
 - `oq-rw-rdr-scan`: a legible scan of the 9 July Brazel interview.
 - `oq-rw-photos`: what the Star-Telegram negatives show in detail.
 
-*Next part: the revival (1978-1990s).*
+# Part 2: the revival, 1978-2003
+
+## 8. Marcel speaks, 1978-1980
+
+The record is silent for thirty years after July 1947. It reopens in 1978 with two researchers reaching Jesse Marcel, retired in Louisiana. According to MUFON UFO Journal's 1981 account of the case, Stanton Friedman got the lead in January 1978 while lecturing in Baton Rouge, when a television station manager told him to call Marcel (`doc-stacy-1981-09-muj`); a later book puts it in February (`cf-rw-friedman-contact`). Leonard Stringfield wrote in 1989 that a Chicago radio newsman put him in touch with Marcel on 7 April 1978, and that Marcel told him then that the debris was not a balloon and that a fragment of metal beam bore a row of symbols like hieroglyphics (`doc-stringfield-1989-02-status-report-v`). Stringfield said he published that interview in a 1978 status report, which this archive has not seen (`doc-stringfield-1978-status-report`).
+
+The fullest early account is a taped interview by Bob Pratt of the National Enquirer on 8 December 1979; the tape was reused, but Pratt's transcript survives (`doc-pratt-1979-12-08-marcel-interview`). In it Marcel describes debris strewn over an area about three-quarters of a mile long and a few hundred feet wide; small members like balsa wood that would not burn, carrying markings in two colours that he likened to hieroglyphics; and parchment-like material that also would not burn. He says Blanchard sent him to Fort Worth, where Ramey told him to say nothing, and he gives his own view: the debris "came to earth but not from earth" (`rpt-1979-marcel-debris-account`, `ana-marcel-1979-not-from-earth`).
+
+Set against the July 1947 papers, this account is larger and stranger. Brazel in 1947 described rubber strips, tinfoil, tough paper, sticks and tape printed with flowers, about five pounds, scattered over some 200 yards (`doc-rdr-1947-07-09-harassed-rancher`), and AP in 1947 quoted Marcel himself on tinfoil, broken wooden kite beams and torn rubber (`doc-ap-1947-07-09-sanangelo-weather-balloon`). Marcel's analysis record carries both the 1979 statements and these 1947 descriptions.
+
+The Enquirer published Pratt's story in February 1980; MUFON UFO Journal dates the issue 26 February, Patrick Gross's notes 28 February (`doc-enquirer-1980-02-marcel`, `cf-rw-enquirer-date`). The same journal note says the story featured in a new documentary film, "UFOs Are Real" (`doc-farish-1980-04-muj`, `doc-ufos-are-real-1979-film`); whether Marcel appears in it on camera has not been checked (`oq-rw-1979-film`).
+
+## 9. The first book and a second site, 1980
+
+In October 1980 Charles Berlitz and William Moore published "The Roswell Incident" (`doc-berlitz-moore-1980-roswell-incident`). Built on Marcel's account and many interviews, it argued that a crashed object had been recovered and the balloon story used to cover it (`ana-berlitz-moore-1980-crash-coverup`). It also introduced a story that appears nowhere in 1947: friends of the late Grady "Barney" Barnett said he had told them of wreckage and small bodies found on the Plains of San Agustin, west of Socorro, about 150 miles from the Foster ranch (`rpt-1980-barnett-san-agustin`). The account is second-hand; its teller had died before it was published. This archive has not read the book itself, so those records are marked `secondary_only` (`oq-rw-books-unread`).
+
+## 10. Television and the accounts of 1989-1993
+
+The case reached a mass audience on 20 September 1989, when NBC's Unsolved Mysteries aired a Roswell segment (`doc-unsolved-mysteries-1989-09-20-roswell`). Among those on it was Marcel's son, Jesse Marcel Jr., a physician, who had been eleven in 1947. He described debris his father brought home and, in particular, beam fragments with purple "hieroglyphics". His affidavit of 6 March 1991 gives the fuller version: grey foil-like metal, brittle brown-black plastic-like material, and I-beam fragments whose inner surface bore embossed purple-violet symbols, without animal figures (`doc-marceljr-1991-03-06-affidavit`, `rpt-1991-marceljr-debris`).
+
+Calls to the programme brought new witnesses. The accounts of bodies date from these years.
+
+**Glenn Dennis**, a mortician at Roswell's Ballard Funeral Home in 1947, first told his story to Friedman on 5 August 1989, according to the Air Force's 1997 report (`doc-usaf-1997-case-closed`). His affidavit of 7 August 1991, witnessed by Walter Haut, says the base mortuary officer phoned to ask about the smallest hermetically sealed caskets in stock and how burial preparation would affect bodies left in the desert; that, delivering an injured airman to the base hospital, he saw wreckage like the bottom of a canoe with writing like Egyptian hieroglyphics and was ordered out; and that a young nurse he knew told him the next day of a preliminary autopsy on three small bodies, two mangled and one fairly intact, three and a half to four feet tall. She was transferred, he said, and a later letter to her came back marked deceased (`doc-dennis-1991-08-07-affidavit`, `rpt-1989-dennis-mortuary-nurse`). The affidavit does not name her.
+
+The nurse is where this account is most contested (`cf-rw-dennis-nurse`). The Air Force searched hospital morning reports and personnel records for the name Dennis had given in interviews and found no such nurse; it counted five Army nurses at Roswell in July 1947 and found none of them missing (`doc-usaf-1997-case-closed`). Carey and Schmitt reported in 2007 that the name Dennis gave was not her real one (`doc-carey-schmitt-2007-witness-to-roswell`, not read here). In 2003, on CNN, Dennis described the call as being about "infant" caskets of three and a half to four feet, and said he never saw anything in them (`doc-larry-king-2003-07-01-dennis`).
+
+**Gerald Anderson**, who was five in 1947, came forward in 1990 after the broadcast with an account of a crashed object and bodies on the Plains of San Agustin (`rpt-1990-anderson-san-agustin`). It became central to Friedman and Berliner's 1992 book "Crash at Corona", which argued for two crash sites: the debris field near Corona and an object with bodies at San Agustin (`doc-friedman-berliner-1992-crash-at-corona`, `ana-friedman-berliner-1992-two-crashes`). In 1994 Kevin Randle reported that a phone bill Anderson had offered to document a call with him had been doctored, and that Anderson admitted tampering with it (`doc-randle-1994-iur-anderson`, `ana-randle-1994-anderson-phone-bill`).
+
+**Frank Kaufmann**, who had been on the base staff, was introduced to Randle and Schmitt by Haut in 1990 (`doc-iur-2002-kaufmann-reconsidered`). In their 1994 book, under the pseudonym "Steve MacKenzie", he said a radar target was lost at 11:17 p.m. on 4 July and that a team recovered an object and bodies at an impact site north of Roswell (`doc-randle-schmitt-1994-truth-about`, `rpt-1990-kaufmann-recovery`). Randle wrote in 1995 that details of his story had shifted between interviews (`doc-randle-1995-universe-mackenzie`). In 1997, before the fiftieth anniversary, Kaufmann told AP of a horseshoe-shaped object and five bodies (`doc-ap-1997-06-30-mendoza-roswell`).
+
+**Jim Ragsdale** gave a taped interview on 26 January 1993 and a 1993 affidavit saying that on a night around 4 July 1947 he saw something come down in a severe lightning storm and visited the site, which he put north of Roswell near a gas pipeline. His 1995 affidavit placed the site near the Arabella turnoff, much farther west, and described perfect weather (`doc-randle-2015-04-22-ragsdale`, `rpt-1993-ragsdale-crash`, `cf-rw-ragsdale-site`).
+
+**Walter Haut**, the press officer of 1947, signed an affidavit on 14 May 1993. He said Blanchard phoned him about 9:30 a.m. on 8 July to issue the flying-disc release, that neither Blanchard nor Marcel would have mistaken a weather balloon, that Marcel told him in 1980 that the material photographed in Ramey's office was not what he had recovered, and that he was convinced the material came from "a craft from outer space". He mentioned no bodies and no second site, and he said he had not seen the material himself (`doc-haut-1993-05-14-affidavit`, `ana-haut-1993-craft-from-space`). His later, sealed affidavit of 2002 belongs to part 4.
+
+**Brazel's daughter**, fourteen in 1947, also signed an affidavit in the early 1990s. Her account is closer to the 1947 papers than most: her father found the debris "right around the Fourth"; a week or two later she and a brother helped gather it; it was small pieces of foil-like material, rubber-like on one side, kite-like sticks and tape with faint pastel flowers, the largest piece about the size of a basketball; and her father called it "just a bunch of garbage". Nobody was with him when he found it (`doc-brazel-daughter-affidavit-1990s`, `rpt-1993-brazel-daughter-debris`). She is named in the sources, but because the 1947 record names her as a child, this archive keeps her pseudonymous.
+
+## 11. The investigators' reconstruction, 1994
+
+Randle and Schmitt's second book, "The Truth About the UFO Crash at Roswell" (1994), drew these accounts into a timeline: a radar target lost late on 4 July; Brazel finding the debris on the morning of 5 July with a neighbour boy; an impact site with an object and bodies closer to Roswell, known from Kaufmann and Ragsdale; and the San Agustin story set aside as resting on a single source (`ana-randle-schmitt-1994-impact-site`). This archive has the book only through the delegated pass's reading and later summaries, so these points are `secondary_only`. The date conflicts with Brazel's own 1947 statement of 14 June and with his daughter's "right around the Fourth"; all are now candidates in `cf-rw-find-date`.
+
+## 12. Withdrawals, 2002
+
+After Kaufmann died in 2001, Randle and Mark Rodeghier examined his papers. In the Fall 2002 International UFO Reporter they reported an altered copy of his Separation Qualification Record and memos that could not be reconciled with the record, noted that he owned old typewriters, concluded that his role was invented, and withdrew him as a witness (`doc-iur-2002-kaufmann-reconsidered`, `ana-randle-rodeghier-2002-kaufmann-withdrawn`). This removed a central support of the impact-site reconstruction its authors had built in 1994; the analysis is recorded as revising their earlier one.
+
+## 13. What changed between the 1947 record and the revival
+
+| Topic | 1947 | Revival |
+|---|---|---|
+| The debris | Rubber, tinfoil, tough paper, sticks, flowered tape, about five pounds (Brazel) | Balsa-like members that would not burn, hieroglyph-like markings, a field three-quarters of a mile long (Marcel 1979); metal I-beams with purple symbols (Marcel Jr. 1989-91) |
+| When | Found 14 June (Brazel) | "Right around the Fourth" (daughter); found 5 July after a 4 July crash (Randle-Schmitt 1994) |
+| Bodies | None mentioned | Second-hand at San Agustin (1980); a nurse's account via Dennis (1989-91); five bodies (Kaufmann 1997) |
+| Sites | One debris field | Two sites, Corona and San Agustin (1992); debris field plus an impact site north of Roswell (1994) |
+| Haut | Issued the release | Convinced it was "a craft from outer space", never saw it (1993) |
+| Dennis's caskets | — | Small sealed caskets (1991); "infant" caskets, nothing seen in them (2003) |
+
+These rows are the event's `narrative_drift` entries. Two of the revival's body accounts (Anderson, Kaufmann) rest on witnesses whose supporting papers were later shown to be altered by researchers who had first presented them; one (Barnett) is second-hand; one (Dennis) depends on a nurse not found in Army records. The debris accounts of Marcel and his son and the account of Brazel's daughter come from people who handled or saw the material, decades later, and they differ from each other.
+
+## Still open (phase 2)
+
+- `oq-rw-books-unread`: which claims first appear in the 1980, 1991 and 1992 books, which were not read.
+- `oq-rw-1979-film`: what Marcel says in "UFOs Are Real".
+- `cf-rw-friedman-contact`, `cf-rw-enquirer-date`: small dating questions about how the revival began.
+- `cf-rw-dennis-nurse`, `cf-rw-ragsdale-site`: the two most contested points of the 1989-93 accounts.
+
+*Next part: the official reviews (GAO 1995; Air Force 1994, 1995, 1997; AARO 2024).*
