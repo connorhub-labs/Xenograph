@@ -24,8 +24,8 @@ proceeding:
   body: United Nations General Assembly, Special Political Committee (33rd session), agenda item 126
   venue: United Nations Headquarters, New York
   date: '1978-11-27'
-  duration: Two committee meetings on 27 November (10.30 a.m.; 3 p.m. to 4.15 p.m.); 47th meeting 8 December; plenary
-    18 December
+  duration: Two committee meetings on 27 November (scheduled 10.30 a.m., called to order 11 a.m.; 3 p.m. to 4.15
+    p.m.); 47th meeting 8 December; plenary 18 December
   format: in_person
   transcript: doc-un-a-spc-33-sr-35-1978-11-27
   participants:
@@ -146,8 +146,6 @@ members:
     - person:griffith-grenada-un
     - person:j-allen-hynek
     - person:stanton-friedman
-    - person:earl-of-kimberley
-    - person:lord-strabolgi
   analyses:
     - ana-gairy-1978-un-statement
     - ana-hynek-1978-un-statement
@@ -219,7 +217,7 @@ timeline:
         strength: verified_primary
   - when: Mar 1979
     start: 1979-03
-    what: Gairy is overthrown while abroad.
+    what: Gairy is overthrown.
     sources:
       - ref: doc-time-1979-03-fall-of-a-warlock
         strength: located
@@ -238,6 +236,20 @@ conflicts:
           - doc-un-a-33-pv-87-plenary-1978-12-18
           - doc-un-a-33-512-spc-report-ufo
     next_step: A misprint in the printed record; the neighbouring decisions are 33/425 and 33/427.
+  - id: cf-gr78-start-time
+    record: evt-grenada-un-1978
+    field: proceeding.duration
+    description: When the 35th meeting began.
+    status: open
+    candidates:
+      - value: 10.30 a.m. (scheduled time on both records' headings)
+        refs:
+          - doc-un-a-spc-33-pv-35-1978-11-27
+          - doc-un-a-spc-33-sr-35-1978-11-27
+      - value: Called to order at 11 a.m. (SR.35, p. 2)
+        refs:
+          - doc-un-a-spc-33-sr-35-1978-11-27
+    next_step: Likely the scheduled time against the actual start; minor.
   - id: cf-gr78-outcome
     record: evt-grenada-un-1978
     field: description

@@ -1,6 +1,6 @@
 # Robertson panel (Scientific Advisory Panel on UFOs), 14-17 January 1953
 
-This record is a proceeding (`evt-robertson-panel-1953-01`, type `closed_briefing`): the CIA Office of Scientific Intelligence's panel of five scientists that reviewed Air Force UFO material in January 1953. It was a stub until 6 December 2026. The panel's conclusions are an attributed analysis (`ana-robertson-panel-1953-conclusions`); Edward Ruppelt's 1956 account (`ana-ruppelt-1956-robertson-panel-account`) and the CIA's 1958 reply to it (`ana-cia-1958-ruppelt-mission-error`) are two more. Narrative: [robertson-panel-1953-narrative.md](robertson-panel-1953-narrative.md).
+This record is a proceeding (`evt-robertson-panel-1953-01`, type `closed_briefing`): the CIA Office of Scientific Intelligence's panel of five scientists that reviewed Air Force UFO material in January 1953. It was first created as a stub, from records that mention it. The panel's conclusions are an attributed analysis (`ana-robertson-panel-1953-conclusions`); Edward Ruppelt's 1956 account (`ana-ruppelt-1956-robertson-panel-account`) and the CIA's 1958 reply to it (`ana-cia-1958-ruppelt-mission-error`) are two more. Narrative: [robertson-panel-1953-narrative.md](robertson-panel-1953-narrative.md).
 
 <!-- xenograph:counts evt-robertson-panel-1953-01 -->
 | Kind | Count | Breakdown |

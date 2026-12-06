@@ -1,17 +1,17 @@
 # Grenada's UFO proposal at the United Nations, 1978, and General Assembly decision 33/426
 
-This record is a proceeding (`evt-grenada-un-1978`, type `parliamentary_debate`): the UN General Assembly's handling of Grenada's agenda item 126 at its 33rd session, from the Special Political Committee meetings of 27 November 1978 to the plenary decision of 18 December. It was a stub until 6 December 2026. The positions taken are attributed analyses: Gairy's (`ana-gairy-1978-un-statement`), Hynek's (`ana-hynek-1978-un-statement`), Vallee's (`ana-vallee-1978-un-statement`), Cooper's letter with Friedman's statement (`ana-cooper-friedman-1978-un-statements`) and the U.S. Mission's cable (`ana-usun-1978-grenada-cable`). Narrative: [grenada-un-1978-narrative.md](grenada-un-1978-narrative.md).
+This record is a proceeding (`evt-grenada-un-1978`, type `parliamentary_debate`): the UN General Assembly's handling of Grenada's agenda item 126 at its 33rd session, from the Special Political Committee meetings of 27 November 1978 to the plenary decision of 18 December. It was first created as a stub, from records that mention it. The positions taken are attributed analyses: Gairy's (`ana-gairy-1978-un-statement`), Hynek's (`ana-hynek-1978-un-statement`), Vallee's (`ana-vallee-1978-un-statement`), Cooper's letter with Friedman's statement (`ana-cooper-friedman-1978-un-statements`) and the U.S. Mission's cable (`ana-usun-1978-grenada-cable`). Narrative: [grenada-un-1978-narrative.md](grenada-un-1978-narrative.md).
 
 <!-- xenograph:counts evt-grenada-un-1978 -->
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
 | Documents | 16 | 7 verified_ocr, 5 verified, 4 located |
-| People | 10 | 10 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 resolved_by_primary |
+| Conflicts | 3 | 2 resolved_by_primary, 1 open |
 | Open questions | 4 |  |
 | Timeline entries | 10 |  |
 | Participants | 8 |  |

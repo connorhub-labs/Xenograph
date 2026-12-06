@@ -1,3 +1,5 @@
+Fixes to Grenada at the UN (v0.35.1): proceeding type relabelled "Parliamentary or assembly debate" with a definition that covers delegations' invited speakers; a conflict on the 35th meeting's start (scheduled 10.30, called to order 11); Gairy's whereabouts at the 1979 coup no longer asserted; Lords people removed from the UN record's people; Friedman's person record linked.
+
 New proceeding: Grenada's UFO proposal at the United Nations, 1978, and General Assembly decision 33/426
 (`evt-grenada-un-1978`, type parliamentary_debate; was a stub). From the UN records: the Special Political Committee's 35th and
 36th meetings of 27 November 1978 (verbatim and summary records) with Gairy, Friday, Hynek, Vallee, Coyne, Friedman and a letter
