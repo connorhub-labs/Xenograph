@@ -27,7 +27,7 @@ AP gave different figures (`doc-ap-2007-03-24-french-space-agency-ufo-files`):
 - 9% fully explained, 33% likely explained and 30% unidentified for lack of information;
 - 28% in class D (`cf-geipan-d-share-launch`).
 
-AP's story led with the January 1981 Trans-en-Provence landing report, the case Patenet singled out (stub `evt-trans-en-provence-1981-01`).
+AP's story led with the January 1981 Trans-en-Provence landing report, the case Patenet singled out (`evt-trans-en-provence-1981-01`, compiled from GEIPAN's case file).
 
 ## 3. The crash
 
@@ -97,4 +97,4 @@ CNES's opening-day framing, a full and transparent archive that answers suspicio
 - `oq-geipan-press-kit`: CNES's own press kit of 22 March 2007 has not been found. Nor have the French national papers of 22-23 March 2007; only wire versions are in hand.
 - `oq-geipan-share-drop`: how much of the fall in the D share comes from the method and how much from reclassification.
 - `oq-geipan-bulk`: whether the case database can be exported.
-- `oq-geipan-events`: which other notable cases should be linked as events; the two stubs need compiling.
+- `oq-geipan-events`: which other notable cases should be linked as events; Trans-en-Provence 1981 is now compiled; the 1990 re-entry stub needs compiling.
