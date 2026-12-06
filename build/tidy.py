@@ -166,7 +166,9 @@ def collection_counts_table(col, recs):
     docs = mem.get("documents") or []
     av = Counter((get(d).get("availability") or {}).get("status", "?") for d in docs)
     rows.append(("Documents", len(docs), ", ".join(f"{n} {s}" for s, n in av.most_common())))
-    rows.append(("Events", len(mem.get("events") or []), ""))
+    evl = mem.get("events") or []
+    stubs = sum(1 for e in evl if get(e).get("record_status") == "stub")
+    rows.append(("Events", len(evl), f"{stubs} stubs, {len(evl) - stubs} compiled" if stubs else ""))
     ana = mem.get("analyses") or []
     rows.append(("Analyses", len(ana), f"{len({str((get(a).get('author') or {}).get('ref') or (get(a).get('author') or {}).get('name')) for a in ana})} different authors"))
     if mem.get("reports"):
@@ -203,7 +205,7 @@ def releases_sections(col, recs):
         head = f"### {r.get('id')}" + (f": {r['title']}" if r.get("title") and r["title"] != f"Release {str(r.get('id'))[1:]}" else "")
         head += f", {_dtext(r.get('date'))}" if r.get("date") else ""
         if r.get("count") is not None:
-            head += f" ({r['count']} files in the publisher's count)"
+            head += f" ({r['count']} file{'' if r['count'] == 1 else 's'} in the publisher's count)"
         out.append(head + "\n")
         if r.get("note"):
             out.append(r["note"] + "\n")
@@ -212,7 +214,7 @@ def releases_sections(col, recs):
         if r.get("highlights"):
             out.append("")
         av = Counter((get(d).get("availability") or {}).get("status", "?") for d in refs)
-        out.append(f"- **Files recorded:** {len(refs)}" + (" (" + ", ".join(f"{n} {k}" for k, n in av.most_common()) + ")" if refs else ""))
+        out.append(f"- **Records listed (files and documents about the release):** {len(refs)}" + (" (" + ", ".join(f"{n} {k}" for k, n in av.most_common()) + ")" if refs else ""))
         refset = set(refs)
         cov = [e for e in evs if refset & (set(get(e).get("referenced_by") or []) | set((get(e).get("members") or {}).get("documents") or []))]
         if cov:

@@ -7,7 +7,7 @@ The Department of War's continuing publication of UAP files from several agencie
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
 | Documents | 553 | 515 located, 34 verified, 4 verified_ocr |
-| Events | 133 |  |
+| Events | 133 | 131 stubs, 2 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -50,7 +50,7 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 - New Mexico items: the Roswell teletype, a 1950 green fireballs memo and the 1964 Socorro case (Albuquerque Journal). (`doc-abqjournal-2026-05-10-new-mexico`)
 - A NASA copy of the 1999 French COMETA report. (`doc-cometa-1999-ufos-and-defense`)
 
-- **Files recorded:** 158 (155 located, 2 verified_ocr, 1 verified)
+- **Records listed (files and documents about the release):** 158 (155 located, 2 verified_ocr, 1 verified)
 - **Events with files in this release (47):** `evt-roswell-1947`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-greece-2024`, `evt-gulf-of-aden-2024-07-14`, `evt-gulf-of-aden-2020-09-04`, `evt-gulf-of-oman-2023` and 22 more
 - **Coverage:** `doc-debrief-2026-05-08-pursue-launch`, `doc-ap-2026-05-08-pentagon-ufo-files`, `doc-twz-2026-05-08-shrugging`, `doc-tnw-2026-05-08-pursue-redacted`, `doc-aljazeera-2026-05-08-make-up-own-minds`, `doc-thewrap-2026-05-08-pursue-statements`, `doc-burlison-2026-05-08-press-release`, `doc-engadget-2026-05-08-ufo-website`, `doc-sciam-2026-05-08-skeptics`, `doc-abqjournal-2026-05-10-new-mexico`, `doc-blackvault-2026-05-11-pursue-archive`, `doc-defensescoop-2026-05-14-first-pursue-drop`, `doc-theweek-2026-05-18-dud-disclosure`
 - **Where sources disagree:** `cf-pursue-r01-count`
@@ -62,7 +62,7 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
-- **Files recorded:** 64 (64 located)
+- **Records listed (files and documents about the release):** 64 (64 located)
 - **Events with files in this release (16):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
@@ -74,7 +74,7 @@ Catalog count; by type: 53 PDF, 10 image, 6 video, 3 audio; largest agencies: FB
 - The 2022 Colorado Springs object, a 2008 Harare report, the 1952-53 CIA scientific advisory panel (Robertson panel) and the October 2023 western U.S. event with FBI renderings. (`evt-colorado-springs-2022-02`, `evt-western-us-event-2023-10`, `doc-pursue-cia-uap-002`, `evt-robertson-panel-1953-01`)
 - Forum readers said the renderings are illustrations and two catalogued videos are recreations; Quartz reported 1.7 billion site visits. (`doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`)
 
-- **Files recorded:** 72 (71 located, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 72 (71 located, 1 verified_ocr)
 - **Events with files in this release (20):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1956`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
 - **Coverage:** `doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`, `doc-debrief-2026-06-14-what-learned`
 
@@ -84,7 +84,7 @@ Catalog count; by type: 19 video, 14 PDF, 4 audio, 3 image; largest agencies: De
 
 - STS-80 images, the Pantex report and a 2019 Navy debrief in which the object drifted with the wind (EarthSky). (`evt-sts-80-1996`, `evt-pantex-2015-09-01`, `doc-earthsky-2026-07-12-release-4`)
 
-- **Files recorded:** 40 (40 located)
+- **Records listed (files and documents about the release):** 40 (40 located)
 - **Events with files in this release (10):** `evt-western-us-event-2023-10`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
 - **Coverage:** `doc-earthsky-2026-07-12-release-4`
 
@@ -94,7 +94,7 @@ Catalog count; by type: 22 PDF, 16 video, 3 image; largest agencies: Department 
 
 - Six videos of a 2021 Gulf of Oman encounter, the Navy's 1953 memo on the Montana and Tremonton films, and the 1963 Bahia reports (EarthSky). (`evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-bahia-brazil-1963-11`, `doc-earthsky-2026-08-11-release-5`)
 
-- **Files recorded:** 41 (41 located)
+- **Records listed (files and documents about the release):** 41 (41 located)
 - **Events with files in this release (9):** `evt-colorado-springs-triangles-2023`, `evt-afghanistan-airborne-triangle-2002`, `evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-sweden-ghost-rockets-1946`, `evt-bahia-brazil-1963-11`, `evt-puerto-rico-1964-11-19`, `evt-caribbean-sea-1965-02-01`
 - **Coverage:** `doc-earthsky-2026-08-11-release-5`
 
@@ -105,7 +105,7 @@ Catalog count; by type: 59 PDF, 15 video, 1 audio; largest agencies: Department 
 - 37 AAWSAP research papers that the DIA had released under FOIA years before; the new copies restore some withheld details (ClearanceJobs, citing CBS). (`doc-clearancejobs-2026-09-22-release-6`)
 - EarthSky reported a 14 September waiver letting personnel under nondisclosure agreements talk to the PURSUE office. (`doc-earthsky-2026-09-20-release-6`)
 
-- **Files recorded:** 75 (75 located)
+- **Records listed (files and documents about the release):** 75 (75 located)
 - **Events with files in this release (4):** `evt-tremonton-film-1952-07-02`, `evt-colorado-lle-2023-10`, `evt-colorado-lle-2024-01`, `evt-east-china-sea-2023`
 - **Coverage:** `doc-earthsky-2026-09-20-release-6`, `doc-clearancejobs-2026-09-22-release-6`
 - **Where sources disagree:** `cf-pursue-r06-count`
@@ -117,7 +117,7 @@ Catalog count; by type: 28 PDF; largest agencies: Department of War 25, Executiv
 - A federal agent's report of a silent black triangle near a secure facility, date and place withheld. (`doc-tnnd-2026-10-23-black-triangle`)
 - The 2008 BAASS project management plan carrying Walter Haut's 2002 Roswell affidavit. (`doc-baass-2008-12-02-project-management-plan`, `evt-roswell-1947`)
 
-- **Files recorded:** 28 (27 located, 1 verified)
+- **Records listed (files and documents about the release):** 28 (27 located, 1 verified)
 - **Events with files in this release (14):** `evt-roswell-1947`, `evt-alaska-1953-10-06`, `evt-alaska-1953-12-01`, `evt-canada-1953-11-13`, `evt-catalina-island-1953-11-16`, `evt-catalina-island-1955-03-15`, `evt-catalina-island-1949-04-28`, `evt-catalina-island-1952-06-25`, `evt-germany-1953-08-10`, `evt-guam-1956-12-31`, `evt-italy-1952-08-27`, `evt-morocco-1953-12-16`, `evt-saudi-arabia-1957-01-18`, `evt-sweden-1953-12-17`
 - **Coverage:** `doc-tnnd-2026-10-23-black-triangle`, `doc-ibtimes-2026-10-26-coulthart`
 
@@ -128,7 +128,7 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The CIA's 1952 Office of Scientific Intelligence briefing, a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report. (`doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`)
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
-- **Files recorded:** 43 (42 located, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 43 (42 located, 1 verified_ocr)
 - **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 

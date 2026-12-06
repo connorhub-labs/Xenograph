@@ -9,7 +9,7 @@ Being in the collection is not a finding about a file. Views on the files and on
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
 | Documents | 277 | 230 located, 46 verified, 1 secondary_only |
-| Events | 6 |  |
+| Events | 6 | 5 stubs, 1 compiled |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |
@@ -27,7 +27,7 @@ David Clarke, a journalist and lecturer at Sheffield Hallam University, advised 
 
 The MoD closed the desk, its hotline and its email address on 1 December 2009 (`doc-mod-2009-12-01-ufo-hotline-withdrawn`). The last tranche, in June 2013, holds the papers behind that decision.
 
-There is one document per released file: 232 catalogue entries, 209 of them in the ten tranches. They are pointers to TNA's catalogue; the files themselves were not downloaded. DEFE 24/2032/1 was already in the archive from the House of Lords debate work (`doc-tna-defe-24-2032-1-lords-debate-papers`, `evt-lords-ufo-debate-1979-01-18`).
+There is one document for each released file: 231 catalogue entries (209 in the ten tranches, 22 later; DEFE 24/2091 is counted twice, as the 2011 digital copy and the paper original opened in 2026). The other documents are TNA's guides and pages, press releases, Clarke's writing and press coverage. They are pointers to TNA's catalogue; the files themselves were not downloaded. DEFE 24/2032/1 was already in the archive from the House of Lords debate work (`doc-tna-defe-24-2032-1-lords-debate-papers`, `evt-lords-ufo-debate-1979-01-18`).
 
 ## 2. The releases
 
@@ -58,7 +58,7 @@ Eight files in TNA's catalogue: DEFE 24/1922-1925 and DEFE 31/172-175 (digital c
 - The first files, put online free at TNA's website: reports from the public, armed forces and police, with accounts of contact with aliens (BBC). (`doc-bbc-2008-05-14-files-released-on-ufo-sightings`)
 - TNA's page said the files cover 1978 to 2002; the BBC said 1978 to 1987; Clarke's later guide says 27 files of 1979 to 1991. (`doc-tna-ufos-page-2008-06-19`, `doc-bbc-2008-05-14-files-released-on-ufo-sightings`, `doc-clarke-tna-ufo-research-guide`)
 
-- **Files recorded:** 10 (8 located, 2 verified)
+- **Records listed (files and documents about the release):** 10 (8 located, 2 verified)
 - **Coverage:** `doc-bbc-2008-05-14-files-released-on-ufo-sightings`
 - **Where sources disagree:** `cf-tna-r01-count`, `cf-tna-r01-years`
 
@@ -69,7 +69,7 @@ Nineteen files (DEFE 24/1926-1957, not continuous), 1986-1992.
 - The 21 April 1991 Alitalia near miss over Kent, with an MD-80 carrying 57 passengers. (`evt-lydd-alitalia-near-miss-1991-04-21`, `doc-tna-2008-10-highlights-guide`, `doc-bbc-2008-10-20-airliner-near-miss-with-ufo`)
 - Abduction letters and a crop-circle sample sent to the MoD. (`doc-tna-2008-10-highlights-guide`)
 
-- **Files recorded:** 21 (19 located, 2 verified)
+- **Records listed (files and documents about the release):** 21 (19 located, 2 verified)
 - **Events with files in this release (1):** `evt-lydd-alitalia-near-miss-1991-04-21`
 - **Coverage:** `doc-bbc-2008-10-20-airliner-near-miss-with-ufo`
 
@@ -79,7 +79,7 @@ Seven files: DEFE 24/1938 and DEFE 31/176-181, 1987-1993. TNA's own media post o
 
 - A December 1989 report near Belfast Airport and its investigation. (`evt-belfast-airport-1989-12`, `doc-tna-2009-03-highlights-guide`)
 
-- **Files recorded:** 11 (7 located, 4 verified)
+- **Records listed (files and documents about the release):** 11 (7 located, 4 verified)
 - **Events with files in this release (1):** `evt-belfast-airport-1989-12`
 - **Where sources disagree:** `cf-tna-r03-date`
 
@@ -91,7 +91,7 @@ Fourteen files, 1981-1996, with the Rendlesham Forest file DEFE 24/1948.
 - The night of 30-31 March 1993 (Cosford), the 1970 Lightning crash file and Belgian Air Staff letters on F-16 radar 'lock-ons'. (`evt-cosford-1993-03-31`, `evt-lightning-f6-crash-1970-09-08`, `doc-tna-2009-08-highlights-guide`)
 - About 4,000 pages (ABC News); 609 reports in 1996. (`doc-abc-2009-08-ufos-on-record`)
 
-- **Files recorded:** 18 (14 located, 4 verified)
+- **Records listed (files and documents about the release):** 18 (14 located, 4 verified)
 - **Events with files in this release (3):** `evt-rendlesham-forest-1980-12`, `evt-lightning-f6-crash-1970-09-08`, `evt-cosford-1993-03-31`
 - **Coverage:** `doc-bbc-2009-08-17-minister-warned-over-uk-roswell`, `doc-abc-2009-08-ufos-on-record`
 
@@ -101,7 +101,7 @@ Twenty-four files, 1994-2000.
 
 - Reports of large triangular objects ('flying Toblerones') and correspondence of 1994-2000. (`doc-gizmodo-2010-02-18-british-declassifies-ufo-files`)
 
-- **Files recorded:** 26 (24 located, 2 verified)
+- **Records listed (files and documents about the release):** 26 (24 located, 2 verified)
 - **Coverage:** `doc-gizmodo-2010-02-18-british-declassifies-ufo-files`
 
 ### R06: Release 6 (August 2010), 2010-08-05 (18 files in the publisher's count)
@@ -111,7 +111,7 @@ Eighteen files, 1995-2003.
 - A letter's claim that Churchill ordered a wartime RAF encounter kept secret, reported widely; Clarke later called it third-hand family lore. (`doc-tna-defe-24-2013-1`, `doc-bbc-2010-08-05-churchill-ufo-cover-up`, `ana-clarke-2011-churchill-story`)
 - Reports peaked in 1996 (BBC). (`doc-bbc-2010-08-05-churchill-ufo-cover-up`)
 
-- **Files recorded:** 20 (18 located, 2 verified)
+- **Records listed (files and documents about the release):** 20 (18 located, 2 verified)
 - **Coverage:** `doc-bbc-2010-08-05-churchill-ufo-cover-up`, `doc-clarke-2011-03-22-churchill-did-not-order-a-ufo-cover-up`
 
 ### R07: Release 7 (March 2011), 2011-03-03 (35 files in the publisher's count)
@@ -121,7 +121,7 @@ Thirty-five files, 2000-2005, including DEFE 24/2032/1 (papers released to David
 - The briefing for the Government's reply in the House of Lords UFO debate of 18 January 1979. (`doc-tna-defe-24-2032-1-lords-debate-papers`, `evt-lords-ufo-debate-1979-01-18`)
 - 35 files of 8,500 pages, per RIA Novosti citing Sky News. (`doc-ria-2011-03-04-british-archives-more-ufo-files`)
 
-- **Files recorded:** 36 (34 located, 1 secondary_only, 1 verified)
+- **Records listed (files and documents about the release):** 36 (34 located, 1 secondary_only, 1 verified)
 - **Events with files in this release (1):** `evt-lords-ufo-debate-1979-01-18`
 - **Coverage:** `doc-ria-2011-03-04-british-archives-more-ufo-files`
 - **Where sources disagree:** `cf-tna-page-counts`
@@ -132,7 +132,7 @@ Thirty-four files (27 in DEFE 24, seven in DEFE 31/182-188), 1985-2007.
 
 - 34 files of 8,600 pages on policy, press, parliamentary questions, reports and FOI requests; a 2004 Retford photograph sent to defence imagery analysts. (`doc-tna-2011-08-clarke-podcast-transcript`)
 
-- **Files recorded:** 37 (34 located, 3 verified)
+- **Records listed (files and documents about the release):** 37 (34 located, 3 verified)
 - **Where sources disagree:** `cf-tna-page-counts`
 
 ### R09: Release 9 (July 2012), 2012-07-12 (25 files in the publisher's count)
@@ -142,7 +142,7 @@ Twenty-five files (19 in DEFE 24, six in DEFE 31/189-194), 1965-2008.
 - The UFO desk officer's own job description and views, ideas for using alien technology as a weapon, and briefings to Tony Blair. (`doc-tna-2012-07-12-press-release-ufo-desk`)
 - Over 6,700 pages (press release) or 'somewhere around 7000' (Clarke). (`doc-tna-2012-07-12-press-release-ufo-desk`, `doc-tna-2012-07-12-clarke-videocast-transcript`)
 
-- **Files recorded:** 29 (25 located, 4 verified)
+- **Records listed (files and documents about the release):** 29 (25 located, 4 verified)
 - **Where sources disagree:** `cf-tna-page-counts`
 
 ### R10: Release 10, final (June 2013), 2013-06-21 (25 files in the publisher's count)
@@ -153,67 +153,67 @@ Twenty-five files, late 2007 to November 2009: the desk's last two years, includ
 - Reports went from 208 in 2008 to 643 in 2009 (to 30 November); 25 files of 4,400 pages. (`doc-tna-2013-06-highlights-guide`, `doc-tna-2013-06-21-press-release-final-tranche`)
 - Clarke: with this tranche virtually all surviving files are public, 209 files and about 52,000 pages. (`doc-clarke-2013-06-20-the-end-of-the-ufo-files`)
 
-- **Files recorded:** 28 (25 located, 3 verified)
+- **Records listed (files and documents about the release):** 28 (25 located, 3 verified)
 - **Coverage:** `doc-bbc-2013-06-21-why-mod-closed-ufo-desk`, `doc-aljazeera-2013-06-21-uk-shuts-x-files-unit`, `doc-clarke-2013-06-20-the-end-of-the-ufo-files`
 - **Where sources disagree:** `cf-tna-page-counts`, `cf-tna-total`
 
-### L2017: Later opening, 22 June 2017, 2017-06-22 (13 files in the publisher's count)
+### L2017: Later opening, 2017-06-22 (13 files in the publisher's count)
 
 Thirteen files open on this date in TNA's catalogue (air traffic control and air defence reports, policy, administration), outside the ten tranches.
 
 - Miscellaneous files left out of the original transfer: 13 in the catalogue on this date, 15 in June 2017 per Clarke's blog, 18 in 2017 per his guide. (`doc-clarke-2017-06-23-alien-art-70-years-of-ufo-sightings`, `doc-clarke-tna-ufo-research-guide`)
 
-- **Files recorded:** 15 (13 located, 2 verified)
+- **Records listed (files and documents about the release):** 15 (13 located, 2 verified)
 - **Coverage:** `doc-clarke-2017-06-23-alien-art-70-years-of-ufo-sightings`
 - **Where sources disagree:** `cf-tna-2017-count`
 
-### L2018: Later opening, 2018-08-03, 2018-08-03 (1 files in the publisher's count)
+### L2018: Later opening, 2018-08-03 (1 file in the publisher's count)
 
 DEFE 24/3125, air defence reports of 1996-1997 (a redacted version).
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
-### L2019a: Later opening, 2019-04-25, 2019-04-25 (2 files in the publisher's count)
+### L2019a: Later opening, 2019-04-25 (2 files in the publisher's count)
 
 DEFE 24/3153/1 and 3155/1, references formerly used for redacted copies.
 
-- **Files recorded:** 2 (2 located)
+- **Records listed (files and documents about the release):** 2 (2 located)
 
-### L2019b: Later opening, 2019-05-13, 2019-05-13 (1 files in the publisher's count)
+### L2019b: Later opening, 2019-05-13 (1 file in the publisher's count)
 
 DEFE 31/173/2, a three-page extract earlier withheld, now joined to DEFE 31/173/1.
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
-### L2020: Later opening, 2020-01-01, 2020-01-01 (1 files in the publisher's count)
+### L2020: Later opening, 2020-01-01 (1 file in the publisher's count)
 
-DEFE 24/1938/2, an earlier closed extract reunited with its file.
+DEFE 24/1938/2, an earlier closed extract reunited with its file (1 January is the catalogue's opening date, the usual date for records opened under the 30-year rule).
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
-### L2022: Later opening, 2022-05-14, 2022-05-14 (1 files in the publisher's count)
+### L2022: Later opening, 2022-05-14 (1 file in the publisher's count)
 
 DEFE 24/3358/1, papers on the transfer of the UFO files to TNA, 2007-2008.
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
-### L2023: Later opening, 2023-04-12, 2023-04-12 (1 files in the publisher's count)
+### L2023: Later opening, 2023-04-12 (1 file in the publisher's count)
 
 DEFE 24/3357/1, UFO correspondence of 1995.
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
-### L2025: Later opening, 2025-03-20, 2025-03-20 (1 files in the publisher's count)
+### L2025: Later opening, 2025-03-20 (1 file in the publisher's count)
 
 DEFE 24/3153/2, two extracts reunited.
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
-### L2026: Later opening, 2026-11-27, 2026-11-27 (1 files in the publisher's count)
+### L2026: Later opening, 2026-11-27 (1 file in the publisher's count)
 
 DEFE 24/2091, the original of a file whose digital copy opened in August 2011.
 
-- **Files recorded:** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
 ### Further releases
 

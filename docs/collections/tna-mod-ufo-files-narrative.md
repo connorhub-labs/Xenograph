@@ -6,7 +6,7 @@
 
 The MoD's UFO desk was a small civil-service post that logged sighting reports and answered letters and parliamentary questions. Its surviving files are in two series. DEFE 24 holds the secretariat's reports, correspondence, FOI requests and policy papers. DEFE 31 holds the air staff's "UFO incidents" files. Each file was released as a redacted digital copy with the suffix /1, so DEFE 24/1922/1 is the copy of DEFE 24/1922. TNA posted these copies free on a dedicated page, www.nationalarchives.gov.uk/ufos.
 
-Wayback Machine captures of that page show it growing release by release (`doc-tna-ufos-page-2008-06-19` through `doc-tna-ufos-page-2013-08-05`). The archive holds one document per released file, 232 catalogue entries in all. They are pointers: the catalogue entries were read through TNA's Discovery API, but the files themselves have not been read here.
+Wayback Machine captures of that page show it growing release by release (`doc-tna-ufos-page-2008-06-19` through `doc-tna-ufos-page-2013-08-05`). The archive holds one document for each released file, 231 catalogue entries in all (DEFE 24/2091 appears twice, as its 2011 digital copy and its paper original opened in 2026), besides the guides, press releases and coverage. They are pointers: the catalogue entries were read through TNA's Discovery API, but the files themselves have not been read here.
 
 David Clarke is a journalist and lecturer at Sheffield Hallam University. He had been asking the MoD for its UFO papers for years before 2008; several of the released files are the MoD's correspondence with him, catalogued as "UFO correspondence with Dr D Clarke". He then worked as TNA's consultant on the project. He wrote:
 
