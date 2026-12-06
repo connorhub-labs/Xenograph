@@ -23,7 +23,7 @@ availability:
 | Status | Meaning | Can a fact rest on it? |
 |---|---|---|
 | `verified` | We have read the primary document (scan or reliable transcription) and the cited passage says what we claim | Yes |
-| `verified_ocr` | Read via machine OCR of a scan; meaning is clear but exact wording isn't checked against the page image | Yes for the substance; check the image before quoting |
+| `verified_ocr` | Read via machine OCR of a scan, or a third-party transcription or re-typeset reprint that hasn't been checked line by line against a legible image of the original; meaning is clear but exact wording isn't checked | Yes for the substance; check the image before quoting |
 | `located` | We know exactly where it is (catalog entry, archive box, paywalled URL) but haven't read it | No. Fact stays `unverified` |
 | `known_unlocated` | Secondary sources show it exists; no copy found yet | No |
 | `sought` | We suspect it exists (e.g. "the sheriff would have logged this") | No |

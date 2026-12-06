@@ -282,7 +282,7 @@ def build_tables(recs):
         for c in r.get("conflicts") or []:
             T["event_conflicts"].append({"event_id": r["id"], "id": c.get("id"), "record_id": c.get("record"),
                                          "field": c.get("field"), "status": c.get("status"),
-                                         "description": c.get("description"), "lean": c.get("lean"),
+                                         "description": c.get("description"), "next_step": c.get("next_step"),
                                          "candidates": js(c.get("candidates"))})
         for q in r.get("open_questions") or []:
             T["event_open_questions"].append({"event_id": r["id"], "id": q.get("id"), "question": q.get("question"),

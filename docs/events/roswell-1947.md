@@ -15,7 +15,7 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 19 | 14 verified, 3 verified_ocr, 2 located |
+| Documents | 19 | 13 verified, 4 verified_ocr, 2 located |
 | People | 13 | 10 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
@@ -48,7 +48,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 3. Sources read (phase 1)
 
-- **Read on the image:** the FBI Dallas teletype (`doc-fbi-1947-07-08-dallas-teletype`); the 509th history page (`doc-509th-1947-07-history`); Vandenberg's appointment pages (`doc-vandenberg-1947-07-appointments-diary`, typed diary via OCR); the Roswell Daily Record of 8 July (`doc-rdr-1947-07-08-raaf-captures`, only as a photo of the paper's modern reprint); ten wire-service pages on Newspapers.com (AP and UP, 8-10 July).
+- **Read on the image:** the FBI Dallas teletype (`doc-fbi-1947-07-08-dallas-teletype`); the 509th history page (`doc-509th-1947-07-history`); Vandenberg's appointment pages (`doc-vandenberg-1947-07-appointments-diary`, typed diary via OCR); the Roswell Daily Record of 8 July (`doc-rdr-1947-07-08-raaf-captures`, only as a photo of the paper's modern re-typeset reprint, so `verified_ocr`); ten wire-service pages on Newspapers.com (AP and UP, 8-10 July).
 - **Transcription only:** the Brazel interview, Roswell Daily Record 9 July (`doc-rdr-1947-07-09-harassed-rancher`); the FBI memo of 10 July.
 - **Located, not examined:** the Fort Worth Star-Telegram negatives at UT Arlington (`doc-uta-1947-07-08-star-telegram-photos`); the ABC radio bulletin (`doc-abc-1947-07-08-radio-bulletin`).
 - **Not found:** the original 8 July press release (it survives only as quoted); the Roswell Daily Record and Roswell Morning Dispatch on Newspapers.com; July 1947 magazine coverage; any 1947 newsreel.
