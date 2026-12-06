@@ -1,0 +1,134 @@
+id: evt-usaf-roswell-report-release-1994-09-08
+record_type: event
+event_kind: proceeding
+title: Air Force Roswell report released, 8 September 1994
+description: 'Secretary of the Air Force Sheila Widnall announces the completion of Col. Richard Weaver''s report
+  on the ''Roswell Incident'', written in support of the GAO records search Rep. Steven Schiff requested: no records
+  of a recovered object or bodies, and the 1947 debris most likely from a Project MOGUL balloon train. The 23-page
+  report goes out by memo to correspondents; its 33 attachments sit in the Pentagon Library. No briefing found.
+  The full volume, ''The Roswell Report: Fact vs Fiction in the New Mexico Desert'', followed in 1995.'
+period:
+  start: '1994-09-08'
+  end: '1994-09-08'
+write_up: docs/events/af1994-gao1995-roswell-reports.md
+proceeding:
+  type: report_release
+  body: Office of the Secretary of the Air Force
+  venue: Memorandum for correspondents; report available from Air Force Public Affairs and in the Pentagon Library
+  date: '1994-09-08'
+  format: written
+  participants:
+    - ref: person:sheila-widnall
+      role: spokesperson
+      affiliation: Secretary of the Air Force (memo announces her completion of the study)
+    - ref: person:richard-weaver
+      role: other
+      affiliation: Report author, Director of Security and Special Program Oversight
+  statements:
+    - by: person:sheila-widnall
+      summary: Announced completion of the Air Force study to locate records explaining the alleged 1947 incident,
+        done in support of the GAO audit requested by Rep. Schiff.
+      ref: doc-safpa-1994-09-08-memo-255m
+  topics_cited:
+    - event: evt-roswell-1947
+      text: The 1947 debris recovery near Roswell
+      ref: doc-usaf-1994-07-weaver-report
+related_events:
+  - evt-roswell-1947
+  - evt-gao-roswell-report-release-1995-07-28
+members:
+  documents:
+    - doc-usaf-1994-07-weaver-report
+    - doc-usaf-1995-roswell-report-fact-vs-fiction
+    - doc-mcandrew-1995-balloon-synopsis
+    - doc-pflock-1994-roswell-in-perspective
+    - doc-safpa-1994-09-08-memo-255m
+    - doc-si-1995-01-air-force-report-reprint
+    - doc-sun-1994-11-newsletter-30
+  people:
+    - person:don-berliner
+    - person:karl-pflock
+    - person:kevin-randle
+    - person:philip-klass
+    - person:richard-weaver
+    - person:sheila-widnall
+    - person:stanton-friedman
+    - person:steven-schiff
+  analyses:
+    - ana-schiff-1994-09-could-be-correct
+    - ana-friedman-randle-berliner-1994-critics
+    - ana-usaf-1994-mogul-flight-4
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
+timeline:
+  - when: Jul 1994
+    start: 1994-07
+    what: Weaver's report dated July 1994; submitted to Widnall on 27 July (per Klass).
+    sources:
+      - ref: doc-usaf-1994-07-weaver-report
+        strength: verified_primary
+      - ref: doc-sun-1994-11-newsletter-30
+        strength: secondary_only
+  - when: Aug 1994
+    start: 1994-08
+    what: Karl Pflock's FUFOR report reaches the MOGUL conclusion independently.
+    sources:
+      - ref: doc-pflock-1994-roswell-in-perspective
+        strength: verified_primary
+  - when: 8 Sep 1994
+    start: '1994-09-08'
+    what: Memorandum for Correspondents 255-M announces the report.
+    records:
+      - evt-usaf-roswell-report-release-1994-09-08
+    sources:
+      - ref: doc-safpa-1994-09-08-memo-255m
+        strength: verified_primary
+  - when: 17 Sep 1994
+    start: '1994-09-17'
+    what: 'Schiff to the Albuquerque Tribune: could well be correct.'
+    sources:
+      - ref: doc-sun-1994-11-newsletter-30
+        strength: secondary_only
+  - when: 1 Oct 1994
+    start: '1994-10-01'
+    what: Schiff on Larry King's TNT special.
+    sources:
+      - ref: doc-sun-1994-11-newsletter-30
+        strength: secondary_only
+  - when: '1995'
+    start: '1995'
+    what: 'GPO publishes ''The Roswell Report: Fact vs Fiction in the New Mexico Desert'' with the attachments.'
+    sources:
+      - ref: doc-usaf-1995-roswell-report-fact-vs-fiction
+        strength: verified_primary
+conflicts:
+  - id: cf-af94-report-length
+    record: doc-usaf-1994-07-weaver-report
+    field: pages
+    description: Length of Weaver's report.
+    status: open
+    candidates:
+      - value: 23 pages (Skeptical Inquirer; Skeptics UFO Newsletter; the saved copy)
+        refs:
+          - doc-si-1995-01-air-force-report-reprint
+          - doc-sun-1994-11-newsletter-30
+      - value: pp. 1-30 and attachments (the archive's earlier description of another scan)
+        refs:
+          - doc-usaf-1994-07-weaver-report
+    next_step: 'Next: compare the SMU scan behind the earlier description with the 23-page copy.'
+narrative_drift:
+  - topic: What the 1947 object was
+    earliest: a flying disc, then a weather balloon (July 1947)
+    later: a Project MOGUL balloon train, most likely Flight 4 (1994 report)
+    refs:
+      - doc-usaf-1994-07-weaver-report
+open_questions:
+  - id: oq-af94-briefing
+    question: Was there any briefing or Air Force press statement besides the memorandum for correspondents?
+    next_sources:
+      - doc-safpa-1994-09-08-memo-255m
+  - id: oq-af94-coverage
+    question: How did the Albuquerque and national papers cover the September 1994 release? (Not yet found.)
+    next_sources:
+      - doc-sun-1994-11-newsletter-30

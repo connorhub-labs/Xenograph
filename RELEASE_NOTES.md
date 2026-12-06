@@ -1,9 +1,8 @@
-New proceeding: the Air Force's Pentagon press conference of 24 June 1997 releasing "The Roswell Report: Case Closed"
-(`evt-usaf-case-closed-briefing-1997-06-24`). Col. John Haynes presented it; five statements from press accounts (no transcript
-found), including Pentagon spokesman Kenneth Bacon's "Of course not". Added: CNN's report (mirror) and preview, the AP preview
-with Philip Klass's leak, the festival preview, columns by Daniel Schorr and Jack Anderson and Jan Moller, Stanton Friedman's
-November statement, Gildenberg's 2003 Skeptic piece and later items; 5 analyses (Crosby, Weaver, Friedman, Anderson and Moller,
-Gildenberg and Thomas on the briefing) alongside the four already on Roswell; new people (Haynes, Bacon, Widnall, Cales, Klass,
-Crosby, Schorr). New stubs: the 1956 KC-97 crash and the 1959 balloon mishap near Walker AFB. Two conflicts (dummy drop years;
-report length), a drift row and an open question. Also: cold-reader fixes to the FBI Vault collection (v0.21.0). Includes all
-earlier events, hearings, releases and collections.
+New proceedings: the two reports answering Rep. Steven Schiff's 1994 request about Roswell records.
+`evt-usaf-roswell-report-release-1994-09-08`: Secretary Sheila Widnall's Memorandum for Correspondents 255-M announcing Col.
+Richard Weaver's 23-page report (Project MOGUL; no briefing found). `evt-gao-roswell-report-release-1995-07-28`: GAO/NSIAD-95-187,
+signed by Richard Davis, and Schiff's release and AP comments on the destroyed Roswell outgoing messages. Added: the memo and
+report excerpts (Skeptical Inquirer reprint), Skeptics UFO Newsletter no. 30, the AP story, Klass's Skeptical Inquirer article,
+govinfo/FAS copies of the GAO report; 3 analyses (Schiff 1994, Friedman/Randle/Berliner via Klass, Klass 1995); people Richard
+Davis and Don Berliner. Three conflicts (two report lengths; the day Schiff spoke), two drift rows, three open questions.
+Includes all earlier events, hearings, releases and collections.

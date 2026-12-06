@@ -1,0 +1,134 @@
+id: evt-gao-roswell-report-release-1995-07-28
+record_type: event
+event_kind: proceeding
+title: GAO report on Roswell records released, 28 July 1995
+description: 'The General Accounting Office sends Rep. Steven Schiff its report on a search for government records
+  about the 1947 crash near Roswell (GAO/NSIAD-95-187): only two 1947 records mention the recovery; Roswell Army
+  Air Field administrative records (1945-49) and outgoing messages (1946-49) were destroyed with no record of who
+  did it or on what authority. Schiff releases it the same day and tells reporters the next day that key documents
+  were destroyed without proper authority.'
+period:
+  start: '1995-07-28'
+  end: '1995-07-29'
+write_up: docs/events/af1994-gao1995-roswell-reports.md
+proceeding:
+  type: report_release
+  body: U.S. General Accounting Office; Office of Rep. Steven Schiff
+  venue: Report to Rep. Schiff; news release from his office; Schiff available to reporters 29 July
+  date: '1995-07-28'
+  format: written
+  participants:
+    - ref: person:steven-schiff
+      role: spokesperson
+      affiliation: U.S. Representative (New Mexico), requester
+    - ref: person:richard-davis-gao
+      role: other
+      affiliation: GAO; signed the report
+  statements:
+    - by: person:steven-schiff
+      summary: The outgoing messages from Roswell Army Air Field, permanent records, were destroyed without proper
+        authority, and nobody could say who destroyed them or why.
+      ref: doc-schiff-1995-07-28-press-release
+    - by: person:steven-schiff
+      summary: The GAO report shed no new light on the 1947 crash, but documents that should have provided more
+        information were destroyed (to AP, 29 July).
+      ref: doc-ap-1995-07-30-documents-destroyed
+  topics_cited:
+    - event: evt-roswell-1947
+      text: The 1947 crash near Roswell
+      ref: doc-gao-1995-07-28-nsiad-95-187
+    - event: evt-usaf-roswell-report-release-1994-09-08
+      text: The Air Force's 1994 Project MOGUL explanation, cited by DoD
+      ref: doc-gao-1995-07-28-nsiad-95-187
+related_events:
+  - evt-roswell-1947
+  - evt-usaf-roswell-report-release-1994-09-08
+members:
+  documents:
+    - doc-gao-1995-07-28-nsiad-95-187
+    - doc-schiff-1995-07-28-press-release
+    - doc-usaf-1994-07-weaver-report
+    - doc-ap-1995-07-30-documents-destroyed
+    - doc-si-1995-11-klass-gao-roswell
+  people:
+    - person:philip-klass
+    - person:richard-davis-gao
+    - person:steven-schiff
+  analyses:
+    - ana-klass-1995-gao-overstated
+    - ana-gao-1995-records-search
+    - ana-schiff-1995-destroyed-messages
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
+timeline:
+  - when: 8 Sep 1994
+    start: '1994-09-08'
+    what: Air Force report released (evt-usaf-roswell-report-release-1994-09-08).
+    sources:
+      - ref: doc-safpa-1994-09-08-memo-255m
+        strength: verified_primary
+  - when: 28 Jul 1995
+    start: '1995-07-28'
+    what: GAO report to Schiff; his news release.
+    records:
+      - evt-gao-roswell-report-release-1995-07-28
+    sources:
+      - ref: doc-gao-1995-07-28-nsiad-95-187
+        strength: verified_primary
+      - ref: doc-schiff-1995-07-28-press-release
+        strength: verified_primary
+  - when: 29 Jul 1995
+    start: '1995-07-29'
+    what: Schiff tells reporters key documents were destroyed without authorization.
+    sources:
+      - ref: doc-ap-1995-07-30-documents-destroyed
+        strength: secondary_only
+  - when: Nov 1995
+    start: 1995-11
+    what: 'Klass: the release overstated the missing records.'
+    sources:
+      - ref: doc-si-1995-11-klass-gao-roswell
+        strength: verified_primary
+conflicts:
+  - id: cf-gao95-report-length
+    record: doc-gao-1995-07-28-nsiad-95-187
+    field: pages
+    description: Length of the GAO report.
+    status: open
+    candidates:
+      - value: 20 pages (Schiff's release)
+        refs:
+          - doc-schiff-1995-07-28-press-release
+      - value: 26 pages (the PDF; text pp. 1-10 plus appendices)
+        refs:
+          - doc-gao-1995-07-28-nsiad-95-187
+    next_step: The printed text and appendices may end at p. 20; the PDF adds covers.
+  - id: cf-gao95-schiff-statement-day
+    record: evt-gao-roswell-report-release-1995-07-28
+    field: period
+    description: When Schiff spoke about the report.
+    status: open
+    candidates:
+      - value: 28 July 1995 (his news release)
+        refs:
+          - doc-schiff-1995-07-28-press-release
+      - value: Saturday 29 July, about a report released Friday (AP)
+        refs:
+          - doc-ap-1995-07-30-documents-destroyed
+    next_step: 'Both can hold: the release on Friday the 28th, interviews on the 29th.'
+narrative_drift:
+  - topic: What the GAO found
+    earliest: only two 1947 records; some administrative records and outgoing messages destroyed, authority unknown
+      (GAO)
+    later: '''Schiff: Roswell UFO a balloon'' (Albuquerque Journal headline, per Klass); key documents destroyed
+      without authorization (AP)'
+    refs:
+      - doc-gao-1995-07-28-nsiad-95-187
+      - doc-si-1995-11-klass-gao-roswell
+      - doc-ap-1995-07-30-documents-destroyed
+open_questions:
+  - id: oq-gao95-who-destroyed
+    question: Who destroyed the Roswell Army Air Field outgoing messages, when, and under what authority?
+    next_sources:
+      - doc-gao-1995-07-28-nsiad-95-187
