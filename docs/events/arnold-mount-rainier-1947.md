@@ -11,7 +11,7 @@ The report that started the 1947 wave and, through the headline writers, the phr
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
 | Documents | 42 | 29 verified, 6 verified_ocr, 6 located, 1 sought |
-| People | 21 | 14 named (public role or publicly tied to the case), 1 groups, 6 pseudonymous individuals |
+| People | 21 | 13 named (public role or publicly tied to the case), 1 groups, 7 pseudonymous individuals |
 | Analyses | 17 | 17 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |

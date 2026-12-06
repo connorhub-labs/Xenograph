@@ -1,0 +1,232 @@
+id: rpt-1978-12-31-argosy-southbound
+record_type: report
+source: document
+source_ref:
+  document: doc-maccabee-1979-what-really-happened-nz
+  pages: 25-31
+  also:
+    - ref: doc-rnzaf-1979-01-11-clements-report
+    - ref: doc-nzherald-2010-12-22-files-shine-light
+    - ref: doc-nzherald-2018-12-15-crew-remember-ufo
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 1978-12-31T00:10+13:00
+        as_written: about 0010 (10 min. after midnight)
+        origin: source_text
+        ref: doc-maccabee-1979-what-really-happened-nz
+        verification: verified
+        pages: '25'
+      - value: 1978-12-31T00:13+13:00
+        as_written: At 0013 while climbing to 14,000 feet
+        origin: source_text
+        ref: doc-rnzaf-1979-01-11-clements-report
+        verification: verified
+        pages: '152'
+        note: Read on the image; the Vol 2 copy's OCR reads 0015.
+    note: First lights seen towards Kaikoura (cf-kaikoura-southbound-first-lights). The Argosy left Wellington at
+      2346.
+  end:
+    as_written: 'about 0101 : the plane landed at CH'
+    value: 1978-12-31T01:01+13:00
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+location:
+  as_written: Argosy south-bound, Cape Campbell past Kaikoura to Christchurch
+  lat: -42.4
+  lon: 173.9
+  precision: locality
+  uncertainty_mi: 40
+  status: known
+  origin: manual
+  ref: doc-maccabee-1979-what-really-happened-nz
+  note: Rough mid-route coordinate off the Kaikoura coast; positions per event in Maccabee's maps.
+witnesses:
+  count:
+    as_written: 5 (pilot, co-pilot, reporter, cameraman, sound recordist)
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+  kind:
+    - pilot
+    - civilian
+  people:
+    - ref: person:bill-startup
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:robert-guard
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:quentin-fogarty
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:david-crockett-nz
+      role: photographer
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:ngaire-crockett
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+features:
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 4-5
+        as_written: four to five lights close to the surface
+        origin: source_text
+        ref: doc-rnzaf-1979-01-11-clements-report
+        verification: verified
+        pages: '152'
+      - value: 6-7 or more
+        as_written: probably 6 or 7 or even more bright lights over Kaikoura
+        origin: source_text
+        ref: doc-maccabee-1979-what-really-happened-nz
+        verification: verified_ocr
+        pages: 26-27
+        note: Fogarty's tape, as quoted.
+  light:
+    - color: white
+      behavior: flashing
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: oval, blue-white images
+      attributed_to: person:david-crockett-nz
+      verification: verified_ocr
+    - color: blue
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: oval, blue-white images
+      attributed_to: person:david-crockett-nz
+      verification: verified_ocr
+    - color: green
+      behavior: pulsing
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: emits a very bright white and green light
+      attributed_to: person:quentin-fogarty
+      verification: verified_ocr
+    - color: white
+      behavior: pulsing
+      origin: source_text
+      ref: doc-rnzaf-1979-01-11-clements-report
+      as_written: a pulsing type of white light
+      attributed_to: person:bill-startup
+      verification: verified
+  motion:
+    - term: disappearing_reappearing_reported
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: appear and then disappear in an apparently random manner
+      attributed_to: person:bill-startup
+      verification: verified_ocr
+    - term: pacing_reported
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: seemed to pace the aircraft in toward the landing
+      attributed_to: person:robert-guard
+      verification: verified_ocr
+sensors:
+  - kind: radar
+    status: known
+    value: 'Wellington ATC radar (Marconi 264, 50 cm, MTI): targets reported within about 20 miles of the plane
+      (record rpt-1978-12-31-wellington-radar-southbound)'
+    refs:
+      - ref: doc-maccabee-1979-what-really-happened-nz
+        pages: 25-30
+        verification: verified
+      - ref: doc-rnzaf-1979-01-11-clements-report
+        pages: '152'
+        verification: verified
+  - kind: radar
+    status: conflicting
+    detail: Christchurch radar on the approach
+    candidates:
+      - value: target at three o'clock that moved off about 1.5 miles from touch-down
+        as_written: a target at three-o'clock
+        origin: source_text
+        ref: doc-rnzaf-1979-01-11-clements-report
+        verification: verified
+        pages: '152'
+      - value: controller spoke of a side-lobe; six weeks later would neither confirm nor deny a target; tape erased
+        as_written: neither confirm nor deny
+        origin: source_text
+        ref: doc-maccabee-1979-what-really-happened-nz
+        verification: verified_ocr
+        pages: 30-31
+      - value: six UFOs headed for the aircraft (Fogarty's tape only)
+        as_written: six UFOs headed for the aircraft
+        origin: source_text
+        ref: doc-maccabee-1979-what-really-happened-nz
+        verification: verified_ocr
+        pages: '30'
+  - kind: video
+    status: known
+    value: 'Crockett''s 16 mm film: about 12 s of oval blue-white images and 5 s of a row of flashing lights (about
+      0024)'
+    refs:
+      - ref: doc-maccabee-1979-what-really-happened-nz
+        pages: '27'
+        verification: verified_ocr
+      - ref: doc-crockett-1978-12-31-argosy-film
+details:
+  - text: 'RNZAF: the crew saw a pulsing white light like a helicopter searchlight zooming onto the beach north
+      of the Kaikoura Peninsula.'
+    origin: source_text
+    ref: doc-rnzaf-1979-01-11-clements-report
+    verification: verified
+    pages: '152'
+  - text: Startup turned off the steady green wingtip light to rule out reflections (Maccabee).
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+    pages: '29'
+  - text: 'Fogarty''s tape: Christchurch radar reported six UFOs headed for the aircraft before landing; no one
+      else remembers it (Maccabee).'
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    attributed_to: person:quentin-fogarty
+    verification: verified_ocr
+    pages: '30'
+  - text: Near Woodend Guard saw a flashing light below that crossed a river at the plane's speed; Christchurch
+      reported a target at three o'clock that 'moved off' about 1.5 miles from touch-down (RNZAF) or curved inland
+      (Maccabee).
+    origin: source_text
+    ref: doc-rnzaf-1979-01-11-clements-report
+    verification: verified
+    pages: '152'
+  - text: While taxiing, the crew and the Christchurch tower saw pulsating lights to the right of Sugar Loaf Hill,
+      on the bearing of the squid fleet (RNZAF).
+    origin: source_text
+    ref: doc-rnzaf-1979-01-11-clements-report
+    verification: verified
+    pages: '152'
+  - text: The airborne radar was not used on the flight south (Maccabee).
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+    pages: '19'
+summary: On the newspaper flight from Wellington (dep. 2346), Startup and Guard saw lights towards Kaikoura that
+  appeared and disappeared; Wellington reported targets near the plane. At about 0024 a target reported 3 miles
+  ahead was seen as a flashing light and Crockett filmed about 12 seconds of bright blue-white ovals and 5 seconds
+  of a row of flashing lights. After a radar target was said to fly in formation (0030:45), a flashing light was
+  seen to the right falling behind (0032:30); Fogarty described a faint star that emitted bright white and green
+  light. Orbits to look behind showed nothing. On approach to Christchurch a white light paced the plane to the
+  right. Landed 0101.
+privacy:
+  names_removed: false
+  note: Aircrew, controllers, officials and the television crew are named in the released Defence file and the press;
+    no private individuals are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

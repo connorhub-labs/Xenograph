@@ -1,0 +1,198 @@
+id: rpt-1978-12-31-argosy-cape-campbell
+record_type: report
+source: document
+source_ref:
+  document: doc-maccabee-1979-what-really-happened-nz
+  pages: 36-39
+  also:
+    - ref: doc-rnzaf-1979-01-11-clements-report
+    - ref: doc-grant-1979-statement-argosy-flight
+category: aerial
+observed:
+  start:
+    as_written: 'about 0241 : W reported ... a target at 20 miles'
+    value: 1978-12-31T02:41+13:00
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+    note: Wellington targets from 0241; the cycling light filmed at about 0251.
+  end:
+    status: conflicting
+    candidates:
+      - value: 1978-12-31T03:10+13:00
+        as_written: The plane landed ... at about 0310
+        origin: source_text
+        ref: doc-maccabee-1979-what-really-happened-nz
+        verification: verified_ocr
+        pages: '39'
+      - value: 1978-12-31T03:15+13:00
+        as_written: aircraft landed at Blenheim at 0315
+        origin: source_text
+        ref: doc-rnzaf-1979-01-11-clements-report
+        verification: verified
+        pages: '154'
+      - value: 1978-12-31T03:00+13:00
+        as_written: After landing at Woodbourne Airport at about 3am
+        origin: press
+        ref: doc-nzherald-2018-12-15-crew-remember-ufo
+        verification: verified
+        precision: approx_quarter_hour
+    note: cf-kaikoura-landing. Maccabee's event list says the plane landed 'at Picton'; his summary says Blenheim
+      airfield.
+location:
+  as_written: Argosy north-bound from Kaikoura East towards Cape Campbell and Blenheim
+  lat: -41.85
+  lon: 174.2
+  precision: locality
+  uncertainty_mi: 20
+  status: known
+  origin: manual
+  ref: doc-maccabee-1979-what-really-happened-nz
+  note: Rough coordinate south of Cape Campbell.
+witnesses:
+  count:
+    as_written: five on board; one controller
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+  kind:
+    - pilot
+    - civilian
+    - official
+  people:
+    - ref: person:bill-startup
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:robert-guard
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:quentin-fogarty
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:david-crockett-nz
+      role: photographer
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:dennis-grant
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:geoffrey-causer
+      role: reporting_person
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+features:
+  light:
+    - color: white
+      behavior: color_change
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: from bright white to dim red and orange
+      attributed_to: person:david-crockett-nz
+      verification: verified
+    - color: red
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: dim red and orange
+      attributed_to: person:david-crockett-nz
+      verification: verified
+    - color: orange
+      behavior: flashing
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: It's giving off an orange flashing light
+      attributed_to: person:quentin-fogarty
+      verification: verified_ocr
+    - color: orange
+      origin: source_text
+      ref: doc-rnzaf-1979-01-11-clements-report
+      as_written: what appeared to be orange lights in the Nelson Bay area
+      attributed_to: person:robert-guard
+      verification: verified
+  motion:
+    - term: erratic
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: seems to be rolling and turning
+      attributed_to: person:quentin-fogarty
+      verification: verified
+    - term: descending
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: dropped at an incredible speed
+      attributed_to: person:quentin-fogarty
+      verification: verified
+sensors:
+  - kind: radar
+    status: known
+    value: Wellington radar targets 0241-0256, the one ahead going off radar at about the time the light disappeared;
+      the Argosy radar showed targets Startup took to match
+    refs:
+      - ref: doc-maccabee-1979-what-really-happened-nz
+        pages: 36-38
+        verification: verified
+      - ref: doc-rnzaf-1979-01-11-clements-report
+        pages: '153'
+        verification: verified
+  - kind: video
+    status: known
+    value: Crockett's film of the cycling light (about 7 ft, 32 cycles at 1.1 per second)
+    refs:
+      - ref: doc-maccabee-1979-what-really-happened-nz
+        pages: '37'
+        verification: verified
+      - ref: doc-crockett-1978-12-31-argosy-film
+details:
+  - text: 'Wellington: the consistent target south of Cape Campbell moved north about 10 miles in 20 minutes, then
+      10 miles in 10 minutes (about 30, then 60 knots).'
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    attributed_to: person:geoffrey-causer
+    verification: verified_ocr
+    pages: '45'
+  - text: Startup saw objects on his radar at Wellington's positions but told no one until after the flight (Maccabee).
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    attributed_to: person:bill-startup
+    verification: verified_ocr
+    pages: '36'
+  - text: 'RNZAF: approaching Kaikoura two or three contacts on the aircraft radar at ten o''clock; Startup saw
+      what he took for a fishing fleet off Cape Palliser; Guard saw orange lights in the Nelson Bay area move across
+      the Sounds towards Picton (no explanation offered).'
+    origin: source_text
+    ref: doc-rnzaf-1979-01-11-clements-report
+    verification: verified
+    pages: 153-154
+  - text: 'Fogarty, about 0250: he had had ''quite enough of UFO''s for one night''.'
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    attributed_to: person:quentin-fogarty
+    verification: verified_ocr
+    pages: '36'
+  - text: 'Grant (statement): approaching Blenheim he saw a smaller whitish circular object over the town, later
+      joined by a similar one.'
+    origin: source_text
+    ref: doc-grant-1979-statement-argosy-flight
+    attributed_to: person:dennis-grant
+    verification: verified_ocr
+    pages: '131'
+summary: North of Kaikoura Wellington again reported targets near the plane (0241-0256). At about 0251, with a strong
+  target 20 miles ahead, the crew saw a collection of lights; one very bright light flashed, seemed to drop and
+  to roll and turn; Crockett filmed about 7 feet of a light cycling from bright white to dim red and orange (about
+  32 cycles at 1.1 per second). The crew asked for the Blenheim airfield beacon to be switched off; at about the
+  same time the flashing light disappeared and Wellington lost its target. More lights followed; Guard pointed out
+  Venus rising; the last odd light was seen about 0259. Landed about 0310 (Maccabee) or 0315 (RNZAF).
+privacy:
+  names_removed: false
+  note: Aircrew, controllers, officials and the television crew are named in the released Defence file and the press;
+    no private individuals are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

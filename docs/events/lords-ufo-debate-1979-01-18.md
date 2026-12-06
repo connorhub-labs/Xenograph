@@ -62,7 +62,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Cases cited
 
-`evt-tehran-iran-1976-09` (col. 1249), `evt-sac-bases-1975-11` (1249), `evt-new-zealand-1978-12` (1254, 1266, 1311), `evt-uk-new-years-eve-1978-12-31` (1287, 1311), `evt-grenada-un-1978` (1257, 1313; queue item P29), `evt-condon-study-1966-1969` (1310). Also the Tulli papyrus (1247) and Robert Galley's 1974 interview with the French GEPAN unit (1251-1252).
+`evt-tehran-iran-1976-09` (col. 1249), `evt-sac-bases-1975-11` (1249), `evt-kaikoura-new-zealand-1978-12`, which absorbed the stub ~~`evt-new-zealand-1978-12`~~ (1254, 1266, 1311), `evt-uk-new-years-eve-1978-12-31` (1287, 1311), `evt-grenada-un-1978` (1257, 1313; queue item P29), `evt-condon-study-1966-1969` (1310). Also the Tulli papyrus (1247) and Robert Galley's 1974 interview with the French GEPAN unit (1251-1252).
 
 ## 5. Conflicts and drift
 

@@ -18,7 +18,7 @@ His speech (`ana-clancarty-1979-lords-motion`) ran from ancient history to the p
 
 ## 3. The front benches
 
-Lord Trefgarne, opening for the Conservative Opposition at 7.29 p.m., said he had wondered whether a full debate was justified, but on seeing the audience thought better of saying so (col. 1253). He took the motion to mean a study between governments and would not support one, nor public spending, at that time. Radar, he said, plays more tricks than the camera, as the recent New Zealand reports showed (col. 1254; `evt-new-zealand-1978-12`). He would encourage informal links between the RAF and the voluntary groups (col. 1255).
+Lord Trefgarne, opening for the Conservative Opposition at 7.29 p.m., said he had wondered whether a full debate was justified, but on seeing the audience thought better of saying so (col. 1253). He took the motion to mean a study between governments and would not support one, nor public spending, at that time. Radar, he said, plays more tricks than the camera, as the recent New Zealand reports showed (col. 1254; `evt-kaikoura-new-zealand-1978-12`, which absorbed the stub ~~`evt-new-zealand-1978-12`~~). He would encourage informal links between the RAF and the voluntary groups (col. 1255).
 
 Lord Gladwyn, for the Liberals, apologised that he might have to leave early, observed that UFOs had nothing to do with party politics, and allowed that many sightings were of identifiable terrestrial objects while no theory could be laughed out of court (col. 1274).
 
