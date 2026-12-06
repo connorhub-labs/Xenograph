@@ -14,7 +14,7 @@ On 5 February 2024 the Department of Homeland Security wrote to Deputy Secretary
 
 The report's cover is dated February 2024. The press secretary's statement of 8 March says DoD had delivered it to Congress "last week", that is, in the week before 8 March. The copy published on 8 March carries a stamp: cleared for open publication on 6 March 2024.
 
-Christopher Mellon, a former deputy assistant secretary of defense for intelligence, later wrote that the report was submitted months before it was due. He also wrote that it appeared to be the first AARO report the Director of National Intelligence had not signed off on (`doc-debrief-2024-04-12-mellon-seriously-flawed`). Whether the DNI signed off is an open question here (`oq-hrr24-dni-signoff`).
+Christopher Mellon, a former deputy assistant secretary of defense for intelligence, later wrote that the report was submitted months before it was due, and wondered whether it was rushed out before the director left. He also wrote that it appeared to be the first AARO report the Director of National Intelligence had not signed off on (`doc-debrief-2024-04-12-mellon-seriously-flawed`). Whether the DNI signed off is an open question here (`oq-hrr24-dni-signoff`).
 
 ## 3. The embargoed roundtable, Wednesday 6 March
 
@@ -40,7 +40,7 @@ The report is attributed to AARO in `ana-aaro-2024-hrr-vol1-findings`. In summar
 - **Findings.** AARO found no empirical evidence that any UAP sighting represented extraterrestrial technology (p. 7). It found none for claims of reverse-engineering by the government or companies (pp. 7-8). Many claims had passed around a small group of people (p. 9).
 - **KONA BLUE.** It was a DHS prospective special access program, proposed and never approved (p. 9, pp. 34-35).
 - **Metal sample.** A sample said to come from a UAP is magnesium, zinc and bismuth, of earthly origin (pp. 8-9).
-- **Programs.** A programs section runs from Project SAUCER to AARO. It gives Project Blue Book's count as 12,618 sightings, 1947-1969 (p. 18), and covers AAWSAP/AATIP, funded at the direction of Senator Harry Reid (p. 22).
+- **Programs.** A programs section runs from Project SAUCER to AARO. It gives Project Blue Book's count as 12,618 sightings, 1947-1969 (p. 18), and covers AAWSAP/AATIP, for which $22 million was appropriated in fiscal 2008 and 2010 at the direction of Senator Harry Reid (p. 22).
 - **Roswell.** The Roswell section restates the Air Force and GAO conclusions; it is recorded on the Roswell event as `ana-aaro-2024-roswell-review`.
 
 A delegated pass searched the report for names often raised in these debates (MJ-12, Holloman, Skinwalker Ranch, Bigelow, Grusch, Elizondo) and found none. That is the delegated pass's search, not a reading of every page here.

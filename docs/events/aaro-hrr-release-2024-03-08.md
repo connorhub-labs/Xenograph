@@ -32,7 +32,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Release day | Friday 8 March: the report, Maj. Gen. Pat Ryder's statement and a DoD News story by C. Todd Lopez (`doc-dodnews-2024-03-08-lopez-report-discounts`). |
 | After | AARO released the KONA BLUE documents in April 2024 (`doc-aaro-2024-04-kona-blue-release`), after DHS agreed on 5 February to declassify them (`doc-dhs-2024-02-05-kona-blue-cover-letter`). |
 
-The archive copy holds copies of the report (FAS and Black Vault copies), the KONA BLUE releases, both FOIA files, the Ryder statement, the DoD News story, the roundtable transcript and about 50 press and response pages, under `evidence/aaro-hrr-2024/`.
+Xenograph's the archive copy (not public) holds copies of the report (FAS and Black Vault copies), the KONA BLUE releases, both FOIA files, the Ryder statement, the DoD News story, the roundtable transcript and about 50 press and response pages, under `evidence/aaro-hrr-2024/`.
 
 ## 2. What the report says (pages)
 
@@ -51,7 +51,7 @@ The archive copy holds copies of the report (FAS and Black Vault copies), the KO
 
 | Who | Statement | Source |
 |---|---|---|
-| Tim Phillips | No verifiable evidence that any UAP sighting represented extraterrestrial activity, or that government or industry had such technology | roundtable |
+| Tim Phillips (Timothy A. Phillips) | No verifiable evidence that any UAP sighting represented extraterrestrial activity, or that government or industry had such technology | roundtable |
 | Tim Phillips | No indication that information was illegally withheld from Congress | roundtable |
 | Tim Phillips | Hidden programs either do not exist or are misidentified real programs; most claims are circular reporting | roundtable |
 | Tim Phillips | Would not say who AARO interviewed (asked about Elizondo and Grusch) | roundtable |
@@ -77,7 +77,7 @@ Ross Coulthart's 9 March post and Tom Rogan's Washington Examiner column (`doc-w
 
 - `cf-hrr24-roundtable-day`: Salon calls the officials' session a Friday press conference; the invitation and DoD News put it on Wednesday 6 March (resolved by the primary records).
 - `cf-hrr24-reid-state`: the report calls Harry Reid "(D-NM)"; he represented Nevada (resolved by the primary record).
-- `cf-hrr24-arnold-date`: the report dates Kenneth Arnold's sighting 23 June 1947; The Debrief says it was a day later (open, on the new Arnold stub).
+- `cf-hrr24-arnold-date`: the report dates Kenneth Arnold's sighting 23 June 1947; The Debrief says it was a day later (open; declared on this event, pointing at the new Arnold stub, whose date is marked conflicting).
 
 ## 6. Narrative drift
 
