@@ -1,3 +1,5 @@
+Fixes to the House of Lords debate (v0.34.1): new proceeding type `parliamentary_debate` (schema/vocab/proceeding_type.yaml) for floor debates without witnesses, used for the Lords debate instead of `congressional_hearing`; speaker count corrected (fourteen spoke, one intervened); Hewlett analysis title narrowed; a Strabolgi statement added on the front benches' position.
+
 New proceeding: the House of Lords debate on unidentified flying objects, 18 January 1979
 (`evt-lords-ufo-debate-1979-01-18`), moved by the Earl of Clancarty, from Hansard (vol 397, cols. 1246-1316): 15 speakers in order
 with times and columns, 12 attributed statements, Lord Strabolgi's Government reply (nothing suggests "alien space craft"; no

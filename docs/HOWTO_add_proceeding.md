@@ -26,7 +26,7 @@ The `proceeding` block:
 
 - `type`: a term from [schema/vocab/proceeding_type.yaml](../schema/vocab/proceeding_type.yaml)
   (`congressional_hearing`, `closed_briefing`, `press_conference`, `official_briefing`, `report_release`,
-  `court_proceeding`, `public_meeting`, `other`).
+  `court_proceeding`, `public_meeting`, `parliamentary_debate`, `other`).
 - `body` (the organisation that held it, as the sources name it), `venue`, `date`, `duration`,
   `format` (`in_person`, `broadcast`, `written`, `mixed`).
 - `participants`: `{ref: <person id>, role: witness|member|chair|spokesperson|panelist|questioner|other, affiliation}`.

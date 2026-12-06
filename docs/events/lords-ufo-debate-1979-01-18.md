@@ -1,6 +1,6 @@
 # House of Lords debate on unidentified flying objects, 18 January 1979
 
-This record is a proceeding (`evt-lords-ufo-debate-1979-01-18`, a parliamentary debate recorded with type `congressional_hearing`): the first UFO debate in the House of Lords, moved by the Earl of Clancarty. The speeches that take a position are attributed analyses: Clancarty's case (`ana-clancarty-1979-lords-motion`), the Government reply by Lord Strabolgi (`ana-strabolgi-1979-government-reply`), Lord Hewlett's Jodrell Bank briefing (`ana-hewlett-1979-jodrell-bank`) and Lord Kings Norton on terms (`ana-kings-norton-1979-terminology`). Narrative: [lords-ufo-debate-1979-01-18-narrative.md](lords-ufo-debate-1979-01-18-narrative.md).
+This record is a proceeding (`evt-lords-ufo-debate-1979-01-18`, type `parliamentary_debate`): the first UFO debate in the House of Lords, moved by the Earl of Clancarty. The speeches that take a position are attributed analyses: Clancarty's case (`ana-clancarty-1979-lords-motion`), the Government reply by Lord Strabolgi (`ana-strabolgi-1979-government-reply`), Lord Hewlett's Jodrell Bank briefing (`ana-hewlett-1979-jodrell-bank`) and Lord Kings Norton on terms (`ana-kings-norton-1979-terminology`). Narrative: [lords-ufo-debate-1979-01-18-narrative.md](lords-ufo-debate-1979-01-18-narrative.md).
 
 <!-- xenograph:counts evt-lords-ufo-debate-1979-01-18 -->
 | Kind | Count | Breakdown |
@@ -15,7 +15,7 @@ This record is a proceeding (`evt-lords-ufo-debate-1979-01-18`, a parliamentary 
 | Open questions | 4 |  |
 | Timeline entries | 6 |  |
 | Participants | 15 |  |
-| Statements | 12 |  |
+| Statements | 13 |  |
 | Topics cited | 8 | 6 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
