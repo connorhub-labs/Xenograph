@@ -20,7 +20,7 @@ The first **proceeding** worked from the government-releases list: a congression
 | Timeline entries | 17 |  |
 | Participants | 19 |  |
 | Statements | 51 |  |
-| Topics cited | 22 | 12 related events |
+| Topics cited | 23 | 13 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -85,7 +85,7 @@ Each encounter the speakers or the record inserts named is linked; where the arc
 
 | Topic | Raised by | Source, pages | Record status |
 |---|---|---|---|
-| USS Nimitz "Tic Tac" encounter, off southern California, November 2004 (`evt-nimitz-2004`) | David Fravor | `doc-house-2023-07-26-uap-hearing`, pp. 12-16, 20-21, 25, 41-42 | stub |
+| Nimitz carrier group 'Tic Tac' encounter, 14 November 2004 (`evt-nimitz-tic-tac-2004-11-14`) | David Fravor | `doc-house-2023-07-26-uap-hearing`, pp. 12-16, 20-21, 25, 41-42 | stub |
 | UAP reports by Navy aircrew off Virginia Beach and the East Coast, 2014-2015 (`evt-virginia-beach-2014`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 10-11, 17, 19, 22, 38-39, 46-47 | stub |
 | Red square object reported at Vandenberg Air Force Base, California, about 2003 (`evt-vandenberg-2003`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 24, 32 | stub |
 | Objects reported by an Eglin Air Force Base flight crew over the Gulf of Mexico, 2023 or earlier (`evt-eglin-gulf-2023`) | Matt Gaetz | `doc-house-2023-07-26-uap-hearing`, pp. 3, 30, 37-39 | stub |
@@ -95,6 +95,7 @@ Each encounter the speakers or the record inserts named is linked; where the arc
 | Chinese balloon and high-altitude objects shot down over North America, early 2023 (`evt-shootdowns-2023`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, pp. 2, 27-28, 35, 39 | stub |
 | Jimmy Carter's UFO report, Georgia, 1969 (`evt-carter-georgia-1969`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, p. 2 | stub |
 | Airliner instrument failures under an unidentified object over West Virginia, April 2022 (`evt-west-virginia-airliner-2022`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | stub |
+| 'Go Fast' video email, Theodore Roosevelt strike group exercise, January 2015 (`evt-gofast-roosevelt-2015-01`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | stub |
 | Malmstrom Air Force Base missile shutdowns, Montana, 1967 (`evt-malmstrom-1967`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
 | Reported recovery of an object at Magenta, Italy, 1933 (`evt-magenta-1933`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | complete |
@@ -238,7 +239,7 @@ Thirty-eight documents. Evidence copies (about 150 files, listed in `INDEX.tsv`:
 
 ## 12. What this proceeding adds to the design
 
-- The first `event_kind: proceeding` built from a full printed record: 19 participants with roles, 51 statements with pages, 22 topics cited (14 citations of 12 distinct events, 8 text topics).
-- Stubs created on the way, so every cited encounter has a page with "Discussed in" pointing back here.
+- The first `event_kind: proceeding` built from a full printed record: 19 participants with roles, 51 statements with pages, 23 topics cited (15 citations of 13 distinct events, 8 text topics).
+- Stubs created on the way (ten), or existing stubs reused (the Nimitz and Go Fast stubs from the November 2024 hearing), so every cited encounter has a page with "Discussed in" pointing back here.
 - Responses kept as analyses about the proceeding, not about the events: DoD and AARO answered the testimony, they did not evaluate the 2004 or 2014 encounters.
 - Press drift recorded as `narrative_drift` (the date printed as "June 26", Grusch's agency, who released the Nimitz video, Burchett's state).
