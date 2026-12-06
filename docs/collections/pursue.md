@@ -19,15 +19,18 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. What it is
 
-PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (`doc-pursue-...`); the 338 PDFs are downloaded and text-extracted in the archive copy, while videos, images and audio are recorded as pointers to the site and DVIDS.
+PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); the 338 PDFs are downloaded and text-extracted in the archive copy, while videos, images and audio are recorded as pointers to the site and DVIDS.
 
 ## 2. The releases
+
+The collection's document members are the 521 files plus the catalog itself and 31 news and commentary articles about the release, so the counts table shows more documents than files.
+
 
 | Release | Date | Catalog entries | Coverage counts |
 |---|---|---|---|
 | R01 | 8 May 2026 | 158 (116 PDF, 27 video, 14 image, 1 audio) | 162 (AP; TNW, 108 redacted); about 160 (DefenseScoop): `cf-pursue-r01-count` |
 | R02 | 22 May | 64 (51 video, 7 audio, 6 PDF) | 64 (CBS) |
-| R03 | 12 June | 72 | 72 (coverage helper; the article is not yet recorded) |
+| R03 | 12 June | 72 | not yet checked against coverage |
 | R04 | 10 July | 40 | 40 (EarthSky) |
 | R05 | 7 August | 41 | 41 (EarthSky) |
 | R06 | 18 September | 75 | 72 (EarthSky), 71 (ClearanceJobs): `cf-pursue-r06-count` |
@@ -40,7 +43,7 @@ By agency (catalog): Department of War 319, FBI 105, NASA 40, CIA 29, State 9, l
 
 - **Roswell, 1947** (`evt-roswell-1947`): the FBI's 62-HQ-83894 file, whose copy of the 8 July 1947 Dallas teletype names the Eighth Air Force caller that the FBI Vault copy blacks out (`doc-fbi-1947-07-08-dallas-teletype`, `oq-rw-curtan`); the 2008 BAASS plan carrying Walter Haut's 2002 affidavit (`doc-baass-2008-12-02-project-management-plan`); a NASA copy of the 1999 COMETA report (`doc-cometa-1999-ufos-and-defense`).
 - **1940s-1960s Air Force, FBI, CIA and State files:** 1957 air intelligence reports from many states and countries, Catalina Island reports 1949-1955, the Tremonton film (`evt-tremonton-film-1952-07-02`), the 'ghost rockets' review (`evt-sweden-ghost-rockets-1946`), Sandia Base (`evt-sandia-base-1948`), the Russell party's 1955 sighting near Baku (`evt-azerbaijan-russell-1955-10-04`), Bahia 1963 (`evt-bahia-brazil-1963-11`), the 1952 CIA briefings.
-- **NASA:** Mercury, Gemini, Apollo, Skylab and STS-80 transcripts, audio and images, one stub per mission (e.g. `evt-apollo-17-1972-12`).
+- **NASA:** Mercury, Gemini, Apollo, Skylab and STS-80 transcripts, audio and images, one stub per mission (e.g. `evt-apollo-17-1972`).
 - **The AAWSAP/BAASS program, 2008-2011:** contracts, 37 DIRD research papers (public before through DIA FOIA, `ana-public-before-2026-pursue`), BAASS reports.
 - **Military reports, 2016-2026:** mission reports, range-fouler debriefs and videos from Iraq, Syria, the Arabian Gulf and the Gulf of Oman (e.g. `evt-gulf-of-oman-2021-09-08`), the Aegean, the East China and Yellow Seas, the Lake Huron shoot-down (`evt-lake-huron-shootdown-2023-02-12`).
 - **FBI and law-enforcement reports, 2021-2026:** the October 2023 western U.S. event (`evt-western-us-event-2023-10`), Colorado Springs (`evt-colorado-springs-2022-02`), northeastern U.S. orbs, a senior intelligence official's 2025 account (`evt-senior-usic-official-facility-2025`), Colorado law-enforcement reports.
@@ -121,30 +124,30 @@ One per incident with a specific place and date, in date order; each needs compi
 - Peru, 8 November 1957 (air intelligence report) (`evt-peru-1957-11-08`)
 - New Mexico, 13 November 1957 (air intelligence report) (`evt-new-mexico-1957-11-13`)
 - California, 1 December 1957 (unresolved UAP report) (`evt-california-1957-12-01`)
-- Mercury-Redstone 4 (Grissom), 21 July 1961 (`evt-mercury-redstone-4-1961-07-21`)
-- Mercury-Atlas 7 (Carpenter), 24 May 1962 (`evt-mercury-atlas-7-1962-05-24`)
-- Mercury-Atlas 8 (Schirra), 3 October 1962 (`evt-mercury-atlas-8-1962-10-03`)
-- Mercury-Atlas 9 (Cooper), 15 May 1963 (`evt-mercury-atlas-9-1963-05-15`)
+- Mercury-Redstone 4, 1961 (`evt-mercury-redstone-4-1961`)
+- Mercury-Atlas 7, 1962 (`evt-mercury-atlas-7-1962`)
+- Mercury-Atlas 8, 1962 (`evt-mercury-atlas-8-1962`)
+- Mercury-Atlas 9, 1963 (`evt-mercury-atlas-9-1963`)
 - Bahia, Brazil incident, November 1963 (`evt-bahia-brazil-1963-11`)
 - Unidentified aircraft near Puerto Rico, 19 November 1964 (`evt-puerto-rico-1964-11-19`)
+- Gemini 4 crew observations, 1965 (`evt-gemini-4-1965`)
+- Gemini 5 crew observations, 1965 (`evt-gemini-5-1965`)
+- Gemini 7 crew observation, 1965 (`evt-gemini-7-1965`)
 - Caribbean Sea, 1 February 1965 (flying object report) (`evt-caribbean-sea-1965-02-01`)
-- Gemini 4 crew observations, June 1965 (`evt-gemini-4-1965-06`)
-- Gemini 5 crew observations, August 1965 (`evt-gemini-5-1965-08`)
 - California, 8 August 1965 (unresolved UAP report) (`evt-california-1965-08-08`)
-- Gemini 7 crew observation, December 1965 (`evt-gemini-7-1965-12`)
-- Gemini 9 crew observations, June 1966 (`evt-gemini-9-1966-06`)
+- Gemini 9 crew observations, 1966 (`evt-gemini-9-1966`)
 - California, 30 November 1966 (unresolved UAP report) (`evt-california-1966-11-30`)
 - Ladakh, 1968 (report) (`evt-ladakh-1968`)
-- Apollo 11 crew observations, July 1969 (`evt-apollo-11-1969-07`)
-- Apollo 12 crew observations and images, November 1969 (`evt-apollo-12-1969-11`)
-- Apollo 14 crew observations, February 1971 (`evt-apollo-14-1971-02`)
-- Apollo 16 crew observations, April 1972 (`evt-apollo-16-1972-04`)
-- Apollo 17 crew observations and images, December 1972 (`evt-apollo-17-1972-12`)
+- Apollo 11 crew observations, 1969 (`evt-apollo-11-1969`)
+- Apollo 12 crew observations and images, 1969 (`evt-apollo-12-1969`)
+- Apollo 14 crew observations, 1971 (`evt-apollo-14-1971`)
+- Apollo 16 crew observations, 1972 (`evt-apollo-16-1972`)
+- Apollo 17 crew observations and images, 1972 (`evt-apollo-17-1972`)
 - Skylab crew observations, 1973 (`evt-skylab-1973`)
 - Sary Shagan test range report, December 1973 (`evt-sary-shagan-1973-12`)
 - Papua New Guinea, 24 January 1985 (diplomatic cable) (`evt-papua-new-guinea-1985-01-24`)
 - Kazakhstan, 27 January 1994 (diplomatic cable) (`evt-kazakhstan-1994-01-27`)
-- STS-80 unidentified object images, 1996 (`evt-sts-80-1996-11`)
+- STS-80 unidentified object images, 1996 (`evt-sts-80-1996`)
 - Georgia, 2001 (diplomatic cable) (`evt-georgia-2001`)
 - Airborne triangle, Afghanistan, 2002 (`evt-afghanistan-airborne-triangle-2002`)
 - Mexico, 12 September 2003 (diplomatic cable) (`evt-mexico-2003-09-12`)
