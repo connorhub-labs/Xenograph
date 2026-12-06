@@ -1,9 +1,11 @@
-The Pentagon media roundtable on AARO of 16 December 2022 with Ronald Moultrie and Sean Kirkpatrick
-(`evt-aaro-briefing-2022-12-16`), recorded as an official_briefing proceeding: the official transcript (read in full;
-statements cite paragraph numbers), 16 attributed statements, six named reporters as questioners, the ODNI 2022 Annual
-Report on UAP that followed (510 reports; 163 balloon-like, 26 drone-like, 6 clutter, 171 uncharacterized), DoD News, 14
-news and magazine articles, and 5 analyses (Moultrie on alien origin and on unresolved objects, Kirkpatrick on flight
-dynamics, ODNI/AARO, The War Zone). Two conflicts (the case count; who called the historical review "quite a research
-project") and two drift rows (the occasion; the rising case count). Also: cold-reader fixes to the 2020 Navy video
-release (Go Fast stub date now conflicting). Includes Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE
-collection, the 2020 Navy video release and the 2022, April 2023, July 2023, 2024 and September 2025 hearings.
+The ODNI's Preliminary Assessment on Unidentified Aerial Phenomena of 25 June 2021
+(`evt-odni-preliminary-assessment-2021-06-25`), recorded as a report_release proceeding: the nine-page report (read in
+full; 144 reports, 80 multi-sensor, one resolved as a deflating balloon, 18 incidents of unusual flight characteristics,
+five explanatory categories, 11 near misses), the ODNI news release, Pentagon press secretary John Kirby's statement,
+Deputy Secretary Kathleen Hicks's memo of the same day and her November 2021 memo establishing AOIMSG, the Senate report
+language that asked for it, the 2020 task force establishment, statements by Warner, Rubio, Schiff and Reed, 25 news,
+magazine and forum items, and 6 analyses (the ODNI; Warner; Rubio; Christopher Mellon; Avi Loeb; Seth Shostak). One
+conflict (whether the report found no evidence of U.S. programs) and two drift rows (the multi-sensor share; the 18
+incidents as "advanced technology"); the May 2022 hearing's multi-sensor conflict now cites the report. Includes
+Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE collection, the 2020 Navy video release, the December 2022
+AARO roundtable and the 2022, April 2023, July 2023, 2024 and September 2025 hearings.
