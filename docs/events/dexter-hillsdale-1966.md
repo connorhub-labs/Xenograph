@@ -34,13 +34,13 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 16 | 2 Project Blue Book, 14 from other documents |
-| Documents | 106 | 70 verified, 10 verified_ocr, 8 known_unlocated, 7 located, 6 sought, 5 secondary_only |
+| Documents | 106 | 71 verified, 10 verified_ocr, 8 known_unlocated, 6 located, 6 sought, 5 secondary_only |
 | People | 36 | 24 named (public role or publicly tied to the case), 9 groups, 3 pseudonymous individuals |
 | Analyses | 26 | 19 different authors |
 | Links | 5 |  |
 | Context facts | 31 | astronomy 7, aviation 1, balloons 1, geography 10, satellites 5, topography 2, weather 5 |
 | Conflicts | 15 | 13 open, 2 resolved_by_primary |
-| Open questions | 19 |  |
+| Open questions | 18 |  |
 | Timeline entries | 41 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -334,7 +334,9 @@ author: {type: organization, name: USAF Scientific Advisory Board Ad Hoc Committ
 date: 1966-03
 evidence_docs: [doc-hasc-1966-04-05-hearing]   # attached to the hearing record
 points:
-  - claim: TBD from the report text
+  # points filled from the report (p. 5995) on 6 Dec 2026: well organized but thinly staffed;
+  # no verified case clearly outside known science; university teams recommended.
+  # See the record itself and evt-hasc-ufo-hearing-1966-04-05.
 ```
 
 Shows up as context on every Blue Book case without being copied 12,000 times.
@@ -504,7 +506,9 @@ The investigators' trip log also describes the photo: the crescent Moon "low on 
 
 - **Hynek on the Milan photos:** he attributed Fitzpatrick's photos to the Moon and Venus (identification hypothesis on `rpt-1966-03-16or17-milan`; checked against the astronomy context layer).
 - **Ypsilanti:** the dry-cleaning-bag identification, a contemporary identification hypothesis. It belongs in the archive just as much as the unexplained cases.
-- **Hynek 1968:** told a House hearing that his "swamp gas record" showed he wasn't a flying-saucer believer (another `responds_to` on the 1966 analysis).
+- **Hynek's press conference, 25 March 1966:** now its own proceeding record, `evt-hynek-press-conference-1966-03-25` (Blue Book phone log: scheduled 1 p.m. at the Detroit Press Club, earlier planned for Selfridge; UPI: he read the statement to the Pentagon "as a courtesy"; the statement text is still not located).
+- **House Armed Services hearing, 5 April 1966:** now its own proceeding record, `evt-hasc-ufo-hearing-1966-04-05` (full text read: Brown's statement, the O'Brien committee report, Hynek's call for a civilian panel, and Hynek in questioning calling the Michigan sightings "a localized phenomenon" in "the swamp area", p. 6071).
+- **Hynek 1968:** told the House Science and Astronautics symposium (29 July 1968, p. 14) that his "swamp gas record" showed he wasn't a flying-saucer believer (another `responds_to` on the 1966 analysis; the symposium is its own record, `evt-house-ufo-symposium-1968-07-29`).
 
 ---
 
@@ -577,7 +581,7 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Daily News, ~27 Mar 1966, "UFO Spotters Insist 'Saucer's' Not Gas" | Case file p.162 | **verified** (caption). UPI wirephoto of the Milan photo, captioned 16 Mar; photo unreadable in this copy. |
 | AP, "3 UFOs Explained; Find Flares" (Hillsdale) | Case file p.87 | **verified.** Child witness's drawing (made by her mother); flare remains near Hillsdale College per Van Horn. |
 | H. Res. 866 (Hutchinson), 24 May 1966, plus clipping on Van Horn's report | Ford Library digital collections | Retry fetch (failed); confirm report dates. |
-| *Symposium on Unidentified Flying Objects*, House Science & Astronautics, 29 Jul 1968 | govinfo.gov CHRG-90hhrg97818 | Retry fetch (failed). Find Hynek's swamp-gas remark; note he testified "as a private citizen" (changes `acting_for`). |
+| *Symposium on Unidentified Flying Objects*, House Science & Astronautics, 29 Jul 1968 | govinfo.gov CHRG-90hhrg97818 | **verified** (full text, 6 Dec 2026). Swamp-gas remark p. 14; Hynek spoke "as a private citizen" (p. 3). See `evt-house-ufo-symposium-1968-07-29`. |
 | Hynek, *The UFO Experience* (Regnery, 1972) | Library holdings (WorldCat; Smithsonian, MSU) | Borrow or check Internet Archive lending; find the swamp-gas passage + page. |
 | Hillsdale Daily News, 25 Mar 1966 (AP: Fitzpatrick photo) | Transcription on patrickgross.org | Find a scan (Hillsdale library / newspapers.com) to verify the transcription. |
 | NARA catalog entry for Project 10073 case file | NARA Case Files series (NAID 595466 / sanitized 597821) | Get the catalog / roll reference so the citation points at NARA, not a mirror. |
@@ -672,7 +676,7 @@ Each entry carries the strongest source we have. ✔ = verified primary, ◐ = v
 | May 1966 | Van Horn's 24-page rebuttal; Rep. Hutchinson's H.Res. 866 (May 24) | ○ press / located (Ford Library) |
 | Jul 30 | Hynek's written report (cover letter date) | ◐ Blue Book case file |
 | Oct 7 | Air Force selects University of Colorado (Condon) study | ✔ Ford Library |
-| Jul 29, 1968 | House Science & Astronautics symposium; Hynek testifies as a private citizen | located (govinfo) |
+| Jul 29, 1968 | House Science & Astronautics symposium; Hynek testifies as a private citizen | ✔ symposium record p. 14 |
 | 1972 | Hynek, *The UFO Experience* | located |
 | Mar 26 | Ford proposes congressional hearings (AA News) | ✔ AA News 26 Mar |
 | Mar 28–29 | 50+ new reports overnight; officers watch a light from the County Jail 75+ min | ✔ AA News 29 Mar |

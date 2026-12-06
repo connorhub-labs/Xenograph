@@ -1,8 +1,8 @@
-New proceeding: the Condon Report ("Scientific Study of Unidentified Flying Objects") and the National Academy of Sciences review
-made public, January 1969 (`evt-condon-report-release-1969-01`). Added: the report (NTIS scan; NCAS text of the conclusions,
-summary and transmittal letter), the Academy review, the NYT's 8 January story, Time's "Saucers' End", Physics Today, Look's
-"Flying Saucer Fiasco" (the Low memo), a McDonald dissertation chapter, McDonald's AAAS paper, the AIAA appraisal (1970) and
-Sturrock's analysis (1974); 7 analyses; new people (Clemence, Low, Fuller, Saunders, Sturrock). New stubs: McMinnville, Oregon
-(1950) and the Zanesville, Ohio photographs. The January vs. April 1969 release date is resolved for January here and on the
-Blue Book termination record; a length conflict, two drift rows and three open questions. Also: cold-reader fixes to the Blue
-Book termination (v0.25.0). Includes all earlier events, hearings, releases and collections.
+New proceeding: the Air Force release of Project Blue Book Special Report No. 14, 25 October 1955
+(`evt-usaf-special-report-14-release-1955-10-25`): DoD news release No. 1053-55 with Secretary Donald Quarles's statement. Added:
+the report itself (5 May 1955; figures read from the page images: 3,201 sightings, 19.7% of object sightings unknown, 33.3% of
+those rated Excellent, 12 detailed cases, 3% in early 1955), the release (from a facsimile), Time's coverage, a 19 October 1955
+Australian liaison letter saying the new Secretary had refused to agree to public release, and Loren Gross's compilation; 2
+analyses (the report; Quarles). Three conflicts (unknown share; who prepared it; release intent), a drift row and four open
+questions. The PURSUE copy (CIA-UAP-015) is now dated and linked. Also: cold-reader fixes to Hynek's 1966 press conference
+(v0.29.0). Includes all earlier events, hearings, releases and collections.

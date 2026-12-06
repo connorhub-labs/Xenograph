@@ -1,0 +1,162 @@
+id: evt-usaf-special-report-14-release-1955-10-25
+record_type: event
+event_kind: proceeding
+title: Air Force releases Project Blue Book Special Report No. 14, 25 October 1955
+description: 'Department of Defense news release No. 1053-55 announces that the Air Force has released the results
+  of its UFO investigation: ''No evidence'' of flying saucers, three per cent unknown among the 131 reports of early
+  1955, with a summary of Project Blue Book Special Report No. 14 (dated 5 May 1955) attached. Secretary Donald
+  Quarles says no such objects have overflown the United States and mentions vertical-rising aircraft and an AVRO
+  disc-shaped aircraft project. Six days earlier an Australian liaison letter reported that the new Secretary had
+  refused to agree to the report''s public release. The full report''s figures, including 19.7% unknowns through
+  1952, became the basis of later critiques.'
+period:
+  start: '1955-05-05'
+  end: '1955-11-07'
+  note: From the report's date to Time's coverage; the release is 25 October.
+write_up: docs/events/usaf-special-report-14-release-1955-10-25.md
+proceeding:
+  type: report_release
+  body: Department of Defense, Office of Public Information; Department of the Air Force
+  venue: News release No. 1053-55, Washington
+  date: '1955-10-25'
+  format: written
+  participants:
+    - ref: person:donald-quarles
+      role: spokesperson
+      affiliation: Secretary of the Air Force
+  statements:
+    - by: person:donald-quarles
+      summary: On the basis of the study no objects such as popularly described flying saucers have overflown the
+        United States; even the unknown three per cent could have been explained with more complete data.
+      ref: doc-dod-1955-10-25-release-1053-55
+      pages: '1'
+    - by: person:donald-quarles
+      summary: 'Aircraft of unusual configuration will begin to appear: vertical-rising aircraft, and an AVRO Ltd.
+        project that could result in disc-shaped aircraft; they will obey natural laws.'
+      ref: doc-dod-1955-10-25-release-1053-55
+      pages: '1'
+  topics_cited:
+    - event: evt-arnold-mount-rainier-1947-06
+      text: Kenneth Arnold's June 1947 sighting, where the report's history begins
+      ref: doc-atic-1955-05-05-special-report-14
+      pages: '1'
+    - text: The AVRO (A. V. Roe Canada) disc-shaped aircraft project
+      by: person:donald-quarles
+      ref: doc-dod-1955-10-25-release-1053-55
+      pages: '1'
+related_events:
+  - evt-arnold-mount-rainier-1947-06
+members:
+  documents:
+    - doc-atic-1955-05-05-special-report-14
+    - doc-dod-1955-10-25-release-1053-55
+    - doc-time-1955-11-07-saucer-blue-book
+    - doc-raaf-1955-10-19-joint-service-staff-letter
+    - doc-gross-1955-ufos-history-sep-dec
+    - doc-pursue-cia-uap-015
+  people:
+    - person:donald-quarles
+  analyses:
+    - ana-atic-1955-special-report-14
+    - ana-quarles-1955-statement
+timeline:
+  - when: 5 May 1955
+    start: '1955-05-05'
+    what: Special Report No. 14 dated.
+    sources:
+      - ref: doc-atic-1955-05-05-special-report-14
+        strength: verified_primary
+  - when: 19 Oct 1955
+    start: '1955-10-19'
+    what: 'Australian liaison letter: the new Secretary refused to agree to public release.'
+    sources:
+      - ref: doc-raaf-1955-10-19-joint-service-staff-letter
+        strength: verified_ocr_or_transcription
+  - when: 25 Oct 1955
+    start: '1955-10-25'
+    what: DoD news release No. 1053-55; summary attached.
+    records:
+      - evt-usaf-special-report-14-release-1955-10-25
+    sources:
+      - ref: doc-dod-1955-10-25-release-1053-55
+        strength: verified_ocr_or_transcription
+  - when: 7 Nov 1955
+    start: '1955-11-07'
+    what: Time, 'Saucer Blue Book'.
+    sources:
+      - ref: doc-time-1955-11-07-saucer-blue-book
+        strength: verified_primary
+conflicts:
+  - id: cf-sr14-unknown-share
+    record: evt-usaf-special-report-14-release-1955-10-25
+    field: description
+    description: The 'unknown' share the release and the report give.
+    status: open
+    candidates:
+      - value: '3 per cent (release: 131 reports, January-April 1955; report p. viii: to 5 May 1955)'
+        refs:
+          - doc-dod-1955-10-25-release-1053-55
+          - doc-atic-1955-05-05-special-report-14
+      - value: 19.7% of object sightings through 1952; 33.3% of those rated Excellent (report Figs. 3 and 8)
+        refs:
+          - doc-atic-1955-05-05-special-report-14
+    next_step: Different periods; not a contradiction in the data, but the release quotes only the later figure.
+      Recorded because later critics turn on it.
+  - id: cf-sr14-who-prepared
+    record: doc-atic-1955-05-05-special-report-14
+    field: author
+    description: Who prepared the study.
+    status: open
+    candidates:
+      - value: '''A panel of scientists both in and out of the Air Force'' (report p. ix)'
+        refs:
+          - doc-atic-1955-05-05-special-report-14
+      - value: '''A private scientific group'' under ATIC (release)'
+        refs:
+          - doc-dod-1955-10-25-release-1053-55
+    next_step: 'Later researchers name Battelle Memorial Institute; no record read here names it. Next: Air Force
+      contract records.'
+  - id: cf-sr14-release-intent
+    record: evt-usaf-special-report-14-release-1955-10-25
+    field: description
+    description: Whether the Air Force meant to release it.
+    status: open
+    candidates:
+      - value: Released 25 October (release)
+        refs:
+          - doc-dod-1955-10-25-release-1053-55
+      - value: The new Secretary refused to agree to public release (Australian letter, 19 October)
+        refs:
+          - doc-raaf-1955-10-19-joint-service-staff-letter
+    next_step: 'Both can hold: the letter may describe the full report and the release a summary. Next: the release''s
+      attached summary.'
+narrative_drift:
+  - topic: What the study found
+    earliest: 19.7% unknowns through 1952; 'highly improbable that any' reports show technology beyond present knowledge
+      (report)
+    later: '''No evidence'' of flying saucers; three per cent unknown (release); no such objects have overflown
+      the United States (Quarles)'
+    refs:
+      - doc-atic-1955-05-05-special-report-14
+      - doc-dod-1955-10-25-release-1053-55
+open_questions:
+  - id: oq-sr14-summary
+    question: 'The summary attached to the release: its text and how it presented the figures.'
+    next_sources:
+      - doc-dod-1955-10-25-release-1053-55
+  - id: oq-sr14-press
+    question: 'NYT, AP, UPI and Washington Post coverage of 25-26 October 1955: not yet read.'
+    next_sources:
+      - doc-time-1955-11-07-saucer-blue-book
+  - id: oq-sr14-contractor
+    question: The contractor's identity (Battelle per later researchers) from primary records.
+    next_sources:
+      - doc-atic-1955-05-05-special-report-14
+  - id: oq-sr14-critics
+    question: Primary texts of Leon Davidson's 1956 edition, Keyhoe's and Hynek's critiques, and Bruce Maccabee's
+      reanalysis.
+    next_sources:
+      - doc-gross-1955-ufos-history-sep-dec
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
