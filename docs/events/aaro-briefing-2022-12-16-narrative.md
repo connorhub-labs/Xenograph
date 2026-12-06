@@ -2,7 +2,7 @@
 
 **Summary.** On the afternoon of Friday 16 December 2022, five months after the Pentagon created the All-domain Anomaly Resolution Office (AARO), its director Sean Kirkpatrick and his superior, Under Secretary of Defense for Intelligence and Security Ronald Moultrie, met reporters at the Pentagon (`evt-aaro-briefing-2022-12-16`). They announced that "UAP" would now mean unidentified *anomalous* phenomena, covering objects under the sea and those said to cross between media. They said "several hundreds" of new reports had come in since the 144 of the 2021 preliminary assessment. Nothing so far, current or historical, pointed to alien origin, and some cases showed "interesting flight dynamics" still being studied.
 
-The numbers came a month later in the ODNI's annual report (`doc-odni-2023-01-12-2022-annual-report-uap`): 510 reports in all. About half of the 366 new ones looked like balloons, drones or clutter, and 171 remained uncharacterized.
+The numbers came a month later in the ODNI's annual report (`doc-odni-2023-01-12-2022-annual-report-uap`): 510 reports in all. More than half of the 366 new ones looked like balloons, drones or clutter, and 171 remained uncharacterized.
 
 There are two recorded conflicts: how many cases there were, and who called the historical review "quite a research project".
 
@@ -95,7 +95,7 @@ The archive records the speakers' positions as attributed analyses:
 | Detail | At the briefing | Later |
 |---|---|---|
 | The occasion | a roundtable, some by phone, no video | "press briefing" in coverage |
-| Case count | "several hundreds" on top of 144, including the 400 of May | "roughly 400" (CBS/AP); 510 (ODNI, Jan 2023); over 650 (Senate, Apr 2023) |
+| Case count | "several hundreds" on top of 144, including the 400 of May | "roughly 400" (CBS/AP); 510 (ODNI, Jan 2023); 650 (Senate, Apr 2023) |
 | Unexplained cases | "interesting flight dynamics", possibly sensor or illusion | "highly advanced" maneuvers (Politico on the ODNI report) |
 
 ## 8. Still open

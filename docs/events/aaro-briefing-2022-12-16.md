@@ -6,7 +6,7 @@ This is a proceeding (`evt-aaro-briefing-2022-12-16`, type `official_briefing`):
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 18 | 18 verified |
+| Documents | 19 | 19 verified |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 4 different authors |
 | Links | 0 |  |
@@ -15,7 +15,7 @@ This is a proceeding (`evt-aaro-briefing-2022-12-16`, type `official_briefing`):
 | Open questions | 2 |  |
 | Timeline entries | 5 |  |
 | Participants | 9 |  |
-| Statements | 16 |  |
+| Statements | 18 |  |
 | Topics cited | 4 | 2 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -50,7 +50,7 @@ The archive copy holds copies of the transcript (Wayback copy, with a text versi
 | Ronald Moultrie | nothing so far points to alien origin | `ana-moultrie-2022-12-no-alien-evidence` |
 | Sean Kirkpatrick | some cases show interesting flight dynamics | `ana-kirkpatrick-2022-12-flight-dynamics` |
 | Ronald Moultrie | unresolved objects are treated as possibly hostile | `ana-moultrie-2022-12-treated-as-hostile` |
-| ODNI and AARO | half of the 366 new reports are unremarkable; 171 are uncharacterized | `ana-odni-2023-01-annual-report` |
+| ODNI and AARO | more than half of the 366 new reports are unremarkable; 171 are uncharacterized | `ana-odni-2023-01-annual-report` |
 | The War Zone | the annual report is thin on new detail | `ana-twz-2023-01-report-thin` |
 
 ## 4. Where sources disagree, and how the story changed
@@ -65,7 +65,7 @@ The archive copy holds copies of the transcript (Wayback copy, with a text versi
 **Drift:**
 
 - **The occasion.** The transcript records a roundtable, but coverage called it a "press briefing".
-- **The case count.** It rose from 144 (2021) to about 400 (May 2022), "several hundreds" more (December 2022), 510 (January 2023) and over 650 (April 2023).
+- **The case count.** It rose from 144 (2021) to about 400 (May 2022), "several hundreds" more (December 2022), 510 (January 2023) and 650 (April 2023).
 
 ## 5. Still open
 
