@@ -9,7 +9,7 @@ Being in the collection is not a finding about a file. Views on the files and on
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
 | Documents | 277 | 230 located, 46 verified, 1 secondary_only |
-| Events | 6 | 5 stubs, 1 compiled |
+| Events | 6 | 4 stubs, 2 compiled |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |
@@ -59,6 +59,7 @@ Eight files in TNA's catalogue: DEFE 24/1922-1925 and DEFE 31/172-175 (digital c
 - TNA's page said the files cover 1978 to 2002; the BBC said 1978 to 1987; Clarke's later guide says 27 files of 1979 to 1991. (`doc-tna-ufos-page-2008-06-19`, `doc-bbc-2008-05-14-files-released-on-ufo-sightings`, `doc-clarke-tna-ufo-research-guide`)
 
 - **Records listed (files and documents about the release):** 10 (8 located, 2 verified)
+- **Events with files in this release (1):** `evt-rendlesham-forest-1980-12`
 - **Coverage:** `doc-bbc-2008-05-14-files-released-on-ufo-sightings`
 - **Where sources disagree:** `cf-tna-r01-count`, `cf-tna-r01-years`
 
@@ -122,7 +123,7 @@ Thirty-five files, 2000-2005, including DEFE 24/2032/1 (papers released to David
 - 35 files of 8,500 pages, per RIA Novosti citing Sky News. (`doc-ria-2011-03-04-british-archives-more-ufo-files`)
 
 - **Records listed (files and documents about the release):** 36 (34 located, 1 secondary_only, 1 verified)
-- **Events with files in this release (1):** `evt-lords-ufo-debate-1979-01-18`
+- **Events with files in this release (2):** `evt-lords-ufo-debate-1979-01-18`, `evt-rendlesham-forest-1980-12`
 - **Coverage:** `doc-ria-2011-03-04-british-archives-more-ufo-files`
 - **Where sources disagree:** `cf-tna-page-counts`
 
