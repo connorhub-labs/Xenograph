@@ -1,0 +1,250 @@
+id: rpt-1965-09-03-kensington-field
+record_type: report
+source: document
+source_ref:
+  document: doc-exeter-1965-09-witness-statements
+  pages: Bertrand and Hunt statements
+  also:
+    - ref: doc-usaf-1965-09-15-pease-initial-report
+    - ref: doc-union-leader-1965-09-06-police-civilians-sight-ufo
+    - ref: doc-haverhill-gazette-1965-09-07-widespread-ufo-reports
+    - ref: doc-saturday-review-1965-10-02-fuller-trade-winds
+    - ref: doc-hasc-1966-04-05-hearing
+    - ref: doc-bertrand-hunt-1965-12-02-letter-quintanilla
+    - ref: doc-bertrand-hunt-1965-12-28-letter-quintanilla
+category: aerial
+observed:
+  start:
+    status: conflicting
+    value: 1965-09-03T02:40-04:00
+    precision: approx_quarter_hour
+    candidates:
+      - value: 1965-09-03T02:25-04:00
+        as_written: approximately between 2:25 and 2:40 a.m.
+        origin: secondary
+        ref: doc-hasc-1966-04-05-hearing
+        verification: verified
+        pages: '6018'
+        note: Fowler's estimate from a 1:45 arrival and a 2:55 report.
+      - value: 1965-09-03T02:55-04:00
+        as_written: at about 0255
+        origin: source_text
+        ref: doc-exeter-1965-09-witness-statements
+        verification: verified
+        note: 'Hunt''s statement: when Bertrand called him to the field.'
+      - value: 1965-09-03T02:55-04:00
+        as_written: nearly an hour after 2:00 AM
+        origin: source_text
+        ref: doc-bertrand-hunt-1965-12-02-letter-quintanilla
+        verification: verified
+        note: The officers' letter of 2 December 1965.
+      - value: 1965-09-03T02:50-04:00
+        as_written: It was nearly 3 a.m. when Patrolman Bertrand and Muscarello arrived back at the field
+        origin: secondary
+        ref: doc-fuller-1966-incident-at-exeter
+        verification: verified_ocr
+        note: Fuller, as reproduced by Schuessler.
+      - value: 1965-09-03T02:00-04:00
+        as_written: 03/09/0600Z
+        origin: source_text
+        ref: doc-usaf-1965-09-15-pease-initial-report
+        verification: verified
+        note: Pease time group for the whole sighting; duration one hour.
+location:
+  as_written: field beside Route 150, Kensington, about 3 miles south-west of Exeter
+  lat: 42.95
+  lon: -70.98
+  precision: locality
+  uncertainty_mi: 1
+  status: known
+  origin: source_text
+  ref: doc-exeter-1965-09-witness-statements
+  note: Coordinate set by hand from the stated road and distance (approximate).
+witnesses:
+  count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-exeter-1965-09-witness-statements
+    verification: verified
+    note: People named or counted in the source for this report.
+  kind:
+    - law_enforcement
+    - civilian
+  people:
+    - ref: person:eugene-bertrand
+      role: witness
+      origin: source_text
+      source: doc-exeter-1965-09-witness-statements
+    - ref: person:norman-muscarello
+      role: witness
+      origin: source_text
+      source: doc-exeter-1965-09-witness-statements
+    - ref: person:david-hunt-exeter
+      role: responding_officer
+      origin: source_text
+      source: doc-exeter-1965-09-witness-statements
+features:
+  shape:
+    - term: row_of_lights
+      origin: source_text
+      ref: doc-usaf-1965-09-15-pease-initial-report
+      as_written: Five red lights in a row
+      attributed_to: person:eugene-bertrand
+      verification: verified
+  light:
+    - color: red
+      behavior: sequential
+      origin: source_text
+      ref: doc-exeter-1965-09-witness-statements
+      as_written: five bright red lights
+      attributed_to: person:eugene-bertrand
+      verification: verified
+    - color: red
+      behavior: sequential
+      origin: source_text
+      ref: doc-exeter-1965-09-witness-statements
+      as_written: bright red lights flashing in sequence
+      attributed_to: person:david-hunt-exeter
+      verification: verified
+  motion:
+    - term: hovering
+      origin: secondary
+      ref: doc-hasc-1966-04-05-hearing
+      as_written: It hovered there
+      attributed_to: person:eugene-bertrand
+      verification: verified
+    - term: erratic
+      origin: source_text
+      ref: doc-usaf-1965-09-15-pease-initial-report
+      as_written: The object was erratic in movement
+      attributed_to: person:eugene-bertrand
+      verification: verified
+    - term: wobbling
+      origin: source_text
+      ref: doc-usaf-1965-09-15-pease-initial-report
+      as_written: it would act as a floating leaf
+      attributed_to: person:eugene-bertrand
+      verification: verified
+    - term: disappearing_reappearing_reported
+      origin: source_text
+      ref: doc-usaf-1965-09-15-pease-initial-report
+      as_written: would then appear at a position other than where it disappeared
+      attributed_to: person:eugene-bertrand
+      verification: verified
+    - term: departure_reported
+      origin: source_text
+      ref: doc-exeter-1965-09-witness-statements
+      as_written: moved off in a South Easterly direction
+      attributed_to: person:david-hunt-exeter
+      verification: verified
+  sound:
+    - term: none_reported
+      origin: source_text
+      ref: doc-exeter-1965-09-witness-statements
+      as_written: There was no sound or vibration
+      attributed_to: person:eugene-bertrand
+      verification: verified
+  altitude:
+    as_written: an estimated altitude of 100 ft
+    value: about 100 ft
+    status: known
+    origin: source_text
+    ref: doc-exeter-1965-09-witness-statements
+    verification: verified
+    attestations:
+      - value: about 100 ft
+        as_written: approximately 100 ft
+        origin: source_text
+        ref: doc-usaf-1965-09-15-pease-initial-report
+        verification: verified
+  size:
+    status: conflicting
+    candidates:
+      - value: baseball at arm's length
+        as_written: Baseball
+        origin: source_text
+        ref: doc-usaf-1965-09-15-pease-initial-report
+        verification: verified
+      - value: baseball, then nearly grapefruit, at arm's length
+        as_written: almost the apparent size of a grapefruit
+        origin: secondary
+        ref: doc-hasc-1966-04-05-hearing
+        verification: verified
+        pages: '6018'
+      - value: house-sized
+        as_written: about the size of a house
+        origin: press
+        ref: doc-union-leader-1965-09-06-police-civilians-sight-ufo
+        verification: verified
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 5 lights
+        as_written: a group of five bright red lights
+        origin: source_text
+        ref: doc-exeter-1965-09-witness-statements
+        verification: verified
+      - value: 5 lights
+        as_written: Five red lights in a row
+        origin: source_text
+        ref: doc-usaf-1965-09-15-pease-initial-report
+        verification: verified
+      - value: at least 4 lights
+        as_written: a straight row of four extraordinarily bright red pulsating lights
+        origin: secondary
+        ref: doc-hasc-1966-04-05-hearing
+        verification: verified
+        pages: '6018'
+      - value: 2 lights (Hunt)
+        as_written: he only saw two of the lights
+        origin: secondary
+        ref: doc-hasc-1966-04-05-hearing
+        verification: verified
+        pages: '6018'
+        note: Fowler on Hunt, who arrived after it had moved off.
+details:
+  - text: 'Distance: about 100 ft (Fuller''s Bertrand: 100 ft up and 200 ft away); first seen about 200 yards off,
+      closest about 100 ft, later about 500 yards (Fowler); about half a mile (Hunt) (cf-exeter-distance).'
+    origin: source_text
+    ref: doc-exeter-1965-09-witness-statements
+    attributed_to: person:david-hunt-exeter
+    verification: verified
+  - text: 'Duration: one hour (Pease), 15 or 20 minutes (Union Leader), at least 10 minutes (Fuller), about 10 minutes
+      for Bertrand and Muscarello and 5 for Hunt (Fowler) (cf-exeter-duration).'
+    origin: source_text
+    ref: doc-usaf-1965-09-15-pease-initial-report
+    verification: verified
+  - text: Just after the lights went, the officers saw what was probably a B-47 at high altitude, unrelated in their
+      view.
+    origin: source_text
+    ref: doc-bertrand-hunt-1965-12-02-letter-quintanilla
+    attributed_to: person:eugene-bertrand
+    verification: verified
+  - text: Bertrand's report was made to the desk officer at 2:55 a.m. (Union Leader; Fowler).
+    origin: press
+    ref: doc-union-leader-1965-09-06-police-civilians-sight-ufo
+    verification: verified
+  - text: No effect on the police radio or the cruiser's lights and ignition; no marks found in the field (Fowler).
+    origin: secondary
+    ref: doc-hasc-1966-04-05-hearing
+    verification: verified
+    pages: '6019'
+  - text: Both officers wore glasses (Fowler).
+    origin: secondary
+    ref: doc-hasc-1966-04-05-hearing
+    verification: verified
+    pages: '6018'
+summary: Bertrand drove Muscarello back to the field. About 50 ft in, a group of five bright red lights came from
+  behind trees, extremely bright and flashing one at a time. They moved about over the field; at one point they
+  came so close that Bertrand fell to the ground and began to draw his gun. There was no sound, but farm animals
+  nearby were upset. The two ran to the cruiser and Bertrand radioed Patrolman Hunt, who arrived within minutes
+  and saw bright red lights flashing in sequence over the field. The lights stayed at about 100 ft, always in a
+  line at about 60 degrees with the lower lights leading, and moved away south-east until out of sight.
+privacy:
+  names_removed: true
+  note: Officers and Muscarello are named (officials, and a witness publicly tied to the case); the motorist, the
+    caller and nearby residents are not named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
