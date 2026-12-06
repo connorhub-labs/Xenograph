@@ -11,7 +11,7 @@ This record is a proceeding (`evt-usaf-blue-book-termination-1969-12-17`, type `
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 3 | 3 open |
+| Conflicts | 3 | 2 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
 | Timeline entries | 7 |  |
 | Participants | 1 |  |
