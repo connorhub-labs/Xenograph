@@ -8,7 +8,7 @@ Being in the collection is not a finding about a file. Views on the files and on
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
-| Documents | 277 | 230 located, 46 verified, 1 secondary_only |
+| Documents | 277 | 225 located, 47 verified, 4 verified_ocr, 1 secondary_only |
 | Events | 6 | 4 stubs, 2 compiled |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
@@ -58,7 +58,7 @@ Eight files in TNA's catalogue: DEFE 24/1922-1925 and DEFE 31/172-175 (digital c
 - The first files, put online free at TNA's website: reports from the public, armed forces and police, with accounts of contact with aliens (BBC). (`doc-bbc-2008-05-14-files-released-on-ufo-sightings`)
 - TNA's page said the files cover 1978 to 2002; the BBC said 1978 to 1987; Clarke's later guide says 27 files of 1979 to 1991. (`doc-tna-ufos-page-2008-06-19`, `doc-bbc-2008-05-14-files-released-on-ufo-sightings`, `doc-clarke-tna-ufo-research-guide`)
 
-- **Records listed (files and documents about the release):** 10 (8 located, 2 verified)
+- **Records listed (files and documents about the release):** 10 (5 located, 3 verified_ocr, 2 verified)
 - **Events with files in this release (1):** `evt-rendlesham-forest-1980-12`
 - **Coverage:** `doc-bbc-2008-05-14-files-released-on-ufo-sightings`
 - **Where sources disagree:** `cf-tna-r01-count`, `cf-tna-r01-years`
@@ -92,7 +92,7 @@ Fourteen files, 1981-1996, with the Rendlesham Forest file DEFE 24/1948.
 - The night of 30-31 March 1993 (Cosford), the 1970 Lightning crash file and Belgian Air Staff letters on F-16 radar 'lock-ons'. (`evt-cosford-1993-03-31`, `evt-lightning-f6-crash-1970-09-08`, `doc-tna-2009-08-highlights-guide`)
 - About 4,000 pages (ABC News); 609 reports in 1996. (`doc-abc-2009-08-ufos-on-record`)
 
-- **Records listed (files and documents about the release):** 18 (14 located, 4 verified)
+- **Records listed (files and documents about the release):** 18 (13 located, 5 verified)
 - **Events with files in this release (3):** `evt-rendlesham-forest-1980-12`, `evt-lightning-f6-crash-1970-09-08`, `evt-cosford-1993-03-31`
 - **Coverage:** `doc-bbc-2009-08-17-minister-warned-over-uk-roswell`, `doc-abc-2009-08-ufos-on-record`
 
@@ -122,7 +122,7 @@ Thirty-five files, 2000-2005, including DEFE 24/2032/1 (papers released to David
 - The briefing for the Government's reply in the House of Lords UFO debate of 18 January 1979. (`doc-tna-defe-24-2032-1-lords-debate-papers`, `evt-lords-ufo-debate-1979-01-18`)
 - 35 files of 8,500 pages, per RIA Novosti citing Sky News. (`doc-ria-2011-03-04-british-archives-more-ufo-files`)
 
-- **Records listed (files and documents about the release):** 36 (34 located, 1 secondary_only, 1 verified)
+- **Records listed (files and documents about the release):** 36 (33 located, 1 verified_ocr, 1 secondary_only, 1 verified)
 - **Events with files in this release (2):** `evt-lords-ufo-debate-1979-01-18`, `evt-rendlesham-forest-1980-12`
 - **Coverage:** `doc-ria-2011-03-04-british-archives-more-ufo-files`
 - **Where sources disagree:** `cf-tna-page-counts`

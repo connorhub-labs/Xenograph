@@ -12,24 +12,52 @@ date:
   precision: year
   status: known
   origin: source_text
-  note: 'Covering dates in TNA''s Discovery catalogue: 1999 May 01 - 2001 Mar 31; the year given is the last one.
-    Opened to the public 2011-03-03.'
+  note: 'Covering dates in TNA''s Discovery catalogue: 1999 May 01 - 2001 Mar 31; the year given is the last one. Opened
+    to the public 2011-03-03.'
 license: Open Government Licence
-summary: 'DEFE 24/2030/1 in TNA''s catalogue: "Digital copy of DEFE 24/2030: UFO correspondence with Dr D Clarke;
-  with redactions" Covering dates 1999 May 01 - 2001 Mar 31; opened 2011-03-03 as part of tranche 7 of the 2008-2013
-  programme.'
+summary: 'MoD file of correspondence with Dr David Clarke about access to UFO files under the Code of Practice, 1999-2001,
+  in TNA''s digital copy of 297 page images (two PDFs): Clarke''s letters and the MoD''s answers, a table of his requests
+  and how each was handled (refusals under Exemptions 9 and 12 in July 2000, then narrowed requests), internal notes and
+  e-mails with the Air Historical Branch and records staff, copies of the Code of Practice, and printouts of Clarke and
+  Andy Roberts''s website. For Rendlesham it holds Clarke''s letter of 7 February 2001 asking for the case files to be reviewed
+  for release (images 34-35), printouts of the website''s "Rendlesham Files" pages, including a news page of October 2001
+  on the release of the two papers first withheld on security grounds (images 19-20), and a printed web article by a UFO
+  author on the released MoD file (images 23-25).'
 availability:
-  status: located
+  status: verified_ocr
   access: open
   locations:
-    - holder: The National Archives (UK)
+    - holder: The National Archives (Discovery digital download, order 3759756)
       url: https://discovery.nationalarchives.gov.uk/details/r/C11611903
-      form: catalogue entry (digital copy downloadable from TNA)
+      identifier: DEFE 24/2030/1
+      form: digital copy, 297 page images in two PDFs (DEFE-24-2030-1_01..02)
       retrieved: '2026-12-06'
-  notes: 'Catalogue entry C11611903 read through the Discovery API on 6 Dec 2026 (listing saved in the archive copy); the
-    file itself was not downloaded or read. Opening date in the catalogue: 2011-03-03.'
+      note: Image numbers count from the first page of part 01 (part 02 starts at image 144).
+    - holder: Xenograph evidence copy (local, not in the repository)
+      form: downloaded PDFs (Crown copyright; OGL v3)
+  notes: Downloaded from TNA (Discovery order 3759756) and read on 6 Dec 2026 by machine OCR of every page, searched for
+    the case. The material dated after the catalogue's end date (March 2001) is website printouts. Opened 2011-03-03.
   checked_by: xenograph (claude)
   checked_on: '2026-12-06'
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+page_count: 297
+items:
+  - page: images 2-4
+    kind: other
+    description: Table of Clarke's letters and requests from 21 June 2000, with how each was answered.
+    provenance: original
+  - page: images 19-20
+    kind: web_page
+    description: Printouts of the Flying Saucery "Rendlesham Files" pages (October 2001).
+    provenance: reprint
+  - page: images 23-25
+    kind: web_page
+    description: 'Printout of a web article by a UFO author, "The Rendlesham MoD file: some preliminary thoughts" (2001).'
+    provenance: reprint
+  - page: images 34-35
+    kind: letter
+    description: 'Clarke to the MoD, 7 February 2001: review the Rendlesham files for release.'
+    provenance: original
+    document: doc-clarke-2001-02-07-letter-mod-rendlesham

@@ -12,23 +12,65 @@ date:
   precision: year
   status: known
   origin: source_text
-  note: 'Covering dates in TNA''s Discovery catalogue: 1985 April 12 - 1986 Dec 18; the year given is the last one.
-    Opened to the public 2008-05-14.'
+  note: 'Covering dates in TNA''s Discovery catalogue: 1985 April 12 - 1986 Dec 18; the year given is the last one. Opened
+    to the public 2008-05-14.'
 license: Open Government Licence
-summary: 'DEFE 31/174/1 in TNA''s catalogue: "Digital copy of DEFE 31/174: UFO incidents; with redactions" Covering
-  dates 1985 April 12 - 1986 Dec 18; opened 2008-05-14 as part of tranche 1 of the 2008-2013 programme.'
+summary: 'Defence Intelligence (DI55) file of UFO incidents, 1985-86, in TNA''s digital copy of 347 page images (four PDFs):
+  mostly copies of report forms, Air Force Operations signals and covering slips, many pages blank or redacted. For Rendlesham
+  it holds DI55''s copies of the 1985 Hill-Norton papers: Hill-Norton''s letter of 26 July 1985 and the 1 August minute
+  asking for a briefing (images 257-260), DI55''s minutes of 20 August 1985 offering a contribution on its area, Warsaw
+  Pact space systems (images 253-254), a draft of the general briefing (images 255-256), and the only note found of the
+  meeting itself, held on 10 October 1985 (images 196-197). It also has a Sec(AS)2 minute of 14 May 1986 on a Central Television
+  request for a ministerial interview that was to cover the Woodbridge incident (images 85-86).'
 availability:
-  status: located
+  status: verified_ocr
   access: open
   locations:
-    - holder: The National Archives (UK)
+    - holder: The National Archives (Discovery digital download, order 3759756)
       url: https://discovery.nationalarchives.gov.uk/details/r/C10023456
-      form: catalogue entry (digital copy downloadable from TNA)
+      identifier: DEFE 31/174/1
+      form: digital copy, 347 page images in 4 PDFs (DEFE-31-174-1_01..04)
       retrieved: '2026-12-06'
-  notes: 'Catalogue entry C10023456 read through the Discovery API on 6 Dec 2026 (listing saved in the archive copy); the
-    file itself was not downloaded or read. Opening date in the catalogue: 2008-05-14.'
+      note: Image numbers in Xenograph records count from the first page of part 01 (part 02 starts at image 94, part 03
+        at 186, part 04 at 271).
+    - holder: Xenograph evidence copy (local, not in the repository)
+      form: downloaded PDFs (Crown copyright; OGL v3)
+  notes: Downloaded from TNA (Discovery order 3759756) and read on 6 Dec 2026 by machine OCR of every page, searched for
+    the case; the Rendlesham pages cited were read on the image. Handwritten report forms OCR poorly, so a mention there
+    could be missed.
   checked_by: xenograph (claude)
   checked_on: '2026-12-06'
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+page_count: 347
+items:
+  - page: images 85-86
+    kind: letter
+    description: Sec(AS)2 minute on the Central TV interview request, 14 May 1986.
+    provenance: original
+    document: doc-mod-1986-05-14-sec-as2-minute-central-tv-interview
+  - page: images 196-197
+    kind: letter
+    description: Note of the Trefgarne / Hill-Norton meeting of 10 October 1985.
+    provenance: original
+    document: doc-mod-1985-10-ps-minister-ds-minute-hill-norton-meeting
+  - page: images 253-254
+    kind: letter
+    description: DI55 minutes of 20 August 1985 on the planned meeting (to DSTI and to Sec(AS)2a).
+    provenance: original
+  - page: images 255-256
+    kind: other
+    description: Draft of the general briefing for the meeting.
+    provenance: original
+    document: doc-mod-1985-09-26-sec-as2a-minute-trefgarne-brief
+  - page: image 257
+    kind: letter
+    description: Copy of PS/US of S(AF)'s minute of 1 August 1985.
+    provenance: original
+    document: doc-mod-1985-08-01-ps-us-of-s-af-minute-hill-norton
+  - page: images 258-260
+    kind: letter
+    description: Copy of Hill-Norton's letter of 26 July 1985.
+    provenance: original
+    document: doc-hill-norton-1985-07-26-letter-trefgarne
