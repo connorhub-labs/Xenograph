@@ -6,7 +6,7 @@ The Department of War's 2026 publication of UAP files from several agencies, in 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 518 located, 34 verified, 1 verified_ocr |
+| Documents | 553 | 517 located, 34 verified, 2 verified_ocr |
 | Events | 133 |  |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
