@@ -6,7 +6,7 @@ This record is a proceeding (`evt-usaf-blue-book-termination-1969-12-17`, type `
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 9 | 7 verified, 1 verified_ocr, 1 located |
+| Documents | 9 | 6 verified, 2 verified_ocr, 1 located |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
