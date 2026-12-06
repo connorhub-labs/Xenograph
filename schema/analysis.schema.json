@@ -13,6 +13,7 @@
     "title": {"type": "string"},
     "about": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
     "responds_to": {"type": "array", "items": {"type": "string", "pattern": "^ana-"}},
+    "response_stance": {"type": "object", "description": "How this analysis relates to each analysis in responds_to: agrees, disagrees, partly_agrees, or revises (an author revisiting their own earlier view).", "additionalProperties": {"enum": ["agrees", "disagrees", "partly_agrees", "revises"]}},
     "scope": {
       "type": "object",
       "additionalProperties": false,

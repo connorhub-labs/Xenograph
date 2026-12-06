@@ -72,22 +72,23 @@ xenograph/
 │       ├── motion.yaml
 │       ├── sound.yaml
 │       ├── link_types.yaml
-│       └── mappings/        ← source term → vocab term (e.g. nuforc_shape.yaml)
+│       └── mappings/        ← source term → vocab term (e.g. nuforc_shape.yaml)   (planned, not built)
 ├── data/
 │   ├── sources/             ← one file per source, including its datasheet
 │   ├── reports/<source>/<yyyy>/<id>.yaml
 │   ├── links/<yyyy>/<id>.yaml
 │   ├── analyses/<yyyy>/<id>.yaml
 │   └── context/<layer>/...  ← launches, astronomy, airports, weather (sec. 8)
-├── ingest/
+├── ingest/   (planned, not built)
 │   ├── common/              ← geocoding, time parsing, hashing, writers
 │   └── <source>/            ← fetch.py, map.py, README (terms, quirks)
-├── linker/                  ← candidate-link generation
+├── linker/                  ← candidate-link generation   (planned, not built)
 ├── context/                 ← context-layer builders
 ├── build/                   ← SQLite + Parquet builders (outputs are gitignored)
 ├── validate/                ← schema validation + neutrality lint
-├── mcp/                     ← MCP server
-└── .github/workflows/       ← validate on PR, build + publish on merge
+├── mcp/                     ← MCP server   (planned, not built)
+└── .github/workflows/       ← validate on every push; release.yml tags a release when VERSION changes
+                               (Hugging Face publishing runs on the archive host, not in GitHub Actions)
 ```
 
 Records are sharded by source and year so that no folder grows to hundreds of thousands of files.
@@ -99,7 +100,7 @@ Records are sharded by source and year so that no folder grows to hundreds of th
 ### 4.1 IDs
 
 - Reports: `<source>-<source_native_id>` when the source has stable IDs (e.g. `nuforc-171234`). Otherwise `<source>-<yyyymmdd>-<content_hash8>`.
-- Links, analyses, context facts: `lnk-`, `ana-`, `ctx-` prefix plus a ULID.
+- Links, analyses, context facts: `lnk-`, `ana-`, `ctx-` prefix plus a descriptive slug (`ana-hynek-1966-marsh-gas`, `lnk-se-michigan-march-1966-wave`). The original plan was ULIDs; slugs proved easier to read and cite. IDs never change once published.
 - IDs never change. Corrections create new versions of the file. They are never renumbered.
 
 ### 4.2 The value-object convention
@@ -408,7 +409,7 @@ This is the highest-value part for AI analysis. Build it after the first source 
 
 ## 12. Open questions
 
-- GitHub org: `xenograph` (The owner creates it; repo `xenograph/xenograph`).
+- GitHub: repo `connorhub-labs/Xenograph` (drafts go through the private `a private staging repository`). Hugging Face: `xenograph-org/xenograph`.
 - Blue Book route: which digitized copy of the case files to point at (NARA catalog vs. other mirrors).
 - Geocoder choice: offline GeoNames (reproducible) vs an API (more accurate).
 - Whether `as_written` snippets are allowed per source, or pointer-only.

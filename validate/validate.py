@@ -395,6 +395,28 @@ def validate(data_root, scan_media=True):
             if doc.get("public") is True and not doc.get("basis"):
                 rep.err(rel, "privacy: public person needs a stated basis")
 
+    # response_stance keys must be analyses this one responds_to
+    for rel, (rtype, doc) in by_path.items():
+        if rtype == "analysis":
+            extra = set(doc.get("response_stance") or {}) - set(doc.get("responds_to") or [])
+            if extra:
+                rep.err(rel, f"response_stance names analyses not in responds_to: {', '.join(sorted(extra))}")
+
+    # likely duplicate documents: same title (letters and digits only), same publication, compatible dates
+    seen_docs = {}
+    for rel, (rtype, doc) in sorted(by_path.items()):
+        if rtype != "document" or not doc.get("title"):
+            continue
+        key = (re.sub(r"[^a-z0-9]", "", str(doc["title"]).lower()), str(doc.get("publication") or ""))
+        d = str(doc.get("date") if not isinstance(doc.get("date"), dict) else doc["date"].get("value") or "")
+        same = [x for t, lst in seen_docs.items() if len(min(t, key[0], key=len)) >= 12 and (t in key[0] or key[0] in t)
+                for x in lst]
+        for orel, od, oid in same:
+            if (not od or not d or od.startswith(d) or d.startswith(od)) and \
+                    (key[1] == by_path[orel][1].get("publication", "") or not key[1] or not by_path[orel][1].get("publication")):
+                rep.warn(rel, f"looks like a duplicate of {oid} (same title, compatible date); merge them or make the titles distinct")
+        seen_docs.setdefault(key[0], []).append((rel, d, doc.get("id")))
+
     # people referenced from reports must exist and be person records
     for rel, (rtype, doc) in by_path.items():
         if rtype == "report":

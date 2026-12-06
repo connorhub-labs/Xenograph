@@ -20,7 +20,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
                    r"(?:person|witness|group|anon):[a-z0-9][a-z0-9.-]*[a-z0-9])`")
-COUNTS_RE = re.compile(r"(<!-- xenograph:counts (\S+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
+COUNTS_RE = re.compile(r"(<!-- xenograph:counts (evt-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
 
 
 def load_all(data_root):

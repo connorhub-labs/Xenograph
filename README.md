@@ -7,7 +7,7 @@ An open archive of UFO/UAP records, the links between them, and analyses of them
 - **Documents** are the case files, articles, letters and books the records cite. Each has an availability status (see [SOURCING.md](SOURCING.md)).
 - **Context facts** record what else was in the sky or the weather at that time and place, with the method and inputs used to compute them. They do not explain anything.
 
-Bulk tables (Parquet, one per record type) are published to Hugging Face at [xenograph-org/xenograph](https://huggingface.co/datasets/xenograph-org/xenograph), rebuilt from this repository on every commit.
+Bulk tables (Parquet, one per record type) are published to Hugging Face at [xenograph-org/xenograph](https://huggingface.co/datasets/xenograph-org/xenograph), rebuilt by a publishing job on the archive host within about 15 minutes of each new commit to `main` (only when validation passes).
 
 The design is in [DESIGN.md](DESIGN.md). Rules for AI readers are in [AGENTS.md](AGENTS.md) (also served as `llms.txt`).
 
@@ -33,7 +33,9 @@ build/tidy.py           sorts event timelines and regenerates the counts in writ
 docs/events/            human-readable write-ups; the records win if the two disagree
 ```
 
-Phase 0 contains one worked event: Dexter-Hillsdale, Michigan, March 1966 ([write-up](docs/events/dexter-hillsdale-1966.md), [event record](data/events/1966/dexter-hillsdale.yaml)).
+To add an event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md).
+
+Worked events so far: Dexter-Hillsdale, Michigan, March 1966 ([write-up](docs/events/dexter-hillsdale-1966.md), [event record](data/events/1966/dexter-hillsdale.yaml)).
 
 ## Using it
 
@@ -43,7 +45,7 @@ python validate/validate.py      # must report 0 errors
 python build/build.py            # writes build/xenograph.sqlite and build/parquet/
 ```
 
-No checkout needed for reading: the same tables are on Hugging Face as Parquet plus `xenograph.sqlite`. Query recipes are in [AGENTS.md §8](AGENTS.md#8-querying).
+No checkout needed for reading: the same tables are on Hugging Face as Parquet plus `xenograph.sqlite`. Query recipes are in [AGENTS.md §9](AGENTS.md#9-querying).
 
 ## Citing
 

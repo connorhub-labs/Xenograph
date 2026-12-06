@@ -48,6 +48,7 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 - A new interpretation is a new analysis. Do not edit someone else's analysis; respond to it with `responds_to`.
 - Record what complicates your own hypothesis (`bearing: complicates`).
 - If you extracted a value from text, set `origin: extracted` and `extractor: <model>@<date>`.
+- To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md).
 - Run `python build/tidy.py` (sorts timelines, refreshes write-up counts), then `python validate/validate.py` (must say 0 errors) before proposing changes.
 - People acting in an official role get an `agency` value object (status `not_stated` when no source names it).
 
@@ -64,7 +65,30 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 | event snapshot | schema/event.schema.json | data/events/<yyyy>/ |
 | source datasheet | schema/source.schema.json | data/sources/ |
 
-## 8. Querying
+## 8. Glossary
+
+| Term | Meaning |
+|---|---|
+| value object | `{as_written, value, status, origin, ref, verification, candidates, attestations, ...}`: a fuzzy value with its source (section 3) |
+| `as_written` / `verbatim: false` | the source's own wording; `verbatim: false` marks a paraphrase |
+| `candidates` | the versions of a value that sources disagree on (`status: conflicting`); nothing is picked |
+| `attestations` | other sources that give a consistent value (support, not conflict) |
+| `ref_status: not_identified` | the value is known but the document it came from hasn't been pinned down yet |
+| `precision` | how exact a value is (`approx_quarter_hour`, `lower_bound`, ...): terms in `schema/vocab/precision.yaml` |
+| `bearing` | on an analysis point: `supports`, `complicates` or `neutral`, relative to that analysis's own hypothesis (or to `bearing_relative_to` when named) |
+| `responds_to` / `response_stance` | an analysis answering another; stance `agrees`, `disagrees`, `partly_agrees` or `revises` (the author revisiting their own view) |
+| `scope` (`scope_source` in tables) | an analysis about a whole source or program rather than one report |
+| availability status | `verified`, `verified_ocr`, `located`, `known_unlocated`, `sought`, `secondary_only`: whether a document has been read and how (SOURCING.md section 1) |
+| timeline `strength` | how good a timeline entry's source is: `verified_primary`, `verified_ocr_or_transcription`, `secondary_only`, `computed`, `located` |
+| `cf-` / `oq-` IDs | a conflict between sources / an open question, inside an event record |
+| `claims_ledger` | each notable claim about the event with how well it is supported, as written by the compiler |
+| `narrative_drift` | how a detail changed between the earliest report and later retellings |
+| `agency` | who an official worked or acted for (`not_stated` when no source says) |
+
+"Conflicts with" in section 2 is vocabulary for prose; in the data, disagreement is `status: conflicting` (values),
+event `conflicts` (sources) and `response_stance: disagrees` (analyses).
+
+## 9. Querying
 
 Don't grep the YAML for cross-cutting questions. Use the tables (same data, one row per thing):
 
@@ -74,26 +98,39 @@ Don't grep the YAML for cross-cutting questions. Use the tables (same data, one 
   and `build/parquet/` (gitignored, safe to run in place).
 
 Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `analysis_targets`, `analysis_points`, `documents`,
-`people` (with `agency`), `context`, `links`, `events`, `event_members`, `event_timeline`, `event_conflicts`, and `citations`
-(one row per place any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`). Every record table
-has a `json` column with the full record.
+`people` (with `agency`), `report_people`, `context`, `links`, `events`, `event_members`, `event_timeline`, `event_conflicts`,
+`event_open_questions`, `event_claims`, `event_drift`, the view `analysis_disagreements`, and `citations` (one row per place
+any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table
+has a `json` column with the full record; fields without their own column (report witnesses' notes, attestations,
+analysis points' evidence) are there, readable with SQLite `json_extract`.
 
 ```sql
 -- What supports a report: every document it cites, with availability (verified / located / sought ...)
 select c.to_id, c.field, d.availability_status from citations c join documents d on d.id = c.to_id
  where c.from_id = 'bluebook-1966-03-21-hillsdale';
--- Everything that cites a document
-select from_id, field from citations where to_id = 'doc-aanews-1983-02-17-dexter-man-passing';
--- Interpretations of a report, by author
-select a.id, a.author_name, a.date from analysis_targets t join analyses a on a.id = t.analysis_id
- where t.target_id = 'bluebook-1966-03-20-dexter';
+-- Everything that cites a document (via = 'member' rows only say an event lists it; leave them out)
+select from_id, field from citations where to_id = 'doc-aanews-1983-02-17-dexter-man-passing' and via = 'cites';
+-- Most-cited documents
+select to_id, count(distinct from_id) n from citations where to_type = 'document' and via = 'cites'
+ group by to_id order by n desc limit 10;
+-- Interpretations of a report, by author (relation 'about', or 'about_also' when one point of a wider analysis covers it)
+select a.id, a.author_name, a.date, t.relation from analysis_targets t join analyses a on a.id = t.analysis_id
+ where t.target_id = 'bluebook-1966-03-20-dexter' and t.relation in ('about', 'about_also');
+-- Analyses that disagree (fully or partly) with another; the second query also shows agrees / revises
+select * from analysis_disagreements;
+select analysis_id, stance, target_id from analysis_targets where relation = 'responds_to';
 -- Conflicts between sources for an event, open ones first
 select id, record_id, field, status, description from event_conflicts
  where event_id = 'evt-dexter-hillsdale-1966' order by status = 'open' desc;
 -- Reports that mention radar anywhere (the sensors field only holds radar the source reports)
 select id, summary from reports where json like '%radar%';
--- Officers and their departments
+-- Officers and their departments, and who was named in which report
 select display, role, agency, agency_status from people where agency_status is not null;
+select report_id, person_id, display, role from report_people where report_id = 'bluebook-1966-03-20-dexter';
+-- Open questions, the claims ledger and how stories drifted
+select id, question from event_open_questions;
+select claim, status_as_written from event_claims;
+select topic, earliest, later from event_drift;
 ```
 
 Event write-ups (`docs/events/`) are readable summaries; the records win if the two disagree. The counts table in each

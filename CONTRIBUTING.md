@@ -1,6 +1,6 @@
 # Contributing to Xenograph
 
-All changes go through a pull request. CI runs `python validate/validate.py`; it must report zero errors.
+All changes go through a pull request. Run `python build/tidy.py`, then `python validate/validate.py`; CI runs the validator (which includes the tidy checks) and it must report zero errors. CI also checks that the deliberately broken examples in `validate/fixtures/bad/` are all rejected. For a whole new event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md).
 
 ## Adding records
 

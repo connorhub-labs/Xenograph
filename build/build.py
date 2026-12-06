@@ -9,11 +9,15 @@ Tables (DESIGN section 9, "AI access"):
   reports, report_features, value_candidates, links, link_members,
   analyses, analysis_targets, analysis_points, context, context_about,
   sources, documents, document_items, people, events, event_members,
-  event_timeline, event_conflicts, citations
+  event_timeline, event_conflicts, event_open_questions, event_claims, event_drift,
+  report_people, citations
 
 `citations` has one row for every place a record mentions another record's ID
 (from_id, field path, to_id, to_type): "what supports X" and "what cites X" are
-one query. `author_name` is filled from the person record when only a ref is given.
+one query; `via = 'member'` marks rows that only come from an event's member list
+(filter them out to count real citations). `author_name` is filled from the person record when only a ref is given.
+`analysis_targets.stance` (agrees / disagrees / partly_agrees / revises) says how a `responds_to` analysis
+relates to the one it answers; `analysis_disagreements` is a view of the disagreements.
 
 Every table that holds a record also has a `json` column with the full record,
 so nothing in the YAML is lost. Run `python validate/validate.py` first; the
@@ -105,7 +109,8 @@ def build_tables(recs):
     T = {name: [] for name in ["reports", "report_features", "value_candidates", "links", "link_members",
                                "analyses", "analysis_targets", "analysis_points", "context", "context_about",
                                "sources", "documents", "document_items", "people", "events",
-                               "event_members", "event_timeline", "event_conflicts", "citations"]}
+                               "event_members", "event_timeline", "event_conflicts", "event_open_questions",
+                               "event_claims", "event_drift", "report_people", "citations"]}
     PEOPLE.clear()
     PEOPLE.update({r["id"]: r.get("display") for r in recs["person"] if r.get("public") and r.get("display")})
 
@@ -195,11 +200,16 @@ def build_tables(recs):
             "verification": r.get("verification"), "points_status": r.get("points_status"),
             "scope_source": (r.get("scope") or {}).get("source"), "limitations": r.get("limitations"),
             "path": r["_path"], "json": full(r)})
+        stance = r.get("response_stance") or {}
         for rel in ("about", "responds_to"):
             for t in r.get(rel) or []:
-                T["analysis_targets"].append({"analysis_id": r["id"], "relation": rel, "target_id": t})
+                T["analysis_targets"].append({"analysis_id": r["id"], "relation": rel, "target_id": t,
+                                              "stance": stance.get(t) if rel == "responds_to" else None})
+        also = sorted({t for p in r.get("points") or [] for t in p.get("about_also") or []} - set(r.get("about") or []))
+        for t in also:
+            T["analysis_targets"].append({"analysis_id": r["id"], "relation": "about_also", "target_id": t, "stance": None})
         for k, v in (r.get("scope") or {}).items():
-            T["analysis_targets"].append({"analysis_id": r["id"], "relation": "scope_" + k, "target_id": v})
+            T["analysis_targets"].append({"analysis_id": r["id"], "relation": "scope_" + k, "target_id": v, "stance": None})
         for i, p in enumerate(r.get("points") or []):
             T["analysis_points"].append({
                 "analysis_id": r["id"], "idx": i, "claim": p.get("claim"), "as_written": p.get("as_written"),
@@ -274,6 +284,23 @@ def build_tables(recs):
                                          "field": c.get("field"), "status": c.get("status"),
                                          "description": c.get("description"), "lean": c.get("lean"),
                                          "candidates": js(c.get("candidates"))})
+        for q in r.get("open_questions") or []:
+            T["event_open_questions"].append({"event_id": r["id"], "id": q.get("id"), "question": q.get("question"),
+                                              "records": js(q.get("records")), "next_sources": js(q.get("next_sources"))})
+        for i, c in enumerate(r.get("claims_ledger") or []):
+            T["event_claims"].append({"event_id": r["id"], "idx": i, "claim": c.get("claim"),
+                                      "status_as_written": c.get("status_as_written"),
+                                      "independent_sources": c.get("independent_sources"), "refs": js(c.get("refs")),
+                                      "note": c.get("note")})
+        for i, d in enumerate(r.get("narrative_drift") or []):
+            T["event_drift"].append({"event_id": r["id"], "idx": i, "topic": d.get("topic"), "earliest": d.get("earliest"),
+                                     "later": d.get("later"), "refs": js(d.get("refs")), "note": d.get("note")})
+
+    for r in recs["report"]:
+        for p in (r.get("witnesses") or {}).get("people") or []:
+            ref = p.get("ref")
+            T["report_people"].append({"report_id": r["id"], "person_id": ref, "role": p.get("role"),
+                                       "display": PEOPLE.get(ref), "json": js(p)})
 
     # citations: every string anywhere in a record that is another record's id
     ids = {r["id"]: t for t, lst in recs.items() for r in lst}
@@ -290,8 +317,9 @@ def build_tables(recs):
                         walk(v, path)
                 elif isinstance(o, str) and o in ids and o != r["id"] and (".".join(path), o) not in seen:
                     seen.add((".".join(path), o))
-                    T["citations"].append({"from_id": r["id"], "from_type": t, "field": ".".join(path),
-                                           "to_id": o, "to_type": ids[o]})
+                    f = ".".join(path)
+                    T["citations"].append({"from_id": r["id"], "from_type": t, "field": f, "to_id": o, "to_type": ids[o],
+                                           "via": "member" if t == "event" and f.startswith("members") else "cites"})
             walk(r, [])
     return T
 
@@ -353,6 +381,10 @@ def write_sqlite(T, path):
                      ("value_candidates", "record_id"), ("event_members", "member_id"),
                      ("citations", "from_id"), ("citations", "to_id"), ("event_conflicts", "event_id")]:
         con.execute(f'CREATE INDEX "ix_{tbl}_{col}" ON "{tbl}" ("{col}")')
+    con.execute("""CREATE VIEW analysis_disagreements AS
+        SELECT t.analysis_id, a.author_name, t.stance, t.target_id AS responds_to, b.author_name AS target_author
+          FROM analysis_targets t JOIN analyses a ON a.id = t.analysis_id LEFT JOIN analyses b ON b.id = t.target_id
+         WHERE t.relation = 'responds_to' AND t.stance IN ('disagrees', 'partly_agrees')""")
     con.commit()
     con.close()
 

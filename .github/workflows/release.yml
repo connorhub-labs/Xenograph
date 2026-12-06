@@ -1,6 +1,6 @@
 name: release
 
-# Tags a release when VERSION changes on main (this session type can't push tags itself).
+# Tags a release when VERSION changes on main, so releases don't depend on whoever pushes having tag rights.
 # To release: put the new version (e.g. v0.2.0) in VERSION and, optionally, notes in RELEASE_NOTES.md.
 on:
   push:

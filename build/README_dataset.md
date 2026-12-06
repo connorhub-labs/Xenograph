@@ -77,7 +77,7 @@ configs:
 
 # Xenograph
 
-Generated from the source repository [connorhub-labs/Xenograph](https://github.com/connorhub-labs/Xenograph) on every new commit; the repository is the source of truth and this card names the commit each upload was built from.
+Generated from the source repository [connorhub-labs/Xenograph](https://github.com/connorhub-labs/Xenograph) by a publishing job that checks for new commits every 15 minutes; the repository is the source of truth and this card names the commit each upload was built from.
 
 An open archive of UFO/UAP records, the links between them, and analyses of
 them, built so that people and AI systems can search the record without
@@ -92,17 +92,20 @@ Dexter-Hillsdale, Michigan, March 1966.
 | `report_features` | shape / light / motion / sound term, size, altitude (long format) |
 | `value_candidates` | candidate or attestation for a fuzzy value; `kind = candidates` means the sources conflict |
 | `links`, `link_members` | judged connection between records (wave, possible same occurrence, same witness) |
-| `analyses`, `analysis_targets`, `analysis_points` | attributed interpretation, what it is about or responds to, and each claim with its evidence and `bearing` |
+| `analyses`, `analysis_targets`, `analysis_points` | attributed interpretation, what it is about or responds to (with `stance`), and each claim with its evidence and `bearing` |
 | `context`, `context_about` | computed fact about the sky, weather, satellites, balloons, terrain or distances, with method and inputs |
 | `documents`, `document_items` | cited source document with availability status; page-level items in case files |
 | `sources` | source datasheet |
 | `people` | public people by name; everyone else pseudonymous (no name column) |
 | `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions |
 | `event_conflicts` | disagreement between sources recorded in an event, with candidates and status |
+| `event_open_questions`, `event_claims`, `event_drift` | an event's open questions, claims ledger, and how details changed between first report and retellings |
+| `report_people` | person or group named in a report, with role |
+| `analysis_disagreements` (view, SQLite only) | analyses that disagree fully or partly with another analysis |
 | `citations` | one place a record mentions another record's ID (`from_id`, `field`, `to_id`, `to_type`): what supports X, what cites X |
 
 Every record table has a `json` column with the full record from the repository. `xenograph.sqlite` holds the same tables
-in one SQLite file. Example queries: [AGENTS.md §8](https://github.com/connorhub-labs/Xenograph/blob/main/AGENTS.md#8-querying).
+in one SQLite file. Example queries: [AGENTS.md §9](https://github.com/connorhub-labs/Xenograph/blob/main/AGENTS.md#9-querying).
 
 ## How to use it responsibly
 

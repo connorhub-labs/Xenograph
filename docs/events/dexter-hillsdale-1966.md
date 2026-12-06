@@ -13,7 +13,7 @@ The case behind the "swamp gas" explanation. Chosen because it exercises nearly 
 
 Everything marked `TBD` must come from the Blue Book case file or a computed context layer. Nothing here is filled in from memory.
 
-> **Records are authoritative.** This write-up is the human-readable companion to the records in `data/` (event snapshot: `data/events/1966/dexter-hillsdale.yaml`). Where the two disagree, the records win. The YAML snippets below are the original design sketches; the committed records refine them as follows:
+> **Records are authoritative.** This write-up is the human-readable companion to the records in `data/` (event snapshot: `data/events/1966/dexter-hillsdale.yaml`). Where the two disagree, the records win. The YAML snippets below are the original design sketches (their `TBD` markers are historical; the committed records are complete or say `not_stated`); the committed records refine them as follows:
 >
 > - One Blue Book case file (`doc-bb-casefile-1966-southern-michigan`, Project 10073) replaces the per-site placeholders ~~`doc-bb-casefile-1966-03-20-dexter`~~ / `-03-21-hillsdale`.
 > - The two-member ~~`lnk-dexter-hillsdale-wave`~~ is superseded by `lnk-se-michigan-march-1966-wave` (§8).
@@ -34,7 +34,7 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 16 | 2 Project Blue Book, 14 from other documents |
-| Documents | 107 | 70 verified, 10 verified_ocr, 9 known_unlocated, 7 located, 6 sought, 5 secondary_only |
+| Documents | 106 | 70 verified, 10 verified_ocr, 8 known_unlocated, 7 located, 6 sought, 5 secondary_only |
 | People | 36 | 24 named (public role or publicly tied to the case), 9 groups, 3 pseudonymous individuals |
 | Analyses | 26 | 19 different authors |
 | Links | 5 |  |
