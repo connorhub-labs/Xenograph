@@ -1,9 +1,12 @@
-The House Intelligence subcommittee open hearing on unidentified aerial phenomena of 17 May 2022
-(`evt-hearing-2022-05-17`), recorded as a proceeding: the 53-page transcript, Carson's and Schiff's statements, the
-notes Rep. Gallagher entered, the Daily Digest entry, both Navy clips shown (downloaded) and the full hearing video, 16
-attributed statements with pages, 15 people, two new stub events (the sphere passing an F-18, 2021; night-vision
-triangles, 2019) and links to the existing Nimitz, Malmstrom and Roswell records, 17 news articles, the AARO
-establishment memo, and 6 analyses (Bray on the triangles and the sphere, Mick West, Sheaffer and Loeb, Mellon, the
-Guardian/AP). Four conflicts: the year of the previous hearing, the multi-sensor share, the date of Gallagher's notes,
-the number of videos shown. Includes Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE collection and the
-2023 and 2024 hearings.
+The Senate Armed Services Subcommittee on Emerging Threats and Capabilities hearing of 19 April 2023 on AARO
+(`evt-hearing-2023-04-19`), recorded as a proceeding: the transcript (read in full), Sean Kirkpatrick's statement, AARO's
+five slides (Wayback copies of the DoD FOIA reading room files), the committee hearing page, the Middle East and South Asia
+MQ-9 clips (committee and DVIDS copies, downloaded), the hearing video records (Senate stream, DVIDS 880293, Sen.
+Gillibrand's YouTube upload), 16 attributed statements with pages from Kirkpatrick, Gillibrand, Ernst and Rosen, 31
+documents including 17 news and magazine articles and the follow-ups (funding, the AARO website, Bellingcat's
+geolocation), and 7 analyses (Kirkpatrick on the extraterrestrial question and on each clip, Gillibrand on funding, The
+Debrief, Tom Rogan, Bellingcat). Two new stubs: the Middle East MQ-9 sphere (2022) and the South Asia MQ-9 trail (2023);
+the 2023 shootdowns stub now lists this hearing. Five conflicts: the start time, the Middle East clip's date, whether the
+South Asia case was resolved, what made its trail, and the altitude band. Also: cold-reader fixes to the May 2022
+hearing. Includes Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE collection and the 2022, July 2023 and
+2024 hearings.
