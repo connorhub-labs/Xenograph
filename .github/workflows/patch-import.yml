@@ -1,7 +1,7 @@
 name: patch-import
 
 # Applies a patch prepared elsewhere (e.g. the maintainer's build machine, which has no push rights):
-# commit .github/patch-import.json {"url": "...", "sha256": "..."} and this compilation downloads it, checks the hash,
+# commit .github/patch-import.json {"url": "...", "sha256": "..."} and this job downloads it, checks the hash,
 # runs git am, removes the request file and pushes. Validation then runs on the result as usual.
 on:
   push:
@@ -22,8 +22,13 @@ jobs:
         run: |
           url=$(python3 -c "import json;print(json.load(open('.github/patch-import.json'))['url'])")
           want=$(python3 -c "import json;print(json.load(open('.github/patch-import.json'))['sha256'].lower())")
-          case "$url" in https://tmpfiles.org/*) url=$(echo "$url" | sed 's#tmpfiles.org/#tmpfiles.org/dl/#') ;; esac
           curl -fsSL -o /tmp/in.patch "$url"
+          if ! head -c 5 /tmp/in.patch | grep -q '^From '; then
+            # a share page (e.g. tmpfiles.org): follow its signed download link
+            dl=$(grep -o 'https://tmpfiles.org/dl/[^"]*' /tmp/in.patch | head -1 | sed 's/&amp;/\&/g')
+            [ -n "$dl" ] || { echo "no download link found"; exit 1; }
+            curl -fsSL -o /tmp/in.patch "$dl"
+          fi
           got=$(sha256sum /tmp/in.patch | cut -d' ' -f1)
           [ "$got" = "$want" ] || { echo "hash mismatch: $got"; exit 1; }
           git config user.name "patch-import"; git config user.email "patch-import@users.noreply.github.com"
