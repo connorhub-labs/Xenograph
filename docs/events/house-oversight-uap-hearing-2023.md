@@ -50,19 +50,19 @@ Every participant is named: members and witnesses acting in public roles. First 
 | Ryan Graves (`person:ryan-graves`) | witness | Executive Director, Americans for Safe Aerospace |
 | David Grusch (`person:david-grusch`) | witness | Former National Reconnaissance Office Representative, UAP Task Force, Department of Defense (hearing record); Former Senior Intelligence Officer, NGA (his disclosure form) |
 | David Fravor (`person:david-fravor`) | witness | Commander, U.S. Navy (Ret.), former commanding officer |
-| Tim Burchett (`person:tim-burchett`) | member | waived on (Tennessee) |
-| Anna Paulina Luna (`person:anna-paulina-luna`) | member | waived on (Florida) |
+| Tim Burchett (`person:tim-burchett`) | member | Member of the full Oversight committee, waived on to the subcommittee (Tennessee) |
+| Anna Paulina Luna (`person:anna-paulina-luna`) | member | Member of the full Oversight committee, waived on to the subcommittee (Florida) |
 | Jared Moskowitz (`person:jared-moskowitz`) | member | subcommittee member (Florida) |
 | Virginia Foxx (`person:virginia-foxx`) | member | subcommittee member (North Carolina) |
 | Maxwell Frost (`person:maxwell-frost`) | member | subcommittee member (Florida) |
 | James Comer (`person:james-comer`) | member | full committee chairman, ex officio; yielded his time to Rep. Burchett |
-| Matt Gaetz (`person:matt-gaetz`) | member | waived on (Florida) |
-| Alexandria Ocasio-Cortez (`person:alexandria-ocasio-cortez`) | member | waived on (New York) |
+| Matt Gaetz (`person:matt-gaetz`) | member | Member of the full Oversight committee, waived on to the subcommittee (Florida) |
+| Alexandria Ocasio-Cortez (`person:alexandria-ocasio-cortez`) | member | Member of the full Oversight committee, waived on to the subcommittee (New York) |
 | Andy Biggs (`person:andy-biggs`) | member | subcommittee member (Arizona) |
-| Eric Burlison (`person:eric-burlison`) | member | waived on (Missouri) |
+| Eric Burlison (`person:eric-burlison`) | member | Member of the full Oversight committee, waived on to the subcommittee (Missouri) |
 | Nancy Mace (`person:nancy-mace`) | member | subcommittee member (South Carolina) |
-| Nick Langworthy (`person:nick-langworthy`) | member | waived on (New York), p. 35 |
-| Andy Ogles (`person:andy-ogles`) | member | waived on (Tennessee) |
+| Nick Langworthy (`person:nick-langworthy`) | member | Member of the full Oversight committee, waived on to the subcommittee (New York) at p. 35; his questions start at p. 41 |
+| Andy Ogles (`person:andy-ogles`) | member | Member of the full Oversight committee, waived on to the subcommittee (Tennessee) |
 | Jamie Raskin (`person:jamie-raskin`) | member | full committee ranking member, ex officio |
 
 Two officials who did not attend are in the record because they answered it: DoD spokesperson Susan Gough (`person:susan-gough`) and AARO director Sean Kirkpatrick (`person:sean-kirkpatrick`).
@@ -73,7 +73,7 @@ The record holds 51 attributed statements (`proceeding.statements`), each with i
 
 - **Opening (pp. 1-9).** Grothman framed the hearing around transparency, AARO's classified budget, NASA's study and the cost of the early-2023 shoot-downs; Burchett and Luna (waived on) spoke next, Luna saying members had been refused a classified briefing with Grusch before the hearing (p. 5); Garcia and Moskowitz spoke for the minority, Garcia noting that classified matters could not be discussed in open session.
 - **Graves (pp. 10-11 and after).** UAP are routine but under-reported; since 2021 UAP video is classified Secret or above; his squadron's radar detections off Virginia Beach from 2014 and a near miss in warning area W-72 with "a dark gray or a black cube inside of a clear sphere" (p. 47). Later answers added the Vandenberg report of about 2003 (p. 24), objects at zero airspeed in category-four hurricane winds (pp. 17-19), and his estimate that about 5 percent of sightings are reported (p. 39).
-- **Grusch (pp. 11-12 and after).** His service (USAF; NRO reservist on the UAP Task Force 2019-2021; NGA 2021-2023), his May 2022 filing with the Intelligence Community Inspector General, and his statement that he was told in his official duties of "a multi-decade UAP crash retrieval and reverse engineering program" to which he was denied access. Under questioning he said the government has UAP "based on interviewing over 40 witnesses over 4 years" (p. 19), that people had been harmed (p. 20) and colleagues injured (p. 36), that "biologics" came with some recoveries (p. 40), that the government has known since the 1930s (pp. 30-31), and that "I have actually never seen anything personally" (p. 39). He said details were for closed session or the inspector general.
+- **Grusch (pp. 11-12 and after).** His service (USAF; NRO reservist on the UAP Task Force 2019-2021; NGA 2021-2023), his May 2022 filing with the Intelligence Community Inspector General, and his statement that he was told in his official duties of "a multi-decade UAP crash retrieval and reverse engineering program" to which he was denied access. Under questioning he said the government has UAP "based on interviewing over 40 witnesses over 4 years" (p. 19), that people had been harmed (p. 20) and colleagues injured (p. 36), that "biologics" came with some recoveries (p. 40), that the government has known since the 1930s (pp. 30-31), and that "I have actually never seen anything personally" (p. 39); asked whether he had seen the spacecraft, he said he could describe what he had seen firsthand only behind closed doors, and of the bodies, "That is something I have not witnessed myself" (p. 36). He said details were for closed session or the inspector general.
 - **Fravor (pp. 12-15 and after).** The 14 November 2004 encounter off USS Nimitz as commanding officer of VFA-41: a white, wingless, Tic Tac-shaped object about 40 feet long over disturbed water that turned to meet his jet and vanished, then was reported at the CAP point; the radar jamming of the second jet (pp. 20-21, 38); and how the account reached the New York Times in 2017.
 - **Members' questions (pp. 15-50).** Comer yielded his time to Burchett, who said he, Gaetz and Luna had been turned away at Eglin (p. 30); Ocasio-Cortez asked about contractors; Biggs raised the Phoenix Lights; Gaetz described an Eglin crew's encounter with an orb over the Gulf of Mexico and said he had seen a photograph of it (pp. 37-39); Mace asked about Roswell and a witness list; Langworthy confirmed Fravor's account; Ogles put yes-or-no questions on reconnaissance, threat and nuclear interest; Raskin asked each witness about his own encounters.
 
