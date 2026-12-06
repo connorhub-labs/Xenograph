@@ -36,7 +36,7 @@ docs/events/            human-readable write-ups; the records win if the two dis
 
 To add an event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md).
 
-Worked events so far: Dexter-Hillsdale, Michigan, March 1966 ([write-up](docs/events/dexter-hillsdale-1966.md), [event record](data/events/1966/dexter-hillsdale.yaml)).
+Worked events so far: Dexter-Hillsdale, Michigan, March 1966 ([write-up](docs/events/dexter-hillsdale-1966.md), [event record](data/events/1966/dexter-hillsdale.yaml)); Florence, Italy, October 1954 ([write-up](docs/events/florence-1954.md), [narrative](docs/events/florence-1954-narrative.md), [event record](data/events/1954/florence.yaml)).
 
 ## Using it
 

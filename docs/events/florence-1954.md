@@ -16,7 +16,7 @@ The best-known European "mass sighting" of the 1950s: on Wednesday 27 October 19
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 27 | 14 verified, 4 sought, 3 located, 3 secondary_only, 2 verified_ocr, 1 known_unlocated |
+| Documents | 28 | 14 verified, 4 sought, 4 secondary_only, 3 located, 2 verified_ocr, 1 known_unlocated |
 | People | 24 | 14 named (public role or publicly tied to the case), 8 groups, 2 pseudonymous individuals |
 | Analyses | 11 | 11 different authors |
 | Links | 1 |  |
@@ -73,7 +73,7 @@ Evidence copies (page images, transcriptions, station data) are kept on the arch
 | `ana-lanazione-1954-aircraft-material` | La Nazione, 1954 | Material dropped by aircraft on exercise? | |
 | `ana-righini-1954-fluff-not-discs` | Righini, 1954 | Only glassy fluff, no discs | |
 | `ana-mcgaha-2014-ballooning-spiders` | McGaha, 2014 | Ballooning spider silk | agrees with the 1954 spider-web suggestion |
-| `ana-pinotti-2014-unexplained` | Pinotti, 2014 | An intelligent, technological phenomenon | disagrees with McGaha |
+| `ana-pinotti-2014-unexplained` | Pinotti, 2014 | "An intelligent phenomenon, a technological phenomenon" | disagrees with McGaha |
 | `ana-ball-2014-elements-not-spiders` | Ball, 2014 | Elements don't sound like spiders; data too thin to trust | partly agrees with McGaha |
 | `ana-grassi-2014-chaff` | Grassi (CICAP), 2014 | Radar chaff from aircraft on exercise | disagrees with McGaha |
 | `ana-sydney-academics-1954-comments` | Sydney academics (SMH), 1954 | Perhaps a meteor; trails strange if exhaust | |
@@ -124,7 +124,7 @@ Every analysis lists what complicates it. None is ranked.
 
 ### Quoted elsewhere (secondary_only)
 
-`doc-tedeschi-1980-ufo-in-italia-vol2`, `doc-canneri-1955-03-14-letter-vesco`, `doc-sci-2019-canneri-profile`.
+`doc-tedeschi-1980-ufo-in-italia-vol2`, `doc-canneri-1955-03-14-letter-vesco`, `doc-sci-2019-canneri-profile`, `doc-goal-2022-02-25-trombetta`.
 
 ### Located or sought, not read
 
