@@ -27,10 +27,10 @@ data_source:
   - {name: NOAA Integrated Surface Database (global-hourly), identifier: "16121, 16239, 16080, 16190 (1954)", license: public domain (NOAA)}
   - {name: NOAA Integrated Global Radiosonde Archive v2, identifier: "ITM00016080, ITM00016242", license: public domain (NOAA)}
 generated_by:
-  script: null
-  script_status: not_in_repo
+  script: context/wx_florence1954.py
+  script_status: in_repo
   run_on: "2026-12-05"
-  note: Read by hand from the station CSVs (columns WND, CIG, VIS, TMP, GA1, MW1); copies kept with the event's evidence files.
+  note: First read by hand from the same station CSVs; the script downloads them and prints the same columns (WND, CIG, VIS, TMP, GA1, MW1).
 limitations: >-
   Every station is 180-240 km from Florence and on the far side of the Apennines or the coast, and they disagree
   with each other (overcast in Genova, clear near Rome), so they say nothing reliable about the sky over Florence.

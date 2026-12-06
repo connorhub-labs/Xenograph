@@ -77,7 +77,7 @@ Evidence copies (page images, transcriptions, station data) are kept on the arch
 | `ana-ball-2014-elements-not-spiders` | Ball, 2014 | Elements don't sound like spiders; data too thin to trust | partly agrees with McGaha |
 | `ana-grassi-2014-chaff` | Grassi (CICAP), 2014 | Radar chaff from aircraft on exercise | disagrees with McGaha |
 | `ana-sydney-academics-1954-comments` | Sydney academics (SMH), 1954 | Perhaps a meteor; trails strange if exhaust | |
-| `ana-west-2021-spider-silk` | West, 2021 | Spider silk; chemistry thin and contaminable | disagrees with Grassi and Pinotti |
+| `ana-west-2021-spider-silk` | West, 2021 | Spider silk; chemistry thin and contaminable | agrees with McGaha; disagrees with Grassi and Pinotti |
 
 Every analysis lists what complicates it. None is ranked.
 
