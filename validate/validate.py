@@ -178,6 +178,7 @@ def load_vocab():
         "bearing": ids(v["analysis_terms"]["bearing"]),
         "precision": ids(v["precision"]["terms"]),
         "availability": ids(v["availability"]["terms"]),
+        "category": ids(v["category"]["terms"]),
         "_raw": v,
     }
 
@@ -344,6 +345,8 @@ def validate(data_root, scan_media=True):
                     rep.err(rel, f"features/light/{i}: behavior '{b}' not in light.yaml behaviors")
             if doc.get("source") == "document" and "source_ref" not in doc:
                 rep.warn(rel, "document-sourced report has no source_ref (source document not yet identified)")
+        if rtype == "event" and "category" in doc and doc["category"] not in vocab["category"]:
+            rep.err(rel, f"event category '{doc['category']}' not in schema/vocab/category.yaml")
         if rtype == "link" and doc.get("type") not in vocab["link_types"]:
             rep.err(rel, f"link type '{doc.get('type')}' not in link_types.yaml")
         if rtype == "analysis":

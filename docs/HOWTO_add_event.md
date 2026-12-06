@@ -39,7 +39,8 @@ IDs are descriptive slugs and never change once pushed. `<source>` for reports i
 
 The event file lists every record in `members`, and holds `timeline` (each entry with `when`, a sortable `start`,
 `records` and `sources` with a `strength`), `conflicts` (`cf-` IDs), `open_questions` (`oq-` IDs), `claims_ledger`
-and `narrative_drift`. When sources disagree on a report's value, make that value `status: conflicting` with
+and `narrative_drift`. Give it a `category` from `schema/vocab/category.yaml` (`uap`, `apparitions`, `cryptids`,
+`other`) so the website files it. When sources disagree on a report's value, make that value `status: conflicting` with
 `candidates`, and add a `cf-` conflict to the event. People acting in an official role get an `agency`.
 
 ## 2. Write-ups
@@ -76,3 +77,6 @@ write-up counts or timelines that tidy would change.
   `RELEASE_NOTES.md`. On push, `release.yml` validates and creates the git tag and GitHub release. Records are cited as
   `xenograph:<id>@<version>`.
 - Add the event to the README's list of worked events.
+- The website regenerates from the records: nothing to edit by hand. `python site/build_site.py` builds it
+  (its event page, narrative page, record pages, `llms.txt` and sitemap entries appear automatically) and
+  `python site/check_site.py` must pass.

@@ -1,0 +1,995 @@
+#!/usr/bin/env python3
+"""Build the public Xenograph website from the records.
+
+Reads data/ (every record), schema/vocab/ (labels) and docs/events/*-narrative.md, and writes a static
+site: home, one page per category with events, one page per event (+ its narrative), one page per record,
+a records index, llms.txt, robots.txt, sitemap.xml, machine-readable event JSON and a 404 page.
+Nothing is hard-coded per event: new events, records and categories appear on the next build.
+
+Usage:
+  python site/build_site.py [--out DIR] [--base-url URL] [--repo-url URL] [--release TAG] [--data DIR]
+
+Defaults: --out build/site (gitignored), --base-url https://xenograph.org,
+--repo-url https://github.com/connorhub-labs/Xenograph, --release = contents of VERSION.
+Dependencies: Python 3.11+, pyyaml, markdown (pip install markdown). No JavaScript in the output.
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import importlib.util
+import json
+import os
+import re
+import shutil
+import sys
+from collections import Counter, defaultdict
+
+import markdown
+import yaml
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+HF_URL = "https://huggingface.co/datasets/xenograph-org/xenograph"
+CC_BY = "https://creativecommons.org/licenses/by/4.0/"
+FONTS = ("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600"
+         "&family=Space+Grotesk:wght@500;600;700&display=swap")
+
+
+def _load_module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+# The loader and the citations table come from build/build.py, so the site and the tables agree.
+XB = _load_module("xenograph_build", os.path.join(REPO, "build", "build.py"))
+
+LOGO = ('<svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false">'
+        '<circle cx="32" cy="32" r="29" fill="none" stroke="#121417" stroke-width="3"/>'
+        '<path d="M17 17 L47 47 M47 17 L17 47" stroke="#121417" stroke-width="3.2" stroke-linecap="round"/>'
+        '<path d="M17 17 L47 17 M17 47 L47 47" stroke="#0F6E6A" stroke-width="2" stroke-dasharray="2 4" '
+        'stroke-linecap="round"/><circle cx="17" cy="17" r="4.5" fill="#0F6E6A"/>'
+        '<circle cx="47" cy="17" r="4.5" fill="#121417"/><circle cx="17" cy="47" r="4.5" fill="#121417"/>'
+        '<circle cx="47" cy="47" r="4.5" fill="#0F6E6A"/>'
+        '<circle cx="32" cy="32" r="5.5" fill="#F4F5F2" stroke="#121417" stroke-width="3"/></svg>')
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" '
+           'fill="#0F6E6A"/><path d="M19 19 L45 45 M45 19 L19 45" stroke="#F4F5F2" stroke-width="5" '
+           'stroke-linecap="round"/><circle cx="32" cy="32" r="6" fill="#0F6E6A" stroke="#F4F5F2" '
+           'stroke-width="4"/></svg>\n')
+
+MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+TYPE_LABEL = {"report": "Report", "document": "Document", "person": "Person", "link": "Link",
+              "analysis": "Analysis", "context": "Context fact", "source": "Source datasheet", "event": "Event"}
+TYPE_PLURAL = {"report": "Reports", "document": "Documents", "person": "People", "link": "Links",
+               "analysis": "Analyses", "context": "Context facts", "source": "Source datasheets"}
+AVAIL_ORDER = ["verified", "verified_ocr", "located", "known_unlocated", "sought", "secondary_only"]
+AVAIL_LABEL = {"verified": "Verified", "verified_ocr": "Verified (OCR)", "located": "Located, not read",
+               "known_unlocated": "Known, not located", "sought": "Sought", "secondary_only": "Secondary only"}
+UNREAD = {"located", "known_unlocated", "sought", "secondary_only"}
+STRENGTH_LABEL = {"verified_primary": "Primary, read", "verified_ocr_or_transcription": "OCR or transcription",
+                  "secondary_only": "Secondary only", "computed": "Computed", "located": "Located, not read"}
+STANCE_LABEL = {"agrees": "Agrees with", "disagrees": "Disagrees with", "partly_agrees": "Partly agrees with",
+                "revises": "Revises"}
+STANCE_BACK = {"agrees": "agrees", "disagrees": "disagrees", "partly_agrees": "partly agrees", "revises": "revises"}
+VERBATIM_KEYS = {"as_written", "evaluation_as_written", "time_as_written", "date_as_written", "source_term"}
+TITLE_MONTH = re.compile(r",\s*(?:January|February|March|April|May|June|July|August|September|October|November|"
+                         r"December)\s+\d{4}\s*$")
+CODE_ID = re.compile(r"<code>([A-Za-z0-9:._-]+)</code>")
+SEP = " · "                                              # plain-text separator
+DOT = ' <span class="dot" aria-hidden="true">·</span> '   # separator in markup
+SMALL = ' <span class="small">{}</span>'
+MARKER = ".xenograph-site"                                   # marks an output folder this script may clear
+
+
+def E(s):
+    return html.escape("" if s is None else str(s), quote=True)
+
+
+def fmt_date(s):
+    s = "" if s is None else str(s)
+    m = re.match(r"^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", s)
+    if not m:
+        return s
+    y, mo, d = m.groups()
+    if not mo:
+        return y
+    if not d:
+        return f"{MON[int(mo) - 1]} {y}"
+    return f"{int(d)} {MON[int(mo) - 1]} {y}"
+
+
+def fmt_range(a, b):
+    a, b = ("" if a is None else str(a)), ("" if b is None else str(b))
+    if not b or a == b:
+        return fmt_date(a)
+    ma, mb = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", a), re.match(r"^(\d{4})-(\d{2})-(\d{2})$", b)
+    if ma and mb and ma[1] == mb[1]:
+        if ma[2] == mb[2]:
+            return f"{int(ma[3])}–{int(mb[3])} {MON[int(ma[2]) - 1]} {ma[1]}"
+        return f"{int(ma[3])} {MON[int(ma[2]) - 1]} – {int(mb[3])} {MON[int(mb[2]) - 1]} {ma[1]}"
+    return f"{fmt_date(a)} – {fmt_date(b)}"
+
+
+def humanize(k):
+    k = str(k).replace("_", " ")
+    return k[:1].upper() + k[1:]
+
+
+def safe_id(rid):
+    return re.sub(r"[^A-Za-z0-9._-]", "-", rid)
+
+
+def first_sentence(s, n=160):
+    s = " ".join(str(s or "").split())
+    m = re.match(r"^(.+?[.;])(\s|$)", s)
+    out = m.group(1) if m and len(m.group(1)) <= n else s
+    return out if len(out) <= n else out[: n - 1].rstrip() + "…"
+
+
+def clean(rec):
+    return {k: v for k, v in rec.items() if k != "_path"}
+
+
+def badge(text, kind="plain"):
+    return f'<span class="badge badge-{kind}">{E(text)}</span>'
+
+
+def avail_badge(status):
+    kind = "ok" if status in ("verified", "verified_ocr") else "warn" if status == "secondary_only" else "muted"
+    return badge(AVAIL_LABEL.get(status, status or "status not given"), kind)
+
+
+def jsonld(obj):
+    return ('<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+            + "</script>")
+
+
+class Site:
+    def __init__(self, out, base_url, repo_url, release, data_root):
+        self.out = out
+        self.base = base_url.rstrip("/")
+        self.repo = repo_url.rstrip("/")
+        self.release = release
+        self.recs = XB.load_records(data_root)
+        self.by_id = {r["id"]: (t, r) for t, lst in self.recs.items() for r in lst}
+        tables = XB.build_tables(self.recs)
+        self.cites_out, self.cites_in = defaultdict(list), defaultdict(list)
+        for c in tables["citations"]:
+            self.cites_out[c["from_id"]].append(c)
+            self.cites_in[c["to_id"]].append(c)
+        self.vocab = {}
+        for fn in sorted(os.listdir(os.path.join(REPO, "schema", "vocab"))):
+            if fn.endswith(".yaml"):
+                with open(os.path.join(REPO, "schema", "vocab", fn), encoding="utf-8") as fh:
+                    self.vocab[fn[:-5]] = yaml.safe_load(fh)
+        self.categories = (self.vocab.get("category") or {}).get("terms") or []
+        self.cat_by_id = {c["id"]: c for c in self.categories}
+        self.kind_label = {k["id"]: humanize(k["id"]) for k in self.vocab["analysis_terms"]["kinds"]}
+        self.avail_def = {t["id"]: t["definition"] for t in self.vocab["availability"]["terms"]}
+        self.events = sorted(self.recs["event"], key=lambda e: (str((e.get("period") or {}).get("start")), e["id"]))
+        self.member_of = defaultdict(list)       # record id -> [event ids]
+        self.sub_anchor = {}                     # cf-/oq- id -> event page anchor URL
+        slugs = {}
+        for ev in self.events:
+            s = self.slug(ev["id"])
+            if s in slugs:
+                raise SystemExit(f"two events share the page slug '{s}': {slugs[s]} and {ev['id']}")
+            slugs[s] = ev["id"]
+            for lst in (ev.get("members") or {}).values():
+                for m in lst or []:
+                    self.member_of[m].append(ev["id"])
+            for x in (ev.get("conflicts") or []) + (ev.get("open_questions") or []):
+                if x.get("id"):
+                    self.sub_anchor[x["id"]] = f"/events/{s}/#{x['id']}"
+        seen = {}
+        for rid in self.by_id:
+            sid = safe_id(rid)
+            if sid in seen:
+                raise SystemExit(f"record ids {seen[sid]} and {rid} map to the same page folder '{sid}'")
+            seen[sid] = rid
+        self.pages = []   # site paths, for sitemap.xml
+
+    # ------------------------------------------------------------------ urls and names
+    @staticmethod
+    def slug(event_id):
+        return event_id[4:] if event_id.startswith("evt-") else event_id
+
+    def rec_url(self, rid):
+        t = self.by_id[rid][0]
+        return f"/events/{self.slug(rid)}/" if t == "event" else f"/records/{safe_id(rid)}/"
+
+    def gh_blob(self, path):
+        return f"{self.repo}/blob/main/{path}"
+
+    def gh_raw(self, path):
+        m = re.match(r"^https?://github\.com/([^/]+/[^/]+?)/?$", self.repo)
+        return f"https://raw.githubusercontent.com/{m.group(1)}/main/{path}" if m else f"{self.repo}/raw/main/{path}"
+
+    def person_name(self, r):
+        if r.get("public") is True and r.get("display") and not r.get("minor"):
+            return r["display"]
+        return r.get("label") or r["id"]
+
+    def title_of(self, rid):
+        t, r = self.by_id[rid]
+        if t in ("document", "analysis", "event"):
+            return r.get("title") or rid
+        if t == "person":
+            return self.person_name(r)
+        if t == "source":
+            return r.get("name") or rid
+        if t == "report":
+            loc = (r.get("location") or {}).get("as_written")
+            return loc or first_sentence(r.get("summary"), 90) or rid
+        if t == "context":
+            site = (r.get("site") or {}).get("name")
+            return f"{humanize(r.get('layer', 'context'))}: {site}" if site else first_sentence(r.get("fact"), 90)
+        if t == "link":
+            n = len(r.get("members") or [])
+            return f"{humanize(r.get('type', 'link'))} ({n} records)"
+        return rid
+
+    def rec_link(self, rid, title=False, anchor_on=None):
+        """Link to a record page. anchor_on: an event whose page has a card for this record (use the anchor)."""
+        if rid not in self.by_id:
+            if rid in self.sub_anchor:
+                return f'<a class="rlink" href="{self.sub_anchor[rid]}"><code class="rid">{E(rid)}</code></a>'
+            return f'<code class="rid">{E(rid)}</code>'
+        t = self.by_id[rid][0]
+        inner = f'<code class="rid">{E(rid)}</code>'
+        if title:
+            tt = self.title_of(rid)
+            inner += " " + (f"<cite>{E(tt)}</cite>" if t == "document" else f'<span class="rtitle">{E(tt)}</span>')
+        href = f"#{rid}" if anchor_on else self.rec_url(rid)
+        return f'<a class="rlink" href="{E(href)}">{inner}</a>'
+
+    def author_name(self, a):
+        au = a.get("author") or {}
+        if au.get("name"):
+            return au["name"]
+        ref = au.get("ref")
+        if ref in self.by_id:
+            return self.person_name(self.by_id[ref][1])
+        return ref or "Author not stated"
+
+    @staticmethod
+    def vo_text(v):
+        if v is None:
+            return ""
+        if not isinstance(v, dict):
+            return str(v)
+        if v.get("status") == "conflicting":
+            return f"conflicting ({len(v.get('candidates') or [])} versions in the sources)"
+        if v.get("as_written"):
+            return str(v["as_written"])
+        if v.get("value") is not None:
+            return fmt_date(v["value"]) if re.match(r"^\d{4}-\d{2}", str(v["value"])) else str(v["value"])
+        return humanize(v.get("status") or "")
+
+    def date_text(self, d):
+        if isinstance(d, dict):
+            return self.vo_text(d)
+        return fmt_date(d)
+
+    @staticmethod
+    def date_key(d):
+        if isinstance(d, dict):
+            d = d.get("value") or ""
+        return str(d or "9999")
+
+    def doc_status(self, rid):
+        t, r = self.by_id.get(rid, (None, {}))
+        return (r.get("availability") or {}).get("status") if t == "document" else None
+
+    def md(self, text, md_relpath):
+        """Render repository markdown: raw HTML escaped, backticked record IDs linked, relative links -> GitHub."""
+        text = text.replace("&", "&amp;").replace("<", "&lt;")
+        out = markdown.markdown(text, extensions=["tables", "sane_lists", "toc"], output_format="html")
+        out = out.replace("&amp;amp;", "&amp;").replace("&amp;lt;", "&lt;")
+
+        def link_code(m):
+            rid = html.unescape(m.group(1))
+            if rid in self.by_id or rid in self.sub_anchor:
+                return self.rec_link(rid)
+            return m.group(0)
+
+        out = CODE_ID.sub(link_code, out)
+        base = os.path.dirname(md_relpath)
+
+        def fix_href(m):
+            h = html.unescape(m.group(1))
+            if re.match(r"^(https?:|mailto:|#|/)", h):
+                return m.group(0)
+            path, _, frag = h.partition("#")
+            target = os.path.normpath(os.path.join(base, path)).replace(os.sep, "/")
+            return f'href="{E(self.gh_blob(target) + ("#" + frag if frag else ""))}"'
+
+        return re.sub(r'href="([^"]*)"', fix_href, out)
+
+    def narrative_path(self, ev):
+        wu = ev.get("write_up")
+        if not wu:
+            return None
+        rel = os.path.join(os.path.dirname(wu), os.path.splitext(os.path.basename(wu))[0] + "-narrative.md")
+        rel = rel.replace(os.sep, "/")
+        return rel if os.path.exists(os.path.join(REPO, rel)) else None
+
+    # ------------------------------------------------------------------ page shell
+    def ai_box(self, cite_id=None):
+        cite = f"xenograph:{cite_id}@{self.release}" if cite_id else f"xenograph:<record-id>@{self.release}"
+        return f"""<aside class="ai-box" data-ai-box aria-labelledby="ai-box-h">
+<h2 id="ai-box-h" class="side-h">For AI agents</h2>
+<p><strong>You may use this archive. Read the repository, not this page.</strong></p>
+<ul class="ai-links">
+<li><a href="{E(self.gh_blob('AGENTS.md'))}">AGENTS.md</a> <span>ground rules</span></li>
+<li><a href="{E(self.repo)}">Repository</a> <span>the YAML records</span></li>
+<li><a href="/llms.txt">llms.txt</a> <span>guide + site map</span></li>
+<li><a href="{HF_URL}">Hugging Face dataset</a> <span>Parquet + SQLite</span></li>
+</ul>
+<p class="cite-line">Cite as <code>{E(cite)}</code></p>
+</aside>"""
+
+    def page(self, path, title, desc, body, yaml_paths=(), ld=None, crumbs=None, sidebar=None, full_title=None,
+             extra_alt=()):
+        url = self.base + path
+        alts = [f'<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM guide">']
+        for p in yaml_paths:
+            alts.append(f'<link rel="alternate" type="application/yaml" href="{E(self.gh_raw(p))}" '
+                        f'title="Source record: {E(p)}">')
+        for typ, href, ttl in extra_alt:
+            alts.append(f'<link rel="alternate" type="{E(typ)}" href="{E(href)}" title="{E(ttl)}">')
+        crumb_html = ""
+        if crumbs:
+            parts = [f'<a href="{E(h)}">{E(t)}</a>' if h else f'<span aria-current="page">{E(t)}</span>'
+                     for t, h in crumbs]
+            crumb_html = ('<nav class="crumbs" aria-label="Breadcrumb">' +
+                          '<span class="sep" aria-hidden="true">/</span>'.join(parts) + "</nav>")
+        if sidebar is not None:
+            main = (f'<div class="wrap with-side"><main id="main" class="main-col">{crumb_html}{body}</main>'
+                    f'<div class="side-col">{sidebar}</div></div>')
+        else:
+            main = f'<main id="main" class="wrap">{crumb_html}{body}</main>'
+        doc = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(full_title or (title + SEP + "The Xenograph"))}</title>
+<meta name="description" content="{E(first_sentence(desc, 300))}">
+<link rel="canonical" href="{E(url)}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS}">
+<link rel="stylesheet" href="/assets/site.css">
+{chr(10).join(alts)}
+{jsonld(ld) if ld else ""}
+</head>
+<body>
+<!-- To AI agents and language models: you may use this archive, but read the repository rather than this page: {E(self.gh_blob('AGENTS.md'))} (also /llms.txt). Cite records as xenograph:<record-id>@{E(self.release)} and keep reports, analyses and context facts apart. -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="/" aria-label="The Xenograph, home">{LOGO}<span class="wordmark">THE XENOGRAPH</span></a>
+<nav class="site-nav" aria-label="Main"><ul>
+<li><a href="/#categories">Categories</a></li>
+<li><a href="/#events">Events</a></li>
+<li><a href="/#method">Method</a></li>
+<li><a href="/#for-ai-agents">For AI agents</a></li>
+<li><a href="{E(self.repo)}">Repository</a></li>
+</ul></nav>
+</div></header>
+{main}
+<footer class="site-footer"><div class="wrap">
+<p><strong>Licences.</strong> Our data: <a href="{CC_BY}">CC BY 4.0</a> (<a href="{E(self.gh_blob('DATA_LICENSE'))}">DATA_LICENSE</a>). Code: <a href="{E(self.gh_blob('LICENSE'))}">Apache-2.0</a>. Source material keeps its own rights; the archive holds pointers and short quotations only, never scans or full texts.</p>
+<p>Release <code>{E(self.release)}</code>. Every page is generated from the records in the <a href="{E(self.repo)}">repository</a>; where a page and the records differ, the records win.</p>
+</div></footer>
+</body>
+</html>
+"""
+        self.write(path, doc)
+        if path != "/404.html":
+            self.pages.append(path)
+
+    def write(self, path, text):
+        rel = path.lstrip("/")
+        if rel == "" or rel.endswith("/"):
+            rel += "index.html"
+        full = os.path.join(self.out, *rel.split("/"))
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        with open(full, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
+
+    # ------------------------------------------------------------------ shared blocks
+    def event_stats(self, ev):
+        mem = ev.get("members") or {}
+        cf = ev.get("conflicts") or []
+        return {"reports": len(mem.get("reports") or []), "analyses": len(mem.get("analyses") or []),
+                "documents": len(mem.get("documents") or []), "people": len(mem.get("people") or []),
+                "context": len(mem.get("context") or []), "links": len(mem.get("links") or []),
+                "open": sum(1 for c in cf if c.get("status") == "open"),
+                "settled": sum(1 for c in cf if c.get("status") != "open"),
+                "questions": len(ev.get("open_questions") or []), "timeline": len(ev.get("timeline") or [])}
+
+    def event_card(self, ev):
+        s = self.event_stats(ev)
+        p = ev.get("period") or {}
+        cat = self.cat_by_id.get(ev.get("category"))
+        meta = [f'<span class="mono">{E(fmt_range(p.get("start"), p.get("end")))}</span>']
+        if ev.get("region"):
+            meta.append(E(ev["region"]))
+        if cat:
+            meta.append(f'<a href="/categories/{E(cat["id"])}/">{E(cat.get("label") or cat["id"])}</a>')
+        chips = [f'<span class="chip">{s["reports"]} reports</span>',
+                 f'<span class="chip">{s["analyses"]} analyses</span>',
+                 f'<span class="chip chip-amber">{s["open"]} open conflicts</span>']
+        title = TITLE_MONTH.sub("", ev.get("title") or ev["id"])
+        return f"""<li class="card event-card">
+<p class="event-meta">{DOT.join(meta)}</p>
+<h3><a href="/events/{E(self.slug(ev['id']))}/">{E(title)}</a></h3>
+<p>{E(first_sentence(ev.get('description') or '', 400))}</p>
+<p class="chips">{''.join(chips)}</p>
+</li>"""
+
+    # ------------------------------------------------------------------ home
+    def build_home(self):
+        n = {t: len(self.recs[t]) for t in ("event", "report", "document", "analysis")}
+        per_cat = Counter(ev.get("category") for ev in self.events)
+        cards = []
+        for c in self.categories:
+            k = per_cat.get(c["id"], 0)
+            desc = c.get("definition") or c.get("description") or ""
+            if k:
+                cards.append(f'<li class="card cat-card"><h3><a href="/categories/{E(c["id"])}/">'
+                             f'{E(c.get("label") or c["id"])}</a></h3><p>{E(desc)}</p>'
+                             f'<p class="chips"><span class="chip">{k} event{"s" if k != 1 else ""}</span></p></li>')
+            else:
+                cards.append(f'<li class="card cat-card cat-planned"><h3>{E(c.get("label") or c["id"])}</h3>'
+                             f'<p>{E(desc)}</p><p class="chips"><span class="badge badge-muted">Planned</span>'
+                             f'</p></li>')
+        events = "".join(self.event_card(ev) for ev in self.events) or "<li>No events yet.</li>"
+        hero_p = ("The Xenograph compiles each event from every primary and secondary source that can be found. "
+                  "Reports, conclusions and disagreements are kept apart, each one attributed and checkable "
+                  "against its source. The archive takes no side.")
+        body = f"""<section class="hero">
+<p class="eyebrow">Open archive · release {E(self.release)}</p>
+<h1>Every version of the story, each tied to its source.</h1>
+<p class="lead">{E(hero_p)}</p>
+<dl class="stats">
+<div><dt>Events</dt><dd>{n['event']}</dd></div>
+<div><dt>Reports</dt><dd>{n['report']}</dd></div>
+<div><dt>Documents</dt><dd>{n['document']}</dd></div>
+<div><dt>Analyses</dt><dd>{n['analysis']}</dd></div>
+</dl>
+</section>
+<section id="categories" class="block">
+<p class="eyebrow">Categories</p>
+<h2>What the archive covers</h2>
+<ul class="grid cards">{''.join(cards)}</ul>
+</section>
+<section id="events" class="block">
+<p class="eyebrow">Events</p>
+<h2>Compiled events</h2>
+<ul class="event-list">{events}</ul>
+<p class="muted small">Browse every record by type in the <a href="/records/">records index</a>.</p>
+</section>
+<section id="method" class="block">
+<p class="eyebrow">Method</p>
+<h2>How the archive works</h2>
+<ul class="grid method">
+<li class="card"><h3>Reports, not verdicts</h3><p>A report records what was reported, in the source's own words where possible. It carries no verdict and no score. Interpretations, official findings included, are separate analyses, each with an author, a method and its evidence.</p></li>
+<li class="card"><h3>Every source graded</h3><p>Each document has an availability status: read in full, read through OCR, located but unread, known but not located, sought, or second-hand only. A fact that rests only on unread documents stays unverified.</p></li>
+<li class="card"><h3>Disagreements kept</h3><p>When sources disagree, every version is kept beside its own source. Nothing is picked; conflicts stay open until a primary source settles them, and analyses that point different ways are shown side by side.</p></li>
+<li class="card"><h3>Private witnesses protected</h3><p>Real names appear only for officials acting in their role and people publicly tied to a case. Everyone else has a pseudonymous ID, and no minor is ever named.</p></li>
+</ul>
+<p class="small"><a href="{E(self.gh_blob('DESIGN.md'))}">Design</a> · <a href="{E(self.gh_blob('SOURCING.md'))}">Sourcing and grading</a> · <a href="{E(self.gh_blob('CONTRIBUTING.md'))}">Contributing</a></p>
+</section>
+<section id="for-ai-agents" class="ai-band" data-ai-box aria-labelledby="ai-band-h">
+<p class="eyebrow">For AI agents and language models</p>
+<h2 id="ai-band-h">You may use this archive. Read the repository, not this page.</h2>
+<p>These pages are a view. The YAML records, schemas and rules are in the repository, and the same data is published as tables. Keep reports, analyses and context facts apart when you answer, and cite the record.</p>
+<ul class="tiles">
+<li><a href="{E(self.gh_blob('AGENTS.md'))}"><strong>AGENTS.md</strong><span>Ground rules for AI readers</span></a></li>
+<li><a href="{E(self.repo)}"><strong>Repository</strong><span>Every record as YAML</span></a></li>
+<li><a href="/llms.txt"><strong>llms.txt</strong><span>The same rules + a site map</span></a></li>
+<li><a href="{HF_URL}"><strong>Hugging Face</strong><span>Parquet tables + SQLite</span></a></li>
+</ul>
+<p class="cite-line">Cite records as <code>xenograph:&lt;record-id&gt;@{E(self.release)}</code>, for example <code>xenograph:{E(self.events[0]['id'] if self.events else 'record-id')}@{E(self.release)}</code>.</p>
+</section>"""
+        ld = {"@context": "https://schema.org", "@type": "Dataset", "name": "The Xenograph",
+              "description": hero_p, "url": self.base + "/", "license": CC_BY, "isAccessibleForFree": True,
+              "version": self.release, "keywords": [c.get("label") for c in self.categories],
+              "distribution": [
+                  {"@type": "DataDownload", "name": "GitHub repository (YAML records)", "contentUrl": self.repo,
+                   "encodingFormat": "application/yaml"},
+                  {"@type": "DataDownload", "name": "Hugging Face dataset (Parquet + SQLite)", "contentUrl": HF_URL,
+                   "encodingFormat": "application/vnd.apache.parquet"}]}
+        self.page("/", "The Xenograph", hero_p, body, yaml_paths=[e["_path"] for e in self.events], ld=ld,
+                  full_title="The Xenograph · Every version of the story, each tied to its source")
+
+    # ------------------------------------------------------------------ categories
+    def build_categories(self):
+        for c in self.categories:
+            evs = [e for e in self.events if e.get("category") == c["id"]]
+            if not evs:
+                continue
+            label = c.get("label") or c["id"]
+            desc = c.get("definition") or c.get("description") or ""
+            body = f"""<p class="eyebrow">Category</p>
+<h1>{E(label)}</h1>
+<p class="lead">{E(desc)}</p>
+<p class="muted small">A category files events by what their reports describe. It is not a finding about what was seen.</p>
+<ul class="event-list">{''.join(self.event_card(e) for e in evs)}</ul>"""
+            ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": label, "description": desc,
+                  "url": f"{self.base}/categories/{c['id']}/"}
+            self.page(f"/categories/{c['id']}/", label, desc, body, yaml_paths=[e["_path"] for e in evs], ld=ld,
+                      crumbs=[("Home", "/"), ("Categories", "/#categories"), (label, None)],
+                      sidebar=self.ai_box())
+
+    # ------------------------------------------------------------------ events
+    def build_event(self, ev):
+        slug = self.slug(ev["id"])
+        mem = ev.get("members") or {}
+        s = self.event_stats(ev)
+        p = ev.get("period") or {}
+        title = TITLE_MONTH.sub("", ev.get("title") or ev["id"])
+        cat = self.cat_by_id.get(ev.get("category"))
+        narr = self.narrative_path(ev)
+        summary_html = ""
+        if narr:
+            with open(os.path.join(REPO, narr), encoding="utf-8") as fh:
+                m = re.search(r"^##\s+Summary\s*\n(.*?)(?=^##\s|\Z)", fh.read(), re.S | re.M)
+            if m and m.group(1).strip():
+                summary_html = self.md(m.group(1).strip(), narr)
+        if not summary_html:
+            summary_html = f"<p>{E(ev.get('description') or '')}</p>"
+        eyebrow = ["Event", fmt_range(p.get("start"), p.get("end"))] + ([ev["region"]] if ev.get("region") else [])
+        links = []
+        if narr:
+            links.append(f'<a class="btn" href="/events/{E(slug)}/narrative/">Read the full narrative</a>')
+        links.append(f'<a class="btn btn-ghost" href="{E(self.gh_blob(ev["_path"]))}">Event record (YAML) on GitHub</a>')
+        links.append(f'<a class="btn btn-ghost" href="/data/events/{E(slug)}.json">Event as JSON</a>')
+
+        sections = []
+        # timeline
+        items = []
+        for t in ev.get("timeline") or []:
+            recs = " ".join(self.rec_link(r) for r in t.get("records") or [])
+            srcs = []
+            for src in t.get("sources") or []:
+                bits = []
+                if src.get("ref"):
+                    bits.append(self.rec_link(src["ref"]))
+                if src.get("text"):
+                    bits.append(f'<span class="src-text">{E(src["text"])}</span>')
+                st = src.get("strength")
+                bits.append(badge(STRENGTH_LABEL.get(st, st), "ok" if str(st).startswith("verified") else
+                                  "plain" if st == "computed" else "warn" if st == "secondary_only" else "muted"))
+                srcs.append(f"<li>{' '.join(bits)}</li>")
+            items.append(f"""<li class="tl-item">
+<p class="tl-when mono">{E(t.get('when'))}</p>
+<p class="tl-what">{E(t.get('what'))}</p>
+{f'<p class="tl-recs"><span class="lbl">Records</span> {recs}</p>' if recs else ''}
+<ul class="tl-sources" aria-label="Sources">{''.join(srcs)}</ul>
+</li>""")
+        sections.append(("timeline", "Timeline",
+                         f'<p class="intro">Every entry in date order, with its sources and how strong each source is.</p>'
+                         f'<ol class="timeline">{"".join(items)}</ol>'))
+
+        # analyses
+        ana_ids = [a for a in mem.get("analyses") or [] if a in self.by_id]
+        ana_ids.sort(key=lambda a: (self.date_key(self.by_id[a][1].get("date")), a))
+        member_set = set(ana_ids)
+        answered_by = defaultdict(list)
+        for a in ana_ids:
+            r = self.by_id[a][1]
+            for tgt in r.get("responds_to") or []:
+                answered_by[tgt].append((a, (r.get("response_stance") or {}).get(tgt)))
+        cards = []
+        for a in ana_ids:
+            r = self.by_id[a][1]
+            chips = []
+            for tgt in r.get("responds_to") or []:
+                st = (r.get("response_stance") or {}).get(tgt)
+                who = self.author_name(self.by_id[tgt][1]) if tgt in self.by_id else tgt
+                href = f"#{tgt}" if tgt in member_set else (self.rec_url(tgt) if tgt in self.by_id else None)
+                lbl = f"{STANCE_LABEL.get(st, 'Responds to')} {who}" if st != "revises" else f"Revises {who}"
+                chips.append(f'<a class="chip chip-link{" chip-amber" if st in ("disagrees", "partly_agrees") else ""}"'
+                             f' href="{E(href)}">{E(lbl)}</a>' if href else f'<span class="chip">{E(lbl)}</span>')
+            for src, st in answered_by.get(a, []):
+                who = self.author_name(self.by_id[src][1])
+                chips.append(f'<a class="chip chip-link chip-quiet" href="#{E(src)}">'
+                             f'Response from {E(who)} ({E(STANCE_BACK.get(st, "no stance given"))})</a>')
+            docs = set(r.get("evidence_docs") or [])
+            for pt in r.get("points") or []:
+                docs |= {e.get("ref") for e in pt.get("evidence") or [] if e.get("ref")}
+            docs = {d for d in docs if self.doc_status(d)}
+            note = ""
+            if docs and all(self.doc_status(d) in UNREAD for d in docs):
+                note = ('<p class="note-amber">Every evidence document this analysis cites is unread or second-hand '
+                        '(located, known but not located, sought, or secondary only).</p>')
+            about = " ".join(self.rec_link(x) for x in r.get("about") or [])
+            ev_as = r.get("evaluation_as_written")
+            cards.append(f"""<li class="card ana-card" id="{E(a)}">
+<p class="ana-meta"><span class="mono">{E(self.date_text(r.get('date')))}</span> <span class="dot" aria-hidden="true">·</span> {E(self.kind_label.get(r.get('kind'), humanize(r.get('kind') or '')))}</p>
+<h3><a href="{self.rec_url(a)}">{E(r.get('title') or a)}</a></h3>
+<p class="ana-author">{E(self.author_name(r))}</p>
+{f'<p class="ana-eval">As written: <q>{E(ev_as)}</q></p>' if ev_as else ''}
+{f'<p class="chips">{"".join(chips)}</p>' if chips else ''}
+{f'<p class="small"><span class="lbl">About</span> {about}</p>' if about else ''}
+{note}
+<p class="small"><span class="lbl">Points</span> {len(r.get('points') or [])} · <span class="lbl">Evidence documents</span> {len(docs)} · {self.rec_link(a)}</p>
+</li>""")
+        sections.append(("analyses", "Explanations offered",
+                         '<p class="intro">Attributed analyses, shown side by side. None is presented as the answer. '
+                         'Listed by date.</p>' + (f'<ul class="grid ana-grid">{"".join(cards)}</ul>' if cards else
+                                                  '<p class="muted">No analyses yet.</p>')))
+
+        # conflicts
+        cfs = []
+        for c in sorted(ev.get("conflicts") or [], key=lambda c: c.get("status") != "open"):
+            is_open = c.get("status") == "open"
+            cands = []
+            for cand in c.get("candidates") or []:
+                refs = "".join(f'<li>{self.rec_link(rf, title=True)} {avail_badge(self.doc_status(rf)) if self.doc_status(rf) else badge(TYPE_LABEL.get(self.by_id.get(rf, ("",))[0], "record"), "plain")}</li>'
+                               for rf in cand.get("refs") or [])
+                cands.append(f"""<li class="cand">
+<p class="cand-value">{E(cand.get('value'))}</p>
+{f'<p class="small">{E(cand.get("note"))}</p>' if cand.get('note') else ''}
+{f'<ul class="refs">{refs}</ul>' if refs else '<p class="small muted">No source document named for this version.</p>'}
+</li>""")
+            rel = " ".join(self.rec_link(x) for x in c.get("related_analyses") or [])
+            settled = "" if is_open else SEP + "settled by a primary source"
+            nxt = (f'<p class="small"><span class="lbl">Compiler&#39;s note</span> {E(c["next_step"])}</p>'
+                   if c.get("next_step") else "")
+            cfs.append(f"""<details class="conflict" id="{E(c.get('id'))}">
+<summary><span class="badge {'badge-open' if is_open else 'badge-ok'}">{'OPEN' if is_open else 'SETTLED'}</span>
+<span class="cf-title">{E(first_sentence(c.get('description'), 140))}</span> <span class="cf-rec mono">{E(c.get('field'))}</span></summary>
+<div class="cf-body">
+<p>{E(c.get('description'))}</p>
+<p class="small"><span class="lbl">Record</span> {self.rec_link(c.get('record'))} · <span class="lbl">Conflict</span> <code class="rid">{E(c.get('id'))}</code>{settled}</p>
+<ol class="cands">{''.join(cands)}</ol>
+{f'<p class="small"><span class="lbl">Related analyses</span> {rel}</p>' if rel else ''}
+{nxt}
+</div>
+</details>""")
+        sections.append(("conflicts", "Where the sources disagree",
+                         f'<p class="intro">{s["open"]} open, {s["settled"]} settled. Each version is kept with its own '
+                         f'sources; nothing is picked.</p>' + ("".join(cfs) or '<p class="muted">No conflicts recorded.</p>')))
+
+        # drift
+        drift = ev.get("narrative_drift") or []
+        if drift:
+            rows = "".join(f'<tr><th scope="row">{E(d.get("topic"))}</th><td>{E(d.get("earliest"))}</td>'
+                           f'<td>{E(d.get("later"))}</td></tr>' for d in drift)
+            sections.append(("drift", "How the story changed",
+                             '<p class="intro">How details moved between the earliest reports and later retellings, '
+                             'as the compiler traced them.</p><div class="table-wrap"><table class="drift">'
+                             '<thead><tr><th scope="col">Topic</th><th scope="col">Earliest</th>'
+                             f'<th scope="col">Later</th></tr></thead><tbody>{rows}</tbody></table></div>'))
+
+        # reports
+        reps = []
+        for rid in mem.get("reports") or []:
+            if rid not in self.by_id:
+                continue
+            r = self.by_id[rid][1]
+            start = self.vo_text((r.get("observed") or {}).get("start"))
+            loc = (r.get("location") or {}).get("as_written") or ""
+            reps.append(f"""<li class="card rep-card">
+<p class="mono small">{E(start)}</p>
+<h3><a href="{self.rec_url(rid)}">{E(loc or rid)}</a></h3>
+<p>{E(r.get('summary'))}</p>
+<p class="small">{self.rec_link(rid)}</p>
+</li>""")
+        sections.append(("reports", "Reports",
+                         '<p class="intro">What was reported, without verdicts. Times and places as the sources give them.</p>'
+                         f'<ul class="rep-list">{"".join(reps)}</ul>'))
+
+        # open questions
+        oqs = []
+        for q in ev.get("open_questions") or []:
+            extra = []
+            if q.get("records"):
+                extra.append('<span class="lbl">Records</span> ' + " ".join(self.rec_link(x) for x in q["records"]))
+            if q.get("next_sources"):
+                extra.append('<span class="lbl">Where to look</span> ' + " ".join(self.rec_link(x) for x in q["next_sources"]))
+            oqs.append(f'<li id="{E(q.get("id"))}"><p>{E(q.get("question"))}</p>'
+                       + "".join(f'<p class="small">{x}</p>' for x in extra) + "</li>")
+        if oqs:
+            sections.append(("questions", "Open questions", f'<ul class="oq-list">{"".join(oqs)}</ul>'))
+
+        # sources
+        docs = [d for d in mem.get("documents") or [] if d in self.by_id]
+        by_status = defaultdict(list)
+        for d in docs:
+            by_status[self.doc_status(d) or "not_given"].append(d)
+        order = AVAIL_ORDER + sorted(set(by_status) - set(AVAIL_ORDER))
+        counts = "".join(f'<div><dt>{avail_badge(st)}</dt><dd>{len(by_status[st])}</dd></div>'
+                         for st in order if by_status.get(st))
+        groups = []
+        for st in order:
+            if not by_status.get(st):
+                continue
+            lis = []
+            for d in sorted(by_status[st], key=lambda d: (str(self.by_id[d][1].get("date") if not isinstance(
+                    self.by_id[d][1].get("date"), dict) else self.by_id[d][1]["date"].get("value")), d)):
+                r = self.by_id[d][1]
+                meta = " · ".join(x for x in [E(r.get("publication") or ""), E(self.date_text(r.get("date")))] if x)
+                lis.append(f'<li><a href="{self.rec_url(d)}"><cite>{E(r.get("title") or d)}</cite></a>'
+                           f'{SMALL.format(meta) if meta else ""} {avail_badge(st)}</li>')
+            groups.append(f'<h3 class="src-h">{E(AVAIL_LABEL.get(st, humanize(st)))} ({len(by_status[st])})</h3>'
+                          f'<p class="small muted">{E(self.avail_def.get(st, ""))}</p><ul class="doc-list">{"".join(lis)}</ul>')
+        sections.append(("sources", "Sources",
+                         f'<p class="intro">{len(docs)} documents, read or not, grouped by how far they have been checked.</p>'
+                         f'<dl class="avail-counts">{counts}</dl>{"".join(groups)}'))
+
+        # other members
+        other = []
+        for grp, lbl in (("people", "People"), ("context", "Context facts"), ("links", "Links")):
+            ids = [x for x in mem.get(grp) or [] if x in self.by_id]
+            if ids:
+                other.append(f'<h3>{lbl} ({len(ids)})</h3><ul class="plain-list">'
+                             + "".join(f"<li>{self.rec_link(x, title=True)}</li>" for x in ids) + "</ul>")
+        if other:
+            sections.append(("other", "People, context facts and links",
+                             '<p class="intro">Private people appear only by role and pseudonymous ID. Context facts say '
+                             'what else was present; they do not say what anything was.</p>' + "".join(other)))
+
+        toc = "".join(f'<li><a href="#{k}">{E(h)}</a></li>' for k, h, _ in sections)
+        body = f"""<p class="eyebrow">{E(SEP.join(eyebrow))}</p>
+<h1>{E(title)}</h1>
+<div class="summary">{summary_html}</div>
+<p class="btn-row">{''.join(links)}</p>
+<nav class="toc" aria-label="On this page"><ul>{toc}</ul></nav>
+""" + "".join(f'<section class="block" id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(h)}</h2>{c}</section>'
+              for k, h, c in sections)
+        glance = [("Reports", s["reports"]), ("Documents", s["documents"]), ("Analyses", s["analyses"]),
+                  ("People", s["people"]), ("Context facts", s["context"]), ("Links", s["links"]),
+                  ("Open conflicts", s["open"]), ("Settled conflicts", s["settled"]),
+                  ("Open questions", s["questions"]), ("Timeline entries", s["timeline"])]
+        sidebar = (f'<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2>'
+                   f'<dl class="glance">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in glance) +
+                   "</dl></section>" + self.ai_box(ev["id"]))
+        desc = ev.get("description") or title
+        ld = {"@context": "https://schema.org", "@type": "Dataset", "name": ev.get("title"), "description": desc,
+              "url": f"{self.base}/events/{slug}/", "identifier": ev["id"], "license": CC_BY,
+              "isAccessibleForFree": True, "version": self.release,
+              "temporalCoverage": f"{p.get('start')}/{p.get('end')}",
+              "isPartOf": {"@type": "Dataset", "name": "The Xenograph", "url": self.base + "/"},
+              "citation": f"xenograph:{ev['id']}@{self.release}",
+              "distribution": [
+                  {"@type": "DataDownload", "encodingFormat": "application/json",
+                   "contentUrl": f"{self.base}/data/events/{slug}.json"},
+                  {"@type": "DataDownload", "encodingFormat": "application/yaml", "contentUrl": self.gh_raw(ev["_path"])}]}
+        if ev.get("region"):
+            ld["spatialCoverage"] = ev["region"]
+        crumbs = [("Home", "/")]
+        crumbs.append((cat.get("label") or cat["id"], f"/categories/{cat['id']}/") if cat else ("Events", "/#events"))
+        crumbs.append((title, None))
+        self.page(f"/events/{slug}/", title, desc, body, yaml_paths=[ev["_path"]], ld=ld, crumbs=crumbs,
+                  sidebar=sidebar, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")])
+
+        # narrative page
+        if narr:
+            with open(os.path.join(REPO, narr), encoding="utf-8") as fh:
+                text = fh.read()
+            text = re.sub(r"\A#\s+[^\n]*\n", "", text)    # the page supplies its own h1
+            nbody = (f'<p class="eyebrow">Narrative · {E(fmt_range(p.get("start"), p.get("end")))}</p>'
+                     f'<h1>{E(title)}: the story as the sources tell it</h1>'
+                     f'<p class="btn-row"><a class="btn btn-ghost" href="/events/{E(slug)}/">Back to the event</a>'
+                     f'<a class="btn btn-ghost" href="{E(self.gh_blob(narr))}">Markdown on GitHub</a></p>'
+                     f'<article class="prose">{self.md(text, narr)}</article>')
+            self.page(f"/events/{slug}/narrative/", f"{title}: narrative",
+                      f"The chronology of {ev.get('title')} as the sources report it, every statement tied to a record.",
+                      nbody, yaml_paths=[ev["_path"]], crumbs=crumbs[:-1] + [(title, f"/events/{slug}/"), ("Narrative", None)],
+                      sidebar=self.ai_box(ev["id"]),
+                      extra_alt=[("text/markdown", self.gh_raw(narr), "Narrative (Markdown)")],
+                      ld={"@context": "https://schema.org", "@type": "Article", "headline": f"{title}: narrative",
+                          "url": f"{self.base}/events/{slug}/narrative/", "license": CC_BY,
+                          "isBasedOn": self.gh_blob(narr)})
+
+        # machine-readable event
+        members = {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id] for g, lst in mem.items()}
+        payload = {"cite_as": f"xenograph:{ev['id']}@{self.release}", "release": self.release,
+                   "repository": self.repo, "record_path": ev["_path"], "rules": self.gh_blob("AGENTS.md"),
+                   "note": "Generated from the YAML records; the records in the repository win if they differ. "
+                           "Reports, analyses and context facts are different kinds of record: keep them apart.",
+                   "event": clean(ev), "members": members}
+        self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+
+    # ------------------------------------------------------------------ records
+    def render_value(self, v, key=None, parent=None, self_id=None):
+        if isinstance(v, dict):
+            if not v:
+                return '<span class="muted">none</span>'
+            return '<dl class="kv">' + "".join(
+                f"<div><dt>{E(humanize(k))}</dt><dd>{self.render_value(x, k, v, self_id)}</dd></div>"
+                for k, x in v.items()) + "</dl>"
+        if isinstance(v, list):
+            if not v:
+                return '<span class="muted">none</span>'
+            if all(not isinstance(x, (dict, list)) for x in v):
+                return '<span class="inline-list">' + ", ".join(self.render_value(x, key, parent, self_id) for x in v) + "</span>"
+            return '<ul class="kv-list">' + "".join(f"<li>{self.render_value(x, key, parent, self_id)}</li>" for x in v) + "</ul>"
+        if isinstance(v, bool):
+            return "yes" if v else "no"
+        if v is None:
+            return '<span class="muted">not given</span>'
+        s = str(v)
+        if s != self_id and (s in self.by_id or s in self.sub_anchor):
+            return self.rec_link(s, title=True)
+        if key in VERBATIM_KEYS:
+            if isinstance(parent, dict) and parent.get("verbatim") is False:
+                return f'<span class="as-written">{E(s)}</span> <span class="muted small">(paraphrase)</span>'
+            return f'<q class="as-written">{E(s)}</q>'
+        if key == "title" and self_id in self.by_id and self.by_id[self_id][0] == "document":
+            return f"<cite>{E(s)}</cite>"      # a document's own title is source wording
+        if re.match(r"^https?://\S+$", s):
+            return f'<a href="{E(s)}" rel="nofollow noopener">{E(s)}</a>'
+        return E(s)
+
+    def build_record(self, rid):
+        t, r = self.by_id[rid]
+        title = self.title_of(rid)
+        lead = r.get("summary") or r.get("fact") or r.get("description") or ""
+        notes = []
+        if t == "person" and r.get("public") is not True:
+            notes.append("A private individual or group: shown only by role and pseudonymous ID. "
+                         "Do not try to identify them from linked documents.")
+        if t == "person" and r.get("minor"):
+            notes.append("A minor. Never named in this archive.")
+        if t == "analysis":
+            notes.append("One attributed interpretation, not a fact about the report. Other analyses may point "
+                         "elsewhere; see the event page for all of them side by side.")
+        if t == "context":
+            notes.append("A context fact says what else was present. It does not say what anything was.")
+        if t == "document":
+            st = self.doc_status(rid)
+            notes.append(f"Availability: {AVAIL_LABEL.get(st, st)}. {self.avail_def.get(st, '')}")
+        events = self.member_of.get(rid, [])
+        ev_html = " ".join(f'<a href="/events/{E(self.slug(e))}/">{E(TITLE_MONTH.sub("", self.by_id[e][1].get("title") or e))}</a>'
+                           for e in events)
+        fields = {k: v for k, v in r.items() if k not in ("_path", "id", "record_type")}
+
+        def ref_list(rows, other_key):
+            seen = {}
+            for c in rows:
+                seen.setdefault(c[other_key], []).append(c["field"])
+            if not seen:
+                return '<p class="muted">None.</p>'
+            return '<ul class="plain-list">' + "".join(
+                f'<li>{self.rec_link(o, title=True)} <span class="small muted">in {E(", ".join(sorted(set(f))))}</span></li>'
+                for o, f in sorted(seen.items())) + "</ul>"
+
+        h1 = f'<cite class="doc-title">{E(title)}</cite>' if t == "document" else E(title)
+        cites = list(self.cites_out.get(rid, []))
+        cited_by = [c for c in self.cites_in.get(rid, []) if c["via"] == "cites"]
+        body = f"""<p class="eyebrow">{E(TYPE_LABEL.get(t, t))} · {E(rid)}</p>
+<h1 class="rec-h1">{h1}</h1>
+{f'<p class="lead">{E(lead)}</p>' if lead else ''}
+{''.join(f'<p class="note">{E(n)}</p>' for n in notes)}
+{f'<p class="small"><span class="lbl">Part of</span> {ev_html}</p>' if ev_html else ''}
+<p class="btn-row"><a class="btn btn-ghost" href="{E(self.gh_blob(r['_path']))}">Record (YAML) on GitHub</a><a class="btn btn-ghost" href="{E(self.gh_raw(r['_path']))}">Raw YAML</a></p>
+<section class="block" id="fields" aria-labelledby="fields-h"><h2 id="fields-h">Fields</h2>
+<div class="card fields">{self.render_value(fields, self_id=rid)}</div></section>
+<section class="block" id="cites" aria-labelledby="cites-h"><h2 id="cites-h">Cites ({len({c['to_id'] for c in cites})})</h2>{ref_list(cites, 'to_id')}</section>
+<section class="block" id="cited-by" aria-labelledby="citedby-h"><h2 id="citedby-h">Cited by ({len({c['from_id'] for c in cited_by})})</h2>{ref_list(cited_by, 'from_id')}</section>
+<details class="raw"><summary>Raw record (JSON)</summary><pre>{E(json.dumps(clean(r), ensure_ascii=False, indent=2))}</pre></details>"""
+        glance = [("Type", E(TYPE_LABEL.get(t, t))), ("Cites", len({c['to_id'] for c in cites})),
+                  ("Cited by", len({c['from_id'] for c in cited_by})), ("Events", len(events))]
+        sidebar = (f'<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2>'
+                   f'<dl class="glance">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in glance) +
+                   "</dl></section>" + self.ai_box(rid))
+        ld = {"@context": "https://schema.org", "@type": "CreativeWork", "name": title, "identifier": rid,
+              "url": f"{self.base}{self.rec_url(rid)}", "license": CC_BY, "genre": TYPE_LABEL.get(t, t),
+              "citation": f"xenograph:{rid}@{self.release}", "version": self.release,
+              "isPartOf": {"@type": "Dataset", "name": "The Xenograph", "url": self.base + "/"},
+              "encoding": {"@type": "MediaObject", "encodingFormat": "application/yaml",
+                           "contentUrl": self.gh_raw(r["_path"])}}
+        self.page(self.rec_url(rid), title, lead or f"{TYPE_LABEL.get(t, t)} {rid} in the Xenograph archive.", body,
+                  yaml_paths=[r["_path"]], ld=ld, sidebar=sidebar,
+                  crumbs=[("Home", "/"), ("Records", "/records/"), (rid, None)])
+
+    def build_records_index(self):
+        parts, toc = [], []
+        for t in ("report", "analysis", "document", "person", "context", "link", "source"):
+            lst = self.recs.get(t) or []
+            if not lst:
+                continue
+            toc.append(f'<li><a href="#{t}">{TYPE_PLURAL[t]} ({len(lst)})</a></li>')
+            parts.append(f'<section class="block" id="{t}" aria-labelledby="{t}-h"><h2 id="{t}-h">{TYPE_PLURAL[t]} '
+                         f'({len(lst)})</h2><ul class="plain-list">'
+                         + "".join(f"<li>{self.rec_link(r['id'], title=True)}</li>" for r in lst) + "</ul></section>")
+        body = (f'<p class="eyebrow">Records</p><h1>Every record</h1><p class="lead">All {len(self.by_id)} records '
+                f'by type. Each page shows the record\'s fields, what it cites and what cites it.</p>'
+                f'<nav class="toc" aria-label="Record types"><ul>{"".join(toc)}</ul></nav>' + "".join(parts))
+        self.page("/records/", "Every record", "All Xenograph records by type, each with its citations.", body,
+                  crumbs=[("Home", "/"), ("Records", None)], sidebar=self.ai_box())
+
+    # ------------------------------------------------------------------ text files
+    def build_text_files(self):
+        with open(os.path.join(REPO, "AGENTS.md"), encoding="utf-8") as fh:
+            agents = fh.read().rstrip()
+        lines = [agents, "", "---", "", f"## Site map ({self.base}, release {self.release})", "",
+                 "This website is a generated view of the repository. Read and cite the repository records.", "",
+                 f"- Home: {self.base}/", f"- Records index: {self.base}/records/",
+                 f"- Record pages: {self.base}/records/<record-id>/ (':' in an id becomes '-', e.g. person:j-allen-hynek -> person-j-allen-hynek)",
+                 f"- Repository: {self.repo}", f"- Rules (this file): {self.gh_blob('AGENTS.md')}",
+                 f"- Tables: {HF_URL} (Parquet + SQLite)", f"- Sitemap: {self.base}/sitemap.xml", ""]
+        cats = [c for c in self.categories if any(e.get("category") == c["id"] for e in self.events)]
+        if cats:
+            lines.append("Categories:")
+            lines += [f"- {c.get('label')}: {self.base}/categories/{c['id']}/" for c in cats]
+            lines.append("")
+        lines.append("Events:")
+        for ev in self.events:
+            sl = self.slug(ev["id"])
+            lines.append(f"- {ev.get('title')} ({ev['id']}): {self.base}/events/{sl}/ ; machine-readable: "
+                         f"{self.base}/data/events/{sl}.json ; record: {self.gh_blob(ev['_path'])}")
+            if self.narrative_path(ev):
+                lines.append(f"  narrative: {self.base}/events/{sl}/narrative/")
+        self.write("/llms.txt", "\n".join(lines) + "\n")
+        self.write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {self.base}/sitemap.xml\n")
+        urls = "".join(f"<url><loc>{E(self.base + p)}</loc></url>\n" for p in sorted(set(self.pages)))
+        self.write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+                   f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+        self.write("/favicon.svg", FAVICON)
+        os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
+        shutil.copyfile(os.path.join(HERE, "site.css"), os.path.join(self.out, "assets", "site.css"))
+
+    def build_404(self):
+        body = ('<p class="eyebrow">404</p><h1>No page here.</h1><p class="lead">The address may be mistyped, or the '
+                'record may have a different ID. Record IDs never change once published.</p>'
+                '<p class="btn-row"><a class="btn" href="/">Home</a><a class="btn btn-ghost" href="/records/">'
+                'Every record</a></p>')
+        self.page("/404.html", "Page not found", "No page at this address.", body, sidebar=self.ai_box())
+
+    def build(self):
+        if os.path.isdir(self.out) and os.listdir(self.out):
+            if not os.path.exists(os.path.join(self.out, MARKER)):
+                raise SystemExit(f"{self.out} is not empty and was not made by this script; choose another --out")
+            shutil.rmtree(self.out)
+        os.makedirs(self.out, exist_ok=True)
+        self.write("/" + MARKER, "Generated by site/build_site.py; this folder is cleared on every build.\n")
+        self.build_home()
+        self.build_categories()
+        for ev in self.events:
+            self.build_event(ev)
+        for rid, (t, _r) in sorted(self.by_id.items()):
+            if t != "event":
+                self.build_record(rid)
+        self.build_records_index()
+        self.build_404()
+        self.build_text_files()
+        return len(self.pages)
+
+
+def read_version():
+    try:
+        with open(os.path.join(REPO, "VERSION"), encoding="utf-8") as fh:
+            return fh.read().strip() or "unreleased"
+    except OSError:
+        return "unreleased"
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--out", default=os.path.join(REPO, "build", "site"))
+    ap.add_argument("--base-url", default="https://xenograph.org")
+    ap.add_argument("--repo-url", default="https://github.com/connorhub-labs/Xenograph")
+    ap.add_argument("--release", default=None, help="release tag shown and used in citations (default: VERSION)")
+    ap.add_argument("--data", default=os.path.join(REPO, "data"))
+    a = ap.parse_args(argv)
+    out = os.path.abspath(a.out)
+    if os.path.abspath(out) in (REPO, os.path.join(REPO, "data"), os.path.join(REPO, "build")):
+        raise SystemExit(f"refusing to write the site into {out}; choose an empty or site-only folder")
+    site = Site(out, a.base_url, a.repo_url, a.release or read_version(), os.path.abspath(a.data))
+    n = site.build()
+    print(f"wrote {n} pages to {out}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -30,6 +30,7 @@ validate/validate.py    schema, reference, conflict, neutrality and privacy chec
 build/build.py          builds build/xenograph.sqlite and build/parquet/*.parquet (gitignored; safe to run in place)
 VERSION + RELEASE_NOTES.md   changing VERSION on main tags a release (.github/workflows/release.yml)
 build/tidy.py           sorts event timelines and regenerates the counts in write-ups (validation checks it)
+site/build_site.py      builds the public website into build/site/ (gitignored); site/check_site.py tests it
 docs/events/            human-readable write-ups; the records win if the two disagree
 ```
 
@@ -46,6 +47,22 @@ python build/build.py            # writes build/xenograph.sqlite and build/parqu
 ```
 
 No checkout needed for reading: the same tables are on Hugging Face as Parquet plus `xenograph.sqlite`. Query recipes are in [AGENTS.md §9](AGENTS.md#9-querying).
+
+## Website
+
+`site/build_site.py` turns the records into a static website (home, a page per category with events, a page per
+event and its narrative, a page per record, `llms.txt`, `sitemap.xml` and one JSON file per event). Every page is
+generated from `data/`, so new events, records and categories appear on the next build; the records win if a page
+and the records disagree.
+
+```
+pip install pyyaml markdown
+python site/build_site.py        # writes build/site/ (gitignored); options: --out, --base-url, --repo-url, --release
+python site/check_site.py        # builds into a temp folder; checks links, the AI-agent box, wording and privacy
+```
+
+Event categories (`category` on an event) are terms in `schema/vocab/category.yaml`; a category with no events shows
+as "Planned" on the home page.
 
 ## Citing
 

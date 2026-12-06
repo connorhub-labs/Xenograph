@@ -1,0 +1,249 @@
+#!/usr/bin/env python3
+"""Build the website into a temporary folder and check it.
+
+Checks:
+  * every internal link (href/src, including #fragments) resolves to a generated file / element id
+  * every HTML page has the "For AI agents" box, the llms.txt alternate link, a meta description
+    and the AI-agent comment at the top of <body>
+  * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet and one JSON file per event exist;
+    every sitemap URL maps to a generated page
+  * no banned word (AGENTS.md section 2) in the page text. Source wording is exempt, as in validate.py:
+    <q>, <cite> (document titles), <code>/<pre> (record IDs, raw JSON), <title>, scripts, record IDs and
+    text in quotation marks
+  * privacy: no person with public: false (or any minor) shows a name: their page heading is their
+    label, they have no name field in the data, and every link to them reads as their label
+
+Usage: python site/check_site.py [--keep DIR]   (exit 1 on any failure)
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import os
+import re
+import sys
+import tempfile
+from html.parser import HTMLParser
+from urllib.parse import unquote, urlsplit
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import build_site  # noqa: E402
+
+BANNED = [r"\bcraft\b", r"\bships?\b", r"\bvehicles?\b", r"\banti-?gravity\b", r"\bpropulsion\b", r"\bevasive\b",
+          r"\bintelligent\w*", r"\bdebunk\w*", r"\bexplained away\b", r"\bhoax\w*", r"\bgenuine\b", r"\bcredible\b",
+          r"\bcrackpot\w*"]
+SKIP_TAGS = {"script", "style", "title", "pre", "code", "q", "cite"}
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|rpt|bluebook|cf|oq|person|witness|group|anon)[-:][a-z0-9:.-]+")
+QUOTED = re.compile(r'"[^"\n]*"|“[^”]*”|‘[^’]*’|(?<![\w])\'[^\'\n]*?\'(?![\w])')
+NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links, self.ids, self.text = [], set(), []
+        self.skip = 0
+        self.stack = []
+        self.ai_box = False
+        self.llms_alt = False
+        self.meta_desc = False
+        self.first_in_body = None   # first thing seen after <body>: ("comment", text) or ("tag", name)
+        self.in_body = False
+        self.h1 = None
+        self._h1 = None
+        self.anchors = []           # (href, text)
+        self._a = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "body":
+            self.in_body = True
+        elif self.in_body and self.first_in_body is None:
+            self.first_in_body = ("tag", tag)
+        if "id" in a:
+            self.ids.add(a["id"])
+        for k in ("href", "src"):
+            if a.get(k) and not (tag == "link" and a.get("rel") in ("preconnect",)):
+                self.links.append((tag, a[k]))
+        if "data-ai-box" in a:
+            self.ai_box = True
+        if tag == "link" and a.get("rel") == "alternate" and a.get("href") == "/llms.txt" and a.get("type") == "text/plain":
+            self.llms_alt = True
+        if tag == "meta" and a.get("name") == "description" and a.get("content"):
+            self.meta_desc = True
+        if tag == "h1":
+            self._h1 = []
+        if tag == "a":
+            self._a = (a.get("href"), [])
+        if tag in VOID:
+            return
+        self.stack.append(tag)
+        if tag in SKIP_TAGS:
+            self.skip += 1
+
+    def handle_endtag(self, tag):
+        if tag == "h1" and self._h1 is not None:
+            self.h1 = " ".join("".join(self._h1).split())
+            self._h1 = None
+        if tag == "a" and self._a:
+            self.anchors.append((self._a[0], " ".join("".join(self._a[1]).split())))
+            self._a = None
+        if tag in VOID:
+            return
+        while self.stack:
+            t = self.stack.pop()
+            if t in SKIP_TAGS:
+                self.skip -= 1
+            if t == tag:
+                break
+        self.text.append(" ")
+
+    def handle_comment(self, data):
+        if self.in_body and self.first_in_body is None:
+            self.first_in_body = ("comment", data)
+
+    def handle_data(self, data):
+        if self.in_body and self.first_in_body is None and data.strip():
+            self.first_in_body = ("text", data)
+        if self._h1 is not None:
+            self._h1.append(data)
+        if self._a is not None:
+            self._a[1].append(data)
+        if not self.skip:
+            self.text.append(data)
+
+
+def target_file(out, page_rel, href):
+    """Map an internal href to (file path, fragment) or None for external links."""
+    parts = urlsplit(href)
+    if parts.scheme or parts.netloc or href.startswith("//") or href.startswith("mailto:"):
+        return None
+    path = unquote(parts.path)
+    if not path:   # same-page fragment
+        return os.path.join(out, page_rel), parts.fragment
+    if not path.startswith("/"):
+        path = "/" + os.path.normpath(os.path.join(os.path.dirname("/" + page_rel.replace(os.sep, "/")), path)).replace(os.sep, "/").lstrip("/")
+    rel = path.lstrip("/")
+    if rel == "" or rel.endswith("/"):
+        rel += "index.html"
+    elif "." not in os.path.basename(rel):
+        rel += "/index.html"
+    return os.path.join(out, *rel.split("/")), parts.fragment
+
+
+def check(out, site):
+    errors = []
+    pages = {}
+    for dirpath, _d, files in os.walk(out):
+        for fn in files:
+            if fn.endswith(".html"):
+                full = os.path.join(dirpath, fn)
+                p = Page()
+                with open(full, encoding="utf-8") as fh:
+                    p.feed(fh.read())
+                pages[os.path.relpath(full, out)] = p
+    if not pages:
+        return ["no HTML pages were generated"]
+
+    for rel, p in sorted(pages.items()):
+        if not p.ai_box:
+            errors.append(f"{rel}: no 'For AI agents' box")
+        if not p.llms_alt:
+            errors.append(f"{rel}: no <link rel=alternate type=text/plain href=/llms.txt>")
+        if not p.meta_desc:
+            errors.append(f"{rel}: no meta description")
+        if not (p.first_in_body and p.first_in_body[0] == "comment" and "AI agents" in p.first_in_body[1]):
+            errors.append(f"{rel}: <body> does not start with the comment for AI agents")
+        if not p.h1:
+            errors.append(f"{rel}: no <h1>")
+        for tag, href in p.links:
+            t = target_file(out, rel, href)
+            if t is None:
+                continue
+            f, frag = t
+            if not os.path.exists(f):
+                errors.append(f"{rel}: broken link {href}")
+                continue
+            if frag:
+                trel = os.path.relpath(f, out)
+                if trel in pages and frag not in pages[trel].ids:
+                    errors.append(f"{rel}: link {href} points at a missing #{frag}")
+        text = ID_TOKEN.sub(" ", html.unescape("".join(p.text)))
+        text = re.sub(r"https?://\S+", " ", text)
+        text = QUOTED.sub(" ", " ".join(text.split()))
+        for rx in BANNED:
+            m = re.search(rx, text, re.I)
+            if m:
+                i = m.start()
+                errors.append(f"{rel}: banned word '{m.group(0)}': ...{text[max(0, i - 60):i + 40]}...")
+
+    for f in ("llms.txt", "robots.txt", "sitemap.xml", "favicon.svg", "404.html", os.path.join("assets", "site.css")):
+        if not os.path.exists(os.path.join(out, f)):
+            errors.append(f"missing {f}")
+    llms = open(os.path.join(out, "llms.txt"), encoding="utf-8").read() if os.path.exists(os.path.join(out, "llms.txt")) else ""
+    if "ground rules for AI readers" not in llms:
+        errors.append("llms.txt does not start from AGENTS.md")
+    if "Sitemap:" not in open(os.path.join(out, "robots.txt"), encoding="utf-8").read():
+        errors.append("robots.txt has no Sitemap line")
+    for loc in re.findall(r"<loc>([^<]+)</loc>", open(os.path.join(out, "sitemap.xml"), encoding="utf-8").read()):
+        path = html.unescape(loc)[len(site.base):]
+        f, _ = target_file(out, "index.html", path)
+        if not os.path.exists(f):
+            errors.append(f"sitemap URL has no page: {loc}")
+
+    for ev in site.events:
+        slug = site.slug(ev["id"])
+        jf = os.path.join(out, "data", "events", slug + ".json")
+        if not os.path.exists(jf):
+            errors.append(f"missing data/events/{slug}.json")
+        else:
+            with open(jf, encoding="utf-8") as fh:
+                d = json.load(fh)
+            if d.get("event", {}).get("id") != ev["id"]:
+                errors.append(f"data/events/{slug}.json does not hold {ev['id']}")
+        if not os.path.exists(os.path.join(out, "events", slug, "index.html")):
+            errors.append(f"missing events/{slug}/index.html")
+
+    # privacy
+    private = {r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}
+    for pid, r in private.items():
+        bad = NAME_FIELDS & set(r)
+        if bad:
+            errors.append(f"{pid}: private person has name field(s) {sorted(bad)}")
+        label = r.get("label") or pid
+        rel = os.path.join("records", build_site.safe_id(pid), "index.html")
+        if rel not in pages:
+            errors.append(f"{pid}: no record page")
+        elif pages[rel].h1 != " ".join(label.split()):
+            errors.append(f"{rel}: heading is {pages[rel].h1!r}, expected the label {label!r}")
+        href = site.rec_url(pid)
+        for prel, p in pages.items():
+            for h, txt in p.anchors:
+                if h == href and txt not in (pid, f"{pid} {' '.join(label.split())}"):
+                    errors.append(f"{prel}: link to {pid} reads {txt!r} (expected its ID / label)")
+    return errors
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--keep", help="build into this folder instead of a temporary one (kept afterwards)")
+    ap.add_argument("--data", default=os.path.join(build_site.REPO, "data"),
+                    help="data root to build from (e.g. docs/templates, to check the site scales to other data)")
+    a = ap.parse_args()
+    with tempfile.TemporaryDirectory(prefix="xenograph-site-") as tmp:
+        out = os.path.abspath(a.keep) if a.keep else os.path.join(tmp, "site")
+        site = build_site.Site(out, "https://xenograph.org", "https://github.com/connorhub-labs/Xenograph",
+                               build_site.read_version(), os.path.abspath(a.data))
+        n = site.build()
+        errors = check(out, site)
+    for e in errors:
+        print("FAIL", e)
+    print(f"\n{n} pages checked; {len(errors)} problems")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
