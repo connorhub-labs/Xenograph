@@ -1,12 +1,8 @@
-Fixes to the GEIPAN collection (v0.37.1): a sixth conflict, cf-geipan-batch-totals (the 2007-2009 batch sizes add up to about 1,380, more than the about 1,024 published before April 2010); running-total updates no longer carry derived counts; plainer release titles; the 25 July 2007 batch dated to the day; open question and narrative drift row corrected. Tidy: the 'Next release' heading no longer invents an R-number for collections with date-style release IDs, and no doubled full stop.
-
-New collection: the GEIPAN case archive, France (`col-geipan-case-archive`). CNES's unit for unidentified aerospace phenomena put its case files online on
-22 March 2007 (more than 350 cases by the site's banner, about 400 by AFP, of about 1,600); the site went down within hours and ran on static pages from
-28 March. Twenty-six releases and updates from the archived site banners: batches of 2007-2010 (30 to 380 cases each), running totals for 2012-2016
-(1,566 to 2,530), and GEIPAN's statistics of 10 November 2026 (3,404 cases, 3.1% class D). release_status is `ongoing`. Documents: the steering
-committee's 2006-2007 report, CNES's announcement of 27 December 2006 and explainer, the 2001 Louange audit summary, GEIPAN's statistics, classification
-and database-history pages, archived home pages 2007-2017, and press (AFP, AP, Reuters, the Philadelphia Inquirer, Jacques Henno, The Connexion,
-Skeptical Inquirer). Three analyses (CNES and Patenet on the opening; the steering committee on the delay and crash; Rossoni, Maillot and Déguillaume
-on D cases). Five open conflicts (cases at the opening, total cases, the D share at the opening, how fast the site crashed, the committee's first
-meeting), two drift rows, four open questions. New stubs: Trans-en-Provence (January 1981) and the rocket-stage re-entry seen across France
-(5 November 1990).
+New encounter: Levelland, Texas, night of 2-3 November 1957 (`evt-levelland-texas-1957-11-02`, was a stub). Thirteen reports: Pedro Saucedo,
+Newell Wright, T/Sgt Harold Wright, Sheriff Weir Clem, Patrolman Lee Roy Hargrove and J. B. Cogburn (Sundown, 4 Nov) from the 1006th AISS
+report AISS-UFOB-386-57 (the PURSUE copy, names not redacted, read here in full), and Jim Wheeler, Jose Alvarez, Frank Williams, Ronald Martin,
+James Long, Fire Marshal Ray Jones and two combine crews from NICAP's 1964 account (Walter Webb) and the UP story of 4 November 1957. The Blue Book
+record card (read on the image: "Other: Ball lightning"; 1100-0130 MST; more than 300 similar reports in six days). Four analyses: the Air Force
+(ball lightning, wet circuits), the investigator's comments, Webb/NICAP and James McDonald (both disagreeing with the Air Force). Five open
+conflicts (count, weather: Weather Bureau drizzle and 400-ft overcast vs McDonald's "only a trace of rain", the card's time zone, Saucedo's time,
+what Clem saw) and one resolved (McDonald's "1967"). New stubs: White Sands patrols (3 Nov 1957), Kearney, Nebraska (Nov 1957).

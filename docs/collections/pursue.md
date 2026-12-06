@@ -6,7 +6,7 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 515 located, 34 verified, 4 verified_ocr |
+| Documents | 553 | 514 located, 34 verified, 5 verified_ocr |
 | Events | 133 | 131 stubs, 2 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
@@ -128,7 +128,7 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The CIA's 1952 Office of Scientific Intelligence briefing, a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report. (`doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`)
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
-- **Records listed (files and documents about the release):** 43 (42 located, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 43 (41 located, 2 verified_ocr)
 - **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 
