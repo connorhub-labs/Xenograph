@@ -1,12 +1,12 @@
-The Senate Armed Services Subcommittee on Emerging Threats and Capabilities hearing of 19 April 2023 on AARO
-(`evt-hearing-2023-04-19`), recorded as a proceeding: the transcript (read in full), Sean Kirkpatrick's statement, AARO's
-five slides (Wayback copies of the DoD FOIA reading room files), the committee hearing page, the Middle East and South Asia
-MQ-9 clips (committee and DVIDS copies, downloaded), the hearing video records (Senate stream, DVIDS 880293, Sen.
-Gillibrand's YouTube upload), 16 attributed statements with pages from Kirkpatrick, Gillibrand, Ernst and Rosen, 31
-documents including 17 news and magazine articles and the follow-ups (funding, the AARO website, Bellingcat's
-geolocation), and 7 analyses (Kirkpatrick on the extraterrestrial question and on each clip, Gillibrand on funding, The
-Debrief, Tom Rogan, Bellingcat). Two new stubs: the Middle East MQ-9 sphere (2022) and the South Asia MQ-9 trail (2023);
-the 2023 shootdowns stub now lists this hearing. Five conflicts: the start time, the Middle East clip's date, whether the
-South Asia case was resolved, what made its trail, and the altitude band. Also: cold-reader fixes to the May 2022
-hearing. Includes Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE collection and the 2022, July 2023 and
-2024 hearings.
+The House Oversight Committee's Task Force on the Declassification of Federal Secrets hearing of 9 September 2025,
+"Restoring Public Trust Through UAP Transparency and Whistleblower Protection" (`evt-hearing-2025-09-09`), recorded as a
+proceeding: the printed hearing (Serial No. 119-44, read in full), all five written statements (Nuccetelli, Wiggins,
+Knapp, Borland, Spielberger), the hearing page, Luna's opening and the committee wrap-up, Rep. Burlison's Yemen video
+(downloaded), the video records, Luna's March 2026 letter requesting 46 UAP videos, 19 attributed statements with pages,
+19 articles and forum analyses, and 7 analyses (Knapp; Nuccetelli and Wiggins; The War Zone; Avi Loeb; Mick West and
+Metabunk; Moskowitz; researchers quoted by Space.com). Six new stubs: the MQ-9 Hellfire video off Yemen (30 October 2024),
+USS Jackson (15 February 2023), Langley triangle (2012), Vandenberg 2005, Washington, D.C. 1952 and the Vandenberg
+missile-test film of 1964; the Vandenberg 2003 and Soviet ICBM-base stubs now carry the dates given at this hearing, and
+the Eglin stub lists it. Four conflicts: the start time, whether Wiggins saw the object leave the water, the year of
+Borland's sighting, and the kind of footage. Includes Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE
+collection and the 2022, April 2023, July 2023 and 2024 hearings.
