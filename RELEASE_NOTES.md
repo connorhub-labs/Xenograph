@@ -1,3 +1,5 @@
+Fixes to Levelland (v0.38.1): Saucedo's call (22:50, NICAP) and sighting (23:00, Air Force) flagged as incompatible; count candidate reworded; Sputnik removed from the timeline (no source cited); Martin's report cites UP; write-up lists every document; narrative counts of NICAP-only accounts corrected. The PURSUE copy of the Air Force report points to its new home in the archive copy.
+
 New encounter: Levelland, Texas, night of 2-3 November 1957 (`evt-levelland-texas-1957-11-02`, was a stub). Thirteen reports: Pedro Saucedo,
 Newell Wright, T/Sgt Harold Wright, Sheriff Weir Clem, Patrolman Lee Roy Hargrove and J. B. Cogburn (Sundown, 4 Nov) from the 1006th AISS
 report AISS-UFOB-386-57 (the PURSUE copy, names not redacted, read here in full), and Jim Wheeler, Jose Alvarez, Frank Williams, Ronald Martin,

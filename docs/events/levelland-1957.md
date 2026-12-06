@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The event covers the reports of the night, from about 10:50 p.m. on 2 November to 1:30 a.m. on 3 November (Central time). It also covers the Air Force's follow-up of 4-8 November, which added a report from near Sundown on the evening of 4 November.
 
-The same week brought the launch of Sputnik 2 and a national wave of reports. Two of those have stubs: the White Sands patrols (`evt-white-sands-1957-11-03`) and Kearney, Nebraska (`evt-kearney-nebraska-1957-11-05`).
+The same week brought a national wave of reports. Two of those have stubs: the White Sands patrols (`evt-white-sands-1957-11-03`) and Kearney, Nebraska (`evt-kearney-nebraska-1957-11-05`).
 
 ## 2. Reports
 
@@ -60,6 +60,8 @@ Levelland's police took calls from Saucedo "and about 14 others" (`group:levella
 | `doc-usaf-1957-11-15-release-1108-57`, the Air Force release itself | not seen |
 | `doc-project1947-mcdonald-symposium-1968-remarks`, James McDonald's 1968 remarks | read here |
 | `doc-upi-1957-11-05-patrols-report-white-sands` and `doc-ap-1957-11-07-air-force-study-3-of-46`, two contemporary Washington Post wire stories (context) | read here |
+| `doc-gross-1957-ufos-history-nov-3-5`, Gross's compilation for 3-5 November | located, not read |
+| `doc-hssa-1968-07-29-symposium` and `doc-mcdonald-1969-12-27-science-in-default`, McDonald's symposium volume and 1969 paper (already in the archive) | cited for context; Levelland passages not reread here |
 
 ## 4. Analyses
 
@@ -75,7 +77,7 @@ Levelland's police took calls from Saucedo "and about 14 others" (`group:levella
 - `cf-levelland-count`: how many reports. The candidates are about 15 callers (UP), 10 sightings (NICAP), ten cars and trucks (McDonald), six interviewed and three located (Air Force), and more than 300 similar reports in six days (card).
 - `cf-levelland-weather`: whether there was a storm. The Weather Bureau check in the AF report gives drizzle or light rain and a 400-foot overcast, and the card says all but one observer mentioned lightning and rain or mist. McDonald said no storm and only a trace of rain.
 - `cf-levelland-time-zone`: the card gives 1100-0130 MST, while the AF report uses CST throughout.
-- `cf-levelland-saucedo-time`: 23:00 (AF report) or his call at 22:50 (NICAP).
+- `cf-levelland-saucedo-time`: 23:00 (AF report) or his call at 22:50 (NICAP). The call cannot come before the sighting, so one of the times is wrong.
 - `cf-levelland-clem`: a two-second reddish streak (his interview) or an oval like a red sunset lighting the road (NICAP).
 - `cf-levelland-mcdonald-year`: McDonald said 1967 in his remarks. Resolved by the 1957 report.
 
@@ -85,7 +87,7 @@ See the record. The night runs from 22:50 (Saucedo's call) to 01:30 (Clem). The 
 
 ## 7. Claims ledger and drift
 
-Retellings fold the reports into ten stalled cars and one 200-foot egg. The 1957 records show about 15 calls, six interviewed witnesses with different descriptions (a torpedo, an oval, streaks and flashes), and drizzle with a low overcast. See the record's `narrative_drift` and `claims_ledger`.
+Retellings fold the reports into ten stalled cars and one 200-foot egg. The 1957 records show about 15 calls, six witnesses interviewed by the Air Force (five for the night itself, plus Cogburn on 4 November) with different descriptions (a torpedo, an oval, streaks and flashes), and drizzle with a low overcast. See the record's `narrative_drift` and `claims_ledger`.
 
 ## 8. Open questions
 

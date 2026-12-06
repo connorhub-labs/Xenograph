@@ -6,7 +6,7 @@
 
 ### Pedro Saucedo
 
-The first call came from Pedro Saucedo, a farm hand and part-time barber. NICAP's account, compiled by Walter Webb, puts the call at 10:50 p.m. (`doc-nicap-1964-the-ufo-evidence`, p. 167). The Air Force investigator's report gives the sighting at 11:00 p.m. CST (`doc-pursue-dow-uap-d191`, Part Two; `cf-levelland-saucedo-time`).
+The first call came from Pedro Saucedo, a farm hand and part-time barber. NICAP's account, compiled by Walter Webb, puts the call at 10:50 p.m. (`doc-nicap-1964-the-ufo-evidence`, p. 167). The Air Force investigator's report gives the sighting at 11:00 p.m. CST, after the time NICAP gives for the call, so one of the two is wrong (`doc-pursue-dow-uap-d191`, Part Two; `cf-levelland-saucedo-time`).
 
 Saucedo's account, as he gave it to the Air Force and to United Press, runs as follows (`rpt-1957-11-02-levelland-saucedo`; UP in `doc-up-1957-11-04-fiery-object-reported-texas`):
 
@@ -33,7 +33,7 @@ According to NICAP, Fowler took the first call for a drunk. Webb's account names
 - **Fire Marshal Ray Jones**, after 1 a.m., whose lights dimmed and whose motor nearly died (`rpt-1957-11-03-levelland-jones`).
 - **Two grain combines near Pettit**, whose engines failed as an object passed. A NICAP member, James Lee, found this case (`rpt-1957-11-02-pettit-combines`).
 
-These six accounts are known only through Webb's summary. No first-hand statement from any of them has been found (`oq-levelland-first-hand`).
+These accounts (five drivers and the combine crews) are known only through Webb's summary. No first-hand statement from any of them has been found (`oq-levelland-first-hand`).
 
 ### Ronald Martin
 
@@ -61,7 +61,7 @@ At 1:30 a.m. Clem, driving south on the same road at 20 mph, saw what he told th
 
 ## 4. A flash near Shallowater
 
-One more report reached the Air Force but not NICAP. T/Sgt Harold D. Wright, an Air Force aero-medical technician, was driving his family home through Shallowater at about 11:35 p.m. (`rpt-1957-11-02-shallowater-hd-wright`):
+Another report reached the Air Force but not NICAP, as Hargrove's and Cogburn's did. T/Sgt Harold D. Wright, an Air Force aero-medical technician, was driving his family home on Farm Road 1073 about two miles south of Shallowater at about 11:35 p.m. (`rpt-1957-11-02-shallowater-hd-wright`):
 
 - He saw a white-orange flash to the southwest, and his lights and radio went out for one to three seconds.
 - He and his wife took it for a strong bolt of lightning. He had noticed lightning and radio static earlier on the drive.
@@ -91,11 +91,11 @@ The Blue Book record card summarizes the case (`doc-bb-casefile-1957-levelland`,
 
 The conclusion box reads "Other: Ball lightning". The card gives the local time as 1100-0130 MST, while the report it rests on uses Central time (`cf-levelland-time-zone`).
 
-The Air Force's release of 15 November gave ball lightning or St. Elmo's fire caused by storm conditions, and blamed the car failures on wet circuits. The release itself has not been found; it is known through Loren Gross, who also cites a source saying Blue Book officers privately called the reports "mass suggestion" (`doc-gross-1957-ufos-history-nov-6`; `doc-usaf-1957-11-15-release-1108-57`; `ana-usaf-1957-levelland-ball-lightning`).
+The Air Force's release of 15 November gave ball lightning or St. Elmo's fire caused by storm conditions, and blamed the car failures on wet circuits. The release itself has not been found; it is known through Loren Gross's compilation for 6 November, which also cites a source saying Blue Book officers privately called the reports "mass suggestion" (`doc-gross-1957-ufos-history-nov-6`; `doc-usaf-1957-11-15-release-1108-57`; `ana-usaf-1957-levelland-ball-lightning`).
 
 ## 6. Later views
 
-NICAP's The UFO Evidence (1964) printed Webb's account: ten very similar sightings within 20 miles in under three hours, from witnesses going about their business who told a consistent story independently (`ana-nicap-1964-levelland-webb`). That analysis disagrees with the Air Force. It also records, as a complication, that most of the ten accounts are known only through Webb.
+NICAP's The UFO Evidence (1964) printed Webb's account: ten very similar sightings within 20 miles in under three hours, from witnesses going about their business who told a consistent story independently (`ana-nicap-1964-levelland-webb`). That analysis disagrees with the Air Force. It also records, as a complication, that five of the ten accounts are known only through Webb.
 
 At the House symposium of 29 July 1968, James McDonald cited the case in his oral remarks (`doc-project1947-mcdonald-symposium-1968-remarks`; `ana-mcdonald-1968-levelland`). He described ten cars and trucks stopped independently in about two hours, no lightning or thunderstorm, and only a trace of rain. In those remarks he dated the case 1967, a slip resolved by the 1957 report (`cf-levelland-mcdonald-year`).
 
@@ -113,7 +113,7 @@ The weather is the sharpest disagreement (`cf-levelland-weather`). The records t
 ## 8. Still open
 
 - Five open conflicts: `cf-levelland-count`, `cf-levelland-weather`, `cf-levelland-time-zone`, `cf-levelland-saucedo-time` and `cf-levelland-clem`.
-- `oq-levelland-local-press`: the Levelland Daily Sun-News and Lubbock Avalanche-Journal of 3-5 November (Newspapers.com pass pending).
+- `oq-levelland-local-press`: the Levelland Daily Sun-News and Lubbock Avalanche-Journal of 3-5 November.
 - `oq-levelland-weather-records`: the hourly weather observations.
 - `oq-levelland-unread-file`: the unread Blue Book pages.
 - `oq-levelland-first-hand`: first-hand statements for the NICAP-only accounts.
