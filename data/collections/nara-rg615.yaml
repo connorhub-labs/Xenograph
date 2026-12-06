@@ -22,7 +22,7 @@ releases:
   - id: R1
     title: 'First transfers: ODNI, OSD, FAA, NRC'
     date: '2025-04-24'
-    count: 616
+    count: 612
     note: 'NARA release NR25-07 (no counts); counts from the metadata files: FAA 575, OSD 30, ODNI 4, NRC 3 at release
       (9 by the end of 2025).'
     refs:
@@ -61,7 +61,8 @@ releases:
     title: Federal Bureau of Investigation
     date: 2026-05
     count: 8
-    note: Accession TR-0615-2025-0013; May 2026 per a guide; 8 records in the metadata file (the guide says 6).
+    note: Accession TR-0615-2025-0013 (a 2025 accession number); online by May 2026 per a guide, while HM05UAP listed
+      the FBI as pending at the end of 2025; 8 records in the metadata file (the guide says 6).
     refs:
       - doc-nara-rg615-metadata-fbi
       - doc-spookyvalley-2026-rg615-guide
@@ -69,8 +70,8 @@ releases:
     title: Department of the Air Force
     date: 2026-08
     count: 32
-    note: Accessions TR-0615-2026-0003 to -0017; late August 2026 per a guide; 32 records (30 from AFHRA, 8,093
-      pages per a FOIA response).
+    note: Accessions TR-0615-2026-0003 to -0017; late August 2026 per a guide; 32 records (30 from AFHRA). A 2025
+      FOIA response gave the Air Force's 30 records as 8,093 pages.
     refs:
       - doc-nara-rg615-metadata-daf
       - doc-hm05uap-2025-10-01-air-force-records
@@ -158,13 +159,13 @@ timeline:
     what: Schumer and Rounds introduce the UAP Disclosure Act as an NDAA amendment.
     sources:
       - ref: doc-senate-2023-07-schumer-rounds-uapda-text
-        strength: secondary_only
+        strength: verified_primary
   - when: 13 Dec 2023
     start: '2023-12-13'
     what: 'Floor colloquy: the review board and private-material provisions were dropped in conference.'
     sources:
       - ref: doc-senate-2023-12-13-schumer-rounds-colloquy
-        strength: secondary_only
+        strength: verified_primary
   - when: 22 Dec 2023
     start: '2023-12-22'
     what: FY2024 NDAA enacted with sections 1841-1843.
@@ -178,21 +179,21 @@ timeline:
     what: NARA memo AC 13.2024 starts agency work.
     sources:
       - ref: doc-nara-2024-02-06-ac-13-2024
-        strength: secondary_only
+        strength: verified_primary
   - when: May 2024
     start: '2024-05-09'
     what: NARA guidance issued (AC 26.2024).
     sources:
       - ref: doc-nara-2024-05-09-ac-26-2024
-        strength: secondary_only
+        strength: verified_primary
       - ref: doc-nara-2024-04-22-uap-records-guidance
-        strength: secondary_only
+        strength: verified_primary
   - when: Jul 2024
     start: '2024-07-11'
     what: SA 2610 (UAP Disclosure Act of 2024) offered to the FY2025 NDAA; not enacted.
     sources:
       - ref: doc-crec-2024-07-11-sa-2610-uapda-2024
-        strength: secondary_only
+        strength: verified_primary
   - when: 10 Oct 2024
     start: '2024-10-10'
     what: AC 04.2025 sets 30 September 2025 for publicly releasable records.
@@ -216,7 +217,7 @@ timeline:
     what: SA 3111 (UAP Disclosure Act of 2025) offered to the FY2026 NDAA; not in the final bill.
     sources:
       - ref: doc-crec-2025-07-29-sa-3111-uapda-2025
-        strength: secondary_only
+        strength: verified_primary
       - ref: doc-defensescoop-2025-12-10-fy2026-ndaa
         strength: secondary_only
   - when: 30 Sep 2025
@@ -307,7 +308,7 @@ narrative_drift:
       - doc-burlison-2026-07-22-fy2027-amendment
   - topic: How many agencies have transferred
     earliest: four (April 2025)
-    later: seven (guides, mid-2026); nine series on NARA's page (late 2026)
+    later: seven (an August 2026 overview); nine series on NARA's page (late 2026)
     refs:
       - doc-nara-2025-04-24-nr25-07
       - doc-insiderrelease-2026-08-27-rg615
@@ -325,6 +326,11 @@ open_questions:
     next_sources:
       - doc-hm05uap-2025-12-31-records-in-review
       - doc-nara-rg615-collection-page
+  - id: oq-rg615-faa-gap
+    question: Why were 575 of the FAA's 651 identified records uploaded, and what happened to the rest?
+    next_sources:
+      - doc-hm05uap-2025-05-01-nara-uploads
+      - doc-nara-rg615-metadata-faa
   - id: oq-rg615-events
     question: Which encounter events do the RG 615 records cover? (Not yet mapped record by record.)
     next_sources:

@@ -5,13 +5,13 @@ This is a collection (`col-nara-rg615`): the records that federal agencies have 
 <!-- xenograph:counts col-nara-rg615 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Releases | 7 | 729 files in the publisher's counts |
+| Releases | 7 | 725 files in the publisher's counts |
 | Documents | 42 | 40 verified, 2 located |
 | Events | 0 |  |
 | Analyses | 2 | 2 different authors |
 | People | 7 |  |
 | Conflicts | 4 | 4 open |
-| Open questions | 3 |  |
+| Open questions | 4 |  |
 | Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -38,7 +38,7 @@ Counts are the non-blank rows in each agency's metadata file, counted 6 December
 | R2 | NSA | 2025 | 38 | `doc-nara-rg615-metadata-nsa` |
 | R3 | NRC additions | 2025 | 6 (9 in all) | `doc-nara-rg615-metadata-nrc` |
 | R4 | State | Feb-May 2026 (guide) | 16 | `doc-nara-rg615-metadata-state` |
-| R5 | FBI | May 2026 (guide) | 8 | `doc-nara-rg615-metadata-fbi` |
+| R5 | FBI | May 2026 (guide; a 2025 accession number) | 8 | `doc-nara-rg615-metadata-fbi` |
 | R6 | Air Force | late Aug 2026 (guide) | 32 | `doc-nara-rg615-metadata-daf` |
 | R7 | CBP | Sep 2026 (guide) | 13 | `doc-nara-rg615-metadata-cbp` |
 
@@ -71,12 +71,12 @@ All four are open.
 | Topic | Earliest | Later |
 |---|---|---|
 | What the law would do | review board and eminent domain (2023 amendment) | NARA collection with agency self-review (enacted); board re-proposed 2024-2026 |
-| Agencies transferred | four (April 2025) | seven (mid-2026 guides); nine series (NARA, late 2026) |
+| Agencies transferred | four (April 2025) | seven (an August 2026 overview); nine series (NARA, late 2026) |
 
 ## 7. Open questions
 
 - `oq-rg615-restricted`: have any classified or restricted records been transferred, and has NARA issued the procedures for them?
 - `oq-rg615-missing-agencies`: why have agencies such as NASA, the CIA and the Navy not transferred?
+- `oq-rg615-faa-gap`: why 575 of the FAA's 651 identified records were uploaded.
 - `oq-rg615-events`: which encounter events do the records cover? They have not yet been mapped one by one.
 
-No coverage was found in the wire services or major newspapers, and no Black Vault article on RG 615 itself; NewsNation, trade press and Substack trackers followed it.

@@ -1,6 +1,6 @@
 # National Archives UAP Records Collection (Record Group 615): narrative
 
-**Summary.** In July 2023 Senators Chuck Schumer and Mike Rounds proposed a sweeping UAP disclosure law. It would have created an independent review board and given the government power to obtain recovered material held privately. What Congress enacted in December 2023 was narrower: sections 1841-1843 of the FY2024 defense bill (`doc-congress-2023-12-fy24-ndaa-secs-1841-1843`). Agencies were to review their own UAP records and send copies to the National Archives, which would hold them as a new collection, Record Group 615 (`col-nara-rg615`). The National Archives set deadlines and rules in 2024. It released the first records, from four agencies, on 24 April 2025. By late 2026 nine agency series, about 725 records by their metadata files, were online. Critics said the early batches were mostly already public, and records with restrictions still had no transfer procedure. Three later attempts to pass the fuller law have not been enacted. This account follows the sources in order, with record IDs, and gives no verdict.
+**Summary.** In July 2023 Senators Chuck Schumer and Mike Rounds proposed a sweeping UAP disclosure law. It would have created an independent review board and given the government power to obtain recovered material held privately. What Congress enacted in December 2023 was narrower: sections 1841-1843 of the FY2024 defense bill (`doc-congress-2023-12-fy24-ndaa-secs-1841-1843`). Agencies were to review their own UAP records and send copies to the National Archives, which would hold them as a new collection, Record Group 615 (`col-nara-rg615`). The National Archives set deadlines and rules in 2024. It released the first records, from four agencies, on 24 April 2025. By late 2026 nine agency series, about 725 records by their metadata files, were online. A tracker argued the early batches were mostly already public, and records with restrictions still had no transfer procedure. Two later attempts to pass the fuller law were not enacted; a third, adopted by the House in 2026, is pending. This account follows the sources in order, with record IDs, and gives no verdict.
 
 ## 1. From the disclosure act to sections 1841-1843
 
@@ -63,11 +63,12 @@ An August 2026 overview still counted seven agencies. It said restricted-track t
 | Topic | First version | Later version | Records |
 |---|---|---|---|
 | The law | review board, eminent domain (2023 amendment) | agency self-review into NARA, no board (enacted); board re-proposed in 2024, 2025, 2026 | `doc-senate-2023-07-schumer-rounds-uapda-text`, `doc-congress-2023-12-fy24-ndaa-secs-1841-1843` |
-| Agencies transferred | four (April 2025) | seven (mid-2026 guides); nine series (late 2026) | `doc-nara-2025-04-24-nr25-07`, `doc-insiderrelease-2026-08-27-rg615`, `doc-nara-rg615-collection-page` |
+| Agencies transferred | four (April 2025) | seven (an August 2026 overview); nine series (late 2026) | `doc-nara-2025-04-24-nr25-07`, `doc-insiderrelease-2026-08-27-rg615`, `doc-nara-rg615-collection-page` |
 | Review deadline | 20 October 2024 (NARA) | 23 or 24 October (press) | `cf-rg615-review-deadline` |
 
 ## 7. Still open
 
 - `oq-rg615-restricted`: whether any restricted records have been transferred, and NARA's procedures for them.
 - `oq-rg615-missing-agencies`: why NASA, the CIA, the Navy and others have not transferred.
+- `oq-rg615-faa-gap`: the FAA's 651 identified records against 575 uploaded.
 - `oq-rg615-events`: which encounter events the records cover. The records have not yet been mapped to events, so the collection lists none.
