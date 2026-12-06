@@ -197,6 +197,11 @@ def check(out, site):
         if not os.path.exists(f):
             errors.append(f"sitemap URL has no page: {loc}")
 
+    home_html = open(os.path.join(out, "index.html"), encoding="utf-8").read()
+    m = re.search(r'id="events".*?</section>', home_html, re.S)
+    home_events = m.group(0) if m else ""
+    if "stubs/index.html" not in pages:
+        errors.append("missing stubs/index.html (the stubs index)")
     for ev in site.events:
         slug = site.slug(ev["id"])
         jf = os.path.join(out, "data", "events", slug + ".json")
@@ -211,6 +216,8 @@ def check(out, site):
         if page not in pages:
             errors.append(f"missing {page}")
             continue
+        if site.is_stub(ev) and f'href="{site.rec_url(ev["id"])}"' in home_events:
+            errors.append(f"index.html: stub {ev['id']} is listed among the compiled events")
         if site.is_stub(ev) and "placeholder" not in "".join(pages[page].text):
             errors.append(f"{page}: stub page does not say it is a placeholder")
         # proceedings: every event they discuss links back ("Discussed in"), and they link to it

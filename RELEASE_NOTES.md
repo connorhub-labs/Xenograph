@@ -1,11 +1,11 @@
-Roswell, phases 3 and 4 of 4: the event is complete. Phase 3 (official reviews, 1994-2024): the Air Force's 1994 Project
-MOGUL report and its 1995 volume (Cavitt, Moore, Newton statements and Crary's 1947 journal, read on the page images),
-the GAO's 1995 records search and Rep. Schiff's response, the 1997 report on the body accounts, AARO's 2024 review, and
-published responses (Moore's Flight 4 trajectory, Randle's "no Flight 4" case and Printy's reply, the 1997 objections to
-the dummy dates and the 1998 answer, Randle on AARO). Phase 4 (later claims, 1995-2026): the autopsy film and its
-presenters' 2006 statement, the 1996 metal samples and the 2024 Oak Ridge analysis, readings of the paper in Ramey's hand,
-Haut's 2002 sealed affidavit and its reappearance in a 2026 government release, the 2015 slides, the 2023 House hearing.
-New: 2 reports, 38 documents, 17 people, 22 analyses, 5 conflicts (Flight 4, field size,
-Haut, memo text, autopsy date), 4 open questions, 4 drift rows, and narrative parts 3 and 4. Schema: document kind magazine_article.
-The 2026 items rest on news reports (the war.gov files could not be opened). Includes Dexter-Hillsdale 1966 and
-Florence 1954.
+The first collection: PURSUE, the Department of War's 2026 UAP file releases on war.gov/UFO (`col-pursue`). Eight
+releases (8 May to 20 November 2026), one document record for each of the 521 catalog entries (338 PDFs downloaded
+and text-searched; videos, images and audio as pointers), and 131 stub events for the incidents with a specific place
+and date (1946 ghost rockets to 2026 FBI reports; NASA missions one stub each). The launch is recorded as a
+report-release proceeding with the officials' statements. Reception: 32 news and commentary documents, 13 people and
+10 analyses (the department's caveats, skeptics, former officials, disclosure advocates, members of Congress, how much
+was public before), plus our own note on errors in the catalog. Conflicts: release-1 and release-6 file counts, and
+whether a social media post or an executive order started it. Roswell additions from the full-text search: the
+release's copy of the 1947 FBI teletype names the caller the FBI Vault copy blacks out (oq-rw-curtan); the COMETA
+report's Roswell appendix. Also new on main: collections, proceedings (hearings, briefings, release statements) and
+stub events as record types, with their website sections. Includes Dexter-Hillsdale 1966, Florence 1954 and Roswell 1947.

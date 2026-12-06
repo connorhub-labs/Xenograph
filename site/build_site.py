@@ -4,7 +4,7 @@
 Reads data/ (every record), schema/vocab/ (labels) and docs/events/ + docs/collections/ *-narrative.md, and
 writes a static site: home, one page per category with events (encounters), one page per event (+ its narrative),
 a hearings & briefings index with one page per proceeding (event_kind: proceeding, under /proceedings/), a short
-placeholder page per stub event, a collections index and one page per collection (+ its narrative), one page per record, a records index,
+placeholder page per stub event and a stubs index (stubs listed apart from compiled events), a Popular section from site/featured.yaml, a collections index and one page per collection (+ its narrative), one page per record, a records index,
 llms.txt, robots.txt, sitemap.xml, machine-readable event and collection JSON and a 404 page.
 Nothing is hard-coded per event or collection: new ones, records and categories appear on the next build.
 
@@ -175,6 +175,10 @@ class Site:
         self.avail_def = {t["id"]: t["definition"] for t in self.vocab["availability"]["terms"]}
         self.events = sorted(self.recs["event"], key=lambda e: (self.period_key(e), e["id"]))
         self.encounters = [e for e in self.events if not self.is_proceeding(e)]
+        self.full_encounters = [e for e in self.encounters if not self.is_stub(e)]
+        self.stub_encounters = [e for e in self.encounters if self.is_stub(e)]
+        fp = os.path.join(HERE, "featured.yaml")
+        self.featured = (yaml.safe_load(open(fp, encoding="utf-8")) or {}).get("featured") or [] if os.path.exists(fp) else []
         self.proceedings = [e for e in self.events if self.is_proceeding(e)]
         self.member_of = defaultdict(list)       # record id -> [event ids]
         self.sub_anchor = {}                     # cf-/oq- id -> event page anchor URL
@@ -443,7 +447,9 @@ class Site:
 <a class="brand" href="/" aria-label="The Xenograph, home">{LOGO}<span class="wordmark">THE XENOGRAPH</span></a>
 <nav class="site-nav" aria-label="Main"><ul>
 <li><a href="/#categories">Categories</a></li>
+<li><a href="/#popular">Popular</a></li>
 <li><a href="/#events">Events</a></li>
+<li><a href="/stubs/">Stubs</a></li>
 <li><a href="/proceedings/">Hearings &amp; briefings</a></li>
 <li><a href="/collections/">Collections</a></li>
 <li><a href="/#method">Method</a></li>
@@ -523,21 +529,40 @@ class Site:
     # ------------------------------------------------------------------ home
     def build_home(self):
         n = {t: len(self.recs[t]) for t in ("event", "report", "document", "analysis")}
-        n["event"] = len(self.encounters)
-        per_cat = Counter(ev.get("category") for ev in self.encounters)
+        n["event"] = len(self.full_encounters)
+        n["stub"] = len(self.stub_encounters)
+        per_cat = Counter(ev.get("category") for ev in self.full_encounters)
+        per_cat_stub = Counter(ev.get("category") for ev in self.stub_encounters)
         cards = []
         for c in self.categories:
             k = per_cat.get(c["id"], 0)
+            ks = per_cat_stub.get(c["id"], 0)
             desc = c.get("definition") or c.get("description") or ""
-            if k:
+            if k or ks:
+                stub_chip = f'<span class="chip chip-quiet">{ks} stub{"s" if ks != 1 else ""}</span>' if ks else ""
                 cards.append(f'<li class="card cat-card"><h3><a href="/categories/{E(c["id"])}/">'
                              f'{E(c.get("label") or c["id"])}</a></h3><p>{E(desc)}</p>'
-                             f'<p class="chips"><span class="chip">{k} event{"s" if k != 1 else ""}</span></p></li>')
+                             f'<p class="chips"><span class="chip">{k} event{"s" if k != 1 else ""}</span>{stub_chip}</p></li>')
             else:
                 cards.append(f'<li class="card cat-card cat-planned"><h3>{E(c.get("label") or c["id"])}</h3>'
                              f'<p>{E(desc)}</p><p class="chips"><span class="badge badge-muted">Planned</span>'
                              f'</p></li>')
-        events = "".join(self.event_card(ev) for ev in self.encounters) or "<li>No events yet.</li>"
+        events = "".join(self.event_card(ev) for ev in self.full_encounters) or "<li>No events yet.</li>"
+        popular = []
+        for f in self.featured:
+            fid = f.get("id") if isinstance(f, dict) else f
+            if fid not in self.by_id:
+                continue
+            t, r = self.by_id[fid]
+            card = self.collection_card(r) if t == "collection" else self.event_card(r)
+            note = (f.get("note") if isinstance(f, dict) else None) or ""
+            if note:
+                card = card.replace("</h3>\n", f'</h3>\n<p class="lead-note"><strong>{E(note)}</strong></p>\n', 1)
+            popular.append(card)
+        popular_html = (f'<section id="popular" class="block">\n<p class="eyebrow">Popular</p>\n<h2>Start here</h2>\n'
+                        f'<p class="intro">The best-known cases and releases in the archive.</p>\n'
+                        f'<ul class="event-list">{"".join(popular)}</ul>\n</section>') if popular else ""
+        stub_sample = "".join(f'<li><a href="{self.rec_url(e["id"])}">{E(e.get("title") or e["id"])}</a></li>' for e in self.stub_encounters[:8])
         proceedings = "".join(self.event_card(ev) for ev in self.proceedings)
         collections = "".join(self.collection_card(c) for c in self.collections)
         hero_p = ("The Xenograph compiles each event from every primary and secondary source that can be found. "
@@ -549,11 +574,13 @@ class Site:
 <p class="lead">{E(hero_p)}</p>
 <dl class="stats">
 <div><dt>Events</dt><dd>{n['event']}</dd></div>
+<div><dt>Stubs</dt><dd>{n['stub']}</dd></div>
 <div><dt>Reports</dt><dd>{n['report']}</dd></div>
 <div><dt>Documents</dt><dd>{n['document']}</dd></div>
 <div><dt>Analyses</dt><dd>{n['analysis']}</dd></div>
 </dl>
 </section>
+{popular_html}
 <section id="categories" class="block">
 <p class="eyebrow">Categories</p>
 <h2>What the archive covers</h2>
@@ -562,8 +589,15 @@ class Site:
 <section id="events" class="block">
 <p class="eyebrow">Events</p>
 <h2>Compiled events</h2>
+<p class="intro">Fully compiled events: every source found, with reports, analyses, conflicts and a narrative.</p>
 <ul class="event-list">{events}</ul>
 <p class="muted small">Browse every record by type in the <a href="/records/">records index</a>.</p>
+</section>
+<section id="stubs" class="block">
+<p class="eyebrow">Stubs</p>
+<h2>Placeholders to fill in ({n['stub']})</h2>
+<p class="intro">Events that a hearing, release or document mentions but that have not been compiled yet. Each is a short placeholder with the records that mention it; nothing beyond that has been checked.</p>
+{f'<ul class="stub-list">{stub_sample}</ul><p><a href="/stubs/">All {n["stub"]} stubs</a></p>' if stub_sample else '<p class="muted">No stubs.</p>'}
 </section>
 <section id="proceedings" class="block">
 <p class="eyebrow">Hearings &amp; briefings</p>
@@ -616,19 +650,25 @@ class Site:
     # ------------------------------------------------------------------ categories
     def build_categories(self):
         for c in self.categories:
-            evs = [e for e in self.encounters if e.get("category") == c["id"]]
-            if not evs:
+            evs = [e for e in self.full_encounters if e.get("category") == c["id"]]
+            stubs = [e for e in self.stub_encounters if e.get("category") == c["id"]]
+            if not evs and not stubs:
                 continue
+            stub_html = ""
+            if stubs:
+                stub_html = ("<h2>Stubs</h2><p class=\"muted small\">Placeholders, not compiled yet.</p>" + self.stub_table(stubs))
             label = c.get("label") or c["id"]
             desc = c.get("definition") or c.get("description") or ""
             body = f"""<p class="eyebrow">Category</p>
 <h1>{E(label)}</h1>
 <p class="lead">{E(desc)}</p>
 <p class="muted small">A category files events by what their reports describe. It is not a finding about what was seen.</p>
-<ul class="event-list">{''.join(self.event_card(e) for e in evs)}</ul>"""
+<h2>Compiled events</h2>
+{f'<ul class="event-list">{"".join(self.event_card(e) for e in evs)}</ul>' if evs else '<p class="muted">None compiled yet.</p>'}
+{stub_html}"""
             ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": label, "description": desc,
                   "url": f"{self.base}/categories/{c['id']}/"}
-            self.page(f"/categories/{c['id']}/", label, desc, body, yaml_paths=[e["_path"] for e in evs], ld=ld,
+            self.page(f"/categories/{c['id']}/", label, desc, body, yaml_paths=[e["_path"] for e in evs + stubs], ld=ld,
                       crumbs=[("Home", "/"), ("Categories", "/#categories"), (label, None)],
                       sidebar=self.ai_box())
 
@@ -912,6 +952,27 @@ class Site:
                    "members": {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id]
                                for g, lst in (ev.get("members") or {}).items()}}
         self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+
+    def stub_table(self, stubs):
+        rows = []
+        for ev in stubs:
+            refs = len(set(ev.get("referenced_by") or []) | set(self.discussed_in.get(ev["id"], [])))
+            cat = self.cat_by_id.get(ev.get("category"))
+            rows.append(f'<tr><td class="mono">{E(self.period_text(ev))}</td>'
+                        f'<th scope="row"><a href="{self.rec_url(ev["id"])}">{E(ev.get("title") or ev["id"])}</a></th>'
+                        f'<td>{E((cat or {}).get("label") or "")}</td><td>{refs}</td></tr>')
+        return ('<div class="table-wrap"><table class="data"><thead><tr><th scope="col">When</th><th scope="col">Stub</th>'
+                '<th scope="col">Category</th><th scope="col">Referenced by</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>")
+
+    def build_stubs_index(self):
+        stubs = self.stub_encounters
+        intro = ("Stubs are placeholders: events that a hearing, collection or document mentions but that have not been compiled yet. "
+                 "Each page lists what references it; nothing else about it has been checked. Compiled events are on the home page.")
+        body = (f'<p class="eyebrow">Stubs</p><h1>Stubs ({len(stubs)})</h1><p class="lead">{E(intro)}</p>'
+                + (self.stub_table(stubs) if stubs else '<p class="muted">No stubs yet.</p>'))
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Stubs", "description": intro, "url": f"{self.base}/stubs/"}
+        self.page("/stubs/", "Stubs", intro, body, yaml_paths=[e["_path"] for e in stubs], ld=ld,
+                  crumbs=[("Home", "/"), ("Stubs", None)], sidebar=self.ai_box())
 
     def build_proceedings_index(self):
         rows = []
@@ -1522,6 +1583,7 @@ class Site:
         for ev in self.events:
             self.build_event(ev)
         self.build_proceedings_index()
+        self.build_stubs_index()
         self.build_collections_index()
         for col in self.collections:
             self.build_collection(col)
