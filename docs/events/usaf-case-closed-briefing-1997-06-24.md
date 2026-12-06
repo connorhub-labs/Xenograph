@@ -13,8 +13,8 @@ This record is a proceeding (`evt-usaf-case-closed-briefing-1997-06-24`, type `p
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 1 |  |
-| Timeline entries | 6 |  |
-| Participants | 4 |  |
+| Timeline entries | 8 |  |
+| Participants | 2 |  |
 | Statements | 5 |  |
 | Topics cited | 4 | 3 related events |
 
@@ -27,7 +27,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|
 | Report | "The Roswell Report: Case Closed", by Capt. James McAndrew (`doc-usaf-1997-case-closed`). AP and CNN give its length as 231 pages; Schorr gives 219 (`cf-cc97-report-length`). |
 | Where and when | Pentagon briefing room, Tuesday 24 June 1997, a week before Roswell's 50th-anniversary festival (1-6 July; `doc-nydn-1997-06-20-town-celebrates`). |
-| Who spoke | Col. John Haynes presented the report and read a statement, alone at the podium according to Gildenberg and Thomas (`doc-gildenberg-thomas-1998-case-closed-reflections`). Pentagon spokesman Kenneth Bacon answered at least one question (`doc-cnn-1997-06-24-case-closed`). The report's author was not there. |
+| Who spoke | Col. John Haynes presented the report and read a statement. Gildenberg and Thomas describe a solo presentation by a high-ranking officer, whom they do not name (`doc-gildenberg-thomas-1998-case-closed-reflections`). Pentagon spokesman Kenneth Bacon answered at least one question (`doc-cnn-1997-06-24-case-closed`). The report's author was not there. |
 | Shown | Photos and video of test dummies and of NASA test aircraft (`doc-leiby-1997-06-25-dummies`). |
 | Before | Air Force spokeswoman Gloria Cales announced the release date; Philip Klass leaked the dummy explanation on 20-21 June (`doc-ap-1997-06-21-new-take-alien-bodies`). |
 | Transcript | None found: no DoD transcript, release or C-SPAN record turned up (`oq-cc97-transcript`). The statements below come from press accounts. |
@@ -58,7 +58,7 @@ The same day, Air Force Secretary Sheila Widnall called the report a "complete a
 
 ## 4. Conflicts
 
-- `cf-cc97-dummy-years`: the dummy drops ran 1953-1959 according to the report, 1954-1959 according to AP, and in the late 1950s according to Klass.
+- `cf-cc97-dummy-years`: the dummy drops ran 1953-1959 according to the report, 1954-1959 according to AP (and 7 to 12 years after 1947 per Gildenberg and Thomas), and in the late 1950s according to Klass.
 - `cf-cc97-report-length`: 231 or 219 pages.
 
 ## 5. Narrative drift

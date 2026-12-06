@@ -20,7 +20,7 @@ Reporters pushed back:
 
 Asked whether the report would put the matter to rest, Pentagon spokesman Kenneth Bacon answered, "Of course not." These are the proceeding's five statements.
 
-Bernard Gildenberg and David Thomas, who defended the report's conclusions, later described the briefing as poorly executed (`doc-gildenberg-thomas-1998-case-closed-reflections`; `ana-gildenberg-thomas-1998-briefing-poor`). They said the senior officer giving the solo presentation had been briefed only the night before, and that McAndrew was nowhere to be seen. No DoD transcript, news release or C-SPAN record of the briefing has been found (`oq-cc97-transcript`). ABC's archive clip (`doc-abc-1997-06-24-roswell-report-clip`) was not watched.
+Bernard Gildenberg and David Thomas, who defended the report's conclusions, later described the briefing as poorly executed (`doc-gildenberg-thomas-1998-case-closed-reflections`; `ana-gildenberg-thomas-1998-briefing-poor`). They said the high-ranking officer giving the solo presentation (they do not name him) had been briefed only the night before, and that McAndrew was nowhere to be seen. No DoD transcript, news release or C-SPAN record of the briefing has been found (`oq-cc97-transcript`). ABC's archive clip (`doc-abc-1997-06-24-roswell-report-clip`) was not watched.
 
 ## 3. What the report says
 
@@ -46,9 +46,9 @@ Columns followed:
 
 ## 5. Afterwards
 
-In November 1997 Friedman challenged Weaver and McAndrew to a formal debate, calling the reports propaganda and noting that the dummy drops began at least six years after 1947 (`ana-friedman-1997-11-propaganda`). In May 1998 Gildenberg and Thomas argued that a gap of seven to twelve years was small beside the four decades before the accounts surfaced (`ana-gildenberg-thomas-1998-time-gap`). Gildenberg returned to the subject in Skeptic in 2003 (`doc-skeptic-2003-gildenberg-roswell-requiem`). Kevin Randle questioned the report's witness sources in 2016 (`doc-randle-2016-04-28-case-closed-maybe-not`). Air Force Magazine reviewed the history in 2011 (`doc-airforcemag-2011-06-correll-usaf-ufos`).
+In November 1997 Friedman challenged Weaver and McAndrew to a formal debate, calling the reports propaganda and noting that the dummy drops began at least six years after 1947 (`ana-friedman-1997-11-propaganda`). In May 1998 Gildenberg and Thomas argued that a gap of seven to twelve years was small beside the four decades before the accounts surfaced (`ana-gildenberg-thomas-1998-time-gap`). Gildenberg returned to the subject in Skeptic in 2003 (`doc-skeptic-2003-gildenberg-roswell-requiem`). Air Force Magazine reviewed the history in 2011 (`doc-airforcemag-2011-06-correll-usaf-ufos`). Kevin Randle questioned the report's witness sources in 2016 (`doc-randle-2016-04-28-case-closed-maybe-not`).
 
-## 6. What changed between first report and retelling
+## 6. What changed between first report and retelling (and where sources disagree)
 
 | Topic | First version | Later version | Records |
 |---|---|---|---|
