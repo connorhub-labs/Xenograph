@@ -5,7 +5,7 @@
 Britain's best-known UFO case: over two nights after Christmas 1980, US Air Force security police and then the deputy base commander of the twin bases RAF Bentwaters and RAF Woodbridge followed lights in Rendlesham Forest, found marks in a clearing, took Geiger readings, and recorded star-like objects on tape. It exercises parts of the design the earlier events did not:
 
 - a case whose official core (a memo, five witness statements, a police log, a tape, MoD minutes) is small and mostly readable, while its later retellings are large;
-- a key document (Halt's memo) that dates both nights a day late, so every date carries a conflict;
+- a key document (Halt's memo) that dates both nights later than the other records (27 Dec for the first night, 29 Dec for Halt's night of 27-28 Dec), so every date carries a conflict;
 - analyses that answer each other across forty years (MoD, a former Chief of the Defence Staff, an astronomy writer, the base commander, the deputy commander revising his own account);
 - a published claim of a prank and its rebuttal, and a witness's later account set against his own statement from the time.
 
@@ -41,7 +41,7 @@ The stub `evt-rendlesham-forest-1980-12` came from the TNA MoD UFO files collect
 | `rpt-1980-12-26-rendlesham-ground-marks` | **conflicting**: 10:30 26 Dec (police) / "the next day" (memo) / 27 Dec 13:30 (Conrad chronology) | Clearing about 2 miles east of the east gate, near the forest edge | Three marks: of no depth, possibly an animal (police); 1.5 in deep, 7 in across, in a triangle (memo); Geiger readings during Halt's search | `doc-suffolk-police-1980-12-26-incident-log`, `doc-usaf-1981-01-13-halt-memo-unexplained-lights`, `doc-ridpath-halt-tape-transcript` |
 | `rpt-1980-12-28-rendlesham-halt-party-lights` | **conflicting**: 01:48-04:00 28 Dec (tape) / night of 29 Dec (memo) | From the marks east across two fields past a farmhouse | A flashing red (or yellow) light through the trees, "pieces" coming off, up to five lights; two star-like objects north and one south about 10 degrees up, the southern one beaming light down; RAF Watton saw nothing on radar | `doc-ridpath-halt-tape-transcript`, `doc-usaf-1981-01-13-halt-memo-unexplained-lights` |
 
-Radiation readings sit as a `sensors` entry on the marks report (kind `other`, status conflicting). No radar sensor is recorded: no source reports a radar return, and the radar checks (Watton, Neatishead) are in the reports' details and in `ana-mod-1981-no-defence-significance`.
+Radiation readings sit as a `sensors` entry on the marks report (kind `other`, status conflicting). No radar sensor is recorded: the one radar-track claim (News of the World, 1983) is second-hand and is listed in the drift table and claims ledger instead, and the radar checks (Watton, Neatishead) are in the reports' details and in `ana-mod-1981-no-defence-significance`.
 
 Two vocabulary terms were added for this event: shape `triangle` (Halt's memo) and `box` (Penniston's diagram; Conrad's "generally rectangular").
 
@@ -93,7 +93,7 @@ No computed context facts yet. The sky check Ridpath relies on (Sirius setting i
 | ID | On | In brief |
 |---|---|---|
 | `cf-rf80-first-night-date` | first-night report, start | 26 Dec (police, four statements) vs 27 Dec (memo, News of the World, MoD 1985 and 1994) vs the notebook's 27 Dec 12:20 |
-| `cf-rf80-third-night-date` | Halt's night, start | 27-28 Dec (affidavit, Conrad chronology) vs 29 Dec (memo, Trefgarne briefing) |
+| `cf-rf80-halt-night-date` | Halt's night, start | 27-28 Dec (affidavit, Conrad chronology) vs 29 Dec (memo, Trefgarne briefing) |
 | `cf-rf80-first-time` | first-night report, start | ~03:00 lights vs 04:11 police call vs 02:50 UT fireball (proposed trigger) vs notebook 12:20 |
 | `cf-rf80-north-object-count` | Halt's night, object count | two in the north (memo, tape) vs three (affidavit) |
 | `cf-rf80-radiation` | marks report, sensors | memo 0.1 mR; tape "half of a millirem", "seven tenths"; DI52 "significantly higher"; background (Conrad via Nevels; Ridpath; the makers) |
@@ -130,7 +130,7 @@ No computed context facts yet. The sky check Ridpath relies on (Sirius setting i
 
 `doc-usaf-1980-12-28-halt-tape` (audio), `doc-tna-defe-24-1948-1`, `doc-tna-defe-24-1924-1`, `doc-tna-defe-24-1925-1`, `doc-tna-defe-31-174-1`, `doc-tna-defe-24-2030-1`.
 
-Leads not recorded as documents (books and broadcasts not consulted): Butler, Street and Randles, Sky Crash (1984); Warren and Robbins, Left at East Gate (1997); Bruni, You Can't Tell the People (2000); Pope, Open Skies, Closed Minds (1996); Nick Pope, Encounter in Rendlesham Forest (named in the EADT Burroughs article); BBC Breakfast Time (Oct 1983), BBC Inside Out (2003); the East Anglian Daily Times and Ipswich Evening Star for Dec 1980-Jan 1981 and Oct 1983 (`oq-rf80-press-1980`).
+Leads not recorded as documents (books and broadcasts not consulted): Butler, Street and Randles, Sky Crash (1984); Warren and Robbins, Left at East Gate (1997); Bruni, You Can't Tell the People (2000); Pope, Open Skies, Closed Minds (1996); Pope with Burroughs and Penniston, Encounter in Rendlesham Forest (2014; named in the EADT Burroughs article); BBC Breakfast Time (Oct 1983), BBC Inside Out (2003); the East Anglian Daily Times and Ipswich Evening Star for Dec 1980-Jan 1981 and Oct 1983 (`oq-rf80-press-1980`).
 
 ## 9. Timeline
 
