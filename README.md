@@ -58,7 +58,7 @@ No checkout needed for reading: the same tables are on Hugging Face as Parquet p
 
 `site/build_site.py` turns the records into a static website (home, a page per category with its encounter events,
 a page per event and its narrative, a **Hearings & briefings** section listing proceedings with a page each, short
-placeholder pages for stubs, a **Collections** section with an index and a page per collection and its narrative, a page
+placeholder pages for stubs and a stubs index (stubs are listed apart from compiled events everywhere), a **Popular** section at the top of the home page (edit `site/featured.yaml`), a **Collections** section with an index and a page per collection and its narrative, a page
 per record, `llms.txt`, `sitemap.xml` and one JSON file per event and per collection). Every page is generated from
 `data/`, so new events, collections, records and categories appear on the next build; the records win if a page and
 the records disagree.
