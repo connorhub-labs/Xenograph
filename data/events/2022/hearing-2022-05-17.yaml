@@ -204,6 +204,9 @@ members:
     - doc-hotair-2022-06-01-not-asking
     - doc-metabunk-2022-05-hearing-thread
     - doc-defensenews-2022-07-20-aaro
+    - doc-ap-2022-05-18-print-unidentified-aerial-phenomena
+    - doc-usatoday-2022-05-18-first-ufo-hearing
+    - doc-telegraph-2022-05-18-400-sightings
   people:
     - person:adam-schiff
     - person:andre-carson
@@ -239,7 +242,8 @@ timeline:
         strength: verified_primary
   - when: 17 May 2022, 9:00-10:28 a.m.
     start: '2022-05-17'
-    what: Open hearing from 9:00 a.m.; three video segments shown; recessed at 10:28 a.m. to a closed session (transcript pp. 1, 53).
+    what: Open hearing from 9:00 a.m.; three video segments shown; recessed at 10:28 a.m. to a closed session (transcript
+      pp. 1, 53).
     records:
       - evt-hearing-2022-05-17
     sources:
@@ -271,8 +275,7 @@ conflicts:
         refs:
           - doc-reuters-2022-05-17-pentagon-ufo-origins
           - doc-hpsci-2022-05-17-uap-hearing-transcript
-    next_step: 'Next: the queue''s P22 (1968 symposium) and P23 (1966 hearing) will fix which earlier sessions
-      count.'
+    next_step: 'Next: the queue''s P22 (1968 symposium) and P23 (1966 hearing) will fix which earlier sessions count.'
   - id: cf-hearing-2022-multisensor-share
     record: evt-hearing-2022-05-17
     field: proceeding.statements
@@ -313,6 +316,20 @@ conflicts:
           - doc-dvids-2022-05-17-navy-2019-west-coast
     next_step: 'Lean: Bray showed the sphere and two triangle examples from different coasts; only one triangle
       clip was posted. Next: the hearing video.'
+  - id: cf-hearing-2022-400-scope
+    record: evt-hearing-2022-05-17
+    field: proceeding.statements
+    description: Whether 'about 400' was the database's total or the number added since June 2021.
+    status: open
+    candidates:
+      - value: about 400 reports in all (Bray, as transcribed; the Telegraph)
+        refs:
+          - doc-hpsci-2022-05-17-uap-hearing-transcript
+          - doc-telegraph-2022-05-18-400-sightings
+      - value: about 400 added since June 2021 (USA Today print)
+        refs:
+          - doc-usatoday-2022-05-18-first-ufo-hearing
+    next_step: 'Lean: the transcript reads as a total. Next: the hearing video at Bray''s opening.'
 open_questions:
   - id: oq-hearing-2022-second-triangle-clip
     question: Was the second triangle clip ('a different coast') ever released, and where and when was it filmed?

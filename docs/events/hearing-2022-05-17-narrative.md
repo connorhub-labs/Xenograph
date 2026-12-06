@@ -37,6 +37,6 @@ On 15 July the Deputy Secretary of Defense signed the memorandum replacing the g
 
 ## Still open
 
-- `cf-hearing-2022-previous-hearing`, `cf-hearing-2022-multisensor-share`, `cf-hearing-2022-gallagher-notes-date`, `cf-hearing-2022-videos-shown`.
+- `cf-hearing-2022-previous-hearing`, `cf-hearing-2022-multisensor-share`, `cf-hearing-2022-gallagher-notes-date`, `cf-hearing-2022-videos-shown`, `cf-hearing-2022-400-scope` (USA Today's print story made the 400 the number added since June 2021; the transcript and the Telegraph give it as the total).
 - `oq-hearing-2022-second-triangle-clip`, `oq-hearing-2022-closed-session`.
 - Stubs: `evt-navy-f18-sphere-2021`, `evt-navy-night-vision-triangles-2019`, `evt-malmstrom-1967`.
