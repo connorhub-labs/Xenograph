@@ -1,0 +1,122 @@
+id: ctx-astro-1986-11-17-jal1628-route
+record_type: context
+layer: astronomy
+about:
+  - rpt-1986-11-17-alaska-jal1628-crew
+site:
+  name: JAL 1628's route at 35,000 ft, POTAT intersection to north of Talkeetna
+  lat: 65.5
+  lon: -146.5
+  uncertainty_mi: 200
+  note: Six hand-set points along the route (see the script); not a recorded track.
+time_window:
+  start: 1986-11-17T17:10-09:00
+  end: 1986-11-17T17:53-09:00
+  timezone: AST (UTC-9)
+fact: Jupiter stood 10-14 deg up at azimuth 142-145 (south-east) and Mars 6-11 deg up at azimuth 160-163, about
+  18 deg apart, during 17:10-17:53 AST. Relative to the plane's south-westerly track (about 233 deg at POTAT, 209-210
+  deg past Fort Yukon) Jupiter was 65-90 deg to the left and Mars 46-72 deg to the left. The Moon (98% lit) was
+  10-12 deg up at azimuth 50-52, almost directly behind. The Sun was 11-12 deg below the horizon at azimuth 248-250,
+  ahead and to the right (nautical twilight).
+rows:
+  - time_ast: '17:10'
+    place: near POTAT
+    jupiter_alt: 9.9
+    jupiter_az: 143
+    mars_alt: 6.0
+    mars_az: 161
+    moon_alt: 12.5
+    moon_az: 51
+    sun_alt: -12.3
+    sun_az: 249
+    track: 233
+    jupiter_rel: -90
+    mars_rel: -72
+  - time_ast: '17:20'
+    place: approaching Fort Yukon
+    jupiter_alt: 10.5
+    jupiter_az: 142
+    mars_alt: 6.9
+    mars_az: 160
+    moon_alt: 11.6
+    moon_az: 50
+    sun_alt: -11.6
+    sun_az: 248
+    track: 221
+    jupiter_rel: -79
+    mars_rel: -61
+  - time_ast: '17:26'
+    place: south-west of Fort Yukon
+    jupiter_alt: 11.0
+    jupiter_az: 142
+    mars_alt: 7.6
+    mars_az: 160
+    moon_alt: 11.1
+    moon_az: 50
+    sun_alt: -11.4
+    sun_az: 248
+    track: 210
+    jupiter_rel: -68
+    mars_rel: -50
+  - time_ast: '17:35'
+    place: 5 mi north of Fairbanks
+    jupiter_alt: 12.2
+    jupiter_az: 142
+    mars_alt: 8.9
+    mars_az: 161
+    moon_alt: 10.4
+    moon_az: 50
+    sun_alt: -11.0
+    sun_az: 248
+    track: 210
+    jupiter_rel: -67
+    mars_rel: -49
+  - time_ast: '17:45'
+    place: south-west of Fairbanks
+    jupiter_alt: 13.2
+    jupiter_az: 144
+    mars_alt: 9.7
+    mars_az: 162
+    moon_alt: 10.5
+    moon_az: 51
+    sun_alt: -11.4
+    sun_az: 250
+    track: 209
+    jupiter_rel: -66
+    mars_rel: -47
+  - time_ast: '17:53'
+    place: about 75 mi north of Talkeetna
+    jupiter_alt: 14.1
+    jupiter_az: 145
+    mars_alt: 10.6
+    mars_az: 163
+    moon_alt: 10.3
+    moon_az: 52
+    sun_alt: -11.6
+    sun_az: 250
+    track: 209
+    jupiter_rel: -65
+    mars_rel: -46
+method: Skyfield 1.55 with JPL DE421; topocentric apparent altitude/azimuth for an observer at 10,668 m (35,000
+  ft); no refraction; relative bearing = azimuth minus the great-circle track to the next hand-set route point.
+inputs:
+  - 'Route points (AST): 17:10 67.93N 141.0W; 17:20 66.9N 144.4W; 17:26 66.2N 145.9W; 17:35 64.89N 147.70W; 17:45
+    64.2N 148.6W; 17:53 63.4N 149.6W'
+  - Observer altitude 35,000 ft
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_jal1628.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where Jupiter, Mars, the Moon and the Sun were from the approximate route; it does not say what
+  the crew saw. The route points and times are hand-set from the transcript and the captain's statement, not from
+  the recorded radar track, and the 360 near Fairbanks and the course changes are not modelled, so relative bearings
+  are good to perhaps 10-20 deg. The crew's first lights were reported at 11 o'clock or 30 deg left (about -30 deg)
+  and the ROCC return at 10 o'clock (about -60 deg). Klass's figures (Jupiter about 12 deg up at azimuth about 143,
+  magnitude -2.6; Mars about 20 deg to the right) agree with these positions.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

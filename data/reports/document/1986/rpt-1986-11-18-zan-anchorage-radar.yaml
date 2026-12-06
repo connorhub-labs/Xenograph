@@ -1,0 +1,179 @@
+id: rpt-1986-11-18-zan-anchorage-radar
+record_type: report
+source: document
+source_ref:
+  document: doc-faa-1987-01-09-zan-personnel-statements
+  also:
+    - ref: doc-faa-1987-01-09-zan-transcription
+    - ref: doc-faa-1986-12-18-zan-chronology
+    - ref: doc-faa-1986-11-17-zan-daily-record
+    - ref: doc-faa-1987-03-05-earts-cdr-printout
+    - ref: doc-faa-1987-02-25-simantel-uncorrelated-targets
+    - ref: doc-faa-1987-jal1628-simulated-radar-data
+category: aerial
+observed:
+  start:
+    as_written: At approximately 0225Z while monitoring JL1628 on Sector 15 radar
+    value: 1986-11-17T17:25-09:00
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-personnel-statements
+    verification: verified
+    note: Henley's original statement; the transcript has his first 'hit' call at 0225:02 (5 miles in trail at 6
+      o'clock).
+location:
+  as_written: Anchorage Air Route Traffic Control Center, sector 15, using the Murphy Dome long-range radar
+  verbatim: false
+  lat: 61.2
+  lon: -149.9
+  precision: city
+  status: known
+  origin: manual
+  ref: doc-faa-1987-01-09-zan-personnel-statements
+  note: Coordinate set by hand for Anchorage (the centre). The radar is at Murphy Dome near Fairbanks (doc-faa-1987-02-25-simantel-uncorrelated-targets);
+    the returns were near the 747 between Fort Yukon and Talkeetna.
+witnesses:
+  count:
+    as_written: Henley, Rich, Aarnink, Rollins (supervisor)
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-personnel-statements
+    verification: verified
+    note: Controllers at the sector 15 positions who describe what they saw on the display.
+  kind:
+    - official
+  people:
+    - ref: person:carl-e-henley
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+    - ref: person:samuel-j-rich
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+    - ref: person:john-l-aarnink
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+    - ref: person:joseph-rollins
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+    - ref: person:manfred-f-keller
+      role: investigator
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+    - ref: person:anthony-m-wylie
+      role: investigator
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+    - ref: person:erland-d-stephens
+      role: other
+      origin: source_text
+      source: doc-faa-1987-01-09-zan-personnel-statements
+      verification: verified
+      note: Area manager; relayed notifications.
+sensors:
+  - kind: radar
+    status: conflicting
+    detail: Anchorage Center radar (Murphy Dome) display and recorded data.
+    candidates:
+      - value: single primary returns where the pilot reported traffic; a primary at 6 o'clock, 5 miles during the
+          360
+        as_written: Several times I had single primary returns where JL1628 reported traffic
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-personnel-statements
+        verification: verified
+        note: Henley, 19 Nov 1986.
+      - value: 'three kinds of display symbols: tentative radar targets (-), radar-only tracks (+), non-run-length
+          targets (.)'
+        as_written: in actuality I observed three types of targets
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-personnel-statements
+        verification: verified
+        note: Henley's clarification, 6 Jan 1987.
+      - value: a radar return in the position the pilot reported, on a 25-mile scale
+        as_written: there was a radar return in the position the pilot had reported
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-personnel-statements
+        verification: verified
+        note: Rich.
+      - value: data on the radar that coincided with the pilot's reports, until abeam CAWIN
+        as_written: observed data on the radar that coinsided with information
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-personnel-statements
+        verification: verified
+        note: Aarnink.
+      - value: never any data that conclusively indicated traffic
+        as_written: at no time observed any radar data that ... conclusively indicated traffic
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-personnel-statements
+        verification: verified
+        note: Rollins.
+      - value: no target information near the reported traffic in the recorded data
+        as_written: could not find any target information in the vicinity
+        origin: source_text
+        ref: doc-faa-1987-01-09-zan-personnel-statements
+        verification: verified
+        note: Wylie; Keller the same.
+      - value: 19 uncorrelated returns among 105 recorded returns over 38 minutes, the first and last 20 minutes
+          apart
+        as_written: 19 = NUMBER OF UNCORRELATED RETURNS
+        origin: source_text
+        ref: doc-faa-1987-03-05-earts-cdr-printout
+        verification: verified
+      - value: '''intermittent non radar contact with the unknown target'' (ZAN and ROCC)'
+        as_written: intermittent non radar contact with the unknown target
+        origin: source_text
+        ref: doc-faa-1986-11-17-zan-daily-record
+        verification: verified
+        note: Facility log, 0233Z.
+    note: See cf-jal1628-radar-confirmation and cf-jal1628-henley-statements.
+details:
+  - text: At 0225:02 the controller called a hit 5 miles in trail at 6 o'clock; the pilot answered 11 o'clock, 8
+      miles, same level.
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-transcription
+    verification: verified
+  - text: At 0231:58 and again at 0235:44 Fairbanks Approach said it saw only the 747's own target.
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-transcription
+    verification: verified
+  - text: At 0251:49 the controller told United 69 there were 'just a very few primary hits' and never a good track.
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-transcription
+    verification: verified
+  - text: At 0233Z the area manager told U.S. Customs of a possible lost aircraft following the 747.
+    origin: source_text
+    ref: doc-faa-1987-01-09-zan-personnel-statements
+    attributed_to: person:erland-d-stephens
+    verification: verified
+  - text: Simulation 4 notes bad radar data for a couple of scans during the 360, made toward the antenna.
+    origin: source_text
+    ref: doc-faa-1987-jal1628-simulated-radar-data
+    verification: verified_ocr
+  - text: Simantel's analysis found about 25% beacon-only replies, 90% of them with a primary-only reply within
+      1/8 mile.
+    origin: source_text
+    ref: doc-faa-1987-02-25-simantel-uncorrelated-targets
+    verification: verified
+summary: 'Controllers at the Anchorage Center''s sector 15 saw intermittent radar returns near the Japan Air Lines
+  747 while its pilot reported traffic: Henley reported single primary returns where the pilot said the traffic
+  was and, during the 360 near Fairbanks, a primary 5 miles behind; Rich and Aarnink said a return matched the pilot''s
+  reports. In January Henley clarified that he had seen three kinds of display symbols, and the supervisor said
+  he never saw data that conclusively showed traffic. Specialists who reviewed the recorded radar data found no
+  target near the reported traffic. Fairbanks Approach saw only the 747.'
+privacy:
+  names_removed: false
+  note: Crew and FAA staff are named in the FAA's public release and in the press, acting in their roles.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
