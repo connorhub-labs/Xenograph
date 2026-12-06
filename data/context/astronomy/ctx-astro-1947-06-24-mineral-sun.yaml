@@ -1,0 +1,50 @@
+id: ctx-astro-1947-06-24-mineral-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1947-06-24-mount-rainier-arnold
+site:
+  name: About 4 miles east of Mineral, Washington (Arnold's approximate position)
+  lat: 46.73
+  lon: -122.1
+  uncertainty_mi: 8
+time_window:
+  start: 1947-06-24T13:59-08:00
+  end: 1947-06-24T15:00-08:00
+  timezone: PST (UTC-8)
+fact: At 14:59 PST the Sun stood 49 deg up in the west-south-west (azimuth 250). If the clock time was one hour
+  ahead of PST, the same reading means 13:59 PST, with the Sun 58 deg up at azimuth 232. From the point used, Rainier's
+  summit is about 18 miles away at bearing 62 and Mount Adams' summit about 47 miles at bearing 141; summit to summit
+  is 46.7 miles (bearing 164), which in 102 seconds is about 1,650 mph.
+values:
+  sun_alt_1459_pst_deg: 49.1
+  sun_az_1459_pst_deg: 250.1
+  sun_alt_1359_pst_deg: 58.1
+  sun_az_1359_pst_deg: 232.4
+  observer_to_rainier_mi: 18.2
+  observer_to_adams_mi: 46.6
+  rainier_to_adams_mi: 46.7
+  rainier_to_adams_bearing_deg: 164
+  mph_for_46_7_mi_in_102_s: 1649
+  mph_for_42_mi: 1482
+  mph_for_50_mi: 1765
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az at 2,800 m; no refraction. Great-circle distances
+  on a sphere of radius 3,958.76 mi.
+inputs:
+  - Observer 46.73, -122.10 (set by hand)
+  - Rainier summit 46.853, -121.760; Adams summit 46.2025, -121.4906 (rounded published values)
+  - 24 Jun 1947, 13:59 and 14:59 PST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_arnold1947.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Arnold's exact position and the time zone of his clock are not stated in the sources; Shough's and
+  Maccabee's Sun values (azimuth 230-233, altitude 58-60) match the 13:59 PST case. Summit-to-summit distance is
+  not the path the objects took.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
