@@ -72,7 +72,7 @@ Sensors: the second F-4's airborne radar lock (`sensors` on the second-F-4 repor
 | `doc-narcap-2002-12-tr6-klass-commentary`, NARCAP TR-6 appendix | verified_ocr | only the first 2 of 15 pages |
 | `doc-skeptoid-2012-06-19-tehran-1976`, `doc-wikipedia-2026-1976-tehran-ufo-incident`, `doc-noufors-parviz-jafari`, `doc-metabunk-2023-05-iran-f4-thread`, `doc-nicap-radcat-tehran-1976` | verified | read here (secondary web pages) |
 | `doc-mercuryrapids-2007-npc-pilots-speak-out`, Jafari's 2007 statement | secondary_only | a web reproduction, not the transcript |
-| `doc-klass-1983-ufos-public-deceived-ch14`, Klass's chapter | located | borrow-only scan, not read |
+| `doc-klass-1983-ufos-the-public-deceived`, Klass's chapter | located | borrow-only scan, not read |
 | Tehran Journal 20, 21, 22 Sep (`doc-tehranjournal-1976-09-20-jets-chased`, `doc-tehranjournal-1976-09-21-pilot-tape`, `doc-tehranjournal-1976-09-22-pirouzi-interview`), Kayhan International 21 Sep (`doc-kayhan-1976-09-21-real-story`), Iran Times 1 Oct (`doc-irantimes-1976-10-01-jafari-tape`), the Press Club transcript (`doc-npc-2007-11-12-transcript`) | known_unlocated | known only through quotations |
 | `doc-ettelaat-1976-09-ufo-phantoms`, Ettela'at | sought | not looked for in Persian archives |
 | `doc-hansard-1979-01-18-hl-unidentified-flying-objects` (already in the archive) | verified | col. 1249, the Lords mention |

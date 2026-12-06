@@ -8,7 +8,7 @@ Reports say what was reported. The fireball, aircraft and tanker interpretations
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 39 | 17 verified, 14 known_unlocated, 4 verified_ocr, 2 located, 2 sought |
+| Documents | 39 | 17 verified, 12 known_unlocated, 4 located, 4 verified_ocr, 2 sought |
 | People | 14 | 11 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 7 | 5 different authors |
 | Links | 0 |  |
@@ -108,7 +108,7 @@ Each records points that complicate it (for Klass: no fireball report found, Hea
 
 ### Known or sought, not found
 
-- `doc-zeidman-1979-helicopter-ufo-encounter-over-ohio`, `doc-klass-1974-ufos-explained`, `doc-klass-1981-ufos-the-public-deceived`, `doc-national-enquirer-1973-10-29-brown-coyne`, `doc-national-enquirer-1974-blue-ribbon-award`, `doc-cincinnati-enquirer-1973-10-22-coyne`, `doc-mnj-1976-coyne-review`, `doc-fawcett-greenwood-1984-clear-intent`, `doc-fsr-22-4-ufo-helicopter-close-encounter-ohio`, `doc-iur-1988-11-coyne`, `doc-iur-1989-03-coyne`, `doc-mufon-1989-symposium-coyne`, `doc-faa-1973-coyne-near-midair-report`, `doc-usar-hq-coyne-no-investigation-statement`, `doc-mnj-1973-10-19-sought`, `doc-plaindealer-1973-10-coyne-sought`
+- `doc-zeidman-1979-helicopter-ufo-encounter-over-ohio`, `doc-klass-1974-ufos-explained`, `doc-klass-1983-ufos-the-public-deceived`, `doc-national-enquirer-1973-10-29-brown-coyne`, `doc-national-enquirer-1974-blue-ribbon-award`, `doc-cincinnati-enquirer-1973-10-22-coyne`, `doc-mnj-1976-coyne-review`, `doc-fawcett-greenwood-1984-clear-intent`, `doc-fsr-22-4-ufo-helicopter-close-encounter-ohio`, `doc-iur-1988-11-coyne`, `doc-iur-1989-03-coyne`, `doc-mufon-1989-symposium-coyne`, `doc-faa-1973-coyne-near-midair-report`, `doc-usar-hq-coyne-no-investigation-statement`, `doc-mnj-1973-10-19-sought`, `doc-plaindealer-1973-10-coyne-sought`
 
 ## 9. Timeline
 
