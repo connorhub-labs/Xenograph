@@ -11,7 +11,7 @@ This is a proceeding (`evt-disclosure-forum-2026-06-25`, type `public_meeting`):
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 1 open, 1 resolved_by_primary |
+| Conflicts | 3 | 2 resolved_by_primary, 1 open |
 | Open questions | 6 |  |
 | Timeline entries | 13 |  |
 | Participants | 30 |  |
@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **What:** a one-day public forum, "Disclosure Forum 2026: Humanity at the Edge of Discovery", held on Thursday 25 June 2026 by the Disclosure Foundation, a 501(c)(3) nonprofit chaired by Christopher Mellon (executive director Jordan Flowers). It was not a congressional hearing: no committee held it, no one testified under oath, and there is no official transcript. The 23 June announcement gave the programme as 9:00 a.m. to 4:30 p.m., free and first come (`doc-prnewswire-2026-06-23-disclosure-forum`).
 - **Where:** the Kennedy Caucus Room of the Russell Senate Office Building. Mellon told the room it met there "courtesy of Senator Rounds" (`doc-disclosurefoundation-video-7yunjdyrrmu`). TIME put the audience at 300-plus (`doc-time-2026-08-06-kluger-taking-et-seriously`).
 - **Who:** Reps. Anna Paulina Luna, Eric Burlison, André Carson and Suhas Subramanyam at a congressional roundtable; Senator Mike Rounds in a short address; a security panel moderated by Gadi Schwartz of NBC (Mellon, retired Rear Adm. Tim Gallaudet, Kirk McConnell, Marik von Rennenkampff); a science panel moderated by Kristin Fisher (Avi Loeb, Hal Puthoff); talks by Carlos Eire (religion) and Jennice Vilhauer (psychology); a technology panel moderated by Mike Gold (Jonathan Miller of MIT, Susan Winterberg); a financial panel moderated by Flowers (Pippa Malmgren, Matthew Tuttle). Luis Elizondo and Senator Rounds received the foundation's Disclosure Award, which was also announced for Reps. Luna, Burchett, Burlison and Carson. At the close the foundation gave its first Disclosure Grant, $10,000, to The Vanguard Enterprise (Matthew Brown, Dylan Borland, Jeffrey Nuccetelli), and the author Whitley Strieber spoke briefly.
-- **Who did not appear:** Senator Kirsten Gillibrand, billed in advance, did not attend: the host told the room at about 10 a.m. that she had a last-minute schedule change. Rep. Tim Burchett was named among the award recipients but is not seen or heard on the organiser's recording; NewsNation says he attended (`cf-forum26-participants`).
+- **Who did not appear:** Senator Kirsten Gillibrand, billed in advance, did not attend: the host told the room, just after saying "it's 10 a.m." at the end of the roundtable, that she had a last-minute schedule change (`cf-forum26-gillibrand`). Rep. Tim Burchett was named among the award recipients but is not seen or heard on the organiser's recording; NewsNation says he attended (`cf-forum26-participants`). Carson was not in the 23 June release but took part.
 - **Records of what was said:** three full-day recordings, by the organiser (`doc-disclosurefoundation-2026-06-25-livestream`, the recording of record here, about 7 h 23 min), NewsNation (`doc-newsnation-2026-06-25-forum-livestream`) and The Hill (`doc-hill-2026-06-25-forum-livestream`), plus the organiser's edited per-session videos posted 28 July to 28 August. All statement times below are from a machine transcript (faster-whisper) of the organiser's recording; it has no speaker labels, so speakers are identified from introductions and the names used on stage. Quotes are as transcribed and still to be checked by ear where the records say so (`oq-forum26-machine-words`).
 - **Papers presented:** the foundation's policy brief No. 5 (`doc-disclosurefoundation-2026-06-policy-brief-05`), its June poll (`doc-disclosurefoundation-2026-06-sentiment-brief`), its psychology briefing (`doc-disclosurefoundation-2026-06-psych-impact-briefing`), its NASA archives review (`doc-disclosurefoundation-2026-06-nasa-archives-review`) and an MIT "Confronting Unknowns" briefing (`doc-mit-confronting-unknowns-2026-06-25-briefing`).
 
@@ -62,7 +62,7 @@ All statements are in the proceeding record, each with its recording times.
 
 ## 3. Events cited
 
-A stub is a placeholder record: a title, a period and a one-paragraph description, not yet checked against sources.
+A stub is a placeholder record: a title, a period and a one-paragraph description, not yet checked against sources. "New stub" marks the ones created for this proceeding.
 
 | Event | Raised by | Record |
 |---|---|---|
@@ -95,7 +95,8 @@ Also raised, without a place and date specific enough for a record: a 1950s figh
 
 | ID | Question | Versions |
 |---|---|---|
-| `cf-forum26-participants` | Which members of Congress were there | Gillibrand billed beforehand / absent per the host on the recording; Burchett "attended" (NewsNation) / not seen or heard on the recording and not named by TIME; Carson missing from the release but present |
+| `cf-forum26-gillibrand` (resolved) | Whether Gillibrand took part | billed beforehand (release, previews, The Hill, UAP Globe) / absent per the host on the recording |
+| `cf-forum26-participants` | Whether Burchett was there | "attended" (NewsNation) / not seen or heard on the recording and not named by TIME |
 | `cf-forum26-1952-recording` (resolved) | What the Lincoln Laboratory recording is | a briefing about the July 1952 Washington sightings (Burlison at the forum, NewsNation, IBTimes, USA Herald) / a March 1952 Ruppelt presentation (his own May letter, the released file and its transcript) |
 
 Drift rows: the Langley incursions move from December 2023 (Mellon) to December 2024 (TIME); the recording was announced on X the day before the forum but reported as announced at it; its release is 18 September in PURSUE and "today" on 21 September in Burlison's release; its medium shifts from reel-to-reel to "video" to audio about Washington; and the June poll is quoted three different ways.

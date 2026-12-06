@@ -6,7 +6,7 @@ machine transcript of the organiser's full recording (three full-day recordings 
 documents), 39 documents in all (previews, NewsNation, IBTimes UK, TIME, Loeb, Skeptic, the foundation's briefing papers,
 Burlison's 7 May letter to MIT Lincoln Laboratory and his releases), 30 participants and 23 cited topics. Settled from the
 recording: Senator Gillibrand, billed in advance, did not attend; Luis Elizondo and Senator Rounds received Disclosure
-Awards. Conflicts: who took part (Burchett still open) and what the 1952 Lincoln Laboratory recording is (resolved by the
+Awards. Conflicts: whether Gillibrand took part (resolved), whether Burchett did (open), and what the 1952 Lincoln Laboratory recording is (resolved by the
 released PURSUE file: a March 1952 Ruppelt presentation, not a briefing on the July 1952 Washington sightings). Six drift
 rows and six open questions. New stubs: Barksdale AFB drones (March 2026), El Paso airspace closure (February 2026), drone
 swarms over Colorado, Nebraska and Kansas (December 2019), objects around Navy warships off Southern California (July

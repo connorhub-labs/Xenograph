@@ -708,21 +708,13 @@ conflicts:
   - id: cf-forum26-participants
     record: evt-disclosure-forum-2026-06-25
     field: proceeding.participants
-    description: 'Sources disagree on which members of Congress were there. Gillibrand: listed beforehand (23 June release,
-      NewsNation preview, IBTimes, UAP Globe), but on the organiser''s recording the moderator says she could not attend.
-      Burchett: listed beforehand and named among the four award recipients; NewsNation''s post-event story says he attended,
-      while on the recording the host says several of those named are not there yet and he is mentioned only in the third
-      person; TIME names the other members but not him. Carson is missing from the 23 June release but took part.'
+    description: 'Whether Rep. Burchett was there: he was billed beforehand and named among the four award recipients (recording
+      00:11:32), and NewsNation''s post-event story says he attended; on the recording the host says at 00:15:15 that several
+      of those named are "not here right now", he is mentioned afterwards only in the third person and never heard, and TIME
+      names the other members but not him. (Gillibrand''s absence is settled separately in cf-forum26-gillibrand; Carson,
+      missing from the 23 June release, took part.)'
     status: open
     candidates:
-      - value: Gillibrand attended
-        refs:
-          - doc-prnewswire-2026-06-23-disclosure-forum
-          - doc-newsnation-2026-06-22-forum-preview
-          - doc-uapglobe-2026-06-28-disclosure-forum
-      - value: Gillibrand did not attend (moderator's announcement)
-        refs:
-          - doc-disclosurefoundation-2026-06-25-livestream
       - value: Burchett attended
         refs:
           - doc-newsnation-2026-06-26-forum-recap
@@ -730,9 +722,27 @@ conflicts:
         refs:
           - doc-disclosurefoundation-2026-06-25-livestream
           - doc-time-2026-08-06-kluger-taking-et-seriously
-    next_step: '"Lean: Gillibrand absent is settled by the organiser''s recording; Burchett open. Next: look at the award
-      segment (00:11-00:17) on video for who is on stage; check NewsNation''s and The Hill''s full streams and Burchett''s
-      own posts for 25 June."'
+    next_step: 'Next: look at the award segment (00:11-00:17) on video for who is on stage; check NewsNation''s and The Hill''s
+      full streams and Burchett''s own posts for 25 June.'
+  - id: cf-forum26-gillibrand
+    record: evt-disclosure-forum-2026-06-25
+    field: proceeding.participants
+    description: 'Whether Senator Gillibrand took part: the 23 June release, the NewsNation and IBTimes previews, The Hill''s
+      stream description and UAP Globe''s later case page list her; on the organiser''s recording the host announces at 00:54:49
+      that she will not be able to join because of a last-minute schedule change (she had been due to speak at 10), and Elizondo
+      receives an award in her slot.'
+    status: resolved_by_primary
+    candidates:
+      - value: Gillibrand took part
+        refs:
+          - doc-prnewswire-2026-06-23-disclosure-forum
+          - doc-newsnation-2026-06-22-forum-preview
+          - doc-uapglobe-2026-06-28-disclosure-forum
+      - value: Gillibrand did not attend (host's announcement on the day)
+        refs:
+          - doc-disclosurefoundation-2026-06-25-livestream
+    next_step: 'Resolved by the organiser''s full recording; the pre-event lists were written before her schedule change.
+      Next: none.'
   - id: cf-forum26-1952-recording
     record: evt-disclosure-forum-2026-06-25
     field: statements
@@ -756,10 +766,10 @@ conflicts:
           - doc-uapglobe-2026-06-28-disclosure-forum
           - doc-pursue-dow-uap-d154
           - doc-burlison-2026-09-21-1952-recording-released
-    next_step: '"Resolved by the released file: Burlison''s 21 September release says the recording he sought is the one released
+    next_step: 'Resolved by the released file: Burlison''s 21 September release says the recording he sought is the one released
       through PURSUE, and its official transcript (DOW-UAP-D154, read 6 Dec 2026) is a March 1952 Ruppelt presentation on
       the Air Force''s reorganised investigation; it mentions Washington only as a state among 1947 report areas and says
-      nothing about the July 1952 Washington sightings. Next: listen to PR160 to confirm the transcript matches the audio."'
+      nothing about the July 1952 Washington sightings. Next: listen to PR160 to confirm the transcript matches the audio.'
 open_questions:
   - id: oq-forum26-rounds-year
     question: Rounds's address is heard as "since 2003" in all three machine transcripts made (edited video with two models,
