@@ -1,9 +1,9 @@
-New proceeding: the House Committee on Science and Astronautics Symposium on Unidentified Flying Objects, 29 July 1968
-(`evt-house-ufo-symposium-1968-07-29`), chaired by Rep. J. Edward Roush. The printed record (GPO 97-818) is now read in full text
-and replaces the earlier located-only entry `doc-hssa-1968-07-29-symposium`; Hynek's "swamp gas record" remark on the
-Dexter-Hillsdale event is now verified at p. 14. Added: the committee's July press releases, the Sign Historical Group's
-introduction, a McDonald dissertation chapter, NYT and UPI coverage (transcriptions); 10 statements, 8 analyses (Hynek, McDonald,
-Sagan, Hall, Harder, Baker, Menzel, Condon via SHG); 13 new people. 49 new stubs for the cases cited, among them McDonald's 41
-numbered cases, Levelland, Red Bluff, Socorro, Exeter, Trindade, Boianai and Tunguska. Three conflicts (Baker's employer;
-Levelland year; McMinnville date), a drift row and three open questions. Also: cold-reader fixes to the Condon Report release
-(v0.26.0). Includes all earlier events, hearings, releases and collections.
+New proceeding: the House Armed Services Committee hearing on unidentified flying objects, 5 April 1966
+(`evt-hasc-ufo-hearing-1966-04-05`), after the Dexter-Hillsdale sightings. The printed hearing (No. 55, pp. 5991-6075) is now
+read in full and the existing record `doc-hasc-1966-04-05-hearing` updated; 12 statements (Rivers, Brown, Hynek, Quintanilla,
+Schweiker, Stratton); analyses for Brown and Hynek, and the Scientific Advisory Board (O'Brien) committee's analysis now has its
+points from the report. Maj. Quintanilla's full name (Hector Quintanilla, Jr.) added from the record. 9 new members' person
+records. 7 new stubs (the August 1965 Southwest wave, Damon, Beaver County photograph, Wisconsin students, Vermont 1966,
+Washington radar recalled as 1947, Santiago); links to Dexter-Hillsdale, Exeter, Socorro and the O'Brien committee. A totals
+note, a drift row and three open questions. Also: cold-reader fixes to the 1968 symposium (v0.27.0). Includes all earlier events,
+hearings, releases and collections.
