@@ -1,0 +1,66 @@
+id: ctx-astro-1978-12-21-kaikoura
+record_type: context
+layer: astronomy
+about:
+  - rpt-1978-12-20-woodbourne-uffindell-frame
+  - rpt-1978-12-21-argosy-randle
+  - rpt-1978-12-21-argosy-powell-pirie
+  - rpt-1978-12-21-wellington-radar
+site:
+  name: Kaikoura coast, Clarence River mouth, Woodbourne and Christchurch
+  lat: -42.4
+  lon: 173.68
+  uncertainty_mi: 60
+time_window:
+  start: 1978-12-20T23:30+13:00
+  end: 1978-12-21T04:30+13:00
+  timezone: NZDT (UTC+13)
+fact: Venus (magnitude about -4.3, a crescent about 32% lit) rose at about 0331 NZDT at sea level on the Kaikoura
+  coast (0330-0333 across the four sites) at an azimuth of about 109 deg true, and about 0319-0322 for an observer
+  at 13,000 ft. At 0328 it was 1.4 deg below the sea horizon at Kaikoura; at 0358, 3.9 deg up at azimuth 105. Jupiter
+  rose about 2320 and Saturn about 0058; at 2350 Jupiter was 4.6 deg up in the ENE (az 60) from Woodbourne.
+values:
+  venus_rise_sea_level:
+    Kaikoura: 03:31
+    Clarence River mouth: 03:30
+    Christchurch airport: 03:33
+    Woodbourne: 03:32
+  venus_rise_13000ft:
+    Kaikoura: 03:19
+    Christchurch airport: 03:22
+    Woodbourne: 03:20
+  venus_rise_azimuth_true_deg: 109
+  venus_illuminated_fraction: 0.32
+  venus_alt_az_kaikoura:
+    03:28:
+      - -1.4
+      - 109.7
+    03:58:
+      - 3.9
+      - 104.7
+  jupiter_rise_kaikoura: '23:20'
+  saturn_rise_kaikoura: 00:58
+  jupiter_alt_az_woodbourne_2350:
+    - 4.6
+    - 59.9
+method: Skyfield with JPL DE421; rise times with standard refraction (-0.833 deg) over a sea horizon, and with an
+  extra 2.0 deg horizon dip for an observer at 13,000 ft; apparent alt/az.
+inputs:
+  - Kaikoura -42.40, 173.68; Clarence River mouth -42.17, 173.93; Christchurch airport -43.49, 172.53; Woodbourne
+    -41.52, 173.87 (approximate)
+  - NZDT = UTC+13
+  - JPL DE421 ephemeris (skyfield-data), Skyfield 1.55
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_kaikoura1978.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says what was in the sky, not what anyone saw. DSIR's Table 1 gives 0331 for the rise on 21 December
+  (agrees) but a bearing of 8.5 deg south of east, while the computed rise azimuth is about 19 deg south of east
+  (true); the table does not say true or magnetic. Refraction near the horizon from an aircraft depends on the real
+  temperature profile (inversions were recorded on these nights).
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

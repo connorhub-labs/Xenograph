@@ -1,0 +1,117 @@
+id: ctx-astro-1978-12-31-kaikoura
+record_type: context
+layer: astronomy
+about:
+  - rpt-1978-12-31-argosy-southbound
+  - rpt-1978-12-31-wellington-radar-southbound
+  - rpt-1978-12-31-argosy-northbound
+  - rpt-1978-12-31-argosy-cape-campbell
+  - rpt-1979-01-03-clarence-river-tv1-crew
+site:
+  name: Kaikoura coast, Clarence River mouth, Woodbourne and Christchurch
+  lat: -42.4
+  lon: 173.68
+  uncertainty_mi: 60
+time_window:
+  start: 1978-12-30T23:30+13:00
+  end: 1979-01-03T05:00+13:00
+  timezone: NZDT (UTC+13)
+fact: 'On 31 December Venus (magnitude about -4.3, about 39% lit) rose at about 0316 NZDT at sea level on the Kaikoura
+  coast (0315-0318 across the sites; azimuth about 111 deg true) and about 0304-0306 for an observer at 13,000 ft.
+  During the northbound sighting it was well below the horizon: 10.3 deg down at 0220 and 8.8 deg down at 0230 from
+  Christchurch (az 120-122), so about 7-8 deg below the visible horizon even from 13,000 ft; at 0251 it was 5.1
+  deg down from the Clarence mouth. Jupiter (rose about 2238) stood 25 deg up in the NNE (az 17-19) at 0220-0230
+  and Saturn 19-20 deg up in the NE (az 57-59). On 3 January (TV1 film) Venus rose at about 0312.'
+values:
+  venus_rise_sea_level_31dec:
+    Kaikoura: 03:16
+    Clarence River mouth: 03:15
+    Christchurch airport: 03:18
+    Woodbourne: 03:17
+  venus_rise_13000ft_31dec:
+    Kaikoura: 03:04
+    Christchurch airport: 03:06
+    Woodbourne: 03:05
+  venus_rise_azimuth_true_deg_31dec: 111
+  venus_illuminated_fraction_31dec: 0.39
+  christchurch_alt_az:
+    02:20:
+      venus:
+        - -10.3
+        - 122.3
+      jupiter:
+        - 25.2
+        - 19.4
+      saturn:
+        - 18.6
+        - 58.5
+    02:30:
+      venus:
+        - -8.8
+        - 120.4
+      jupiter:
+        - 25.7
+        - 16.9
+      saturn:
+        - 20.1
+        - 56.5
+  kaikoura_alt_az:
+    00:12:
+      venus:
+        - -26.9
+        - 148.8
+      jupiter:
+        - 13.5
+        - 47.7
+      saturn:
+        - -2.2
+        - 81.2
+    00:30:
+      venus:
+        - -25.1
+        - 144.4
+      jupiter:
+        - 15.9
+        - 44.0
+      saturn:
+        - 1.0
+        - 78.1
+  clarence_alt_az:
+    02:51:
+      venus:
+        - -5.1
+        - 115.5
+      jupiter:
+        - 28.2
+        - 10.1
+    03:00:
+      venus:
+        - -3.5
+        - 113.9
+      jupiter:
+        - 28.4
+        - 7.7
+  venus_rise_kaikoura_3jan: 03:12
+  jupiter_rise_kaikoura_31dec: '22:38'
+  saturn_rise_kaikoura_31dec: 00:19
+method: Skyfield with JPL DE421; rise times with standard refraction (-0.833 deg) over a sea horizon, and with an
+  extra 2.0 deg horizon dip for an observer at 13,000 ft; apparent alt/az.
+inputs:
+  - Kaikoura -42.40, 173.68; Clarence River mouth -42.17, 173.93; Christchurch airport -43.49, 172.53; Woodbourne
+    -41.52, 173.87 (approximate)
+  - NZDT = UTC+13
+  - JPL DE421 ephemeris (skyfield-data), Skyfield 1.55
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_kaikoura1978.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says what was in the sky, not what anyone saw. The computed sea-level rise for 31 December agrees with
+  DSIR's Table 1 (0316); the RNZAF report's 'about 0328' matches neither 31 December value (it is close to the 21
+  December rise). The DSIR and RNZAF argument relies on super-refraction lifting Venus into view early; this record
+  gives only the geometric and standard-refraction positions.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

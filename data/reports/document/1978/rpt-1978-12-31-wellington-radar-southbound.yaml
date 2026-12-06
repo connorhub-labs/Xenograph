@@ -1,0 +1,136 @@
+id: rpt-1978-12-31-wellington-radar-southbound
+record_type: report
+source: document
+source_ref:
+  document: doc-maccabee-1979-what-really-happened-nz
+  pages: 25-30, 45
+  also:
+    - ref: doc-rnzaf-1979-01-11-clements-report
+category: other
+observed:
+  start:
+    as_written: about 0012 ... There are targets in your one o'clock position
+    value: 1978-12-31T00:12+13:00
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+    note: Causer had seen odd targets east of the Clarence for as long as half an hour before the plane asked.
+location:
+  as_written: Wellington ATC radar (Hawkins Hill); targets near the Argosy
+  lat: -41.32
+  lon: 174.73
+  precision: locality
+  uncertainty_mi: 3
+  status: known
+  origin: manual
+  ref: doc-maccabee-1979-what-really-happened-nz
+  note: Radar head position set by hand; targets 60-110 miles south.
+witnesses:
+  count:
+    as_written: 2 (controller and technician)
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+  kind:
+    - official
+  people:
+    - ref: person:geoffrey-causer
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+    - ref: person:bryan-chalmers
+      role: witness
+      origin: source_text
+      source: doc-maccabee-1979-what-really-happened-nz
+features:
+  motion:
+    - term: pacing_reported
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: Your target has doubled in size
+      attributed_to: person:geoffrey-causer
+      verification: verified
+    - term: stationary
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: That target is still stationary
+      attributed_to: person:geoffrey-causer
+      verification: verified_ocr
+    - term: joining_reported
+      origin: source_text
+      ref: doc-maccabee-1979-what-really-happened-nz
+      as_written: its been joined by two other targets
+      attributed_to: person:geoffrey-causer
+      verification: verified_ocr
+sensors:
+  - kind: radar
+    status: known
+    value: 'Wellington ATC radar: Marconi 264, 50 cm (587 MHz), 500 kW, MTI, 12 s per sweep, no height information'
+    refs:
+      - ref: doc-maccabee-1979-what-really-happened-nz
+        pages: 40-41
+        verification: verified_ocr
+      - ref: doc-rnzaf-1979-01-11-clements-report
+        pages: annex (radar modification note)
+        verification: verified_ocr
+  - kind: radar
+    status: conflicting
+    detail: Time of the larger return behind the plane and the orbit
+    candidates:
+      - value: 1978-12-31T00:36+13:00
+        as_written: about 0036:30
+        origin: source_text
+        ref: doc-maccabee-1979-what-really-happened-nz
+        verification: verified_ocr
+        pages: '29'
+      - value: 1978-12-31T00:42+13:00
+        as_written: At 0042
+        origin: source_text
+        ref: doc-rnzaf-1979-01-11-clements-report
+        verification: verified
+        pages: '152'
+details:
+  - text: 'RNZAF version: at 0018, about 10 miles north of the Clarence mouth, a strong return behind the plane
+      (orbit, nothing seen); at 0042, 10 miles NE of Motunau Island, a blip larger than the aircraft''s appeared
+      to track it (orbit, nothing seen; Christchurch radar not operating for ATC then).'
+    origin: source_text
+    ref: doc-rnzaf-1979-01-11-clements-report
+    verification: verified
+    pages: '152'
+  - text: 'Maccabee counts about 28 separable Wellington incidents: 4 apparent radar-visual, 8 possible, 16 not.'
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    verification: verified_ocr
+    pages: 56-57
+  - text: Causer saw anomalous targets more or less continually from about 2345 to 0400; one moved north past Cape
+      Campbell 0226-0300 at about 30 then 60 knots.
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    attributed_to: person:geoffrey-causer
+    verification: verified_ocr
+    pages: '45'
+  - text: Fogarty recorded that Christchurch radar had something 67 or 68 miles north of the city, near Wellington's
+      three targets (Maccabee).
+    origin: source_text
+    ref: doc-maccabee-1979-what-really-happened-nz
+    attributed_to: person:quentin-fogarty
+    verification: verified_ocr
+    pages: '29'
+summary: 'Controller Geoffrey Causer reported targets near the Argosy from 0012, many appearing for one sweep. About
+  0029-0030 a target sat about a mile, then 4 miles, behind the plane for 72-84 seconds and another appeared 4 miles
+  to the right; at 0030:45 the plane''s own return doubled in size, as if a second target flew alongside, for at
+  least 36 and perhaps 45 seconds; Causer and technician Bryan Chalmers likened it to two aircraft side by side.
+  Chalmers then checked a non-MTI display: normal clutter, no sign of anomalous propagation, and the odd targets
+  did not show. At 0035 three stationary targets sat 15 miles behind; at 0036:30 they were replaced by a single
+  return larger than the plane''s.'
+privacy:
+  names_removed: false
+  note: Aircrew, controllers, officials and the television crew are named in the released Defence file and the press;
+    no private individuals are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
