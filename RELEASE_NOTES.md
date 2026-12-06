@@ -1,8 +1,8 @@
-New proceedings: the two reports answering Rep. Steven Schiff's 1994 request about Roswell records.
-`evt-usaf-roswell-report-release-1994-09-08`: Secretary Sheila Widnall's Memorandum for Correspondents 255-M announcing Col.
-Richard Weaver's 23-page report (Project MOGUL; no briefing found). `evt-gao-roswell-report-release-1995-07-28`: GAO/NSIAD-95-187,
-signed by Richard Davis, and Schiff's release and AP comments on the destroyed Roswell outgoing messages. Added: the memo and
-report excerpts (Skeptical Inquirer reprint), Skeptics UFO Newsletter no. 30, the AP story, Klass's Skeptical Inquirer article,
-govinfo/FAS copies of the GAO report; 3 analyses (Schiff 1994, Friedman/Randle/Berliner via Klass, Klass 1995); people Richard
-Davis and Don Berliner. Three conflicts (two report lengths; the day Schiff spoke), two drift rows, three open questions.
-Includes all earlier events, hearings, releases and collections.
+New proceeding: the CIA's 1997 publication of Gerald K. Haines's "CIA's Role in the Study of UFOs, 1947-90"
+(`evt-cia-haines-study-release-1997`), posted with the unclassified Studies in Intelligence and national news from 3 August 1997.
+Added: the article (CIA PDF, FAS, archive.org), the 1998 odci.gov page, the New York Times story (via the NYT News Service text),
+the VOA report, the 5 August DoD briefing (Kenneth Bacon), Mark Rodeghier's "The CIA's UFO History" and Patrick Gross's U-2 page;
+4 analyses (Haines; Hall and Pike; Rodeghier; Gross); new people (Haines, Woolsey, Broad, Hall, Pike, Sconyers, Friend, Gross).
+New stubs: the Robertson panel (1953), the Condon study (1966-69) and Ground Saucer Watch's FOIA suit (1977-80). Four conflicts
+(journal volume, length, who misled, when it became public), two drift rows, three open questions. Also: cold-reader fixes to the
+1994/1995 Roswell report releases (v0.23.0). Includes all earlier events, hearings, releases and collections.
