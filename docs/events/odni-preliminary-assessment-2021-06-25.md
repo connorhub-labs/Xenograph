@@ -6,7 +6,7 @@ This record is a proceeding (`evt-odni-preliminary-assessment-2021-06-25`, type 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 37 | 36 verified, 1 verified_ocr |
+| Documents | 38 | 37 verified, 1 verified_ocr |
 | People | 10 | 10 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
