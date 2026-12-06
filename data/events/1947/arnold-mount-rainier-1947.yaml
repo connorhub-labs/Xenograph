@@ -608,6 +608,31 @@ conflicts:
     related_analyses:
       - ana-hynek-1949-incident-17
       - ana-usaf-bluebook-1947-arnold-mirage
+  - id: cf-arnold-af-conclusion
+    record: ana-usaf-bluebook-1947-arnold-mirage
+    field: evaluation_as_written
+    description: 'The Air Force''s own conclusions differ: Hynek''s Grudge text says "some sort of known aircraft", his
+      index says no explanation, an AMC summary says disregard the report, and the Blue Book card (form of 1963) says
+      "Other (MIRAGE)" without saying who chose it.'
+    status: open
+    candidates:
+      - value: known aircraft
+        refs:
+          - doc-amc-1949-08-project-grudge-report
+      - value: no explanation (index 3b)
+        refs:
+          - doc-amc-1949-08-project-grudge-report
+      - value: disregard
+        refs:
+          - doc-bluebook-1947-06-24-mount-rainier-case-file
+      - value: Other (MIRAGE)
+        refs:
+          - doc-bluebook-1947-06-24-mount-rainier-case-file
+    related_analyses:
+      - ana-hynek-1949-incident-17
+      - ana-amc-1949-incident-17-disregard
+      - ana-usaf-bluebook-1947-arnold-mirage
+    next_step: 'Next: look in the Blue Book microfilm index (NARA) for when the case was reclassified as mirage.'
 open_questions:
   - id: oq-arnold-eo-originals
     question: What exactly did the East Oregonian print on 25-27 June 1947? The paper is not on Newspapers.com; the texts
@@ -685,8 +710,8 @@ claims_ledger:
       - doc-ins-1947-07-11-oregonian-pilot-stands-by
       - doc-amc-1949-08-project-grudge-report
   - claim: Arnold called the objects "flying saucers"
-    status_as_written: 'Not supported in 1947 sources read: he used "saucer-like" as a shape, and headline writers coined
-      "flying saucers" by 27 June'
+    status_as_written: 'Not found in the 1947 sources read: the AP quotes him on "saucer-like" objects (a shape) and
+      also says "he called them ''aircraft''"; the phrase first appears in headlines on 27 June'
     independent_sources: n/a
     refs:
       - doc-ap-1947-06-25-corvallis-mystery-airplanes

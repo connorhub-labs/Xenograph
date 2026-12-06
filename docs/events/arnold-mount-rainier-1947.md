@@ -15,7 +15,7 @@ The report that started the 1947 wave and, through the headline writers, the phr
 | Analyses | 17 | 17 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 12 | 9 open, 3 resolved_by_primary |
+| Conflicts | 13 | 10 open, 3 resolved_by_primary |
 | Open questions | 7 |  |
 | Timeline entries | 25 |  |
 
@@ -42,7 +42,7 @@ On Tuesday 24 June 1947 Kenneth Arnold, a Boise businessman and private pilot, f
 
 ## 3. People
 
-Named because publicly tied to the case or acting in an official role: Arnold; the CIC agent `person:frank-m-brown` and `person:william-l-davidson` of Fourth Air Force intelligence; `person:donald-l-springer`; the East Oregonian's `person:bill-bequette`; KWRC's `person:ted-smith-kwrc`; officials quoted in June 1947 (`person:edward-leach`, `person:j-hugh-pruett`, `person:elmer-fisher`, `person:harold-r-turner`); the lieutenant governor of Idaho, named by office only. Private witnesses, whom the 1947 papers often named, have pseudonymous IDs. Analysts: Hynek, Ruppelt, Menzel, Quintanilla and Klass (existing records), `person:bruce-maccabee`, `person:martin-shough`, `person:robert-sheaffer`.
+Named because publicly tied to the case or acting in an official role: Arnold; the CIC agent `person:frank-m-brown` and `person:william-l-davidson` of Fourth Air Force intelligence; `person:donald-l-springer`; the East Oregonian's `person:bill-bequette`; KWRC's `person:ted-smith-kwrc`; officials quoted in June 1947 (`person:edward-leach`, `person:j-hugh-pruett`, `person:elmer-fisher`, `person:harold-r-turner`); and the lieutenant governor of Idaho, identified by office only (no name). Private witnesses, whom the 1947 papers often named, have pseudonymous IDs. Analysts: Hynek, Ruppelt, Menzel, Quintanilla and Klass (existing records), `person:bruce-maccabee`, `person:martin-shough`, `person:robert-sheaffer`.
 
 ## 4. Analyses
 
@@ -56,15 +56,15 @@ Named because publicly tied to the case or acting in an official role: Arnold; t
 | `ana-aaf-1947-07-01-not-substantial` | AAF spokesman, July 1947 | not enough fact to go further |
 | `ana-brown-cic-1947-07-16-assessment` | CIC agent, July 1947 | believes the witness; figures could be facts |
 | `ana-hynek-1949-incident-17` | Hynek, 1949 | probably subsonic, "some sort of known aircraft"; indexed as no explanation |
-| `ana-amc-1949-incident-17-disregard` | AMC summary, 1949 | disregard the report |
+| `ana-amc-1949-incident-17-disregard` | AMC summary, 1949 (responds to Hynek, partly agrees) | disregard the report |
 | `ana-ruppelt-1956-arnold` | Ruppelt, 1956 | two ATIC factions; cannot be lightly dismissed |
 | `ana-usaf-bluebook-1947-arnold-mirage` | Blue Book card, 1963 or later | "Other (MIRAGE)" |
 | `ana-menzel-boyd-1963-arnold-mirage` | Menzel and Boyd, 1963 | probably a mirage; wave clouds less likely |
 | `ana-quintanilla-arnold-mirage` | Quintanilla, about 1966 | scientists concluded mirage |
 | `ana-klass-1997-arnold-meteors` | Klass, 1997 (second-hand) | daytime meteor fireballs |
-| `ana-maccabee-2002-arnold` | Maccabee, 2002 | real specular objects; the explanations fail |
-| `ana-shough-2010-arnold` | Shough, 2010 | the account is consistent; each prosaic explanation fails |
-| `ana-sheaffer-2016-arnold-pelicans` | Sheaffer, 2016 | American white pelicans |
+| `ana-maccabee-2002-arnold` | Maccabee, 2002 (disagrees with Hynek, Menzel, Klass) | real specular objects; the explanations fail |
+| `ana-shough-2010-arnold` | Shough, 2010 (disagrees with Hynek, Menzel, Klass) | the account is consistent; each prosaic explanation fails |
+| `ana-sheaffer-2016-arnold-pelicans` | Sheaffer, 2016 (disagrees with Shough) | American white pelicans |
 
 ## 5. Conflicts
 
@@ -82,6 +82,7 @@ Named because publicly tied to the case or acting in an official role: Arnold; t
 | `cf-salem-date` | Salem witness 24 June or a week earlier | open |
 | `cf-prospector-incident-number` | "Incident 37" for the prospector against Grudge's Incident 37 (Phoenix) | open |
 | `cf-hynek-17-index` | Hynek's text (known aircraft) against his index (no explanation) | open |
+| `cf-arnold-af-conclusion` | known aircraft, no explanation, disregard, "Other (MIRAGE)" | open |
 
 ## 6. Source register
 
