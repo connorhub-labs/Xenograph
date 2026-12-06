@@ -1,0 +1,322 @@
+id: rpt-1954-10-27-florence-stadium
+record_type: report
+source: document
+source_ref:
+  document: doc-carlino-1954-10-28-sigari-e-dischi
+  also:
+    - ref: doc-lanazione-1954-10-28-filamenti-di-vetro
+      note: A caller's description of white objects 'like feathers' over the training match.
+    - ref: doc-lemonde-1954-10-29-disques-volants
+      note: 'Rome dispatch: 4 p.m., two discs with a yellow gleam.'
+    - ref: doc-courrier-saone-loire-1954-10-30-escadrille
+      note: Match interrupted half an hour.
+    - ref: doc-nordlittoral-1954-10-29-engins-celestes
+      note: White cigars and discs in formation, north to south.
+    - ref: doc-smh-1954-10-30-thousands-see-saucers
+      note: 'British United Press: 15,000 watched for 30 minutes; spider-web trails analysed.'
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 1954-10-27T15:00+01:00
+        as_written: quasi alla stessa ora [ore 15]
+        precision: approx_hour
+        origin: press
+        ref: doc-carlino-1954-10-28-sigari-e-dischi
+        verification: verified
+        note: '''Almost the same hour'' as the 15:00 sighting on viale De Amicis.'
+      - value: 1954-10-27T16:00+01:00
+        as_written: à 16 heures exactement
+        precision: approx_minute
+        origin: press
+        ref: doc-lemonde-1954-10-29-disques-volants
+        verification: verified
+      - value: 1954-10-27T15:27+01:00
+        as_written: '15:27'
+        precision: approx_minute
+        origin: secondary
+        ref: doc-tedeschi-1980-ufo-in-italia-vol2
+        verification: secondary_only
+        note: 1980 catalogue as quoted by crprato.it; also Query Online and Italian Wikipedia.
+      - value: '1954-10-28'
+        as_written: yesterday (Rome, October 29)
+        precision: day
+        origin: press
+        ref: doc-smh-1954-10-30-thousands-see-saucers
+        verification: verified
+        note: British United Press via the Sydney Morning Herald gives the day after the match.
+  duration:
+    status: conflicting
+    candidates:
+      - as_written: sospeso per alcuni momenti il giuoco
+        origin: press
+        ref: doc-carlino-1954-10-28-sigari-e-dischi
+        verification: verified
+        note: Play paused 'for a few moments'.
+      - value: PT30M
+        as_written: pendant une demi-heure
+        precision: approx
+        origin: press
+        ref: doc-courrier-saone-loire-1954-10-30-escadrille
+        verification: verified
+        note: Match interrupted half an hour.
+      - value: PT30M
+        as_written: watched a flight of "flying saucers" for 30 minutes
+        precision: approx
+        origin: press
+        ref: doc-smh-1954-10-30-thousands-see-saucers
+        verification: verified
+        note: 'British United Press: how long the objects were watched; ''the players stopped to stare''.'
+      - value: PT5M
+        as_written: durato più di 5 minuti
+        precision: lower_bound
+        origin: secondary
+        ref: doc-tedeschi-1980-ufo-in-italia-vol2
+        verification: secondary_only
+      - value: PT2M
+        as_written: a couple of minutes
+        precision: approx
+        origin: secondary
+        ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+        verification: verified
+        note: Gigi Boni's recollection in 2014.
+location:
+  as_written: stadio comunale del Campo di Marte, Florence
+  lat: 43.7808
+  lon: 11.2822
+  precision: locality
+  status: known
+  origin: press
+  ref: doc-carlino-1954-10-28-sigari-e-dischi
+  note: Then the Stadio Comunale (named Giovanni Berta under the Fascist era); today Stadio Artemio Franchi. Coordinate
+    set by hand.
+witnesses:
+  count:
+    status: conflicting
+    candidates:
+      - value: 15000
+        as_written: Fifteen thousand people
+        origin: press
+        ref: doc-smh-1954-10-30-thousands-see-saucers
+        verification: verified
+        note: British United Press via the Sydney Morning Herald.
+      - value: 10000
+        as_written: quei diecimila spettatori
+        origin: press
+        ref: doc-lanazione-1954-10-28-filamenti-di-vetro
+        verification: verified_ocr
+      - value: 15000
+        as_written: environ quinze mille spectateurs
+        origin: press
+        ref: doc-lemonde-1954-10-29-disques-volants
+        verification: verified
+      - value: 15000
+        as_written: 15.000 spectateurs
+        origin: press
+        ref: doc-courrier-saone-loire-1954-10-30-escadrille
+        verification: verified
+      - as_written: des centaines de personnes
+        origin: press
+        ref: doc-nordlittoral-1954-10-29-engins-celestes
+        verification: verified
+        note: hundreds, at a training session
+      - value: 10000
+        as_written: Ten-thousand fans
+        origin: secondary
+        ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+        verification: verified
+    note: Crowd figures; the same candidates are on group:florence-1954-10-27-stadium-crowd.
+  kind:
+    - civilian
+  people:
+    - ref: group:florence-1954-10-27-stadium-crowd
+      role: witness
+      origin: press
+      source: doc-carlino-1954-10-28-sigari-e-dischi
+      verification: verified
+    - ref: person:ardico-magnini
+      role: witness
+      origin: secondary
+      source: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+    - ref: person:romolo-tuci
+      role: witness
+      origin: secondary
+      source: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+    - ref: person:gigi-boni
+      role: witness
+      origin: secondary
+      source: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+features:
+  shape:
+    - term: elongated_cylinder
+      origin: press
+      ref: doc-carlino-1954-10-28-sigari-e-dischi
+      verification: verified
+      as_written: a forma di fuso
+      detail: Spindle shapes (the De Amicis passage, same objects).
+    - term: disc
+      origin: press
+      ref: doc-carlino-1954-10-28-sigari-e-dischi
+      verification: verified
+      as_written: a forma di disco
+    - term: disc
+      origin: press
+      ref: doc-lemonde-1954-10-29-disques-volants
+      verification: verified
+      as_written: deux disques
+    - term: elongated_cylinder
+      origin: press
+      ref: doc-nordlittoral-1954-10-29-engins-celestes
+      verification: verified
+      as_written: « cigares »
+    - term: disc
+      origin: press
+      ref: doc-smh-1954-10-30-thousands-see-saucers
+      verification: verified
+      as_written: some disc-shaped, others cigar-shaped
+    - term: egg
+      origin: secondary
+      ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+      as_written: something that looked like an egg
+      attributed_to: person:ardico-magnini
+    - term: elongated_cylinder
+      origin: secondary
+      ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+      as_written: like Cuban cigars
+      attributed_to: person:gigi-boni
+    - term: disc
+      origin: secondary
+      ref: doc-tedeschi-1980-ufo-in-italia-vol2
+      verification: secondary_only
+      as_written: rotondi e lucenti, di un grigio metallico
+      detail: Two round objects with an outer ring spinning round a lighter centre.
+  light:
+    - color: white
+      as_written: bianchissimi
+      origin: press
+      ref: doc-carlino-1954-10-28-sigari-e-dischi
+      verification: verified
+    - color: yellow
+      as_written: une lueur jaune
+      origin: press
+      ref: doc-lemonde-1954-10-29-disques-volants
+      verification: verified
+    - color: white
+      as_written: d'un blanc absolu
+      origin: press
+      ref: doc-nordlittoral-1954-10-29-engins-celestes
+      verification: verified
+    - color: white
+      as_written: the colour of bright silver
+      origin: press
+      ref: doc-smh-1954-10-30-thousands-see-saucers
+      verification: verified
+  motion:
+    - term: fast_steady
+      origin: press
+      ref: doc-lemonde-1954-10-29-disques-volants
+      verification: verified
+      as_written: très haut et très vite
+    - term: transit
+      origin: press
+      ref: doc-carlino-1954-10-28-sigari-e-dischi
+      verification: verified
+      detail: Heading south.
+    - term: formation
+      origin: press
+      ref: doc-nordlittoral-1954-10-29-engins-celestes
+      verification: verified
+      detail: Crossed in formation from north to south.
+    - term: slow_steady
+      origin: secondary
+      ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+      as_written: moving slowly, slowly, slowly
+      attributed_to: person:ardico-magnini
+    - term: stationary
+      origin: secondary
+      ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+      verification: verified
+      detail: Moved fast, then stopped.
+      attributed_to: person:gigi-boni
+    - term: stationary
+      origin: secondary
+      ref: doc-tedeschi-1980-ufo-in-italia-vol2
+      verification: secondary_only
+      detail: One stopped (still spinning), the other joined it over the stadium tower; after a few minutes both
+        left north towards Fiesole, then reversed south at high speed.
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 2
+        as_written: les deux disques
+        origin: press
+        ref: doc-lemonde-1954-10-29-disques-volants
+        verification: verified
+      - as_written: plusieurs « objets imprécisables »
+        origin: press
+        ref: doc-nordlittoral-1954-10-29-engins-celestes
+        verification: verified
+        note: several
+      - value: 1
+        as_written: something that looked like an egg
+        origin: secondary
+        ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+        verification: verified
+        note: Magnini's recollection; Boni recalled several.
+      - value: 2
+        as_written: due minuscoli oggetti
+        origin: secondary
+        ref: doc-tedeschi-1980-ufo-in-italia-vol2
+        verification: secondary_only
+  altitude:
+    as_written: a grandissima altezza / très haut
+    status: known
+    origin: press
+    ref: doc-carlino-1954-10-28-sigari-e-dischi
+    verification: verified
+    note: Qualitative only.
+details:
+  - text: 'A caller told La Nazione of a ''semi-humorous scene'' at the training match: white objects swirling in
+      the air ''like feathers''.'
+    origin: press
+    ref: doc-lanazione-1954-10-28-filamenti-di-vetro
+    verification: verified_ocr
+  - text: The players suspended play for a few moments to watch the very white objects heading south.
+    origin: press
+    ref: doc-carlino-1954-10-28-sigari-e-dischi
+    verification: verified
+  - text: Three people stood up in a stand and shouted 'discs'; the whole stadium looked up.
+    origin: press
+    ref: doc-lemonde-1954-10-29-disques-volants
+    verification: verified
+  - text: Silver glitter came down from the sky.
+    origin: secondary
+    ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+    verification: verified
+    attributed_to: person:ardico-magnini
+  - text: Play was suspended because spectators saw something in the sky, according to the referee's match report
+      (report not reproduced).
+    origin: secondary
+    ref: doc-bbc-2014-10-24-day-ufos-stopped-play
+    verification: verified
+  - text: Score 2-2 at half-time, Fiorentina won 6-2; the sighting came shortly after the start of the second half.
+    origin: secondary
+    ref: doc-queryonline-2014-11-10-grassi-bambagia
+    verification: verified
+summary: During a Fiorentina-Pistoiese training (or friendly) match at the Comunale stadium, spectators and players
+  looked up at white or shiny objects passing high and fast towards the south; play stopped for a time. Contemporary
+  papers disagree on the hour, the crowd size and how long play stopped; later retellings add slow, hovering and
+  reversing objects and silver glitter.
+privacy:
+  names_removed: true
+  note: Only players and a fan who gave on-the-record interviews are named.
+record_meta:
+  created: '2026-12-05'
+  created_by: xenograph (claude)

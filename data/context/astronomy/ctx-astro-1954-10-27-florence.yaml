@@ -1,0 +1,36 @@
+id: ctx-astro-1954-10-27-florence
+record_type: context
+layer: astronomy
+about: [rpt-1954-10-27-florence-stadium, rpt-1954-10-27-florence-centre]
+site: {name: "Stadio Comunale, Florence (today Stadio Artemio Franchi)", lat: 43.7808, lon: 11.2822, uncertainty_mi: 1}
+time_window: {start: 1954-10-27T14:00+01:00, end: 1954-10-27T16:00+01:00, timezone: CET (UTC+1)}
+fact: >-
+  Daylight: the Sun was in the SW, 27 deg high at 14:00 and 16 deg at 15:30 (sunset 17:13). The Moon was a
+  1%-lit crescent 10 deg from the Sun and would not have been visible. Venus was 27 deg east of the Sun, low in
+  the south (about 19 deg up at 14:20, 15 deg at 15:30); Saturn was near the Sun in the SSW-SW.
+values:
+  sunset_cet: "17:13"
+  sun_altitude_deg: {"14:00": 27.1, "14:20": 25.0, "15:00": 20.0, "15:30": 15.8}
+  sun_azimuth_deg: {"14:00": 213.6, "15:30": 233.9}
+  moon_illuminated_pct: 1
+  moon_sun_separation_deg: 10
+  venus_altitude_deg: {"14:20": 19.3, "15:30": 15.4}
+  venus_azimuth_deg: {"14:20": 189.8, "15:30": 205.8}
+  venus_sun_separation_deg: 27.1
+method: Skyfield with JPL DE421; topocentric apparent alt/az; altitudes without refraction; rise/set with standard refraction.
+inputs:
+  - "Site 43.7808, 11.2822 (stadium; the city-centre sightings near the Duomo are within 2 mi)"
+  - "27 Oct 1954, 14:00-16:00 CET (no summer time in Italy in 1954)"
+  - JPL DE421 ephemeris (skyfield-data), Skyfield 1.55
+data_source:
+  - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
+generated_by:
+  script: context/sky_florence1954.py
+  script_status: in_repo
+  run_on: "2026-12-05"
+limitations: >-
+  Whether Venus could be seen in daylight depends on sky clarity and knowing where to look; no source in this
+  event mentions Venus. The computation says what was in the sky, not what anyone saw.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)

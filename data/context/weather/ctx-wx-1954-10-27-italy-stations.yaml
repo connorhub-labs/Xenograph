@@ -1,0 +1,40 @@
+id: ctx-wx-1954-10-27-italy-stations
+record_type: context
+layer: weather
+about: [rpt-1954-10-27-florence-stadium, rpt-1954-10-27-florence-centre]
+site: {name: "Nearest stations with 1954 hourly data: Genova (ISD 16121), Roma Ciampino (ISD 16239), Milano Linate (ISD 16080), Ancona (ISD 16190)", lat: 43.78, lon: 11.28}
+time_window: {start: 1954-10-27T13:00+01:00, end: 1954-10-27T17:00+01:00, timezone: CET (UTC+1)}
+fact: >-
+  No weather record for Florence itself was found. The nearest hourly stations show a mixed picture: Genova
+  (200 km NW) overcast with a cloud base near 780 m, light SE wind about 6-8 mph and 12 km visibility through
+  the afternoon; Roma Ciampino (230 km SSE) almost cloudless with a N wind about 9-10 mph and 70 km visibility;
+  Milano Linate (240 km NNW) calm, hazy, 3-6 km visibility after a foggy morning; Ancona (180 km E) one midday
+  observation, NW wind about 9 mph, 20 km visibility, a little cloud. No radiosonde (upper-wind) ascent for
+  27-28 Oct 1954 is in IGRA for Milano or Roma, the only Italian IGRA stations with 1954 data checked.
+values:
+  genova_13_16cet: {wind: "SE 2.6-3.6 m/s", cloud: "8/8, base ~780 m", visibility_km: 12, temp_c: 17.2}
+  ciampino_13_16cet: {wind: "N-NNW 3-4.6 m/s", cloud: "clear to few", visibility_km: 70, temp_c: 18.9}
+  linate_13_16cet: {wind: calm, weather: haze, visibility_km: [5, 6], temp_c: 13.9}
+  ancona_13cet: {wind: "NW 4.1 m/s", visibility_km: 20, temp_c: 17.2}
+  radiosonde: none found for 27-28 Oct 1954 (IGRA ITM00016080, ITM00016242)
+method: >-
+  Hourly SYNOP-derived observations read from the NOAA Integrated Surface Database (global-hourly CSV) for each
+  station, 12:00-16:00 UTC (13:00-17:00 CET); IGRA v2 station files searched for soundings on 27-28 Oct 1954.
+inputs:
+  - "ISD 16121099999 (Genova), 16239099999 (Roma Ciampino), 16080099999 (Milano Linate), 16190099999 (Ancona), 1954 files"
+  - "IGRA v2 ITM00016080 (Milano/Linate), ITM00016242 (Roma Fiumicino), data-por"
+data_source:
+  - {name: NOAA Integrated Surface Database (global-hourly), identifier: "16121, 16239, 16080, 16190 (1954)", license: public domain (NOAA)}
+  - {name: NOAA Integrated Global Radiosonde Archive v2, identifier: "ITM00016080, ITM00016242", license: public domain (NOAA)}
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: "2026-12-05"
+  note: Read by hand from the station CSVs (columns WND, CIG, VIS, TMP, GA1, MW1); copies kept with the event's evidence files.
+limitations: >-
+  Every station is 180-240 km from Florence and on the far side of the Apennines or the coast, and they disagree
+  with each other (overcast in Genova, clear near Rome), so they say nothing reliable about the sky over Florence.
+  Florence's own observatory (Ximeniano) or Peretola airfield records for that day are not online.
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
