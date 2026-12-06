@@ -16,7 +16,7 @@ This record is a proceeding (`evt-usaf-blue-book-termination-1969-12-17`, type `
 | Timeline entries | 7 |  |
 | Participants | 1 |  |
 | Statements | 1 |  |
-| Topics cited | 3 | 4 related events |
+| Topics cited | 3 | 5 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

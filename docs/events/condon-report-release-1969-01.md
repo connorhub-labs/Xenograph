@@ -16,7 +16,7 @@ This record is a proceeding (`evt-condon-report-release-1969-01`, type `report_r
 | Timeline entries | 14 |  |
 | Participants | 2 |  |
 | Statements | 2 |  |
-| Topics cited | 6 | 7 related events |
+| Topics cited | 6 | 6 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -43,7 +43,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|---|
 | `ana-condon-1969-conclusions` | Edward Condon | (the report) | No scientific gain; defense needs met without Blue Book; no evidence of secrecy; no new agency, but specific proposals deserve support |
 | `ana-nas-1969-review` | Academy panel | agrees | Very creditable; no high priority warranted |
-| `ana-low-memo-look-1968` | John Fuller (Look) | (before the report) | The Low memo shows how the project was to be presented |
+| `ana-low-memo-look-1968` | John Fuller (Look) | (before the report) | The Low memo on how the project was to be presented |
 | `ana-nicap-mcdonald-1969-reactions` | NICAP, James McDonald | disagrees | Ignored the strong cases; a wasted opportunity (via Time) |
 | `ana-mcdonald-1969-science-in-default` | James McDonald | disagrees | Quite inadequate |
 | `ana-aiaa-1970-appraisal` | AIAA UFO Subcommittee | partly agrees | A moratorium and wait-and-see |
@@ -51,7 +51,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Cases and events cited
 
-`evt-mcminnville-oregon-1950-05-11` (new stub, Case 46), `evt-montana-film-1950` (Case 47), `evt-tremonton-film-1952-07-02` (Case 49), `evt-brazil-magnesium-fragments` (Case 4), `evt-zanesville-ohio-photographs` (new stub, Section II); the study `evt-condon-study-1966-1969`; and the Blue Book termination it led to, `evt-usaf-blue-book-termination-1969-12-17`.
+`evt-mcminnville-oregon-1950-05-11` (new stub, Case 46), `evt-montana-film-1950` (Case 47), `evt-tremonton-film-1952-07-02` (Case 49), `evt-zanesville-ohio-photographs` (new stub, Section II); Case 4's 1957 magnesium fragment (place not named in the report, so not linked to `evt-brazil-magnesium-fragments`); the study `evt-condon-study-1966-1969`; and the Blue Book termination it led to, `evt-usaf-blue-book-termination-1969-12-17`.
 
 ## 5. Conflicts and drift
 
