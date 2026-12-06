@@ -15,7 +15,7 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 82 | 48 verified, 18 verified_ocr, 8 known_unlocated, 6 secondary_only, 2 located |
+| Documents | 84 | 51 verified, 18 verified_ocr, 8 known_unlocated, 5 secondary_only, 2 located |
 | People | 42 | 36 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
 | Analyses | 35 | 31 different authors |
 | Links | 0 |  |
@@ -169,6 +169,6 @@ The event's `narrative_drift` rows trace six topics from 1947 to the revival: wh
 | The paper in Ramey's hand | readings from 1980; Johnson and Regehr 1998 | `ana-johnson-regehr-1998-memo-reading`, `ana-rudiak-2015-victims-of-the-wreck`, `cf-rw-memo-text` | a 2002 experiment (`ana-houran-randle-2002-memo-suggestion`) and a 2022 review (`ana-randle-2022-memo-not-legible`) |
 | Haut saw an object and bodies | sealed affidavit signed 2002, published 2007 | `rpt-2002-haut-sealed-affidavit`, `cf-rw-haut-saw` | drafted by Schmitt; differs from Haut's 1993 affidavit and his 1997 remarks |
 | Slides of a body | Mexico City, 5 May 2015 | `ana-roswell-slides-2015-placard` | the enhanced placard identifies a museum display of a child's mummified body |
-| Government releases | war.gov/UFO, 8 May 2026 | `doc-abc-2026-05-08-pentagon-ufo-files`, `doc-ibtimes-2026-10-28-roswell-affidavit` | the October file is the 2002 affidavit, public since 2007, inside a 2008 contractor plan |
+| Government releases | war.gov/UFO, 8 May 2026 (eight releases, 521 files by 20 Nov) | `doc-pursue-catalog-2026`, `doc-baass-2008-12-02-project-management-plan` | no file title mentions Roswell; DOW-UAP-D168 (release 07) carries the 2002 affidavit, public since 2007, as appendix 2 of a 2008 contractor plan |
 
-Also recorded: the 26 July 2023 House hearing, where Roswell came up only in members' remarks (`doc-house-2023-07-26-uap-hearing`). Two drift rows (Haut's account; physical evidence offered) and open questions `oq-rw-haut-2002-text` and `oq-rw-memo-scan` close the event. Items from the 2026 releases rest on news reports: the war.gov files themselves could not be opened from here.
+Also recorded: the 26 July 2023 House hearing, where Roswell came up only in members' remarks (`doc-house-2023-07-26-uap-hearing`). Two drift rows (Haut's account; physical evidence offered) and open questions `oq-rw-haut-2002-text` and `oq-rw-memo-scan` close the event. The 2026 files were downloaded from war.gov through a browser session (the site refuses plain downloads) and are kept in the archive copy; a full-text search of all of them for Roswell is under way.

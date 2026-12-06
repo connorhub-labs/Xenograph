@@ -104,6 +104,8 @@ members:
     - doc-randle-2022-08-22-jse-grounded-theory
     - doc-randle-2015-09-26-ramey-memo-update
     - doc-haut-2002-sealed-affidavit
+    - doc-baass-2008-12-02-project-management-plan
+    - doc-pursue-catalog-2026
     - doc-wikipedia-walter-haut
     - doc-ibtimes-2026-10-28-roswell-affidavit
     - doc-abc-2026-05-08-pentagon-ufo-files
@@ -697,16 +699,24 @@ timeline:
         strength: verified_primary
   - when: 8 May 2026
     start: '2026-05-08'
-    what: The Pentagon begins releasing UAP files on war.gov/UFO (PURSUE).
+    what: The Department of War begins releasing UAP files on war.gov/UFO (PURSUE); eight releases by 20 November,
+      none with Roswell in a title.
     sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
       - ref: doc-abc-2026-05-08-pentagon-ufo-files
         strength: verified_ocr_or_transcription
-  - when: Oct 2026
+  - when: 23 Oct 2026
     start: '2026-10-23'
-    what: A PURSUE release includes a 2008 BAASS plan with a redacted copy of the 2002 affidavit as an appendix.
+    what: PURSUE release 07 includes a 2008 BAASS plan (DOW-UAP-D168) with a redacted copy of the 2002 affidavit
+      as appendix 2.
     records:
       - rpt-2002-haut-sealed-affidavit
     sources:
+      - ref: doc-baass-2008-12-02-project-management-plan
+        strength: verified_primary
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
       - ref: doc-ibtimes-2026-10-28-roswell-affidavit
         strength: verified_ocr_or_transcription
 conflicts:
@@ -917,10 +927,11 @@ conflicts:
       - value: says he never saw the object (to AP, 1997)
         refs:
           - doc-ap-1997-06-30-mendoza-roswell
-      - value: saw an egg-shaped object and two bodies in a hangar (2002 sealed affidavit, drafted by Schmitt)
+      - value: saw an egg-shaped object and a couple of bodies in a hangar (2002 sealed affidavit, drafted by Schmitt)
         refs:
           - doc-haut-2002-sealed-affidavit
-    next_step: Read the affidavit as printed in Witness to Roswell and the PURSUE copy.
+          - doc-baass-2008-12-02-project-management-plan
+    next_step: Compare the 2007 printed text with the redacted 2008 copy.
   - id: cf-rw-autopsy-date
     record: doc-santilli-1995-alien-autopsy-footage
     field: summary
@@ -1003,8 +1014,9 @@ open_questions:
       - doc-crary-1947-journal
       - doc-mcandrew-1995-balloon-synopsis
   - id: oq-rw-haut-2002-text
-    question: What exactly does the 2002 affidavit say, as printed in 2007 and in the redacted PURSUE copy, and
-      how does it compare line by line with the 1993 affidavit?
+    question: Does the 2007 printed text of the 2002 affidavit match the redacted copy in the 2008 BAASS plan, and
+      who are the redacted people (the officer sent to investigate, the one who proposed the plan, the one who took
+      Haut to the hangar)?
     next_sources:
       - doc-haut-2002-sealed-affidavit
       - doc-carey-schmitt-2007-witness-to-roswell
@@ -1146,13 +1158,14 @@ narrative_drift:
       - doc-aaro-2024-historical-record-vol1
   - topic: Haut's account
     earliest: Wrote the release on Blanchard's orders; did not see the object (1979-1993, AP 1997)
-    later: Saw an egg-shaped object and two bodies in a hangar, and balloon material swapped in (2002 sealed affidavit,
-      drafted by Schmitt, published 2007; reissued in a 2026 government release)
+    later: Saw debris at a staff meeting, an egg-shaped object and a couple of bodies in a hangar, and was told
+      balloon material was swapped in (2002 sealed affidavit, drafted by Schmitt, published 2007; redacted copy
+      in a 2008 contractor plan released in 2026)
     refs:
       - doc-haut-1993-05-14-affidavit
       - doc-ap-1997-06-30-mendoza-roswell
       - doc-haut-2002-sealed-affidavit
-      - doc-ibtimes-2026-10-28-roswell-affidavit
+      - doc-baass-2008-12-02-project-management-plan
   - topic: Physical evidence offered
     earliest: Debris shown in Ramey's office and photographed (1947)
     later: Autopsy film (1995; called a reconstruction in 2006); metal pieces mailed to a radio host (1996; found
