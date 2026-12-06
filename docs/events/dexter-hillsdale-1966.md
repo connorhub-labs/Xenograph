@@ -40,7 +40,7 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 | Links | 5 |  |
 | Context facts | 31 | astronomy 7, aviation 1, balloons 1, geography 10, satellites 5, topography 2, weather 5 |
 | Conflicts | 15 | 13 open, 2 resolved_by_primary |
-| Open questions | 19 |  |
+| Open questions | 18 |  |
 | Timeline entries | 41 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -334,7 +334,9 @@ author: {type: organization, name: USAF Scientific Advisory Board Ad Hoc Committ
 date: 1966-03
 evidence_docs: [doc-hasc-1966-04-05-hearing]   # attached to the hearing record
 points:
-  - claim: TBD from the report text
+  # points filled from the report (p. 5995) on 6 Dec 2026: well organized but thinly staffed;
+  # no verified case clearly outside known science; university teams recommended.
+  # See the record itself and evt-hasc-ufo-hearing-1966-04-05.
 ```
 
 Shows up as context on every Blue Book case without being copied 12,000 times.

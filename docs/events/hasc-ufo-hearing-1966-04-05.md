@@ -56,7 +56,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|
 | `ana-brown-1966-hearing` | Harold Brown | 95 percent explained; no threat; no one credits extraterrestrial origin; 5 percent unproven |
 | `ana-hynek-1966-hearing` | J. Allen Hynek | A civilian panel; few witnesses and radar cases is a puzzle |
-| `ana-sab-1966-bluebook-review` | Scientific Advisory Board ad hoc committee | Well organized but thinly staffed; no case clearly beyond known science; university teams recommended (points now filled from the report) |
+| `ana-sab-1966-bluebook-review` | Scientific Advisory Board ad hoc committee | Well organized but thinly staffed; no case clearly beyond known science; university teams recommended |
 
 ## 4. Events cited
 
