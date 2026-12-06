@@ -16,7 +16,7 @@ This record is a proceeding (`evt-hasc-ufo-hearing-1966-04-05`, type `congressio
 | Timeline entries | 5 |  |
 | Participants | 13 |  |
 | Statements | 12 |  |
-| Topics cited | 12 | 4 related events |
+| Topics cited | 12 | 5 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
