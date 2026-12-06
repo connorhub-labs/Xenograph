@@ -1,12 +1,11 @@
-The House Oversight Committee's Task Force on the Declassification of Federal Secrets hearing of 9 September 2025,
-"Restoring Public Trust Through UAP Transparency and Whistleblower Protection" (`evt-hearing-2025-09-09`), recorded as a
-proceeding: the printed hearing (Serial No. 119-44, read in full), all five written statements (Nuccetelli, Wiggins,
-Knapp, Borland, Spielberger), the hearing page, Luna's opening and the committee wrap-up, Rep. Burlison's Yemen video
-(downloaded), the video records, Luna's March 2026 letter requesting 46 UAP videos, 19 attributed statements with pages,
-19 articles and forum analyses, and 7 analyses (Knapp; Nuccetelli and Wiggins; The War Zone; Avi Loeb; Mick West and
-Metabunk; Moskowitz; researchers quoted by Space.com). Six new stubs: the MQ-9 Hellfire video off Yemen (30 October 2024),
-USS Jackson (15 February 2023), Langley triangle (2012), Vandenberg 2005, Washington, D.C. 1952 and the Vandenberg
-missile-test film of 1964; the Vandenberg 2003 and Soviet ICBM-base stubs now carry the dates given at this hearing, and
-the Eglin stub lists it. Four conflicts: the start time, whether Wiggins saw the object leave the water, the year of
-Borland's sighting, and the kind of footage. Includes Dexter-Hillsdale 1966, Florence 1954, Roswell 1947, the PURSUE
-collection and the 2022, April 2023, July 2023 and 2024 hearings.
+The Defense Department's release of three Navy videos on 27 April 2020 (FLIR1, Gimbal, Go Fast;
+`evt-navy-videos-release-2020-04-27`), recorded as a report_release proceeding: the release statement (Wayback copy of
+release 2165713), the three video files (downloaded), the NAVAIR reading room, the Navy's 2019 statements (via The Black
+Vault: UAP designation, dates 14 November 2004 and 21 January 2015, how FLIR1 got out), the 2017 prepublication-review
+e-mail, the Navy's 2022 refusal to release other UAP videos, NASA's 2023 study team report, AARO's November 2024 slides
+and February 2025 Go Fast case card, 39 documents in all, and 8 analyses (DoD; the Navy; Mick West; NASA; AARO; Ryan
+Graves; Knuth, Powell and Reali; Harry Reid). New stub: Gimbal, 21 January 2015; the Nimitz and Go Fast stubs now list the
+release. Two conflicts (Go Fast's year on AARO's 2024 slide; when Go Fast first became public) and two drift rows (release
+status; where Gimbal and Go Fast were filmed). Also: the duplicate person record for Defense Department spokesperson
+Susan Gough is merged (person:sue-gough retired; use person:susan-gough). Includes Dexter-Hillsdale 1966, Florence 1954,
+Roswell 1947, the PURSUE collection and the 2022, April 2023, July 2023, 2024 and September 2025 hearings.
