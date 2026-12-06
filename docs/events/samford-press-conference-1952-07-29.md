@@ -28,7 +28,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | When and where | 29 July 1952, 4:00 to 5:21 p.m., Room 3E-869, the Pentagon (minutes pp. 1, 39). |
 | Record | Department of Defense minutes, 39 typed pages (`doc-dod-1952-07-29-samford-press-conference-minutes`; USAF Historical Archives copy). The PDF's pages are out of order; pages here are the printed numbers. |
 | Speakers | Samford; Maj. Gen. Roger M. Ramey (Director of Operations); from ATIC Col. Donald L. Bower, Capt. Roy L. James, Capt. Edward J. Ruppelt and Burgoyne L. Griffing. A Mr. Schooley opened. |
-| Absent | Maj. Dewey Fournet and Lt. Holcomb, who had watched the National Airport radar; a reporter asked about them (p. 15), and Ruppelt later called them conspicuous by their absence. |
+| Absent | Maj. Dewey Fournet and Lt. Holcomb, who had watched the National Airport radar; a reporter asked about them (pp. 15-16), and Ruppelt later called them conspicuous by their absence. |
 | The day before | Samford told the State Department the subject was "still a complete enigma" (`doc-pursue-59-64634-711-5612-7-2852`). |
 | After | Evening Star, 30 July: "Pentagon Says 'Saucers' Are Natural Phenomena Caused by Inversion" (`doc-evening-star-1952-07-30-pentagon-says-saucers`). Samford's memo of 1 August: the appearances were contrary to intelligence policy but directed by competent authority (`doc-afoin-1952-08-01-public-release-sensitive-subject`). |
 
