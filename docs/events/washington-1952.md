@@ -2,7 +2,7 @@
 
 > **Narrative:** the full account in event order, with how the stories shifted, is in [washington-1952-narrative.md](washington-1952-narrative.md).
 
-The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26-27 July 1952, controllers at the Civil Aeronautics Administration's Washington Air Route Traffic Control Center (ARTC) at National Airport, the National tower and Andrews Air Force Base reported slow unidentified radar targets around Washington, airline crews and ground staff reported lights, and F-94 interceptors were sent at least on the second night. The Air Force answered at a press conference on 29 July (`evt-samford-press-conference-1952-07-29`). The event exercises:
+The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26-27 July 1952, controllers at the Civil Aeronautics Administration's Washington Air Route Traffic Control Center (ARTC) at National Airport, the National tower and Andrews Air Force Base reported slow unidentified radar targets around Washington, airline crews and ground staff reported lights, and F-94 interceptors were sent at least on the second night (Gen. Ramey spoke of about three flights, perhaps six sorties, over Washington). The Air Force answered at a press conference on 29 July (`evt-samford-press-conference-1952-07-29`). The event exercises:
 
 - radar as a sensor, with the same targets reported on different radars (or not), and an official log tabulation (CAA Table I) as the best primary source found;
 - a time-zone conflict that runs through every clock time (`cf-wdc52-time-zone`);
@@ -41,7 +41,7 @@ The two nights, with the reports each source ties to them: the ARTC and tower ra
 | `rpt-1952-07-20-capital-610-herndon` | 20 Jul ~03:00 | Herndon to National | A light and a radar target follow an airliner in | CAA Table I |
 | `rpt-1952-07-20-interceptors-night-1` | **conflicting**: ~02:00 / ~03:00 / daylight / none sent | Washington area | F-94s from New Castle arrive and find nothing (later accounts); no jets sent (1952 statements) | `doc-gross-1952-ufos-history-june-july-20` and others |
 | `rpt-1952-07-19-river-edge-pett` | Sat ~midnight | River Edge, N.J. | AP writer sees a silent orange sphere | `doc-evening-star-1952-07-22-pett-ap-man-sights-object` |
-| `rpt-1952-07-26-washington-radar` | **conflicting**: 20:30 EST to ~22:30, into the morning | ARTC, tower, Andrews | Four to fourteen slow targets, marked with plastic chips | `doc-palladium-item-1952-07-29-ritchey-radar-spotted-12` |
+| `rpt-1952-07-26-washington-radar` | **conflicting**: 20:30 EST to ~22:30, into the morning | ARTC, tower, Andrews | Four to fourteen slow targets by sourced counts (an unsourced 18 is also recorded), marked with plastic chips | `doc-palladium-item-1952-07-29-ritchey-radar-spotted-12` |
 | `rpt-1952-07-26-f-94-intercepts` | 26 Jul ~23:00 to 27 Jul ~02:21 | Washington area | Lt. Patterson's lights; McHugo's star through haze; a second flight | `doc-ruppelt-1956-report-on-ufos` |
 | `rpt-1952-07-27-radar-room-observers` | 27 Jul ~00:15 to 04:15 | ARTC radar room | Fournet, Holcomb and Chop watch the scopes | Ruppelt; Gross |
 
@@ -65,7 +65,7 @@ The collector's report on the archive host (`a local archive copy`) leaned on Gr
 | Analysis | Author, year | Hypothesis | Responds to |
 |---|---|---|---|
 | `ana-james-1952-inversion-radar` | Roy James (ATIC), 1952 | Inversions can make ground targets appear as moving blips; not enough information to say | |
-| `ana-samford-1952-press-conference` | John Samford, 1952 | No menace; Saturday returns probably inversion reflections | |
+| `ana-samford-1952-press-conference` | John Samford, 1952 | No menace; "Saturday" returns (night not specified) probably inversion reflections | |
 | `ana-ritchey-1952-no-conventional-match` | James Ritchey (CAA), 1952 | Not storms, balloons, wind or birds; no explanation | |
 | `ana-holcomb-1952-targets-not-inversion` | Lt. Holcomb (Navy), 1952 | At least seven solid targets; the slight inversion not the cause (via Gross; secondary only) | |
 | `ana-fournet-1952-radar-room-solid-targets` | Dewey Fournet, 1952 | Radar room convinced: very probably solid metallic objects (via Ruppelt) | |
