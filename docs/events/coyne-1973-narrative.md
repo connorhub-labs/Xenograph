@@ -110,7 +110,7 @@ Jezzi, interviewed for the 30th anniversary, remained unsure what he saw; his fi
 
 | Topic | Earliest (1973) | Later |
 |---|---|---|
-| The climb | 3,500 ft at 1,000 fpm with the collective down (form) | "a couple of seconds" with no power (UPI 1973); 3,800 ft and a bump (1975, UN 1978, Zeidman); "dragging it upwards" (2020-2023) |
+| The climb | 3,500 ft at 1,000 fpm with the collective down (form) | "a couple of seconds" with no power (UPI 1973); 3,800 ft and a bump (1975, UN 1978); nearly 3,800 (Zeidman); "dragging it upwards" (2020-2023) |
 | The green light | not in the form | a swivelling green light at the rear (UPI 1973); a green pyramid-shaped beam (UN 1978, Zeidman); "UFO beams green light onto helicopter" (FUFOR); an anchor-like beam (unsourced site) |
 | The object | a red light, an "object" that hesitated (form) | a 60-ft gray cigar with a dome (UPI 1973); "a suggestion of windows" (Zeidman); two rows of windows (2021) |
 | Healey's light | not in the form | mentioned over the intercom (UN 1978); not mentioned at the time (Zeidman) |

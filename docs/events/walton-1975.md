@@ -35,7 +35,7 @@ One related report has a stub: the Charles Moody report from New Mexico of 13 Au
 | `rpt-1975-11-11-heber-phone-call` | 11 Nov, a few minutes after midnight | Grant Neff, Duane Walton | Walton phones from a Heber service station; they find him slumped in the booth | APRO, Nov 1975; AP, 13 Nov 1975 |
 | `rpt-1975-11-walton-account` | 5-11 Nov | Travis Walton | waking on a table among three short large-eyed figures, a room with a chair, a helmeted man, three human-looking people, a mask; waking on the road with a disc above | APRO, Nov 1975; his 1996 text; Gilson's 1993 pretest |
 
-The crew were Mike Rogers (crew boss and driver), Travis Walton, Ken Peterson, John Goulette, Steve Pierce, Allen Dalis and Dwayne Smith (`person:michael-h-rogers`, `person:travis-walton`, `person:kenneth-e-peterson`, `person:john-e-goulette`, `person:steve-pierce`, `person:allen-m-dalis`, `person:dwayne-d-smith`). Names are spelled differently in different sources (Duane Smith; Jeff S. Pierce in Gilson's letter; Ken Petersen in Walton's 2012 text); the person records list the spellings.
+The crew were Mike Rogers (crew boss and driver), Travis Walton, Ken Peterson, John Goulette, Steve Pierce, Allen Dalis and Dwayne Smith (`person:michael-h-rogers`, `person:travis-walton`, `person:kenneth-e-peterson`, `person:john-e-goulette`, `person:steve-pierce`, `person:allen-m-dalis`, `person:dwayne-d-smith`). Names are spelled differently in different sources (Dwayne Smith (also spelled Duane); Jeff S. Pierce in Gilson's letter; Ken Petersen in Walton's 2012 text); the person records list the spellings.
 
 ## 3. People in official roles
 

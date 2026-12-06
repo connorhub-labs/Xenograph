@@ -91,7 +91,7 @@ Stubs for events mentioned along the way: `evt-westall-victoria-1966` (cited by 
 
 ## 6. Timeline (EST)
 
-See the record. Cosmos 96 re-entered early on 9 December. The fireball crossed the region at about 4:44 p.m. Blue Book was alerted at 6:35 p.m. and sent a team from Oakdale; the search ran from about 6 p.m. to about 2 a.m. Letters and memos followed through October 1966, the magazine article in February 1966, and the retellings from 1990 onward.
+See the record. When and where Cosmos 96 re-entered is open (`cf-kecksburg-cosmos-96`, `oq-kecksburg-cosmos-time`). Most sources put the fireball at about 4:40-4:50 p.m.; Blue Book's papers say 2115Z (4:15 p.m.) (`cf-kecksburg-time`). Blue Book was alerted at 6:35 p.m. and sent a team from Oakdale; the search ran from about 6 p.m. to about 2 a.m. Letters and memos followed through October 1966, the magazine article in February 1966, and the retellings from 1990 onward.
 
 ## 7. Claims ledger and drift
 

@@ -76,7 +76,7 @@ The 1967 official and police papers were read here by eye from scan images (cont
 | Who | View | Record |
 |---|---|---|
 | RCC Halifax and CFHQ, 1967 | no aircraft, flares, floats or other known object found; filed as a UFO report | `ana-rcc-dnd-1967-no-known-object` |
-| Condon project (Levine), 1969 | apparently no one saw anything enter the water; no further investigation justified | `ana-condon-1969-case-34` |
+| Condon project (Levine), report dated Oct 1968, public Jan 1969 | apparently no one saw anything enter the water; no further investigation justified | `ana-condon-1969-case-34` |
 | MacNeill and Tennyson, 1967 | possibly a secret North American test machine | `ana-macneill-tennyson-1967-secret-machine` |
 | Chronicle-Herald editorial, 1967 | imagination or natural causes are the weakest accounts | `ana-chronicle-herald-1967-10-14-editorial` (partly agrees with MacNeill and Tennyson) |
 | Burke-Gaffney, 1967 | not from space, not military-looking; simply unidentified | `ana-burke-gaffney-1967-10-18` (disagrees with MacNeill and Tennyson) |
@@ -118,7 +118,7 @@ See the record. The night runs as follows:
 - Officers on the shore 15-20 minutes after the call.
 - The boat search, with foam found, that night.
 
-Then come the RCC telex (5 Oct, 10:20), the CFHQ request (about 18:20) and the diving order (19:50). The Turner memo follows on 6 Oct, the dives on 6-8 Oct and the end of the search on 8-9 Oct. The Woods Harbour report is on 11 Oct, and Condon Case 34 in 1969.
+Then come the RCC telex (5 Oct, 10:20), the CFHQ request (052126Z or 052128Z, about 18:26-18:28 ADT; last digits unclear) and the diving order (19:50). The Turner memo follows on 6 Oct, the dives on 6-8 Oct and the end of the search on 8-9 Oct. The Woods Harbour report is on 11 Oct, and Condon Case 34 in 1969.
 
 ## 7. Claims ledger and drift
 

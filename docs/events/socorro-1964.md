@@ -138,7 +138,7 @@ The full timeline, with sources and their strength, is in the event record. In b
 
 ## 10. Claims ledger and drift
 
-See `claims_ledger` and `narrative_drift` in the event record and the narrative's comparison table. The largest drifts: the insignia shrinks from about 2 1/2 feet to 2 1/4 inches between two 1964 copies, and the inch figure passes into the CIA article; the one-second whine vanishes from a 1977 reprint and a web transcription; the two figures glimpsed for two seconds become men climbing in or occupants getting out; the closest distance ranges from 50 to 200 feet; the Pauling-Colgate letter moves from 1968 to 1965.
+See `claims_ledger` and `narrative_drift` in the event record and the narrative's comparison table. The largest drifts: the insignia reads about 2 1/2 feet in one 1964 copy and "21/4 inches" (probably a typing slip) in another, carried into later retellings, between two 1964 copies, and the inch figure passes into the CIA article; the one-second whine vanishes from a 1977 reprint and a web transcription; the two figures glimpsed for two seconds become men climbing in or occupants getting out; the closest distance ranges from 50 to 200 feet; the Pauling-Colgate letter moves from 1968 to 1965.
 
 ## 11. What this example adds to the design
 

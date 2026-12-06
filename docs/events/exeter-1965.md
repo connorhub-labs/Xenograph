@@ -101,7 +101,7 @@ A delegated pass collected the sources and wrote a summary in the archive copy. 
 - `cf-exeter-couple-date`: the neighbours' red ball on 2 September (Saucer News) or 3 September (Haverhill Gazette).
 - `cf-exeter-officer-ages`: Bertrand 30 and Hunt 28 (Pease), or 32 and 26 (Fowler).
 - `cf-exeter-sighting-date-usaf`: Blue Book's letters gave 2 September and 2-3 August. Resolved by the statements and the card: 3 September.
-- `cf-exeter-usaf-explanation`: the Air Force's position went from no cause, to stars, planets and Big Blast, to Big Blast alone, to a split verdict, to unidentified.
+- `cf-exeter-usaf-explanation`: the Air Force's position went from no cause, to stars, planets and Big Blast, to a "possible association" with Big Blast (Quintanilla, November), to a split verdict, to unidentified.
 - `cf-exeter-radar-scramble`: Fuller's radar and jet-scramble claim, which Quintanilla and Secretary Brown denied at the hearing.
 - `cf-exeter-witness-total`: at least five, three others besides the officers, six, 60, or some sixty reports over the following weeks.
 
