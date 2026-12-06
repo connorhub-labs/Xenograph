@@ -506,6 +506,7 @@ The investigators' trip log also describes the photo: the crescent Moon "low on 
 
 - **Hynek on the Milan photos:** he attributed Fitzpatrick's photos to the Moon and Venus (identification hypothesis on `rpt-1966-03-16or17-milan`; checked against the astronomy context layer).
 - **Ypsilanti:** the dry-cleaning-bag identification, a contemporary identification hypothesis. It belongs in the archive just as much as the unexplained cases.
+- **Hynek's press conference, 25 March 1966:** now its own proceeding record, `evt-hynek-press-conference-1966-03-25` (Blue Book phone log: scheduled 1 p.m. at the Detroit Press Club, earlier planned for Selfridge; UPI: he read the statement to the Pentagon "as a courtesy"; the statement text is still not located).
 - **House Armed Services hearing, 5 April 1966:** now its own proceeding record, `evt-hasc-ufo-hearing-1966-04-05` (full text read: Brown's statement, the O'Brien committee report, Hynek's call for a civilian panel, and Hynek in questioning calling the Michigan sightings "a localized phenomenon" in "the swamp area", p. 6071).
 - **Hynek 1968:** told the House Science and Astronautics symposium (29 July 1968, p. 14) that his "swamp gas record" showed he wasn't a flying-saucer believer (another `responds_to` on the 1966 analysis; the symposium is its own record, `evt-house-ufo-symposium-1968-07-29`).
 
