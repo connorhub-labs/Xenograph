@@ -1,134 +1,428 @@
-# Kenneth Arnold near Mount Rainier, 1947: the story as the sources tell it
+# Kenneth Arnold's sighting near Mount Rainier, 24 June 1947: narrative
 
-*Narrative companion to the event record `evt-arnold-mount-rainier-1947-06` and the write-up [arnold-mount-rainier-1947.md](arnold-mount-rainier-1947.md). Written 6 December 2026. Every statement is attributed to its source; record IDs in `code` lead to the evidence. Where sources disagree, both versions are given and the conflict is named by its `cf-` ID. Times are Pacific, as the 1947 sources give them.*
+> **Write-up:** the record-by-record companion is [arnold-mount-rainier-1947.md](arnold-mount-rainier-1947.md). Records are authoritative; where this narrative and the records disagree, the records win.
 
-## Summary
+**Summary.** On Tuesday 24 June 1947 Kenneth Arnold, a 32-year-old Boise businessman who sold and installed fire-control equipment, was flying his own three-seat plane from Chehalis toward Yakima, Washington. At about 3 p.m., after a detour to look for a Marine transport lost on Mount Rainier, he saw a chain of nine bright objects flying north to south past Rainier and on toward Mount Adams. They flipped and flashed in the sun. He timed them on his panel clock at 1 minute 42 seconds between the two mountains and put them 20-25 miles away. He told a friend at Yakima and pilots at Pendleton, and on 25 June the Pendleton East Oregonian and the Associated Press carried the story of nine "saucer-like" objects at about 1,200 mph. Within two days the objects were "flying saucers" in headlines across the country, and Army, weather and astronomy spokesmen were offering reflections, mirage, snow blindness and jets. Back in Boise on 28 June his home paper printed a silhouette drawn from his description. In July he gave a written report to an Army Air Forces counter-intelligence agent, who believed him. The Air Force file that grew from it holds four different official readings: probably known aircraft, no explanation evident, disregard, and mirage. Later writers proposed wind-blown snow, mirage, meteors and pelicans; others argued that Arnold's figures hang together and that none of these fits. People in Washington, Oregon and Idaho came forward with sightings of their own that day: a Portland prospector in the Mount Adams district, the lieutenant governor of Idaho, a Forest Service lookout, and residents of Bellingham, Richland, Ukiah, Yakima, Salem and Emmett; none describes the same chain of nine at the same time. The best-known detail, that Arnold likened the objects' motion to a saucer skipped across water and the press turned it into "flying saucers", appears in no 1947 source read here; it is first attested in Arnold's own statements of 1950. Record: `evt-arnold-mount-rainier-1947-06`.
 
-On the afternoon of Tuesday 24 June 1947 Kenneth Arnold, a Boise businessman flying his own small plane from Chehalis toward Yakima, reported seeing a chain of nine bright objects pass from near Mount Rainier south toward Mount Adams. By his own written account for the Army Air Forces, his panel clock read one minute to three as the first passed the southern edge of Rainier, and the last reached Mount Adams 1 minute 42 seconds later; the chain was at least five miles long and 20 to 25 miles away. He told people at Yakima that evening and the East Oregonian at Pendleton the next morning, and the Associated Press sent his story out as nine "saucer-like" objects at about 1,200 miles an hour. Within three days headline writers in Spokane and Olympia were calling them "flying saucers"; the stories quoted him on "saucer-like" objects, a shape. Army, Civil Aeronautics Administration, Weather Bureau and university spokesmen offered reflections, snow blindness, mirage and jet exhaust; an Army Air Forces spokesman said on 1 July that there was not enough fact to go further, but in July a Counter Intelligence Corps agent interviewed Arnold, wrote that he believed what he said, and sent his account to Wright Field. The sources disagree on the time (one minute to three, 3 p.m., 2:50), the speed (1,200, 1,381, 1,692, about 1,700, even a typed "150"), the distance (20 to 30 miles), the size, the direction printed in two copies of the same wire story, and, since 2024, the date. J. Allen Hynek's 1949 evaluation for Project Grudge concluded the objects were probably subsonic and "may" have been "some sort of known aircraft", while his own index filed the case as offering no explanation; the Project Blue Book card says "Other (MIRAGE)". Later writers proposed mirage and wave clouds (Menzel and Boyd), daytime meteors (Klass), pelicans (Kottmeyer, Easton, Sheaffer), or argued that every such explanation fails on Arnold's own figures (Maccabee, Shough). Eight other reports of the same day, from Bellingham to Idaho, were printed or filed in the following weeks. This narrative follows the story in order and keeps every version.
+## What changed between the first reports and later accounts
+
+| Topic | Earliest version (1947) | Later version |
+|---|---|---|
+| The "saucer" wording | "saucer-like" objects: a description of the objects (`doc-eo-1947-06-25-seein-is-believin`; Arnold's own report, `doc-arnold-1947-07-account-for-aaf`) | a description of their motion, like saucers skipped across water, which the press misquoted (Arnold 1950, `doc-cbs-1950-04-07-murrow-case-for-flying-saucers`; Ruppelt 1956; Menzel and Boyd 1963) |
+| Shape | saucer-like, pie plate, "somewhat bat-shaped"; a roundish top view with a short point at the rear in his July drawing | half-moon and crescent (UP, 27 June 1947); a semi-circular front and blunt rear point, with a silhouette (Idaho Statesman, 28 June 1947); a crescent on his 1950 pamphlet cover; "nine crescent-shaped" objects (1978); "boomerang" in later commentary |
+| One object different from the rest | not mentioned | different from the others (1952 book, as quoted); a little larger and darker (1977) |
+| Speed | about 1,200 mph, allowing for error | 1,381-1,382 mph (Arnold to the INS, July 1947); 1,656.71 mph (Air Force summary) or about 1,700 (Hynek), worked from 47 miles in 102 seconds |
+| Whom he told first | Al Baxter at Yakima, then pilots at Pendleton (his report); a locked FBI office in Pendleton, where he left a note (Idaho Statesman, 28 June) | a CAA representative (1950); a closed FBI office, then a newspaper (1978) |
+| His work and mission | searching for a missing Marine Corps plane; "with the fire control at Boise" (25 June) | a forest service employee (AP); a flying fire extinguisher salesman (UP); a transport lost "since December", "since last January" or "since Christmas eve" with 32 men |
+| What he thought they were | geese, then jets; guided missiles, or some type of airplane; "I don't know what they were" | if not American, probably of extra-terrestrial origin (1950) |
+| Date | Tuesday 24 June | 23 June (AARO, 2024) |
 
 ## 1. The flight
 
-Arnold's own account is the typed statement he gave the Army Air Forces in July (`doc-arnold-1947-07-account-for-aaf`, read on the Blue Book page images, `doc-bluebook-1947-06-24-mount-rainier-case-file` pp. 28-37; a second copy is in the FBI's files, `doc-fbi-vault-ufo-part-02` pp. 76-80). It begins "On June 24th, Tuesday, 1947". He left Chehalis, Washington, at about two in the afternoon, bound for Yakima, and spent some time over the high country near Mount Rainier looking for a Marine transport that had been lost there. In the radio interview he gave at Pendleton two days later he put the takeoff at about 2:15 and said that anyone flying near Rainier spent "an hour or two" looking for the missing Marine plane (`doc-kwrc-1947-06-26-ted-smith-interview`, read from Patrick Gross's transcription). The East Oregonian's Bill Bequette wrote that Arnold had heard of a $10,000 reward for finding it (`doc-eo-1947-06-26-bequette-boise-flyer`, transcription).
+Arnold's fullest early account is the report he typed for the Army Air Forces in July 1947 (`doc-arnold-1947-07-account-for-aaf`, Blue Book file pp. 30-37, read here on the page images). He begins by saying he never wanted notoriety. On "June 24th, Tuesday, 1947", he writes, he finished work for the Central Air Service at Chehalis and took off at about two o'clock for Yakima. On the KWRC radio interview two days after the sighting he said about 2:15 (`doc-kwrc-1947-06-26-ted-smith-interview`, machine transcript), and his home paper printed 2:15 p.m. on 28 June (`doc-is-1947-06-28-p9-boise-airman-positive`).
 
-How long the Marine plane had been missing is itself told two ways: "since last January" in Bequette's story, and "since December" in Arnold's words to the International News Service on 10 July (`doc-ins-1947-07-11-oregonian-pilot-stands-by`). The first AP dispatch called it simply a missing Marine Corps plane in southwestern Washington (`doc-ap-1947-06-25-corvallis-mystery-airplanes`).
+He spent about an hour looking for a large Marine transport believed to have gone down on the south-west side of Mount Rainier. The press stories add that a $10,000 reward was on offer for finding it (`doc-eo-1947-06-26-bequette-boise-flyer`).
 
-## 2. What he saw
+Arnold describes the search in his report:
 
-In the written account, Arnold was flying at about 9,500 ft and later 9,200 ft; a DC-4 airliner was behind him to his left, about fifteen miles away at about 14,000 ft. "The sky and air was as clear as crystal." Two or three minutes after he set his course, a bright flash lit his airplane. Looking for its source, he saw "to the left and the north of Mt. Rainier" a chain of nine objects flying north to south at about 9,500 ft, on a course of about 170 degrees, approaching the mountain fast. He took them at first for jets. Every few seconds two or three of them would dip or change course slightly, and the sun would glint off them onto his plane. As they passed Rainier he saw their outline against the snow, and could find no tails (`doc-arnold-1947-07-account-for-aaf`).
+- He flew toward Rainier at about 9,500 feet, the height of the plateau the mountain rises from.
+- He swept the ridges to the west and flew down near the canyon where Ashford lies.
+- Finding nothing, he made a 360-degree turn to the right over the small town of Mineral.
+- He climbed to about 9,200 feet and trimmed the plane toward Yakima, "almost directly east of my position".
 
-He decided to time them. "My sweep second hand on my eight day clock, which is located on my instrument panel, read one minute to 3 P.M. as the first object of this formation passed the southern edge of Mt. Rainier" (case file p. 31, checked on the image). The last of them passed the crest of Mount Adams 1 minute 42 seconds later. He judged the chain at least five miles long and 20 to 25 miles away, compared each object's width with the span of the DC-4's outer engines, and watched the whole formation for two and a half to three minutes. He considered and rejected a reflection on his windshield or a mirage. The report record is `rpt-1947-06-24-arnold-mount-rainier`.
+The air was smooth and the sky "as clear as crystal". A DC-4 was to his left and rear, about fifteen miles off and, he judged, at 14,000 feet (BB p. 31).
 
-The radio interview gives a slightly different picture of the first moments: he had come out of a canyon, climbed back to 9,200 ft, and "noticed, to the left of me, a chain which looked to me like the tail of a Chinese kite, kind of weaving and going at a terrific speed across the face of Mt. Rainier". He first thought of geese, then of jets; the course was "about 160 degrees"; he could clock them against Mount St. Helens and Mount Adams; and "they seemed to flip and flash in the sun, just like a mirror" (`doc-kwrc-1947-06-26-ted-smith-interview`).
+Where exactly he was when the objects appeared is not stated in any source. The candidates are on the report's `location` (`rpt-1947-06-24-arnold-mount-rainier`):
 
-The time is not quite the same everywhere (`cf-arnold-time`). Arnold's own account says one minute to three; the AAF check-list for Incident 17 says 1500 (`doc-bluebook-1947-06-24-mount-rainier-case-file` p. 11); the first AP dispatch and the Idaho Statesman say about 3 p.m. Tuesday (`doc-ap-1947-06-25-corvallis-mystery-airplanes`, `doc-ap-1947-06-26-statesman-pilot-reports`, the latter rechecked on the image); a UP story says "about 3 p.m. Pacific standard time" (`doc-up-1947-06-28-spokane-chronicle-white-sands-jets`); Bequette's East Oregonian story of 26 June says he was flying east at 2:50 p.m. (`doc-eo-1947-06-26-bequette-boise-flyer`). An AP clipping in the Blue Book file reads 2:50 or 2:59; the print is too poor to tell.
+- near Mineral (the Air Materiel Command check-list, BB p. 11);
+- about 25 to 28 miles from Rainier (KWRC);
+- 25-30 miles west of Rainier, flying east (Bequette's story of 26 June);
+- north of Rainier, headed south-east from Tacoma (the Chicago Tribune's special correspondent, `doc-chicagotribune-1947-06-26-aerial-train`);
+- over and slightly west of Mineral (the INS, 10 July, `doc-ins-1947-07-11-oregonian-pilot-stands-by`);
+- at 9,200 feet near Mineral after a turn, the objects first seen toward Fairfax, 25 miles to his north-east (the Idaho Statesman, 28 June).
+
+The context record `ctx-astro-1947-06-24-mineral-sun` uses a point about four miles east of Mineral. From there Rainier's summit is about 18 miles away, and the two summits are 46.7 miles apart.
+
+## 2. The sighting, in Arnold's words
+
+### The flash and the chain
+
+In the report, Arnold had flown "two or three minutes" on his new course when a bright flash lit his plane. He thought he was close to another aircraft. He looked around and found the source to the left and north of Rainier: "a chain of nine peculiar looking aircraft". They were flying north to south at about 9,500 feet, on what seemed a definite heading of about 170 degrees (BB p. 31).
+
+On KWRC he said the chain looked like the tail of a Chinese kite, weaving across the face of the mountain at terrific speed. He first took them for geese, then for a formation of new jets (machine transcript). Bequette's story has snow geese, rejected because geese would not fly that high or go south in June (`doc-eo-1947-06-26-bequette-boise-flyer`). The AP version of 26 June also has geese, then jets (`doc-ap-1947-06-26-flying-pie-pans-dayton`).
+
+### Shape, size and motion
+
+The report says that every few seconds two or three of the objects would dip or change course slightly, catching the sun and flashing on his plane. At first they were too far away to make out their shape. As they neared Rainier he saw their outline against the snow, and he could find no tails (BB p. 31).
+
+They flew close to the peaks, directly south to south-east, swerving in and out of the high peaks. They were near the horizon, so near his own height, give or take a thousand feet. They flew "like many times I have observed geese to fly", in a diagonal, chain-like line, as if linked together (BB pp. 31-32).
+
+He estimated the distance, almost at right angles to his line of sight, at 20 to 25 miles (BB p. 32). For size he held up a Dzus fastener or cowling tool from his pocket against the objects and against the DC-4. They seemed smaller than the DC-4, but he judged their span about as wide as the DC-4's outermost engines (BB p. 32).
+
+When the objects flew straight and level they were a thin black line. Only when they flipped could he judge their size, and when the sun reflected from one, two or three of them they looked completely round (BB p. 34).
+
+His drawing closes the report (BB p. 37):
+
+- a top view: a roughly round outline with a short point at the trailing edge, and an arrow marked "traveling this way";
+- a thin side view;
+- the caption "Mirror Bright";
+- a note that they seemed longer than wide, their thickness about a twentieth of their width.
+
+They did not seem to whirl or spin. Nothing in the 1947 drawing is a crescent.
+
+### The timing
+
+Arnold writes that he decided to clock the objects because he had two definite points to time them by, and the air was clear enough to see shapes at almost fifty miles (BB p. 31). His eight-day panel clock read "one minute to 3 P.M." as the first object passed the southern edge of Rainier.
+
+He then watched the chain pass a high snow-covered ridge between Rainier and Adams. As the first object left its south crest, the last was entering its north crest. Flying toward that ridge, he measured it at about five miles, so the chain was at least five miles long (BB pp. 32-33).
+
+When the last object passed the southernmost crest of Mount Adams, the sweep second hand showed 1 minute 42 seconds. He says this did not upset him at the time: he expected an explanation once he landed (BB p. 33).
+
+He rejects reflections and mirage. He had watched the objects through the glass and also with the plane turned sideways and the window open, without sunglasses (BB p. 33). He saw them for about two and a half or three minutes in all, following their flashes past Adams after he could no longer make out their shape (BB pp. 33-34).
+
+They held an almost constant height, unlike rockets or shells, and he was convinced they were "some type of airplane", even though they did not match any conventional plane he knew (BB p. 34). He searched for the Marine plane for another fifteen or twenty minutes, took a last look at Tieton Reservoir, and headed for Yakima (BB p. 33).
+
+### The clock
+
+The report does not say which time zone the panel clock was set to. Several 1947 wire stories give "about 3 p.m., Pacific Standard time" (for example the UP story in the Spokane Chronicle of 28 June, `doc-up-1947-06-28-spokane-chronicle-white-sands-jets`). Later analysts raise the possibility that the clock was on Mountain time, Arnold's home time.
+
+At 14:59 PST the Sun stood about 49 degrees up in the west-south-west. If the reading was an hour ahead of PST, it stood 58 degrees up at azimuth 232 (`ctx-astro-1947-06-24-mineral-sun`). Shough's and Maccabee's published Sun positions match the second case. This is `oq-arnold-clock`.
 
 ## 3. Yakima and Pendleton
 
-Arnold landed at Yakima that evening. He told the Chicago Tribune's correspondent that "about half the fellows at the airport asked me what brand I had been drinking" (`doc-chicagotribune-1947-06-26-aerial-train`, transcription); the AP said his inquiries there brought only blank stares (`doc-ap-1947-06-25-corvallis-mystery-airplanes`). He flew on to Pendleton, Oregon, on his way home to Boise.
+### What Arnold's report says
 
-On the morning of Wednesday 25 June he told his story at the East Oregonian. The paper's own front-page story that day, which Martin Shough attributes to Nolan Skiff (`doc-shough-2010-singular-adventure`), says Arnold, "with the fire control at Boise", saw "nine saucer-like aircraft flying in formation at 3. p.m. yesterday", so bright they looked nickel-plated, at 9,500 to 10,000 ft, and clocked them from Rainier to Adams at about 1,200 miles an hour; a man from Ukiah, whose name he did not get, told him that morning he had seen the same objects in the mountains the afternoon before (`doc-eo-1947-06-25-seein-is-believin`, Gross transcription; `rpt-1947-06-24-ukiah`). The East Oregonian itself could not be found on Newspapers.com (`oq-arnold-eo-originals`).
+According to the report, Arnold described what he had seen at the Yakima airport to his "very good friend" Al Baxter. Baxter listened politely but, joking, did not believe him (BB p. 36). A United Press story of April 1950 names Baxter as general manager of the Central Aircraft company at Yakima and says Arnold told him first (`doc-up-1950-04-10-boise-man-connects-saucers`). On KWRC Arnold recalled that Baxter told him he had better change his brand (machine transcript).
 
-The AP's first dispatch, datelined Pendleton June 25 and printed that afternoon on the front page of the Corvallis Gazette-Times, says much the same: nine "saucer-like" objects at an "amazing" speed, about 3 p.m. the day before, about 10,000 ft, "about 1200 miles an hour", nickel-plated, weaving in and out of formation; "It seemed impossible, but there it is - I must believe my eyes." It calls Arnold a forest service employee (`doc-ap-1947-06-25-corvallis-mystery-airplanes`, the earliest print found).
+The report then says Arnold did not measure the distance between the mountains until he landed at Pendleton "that same day". There he told pilot friends, who did not laugh and suggested guided missiles. Some former Army pilots told him they had been briefed overseas to expect objects of similar shape (BB p. 36).
 
-## 4. The wires: 26 June
+### What the press says
 
-On Thursday 26 June the story ran across the country in several versions. The AP version printed in Arnold's home paper, the Idaho Statesman, carries the fullest set of figures: nine shiny objects at 1,200 mph over the Cascades; bright, saucer-like, "he called them 'aircraft'", at 10,000 ft; a flash of reflected sunshine caught his eye and he rolled down his window to rule out a reflection, and still saw them; they flew with a dipping motion "like a fish flipping in the sun"; about 25 to 30 miles away when first sighted; timed on his instrument clock between Mount Adams and Mount Rainier, 47 miles, in 1:42; after landing he worked out about 1,200 mph by triangulation, "I might have missed a second or two"; about the size of the DC-4 nearby, with no wings. Its closing paragraphs give his altitude as 9,200 ft, his speed about 105 mph and the time as 3 p.m. Tuesday (`doc-ap-1947-06-26-statesman-pilot-reports`).
+The 25 June press puts his arrival at Pendleton a day later:
 
-The same AP text in The Oregonian, datelined June 26, leaves out those closing paragraphs; and where the Statesman says the objects were "first sighted flying north", The Oregonian says "flying south" (`doc-ap-1947-06-26-oregonian-flier-sights`; both lines checked on the page images). The Oregon Statesman of Salem also prints "flying south", with the dateline June 25 (`doc-ap-1947-06-26-oregon-statesman-mystery-missiles`). Arnold's own account says north to south, and the Chicago Tribune "almost due south", so the "north" reading is a variant of the wire copy (`cf-arnold-direction`).
+- The East Oregonian of 25 June says he "stopped here en route to Boise today" (`doc-eo-1947-06-25-seein-is-believin`).
+- The Chicago Tribune's special correspondent, datelined Pendleton 25 June, says he "arrived here today from Yakima" and had told his story at Yakima "last night" (`doc-chicagotribune-1947-06-26-aerial-train`).
+- UP and Bequette, both on 26 June, say he landed "yesterday" (`doc-up-1947-06-26-saucer-shaped-abilene`; `doc-eo-1947-06-26-bequette-boise-flyer`).
 
-The Chicago Tribune's special dispatch from Pendleton has details the wires lack. Arnold, 32, "uses a plane in his work as a salesman"; flying at 9,200 ft, he saw "at least nine units" strung over five miles, about 25 miles away at about 10,000 ft; "The first thing I noticed was a series of flashes in my eyes as if a mirror was reflecting sunlight at me"; "they were silvery and shiny and seemed to be shaped like a pie plate". He took out his watch and checked off 1 minute 42 seconds from Rainier to Adams, "50 miles to the south", and the objects were in view "slightly less than two minutes". Flying at about 115 mph, he computed close to two miles a second, 1,800 mph, but allowing for his angle, his own speed and error, "at least 1,200". He had measured the chain against a ridge five miles long (`doc-chicagotribune-1947-06-26-aerial-train`).
+The KWRC announcer, on the 26th, refers to the story Arnold told "last night in your hotel room and again this morning" (machine transcript). That points to the night of the 25th for the hotel talk.
 
-Bequette's own story in the East Oregonian that day adds that the objects were "flat like a pie pan and somewhat bat-shaped", reflected the sun like a mirror, and wove "like the tail of a Chinese kite"; that the 50 miles took 1:42 by the plane's clock; that he might have erred by 200 or 300 miles an hour; and that he first took them for snow geese, then jets, and wondered whether they were guided missiles. "Everyone says I'm nuts" (`doc-eo-1947-06-26-bequette-boise-flyer`). On the same day, or the day before, Arnold was interviewed on Pendleton's KWRC by Ted Smith; Gross gives 26 June in his text and 25 June in his page title (`cf-kwrc-date`).
+### Later versions
 
-The first official reactions came with the wires. A CAA inspector in Portland, Edward Leach, doubted "that anything would be traveling that fast" (`ana-leach-1947-06-25-speed-doubt`). An Army spokesman in Washington said nothing flew that fast except a V-2 rocket, at about 3,500 mph, which was cigar-shaped and too fast to be seen, and that no high-speed tests were being made in the area (`ana-army-spokesman-1947-06-25-v2`).
+Arnold himself later gave two other versions. On Murrow's CBS documentary in 1950 he made a routine report to a Civil Aeronautics Administration representative after landing (`doc-cbs-1950-04-07-murrow-case-for-flying-saucers`). In Bob Pratt's notes of 1978 he went to an FBI office, found it closed, and went to a newspaper instead (`doc-pratt-1978-conversations-kenneth-arnold`). The FBI part is not a late addition: on 28 June 1947 the Idaho Statesman already quoted him as saying he had tried the FBI office in the Pendleton post office, found it "always locked" and left a note under the door, with no reply (`doc-is-1947-06-28-p9-boise-airman-positive`, read on the page image).
 
-## 5. The numbers
+These are kept apart in `cf-arnold-pendleton`.
 
-The figures already differed in the first two days, and kept moving (`cf-arnold-speed`, `cf-arnold-distance`, `cf-arnold-size`, `cf-arnold-duration`):
+## 4. The first stories, 25-27 June
 
-- **Speed.** About 1,200 mph in the first AP and East Oregonian stories; 1,800 mph by his raw arithmetic, cut to "at least 1,200" (Chicago Tribune); 48 to 50 miles in 1:42, which the Oregon Journal turned into 1,692 mph (`doc-up-1947-06-27-oregon-journal-arnold-insists`); "at least 1200 miles an hour. Actually, it figures out 1381 or 1382" in Arnold's words to the INS on 10 July (`doc-ins-1947-07-11-oregonian-pilot-stands-by`, checked on the image). The Air Force summary in the Blue Book file works out 1,656.71 mph; Hynek gives about 1,700 (`doc-amc-1949-08-project-grudge-report`). The AAF check-list for Incident 17 types "Approx 150 MPH", which Shough reads as a garbling.
-- **Distance.** 20 to 25 miles (his account and the check-list); about 25 miles (Chicago Tribune); 25 to 30 when first sighted (AP); 23 miles (INS, 10 July). Rainier to Adams is 47 miles in the AP and the AAF papers, 48 to 50 in UP, 50 in the Chicago Tribune, Bequette and the INS.
-- **Size.** The span of the DC-4's outer engines (his account); as big as a DC-4 (AP); slightly smaller than a DC-4 without its rear fuselage (UP); 45 to 50 ft (the check-list, which Hynek used); about two-thirds of a DC-4 (Quintanilla, `doc-cia-1966-quintanilla-investigation-of-ufos`).
-- **Duration.** Slightly less than two minutes (Chicago Tribune), two and a half to three minutes (his account), more than three minutes (INS).
+### The East Oregonian, 25 June
 
-The date itself was not in doubt in 1947: every source read gives Tuesday 24 June. Two later slips and one later version exist: the CIC memo of 16 July says "July 25th" (`doc-cic-1947-07-16-brown-memo-arnold`), one AP story of 19 July says June 25 (in Gross's press collection), and AARO's historical report of 2024 gives 23 June (`doc-aaro-2024-historical-record-vol1`; `cf-arnold-date`, also recorded on the AARO release as `cf-hrr24-arnold-date`). The AP datelines differ (Pendleton June 25 or June 26), and papers say he reported it on Wednesday or on Thursday (`cf-arnold-dateline`).
+Bill Bequette, then a reporter on the East Oregonian, recalled the first meeting in letters to the sociologist Pierre Lagrange in 1988, published in 1998 (`doc-lagrange-1998-iur-bequette-interview`, read here on the image). He and the editor, Nolan Skiff, were in the small office on June 25 when Arnold came in. They talked for perhaps five minutes, told him they had no idea what he had seen, and said they would put it on the AP wire in case someone could explain it.
 
-## 6. Shapes and words
+Skiff wrote a short story that went at the bottom of page one. Bequette punched an even shorter version into the AP "C wire", which linked Oregon member papers to AP's Portland bureau.
 
-Arnold's 1947 words for the objects were "saucer-like" (first AP), "like a pie plate" (Chicago Tribune), "flat like a pie pan and somewhat bat-shaped" (Bequette), and, in his written account, a shape longer than wide, about one-twentieth as thick as wide, mirror bright. On 27 June the UP from Pendleton had him describe "nine shiny crescent-shaped planes or pilotless missiles", "half-moon shaped, oval in front and convex in the rear", "like a big flat disk" (`doc-up-1947-06-27-oregon-journal-arnold-insists`, read in a delegated pass). His drawings in the Air Force and FBI files show one object (`doc-bluebook-1947-06-24-mount-rainier-case-file` pp. 37, 39; `doc-fbi-vault-ufo-part-04` p. 68).
+That page-one story survives in an image of the clipping (`doc-eo-1947-06-25-seein-is-believin`, read here on the image). It is unsigned. It says:
 
-The phrase "flying saucers" does not appear in the Pendleton stories of 25 and 26 June (Shough, `doc-shough-2010-singular-adventure`; and none of the 30 pages read on Newspapers.com for this record has it before 27 June). On Friday 27 June it was in headlines: "Flying Saucers Seen By Others" over an AP story in the Spokane Spokesman-Review (`doc-ap-1947-06-27-spokesman-flying-saucers-seen`), and "Flying Saucer Man Says Situation Is Out Of Hand" over a UP story in the Daily Olympian (`doc-up-1947-06-27-olympian-flying-saucer-man`); the Spokane Chronicle the same day had "Flying Piepans" (`doc-ap-1947-06-27-spokane-chronicle-flying-piepans`) and the Oregon Journal "Flying Disk". Ruppelt wrote in 1956 that Arnold had compared the motion to a saucer skipped across water and that reporters made "flying saucer" of it (`ana-ruppelt-1956-arnold`); Shough traces the "skipping saucer" simile to Arnold's appearance on Edward R. Murrow's CBS programme of 7 April 1950 (`doc-cbs-1950-04-07-murrow-case-for-flying-saucers`). In the 1947 sources read, the noun phrase appears first in headlines, not in Arnold's quoted words; the AP even has him call the objects "aircraft".
+- Arnold, "with the fire control at Boise", searching for a missing marine plane, saw nine "saucer-like aircraft" in formation at 3 p.m. the day before;
+- they were extremely bright, as if nickel plated, at 9,500 to 10,000 feet;
+- he clocked them from Rainier to Adams at about 1,200 miles an hour;
+- they seemed to weave in and out of formation;
+- he learned nothing at Yakima;
+- a man from Ukiah he met in Pendleton that morning said he had seen the same objects in the mountains near Ukiah (`rpt-1947-06-24-ukiah`; `oq-arnold-other-same-day`).
 
-## 7. The furor
+### The first AP story
 
-The UP's Pendleton story of 27 June has Arnold wishing he could ride one of his "flying saucers" to escape the furor: a Texas preacher had phoned to call them harbingers of doomsday, a woman in a Pendleton cafe had run out shrieking that he was "the man who saw the men from Mars", and "half the people I see look at me as a combination Einstein, Flash Gordon and Screwball". He wanted to talk to the FBI. UP said he timed them with the "stop watch" on his panel (`doc-up-1947-06-27-olympian-flying-saucer-man`); the AP had said instrument clock and the Chicago Tribune his watch.
+The AP story carried the same facts (`doc-ap-1947-06-25-corvallis-mystery-airplanes`, the Corvallis Gazette-Times, 25 June, read here on the image). It put "saucer-like" in quotation marks, called Arnold a forest service employee, and said he had inquired at Yakima "last night".
 
-Experts kept offering explanations. In The Oregonian of 27 June, Tom Caton gathered them: Charles Steeves of the CAA in Portland doubted he was the only one to see it; Dr. J. Hugh Pruett, the University of Oregon astronomer, ruled out meteors and suggested "persistent vision" from reflections on the plane's glass (`ana-pruett-1947-06-26-persistent-vision`); Elmer Fisher of the Weather Bureau suggested snow blindness or a mirage (`ana-fisher-1947-06-26-snow-blindness-mirage`); and a United Air Lines captain, Al Smith, thought Arnold saw his own instrument panel reflected (`doc-oregonian-1947-06-27-officials-doubt`, read in a delegated pass). Arnold had said he rolled the window down. On 28 June Lt. Col. Harold R. Turner, commanding the Army's White Sands proving ground, said the disks must have been jets, perhaps their heated exhaust pipes (`ana-turner-1947-06-28-jet-exhaust`); Gen. Carl Spaatz said the Army Air Forces had no aircraft fitting the description and that they were not jet-propelled flying wings (`doc-oregonian-1947-06-29-discs-labeled-naval-planes`). Back in Boise on 28 June Arnold told UP he had never had snow blindness, spots before the eyes or hallucinations. On 1 July an AAF spokesman said a preliminary inquiry had not produced enough fact to warrant further investigation (`ana-aaf-1947-07-01-not-substantial`).
+One AP copy, in the Duluth News-Tribune of 25 June, ran under the headline "'Flying Saucers,' Up in Air 10,000 Feet, Puzzle Pilot" (`doc-ap-1947-06-25-duluth-flying-saucers`, transcription). Its body text still says "saucer-like". It gives the day of the sighting as Thursday, a slip in that copy, since the same story also says "yesterday". It adds an Army spokesman in Washington: as far as the Army knew, only a V-2 rocket flew that fast.
 
-## 8. The other reports of 24 June
+### Bequette's long story, 26 June
 
-As Arnold's story spread, people in three states came forward with sightings of their own on the same day. Ted Bloecher's 1967 study of the wave counts about twenty reports for 24 June (`doc-bloecher-1967-report-on-the-ufo-wave-of-1947`; `oq-arnold-other-same-day`). Those found in 1947 print or files for this record:
+After lunch, Bequette told Lagrange, the receptionist said newspapers from all over the country and Canada had been calling. He spent two hours with Arnold in his hotel room. He wrote a story of about forty column inches and telephoned it to AP Portland, and most papers ran it the next morning (`doc-lagrange-1998-iur-bequette-interview`).
+
+His East Oregonian story of 26 June survives only in transcription (`doc-eo-1947-06-26-bequette-boise-flyer`). It gives:
+
+- objects "flat like a pie pan and somewhat bat-shaped", reflecting the sun like a mirror;
+- Arnold flying east at 2:50 p.m. Tuesday toward Rainier, the objects directly ahead, 25 to 30 miles away, at about 10,000 feet;
+- 1 minute 42 seconds for "the 50 miles" between the mountains, and 1,200 mph by triangulation, perhaps 200-300 out;
+- Arnold 25 to 30 miles west of Rainier, en route from Chehalis to Yakima;
+- his window rolled down to rule out reflections;
+- "saucer-like" for the objects, and a motion "like a fish flipping in the sun".
+
+### The AP version and the Chicago Tribune
+
+The AP rewrite of the same interview was carried on 26 June, for instance in the Dayton Daily News (`doc-ap-1947-06-26-flying-pie-pans-dayton`, read here on the image). Where Bequette's text has 2:50 and 50 miles, it has 2:59 p.m. and 47 miles. It adds that each object was "as big as a DC-4", and that the DC-4 was about 20 miles away. It opens with the skepticism of Army and CAA spokesmen. The Oregon Journal ran the same AP text on its front page that evening under the banner "Flying Disk Mystery Grows" (`doc-oj-1947-06-26-p1-pie-pan-skepticism`, read on the downloaded page image): there too he was "flying at 2:59 p. m. two days ago", the Marine plane had been missing "since last December", and he "landed here Wednesday". Since two AP prints of Bequette's story read 2:59 on the page, the 2:50 in the transcribed East Oregonian text is probably a slip, though the East Oregonian page itself has not been seen (`cf-arnold-time`).
+
+The AP's shorter Pendleton story of 26 June, as printed in Arnold's home paper, the Idaho Daily Statesman, carries the closing paragraphs other papers cut: his altitude 9,200 ft, his speed about 105 mph, and the objects crossing his path "at 3 p.m. Tuesday"; it says he "called them 'aircraft'", that he rolled down his window, and that they were 25 to 30 miles away "when first sighted flying north" (`doc-ap-1947-06-26-statesman-pilot-reports`, read on the page image). The same text in The Oregonian and the Oregon Statesman of Salem says "flying south" (`doc-ap-1947-06-26-oregonian-flier-sights`; `doc-ap-1947-06-26-oregon-statesman-mystery-missiles`). Arnold's own account says north to south, so "north" is a variant of the wire copy (`cf-arnold-direction`). The prints also differ on the dateline (Pendleton June 25 or June 26) and on whether he reported it Wednesday or Thursday (`cf-arnold-dateline`).
+
+The Chicago Tribune ran its own special story on page one (`doc-chicagotribune-1947-06-26-aerial-train`, read here on the image). Its version has:
+
+- at least nine "units" strung out over five miles, seen from 9,200 feet;
+- a series of flashes, as if a mirror were reflecting sunlight;
+- objects "shaped like a pie plate";
+- nine counted as they disappeared behind the peak of Rainier;
+- 1 minute 42 seconds to the peak of Adams, 50 miles south;
+- in view slightly less than two minutes;
+- close to two miles a second, about 1,800 mph, but "at least 1,200" allowing for the angle and error.
+
+### Other versions, 26-27 June
+
+A United Press story of 26 June quotes a Pendleton businessman to whom Arnold said the objects were "shaped like saucers" and very thin. It gives the distance between the mountains as 42 miles (`doc-up-1947-06-26-saucer-shaped-abilene`, transcription).
+
+The radio interview on KWRC went out on 26 June (`doc-kwrc-1947-06-26-ted-smith-interview`). Arnold told the same story, with a heading of about 160 degrees and a shape "something like a pie plate that was cut in half" with a convex triangle at the rear (machine transcript). He said the best calculation even allowing for error was around 1,200 mph, and still more than 800 if he gave them three or four minutes.
+
+On 27 June a Pendleton story in the Oregon Journal had Arnold describing "crescent-shaped planes or pilotless missiles" (`doc-up-1947-06-27-oregon-journal-arnold-insists`). A read in a delegated pass it on the page image as a UP story on page 8; Gross's transcription of the same text calls it AP and puts it on page 1 (`cf-arnold-oj27-wire`). It quotes him that they were half-moon shaped, oval in front and convex at the rear, looked like a big flat disk, and were slightly smaller than a DC-4. They travelled "48 to 50 miles", came south not more than 500 feet over the plateau, and he was flying at right angles to their line.
+
+## 5. "Saucer-like" and the skipping saucer
+
+### The 1947 record
+
+The most quoted detail of the case is that Arnold said the objects moved like a saucer skipped across water, and that reporters made the description of motion into a name for the objects. The 1947 record read here does not show that.
+
+- Every 25-26 June story read here uses "saucer-like", "saucer-shaped" or "shaped like saucers" to describe the objects themselves (`doc-eo-1947-06-25-seein-is-believin`; `doc-ap-1947-06-25-corvallis-mystery-airplanes`; `doc-up-1947-06-26-saucer-shaped-abilene`).
+- Arnold's own July report calls them "saucer like objects" and "saucer-like disks" (BB pp. 33-34).
+- The motion similes of 1947 are a Chinese kite's tail, geese, a fish flipping in the sun, and, in one later story, fish skimming through water.
+- The delegated pass's search of the 216 clippings transcribed in Patrick Gross's press file found no occurrence of "skip" at all. "Skimming" first appears in the UP story of 26 June, describing the objects skimming along at 10,000 feet.
+- The skipping simile is absent from Bequette's 26 June story and from the KWRC recording.
+
+### Arnold's later statements
+
+The simile is first attested in Arnold's own later statements:
+
+- On the CBS documentary of 7 April 1950 he said the newspapers misquoted him. He had said the objects flew as if you took a saucer and threw it across the water, "in a saucer-like fashion", not that they were saucer-like (`doc-cbs-1950-04-07-murrow-case-for-flying-saucers`, from Gross's transcription; Arnold's telephone segments are missing from the machine transcript). Murrow called it "an historic misquote".
+- Three days later a UP story from Boise had Arnold saying he had described them as appearing to skim through the air like a saucer over water (`doc-up-1950-04-10-boise-man-connects-saucers`).
+
+### Later writers
+
+The same idea then appears in official and later writing:
+
+- An undated typed Air Force summary in the Blue Book file, which uses the term UFO and so dates from the 1950s or later, says Arnold described the objects in a subsequent interview as like saucers skipping on water, shortened by newspapermen to "Flying Saucers" (`doc-usaf-undated-ufo-sighting-mt-ranier`, BB p. 6).
+- Ruppelt wrote the same in 1956 (`doc-ruppelt-1956-report-on-ufos`).
+- Menzel and Boyd in 1963 put the words in a talk with a reporter "that evening" (`doc-menzel-boyd-1963-world-of-flying-saucers`).
+- Pratt's notes say Arnold "reportedly said" it at a newspaper (`doc-pratt-1978-conversations-kenneth-arnold`).
+
+### Bequette's memory
+
+Asked in 1988, Bequette did not remember whether Arnold had used the word for the shape of the objects. He said he was inclined to credit Arnold's version, which Lagrange's bracket gives as the skipped-saucer motion, and that he was sure he had not coined "flying saucers" (`doc-lagrange-1998-iur-bequette-interview`). Shough reads the record the same way and adds that Bequette later told another writer that "saucer" described Arnold's account of the shape (`ana-shough-2010-arnold`, from `doc-shough-2010-singular-adventure`).
+
+Shough also cites Loren Gross's 1988 statement that Arnold told Skiff the objects moved like a flat rock bounced across water; Gross's source is not known here (`doc-gross-1988-ufos-history-1947`, known_unlocated; `oq-arnold-skiff-gross`).
+
+### The headlines
+
+"Flying saucers" as a headline phrase is in the Duluth AP copy dated 25 June (known only from a transcription) and, per the digest of Gross's press file, in the Chicago Sun and Oakland Tribune of 26 June. None of the pages read on Newspapers.com for this record has it before Friday 27 June, when it ran over an AP round-up in the Spokane Spokesman-Review (`doc-ap-1947-06-27-spokesman-flying-saucers-seen`) and over a UP story in the Daily Olympian, "Flying Saucer Man Says Situation Is Out Of Hand" (`doc-up-1947-06-27-olympian-flying-saucer-man`); the Spokane Chronicle had "Flying Piepans" (`doc-ap-1947-06-27-spokane-chronicle-flying-piepans`), and the Oregon Journal's front-page banner of 26 June read "Flying Disk Mystery Grows". The phrase appears in story text from 27 June. In the 1947 sources read, the noun phrase appears first in headlines, not in Arnold's quoted words; the AP even has him call the objects "aircraft". All of this is recorded in `cf-arnold-saucer-phrase`.
+
+## 6. The numbers
+
+The figures already differed in the first two days, and kept moving (`cf-arnold-speed`, `cf-arnold-distance`, `cf-arnold-size`, `cf-arnold-altitude`, `cf-arnold-duration`):
+
+- **Speed.** About 1,200 mph in the first AP and East Oregonian stories, "could be wrong by 200 or 300"; more than 800 even allowing for error (KWRC); 1,800 mph by his raw arithmetic, cut to "at least 1,200" (Chicago Tribune); 48 to 50 miles in 1:42, which the Oregon Journal turned into 1,692 mph (`doc-up-1947-06-27-oregon-journal-arnold-insists`); "actually, it figures out 1381 or 1382" in Arnold's words to the INS on 10 July (`doc-ins-1947-07-11-oregonian-pilot-stands-by`). The Air Force summary works out 1,656.71 mph (`doc-usaf-undated-ufo-sighting-mt-ranier`); Hynek gives about 1,700. The AAF check-list types "Approx 150 MPH", which Shough reads as a garbling. Summit to summit is 46.7 miles, about 1,650 mph in 102 seconds (`ctx-astro-1947-06-24-mineral-sun`), though the objects need not have flown summit to summit.
+- **Distance.** 20 to 25 miles (his account and the check-list); about 25 miles (Chicago Tribune, Air Force summary); 25 to 30 when first sighted (AP, Bequette); 23 miles (INS, 10 July, and the 1950 Murrow programme). Rainier to Adams is 47 miles in the AP and the AAF papers, 42 in one UP story, 48 to 50 in another, and 50 in the Chicago Tribune, Bequette and the INS.
+- **Size.** The span of the DC-4's outer engines (his account; Idaho Statesman, 28 June); as big as a DC-4 (AP); slightly smaller than a DC-4 without its rear fuselage (UP); 45 to 50 ft (the check-list, which Hynek and Menzel used); about two-thirds of a DC-4 (Air Force summary; Quintanilla, `doc-cia-1966-quintanilla-investigation-of-ufos`); a wingspan of at least 100 feet (1950).
+- **Altitude.** About 9,500 ft, near his own height (his account); 9,500 to 10,000 (East Oregonian); 10,000 (AP); not more than 500 ft over the plateau (UP, 27 June). Maccabee argues they were lower than 6,000 ft.
+- **Duration.** Slightly less than two minutes (Chicago Tribune), about two and a half (KWRC), two and a half to three minutes (his account), more than three minutes (INS).
+
+## 7. Doubt and attention, late June to July
+
+### Officials and the press
+
+The first official comment was the Army spokesman's V-2 remark of 25 June (`doc-ap-1947-06-25-duluth-flying-saucers`). On 26 June a CAA inspector in Portland told AP he rather doubted anything travelled that fast (`doc-ap-1947-06-26-flying-pie-pans-dayton`), and Army sources told the Chicago Tribune there were no high-speed tests in the area (`doc-chicagotribune-1947-06-26-aerial-train`).
+
+Arnold told Bequette that everyone said he was nuts (`doc-eo-1947-06-26-bequette-boise-flyer`). His July report complains that the Army and the FBI had shown no interest, although he had openly invited an investigation (BB pp. 36-37). The Army spokesman's remark and the CAA inspector's doubt each have their own record (`ana-army-spokesman-1947-06-25-v2`; `ana-leach-1947-06-25-speed-doubt`, Edward Leach, senior CAA inspector in Portland).
+
+### The furor
+
+The UP's Pendleton story of 27 June has Arnold wishing he could ride one of his "flying saucers" to escape the furor: a Texas preacher had phoned to call them harbingers of doomsday, a woman in a Pendleton cafe had run out shrieking that he was "the man who saw the men from Mars", and half the people he saw looked at him as "a combination Einstein, Flash Gordon and Screwball". He wanted to talk to the FBI. UP said he timed them with the "stop watch" on his panel (`doc-up-1947-06-27-olympian-flying-saucer-man`); the AP had said instrument clock and the Chicago Tribune his watch.
+
+Experts kept offering explanations. In The Oregonian of 27 June (`doc-oregonian-1947-06-27-officials-doubt`, read in a delegated pass), Dr. J. Hugh Pruett, the University of Oregon astronomer, ruled out meteors and suggested "persistent vision" from reflections on the plane's glass (`ana-pruett-1947-06-26-persistent-vision`); Elmer Fisher of the Weather Bureau suggested snow blindness or a mirage (`ana-fisher-1947-06-26-snow-blindness-mirage`); and a United Air Lines captain thought Arnold saw his own instrument panel reflected. Arnold had said he rolled the window down. On 28 June Lt. Col. Harold R. Turner, commanding the Army's White Sands proving ground, said the disks must have been jets, perhaps their heated exhaust pipes (`ana-turner-1947-06-28-jet-exhaust`); Gen. Carl Spaatz said the Army Air Forces had no aircraft fitting the description (`doc-oregonian-1947-06-29-discs-labeled-naval-planes`). On 1 July an AAF spokesman said a preliminary inquiry had not produced enough fact to warrant further investigation (`ana-aaf-1947-07-01-not-substantial`).
+
+### Home in Boise, 28 June
+
+Arnold flew home to Boise on Friday 27 June. The next morning his home paper, the Idaho Daily Statesman, ran a photograph of him beside his plane and an interview under the headline "Boise Airman Positive He Didn't See Ordinary Craft Reflections" (`doc-is-1947-06-28-p9-boise-airman-positive`, p. 9, read on the downloaded page image). It adds details found in no other 1947 story read:
+
+- he left Chehalis at 2:15 p.m. to hunt for a Marine Corps transport missing with 32 men "since Christmas eve";
+- at 9,200 feet near Mineral, 35 miles east of Chehalis, he made a turn to continue the search and saw the objects for the first time toward Fairfax, 25 miles to his north-east, "coming in a line around Mt. Rainier from the north";
+- the sun flashed from the first, then the last, then one in the middle, which is how he knew they were separate objects;
+- flying level they looked like a thin black line; when they banked he could see their outlines against the snow;
+- they resembled a flying wing, except that the forward part was semi-circular and the trailing edge came to a convex point, "not sharp, but blunted"; set over a DC-4, one would reach the outboard engines on each side.
+
+The paper printed a silhouette "drawn according to Kenneth Arnold's description", as the object would look from directly above: a rounded front and a broad, blunt rear, with an arrow showing the direction of travel. It differs from both the roundish July drawing and the later crescents (`cf-arnold-shape`). Arnold said he could not say what they were; reporters in Pendleton had wanted an opinion, "but I couldn't do that because I don't know what they were". No military or federal official had talked to him; he had tried the FBI office in the Pendleton post office, found it locked, and left a note under the door with no reply.
+
+The same story mentions a letter from a woman in Emmett, Idaho, who on the same day saw shiny objects due east of Emmett, weaving and circling rapidly in formation and then dispersing in all directions (`rpt-1947-06-24-emmett`); the photograph caption mentions an Illinois locomotive engineer who saw nine objects three hours earlier the same day (`oq-arnold-joliet-time`). The last column breaks off mid-sentence on this page; its continuation has not been found (`oq-arnold-newspaper-leads`).
+
+### The INS interview, 10 July
+
+An INS interview at Pendleton on 10 July, read on the page image of The Oregonian's page 9 (`doc-ins-1947-07-11-oregonian-pilot-stands-by`; the page 1 part not read), has:
+
+- the objects 23 miles away;
+- 50 miles from the southern crest of Rainier to the southern crest of Adams;
+- a speed that "actually" figured out at 1,381 or 1,382 mph;
+- more than three minutes of watching;
+- a drawing sent to Wright Field;
+- a five-hour search flight over Oregon and Washington he had just made, looking for more of them.
+
+### Arnold's interest in other reports
+
+The report names other accounts Arnold thought described the same thing (BB p. 34). They include three Western Air Lines employees at Cedar City, a pilot from Oklahoma City, a locomotive engineer in Illinois, and a United Air Lines captain and co-pilot.
+
+## 8. The Army Air Forces interview
+
+On 12 July 1947 Frank M. Brown, a special agent of the Counter Intelligence Corps attached to the Fourth Air Force, interviewed Arnold at Boise. Arnold agreed to write the report quoted above. Brown's memorandum of 16 July (`doc-cic-1947-07-16-brown-memo-arnold`, BB p. 26, read here on the image) dates the sighting "July 25th", a slip.
+
+His agent's notes describe Arnold as 32, married with two children, and well thought of. They give the interviewer's opinion that Arnold saw what he said he saw: had he invented such a report, he was in the wrong business and should be writing Buck Rogers fiction. Checked against an aeronautical chart, Arnold's statements on distance, speed, course and size "could very possibly be facts".
+
+The notes also say Arnold was outspoken and bitter that the Army Air Forces and the FBI had not investigated sooner, and that his business had suffered from the crowds waiting at every stop (`ana-brown-cic-1947-07-16-assessment`).
+
+The same day Brown interviewed David N. Johnson, aviation editor of the Idaho Daily Statesman, about Arnold's standing; Johnson's sworn statement of a separate sighting of his own on 9 July is Exhibit B in the same file (BB pp. 17-25, mapped in a delegated pass). Brown's colleague, a Captain Davidson of Fourth Air Force intelligence, appears with him in the FBI papers and in Johnson's statement (BB p. 23). The 1947 official papers read give no first name; UP reports of the August crash call him William L. Davidson (`person:william-l-davidson`).
+
+The Fourth Air Force forwarded the material, and FBI offices circulated copies (FBI Vault UFO part 2, pp. 72-80, mapped in a delegated pass).
+
+## 9. The other reports of 24 June
+
+As Arnold's story spread, people in three states came forward with sightings of their own on the same day. Ted Bloecher's 1967 study of the wave counts Arnold as Case 39 among about twenty reports for 24 June (`doc-bloecher-1967-report-on-the-ufo-wave-of-1947`; `oq-arnold-other-same-day`). Those found in 1947 print or files for this record:
 
 - A Bellingham man and his wife saw three shiny objects "shaped like kites" heading south toward Seattle at about 10 a.m., five hours before Arnold (`rpt-1947-06-24-bellingham`, AP round-up of 27 June).
 - A Richland resident wrote to the Oregon Journal that he saw three objects over Richland, almost edgewise, flying toward Mount Rainier "about one half hour before Arnold" (`rpt-1947-06-24-richland`; the "2:30 p.m." given for him in some later digests is not on the page).
 - The Ukiah man Arnold met at Pendleton (`rpt-1947-06-24-ukiah`) and a Yakima woman, "Tuesday afternoon" (`rpt-1947-06-24-yakima`).
 - A Salem housewife saw silvery disks "between 3:00 and 5:00 p.m. Tuesday" according to the Oregon Journal's Salem bureau, but "a week before" according to the AP (`rpt-1947-06-24-salem`, `cf-salem-date`).
+- A woman in Emmett, Idaho, wrote to the Idaho Statesman that she saw shiny objects due east of the town, weaving and circling in formation, then dispersing (`rpt-1947-06-24-emmett`; no clock time given).
 - The fire lookout at Diamond Gap, near Salmon, Washington, heard an airplane and then saw shiny flashes high in the east, in a straight line, with a strange high-pitched noise; he had seen no paper all week (`rpt-1947-06-24-diamond-gap-lookout`). His direction is not Arnold's.
-- A Portland prospector wrote to the Army and told the FBI that in the Cascades that afternoon, at about 5,000 ft, he watched one of five or six discs through a telescope for 45 to 60 seconds, about 1,000 ft away and about 30 ft across, and that his compass needle wavered (`rpt-1947-06-24-cascades-prospector`, FBI Portland memo of 17 September 1947 in `doc-fbi-vault-ufo-part-03` p. 28). Maccabee calls this Project Sign Incident 37 and places him at Mount Adams; in Hynek's Grudge evaluations Incident 37 is a Phoenix report of October 1947, and the FBI copy names neither the man nor the mountain (`cf-prospector-incident-number`).
+- A Portland prospector in the Mount Adams district (next section; `rpt-1947-06-24-cascades-prospector`).
 - The lieutenant governor of Idaho reported a comet-like object in the western sky (`rpt-1947-06-24-idaho-lieutenant-governor`, AAF Incident 28). Hynek wrote that if it was seen after sunset it was probably Saturn or Mercury; an unconfirmed note put it at 3:30 p.m., which would leave no astronomical explanation but a meteor train (`doc-amc-1949-08-project-grudge-report` p. 68).
 
-Other reports printed that week fall on other days: a Woodland bulb grower's nine or ten objects on Friday 27 June, about 600 mph "not any 1200"; and a Joliet, Illinois, engineer's nine objects at 1:50 p.m. central time on the 24th, which UP set beside Arnold's as if the same objects flew on, though that is before 3 p.m. Pacific (`oq-arnold-joliet-time`).
+Other reports printed that week fall on other days or places: a Woodland bulb grower's nine or ten objects on Friday 27 June, about 600 mph "not any 1200"; a Kansas City carpenter's nine objects on Wednesday 25 June and an Oklahoma City pilot's single disc five or six weeks earlier (both on the Oregon Journal's front page of 26 June, `doc-oj-1947-06-26-p1-pie-pan-skepticism`); and a Joliet, Illinois, engineer's nine objects at 1:50 p.m. central time on the 24th, which UP set beside Arnold's as if the same objects flew on, though that is before 3 p.m. Pacific (`oq-arnold-joliet-time`). None of these has a record here.
 
-## 9. The Army Air Forces interview
+## 10. The prospector in the Cascades
 
-On 12 July Frank M. Brown, a special agent of the Counter Intelligence Corps with the Fourth Air Force, interviewed Arnold at Boise; a Captain Davidson of Fourth Air Force intelligence was with him on the Boise inquiries (`person:william-l-davidson`). Brown's memo of 16 July calls Arnold a family man of 32, well regarded, whose business had suffered and whom the press had ridiculed, and says the agent believed Arnold saw what he stated and that his distances, speed, course and size could possibly be facts (`doc-cic-1947-07-16-brown-memo-arnold`, `ana-brown-cic-1947-07-16-assessment`). Arnold's written account went with it as Exhibit A. Lt. Col. Donald L. Springer forwarded the statements on 17 July (`doc-bluebook-1947-06-24-mount-rainier-case-file` p. 16), and the Fourth Air Force report reached the FBI, whose San Francisco office, in its covering memo, described Arnold as "outspoken" and bitter toward the Air Forces and the FBI (`doc-fbi-vault-ufo-part-02` pp. 72-75).
+On 20 August 1947 a Portland man wrote to Lt Col Donald L. Springer of Fourth Air Force intelligence (`doc-4af-1947-08-25-springer-prospector-letter`, Project 1947's transcription). He said he was a prospector and had been in the Mount Adams district on June 24, the day Arnold reported his formation, and saw "the same flying objects at about the same time". Through his telescope they were:
 
-On 10 July Arnold had told the INS he had made a five-hour flight over Oregon and Washington looking for more of the objects, that he had sent a description and drawing to Wright Field, and that only three other people had seen what he saw: United Air Lines Capt. E. J. Smith, his co-pilot Ralph Stevens and their stewardess, on a flight of 4 July (`doc-ins-1947-07-11-oregonian-pilot-stands-by`). That sighting is a separate event, not compiled here.
+- round, about 30 feet across, tapering to a point at the front;
+- bright on top;
+- passing perhaps 1,000 feet above him;
+- silent, with something at the tail swinging like a big clock hand.
 
-At the end of July Brown and Davidson met Arnold again in Tacoma over the Maury Island fragments; early on 1 August their B-25 crashed near Kelso, Washington, and both were killed (`doc-fbi-vault-ufo-part-04` pp. 50-55, `doc-fbi-vault-ufo-part-05` pp. 17-24, 48; these FBI pages were read for this record, mostly on the image, though the parts as a whole are not marked read). Maury Island is a separate story and is not compiled here.
+He last saw them standing on edge, banking into a cloud. Springer sent a copy to the FBI on 25 August, noting the similarity to Arnold's report and that the writer might have read Arnold's story in the papers; the Fourth Air Force would not investigate. The transcription gives his name, as do later writers; the record keeps him pseudonymous (`witness:cascades-prospector-1947-06-24`).
 
-## 10. The Air Force evaluations
+The FBI's Portland office reported on 17 September (`doc-fbi-1947-09-17-portland-flying-discs-memo`, FBI Vault UFO part 3, p. 28, read here on the image). The man's name is redacted. He described:
 
-The case became Incident 17 in the Air Force's files. J. Allen Hynek's evaluation for Project Grudge (dated 27 April 1949 by Shough and Maccabee; the copy read is in the August 1949 report) (`ana-hynek-1949-incident-17`; `doc-amc-1949-08-project-grudge-report` pp. 54-56, and in the Blue Book file pp. 2, 4, 13, 46, 57) finds no astronomical explanation and calls it a classic incident that cannot be dismissed as nonsense if Arnold's integrity is credited, but full of inconsistencies. Using the eye's limit of about 3 minutes of arc, he argues that objects visible at 25 miles would have to be about 100 ft thick and 2,000 ft long; that objects 45 to 50 ft long at 20 to 25 miles would be invisible; so the distance was probably overestimated, and at about six miles the objects would have covered about eleven miles in 102 seconds, about 400 mph. He notes that Arnold's own 47 miles in 102 seconds is about 1,700 mph, not 1,200. He concludes the objects were probably subsonic and "may, therefore have been some sort of known aircraft"; in both copies those words carry hand marks. His incident index in the same report nonetheless lists 17 under class 3b, "evidence offered suggests no explanation" (`doc-amc-1949-08-project-grudge-report` p. 33; `cf-hynek-17-index`). Shough points out that the 45-50 ft size Hynek used came from the Air Force summary, not from Arnold's own account.
+- prospecting in the Cascades at about 5,000 feet on June 24, in the afternoon;
+- seeing a reflection, and a disc heading south-east, which he watched for 45-60 seconds through his telescope;
+- five or six similar objects in no formation, about 1,000 feet up and about 30 feet across, with something like a tail, making no noise;
+- his compass needle swinging just before the disc appeared, and settling after the objects passed.
 
-An Air Materiel Command summary in the Blue Book file goes further: the report "cannot bear examination", should be disregarded, the observer profited by selling his story to Fate, and the publicity brought on later reports (`ana-amc-1949-incident-17-disregard`, case file p. 35). Arnold's story did appear in the first issue of Ray Palmer's Fate in the spring of 1948 (`doc-fate-1948-arnold-i-did-see`).
+The agent judged him "a very reliable individual", a prospector of forty years (`rpt-1947-06-24-cascades-prospector`).
 
-The Project Blue Book record card, on a form dated September 1963, files the case as "Other (MIRAGE)" (`ana-usaf-bluebook-1947-arnold-mirage`, case file p. 1); it does not say who reached that conclusion or when (`cf-arnold-af-conclusion`). Hector Quintanilla, writing as head of Project Blue Book, said that unnamed scientists concluded it was a mirage, given smooth clear air and an inversion, while conceding it could not be reproduced and rested on "one man's subjective interpretation" (`ana-quintanilla-arnold-mirage`).
+The letter speaks of "the same flying objects"; the FBI memo of five or six (`cf-prospector-count`). Maccabee treats the report as support for Arnold's (`ana-maccabee-2002-arnold`). Where the report sits in the Air Force files is unclear: Maccabee and Shough call it Project Sign Incident 37 and place him at Mount Adams, but the Grudge report's Incident 37 is a Phoenix report of October 1947, and the FBI copy names neither the man nor the mountain (`cf-prospector-incident-number`).
 
-## 11. Later analyses
+## 11. Tacoma, and the deaths of Brown and Davidson
 
-Edward Ruppelt wrote in 1956 that ATIC had split: one group held that Arnold saw ordinary jets at about 400 mph, misjudging distance and size; the other that, since the objects passed behind a peak and at 20 to 25 miles would have been about 210 ft long, they were real. Ruppelt's own view was that if the facts and Arnold's position were accurate, the case "cannot be lightly sloughed off", though Arnold's book differed from the Air Force files and he had sold his story to Fate (`ana-ruppelt-1956-arnold`, `doc-ruppelt-1956-report-on-ufos`).
+From 30 July 1947 Arnold was in Tacoma at the request of a Chicago-area magazine editor, looking into two men's story of objects over Maury Island and fragments that fell on a boat. According to the FBI memo of 27 August, which a read in a delegated pass but which has not been read here (`doc-fbi-1947-08-27-butte-memo-arnold-tacoma`, located), Brown and Davidson came to his hotel on 31 July and took fragments with them. They were killed early the next morning when their B-25 crashed near Kelso.
 
-Donald Menzel and Lyle Boyd (1963) argued that the size and distance estimates conflict so that no speed can be computed, and that the most probable answer is a mirage, with mountain-wave clouds less likely because they bring turbulence and Arnold reported smooth air (`ana-menzel-boyd-1963-arnold-mirage`, `doc-menzel-boyd-1963-world-of-flying-saucers`). Galley proofs of their chapter sit in the Blue Book file.
+FBI papers of August say the two Tacoma men later admitted the material had nothing to do with the objects. This is outside the scope of the sighting and has its own stub, `evt-maury-island-1947-06-21`.
 
-Philip Klass proposed in 1997 that Arnold saw a train of daytime meteor fireballs and misjudged the duration; his newsletter has not been found, and his argument is known here only from Maccabee and Shough (`ana-klass-1997-arnold-meteors`, unverified).
+## 12. The Air Force evaluations
 
-Bruce Maccabee (2002) argued that the mirror-like flashes rule out birds, snow and atmospheric effects, the 102-second timing rules out meteors, and objects below the summit do not fit a mirage; that Hynek's acuity argument fails because Arnold could see the DC-4's engines at a smaller angle; and that the objects were about 80 ft or larger. He also records what complicates his view: Arnold's altitude estimate was wrong by thousands of feet, and his 1952 book and 1947 letter differ on the first flash (`ana-maccabee-2002-arnold`).
+### Hynek, for Project Grudge (1949)
 
-Martin Shough (2010) rebuilt the flight path and sightlines and tested each explanation numerically. He found Arnold's distance, angular size, speed and timing consistent with one another, put the objects about 16 to 17 miles away, gives the sun at azimuth 232.6 and altitude 57.8 degrees, and argues that mirage, meteors, pelicans and secret aircraft each fail on geometry, speed or behaviour. He makes no claim about what the objects were, and lists what complicates his reconstruction: Arnold's later versions drift, the altimeter could be off by some 800 ft, and the "jagged peak" behind which the chain passed is only plausibly identified (`ana-shough-2010-arnold`).
+J. Allen Hynek, astronomical consultant to the Air Materiel Command, evaluated the case as Incident 17 (`doc-hynek-1949-incident-17-evaluation`, BB pp. 2 and 13, read here on the image). He found no astronomical explanation and called it a classic incident. His argument ran in steps:
 
-Robert Sheaffer (2016), building on Kottmeyer and Easton, argued for American white pelicans, which soar and flash when they bank, and pointed to a Northwest Airlines crew who in July 1947 found that nine "discs" they saw were pelicans; commenters on his post raised the one differently shaped object and the lack of a second witness to the same formation (`ana-sheaffer-2016-arnold-pelicans`; Kottmeyer's and Easton's own papers are not yet located, `oq-arnold-easton-kottmeyer`).
+- The size and distance Arnold gave are "mutually contradictory". At 20-25 miles, the objects would have had to be of the order of 100 by 2,000 feet for detail to be seen.
+- Taking Arnold's 50 feet as the length, they were within a mile.
+- Taking a limiting size of 20 by 400 feet, they were within six miles, where their angular speed meant no more than 400 mph.
+- Arnold's own figures gave about 1,700 mph, not 1,200.
 
-None of these is ranked here. The analyses are records with their own evidence and their own complications.
+He concluded that they were probably subsonic and "may, therefore have been some sort of known aircraft" (`ana-hynek-1949-incident-17`).
 
-## 12. What changed between the first reports and the retellings
+The 45-50 feet he worked from is the check-list's figure (BB p. 11), not Arnold's comparison with the DC-4's engine span. The same check-list gives the speed as "Approx 150 MPH", typed over another figure (`cf-arnold-speed`).
 
-| Topic | Earliest | Later |
-|---|---|---|
-| The word "saucer" | "saucer-like", a shape (AP, 25 June) | "Flying Saucers" headlines (27 June); "skipping saucer" for the motion (Murrow, 1950) |
-| Shape | saucer-like, pie plate, "somewhat bat-shaped" (25-26 June) | crescent, half-moon (UP, 27 June); one larger crescent (Fate, 1948); all crescents by 1977-78 (Shough) |
-| Speed | about 1,200 mph (25 June) | 1,381-1,382 (10 July); about 1,700 (AAF, Hynek, Ruppelt, Menzel) |
-| Arnold's work | "with the fire control at Boise"; searching for a Marine plane | forest service employee (AP); fire extinguisher salesman (UP); owner of Great Western Fire Control |
-| The lost plane | missing Marine Corps plane | "since last January" (Bequette); "since December" (INS) |
-| Date | 24 June 1947 (all 1947 sources) | 23 June 1947 (AARO, 2024) |
+Hynek's own incident index, also in the file, places Incident 17 under "Evidence offered suggests no explanation" (BB p. 61, read here on the image).
 
-These rows are the event's `narrative_drift`.
+### The Air Materiel Command opinion (1949)
 
-## 13. Still open
+The AMC's opinion restated Hynek's figures and called the report "replete with inconsistencies". It noted that Arnold had profited by selling the story to Fate magazine, and said the report could not bear even superficial examination and must be disregarded. Its publicity, it added, was largely responsible for the reports that followed (`ana-amc-1949-incident-17-disregard`, BB p. 35, read here on the image).
 
-- What the East Oregonian printed on 25-27 June, from the original pages (`oq-arnold-eo-originals`).
-- Whether the KWRC audio matches the transcription and gives its own date (`oq-arnold-kwrc-audio`, `cf-kwrc-date`).
-- An independent sun and weather computation, and Weather Bureau records for the afternoon (`oq-arnold-sky-weather`).
-- Whether the 1948 Air Intelligence study discusses Arnold (`oq-arnold-air-intelligence-203`).
-- The other reports Bloecher lists for 24 June (`oq-arnold-other-same-day`) and the Joliet timing (`oq-arnold-joliet-time`).
-- The prospector's own letter and incident number (`cf-prospector-incident-number`), and Hynek's text against his index (`cf-hynek-17-index`).
+Fate's first issue had printed Arnold's report in 1948 (`doc-fate-1948-arnold-i-did-see`). Gross dates the issue February 1948, Menzel and Boyd Spring 1948.
+
+### Ruppelt (1956)
+
+Edward Ruppelt, writing in 1956 about the files he found at ATIC, describes two camps (`ana-ruppelt-1956-arnold`):
+
+- One argued from visual acuity that the objects were jets at about 400 mph, the skipping motion a shimmer through layers of air.
+- The other argued that Arnold knew where they were, since one passed behind a peak, so at 20-25 miles they must have been about 210 feet long.
+
+Ruppelt says the case ended as an "Unknown", and that if the facts were accurate it could not be "lightly sloughed off".
+
+### The record card and the summary
+
+The record card, on a form of September 1963 or later, gives a conclusion of "Other (MIRAGE)" (BB p. 1). It describes large circular objects heading west, which matches none of the 1947 accounts. The undated summary gives the Air Force conclusion as a mirage, reasoning that the smooth, crystal-clear air meant stable conditions with an inversion (`ana-usaf-bluebook-1947-arnold-mirage`).
+
+Hector Quintanilla, chief of Project Blue Book in the 1960s, repeated the summary in an article later released by the CIA. He attributed the mirage conclusion to unnamed "scientists" and admitted the sighting could not be reproduced (`ana-quintanilla-arnold-mirage`).
+
+### Four readings, not one
+
+The four official readings (known aircraft, no explanation evident, disregard, mirage) come from different offices and years. They are kept side by side in `cf-arnold-af-conclusion` (and Hynek's own two in `cf-hynek-17-index`). Whether the mirage verdict began with the Air Intelligence report of December 1948 is open (`oq-arnold-air-intelligence-203`; that report is `doc-pursue-dow-uap-d093`, located).
+
+## 13. Later analyses
+
+### Menzel
+
+Donald Menzel proposed several readings over the years. In 1953, as later writers report it, he suggested clouds of snow blown off the ridges south of Rainier (`ana-menzel-1953-arnold-snow`; the book itself not read). Maccabee answered that such clouds are hazy, not mirror-bright, and could not move so fast.
+
+In 1963, with Lyle Boyd, he wrote that one of Arnold's estimates had to be wrong: visible at 20-25 miles, the objects would have been at least 210 feet long. So the speed was meaningless, and the disks were "probably a mirage" of mountain peaks seeming to float above the range. Orographic or wave clouds were a less probable alternative, since such clouds need turbulence and Arnold reported smooth air (`ana-menzel-boyd-1963-arnold-mirage`).
+
+Galley proofs of that chapter are in the Blue Book file (BB pp. 42-47). Sheaffer, citing Maccabee, adds a 1971 proposal of water spots on the window. Bequette's 26 June story already has Arnold rolling the window down (`ana-sheaffer-2016-arnold-pelicans`).
+
+### Klass and Easton
+
+Philip Klass in 1997 proposed a train of daytime meteor fireballs (`ana-klass-1997-arnold-meteors`). It is known here only from Shough and Maccabee: the newsletter itself was not found. Maccabee answers that a 102-second timed passage is far too long for a meteor; Shough, that Arnold's sketch shows the path crossing in front of Mount Adams.
+
+James Easton in 2000 proposed a flock of American White Pelicans, building on Martin Kottmeyer's earlier suggestion of swans (`ana-easton-2000-arnold-pelicans`, known from Shough). In 2016 Robert Sheaffer added that white pelicans soar on thermals and flash when they bank, and pointed to a Northwest Airlines crew who in July 1947 found that nine "discs" they saw were pelicans; commenters on his post raised the one differently shaped object and the lack of a second witness to the same formation (`ana-sheaffer-2016-arnold-pelicans`). Kottmeyer's own papers, and Easton's newsletter, are not in the archive (`oq-arnold-kottmeyer`).
+
+### Maccabee and Shough
+
+Bruce Maccabee (2002) argued from the specular flashes that the objects had mirror-like surfaces, which rules out birds, snow and atmospheric effects. He held that they passed behind lower peaks and so flew below about 6,000 feet, lower than Arnold thought (`ana-maccabee-2002-arnold`).
+
+Martin Shough (2010) rebuilt the flight path and sightlines. He found Arnold's distance, angular size, speed and timing consistent with each other, and found that each proposed explanation fails on geometry, speed or reported behaviour. He makes no claim about what the objects were, and lists the drift in Arnold's later accounts, uncertain identifications of the peaks and possible altimeter error as complications (`ana-shough-2010-arnold`).
+
+These analyses disagree with one another; the records give each its own points, and none is preferred here.
+
+## 14. Later retellings by Arnold
+
+Arnold's accounts changed over the years.
+
+- **1950.** He told Murrow the objects were 23 miles away with a wingspan of at least 100 feet, and that a "terrific blue flash" passed the nose of his plane. He said he had seen such objects three more times, and that if they were not American he was inclined to think them of extra-terrestrial origin (`doc-cbs-1950-04-07-murrow-case-for-flying-saucers`).
+- **The 1950 pamphlet.** The cover drawing of his pamphlet *The Flying Saucer as I Saw It* is a crescent with a dark oval; it is copied into the Blue Book file (BB p. 39, read here on the image). Patrick Gross notes that the pamphlet does not tell Arnold's own sighting and that the cover is an artist's drawing, not one of Arnold's sketches (`doc-arnold-1950-flying-saucer-as-i-saw-it`).
+- **The 1952 book.** *The Coming of the Saucers*, written with Ray Palmer, is quoted by others for an object that looked different from the rest, which Arnold says he had mentioned to no one (`doc-arnold-palmer-1952-coming-of-the-saucers`, located but not read).
+- **1977.** At a Chicago congress he described one object as a little larger and darker than the others (`doc-arnold-1977-chicago-ufo-congress-talk`).
+- **1978.** Pratt's notes speak of nine crescent-shaped objects (`doc-pratt-1978-conversations-kenneth-arnold`).
+
+The drift from a roundish drawing to crescents is set out in `cf-arnold-shape` and the record's `narrative_drift`. The word "boomerang" does not occur in the 1947 sources read; it is used in later commentary, for example by Sheaffer.
+
+## 15. The radio recording
+
+The only recording of Arnold from the week of the sighting is the KWRC interview. Pierre Lagrange found it in 1988 (`doc-gross-arnold-kwrc-page`). Many websites present it as an interview by Bill Bequette on WKPG on 25 June, and one local copy is labelled that way.
+
+Gross, following Lagrange, identifies the interviewer as Ted Smith of KWRC and the date as 26 June. The recording itself names neither. The announcer's reference to the hotel talk "last night" and to calls in the last 24 hours fits 26 June (`cf-kwrc-date`).
+
+Quotes from it here come from a machine transcript compared with Gross's typed transcription. Nobody has listened to check them (`doc-kwrc-1947-06-26-ted-smith-interview`, verified_ocr).
+
+## 16. The date
+
+Arnold's report gives "June 24th, Tuesday, 1947". So do the record card and the check-list, and the 25 June stories say "yesterday" (`cf-arnold-date`). The only other 1947 dates found are slips: "Thursday" in one AP copy, "July 25th" in Brown's memo, and June 25 in some AP stories of July (in Gross's press file).
+
+AARO's historical report of March 2024 gives 23 June (`doc-aaro-2024-historical-record-vol1`). The Debrief pointed this out (`ana-hanks-2024-03-factual-errors`; see `cf-hrr24-arnold-date` on `evt-aaro-hrr-release-2024-03-08`).
+
+The stub of this event carried the date as a conflict. A compiled event needs an exact start, so the full set of date candidates now sits on the report's `observed.start` and in `cf-arnold-date`, marked resolved by the primary sources.
+
+## Still open
+
+- What the East Oregonian printed on 25 June-1 July (the page images; Bequette's 26 June story, known only in transcription; his short AP version) (`oq-arnold-eo-originals`).
+- What the remaining newspaper leads add: the Oregon Journal of 25 June, p. 28; the continuation of the Idaho Statesman's 28 June interview; the Oregonian's 26 June continuation; page 1 of the INS story of 11 July (`oq-arnold-newspaper-leads`).
+- Whether the KWRC audio matches the transcription word for word and gives its own date (`oq-arnold-kwrc-audio`; who and when, `cf-kwrc-date`).
+- Which time zone Arnold's panel clock was on (`oq-arnold-clock`), and the weather records for the hour (`oq-arnold-sky-weather`).
+- What the 1952 book says about the first flash, the turn and the different object, and what is on its p. 162 (`oq-arnold-book`).
+- The source of Gross's "flat rock" statement about Skiff (`oq-arnold-skiff-gross`).
+- How the Air Intelligence report of December 1948 treats the case, and whether the mirage verdict began there (`oq-arnold-air-intelligence-203`).
+- Which other reports of 24 June can be found in 1947 print, and who the Ukiah man was (`oq-arnold-other-same-day`); whether the Joliet report is recorded elsewhere (`oq-arnold-joliet-time`).
+- Where the prospector's report sits in the Air Force files (`cf-prospector-incident-number`).
+- Kottmeyer's and Easton's own papers on birds and pelicans (`oq-arnold-kottmeyer`).
+- What the handwritten notes on the FBI copy of Arnold's drawing say, and how they compare with the Idaho Statesman silhouette (`oq-arnold-fbi-drawing`).
+- Whether the Oregon Journal's 27 June crescent story was UP on page 8 or AP on page 1 (`cf-arnold-oj27-wire`).
