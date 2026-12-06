@@ -13,10 +13,10 @@ This record is a proceeding (`evt-cia-haines-study-release-1997`, type `report_r
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 3 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 | Participants | 3 |  |
 | Statements | 3 |  |
-| Topics cited | 10 | 5 related events |
+| Topics cited | 10 | 7 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

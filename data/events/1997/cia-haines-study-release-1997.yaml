@@ -5,9 +5,10 @@ title: CIA study of its role in the UFO issue made public, summer 1997
 description: The CIA posts the unclassified 1997 edition of its journal Studies in Intelligence, including 'CIA's
   Role in the Study of UFOs, 1947-90' by Gerald K. Haines, the National Reconnaissance Office historian. Little
   noticed at first (online at least since June, per Rodeghier), it makes national news on 3 August 1997 with the
-  New York Times story 'C.I.A. Admits Government Lied About U.F.O. Sightings', built on its statement that U-2 and
-  OXCART flights accounted for over half of UFO reports in the late 1950s and 1960s and that the Air Force misled
-  the public. No CIA news conference or statement found; the Pentagon spokesman answers questions on 5 August.
+  New York Times story 'C.I.A. Admits Government Lied About U.F.O. Sightings', built on its statement that, by later
+  estimates from CIA officials, manned reconnaissance flights (namely the U-2) accounted for over half of UFO reports
+  in the late 1950s and 1960s, and that the Air Force misled the public. No CIA news conference or statement found;
+  the Pentagon spokesman answers questions on 5 August.
 period:
   start: 1997-06
   end: '1997-08-05'
@@ -21,10 +22,11 @@ proceeding:
   date:
     as_written: available at least since June 1997
     value: 1997-06
-    precision: month
+    precision: lower_bound
     status: known
     origin: secondary
     ref: doc-rodeghier-cia-ufo-history
+    note: 'Lower bound: online at least since June 1997.'
   format: written
   participants:
     - ref: person:gerald-haines
@@ -82,6 +84,8 @@ related_events:
   - evt-robertson-panel-1953-01
   - evt-washington-dc-1952-07
   - evt-roswell-1947
+  - evt-usaf-roswell-report-release-1994-09-08
+  - evt-usaf-case-closed-briefing-1997-06-24
   - evt-condon-study-1966-1969
   - evt-gsw-v-cia-foia-1977
 members:
@@ -127,8 +131,6 @@ timeline:
   - when: by June 1997
     start: 1997-06
     what: Online at the CIA web site (Rodeghier).
-    records:
-      - evt-cia-haines-study-release-1997
     sources:
       - ref: doc-rodeghier-cia-ufo-history
         strength: secondary_only
@@ -142,10 +144,14 @@ timeline:
         strength: located
   - when: 4 Aug 1997
     start: '1997-08-04'
-    what: VOA report from the Pentagon; Brig. Gen. Sconyers declines to confirm or deny (Rodeghier).
+    what: VOA report from the Pentagon.
     sources:
       - ref: doc-voa-1997-08-04-cia-ufos
         strength: verified_primary
+  - when: 4 Aug 1997
+    start: '1997-08-04'
+    what: Brig. Gen. Sconyers declines to confirm or deny that the Air Force lied (per Rodeghier).
+    sources:
       - ref: doc-rodeghier-cia-ufo-history
         strength: secondary_only
   - when: 5 Aug 1997
