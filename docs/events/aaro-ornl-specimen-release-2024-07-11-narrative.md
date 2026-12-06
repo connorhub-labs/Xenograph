@@ -4,9 +4,9 @@
 
 ## 1. The 1996 packages
 
-In April and May 1996 Art Bell, host of the overnight radio show Coast to Coast AM, received anonymous letters with pieces of metal (`doc-artbell-1996-roswell-letters`). The letters claimed they came from a 1947 crash. The Roswell event records the claim as `ana-arts-parts-1996-roswell-metal`. A later Coast to Coast summary of the 31 May 1996 show (`doc-coasttocoast-1996-05-31-arts-parts`) describes Linda Moulton Howe updating Bell on "Art's Parts", pieces he said he had received about a month before and that the show tied to Roswell.
+In April and May 1996 Art Bell, host of the overnight radio show Coast to Coast AM, received anonymous letters with pieces of metal (`doc-artbell-1996-roswell-letters`). The letters said a grandfather had served on a retrieval team for a crash in the New Mexico desert; they gave no date or exact place. The 1947 date comes from later accounts (ORNL describes the claim as "in or around 1947"). The Roswell event records the claim as `ana-arts-parts-1996-roswell-metal`. A later Coast to Coast summary of the 31 May 1996 show (`doc-coasttocoast-1996-05-31-arts-parts`) describes Linda Moulton Howe updating Bell on "Art's Parts", pieces he said he had received about a month before and that the show tied to Roswell.
 
-Howe later told Vice (`doc-vice-2019-11-14-howe-explains-sale`) that in 1996 she had the bismuth-magnesium pieces assessed at Carnegie Science, which could not show they came from another world. She placed the claimed crash in 1947 near the White Sands proving grounds in New Mexico. That is one of three versions of the place in these records (`cf-ornlspec-crash-site`). The papers themselves name no place. The Wall Street Journal in 2025 (`doc-wsj-2025-06-21-scrap-metal`) and the Coast to Coast summary say Roswell. Kevin Randle wrote in 2019 that the metal had no provenance beyond the packages sent to Bell (`doc-randle-2019-11-29-metamaterial`).
+Howe later told Vice (`doc-vice-2019-11-14-howe-explains-sale`) that in 1996 she had the bismuth-magnesium pieces assessed at Carnegie Science, which could not show they came from another world. She placed the claimed crash in 1947 near the White Sands proving grounds in New Mexico. That is one of the versions of the place in these records (`cf-ornlspec-crash-site`). The papers themselves name no place. The Wall Street Journal in 2025 (`doc-wsj-2025-06-21-scrap-metal`) and the Coast to Coast summary say Roswell. Kevin Randle wrote in 2019 that the metal had no provenance beyond the packages sent to Bell (`doc-randle-2019-11-29-metamaterial`).
 
 ## 2. To The Stars and the Army, 2019
 
@@ -18,7 +18,7 @@ The Wall Street Journal later reported that Lockheed Martin's Skunk Works had te
 
 The papers and later reports give three dates for when ORNL got the specimen, and they don't fit together (`cf-ornlspec-access-date`):
 
-- **AARO's supplement:** AARO contracted ORNL in 2022.
+- **AARO's supplement:** AARO contracted ORNL in 2022. Gizmodo, citing AARO's press release, says the sample went to ORNL that year and was studied for two years.
 - **ORNL's synopsis:** DEVCOM gave the laboratory access to a parent sample and three subsamples "beginning in February 2023" (p. 1).
 - **The Black Vault, May 2025:** citing an AARO synopsis, it wrote that ORNL received the sample in June 2021 (`doc-blackvault-2025-05-29-ttsa-artifact-closeout`).
 

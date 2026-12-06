@@ -27,7 +27,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|
 | Papers | "Synopsis: Analysis of a Metallic Specimen", Oak Ridge National Laboratory for AARO, 8 pages plus references (`doc-ornl-2024-07-synopsis-metallic-specimen`); "Supplement to Oak Ridge National Laboratory's Analysis of a Metallic Specimen", AARO, July 2024, 4 pages (`doc-aaro-2024-07-ornl-specimen-supplement`). Both PDFs were created on 10 July 2024. |
 | Posted | 11 July 2024 on aaro.mil, with a press release that Gizmodo cites (`doc-gizmodo-2024-07-11-pentagon-publishes-report`); the release itself was not found (`oq-ornlspec-press-release`). |
-| The specimen | A layered magnesium-zinc piece said to come from a crash in or around 1947: the pieces mailed to radio host Art Bell in 1996 (`doc-artbell-1996-roswell-letters`, `doc-coasttocoast-1996-05-31-arts-parts`). Linda Moulton Howe sold them to To The Stars for $35,000 in 2019 (`doc-vice-2019-10-04-ttsa-35000-metals`, `doc-vice-2019-11-14-howe-explains-sale`). |
+| The specimen | A layered magnesium-zinc-bismuth piece that ORNL says is claimed to come from a crash in or around 1947: the pieces mailed to radio host Art Bell in 1996 with letters describing a crash in the New Mexico desert, no date given (`doc-artbell-1996-roswell-letters`, `doc-coasttocoast-1996-05-31-arts-parts`). Linda Moulton Howe sold them to To The Stars for $35,000 in 2019 (`doc-vice-2019-10-04-ttsa-35000-metals`, `doc-vice-2019-11-14-howe-explains-sale`). |
 | Before | The Army studied it under a 2019 cooperative agreement with To The Stars (CRADA 19-15). AARO contracted ORNL in 2022, and ORNL delivered a summary in April 2024. AARO's historical report of March 2024 had already called it terrestrial (`doc-aaro-2024-historical-record-vol1`, pp. 8-9, 32-33). |
 | After | The Army closed the agreement on 10 October 2024 (`doc-army-2024-10-10-crada-19-15-closeout`). The Wall Street Journal's 2025 account (`doc-wsj-2025-06-21-scrap-metal`) adds Lockheed Skunk Works testing. |
 
@@ -57,8 +57,8 @@ The Roswell event already holds the joint reading `ana-ornl-aaro-2024-specimen-t
 
 ## 4. Conflicts
 
-- `cf-ornlspec-access-date`: there are three dates for when ORNL got the specimen. ORNL says February 2023. The Black Vault, citing an AARO synopsis, says June 2021. AARO's supplement says it contracted ORNL in 2022 (open).
-- `cf-ornlspec-crash-site`: the papers name no place for the claimed 1947 crash. Howe says White Sands; the WSJ and the Coast to Coast summary say Roswell (open).
+- `cf-ornlspec-access-date`: there are three dates for when ORNL got the specimen. ORNL says February 2023. The Black Vault, citing an AARO synopsis, says June 2021. AARO's supplement (and Gizmodo) say ORNL was brought in in 2022 (open).
+- `cf-ornlspec-crash-site`: the papers name no place for the claimed 1947 crash, and the 1996 letters say only the New Mexico desert. Howe says White Sands; the WSJ and the Coast to Coast summary say Roswell (open).
 
 ## 5. Narrative drift
 
