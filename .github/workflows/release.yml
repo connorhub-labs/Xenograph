@@ -1,0 +1,32 @@
+name: release
+
+# Tags a release when VERSION changes on main (this session type can't push tags itself).
+# To release: put the new version (e.g. v0.2.0) in VERSION and, optionally, notes in RELEASE_NOTES.md.
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate (a release must pass)
+        run: pip install -r validate/requirements.txt && python validate/validate.py -q
+      - name: Tag and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(tr -d ' \n' < VERSION)
+          if git ls-remote --tags origin "refs/tags/$v" | grep -q .; then echo "$v already exists"; exit 0; fi
+          notes="Cite records as xenograph:<id>@$v. Parquet + SQLite: https://huggingface.co/datasets/xenograph-org/xenograph"
+          [ -f RELEASE_NOTES.md ] && notes="$(cat RELEASE_NOTES.md)"$'\n\n'"$notes"
+          gh release create "$v" --target "$GITHUB_SHA" --title "$v" --notes "$notes"

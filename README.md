@@ -28,6 +28,7 @@ data/
 context/                scripts that compute context facts (astronomy, distances)
 validate/validate.py    schema, reference, conflict, neutrality and privacy checks
 build/build.py          builds build/xenograph.sqlite and build/parquet/*.parquet (gitignored; safe to run in place)
+VERSION + RELEASE_NOTES.md   changing VERSION on main tags a release (.github/workflows/release.yml)
 build/tidy.py           sorts event timelines and regenerates the counts in write-ups (validation checks it)
 docs/events/            human-readable write-ups; the records win if the two disagree
 ```
