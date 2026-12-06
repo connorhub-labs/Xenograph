@@ -19,7 +19,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. What it is
 
-PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); the 338 PDFs are downloaded and text-extracted in the archive copy, while videos, images and audio are recorded as pointers to the site and DVIDS.
+PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); every file is downloaded: the 338 PDFs (text-extracted) and 30 images in the archive copy, the 152 distinct video and audio files from DVIDS (153 catalog entries; two share one DVIDS file; about 18 GB) in the archive copy, each with size and SHA-256 in an index. The records point at both the site and the copies.
 
 ## 2. The releases
 
