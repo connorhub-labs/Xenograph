@@ -1,8 +1,8 @@
-A new collection: the National Archives' Unidentified Anomalous Phenomena Records Collection, Record Group 615
-(`col-nara-rg615`). Seven releases (April 2025 to September 2026) across nine agency series (FAA, OSD, ODNI, NRC, NSA, State,
-FBI, Air Force, CBP), with record counts from each agency's metadata file (about 725 records in all); NARA's collection,
-topic, FAQ and guidance pages, its three memos to agencies and its April 2025 press release; the FY2024 NDAA sections 1841-1843,
-the original Schumer-Rounds amendment, the December 2023 colloquy, the 2024 and 2025 disclosure-act amendments and the House's
-2026 Burlison amendment; coverage and trackers; 2 analyses; new people (Schumer, Rounds, Brewer, Fischer, Naylor). Four conflicts
-(the review deadline; the State, Air Force and FBI counts), two drift rows and three open questions. Also: cold-reader fixes to
-the NASA UAP study (v0.19.0). Includes all earlier events, hearings, releases and collections.
+A new collection: the FBI Vault's UFO-related files (`col-fbi-vault-ufo`). Six Vault entries: the UFO file in 16 parts
+(page counts from the mirrored PDFs), the 22 March 1950 Guy Hottel memo (with the 2022 unredacted release naming its police
+source), the 1947 Roswell teletype, the Majestic 12 file, a Project Blue Book file and three animal mutilation releases; the
+FBI's 2010, 2011, 2013 and 2021 web stories (located); 2011 and 2013 coverage; 5 analyses (the FBI on the memo; Radford,
+Emspak and Colavito on its origin; Air Force OSI on Majestic 12); new people (Hottel, Hoover, Howe, Kurtzman, Radford, Emspak,
+Colavito). New stubs: the 1948 Aztec saucer story and the 1970s animal mutilation reports. Three conflicts (first release of
+the memo; its source; the UFO page total), a drift row and two open questions, including how the Vault parts map to PURSUE.
+Also: cold-reader fixes to the RG 615 collection (v0.20.0). Includes all earlier events, hearings, releases and collections.
