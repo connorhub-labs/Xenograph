@@ -1,8 +1,9 @@
-A new collection: the FBI Vault's UFO-related files (`col-fbi-vault-ufo`). Six Vault entries: the UFO file in 16 parts
-(page counts from the mirrored PDFs), the 22 March 1950 Guy Hottel memo (with the 2022 unredacted release naming its police
-source), the 1947 Roswell teletype, the Majestic 12 file, a Project Blue Book file and three animal mutilation releases; the
-FBI's 2010, 2011, 2013 and 2021 web stories (located); 2011 and 2013 coverage; 5 analyses (the FBI on the memo; Radford,
-Emspak and Colavito on its origin; Air Force OSI on Majestic 12); new people (Hottel, Hoover, Howe, Kurtzman, Radford, Emspak,
-Colavito). New stubs: the 1948 Aztec saucer story and the 1970s animal mutilation reports. Three conflicts (first release of
-the memo; its source; the UFO page total), a drift row and two open questions, including how the Vault parts map to PURSUE.
-Also: cold-reader fixes to the RG 615 collection (v0.20.0). Includes all earlier events, hearings, releases and collections.
+New proceeding: the Air Force's Pentagon press conference of 24 June 1997 releasing "The Roswell Report: Case Closed"
+(`evt-usaf-case-closed-briefing-1997-06-24`). Col. John Haynes presented it; five statements from press accounts (no transcript
+found), including Pentagon spokesman Kenneth Bacon's "Of course not". Added: CNN's report (mirror) and preview, the AP preview
+with Philip Klass's leak, the festival preview, columns by Daniel Schorr and Jack Anderson and Jan Moller, Stanton Friedman's
+November statement, Gildenberg's 2003 Skeptic piece and later items; 5 analyses (Crosby, Weaver, Friedman, Anderson and Moller,
+Gildenberg and Thomas on the briefing) alongside the four already on Roswell; new people (Haynes, Bacon, Widnall, Cales, Klass,
+Crosby, Schorr). New stubs: the 1956 KC-97 crash and the 1959 balloon mishap near Walker AFB. Two conflicts (dummy drop years;
+report length), a drift row and an open question. Also: cold-reader fixes to the FBI Vault collection (v0.21.0). Includes all
+earlier events, hearings, releases and collections.
