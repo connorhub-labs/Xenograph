@@ -9,7 +9,7 @@ Reports say what was reported. The RNZAF and DSIR findings, Bruce Maccabee's rep
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
 | Documents | 47 | 16 located, 12 verified, 12 verified_ocr, 7 known_unlocated |
-| People | 40 | 38 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
+| People | 40 | 39 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 24 | 22 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 2 |
