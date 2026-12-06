@@ -1,8 +1,8 @@
-New proceeding: J. Allen Hynek's press conference at the Detroit Press Club, 25 March 1966 (`evt-hynek-press-conference-1966-03-25`),
-where he offered marsh gas for the Dexter and Hillsdale sightings. Built on the Dexter-Hillsdale records plus new sources: UPI's
-story (Bennington Banner, read from the page image), the NYT, Royal Oak Daily Tribune and Hillsdale Daily News (transcriptions),
-and Blue Book phone-log pages in the case file (1 p.m. at the Detroit Press Club; earlier planned for Selfridge; marsh gas agreed
-Friday morning). 8 statements; conflicts on venue (resolved), start time and how firmly he put it; a drift row; open questions on
-the missing statement text, who attended and the footage. Ronald Mannor's age (19, per UPI) settles the earlier check on naming
-him. Also: cold-reader fixes to the 1966 House Armed Services hearing (v0.28.0). Includes all earlier events, hearings, releases
-and collections.
+New proceeding: the Air Force release of Project Blue Book Special Report No. 14, 25 October 1955
+(`evt-usaf-special-report-14-release-1955-10-25`): DoD news release No. 1053-55 with Secretary Donald Quarles's statement. Added:
+the report itself (5 May 1955; figures read from the page images: 3,201 sightings, 19.7% of object sightings unknown, 33.3% of
+those rated Excellent, 12 detailed cases, 3% in early 1955), the release (from a facsimile), Time's coverage, a 19 October 1955
+Australian liaison letter saying the new Secretary had refused to agree to public release, and Loren Gross's compilation; 2
+analyses (the report; Quarles). Three conflicts (unknown share; who prepared it; release intent), a drift row and four open
+questions. The PURSUE copy (CIA-UAP-015) is now dated and linked. Also: cold-reader fixes to Hynek's 1966 press conference
+(v0.29.0). Includes all earlier events, hearings, releases and collections.
