@@ -49,6 +49,8 @@ All 25 statements are in the proceeding record. No documents, images or videos w
 
 ## 3. Events cited
 
+A stub is a placeholder record: a title, a period and a one-paragraph description, not yet checked against sources.
+
 | Event | Raised by | Record |
 |---|---|---|
 | Varginha, Brazil, January 1996 | Fox, Burlison | `evt-varginha-1996` (new stub) |
@@ -63,7 +65,7 @@ Also raised, not encounter events: Matthew Sullivan's death (an open federal inv
 - **Previews:** PR Newswire (28 May), The Washington Times (29 May, `doc-washtimes-2026-05-29-lawmakers-host`), a Substack preview (7 June), Los Angeles Magazine and KOGO on the day.
 - **Same day and after:** The Washington Times (`doc-washtimes-2026-06-09-full-disclosure`), Washington Examiner on the slush-fund claim (`doc-washexaminer-2026-06-09-slush-funds`), Los Angeles Magazine on the missing-scientists questions (`doc-lamag-2026-06-09-missing-scientists`), Fox News (`doc-fox-2026-06-10-billions-secret-spending`), NewsNation via KXAN (`doc-kxan-2026-06-17-several-kinds`), and secondary pages (UFOUAP, Disclosure Archives, Anomaly Archives, two Substacks).
 - **Caveats in the press:** `ana-press-2026-capitol-claims-caveats` gathers what reporters added: Grusch gave no evidence for his "several kinds" remark; the Pentagon's position and the 2024 AARO review found no verified evidence of such programs; officials said "unidentified" does not mean "alien". Its own complicating point: the speakers' argument was that the evidence is classified, which is why they asked for immunity.
-- **Later:** by 20 September an administration waiver let personnel report UAP information to the government but not publicly; Grusch, Borland and Matthew Brown then asked the President to waive their NDAs (`doc-ibtimes-2026-09-20-nda-waiver-plea`). The 2026 executive actions are a separate queue item.
+- **Later:** by 20 September an administration waiver let personnel report UAP information to the government but not publicly; Grusch, Borland and Matthew Brown then asked the President to waive their NDAs (`doc-ibtimes-2026-09-20-nda-waiver-plea`). The 2026 executive actions on UAP are not recorded here yet.
 - **Print:** a Newspapers.com pass for 9-13 June 2026 found no print report of the conference (`oq-capitol26-print`).
 
 ## 5. Where sources disagree
