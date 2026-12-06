@@ -13,7 +13,7 @@ This record is a proceeding (`evt-robertson-panel-1953-01`, type `closed_briefin
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 4 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 | Participants | 15 |  |
 | Statements | 8 |  |
 | Topics cited | 11 | 12 related events |

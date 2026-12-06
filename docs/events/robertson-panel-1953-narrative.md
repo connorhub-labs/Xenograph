@@ -44,7 +44,7 @@ In Part II Durant names the cases discussed in detail (p. 6): Bellefontaine, Ohi
 
 The panel report (Tab A, dated 17 January 1953; `ana-robertson-panel-1953-conclusions`) is short. Its conclusions: the evidence shows "no indication" that the phenomena constitute a direct physical threat to national security; the members believe no residuum of cases points to foreign artifacts capable of hostile acts or to a need to revise scientific concepts; but continued emphasis on reporting does, "in these parlous times", threaten the orderly functioning of the protective organs of government: it clogs channels with irrelevant reports, risks real indications of hostile action being ignored after false alarms, and cultivates a national mood in which hostile propaganda could induce hysteria and distrust of authority. Its recommendations: national security agencies should "strip the Unidentified Flying Objects of the special status they have been given and the aura of mystery", and should set up policies on intelligence, training and public education so the country's defenses and morale can recognize and react to true signs of hostile action, including a program to reassure the public that there is no evidence of hostile forces behind the phenomenon.
 
-The analysis record also notes what complicates it: the Navy analysts' view that the Tremonton objects were self-luminous and not birds, balloons or aircraft (p. 11), which the panel did not accept.
+The analysis record also notes what complicates it: the Navy analysts' view that the Tremonton objects were self-luminous and not birds, balloons or aircraft (p. 11).
 
 ## 6. What the members said off the record
 
@@ -61,7 +61,7 @@ The source text uses the word "debunking" for one aim of the program; later writ
 
 ## 7. Ruppelt's version and the CIA's answer
 
-Ruppelt left the Air Force and published *The Report on Unidentified Flying Objects* in 1956. His chapter 16 (`ana-ruppelt-1956-robertson-panel-account`) differs from the 1953 papers at several points. He dates the start to the morning of 12 January. He says the panel was told one of three verdicts would be acceptable. And he writes that the panel recommended that Project Blue Book's investigative force be quadrupled and staffed with specialists in electronics, meteorology, photography and physics. The panel report recommends instead that the subject be stripped of its special status; Durant's only note toward expansion is the tentative Thursday view that some increase in the ATIC section was indicated (`cf-rp53-recommendation`).
+Ruppelt left the Air Force and published *The Report on Unidentified Flying Objects* in 1956. His account in chapters 15-17 (`ana-ruppelt-1956-robertson-panel-account`) differs from the 1953 papers at several points. He dates the start to the morning of 12 January. He says the panel was told one of three verdicts would be acceptable. And he writes that the panel recommended that Project Blue Book's investigative force be quadrupled and staffed with experts in electronics, meteorology, photography and physics. The panel report recommends instead that the subject be stripped of its special status; Durant's only note toward expansion is the tentative Thursday view that some increase in the ATIC section was indicated (`cf-rp53-recommendation`).
 
 On 4 April 1958 the CIA's Applied Science Division answered letters to the Director from Leon Davidson (11 March 1958) and Donald Keyhoe (`ana-cia-1958-ruppelt-mission-error`, responding to Ruppelt with stance `disagrees`). The memo says the panel was concerned with any possible threat to national security; that Ruppelt's book is about identifying the objects and his statements about the panel's mission "are in error"; and that this was the basis for the apparent contradictions in Mike Wallace's television interview, Wallace evidently having had a copy of the report.
 
@@ -77,7 +77,7 @@ The PURSUE release of 2026 includes a NARA copy (`doc-pursue-cia-uap-002`) that 
 
 ## 9. What changed between the first record and the retellings
 
-| Topic | 1953 papers | Later retelling |
+| Topic | Durant report and Tab A | Other records |
 |---|---|---|
 | Dates | 14-17 January (sessions; Tabs B, C); cover says 14-18 | Convened 12 January (Ruppelt 1956) |
 | Purpose | Evaluate any threat to national security (Tab A; CIA 1958) | Reach a verdict on what UFOs are (Ruppelt 1956) |

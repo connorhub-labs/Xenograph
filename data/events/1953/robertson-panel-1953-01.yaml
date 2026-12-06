@@ -30,7 +30,6 @@ proceeding:
   date: '1953-01-14'
   duration: Seven sessions, 14-17 January 1953
   format: in_person
-  transcript: doc-cia-1953-02-16-durant-report-robertson-panel
   participants:
     - ref: person:h-p-robertson
       role: chair
@@ -216,7 +215,7 @@ members:
     - ana-ruppelt-1956-robertson-panel-account
     - ana-cia-1958-ruppelt-mission-error
 timeline:
-  - when: 14 Jan 1953, 0930
+  - when: '14 Jan 1953, 0930 (OSI memo: 0945)'
     start: '1953-01-14'
     what: First session; Tremonton and Great Falls films shown; Navy laboratory analysis in the afternoon.
     records:
@@ -294,16 +293,22 @@ timeline:
     sources:
       - ref: doc-haines-1997-cia-role-study-ufos
         strength: secondary_only
+  - when: '2001'
+    start: '2001'
+    what: CIA reading-room release of the Durant report with names masked (CIA-RDP81R00560R000100030027-0).
+    sources:
+      - ref: doc-cia-1953-02-16-durant-report-robertson-panel
+        strength: verified_ocr_or_transcription
   - when: 26 Jun 2013
     start: '2013-06-26'
     what: CIA CREST release of the full Durant report with names.
     sources:
       - ref: doc-cia-1953-02-16-durant-report-robertson-panel
-        strength: verified_primary
+        strength: verified_ocr_or_transcription
 conflicts:
   - id: cf-rp53-dates
     record: evt-robertson-panel-1953-01
-    field: period.end
+    field: period
     description: The panel's dates.
     status: open
     candidates:
