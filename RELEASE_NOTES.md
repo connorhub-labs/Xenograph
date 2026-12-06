@@ -1,12 +1,11 @@
-Fixes to the House of Lords debate (v0.34.1): new proceeding type `parliamentary_debate` (schema/vocab/proceeding_type.yaml) for floor debates without witnesses, used for the Lords debate instead of `congressional_hearing`; speaker count corrected (fourteen spoke, one intervened); Hewlett analysis title narrowed; a Strabolgi statement added on the front benches' position.
-
-New proceeding: the House of Lords debate on unidentified flying objects, 18 January 1979
-(`evt-lords-ufo-debate-1979-01-18`), moved by the Earl of Clancarty, from Hansard (vol 397, cols. 1246-1316): 15 speakers in order
-with times and columns, 12 attributed statements, Lord Strabolgi's Government reply (nothing suggests "alien space craft"; no
-cover-up; New Year's Eve 1978 probably a Cosmos 1068 launcher re-entering; no public money for a study), motion withdrawn by leave.
-Added: the Hansard debate, four Clancarty written answers of 1977-78 (located) and the MoD's 2002 release DEFE 24/2032/1 (its
-own debate files destroyed in 1990); 4 analyses (Clancarty; Strabolgi, disagreeing; Hewlett from a Jodrell Bank briefing; Kings
-Norton on terms). Four conflicts (Grenada's UN proposal; New Year's Eve 1978; what "intra-governmental" meant; expected vs
-actual length), a drift row on the Tulli papyrus, four open questions. New stubs: Tehran 1976, SAC bases 1975, New Zealand
-December 1978, UK New Year's Eve 1978, and Grenada at the UN 1978 (queue item P29). Includes all earlier events, hearings,
-releases and collections.
+New proceeding: Grenada's UFO proposal at the United Nations, 1978, and General Assembly decision 33/426
+(`evt-grenada-un-1978`, type parliamentary_debate; was a stub). From the UN records: the Special Political Committee's 35th and
+36th meetings of 27 November 1978 (verbatim and summary records) with Gairy, Friday, Hynek, Vallee, Coyne, Friedman and a letter
+from Gordon Cooper; the 47th meeting of 8 December (compromise adopted by consensus; draft L.20 not pressed); the committee report
+A/33/512 with the decision text (checked on the page image); the 87th plenary of 18 December (adopted without a vote; printed as
+"35/426"). Also the 1977 round (decision 32/424), a declassified U.S. Mission cable of 18 November 1978 ("very little interest";
+the mission worked in 1977 to water the resolution down), the September 1977 Carter-Gairy memorandum (FRUS) and Time on the 1979
+coup (located). Five analyses (Gairy; Hynek; Vallee, partly agreeing; Cooper and Friedman, disagreeing with Vallee; the U.S.
+Mission). Two conflicts, both resolved by the UN records (the misprinted decision number; the outcome as described in the House
+of Lords, where cf-hl79-grenada is now resolved too), a drift row, four open questions. New stubs: the 1973 Coyne helicopter
+encounter near Mansfield, Ohio, and the Cessna reported "abducted" in Australia in 1978.

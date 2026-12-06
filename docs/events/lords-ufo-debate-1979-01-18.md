@@ -11,7 +11,7 @@ This record is a proceeding (`evt-lords-ufo-debate-1979-01-18`, type `parliament
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 4 | 3 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
 | Timeline entries | 6 |  |
 | Participants | 15 |  |
