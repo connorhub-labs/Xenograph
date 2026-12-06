@@ -3,60 +3,211 @@ record_type: report
 source: document
 source_ref:
   document: doc-arnold-1947-07-account-for-aaf
-  pages: case file pp.30-37
+  pages: Blue Book file pp. 30-37
+  also:
+    - ref: doc-eo-1947-06-25-seein-is-believin
+    - ref: doc-ap-1947-06-25-corvallis-mystery-airplanes
+    - ref: doc-chicagotribune-1947-06-26-aerial-train
+    - ref: doc-ap-1947-06-26-flying-pie-pans-dayton
+    - ref: doc-eo-1947-06-26-bequette-boise-flyer
+    - ref: doc-kwrc-1947-06-26-ted-smith-interview
+    - ref: doc-up-1947-06-27-oregon-journal-arnold-insists
+    - ref: doc-bluebook-1947-06-24-mount-rainier-case-file
+      pages: 1, 6, 11
+    - ref: doc-ap-1947-06-26-statesman-pilot-reports
+    - ref: doc-oj-1947-06-26-p1-pie-pan-skepticism
+    - ref: doc-up-1947-06-28-spokane-chronicle-white-sands-jets
+    - ref: doc-is-1947-06-28-p9-boise-airman-positive
+    - ref: doc-ins-1947-07-11-oregonian-pilot-stands-by
+  note: Arnold's own written report to the Army Air Forces is the base; the press accounts of 25-27 June and the KWRC recording
+    are earlier.
 category: aerial
 observed:
   start:
-    as_written: On June 24th, Tuesday, 1947 ... one minute to 3 P.M.
+    as_written: one minute to 3 P.M.
+    value: 1947-06-24T14:59-08:00
+    precision: approx_minute
     status: conflicting
-    origin: source_text
     candidates:
       - value: 1947-06-24T14:59-08:00
-        precision: minute
+        as_written: read one minute to 3 P.M. as the first object of this formation passed
         origin: source_text
         ref: doc-arnold-1947-07-account-for-aaf
-        as_written: read one minute to 3 P.M.
+        verification: verified
+        pages: BB p. 31
+      - value: 1947-06-24T14:59-08:00
+        as_written: about one minute to three when I started clocking them
+        origin: source_text
+        ref: doc-kwrc-1947-06-26-ted-smith-interview
+        verification: verified_ocr
+        note: Machine transcript of the recording.
+      - value: 1947-06-24T14:59-08:00
+        as_written: at 2:59 p. m. two days ago
+        origin: press
+        ref: doc-ap-1947-06-26-flying-pie-pans-dayton
+        verification: verified
+      - value: 1947-06-24T14:59-08:00
+        as_written: he was flying at 2:59 p. m. two days ago
+        origin: press
+        ref: doc-oj-1947-06-26-p1-pie-pan-skepticism
+        verification: verified
+        note: AP Pendleton story of 26 June, Oregon Journal p. 1 (page image).
+      - value: 1947-06-24T15:00-08:00
+        as_written: at 3 p. m. yesterday
+        origin: press
+        ref: doc-eo-1947-06-25-seein-is-believin
         verification: verified
       - value: 1947-06-24T15:00-08:00
-        precision: approx_hour
+        as_written: about 3 p.m. yesterday
+        origin: press
+        ref: doc-ap-1947-06-25-corvallis-mystery-airplanes
+        verification: verified
+      - value: 1947-06-24T15:00-08:00
+        as_written: directly crossed his path at 3 p.m. Tuesday
+        origin: press
+        ref: doc-ap-1947-06-26-statesman-pilot-reports
+        verification: verified
+      - value: 1947-06-24T15:00-08:00
+        as_written: about 3 p.m. Pacific standard time on Tuesday
         origin: press
         ref: doc-up-1947-06-28-spokane-chronicle-white-sands-jets
-        as_written: about 3 p.m. Pacific standard time
         verification: verified
       - value: 1947-06-24T15:00-08:00
-        precision: approx_hour
+        as_written: '1500'
         origin: source_text
         ref: doc-bluebook-1947-06-24-mount-rainier-case-file
-        as_written: 1500 (AAF check-list, Incident 17, p.11)
         verification: verified
+        pages: '11'
+        note: 'AMC check-list for Incident #17.'
       - value: 1947-06-24T14:50-08:00
-        precision: minute
+        as_written: flying east at 2:50 p.m. Tuesday
         origin: press
         ref: doc-eo-1947-06-26-bequette-boise-flyer
-        as_written: flying east at 2:50 p.m. Tuesday
         verification: verified_ocr
-        note: '"Flying east" is Arnold''s own heading toward Yakima, not the objects'' course.'
+        note: Bequette's own story as transcribed (RR0); the AP prints of the same text read 2:59 (doc-ap-1947-06-26-flying-pie-pans-dayton,
+          doc-oj-1947-06-26-p1-pie-pan-skepticism).
       - value: '1947-06-23'
-        precision: day
-        origin: secondary
-        ref: doc-aaro-2024-historical-record-vol1
         as_written: June 23, 1947
-    note: Every 1947 source read gives 24 June; AARO's 2024 historical report gives 23 June (cf-arnold-date). The UTC-8
-      offset follows the UP wording "Pacific standard time"; whether Arnold's cockpit clock showed Pacific time is discussed
-      by Shough. The AAF check-list gives 1500.
+        origin: source_text
+        ref: doc-aaro-2024-historical-record-vol1
+        verification: verified
+        note: Date only; AARO's 2024 historical report (carried over from the stub's period.start).
+        precision: day
+      - value: '1947-06-24'
+        as_written: one day later than the date given in the report
+        origin: source_text
+        ref: doc-debrief-2024-03-14-tale-of-factual-errors
+        verification: verified
+        note: The Debrief's correction to AARO (carried over from the stub).
+        precision: day
+      - value: '1947-06-26'
+        as_written: Thursday at 3 p.m.
+        origin: press
+        ref: doc-ap-1947-06-25-duluth-flying-saucers
+        verification: verified_ocr
+        note: A weekday slip in one AP copy (Thursday was 26 June); the same story says 'yesterday'.
+        precision: day
+      - value: '1947-07-25'
+        as_written: on July 25th
+        origin: source_text
+        ref: doc-cic-1947-07-16-brown-memo-arnold
+        verification: verified
+        note: Slip in the CIC memo of 16 July 1947.
+        precision: day
+    note: Times taken as Pacific Standard Time (UTC-8), as several 1947 wire stories put it ('about 3 p.m., Pacific Standard
+      time'). Whether Arnold's panel clock was on Pacific time is not stated in his report; later analysts (Shough) raise
+      Mountain time. See ctx-astro-1947-06-24-mineral-sun.
+  duration:
+    as_written: around two and one-half or three minutes
+    value: 2.5-3 min
+    precision: range
+    status: conflicting
+    candidates:
+      - value: 2.5-3 min
+        as_written: around two and one-half or three minutes
+        origin: source_text
+        ref: doc-arnold-1947-07-account-for-aaf
+        verification: verified
+        pages: BB pp. 33-34
+      - value: 2.5-3 min
+        as_written: 2-1/2 to 3 minutes
+        origin: source_text
+        ref: doc-bluebook-1947-06-24-mount-rainier-case-file
+        verification: verified
+        pages: 1, 11
+        note: Check-list and record card.
+      - value: about 2.5 min
+        as_written: didn't last more than about two and a half minutes
+        origin: source_text
+        ref: doc-kwrc-1947-06-26-ted-smith-interview
+        verification: verified_ocr
+      - value: under 2 min
+        as_written: slightly less than two minutes from the time I first noticed them
+        origin: press
+        ref: doc-chicagotribune-1947-06-26-aerial-train
+        verification: verified
+      - value: over 3 min
+        as_written: more than three minutes
+        origin: press
+        ref: doc-ins-1947-07-11-oregonian-pilot-stands-by
+        verification: verified
+        note: Read on the page image (p. 9).
 location:
-  as_written: over and slightly west of Mineral, Wash.; objects between Mt. Rainier and Mt. Adams
+  as_written: Near Mineral, Washington
+  lat: 46.73
+  lon: -122.1
   precision: locality
-  status: known
-  origin: press
-  ref: doc-ins-1947-07-11-oregonian-pilot-stands-by
-  note: The AAF check-list says "near Mineral, Wash."; the KWRC interview puts him 25-28 miles from Rainier.
+  uncertainty_mi: 8
+  status: conflicting
+  candidates:
+    - value: east of Mineral, heading for Yakima
+      as_written: Yakima, Washington, which was almost directly east of my position
+      origin: source_text
+      ref: doc-arnold-1947-07-account-for-aaf
+      verification: verified
+      pages: BB p. 30
+    - value: near Mineral
+      as_written: Near Mineral, Washington
+      origin: source_text
+      ref: doc-bluebook-1947-06-24-mount-rainier-case-file
+      verification: verified
+      pages: '11'
+      note: Check-list item 7.
+    - value: about 25-28 miles from Rainier
+      as_written: approximately 25 to 28 miles from Mount Rainier
+      origin: source_text
+      ref: doc-kwrc-1947-06-26-ted-smith-interview
+      verification: verified_ocr
+    - value: 25-30 miles west of Rainier, flying east
+      as_written: 25-30 miles west of Mt. Rainier, en route from Chehalis to Yakima
+      origin: press
+      ref: doc-eo-1947-06-26-bequette-boise-flyer
+      verification: verified_ocr
+    - value: north of Rainier, headed southeast from Tacoma
+      as_written: north of Mount Ranier headed southeast from Tacoma and bound for Yakima
+      origin: press
+      ref: doc-chicagotribune-1947-06-26-aerial-train
+      verification: verified
+    - value: over and slightly west of Mineral, at 9,200 ft
+      as_written: over and slightly west of Mineral
+      origin: press
+      ref: doc-ins-1947-07-11-oregonian-pilot-stands-by
+      verification: verified
+    - value: at 9,200 ft near Mineral, after a turn; objects first seen toward Fairfax, 25 miles to his northeast
+      as_written: reached an altitude of 9200 feet near Mineral
+      origin: press
+      ref: doc-is-1947-06-28-p9-boise-airman-positive
+      verification: verified
+  origin: manual
+  note: Coordinate set by hand about 4 miles east of Mineral on a heading for Yakima; the observer's exact position is not
+    stated in any source.
 witnesses:
   count:
     value: 1
     status: known
     origin: source_text
     ref: doc-arnold-1947-07-account-for-aaf
+    verification: verified
   kind:
     - pilot
     - civilian
@@ -67,132 +218,322 @@ witnesses:
       source: doc-arnold-1947-07-account-for-aaf
       verification: verified
 features:
+  object_count:
+    as_written: a chain of nine peculiar looking aircraft
+    value: 9
+    status: known
+    origin: source_text
+    ref: doc-arnold-1947-07-account-for-aaf
+    pages: BB p. 31
+    verification: verified
+    attestations:
+      - value: 9
+        as_written: nine saucer-like aircraft
+        origin: press
+        ref: doc-eo-1947-06-25-seein-is-believin
+        verification: verified
+      - value: 9
+        as_written: Nine
+        origin: source_text
+        ref: doc-bluebook-1947-06-24-mount-rainier-case-file
+        verification: verified
+        pages: '1'
+      - value: 9
+        as_written: at least nine units
+        origin: press
+        ref: doc-chicagotribune-1947-06-26-aerial-train
+        verification: verified
+        note: A lower bound in this one story.
   shape:
     - term: disc
-      origin: press
-      ref: doc-ap-1947-06-25-corvallis-mystery-airplanes
+      origin: source_text
+      ref: doc-bluebook-1947-06-24-mount-rainier-case-file
+      pages: '11'
+      as_written: Approximately circular
       verification: verified
-      as_written: nine "saucer-like" objects
+    - term: disc
+      origin: source_text
+      ref: doc-arnold-1947-07-account-for-aaf
+      pages: BB p. 33
+      as_written: saucer like objects
+      attributed_to: person:kenneth-arnold
+      verification: verified
+    - term: disc
+      origin: press
+      ref: doc-eo-1947-06-25-seein-is-believin
+      as_written: saucer-like aircraft
+      attributed_to: person:kenneth-arnold
+      verification: verified
     - term: disc
       origin: press
       ref: doc-chicagotribune-1947-06-26-aerial-train
-      verification: verified_ocr
       as_written: seemed to be shaped like a pie plate
-    - term: not_stated
+      attributed_to: person:kenneth-arnold
+      verification: verified
+    - term: disc
+      origin: press
+      ref: doc-eo-1947-06-26-bequette-boise-flyer
+      as_written: flat like a pie pan and somewhat bat-shaped
+      attributed_to: person:kenneth-arnold
+      verification: verified_ocr
+    - term: crescent
+      origin: source_text
+      ref: doc-kwrc-1947-06-26-ted-smith-interview
+      as_written: something like a pie plate that was cut in half
+      attributed_to: person:kenneth-arnold
+      verification: verified_ocr
+    - term: crescent
       origin: press
       ref: doc-up-1947-06-27-oregon-journal-arnold-insists
-      verification: verified
       as_written: half-moon shaped, oval in front and convex in the rear
-      detail: Crescent or half-moon outline in the UP story of 27 June; no vocabulary term fits (see narrative_drift).
+      attributed_to: person:kenneth-arnold
+      verification: verified
+    - term: crescent
+      origin: press
+      ref: doc-is-1947-06-28-p9-boise-airman-positive
+      as_written: the forward portion was semi-circular ... came to a convex point
+      attributed_to: person:kenneth-arnold
+      verification: verified
   light:
     - behavior: flashing
       origin: source_text
       ref: doc-arnold-1947-07-account-for-aaf
+      pages: BB p. 32
+      as_written: flip and flash in the sun
+      attributed_to: person:kenneth-arnold
       verification: verified
-      as_written: reflected brightly on my plane
-      detail: Sun glints as two or three of them dipped every few seconds; mirror bright.
+    - behavior: flashing
+      origin: press
+      ref: doc-eo-1947-06-25-seein-is-believin
+      as_written: extremely bright -- as if they were nickel plated
+      attributed_to: person:kenneth-arnold
+      verification: verified
+    - color: blue
+      behavior: flashing
+      origin: source_text
+      ref: doc-cbs-1950-04-07-murrow-case-for-flying-saucers
+      as_written: a terrific blue flash pass the nose of my airplane
+      attributed_to: person:kenneth-arnold
+      verification: verified_ocr
+      detail: Arnold's 1950 telephone account; the 1947 sources give no colour for the flash.
   motion:
     - term: formation
       origin: source_text
       ref: doc-arnold-1947-07-account-for-aaf
+      pages: BB p. 32
+      as_written: rather diagonal chain-like line as if they were linked together
+      attributed_to: person:kenneth-arnold
       verification: verified
-      detail: A chain of nine, at least five miles long.
     - term: fast_steady
       origin: source_text
       ref: doc-arnold-1947-07-account-for-aaf
+      pages: BB p. 31
+      as_written: definite direction of about 170 degrees
+      attributed_to: person:kenneth-arnold
       verification: verified
-      detail: Timed at 1 min 42 s from the southern edge of Rainier to Mt. Adams; heading about 170 degrees (160 in the
-        KWRC interview).
-    - term: erratic
+    - term: wobbling
       origin: source_text
       ref: doc-arnold-1947-07-account-for-aaf
+      pages: BB p. 31
+      as_written: two or three of them every few seconds would dip or change their course slightly
+      attributed_to: person:kenneth-arnold
       verification: verified
-      detail: Two or three would dip or change course slightly every few seconds; "like a fish flipping in the sun" (AP),
-        "like the tail of a Chinese kite" (KWRC, East Oregonian).
-  object_count:
-    value: 9
-    as_written: a chain of nine peculiar looking aircraft
-    status: known
-    origin: source_text
-    ref: doc-arnold-1947-07-account-for-aaf
-    verification: verified
-    note: The Chicago Tribune has "at least nine units".
-  altitude:
-    as_written: approximately 9,500 foot elevation
-    value: 9500
-    status: known
-    origin: source_text
-    ref: doc-arnold-1947-07-account-for-aaf
-    verification: verified
-    note: The press gives about 10,000 ft; Maccabee argues they were lower (about 6,000 ft).
+    - term: wobbling
+      origin: press
+      ref: doc-ap-1947-06-25-corvallis-mystery-airplanes
+      as_written: appeared to weave in and out of formation
+      attributed_to: person:kenneth-arnold
+      verification: verified
+    - term: transit
+      origin: source_text
+      ref: doc-arnold-1947-07-account-for-aaf
+      pages: BB p. 31
+      as_written: flying from north to south
+      attributed_to: person:kenneth-arnold
+      verification: verified
+    - term: transit
+      origin: press
+      ref: doc-is-1947-06-28-p9-boise-airman-positive
+      as_written: coming in a line around Mt. Rainier from the north
+      attributed_to: person:kenneth-arnold
+      verification: verified
   size:
-    as_written: DC-4 outer-engine span; 45-50 ft; as big as a DC-4
+    as_written: as wide as the furtherest engines on each side of the fuselage
     status: conflicting
-    origin: source_text
     candidates:
-      - value: about the size of a DC-4, no wings
+      - value: span of a DC-4's outer engines
+        as_written: as wide as the furtherest engines on each side of the fuselage
+        origin: source_text
+        ref: doc-arnold-1947-07-account-for-aaf
+        verification: verified
+        pages: BB p. 32
+      - value: span of a DC-4's outer engines
+        as_written: the extreme edges of the object would just about reach the outboard engines
         origin: press
-        ref: doc-ap-1947-06-26-statesman-pilot-reports
+        ref: doc-is-1947-06-28-p9-boise-airman-positive
         verification: verified
       - value: 45-50 ft
+        as_written: Approximately that of DC-4 - 45 to 50 ft
         origin: source_text
         ref: doc-bluebook-1947-06-24-mount-rainier-case-file
         verification: verified
-        as_written: 'size ~DC-4 45-50 ft (check-list Incident #17, p.11)'
-      - value: slightly smaller than a DC-4 without the rear fuselage
+        pages: '11'
+        note: AMC check-list.
+      - value: about a DC-4
+        as_written: as big as a DC-4 passenger plane
+        origin: press
+        ref: doc-ap-1947-06-26-flying-pie-pans-dayton
+        verification: verified
+      - value: about the size of a DC-4, no wings
+        as_written: about the size of a DC-4
+        origin: press
+        ref: doc-ap-1947-06-26-statesman-pilot-reports
+        verification: verified
+      - value: two thirds of a DC-4
+        as_written: approximately two thirds that of a DC-4
+        origin: source_text
+        ref: doc-usaf-undated-ufo-sighting-mt-ranier
+        verification: verified
+      - value: slightly smaller than a DC-4
+        as_written: slightly smaller than a DC4, if you don't count the rear fuselage
         origin: press
         ref: doc-up-1947-06-27-oregon-journal-arnold-insists
         verification: verified
-    note: See cf-arnold-size.
+      - value: at least 100 ft span
+        as_written: I judged their wingspan to be at least 100 feet across
+        origin: source_text
+        ref: doc-cbs-1950-04-07-murrow-case-for-flying-saucers
+        verification: verified_ocr
+        note: '1950.'
+    note: Thickness about 1/20 of width (drawing caption, BB p. 37). See cf-arnold-size-distance.
+  altitude:
+    as_written: approximately 9,500 foot elevation
+    status: conflicting
+    candidates:
+      - value: 9,500 ft
+        as_written: approximately 9,500 foot elevation
+        origin: source_text
+        ref: doc-arnold-1947-07-account-for-aaf
+        verification: verified
+        pages: BB p. 31
+      - value: 9,500-10,000 ft
+        as_written: between 9,500 and 10,000 feet
+        origin: press
+        ref: doc-eo-1947-06-25-seein-is-believin
+        verification: verified
+      - value: 10,000 ft
+        as_written: at an altitude of 10,000 feet
+        origin: press
+        ref: doc-ap-1947-06-25-corvallis-mystery-airplanes
+        verification: verified
+      - value: not more than 500 ft over the plateau
+        as_written: not more than 500 feet over the plateau
+        origin: press
+        ref: doc-up-1947-06-27-oregon-journal-arnold-insists
+        verification: verified
+    note: 'Arnold: they were ''pretty much on the horizon'' to him at about 9,200 ft, so near his own elevation, give or
+      take a thousand feet.'
+details:
+  - text: 'Distance to the objects: 20-25 miles at almost right angles (his report); 25 miles (Chicago Tribune; Air Force
+      summary); 25-30 miles (AP, Bequette); 23 miles (1950).'
+    origin: source_text
+    ref: doc-arnold-1947-07-account-for-aaf
+    attributed_to: person:kenneth-arnold
+    verification: verified
+    pages: BB p. 32
+  - text: Timed from the south edge of Rainier to the southern crest of Mt. Adams in 1 minute 42 seconds on the panel clock's
+      sweep second hand; the chain at least five miles long, measured against a snow-covered ridge between the two mountains.
+    origin: source_text
+    ref: doc-arnold-1947-07-account-for-aaf
+    attributed_to: person:kenneth-arnold
+    verification: verified
+    pages: BB pp. 31-33
+  - text: Rainier to Adams given as 47 miles (AP; Hynek), 42 miles (UP), 48-50 miles (UP, 27 June) or 50 miles (Chicago
+      Tribune; Bequette); the speed as about 1,200 mph (press), 'more than 800' allowing for error (KWRC), close to 1,800
+      (Chicago Tribune), 1,656.71 (Air Force summary), about 1,700 (Hynek).
+    origin: press
+    ref: doc-ap-1947-06-26-flying-pie-pans-dayton
+    attributed_to: person:kenneth-arnold
+    verification: verified
+  - text: He told the INS on 10 July "actually it figures out 1381 or 1382" mph; the AAF check-list types "Approx 150 MPH".
+      See cf-arnold-speed-distance.
+    origin: press
+    ref: doc-ins-1947-07-11-oregonian-pilot-stands-by
+    attributed_to: person:kenneth-arnold
+    verification: verified
+  - text: 'AP prints disagree on the direction when first sighted: "flying north" (Idaho Statesman, Post-Register) against
+      "flying south" (Oregonian, Oregon Statesman); his own account says north to south. See cf-arnold-course.'
+    origin: press
+    ref: doc-ap-1947-06-26-statesman-pilot-reports
+    verification: verified
+  - text: He could not find tails; when flying level they were a thin black line, and only when they flipped could he judge
+      size; one or two reflecting the sun looked completely round.
+    origin: source_text
+    ref: doc-arnold-1947-07-account-for-aaf
+    attributed_to: person:kenneth-arnold
+    verification: verified
+    pages: BB pp. 31-34
+  - text: 'A DC-4 was to his left and rear at about 14,000 ft, about 15 miles away (his report; AP: about 20 miles).'
+    origin: source_text
+    ref: doc-arnold-1947-07-account-for-aaf
+    attributed_to: person:kenneth-arnold
+    verification: verified
+    pages: BB p. 31
+  - text: He opened his window and turned the plane sideways to rule out reflections in the glass; the air was smooth and
+      'clear as crystal'.
+    origin: source_text
+    ref: doc-arnold-1947-07-account-for-aaf
+    attributed_to: person:kenneth-arnold
+    verification: verified
+    pages: BB pp. 30, 33
+  - text: He first took them for geese (KWRC; AP) and then for jets; in his report he thinks them some type of airplane.
+    origin: source_text
+    ref: doc-kwrc-1947-06-26-ted-smith-interview
+    attributed_to: person:kenneth-arnold
+    verification: verified_ocr
+  - text: Later accounts single out one object as different (1952 book, as quoted by others) or larger and darker (1977).
+    origin: source_text
+    ref: doc-arnold-1977-chicago-ufo-congress-talk
+    attributed_to: person:kenneth-arnold
+    verification: verified_ocr
+  - text: A man from Ukiah he met in Pendleton on 25 June said he had seen the same objects from the mountains near Ukiah
+      (East Oregonian, 25 June); the man is unnamed.
+    origin: press
+    ref: doc-eo-1947-06-25-seein-is-believin
+    verification: verified
+  - text: He left Chehalis at 2:15 p.m. (Idaho Statesman, 28 June; "about two o'clock" in his report); he landed at Yakima
+      that evening and told people at the airport, then flew to Pendleton.
+    origin: press
+    ref: doc-is-1947-06-28-p9-boise-airman-positive
+    attributed_to: person:kenneth-arnold
+    verification: verified
+  - text: He said he tried the FBI office in the Pendleton post office, found it locked and left a note under the door,
+      with no reply; no military or federal official had talked to him by 27 June.
+    origin: press
+    ref: doc-is-1947-06-28-p9-boise-airman-positive
+    attributed_to: person:kenneth-arnold
+    verification: verified
+summary: Flying his own plane from Chehalis toward Yakima after a search for a lost Marine transport, Kenneth Arnold saw
+  a bright flash and then a chain of nine objects north of Mount Rainier, moving north to south past Rainier and on past
+  Mount Adams, flipping and flashing in the sun. He timed them at 1 minute 42 seconds between the two mountains, put them
+  20-25 miles away and about the span of a DC-4, and saw them for two and a half to three minutes. In his report he calls
+  them saucer-like; press accounts add pie-pan, bat-shaped and half-moon descriptions.
+privacy:
+  names_removed: false
+  note: Arnold is named in the press and the case is known by his name; the Blue Book copy redacts his name.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
+  updated: '2026-12-06'
 sensors:
   - kind: drawing
     status: known
-    detail: Arnold's drawings of one object (case file pp.37 and 39; FBI part 4 p.68 with notes).
+    detail: Arnold's drawings of one object (case file pp. 37 and 39; FBI part 4 p. 68 with notes); a newspaper silhouette
+      drawn from his description (Idaho Statesman, 28 June 1947).
     refs:
       - ref: doc-bluebook-1947-06-24-mount-rainier-case-file
         pages: 37, 39
       - ref: doc-fbi-vault-ufo-part-04
         pages: '68'
-details:
-  - text: Left Chehalis about 2 p.m. (about 2:15 in the KWRC interview) for Yakima and spent time searching near Rainier
-      for a lost Marine transport.
-    origin: source_text
-    ref: doc-arnold-1947-07-account-for-aaf
-    verification: verified
-  - text: A DC-4 was to his left and rear, about fifteen miles away at about 14,000 ft; he used it to judge size.
-    origin: source_text
-    ref: doc-arnold-1947-07-account-for-aaf
-    verification: verified
-  - text: 'Distance: 20-25 miles in his account; about 25 miles (Chicago Tribune); 25-30 miles when first sighted (AP);
-      23 miles (INS, 10 July). See cf-arnold-distance.'
-    origin: source_text
-    ref: doc-arnold-1947-07-account-for-aaf
-    verification: verified
-  - text: 'Speed: about 1,200 mph in the first press stories; he told the INS on 10 July "actually it figures out 1381
-      or 1382"; the AAF summary and Hynek give about 1,700 mph; the AAF check-list types "Approx 150 MPH". See cf-arnold-speed.'
-    origin: press
-    ref: doc-ins-1947-07-11-oregonian-pilot-stands-by
-    verification: verified
-  - text: He rolled the window down to rule out a reflection on the glass and still saw them.
-    origin: press
-    ref: doc-ap-1947-06-26-statesman-pilot-reports
-    verification: verified
-  - text: 'AP prints disagree on the direction when first sighted: "flying north" (Idaho Statesman) against "flying south"
-      (Oregonian, Oregon Statesman); his own account says north to south. See cf-arnold-direction.'
-    origin: press
-    ref: doc-ap-1947-06-26-statesman-pilot-reports
-    verification: verified
-  - text: He landed at Yakima that evening and told people at the airport, then flew to Pendleton, where he told the
-      East Oregonian on the morning of 25 June.
-    origin: press
-    ref: doc-chicagotribune-1947-06-26-aerial-train
-    verification: verified_ocr
-summary: Private pilot Kenneth Arnold, flying from Chehalis toward Yakima, reported a chain of nine bright objects passing
-  from near Mt. Rainier south toward Mt. Adams at about 3 p.m. on 24 June 1947; he timed them at 1 min 42 s between the
-  peaks and the press reported a speed of about 1,200 mph.
-privacy:
-  names_removed: false
-  note: Arnold is publicly tied to the case by name.
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+      - ref: doc-is-1947-06-28-p9-boise-airman-positive
+        pages: '9'
