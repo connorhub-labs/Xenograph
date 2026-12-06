@@ -1,0 +1,47 @@
+id: ctx-wx-1947-06-07-roswell
+record_type: context
+layer: weather
+about:
+  - rpt-1947-06-foster-ranch-debris
+  - rpt-1947-07-02-roswell-wilmot
+site:
+  name: Roswell Army Air Field weather station (ISD 722680-23009)
+  lat: 33.31
+  lon: -104.53
+time_window:
+  start: 1947-06-10T00:00-07:00
+  end: 1947-07-10T23:59-07:00
+  timezone: MST (UTC-7)
+fact: Thunder was logged at Roswell on 8, 15 and 18 June and on 1 and 10 July 1947, and not on 2-4 July or on 14
+  June. On the evening of 2 July (the Wilmot sighting) the field reported a clear sky. Albuquerque logged thunderstorms
+  on 1 July and late on 5 July (local time).
+values:
+  roswell_thunder_days:
+    - '1947-06-08'
+    - '1947-06-15'
+    - 1947-06-17/18 night
+    - '1947-07-01'
+    - '1947-07-10'
+  albuquerque_thunder_days:
+    - '1947-06-19'
+    - '1947-07-01'
+    - 1947-07-05 evening
+  roswell_2jul_evening: clear, light wind
+method: Present-weather codes (MW/AW, thunderstorm codes 17, 29, 91-99) read from NOAA ISD hourly records for Roswell
+  and Albuquerque.
+inputs:
+  - ISD 72268023009 (Roswell AAF), 1947
+  - ISD 72365023050 (Albuquerque), 1947
+data_source:
+  - name: NOAA Integrated Surface Database (global-hourly)
+    identifier: 72268023009, 72365023050 (1947)
+    license: public domain (NOAA)
+generated_by:
+  script: context/wx_roswell1947.py
+  script_status: in_repo
+  run_on: '2026-12-05'
+limitations: Roswell is about 60 miles from the debris field and Albuquerque about 100; local storms at the ranch
+  would not necessarily show at either. Records are 24 per day except gaps on 5-9 July.
+record_meta:
+  created: '2026-12-05'
+  created_by: xenograph (claude)

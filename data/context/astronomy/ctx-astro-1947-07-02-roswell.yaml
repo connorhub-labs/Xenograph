@@ -1,0 +1,41 @@
+id: ctx-astro-1947-07-02-roswell
+record_type: context
+layer: astronomy
+about:
+  - rpt-1947-07-02-roswell-wilmot
+site:
+  name: Roswell, New Mexico (city centre)
+  lat: 33.394
+  lon: -104.523
+  uncertainty_mi: 1
+time_window:
+  start: 1947-07-02T21:50-07:00
+  end: 1947-07-02T21:51-07:00
+  timezone: MST (UTC-7)
+fact: The Moon was full (100% lit), 23 deg up in the south-south-east (azimuth 150). Jupiter was 36 deg up in the
+  south-south-west. Venus, Mars and Saturn were below the horizon. Full dark had begun at 20:53.
+values:
+  moon_illuminated_pct: 100
+  moon_altitude_deg: 23.0
+  moon_azimuth_deg: 150.4
+  jupiter_altitude_deg: 35.9
+  jupiter_azimuth_deg: 207.2
+  sunset: '19:11'
+  astronomical_dark: '20:53'
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az; no refraction.
+inputs:
+  - Site 33.394, -104.523
+  - 2 Jul 1947, 21:50 MST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_roswell1947.py
+  script_status: in_repo
+  run_on: '2026-12-05'
+limitations: The witnesses describe a moving object crossing south-east to north-west; the computation only says
+  where the Moon stood.
+record_meta:
+  created: '2026-12-05'
+  created_by: xenograph (claude)

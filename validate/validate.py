@@ -139,12 +139,15 @@ def walk(node, path=()):
             yield from walk(v, path + (i,))
 
 
+# Source wording quoted inside our own prose ("The Roswell Report: Case Closed") is exempt, as on the website.
+QUOTED = re.compile(r'"[^"\n]*"|\u201c[^\u201d\n]*\u201d')
 ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|bluebook|person|witness|group|anon)[-:][a-z0-9:.-]+")
 
 
 def strings_for_lint(node, key=None):
     """Yield (key, string) for strings in our own text (exempt keys skipped).
-    Record ids quoted inside prose (e.g. ana-vivian-1966-research-craft) are removed first."""
+    Record ids quoted inside prose (e.g. ana-vivian-1966-research-craft) and text in double quotation
+    marks (source wording) are removed first."""
     if isinstance(node, dict):
         for k, v in node.items():
             if k in LINT_EXEMPT_KEYS:
@@ -154,7 +157,7 @@ def strings_for_lint(node, key=None):
         for v in node:
             yield from strings_for_lint(v, key)
     elif isinstance(node, str):
-        yield key, ID_TOKEN.sub(" ", node)
+        yield key, QUOTED.sub(" ", ID_TOKEN.sub(" ", node))
 
 
 def fmt_path(p):
