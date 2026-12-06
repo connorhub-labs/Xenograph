@@ -11,4 +11,4 @@ released PURSUE file: a March 1952 Ruppelt presentation, not a briefing on the J
 rows and six open questions. New stubs: Barksdale AFB drones (March 2026), El Paso airspace closure (February 2026), drone
 swarms over Colorado, Nebraska and Kansas (December 2019), objects around Navy warships off Southern California (July
 2019), Wright-Patterson AFB drones (December 2024) and a reported levitation in Boston (1693). Write-up and full narrative
-in docs/events/. Also merged: PURSUE as a continuing series (v0.31.1).
+in docs/events/. Also merged from main: the Air Force press conference of 29 July 1952 (Gen. Samford; v0.32.0).
