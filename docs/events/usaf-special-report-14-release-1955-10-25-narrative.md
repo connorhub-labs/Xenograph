@@ -6,7 +6,7 @@
 
 Special Report No. 14 is dated 5 May 1955 and issued by the Air Technical Intelligence Center at Wright-Patterson AFB as Project No. 10073 (`doc-atic-1955-05-05-special-report-14`; the same report is in the 2026 PURSUE release as `doc-pursue-cia-uap-015`). Its introduction begins with Kenneth Arnold's sighting of June 1947 (p. 1; `evt-arnold-mount-rainier-1947-06`). Its summary says it was prepared by "a panel of scientists both in and out of the Air Force" (p. ix); it names no contractor. Later researchers name the Battelle Memorial Institute, which no record read here does (`cf-sr14-who-prepared`, `oq-sr14-contractor`).
 
-The study coded reports through 1952: 3,201 sightings in all, 2,199 of them "object sightings" (Fig. 2, p. 18). Of the object sightings, 434, or 19.7%, were evaluated as unknown (Fig. 3). Sorted by how reliable the sighting was judged, 71 of 213 rated Excellent (33.3%) were unknown, against 72 of 435 rated Poor (16.6%) (Fig. 8, p. 24). Of about 4,000 people who reported a "flying saucer", only 12 gave descriptions detailed enough to attempt a model, and no consistent picture emerged (p. 93). For 1 January to 5 May 1955 the report counted 131 reports, 3% unknown, which it credited to improved reporting (p. viii). Its conclusion: "it is considered to be highly improbable that any of the reports" represent technological developments outside the range of present-day scientific knowledge (p. 94); the summary's version omits "any" (p. ix). It is recorded as `ana-atic-1955-special-report-14`, with the higher unknown share among the best reports noted as complicating it.
+The study coded reports through 1952: 3,201 sightings in all, 2,199 of them "object sightings" (Fig. 2, p. 18). Of the object sightings, 434, or 19.7%, were evaluated as unknown (Fig. 3). Sorted by how reliable the sighting was judged, 71 of 213 rated Excellent (33.3%) were unknown, against 72 of 435 rated Poor (16.6%) (Fig. 8, p. 24). Of about 4,000 people who reported a "flying saucer", only 12 gave descriptions detailed enough to attempt a model, and it was still impossible to develop a picture of what a flying saucer is (p. 93). For 1 January to 5 May 1955 the report counted 131 reports, 3% unknown, which it credited to the reporting program in force since 1 January 1955 (p. viii). Its conclusion: "it is considered to be highly improbable that any of the reports" represent technological developments outside the range of present-day scientific knowledge (p. 94); the summary's version omits "any" (p. ix). It is recorded as `ana-atic-1955-special-report-14`, with the higher unknown share among the best reports noted as complicating it.
 
 ## 2. Before the release
 
@@ -26,7 +26,7 @@ The release quoted the 3% figure for early 1955; the report's 19.7% for 1947-195
 
 | Point | Report (May 1955) | Release (October 1955) |
 |---|---|---|
-| Finding | Highly improbable that any reports show technology beyond present knowledge | No evidence of flying saucers; none overflew the United States |
+| Finding | Highly improbable that any reports show technology beyond present knowledge | No evidence of flying saucers; no such objects overflew the United States |
 | Unknowns | 19.7% of object sightings to 1952; 3% in early 1955 | Three per cent |
 
 ## 6. Still open

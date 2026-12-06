@@ -16,7 +16,7 @@ This record is a proceeding (`evt-usaf-special-report-14-release-1955-10-25`, ty
 | Timeline entries | 4 |  |
 | Participants | 1 |  |
 | Statements | 2 |  |
-| Topics cited | 2 | 2 related events |
+| Topics cited | 2 | 1 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
