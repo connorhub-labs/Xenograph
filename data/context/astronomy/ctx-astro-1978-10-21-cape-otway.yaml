@@ -1,0 +1,74 @@
+id: ctx-astro-1978-10-21-cape-otway
+record_type: context
+layer: astronomy
+about:
+  - rpt-1978-10-21-bass-strait-valentich-radio
+  - rpt-1978-10-21-apollo-bay-green-light
+  - rpt-1978-10-21-brooklyn-geelong-morgan
+site:
+  name: Cape Otway lighthouse, Victoria (sea level); also 15 km south at 4,500 ft
+  lat: -38.857
+  lon: 143.511
+  uncertainty_mi: 10
+time_window:
+  start: 1978-10-21T19:00+10:00
+  end: 1978-10-21T19:12+10:00
+  timezone: AEST (UTC+10); Victorian daylight time had not begun
+fact: 'Sunset (geometric) 18:49; civil dusk ended 19:17 (the DoT''s ''end of daylight'' 1918); the Moon was below
+  the horizon (rose 23:34). At 19:06 from Cape Otway: Venus 21.9 deg up at azimuth 255 (magnitude -4.7), Mars 18.9
+  deg at 261, Mercury 9.2 deg at 257, Antares 37.0 deg at 264, with the Sun 3.9 deg below the horizon at 253. All
+  four lay low in the west-south-west to west, within 9 deg of azimuth and spread over about 28 deg of altitude
+  (Mercury to Antares), in the twilight above the sunset point. From 4,500 ft 15 km south the figures differ by
+  less than 0.1 deg. Mercury set at 19:58, Mars 20:50, Venus 21:12.'
+values:
+  sunset_geometric: '18:49'
+  civil_dusk_end: '19:17'
+  nautical_dusk_end: '19:50'
+  astronomical_dark: '20:25'
+  moonrise: '23:34'
+  moon_illuminated_pct: 74
+  venus_alt_az_1906:
+    - 21.9
+    - 255
+  mars_alt_az_1906:
+    - 18.9
+    - 261
+  mercury_alt_az_1906:
+    - 9.2
+    - 257
+  antares_alt_az_1906:
+    - 37.0
+    - 264
+  sun_alt_az_1906:
+    - -3.9
+    - 253
+  venus_mag: -4.7
+  mars_mag: 1.5
+  mercury_mag: -0.5
+  sep_venus_mars_deg: 6.4
+  sep_venus_mercury_deg: 12.8
+  sep_mercury_antares_deg: 28.5
+  rows_1900_1912:
+    '19:00': Venus 23.0/256, Mars 20.1/262, Mercury 10.3/258, Antares 38.1/265
+    '19:12': Venus 20.8/254, Mars 17.7/260, Mercury 8.1/256, Antares 35.8/263
+method: Skyfield 1.55 with JPL DE421; almanac sunrise/sunset, twilight, rise/set; topocentric apparent alt/az (geometric,
+  no refraction); planetary magnitudes from skyfield.magnitudelib; Antares from its Hipparcos position.
+inputs:
+  - Site -38.857, 143.511 (sea level) and -38.99, 143.55 at 1,370 m
+  - 21 Oct 1978, 19:00-19:12 AEST
+  - JPL DE421 (skyfield-data)
+  - Antares RA 16h29m24.46s, Dec -26d25m55.2s (J2000)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_valentich1978.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun, Moon, Venus, Mars, Mercury and Antares were; nothing about what the pilot saw.
+  The aircraft's track and heading are not known, so the computed directions are from the cape and a point south
+  of it. Refraction would raise the low objects by a few tenths of a degree and put apparent sunset about three
+  minutes earlier (the Skeptical Inquirer gives 18:43).
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
