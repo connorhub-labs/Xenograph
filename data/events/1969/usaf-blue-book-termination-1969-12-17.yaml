@@ -1,0 +1,196 @@
+id: evt-usaf-blue-book-termination-1969-12-17
+record_type: event
+event_kind: proceeding
+title: Air Force announces the end of Project Blue Book, 17 December 1969
+description: By news release No. 1077-69, Secretary of the Air Force Robert C. Seamans, Jr., announces the termination
+  of Project Blue Book, the Air Force's UFO investigation at Wright-Patterson AFB, quoting his memorandum to Chief
+  of Staff Gen. John D. Ryan. It rests on the University of Colorado (Condon) report, the National Academy of Sciences
+  review, past studies and Air Force experience; records go to the USAF Archives at Maxwell AFB. An October 1969
+  Air Staff summary sheet approved by Brig. Gen. C. H. Bolender had recommended it. No press conference found. Air
+  Force fact sheets give the project's totals as 12,618 sightings, 701 unidentified.
+period:
+  start: '1969-10-20'
+  end: '1969-12-18'
+  note: From the Bolender staff summary to the first press coverage; the announcement is 17 December.
+write_up: docs/events/usaf-blue-book-termination-1969-12-17.md
+proceeding:
+  type: report_release
+  body: Department of the Air Force, Office of the Secretary
+  venue: News release No. 1077-69 (immediate release)
+  date: '1969-12-17'
+  format: written
+  participants:
+    - ref: person:robert-seamans
+      role: spokesperson
+      affiliation: Secretary of the Air Force (announcement made in his name)
+  statements:
+    - by: person:robert-seamans
+      summary: Continuing Project Blue Book cannot be justified either on the ground of national security or in
+        the interest of science, and it does not merit future expenditure of resources (memo to Gen. Ryan, as quoted
+        in the release).
+      ref: doc-usaf-1969-12-17-release-1077-69
+      pages: '1'
+  topics_cited:
+    - event: evt-condon-study-1966-1969
+      text: The University of Colorado report and the National Academy of Sciences review
+      ref: doc-usaf-1969-12-17-release-1077-69
+    - event: evt-robertson-panel-1953-01
+      text: The Robertson panel, January 1953
+      ref: doc-usaf-1969-12-17-release-1077-69
+      pages: '2'
+    - event: evt-obrien-committee-1966
+      text: The Scientific Advisory Board ad hoc committee (O'Brien), 1966
+      ref: doc-usaf-1969-12-17-release-1077-69
+      pages: '2'
+related_events:
+  - evt-condon-study-1966-1969
+  - evt-robertson-panel-1953-01
+  - evt-obrien-committee-1966
+  - evt-richmond-virginia-1969-12-05
+members:
+  documents:
+    - doc-usaf-1969-12-17-release-1077-69
+    - doc-usaf-1969-10-20-bolender-staff-summary
+    - doc-usaf-ufo-fact-sheet-attachment-2
+    - doc-afsinc-1985-08-11-ufo-fact-sheet
+    - doc-nyt-1969-12-18-air-force-closes-study
+    - doc-nara-blue-book-research-page
+    - doc-nara-2019-12-05-blue-book-50th
+    - doc-nicap-1969-chronology
+    - doc-haines-1997-cia-role-study-ufos
+  people:
+    - person:carroll-bolender
+    - person:edward-condon
+    - person:james-mcdonald
+    - person:robert-seamans
+    - person:stuart-nixon
+  analyses:
+    - ana-usaf-1969-blue-book-termination
+    - ana-mcdonald-nixon-1969-reactions
+timeline:
+  - when: '1966'
+    start: '1966'
+    what: Air Force Office of Scientific Research contracts the University of Colorado study (per the staff summary).
+    sources:
+      - ref: doc-usaf-1969-10-20-bolender-staff-summary
+        strength: verified_primary
+  - when: Jan 1969
+    start: 1969-01
+    what: Colorado report released (per the Air Force release; Haines says April).
+    sources:
+      - ref: doc-usaf-1969-12-17-release-1077-69
+        strength: verified_primary
+      - ref: doc-haines-1997-cia-role-study-ufos
+        strength: verified_primary
+  - when: 20 Oct 1969
+    start: '1969-10-20'
+    what: Air Staff summary sheet (Bolender) recommends ending Blue Book.
+    sources:
+      - ref: doc-usaf-1969-10-20-bolender-staff-summary
+        strength: verified_ocr_or_transcription
+  - when: 17 Dec 1969
+    start: '1969-12-17'
+    what: News release No. 1077-69 announces the termination.
+    records:
+      - evt-usaf-blue-book-termination-1969-12-17
+    sources:
+      - ref: doc-usaf-1969-12-17-release-1077-69
+        strength: verified_primary
+  - when: 18 Dec 1969
+    start: '1969-12-18'
+    what: 'New York Times: ''Air Force Closes Study of UFO''s''; McDonald and NICAP''s Nixon object.'
+    sources:
+      - ref: doc-nyt-1969-12-18-air-force-closes-study
+        strength: located
+  - when: 27 Dec 1969
+    start: '1969-12-27'
+    what: AAAS symposium on UFOs in Boston; a request that the Air Force preserve its files.
+    sources:
+      - ref: doc-nicap-1969-chronology
+        strength: secondary_only
+  - when: '1975'
+    start: '1975'
+    what: Records transferred to the National Archives; open to researchers from 1976.
+    sources:
+      - ref: doc-nara-2019-12-05-blue-book-50th
+        strength: verified_primary
+conflicts:
+  - id: cf-bb69-case-count
+    record: evt-usaf-blue-book-termination-1969-12-17
+    field: description
+    description: How many cases Blue Book handled.
+    status: open
+    candidates:
+      - value: 12,618 sightings, 701 unidentified (Air Force fact sheets; NYT; NARA)
+        refs:
+          - doc-usaf-ufo-fact-sheet-attachment-2
+          - doc-afsinc-1985-08-11-ufo-fact-sheet
+          - doc-nyt-1969-12-18-air-force-closes-study
+          - doc-nara-blue-book-research-page
+      - value: Over 13,000 sighting cases (October 1969 staff summary)
+        refs:
+          - doc-usaf-1969-10-20-bolender-staff-summary
+    next_step: 'The staff summary may count cases differently or round up. Next: the fact sheets'' counting rules.'
+  - id: cf-bb69-condon-release
+    record: evt-usaf-blue-book-termination-1969-12-17
+    field: timeline
+    description: When the Colorado report was released.
+    status: open
+    candidates:
+      - value: January 1969 (Air Force release)
+        refs:
+          - doc-usaf-1969-12-17-release-1077-69
+      - value: April 1969 (Haines, 1997)
+        refs:
+          - doc-haines-1997-cia-role-study-ufos
+    next_step: 'Next: the Condon report''s own publication record (Bantam edition and the Air Force''s January release).'
+  - id: cf-bb69-bluebook-start
+    record: evt-usaf-blue-book-termination-1969-12-17
+    field: description
+    description: When Blue Book began.
+    status: open
+    candidates:
+      - value: 1953 (Air Force fact sheet)
+        refs:
+          - doc-usaf-ufo-fact-sheet-attachment-2
+      - value: March 1952, ordered by Maj. Gen. Cabell (NARA, 2019)
+        refs:
+          - doc-nara-2019-12-05-blue-book-50th
+    next_step: 'Next: the 1952 order itself in the Blue Book records.'
+narrative_drift:
+  - topic: Seamans's wording
+    earliest: '''cannot be justified'' (release; also the October staff summary)'
+    later: '''no longer can be justified'' (NYT)'
+    refs:
+      - doc-usaf-1969-12-17-release-1077-69
+      - doc-usaf-1969-10-20-bolender-staff-summary
+      - doc-nyt-1969-12-18-air-force-closes-study
+  - topic: Where the records went
+    earliest: USAF Archives, Maxwell AFB (release)
+    later: National Archives, transferred 1975 (fact sheet; NARA)
+    refs:
+      - doc-usaf-1969-12-17-release-1077-69
+      - doc-usaf-ufo-fact-sheet-attachment-2
+      - doc-nara-2019-12-05-blue-book-50th
+open_questions:
+  - id: oq-bb69-seamans-memo
+    question: Where is Seamans's memorandum to Gen. Ryan itself, and what date does it carry?
+    next_sources:
+      - doc-usaf-1969-12-17-release-1077-69
+  - id: oq-bb69-press
+    question: 'AP, UPI, Washington Post, Los Angeles Times and Dayton papers'' coverage of 17-18 December 1969:
+      not yet found.'
+    next_sources:
+      - doc-nyt-1969-12-18-air-force-closes-study
+  - id: oq-bb69-last-day
+    question: When did Blue Book actually stop work? Later researchers (Brad Sparks, citing NICAP's UFO Investigator
+      of May 1970) put the last day at 30 January 1970; not yet checked.
+    next_sources:
+      - doc-nicap-1969-chronology
+  - id: oq-bb69-attachments
+    question: What were the staff summary's 16 attachments?
+    next_sources:
+      - doc-usaf-1969-10-20-bolender-staff-summary
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
