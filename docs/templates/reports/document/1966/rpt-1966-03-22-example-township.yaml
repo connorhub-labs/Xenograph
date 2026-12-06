@@ -1,0 +1,20 @@
+# Template: one reported observation taken from a document. No verdicts here; interpretations are analyses.
+id: rpt-1966-03-22-example-township
+record_type: report
+source: document
+source_ref: {document: doc-example-1966-03-22-headline, pages: "1"}
+category: aerial          # aerial | surface | water | other | not_stated
+observed:
+  start: {as_written: about 9 p.m. Tuesday, value: "1966-03-22T21:00-05:00", precision: approx_hour, status: known, origin: press, ref: doc-example-1966-03-22-headline}
+location: {as_written: "Example Road, Example Township", precision: locality, status: known, origin: press, ref: doc-example-1966-03-22-headline}
+witnesses:
+  count: {value: 4, status: known, origin: press, ref: doc-example-1966-03-22-headline}
+  kind: [civilian, official]
+  people:
+    - {ref: person:example-officer, role: witness, origin: press}
+    - {ref: group:example-1966-03-22-residents, role: witness, origin: press}
+summary: Residents and a deputy reported a red light that hovered, then moved off to the west.
+privacy: {names_removed: true}
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool

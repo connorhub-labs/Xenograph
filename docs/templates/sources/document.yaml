@@ -1,0 +1,17 @@
+# Copied from data/sources/ so the templates validate on their own; do not edit here.
+id: document
+record_type: source
+name: Document-sourced reports
+storage_mode: pointer
+collection:
+  method: >-
+    Reports taken from an individual document (police log, newspaper article,
+    case-file page) rather than a database. Each such report names its
+    document in source_ref (DESIGN 4.11).
+  note: The datasheet of the underlying material is the document record's availability block.
+known_biases: []
+datasheet_status: draft
+record_meta:
+  created: "2026-12-05"
+  created_by: xenograph (claude)
+  derived_from: DESIGN.md section 4.11

@@ -5,20 +5,13 @@ role: Witnesses, Hillsdale, 21 Mar 1966
 public: false
 basis: Private individuals; names stay only in the source documents.
 count:
-  as_written: more than 80 students
-  value: 80
-  precision: lower_bound
-  status: known
-  origin: press
-  ref_status: not_identified
-  attestations:
-    - value: 87
-      as_written: 87 coeds
-      origin: press
-      ref: doc-nyt-1966-03-23-87-coeds
-      verification: unverified
-      note: Headline only, from a headline list on a casebook site; article not yet read.
-  note: The counts are consistent (87 is more than 80).
+  status: conflicting
+  note: Same disagreement as the report's witness count (cf-hillsdale-coed-count); the students alone, without Van Horn or the housemother.
+  candidates:
+    - {value: 80, as_written: more than 80 students, precision: lower_bound, origin: press, ref_status: not_identified}
+    - {value: 87, as_written: 87 coeds, origin: press, ref: doc-nyt-1966-03-23-87-coeds, verification: unverified, note: Headline only; article not yet read.}
+    - {value: 87, as_written: 87 Hillsdale College coeds and their housemother, origin: press, ref: doc-upi-1966-03-22-flying-object-sightings-continue}
+    - {value: 17, as_written: himself and 17 Hillsdale College co-eds, origin: press, ref: doc-upi-1966-05-16-hillsdale-official-blasts}
 record_meta:
   created: "2026-12-05"
   created_by: xenograph (claude)

@@ -19,6 +19,21 @@ Write one YAML file per record. Schemas are in `schema/`, controlled terms in `s
 | 6 | links (judged connections) | `data/links/<yyyy>/` | `lnk-<slug>` |
 | 7 | the event itself | `data/events/<yyyy>/` | `evt-<slug>-<yyyy>` |
 
+**Start from the templates** in [docs/templates/](templates/): a minimal document, official, private-witness group,
+report and event that pass validation together (CI checks they still do). Copy each into the matching `data/` folder and
+replace every value. Required fields per record (from `schema/`):
+
+| Record | Required |
+|---|---|
+| document | `id`, `record_type`, `title`, `kind`, `availability` (with `status`), `record_meta` |
+| person | `id`, `record_type`, `public`, `basis`, `record_meta`; public people need `display`, private ones a `label` and no name; groups need `count` |
+| report | `id`, `record_type`, `source`, `category`, `observed.start`, `location`, `witnesses`, `summary`, `privacy` (`names_removed`), `record_meta` |
+| analysis | `id`, `record_type`, `kind`, `title`, `author`, `method`, `points`, `record_meta` |
+| context | `id`, `record_type`, `layer`, `about`, `fact`, `method`, `inputs`, `generated_by`, `record_meta` |
+| event | `id`, `record_type`, `title`, `period`, `members`, `timeline`, `conflicts`, `open_questions`, `record_meta` |
+
+Every record must be listed in an event's `members` (validation warns about orphans).
+
 IDs are descriptive slugs and never change once pushed. `<source>` for reports is a datasheet in `data/sources/`
 (`bluebook` = Project Blue Book case records, `document` = a report taken from one other document).
 
@@ -43,15 +58,17 @@ and `narrative_drift`. When sources disagree on a report's value, make that valu
 pip install -r validate/requirements.txt pyarrow
 python build/tidy.py          # sorts timelines, fills missing timeline starts, writes the counts tables
 python validate/validate.py   # must end "0 errors"; treat warnings (e.g. likely duplicate documents) as to-dos
-python build/build.py         # optional: query your work in build/xenograph.sqlite (AGENTS.md section 8)
+python build/build.py         # optional: query your work in build/xenograph.sqlite (AGENTS.md section 9)
 ```
+
+No `sqlite3` command needed: `python -c "import sqlite3; c = sqlite3.connect('build/xenograph.sqlite'); print(c.execute('select id, summary from reports').fetchall())"`.
 
 Validation also fails on dead record IDs in docs (write retired IDs struck through, ~~`old-id`~~) and on
 write-up counts or timelines that tidy would change.
 
 ## 4. Publish and release
 
-- Drafts go to the staging repo (`a private staging repository`) and reach `main` here by review.
+- Maintainers draft in the private staging repo (`a private staging repository`); everyone else opens a pull request here. Either way, nothing reaches `main` unreviewed.
 - Every push runs `validate.yml`. A publishing job on the archive host checks `main` every 15 minutes and, when
   validation passes, uploads the Parquet tables, `xenograph.sqlite` and the dataset card to Hugging Face
   (`xenograph-org/xenograph`). It is not a GitHub workflow.

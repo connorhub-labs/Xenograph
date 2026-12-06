@@ -1,0 +1,21 @@
+# Template: one source document. Copy to data/documents/<yyyy>/<id>.yaml and replace every value.
+id: doc-example-1966-03-22-headline
+record_type: document
+title: Example Headline From the Paper
+kind: newspaper_article
+author: {type: organization, name: Associated Press}
+publication: Example Daily News
+date: "1966-03-22"
+pages: "1"
+license: copyright
+summary: What the article reports, in your own words (quotes under ~15 words).
+availability:
+  status: verified          # verified | verified_ocr | located | known_unlocated | sought | secondary_only (SOURCING.md)
+  checked_by: your name or tool
+  checked_on: "2026-12-05"
+  access: paywalled
+  locations:
+    - {holder: Newspapers.com, identifier: image 123456, form: page image, retrieved: "2026-12-05"}
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool

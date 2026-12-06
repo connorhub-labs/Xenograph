@@ -402,6 +402,16 @@ def validate(data_root, scan_media=True):
             if extra:
                 rep.err(rel, f"response_stance names analyses not in responds_to: {', '.join(sorted(extra))}")
 
+    # orphans: every record should belong to an event (until a source is imported wholesale, nothing stands alone)
+    in_event = set()
+    for rel, (rtype, doc) in by_path.items():
+        if rtype == "event":
+            for lst in (doc.get("members") or {}).values():
+                in_event.update(lst or [])
+    for rel, (rtype, doc) in sorted(by_path.items()):
+        if rtype not in ("event", "source") and doc.get("id") and doc["id"] not in in_event:
+            rep.warn(rel, f"{doc['id']} is not a member of any event; add it to the event's members")
+
     # likely duplicate documents: same title (letters and digits only), same publication, compatible dates
     seen_docs = {}
     for rel, (rtype, doc) in sorted(by_path.items()):
@@ -439,7 +449,8 @@ def validate(data_root, scan_media=True):
         # ---------------------------------------------------------- tidiness (timeline order, write-up counts, dead IDs)
         sys.path.insert(0, os.path.join(REPO, "build"))
         import tidy
-        for f, msgs in tidy.run(check=True, data_root=data_root).items():
+        own = os.path.abspath(data_root) == os.path.join(REPO, "data")
+        for f, msgs in tidy.run(check=True, data_root=data_root, docs_root=os.path.join(REPO, "docs") if own else None).items():
             for m in msgs:
                 rep.err(f, f"tidy: {m}" + ("" if "don't exist" in m else " (run: python build/tidy.py)"))
 

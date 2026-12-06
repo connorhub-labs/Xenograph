@@ -183,7 +183,7 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
             if not check and not any("by hand" in c or "none can be read" in c for c in ch):
                 open(p, "w", encoding="utf-8").write(new)
     recs = load_all(data_root)   # counts after any timeline fix
-    for md in sorted(glob.glob(os.path.join(docs_root, "**", "*.md"), recursive=True)):
+    for md in (sorted(glob.glob(os.path.join(docs_root, "**", "*.md"), recursive=True)) if docs_root else []):
         new, ch = tidy_doc(md, recs)
         rel = os.path.relpath(md, REPO)
         if ch:

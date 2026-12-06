@@ -44,7 +44,7 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 
 ## 6. Writing new records
 
-- Drafts go through a pull request; never write to `main`.
+- Drafts go through review: a pull request here (or the maintainers' private staging repo); never write to `main` directly.
 - A new interpretation is a new analysis. Do not edit someone else's analysis; respond to it with `responds_to`.
 - Record what complicates your own hypothesis (`bearing: complicates`).
 - If you extracted a value from text, set `origin: extracted` and `extractor: <model>@<date>`.
@@ -95,7 +95,8 @@ Don't grep the YAML for cross-cutting questions. Use the tables (same data, one 
 - **No checkout:** Hugging Face `xenograph-org/xenograph` has `parquet/<table>.parquet` and `xenograph.sqlite`.
   `duckdb -c "select * from 'hf://datasets/xenograph-org/xenograph/parquet/reports.parquet'"` or pandas `read_parquet`.
 - **From a checkout:** `pip install jsonschema pyyaml pyarrow`, then `python build/build.py` writes `build/xenograph.sqlite`
-  and `build/parquet/` (gitignored, safe to run in place).
+  and `build/parquet/` (gitignored, safe to run in place). No `sqlite3` CLI needed: Python's built-in `sqlite3` module runs
+  every query below (`sqlite3.connect('build/xenograph.sqlite').execute(sql).fetchall()`).
 
 Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `analysis_targets`, `analysis_points`, `documents`,
 `people` (with `agency`), `report_people`, `context`, `links`, `events`, `event_members`, `event_timeline`, `event_conflicts`,
@@ -122,6 +123,9 @@ select analysis_id, stance, target_id from analysis_targets where relation = 're
 -- Conflicts between sources for an event, open ones first
 select id, record_id, field, status, description from event_conflicts
  where event_id = 'evt-dexter-hillsdale-1966' order by status = 'open' desc;
+-- Claims that rest only on unread or second-hand documents (check before repeating them)
+select distinct c.from_id, c.field, d.id, d.availability_status from citations c join documents d on d.id = c.to_id
+ where c.via = 'cites' and d.availability_status in ('located', 'known_unlocated', 'sought', 'secondary_only');
 -- Reports that mention radar anywhere (the sensors field only holds radar the source reports)
 select id, summary from reports where json like '%radar%';
 -- Officers and their departments, and who was named in which report

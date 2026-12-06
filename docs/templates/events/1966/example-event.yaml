@@ -1,0 +1,20 @@
+# Template: the event snapshot. Every record above must be listed in members (validation warns otherwise).
+id: evt-example-1966
+record_type: event
+title: Example Township, March 1966
+period: {start: "1966-03-22", end: "1966-03-22"}
+members:
+  reports: [rpt-1966-03-22-example-township]
+  documents: [doc-example-1966-03-22-headline]
+  people: [person:example-officer, group:example-1966-03-22-residents]
+timeline:
+  - when: Mar 22, ~21:00
+    start: "1966-03-22T21:00"
+    what: Residents and a deputy report a hovering red light.
+    records: [rpt-1966-03-22-example-township]
+    sources: [{ref: doc-example-1966-03-22-headline, strength: verified_primary}]
+conflicts: []
+open_questions: []
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool
