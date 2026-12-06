@@ -15,8 +15,8 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 
 > **Records are authoritative.** This write-up is the human-readable companion to the records in `data/` (event snapshot: `data/events/1966/dexter-hillsdale.yaml`). Where the two disagree, the records win. The YAML snippets below are the original design sketches; the committed records refine them as follows:
 >
-> - One Blue Book case file (`doc-bb-casefile-1966-southern-michigan`, Project 10073) replaces the per-site placeholders `doc-bb-casefile-1966-03-20-dexter` / `-03-21-hillsdale`.
-> - The two-member `lnk-dexter-hillsdale-wave` is superseded by `lnk-se-michigan-march-1966-wave` (§8).
+> - One Blue Book case file (`doc-bb-casefile-1966-southern-michigan`, Project 10073) replaces the per-site placeholders ~~`doc-bb-casefile-1966-03-20-dexter`~~ / `-03-21-hillsdale`.
+> - The two-member ~~`lnk-dexter-hillsdale-wave`~~ is superseded by `lnk-se-michigan-march-1966-wave` (§8).
 > - `doc-lsj-1966-TBD` is `doc-lsj-1966-willow-run-aircraft`.
 > - Analysis A cites the Ann Arbor News of 28 Mar for the marsh-gas point, since the July report (`ana-hynek-1966-07-report`) is a separate, later analysis.
 > - Witness accounts not in the §8 table are also records: the Chelsea police sighting (`rpt-1966-03-chelsea-police`, trip log p.52) and the Hillsdale child witness (`rpt-1966-03-hillsdale-child-witness`, AP p.87; pseudonymous IDs only).
@@ -30,14 +30,21 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 
 ## 1. What gets built
 
-| Kind | Count (committed records) | IDs |
+<!-- xenograph:counts evt-dexter-hillsdale-1966 -->
+| Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 10 | 2 Blue Book (`bluebook-1966-03-20-dexter`, `bluebook-1966-03-21-hillsdale`) + 8 document-sourced (§8, plus Chelsea police and the Hillsdale child witness) |
-| People | 28 entries | 21 public (witnesses publicly tied to the case and officials), 3 pseudonymized groups, 4 pseudonymous individuals |
-| Documents | 48 | full source register (§9) incl. sought and secondary-only items; case-file page items (§14a) |
-| Links | 5 | wave, two possible-same-occurrence, same witness, mentioned-in-document |
-| Analyses | 18 | A–I, the Milan photo geometry (§14b), and the others listed in §8 and §14a |
-| Context facts | 31 | astronomy 7, weather 5, satellites 5, balloons 1, topography 2, geography 10, aviation 1 |
+| Reports | 16 | 2 Project Blue Book, 14 from other documents |
+| Documents | 107 | 70 verified, 10 verified_ocr, 9 known_unlocated, 7 located, 6 sought, 5 secondary_only |
+| People | 36 | 24 named (public role or publicly tied to the case), 9 groups, 3 pseudonymous individuals |
+| Analyses | 26 | 19 different authors |
+| Links | 5 |  |
+| Context facts | 31 | astronomy 7, aviation 1, balloons 1, geography 10, satellites 5, topography 2, weather 5 |
+| Conflicts | 15 | 13 open, 2 resolved_by_primary |
+| Open questions | 19 |  |
+| Timeline entries | 41 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
+<!-- /xenograph:counts -->
 
 (The original plan was 2 reports, 5 people, 6 documents, 2 links, 6 analyses and ~6 context facts.)
 

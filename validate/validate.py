@@ -414,6 +414,12 @@ def validate(data_root, scan_media=True):
 
     if scan_media:
         media_lint(rep, REPO)
+        # ---------------------------------------------------------- tidiness (timeline order, write-up counts, dead IDs)
+        sys.path.insert(0, os.path.join(REPO, "build"))
+        import tidy
+        for f, msgs in tidy.run(check=True, data_root=data_root).items():
+            for m in msgs:
+                rep.err(f, f"tidy: {m}" + ("" if "don't exist" in m else " (run: python build/tidy.py)"))
 
     return rep, records, by_path
 

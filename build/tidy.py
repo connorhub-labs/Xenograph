@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Keep events and their write-ups tidy. Safe to run any time; it only rewrites what is out of date.
+
+  python build/tidy.py           fix: sort each event's timeline by date, fill a missing timeline `start`
+                                 from its `when` text, and regenerate the counts block in every write-up
+  python build/tidy.py --check   report what --fix would change, plus dead record IDs in docs (exit 1 if any)
+
+validate/validate.py runs the same checks, so a commit that skips tidy fails validation.
+
+Counts block: put these two lines in an event write-up (docs/events/*.md); tidy fills in between them.
+  <!-- xenograph:counts evt-dexter-hillsdale-1966 -->
+  <!-- /xenograph:counts -->
+"""
+import argparse, glob, os, re, sys
+from collections import Counter
+
+import yaml
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
+                   r"(?:person|witness|group|anon):[a-z0-9][a-z0-9.-]*[a-z0-9])`")
+COUNTS_RE = re.compile(r"(<!-- xenograph:counts (\S+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
+
+
+def load_all(data_root):
+    recs = {}
+    for p in glob.glob(os.path.join(data_root, "**", "*.yaml"), recursive=True):
+        try:
+            d = yaml.safe_load(open(p, encoding="utf-8"))
+        except yaml.YAMLError:
+            continue
+        if isinstance(d, dict) and isinstance(d.get("id"), str):
+            recs[d["id"]] = (p, d)
+    return recs
+
+
+def all_ids(recs):
+    """Record IDs plus the conflict / open-question IDs inside events."""
+    ids = set(recs)
+    for _p, d in recs.values():
+        if d.get("record_type") == "event":
+            ids |= {c.get("id") for c in d.get("conflicts") or [] if c.get("id")}
+            ids |= {q.get("id") for q in d.get("open_questions") or [] if q.get("id")}
+    return ids
+
+
+# ---------------------------------------------------------------- timeline
+def start_from_when(when, year):
+    """'Mar 14, ~04:30' -> '1966-03-14'; 'May 1966' -> '1966-05'; 'Jul 29, 1968' -> '1968-07-29'."""
+    w = str(when).lower()
+    y = re.search(r"\b(1[89]\d\d|20\d\d)\b", w)
+    y = int(y.group(1)) if y else year
+    m = re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})?\b", w)
+    if not m:
+        return str(y) if y else None
+    mm = MONTHS[m.group(1)]
+    if not m.group(2):
+        return f"{y:04d}-{mm:02d}"
+    t = re.search(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", w[m.end():])
+    return f"{y:04d}-{mm:02d}-{int(m.group(2)):02d}" + (f"T{int(t.group(1)):02d}:{t.group(2)}" if t else "")
+
+
+def sort_key(start):
+    s = str(start)
+    return re.sub(r"[+-]\d\d:\d\d$|Z$", "", s)   # local times compare as written
+
+
+def timeline_blocks(text):
+    """Split an event file into (before, [item blocks], after) around its top-level timeline list."""
+    m = re.search(r"^timeline:[ \t]*\n", text, re.M)
+    if not m:
+        return None
+    rest = text[m.end():]
+    end = re.search(r"^\S", rest, re.M)
+    body, after = (rest[:end.start()], rest[end.start():]) if end else (rest, "")
+    items = re.split(r"(?m)^(?=  - )", body)
+    if items and not items[0].strip():
+        items = items[1:]
+    return text[:m.end()], items, after
+
+
+def tidy_timeline(path, doc):
+    """Return (new_text, changes) for one event file."""
+    text = open(path, encoding="utf-8").read()
+    parts = timeline_blocks(text)
+    tl = doc.get("timeline") or []
+    if not parts or len(parts[1]) != len(tl):
+        return text, (["timeline layout not recognised; tidy it by hand"] if tl else [])
+    before, items, after = parts
+    year = int(str((doc.get("period") or {}).get("start", "0"))[:4] or 0) or None
+    changes, keyed = [], []
+    for i, (blk, it) in enumerate(zip(items, tl)):
+        st = it.get("start")
+        if st is None:
+            st = start_from_when(it.get("when"), year)
+            if st is None:
+                changes.append(f"timeline item {i} ('{it.get('when')}') has no start and none can be read from 'when'")
+                st = "9999"
+            else:
+                blk = re.sub(r"(?m)^(  - when: .*\n)", lambda mm: mm.group(1) + f"    start: \"{st}\"\n", blk, count=1)
+                changes.append(f"timeline item '{it.get('when')}' had no start (start {st})")
+        if not blk.endswith("\n"):
+            blk += "\n"
+        keyed.append((sort_key(st), i, blk))
+    ordered = sorted(keyed, key=lambda k: (k[0], k[1]))
+    if [k[1] for k in ordered] != list(range(len(keyed))):
+        changes.append("timeline was not in date order (sorted)")
+    return before + "".join(k[2] for k in ordered) + after, changes
+
+
+# ---------------------------------------------------------------- counts block
+def counts_table(ev, recs):
+    mem = ev.get("members") or {}
+    get = lambda i: recs.get(i, (None, {}))[1]
+    rows = []
+    reps = mem.get("reports") or []
+    bb = sum(1 for r in reps if str(r).startswith("bluebook-"))
+    rows.append(("Reports", len(reps), f"{bb} Project Blue Book, {len(reps) - bb} from other documents"))
+    docs = mem.get("documents") or []
+    av = Counter((get(d).get("availability") or {}).get("status", "?") for d in docs)
+    rows.append(("Documents", len(docs), ", ".join(f"{n} {s}" for s, n in av.most_common())))
+    ppl = mem.get("people") or []
+    pub = sum(1 for p in ppl if get(p).get("public"))
+    grp = sum(1 for p in ppl if str(p).startswith("group:"))
+    rows.append(("People", len(ppl), f"{pub} named (public role or publicly tied to the case), {grp} groups, "
+                                     f"{len(ppl) - pub - grp} pseudonymous individuals"))
+    ana = mem.get("analyses") or []
+    rows.append(("Analyses", len(ana), f"{len({str((get(a).get('author') or {}).get('ref') or (get(a).get('author') or {}).get('name')) for a in ana})} different authors"))
+    rows.append(("Links", len(mem.get("links") or []), ""))
+    ctx = mem.get("context") or []
+    lay = Counter(get(c).get("layer", "?") for c in ctx)
+    rows.append(("Context facts", len(ctx), ", ".join(f"{s} {n}" for s, n in sorted(lay.items()))))
+    cf = ev.get("conflicts") or []
+    st = Counter(c.get("status", "?") for c in cf)
+    rows.append(("Conflicts", len(cf), ", ".join(f"{n} {s}" for s, n in st.most_common())))
+    rows.append(("Open questions", len(ev.get("open_questions") or []), ""))
+    rows.append(("Timeline entries", len(ev.get("timeline") or []), ""))
+    out = ["| Kind | Count | Breakdown |", "|---|---|---|"]
+    out += [f"| {k} | {n} | {b} |" for k, n, b in rows]
+    return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
+
+
+def tidy_doc(md_path, recs):
+    text = open(md_path, encoding="utf-8").read()
+    changes = []
+
+    def rep(m):
+        eid = m.group(2)
+        if eid not in recs:
+            changes.append(f"counts block names unknown event {eid}")
+            return m.group(0)
+        new = counts_table(recs[eid][1], recs)
+        if m.group(3) != new:
+            changes.append(f"counts block for {eid} was out of date (regenerated)")
+        return m.group(1) + new + m.group(4)
+
+    return COUNTS_RE.sub(rep, text), changes
+
+
+def dead_ids(md_path, ids):
+    """Backticked record IDs in a write-up that no record has. Skipped: fenced code blocks (examples),
+    retired IDs written struck through as ~~`old-id`~~, and file names (bluebook-10073.pdf)."""
+    text = re.sub(r"(?ms)^```.*?^```", "", open(md_path, encoding="utf-8").read())
+    text = re.sub(r"~~`[^`]+`~~", "", text)
+    found = {m.group(1) for m in ID_RE.finditer(text)}
+    found = {i for i in found if not re.search(r"\.(pdf|jpe?g|png|txt|md|yaml|json|csv)$", i)}
+    return sorted(found - ids)
+
+
+# ---------------------------------------------------------------- driver
+def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO, "docs")):
+    """Returns {file: [messages]}. check=True: write nothing."""
+    recs = load_all(data_root)
+    ids = all_ids(recs)
+    out = {}
+    for rid, (p, d) in sorted(recs.items()):
+        if d.get("record_type") != "event":
+            continue
+        new, ch = tidy_timeline(p, d)
+        if ch:
+            out[os.path.relpath(p, REPO)] = ch
+            if not check and not any("by hand" in c or "none can be read" in c for c in ch):
+                open(p, "w", encoding="utf-8").write(new)
+    recs = load_all(data_root)   # counts after any timeline fix
+    for md in sorted(glob.glob(os.path.join(docs_root, "**", "*.md"), recursive=True)):
+        new, ch = tidy_doc(md, recs)
+        rel = os.path.relpath(md, REPO)
+        if ch:
+            out.setdefault(rel, []).extend(ch)
+            if not check:
+                open(md, "w", encoding="utf-8").write(new)
+        dead = dead_ids(md, ids)
+        if dead:
+            out.setdefault(rel, []).append("record IDs that don't exist: " + ", ".join(dead))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--check", action="store_true", help="only report")
+    a = ap.parse_args()
+    res = run(a.check)
+    for f, msgs in res.items():
+        for m in msgs:
+            print(f"{f}: {m}")
+    left = {f: [m for m in ms if a.check or "don't exist" in m or "by hand" in m or "none can be read" in m
+                or "unknown event" in m] for f, ms in res.items()}
+    left = {f: m for f, m in left.items() if m}
+    print("tidy: nothing to do" if not res else ("tidy: done" if not left else "tidy: needs attention"))
+    return 1 if left else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

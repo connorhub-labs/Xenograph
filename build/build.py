@@ -9,7 +9,11 @@ Tables (DESIGN section 9, "AI access"):
   reports, report_features, value_candidates, links, link_members,
   analyses, analysis_targets, analysis_points, context, context_about,
   sources, documents, document_items, people, events, event_members,
-  event_timeline
+  event_timeline, event_conflicts, citations
+
+`citations` has one row for every place a record mentions another record's ID
+(from_id, field path, to_id, to_type): "what supports X" and "what cites X" are
+one query. `author_name` is filled from the person record when only a ref is given.
 
 Every table that holds a record also has a `json` column with the full record,
 so nothing in the YAML is lost. Run `python validate/validate.py` first; the
@@ -83,9 +87,12 @@ def vo(v):
     return (sval(v.get("value")), v.get("status"), v.get("precision"), v.get("as_written"), v.get("origin"))
 
 
+PEOPLE = {}   # person id -> display name (public people only), filled in build_tables
+
+
 def author_fields(a):
     a = a or {}
-    return a.get("type"), a.get("ref"), a.get("name")
+    return a.get("type"), a.get("ref"), a.get("name") or PEOPLE.get(a.get("ref"))
 
 
 def full(doc):
@@ -98,7 +105,9 @@ def build_tables(recs):
     T = {name: [] for name in ["reports", "report_features", "value_candidates", "links", "link_members",
                                "analyses", "analysis_targets", "analysis_points", "context", "context_about",
                                "sources", "documents", "document_items", "people", "events",
-                               "event_members", "event_timeline"]}
+                               "event_members", "event_timeline", "event_conflicts", "citations"]}
+    PEOPLE.clear()
+    PEOPLE.update({r["id"]: r.get("display") for r in recs["person"] if r.get("public") and r.get("display")})
 
     def candidates(record_id, field, node):
         if isinstance(node, dict):
@@ -241,7 +250,9 @@ def build_tables(recs):
     for r in recs["person"]:
         T["people"].append({
             "id": r["id"], "kind": r["id"].split(":", 1)[0], "display": r.get("display") if r.get("public") else None,
-            "label": r.get("label"), "role": r.get("role"), "public": bool(r.get("public")),
+            "label": r.get("label"), "role": r.get("role"),
+            "agency": sval((r.get("agency") or {}).get("value")), "agency_status": (r.get("agency") or {}).get("status"),
+            "public": bool(r.get("public")),
             "basis": r.get("basis"), "minor": bool(r.get("minor")), "count": sval((r.get("count") or {}).get("value")),
             "path": r["_path"], "json": full(r)})
 
@@ -258,6 +269,30 @@ def build_tables(recs):
             T["event_timeline"].append({"event_id": r["id"], "idx": i, "when_as_written": t.get("when"),
                                         "start": t.get("start"), "what": t.get("what"),
                                         "records": js(t.get("records")), "sources": js(t.get("sources"))})
+        for c in r.get("conflicts") or []:
+            T["event_conflicts"].append({"event_id": r["id"], "id": c.get("id"), "record_id": c.get("record"),
+                                         "field": c.get("field"), "status": c.get("status"),
+                                         "description": c.get("description"), "lean": c.get("lean"),
+                                         "candidates": js(c.get("candidates"))})
+
+    # citations: every string anywhere in a record that is another record's id
+    ids = {r["id"]: t for t, lst in recs.items() for r in lst}
+    for t, lst in recs.items():
+        for r in lst:
+            seen = set()
+            def walk(o, path):
+                if isinstance(o, dict):
+                    for k, v in o.items():
+                        if k not in ("id", "_path"):
+                            walk(v, path + [str(k)])
+                elif isinstance(o, list):
+                    for v in o:
+                        walk(v, path)
+                elif isinstance(o, str) and o in ids and o != r["id"] and (".".join(path), o) not in seen:
+                    seen.add((".".join(path), o))
+                    T["citations"].append({"from_id": r["id"], "from_type": t, "field": ".".join(path),
+                                           "to_id": o, "to_type": ids[o]})
+            walk(r, [])
     return T
 
 
@@ -315,7 +350,8 @@ def write_sqlite(T, path):
     for tbl, col in [("reports", "id"), ("report_features", "report_id"), ("link_members", "member_id"),
                      ("analysis_targets", "target_id"), ("analysis_points", "analysis_id"),
                      ("context_about", "record_id"), ("documents", "id"), ("people", "id"),
-                     ("value_candidates", "record_id"), ("event_members", "member_id")]:
+                     ("value_candidates", "record_id"), ("event_members", "member_id"),
+                     ("citations", "from_id"), ("citations", "to_id"), ("event_conflicts", "event_id")]:
         con.execute(f'CREATE INDEX "ix_{tbl}_{col}" ON "{tbl}" ("{col}")')
     con.commit()
     con.close()

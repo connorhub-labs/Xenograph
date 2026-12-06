@@ -98,8 +98,11 @@ Dexter-Hillsdale, Michigan, March 1966.
 | `sources` | source datasheet |
 | `people` | public people by name; everyone else pseudonymous (no name column) |
 | `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions |
+| `event_conflicts` | disagreement between sources recorded in an event, with candidates and status |
+| `citations` | one place a record mentions another record's ID (`from_id`, `field`, `to_id`, `to_type`): what supports X, what cites X |
 
-Every record table has a `json` column with the full record from the repository.
+Every record table has a `json` column with the full record from the repository. `xenograph.sqlite` holds the same tables
+in one SQLite file. Example queries: [AGENTS.md §8](https://github.com/connorhub-labs/Xenograph/blob/main/AGENTS.md#8-querying).
 
 ## How to use it responsibly
 

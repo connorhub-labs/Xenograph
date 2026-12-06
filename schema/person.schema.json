@@ -4,51 +4,162 @@
   "title": "Person, pseudonymous witness or group",
   "description": "DESIGN 4.9. Names only for people publicly tied to the case or officials in their role. public: false entries carry no display name.",
   "type": "object",
-  "required": ["id", "record_type", "public", "basis", "record_meta"],
+  "required": [
+    "id",
+    "record_type",
+    "public",
+    "basis",
+    "record_meta"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
-    "record_type": {"const": "person"},
-    "display": {"type": "string"},
-    "label": {"type": "string", "description": "Descriptive label with no name, for pseudonymous people and groups."},
-    "role": {"type": "string"},
-    "public": {"type": "boolean"},
-    "basis": {"type": "string", "description": "Why public (official_role, press, own publications) or why pseudonymous."},
-    "aliases": {"type": "array", "items": {"type": "string"}, "description": "Spelling variants found in sources (public people only)."},
-    "count": {"$ref": "urn:xenograph:schema:common#/$defs/valueObject"},
-    "minor": {"type": "boolean"},
+    "id": {
+      "$ref": "urn:xenograph:schema:common#/$defs/personId"
+    },
+    "record_type": {
+      "const": "person"
+    },
+    "display": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string",
+      "description": "Descriptive label with no name, for pseudonymous people and groups."
+    },
+    "role": {
+      "type": "string"
+    },
+    "agency": {
+      "$ref": "urn:xenograph:schema:common#/$defs/valueObject",
+      "description": "Who the person worked or acted for in the case (sheriff's office, police department, Air Force unit, legislature). Value object: status not_stated when no source gives it."
+    },
+    "public": {
+      "type": "boolean"
+    },
+    "basis": {
+      "type": "string",
+      "description": "Why public (official_role, press, own publications) or why pseudonymous."
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Spelling variants found in sources (public people only)."
+    },
+    "count": {
+      "$ref": "urn:xenograph:schema:common#/$defs/valueObject"
+    },
+    "minor": {
+      "type": "boolean"
+    },
     "related": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["ref", "relation"],
+        "required": [
+          "ref",
+          "relation"
+        ],
         "additionalProperties": false,
         "properties": {
-          "ref": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
-          "relation": {"type": "string"}
+          "ref": {
+            "$ref": "urn:xenograph:schema:common#/$defs/personId"
+          },
+          "relation": {
+            "type": "string"
+          }
         }
       }
     },
-    "sources": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/evidenceRef"}},
-    "note": {"type": "string"},
-    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:xenograph:schema:common#/$defs/evidenceRef"
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "record_meta": {
+      "$ref": "urn:xenograph:schema:common#/$defs/recordMeta"
+    }
   },
   "allOf": [
     {
-      "if": {"properties": {"public": {"const": false}}},
-      "then": {"not": {"anyOf": [{"required": ["display"]}, {"required": ["aliases"]}]}, "required": ["label"]}
+      "if": {
+        "properties": {
+          "public": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "display"
+              ]
+            },
+            {
+              "required": [
+                "aliases"
+              ]
+            }
+          ]
+        },
+        "required": [
+          "label"
+        ]
+      }
     },
     {
-      "if": {"properties": {"public": {"const": true}}},
-      "then": {"required": ["display"]}
+      "if": {
+        "properties": {
+          "public": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "display"
+        ]
+      }
     },
     {
-      "if": {"properties": {"id": {"pattern": "^group:"}}},
-      "then": {"required": ["count"]}
+      "if": {
+        "properties": {
+          "id": {
+            "pattern": "^group:"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "count"
+        ]
+      }
     },
     {
-      "if": {"properties": {"minor": {"const": true}}, "required": ["minor"]},
-      "then": {"properties": {"public": {"const": false}}}
+      "if": {
+        "properties": {
+          "minor": {
+            "const": true
+          }
+        },
+        "required": [
+          "minor"
+        ]
+      },
+      "then": {
+        "properties": {
+          "public": {
+            "const": false
+          }
+        }
+      }
     }
   ]
 }

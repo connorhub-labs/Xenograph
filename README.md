@@ -18,7 +18,8 @@ schema/                 JSON Schemas (one per record type) + schema/vocab/*.yaml
 data/
   sources/              datasheets for each source
   events/<yyyy>/        event snapshots: members, timeline, conflicts, open questions
-  reports/<source>/<yyyy>/<id>.yaml
+  reports/<source>/<yyyy>/<id>.yaml   <source> = the datasheet in data/sources/: bluebook = Project Blue Book
+                        case records; document = a report taken from a single other document (newspaper, letter...)
   documents/<yyyy>/<id>.yaml
   people/<id>.yaml      public people by name; everyone else under a pseudonymous ID
   links/<yyyy>/<id>.yaml
@@ -26,7 +27,8 @@ data/
   context/<layer>/<id>.yaml
 context/                scripts that compute context facts (astronomy, distances)
 validate/validate.py    schema, reference, conflict, neutrality and privacy checks
-build/build.py          builds build/xenograph.sqlite and build/parquet/*.parquet (gitignored)
+build/build.py          builds build/xenograph.sqlite and build/parquet/*.parquet (gitignored; safe to run in place)
+build/tidy.py           sorts event timelines and regenerates the counts in write-ups (validation checks it)
 docs/events/            human-readable write-ups; the records win if the two disagree
 ```
 
@@ -40,9 +42,11 @@ python validate/validate.py      # must report 0 errors
 python build/build.py            # writes build/xenograph.sqlite and build/parquet/
 ```
 
+No checkout needed for reading: the same tables are on Hugging Face as Parquet plus `xenograph.sqlite`. Query recipes are in [AGENTS.md §8](AGENTS.md#8-querying).
+
 ## Citing
 
-Cite a record as `xenograph:<id>@<release>`, for example `xenograph:bluebook-1966-03-20-dexter@v0.1.0`. Cite the underlying documents too: every record names the document and page it rests on, and its verification status.
+Cite a record as `xenograph:<id>@<release>`, for example `xenograph:bluebook-1966-03-20-dexter@v0.1.0`. Releases are the git tags ([list](https://github.com/connorhub-labs/Xenograph/tags)); between releases, cite the commit (`@7303edf`). Cite the underlying documents too: every record names the document and page it rests on, and its verification status.
 
 ## Licences
 

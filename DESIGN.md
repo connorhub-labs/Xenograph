@@ -6,6 +6,11 @@ Scope v1: UFO/UAP reports. Ghosts, cryptids and other categories come later on t
 
 ---
 
+
+> **Status (Dec 2026):** built: schema, vocab, validator (incl. neutrality, privacy and tidiness checks), `build/build.py`
+> (SQLite + Parquet), `build/tidy.py`, publishing to Hugging Face, and one worked event. Not built yet: the Datasette
+> instance, the MCP server (`mcp/`), the linker and the Zenodo snapshots. Sections below describe the full plan.
+
 ## 1. Principles
 
 1. **Observation is separate from interpretation.** A report records what was reported. Anything that interprets it (identifications, scores, corroboration, data-quality notes) is a separate, attributed **Analysis**.
