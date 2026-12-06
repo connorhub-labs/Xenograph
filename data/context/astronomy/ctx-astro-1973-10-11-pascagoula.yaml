@@ -1,0 +1,45 @@
+id: ctx-astro-1973-10-11-pascagoula
+record_type: context
+layer: astronomy
+about:
+  - rpt-1973-10-11-pascagoula-hickson-parker
+  - rpt-1973-10-11-pascagoula-parker-2018
+  - rpt-1973-10-11-us90-cataldo
+site:
+  name: West bank of the Pascagoula River at the U.S. 90 bridge
+  lat: 30.371
+  lon: -88.561
+  uncertainty_mi: 0.5
+time_window:
+  start: 1973-10-11T18:00-05:00
+  end: 1973-10-11T21:00-05:00
+  timezone: CDT (UTC-5; daylight time ran to 28 October 1973)
+fact: Sunset was at 18:27, civil dusk ended at 18:51, nautical dusk at 19:19 and full dark began at 19:47. A full
+  Moon rose in the east at 18:01 and stood 12 deg up (azimuth 84) at 19:00 and 24 deg up at 20:00.
+values:
+  sunset: '18:27'
+  civil_dusk_end: '18:51'
+  nautical_dusk_end: '19:19'
+  astronomical_dark: '19:47'
+  moonrise: '18:01'
+  moon_illuminated_pct: 100
+  moon_altitude_deg_1900: 11.7
+  moon_azimuth_deg_1900: 84.4
+method: Skyfield 1.55 with JPL DE421; almanac sunrise/sunset, twilight and Moon rise; topocentric apparent alt/az;
+  no refraction.
+inputs:
+  - Site 30.371, -88.561
+  - 11 Oct 1973, 18:00-21:00 CDT
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_pascagoula1973.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says when it got dark and where the Moon was; nothing about what the men saw. A rising full Moon was
+  low in the east during the stated time.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
