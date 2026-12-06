@@ -43,7 +43,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|
 | Steven Schiff | Could well be the correct explanation, but it came after years of denials | `ana-schiff-1994-09-could-be-correct` (secondary) |
 | Stanton Friedman, Kevin Randle, Don Berliner | Inconsistent; leaves out Gen. Exon; no evidence a Flight 4 existed | `ana-friedman-randle-berliner-1994-critics` (secondary, via Klass) |
-| Karl Pflock | Reached the MOGUL explanation independently, August 1994 | `doc-pflock-1994-roswell-in-perspective` |
+| Karl Pflock | Reached the MOGUL explanation independently, August 1994 (per Klass; report not read here) | `doc-sun-1994-11-newsletter-30`, `doc-pflock-1994-roswell-in-perspective` |
 
 ## GAO release, 28 July 1995
 
@@ -51,7 +51,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 5 | 4 verified, 1 verified_ocr |
+| Documents | 7 | 6 verified, 1 verified_ocr |
 | People | 3 | 3 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

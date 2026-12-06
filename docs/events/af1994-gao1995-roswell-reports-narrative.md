@@ -4,9 +4,9 @@
 
 ## 1. Before September 1994
 
-The Roswell story of July 1947, a "flying disc" announced and replaced within a day by a weather balloon, had come back in books and television through the 1980s (`evt-roswell-1947`). The Air Force's study, by Col. Richard Weaver, Director of Security and Special Program Oversight, is dated July 1994 (`doc-usaf-1994-07-weaver-report`). According to Klass's Skeptics UFO Newsletter, it reached Secretary Widnall on 27 July (`doc-sun-1994-11-newsletter-30`).
+The Roswell story of July 1947, a "flying disc" announced and replaced within a day by a weather balloon, was not treated as a UFO event until 1978-1980, by Weaver's account, when books revived it (`evt-roswell-1947`, `doc-usaf-1994-07-weaver-report`). The report's executive summary says the GAO began its audit in February 1994 at a New Mexico congressman's request. The Air Force's study, by Col. Richard Weaver, Director of Security and Special Program Oversight, is dated July 1994 (`doc-usaf-1994-07-weaver-report`). According to Klass's Skeptics UFO Newsletter, it reached Secretary Widnall on 27 July (`doc-sun-1994-11-newsletter-30`).
 
-In August 1994 Karl Pflock published a report for the Fund for UFO Research that reached the same conclusion on its own: the debris came from a MOGUL balloon train (`doc-pflock-1994-roswell-in-perspective`).
+In August 1994, by Klass's account, Karl Pflock published "Roswell in Perspective" for the Fund for UFO Research, which reached the same conclusion on its own: the debris field came from a MOGUL balloon train (`doc-sun-1994-11-newsletter-30`). The archive has not read Pflock's report; it is known from secondary sources, which also say he held that a separate crash yielded an object and bodies (`doc-pflock-1994-roswell-in-perspective`). Weaver's report credits Robert Todd with first finding the MOGUL link.
 
 ## 2. The release, 8 September 1994
 
@@ -32,7 +32,7 @@ The GAO's report, GAO/NSIAD-95-187, went to Schiff on Friday 28 July 1995 (`doc-
 - In 1947 Army regulations required air-accident reports to be kept permanently; four Army Air Forces accidents in New Mexico that July were all military aircraft, all after 8 July.
 - Roswell Army Air Field administrative records (March 1945 to December 1949) and outgoing messages (October 1946 to December 1949) were destroyed; the disposition form does not say by whom, when or under what authority.
 - Only two 1947 records mention the recovery: the 509th Bomb Group's July history and the FBI teletype of 8 July.
-- The Department of Defense referred the GAO to the Air Force's MOGUL explanation.
+- The Department of Defense told the GAO that the Air Force's July 1994 report represents the extent of its records on Roswell.
 
 Schiff's office released the report the same day (`doc-schiff-1995-07-28-press-release`). The release calls it 20 pages; the PDF has 26 (`cf-gao95-report-length`), a difference that may be covers and appendices. It stresses that the outgoing messages, permanent records, were destroyed without proper authority, and that nobody could say who did it or why (`ana-schiff-1995-destroyed-messages`).
 
