@@ -37,7 +37,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Video | committee YouTube KQ7Dw-739VY and C-SPAN program 630344 (`doc-house-2023-07-26-uap-hearing-video`; the wrap-up release links the wrong video, `cf-hh23-video-link`) |
 | Chair / ranking member | Glenn Grothman / Robert Garcia |
 | Witnesses | Ryan Graves (Americans for Safe Aerospace), David Grusch (former intelligence officer), Cdr. David Fravor (U.S. Navy, ret.) |
-| Record inserts | Jeremy Corbell's "The UAP Puzzle" (`doc-corbell-2023-07-26-uap-puzzle`), George Knapp's statement (`doc-knapp-2023-07-26-statement`), a 2010 DIA reference document on space propulsion (`doc-pursue-dow-uap-d132`; also in the 2026 PURSUE release), NewsNation's June 2023 Grusch article (`doc-newsnation-2023-06-11-grusch-interview`) |
+| Record inserts | Jeremy Corbell's "The UAP Puzzle" (`doc-corbell-2023-07-26-uap-puzzle`), George Knapp's statement (`doc-knapp-2023-07-26-statement`), a 2010 DIA reference document from the AAWSAP program (`doc-pursue-dow-uap-d132`; also in the 2026 PURSUE release), NewsNation's June 2023 Grusch article (`doc-newsnation-2023-06-11-grusch-interview`) |
 
 ## 2. Participants
 
