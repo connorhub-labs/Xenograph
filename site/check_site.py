@@ -5,8 +5,9 @@ Checks:
   * every internal link (href/src, including #fragments) resolves to a generated file / element id
   * every HTML page has the "For AI agents" box, the llms.txt alternate link, a meta description
     and the AI-agent comment at the top of <body>
-  * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet and one JSON file per event exist;
-    every sitemap URL maps to a generated page
+  * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet, the collections index and one JSON file
+    per event and per collection exist; every sitemap URL maps to a generated page
+  * every collection page links to the events it lists, and each of those event pages links back
   * no banned word (AGENTS.md section 2) in the page text. Source wording is exempt, as in validate.py:
     <q>, <cite> (document titles), <code>/<pre> (record IDs, raw JSON), <title>, scripts, record IDs and
     text in quotation marks
@@ -36,7 +37,7 @@ BANNED = [r"\bcraft\b", r"\bships?\b", r"\bvehicles?\b", r"\banti-?gravity\b", r
           r"\bcrackpot\w*"]
 SKIP_TAGS = {"script", "style", "title", "pre", "code", "q", "cite"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
-ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|rpt|bluebook|cf|oq|person|witness|group|anon)[-:][a-z0-9:.-]+")
+ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|col|rpt|bluebook|cf|oq|person|witness|group|anon)[-:][a-z0-9:.-]+")
 QUOTED = re.compile(r'"[^"\n]*"|“[^”]*”|‘[^’]*’|(?<![\w])\'[^\'\n]*?\'(?![\w])')
 NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
 
@@ -206,6 +207,30 @@ def check(out, site):
                 errors.append(f"data/events/{slug}.json does not hold {ev['id']}")
         if not os.path.exists(os.path.join(out, "events", slug, "index.html")):
             errors.append(f"missing events/{slug}/index.html")
+
+    if not os.path.exists(os.path.join(out, "collections", "index.html")):
+        errors.append("missing collections/index.html")
+    for col in site.collections:
+        slug = site.col_slug(col["id"])
+        jf = os.path.join(out, "data", "collections", slug + ".json")
+        if not os.path.exists(jf):
+            errors.append(f"missing data/collections/{slug}.json")
+        else:
+            with open(jf, encoding="utf-8") as fh:
+                d = json.load(fh)
+            if d.get("collection", {}).get("id") != col["id"]:
+                errors.append(f"data/collections/{slug}.json does not hold {col['id']}")
+        rel = os.path.join("collections", slug, "index.html")
+        if rel not in pages:
+            errors.append(f"missing {rel}")
+            continue
+        # cross-links: the collection page links to every event it lists, and each event page links back
+        for e in (col.get("members") or {}).get("events") or []:
+            erel = os.path.join("events", site.slug(e), "index.html")
+            if erel in pages and site.rec_url(col["id"]) not in {h for h, _ in pages[erel].anchors}:
+                errors.append(f"{erel}: no link back to collection {col['id']}")
+            if site.rec_url(e) not in {h for h, _ in pages[rel].anchors}:
+                errors.append(f"{rel}: no link to event {e}")
 
     # privacy
     private = {r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}

@@ -1,0 +1,47 @@
+# Template: a collection (a body of records released or held together). Copy to data/collections/<slug>.yaml,
+# where the id is col-<slug>, and replace every value. Events stay encounter-centred: list the events whose
+# records use the collection's files in members.events, and the collection shows on each of those event pages.
+id: col-example-release
+record_type: collection
+title: Example Agency File Release   # the publisher's own name for it, as written
+kind: government_release             # government_release | archive | database | compilation | other
+publisher: {type: organization, name: Example Agency}
+url: https://example.org/files
+period: {start: "2026-01-15", end: "2026-03-01", note: "When the files were published, not when the incidents happened."}
+summary: An example release of agency files in two batches; the template shows every block a collection can carry.
+# write_up: docs/collections/example-release.md   (narrative, if any: docs/collections/example-release-narrative.md)
+releases:
+  - id: R01
+    title: First batch
+    date: "2026-01-15"
+    count: 12
+    note: File count as the publisher's index page gives it.
+    refs: [doc-example-1966-03-22-headline]
+  - id: R02
+    date: "2026-03-01"
+    count: 8
+members:
+  documents: [doc-example-1966-03-22-headline]
+  events: [evt-example-1966]
+  analyses: [ana-example-2026-release-review]
+coverage:
+  incidents_from: "1966"
+  incidents_to: "1966"
+  places: [Example Township]
+  agencies: [Example Agency]
+stats:
+  files_by_agency: {Example Agency: 20}
+  note: Counted from the publisher's index page.
+timeline:
+  - when: Jan 15, 2026
+    start: "2026-01-15"
+    what: The agency publishes the first batch of files.
+    records: [doc-example-1966-03-22-headline]
+    sources: [{ref: doc-example-1966-03-22-headline, strength: verified_primary}]
+conflicts: []
+open_questions:
+  - id: oq-example-release-count
+    question: Does the second batch's file count include duplicates of first-batch files?
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool

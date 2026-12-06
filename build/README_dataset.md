@@ -73,6 +73,18 @@ configs:
     data_files:
       - split: train
         path: parquet/event_timeline.parquet
+  - config_name: collections
+    data_files:
+      - split: train
+        path: parquet/collections.parquet
+  - config_name: collection_members
+    data_files:
+      - split: train
+        path: parquet/collection_members.parquet
+  - config_name: collection_releases
+    data_files:
+      - split: train
+        path: parquet/collection_releases.parquet
 ---
 
 # Xenograph
@@ -100,10 +112,13 @@ Dexter-Hillsdale, Michigan, March 1966.
 | `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions |
 | `event_conflicts` | disagreement between sources recorded in an event, with candidates and status |
 | `event_open_questions`, `event_claims`, `event_drift` | an event's open questions, claims ledger, and how details changed between first report and retellings |
+| `collections`, `collection_members`, `collection_releases` | body of records released or held together (a file release, an archive, a database): its members (documents, the events its files cover, analyses about it) and each release with date, file count and records |
+| `collection_timeline`, `collection_conflicts`, `collection_open_questions`, `collection_claims`, `collection_drift` | a collection's timeline, source disagreements, open questions, claims ledger and narrative drift (same shapes as the event tables) |
 | `report_people` | person or group named in a report, with role |
 | `analysis_disagreements` (view, SQLite only) | analyses that disagree fully or partly with another analysis |
 | `citations` | one place a record mentions another record's ID (`from_id`, `field`, `to_id`, `to_type`): what supports X, what cites X |
 
+`citations.via = 'member'` marks rows that only come from an event's or a collection's member list.
 Every record table has a `json` column with the full record from the repository. `xenograph.sqlite` holds the same tables
 in one SQLite file. Example queries: [AGENTS.md §9](https://github.com/connorhub-labs/Xenograph/blob/main/AGENTS.md#9-querying).
 

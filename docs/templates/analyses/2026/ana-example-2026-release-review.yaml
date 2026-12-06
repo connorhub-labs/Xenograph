@@ -1,0 +1,21 @@
+# Template: an analysis about a whole collection. Copy to data/analyses/<yyyy>/<id>.yaml and replace every value.
+# Point `about` at the collection (or use scope: {collection: col-...}); answer another analysis with responds_to.
+id: ana-example-2026-release-review
+record_type: analysis
+kind: program_review
+title: Example review of how the release was assembled
+about: [col-example-release]
+author: {type: organization, name: Example Review Group}
+date: "2026-04-01"
+method: Compared the publisher's index page with the files in each batch.
+points:
+  - claim: The first batch includes a 1966 newspaper article among the agency files.
+    evidence: [{ref: doc-example-1966-03-22-headline, verification: verified}]
+    bearing: supports
+  - claim: The index page gives no count of withheld files, so what was left out cannot be measured.
+    evidence_status: not_identified
+    evidence_note: No source states a withheld-file count.
+    bearing: complicates
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool

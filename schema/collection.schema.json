@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:collection",
+  "title": "Collection",
+  "description": "A body of records released or held together (a government file release, an archive, a database, a compilation), with its releases, members, timeline, conflicts and open questions. Browsed on its own; the encounters its files cover stay events, cross-linked through members.events. Holds no verdict. Not a source datasheet (schema/source.schema.json describes how reports were ingested); a collection may point at one with `source`.",
+  "type": "object",
+  "required": ["id", "record_type", "title", "kind", "publisher", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^col-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "collection"},
+    "title": {"type": "string", "description": "The publisher's or holder's name for the collection, as written (exempt from the neutrality lint, like a document title)."},
+    "kind": {"enum": ["government_release", "archive", "database", "compilation", "other"]},
+    "publisher": {"$ref": "urn:xenograph:schema:common#/$defs/author"},
+    "url": {"type": "string"},
+    "source": {"$ref": "urn:xenograph:schema:common#/$defs/recordId", "description": "Source datasheet (data/sources/) when the collection's reports were ingested through one."},
+    "period": {
+      "type": "object",
+      "description": "When the collection was released, compiled or held (not when its incidents happened; see coverage).",
+      "additionalProperties": false,
+      "properties": {
+        "start": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "end": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "note": {"type": "string"}
+      }
+    },
+    "summary": {"type": "string"},
+    "write_up": {"type": "string", "description": "docs/collections/<slug>.md; the narrative, if any, is docs/collections/<slug>-narrative.md."},
+    "releases": {
+      "description": "Batches, tranches or accessions, in the publisher's own labels where it has them.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "description": "Short label, unique within the collection, e.g. R07."},
+          "title": {"type": "string"},
+          "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+          "count": {"type": "integer", "minimum": 0, "description": "Number of files in the release, as the publisher gives it."},
+          "url": {"type": "string"},
+          "note": {"type": "string"},
+          "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}, "description": "Records (usually documents) in or about this release."}
+        }
+      }
+    },
+    "members": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "documents": {"type": "array", "items": {"type": "string"}},
+        "events": {"type": "array", "items": {"type": "string"}, "description": "Events whose records include files from this collection."},
+        "analyses": {"type": "array", "items": {"type": "string"}},
+        "people": {"type": "array", "items": {"type": "string"}},
+        "reports": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "description": "What the collection's files are about, as the publisher describes it or as counted from the files.",
+      "additionalProperties": false,
+      "properties": {
+        "incidents_from": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "incidents_to": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "places": {"type": "array", "items": {"type": "string"}},
+        "agencies": {"type": "array", "items": {"type": "string"}},
+        "note": {"type": "string"}
+      }
+    },
+    "stats": {"type": "object", "description": "Free-form counts (files by agency, by type ...); say in a note where each count comes from."},
+    "timeline": {"$ref": "urn:xenograph:schema:common#/$defs/timeline"},
+    "conflicts": {"$ref": "urn:xenograph:schema:common#/$defs/conflicts"},
+    "open_questions": {"$ref": "urn:xenograph:schema:common#/$defs/openQuestions"},
+    "claims_ledger": {"$ref": "urn:xenograph:schema:common#/$defs/claimsLedger"},
+    "narrative_drift": {"$ref": "urn:xenograph:schema:common#/$defs/narrativeDrift"},
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  }
+}

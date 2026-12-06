@@ -36,109 +36,11 @@
         "context": {"type": "array", "items": {"type": "string"}}
       }
     },
-    "timeline": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["when", "what", "sources"],
-        "additionalProperties": false,
-        "properties": {
-          "when": {"type": "string", "description": "As shown in the write-up (EST)."},
-          "start": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
-          "what": {"type": "string"},
-          "records": {"type": "array", "items": {"type": "string"}},
-          "sources": {
-            "type": "array",
-            "minItems": 1,
-            "items": {
-              "type": "object",
-              "required": ["strength"],
-              "additionalProperties": false,
-              "properties": {
-                "ref": {"type": "string"},
-                "text": {"type": "string"},
-                "strength": {"enum": ["verified_primary", "verified_ocr_or_transcription", "secondary_only", "computed", "located"]}
-              }
-            }
-          }
-        }
-      }
-    },
-    "conflicts": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["id", "record", "field", "description", "status", "candidates"],
-        "additionalProperties": false,
-        "properties": {
-          "id": {"type": "string"},
-          "record": {"type": "string"},
-          "field": {"type": "string"},
-          "description": {"type": "string"},
-          "status": {"enum": ["open", "resolved_by_primary"]},
-          "candidates": {
-            "type": "array",
-            "minItems": 2,
-            "items": {
-              "type": "object",
-              "required": ["value", "refs"],
-              "additionalProperties": false,
-              "properties": {
-                "value": {"type": "string"},
-                "refs": {"type": "array", "items": {"type": "string"}},
-                "note": {"type": "string"}
-              }
-            }
-          },
-          "related_analyses": {"type": "array", "items": {"type": "string"}},
-          "next_step": {"type": "string"}
-        }
-      }
-    },
-    "open_questions": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["id", "question"],
-        "additionalProperties": false,
-        "properties": {
-          "id": {"type": "string"},
-          "question": {"type": "string"},
-          "records": {"type": "array", "items": {"type": "string"}},
-          "next_sources": {"type": "array", "items": {"type": "string"}}
-        }
-      }
-    },
-    "claims_ledger": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["claim", "status_as_written"],
-        "additionalProperties": false,
-        "properties": {
-          "claim": {"type": "string"},
-          "status_as_written": {"type": "string"},
-          "independent_sources": {"type": "string"},
-          "refs": {"type": "array", "items": {"type": "string"}},
-          "note": {"type": "string"}
-        }
-      }
-    },
-    "narrative_drift": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["topic", "earliest", "later"],
-        "additionalProperties": false,
-        "properties": {
-          "topic": {"type": "string"},
-          "earliest": {"type": "string"},
-          "later": {"type": "string"},
-          "refs": {"type": "array", "items": {"type": "string"}},
-          "note": {"type": "string"}
-        }
-      }
-    },
+    "timeline": {"$ref": "urn:xenograph:schema:common#/$defs/timeline"},
+    "conflicts": {"$ref": "urn:xenograph:schema:common#/$defs/conflicts"},
+    "open_questions": {"$ref": "urn:xenograph:schema:common#/$defs/openQuestions"},
+    "claims_ledger": {"$ref": "urn:xenograph:schema:common#/$defs/claimsLedger"},
+    "narrative_drift": {"$ref": "urn:xenograph:schema:common#/$defs/narrativeDrift"},
     "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
   }
 }

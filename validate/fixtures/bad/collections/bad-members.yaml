@@ -1,0 +1,15 @@
+# BAD FIXTURE: file name does not match the id, an analysis listed as an event, a duplicate release id,
+# an unknown member document and a verdict-like field.
+id: col-bad-members-wrong
+record_type: collection
+title: Bad collection
+kind: government_release
+publisher: {type: organization, name: someone}
+releases:
+  - {id: R01, count: 3}
+  - {id: R01, count: 4}
+members:
+  events: [ana-bad-nomethod]
+  documents: [doc-bad-missing]
+resolved: true
+record_meta: {created: "2026-12-05"}

@@ -6,7 +6,10 @@ cross-record checks that a schema cannot express:
 
   * schema validation (schema/*.schema.json, JSON Schema 2020-12)
   * record_type matches folder; file name matches id; ids unique
-  * every referenced id exists (refs, members, about, responds_to, ...)
+  * every referenced id exists (refs, members, about, responds_to, ...); event and collection
+    members have the right record type
+  * collections: release ids unique; member documents that none of the collection's events
+    lists are a warning
   * every value with status: conflicting carries >= 2 candidates
   * vocabulary terms exist in schema/vocab/*.yaml
   * verification claimed on a reference matches the cited document's availability
@@ -47,6 +50,7 @@ FOLDER_TYPES = {
     "analyses": "analysis",
     "context": "context",
     "events": "event",
+    "collections": "collection",
     "sources": "source",
 }
 
@@ -102,11 +106,15 @@ TLE_LINE1 = re.compile(r"^1 \d{5}[A-Z ] \d{5}[A-Z ]{0,3} *\d{5}\.\d+ ", re.M)
 TLE_LINE2 = re.compile(r"^2 \d{5} +\d{1,3}\.\d{4} +\d{1,3}\.\d{4} \d{7} ", re.M)
 
 # Keys holding references to other record ids.
-REF_KEYS_SCALAR = {"ref", "document", "published_in", "person", "made_by_ref", "attributed_to", "record"}
+REF_KEYS_SCALAR = {"ref", "document", "published_in", "person", "made_by_ref", "attributed_to", "record", "collection"}
 REF_KEYS_LIST = {"members", "about", "responds_to", "evidence_docs", "about_also", "records", "refs",
                  "next_sources", "related_analyses"}
 # Subtrees that hold free-form data, not references.
-NO_WALK_KEYS = {"record_card", "values", "rows", "measurements", "offset"}
+NO_WALK_KEYS = {"record_card", "values", "rows", "measurements", "offset", "stats"}
+
+# Member groups (events and collections) -> the record type each must hold.
+MEMBER_TYPES = {"reports": "report", "documents": "document", "people": "person", "links": "link",
+                "analyses": "analysis", "context": "context", "events": "event"}
 
 WARN_QUOTE_WORDS = 15
 READ_STATUSES = {"verified", "verified_ocr"}
@@ -141,7 +149,7 @@ def walk(node, path=()):
 
 # Source wording quoted inside our own prose ("The Roswell Report: Case Closed") is exempt, as on the website.
 QUOTED = re.compile(r'"[^"\n]*"|\u201c[^\u201d\n]*\u201d')
-ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|bluebook|person|witness|group|anon)[-:][a-z0-9:.-]+")
+ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|col|bluebook|person|witness|group|anon)[-:][a-z0-9:.-]+")
 
 
 def strings_for_lint(node, key=None):
@@ -270,7 +278,9 @@ def validate(data_root, scan_media=True):
         # file name matches id
         base = os.path.splitext(os.path.basename(rel))[0]
         expected = rid.replace(":", ".")
-        if rtype != "event" and base != expected:
+        if rtype == "collection" and base != rid[len("col-"):]:
+            rep.err(rel, f"file name '{base}' should be '{rid[len('col-'):]}' (the id without 'col-')")
+        elif rtype not in ("event", "collection") and base != expected:
             rep.err(rel, f"file name '{base}' should be '{expected}'")
         if rtype == "report":
             parts = rel.split(os.sep)
@@ -293,20 +303,25 @@ def validate(data_root, scan_media=True):
                 # report.source -> source datasheet; people[].source and scope.source -> any record
                 if v not in ids:
                     rep.err(rel, f"{fmt_path(path + (k,))}: unknown id '{v}'")
-                elif path == () and rtype == "report" and records[v][1] != "source":
+                elif path == () and rtype in ("report", "collection") and records[v][1] != "source":
                     rep.err(rel, f"source '{v}' is not a source datasheet")
             elif k == "author" and isinstance(v, dict) and isinstance(v.get("ref"), str):
                 pass  # covered by 'ref'
-        if rtype == "event":
+        if rtype in ("event", "collection"):
             for group, lst in (doc.get("members") or {}).items():
                 for x in lst or []:
                     if x not in ids:
                         rep.err(rel, f"members/{group}: unknown id '{x}'")
-                    else:
-                        want = {"reports": "report", "documents": "document", "people": "person",
-                                "links": "link", "analyses": "analysis", "context": "context"}[group]
-                        if records[x][1] != want:
-                            rep.err(rel, f"members/{group}: '{x}' is a {records[x][1]}, not a {want}")
+                    elif records[x][1] != MEMBER_TYPES[group]:
+                        rep.err(rel, f"members/{group}: '{x}' is a {records[x][1]}, not a {MEMBER_TYPES[group]}")
+        if rtype == "collection":
+            rel_ids = [r.get("id") for r in doc.get("releases") or []]
+            for x in sorted({x for x in rel_ids if rel_ids.count(x) > 1}):
+                rep.err(rel, f"releases: id '{x}' is used more than once")
+        if rtype == "analysis":
+            col = (doc.get("scope") or {}).get("collection")
+            if col in records and records[col][1] != "collection":
+                rep.err(rel, f"scope/collection: '{col}' is a {records[col][1]}, not a collection")
 
         # ---------------------------------------------------------- conflicts carry candidates
         for path, k, v in walk(doc):
@@ -371,7 +386,7 @@ def validate(data_root, scan_media=True):
             if isinstance(k, str) and k.lower() in BANNED_KEYS:
                 rep.err(rel, f"{fmt_path(path + (k,))}: verdict-like field '{k}' is not allowed")
         exempt_doc_title = dict(doc)
-        if rtype == "document":
+        if rtype in ("document", "collection"):     # titles as written by the author / publisher
             exempt_doc_title.pop("title", None)
         for key, s in strings_for_lint(exempt_doc_title):
             for rx in BANNED_ALL:
@@ -408,15 +423,30 @@ def validate(data_root, scan_media=True):
             if extra:
                 rep.err(rel, f"response_stance names analyses not in responds_to: {', '.join(sorted(extra))}")
 
-    # orphans: every record should belong to an event (until a source is imported wholesale, nothing stands alone)
-    in_event = set()
+    # orphans: every record should belong to an event or a collection (nothing stands alone)
+    in_group = set()
     for rel, (rtype, doc) in by_path.items():
-        if rtype == "event":
+        if rtype in ("event", "collection"):
             for lst in (doc.get("members") or {}).values():
-                in_event.update(lst or [])
+                in_group.update(lst or [])
     for rel, (rtype, doc) in sorted(by_path.items()):
-        if rtype not in ("event", "source") and doc.get("id") and doc["id"] not in in_event:
+        if rtype not in ("event", "source", "collection") and doc.get("id") and doc["id"] not in in_group:
             rep.warn(rel, f"{doc['id']} is not a member of any event; add it to the event's members")
+
+    # collections: member documents that none of the collection's own events lists (soft: a collection may
+    # hold files that no event covers yet)
+    for rel, (rtype, doc) in sorted(by_path.items()):
+        if rtype != "collection":
+            continue
+        mem = doc.get("members") or {}
+        in_its_events = set()
+        for e in mem.get("events") or []:
+            if e in records and records[e][1] == "event":
+                in_its_events.update((records[e][2].get("members") or {}).get("documents") or [])
+        loose = [d for d in mem.get("documents") or [] if d not in in_its_events]
+        if loose:
+            rep.warn(rel, f"{len(loose)} member document(s) not in the members of any event this collection lists: "
+                          f"{', '.join(loose[:8])}{' ...' if len(loose) > 8 else ''}")
 
     # likely duplicate documents: same title (letters and digits only), same publication, compatible dates
     seen_docs = {}
@@ -485,7 +515,7 @@ def main():
             for m in rep.warnings[path]:
                 print(f"warning {path}: {m}")
 
-    counts = defaultdict(int)
+    counts = defaultdict(int, {"collection": 0})   # collections are listed even before the first one exists
     for _rel, (t, _d) in by_path.items():
         counts[t] += 1
     summary = ", ".join(f"{counts[t]} {t}" for t in sorted(counts))

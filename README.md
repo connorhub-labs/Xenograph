@@ -6,6 +6,7 @@ An open archive of UFO/UAP records, the links between them, and analyses of them
 - **Analyses** hold interpretations (identification hypotheses, official evaluations, reassessments, data-quality notes). Each one is attributed, has a method, and ties every claim to evidence.
 - **Documents** are the case files, articles, letters and books the records cite. Each has an availability status (see [SOURCING.md](SOURCING.md)).
 - **Context facts** record what else was in the sky or the weather at that time and place, with the method and inputs used to compute them. They do not explain anything.
+- **Collections** are bodies of records released or held together (a government file release, Project Blue Book, an agency's file), with their releases, the events their files cover and the analyses written about them.
 
 Bulk tables (Parquet, one per record type) are published to Hugging Face at [xenograph-org/xenograph](https://huggingface.co/datasets/xenograph-org/xenograph), rebuilt by a publishing job on the archive host within about 15 minutes of each new commit to `main` (only when validation passes).
 
@@ -18,6 +19,7 @@ schema/                 JSON Schemas (one per record type) + schema/vocab/*.yaml
 data/
   sources/              datasheets for each source
   events/<yyyy>/        event snapshots: members, timeline, conflicts, open questions
+  collections/<slug>.yaml   bodies of records released or held together: releases, members, events covered
   reports/<source>/<yyyy>/<id>.yaml   <source> = the datasheet in data/sources/: bluebook = Project Blue Book
                         case records; document = a report taken from a single other document (newspaper, letter...)
   documents/<yyyy>/<id>.yaml
@@ -29,12 +31,14 @@ context/                scripts that compute context facts (astronomy, distances
 validate/validate.py    schema, reference, conflict, neutrality and privacy checks
 build/build.py          builds build/xenograph.sqlite and build/parquet/*.parquet (gitignored; safe to run in place)
 VERSION + RELEASE_NOTES.md   changing VERSION on main tags a release (.github/workflows/release.yml)
-build/tidy.py           sorts event timelines and regenerates the counts in write-ups (validation checks it)
+build/tidy.py           sorts event and collection timelines and regenerates the counts in write-ups (validation checks it)
 site/build_site.py      builds the public website into build/site/ (gitignored); site/check_site.py tests it
 docs/events/            human-readable write-ups; the records win if the two disagree
+docs/collections/       write-ups and narratives for collections
 ```
 
-To add an event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md).
+To add an event, see [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); to add a collection,
+[docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md).
 
 Worked events so far: Dexter-Hillsdale, Michigan, March 1966 ([write-up](docs/events/dexter-hillsdale-1966.md), [event record](data/events/1966/dexter-hillsdale.yaml)); Florence, Italy, October 1954 ([write-up](docs/events/florence-1954.md), [narrative](docs/events/florence-1954-narrative.md), [event record](data/events/1954/florence.yaml)); Roswell, New Mexico, 1947 (four phases, complete) ([write-up](docs/events/roswell-1947.md), [narrative](docs/events/roswell-1947-narrative.md), [event record](data/events/1947/roswell.yaml)).
 
@@ -51,9 +55,15 @@ No checkout needed for reading: the same tables are on Hugging Face as Parquet p
 ## Website
 
 `site/build_site.py` turns the records into a static website (home, a page per category with events, a page per
-event and its narrative, a page per record, `llms.txt`, `sitemap.xml` and one JSON file per event). Every page is
-generated from `data/`, so new events, records and categories appear on the next build; the records win if a page
-and the records disagree.
+event and its narrative, a **Collections** section with an index and a page per collection and its narrative, a page
+per record, `llms.txt`, `sitemap.xml` and one JSON file per event and per collection). Every page is generated from
+`data/`, so new events, collections, records and categories appear on the next build; the records win if a page and
+the records disagree.
+
+The Collections index lists each collection at a glance (kind, publisher, period, files and releases, events covered,
+analyses). A collection page shows its releases, the events its files cover (each event page links back under
+"In collections"), the analyses and critiques of the collection side by side, its timeline, conflicts and open
+questions, and its documents grouped by release.
 
 ```
 pip install pyyaml markdown

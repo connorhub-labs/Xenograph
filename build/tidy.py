@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Keep events and their write-ups tidy. Safe to run any time; it only rewrites what is out of date.
+"""Keep events, collections and their write-ups tidy. Safe to run any time; it only rewrites what is out of date.
 
-  python build/tidy.py           fix: sort each event's timeline by date, fill a missing timeline `start`
-                                 from its `when` text, and regenerate the counts block in every write-up
+  python build/tidy.py           fix: sort each event's and collection's timeline by date, fill a missing timeline
+                                 `start` from its `when` text, and regenerate the counts block in every write-up
   python build/tidy.py --check   report what --fix would change, plus dead record IDs in docs (exit 1 if any)
 
 validate/validate.py runs the same checks, so a commit that skips tidy fails validation.
@@ -10,6 +10,7 @@ validate/validate.py runs the same checks, so a commit that skips tidy fails val
 Counts block: put these two lines in an event write-up (docs/events/*.md); tidy fills in between them.
   <!-- xenograph:counts evt-dexter-hillsdale-1966 -->
   <!-- /xenograph:counts -->
+A collection write-up (docs/collections/*.md) takes the same block with the collection's id (col-...).
 """
 import argparse, glob, os, re, sys
 from collections import Counter
@@ -17,10 +18,11 @@ from collections import Counter
 import yaml
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GROUP_TYPES = ("event", "collection")   # records with a timeline, conflicts, open questions and a write-up
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
-ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
+ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|col|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
                    r"(?:person|witness|group|anon):[a-z0-9][a-z0-9.-]*[a-z0-9])`")
-COUNTS_RE = re.compile(r"(<!-- xenograph:counts (evt-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
+COUNTS_RE = re.compile(r"(<!-- xenograph:counts ((?:evt|col)-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
 
 
 def load_all(data_root):
@@ -36,10 +38,10 @@ def load_all(data_root):
 
 
 def all_ids(recs):
-    """Record IDs plus the conflict / open-question IDs inside events."""
+    """Record IDs plus the conflict / open-question IDs inside events and collections."""
     ids = set(recs)
     for _p, d in recs.values():
-        if d.get("record_type") == "event":
+        if d.get("record_type") in GROUP_TYPES:
             ids |= {c.get("id") for c in d.get("conflicts") or [] if c.get("id")}
             ids |= {q.get("id") for q in d.get("open_questions") or [] if q.get("id")}
     return ids
@@ -67,7 +69,7 @@ def sort_key(start):
 
 
 def timeline_blocks(text):
-    """Split an event file into (before, [item blocks], after) around its top-level timeline list."""
+    """Split an event or collection file into (before, [item blocks], after) around its top-level timeline list."""
     m = re.search(r"^timeline:[ \t]*\n", text, re.M)
     if not m:
         return None
@@ -81,7 +83,7 @@ def timeline_blocks(text):
 
 
 def tidy_timeline(path, doc):
-    """Return (new_text, changes) for one event file."""
+    """Return (new_text, changes) for one event or collection file."""
     text = open(path, encoding="utf-8").read()
     parts = timeline_blocks(text)
     tl = doc.get("timeline") or []
@@ -141,6 +143,33 @@ def counts_table(ev, recs):
     return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
 
 
+def collection_counts_table(col, recs):
+    mem = col.get("members") or {}
+    get = lambda i: recs.get(i, (None, {}))[1]
+    rows = []
+    rels = col.get("releases") or []
+    counted = [r["count"] for r in rels if isinstance(r.get("count"), int)]
+    rows.append(("Releases", len(rels), f"{sum(counted)} files in the publisher's counts" if counted else ""))
+    docs = mem.get("documents") or []
+    av = Counter((get(d).get("availability") or {}).get("status", "?") for d in docs)
+    rows.append(("Documents", len(docs), ", ".join(f"{n} {s}" for s, n in av.most_common())))
+    rows.append(("Events", len(mem.get("events") or []), ""))
+    ana = mem.get("analyses") or []
+    rows.append(("Analyses", len(ana), f"{len({str((get(a).get('author') or {}).get('ref') or (get(a).get('author') or {}).get('name')) for a in ana})} different authors"))
+    if mem.get("reports"):
+        rows.append(("Reports", len(mem["reports"]), ""))
+    if mem.get("people"):
+        rows.append(("People", len(mem["people"]), ""))
+    cf = col.get("conflicts") or []
+    st = Counter(c.get("status", "?") for c in cf)
+    rows.append(("Conflicts", len(cf), ", ".join(f"{n} {s}" for s, n in st.most_common())))
+    rows.append(("Open questions", len(col.get("open_questions") or []), ""))
+    rows.append(("Timeline entries", len(col.get("timeline") or []), ""))
+    out = ["| Kind | Count | Breakdown |", "|---|---|---|"]
+    out += [f"| {k} | {n} | {b} |" for k, n, b in rows]
+    return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
+
+
 def tidy_doc(md_path, recs):
     text = open(md_path, encoding="utf-8").read()
     changes = []
@@ -148,9 +177,10 @@ def tidy_doc(md_path, recs):
     def rep(m):
         eid = m.group(2)
         if eid not in recs:
-            changes.append(f"counts block names unknown event {eid}")
+            changes.append(f"counts block names unknown record {eid}")
             return m.group(0)
-        new = counts_table(recs[eid][1], recs)
+        rec = recs[eid][1]
+        new = collection_counts_table(rec, recs) if eid.startswith("col-") else counts_table(rec, recs)
         if m.group(3) != new:
             changes.append(f"counts block for {eid} was out of date (regenerated)")
         return m.group(1) + new + m.group(4)
@@ -175,7 +205,7 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
     ids = all_ids(recs)
     out = {}
     for rid, (p, d) in sorted(recs.items()):
-        if d.get("record_type") != "event":
+        if d.get("record_type") not in GROUP_TYPES:
             continue
         new, ch = tidy_timeline(p, d)
         if ch:
@@ -205,7 +235,7 @@ def main():
         for m in msgs:
             print(f"{f}: {m}")
     left = {f: [m for m in ms if a.check or "don't exist" in m or "by hand" in m or "none can be read" in m
-                or "unknown event" in m] for f, ms in res.items()}
+                or "unknown record" in m] for f, ms in res.items()}
     left = {f: m for f, m in left.items() if m}
     print("tidy: nothing to do" if not res else ("tidy: done" if not left else "tidy: needs attention"))
     return 1 if left else 0
