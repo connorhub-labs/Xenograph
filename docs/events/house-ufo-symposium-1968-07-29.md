@@ -16,7 +16,7 @@ This record is a proceeding (`evt-house-ufo-symposium-1968-07-29`, type `congres
 | Timeline entries | 7 |  |
 | Participants | 15 |  |
 | Statements | 10 |  |
-| Topics cited | 56 | 4 related events |
+| Topics cited | 57 | 4 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
