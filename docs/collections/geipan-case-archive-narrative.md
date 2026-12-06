@@ -1,6 +1,6 @@
 # The GEIPAN case archive: narrative
 
-**Summary.** On 22 March 2007 the French space agency (CNES) put the case files of its unit for unidentified aerospace phenomena online. The unit was called GEPAN from 1977, SEPRA from 1988 and GEIPAN from 2005. More than 350 cases went up on the first day, of roughly 1,600. The site went down within hours under traffic its servers could not carry, and ran on static pages from 28 March. Cases were then added in batches for years: about 1,200 were published by September 2010, 2,530 by October 2016 and 3,404 by November 2026. When the archive opened, about a quarter of the files, or 28% depending on the report, were in class D, unidentified after investigation. GEIPAN's own figure for November 2026 is 3.1%. Its counting method changed in 2016, and critics had argued in 2009 that many D cases have ordinary explanations. Five source conflicts are open. Record: `col-geipan-case-archive`.
+**Summary.** On 22 March 2007 the French space agency (CNES) put the case files of its unit for unidentified aerospace phenomena online. The unit was called GEPAN from 1977, SEPRA from 1988 and GEIPAN from 2005. More than 350 cases went up on the first day, of roughly 1,600. The site went down within hours under traffic its servers could not carry, and ran on static pages from 28 March. Cases were then added in batches for years: about 1,200 were published by September 2010, 2,530 by October 2016 and 3,404 by November 2026. When the archive opened, about a quarter of the files, or 28% depending on the report, were in class D, unidentified after investigation. GEIPAN's own figure for November 2026 is 3.1%. Its counting method changed in 2016, and critics had argued in 2009 that many D cases have ordinary explanations. Six source conflicts are open, all unresolved, including one over batch sizes that do not add up to the later totals. Record: `col-geipan-case-archive`.
 
 ## 1. Before the opening
 
@@ -51,7 +51,7 @@ The site's banner listed each batch (`doc-geipan-site-2007-09-27`, `doc-geipan-s
 | November 2009 | 79 | |
 | April, July, September 2010 | 58, 59, 60 | totals 1,082, 1,141 and 1,201 |
 
-The committee had written in late 2007 that about 45% of the data was online and that everything would be published by the end of 2008. Patenet had said the end of 2007. By August 2009 about 1,000 cases were still waiting.
+The committee wrote in its 2006-2007 report that about 45% of the data was online and that everything would be published by the end of 2008. Patenet had said the end of 2007. By August 2009 about 1,000 cases were still waiting.
 
 Later banners give only running totals (`doc-geipan-site-2013-01-16`, `doc-geipan-site-2015-01-23`, `doc-geipan-site-2017-01-05`):
 
@@ -88,14 +88,13 @@ CNES's opening-day framing, a full and transparent archive that answers suspicio
 
 | Topic | First version | Later version |
 |---|---|---|
-| Cases at the opening | more than 350 (banner) | about 400 (AFP and later retellings) |
 | Share of class D | a quarter (AFP) or 28% (AP), 2007 | 23% (2010), 22% (2013), 9% (2017), 3.1% (2026) |
 | When everything would be online | end of 2007 (Patenet) | end of 2008 (committee); about 1,000 waiting in 2009; still growing in 2026 |
 
 ## 7. Still open
 
-- All five conflicts: `cf-geipan-launch-count`, `cf-geipan-total-cases`, `cf-geipan-d-share-launch`, `cf-geipan-crash-time` and `cf-geipan-committee-first-meeting`.
+- All six conflicts are open: `cf-geipan-batch-totals` (the 2007-2009 batch sizes add up to more than the 2010 totals), `cf-geipan-launch-count`, `cf-geipan-total-cases`, `cf-geipan-d-share-launch`, `cf-geipan-crash-time` and `cf-geipan-committee-first-meeting`.
 - `oq-geipan-press-kit`: CNES's own press kit of 22 March 2007 has not been found. Nor have the French national papers of 22-23 March 2007; only wire versions are in hand.
 - `oq-geipan-share-drop`: how much of the fall in the D share comes from the method and how much from reclassification.
 - `oq-geipan-bulk`: whether the case database can be exported.
-- `oq-geipan-events`: which notable cases should be linked as events.
+- `oq-geipan-events`: which other notable cases should be linked as events; the two stubs need compiling.

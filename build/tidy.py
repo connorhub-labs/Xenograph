@@ -229,9 +229,11 @@ def releases_sections(col, recs):
     if rs:
         nxt = len(col.get("releases") or []) + 1
         if rs.get("state") == "ongoing":
-            out.append(f"### Next release (R{nxt:02d} and later)\n")
+            ids = [str(r.get("id", "")) for r in col.get("releases") or []]
+            numeric = all(re.fullmatch(r"R\d{2}", i) for i in ids)
+            out.append(f"### Next release (R{nxt:02d} and later)\n" if numeric else "### Next release\n")
             out.append(f"Not published as of {rs.get('as_of')}, when the publisher was last checked. The collection is treated as ongoing"
-                       + (f": {rs['basis']}" if rs.get("basis") else "") + ".\n")
+                       + (f": {rs['basis'].rstrip('.')}" if rs.get("basis") else "") + ".\n")
         else:
             out.append("### Further releases\n")
             out.append(f"Status: {rs.get('state')} (checked {rs.get('as_of')})" + (f". {rs['basis']}" if rs.get("basis") else "") + "\n")
