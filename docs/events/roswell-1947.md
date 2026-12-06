@@ -109,7 +109,7 @@ Phase 2 records the accounts that surfaced after Jesse Marcel's 1978 phone calls
 
 - **Transcriptions read** (Patrick Gross's site, `verified_ocr`): Stringfield 1989 (`doc-stringfield-1989-02-status-report-v`), the Pratt interview (`doc-pratt-1979-12-08-marcel-interview`), MUFON UFO Journal notes of 1980-81 (`doc-farish-1980-04-muj`, `doc-stacy-1981-09-muj`), the affidavits of Marcel Jr., Dennis, Haut and Brazel's daughter, Randle in IUR 1994 and Universe 1995, the Larry King transcript of 1 July 2003.
 - **Read as published:** the 2002 IUR Kaufmann articles (PDF); the Air Force's 1997 report (`doc-usaf-1997-case-closed`, Project Gutenberg) for its nurse research; AP 30 June 1997; Randle's 2015 blog post on Ragsdale (the last two read in a delegated pass).
-- **Not read:** the books (Berlitz-Moore 1980, Randle-Schmitt 1991 and 1994, Friedman-Berliner 1992, Carey-Schmitt 2007), recorded as `secondary_only` or `known_unlocated`; the 1979 film "UFOs Are Real", the 1980 Enquirer article and Stringfield's 1978 report.
+- **Not read by us:** the books (Berlitz-Moore 1980, Randle-Schmitt 1991, Friedman-Berliner 1992), recorded as `secondary_only` or `known_unlocated`; Randle-Schmitt 1994 (`secondary_only`: known in a delegated pass's reading and later summaries); Carey-Schmitt 2007, cited only for the nurse's name (it belongs mostly to part 4); the 1979 film "UFOs Are Real", the 1980 Enquirer article and Stringfield's 1978 report.
 - Brazel's daughter is named in the sources; she appears in the 1947 record as a child, so this archive keeps her pseudonymous (`anon:brazel-daughter-adult`).
 
 ### 7.4 Conflicts added

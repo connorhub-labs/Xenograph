@@ -99,7 +99,7 @@ Don't grep the YAML for cross-cutting questions. Use the tables (same data, one 
   every query below (`sqlite3.connect('build/xenograph.sqlite').execute(sql).fetchall()`).
 
 Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `analysis_targets`, `analysis_points`, `documents`,
-`people` (with `agency`), `report_people`, `context`, `links`, `events`, `event_members`, `event_timeline`, `event_conflicts`,
+`people` (with `agency`), `report_people`, `context`, `links`, `events`, `event_members` (`event_id`, `member_type`, `member_id`: join on it to filter any table to one event), `event_timeline`, `event_conflicts`,
 `event_open_questions`, `event_claims`, `event_drift`, the view `analysis_disagreements`, and `citations` (one row per place
 any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table
 (`reports`, `documents`, `people`, `analyses`, `context`, `links`, `events`) has a `json` column with the full record
