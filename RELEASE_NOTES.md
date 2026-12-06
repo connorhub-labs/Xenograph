@@ -5,7 +5,7 @@ published responses (Moore's Flight 4 trajectory, Randle's "no Flight 4" case an
 the dummy dates and the 1998 answer, Randle on AARO). Phase 4 (later claims, 1995-2026): the autopsy film and its
 presenters' 2006 statement, the 1996 metal samples and the 2024 Oak Ridge analysis, readings of the paper in Ramey's hand,
 Haut's 2002 sealed affidavit and its reappearance in a 2026 government release, the 2015 slides, the 2023 House hearing.
-New: 2 reports, 37 documents, 17 people, 22 analyses, 5 conflicts (Flight 4, field size,
+New: 2 reports, 38 documents, 17 people, 22 analyses, 5 conflicts (Flight 4, field size,
 Haut, memo text, autopsy date), 4 open questions, 4 drift rows, and narrative parts 3 and 4. Schema: document kind magazine_article.
 The 2026 items rest on news reports (the war.gov files could not be opened). Includes Dexter-Hillsdale 1966 and
 Florence 1954.
