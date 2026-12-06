@@ -66,6 +66,7 @@ xenograph/
 │   ├── link.schema.json
 │   ├── analysis.schema.json
 │   ├── context.schema.json
+│   ├── collection.schema.json
 │   └── vocab/
 │       ├── shape.yaml
 │       ├── light.yaml
@@ -78,6 +79,7 @@ xenograph/
 │   ├── reports/<source>/<yyyy>/<id>.yaml
 │   ├── links/<yyyy>/<id>.yaml
 │   ├── analyses/<yyyy>/<id>.yaml
+│   ├── collections/<slug>.yaml ← releases, archives, databases (sec. 4.12)
 │   └── context/<layer>/...  ← launches, astronomy, airports, weather (sec. 8)
 ├── ingest/   (planned, not built)
 │   ├── common/              ← geocoding, time parsing, hashing, writers
@@ -301,6 +303,32 @@ Every field records the document and page it came from. Values from contemporary
 - A report can come from a document rather than a database (a police log, a newspaper article): `source: document`, `source_ref: {document: doc-…, pages: …}`.
 - When documents disagree on a value, the field takes `status: conflicting` and lists `candidates`, each with its own value, precision, origin and reference. Nothing is picked.
 - Editorial insertions by later compilers (e.g. bracketed "[presumably on radar]") are stripped from report fields and filed as an analysis authored by that compiler.
+
+### 4.12 Collections, events and sources
+
+Three record types group other records, each for a different question:
+
+| Record | Groups records by | Answers |
+|---|---|---|
+| **Event** (`evt-`, `data/events/`) | one encounter or wave | what was reported, by whom, and how the accounts disagree |
+| **Collection** (`col-`, `data/collections/`) | who released or holds them together (a file release in several tranches, Project Blue Book, a published volume, an agency's file) | what was released, when, in which batches, which events its files cover, and what analyses say about the release |
+| **Source** (`data/sources/`) | how reports were ingested | the datasheet: collection method, vetting, coverage, known biases |
+
+- Events stay encounter-centred. A collection lists the events its files cover in `members.events`; the website shows the link both ways. A file can sit in a collection and in several events.
+- A collection has `releases` (batches with a date, a file count and the documents in them), `coverage`, free-form `stats`, and the same `timeline`, `conflicts`, `open_questions`, `claims_ledger` and `narrative_drift` blocks as an event (shared definitions in `schema/common.schema.json`).
+- Membership is not a finding: a collection holds no verdict about its files. Critiques of a release (what was withheld, how files were selected, official statements about it) are analyses with `about: [col-…]` or `scope: {collection: col-…}`, answered with `responds_to` like any other.
+- A collection may point at the source datasheet its reports came through (`source`), but the two stay separate records.
+
+### 4.13 Encounters, proceedings and stubs
+
+Events come in two kinds (`event_kind`):
+
+- **encounter** (the default): an occurrence or wave of reports. What was reported, by whom, and how the accounts disagree.
+- **proceeding**: an official or public occasion where claims are presented or answered (a congressional hearing, a closed or official briefing, a press conference, a report release with a statement, a court proceeding, a public meeting; `schema/vocab/proceeding_type.yaml`). Its `proceeding` block records the body that held it, the participants and their roles, transcript and video documents, `statements` (who said what) and `topics_cited` (the events or topics raised); `related_events` lists the encounters it discusses.
+
+Statements are attributed claims, like reports: a witness telling a committee about an encounter is not a finding about that encounter, and an official's answer is not one either. Interpretations of what was said are analyses. Encounters show "Discussed in" for every proceeding that cites them; category pages list encounters only, and proceedings have their own listing. A proceeding can be a member of a collection (a release announced at a press conference).
+
+`record_status: stub` marks a placeholder for an event that another record mentions but nobody has compiled yet. A stub needs a title, period (any precision, or not stated), a one-paragraph description, a category (encounters) and `referenced_by`; it is shown with a badge and never presented as checked. Promoting it means compiling it like any event and dropping the status.
 
 ---
 

@@ -10,11 +10,18 @@ Tables (DESIGN section 9, "AI access"):
   analyses, analysis_targets, analysis_points, context, context_about,
   sources, documents, document_items, people, events, event_members,
   event_timeline, event_conflicts, event_open_questions, event_claims, event_drift,
+  collections, collection_members, collection_releases, collection_timeline, collection_conflicts,
+  collection_open_questions, collection_claims, collection_drift,
+  proceeding_participants, proceeding_statements, proceeding_topics,
   report_people, citations
+
+`events.event_kind` is encounter or proceeding (hearings, briefings, press conferences); `events.record_status`
+is stub, in_progress or complete. The proceeding_* tables hold who took part, what each speaker said, and which
+events or topics they cited.
 
 `citations` has one row for every place a record mentions another record's ID
 (from_id, field path, to_id, to_type): "what supports X" and "what cites X" are
-one query; `via = 'member'` marks rows that only come from an event's member list
+one query; `via = 'member'` marks rows that only come from an event's or a collection's member list
 (filter them out to count real citations). `author_name` is filled from the person record when only a ref is given.
 `analysis_targets.stance` (agrees / disagrees / partly_agrees / revises) says how a `responds_to` analysis
 relates to the one it answers; `analysis_disagreements` is a view of the disagreements.
@@ -39,7 +46,26 @@ import yaml
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 FOLDER_TYPES = {"reports": "report", "documents": "document", "people": "person", "links": "link",
-                "analyses": "analysis", "context": "context", "events": "event", "sources": "source"}
+                "analyses": "analysis", "context": "context", "events": "event", "collections": "collection",
+                "sources": "source"}
+
+# Columns for tables that may have no rows yet, so their SQLite / Parquet schema is stable.
+EMPTY_COLUMNS = {
+    "collections": ["id", "title", "kind", "publisher_type", "publisher_name", "url", "source", "start", "end",
+                    "summary", "write_up", "release_count", "file_count", "incidents_from", "incidents_to",
+                    "agencies", "places", "stats", "conflicts", "open_questions", "path", "json"],
+    "collection_members": ["collection_id", "member_type", "member_id"],
+    "collection_releases": ["collection_id", "idx", "release_id", "title", "date", "count", "url", "note", "refs"],
+    "collection_timeline": ["collection_id", "idx", "when_as_written", "start", "what", "records", "sources"],
+    "collection_conflicts": ["collection_id", "id", "record_id", "field", "status", "description", "next_step",
+                             "candidates"],
+    "collection_open_questions": ["collection_id", "id", "question", "records", "next_sources"],
+    "collection_claims": ["collection_id", "idx", "claim", "status_as_written", "independent_sources", "refs", "note"],
+    "collection_drift": ["collection_id", "idx", "topic", "earliest", "later", "refs", "note"],
+    "proceeding_participants": ["event_id", "idx", "person_id", "display", "role", "affiliation", "note"],
+    "proceeding_statements": ["event_id", "idx", "speaker", "display", "summary", "as_written", "ref", "pages"],
+    "proceeding_topics": ["event_id", "idx", "cited_event", "text", "cited_by", "ref", "pages"],
+}
 
 
 class XenoLoader(yaml.SafeLoader):
@@ -105,12 +131,42 @@ def full(doc):
 
 
 # --------------------------------------------------------------------------- table builders
+def group_children(T, kind, r):
+    """Timeline, conflicts, open questions, claims ledger and drift of an event or a collection
+    -> <kind>_timeline, <kind>_conflicts, <kind>_open_questions, <kind>_claims, <kind>_drift."""
+    key = kind + "_id"
+    for i, t in enumerate(r.get("timeline") or []):
+        T[f"{kind}_timeline"].append({key: r["id"], "idx": i, "when_as_written": t.get("when"),
+                                      "start": t.get("start"), "what": t.get("what"),
+                                      "records": js(t.get("records")), "sources": js(t.get("sources"))})
+    for c in r.get("conflicts") or []:
+        T[f"{kind}_conflicts"].append({key: r["id"], "id": c.get("id"), "record_id": c.get("record"),
+                                       "field": c.get("field"), "status": c.get("status"),
+                                       "description": c.get("description"), "next_step": c.get("next_step"),
+                                       "candidates": js(c.get("candidates"))})
+    for q in r.get("open_questions") or []:
+        T[f"{kind}_open_questions"].append({key: r["id"], "id": q.get("id"), "question": q.get("question"),
+                                            "records": js(q.get("records")), "next_sources": js(q.get("next_sources"))})
+    for i, c in enumerate(r.get("claims_ledger") or []):
+        T[f"{kind}_claims"].append({key: r["id"], "idx": i, "claim": c.get("claim"),
+                                    "status_as_written": c.get("status_as_written"),
+                                    "independent_sources": c.get("independent_sources"), "refs": js(c.get("refs")),
+                                    "note": c.get("note")})
+    for i, d in enumerate(r.get("narrative_drift") or []):
+        T[f"{kind}_drift"].append({key: r["id"], "idx": i, "topic": d.get("topic"), "earliest": d.get("earliest"),
+                                   "later": d.get("later"), "refs": js(d.get("refs")), "note": d.get("note")})
+
+
 def build_tables(recs):
     T = {name: [] for name in ["reports", "report_features", "value_candidates", "links", "link_members",
                                "analyses", "analysis_targets", "analysis_points", "context", "context_about",
                                "sources", "documents", "document_items", "people", "events",
                                "event_members", "event_timeline", "event_conflicts", "event_open_questions",
-                               "event_claims", "event_drift", "report_people", "citations"]}
+                               "event_claims", "event_drift", "collections", "collection_members",
+                               "collection_releases", "collection_timeline", "collection_conflicts",
+                               "collection_open_questions", "collection_claims", "collection_drift",
+                               "proceeding_participants", "proceeding_statements", "proceeding_topics",
+                               "report_people", "citations"]}
     PEOPLE.clear()
     PEOPLE.update({r["id"]: r.get("display") for r in recs["person"] if r.get("public") and r.get("display")})
 
@@ -198,7 +254,8 @@ def build_tables(recs):
             "method": method if isinstance(method, str) else js(method),
             "evaluation_as_written": r.get("evaluation_as_written"),
             "verification": r.get("verification"), "points_status": r.get("points_status"),
-            "scope_source": (r.get("scope") or {}).get("source"), "limitations": r.get("limitations"),
+            "scope_source": (r.get("scope") or {}).get("source"),
+            "scope_collection": (r.get("scope") or {}).get("collection"), "limitations": r.get("limitations"),
             "path": r["_path"], "json": full(r)})
         stance = r.get("response_stance") or {}
         for rel in ("about", "responds_to"):
@@ -268,33 +325,62 @@ def build_tables(recs):
 
     for r in recs["event"]:
         p = r.get("period") or {}
-        T["events"].append({"id": r["id"], "title": r.get("title"), "start": p.get("start"), "end": p.get("end"),
+        st = p.get("start")
+        pr = r.get("proceeding") or {}
+        T["events"].append({"id": r["id"], "title": r.get("title"),
+                            "event_kind": r.get("event_kind") or "encounter",
+                            "record_status": r.get("record_status") or "complete",
+                            "start": sval(st.get("value") if isinstance(st, dict) else st), "end": p.get("end"),
                             "region": r.get("region"), "write_up": r.get("write_up"),
+                            "category": r.get("category"), "proceeding_type": pr.get("type"),
+                            "proceeding_body": pr.get("body"), "related_events": js(r.get("related_events")),
+                            "referenced_by": js(r.get("referenced_by")),
                             "conflicts": js(r.get("conflicts")), "open_questions": js(r.get("open_questions")),
                             "path": r["_path"], "json": full(r)})
         for group, lst in (r.get("members") or {}).items():
             for m in lst or []:
                 T["event_members"].append({"event_id": r["id"], "member_type": group, "member_id": m})
-        for i, t in enumerate(r.get("timeline") or []):
-            T["event_timeline"].append({"event_id": r["id"], "idx": i, "when_as_written": t.get("when"),
-                                        "start": t.get("start"), "what": t.get("what"),
-                                        "records": js(t.get("records")), "sources": js(t.get("sources"))})
-        for c in r.get("conflicts") or []:
-            T["event_conflicts"].append({"event_id": r["id"], "id": c.get("id"), "record_id": c.get("record"),
-                                         "field": c.get("field"), "status": c.get("status"),
-                                         "description": c.get("description"), "next_step": c.get("next_step"),
-                                         "candidates": js(c.get("candidates"))})
-        for q in r.get("open_questions") or []:
-            T["event_open_questions"].append({"event_id": r["id"], "id": q.get("id"), "question": q.get("question"),
-                                              "records": js(q.get("records")), "next_sources": js(q.get("next_sources"))})
-        for i, c in enumerate(r.get("claims_ledger") or []):
-            T["event_claims"].append({"event_id": r["id"], "idx": i, "claim": c.get("claim"),
-                                      "status_as_written": c.get("status_as_written"),
-                                      "independent_sources": c.get("independent_sources"), "refs": js(c.get("refs")),
-                                      "note": c.get("note")})
-        for i, d in enumerate(r.get("narrative_drift") or []):
-            T["event_drift"].append({"event_id": r["id"], "idx": i, "topic": d.get("topic"), "earliest": d.get("earliest"),
-                                     "later": d.get("later"), "refs": js(d.get("refs")), "note": d.get("note")})
+        group_children(T, "event", r)
+        for i, x in enumerate(pr.get("participants") or []):
+            T["proceeding_participants"].append({"event_id": r["id"], "idx": i, "person_id": x.get("ref"),
+                                                 "display": PEOPLE.get(x.get("ref")), "role": x.get("role"),
+                                                 "affiliation": x.get("affiliation"), "note": x.get("note")})
+        for i, x in enumerate(pr.get("statements") or []):
+            T["proceeding_statements"].append({"event_id": r["id"], "idx": i, "speaker": x.get("by"),
+                                               "display": PEOPLE.get(x.get("by")), "summary": x.get("summary"),
+                                               "as_written": x.get("as_written"), "ref": x.get("ref"),
+                                               "pages": x.get("pages")})
+        for i, x in enumerate(pr.get("topics_cited") or []):
+            T["proceeding_topics"].append({"event_id": r["id"], "idx": i, "cited_event": x.get("event"),
+                                           "text": x.get("text"), "cited_by": x.get("by"), "ref": x.get("ref"),
+                                           "pages": x.get("pages")})
+
+    for r in recs["collection"]:
+        p = r.get("period") or {}
+        pub = r.get("publisher") or {}
+        cov = r.get("coverage") or {}
+        rels = r.get("releases") or []
+        counted = [x["count"] for x in rels if isinstance(x.get("count"), int)]
+        T["collections"].append({"id": r["id"], "title": r.get("title"), "kind": r.get("kind"),
+                                 "publisher_type": pub.get("type"),
+                                 "publisher_name": pub.get("name") or PEOPLE.get(pub.get("ref")) or pub.get("ref"),
+                                 "url": r.get("url"), "source": r.get("source"), "start": p.get("start"),
+                                 "end": p.get("end"), "summary": r.get("summary"), "write_up": r.get("write_up"),
+                                 "release_count": len(rels), "file_count": sum(counted) if counted else None,
+                                 "incidents_from": cov.get("incidents_from"), "incidents_to": cov.get("incidents_to"),
+                                 "agencies": js(cov.get("agencies")), "places": js(cov.get("places")),
+                                 "stats": js(r.get("stats")), "conflicts": js(r.get("conflicts")),
+                                 "open_questions": js(r.get("open_questions")), "path": r["_path"], "json": full(r)})
+        for group, lst in (r.get("members") or {}).items():
+            for m in lst or []:
+                T["collection_members"].append({"collection_id": r["id"], "member_type": group, "member_id": m})
+        for i, x in enumerate(rels):
+            d = x.get("date")
+            T["collection_releases"].append({"collection_id": r["id"], "idx": i, "release_id": x.get("id"),
+                                             "title": x.get("title"), "date": sval(d.get("value") if isinstance(d, dict) else d),
+                                             "count": x.get("count"), "url": x.get("url"), "note": x.get("note"),
+                                             "refs": js(x.get("refs"))})
+        group_children(T, "collection", r)
 
     for r in recs["report"]:
         for p in (r.get("witnesses") or {}).get("people") or []:
@@ -319,7 +405,8 @@ def build_tables(recs):
                     seen.add((".".join(path), o))
                     f = ".".join(path)
                     T["citations"].append({"from_id": r["id"], "from_type": t, "field": f, "to_id": o, "to_type": ids[o],
-                                           "via": "member" if t == "event" and f.startswith("members") else "cites"})
+                                           "via": "member" if t in ("event", "collection") and f.startswith("members")
+                                           else "cites"})
             walk(r, [])
     return T
 
@@ -367,7 +454,7 @@ def write_sqlite(T, path):
         os.remove(path)
     con = sqlite3.connect(path)
     for name, rows in T.items():
-        cols = columns_of(rows) or ["id"]
+        cols = columns_of(rows) or EMPTY_COLUMNS.get(name) or ["id"]
         types = {c: sql_type(rows, c) for c in cols}
         coldefs = ", ".join(f'"{c}" {"INTEGER" if types[c] == "BOOL" else types[c]}' for c in cols)
         con.execute(f'CREATE TABLE "{name}" ({coldefs})')
@@ -379,7 +466,8 @@ def write_sqlite(T, path):
                      ("analysis_targets", "target_id"), ("analysis_points", "analysis_id"),
                      ("context_about", "record_id"), ("documents", "id"), ("people", "id"),
                      ("value_candidates", "record_id"), ("event_members", "member_id"),
-                     ("citations", "from_id"), ("citations", "to_id"), ("event_conflicts", "event_id")]:
+                     ("citations", "from_id"), ("citations", "to_id"), ("event_conflicts", "event_id"),
+                     ("collection_members", "member_id"), ("collection_conflicts", "collection_id")]:
         con.execute(f'CREATE INDEX "ix_{tbl}_{col}" ON "{tbl}" ("{col}")')
     con.execute("""CREATE VIEW analysis_disagreements AS
         SELECT t.analysis_id, a.author_name, t.stance, t.target_id AS responds_to, b.author_name AS target_author
@@ -394,7 +482,7 @@ def write_parquet(T, outdir):
     import pyarrow.parquet as pq
     os.makedirs(outdir, exist_ok=True)
     for name, rows in T.items():
-        cols = columns_of(rows)
+        cols = columns_of(rows) or EMPTY_COLUMNS.get(name) or []
         types = {c: sql_type(rows, c) for c in cols}
         arrow = {"BOOL": pa.bool_(), "INTEGER": pa.int64(), "REAL": pa.float64(), "TEXT": pa.string()}
         schema = pa.schema([pa.field(c, arrow[types[c]]) for c in cols])
@@ -424,7 +512,7 @@ def main():
             return 1
         print(f"wrote {os.path.relpath(os.path.join(args.out, 'parquet'), REPO)}/*.parquet")
     for name, rows in T.items():
-        print(f"  {name:18s} {len(rows):5d} rows")
+        print(f"  {name:25s} {len(rows):5d} rows")
     return 0
 
 

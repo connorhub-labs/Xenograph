@@ -2,23 +2,88 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:xenograph:schema:event",
   "title": "Event snapshot",
-  "description": "A maintained view over a group of records: members, timeline, conflicts and open questions. Holds no verdict.",
+  "description": "A maintained view over a group of records: members, timeline, conflicts and open questions. Holds no verdict. event_kind encounter (the default) is an occurrence or wave of reports; proceeding is an official or public occasion where claims are presented or answered (a hearing, briefing, press conference). record_status stub is a placeholder that only needs a title, period, description and what references it.",
   "type": "object",
-  "required": ["id", "record_type", "title", "period", "members", "timeline", "conflicts", "open_questions", "record_meta"],
+  "required": ["id", "record_type", "title", "period", "record_meta"],
   "additionalProperties": false,
   "properties": {
     "id": {"type": "string", "pattern": "^evt-[a-z0-9][a-z0-9-]*$"},
     "record_type": {"const": "event"},
     "title": {"type": "string"},
+    "event_kind": {"enum": ["encounter", "proceeding"], "description": "encounter when absent."},
+    "record_status": {"enum": ["stub", "in_progress", "complete"], "description": "complete when absent. A stub is a placeholder to be filled out later."},
+    "referenced_by": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+                      "description": "Records (a proceeding, collection or document) that mention this event. A stub without members needs at least one (checked by validate.py)."},
     "description": {"type": "string"},
     "period": {
       "type": "object",
-      "required": ["start", "end"],
+      "required": ["start"],
       "additionalProperties": false,
       "properties": {
-        "start": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
+        "start": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
         "end": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
         "note": {"type": "string"}
+      }
+    },
+    "related_events": {"type": "array", "items": {"type": "string", "pattern": "^evt-"},
+                       "description": "On a proceeding: the encounter events it discusses (each shows 'Discussed in')."},
+    "proceeding": {
+      "type": "object",
+      "description": "Only on event_kind: proceeding. Who held it, who spoke, what they said and which events they cited; statements are attributed, never findings.",
+      "additionalProperties": false,
+      "properties": {
+        "type": {"type": "string", "description": "Term id from schema/vocab/proceeding_type.yaml (checked by validate.py)."},
+        "body": {"type": "string", "description": "Organisation that held it, as named by the sources."},
+        "venue": {"type": "string"},
+        "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+        "duration": {"type": "string"},
+        "format": {"enum": ["in_person", "broadcast", "written", "mixed"]},
+        "participants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ref", "role"],
+            "additionalProperties": false,
+            "properties": {
+              "ref": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+              "role": {"enum": ["witness", "member", "chair", "spokesperson", "panelist", "questioner", "other"]},
+              "affiliation": {"type": "string"},
+              "note": {"type": "string"}
+            }
+          }
+        },
+        "transcript": {"type": "string", "pattern": "^doc-"},
+        "video": {"type": "string", "pattern": "^doc-"},
+        "statements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["by", "summary"],
+            "additionalProperties": false,
+            "properties": {
+              "by": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+              "summary": {"type": "string", "description": "Our wording of what the speaker said, attributed to them."},
+              "as_written": {"type": "string"},
+              "ref": {"type": "string", "pattern": "^doc-"},
+              "pages": {"type": "string"}
+            }
+          }
+        },
+        "topics_cited": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "event": {"type": "string", "pattern": "^evt-"},
+              "text": {"type": "string"},
+              "by": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+              "ref": {"type": "string", "pattern": "^doc-"},
+              "pages": {"type": "string"}
+            },
+            "anyOf": [{"required": ["event"]}, {"required": ["text"]}]
+          }
+        }
       }
     },
     "region": {"type": "string"},
@@ -36,109 +101,31 @@
         "context": {"type": "array", "items": {"type": "string"}}
       }
     },
-    "timeline": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["when", "what", "sources"],
-        "additionalProperties": false,
-        "properties": {
-          "when": {"type": "string", "description": "As shown in the write-up (EST)."},
-          "start": {"$ref": "urn:xenograph:schema:common#/$defs/date"},
-          "what": {"type": "string"},
-          "records": {"type": "array", "items": {"type": "string"}},
-          "sources": {
-            "type": "array",
-            "minItems": 1,
-            "items": {
-              "type": "object",
-              "required": ["strength"],
-              "additionalProperties": false,
-              "properties": {
-                "ref": {"type": "string"},
-                "text": {"type": "string"},
-                "strength": {"enum": ["verified_primary", "verified_ocr_or_transcription", "secondary_only", "computed", "located"]}
-              }
-            }
-          }
-        }
-      }
-    },
-    "conflicts": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["id", "record", "field", "description", "status", "candidates"],
-        "additionalProperties": false,
-        "properties": {
-          "id": {"type": "string"},
-          "record": {"type": "string"},
-          "field": {"type": "string"},
-          "description": {"type": "string"},
-          "status": {"enum": ["open", "resolved_by_primary"]},
-          "candidates": {
-            "type": "array",
-            "minItems": 2,
-            "items": {
-              "type": "object",
-              "required": ["value", "refs"],
-              "additionalProperties": false,
-              "properties": {
-                "value": {"type": "string"},
-                "refs": {"type": "array", "items": {"type": "string"}},
-                "note": {"type": "string"}
-              }
-            }
-          },
-          "related_analyses": {"type": "array", "items": {"type": "string"}},
-          "next_step": {"type": "string"}
-        }
-      }
-    },
-    "open_questions": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["id", "question"],
-        "additionalProperties": false,
-        "properties": {
-          "id": {"type": "string"},
-          "question": {"type": "string"},
-          "records": {"type": "array", "items": {"type": "string"}},
-          "next_sources": {"type": "array", "items": {"type": "string"}}
-        }
-      }
-    },
-    "claims_ledger": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["claim", "status_as_written"],
-        "additionalProperties": false,
-        "properties": {
-          "claim": {"type": "string"},
-          "status_as_written": {"type": "string"},
-          "independent_sources": {"type": "string"},
-          "refs": {"type": "array", "items": {"type": "string"}},
-          "note": {"type": "string"}
-        }
-      }
-    },
-    "narrative_drift": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["topic", "earliest", "later"],
-        "additionalProperties": false,
-        "properties": {
-          "topic": {"type": "string"},
-          "earliest": {"type": "string"},
-          "later": {"type": "string"},
-          "refs": {"type": "array", "items": {"type": "string"}},
-          "note": {"type": "string"}
-        }
-      }
-    },
+    "timeline": {"$ref": "urn:xenograph:schema:common#/$defs/timeline"},
+    "conflicts": {"$ref": "urn:xenograph:schema:common#/$defs/conflicts"},
+    "open_questions": {"$ref": "urn:xenograph:schema:common#/$defs/openQuestions"},
+    "claims_ledger": {"$ref": "urn:xenograph:schema:common#/$defs/claimsLedger"},
+    "narrative_drift": {"$ref": "urn:xenograph:schema:common#/$defs/narrativeDrift"},
     "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
-  }
+  },
+  "allOf": [
+    {
+      "if": {"required": ["record_status"], "properties": {"record_status": {"const": "stub"}}},
+      "then": {"required": ["description", "event_kind"]},
+      "else": {
+        "required": ["members", "timeline", "conflicts", "open_questions"],
+        "properties": {"period": {"required": ["start", "end"],
+                                  "properties": {"start": {"$ref": "urn:xenograph:schema:common#/$defs/date"}}}}
+      }
+    },
+    {
+      "if": {"required": ["record_status", "event_kind"],
+             "properties": {"record_status": {"const": "stub"}, "event_kind": {"const": "encounter"}}},
+      "then": {"required": ["category"]}
+    },
+    {
+      "if": {"required": ["event_kind"], "properties": {"event_kind": {"const": "proceeding"}}},
+      "else": {"properties": {"proceeding": false, "related_events": false}}
+    }
+  ]
 }

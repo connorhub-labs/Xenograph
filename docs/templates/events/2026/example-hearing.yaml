@@ -1,0 +1,43 @@
+# Template: a proceeding (a hearing, briefing, press conference or release statement). Copy to
+# data/events/<yyyy>/<slug>.yaml and replace every value. Statements are attributed to their speakers; they are not
+# findings about the events they cite. List the encounter events it discusses in related_events (each of those
+# event pages shows "Discussed in"). Any cited event without a record yet gets a stub (see example-stub.yaml).
+id: evt-example-hearing-2026
+record_type: event
+event_kind: proceeding
+title: Example subcommittee hearing, April 2026
+description: A legislative subcommittee hears one witness on reported aerial phenomena, including the 1966 Example Township reports.
+period: {start: "2026-04-02", end: "2026-04-02"}
+proceeding:
+  type: congressional_hearing        # a term from schema/vocab/proceeding_type.yaml
+  body: Example Legislature, Subcommittee on Oversight
+  venue: Example Capitol, Room 101
+  date: "2026-04-02"
+  duration: about two hours
+  format: mixed                      # in_person | broadcast | written | mixed
+  participants:
+    - {ref: person:example-officer, role: witness, affiliation: Example County Sheriff's Department (retired)}
+  transcript: doc-example-2026-04-02-hearing-transcript
+  statements:
+    - by: person:example-officer
+      summary: The witness described the red light he and residents reported in March 1966 and said no agency contacted him afterwards.
+      ref: doc-example-2026-04-02-hearing-transcript
+      pages: "12-14"
+  topics_cited:
+    - {event: evt-example-1966, by: person:example-officer, ref: doc-example-2026-04-02-hearing-transcript, pages: "12"}
+    - {event: evt-example-stub, by: person:example-officer, ref: doc-example-2026-04-02-hearing-transcript, pages: "15"}
+    - {text: Reporting procedures for pilots, ref: doc-example-2026-04-02-hearing-transcript, pages: "20"}
+related_events: [evt-example-1966, evt-example-stub]
+members:
+  documents: [doc-example-2026-04-02-hearing-transcript]
+  people: [person:example-officer]
+timeline:
+  - when: Apr 2, 2026
+    start: "2026-04-02"
+    what: The subcommittee hears the witness.
+    sources: [{ref: doc-example-2026-04-02-hearing-transcript, strength: located}]
+conflicts: []
+open_questions: []
+record_meta:
+  created: "2026-12-05"
+  created_by: your name or tool

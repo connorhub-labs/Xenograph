@@ -1,0 +1,19 @@
+# BAD FIXTURE: proceeding type not in the vocabulary, a participant role that does not exist, a topic with
+# neither event nor text, and a related event that is not an event.
+id: evt-bad-proceeding
+record_type: event
+event_kind: proceeding
+title: Bad proceeding
+period: {start: "2026-01-01", end: "2026-01-01"}
+proceeding:
+  type: show_trial
+  participants:
+    - {ref: witness:bad-named, role: star_witness}
+  topics_cited:
+    - {by: witness:bad-named}
+related_events: [ana-bad-nomethod]
+members: {}
+timeline: []
+conflicts: []
+open_questions: []
+record_meta: {created: "2026-12-05"}
