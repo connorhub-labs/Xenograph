@@ -1,0 +1,52 @@
+id: ctx-astro-1973-10-18-mansfield
+record_type: context
+layer: astronomy
+about:
+  - rpt-1973-10-18-mansfield-coyne-helicopter
+  - rpt-1973-10-18-charles-mill-ground-witnesses
+site:
+  name: Near the Charles Mill reservoir, east-south-east of Mansfield Airport, Ohio
+  lat: 40.75
+  lon: -82.38
+  uncertainty_mi: 4
+time_window:
+  start: 1973-10-18T23:00-04:00
+  end: 1973-10-18T23:10-04:00
+  timezone: EDT (UTC-4)
+fact: The Moon was below the horizon (about 15 deg down, toward the north-east); it reached last quarter at 18:32
+  EDT and rose at 00:37 EDT on 19 October. Mars, at magnitude -2.5, stood 42-44 deg up in the east-south-east (azimuth
+  117-120); Jupiter (magnitude -2.4) was 15-16 deg up in the south-west; Saturn was just rising in the east-north-east
+  (4-6 deg). Full dark had begun at 20:15.
+values:
+  moon_altitude_deg: -14.9
+  moon_azimuth_deg: 50.1
+  moon_illuminated_pct: 48
+  moonrise: 00:37 (19 Oct)
+  last_quarter: 18:32 (18 Oct)
+  mars_altitude_deg: 43.2
+  mars_azimuth_deg: 118.3
+  mars_magnitude: -2.5
+  jupiter_altitude_deg: 15.6
+  jupiter_azimuth_deg: 224.4
+  saturn_altitude_deg: 4.6
+  saturn_azimuth_deg: 64.4
+  astronomical_dark: '20:15'
+  at: 23:05 EDT
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az; no refraction; magnitudes from skyfield.magnitudelib.
+inputs:
+  - Site 40.75, -82.38
+  - 18 Oct 1973, 23:00-23:10 EDT (UTC-4; Ohio kept daylight time until 28 Oct 1973)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_coyne1973.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Bears on the moon conflict (cf-coyne-moon). The crew describe a light that came from the east horizon
+  at their own altitude; the computation says only where the Moon and planets stood, not what the light was. If
+  the time were taken as EST (UTC-5) the Moon would still be below the horizon.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
