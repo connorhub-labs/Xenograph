@@ -1180,6 +1180,52 @@ class Site:
                 "settled": sum(1 for c in cf if c.get("status") != "open"),
                 "questions": len(col.get("open_questions") or []), "timeline": len(col.get("timeline") or [])}
 
+    def release_details_html(self, col):
+        """One block per release (highlights, events with files in it, coverage, conflicts), then the
+        'next release' note for an ongoing series. A release added to the record gets its block automatically."""
+        mem = col.get("members") or {}
+        evs = [e for e in mem.get("events") or [] if e in self.by_id]
+        out = []
+        for r in col.get("releases") or []:
+            refs = set(r.get("refs") or [])
+            cov = [e for e in evs if refs & (set(self.by_id[e][1].get("referenced_by") or [])
+                                             | set((self.by_id[e][1].get("members") or {}).get("documents") or []))]
+            parts = []
+            if r.get("highlights"):
+                parts.append("<ul>" + "".join(
+                    f'<li>{E(h.get("text"))} ' + " ".join(self.rec_link(x) for x in h.get("refs") or []) + "</li>"
+                    for h in r["highlights"]) + "</ul>")
+            if cov:
+                parts.append(f'<p><strong>Events with files in this release ({len(cov)}):</strong> '
+                             + ", ".join(self.rec_link(e, title=True) for e in cov) + "</p>")
+            if r.get("coverage"):
+                parts.append("<p><strong>Coverage:</strong> " + ", ".join(self.rec_link(x, title=True) for x in r["coverage"]) + "</p>")
+            if r.get("conflicts"):
+                parts.append("<p><strong>Where sources disagree:</strong> " + ", ".join(f"<code>{E(x)}</code>" for x in r["conflicts"]) + "</p>")
+            if not parts:
+                continue
+            head = f'{E(r.get("id"))}, {E(self.date_text(r.get("date")))}' + (f' ({E(r["count"])} files)' if r.get("count") is not None else "")
+            out.append(f'<details class="release-detail" id="release-detail-{E(safe_id(str(r.get("id"))))}"><summary>{head}</summary>{"".join(parts)}</details>')
+        rs = col.get("release_status") or {}
+        if rs:
+            nxt = len(col.get("releases") or []) + 1
+            if rs.get("state") == "ongoing":
+                txt = (f'<h3>Next release (R{nxt:02d} and later)</h3><p>The series is ongoing. No new release as of '
+                       f'{E(self.date_text(rs.get("as_of")))}, when the publisher was last checked.'
+                       + (f' Why more are expected: {E(rs["basis"])}.' if rs.get("basis") else "") + "</p>")
+            else:
+                txt = f'<h3>Further releases</h3><p>Status: {E(rs.get("state"))} (checked {E(self.date_text(rs.get("as_of")))}).</p>'
+            if rs.get("cadence"):
+                txt += f'<p><strong>Pace so far:</strong> {E(rs["cadence"])}</p>'
+            ne = rs.get("next_expected") or {}
+            if ne:
+                txt += ('<p><strong>Next expected:</strong> ' + (E(self.date_text(ne)) if ne.get("status") == "known" else "not announced")
+                        + (f' ({E(ne["note"])})' if ne.get("note") else "") + "</p>")
+            if rs.get("watch"):
+                txt += f'<p><strong>How a new release is caught:</strong> {E(rs["watch"])}</p>'
+            out.append(f'<div class="release-next">{txt}</div>')
+        return ('<h3>Release by release</h3>' + "".join(out)) if out else ""
+
     def collection_card(self, col):
         s = self.collection_stats(col)
         p = col.get("period") or {}
@@ -1274,7 +1320,7 @@ class Site:
                              f'labels them.{E(files)}</p><div class="table-wrap"><table class="releases"><thead><tr>'
                              '<th scope="col">Release</th><th scope="col">Date</th><th scope="col">Files</th>'
                              '<th scope="col">Records here</th><th scope="col">Note</th></tr></thead>'
-                             f'<tbody>{"".join(rows)}</tbody></table></div>'))
+                             f'<tbody>{"".join(rows)}</tbody></table></div>' + self.release_details_html(col)))
         # events covered
         evs = [e for e in mem.get("events") or [] if e in self.by_id]
         enc = [e for e in evs if not self.is_proceeding(self.by_id[e][1])]

@@ -40,8 +40,24 @@
           "count": {"type": "integer", "minimum": 0, "description": "Number of files in the release, as the publisher gives it."},
           "url": {"type": "string"},
           "note": {"type": "string"},
-          "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}, "description": "Records (usually documents) in or about this release."}
+          "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}, "description": "Records (usually documents) in or about this release."},
+          "highlights": {"type": "array", "description": "What stood out in this release, in our words, each with the records it rests on. Shown in the release's own section of the write-up and the site.", "items": {"type": "object", "required": ["text"], "additionalProperties": false, "properties": {"text": {"type": "string"}, "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}}}}},
+          "coverage": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}, "description": "Articles, statements and commentary about this release (documents that are not files of the release)."},
+          "conflicts": {"type": "array", "items": {"type": "string", "pattern": "^cf-"}, "description": "The collection's cf- conflicts that concern this release."}
         }
+      }
+    },
+    "release_status": {
+      "description": "Whether the publisher is still adding releases. An ongoing collection expects more: tidy writes a 'Next release' section from this block, and validate warns when as_of is more than 31 days old (time to check the publisher for a new batch).",
+      "type": "object", "required": ["state", "as_of"], "additionalProperties": false,
+      "properties": {
+        "state": {"enum": ["ongoing", "ended", "unknown"]},
+        "as_of": {"$ref": "urn:xenograph:schema:common#/$defs/date", "description": "When the publisher was last checked for new releases."},
+        "basis": {"type": "string", "description": "Why more are (or are not) expected, attributed to its source."},
+        "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
+        "cadence": {"type": "string", "description": "The gaps between past releases, counted from the release dates."},
+        "next_expected": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue", "description": "Announced date of the next release, or status not_stated."},
+        "watch": {"type": "string", "description": "How a new release is noticed (a scheduled check, a feed) and what to do when one appears."}
       }
     },
     "members": {

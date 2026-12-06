@@ -10,7 +10,8 @@ cross-record checks that a schema cannot express:
     members have the right record type
   * proceedings: proceeding type in schema/vocab/proceeding_type.yaml; participants, statements, topics
     and related_events point at the right record types. Stubs say what references them
-  * collections: release ids unique; member documents that none of the collection's events
+  * collections: release ids unique; release coverage/conflict ids exist; an ongoing release_status
+    checked within 31 days (warning); member documents that none of the collection's events
     lists are a warning
   * every value with status: conflicting carries >= 2 candidates
   * vocabulary terms exist in schema/vocab/*.yaml
@@ -34,6 +35,7 @@ import json
 import os
 import re
 import sys
+import datetime
 from collections import defaultdict
 
 import yaml
@@ -357,6 +359,23 @@ def validate(data_root, scan_media=True):
             rel_ids = [r.get("id") for r in doc.get("releases") or []]
             for x in sorted({x for x in rel_ids if rel_ids.count(x) > 1}):
                 rep.err(rel, f"releases: id '{x}' is used more than once")
+            cf_ids = {c.get("id") for c in doc.get("conflicts") or []}
+            for r in doc.get("releases") or []:
+                for x in r.get("coverage") or []:
+                    if x not in ids:
+                        rep.err(rel, f"releases/{r.get('id')}/coverage: unknown id '{x}'")
+                for x in r.get("conflicts") or []:
+                    if x not in cf_ids:
+                        rep.err(rel, f"releases/{r.get('id')}/conflicts: '{x}' is not one of this collection's conflicts")
+            rs = doc.get("release_status") or {}
+            if rs.get("state") == "ongoing":
+                try:
+                    age = (datetime.date.today() - datetime.date.fromisoformat(str(rs.get("as_of"))[:10])).days
+                except ValueError:
+                    age = None
+                if age is not None and age > 31:
+                    rep.warn(rel, f"release_status: ongoing, last checked {rs.get('as_of')} ({age} days ago): check the "
+                                  "publisher for new releases and update releases + release_status.as_of")
         if rtype == "analysis":
             col = (doc.get("scope") or {}).get("collection")
             if col in records and records[col][1] != "collection":
