@@ -6,7 +6,7 @@
 
 NASA announced the study on 9 June 2022. Its release survives in The Black Vault's copy (`doc-nasa-2022-06-09-study-announcement`); NASA's page now returns an error. The release said the study would start in the fall, run about nine months, use unclassified data and publish its findings.
 
-On 21 October 2022 NASA named the team (`doc-nasa-2022-10-21-team-members`). David Spergel, president of the Simons Foundation, was chair. The other members were Anamaria Berea, Federica Bianco, Paula Bontempi, Reggie Brothers, Jen Buss, Nadia Drake, Mike Gold, David Grinspoon, Scott Kelly, Matt Mountain, Warren Randolph, Walter Scott, Joshua Semeter, Karlin Toner and Shelley Wright. Daniel Evans of NASA's Science Mission Directorate oversaw it. Work began on 24 October. The signed terms of reference set eight charge elements (`doc-nasa-2023-04-uapist-terms-of-reference`).
+On 21 October 2022 NASA named the team (`doc-nasa-2022-10-21-team-members`). David Spergel, president of the Simons Foundation, was chair. The other members were Anamaria Berea, Federica Bianco, Paula Bontempi, Reggie Brothers, Jen Buss, Nadia Drake, Michael Gold, David Grinspoon, Scott Kelly, Matt Mountain, Warren Randolph, Walter Scott, Joshua Semeter, Karlin Toner and Shelley Wright. Daniel Evans of NASA's Science Mission Directorate oversaw it. Work began on 24 October. The signed terms of reference set eight charge elements (`doc-nasa-2023-04-uapist-terms-of-reference`).
 
 ## 2. The public meeting, 31 May 2023
 
@@ -39,7 +39,7 @@ NASA advised the media on 12 September (`doc-nasa-2023-09-12-media-advisory`) an
 - **Stigma.** Reporting stigma hampers study, and team members themselves were harassed (pp. 3, 27).
 - **Origin.** In the peer-reviewed literature there is "no conclusive evidence" of an extraterrestrial origin (p. 25), and "no reason to conclude" existing reports have one (p. 33).
 - **Middle East Object.** It shows a still of the MQ-9 video of a silver, orb-like object, unidentified for lack of data (p. 15; `evt-middle-east-mq9-sphere-2022`).
-- **Go Fast.** It works through an example that matches the video: an object at about 13,000 feet, with the impression of speed partly due to the aircraft's (p. 28; `ana-nasa-2023-gofast-slow`, `evt-gofast-roosevelt-2015-01`).
+- **Go Fast.** It works through the "GoFast" video by name: an object at about 13,000 feet that moved about 390 meters in 22 seconds, with the impression of speed partly due to the aircraft's (p. 28; `ana-nasa-2023-gofast-slow`, `evt-gofast-roosevelt-2015-01`).
 
 At the briefing (`doc-rev-2023-09-14-press-conference-transcript`), Administrator Bill Nelson said the team did not find any evidence that UAP have an extraterrestrial origin, "but we don't know what these UAP are". He said NASA had appointed a director of UAP research. Spergel said that, on current findings, nothing suggests UAP are extraterrestrial. He added that AARO's work shows most events are planes, balloons, drones, weather or instrument features.
 
@@ -48,7 +48,7 @@ Reuters' Joey Roulette asked who the director was. Fox answered:
 - The person was already appointed and had worked during the study as a point of contact.
 - NASA would not give his name.
 
-Asked again near the end, Evans said some of what panelists received had risen to actual threats. That was partly why NASA was not publicizing the name, though it might be disclosed later. A Danish reporter cited David Grusch's July testimony (`evt-house-oversight-uap-hearing-2023`); Nelson answered "Where's the evidence?"
+Asked again near the end, Evans said some of what panelists received had risen to actual threats. That was partly why NASA was not publicizing the name, though it might be disclosed later. Jacob Jensen of the Danish paper Berlingske cited David Grusch's July testimony (`evt-house-oversight-uap-hearing-2023`); Nelson answered "Where's the evidence?"
 
 ## 4. The name, the same day
 
@@ -65,7 +65,7 @@ Astronomer Chris Impey wrote that the report found no evidence UFOs are extrater
 
 ## 5. Afterwards
 
-House Oversight members had a closed briefing from NASA on 21 September (`doc-house-oversight-2023-09-21-nasa-briefing-notice`). The next day Rep. Tim Burchett told NewsNation he did not trust what NASA had told them (`ana-burchett-2023-09-distrust`). The report itself says it reviewed unclassified data and is not a review of past incidents. In October, Universe Today gathered outside views on NASA's next steps (`doc-universetoday-2023-10-10-whats-next`), and Undark interviewed Spergel (`doc-undark-2023-10-30-spergel-interview`).
+House Oversight members had a closed briefing from NASA on 21 September (`doc-house-oversight-2023-09-21-nasa-briefing-notice`). The next day Rep. Tim Burchett told NewsNation he did not trust what NASA had told them (`ana-burchett-2023-09-distrust`); his doubt concerns the briefing, not the report's findings. The report itself says it reviewed unclassified data and is not a review of past incidents. In October, Universe Today gathered outside views on NASA's next steps (`doc-universetoday-2023-10-10-whats-next`), and Undark interviewed Spergel (`doc-undark-2023-10-30-spergel-interview`).
 
 The director's tenure is unclear (`cf-nasauap-director-tenure`):
 
@@ -79,7 +79,6 @@ The director's tenure is unclear (`cf-nasauap-director-tenure`):
 |---|---|---|---|
 | The director | appointed, not named (Fox, Evans at the briefing) | Mark McInerney (updated release, same day) | `doc-rev-2023-09-14-press-conference-transcript`, `doc-nasa-2023-09-14-release-23-106` |
 | AARO's caseload | about 650 (April 2023 hearing) | over 800 (May meeting); "more than 800 reported events" (report, p. 26) | `doc-rev-2023-05-31-public-meeting-transcript`, `doc-nasa-2023-09-14-uap-ist-report` |
-| Report length | 33 pages | 36 pages | `cf-nasauap-report-length` |
 | Director's tenure | detail ended September 2024 (NASA via Snead) | until July 2025 (Wikipedia) | `cf-nasauap-director-tenure` |
 
 ## 7. Still open

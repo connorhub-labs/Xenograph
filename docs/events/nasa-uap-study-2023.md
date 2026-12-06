@@ -78,13 +78,13 @@ Timestamps come from Rev's transcript, which misspells some names. Statements we
 ## 3. What the report says (pages)
 
 - **NASA's role.** A prominent role in the whole-of-government effort led by AARO (pp. 3, 21).
-- **Data.** Earth-observing satellites, commercial imagery and calibrated multi-sensor data (findings, pp. 11-19).
+- **Data.** Earth-observing satellites and commercial imagery (pp. 11-12) and calibrated multi-sensor data.
 - **AI and machine learning.** Essential tools for finding rare events, but only on well-characterized data (pp. 3, 13).
 - **Reporting.** A crowdsourced reporting app, and NASA's Aviation Safety Reporting System for pilots (p. 18).
 - **Stigma.** Reporting stigma hampers study, and team members were harassed (pp. 3, 27).
 - **Origin.** In the peer-reviewed literature there is "no conclusive evidence" of an extraterrestrial origin (p. 25), and "no reason to conclude" existing reports have one (p. 33).
 - **Middle East Object.** The MQ-9 still remains unidentified for lack of data (p. 15).
-- **Go Fast.** A worked example puts the object at about 13,000 feet, with the impression of speed partly due to the aircraft's own speed (p. 28; `ana-nasa-2023-gofast-slow`).
+- **Go Fast.** The report works through the "GoFast" video: an object at about 13,000 feet that moved about 390 meters in 22 seconds, the impression of speed partly due to the aircraft's own speed (p. 28; `ana-nasa-2023-gofast-slow`).
 - **Not a case review.** The report reviews unclassified data and procedures, not past incidents (release).
 
 ## 4. The briefing: what was said
@@ -106,7 +106,7 @@ Timestamps come from Rev's transcript, which misspells some names. Statements we
 | Sean Kirkpatrick | only a small percentage look anomalous | `ana-kirkpatrick-2023-05-31-small-percentage` |
 | Avi Loeb | NASA, AARO and Galileo agree on scientific study | `ana-loeb-2023-06-scientific-study` |
 | Chris Impey | no evidence UFOs are extraterrestrial | `ana-impey-2023-09-no-evidence` |
-| Tim Burchett | distrusts what NASA told House members | `ana-burchett-2023-09-distrust` |
+| Tim Burchett | distrusts what NASA told House members (about the briefing, not the report's findings) | `ana-burchett-2023-09-distrust` |
 
 ## 6. Conflicts
 
