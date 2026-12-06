@@ -136,7 +136,7 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 
 Not published as of 2026-12-06, when the publisher was last checked. The collection is treated as ongoing: DNI Gabbard called the launch the first of an ongoing joint declassification effort (doc-debrief-2026-05-08-pursue-launch), releases have come every two to six weeks, and no source read so far announces an end.
 
-- **Pace so far:** eight releases from 8 May to 20 November 2026, 14 to 42 days apart (median 28); 28 to 75 files each
+- **Pace so far:** eight releases from 8 May to 20 November 2026, 14 to 42 days apart (median 28); 28 to 158 files each
 - **Next expected:** not announced (no date announced as of the last check; at the pace so far, mid-December 2026 to early January 2027 would fit, which is our arithmetic, not an announcement)
 - **How a new release is caught:** a check in the archive copy (pursue-watch.timer, Mondays and Thursdays) downloads the site's catalog (uap-data.csv) and, when a release date appears that is not recorded, keeps a dated copy of the catalog, puts a NEW RELEASE item at the top of the event queue and logs a hub timeline event; the release then gets its own entry here (id, date, count, refs, highlights, coverage), its files become documents, places and dates get stubs, and tidy adds its section to the write-up
 - **Sources:** `doc-debrief-2026-05-08-pursue-launch`, `doc-pursue-catalog-2026`
