@@ -10,6 +10,8 @@ validate/validate.py runs the same checks, so a commit that skips tidy fails val
 Counts block: put these two lines in an event write-up (docs/events/*.md); tidy fills in between them.
   <!-- xenograph:counts evt-dexter-hillsdale-1966 -->
   <!-- /xenograph:counts -->
+  A collection write-up can also hold <!-- xenograph:releases col-<slug> --> ... <!-- /xenograph:releases -->:
+  one section per release plus a 'Next release' section, regenerated from the record.
 A collection write-up (docs/collections/*.md) takes the same block with the collection's id (col-...).
 Counts blocks naming a stub event (record_status: stub) are left as they are.
 """
@@ -181,6 +183,69 @@ def collection_counts_table(col, recs):
     return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
 
 
+RELEASES_RE = re.compile(r"(<!-- xenograph:releases (col-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:releases -->)", re.S)
+
+
+def _dtext(d):
+    if isinstance(d, dict):
+        return str(d.get("value") or d.get("as_written") or d.get("status") or "")
+    return str(d or "")
+
+
+def releases_sections(col, recs):
+    """One markdown section per release, then a 'Next release' section from release_status. New releases added
+    to the record appear here on the next tidy."""
+    get = lambda i: recs.get(i, (None, {}))[1]
+    out = []
+    evs = [e for e in (col.get("members") or {}).get("events") or [] if e in recs]
+    for r in col.get("releases") or []:
+        refs = list(r.get("refs") or [])
+        head = f"### {r.get('id')}" + (f": {r['title']}" if r.get("title") and r["title"] != f"Release {str(r.get('id'))[1:]}" else "")
+        head += f", {_dtext(r.get('date'))}" if r.get("date") else ""
+        if r.get("count") is not None:
+            head += f" ({r['count']} files in the publisher's count)"
+        out.append(head + "\n")
+        if r.get("note"):
+            out.append(r["note"] + "\n")
+        for h in r.get("highlights") or []:
+            out.append(f"- {h['text']}" + (" (" + ", ".join(f"`{x}`" for x in h.get("refs") or []) + ")" if h.get("refs") else ""))
+        if r.get("highlights"):
+            out.append("")
+        av = Counter((get(d).get("availability") or {}).get("status", "?") for d in refs)
+        out.append(f"- **Files recorded:** {len(refs)}" + (" (" + ", ".join(f"{n} {k}" for k, n in av.most_common()) + ")" if refs else ""))
+        refset = set(refs)
+        cov = [e for e in evs if refset & (set(get(e).get("referenced_by") or []) | set((get(e).get("members") or {}).get("documents") or []))]
+        if cov:
+            shown = ", ".join(f"`{e}`" for e in cov[:25])
+            out.append(f"- **Events with files in this release ({len(cov)}):** {shown}" + (f" and {len(cov) - 25} more" if len(cov) > 25 else ""))
+        if r.get("coverage"):
+            out.append("- **Coverage:** " + ", ".join(f"`{x}`" for x in r["coverage"]))
+        if r.get("conflicts"):
+            out.append("- **Where sources disagree:** " + ", ".join(f"`{x}`" for x in r["conflicts"]))
+        out.append("")
+    rs = col.get("release_status")
+    if rs:
+        nxt = len(col.get("releases") or []) + 1
+        if rs.get("state") == "ongoing":
+            out.append(f"### Next release (R{nxt:02d} and later)\n")
+            out.append(f"Not published as of {rs.get('as_of')}, when the publisher was last checked. The collection is treated as ongoing"
+                       + (f": {rs['basis']}" if rs.get("basis") else "") + ".\n")
+        else:
+            out.append("### Further releases\n")
+            out.append(f"Status: {rs.get('state')} (checked {rs.get('as_of')})" + (f". {rs['basis']}" if rs.get("basis") else "") + "\n")
+        if rs.get("cadence"):
+            out.append(f"- **Pace so far:** {rs['cadence']}")
+        ne = rs.get("next_expected")
+        if ne:
+            out.append("- **Next expected:** " + (_dtext(ne) if ne.get("status") == "known" or not isinstance(ne, dict) else "not announced") + (f" ({ne['note']})" if isinstance(ne, dict) and ne.get("note") else ""))
+        if rs.get("watch"):
+            out.append(f"- **How a new release is caught:** {rs['watch']}")
+        if rs.get("refs"):
+            out.append("- **Sources:** " + ", ".join(f"`{x}`" for x in rs["refs"]))
+        out.append("")
+    return "\n".join(out) + "\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
+
+
 def tidy_doc(md_path, recs):
     text = open(md_path, encoding="utf-8").read()
     changes = []
@@ -198,7 +263,17 @@ def tidy_doc(md_path, recs):
             changes.append(f"counts block for {eid} was out of date (regenerated)")
         return m.group(1) + new + m.group(4)
 
-    return COUNTS_RE.sub(rep, text), changes
+    def rep_rel(m):
+        cid = m.group(2)
+        if cid not in recs:
+            changes.append(f"releases block names unknown record {cid}")
+            return m.group(0)
+        new = releases_sections(recs[cid][1], recs)
+        if m.group(3) != new:
+            changes.append(f"releases block for {cid} was out of date (regenerated)")
+        return m.group(1) + new + m.group(4)
+
+    return RELEASES_RE.sub(rep_rel, COUNTS_RE.sub(rep, text)), changes
 
 
 def dead_ids(md_path, ids):

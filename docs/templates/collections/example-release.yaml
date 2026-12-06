@@ -17,9 +17,18 @@ releases:
     count: 12
     note: File count as the publisher's index page gives it.
     refs: [doc-example-1966-03-22-headline]
+    highlights:                        # what stood out, in our words, with the records it rests on
+      - {text: "A 1966 newspaper clipping about the sighting.", refs: [doc-example-1966-03-22-headline]}
+    coverage: []                       # articles and statements about this release
   - id: R02
     date: "2026-03-01"
     count: 8
+release_status:                        # only for a publisher that keeps releasing
+  state: ended                         # ongoing | ended | unknown (ongoing: validate warns when as_of is over 31 days old)
+  as_of: "2026-03-05"                  # when the publisher was last checked
+  basis: The agency's index page says the second batch was the last.
+  cadence: two releases six weeks apart
+  watch: While ongoing, check the index page monthly and add each new batch as its own release.
 members:
   documents: [doc-example-1966-03-22-headline]
   events: [evt-example-1966, evt-example-hearing-2026]   # encounters and proceedings (e.g. a release press conference)

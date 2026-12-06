@@ -4,7 +4,7 @@ Companion to [pursue.md](pursue.md). Record: `col-pursue`. Every statement is at
 
 ## Summary
 
-Between 8 May and 20 November 2026 the Department of War published 521 catalogued UAP files from a dozen agencies on war.gov/UFO, in eight releases, under the name PURSUE. The move followed a presidential social media post of 19 February (`doc-npr-2026-02-20-trump-ufo-files`), which CBS later called an executive order (`cf-pursue-mandate`). The launch came with written statements from the Secretary of War, the Director of National Intelligence, the FBI Director and the NASA Administrator, and no press briefing (`evt-pursue-launch-2026-05-08`). The department said many files had been screened only for security, not analysed, and that many lacked a chain of custody (`ana-dow-2026-pursue-caveats`). Reception split along familiar lines: skeptics and former officials found old material and unresolved dots, released without analysis (`ana-west-2026-pursue-old-and-weak`, `ana-kirkpatrick-2026-context`, `ana-mellon-2026-evidence-without-analysis`); disclosure advocates saw evidence of non-human technology or a possible threat (`ana-elizondo-2026-treasure-trove`, `ana-coulthart-2026-triangle-threat`); members of Congress praised it and pressed for more (`ana-congress-2026-pursue-reactions`). Much of the material was public before, but some copies are fuller: the FBI's Roswell teletype in the release names the caller the FBI Vault copy blacks out (`ana-public-before-2026-pursue`, `doc-fbi-1947-07-08-dallas-teletype`). The files cover incidents from 1944 to 2026; 131 of them have stub events here.
+Between 8 May and 20 November 2026 the Department of War published 521 catalogued UAP files from a dozen agencies on war.gov/UFO, in eight releases so far, under the name PURSUE; the series is continuing, and each new release gets its own section here. The move followed a presidential social media post of 19 February (`doc-npr-2026-02-20-trump-ufo-files`), which CBS later called an executive order (`cf-pursue-mandate`). The launch came with written statements from the Secretary of War, the Director of National Intelligence, the FBI Director and the NASA Administrator, and no press briefing (`evt-pursue-launch-2026-05-08`). The department said many files had been screened only for security, not analysed, and that many lacked a chain of custody (`ana-dow-2026-pursue-caveats`). Reception split along familiar lines: skeptics and former officials found old material and unresolved dots, released without analysis (`ana-west-2026-pursue-old-and-weak`, `ana-kirkpatrick-2026-context`, `ana-mellon-2026-evidence-without-analysis`); disclosure advocates saw evidence of non-human technology or a possible threat (`ana-elizondo-2026-treasure-trove`, `ana-coulthart-2026-triangle-threat`); members of Congress praised it and pressed for more (`ana-congress-2026-pursue-reactions`). Much of the material was public before, but some copies are fuller: the FBI's Roswell teletype in the release names the caller the FBI Vault copy blacks out (`ana-public-before-2026-pursue`, `doc-fbi-1947-07-08-dallas-teletype`). The files cover incidents from 1944 to 2026; 131 of them have stub events here.
 
 ## 1. The order, February 2026
 
@@ -22,15 +22,45 @@ The AP highlighted an FBI interview with a drone pilot who saw a linear object i
 
 The department told reporters that many files had been screened only for security and had not been analysed to resolve any anomaly (`doc-aljazeera-2026-05-08-make-up-own-minds`), and that many of the materials lack a substantiated chain of custody (`doc-cbs-2026-05-22-release-2`). DefenseScoop reported that AARO coordinates the War Department's declassification for the site, sends resolved cases to aaro.mil, and publishes the rest so that the public can make up its own mind (`doc-defensescoop-2026-05-14-first-pursue-drop`). Together these are recorded as the department's own analysis of what the release is (`ana-dow-2026-pursue-caveats`).
 
-## 4. Releases 2 to 8
+## 4. Release by release
 
-- **Release 2, 22 May:** 64 files, mostly video: the 2023 Lake Huron shoot-down (`evt-lake-huron-shootdown-2023-02-12`), CENTCOM videos from 2018 to 2023, the Sandia Base account (`evt-sandia-base-1948`) and Mercury and Apollo audio of "fireflies" (`doc-cbs-2026-05-22-release-2`).
-- **Release 3, 12 June:** 72 entries, including the 2022 Colorado Springs object (`evt-colorado-springs-2022-02`), the 2008 Harare report, the 1952-53 CIA panel and the October 2023 western U.S. event with FBI renderings (`evt-western-us-event-2023-10`). Forum readers said the renderings are illustrations and two catalogued videos are recreations (`doc-metabunk-2026-06-12-release-3`); Quartz reported 1.7 billion site visits (`doc-quartz-2026-06-12-release-3`).
-- **Release 4, 10 July:** 40 files, among them STS-80 images (`evt-sts-80-1996`), the Pantex report (`evt-pantex-2015-09-01`) and a 2019 Navy debrief in which the object drifted with the wind (`doc-earthsky-2026-07-12-release-4`).
-- **Release 5, 7 August:** 41 files, including six videos of a 2021 Gulf of Oman encounter (`evt-gulf-of-oman-2021-09-08`), the Navy's 1953 memo on the Montana and Tremonton films (`evt-tremonton-film-1952-07-02`) and the 1963 Bahia reports (`evt-bahia-brazil-1963-11`) (`doc-earthsky-2026-08-11-release-5`).
-- **Release 6, 18 September:** 75 catalog entries, 72 by EarthSky's count and 71 by ClearanceJobs' (`cf-pursue-r06-count`). It held 37 AAWSAP research papers that, ClearanceJobs says citing CBS, the DIA had released under FOIA years before, though the new copies restore some withheld details (`doc-clearancejobs-2026-09-22-release-6`). EarthSky reported a 14 September waiver letting personnel under nondisclosure agreements talk to the PURSUE office (`doc-earthsky-2026-09-20-release-6`).
-- **Release 7, 23 October:** 28 documents, among them a federal agent's report of a silent black triangle near a secure facility, date and place withheld (`doc-tnnd-2026-10-23-black-triangle`), and the 2008 BAASS plan with Walter Haut's 2002 affidavit (`doc-baass-2008-12-02-project-management-plan`).
-- **Release 8, 20 November:** 43 files: the CIA's 1952 Office of Scientific Intelligence briefing (`doc-fox5ny-2026-11-20-release-8`), a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report (`doc-earthsky-2026-11-22-release-8`).
+Each release in its own section; the write-up has the same sections generated from the record, with every file and event per release. Release 1 is told in section 2.
+
+### Release 1, 8 May 2026
+
+See sections 2 and 3: the launch, the statements and the count dispute (`cf-pursue-r01-count`).
+
+### Release 2, 22 May 2026
+
+64 files, mostly video: the 2023 Lake Huron shoot-down (`evt-lake-huron-shootdown-2023-02-12`), CENTCOM videos from 2018 to 2023, the Sandia Base account (`evt-sandia-base-1948`) and Mercury and Apollo audio of "fireflies" (`doc-cbs-2026-05-22-release-2`).
+
+### Release 3, 12 June 2026
+
+72 entries, including the 2022 Colorado Springs object (`evt-colorado-springs-2022-02`), the 2008 Harare report, the 1952-53 CIA panel and the October 2023 western U.S. event with FBI renderings (`evt-western-us-event-2023-10`). Forum readers said the renderings are illustrations and two catalogued videos are recreations (`doc-metabunk-2026-06-12-release-3`); Quartz reported 1.7 billion site visits (`doc-quartz-2026-06-12-release-3`).
+
+### Release 4, 10 July 2026
+
+40 files, among them STS-80 images (`evt-sts-80-1996`), the Pantex report (`evt-pantex-2015-09-01`) and a 2019 Navy debrief in which the object drifted with the wind (`doc-earthsky-2026-07-12-release-4`).
+
+### Release 5, 7 August 2026
+
+41 files, including six videos of a 2021 Gulf of Oman encounter (`evt-gulf-of-oman-2021-09-08`), the Navy's 1953 memo on the Montana and Tremonton films (`evt-tremonton-film-1952-07-02`) and the 1963 Bahia reports (`evt-bahia-brazil-1963-11`) (`doc-earthsky-2026-08-11-release-5`).
+
+### Release 6, 18 September 2026
+
+75 catalog entries, 72 by EarthSky's count and 71 by ClearanceJobs' (`cf-pursue-r06-count`). It held 37 AAWSAP research papers that, ClearanceJobs says citing CBS, the DIA had released under FOIA years before, though the new copies restore some withheld details (`doc-clearancejobs-2026-09-22-release-6`). EarthSky reported a 14 September waiver letting personnel under nondisclosure agreements talk to the PURSUE office (`doc-earthsky-2026-09-20-release-6`).
+
+### Release 7, 23 October 2026
+
+28 documents, among them a federal agent's report of a silent black triangle near a secure facility, date and place withheld (`doc-tnnd-2026-10-23-black-triangle`), and the 2008 BAASS plan with Walter Haut's 2002 affidavit (`doc-baass-2008-12-02-project-management-plan`).
+
+### Release 8, 20 November 2026
+
+43 files: the CIA's 1952 Office of Scientific Intelligence briefing (`doc-fox5ny-2026-11-20-release-8`), a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report (`doc-earthsky-2026-11-22-release-8`).
+
+### Release 9 and later
+
+The series has not been declared finished. DNI Gabbard called the launch the first of an ongoing joint declassification effort (`doc-debrief-2026-05-08-pursue-launch`), and the eight releases so far came 14 to 42 days apart. As of 6 December 2026 no ninth release was in the site's catalog and no date had been announced. The archive checks the catalog twice a week; when a release appears it is added to `col-pursue` as its own release, and a section like those above is written for it. Open questions that a later release might answer: whether the six files the DIA was asked for appear (`oq-pursue-dia-six-files`) and which of Rep. Luna's 46 items are published (`oq-pursue-luna-46`).
 
 ## 5. Reception
 

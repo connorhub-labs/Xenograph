@@ -31,7 +31,15 @@ The rest is optional and fills in as the work goes:
 - `period` (when it was released or held, not when the incidents happened), `url`, `summary`, `write_up`.
 - `releases`: one entry per batch, tranche or accession: `id` (the publisher's label, e.g. `R07`; unique),
   `date`, `count` (files, as the publisher gives it), `url`, `note`, and `refs` (the document IDs in that release;
-  the website groups the documents by release from these).
+  the website groups the documents by release from these). Each release can also carry `highlights` (`text` + `refs`:
+  what stood out, in our words), `coverage` (articles and statements about that release) and `conflicts` (the
+  collection's `cf-` IDs that concern it). Every release gets its own section in the write-up and on the site.
+- `release_status`, for a publisher that keeps releasing (PURSUE, annual reports): `state` (`ongoing` | `ended` |
+  `unknown`), `as_of` (when the publisher was last checked), `basis` (why more are expected, attributed), `refs`,
+  `cadence`, `next_expected` (an announced date, or `status: not_stated` with a note) and `watch` (how a new release
+  is noticed). An ongoing collection expects more: tidy writes a "Next release" section, and validate warns when
+  `as_of` is more than 31 days old. When a new release appears: add its entry (id, date, count, refs, highlights,
+  coverage), record its files as documents, stub its dated incidents, move `period.end`, set `as_of`, run tidy.
 - `members`: `documents`, `events`, `analyses`, `people`, `reports`.
 - `coverage` (`incidents_from`, `incidents_to`, `places`, `agencies`) and `stats` (free-form counts; say where each
   comes from in a `note`).
@@ -47,6 +55,12 @@ the whole program); answer it with another analysis and `responds_to` / `respons
   ```
   <!-- xenograph:counts col-<slug> -->
   <!-- /xenograph:counts -->
+  ```
+  and, for a collection with releases, the per-release sections (tidy writes one section per release plus the
+  "Next release" section from `release_status`):
+  ```
+  <!-- xenograph:releases col-<slug> -->
+  <!-- /xenograph:releases -->
   ```
 - `docs/collections/<slug>-narrative.md`: the story of the release as the sources tell it (who released what, when,
   how it was received), a `## Summary` section at the top (the website shows it on the collection page), every
