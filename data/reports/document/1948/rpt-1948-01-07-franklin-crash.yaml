@@ -1,0 +1,214 @@
+id: rpt-1948-01-07-franklin-crash
+record_type: report
+source: document
+source_ref:
+  document: doc-banner-1948-01-08-kentucky-flier-killed
+  pages: 1-2
+  also:
+    - ref: doc-aaf-1948-01-22-mantell-accident-report
+    - ref: doc-lexherald-1948-01-09-new-flying-saucers
+    - ref: doc-amc-1948-01-07-report-of-unusual-incident
+    - ref: doc-bb-1948-01-07-godman-incident-33
+    - ref: doc-ridge-2010-mantell-anatomy
+    - ref: doc-wikipedia-mantell
+category: other
+observed:
+  start:
+    as_written: 7 Jan 48 1518 CST
+    value: 1948-01-07T15:18-06:00
+    status: conflicting
+    candidates:
+      - value: 1948-01-07T15:18-06:00
+        as_written: 7 Jan 48 1518 CST
+        origin: source_text
+        ref: doc-aaf-1948-01-22-mantell-accident-report
+        verification: verified
+        precision: approx_minute
+        pages: Form 14 p. 1 (USAF-SIGN1-309)
+        note: Accident report, Section A.
+      - value: 1948-01-07T15:18-06:00
+        as_written: pilot's watch stopped at 1518 CST
+        origin: source_text
+        ref: doc-aaf-1948-01-22-mantell-accident-report
+        verification: verified
+        precision: approx_minute
+        pages: MAXW-PBB3-753
+        note: As read in a delegated pass.
+      - value: 1948-01-07T15:20-06:00
+        as_written: about 3:20 pm
+        origin: source_text
+        ref: doc-aaf-1948-01-22-mantell-accident-report
+        verification: verified
+        precision: approx_minute
+        pages: MAXW-PBB3-776
+        note: Two ground witnesses' statements, as read in a delegated pass (Central time).
+      - value: 1948-01-07T16:45-06:00
+        as_written: crashed 5 miles SW Franklin, Kentucky at approximately 1645C
+        origin: source_text
+        ref: doc-amc-1948-01-07-report-of-unusual-incident
+        verification: verified
+        precision: approx_quarter_hour
+        pages: scan n024
+        note: Standiford advised Flight Service at 1750E.
+      - value: 1948-01-07T16:35-06:00
+        as_written: about 1635 one cracked up
+        origin: source_text
+        ref: doc-bb-1948-01-07-wilmington-incident-48
+        verification: verified
+        precision: approx_quarter_hour
+        pages: scan n003
+        note: Lockbourne summary of interphone talk; zone not stated.
+      - value: 1948-01-07T15:18-06:00
+        as_written: Mantell crashed at 3:18
+        origin: secondary
+        ref: doc-ridge-2010-mantell-anatomy
+        verification: verified_ocr
+        precision: approx_minute
+        pages: Part 3-2
+        note: Sparks, from the accident report.
+      - value: 1948-01-07T15:18-06:00
+        as_written: states the wristwatch stopped at 3:18 PM
+        origin: secondary
+        ref: doc-ridge-2010-mantell-anatomy
+        verification: verified_ocr
+        precision: approx_minute
+        pages: Part 2
+        note: Ridge citing the coroner's report in the accident report.
+      - value: 1948-01-07T15:16-06:00
+        as_written: His watch stopped at 3:16 p.m.
+        origin: secondary
+        ref: doc-ridge-2010-mantell-anatomy
+        verification: verified_ocr
+        precision: approx_minute
+        pages: Part 2
+        note: Another passage of the same book.
+      - value: 1948-01-07T15:50-06:00
+        as_written: At 15:50 the control tower at Godman received the report
+        origin: secondary
+        ref: doc-wikipedia-mantell
+        verification: verified
+        precision: approx_minute
+        note: Time the report reached Godman, not the crash.
+    note: Time of the crash.
+location:
+  as_written: Kentucky, Simpson, Franklin, 3.5 miles SW
+  lat: 36.68
+  lon: -86.62
+  precision: locality
+  uncertainty_mi: 2
+  status: conflicting
+  candidates:
+    - value: 3.5 miles SW of Franklin
+      as_written: Franklin, 3.5 miles SW
+      origin: source_text
+      ref: doc-aaf-1948-01-22-mantell-accident-report
+      pages: Form 14 p. 1
+      verification: verified
+    - value: 5 miles SW of Franklin
+      as_written: crashed 5 miles SW Franklin
+      origin: source_text
+      ref: doc-amc-1948-01-07-report-of-unusual-incident
+      pages: scan n024
+      verification: verified
+    - value: near Franklin; 80-90 miles from where they turned
+      as_written: some 80 or 90 miles from where they changed course
+      origin: press
+      ref: doc-cj-1948-01-09-chase-for-flying-disk-blamed
+      verification: verified
+  note: Coordinate set by hand between the two distances; the farm's road address in the sources is not recorded here.
+witnesses:
+  count:
+    status: not_stated
+  kind:
+    - civilian
+  people:
+    - ref: group:franklin-1948-01-07-crash-witnesses
+      role: witness
+      origin: press
+      source: doc-banner-1948-01-08-kentucky-flier-killed
+      verification: verified
+    - ref: anon:franklin-1948-01-07-schoolgirl
+      role: witness
+      origin: press
+      source: doc-banner-1948-01-08-kentucky-flier-killed
+      verification: verified
+    - ref: person:joe-walker-franklin
+      role: responding_officer
+      origin: source_text
+      source: doc-amc-1948-01-07-report-of-unusual-incident
+      verification: verified
+features:
+  motion:
+    - term: descending
+      as_written: started into a dive from about 20,000 feet
+      origin: press
+      ref: doc-lexherald-1948-01-09-new-flying-saucers
+      verification: verified_ocr
+    - term: erratic
+      as_written: The plane circled three times like the pilot didn't know where he was going
+      origin: press
+      ref: doc-lexherald-1948-01-09-new-flying-saucers
+      verification: verified_ocr
+  sound:
+    - term: roar
+      as_written: heard it roar low over her house
+      origin: press
+      ref: doc-banner-1948-01-08-kentucky-flier-killed
+      verification: verified
+    - term: other
+      as_written: heard the plane explode in the air
+      origin: press
+      ref: doc-banner-1948-01-08-kentucky-flier-killed
+      verification: verified
+  altitude:
+    as_written: Mayes estimated that the plane was up 20,000 feet
+    value: about 20,000 ft when it began to dive
+    status: known
+    origin: press
+    ref: doc-banner-1948-01-08-kentucky-flier-killed
+    verification: verified
+details:
+  - text: 'Accident board: unconscious at about 25,000 ft, levelled near 30,000 ft, spiralling dive, break-up probably between
+      10,000 and 20,000 ft; left wing came off in the air and fell 100 ft from the main wreckage; parts up to about six-tenths
+      of a mile away; no fire; canopy still locked.'
+    origin: source_text
+    ref: doc-aaf-1948-01-22-mantell-accident-report
+    verification: verified
+    pages: MAXW-PBB3-750
+  - text: Eyewitnesses told Officer Walker the plane exploded in the air before it hit the ground and did not burn; wreckage
+      over about one mile.
+    origin: source_text
+    ref: doc-amc-1948-01-07-report-of-unusual-incident
+    verification: verified
+    pages: scan n025
+  - text: A neighbour said parts were scattered over an area two miles wide.
+    origin: press
+    ref: doc-lexherald-1948-01-09-new-flying-saucers
+    verification: verified_ocr
+  - text: The neighbour said he first heard the plane, then saw a vapour trail; smoke rose from the engine after the crash.
+    origin: press
+    ref: doc-banner-1948-01-08-kentucky-flier-killed
+    verification: verified
+  - text: Capt. Tyler flew to Bowling Green to investigate; a Godman investigation party and MPs were sent.
+    origin: source_text
+    ref: doc-amc-1948-01-07-report-of-unusual-incident
+    verification: verified
+    pages: scan n025
+  - text: The pilot's body was taken to the Booker funeral home at Franklin; the coroner examined it (1964 letter).
+    origin: source_text
+    ref: doc-bb-1948-01-07-godman-incident-33
+    verification: verified
+    pages: scan n020
+summary: People near Franklin saw and heard Mantell's P-51 come down. A farm resident heard it roar low over the house and
+  saw it fall apart at about tree-top height, striking about 300 yards away; a 14-year-old girl waiting for a school bus
+  heard it explode in the air; a neighbour saw a vapour trail, then the plane circle three times at about 20,000 ft and
+  dive, with an explosion about halfway down. The wreckage did not burn. Police officer Joe Walker found the pilot's body
+  already removed and wreckage spread over about a mile, with the tail, a wing and the propeller not yet found.
+privacy:
+  names_removed: true
+  minor_involved: true
+  note: Crash-site residents are grouped without names; the 14-year-old witness is never named; the farm's road address
+    in the sources is omitted.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
