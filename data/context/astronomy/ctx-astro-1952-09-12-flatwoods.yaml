@@ -1,0 +1,67 @@
+id: ctx-astro-1952-09-12-flatwoods
+record_type: context
+layer: astronomy
+about:
+  - evt-flatwoods-west-virginia-1952-09-12
+  - rpt-1952-09-12-flatwoods-schoolyard-object
+  - rpt-1952-09-12-flatwoods-hilltop-figure
+site:
+  name: Flatwoods, Braxton County, West Virginia (village centre)
+  lat: 38.72
+  lon: -80.65
+  uncertainty_mi: 1
+  note: Hand-set village centre; the hill is within a mile.
+time_window:
+  start: 1952-09-12T18:00-05:00
+  end: 1952-09-13T01:00-05:00
+  timezone: EST (UTC-5). The witnesses' clock times do not say whether they are standard or daylight time; the Blue Book
+    card and the fireball data sheet use EST.
+fact: 'On 12 September 1952 the Sun set at Flatwoods at about 18:35 EST; civil twilight ended at 19:02, nautical twilight
+  at 19:33 and astronomical twilight at 20:05. At 19:00 EST the Sun was 5.6 deg below the horizon, at 19:15 8.5 deg and
+  at 19:30 11.3 deg. The Moon, a waning crescent about one-third lit (last quarter 10 Sept., new Moon 19 Sept.), set at
+  15:10 and rose at 00:27 on the 13th, so no Moon was up during the evening. If the same clock times were daylight time
+  (UTC-4), the Sun would still have been up at 19:00 and 19:15 (6.0 and 3.1 deg) and setting at 19:30.'
+rows:
+  - site: Flatwoods
+    date: '1952-09-12'
+    time_local: 19:00 EST
+    sun_alt: -5.6
+    moon_alt: -24.9
+    moon_illum_pct: 32
+  - site: Flatwoods
+    date: '1952-09-12'
+    time_local: 19:15 EST
+    sun_alt: -8.5
+    moon_alt: -25.4
+    moon_illum_pct: 32
+  - site: Flatwoods
+    date: '1952-09-12'
+    time_local: 19:30 EST
+    sun_alt: -11.3
+    moon_alt: -25.7
+    moon_illum_pct: 32
+  - site: Flatwoods
+    date: '1952-09-12'
+    time_local: 19:15 EDT
+    sun_alt: 3.1
+    moon_alt: -22.5
+    moon_illum_pct: 32
+method: Skyfield with JPL DE421 (topocentric apparent altitude, no refraction); sunset and twilight from Skyfield's almanac
+  for the village centre.
+inputs:
+  - Site Flatwoods 38.72N 80.65W (hand-set)
+  - Clock times from the record (19:00, 19:15, 19:30) read as EST and as EDT
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_flatwoods1952.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun and Moon were; it does not say what anyone saw or which clock the witnesses used. Sunset
+  is geometric (refraction would put it about two minutes later). The 1952 sources describe it as almost dark or dusk,
+  which matches the EST reading; that comparison is not a finding about the clock.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
