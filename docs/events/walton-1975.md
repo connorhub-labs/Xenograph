@@ -8,7 +8,7 @@ Reports say what was reported. The polygraph results, the 1976 dispute between A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 44 | 15 verified, 13 verified_ocr, 9 known_unlocated, 7 located |
+| Documents | 44 | 16 verified, 13 verified_ocr, 8 known_unlocated, 7 located |
 | People | 31 | 31 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 14 | 12 different authors |
 | Links | 0 |  |
@@ -75,7 +75,8 @@ Investigators and commentators: Jim and Coral Lorenzen, Raymond Jordan, James Ha
 ### Known but not read
 
 - Located (paywalled or not yet obtained): Arizona Daily Sun of 8, 10 and 12 November 1975 and the Arizona Republic of 11 November (`doc-ap-1975-11-08-arizona-daily-sun-walton`, `doc-azdailysun-1975-11-10-lie-detector-tests-face-6`, `doc-ap-1975-11-12-5-of-6-pass-test`, `doc-azrepublic-1975-11-11-mom-believes`); Klass's 1983 book (`doc-klass-1983-ufos-the-public-deceived`); Walton's 1996 book (`doc-walton-1996-fire-in-the-sky`); the 1993 film (`doc-paramount-1993-03-12-fire-in-the-sky`).
-- Known only from others: the sheriff's file (`doc-navajo-sheriff-1975-11-walton-file`), the DPS charts (`doc-azdps-1975-11-10-polygraph-charts`), McCarthy's report (`doc-mccarthy-1975-11-16-report-to-enquirer`), Klass's 1976 report (`doc-klass-1976-07-walton-report`), NICAP's January 1976 article (`doc-nicap-1976-01-ufo-investigator-walton`), the Phoenix Gazette stories (`doc-phoenix-gazette-1975-11-walton-stories`), Walton's 1978 book (`doc-walton-1978-the-walton-experience`), the 2008 TV episode (`doc-fox-2008-moment-of-truth-walton`) and Jennifer Stein's 2015 documentary (`doc-stein-2015-walton-documentary`).
+- Read later (7 Dec 2026, page image): NICAP's January 1976 article (`doc-nicap-1976-01-ufo-investigator-walton`, p. 3).
+- Known only from others: the sheriff's file (`doc-navajo-sheriff-1975-11-walton-file`), the DPS charts (`doc-azdps-1975-11-10-polygraph-charts`), McCarthy's report (`doc-mccarthy-1975-11-16-report-to-enquirer`), Klass's 1976 report (`doc-klass-1976-07-walton-report`), the Phoenix Gazette stories (`doc-phoenix-gazette-1975-11-walton-stories`), Walton's 1978 book (`doc-walton-1978-the-walton-experience`), the 2008 TV episode (`doc-fox-2008-moment-of-truth-walton`) and Jennifer Stein's 2015 documentary (`doc-stein-2015-walton-documentary`).
 
 No official sheriff, DPS or Forest Service record was found online. Newspapers.com was not used.
 
@@ -139,7 +140,7 @@ The record's `claims_ledger` sets out five claims: seven witnesses, the polygrap
 - `oq-walton-dps-charts`: Gilson's 1975 letter, charts and notes, especially for Dalis.
 - `oq-walton-mccarthy-report`: McCarthy's report of 16 November 1975.
 - `oq-walton-klass-report`: Klass's 1976 report and 1983 chapters.
-- `oq-walton-nicap-jan-1976`: NICAP's January 1976 article.
+- `oq-walton-nicap-jan-1976`: whether any record exists of the radio talk-show calls NICAP reported in January 1976.
 - `oq-walton-1975-press`: the Arizona papers of 6-15 November 1975 (Newspapers.com and microfilm leads).
 - `oq-walton-contract-file`: the Forest Service's Turkey Springs contract file.
 - `oq-walton-2008-tests`: the 2008 TV and New Mexico examinations.
