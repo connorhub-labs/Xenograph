@@ -15,7 +15,7 @@ A Socorro police officer, Lonnie Zamora, broke off a speeding chase late on Frid
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 57 | 29 verified, 17 verified_ocr, 5 secondary_only, 4 located, 2 sought |
+| Documents | 57 | 30 verified, 17 verified_ocr, 5 secondary_only, 3 located, 2 sought |
 | People | 31 | 29 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 20 | 16 different authors |
 | Links | 0 |  |
