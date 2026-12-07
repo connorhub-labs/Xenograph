@@ -1,0 +1,133 @@
+id: ctx-astro-1959-06-26-boianai
+record_type: context
+layer: astronomy
+about:
+  - evt-boianai-new-guinea-1959-06-26
+  - rpt-1959-06-21-boianai-inverted-saucer
+  - rpt-1959-06-26-boianai-mission-figures
+  - rpt-1959-06-27-boianai-waving
+  - rpt-1959-06-28-boianai-eight-lights
+  - rpt-1959-06-26-giwa-trader-launch
+  - rpt-1959-06-27-baniara-sparkler-light
+  - rpt-1959-06-27-sideia-fiery-object
+site:
+  name: Boianai mission station, Goodenough Bay, Territory of Papua
+  lat: -10.0333
+  lon: 149.8833
+  uncertainty_mi: 1
+  note: 10 deg 02 min S, 149 deg 53 min E as given in the 1960 Air Attache report. Giwa, Baniara and Dogura lie within about
+    30 km, which shifts planet positions by well under half a degree.
+time_window:
+  start: 1959-06-21T01:00+10:00
+  end: 1959-06-28T23:30+10:00
+  timezone: Papua local time, UTC+10 (no daylight saving).
+fact: At Boianai the Sun set at about 17:47-17:48 on 26-28 June 1959; civil twilight ended about 18:11-18:12, nautical about
+  18:38 and astronomical about 19:04. Venus (magnitude about -4.5, 45 deg from the Sun, half lit) stood 41 deg up at azimuth
+  302-303 deg (north-west by west) at 18:00, 32 deg at 296 deg at 18:45, 28 deg at 294-295 deg at 19:00 and 15 deg at 290
+  deg at 20:00, and set at about 21:04 at azimuth about 286-287 deg, on all three evenings. Mars (magnitude about +1.8)
+  was a few degrees below and beside Venus in the WNW and set about 20:45; Mercury (about -0.2) was low in the WNW and set
+  about 19:25. Jupiter (about -2.4) was high in the east (44-46 deg at 18:00, near the zenith at 21:00) and Saturn (about
+  -0.1) rose in the east-south-east at about 17:35-17:42. The Moon was waning (65, 56 and 46 per cent lit at 19:00 on 26,
+  27 and 28 June) and rose at 22:58, 23:46 and 00:32. At 01:00 on 21 June the full Moon was 71 deg up in the west-south-west.
+  The azimuth from Boianai to Giwa (approximate positions) is about 347 deg.
+rows:
+  - site: Boianai
+    time_local: 1959-06-21 01:00
+    moon_alt: 70.6
+    moon_az: 242
+    moon_illum_pct: 100
+  - site: Boianai
+    time_local: 1959-06-26 18:45
+    sun_alt: -13.6
+    venus_alt: 31.6
+    venus_az: 296
+    mars_alt: 27.5
+    mars_az: 296
+    mercury_alt: 8.9
+    mercury_az: 295
+    jupiter_alt: 54.4
+    jupiter_az: 106
+    saturn_alt: 13.8
+    saturn_az: 111
+  - site: Boianai
+    time_local: 1959-06-26 19:10
+    venus_alt: 26.0
+    venus_az: 294
+    jupiter_alt: 60.2
+    jupiter_az: 108
+  - site: Boianai
+    time_local: 1959-06-26 20:30
+    venus_alt: 7.6
+    venus_az: 288
+    jupiter_alt: 78.0
+    jupiter_az: 130
+    saturn_alt: 38.1
+    saturn_az: 111
+  - site: Boianai
+    time_local: 1959-06-26 21:30
+    venus_alt: -6.5
+    venus_az: 286
+    jupiter_alt: 80.8
+    jupiter_az: 214
+    saturn_alt: 51.8
+    saturn_az: 114
+  - site: Boianai
+    time_local: 1959-06-27 18:00
+    sun_alt: -3.3
+    venus_alt: 41.4
+    venus_az: 302
+    mars_alt: 37.0
+    mars_az: 301
+    jupiter_alt: 44.6
+    jupiter_az: 105
+  - site: Boianai
+    time_local: 1959-06-27 18:15
+    sun_alt: -6.7
+    venus_alt: 38.2
+    venus_az: 300
+  - site: Boianai
+    time_local: 1959-06-27 19:45
+    venus_alt: 18.1
+    venus_az: 291
+    jupiter_alt: 69.3
+    jupiter_az: 113
+    saturn_alt: 28.6
+    saturn_az: 110
+  - site: Boianai
+    time_local: 1959-06-27 20:30
+    venus_alt: 7.6
+    venus_az: 288
+  - site: Boianai
+    time_local: 1959-06-28 18:45
+    venus_alt: 31.7
+    venus_az: 296
+    jupiter_alt: 56.4
+    jupiter_az: 107
+  - site: Boianai
+    time_local: 1959-06-28 23:00
+    venus_alt: -28.1
+    jupiter_alt: 59.9
+    jupiter_az: 252
+    saturn_alt: 72.3
+    saturn_az: 136
+method: 'Skyfield with JPL DE421: topocentric apparent altitude and azimuth (no refraction), rise/set and twilight from
+  Skyfield''s almanac, planetary magnitudes from skyfield.magnitudelib, for the mission''s position.'
+inputs:
+  - Site 10 deg 02 min S, 149 deg 53 min E (Air Attache report, doc-bb-casefile-1959-06-new-guinea)
+  - Giwa 9 deg 41 min S, 149 deg 48 min E (approximate, Cruttwell's report as transcribed)
+  - Clock times from Gill's notes read as UTC+10
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_boianai1959.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: 'Says where the Sun, Moon and planets were; it does not say what anyone saw. Cloud cover is not modelled: Gill''s
+  notes record low cloud, a 2,000-ft ceiling from about 7.10 p.m. on 26 June and overcast after 10.10 p.m., and Venus or
+  any planet would have been hidden behind such cloud. Altitudes are geometric; refraction would raise objects near the
+  horizon by up to about half a degree. Giwa''s position is approximate.'
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
