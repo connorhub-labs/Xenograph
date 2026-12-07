@@ -1,8 +1,9 @@
-# v0.58.0
+# v0.59.0
 
-Two new worked events:
+Three new worked events:
 
-- **Foo fighters, European theater, 1944-1945** (`evt-foo-fighters-1944-1945`): 26 reports, 15 of them from the 415th Night Fighter Squadron, plus the silver spheres, the IX TAC cylinder and RAF reports. Also 51 documents (45 new) and 32 analyses with response links.
-- **Ghost rockets, Sweden, 1946** (`evt-sweden-ghost-rockets-1946`): 10 reports and 41 member documents (38 new), read from Swedish texts: Swedish Defence (FOA) and committee papers, TT wire texts and the December report. Also 19 analyses and 17 conflicts.
+- **The airship wave, United States, November 1896 - May 1897** (`evt-airship-wave-1896-1897`): 19 reports, 73 documents, 39 analyses and 23 conflicts, including Aurora, Texas and the Le Roy, Kansas story.
+- **Battle of Los Angeles, 24-25 February 1942** (`evt-battle-of-los-angeles-1942-02-25`): 12 reports, 61 documents (including three Newspapers.com pages from the days after), 18 analyses and 15 conflicts.
+- **Boianai, Papua New Guinea, 26-27 June 1959** (`evt-boianai-new-guinea-1959-06-26`): 12 reports, 50 documents, 27 analyses and 23 conflicts. The Australian press found on Trove is not folded in yet.
 
-The PURSUE collection page counts were regenerated.
+New light, motion and sound vocabulary terms from the airship records.
