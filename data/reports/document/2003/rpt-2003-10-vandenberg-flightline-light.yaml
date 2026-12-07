@@ -1,0 +1,159 @@
+id: rpt-2003-10-vandenberg-flightline-light
+record_type: report
+source: document
+source_ref:
+  document: doc-gpo-2025-chrg-119hhrg61718
+  pages: 7, 37
+  also:
+    - ref: doc-nuccetelli-2025-09-09-statement
+      pages: '2'
+    - ref: doc-weaponized-2025-04-01-episode-71
+  note: Nuccetelli's account of another airman's report; no record of it has been released.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: '2003-10-21'
+        as_written: About a week later, another patrol reported a light over the ocean
+        precision: approx
+        origin: source_text
+        ref: doc-gpo-2025-chrg-119hhrg61718
+        pages: '7'
+        verification: verified
+        note: '''About a week later'' than 14 October; the written statement has the same words. Value is a normalized seven
+          days, not a date any source gives.'
+      - value: 2003-10-14/2003-10-31
+        as_written: the landing occurred sometime between October 14th and October 31st
+        precision: range
+        origin: source_text
+        ref: doc-weaponized-2025-04-01-episode-71
+        verification: verified_ocr
+        note: Weaponized 00:21:53; at night.
+location:
+  as_written: it either hovered or landed directly on the flight line
+  precision: locality
+  status: known
+  origin: source_text
+  ref: doc-weaponized-2025-04-01-episode-71
+  note: The Vandenberg airfield; the testimony says 'our flightline'.
+witnesses:
+  count:
+    as_written: him and his partner
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-weaponized-2025-04-01-episode-71
+    verification: verified_ocr
+    note: The written statement speaks of 'the witness'; the oral statement of 'the witnesses'; at p. 37 he says only the
+      one who saw it land was interviewed.
+  kind:
+    - military
+    - law_enforcement
+  people:
+    - ref: group:vandenberg-2003-10-flightline-patrol
+      role: witness
+      origin: source_text
+      source: doc-weaponized-2025-04-01-episode-71
+      verification: verified_ocr
+features:
+  shape:
+    - term: point_light
+      origin: source_text
+      ref: doc-gpo-2025-chrg-119hhrg61718
+      pages: '7'
+      as_written: a light over the ocean behaving erratically
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified
+    - term: point_light
+      origin: source_text
+      ref: doc-weaponized-2025-04-01-episode-71
+      as_written: this weirdish whitish blue light
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified_ocr
+      detail: Weaponized 00:24:31.
+  light:
+    - color: blue
+      as_written: this weirdish whitish blue light
+      origin: source_text
+      ref: doc-weaponized-2025-04-01-episode-71
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified_ocr
+    - color: white
+      as_written: this weirdish whitish blue light
+      origin: source_text
+      ref: doc-weaponized-2025-04-01-episode-71
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified_ocr
+  motion:
+    - term: erratic
+      origin: source_text
+      ref: doc-gpo-2025-chrg-119hhrg61718
+      pages: '7'
+      as_written: a light over the ocean behaving erratically
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified
+    - term: descending
+      origin: source_text
+      ref: doc-weaponized-2025-04-01-episode-71
+      as_written: looked like it was an aircraft on approach
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified_ocr
+    - term: landing_reported
+      origin: source_text
+      ref: doc-gpo-2025-chrg-119hhrg61718
+      pages: '7'
+      as_written: either landed or hovered on our flightline
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified
+    - term: rapid_departure
+      origin: source_text
+      ref: doc-gpo-2025-chrg-119hhrg61718
+      pages: '7'
+      as_written: and then took off again at impossible speed
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified
+    - term: rapid_departure
+      origin: source_text
+      ref: doc-nuccetelli-2025-09-09-statement
+      pages: '2'
+      as_written: then vanished instantly into the night sky
+      attributed_to: person:jeffrey-nuccetelli
+      verification: verified
+details:
+  - text: Taking it for an unannounced plane arriving, the patrol declared an emergency and an armed response force was
+      sent; the object was gone before it arrived.
+    origin: source_text
+    ref: doc-gpo-2025-chrg-119hhrg61718
+    pages: '7'
+    attributed_to: person:jeffrey-nuccetelli
+    verification: verified
+  - text: He says the flight line was closed with runway lights off, that the patrol lost sight of the light behind a tree
+      line, and that an Air Force colonel came out to their post for an informal debriefing.
+    origin: source_text
+    ref: doc-weaponized-2025-04-01-episode-71
+    attributed_to: person:jeffrey-nuccetelli
+    verification: verified_ocr
+  - text: He says the reporting airman was later called in, made to sign documents (perhaps a non-disclosure agreement or
+      a further statement) and left feeling he should not have reported it; the testimony says the witnesses were threatened
+      and told to keep quiet.
+    origin: source_text
+    ref: doc-weaponized-2025-04-01-episode-71
+    attributed_to: person:jeffrey-nuccetelli
+    verification: verified_ocr
+  - text: Only the person who saw it land was interviewed by others, he told Rep. Perry.
+    origin: source_text
+    ref: doc-gpo-2025-chrg-119hhrg61718
+    pages: '37'
+    attributed_to: person:jeffrey-nuccetelli
+    verification: verified
+summary: About a week after 14 October 2003 (or at some date before 31 October), a two-person security patrol near the closed
+  Vandenberg flight line reported a whitish-blue light over the ocean moving erratically and coming down like a plane on
+  approach; an emergency response was called, the light dropped below a tree line, hovered or landed on the flight line,
+  and vanished at once. Known only from Nuccetelli's later accounts.
+privacy:
+  names_removed: true
+  note: The airmen are not named; a first name heard in podcast captions is not recorded.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
