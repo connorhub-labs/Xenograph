@@ -1,0 +1,57 @@
+id: ctx-astro-1957-07-17-rb47
+record_type: context
+layer: astronomy
+about:
+  - evt-rb47-1957-07-17
+site:
+  name: Hand-set points on the RB-47's reported track (Winnsboro, east Texas, north-west and west of Fort Worth, abeam Oklahoma
+    City)
+  lat: 32.0
+  lon: -91.467
+  uncertainty_mi: 30
+  note: 'Points: 32.00N 91.467W at 34,500 ft (1010Z, data sheet position); 31.76N 95.63W at 34,500 ft (1039Z, near Palestine,
+    hand-set); 32.86N 97.47W at 34,500 ft (1050Z, 10 NM NW of Fort Worth); 32.80N 97.70W at 20,000 ft (1058Z, hand-set); 35.47N
+    97.52W at 20,000 ft (1140Z, Oklahoma City). The track is disputed (Klass 1971, Sparks 1998), so positions may be off by
+    tens of miles; that changes the angles below by well under a degree.'
+time_window:
+  start: 1957-07-17T10:10+00:00
+  end: 1957-07-17T11:40+00:00
+  timezone: UTC (Z), as in the 1957 records; 1010Z is 0410 CST or 0510 CDT
+fact: 'Throughout the events the Moon, 74-75% lit (waning gibbous), stood about 52-59 deg up in the south to south-south-west
+  (azimuth 184-211). The Sun was 12 deg below the horizon at 1010Z, about 9 deg below at 1050Z and just above it at 1140Z
+  over Oklahoma City. Vega was about 26 deg up at azimuth 301 at 1039-1050Z, and Rigel about 5-7 deg up at azimuth 103-104
+  at 1050-1058Z (heights of 34,500 and 20,000 ft). Geometric sunrise (centre of the Sun on the horizon, no refraction) was
+  11:36Z on the ground at Dallas, about 11:20Z at 34,500 ft and 11:25Z at 20,000 ft over Fort Worth.'
+rows:
+  - {time: 1010Z, place: near Winnsboro, height_ft: 34500, sun_alt: -12.0, sun_az: 55, moon_alt: 59.2, moon_az: 184, moon_lit_pct: 75,
+     vega_alt: 28.6, vega_az: 300, rigel_alt: 2.3, rigel_az: 101}
+  - {time: 1039Z, place: east Texas near Palestine, height_ft: 34500, sun_alt: -10.0, sun_az: 57, moon_alt: 59.2, moon_az: 190,
+     moon_lit_pct: 75, vega_alt: 26.2, vega_az: 301, rigel_alt: 4.9, rigel_az: 103}
+  - {time: 1050Z, place: 10 NM NW of Fort Worth, height_ft: 34500, sun_alt: -8.8, sun_az: 58, moon_alt: 58.0, moon_az: 191,
+     moon_lit_pct: 74, vega_alt: 26.1, vega_az: 301, rigel_alt: 5.4, rigel_az: 103}
+  - {time: 1058Z, place: west of Fort Worth, height_ft: 20000, sun_alt: -7.5, sun_az: 59, moon_alt: 57.7, moon_az: 195, moon_lit_pct: 74,
+     vega_alt: 24.8, vega_az: 302, rigel_alt: 6.9, rigel_az: 104}
+  - {time: 1140Z, place: abeam Oklahoma City, height_ft: 20000, sun_alt: 1.5, sun_az: 65, moon_alt: 52.0, moon_az: 211, moon_lit_pct: 74,
+     vega_alt: 18.8, vega_az: 305, rigel_alt: 14.5, rigel_az: 111}
+method: Skyfield 1.55 with JPL DE421; topocentric altitude/azimuth without refraction for observers at the stated heights;
+  Vega and Rigel from hand-entered J2000 coordinates; sunrise found minute by minute as the time the Sun's centre reached
+  minus the geometric dip of the horizon.
+inputs:
+  - Hand-set track points and heights listed under site
+  - Times 1010Z-1140Z, 17 July 1957
+  - JPL DE421 (skyfield-data); Vega RA 18h36m56s Dec +38 47 01; Rigel RA 05h14m32s Dec -08 12 06 (J2000)
+data_source:
+  - name: JPL DE421 ephemeris
+generated_by:
+  script: context/sky_rb47_1957.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun, Moon and two stars were; it does not say what anyone saw. Chase's data sheet answers 'no
+  moonlight - pitch dark' (Printy 2012 notes the Moon); whether the Moon was in the cockpit crew's view depends on the canopy
+  and heading. Klass (1971) gives sunrise at Dallas as 11:31Z from the World Almanac and Hynek (1977) gives 6:32 CDT on the
+  ground and 6:16 CDT (11:16Z) at altitude; refraction makes apparent sunrise a few minutes earlier than the geometric times
+  here. Whether Vega or Rigel matched any reported light depends on the plane's heading and the reported clock positions,
+  which are argued in the analyses.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
