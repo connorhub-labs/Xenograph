@@ -1,0 +1,234 @@
+id: rpt-2014-vfa11-radar-infrared-detections
+record_type: report
+source: document
+source_ref:
+  document: doc-nyt-2019-05-26-wow-what-is-that
+  also:
+    - ref: doc-twz-2019-05-27-pilots-disclose
+    - ref: doc-aerospaceamerica-2019-10-31-damn-things
+    - ref: doc-cbs-2021-05-16-60-minutes-ufo-transcript
+    - ref: doc-graves-2023-07-26-written-testimony
+      pages: '2'
+    - ref: doc-house-2023-07-26-uap-hearing
+      pages: 10-11, 17-19, 22, 25
+    - ref: doc-twz-2019-06-20-multiple-squadrons
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2014-06/2014-08
+        as_written: from the summer of 2014
+        precision: range
+        origin: press
+        ref: doc-nyt-2019-05-26-wow-what-is-that
+        verification: verified
+      - value: '2014'
+        as_written: In 2014
+        precision: year
+        origin: source_text
+        ref: doc-graves-2023-07-26-written-testimony
+        pages: '2'
+        verification: verified
+      - value: 2014-05/2014-08
+        as_written: The squadron's first sightings came in mid-2014
+        precision: range
+        origin: press
+        ref: doc-aerospaceamerica-2019-10-31-damn-things
+        verification: verified
+    note: The candidates overlap; the hazard reports (2013-April 2014) predate all of them (cf-vb-start).
+  end:
+    status: conflicting
+    candidates:
+      - value: 2015-03
+        as_written: to March 2015
+        precision: month
+        origin: press
+        ref: doc-nyt-2019-05-26-wow-what-is-that
+        verification: verified
+        note: Tapered off after the Roosevelt deployed.
+      - value: '2016'
+        as_written: Every day for at least a couple years
+        precision: lower_bound
+        origin: press
+        ref: doc-cbs-2021-05-16-60-minutes-ufo-transcript
+        verification: verified
+        note: Two years counted from 2014 (compiler).
+      - value: '2020'
+        as_written: continued all the way to 2019, 2020, and beyond
+        precision: lower_bound
+        origin: source_text
+        ref: doc-house-2023-07-26-uap-hearing
+        pages: '17'
+        verification: verified
+        note: Graves relaying later veterans, not his own squadron.
+location:
+  as_written: restricted airspace southeast of Virginia Beach
+  verbatim: false
+  lat: 36.5
+  lon: -75.3
+  precision: region
+  uncertainty_mi: 150
+  status: known
+  origin: manual
+  ref: doc-cbs-2021-05-16-60-minutes-ufo-transcript
+  note: Graves on 60 Minutes. Point placed in W-72 east of Virginia Beach (compiler); the NYT extends the area from Virginia
+    to Florida.
+witnesses:
+  count:
+    status: conflicting
+    candidates:
+      - value: 5
+        as_written: Lieutenant Graves and four other Navy pilots
+        origin: press
+        ref: doc-nyt-2019-05-26-wow-what-is-that
+        verification: verified
+      - value: most of the squadron
+        as_written: seen by most of my colleagues on radar
+        origin: source_text
+        ref: doc-graves-2023-07-26-written-testimony
+        pages: '2'
+        verification: verified
+      - value: most APG-79 squadrons at Oceana and E-2D crews
+        as_written: the majority of the Super Hornet squadrons
+        origin: secondary
+        ref: doc-twz-2019-06-20-multiple-squadrons
+        verification: secondary_only
+        note: An unnamed source.
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:ryan-graves
+      role: witness
+      origin: press
+      source: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+    - ref: person:danny-accoin
+      role: witness
+      origin: press
+      source: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+    - ref: group:virginia-beach-2014-vfa11-unnamed-pilots
+      role: witness
+      origin: press
+      source: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+features:
+  altitude:
+    as_written: showing up at 30,000 feet, 20,000 feet, even sea level
+    value: sea level to 30,000 ft
+    status: known
+    origin: press
+    ref: doc-nyt-2019-05-26-wow-what-is-that
+    verification: verified
+  shape:
+    - term: cube_in_sphere
+      as_written: dark gray or black cubes inside of a clear sphere
+      detail: Graves's summary of what was reported whenever crews got a visual tally.
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      pages: '22'
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: sphere
+      as_written: the objects that we were seeing they were spherical
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      pages: '25'
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: not_stated
+      as_written: no distinct wings, no distinct tail, no distinct exhaust plume
+      detail: Accoin in the HISTORY series, as quoted by Aerospace America.
+      origin: press
+      ref: doc-aerospaceamerica-2019-10-31-damn-things
+      attributed_to: person:danny-accoin
+      verification: secondary_only
+  motion:
+    - term: stationary
+      as_written: staying completely stationary in category four hurricane winds
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      pages: '19'
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: hovering
+      as_written: hovering over restricted airspace
+      origin: press
+      ref: doc-cbs-2021-05-16-60-minutes-ufo-transcript
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: erratic
+      as_written: very erratic and quick behaviors
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      pages: '19'
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: rotating_reported
+      as_written: a spinning top moving against the wind
+      detail: The NYT's description of one object; it matches the Gimbal video it published.
+      origin: press
+      ref: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+sensors:
+  - kind: radar
+    status: known
+    value: APG-79 tracks after the radar upgrade
+    detail: Tracks first dismissed as false or software glitches, then correlated with infrared; Aerospace America names the
+      APG-79.
+    refs:
+      - ref: doc-nyt-2019-05-26-wow-what-is-that
+        verification: verified
+      - ref: doc-graves-2023-07-26-written-testimony
+        pages: '2'
+        verification: verified
+      - ref: doc-aerospaceamerica-2019-10-31-damn-things
+        verification: verified
+  - kind: other
+    status: known
+    value: ATFLIR infrared targeting pod
+    detail: 'Graves: ''Pretty hard to spoof that'' (radar and infrared together). No recordings other than the released videos
+      are public.'
+    refs:
+      - ref: doc-cbs-2021-05-16-60-minutes-ufo-transcript
+        verification: verified
+      - ref: doc-aerospaceamerica-2019-10-31-damn-things
+        verification: verified
+details:
+  - text: 'Speeds claimed differ by source: hypersonic (NYT 2019), up to Mach 1 (written testimony 2023), 1.1-1.2 Mach and
+      up to Mach 2 (hearing 2023). See cf-vb-speed.'
+    origin: press
+    ref: doc-nyt-2019-05-26-wow-what-is-that
+    verification: verified
+  - text: 'Graves: the objects stayed out all day; with the speeds seen, 12 hours aloft is 11 more than expected.'
+    origin: press
+    ref: doc-nyt-2019-05-26-wow-what-is-that
+    attributed_to: person:ryan-graves
+    verification: verified
+  - text: 'Graves: crews nicknamed them ''those damn things''; sightings became part of daily briefs.'
+    origin: press
+    ref: doc-aerospaceamerica-2019-10-31-damn-things
+    attributed_to: person:ryan-graves
+    verification: verified
+  - text: Pilots first assumed a classified drone programme; the near miss turned it into a safety issue for them (NYT).
+    origin: press
+    ref: doc-nyt-2019-05-26-wow-what-is-that
+    verification: verified
+  - text: 'Graves (2021): pilots weigh secret U.S. technology, an adversary''s spy platform or something otherworldly; he
+      rates a threat observation programme most probable.'
+    origin: press
+    ref: doc-cbs-2021-05-16-60-minutes-ufo-transcript
+    attributed_to: person:ryan-graves
+    verification: verified
+summary: Graves, Accoin and three unnamed VFA-11 pilots say that after their Super Hornets received a new radar in 2014, crews
+  training off Virginia (and as far as Florida, per the NYT) detected unknown objects on radar, then on infrared and sometimes
+  by eye, often for hours, stationary in strong winds or moving fast. Frequency, period and speeds differ between tellings;
+  no contemporary record of this period has been released.
+privacy:
+  names_removed: true
+  note: Graves and Accoin spoke on the record; three others declined to be named.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

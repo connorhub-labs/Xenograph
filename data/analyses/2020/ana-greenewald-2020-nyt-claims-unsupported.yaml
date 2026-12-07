@@ -1,0 +1,53 @@
+id: ana-greenewald-2020-nyt-claims-unsupported
+record_type: analysis
+kind: data_quality
+title: 'Greenewald (Black Vault, 2020): the Navy told the Times it had no records for the period, and the near-miss date later
+  moved to 2013'
+about:
+  - rpt-2014-w72-cube-in-sphere-near-miss
+  - evt-virginia-beach-2014
+author:
+  type: person
+  ref: person:john-greenewald
+date: '2020-10-09'
+method: FOIA release of the New York Times's own FOIA file at the Naval Safety Center, compared with the Times's articles.
+evidence_docs:
+  - doc-blackvault-2020-10-09-nyt-unreported
+  - doc-nsc-2020-10-08-foia-2020-nsc-345
+points:
+  - claim: The Times asked for Roosevelt mishap reports from 18 April 2019 and narrowed the request on 14 May to near misses
+      from November 2014 to February 2015.
+    evidence:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        pages: 9, 11
+    bearing: supports
+    verification: verified_ocr
+  - claim: The Naval Safety Center found no records in that period and sent eight reports from other dates (letter dated 29
+      May 2019, phone call 30 May).
+    evidence:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        pages: '11'
+    bearing: supports
+    verification: verified_ocr
+  - claim: The Times's May 2020 article tied Graves's near miss to the 27 June 2013 report without noting the change from
+      late 2014.
+    evidence:
+      - ref: doc-blackvault-2020-10-09-nyt-unreported
+    bearing: supports
+    verification: secondary_only
+  - claim: Leslie Kean said safety officers sometimes toned reports down and Graves's dates were fuzzy; Greenewald notes the
+      Times never printed this.
+    evidence:
+      - ref: doc-kean-2020-05-15-facebook-comment
+    bearing: neutral
+    verification: secondary_only
+  - claim: Absence from the safety database does not show that no report was filed through other channels.
+    evidence:
+      - ref: doc-twz-2020-05-12-hazard-reports
+    bearing: complicates
+    verification: verified
+    note: 'Compiler''s note: TWZ raises this possibility; Greenewald does not address it.'
+verification: verified
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

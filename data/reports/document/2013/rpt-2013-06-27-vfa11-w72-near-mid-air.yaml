@@ -1,0 +1,134 @@
+id: rpt-2013-06-27-vfa11-w72-near-mid-air
+record_type: report
+source: document
+source_ref:
+  document: doc-nsc-2020-10-08-foia-2020-nsc-345
+  pages: 27-30
+  also:
+    - ref: doc-twz-2020-05-12-hazard-reports
+    - ref: doc-blackvault-2020-10-09-nyt-unreported
+category: aerial
+observed:
+  start:
+    as_written: 'June 27, 2013 ... 1220 ... Time Zone: R'
+    value: 2013-06-27T12:20-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '27'
+    verification: verified_ocr
+    note: Time zone letter as printed in the report (R = UTC-5, Q = UTC-4); not converted.
+location:
+  as_written: W-72 TACTS South exclusive use airspace; 36 49 21 N 076 01 54 W
+  lat: 36.8225
+  lon: -76.0317
+  precision: region
+  uncertainty_mi: 40
+  status: known
+  origin: source_text
+  ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+  note: The printed coordinates fall on the Virginia Beach shore, not in the offshore warning area the narrative names; they
+    may be a default position. Treat only W-72 as the place.
+witnesses:
+  count:
+    as_written: Hazard Aircrew (HAC)
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: 27-28
+    verification: verified_ocr
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: group:virginia-beach-2014-hazard-aircrews
+      role: witness
+      origin: source_text
+      source: doc-nsc-2020-10-08-foia-2020-nsc-345
+      verification: verified_ocr
+features:
+  altitude:
+    as_written: HA was at 17,000 MSL in a descending northwesterly turn
+    value: 17,000 ft MSL (the jet)
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '27'
+    note: Height of the reporting jet; the object was climbing past it.
+  shape:
+    - term: elongated_cylinder
+      as_written: approximately the size and shape of a drone or missile
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '27'
+      verification: verified_ocr
+  light:
+    - color: white
+      as_written: The aircraft was white in color
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '27'
+      verification: verified_ocr
+  motion:
+    - term: fast_steady
+      as_written: heading southeast in a climb
+      detail: Passed down the right side with about 200 ft lateral separation; seen at the 3-9 line; not seen again.
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '27'
+      verification: verified_ocr
+    - term: ascending
+      as_written: in a climb
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '27'
+      verification: verified_ocr
+sensors:
+  - kind: radar
+    status: known
+    value: no return
+    detail: No radar return on the hazard flight; FACSFAC VACAPES reviewed radar tapes and found nothing in the area.
+    refs:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        pages: '27'
+        verification: verified_ocr
+details:
+  - text: A visible contrail or smoke plume came from the object's aft section.
+    as_written: a visible contrail or smoke plume emitting from the aft section
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '27'
+    verification: verified_ocr
+  - text: Scheduled basic fighter maneuvering (BFM) event; the crew logged an ASAP report after the flight and calls were
+      made to see whether anyone was flying drones or shooting missiles; Strike Fighter Wing Atlantic found no one.
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '27'
+    verification: verified_ocr
+  - text: No NOTAMs or TFRs had been published for drone or missile operations in the area.
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '27'
+    verification: verified_ocr
+  - text: 'Class: flight hazard, near mid-air; risk assessment code 03 (moderate). The CO''s comment calls drones a significant
+      mid-air collision threat.'
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: 27-30
+    verification: verified_ocr
+  - text: In May 2020 the New York Times tied Graves's near-miss account to this report (quoted by The Black Vault); Leslie
+      Kean said Graves confirmed it was his incident (secondary only). See cf-vb-near-miss-date.
+    origin: secondary
+    ref: doc-blackvault-2020-10-09-nyt-unreported
+    verification: secondary_only
+summary: An F/A-18F crew of VFA-11 in BFM training in W-72, at 17,000 ft in a descending turn, saw a white object about the
+  size and shape of a drone or missile pass down their right side about 200 ft away, climbing south-east with a contrail or
+  smoke plume. Neither the jet nor the controlling facility had it on radar and no unit claimed it.
+privacy:
+  names_removed: true
+  note: Aircrew and points of contact are redacted in the FOIA release; no names are recorded.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

@@ -1,0 +1,122 @@
+id: rpt-2014-04-23-vfa11-w72-four-objects
+record_type: report
+source: document
+source_ref:
+  document: doc-nsc-2020-10-08-foia-2020-nsc-345
+  pages: 22-26
+  also:
+    - ref: doc-twz-2020-05-12-hazard-reports
+category: aerial
+observed:
+  start:
+    as_written: 'April 23, 2014 ... 2251 ... Time Zone: R ... NIGHT'
+    value: 2014-04-23T22:51-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: 22-23
+    verification: verified_ocr
+    note: Time zone letter as printed in the report (R = UTC-5, Q = UTC-4); not converted.
+location:
+  as_written: W-72 Air 2A and 2B; 36 16 28 N, 075 24 04 W
+  lat: 36.2744
+  lon: -75.4011
+  precision: site
+  uncertainty_mi: 10
+  status: known
+  origin: source_text
+  ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+witnesses:
+  count:
+    as_written: Hazard aircrew (HAC), F/A-18F
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '23'
+    verification: verified_ocr
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: group:virginia-beach-2014-hazard-aircrews
+      role: witness
+      origin: source_text
+      source: doc-nsc-2020-10-08-foia-2020-nsc-345
+      verification: verified_ocr
+features:
+  object_count:
+    as_written: HUAD1 ... HUAD2 ... two additional ... HUAD3 and HUAD4
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '22'
+    verification: verified_ocr
+  altitude:
+    as_written: 15 thousand feet ... 12 thousand feet
+    value: 15,000 and 12,000 ft (the two radar objects)
+    status: known
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '22'
+  shape:
+    - status: not_stated
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '22'
+  motion:
+    - term: stationary
+      as_written: 0.0 Mach
+      detail: HUAD1 and HUAD2 on radar.
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '22'
+      verification: verified_ocr
+    - term: fast_steady
+      as_written: flying through the FLIR field-of-view at a high speed
+      detail: HUAD3 and HUAD4, not seen on radar, about 5 NM away between the jet and HUAD2.
+      origin: source_text
+      ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+      pages: '22'
+      verification: verified_ocr
+sensors:
+  - kind: radar
+    status: known
+    value: two stationary tracks
+    detail: Two radar track files not talking to the controlling agency; the crew used several sensors to confirm they were
+      small objects and not false tracks.
+    refs:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        pages: '22'
+        verification: verified_ocr
+  - kind: other
+    status: known
+    value: forward-looking infrared (FLIR)
+    detail: HUAD2 tracked on FLIR; two more objects crossed the FLIR field of view.
+    refs:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        pages: '22'
+        verification: verified_ocr
+details:
+  - text: Sky clear (SKC); night.
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: 23-24
+    verification: verified_ocr
+  - text: 'CO comment: submitted mainly for tracking, but a mid-air in W-72 is only a matter of time; the squadron''s second
+      occurrence in ten months.'
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '26'
+    verification: verified_ocr
+summary: At night in W-72 a VFA-11 F/A-18F crew found two radar tracks hanging at 0.0 Mach at 15,000 and 12,000 ft, confirmed
+  them as small objects with other sensors including FLIR, and while watching one on FLIR saw two more objects cross the field
+  of view at high speed about 5 NM away; those two were not on radar.
+privacy:
+  names_removed: true
+  note: Aircrew and points of contact are redacted in the FOIA release; no names are recorded.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
