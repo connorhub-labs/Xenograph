@@ -1,0 +1,45 @@
+id: ana-mayo-clinic-1968-examination
+record_type: analysis
+kind: witness_account_review
+title: 'Mayo Clinic, August 1968: no significant mental illness; lesions called factitial (known through secondary sources)'
+about:
+  - rpt-1967-05-20-falcon-lake-michalak
+author:
+  type: organization
+  name: Mayo Clinic, Rochester, Minnesota
+date:
+  as_written: August 1968
+  value: 1968-08
+  precision: month
+  status: known
+  origin: secondary
+  ref: doc-rutkowski-1980-falcon-lake-incident
+method: Outpatient physical and psychiatric examinations, as described by Rutkowski and Wikipedia.
+evidence_docs:
+  - doc-mayo-clinic-1968-08-michalak-reports
+  - doc-rutkowski-1980-falcon-lake-incident
+  - doc-wikipedia-2026-falcon-lake-incident
+points:
+  - claim: Good health with neurodermatitis and simple syncope, and no evidence of delusions, hallucinations or other
+      emotional disorder (Rutkowski's summary).
+    evidence:
+      - ref: doc-rutkowski-1980-falcon-lake-incident
+    bearing: neutral
+    verification: secondary_only
+  - claim: The psychiatrist wrote that despite his lesions being diagnosed as 'obviously factitial' he found no overt
+      evidence of significant mental or emotional illness (as quoted by Wikipedia from the 2017 book).
+    evidence:
+      - ref: doc-wikipedia-2026-falcon-lake-incident
+      - ref: doc-michalak-rutkowski-2017-when-they-appeared
+    bearing: neutral
+    verification: secondary_only
+    as_written: obviously factitial
+  - claim: The reports themselves have not been seen here, and the two secondary descriptions stress different parts.
+    evidence:
+      - ref: doc-mayo-clinic-1968-08-michalak-reports
+    bearing: complicates
+    verification: unverified
+verification: secondary_only
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
