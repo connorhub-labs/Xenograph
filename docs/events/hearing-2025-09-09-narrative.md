@@ -29,7 +29,7 @@ Burlison thanked those earlier witnesses by name (p. 28).
 
 ## 2. The openings
 
-Luna began with Eglin Air Force Base (pp. 1-2). She, former Rep. Matt Gaetz and Tim Burchett had followed up a lead that the Air Force was covering up UAP activity there. The archive already holds a stub for the Eglin reports raised at the 2023 hearing (`evt-eglin-gulf-2023`).
+Luna began with Eglin Air Force Base (pp. 1-2). She, former Rep. Matt Gaetz and Tim Burchett had followed up a lead that the Air Force was covering up UAP activity there. The encounter Gaetz raised at the 2023 hearing, a pilot's sighting over the Gulf on 26 January 2023, is compiled as `evt-eglin-gulf-2023`; in 2023 Gaetz spoke of a single protected disclosure, where Luna now speaks of multiple pilot whistleblowers.
 
 Her main points:
 - Military pilots would not come forward for fear of losing flight status.

@@ -88,7 +88,7 @@ Each encounter the speakers or the record inserts named is linked; where the arc
 | Nimitz carrier group 'Tic Tac' encounter, 14 November 2004 (`evt-nimitz-tic-tac-2004-11-14`) | David Fravor | `doc-house-2023-07-26-uap-hearing`, pp. 12-16, 20-21, 25, 41-42 | stub |
 | UAP reports by Navy aircrew off Virginia Beach and the East Coast, 2014-2015 (`evt-virginia-beach-2014`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 10-11, 17, 19, 22, 38-39, 46-47 | stub |
 | Red square object reported at Vandenberg Air Force Base, California, about 2003 (`evt-vandenberg-2003`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 24, 32 | stub |
-| Objects reported by an Eglin Air Force Base flight crew over the Gulf of Mexico, 2023 or earlier (`evt-eglin-gulf-2023`) | Matt Gaetz | `doc-house-2023-07-26-uap-hearing`, pp. 3, 30, 37-39 | stub |
+| Objects reported by an Eglin Air Force Base pilot over the Gulf of Mexico, 26 January 2023 (`evt-eglin-gulf-2023`) | Matt Gaetz | `doc-house-2023-07-26-uap-hearing`, pp. 3, 30, 37-39 | compiled |
 | Phoenix Lights, Arizona, 1997 (`evt-phoenix-lights-1997`) | Andy Biggs | `doc-house-2023-07-26-uap-hearing`, p. 34 | stub |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | Anna Paulina Luna | `doc-house-2023-07-26-uap-hearing`, p. 4 | complete |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | Nancy Mace | `doc-house-2023-07-26-uap-hearing`, p. 39 | complete |
@@ -109,7 +109,7 @@ Each encounter the speakers or the record inserts named is linked; where the arc
 | A 2022 drone video of a UAP in the Middle East | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | text only |
 | The Navy's Range Fouler reports and AARO reporting | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 21, 34 | text only |
 
-Related stubs from the 2026 PURSUE release: the Lake Huron shoot-down of 12 February 2023 (`evt-lake-huron-shootdown-2023-02-12`, part of the February 2023 shoot-downs) and an Eglin aircrew observation of 13 February 2023 (`evt-eglin-afb-2023-02-13`), which may or may not be the encounter Gaetz described (`oq-hh23-eglin-pursue`).
+Related stubs from the 2026 PURSUE release: the Lake Huron shoot-down of 12 February 2023 (`evt-lake-huron-shootdown-2023-02-12`, part of the February 2023 shoot-downs) and an Eglin aircrew observation of 13 February 2023 (`evt-eglin-afb-2023-02-13`), which may or may not be the encounter Gaetz described (`oq-hh23-eglin-pursue`). The Air Force's 2024 FOIA release dates Gaetz's encounter to 26 January 2023; the same release includes the intelligence report on the 13 February observation (`oq-eglin23-pursue-link`).
 
 ## 5. Responses and interpretations
 
@@ -226,13 +226,13 @@ Thirty-eight documents. Evidence copies (about 150 files, listed in `INDEX.tsv`:
 | Non-human biologics came with some recoveries. | Grusch's testimony, attributed to people with direct knowledge (p. 40); no document or image was presented. |
 | People were harmed to conceal the program. | Grusch said yes (p. 20) and that colleagues were injured (p. 36); DoD said it had no information that anyone had been harmed or killed. |
 | Navy aircrew off the East Coast encountered UAP routinely from 2014. | Graves's testimony and written statement; no squadron safety report or radar data has been read for this record. |
-| Members were refused a classified briefing with Grusch before the hearing and were turned away at Eglin. | Said by Reps. Luna (p. 5) and Burchett (pp. 20-21, 30); no executive-branch account read. |
+| Members were refused a classified briefing with Grusch before the hearing and were turned away at Eglin. | Said by Reps. Luna (p. 5) and Burchett (pp. 20-21, 30). For Eglin, a Pentagon statement says the members were briefed and only Gaetz had the access for part of it (`ana-dod-2023-07-21-eglin-visit-statement`); no executive-branch account of the Grusch briefing read. |
 
 ## 11. Open questions
 
 - `oq-hh23-closed-session`: Did members get the classified session with Grusch that several asked for, and what came of the inspector general's January 2024 briefing?
 - `oq-hh23-eglin-images`: Were the Eglin image and radar data Rep. Gaetz described given to the committee or released?
-- `oq-hh23-eglin-pursue`: Is the Eglin encounter Rep. Gaetz described the same as the Eglin aircrew observation of 13 February 2023 catalogued in the 2026 PURSUE release? No source read so far links them.
+- `oq-hh23-eglin-pursue`: Is the Eglin encounter Rep. Gaetz described the same as the Eglin aircrew observation of 13 February 2023 catalogued in the 2026 PURSUE release? The 2024 FOIA release and AARO date Gaetz's encounter to 26 January 2023, and the FOIA set includes the 13 February report's IIR number; no source says whether the two are related.
 - `oq-hh23-reprisal-report`: Is the DoD OIG reprisal report released in January 2026 about Grusch's complaint? The report redacts the complainant; The Black Vault infers it is Grusch, and its dates (27 May 2022) are close to his filing (25 May 2022), but no source read here confirms it.
 - `oq-hh23-aaro-hrr`: How does AARO's Historical Record Report Vol. 1 (March 2024) answer the claims made at this hearing?
 - `oq-hh23-witness-list`: Did Grusch give the committee the cooperative and hostile witness list he offered (p. 41), and did the committee receive written answers within the five legislative days (p. 50)?
