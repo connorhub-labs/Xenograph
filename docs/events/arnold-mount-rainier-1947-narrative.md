@@ -372,7 +372,7 @@ Galley proofs of that chapter are in the Blue Book file (BB pp. 42-47). Sheaffer
 
 ### Klass and Easton
 
-Philip Klass in 1997 proposed a train of daytime meteor fireballs (`ana-klass-1997-arnold-meteors`). It is known here only from Shough and Maccabee: the newsletter itself was not found. Maccabee answers that a 102-second timed passage is far too long for a meteor; Shough, that Arnold's sketch shows the path crossing in front of Mount Adams.
+Philip Klass in 1997 proposed a train of daytime meteor fireballs (`ana-klass-1997-arnold-meteors`). The newsletter (`doc-klass-1997-07-sun-46`, no. 46, July 1997, read on the scan) credits research by Keay Davidson of the San Francisco Examiner and points to the 3 p.m. and June peaks in meteorite falls, the flash that first drew Arnold's eye and the reported length of about 20 times the width. Maccabee answers that a 102-second timed passage is far too long for a meteor; Shough, that Arnold's sketch shows the path crossing in front of Mount Adams.
 
 James Easton in 2000 proposed a flock of American White Pelicans, building on Martin Kottmeyer's earlier suggestion of swans (`ana-easton-2000-arnold-pelicans`, known from Shough). In 2016 Robert Sheaffer added that white pelicans soar on thermals and flash when they bank, and pointed to a Northwest Airlines crew who in July 1947 found that nine "discs" they saw were pelicans; commenters on his post raised the one differently shaped object and the lack of a second witness to the same formation (`ana-sheaffer-2016-arnold-pelicans`). Kottmeyer's own papers, and Easton's newsletter, are not in the archive (`oq-arnold-kottmeyer`).
 
