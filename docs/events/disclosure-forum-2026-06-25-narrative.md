@@ -123,4 +123,4 @@ The recording came out in PURSUE release 6, dated 18 September in the collection
 - Who made three unattributed security-panel remarks (`oq-forum26-unattributed`).
 - Names and terms to check by ear, including "OSAP", the "National Underwater Reconnaissance Office" and "Mr. Spielberg" (`oq-forum26-machine-words`).
 - The end of Eire's talk (`oq-forum26-eire-ending`).
-- The new stubs (Barksdale, El Paso, the 2019 drone swarms, the 2019 Navy warships, Wright-Patterson, Boston 1693) wait to be worked as events in their own right.
+- The new stubs (Barksdale, El Paso, the 2019 drone swarms, the 2019 Navy warships, Wright-Patterson) wait to be worked as events in their own right; Boston 1693 has since been compiled ([boston-1693.md](boston-1693.md)).

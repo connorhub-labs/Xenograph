@@ -80,7 +80,7 @@ A stub is a placeholder record: a title, a period and a one-paragraph descriptio
 | Go Fast and Gimbal videos, January 2015 | Gallaudet, von Rennenkampff | `evt-gofast-roosevelt-2015-01`, `evt-gimbal-2015-01-21` (stubs) |
 | Nimitz "Tic Tac", 14 November 2004 | McConnell | `evt-nimitz-tic-tac-2004-11-14` (stub) |
 | Federal agents' sightings near a sensitive site, western United States, October 2023 | von Rennenkampff, Loeb | `evt-western-us-event-2023-10` (stub) |
-| Reported levitation, Boston, 1693 | Eire | `evt-boston-levitation-1693` (new stub) |
+| Reported levitation, Boston, 1693 | Eire | `evt-boston-levitation-1693` (compiled: [boston-1693.md](boston-1693.md); his remarks are `ana-eire-2026-forum-rule-testimony`) |
 
 Also raised, without a place and date specific enough for a record: a 1950s fighter lost over the Great Lakes (Mellon), a triangle near Norfolk (McConnell), submarine contacts (Gallaudet), the New Jersey drone sightings as a war-game model (Winterberg), an image of lights in a triangle in the first PURSUE release (Gold), and missing scientists (Malmgren).
 
