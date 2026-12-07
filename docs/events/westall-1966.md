@@ -15,7 +15,7 @@ During morning recess on Wednesday 6 April 1966, pupils and some teachers at Wes
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 64 | 25 verified, 19 secondary_only, 10 located, 5 known_unlocated, 5 sought |
+| Documents | 64 | 28 verified, 16 secondary_only, 10 located, 5 known_unlocated, 5 sought |
 | People | 30 | 21 named (public role or publicly tied to the case), 2 groups, 7 pseudonymous individuals |
 | Analyses | 20 | 17 different authors |
 | Links | 0 |  |
@@ -126,7 +126,9 @@ Scripts: `context/wx_westall1966.py` (NOAA ISD and IGRA) and `context/sky_westal
 
 ### Quoted elsewhere (secondary_only)
 
-`doc-vfsrs-1966-04-07-westall-report-form`, `doc-claytoncalendar-1966-term1-westall-account`, `doc-dandenongjournal-1966-04-21-around-oakleigh-damian`, `doc-dandenongjournal-1966-04-28-letters-mystery-solution`, `doc-dandenongjournal-1966-05-05-around-oakleigh-damian`, `doc-apro-1966-05-bulletin-westall`, `doc-afsr-1966-07-no5-westall`, `doc-australasianpost-1966-09-08-greatest-mystery`, `doc-lorenzen-1966-10-flying-saucers-startling-evidence`, `doc-mcdonald-1967-06-28-greenwood-interview`, `doc-westportbaynews-1967-04-strangers-in-our-skies`, `doc-australian-1968-05-15-hallows-ufos`, `doc-afsr-1970-07-nests-landing-pads`, `doc-basterfield-1981-ufos-image-hypothesis`, `doc-resident-1990-02-07-letter-arnett`, `doc-basterfield-1990-05-westall-witness-letters`, `doc-pinkney-2000-paranormal-file`, `doc-norman-2000-12-australian-bulletin-ufo-trail`, `doc-druffel-2003-firestorm`.
+Read later (7 Dec 2026, page images, so no longer in this list): `doc-apro-1966-05-bulletin-westall` (p. 4), `doc-afsr-1966-07-no5-westall` (pp. 13-14, which reprints the Clayton Calendar account), `doc-afsr-1970-07-nests-landing-pads` (pp. 12-14).
+
+`doc-vfsrs-1966-04-07-westall-report-form`, `doc-claytoncalendar-1966-term1-westall-account`, `doc-dandenongjournal-1966-04-21-around-oakleigh-damian`, `doc-dandenongjournal-1966-04-28-letters-mystery-solution`, `doc-dandenongjournal-1966-05-05-around-oakleigh-damian`, `doc-australasianpost-1966-09-08-greatest-mystery`, `doc-lorenzen-1966-10-flying-saucers-startling-evidence`, `doc-mcdonald-1967-06-28-greenwood-interview`, `doc-westportbaynews-1967-04-strangers-in-our-skies`, `doc-australian-1968-05-15-hallows-ufos`, `doc-basterfield-1981-ufos-image-hypothesis`, `doc-resident-1990-02-07-letter-arnett`, `doc-basterfield-1990-05-westall-witness-letters`, `doc-pinkney-2000-paranormal-file`, `doc-norman-2000-12-australian-bulletin-ufo-trail`, `doc-druffel-2003-firestorm`.
 
 ### Located, known but unlocated, or sought
 

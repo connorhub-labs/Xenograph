@@ -15,14 +15,14 @@ At mid-morning break on Friday 16 September 1994, at about 10:15, pupils of Arie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 52 | 24 verified, 15 located, 6 known_unlocated, 5 secondary_only, 2 verified_ocr |
+| Documents | 52 | 26 verified, 15 located, 5 secondary_only, 5 known_unlocated, 1 verified_ocr |
 | People | 24 | 18 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
 | Analyses | 20 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 4 | astronomy 2, launches 1, weather 1 |
-| Conflicts | 18 | 18 open |
+| Conflicts | 19 | 18 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 34 |  |
+| Timeline entries | 36 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -53,10 +53,11 @@ Named in their roles: the headmaster Colin Mackie (`person:colin-mackie`, agency
 ## 4. Documents and how they were read
 
 - **Read on the page image:** Hind's paper "Recent UFO Sightings in Africa - The Cultural Implications", in the proceedings of BUFORA's 8th International UFO Congress (1995), pp. 35-38 (`doc-bufora-1995-hind-recent-ufo-sightings-africa`; the PDF's text layer is a poor OCR of three columns, so pages 35-38 were rendered and read as images). The Herald front pages of 15 September, 17 September and 8 October 1994 (`doc-herald-1994-09-15-meteor-showers-light-up-sky`, `doc-herald-1994-09-17-meteor-shower-moved-almost-due-south`, `doc-herald-1994-10-08-meteor-could-have-been-russian-rocket`), from the photographs Gideon Reid posted; copyrighted, pointers only.
-- **Read as a third-party transcription** (`verified_ocr`): Hind's UFO Afrinews article "The Children of Ariel School - Case No. #96" (`doc-ufo-afrinews-1995-11-hind-children-of-ariel`), reprinted on NOUFORS from ufoevidence.org, ending in an ellipsis; Charlie Wiser's transcripts of the BBC footage of 19 and 20 September, the SABC and ZBC interviews, Mack's interviews and the 1996-97 interviews (`doc-wiser-2022-threedollarkit-ariel`). Every report value taken from footage cites Wiser's pages, the document actually read.
+- **Read on the page images** (7 Dec 2026): UFO Afrinews 11 (`doc-ufo-afrinews-1995-11-hind-children-of-ariel`, February 1995, pp. 1, 18-25) and 12 (`doc-ufo-afrinews-1995-12-hind-ariel-follow-up`, July 1995, pp. 7-14). The text on NOUFORS labelled as Hind's UFO Afrinews article (`doc-noufors-ariel`) does not match the printed one (`cf-ariel94-web-text`).
+- **Read as a third-party transcription** (`verified_ocr`): Charlie Wiser's transcripts of the BBC footage of 19 and 20 September, the SABC and ZBC interviews, Mack's interviews and the 1996-97 interviews (`doc-wiser-2022-threedollarkit-ariel`). Every report value taken from footage cites Wiser's pages, the document actually read.
 - **Read as web text:** Mail & Guardian 2014, Sunday Mail 2014, Witness 2008 (both via the Wayback Machine), Skeptoid 760, Wikipedia (wikitext), Reid's four web posts, the BBC episode and video pages (audio and video not played), Clark's encyclopedia entry (archive.org OCR, existing record `doc-clark-2000-extraordinary-encounters`, p. 67), the CelesTrak catalogue rows.
 - **Read through a reader digest of the saved text** (one read in a delegated pass them and reported back): Sheaffer 2016, Fernandez 2016 and 2019, Reid's journal article (2024) and two Skeptic pieces (2026), Smith's SUNlite article (2023), Reid's 2022 blog, Wiser's analysis and drawings pages.
-- **Known through quotation** (`secondary_only`): the Daily Telegraph of 16 September 1994, BBC Ceefax of 15 September, the Herald's TV listings for 16-17 September, the Herald of 5 July and 20 April 1994, UFO Afrinews 12 (known_unlocated), MUFON UFO Journal 320 (known_unlocated), Hind's book UFOs Over Africa (known_unlocated), Hesemann's Magazin 2000 article (known_unlocated), Blumenthal's The Believer.
+- **Known through quotation** (`secondary_only`): the Daily Telegraph of 16 September 1994, BBC Ceefax of 15 September, the Herald's TV listings for 16-17 September, the Herald of 5 July and 20 April 1994, MUFON UFO Journal 320 (known_unlocated), Hind's book UFOs Over Africa (known_unlocated), Hesemann's Magazin 2000 article (known_unlocated), Blumenthal's The Believer.
 - **Located, not watched or read:** the BBC footage of 19 and 20 September, the SABC Agenda segment and ZBC report, Mack's tapes (reported at Rice University's Archives of the Impossible), Sightings (1996), the 1996 Dutch TV programme, The Phenomenon (2020), Ariel Phenomenon (2022), Netflix's Encounters (2023), Mack's Passport to the Cosmos (borrowable on the Internet Archive), the Kettering Group archive (Dana Research Library, KET/B/14), Reid's Skeptical Inquirer review (2025).
 
 No Newspapers.com pages were supplied for this event. Evidence copies are in `a local archive copy` in the archive copy (scans and page images stay out of the repo).
@@ -91,7 +92,7 @@ Every analysis lists what complicates it, as its author gives it. None is ranked
 ## 6. Context
 
 - `ctx-astro-1994-09-16-ariel-school`: during break the Sun was 56-62 degrees up in the north-east (azimuth 46-56); the Moon was below the horizon. Sunrise 05:49.
-- `ctx-wx-1994-09-16-harare`: Harare airport, about 20 km away: no cloud at 08:00 and 11:00, haze, visibility 7-9 km, wind east-north-east 5-7 m/s, 24 C at 11:00, maximum 28.2 C, no rain. The headmaster's "about 38°C that day" (in Hind's paper) and the newsletter's 33 C for 20 September are `cf-ariel94-temperature`.
+- `ctx-wx-1994-09-16-harare`: Harare airport, about 20 km away: no cloud at 08:00 and 11:00, haze, visibility 7-9 km, wind east-north-east 5-7 m/s, 24 C at 11:00, maximum 28.2 C, no rain. The headmaster's "about 38°C that day" (in Hind's paper) and the web text's 33 C for 20 September are `cf-ariel94-temperature`.
 - `ctx-astro-1994-09-14-harare-evening`: during the fireball the Moon, 75 % lit, was high in the west.
 - `ctx-launches-1994-09-14-cosmos-2290-rocket-body`: the catalogue gives the SL-16 rocket body 23219 a decay date of 14 September 1994; its last element set, propagated, crosses Zimbabwe north-north-west to south-south-east at about 20:52-20:53 CAT, near Lake Kariba and the Zvishavane area (indicative only: SGP4 is not reliable an hour before re-entry).
 
@@ -126,9 +127,11 @@ Scripts: `context/sky_ariel1994.py`, `context/wx_ariel1994.py`, `context/reentry
 
 `doc-bufora-1995-hind-recent-ufo-sightings-africa`, `doc-herald-1994-09-15-meteor-showers-light-up-sky`, `doc-herald-1994-09-17-meteor-shower-moved-almost-due-south`, `doc-herald-1994-10-08-meteor-could-have-been-russian-rocket`, `doc-celestrak-satcat-1994-053`, `doc-ncei-1994-09-harare-synop`, `doc-witness-2008-04-16-coan-day-aliens-landed`, `doc-mg-2014-09-04-christie-remembering`, `doc-sundaymail-2014-09-21-chara-day-the-aliens-landed`, `doc-skeptoid-2020-12-29-episode-760`, `doc-wiser-2022-threedollarkit-ariel`, `doc-reid-2022-07-14-mysterious-events-ariel`, `doc-reid-2023-04-19-tv-newspaper-content`, `doc-reid-2023-04-19-lights-in-the-sky`, `doc-reid-2023-11-06-russian-rocket-over-africa`, `doc-reid-2024-scepticisme-puppet-hypothesis`, `doc-reid-2026-03-16-skeptic-scifi-media`, `doc-reid-2026-07-31-skeptic-impossible-archive`, `doc-sheaffer-2016-07-20-badufos-ariel`, `doc-fernandez-2016-06-26-ariel`, `doc-fernandez-2019-05-14-ariel-neglected`, `doc-smith-2023-sunlite-dust-devil`, `doc-noufors-ariel`, `doc-wikipedia-en-ariel-school-ufo-incident`.
 
+Read later (7 Dec 2026): `doc-ufo-afrinews-1995-11-hind-children-of-ariel`, `doc-ufo-afrinews-1995-12-hind-ariel-follow-up`.
+
 ### OCR or transcription only (verified_ocr)
 
-`doc-ufo-afrinews-1995-11-hind-children-of-ariel`, `doc-clark-2000-extraordinary-encounters` (existing record).
+`doc-clark-2000-extraordinary-encounters` (existing record).
 
 ### Quoted elsewhere (secondary_only)
 
@@ -136,7 +139,7 @@ Scripts: `context/sky_ariel1994.py`, `context/wx_ariel1994.py`, `context/reentry
 
 ### Located or sought, not read
 
-Located: `doc-bbc-1994-09-19-leach-ariel-footage`, `doc-bbc-1994-09-20-hind-visit-footage`, `doc-sabc-1994-agenda-ariel`, `doc-zbc-1994-darke-ariel`, `doc-mack-1994-12-ariel-interviews`, `doc-mack-1999-passport-to-the-cosmos`, `doc-kettering-group-1994-tle-notes`, `doc-sightings-1996-s4e24-ruwa`, `doc-nooij-1996-03-paranormale-wereld-ariel`, `doc-bbc-2021-06-28-witness-history-zimbabwe-ufo`, `doc-bbc-2021-07-10-schoolkids-saw-aliens`, `doc-fox-2020-the-phenomenon`, `doc-nickerson-2022-ariel-phenomenon`, `doc-netflix-2023-encounters-believers`, `doc-reid-2025-skeptical-inquirer-encounters`. Known but unlocated: `doc-mufon-ufo-journal-1994-12-320-hind`, `doc-ufo-afrinews-1995-12-hind-ariel-follow-up`, `doc-hind-1996-ufos-over-africa`, `doc-hesemann-1997-magazin2000-ruwa`, `doc-bbc-wstv-1994-09-16-perry-interview`, `doc-blumenthal-2021-the-believer`.
+Located: `doc-bbc-1994-09-19-leach-ariel-footage`, `doc-bbc-1994-09-20-hind-visit-footage`, `doc-sabc-1994-agenda-ariel`, `doc-zbc-1994-darke-ariel`, `doc-mack-1994-12-ariel-interviews`, `doc-mack-1999-passport-to-the-cosmos`, `doc-kettering-group-1994-tle-notes`, `doc-sightings-1996-s4e24-ruwa`, `doc-nooij-1996-03-paranormale-wereld-ariel`, `doc-bbc-2021-06-28-witness-history-zimbabwe-ufo`, `doc-bbc-2021-07-10-schoolkids-saw-aliens`, `doc-fox-2020-the-phenomenon`, `doc-nickerson-2022-ariel-phenomenon`, `doc-netflix-2023-encounters-believers`, `doc-reid-2025-skeptical-inquirer-encounters`. Known but unlocated: `doc-mufon-ufo-journal-1994-12-320-hind`, `doc-hind-1996-ufos-over-africa`, `doc-hesemann-1997-magazin2000-ruwa`, `doc-bbc-wstv-1994-09-16-perry-interview`, `doc-blumenthal-2021-the-believer`.
 
 ## 9. Timeline (CAT)
 

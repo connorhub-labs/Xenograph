@@ -18,14 +18,14 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 54 | 22 verified, 16 known_unlocated, 12 located, 4 verified_ocr |
+| Documents | 54 | 23 verified, 15 known_unlocated, 12 located, 4 verified_ocr |
 | People | 35 | 26 named (public role or publicly tied to the case), 5 groups, 4 pseudonymous individuals |
 | Analyses | 27 | 25 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 25 | 23 open, 2 resolved_by_primary |
 | Open questions | 10 |  |
-| Timeline entries | 48 |  |
+| Timeline entries | 49 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -137,9 +137,11 @@ Not read: the other August 1959 press (Melbourne Sun, New Zealand Herald, Tarana
 
 `doc-cruttwell-1960-03-flying-saucers-over-papua` (chapters III, V, VI), `doc-hynek-1972-ufo-experience` (pp. 189-194, 305-307), `doc-hynek-1977-hynek-ufo-report` (pp. 216-223), `doc-jordan-fsr-boainai-revisited`.
 
+Read later (7 Dec 2026, page images): `doc-apro-1959-11-bulletin-gill` (APRO Bulletin, November 1959, pp. 1, 4-5).
+
 ### Not read (located: copy known; known_unlocated: known to exist, no copy found)
 
-Press: `doc-sunraysia-daily-1959-08-17-men-from-space-lit-up`, `doc-bundaberg-news-mail-1959-09-18-saucer-not-star` and `doc-nt-news-1959-11-13-saucer-tape` (Trove headline and snippet only), `doc-sun-1959-08-17-12-saw-a-saucer`, `doc-nzherald-1959-08-17-saucer-activity-new-guinea`, `doc-taranaki-daily-news-1959-08-17-priest-reports-saucers`, `doc-courier-mail-1959-09-18-gill-interview`, `doc-nyt-1959-09-29-flying-saucer-spotted`, `doc-sun-1959-10-29-gill-mystery-sky`. Journals: `doc-fsr-1959-09-cruttwell-saucer-concentration-papua`, `doc-fsr-1971-08-special-4-cruttwell-report`, `doc-apro-1959-11-bulletin-gill`, `doc-hendry-1977-11-iur-papua-gill-revisited`, `doc-clark-1978-02-fate-history-best-case`. Official: `doc-hansard-1959-11-24-cash-ufo-question`, `doc-naa-mt1131-a31-1-133-unidentified-aircraft-png`, `doc-dept-air-1970-01-28-letter-boainai`. Other: `doc-vfsrs-1959-10-28-gill-talk-transcript`, `doc-cufos-boiani-files`, `doc-sagan-page-1972-menzel-ufos-modern-myth`, `doc-menzel-taves-1977-ufo-enigma`, `doc-hendry-1979-ufo-handbook`, `doc-klass-1974-ufos-explained`, `doc-chalker-1996-oz-files`, `doc-campbell-1994-ufo-mystery-solved`, `doc-seers-1983-case-for-scientific-myopia`, `doc-basterfield-1980-australian-entity-reports`, `doc-stow-1979-visitants`.
+Press: `doc-sunraysia-daily-1959-08-17-men-from-space-lit-up`, `doc-bundaberg-news-mail-1959-09-18-saucer-not-star` and `doc-nt-news-1959-11-13-saucer-tape` (Trove headline and snippet only), `doc-sun-1959-08-17-12-saw-a-saucer`, `doc-nzherald-1959-08-17-saucer-activity-new-guinea`, `doc-taranaki-daily-news-1959-08-17-priest-reports-saucers`, `doc-courier-mail-1959-09-18-gill-interview`, `doc-nyt-1959-09-29-flying-saucer-spotted`, `doc-sun-1959-10-29-gill-mystery-sky`. Journals: `doc-fsr-1959-09-cruttwell-saucer-concentration-papua`, `doc-fsr-1971-08-special-4-cruttwell-report`, `doc-hendry-1977-11-iur-papua-gill-revisited`, `doc-clark-1978-02-fate-history-best-case`. Official: `doc-hansard-1959-11-24-cash-ufo-question`, `doc-naa-mt1131-a31-1-133-unidentified-aircraft-png`, `doc-dept-air-1970-01-28-letter-boainai`. Other: `doc-vfsrs-1959-10-28-gill-talk-transcript`, `doc-cufos-boiani-files`, `doc-sagan-page-1972-menzel-ufos-modern-myth`, `doc-menzel-taves-1977-ufo-enigma`, `doc-hendry-1979-ufo-handbook`, `doc-klass-1974-ufos-explained`, `doc-chalker-1996-oz-files`, `doc-campbell-1994-ufo-mystery-solved`, `doc-seers-1983-case-for-scientific-myopia`, `doc-basterfield-1980-australian-entity-reports`, `doc-stow-1979-visitants`.
 
 ## 9. Timeline (UTC+10)
 

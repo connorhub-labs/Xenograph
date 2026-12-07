@@ -227,7 +227,7 @@ timeline:
     sources:
       - ref: doc-bufora-1995-hind-recent-ufo-sightings-africa
         strength: verified_primary
-      - ref: doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - ref: doc-noufors-ariel
         strength: verified_ocr_or_transcription
       - ref: doc-bbc-1994-09-19-leach-ariel-footage
         strength: located
@@ -293,7 +293,7 @@ timeline:
     sources:
       - ref: doc-bufora-1995-hind-recent-ufo-sightings-africa
         strength: verified_primary
-      - ref: doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - ref: doc-noufors-ariel
         strength: verified_ocr_or_transcription
       - ref: doc-bbc-1994-09-20-hind-visit-footage
         strength: located
@@ -321,7 +321,7 @@ timeline:
         strength: verified_primary
   - when: 22 Nov 1994
     start: '1994-11-22'
-    what: SABC's Agenda airs its Ariel segment (per Wiser, citing UFO Afrinews 11).
+    what: SABC's Agenda airs its Ariel segment on 22 November (UFO Afrinews 11 editorial; Wiser).
     records:
       - rpt-1994-09-16-ruwa-ariel-school
     sources:
@@ -349,16 +349,34 @@ timeline:
     sources:
       - ref: doc-mufon-ufo-journal-1994-12-320-hind
         strength: secondary_only
-  - when: '1995'
+  - when: February 1995
     start: 1995-02
-    what: 'Hind''s UFO Afrinews 11 (Case No. 96) and BUFORA congress paper: 62 witnesses, about 100 m, a 1 m figure; the
-      children telling the truth.'
+    what: UFO Afrinews 11 prints Hind's first newsletter article on the school (more than 60 witnesses, disc-like objects, a
+      1 m figure) and her account of Mack's visit.
     records:
       - rpt-1994-09-16-ruwa-ariel-school
     sources:
       - ref: doc-ufo-afrinews-1995-11-hind-children-of-ariel
+        strength: verified_primary
+  - when: '1995'
+    start: 1995-02
+    what: 'Hind''s BUFORA congress paper (62 witnesses, a 1 m figure) and the web text labelled UFO Afrinews (62 witnesses,
+      about 100 m).'
+    records:
+      - rpt-1994-09-16-ruwa-ariel-school
+    sources:
+      - ref: doc-noufors-ariel
         strength: verified_ocr_or_transcription
       - ref: doc-bufora-1995-hind-recent-ufo-sightings-africa
+        strength: verified_primary
+  - when: July 1995
+    start: 1995-07
+    what: UFO Afrinews 12 follows up with pupils' quotations and drawings, the Thursday sighting and the soil test result.
+    records:
+      - rpt-1994-09-16-ruwa-ariel-school
+      - rpt-1994-09-15-ruwa-ariel-school-sky-object
+    sources:
+      - ref: doc-ufo-afrinews-1995-12-hind-ariel-follow-up
         strength: verified_primary
   - when: Jan 1996
     start: 1996-01
@@ -496,10 +514,13 @@ conflicts:
     description: The time of the sighting.
     status: open
     candidates:
-      - value: about 10:15 (Leach to Hind by phone; UFO Afrinews; Wiser)
+      - value: "'shortly after 10:00' (UFO Afrinews 11 as printed, p. 19)"
+        refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - value: about 10:15 (Leach to Hind by phone; the web text labelled UFO Afrinews; Wiser)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
           - doc-wiser-2022-threedollarkit-ariel
       - value: 10am, mid-morning break (Mail & Guardian paraphrasing Hind; Wikipedia)
         refs:
@@ -512,10 +533,13 @@ conflicts:
     description: How many pupils saw something.
     status: open
     candidates:
+      - value: "'more than 60' of 250 (UFO Afrinews 11 as printed, p. 20)"
+        refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
       - value: 62 (Leach's figure on 16 Sept; Hind)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
       - value: about 60 of 250 (headmaster, 1994 and 1996)
         refs:
           - doc-wiser-2022-threedollarkit-ariel
@@ -555,16 +579,16 @@ conflicts:
       - value: not stated in Hind's 1994-95 accounts
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
   - id: cf-ariel94-distance
     record: rpt-1994-09-16-ruwa-ariel-school
     field: location
     description: How far the object was from the children.
     status: open
     candidates:
-      - value: about 100 m from the edge of the playing field (UFO Afrinews consensus; a girl's first estimate)
+      - value: about 100 m from the edge of the playing field (web text labelled UFO Afrinews; a girl's first estimate)
         refs:
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
       - value: at least 200 m, perhaps more (Hofer, in Hind 1995)
         refs:
@@ -588,6 +612,9 @@ conflicts:
     description: The figure's size and number.
     status: open
     candidates:
+      - value: a man about 1 m tall, large head, long black hair (UFO Afrinews 11 as printed, p. 20)
+        refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
       - value: one thin man, a little taller than an 11-year-old, about 5 ft 6 in (boy to Leach, 19 Sept)
         refs:
           - doc-bbc-1994-09-19-leach-ariel-footage
@@ -598,7 +625,7 @@ conflicts:
           - doc-wiser-2022-threedollarkit-ariel
       - value: a small man about 1 m, possibly reappearing (Hind)
         refs:
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
       - value: about three and a half feet (pupil to ZBC); 'slightly more than three feet' (Clark 2000)
         refs:
@@ -614,13 +641,16 @@ conflicts:
     description: How many objects, and whether one landed.
     status: open
     candidates:
+      - value: about three or four objects, one large and two or three smaller, landing among the trees (UFO Afrinews 11 as printed, p. 20)
+        refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
       - value: one disc glinting in the trees, not seen to land (boy to Leach)
         refs:
           - doc-bbc-1994-09-19-leach-ariel-footage
           - doc-wiser-2022-threedollarkit-ariel
       - value: three silver balls in the sky, one landing or hovering (Hind)
         refs:
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
       - value: one round object on the ground with 3 or 4 smaller (Hind 1995)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
@@ -639,9 +669,9 @@ conflicts:
       - value: Hind suggested it to the headmaster 'on the Friday' (BUFORA 1995)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
-      - value: Hind suggested it before her visit and before the children were interviewed (UFO Afrinews)
+      - value: Hind suggested it before her visit and before the children were interviewed (web text labelled UFO Afrinews)
         refs:
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
       - value: Hind asked by phone over the weekend (Hind 1996, via Wiser)
         refs:
           - doc-hind-1996-ufos-over-africa
@@ -692,7 +722,7 @@ conflicts:
     candidates:
       - value: in a staff meeting; did not come out; children always shouted at playtime (Hind)
         refs:
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
       - value: pupils ran to the staff room and were told maybe there was nothing (pupils to SABC)
         refs:
           - doc-sabc-1994-agenda-ariel
@@ -729,6 +759,10 @@ conflicts:
     description: When Mack interviewed the children.
     status: open
     candidates:
+      - value: arrived in Harare 28 November, spoke 30 November, then two days at the school; left 7 December (UFO Afrinews 11,
+          pp. 1, 25)
+        refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
       - value: November 1994 (Witness 2008; Wikipedia)
         refs:
           - doc-witness-2008-04-16-coan-day-aliens-landed
@@ -738,10 +772,10 @@ conflicts:
       - value: from 30 November, after landing in Johannesburg on 18 November (Reid)
         refs:
           - doc-reid-2024-scepticisme-puppet-hypothesis
-      - value: '''a couple months later'' (Dunning); ''at the time of the event'' (UFO Afrinews)'
+      - value: '''a couple months later'' (Dunning); ''at the time of the event'' (web text labelled UFO Afrinews)'
         refs:
           - doc-skeptoid-2020-12-29-episode-760
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
   - id: cf-ariel94-temperature
     record: rpt-1994-09-20-ariel-school-site-examination
     field: details
@@ -751,9 +785,9 @@ conflicts:
       - value: about 38 C 'that day' (headmaster, in Hind 1995; day unclear)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
-      - value: around 33 C on the 20 Sept visit (UFO Afrinews)
+      - value: around 33 C on the 20 Sept visit (web text labelled UFO Afrinews)
         refs:
-          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+          - doc-noufors-ariel
       - value: Harare airport maximum 28.2 C on 16 Sept (computed context)
         refs:
           - ctx-wx-1994-09-16-harare
@@ -775,18 +809,33 @@ conflicts:
     record: doc-ufo-afrinews-1995-11-hind-children-of-ariel
     field: date
     description: The date of UFO Afrinews no. 11.
-    status: open
+    status: resolved_by_primary
     candidates:
-      - value: February 1995 (Wiser)
+      - value: February 1995 (the cover, read on the scan; also Wiser)
         refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
           - doc-wiser-2022-threedollarkit-ariel
       - value: December 1995 (Reid 2023 note)
         refs:
           - doc-reid-2023-11-06-russian-rocket-over-africa
-      - value: 1994 (label on the web reprint)
+      - value: 1994 (label on the web text)
         refs:
           - doc-noufors-ariel
-    next_step: The text mentions Mack's visit and promises No. 12 (July 1995), so early 1995 fits; a scan would settle it.
+    next_step: Resolved; the cover reads 'Feb. 1995 No. 11'.
+  - id: cf-ariel94-web-text
+    record: doc-noufors-ariel
+    field: summary
+    description: Whether the web text labelled as Hind's UFO Afrinews article is the article printed there.
+    status: open
+    candidates:
+      - value: it is Hind's UFO Afrinews article, dated 1994 (NOUFORS, from ufoevidence.org)
+        refs:
+          - doc-noufors-ariel
+      - value: 'the printed article (no. 11, February 1995, pp. 19-23) is a different text: no 20 September visit, instruments,
+          three silver balls or figure of 62'
+        refs:
+          - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+    next_step: Find where the web text was first published (Hind's other 1995 writings, or an email or web posting).
   - id: cf-ariel94-hesemann-citation
     record: doc-hesemann-1997-magazin2000-ruwa
     field: date
@@ -883,20 +932,21 @@ open_questions:
       - doc-bbc-1994-09-20-hind-visit-footage
       - doc-mack-1994-12-ariel-interviews
   - id: oq-ariel94-hind-newsletters
-    question: What exactly do UFO Afrinews 11 and 12 and the MUFON UFO Journal 320 say (scans; Isaac Koi's digitised Hind
-      files)?
+    question: Where was the web text labelled as Hind's UFO Afrinews article first published, and what does her MUFON UFO
+      Journal 320 article say (UFO Afrinews 11 and 12 have now been read on the scans)?
     records:
       - rpt-1994-09-16-ruwa-ariel-school
-      - rpt-1994-09-14-southern-africa-bright-object
     next_sources:
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
-      - doc-ufo-afrinews-1995-12-hind-ariel-follow-up
+      - doc-noufors-ariel
       - doc-mufon-ufo-journal-1994-12-320-hind
   - id: oq-ariel94-soil-results
-    question: What were the 'inexplicable results' of Hofer's soil samples, who analysed them and are they extant?
+    question: "Hind's BUFORA paper speaks of 'some inexplicable results' from Hofer's soil samples; her July 1995 newsletter
+      says the Chemistry and Soil Research Institute found anomalies of no particular significance. Which readings were they,
+      are they extant, and was the further test she planned at the Institute of Mining Research done?"
     records:
       - rpt-1994-09-20-ariel-school-site-examination
     next_sources:
+      - doc-ufo-afrinews-1995-12-hind-ariel-follow-up
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
       - doc-hind-1996-ufos-over-africa
   - id: oq-ariel94-site-geometry
@@ -945,13 +995,13 @@ claims_ledger:
       in black. No adult saw it.'
     refs:
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-wiser-2022-threedollarkit-ariel
   - claim: The children had no exposure to TV or UFO culture.
     status_as_written: Hind and later retellings say so; Hind herself wondered about media access and noted a class discussion
       of UFOs that week; the Herald's TV listings (via Reid) show alien-themed programmes that weekend.
     refs:
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
       - doc-noufors-ariel
       - doc-reid-2023-04-19-tv-newspaper-content
@@ -960,7 +1010,7 @@ claims_ledger:
       differ in size, number, colour and whether anything landed; drawings were made three days later in class.
     refs:
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-bbc-1994-09-19-leach-ariel-footage
       - doc-wiser-2022-threedollarkit-ariel
   - claim: The beings gave the children a telepathic message about the environment.
@@ -974,14 +1024,16 @@ claims_ledger:
     status_as_written: 'Hind: teachers were in a meeting and did not come out; the tuckshop parent would not leave the shop.
       Clark (2000) has teachers alerted during the event refusing to go out.'
     refs:
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-clark-2000-extraordinary-encounters
   - claim: Physical traces were found.
     status_as_written: On 20 Sept no instrument reading, nothing flattened; burn marks a boy described were not found; Hind
-      mentions unpublished 'inexplicable' soil results; Hofer later described swirled impressions.
+      mentions unpublished 'inexplicable' soil results, and in UFO Afrinews 12 reports that analysis found no significant
+      anomaly; Hofer later described swirled impressions.
     refs:
+      - doc-ufo-afrinews-1995-12-hind-ariel-follow-up
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-smith-2023-sunlite-dust-devil
   - claim: The 14 September lights were unexplained.
     status_as_written: Identified as a rocket upper stage in the Telegraph on 16 Sept (via Reid) and by the RAF and Royal
@@ -1022,15 +1074,16 @@ narrative_drift:
       grey being (later retellings)
     refs:
       - doc-bbc-1994-09-19-leach-ariel-footage
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-clark-2000-extraordinary-encounters
       - doc-wiser-2022-threedollarkit-ariel
   - topic: Distance
-    earliest: About 100 m (Hind's newsletter; a girl's first estimate)
+    earliest: About 100 m (web text labelled UFO Afrinews; a girl's first estimate; a tuckshop volunteer's child, UFO Afrinews 11)
     later: At least 200 m (Hofer, 1995); 200 m (Hind 1996); about a metre (one pupil to SABC); three or four yards (Mack
       1999)
     refs:
       - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
       - doc-hind-1996-ufos-over-africa
       - doc-mack-1999-passport-to-the-cosmos
@@ -1052,13 +1105,13 @@ narrative_drift:
     earliest: In a staff meeting; did not come out (Hind)
     later: Alerted during the event, refused to go outside (Clark 2000)
     refs:
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-clark-2000-extraordinary-encounters
   - topic: Media exposure
     earliest: Hind wonders how many had access to the media; a class discussed UFOs that week
     later: '''little or no exposure to TV or popular press accounts of UFOs'' (NOUFORS/ufoevidence introduction)'
     refs:
-      - doc-ufo-afrinews-1995-11-hind-children-of-ariel
+      - doc-noufors-ariel
       - doc-bufora-1995-hind-recent-ufo-sightings-africa
       - doc-noufors-ariel
   - topic: When Hind interviewed them
@@ -1087,3 +1140,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-07'
