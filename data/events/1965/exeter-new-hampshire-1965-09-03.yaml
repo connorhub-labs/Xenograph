@@ -39,6 +39,7 @@ members:
   documents:
     - doc-8af-1965-11-24-big-blast-reply
     - doc-amesbury-news-1965-10-06-ufo-identified-ad
+    - doc-ap-1965-09-07-pease-officials-probe-ufos
     - doc-bb-casefile-1965-exeter
     - doc-bertrand-hunt-1965-12-02-letter-quintanilla
     - doc-bertrand-hunt-1965-12-28-letter-quintanilla
@@ -244,6 +245,16 @@ timeline:
         strength: verified_primary
       - ref: doc-haverhill-gazette-1965-09-07-widespread-ufo-reports
         strength: verified_primary
+  - when: 7-8 Sep
+    start: '1965-09-07'
+    what: 'AP from Portsmouth (Nashua Telegraph front page, 7 Sep; Concord Monitor, 8 Sep): Pease investigating six
+      weeks of reports of five red lights blinking in sequence since 29 July; Bertrand''s account with one woman on the
+      expressway.'
+    records:
+      - doc-ap-1965-09-07-pease-officials-probe-ufos
+    sources:
+      - ref: doc-ap-1965-09-07-pease-officials-probe-ufos
+        strength: verified_primary
   - when: 11 Sep
     start: '1965-09-11'
     what: Raymond Fowler (NICAP) interviews Hunt and Bertrand and visits the field.
@@ -416,9 +427,11 @@ conflicts:
     description: Whether Bertrand found one woman or two on the bypass.
     status: open
     candidates:
-      - value: one woman (Bertrand's statement; Fowler, correcting the papers; Lt. Cottrell to the Derry News)
+      - value: one woman (Bertrand's statement; the AP wire story of 7-8 September quoting Bertrand; Fowler, correcting
+          the papers; Lt. Cottrell to the Derry News)
         refs:
           - doc-exeter-1965-09-witness-statements
+          - doc-ap-1965-09-07-pease-officials-probe-ufos
           - doc-hasc-1966-04-05-hearing
           - doc-derry-news-1965-09-reporter-doubts-ufo
       - value: two women (Union Leader, Haverhill Gazette, Fuller in October 1965, the Air Force letter of 25 January
@@ -428,7 +441,7 @@ conflicts:
           - doc-haverhill-gazette-1965-09-07-widespread-ufo-reports
           - doc-saturday-review-1965-10-02-fuller-trade-winds
           - doc-usaf-1966-01-25-spaulding-letter-fowler
-    next_step: 'Lean: one; the signed statement and two officers'' corrections say one, and the Union Leader clipping
+    next_step: 'Lean: one; the signed statement, the AP wire version and two officers'' corrections say one, and the Union Leader clipping
       in the Blue Book file is hand-corrected to one. Next: the Exeter police blotter supplement mentioned in the
       officers'' letter.'
   - id: cf-exeter-woman-time
@@ -627,6 +640,9 @@ conflicts:
       - value: later Friday afternoon (Haverhill Gazette)
         refs:
           - doc-haverhill-gazette-1965-09-07-widespread-ufo-reports
+      - value: reported by the operator on Friday, no hour given (Hampton police, via AP)
+        refs:
+          - doc-ap-1965-09-07-pease-officials-probe-ufos
   - id: cf-exeter-couple-date
     record: rpt-1965-09-02-kensington-couple
     field: observed.start
@@ -741,12 +757,13 @@ conflicts:
 narrative_drift:
   - topic: The woman on the bypass
     earliest: one woman, a light that followed her and stopped over her car (Bertrand's statement); 'two women'
-      chased 12 miles (Union Leader, 6 Sep)
+      chased 12 miles (Union Leader, 6 Sep); one nearly hysterical woman again in the AP wire story (7-8 Sep)
     later: a lone woman trailed by a huge silent object that took off among the stars (Fuller's book); two unnamed
       women in the Air Force's 1966 letter
     refs:
       - doc-exeter-1965-09-witness-statements
       - doc-union-leader-1965-09-06-police-civilians-sight-ufo
+      - doc-ap-1965-09-07-pease-officials-probe-ufos
       - doc-fuller-1966-incident-at-exeter
       - doc-usaf-1966-01-25-spaulding-letter-fowler
   - topic: Muscarello's time at the station
@@ -816,11 +833,19 @@ open_questions:
       - doc-saturday-review-1966-01-22-fuller-exeter
   - id: oq-exeter-local-press
     question: What did the paywalled local papers print (Union Leader 4-6 Sep; Exeter News-Letter 10 Sep; Portsmouth
-      Herald; Haverhill Gazette; Amesbury News; Boston papers; Derry News; AP 'A Cluttered Sky')?
+      Herald; Haverhill Gazette; Amesbury News; Boston papers; Derry News; AP 'A Cluttered Sky')? The AP story of 7
+      September (Nashua Telegraph p. 1; Concord Monitor p. 12 continuation) is now read; the Concord Monitor's p. 1
+      start is not.
     next_sources:
       - doc-union-leader-1965-09-06-police-civilians-sight-ufo
       - doc-haverhill-gazette-1965-09-07-widespread-ufo-reports
       - doc-derry-news-1965-09-reporter-doubts-ufo
+  - id: oq-exeter-july-reports
+    question: What were the reports since 29 July of a silent object with five red lights blinking in sequence that
+      Pease sources described to AP, and are any in the Blue Book file?
+    next_sources:
+      - doc-ap-1965-09-07-pease-officials-probe-ufos
+      - doc-bb-casefile-1965-exeter
   - id: oq-exeter-hampton-caller
     question: Did the Hampton caller ever report to Pease AFB, as Fowler wrote? No such report was found in the
       Blue Book pages read.

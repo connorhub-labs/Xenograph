@@ -7,15 +7,15 @@ Reports say what the witnesses reported. The radiation survey, the Army inquiry,
 <!-- xenograph:counts evt-cash-landrum-texas-1980-12-29 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 46 | 33 verified, 7 located, 3 known_unlocated, 3 verified_ocr |
-| People | 45 | 42 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
+| Reports | 9 | 0 Project Blue Book, 9 from other documents |
+| Documents | 49 | 37 verified, 6 located, 3 known_unlocated, 3 verified_ocr |
+| People | 50 | 42 named (public role or publicly tied to the case), 3 groups, 5 pseudonymous individuals |
 | Analyses | 14 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 16 | 14 open, 2 resolved_by_primary |
-| Open questions | 10 |  |
-| Timeline entries | 44 |  |
+| Conflicts | 19 | 17 open, 2 resolved_by_primary |
+| Open questions | 11 |  |
+| Timeline entries | 50 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -34,6 +34,13 @@ No stub existed for this event; none of its records was referenced elsewhere bef
 | `rpt-1980-12-29-huffman-helicopters` | 29 Dec, just after the above | the same three | many helicopters around or following the object as it leaves (counts 10-26, mostly 23), watched from about three more places on the way to FM 1960 | VISIT case report |
 | `rpt-1980-12-30-dayton-policeman-helicopters` | 30 Dec, about 00:40 | a Dayton police officer and his wife (unnamed) | loud helicopters in groups of three in V formation, twin rotors, 400-500 ft, some using spotlights | Army IG memo, 1982 |
 | `rpt-1980-12-29-dayton-area-earlier-family-sighting` | 29 Dec, about 20:30 | a woman, her son and his wife (unnamed here) | an object of similar description about 20 miles east, half an hour earlier, from tabloid coverage | Hendry, April 1981 |
+| `rpt-1980-12-29-liberty-three-witnesses` | 29 Dec, about 21:30 | three people from Liberty (unnamed) | "the same thing", 30 minutes later and farther away; no description of their own printed | APRO's Bill English in the Conroe Courier, 23 Feb 1981 |
+| `rpt-1980-12-29-fm1485-postal-clerk-light` | 29 Dec, night (no hour) | a Dayton postal clerk (`witness:dayton-1980-12-29-postal-clerk`) | a very bright light far off, like car headlights on an oval-shaped thing, seen from FM 1485 about 13 miles west of Dayton | Houston Chronicle, 25 Sep 1981 |
+| `rpt-1980-12-29-dayton-oilfield-worker-object` | 29 Dec, night (no hour) | a Dayton oil field worker (`witness:dayton-1980-12-29-oilfield-worker`) | a rumble, then a triangular or diamond-shaped object with two torches of blue flame, two bright lights and a red one, passing about 150 ft over his home | Houston Chronicle, 25 Sep 1981 |
+| `rpt-1980-12-29-eastgate-bakery-clerk-light` | 29 Dec, night (no hour) | an Eastgate bakery clerk (`witness:eastgate-1980-12-29-bakery-clerk`) | a light as bright as a football field's, heading toward New Caney | Houston Chronicle, 25 Sep 1981 |
+| `rpt-1980-12-fm321-off-duty-officer-helicopters` | date uncertain ("may have been Dec. 29") | an off-duty Dayton police officer (`witness:dayton-1980-12-off-duty-officer`) | several large helicopters in formation on FM 321, five miles north of Dayton | Houston Chronicle, 25 Sep 1981 |
+
+The five reports added from the 1981 press rest on short newspaper paraphrases; none of these witnesses is known from a statement of their own. The four people the Chronicle names are kept pseudonymous because they are private people incidental to the case. Whether the off-duty officer is the policeman in the Army memo is not said in either source.
 
 Values that the sources give differently are `status: conflicting` with all versions kept: the time, the place, the duration, the height, the helicopter count. The shape is a list of attributed descriptions (no shape, oblong pointed at the bottom, diamond, ovoid). "Diamond" was added to `schema/vocab/shape.yaml` for this event.
 
@@ -60,7 +67,7 @@ Values that the sources give differently are `status: conflicting` with all vers
 | `person:ross-n-sterling` | judge | U.S. District Court, S.D. Tex. |
 | `person:peter-gersten`, `person:william-c-shead` | the plaintiffs' attorneys | for the plaintiffs |
 
-Investigators and writers: `person:john-f-schuessler`, `person:alan-holt` (VISIT), `person:allan-hendry` (CUFOS), `person:peter-rank` and `person:richard-niemtzow` (physicians consulted), `person:leo-sprinkle` (hypnosis, per later sources), `person:robert-gribble` (NUFORC), `person:cathy-gordon` (Conroe Courier), `person:john-kelso` (Austin American-Statesman), `person:brad-sparks`, `person:curt-collins`, `person:robert-sheaffer`, `person:brian-dunning`, `person:gary-posner`, `person:luis-elizondo`. Witnesses: `person:betty-cash`, `person:vickie-landrum`, `witness:cash-landrum-1980-grandson`, `group:dayton-1980-12-30-policeman-and-wife`, `group:huffman-1980-12-29-earlier-family`.
+Investigators and writers: `person:john-f-schuessler`, `person:alan-holt` (VISIT), `person:allan-hendry` (CUFOS), `person:peter-rank` and `person:richard-niemtzow` (physicians consulted), `person:leo-sprinkle` (hypnosis, per later sources), `person:robert-gribble` (NUFORC), `person:cathy-gordon` (Conroe Courier), `person:john-kelso` (Austin American-Statesman), `person:brad-sparks`, `person:curt-collins`, `person:robert-sheaffer`, `person:brian-dunning`, `person:gary-posner`, `person:luis-elizondo`. Witnesses: `person:betty-cash`, `person:vickie-landrum`, `witness:cash-landrum-1980-grandson`, `group:dayton-1980-12-30-policeman-and-wife`, `group:huffman-1980-12-29-earlier-family`, `group:liberty-1980-12-29-three-witnesses`, `witness:dayton-1980-12-29-postal-clerk`, `witness:dayton-1980-12-29-oilfield-worker`, `witness:eastgate-1980-12-29-bakery-clerk`, `witness:dayton-1980-12-off-duty-officer`.
 
 ## 4. Documents and how they were read
 
@@ -68,7 +75,11 @@ Investigators and writers: `person:john-f-schuessler`, `person:alan-holt` (VISIT
 
 - `doc-visit-1981-03-04-cash-landrum-case-report`: Schuessler's preliminary file. Typed notes of 20 February (Gordon's call) and 21 February 1981 (Cash's call), checked against the images; handwritten on-site reports of 22 February (meeting with Cash) and 28 February (visit to the road with Landrum and her grandson, with a sketch map and Holt's pacing of 133 ft); the helicopter calls of 10 March 1981, including the Robert Gray Field "100 helicopters ... for effect" note. The collector's report did not use the 22 and 28 February reports; they bear on several conflicts.
 - `doc-cufos-1981-04-hendry-preliminary-report`: all ten pages, including the medical follow-up, the helicopter calls of 2-3 April 1981 and the microwave hypothesis.
-- `doc-courier-1981-02-22-two-women-share-terror`: the Conroe Courier front page and continuation, read in the copy kept in the TDH file.
+- `doc-courier-1981-02-22-two-women-share-terror`: the Conroe Courier front page and continuation, read first in the copy kept in the TDH file and then in full on the Newspapers.com page images (1A, 2A).
+- `doc-courier-1981-02-23-investigators-eye-close-encounter`: the second part of the Courier series (pp. 1-2, Newspapers.com): APRO's Bill English and Allen Menz, and Schuessler.
+- `doc-cctimes-1981-09-13-texans-tell-of-strange-encounter`: Pamela Lyon's front-page story in the Corpus Christi Caller-Times (1A, 6A, Newspapers.com).
+- `doc-cccaller-1981-09-16-health-department-plans-check`: Lyon's follow-up on the planned TDH scan (Corpus Christi Caller p. 8B, two editions, Newspapers.com).
+- `doc-houstonchronicle-1981-09-25-cash-landrum`: Cindy Horswell's Houston Chronicle story (Section 4, p. 4, Newspapers.com), with physicians' comments, four other witnesses and the TDH survey.
 - The TDH file `doc-tdh-1981-c12-complaint-file` (pp. 1-4, 9-11, 21, 23, 25-27): `doc-tdh-1981-08-26-legislative-contact`, `doc-tdh-1981-09-17-meyer-citizen-request`, `doc-tdh-1981-10-09-anderson-memo`, `doc-tdh-1985-09-12-haygood-media-contact`, one soil-sample form (`doc-tdh-1981-09-16-soil-sample-forms`) and `doc-statesman-1985-us-test-gone-wild-brings-suit`.
 - `doc-daig-1982-sarran-helicopter-inquiry`: pp. 7 and 13-16 read here; pp. 1-6 and 8-12 from the collector's page notes.
 - The Air Force FOIA releases to CUFON: claims papers `doc-usaf-1993-07-cufon-claims-documents` (pp. 1, 4, 6, 16, 24: `doc-cash-1982-12-20-sf95-claim`, `doc-bentsen-1981-07-28-letter-to-cash`, `doc-usaf-1983-10-28-historical-summary-of-claims`) and lawsuit papers `doc-usaf-1993-07-cufon-lawsuit-documents` (pp. 16-17, 20-22, 30-31, 34-36: `doc-sdtex-1984-01-cash-v-us-complaint`, `doc-sdtex-1984-03-23-more-definite-statement`, `doc-usaf-1984-05-31-krebs-declaration`, `doc-army-1984-04-19-ballard-declaration`, `doc-usaf-1987-11-30-litigation-card`).
@@ -86,10 +97,10 @@ Investigators and writers: `person:john-f-schuessler`, `person:alan-holt` (VISIT
 
 ### Known but not read
 
-- Located: Schuessler's book `doc-schuessler-1998-cash-landrum-ufo-incident` (pointer; four excerpt pages viewed), the Sprinkle hypnosis papers `doc-sprinkle-1981-landrum-hypnosis-papers` (saved, unread), the Houston Chronicle of 25 September 1981 and the Baytown Sun of 22 January 1984 (paywalled), Texas Monthly (`doc-texasmonthly-colloff-close-encounters`, HTTP 403), Elizondo's 2024 book `doc-elizondo-2024-imminent`.
+- Located: Schuessler's book `doc-schuessler-1998-cash-landrum-ufo-incident` (pointer; four excerpt pages viewed), the Sprinkle hypnosis papers `doc-sprinkle-1981-landrum-hypnosis-papers` (saved, unread), the Baytown Sun of 22 January 1984 (paywalled), Texas Monthly (`doc-texasmonthly-colloff-close-encounters`, HTTP 403), Elizondo's 2024 book `doc-elizondo-2024-imminent`.
 - Known only from others: the government's motion to dismiss and affidavits (`doc-sdtex-1985-us-motion-to-dismiss`), the National Enquirer of 11 August 1981 (`doc-enquirer-1981-08-11-cash-landrum`), the Weekly World News coverage (`doc-weeklyworldnews-1981-cash-landrum`).
 
-Newspapers.com and a phone browser were not used. The court file for H-84-348 was not found.
+The five 1981 newspaper pages above were downloaded from Newspapers.com and read on the page images (records hold only pointers to them). The court file for H-84-348 was not found.
 
 ## 5. Analyses
 
@@ -132,16 +143,21 @@ Each records points that complicate it: for example the Dayton policeman's twin-
 - `cf-cash-landrum-hypnotist`: Sprinkle, or Schuessler (in a second-hand August 1981 phone summary).
 - `cf-cash-landrum-claim-dates`: presented 20 or 27 December 1982; appeals denied 21 August or 2 September 1983.
 - `cf-cash-landrum-dismissal-date`: resolved by the filed order (21 August 1986); the Air Force card says October 1986.
+- `cf-cash-landrum-direction` (new): which way it went when it left: up and to the right toward somewhere between Humble and Houston (Gordon; Courier); southwest (Cash, 22 February; the sketch map); west toward Houston Intercontinental (Hendry); northwest (Landrum, Houston Chronicle, September 1981).
+- `cf-cash-landrum-evening` (new): no bingo that night and supper at a truck stop (February and August 1981), or on the way home from Monday-night bingo at the VFW hall in New Caney (Caller-Times, September 1981).
+- `cf-cash-landrum-other-witnesses` (new): three Liberty people (APRO, February 1981); the family 20 miles east (tabloid via Hendry); seven more people and a man near Crosby (Schuessler, September 1981); four named in the Houston Chronicle; others mentioned to TDH and the Army. They may overlap.
+
+The 1981 newspaper pages also add versions to existing conflicts: 20 minutes and "15 minutes or so" for the duration; "not half a block away" and 133 ft; Landrum screaming at Cash to stop the car (`cf-cash-landrum-car-stop`); all three jumping out, with the boy back in the car after a minute (`cf-cash-landrum-outside`); Landrum's own "diamond-shaped", "dull, gray metallic" description (`cf-cash-landrum-shape`); a single-rotor Huey in Schuessler's February comment against CH-47s by September (`cf-cash-landrum-helicopters`); and Cash's two hospital stays, about 3.5 weeks in all (`cf-cash-landrum-illness-timeline`).
 
 The collector's thirteen conflicts are all here; the extra-witness claim (a deputy sheriff, per Gersten in 1984) was not checked and is left to the open questions, and four new conflicts come from pages the collector had not read.
 
 ## 7. Timeline (CST)
 
-See the record. Truck stop about 20:15-20:30; close approach about 21:00; helicopters as the object left; Cash home about 21:50; the policeman's helicopters about 00:40 on 30 December; Cash in hospital from 2 or 3 January 1981; Landrum's NUFORC call on 2 February; Schuessler's notes from 20 February; the Courier story on 22 February; the site visit on 28 February; the helicopter calls of 10 March and 2-3 April; the hypnosis in July; Bentsen's letter on 28 July; Bergstrom on 17 August; TDH from 26 August to 9 October; the Army inquiry March-June 1982; the claim of 20 December 1982 and its denials in 1983; the suit served 18 January 1984; the declarations of April-May 1984; the dismissal on 21 August 1986; the FOIA release of 1993; the book of 1998; Cash's death in 1998 or 2001; Landrum's in 2007; the later reassessments.
+See the record. Truck stop about 20:15-20:30; close approach about 21:00; helicopters as the object left; three Liberty witnesses about 21:30 (per APRO); Cash home about 21:50; the other witnesses of that night printed in September 1981 (no hours); Landrum and the boy blistered by about 01:00 (her September account); the policeman's helicopters about 00:40 on 30 December; Cash in hospital from 2 or 3 January 1981; Landrum's NUFORC call on 2 February; Schuessler's notes from 20 February; the Courier series on 22-23 February; the site visit on 28 February; the helicopter calls of 10 March and 2-3 April; the hypnosis in July; Bentsen's letter on 28 July; Bergstrom on 17 August; TDH from 26 August to 9 October; the Corpus Christi and Houston Chronicle stories of 13-25 September; the Army inquiry March-June 1982; the claim of 20 December 1982 and its denials in 1983; the suit served 18 January 1984; the declarations of April-May 1984; the dismissal on 21 August 1986; the FOIA release of 1993; the book of 1998; Cash's death in 1998 or 2001; Landrum's in 2007; the later reassessments.
 
 ## 8. Claims ledger and drift
 
-The `claims_ledger` sets out seven claims (the diamond with blue lights, the 23 helicopters, the engine stopped by the object, radiation sickness, the Army's "credible", the site found and dug up, the court's ruling) with what the sources show. The `narrative_drift` follows nine details: the shape, the helicopter markings, the engine, when the helicopters appeared, the site, the source of the helicopters (the 100-helicopter note read as a cover-up), threats, who was harmed, and what the object was thought to be.
+The `claims_ledger` sets out eight claims (the diamond with blue lights, the 23 helicopters, the engine stopped by the object, radiation sickness, the Army's "credible", the site found and dug up, the court's ruling, other witnesses that night) with what the sources show. The `narrative_drift` follows thirteen details: the shape (Landrum's own "diamond-shaped" first in print in September 1981), the helicopter type (a Huey in February 1981, CH-47s from September), who stopped the car, the evening (bingo or a truck stop), other witnesses, the helicopter markings, the engine, when the helicopters appeared, the site, the source of the helicopters (the 100-helicopter note read as a cover-up), threats, who was harmed, and what the object was thought to be.
 
 ## 9. Open questions
 
@@ -150,7 +166,8 @@ The `claims_ledger` sets out seven claims (the diamond with blue lights, the 23 
 - `oq-cash-landrum-hypnosis`: the Sprinkle hypnosis material.
 - `oq-cash-landrum-medical-records`: Cash's hospital records.
 - `oq-cash-landrum-site`: which spot the 28 February visit identified, and why the September statement to TDH differs.
-- `oq-cash-landrum-1981-press`: the first press of 1981.
+- `oq-cash-landrum-1981-press`: the 1981 press still unread (Weekly World News, Liberty Guardian, Houston Post, National Enquirer).
+- `oq-cash-landrum-apro`: what APRO's English and Menz recorded in early 1981.
 - `oq-cash-landrum-flight-records`: flight, radar or air traffic records for the night.
 - `oq-cash-landrum-soil-results`: the full laboratory results and whether the medical review was done.
 - `oq-cash-landrum-other-witnesses`: the other witnesses mentioned in 1981.

@@ -24,6 +24,11 @@ members:
     - rpt-1980-12-29-huffman-helicopters
     - rpt-1980-12-30-dayton-policeman-helicopters
     - rpt-1980-12-29-dayton-area-earlier-family-sighting
+    - rpt-1980-12-29-liberty-three-witnesses
+    - rpt-1980-12-29-fm1485-postal-clerk-light
+    - rpt-1980-12-29-dayton-oilfield-worker-object
+    - rpt-1980-12-29-eastgate-bakery-clerk-light
+    - rpt-1980-12-fm321-off-duty-officer-helicopters
   documents:
     - doc-army-1984-04-19-ballard-declaration
     - doc-baytownsun-1984-01-22-dayton-woman-sues
@@ -35,7 +40,10 @@ members:
     - doc-collins-2020-04-cash-landrum-true-picture
     - doc-collins-2023-12-cash-landrum-encounter-of-1980
     - doc-collins-2025-12-cash-landrum-contamination
+    - doc-cccaller-1981-09-16-health-department-plans-check
+    - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
     - doc-courier-1981-02-22-two-women-share-terror
+    - doc-courier-1981-02-23-investigators-eye-close-encounter
     - doc-cufos-1981-04-hendry-preliminary-report
     - doc-daig-1982-sarran-helicopter-inquiry
     - doc-elizondo-2024-imminent
@@ -74,6 +82,7 @@ members:
   people:
     - group:dayton-1980-12-30-policeman-and-wife
     - group:huffman-1980-12-29-earlier-family
+    - group:liberty-1980-12-29-three-witnesses
     - person:alan-holt
     - person:allan-hendry
     - person:betty-cash
@@ -117,6 +126,10 @@ members:
     - person:william-e-krebs
     - person:willy-culberson
     - witness:cash-landrum-1980-grandson
+    - witness:dayton-1980-12-29-postal-clerk
+    - witness:dayton-1980-12-29-oilfield-worker
+    - witness:eastgate-1980-12-29-bakery-clerk
+    - witness:dayton-1980-12-off-duty-officer
   analyses:
     - ana-gersten-1984-cash-v-us-complaint
     - ana-sarran-1982-daig-helicopter-inquiry
@@ -175,6 +188,15 @@ timeline:
         strength: verified_primary
       - ref: doc-courier-1981-02-22-two-women-share-terror
         strength: verified_primary
+  - when: 29 Dec, ~21:30
+    start: 1980-12-29T21:30-06:00
+    what: Three people from Liberty see the same thing from farther away, 30 minutes later (APRO's Bill English to
+      the Courier, Feb 1981).
+    records:
+      - rpt-1980-12-29-liberty-three-witnesses
+    sources:
+      - ref: doc-courier-1981-02-23-investigators-eye-close-encounter
+        strength: verified_primary
   - when: 29 Dec, ~21:50
     start: 1980-12-29T21:50-06:00
     what: Cash reaches home after dropping the Landrums; swelling and blisters begin that evening.
@@ -185,6 +207,19 @@ timeline:
         strength: verified_primary
       - ref: doc-cufos-1981-04-hendry-preliminary-report
         strength: verified_primary
+  - when: 29 Dec, night (no hours given)
+    start: 1980-12-29T22:00-06:00
+    what: 'Other people Schuessler gathered, as printed in Sep 1981: a light over FM 1485 13 miles west of Dayton,
+      an object with blue flames 150 ft over a Dayton home, a light from Eastgate heading toward New Caney; an off-duty
+      officer''s helicopters on FM 321 (date uncertain).'
+    records:
+      - rpt-1980-12-29-fm1485-postal-clerk-light
+      - rpt-1980-12-29-dayton-oilfield-worker-object
+      - rpt-1980-12-29-eastgate-bakery-clerk-light
+      - rpt-1980-12-fm321-off-duty-officer-helicopters
+    sources:
+      - ref: doc-houstonchronicle-1981-09-25-cash-landrum
+        strength: verified_primary
   - when: 30 Dec, ~00:40
     start: 1980-12-30T00:40-06:00
     what: A Dayton policeman and his wife see twin-rotor helicopters in V formations (told to the Army in 1982).
@@ -192,6 +227,14 @@ timeline:
       - rpt-1980-12-30-dayton-policeman-helicopters
     sources:
       - ref: doc-daig-1982-sarran-helicopter-inquiry
+        strength: verified_primary
+  - when: 30 Dec, by ~01:00
+    start: 1980-12-30T01:00-06:00
+    what: Landrum and her grandson have blisters, nausea and diarrhea (Landrum to the Houston Chronicle, Sep 1981).
+    records:
+      - rpt-1980-12-29-huffman-cash-landrum-sighting
+    sources:
+      - ref: doc-houstonchronicle-1981-09-25-cash-landrum
         strength: verified_primary
   - when: 2 or 3 Jan 1981
     start: '1981-01-02'
@@ -232,7 +275,7 @@ timeline:
         strength: verified_primary
   - when: 22 Feb 1981
     start: '1981-02-22'
-    what: Conroe Courier front-page story; Schuessler meets Cash in Houston.
+    what: Conroe Courier front-page story (part 1 of 2); Schuessler meets Cash in Houston.
     records:
       - doc-courier-1981-02-22-two-women-share-terror
       - doc-visit-1981-03-04-cash-landrum-case-report
@@ -240,6 +283,15 @@ timeline:
       - ref: doc-courier-1981-02-22-two-women-share-terror
         strength: verified_primary
       - ref: doc-visit-1981-03-04-cash-landrum-case-report
+        strength: verified_primary
+  - when: 23 Feb 1981
+    start: '1981-02-23'
+    what: 'Courier part 2: APRO''s English (three Liberty witnesses; no base sent 23 helicopters), Menz, and Schuessler
+      (the Huey type; believes they saw a UFO).'
+    records:
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+    sources:
+      - ref: doc-courier-1981-02-23-investigators-eye-close-encounter
         strength: verified_primary
   - when: 28 Feb 1981
     start: '1981-02-28'
@@ -321,14 +373,36 @@ timeline:
     sources:
       - ref: doc-tdh-1981-09-17-meyer-citizen-request
         strength: verified_primary
+  - when: 13 Sep 1981
+    start: '1981-09-13'
+    what: Corpus Christi Caller-Times front page (Pamela Lyon); bingo at the New Caney VFW hall, a diamond tall as a
+      water tower, seven more witnesses per Schuessler.
+    records:
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+    sources:
+      - ref: doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+        strength: verified_primary
   - when: 16-17 Sep 1981
     start: '1981-09-16'
-    what: 'TDH road survey and soil samples; Meyer''s memo: no contamination found.'
+    what: 'TDH road survey and soil samples; Meyer''s memo: no contamination found. The Corpus Christi Caller announces
+      the scan the same morning.'
     records:
       - ana-tdh-1981-meyer-radiation-survey
       - doc-tdh-1981-09-16-soil-sample-forms
+      - doc-cccaller-1981-09-16-health-department-plans-check
     sources:
       - ref: doc-tdh-1981-09-17-meyer-citizen-request
+        strength: verified_primary
+      - ref: doc-cccaller-1981-09-16-health-department-plans-check
+        strength: verified_primary
+  - when: 25 Sep 1981
+    start: '1981-09-25'
+    what: 'Houston Chronicle (Cindy Horswell): Landrum''s September version, physicians'' comments, four other witnesses,
+      TDH''s survey without remnant radiation; Army and Guard have no records of helicopters flying.'
+    records:
+      - doc-houstonchronicle-1981-09-25-cash-landrum
+    sources:
+      - ref: doc-houstonchronicle-1981-09-25-cash-landrum
         strength: verified_primary
   - when: 9 Oct 1981
     start: '1981-10-09'
@@ -579,6 +653,13 @@ conflicts:
         refs:
           - doc-chron-2008-07-16-ufo-hunters-reopen-cash-landrum
           - doc-nuforc-1981-02-02-landrum-call
+      - value: an uninhabited stretch of FM 1485 about 15 miles west of Dayton, near Huffman (Houston Chronicle, Sep
+          1981); a bend on FM 1485 about 15 miles northwest of Dayton (Caller-Times, Sep 1981); a lonely stretch coming
+          from New Caney (Courier, Feb 1981)
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+          - doc-courier-1981-02-23-investigators-eye-close-encounter
     next_step: 'The 28 Feb 1981 on-site report and the September 1981 statement to TDH cannot both describe the
       same certainty; Schuessler''s book (p. 54) is said to repeat the first. Next: the book''s site chapter and
       Holt''s separate notes.'
@@ -601,18 +682,26 @@ conflicts:
           - doc-cufos-1981-04-hendry-preliminary-report
           - doc-sdtex-1984-03-23-more-definite-statement
       - value: diamond (the boy, Feb 1981; Cash's drawing signed by Landrum at Bergstrom, Aug 1981; 'maybe four
-          points like a diamond', Hendry)
+          points like a diamond', Hendry; Landrum in her own words, 'diamond-shaped and as tall as a water tower', Sep
+          1981 press)
         refs:
           - doc-courier-1981-02-22-two-women-share-terror
           - doc-visit-1981-03-04-cash-landrum-case-report
           - doc-usaf-1981-08-17-bergstrom-claims-interview
           - doc-cufos-1981-04-hendry-preliminary-report
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
       - value: ovoid (Schuessler to TDH, Sep 1981)
         refs:
           - doc-tdh-1981-09-17-meyer-citizen-request
-      - value: flat, aluminium-like, dark inside (Landrum at Bergstrom)
+      - value: flat, aluminium-like, dark inside (Landrum at Bergstrom); a dull, gray metallic colour (Landrum, Houston
+          Chronicle, Sep 1981)
         refs:
           - doc-usaf-1981-08-17-bergstrom-claims-interview
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+      - value: no shape, just a blinding light, as in most reports (APRO's English, Courier, 23 Feb 1981)
+        refs:
+          - doc-courier-1981-02-23-investigators-eye-close-encounter
       - value: a diamond ringed with small blue lights (after the July 1981 hypnosis, per Collins)
         refs:
           - doc-collins-2020-04-cash-landrum-true-picture
@@ -650,6 +739,12 @@ conflicts:
           - doc-cufos-1981-04-hendry-preliminary-report
           - doc-tdh-1981-09-17-meyer-citizen-request
           - doc-courier-1981-02-22-two-women-share-terror
+      - value: not half a block away, just above the treetops (Courier, 23 Feb 1981); 133 ft (Caller-Times, Sep 1981);
+          first seen about three miles ahead (Landrum, Houston Chronicle, Sep 1981)
+        refs:
+          - doc-courier-1981-02-23-investigators-eye-close-encounter
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+          - doc-houstonchronicle-1981-09-25-cash-landrum
     next_step: 'Lean: the 130-135 ft figures all go back to Holt''s pacing of 28 Feb 1981 at the spot Landrum chose.'
   - id: cf-cash-landrum-car-stop
     record: rpt-1980-12-29-huffman-cash-landrum-sighting
@@ -678,6 +773,10 @@ conflicts:
         refs:
           - doc-cash-1982-12-20-sf95-claim
           - doc-sdtex-1984-01-cash-v-us-complaint
+      - value: Landrum screamed at Cash to stop the car (Landrum, Houston Chronicle, Sep 1981); blinded, Cash could
+          not see to back up and they were afraid to go under it (Cash, same article)
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
     next_step: Hendry sent Schuessler a copy of his tape; Schuessler acknowledged being disturbed by the change.
       Open.
   - id: cf-cash-landrum-outside
@@ -706,19 +805,40 @@ conflicts:
       - value: Landrum outside 'just a minute' (2 Feb 1981)
         refs:
           - doc-nuforc-1981-02-02-landrum-call
+      - value: all three jumped out; the boy ran back after a minute and hid on the floorboard; Landrum about four
+          minutes, Cash about 10 (Landrum, Houston Chronicle, Sep 1981); all exposed at least 10 minutes (Caller-Times,
+          Sep 1981)
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
   - id: cf-cash-landrum-helicopters
     record: rpt-1980-12-29-huffman-helicopters
     field: features.object_count
     description: How many helicopters, of what type, with what markings, and when they appeared.
     status: open
     candidates:
-      - value: 'count: 23 (Cash; Landrum on 2 Feb 1981; Courier; SF 95; Army memo ''some 23'')'
+      - value: 'count: 23 (Cash; Landrum on 2 Feb 1981; Courier 22 and 23 Feb; Landrum and the boy ''about 23'', Houston
+          Chronicle, Sep 1981; SF 95; Army memo ''some 23'')'
         refs:
           - doc-visit-1981-03-04-cash-landrum-case-report
           - doc-nuforc-1981-02-02-landrum-call
           - doc-courier-1981-02-22-two-women-share-terror
+          - doc-courier-1981-02-23-investigators-eye-close-encounter
+          - doc-houstonchronicle-1981-09-25-cash-landrum
           - doc-cash-1982-12-20-sf95-claim
           - doc-daig-1982-sarran-helicopter-inquiry
+      - value: 'type in the 1981 press: the Army''s single-rotor "Huey" (Schuessler, Courier, 23 Feb 1981); large double-rotor,
+          would appear to be CH-47 Chinooks (Houston Chronicle, Sep 1981); double rotary blades, the boy''s drawing like
+          a CH-46 or CH-47 (Caller-Times, Sep 1981)'
+        refs:
+          - doc-courier-1981-02-23-investigators-eye-close-encounter
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+      - value: 'timing in the Sep 1981 press: following it as it headed northwest (Houston Chronicle); noticed only
+          after it drifted off (Caller-Times)'
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
       - value: 'count: 20-25 (20 Feb 1981); more than 20, at least 10-12 (Landrum, 28 Feb); stopped at 14-15 (Landrum
           to Hendry); 18-20 (the boy, 28 Feb); 26 (Landrum at Bergstrom)'
         refs:
@@ -786,6 +906,13 @@ conflicts:
         refs:
           - doc-visit-1981-03-04-cash-landrum-case-report
           - doc-posner-2023-legendary-cash-landrum-case
+      - value: 'Sep 1981 press: Landrum and the boy blistered by 1 a.m.; Cash found too weak two days later and admitted
+          the next day; hospitalized twice for about 3.5 weeks in all (her physician) (Houston Chronicle); in hospital
+          in January nearly four weeks (Caller-Times); all three ill ''a day after'' (Caller, 16 Sep)'
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+          - doc-cccaller-1981-09-16-health-department-plans-check
     next_step: 'Next: the hospital records (Collins''s Box compilation; Schuessler''s book pp. 88-104).'
   - id: cf-cash-landrum-culberson
     record: ana-sarran-1982-daig-helicopter-inquiry
@@ -868,10 +995,13 @@ conflicts:
           - doc-usaf-1981-08-17-bergstrom-claims-interview
           - doc-daig-1982-sarran-helicopter-inquiry
           - doc-statesman-1985-us-test-gone-wild-brings-suit
-      - value: Landrum 57 (Hendry, 1981), 62 (1985); Cash 52 (1981 notes; Hendry; Bergstrom), 56 (1985)
+      - value: Landrum 57 (Hendry, 1981; Houston Chronicle and Caller, Sep 1981), 62 (1985); Cash 52 (1981 notes;
+          Hendry; Bergstrom; Sep 1981 press), 56 (1985)
         refs:
           - doc-cufos-1981-04-hendry-preliminary-report
           - doc-visit-1981-03-04-cash-landrum-case-report
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+          - doc-cccaller-1981-09-16-health-department-plans-check
           - doc-statesman-1985-us-test-gone-wild-brings-suit
     next_step: 'Resolved: each figure is the age at the date of the source.'
   - id: cf-cash-landrum-hypnotist
@@ -881,16 +1011,18 @@ conflicts:
     status: open
     candidates:
       - value: R. Leo Sprinkle, psychologist, University of Wyoming (TDH memo of Schuessler's account, Sep 1981;
-          Collins; Posner)
+          twice, per the Houston Chronicle, 25 Sep 1981, quoting Sprinkle; Collins; Posner)
         refs:
           - doc-tdh-1981-09-17-meyer-citizen-request
+          - doc-houstonchronicle-1981-09-25-cash-landrum
           - doc-collins-2020-04-cash-landrum-true-picture
           - doc-posner-2023-legendary-cash-landrum-case
       - value: Schuessler placed her under hypnosis and taped her account (TDH's summary of Lacker's call with Landrum,
           Aug 1981)
         refs:
           - doc-tdh-1981-08-26-legislative-contact
-    next_step: 'Lean: Sprinkle; the August memo is a second-hand phone summary.'
+    next_step: 'Lean: Sprinkle; the August memo is a second-hand phone summary, and Sprinkle himself spoke of the
+      sessions to the Houston Chronicle.'
   - id: cf-cash-landrum-claim-dates
     record: ana-usaf-1983-claims-denial
     field: date
@@ -926,6 +1058,71 @@ conflicts:
         refs:
           - doc-usaf-1987-11-30-litigation-card
     next_step: Resolved by the filed order; the card's month may record when the Air Force closed its file.
+  - id: cf-cash-landrum-direction
+    record: rpt-1980-12-29-huffman-cash-landrum-sighting
+    field: features.motion
+    description: Which way the object went when it rose and left.
+    status: open
+    candidates:
+      - value: up and to the right, toward somewhere between Humble and Houston (Gordon to Schuessler, 20 Feb 1981;
+          Courier, 22 Feb)
+        refs:
+          - doc-visit-1981-03-04-cash-landrum-case-report
+          - doc-courier-1981-02-22-two-women-share-terror
+      - value: southwest (Cash, 22 Feb 1981; dashed flight path on the 28 Feb sketch map)
+        refs:
+          - doc-visit-1981-03-04-cash-landrum-case-report
+      - value: west toward Houston Intercontinental Airport (Hendry, Apr 1981)
+        refs:
+          - doc-cufos-1981-04-hendry-preliminary-report
+      - value: northwest (Landrum, Houston Chronicle, 25 Sep 1981)
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+    next_step: 'Lean: driving south on FM 1485, up and to the right is roughly west or southwest; northwest appears
+      only in the Chronicle''s paraphrase and may be a slip. Open.'
+  - id: cf-cash-landrum-evening
+    record: rpt-1980-12-29-huffman-cash-landrum-sighting
+    field: details
+    description: Where the three had been before the drive home.
+    status: open
+    candidates:
+      - value: looking for bingo, none in Cleveland or New Caney because of the holidays, so they ate at the truck
+          stop at US 59 and FM 1485 (Bergstrom, Aug 1981); left the truck stop 8:15-8:30 (Cash, 21 Feb 1981)
+        refs:
+          - doc-usaf-1981-08-17-bergstrom-claims-interview
+          - doc-visit-1981-03-04-cash-landrum-case-report
+      - value: coming home from Monday night bingo at the VFW hall in New Caney (Caller-Times, 13 Sep 1981)
+        refs:
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+    next_step: 'Lean: the Bergstrom tape is the witnesses'' own words; the Caller-Times line may compress the evening.
+      Open.'
+  - id: cf-cash-landrum-other-witnesses
+    record: evt-cash-landrum-texas-1980-12-29
+    field: description
+    description: Who else reported the object or the helicopters that night, and how many.
+    status: open
+    candidates:
+      - value: three people from Liberty, 30 minutes later and farther away (APRO's English, Courier, 23 Feb 1981)
+        refs:
+          - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - value: a woman, her son and his wife, half an hour earlier some 20 miles east (tabloid, via Hendry, Apr 1981)
+        refs:
+          - doc-cufos-1981-04-hendry-preliminary-report
+      - value: three more sets of witnesses, seven people, who saw the object, and a man near Crosby who told co-workers
+          of the helicopters (Schuessler, Caller-Times, 13 Sep 1981)
+        refs:
+          - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+      - value: 'four named in the Houston Chronicle, 25 Sep 1981: a light on FM 1485, an object over a Dayton home,
+          a light seen from Eastgate, and an off-duty officer''s helicopters (date uncertain)'
+        refs:
+          - doc-houstonchronicle-1981-09-25-cash-landrum
+      - value: other people reported the object or helicopters, one Dayton man named (Schuessler to TDH, Sep 1981);
+          a helicopter witness refused an interview (Army memo, 1982)
+        refs:
+          - doc-tdh-1981-09-17-meyer-citizen-request
+          - doc-daig-1982-sarran-helicopter-inquiry
+    next_step: 'Lean: the groups may overlap; none of these witnesses is known from a first-hand statement. Next:
+      the Liberty Guardian (Jan-Feb 1981) and Schuessler''s book.'
 open_questions:
   - id: oq-cash-landrum-court-file
     question: What do the court file and the government's motion papers for H-84-348 say (memorandum, the Sommer
@@ -957,12 +1154,18 @@ open_questions:
       - doc-tdh-1981-09-17-meyer-citizen-request
       - doc-schuessler-1998-cash-landrum-ufo-incident
   - id: oq-cash-landrum-1981-press
-    question: What did the first press (Weekly World News, Liberty Guardian, Houston Chronicle and Post, National
-      Enquirer) print in January-September 1981?
+    question: What did the first press still unread (Weekly World News, Liberty Guardian, Houston Post, National Enquirer)
+      print in January-September 1981? The Conroe Courier series (22-23 Feb), the Corpus Christi Caller-Times (13 and
+      16 Sep) and the Houston Chronicle (25 Sep) are now read.
     next_sources:
       - doc-weeklyworldnews-1981-cash-landrum
-      - doc-houstonchronicle-1981-09-25-cash-landrum
       - doc-enquirer-1981-08-11-cash-landrum
+  - id: oq-cash-landrum-apro
+    question: What did APRO's Bill English and Allen Menz record in early 1981 (the three Liberty witnesses, the Pentagon
+      and air base checks, the request for FAA tapes), and does any APRO file survive?
+    next_sources:
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - doc-visit-1981-03-04-cash-landrum-case-report
   - id: oq-cash-landrum-flight-records
     question: Do any flight, radar or air traffic records survive for helicopters near Huffman and Dayton on 29-30
       December 1980 (Ellington Guard, Robert Gray, offshore operators)?
@@ -976,12 +1179,15 @@ open_questions:
       - doc-tdh-1981-09-16-soil-sample-forms
       - doc-tdh-1981-c12-complaint-file
   - id: oq-cash-landrum-other-witnesses
-    question: Who were the other witnesses Schuessler and the tabloid mentioned (object or helicopters), and did
-      anyone interview them?
+    question: Who were the other witnesses Schuessler, APRO and the tabloid mentioned (object or helicopters), did
+      anyone take statements from them, and is the off-duty officer on FM 321 the same as the Army memo's policeman?
+      (cf-cash-landrum-other-witnesses)
     next_sources:
       - doc-cufos-1981-04-hendry-preliminary-report
       - doc-tdh-1981-09-17-meyer-citizen-request
       - doc-weeklyworldnews-1981-cash-landrum
+      - doc-houstonchronicle-1981-09-25-cash-landrum
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
   - id: oq-cash-landrum-cash-death
     question: Did Betty Cash die on 29 December 1998 or 2001?
     next_sources:
@@ -997,12 +1203,15 @@ claims_ledger:
       - doc-cash-1982-12-20-sf95-claim
       - doc-collins-2020-04-cash-landrum-true-picture
   - claim: 23 military helicopters, Chinooks among them, escorted it.
-    status_as_written: The witnesses consistently report many helicopters, mostly about 23; types and markings vary;
-      Army and Air Force checks found none of theirs flying; a Dayton policeman heard twin-rotor helicopters three
-      hours later.
+    status_as_written: The witnesses consistently report many helicopters, mostly about 23; types and markings vary
+      (a single-rotor Huey in Schuessler's February 1981 comment, CH-47s from September 1981); Army and Air Force
+      checks found none of theirs flying, and Army, Guard and Fort Hood spokesmen said so to the press in 1981; a Dayton
+      policeman heard twin-rotor helicopters three hours later.
     refs:
       - doc-visit-1981-03-04-cash-landrum-case-report
       - doc-cufos-1981-04-hendry-preliminary-report
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - doc-houstonchronicle-1981-09-25-cash-landrum
       - doc-daig-1982-sarran-helicopter-inquiry
       - doc-usaf-1984-05-31-krebs-declaration
   - claim: The car's engine was stopped by the object.
@@ -1014,9 +1223,12 @@ claims_ledger:
       - doc-usaf-1981-08-17-bergstrom-claims-interview
   - claim: The witnesses suffered radiation sickness.
     status_as_written: Symptoms are reported in all accounts; TDH found no residual contamination and could not
-      judge exposure from equipment; physicians' views differ (Rank; Sparks; Posner).
+      judge exposure from equipment; physicians' views differ (Rank; Sparks; Posner); in 1981 Cash's physician would
+      not rule radiation out but could not name a cause, and a Liberty optometrist said a sunlight or chemical allergy
+      could give the same symptoms (Houston Chronicle).
     refs:
       - doc-tdh-1981-09-17-meyer-citizen-request
+      - doc-houstonchronicle-1981-09-25-cash-landrum
       - doc-cufos-1981-04-hendry-preliminary-report
       - doc-sparks-1999-01-cash-landrum-not-ionizing
       - doc-posner-2023-legendary-cash-landrum-case
@@ -1039,14 +1251,61 @@ claims_ledger:
       - doc-sdtex-1986-08-21-order-of-dismissal
       - doc-usaf-1984-05-31-krebs-declaration
       - doc-army-1984-04-19-ballard-declaration
+  - claim: Other people saw the object or the helicopters that night.
+    status_as_written: Investigators said so in the 1981 press (three Liberty people per APRO in February; seven more
+      per Schuessler in September; four named in the Houston Chronicle); their accounts are known only from short
+      newspaper paraphrases, and the groups may overlap.
+    refs:
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+      - doc-houstonchronicle-1981-09-25-cash-landrum
 narrative_drift:
   - topic: Shape
-    earliest: an intense glob of light, no shape (Cash, Feb 1981); 'diamond' only from the boy
-    later: a diamond with a ring of blue lights (after July 1981; MUFON illustration; TV)
+    earliest: an intense glob of light, no shape (Cash, Feb 1981); 'diamond' only from the boy; Landrum said neither
+      woman could define a shape (Courier, 22 Feb 1981)
+    later: Landrum herself calls it diamond-shaped, as tall as a water tower, dull gray metallic (first in print in
+      the Caller-Times, 13 Sep, and Houston Chronicle, 25 Sep 1981); a diamond with a ring of blue lights (after July
+      1981; MUFON illustration; TV)
     refs:
       - doc-visit-1981-03-04-cash-landrum-case-report
       - doc-courier-1981-02-22-two-women-share-terror
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+      - doc-houstonchronicle-1981-09-25-cash-landrum
       - doc-collins-2020-04-cash-landrum-true-picture
+  - topic: Helicopter type
+    earliest: a big rotor plus a small rear rotor (Cash, 21 Feb 1981); 'definitely' the Army's Huey (Schuessler, Courier,
+      23 Feb 1981)
+    later: large double-rotor helicopters, CH-47 Chinooks (Houston Chronicle and Caller-Times, Sep 1981; complaint,
+      1984; Army memo, 1982)
+    refs:
+      - doc-visit-1981-03-04-cash-landrum-case-report
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - doc-houstonchronicle-1981-09-25-cash-landrum
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+      - doc-sdtex-1984-01-cash-v-us-complaint
+  - topic: Who stopped the car
+    earliest: Cash stopped for fear of hitting it (Courier, Feb 1981)
+    later: Landrum screamed at her to stop (Landrum, Houston Chronicle, Sep 1981); the motor quit on its own (Hendry,
+      Apr 1981; Bergstrom, Aug 1981)
+    refs:
+      - doc-courier-1981-02-22-two-women-share-terror
+      - doc-houstonchronicle-1981-09-25-cash-landrum
+      - doc-cufos-1981-04-hendry-preliminary-report
+  - topic: The evening
+    earliest: no bingo that night; supper at a truck stop (Feb and Aug 1981)
+    later: on the way home from Monday night bingo at the VFW hall in New Caney (Caller-Times, Sep 1981)
+    refs:
+      - doc-visit-1981-03-04-cash-landrum-case-report
+      - doc-usaf-1981-08-17-bergstrom-claims-interview
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+  - topic: Other witnesses
+    earliest: three Liberty people, 30 minutes later, via APRO (Courier, 23 Feb 1981)
+    later: seven more people and a man near Crosby (Caller-Times, 13 Sep 1981); four named, with an object 150 ft over
+      a Dayton home and blue flames (Houston Chronicle, 25 Sep 1981)
+    refs:
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
+      - doc-houstonchronicle-1981-09-25-cash-landrum
   - topic: Helicopter markings
     earliest: no insignia seen (20, 21 Feb 1981)
     later: '''United States Air Force'' printed in full (Bergstrom, Aug 1981)'
@@ -1096,9 +1355,14 @@ narrative_drift:
       - doc-cufos-1981-04-hendry-preliminary-report
       - doc-collins-2025-12-cash-landrum-contamination
   - topic: What it was
-    earliest: a government or military operation (the witnesses, 1981; the 1984 suit)
+    earliest: a government or military operation (the witnesses, 1981, e.g. Landrum's 'military experiment' in the
+      Courier, 22 Feb 1981, and 'not from outer space' in the Caller-Times, Sep 1981; the 1984 suit); investigators
+      leaned the other way from the start (APRO's English and Schuessler, Courier, 23 Feb 1981)
     later: an unidentified flying object in UFO literature and TV
     refs:
+      - doc-courier-1981-02-22-two-women-share-terror
+      - doc-courier-1981-02-23-investigators-eye-close-encounter
+      - doc-cctimes-1981-09-13-texans-tell-of-strange-encounter
       - doc-visit-1981-03-04-cash-landrum-case-report
       - doc-sdtex-1984-01-cash-v-us-complaint
       - doc-schuessler-1998-cash-landrum-ufo-incident

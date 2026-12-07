@@ -8,10 +8,13 @@ source_ref:
     - ref: doc-bb-dutylog-1965-12-09-kecksburg
     - ref: doc-bb-memos-1965-12-10-kecksburg
     - ref: doc-bb-memo-1965-12-10-oakdale-calls
+    - ref: doc-eveningstandard-1965-12-10-meteorite-search-fails
+    - ref: doc-pittsburgh-press-1965-12-10-fireball
+    - ref: doc-post-gazette-1965-12-10-fireball
 category: surface
 observed:
   start:
-    as_written: not stated in the 1965 sources read
+    as_written: about 5:15 p.m. (Evening Standard); not stated in the other 1965 sources read
     value: 1965-12-09T16:45-05:00
     precision: approx_quarter_hour
     status: conflicting
@@ -35,7 +38,16 @@ observed:
         verification: verified
         note: WHJB's Murphy quoting the Pittsburgh airport tower, as quoted by Kean; the Post-Gazette (2015) also
           gives 4:47.
-    note: The Beaver County Times page gives no time for the residents' sighting; the search began about 6 p.m.
+      - value: 1965-12-09T17:15-05:00
+        as_written: Residents in the Kecksburg area sighted the "fireball" about 5:15 p.m.
+        origin: press
+        ref: doc-eveningstandard-1965-12-10-meteorite-search-fails
+        verification: verified
+        pages: '1'
+        note: The only 1965 time read here for the Kecksburg residents themselves; half an hour after the 4:40-4:50
+          times for the fireball elsewhere.
+    note: The Beaver County Times page and the Pittsburgh Press give no time for the residents' sighting; the search
+      began about 6 p.m. (Press) or ran from 7 p.m. (Evening Standard).
 location:
   as_written: Kecksburg, a tiny community of 500
   lat: 40.18
@@ -56,6 +68,16 @@ location:
       origin: source_text
       ref: doc-bb-memos-1965-12-10-kecksburg
       verification: verified
+    - as_written: a wooded area off Route 982, about five miles from Route 31
+      origin: press
+      ref: doc-pittsburgh-press-1965-12-10-fireball
+      verification: verified
+      note: Where the search was concentrated.
+    - as_written: woods just outside Kecksburg, near Mt. Pleasant
+      origin: press
+      ref: doc-post-gazette-1965-12-10-fireball
+      verification: verified
+      note: AP, of a small fire under investigation.
   note: Coordinate set by hand at Kecksburg village. Acme is a few miles east; the distances from Pittsburgh differ.
 witnesses:
   count:
@@ -122,14 +144,36 @@ details:
     ref: doc-saucernews-1966-03-fireball-clipping
     verification: verified
     pages: '10'
+  - text: 'Uniontown Evening Standard: Capt. Dussia of the State Police said an eight-year-old boy told his mother
+      the object struck the ground; Kecksburg firemen, a State Police detail and four members of the 662nd Radar unit
+      searched 15 square miles from 7 p.m. to 2 a.m. and found no fire, no marks and nothing with Geiger counters;
+      residents, contrary to the police, said they saw something flash in the ground at three places.'
+    origin: press
+    ref: doc-eveningstandard-1965-12-10-meteorite-search-fails
+    verification: verified
+    pages: '1'
+  - text: 'Pittsburgh Press: seven residents reported a smoldering object crashing to earth; a woman at Acme saw blue
+      smoke rise from the woods about half a mile away, gone in five minutes; her son, 8, saw an object streak by
+      "like a star on fire"; residents heard a thud, and one man said it shook his garage; the search covered 75 acres.'
+    origin: press
+    ref: doc-pittsburgh-press-1965-12-10-fireball
+    verification: verified
+    pages: '6'
+  - text: 'AP (Post-Gazette): a small fire in woods just outside Kecksburg was under investigation; Air Force investigators
+      headed for the fire scene, a team sent from the Pittsburgh area.'
+    origin: press
+    ref: doc-post-gazette-1965-12-10-fireball
+    verification: verified
+    pages: '6'
   - text: Later accounts (from 1990) add an acorn-shaped object in the woods removed on a military flatbed truck;
       the 1965 sources read here do not mention any recovery.
     origin: secondary
     ref: doc-iur-2005-kean-forty-years-of-secrecy
     verification: verified
 summary: Residents of Kecksburg, Westmoreland County, reported seeing a smoldering object come down in the woods;
-  one woman said it crashed to earth smoldering. A search by State Police and an Air Force team from the Oakdale
-  radar site began about 6 p.m. and ended between 1 and 2 a.m. with nothing found.
+  one woman said it crashed to earth smoldering, another saw blue smoke rise from the woods, and a boy told his mother
+  it struck the ground. A search by State Police, Kecksburg firemen and an Air Force team from the Oakdale radar site
+  began about 6 or 7 p.m. and ended between 1 and 2 a.m. with nothing found.
 privacy:
   names_removed: true
   note: Private witnesses are kept as groups; names redacted in the Blue Book file stay out; children named in later

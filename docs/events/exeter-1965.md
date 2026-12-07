@@ -8,14 +8,14 @@ Reports say what was reported. The Air Force's changing positions and the later 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 31 | 22 verified, 4 verified_ocr, 3 known_unlocated, 2 located |
+| Documents | 32 | 23 verified, 4 verified_ocr, 3 known_unlocated, 2 located |
 | People | 26 | 22 named (public role or publicly tied to the case), 4 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 15 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 18 | 17 open, 1 resolved_by_primary |
-| Open questions | 6 |  |
-| Timeline entries | 31 |  |
+| Open questions | 7 |  |
+| Timeline entries | 32 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -33,11 +33,11 @@ All times are Eastern Daylight Time (UTC-04:00); the Air Force's Zulu times are 
 | Report | Time (EDT) | Who | What | Main source |
 |---|---|---|---|---|
 | `rpt-1965-09-02-kensington-couple` | ~22:00, 2 or 3 Sep | a couple beside the field (not named) | silent red ball with flashing lights, moving slowly | Haverhill Gazette 7 Sep; Saucer News |
-| `rpt-1965-09-03-exeter-woman-motorist` | ~00:30 or 01:00 | a woman (two in the press), with Bertrand | a red light followed her from Epping and stopped over her car; Bertrand saw nothing unusual | Bertrand's statement; Union Leader; Fowler |
+| `rpt-1965-09-03-exeter-woman-motorist` | ~00:30 or 01:00 | a woman (two in the Union Leader and Haverhill Gazette; one in the AP story), with Bertrand | a red light followed her from Epping and stopped over her car; Bertrand saw nothing unusual | Bertrand's statement; Union Leader; AP 7 Sep; Fowler |
 | `rpt-1965-09-03-kensington-muscarello` | ~02:00 (01:00 per Fowler) | Norman Muscarello, 18 | five red lights in a line over a house, lighting one at a time; he jumped into a ditch | his statement; Pease report |
 | `rpt-1965-09-03-kensington-field` | ~02:25-02:55 | Patrolmen Bertrand and Hunt, Muscarello | five red lights in a row at about 100 ft, flashing in sequence, coming close over the field, then moving off south-east | statements; Pease report |
 | `rpt-1965-09-03-exeter-hunt-resighting` | 03:30 (a.m. per Fowler, p.m. in the papers) | Patrolman Hunt | the same object hovering in the distance near the Route 101 bypass | Fowler; Union Leader |
-| `rpt-1965-09-03-hampton-pay-phone-caller` | early morning (afternoon per one paper) | an unidentified man | called the operator saying a flying saucer chased him; line went dead | Union Leader; Fowler |
+| `rpt-1965-09-03-hampton-pay-phone-caller` | early morning (afternoon per one paper) | an unidentified man | called the operator saying a flying saucer chased him; line went dead | Union Leader; AP 7 Sep; Fowler |
 | `rpt-1965-09-05-hampton-couple` | 5 Sep, 21:00-21:30 | a Hampton couple (not named) | a star-like light blinking red, hovering and moving in the west | Fowler |
 
 The two officers and Muscarello are named: the officers acted in their role, and Muscarello was named in the press at the time and in his signed statement. The motorist was never named in any source. Nearby residents named in the press are left unnamed here.
@@ -52,6 +52,7 @@ The two officers and Muscarello are named: the officers acted in their role, and
 | `doc-bertrand-hunt-1965-12-02-letter-quintanilla`, `doc-bertrand-hunt-1965-12-28-letter-quintanilla`, the officers' letters | read here on the image |
 | `doc-usaf-1966-02-09-spaulding-letter-officers`, the 9 February 1966 letter | read here on the image |
 | `doc-union-leader-1965-09-06-police-civilians-sight-ufo` and `doc-haverhill-gazette-1965-09-07-widespread-ufo-reports` | read here on the clippings in the Blue Book file |
+| `doc-ap-1965-09-07-pease-officials-probe-ufos`, the AP story from Portsmouth | read here on Newspapers.com page images (main-chat download): Nashua Telegraph p. 1, 7 Sep 1965, and the continuation in the Concord Daily Monitor p. 12, 8 Sep (its p. 1 start not read) |
 | `doc-hasc-1966-04-05-hearing`, the 1966 hearing record, with Fowler's NICAP report and file (pp. 6010-6042) | read here from the govinfo text layer |
 | `doc-bluebook-1965-10-letter-pease-stars-planets`, `doc-bluebook-1966-03-03-radc-summary` | read here on the image (first page) and text layer |
 | `doc-bluebook-1965-11-quintanilla-letter-officers`, `doc-bluebook-1965-11-16-letter-8th-af`, `doc-8af-1965-11-24-big-blast-reply`, `doc-usaf-1966-01-25-spaulding-letter-fowler` | read here in the hearing record and the Blue Book text layer |
@@ -86,7 +87,7 @@ A delegated pass collected the sources and wrote a summary in the archive copy. 
 
 ## 5. Conflicts
 
-- `cf-exeter-woman-count`: one woman (Bertrand's statement, Fowler, Lt. Cottrell) or two (Union Leader, Haverhill Gazette, Fuller in 1965, the Air Force in January 1966).
+- `cf-exeter-woman-count`: one woman (Bertrand's statement, the AP story of 7 September, Fowler, Lt. Cottrell) or two (Union Leader, Haverhill Gazette, Fuller in 1965, the Air Force in January 1966).
 - `cf-exeter-woman-time`: 01:00 (statement), about 00:30 (papers, Fowler) or shortly after midnight (Fuller).
 - `cf-exeter-woman-road`: the Route 108 bypass (statement) or the Exeter-Hampton bypass / Route 101 (papers, Fowler).
 - `cf-exeter-station-time`: Muscarello reached the station at 12 a.m., about 1:45, about 2:00 or 2:24, depending on the source.
@@ -97,7 +98,7 @@ A delegated pass collected the sources and wrote a summary in the archive copy. 
 - `cf-exeter-duration`: one hour, 15-20 minutes, at least 10, or about 10 and 5.
 - `cf-exeter-investigators-arrival`: the Pease officers came at about 9 a.m. (Fowler) or by 1 p.m. (Fuller).
 - `cf-exeter-hunt-resighting-time`: 3:30 a.m. (Fowler) or 3:30 p.m. (both papers).
-- `cf-exeter-caller-time`: the Hampton call in the early morning or the afternoon.
+- `cf-exeter-caller-time`: the Hampton call in the early morning or the afternoon; the AP story says only that the operator reported it on Friday.
 - `cf-exeter-couple-date`: the neighbours' red ball on 2 September (Saucer News) or 3 September (Haverhill Gazette).
 - `cf-exeter-officer-ages`: Bertrand 30 and Hunt 28 (Pease), or 32 and 26 (Fowler).
 - `cf-exeter-sighting-date-usaf`: Blue Book's letters gave 2 September and 2-3 August. Resolved by the statements and the card: 3 September.
@@ -107,7 +108,7 @@ A delegated pass collected the sources and wrote a summary in the archive copy. 
 
 ## 6. Timeline (EDT)
 
-See the record. The woman on the bypass comes first (00:30-01:00). The Big Blast B-47s were due in the Exeter approach pattern at 00:44-01:35. Muscarello saw the lights at about 02:00 and the field sighting followed at about 02:30-03:00, with Bertrand's report logged at 02:55. Pease reported on 15 September. The Air Force's positions followed in October 1965 and January to March 1966, and the House hearing on 5 April 1966.
+See the record. The woman on the bypass comes first (00:30-01:00). The Big Blast B-47s were due in the Exeter approach pattern at 00:44-01:35. Muscarello saw the lights at about 02:00 and the field sighting followed at about 02:30-03:00, with Bertrand's report logged at 02:55. The AP story of 7-8 September reported that Pease was looking into six weeks of reports. Pease reported on 15 September. The Air Force's positions followed in October 1965 and January to March 1966, and the House hearing on 5 April 1966.
 
 ## 7. Claims ledger and drift
 
@@ -119,5 +120,6 @@ Retellings settled on a lone woman, a 2:24 a.m. arrival at the station and a hou
 - `oq-exeter-woman`: who the woman was, and whether any account from her exists.
 - `oq-exeter-tanker-record`: whether any refuelling aircraft was over the area at 02:00-03:30 (Pease said none flew that night).
 - `oq-exeter-unread-frames`: the image-only Blue Book frames 304-338 on NICAP's site.
-- `oq-exeter-local-press`: the paywalled local papers.
+- `oq-exeter-local-press`: the paywalled local papers (the AP story in the Nashua Telegraph and Concord Monitor is now read).
+- `oq-exeter-july-reports`: the reports since 29 July of five red lights blinking in sequence that Pease sources described to AP.
 - `oq-exeter-hampton-caller`: whether the Hampton caller ever reported to Pease.
