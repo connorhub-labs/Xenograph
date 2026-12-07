@@ -1,0 +1,162 @@
+id: rpt-2019-12-phillips-yuma-grid-flights
+record_type: report
+source: document
+source_ref:
+  document: doc-denverpost-2019-12-23-drones-mystery
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: '2019-12-16'
+        as_written: every night for about the last week (said Monday 23 Dec)
+        precision: approx
+        origin: press
+        ref: doc-denverpost-2019-12-23-drones-mystery
+      - value: '2019-12-17'
+        as_written: Reports had initiated in Colorado on December 17, 2019
+        origin: source_text
+        ref: doc-faa-2020-01-16-manno-midwest-summary
+        verification: verified
+      - value: 2019-12
+        as_written: tracked the drones one night in mid-December
+        precision: month
+        origin: press
+        ref: doc-denverpost-2020-01-02-polis
+      - value: '2019-12-20'
+        as_written: I got a call the other day about some UAS activity
+        precision: upper_bound
+        origin: source_text
+        ref: doc-faa-2020-foia-2020-006226-bumberger-first-release
+        pages: '1'
+        verification: verified
+        note: CIAC analyst email of Friday 20 Dec on Phillips and Logan counties
+    note: 'Start of the Phillips/Yuma flights; see cf-cnd-first-date. Hours as reported: about 7 to 10 p.m. MST.'
+location:
+  as_written: Phillips and Yuma counties
+  precision: region
+  status: known
+  origin: press
+  ref: doc-denverpost-2019-12-23-drones-mystery
+  note: Northeast Colorado (Holyoke, Haxtun, Paoli, Yuma area); also Logan County per the CIAC email
+witnesses:
+  count:
+    as_written: nine calls since last week
+    value: 9
+    precision: lower_bound
+    status: known
+    origin: press
+    ref: doc-denverpost-2019-12-23-drones-mystery
+    note: Calls to the sheriff, not a head count of witnesses.
+  kind:
+    - civilian
+    - law_enforcement
+  people:
+    - ref: group:phillips-yuma-2019-12-residents
+      role: witness
+      origin: press
+    - ref: person:thomas-elliott-phillips
+      role: investigator
+      origin: press
+    - ref: person:william-myers-phillips
+      role: witness
+      origin: press
+features:
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 17
+        as_written: at least 17 drones
+        precision: lower_bound
+        origin: press
+        ref: doc-denverpost-2019-12-23-drones-mystery
+      - value: 16
+        as_written: as many as 16 drones had been spotted (Phillips County post, 20 Dec)
+        precision: upper_bound
+        origin: press
+        ref: doc-gazette-2020-01-05-might-be-solved
+      - value: 16
+        as_written: tracked 16 drones in late December
+        origin: press
+        ref: doc-voa-2020-01-02-who-flying
+  size:
+    as_written: estimated to have six-foot wingspans
+    value: about 6 ft wingspan
+    precision: approx
+    status: known
+    origin: press
+    ref: doc-denverpost-2019-12-23-drones-mystery
+  altitude:
+    as_written: about 200 feet to 300 feet in the air
+    value: 200-300 ft
+    precision: range
+    status: known
+    origin: press
+    ref: doc-denverpost-2019-12-23-drones-mystery
+  shape:
+    - term: wing_shaped
+      as_written: six-foot wingspans
+      detail: Inferred from the wingspan wording; the CIAC email of 20 Dec quotes a Phillips County deputy calling one rotary-wing
+        (cf-cnd-airframe).
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+  light:
+    - color: white
+      behavior: flashing
+      as_written: strobing white lights along with red, blue and green lights
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+    - color: red
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+    - color: blue
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+    - color: green
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+  motion:
+    - term: formation
+      as_written: a grid search, a grid pattern
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+    - term: slow_steady
+      as_written: fly steadily in squares of about 25 miles
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+  sound:
+    - term: none_reported
+      as_written: fly too high to be heard from the ground
+      origin: press
+      ref: doc-denverpost-2019-12-23-drones-mystery
+details:
+  - text: The sheriff says they emerge each night around 7 p.m. and disappear around 10 p.m., fly one square and then another,
+      and do not seem malicious.
+    origin: press
+    ref: doc-denverpost-2019-12-23-drones-mystery
+    attributed_to: person:thomas-elliott-phillips
+    verification: verified
+  - text: A resident chased one at about 50 mph until he ran out of gas in Washington County.
+    origin: press
+    ref: doc-denverpost-2019-12-23-drones-mystery
+    verification: verified
+  - text: A CIAC analyst wrote on 20 Dec that residents in Phillips and Logan counties saw a 4-5 ft drone outside their windows,
+      apparently looking in; one followed a drone about 40 miles; a Phillips County deputy saw one and called it a rotary-wing
+      machine with lighting like commercial drones; three more sightings followed, one in Logan County that night.
+    origin: source_text
+    ref: doc-faa-2020-foia-2020-006226-bumberger-first-release
+    pages: '1'
+    verification: verified
+  - text: The Phillips County Sheriff's Office first posted about the sightings on Facebook on 20 Dec (as many as 16 drones;
+      "not malicious").
+    origin: press
+    ref: doc-gazette-2020-01-05-might-be-solved
+    verification: verified
+summary: From about mid-December 2019 residents and deputies in Phillips and Yuma counties, Colorado reported groups of large
+  drones flying at night in a grid pattern; the sheriff gave at least 17, six-foot wingspans, 200-300 ft, about 7-10 p.m.,
+  squares of about 25 miles, with strobing white and red, blue and green lights and no audible sound.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
