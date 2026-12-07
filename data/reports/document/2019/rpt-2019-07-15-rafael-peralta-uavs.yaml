@@ -1,0 +1,97 @@
+id: rpt-2019-07-15-rafael-peralta-uavs
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-07-rafael-peralta-deck-log
+  also:
+    - ref: doc-twz-2021-03-23-destroyers-swarmed
+    - ref: doc-nbc-2021-03-24-mystery-drones
+    - ref: doc-skeptoid-2021-04-27-uss-kidd-incident
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2019-07-15T20:38-07:00
+        as_written: 2038 DDG 115 REPORTED FLYING UAV OVERHEAD
+        precision: minute
+        origin: source_text
+        ref: doc-navy-2019-07-rafael-peralta-deck-log
+        verification: verified
+        note: Log excerpt as attributed by The War Zone; its header is cropped.
+      - value: 2019-07-15T20:39-07:00
+        as_written: deploy its SNOOPIE teams at 8:39 PM
+        precision: minute
+        origin: press
+        ref: doc-twz-2021-03-23-destroyers-swarmed
+        verification: verified
+    note: 'Minor: the War Zone gives the SNOOPIE time; the first sighting is a minute earlier.'
+  end:
+    as_written: 2152 FOUR UAV'S SPOTTED OFF THE STARBOARD BRIDGE WING
+    value: 2019-07-15T21:52-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-rafael-peralta-deck-log
+    verification: verified
+location:
+  as_written: 32 50.3 N 117 53.6 W (20:38); 32 40.4 N 118 10.7 W (21:46)
+  lat: 32.75
+  lon: -118.0
+  precision: region
+  uncertainty_mi: 15
+  status: known
+  origin: source_text
+  ref: doc-navy-2019-07-rafael-peralta-deck-log
+  note: Between San Clemente Island and San Diego.
+witnesses:
+  count:
+    status: not_stated
+    note: Watch and lookout personnel; no number given.
+  kind:
+    - military
+  people:
+    - ref: group:socal-2019-rafael-peralta-crew
+      role: witness
+      origin: source_text
+    - ref: group:socal-2019-carnival-imagination-crew
+      role: witness
+      origin: source_text
+features:
+  object_count:
+    status: conflicting
+    candidates:
+      - value: '4'
+        as_written: FOUR UAV'S SPOTTED
+        origin: source_text
+        ref: doc-navy-2019-07-rafael-peralta-deck-log
+        verification: verified
+      - value: 5-6
+        as_written: CONFIRMED 5-6 DRONES WITHIN THEIR SIGHT
+        origin: source_text
+        ref: doc-navy-2019-07-rafael-peralta-deck-log
+        verification: verified
+        note: Carnival Imagination's count.
+  motion:
+    - term: passing_over_observer_reported
+      as_written: FLYING UAV OVERHEAD
+      origin: source_text
+      ref: doc-navy-2019-07-rafael-peralta-deck-log
+      verification: verified
+details:
+  - text: 21:23 the cruise liner Carnival Imagination hailed on channel 16 to say the drones did not come from it and that
+      it saw 5-6.
+    as_written: NOTIFY THE DRONES DID NOT ORIGINATE FROM THEIR SHIP
+    origin: source_text
+    ref: doc-navy-2019-07-rafael-peralta-deck-log
+    verification: verified
+summary: Rafael Peralta logged a UAV overhead at 20:38 PDT and sent its SNOOPIE team; at 21:23 Carnival Imagination radioed
+  that the drones were not theirs and that it could see five or six; at 21:46 two and at 21:52 four UAVs were off the starboard
+  side.
+privacy:
+  names_removed: true
+  note: Navy personnel are grouped by vessel; names in the logs are redacted. Officials and people publicly tied to the
+    case are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

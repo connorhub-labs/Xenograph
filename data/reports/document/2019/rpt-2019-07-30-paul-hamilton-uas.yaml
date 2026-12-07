@@ -1,0 +1,149 @@
+id: rpt-2019-07-30-paul-hamilton-uas
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-07-31-paul-hamilton-oprep
+  also:
+    - ref: doc-navy-2019-07-30-paul-hamilton-uas-slide
+    - ref: doc-twz-2022-10-14-bridge-illuminated
+    - ref: doc-twz-2022-01-14-drake
+    - ref: doc-navy-2022-06-socal-uas-videos
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2019-07-30T02:30-07:00
+        as_written: '0930Z: Indications of UAS'
+        precision: minute
+        origin: source_text
+        ref: doc-navy-2019-07-30-paul-hamilton-uas-slide
+        verification: verified
+      - value: 2019-07-30T02:40-07:00
+        as_written: first UAS was spotted by lookouts at 0240L
+        precision: minute
+        origin: source_text
+        ref: doc-navy-2019-07-31-paul-hamilton-oprep
+        verification: verified_ocr
+      - value: 2019-07-30T03:30-07:00
+        as_written: SNOOPIE team activated around 3:30 AM
+        precision: approx_quarter_hour
+        origin: press
+        ref: doc-twz-2021-12-17-went-on-for-weeks
+        verification: verified
+  end:
+    status: conflicting
+    candidates:
+      - value: 2019-07-30T05:30-07:00
+        as_written: '1230Z: UNK vessel and UAS out of sight'
+        precision: minute
+        origin: source_text
+        ref: doc-navy-2019-07-30-paul-hamilton-uas-slide
+        verification: verified
+      - value: 2019-07-30T05:30-07:00
+        as_written: from 0240L until 0530L
+        precision: minute
+        origin: source_text
+        ref: doc-navy-2019-07-31-paul-hamilton-oprep
+        verification: verified_ocr
+location:
+  as_written: 'PHM Location: 3254361N 11928972W'
+  lat: 32.906
+  lon: -119.483
+  precision: site
+  uncertainty_mi: 5
+  status: known
+  origin: source_text
+  ref: doc-navy-2019-07-30-paul-hamilton-uas-slide
+witnesses:
+  count:
+    status: not_stated
+    note: Watch and lookout personnel; no number given.
+  kind:
+    - military
+  people:
+    - ref: group:socal-2019-paul-hamilton-crew
+      role: witness
+      origin: source_text
+features:
+  object_count:
+    as_written: observed four UASs
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-31-paul-hamilton-oprep
+    verification: verified_ocr
+  shape:
+    - term: not_stated
+      as_written: Three UASs were identified visually as quadcopters
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+  light:
+    - color: white
+      behavior: steady
+      as_written: a single, solid white light
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+    - color: white
+      behavior: steady
+      count: 4
+      as_written: four white lights and a flashing red light
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+    - color: red
+      behavior: flashing
+      as_written: a flashing red light
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+    - color: white
+      behavior: beam
+      as_written: what appeared to be a searchlight or photographic device
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+  motion:
+    - term: hovering
+      as_written: hovered approximately 200 yds above PHM
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+    - term: pacing_reported
+      as_written: maneuvered to match PHM course and speed
+      origin: source_text
+      ref: doc-navy-2019-07-31-paul-hamilton-oprep
+      verification: verified_ocr
+sensors:
+  - kind: photo
+    status: known
+    value: SNOOPIE photo of one UAS on the slide
+    refs:
+      - ref: doc-navy-2019-07-30-paul-hamilton-uas-slide
+  - kind: video
+    status: known
+    value: Video narrated 'multiple UAS ... CPA 100 feet in altitude off the bow' (released 2022; not viewed)
+    refs:
+      - ref: doc-navy-2022-06-socal-uas-videos
+details:
+  - text: A draft public-affairs statement called the UAS actions not in accordance with COLREGs, creating a risk of collision;
+      origin unknown.
+    origin: source_text
+    ref: doc-navy-2019-07-30-paul-hamilton-uas-slide
+    verification: verified
+  - text: No countermeasures were used and the report found no impact on the mission (The War Zone's reading of the OPREP).
+    origin: press
+    ref: doc-twz-2022-10-14-bridge-illuminated
+    verification: verified
+summary: Paul Hamilton reported four UAS around it from about 02:30-02:40 to 05:30 PDT on 30 July, as close as 200 yd; one
+  with a solid white light, one with four white lights and a red flasher hovering above, and two that lit the bow and bridge
+  with a searchlight-like beam. Three were seen to be quadcopters.
+privacy:
+  names_removed: true
+  note: Navy personnel are grouped by vessel; names in the logs are redacted. Officials and people publicly tied to the
+    case are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
