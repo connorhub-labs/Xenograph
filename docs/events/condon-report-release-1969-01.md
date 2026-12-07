@@ -51,7 +51,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Cases and events cited
 
-`evt-mcminnville-oregon-1950-05-11` (new stub, Case 46), `evt-montana-film-1950` (Case 47), `evt-tremonton-film-1952-07-02` (Case 49), `evt-zanesville-ohio-photographs` (new stub, Section II); Case 4's 1957 magnesium fragment (place not named in the report, so not linked to `evt-brazil-magnesium-fragments`); the study `evt-condon-study-1966-1969`; and the Blue Book termination it led to, `evt-usaf-blue-book-termination-1969-12-17`.
+`evt-mcminnville-oregon-1950-05-11` (Case 46; added as a stub, since compiled: [mcminnville-1950.md](mcminnville-1950.md)), `evt-montana-film-1950` (Case 47), `evt-tremonton-film-1952-07-02` (Case 49), `evt-zanesville-ohio-photographs` (new stub, Section II); Case 4's 1957 magnesium fragment (place not named in the report, so not linked to `evt-brazil-magnesium-fragments`); the study `evt-condon-study-1966-1969`; and the Blue Book termination it led to, `evt-usaf-blue-book-termination-1969-12-17`.
 
 ## 5. Conflicts and drift
 

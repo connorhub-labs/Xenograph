@@ -1,0 +1,51 @@
+id: ctx-astro-1950-05-11-mcminnville-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1950-05-11-mcminnville-trent
+site:
+  name: Trent farm near McMinnville, Oregon (Condon Report coordinates)
+  lat: 45.1042
+  lon: -123.3306
+  uncertainty_mi: 0.5
+time_window:
+  start: 1950-05-11T04:30-08:00
+  end: 1950-05-11T20:00-08:00
+  timezone: PST (UTC-8)
+fact: On 11 May 1950 at the farm the Sun rose at 04:48 and set at 19:30 PST (sea-level horizon, standard refraction; the
+  hills to the west would hide it a little earlier). At 19:30 PST it was 0.7 deg below the horizon at azimuth 297; at 19:45
+  PST, 3.1 deg below at azimuth 299. If a stated evening time was daylight time, 18:30 and 18:45 PST give the Sun 9.1 and
+  6.6 deg up in the west-north-west. The Sun stood due east (azimuth 90) at 07:24 PST, 25.6 deg up; at 10:00 PST it was
+  52 deg up at azimuth 125.
+values:
+  sunrise_pst: 04:48
+  sunset_pst: '19:30'
+  sun_alt_1930_pst_deg: -0.7
+  sun_az_1930_pst_deg: 296.7
+  sun_alt_1945_pst_deg: -3.1
+  sun_az_1945_pst_deg: 299.4
+  sun_alt_1830_pst_deg: 9.1
+  sun_alt_1845_pst_deg: 6.6
+  sun_due_east_pst: 07:24
+  sun_alt_due_east_deg: 25.6
+  sun_alt_1000_pst_deg: 51.7
+  sun_az_1000_pst_deg: 124.7
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az at 64 m; sunrise and sunset from skyfield.almanac (upper
+  limb, -0.833 deg); altitudes otherwise geometric.
+inputs:
+  - Site 45 06 15 N, 123 19 50 W, 210 ft (Condon Report Case 46)
+  - 11 May 1950, 04:30-20:00 PST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_mcminnville1950.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: 'The local horizon to the west (hills) is not modelled. Says nothing about clouds. Matches the figures in the
+  sources: sunset about 7:30 (Maccabee, from the Salem report) against ''a few minutes after 7:15'' (Hartmann); Sun due
+  east about 7:23 a.m. PST, 25 deg up (Maccabee''s account of Sheaffer) or 8:20 a.m. PDT (Sheaffer 1969).'
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
