@@ -1,0 +1,118 @@
+id: rpt-2026-03-09-barksdale-shelter-in-place
+record_type: report
+source: document
+source_ref:
+  document: doc-sbadvocate-2026-03-09-threat-level-raised
+category: aerial
+observed:
+  start:
+    as_written: Texts sent out just before 6 a.m.
+    value: 2026-03-09T06:00-05:00
+    precision: upper_bound
+    status: known
+    origin: press
+    ref: doc-sbadvocate-2026-03-09-threat-level-raised
+    verification: verified
+    note: The alert texts went out just before 6 a.m. CDT on Monday 9 March; the time of the detection itself is not stated,
+      so 06:00 is an upper bound. The base's statement says only "earlier this morning".
+  duration:
+    as_written: lasted roughly four hours
+    value: about four hours (the first wave of drone activity)
+    status: known
+    origin: press
+    ref: doc-ktbs-2026-03-31-drones-new-questions
+    verification: verified
+    note: KTBS's own narration on 31 March; it agrees with the briefing's "around four hours each day" (doc-abc-2026-03-20-multiple-waves-barksdale).
+      How long the shelter-in-place lasted is a separate question (cf-bks-shelter-lifted).
+location:
+  as_written: Barksdale Air Force Base
+  precision: locality
+  status: known
+  origin: press
+  ref: doc-sbadvocate-2026-03-09-threat-level-raised
+  note: 'Place: Barksdale Air Force Base, Bossier City, Bossier Parish, Louisiana (home of the 2nd Bomb Wing''s B-52H bombers
+    and HQ Air Force Global Strike Command)'
+witnesses:
+  count:
+    status: not_stated
+    origin: press
+    ref: doc-debrief-2026-03-09-mystery-drone-barksdale
+    note: The base said it received a report; who made it is not stated.
+  kind:
+    - military
+  people:
+    - ref: group:barksdale-2026-03-security-forces
+      role: witness
+      origin: press
+      source: doc-abc-2026-03-20-multiple-waves-barksdale
+      note: The briefing puts Security Forces' observations at 9-15 March, which includes this morning.
+    - ref: person:hunter-rininger
+      role: reporting_person
+      origin: press
+      source: doc-debrief-2026-03-09-mystery-drone-barksdale
+features:
+  object_count:
+    status: conflicting
+    origin: press
+    candidates:
+      - value: 1
+        as_written: a report of an unmanned aerial system operating over the installation
+        origin: source_text
+        ref: doc-debrief-2026-03-09-mystery-drone-barksdale
+        verification: verified
+        note: Base statement of 9 March, also printed by the Advocate and KTAL.
+      - value: drones (plural), reported hovering
+        as_written: unidentified drones were reported hovering over the base
+        origin: press
+        ref: doc-ktal-2026-03-09-lockdown-shelter-in-place
+        verification: verified
+        note: What reports circulating early on 9 March said, per KTAL (page updated 21 March).
+      - value: the start of waves of 12-15 drones (9-15 March)
+        as_written: multiple waves of 12-15 drones
+        origin: press
+        ref: doc-abc-2026-03-20-multiple-waves-barksdale
+        verification: secondary_only
+        note: The 15 March briefing as quoted by ABC; it does not break the count down by day.
+  motion:
+    - term: hovering
+      as_written: reported hovering over the base
+      origin: press
+      ref: doc-ktal-2026-03-09-lockdown-shelter-in-place
+      verification: verified
+details:
+  - text: Texts sent just before 6 a.m. and shared on Facebook told personnel to shelter in place and raised the Force Protection
+      Condition to Charlie.
+    origin: press
+    ref: doc-sbadvocate-2026-03-09-threat-level-raised
+    verification: verified
+  - text: Text alerts went out shortly before social media statements; later posts said the threat level had been lowered.
+    origin: press
+    ref: doc-debrief-2026-03-09-mystery-drone-barksdale
+    verification: verified
+  - text: The shelter-in-place barred outside entry to the base; the FAA was contacted.
+    origin: press
+    ref: doc-ksla-2026-03-20-barksdale-drones
+    verification: verified
+  - text: 'Base statement: a report of an unmanned aerial system over the installation, under investigation with local authorities
+      and the FAA; unauthorized drone flights over a base are a crime under state and federal law.'
+    origin: source_text
+    ref: doc-debrief-2026-03-09-mystery-drone-barksdale
+    attributed_to: person:hunter-rininger
+    verification: verified
+  - text: 'When the order was lifted: the same morning (AFGSC, 31 March), later that day (KSLA, ABC), shortly after (Fox)
+      (cf-bks-shelter-lifted).'
+    origin: source_text
+    ref: doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+    verification: verified
+  - text: AFGSC said the shelter-in-place was ordered out of an abundance of caution in response to the initial event.
+    origin: source_text
+    ref: doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+    verification: verified
+summary: Early on Monday 9 March 2026 Barksdale Air Force Base received a report of an unmanned aerial system over the installation;
+  texts sent just before 6 a.m. ordered personnel to shelter in place and raised the base to FPCON Charlie. The order was
+  lifted the same morning or later that day, depending on the source. The FAA and local authorities were brought in.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
