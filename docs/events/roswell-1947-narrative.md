@@ -116,7 +116,7 @@ These rows are the event's `narrative_drift` entries. Two of the revival's body 
 
 ## Still open (phase 2)
 
-- `oq-rw-books-unread`: which claims first appear in the 1980, 1991 and 1992 books, which were not read.
+- `oq-rw-books-unread`: which claims first appear in the 1980 book (not read) and the 1991 and 1992 books (read only in part; the 1991 book dates the crash to 2 July and the find to 3 July, pp. 36-37, 199).
 - `oq-rw-1979-film`: what Marcel says in "UFOs Are Real".
 - `cf-rw-friedman-contact`, `cf-rw-enquirer-date`: small dating questions about how the revival began.
 - `cf-rw-dennis-nurse`, `cf-rw-ragsdale-site`: the two most contested points of the 1989-93 accounts.
