@@ -1,4 +1,6 @@
-# El Paso airspace closure, 9-12 February 2026: the narrative
+# El Paso airspace closure, February 2026: the narrative
+
+The closure itself ran from 10 to 12 February; the account runs from the laser firing of 9 February through the Fort Hancock engagement of 26 February to the responses of April and June.
 
 > Companion to the write-up [el-paso-2026.md](el-paso-2026.md) and the event record `evt-el-paso-airspace-2026-02-10`. Every statement is attributed to the record it comes from; where sources disagree, both versions are given with the conflict ID. Times are Mountain Standard Time (MST, UTC-7) unless marked ET (Eastern) or UTC. The records win if this text and they disagree.
 

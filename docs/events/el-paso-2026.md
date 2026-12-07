@@ -1,4 +1,4 @@
-# Worked example: El Paso airspace closure after a counter-drone laser firing, 9-12 February 2026
+# Worked example: El Paso airspace closure after a counter-drone laser firing, February 2026
 
 > **Narrative:** the full account in event order, with how the explanations shifted day by day, is in [el-paso-2026-narrative.md](el-paso-2026-narrative.md).
 
