@@ -8,7 +8,7 @@ Reports say what was reported. The FAA's "weather phenomenon", United's "no reco
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 41 | 22 verified, 12 known_unlocated, 3 secondary_only, 2 verified_ocr, 2 located |
+| Documents | 41 | 22 verified, 11 known_unlocated, 3 secondary_only, 3 verified_ocr, 2 located |
 | People | 33 | 22 named (public role or publicly tied to the case), 7 groups, 4 pseudonymous individuals |
 | Analyses | 15 | 14 different authors |
 | Links | 0 |  |
