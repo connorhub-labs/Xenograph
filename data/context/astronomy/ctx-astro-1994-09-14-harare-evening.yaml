@@ -1,0 +1,40 @@
+id: ctx-astro-1994-09-14-harare-evening
+record_type: context
+layer: astronomy
+about:
+  - rpt-1994-09-14-southern-africa-bright-object
+site:
+  name: Harare, Zimbabwe
+  lat: -17.83
+  lon: 31.05
+  uncertainty_mi: 5
+time_window:
+  start: 1994-09-14T20:50+02:00
+  end: 1994-09-14T21:05+02:00
+  timezone: CAT (UTC+2)
+fact: 'At Harare on 14 September 1994 the Sun set at 17:50 CAT and was more than 43 deg below the horizon at 20:50 (full
+  darkness). The Moon, 75 % lit, stood high in the west: 75.5 deg up at azimuth 270 at 20:50 and 72 deg at 21:05 (set 01:31
+  next morning).'
+values:
+  sunset_cat: '17:50'
+  sun_alt_2050_deg: -43.3
+  moon_alt_2050_deg: 75.5
+  moon_az_2050_deg: 270.2
+  moon_alt_2105_deg: 72.0
+  moon_illuminated: 0.75
+method: Skyfield with JPL DE421; topocentric apparent alt/az.
+inputs:
+  - Harare 17.83 S, 31.05 E, 1,490 m
+  - 14 Sep 1994, 20:50-21:05 CAT
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris (skyfield-data)
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_ariel1994.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: A bright Moon high in the west means a moonlit sky; no source read mentions the Moon.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

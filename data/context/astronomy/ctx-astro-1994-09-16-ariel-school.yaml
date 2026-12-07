@@ -1,0 +1,49 @@
+id: ctx-astro-1994-09-16-ariel-school
+record_type: context
+layer: astronomy
+about:
+  - rpt-1994-09-16-ruwa-ariel-school
+  - rpt-1994-09-16-ruwa-dawn-glow
+site:
+  name: Ariel School, Ruwa, Zimbabwe (Wikipedia coordinate)
+  lat: -17.8635
+  lon: 31.2911
+  uncertainty_mi: 0.3
+time_window:
+  start: 1994-09-16T05:00+02:00
+  end: 1994-09-16T10:30+02:00
+  timezone: CAT (UTC+2)
+fact: 'On 16 September 1994 at the school the Sun rose at 05:49 CAT. During morning break it stood high in the north-east:
+  56.0 deg up at azimuth 55.5 at 10:00, 58.9 deg at azimuth 51.0 at 10:15 and 61.6 deg at azimuth 45.7 at 10:30. The Moon
+  (87 % lit) was below the horizon all morning (set 03:08, rose 15:02).'
+values:
+  sunrise_cat: 05:49
+  sunset_cat: '17:49'
+  moonset_cat: 03:08
+  moonrise_cat: '15:02'
+  sun_alt_1000_deg: 56.0
+  sun_az_1000_deg: 55.5
+  sun_alt_1015_deg: 58.9
+  sun_az_1015_deg: 51.0
+  sun_alt_1030_deg: 61.6
+  sun_az_1030_deg: 45.7
+  moon_alt_1015_deg: -55.9
+  moon_illuminated: 0.87
+method: Skyfield with JPL DE421; topocentric apparent alt/az at 1,500 m; rise and set from skyfield.almanac.
+inputs:
+  - Site 17.8635 S, 31.2911 E, about 1,500 m
+  - 16 Sep 1994, 05:00-10:30 CAT
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris (skyfield-data)
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_ariel1994.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: The direction from the playground to the place watched is not fixed by any source read (Reid 2022 says the
+  children looked about north); whether sunlight could glint toward the playground from that spot is not computed. Says
+  nothing about cloud (see ctx-wx-1994-09-16-harare).
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

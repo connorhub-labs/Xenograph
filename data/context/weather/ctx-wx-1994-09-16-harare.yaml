@@ -1,0 +1,67 @@
+id: ctx-wx-1994-09-16-harare
+record_type: context
+layer: weather
+about:
+  - rpt-1994-09-16-ruwa-ariel-school
+  - rpt-1994-09-14-southern-africa-bright-object
+  - rpt-1994-09-20-ariel-school-site-examination
+site:
+  name: Harare airport synoptic station (WMO 67775, FVHA)
+  lat: -17.9302
+  lon: 31.0943
+  note: About 20 km west-south-west of the school, 1,490 m.
+time_window:
+  start: 1994-09-14T14:00+02:00
+  end: 1994-09-17T23:59+02:00
+  timezone: CAT (UTC+2)
+fact: 'Harare airport, 16 September 1994: no cloud reported at 08:00 and 11:00 CAT, haze, visibility 7-9 km, wind east-north-east
+  (060-070 deg) at 5-7 m/s, temperature 18.4 C at 08:00 and 24.3 C at 11:00 (dew point 10-11 C); 1/8 cloud at 2,100 m by
+  14:00; daily maximum 28.2 C, minimum 13.6 C, no rain. 14 September, 20:00 CAT: 3/8 cloud at about 1,500 m, visibility
+  20 km, 23.5 C, haze; 23:00: 1/8 cloud. Maxima 14-17 Sept: 29.1, 27.8, 28.2, 29.4 C; no rain on any day.'
+values:
+  obs_0800_cat_16sep:
+    temp_c: 18.4
+    dewpoint_c: 11.4
+    wind_deg: 60
+    wind_ms: 6.7
+    vis_m: 7000
+    cloud_oktas: 0
+    weather: haze
+  obs_1100_cat_16sep:
+    temp_c: 24.3
+    dewpoint_c: 10.0
+    wind_deg: 70
+    wind_ms: 5.1
+    vis_m: 9000
+    cloud_oktas: 0
+    weather: haze
+  max_c_16sep: 28.2
+  min_c_16sep: 13.6
+  obs_2000_cat_14sep:
+    temp_c: 23.5
+    cloud_oktas: 3
+    cloud_base_m: 1500
+    vis_m: 20000
+    weather: haze
+method: Three-hourly synoptic reports (ISD) and daily summaries (GSOD) fetched from the NOAA NCEI access service; units
+  converted (tenths of deg C, m/s, deg F to deg C).
+inputs:
+  - ISD global-hourly, station 67775099999, 14 and 16 Sep 1994
+  - GSOD 1994, station 67775099999
+data_source:
+  - name: NOAA NCEI Global Hourly (ISD) and Global Summary of the Day
+    identifier: '67775099999'
+    url: https://www.ncei.noaa.gov/access/services/data/v1
+    license: public domain (NOAA)
+    retrieved: '2026-12-06'
+    ref: doc-ncei-1994-09-harare-synop
+generated_by:
+  script: context/wx_ariel1994.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Airport readings 20 km away, not at the school. The 20 September daily summary was not fetched, so the newsletter's
+  33 C for the site visit is not checked. Hind's paper quotes the headmaster as putting the temperature at about 38 C 'that
+  day' (which day is not clear); the airport maximum on 16 September was 28.2 C (cf-ariel94-temperature).
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
