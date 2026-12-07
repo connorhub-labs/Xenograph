@@ -8,8 +8,8 @@ Being in the collection is not a finding about a file. Views on the files and on
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
-| Documents | 277 | 230 located, 46 verified, 1 secondary_only |
-| Events | 6 | 4 stubs, 2 compiled |
+| Documents | 277 | 226 located, 50 verified, 1 secondary_only |
+| Events | 7 | 4 stubs, 3 compiled |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |
@@ -92,8 +92,8 @@ Fourteen files, 1981-1996, with the Rendlesham Forest file DEFE 24/1948.
 - The night of 30-31 March 1993 (Cosford), the 1970 Lightning crash file and Belgian Air Staff letters on F-16 radar 'lock-ons'. (`evt-cosford-1993-03-31`, `evt-lightning-f6-crash-1970-09-08`, `doc-tna-2009-08-highlights-guide`)
 - About 4,000 pages (ABC News); 609 reports in 1996. (`doc-abc-2009-08-ufos-on-record`)
 
-- **Records listed (files and documents about the release):** 18 (14 located, 4 verified)
-- **Events with files in this release (3):** `evt-rendlesham-forest-1980-12`, `evt-lightning-f6-crash-1970-09-08`, `evt-cosford-1993-03-31`
+- **Records listed (files and documents about the release):** 18 (10 located, 8 verified)
+- **Events with files in this release (4):** `evt-rendlesham-forest-1980-12`, `evt-lightning-f6-crash-1970-09-08`, `evt-cosford-1993-03-31`, `evt-belgian-wave-1989-1990`
 - **Coverage:** `doc-bbc-2009-08-17-minister-warned-over-uk-roswell`, `doc-abc-2009-08-ufos-on-record`
 
 ### R05: Release 5 (February 2010), 2010-02-18 (24 files in the publisher's count)

@@ -1,0 +1,72 @@
+id: ctx-astro-1990-03-30-ramillies-sky
+record_type: context
+layer: astronomy
+about:
+  - rpt-1990-03-30-ramillies-renquin
+  - rpt-1990-03-30-thorembais-pinson-patrol
+site:
+  name: Ramillies, Walloon Brabant
+  lat: 50.635
+  lon: 4.905
+  uncertainty_mi: 2
+  note: Hand-set village centre.
+time_window:
+  start: 1990-03-30T22:30+02:00
+  end: 1990-03-31T01:30+02:00
+  timezone: CEST (UTC+2)
+fact: 'Jupiter stood in the west: 40 deg up at azimuth 258 at 23:00, 30 deg at 271 at 00:00, 21 deg at 282 at 01:00.
+  The Moon (23% lit, waxing) was 22 deg up at azimuth 283 at 23:00 and set soon after 01:30. Venus, Mars and Saturn were
+  below the horizon all night.'
+rows:
+  - time_cest: '22:30'
+    moon_alt: 26.8
+    moon_az: 278
+    jupiter_alt: 44.5
+    jupiter_az: 251
+  - time_cest: '23:00'
+    moon_alt: 22.4
+    moon_az: 283
+    jupiter_alt: 39.9
+    jupiter_az: 258
+  - time_cest: '23:30'
+    moon_alt: 18.0
+    moon_az: 288
+    jupiter_alt: 35.2
+    jupiter_az: 265
+  - time_cest: 00:00
+    moon_alt: 13.7
+    moon_az: 293
+    jupiter_alt: 30.4
+    jupiter_az: 271
+  - time_cest: 00:30
+    moon_alt: 9.7
+    moon_az: 299
+    jupiter_alt: 25.7
+    jupiter_az: 276
+  - time_cest: 01:00
+    moon_alt: 5.8
+    moon_az: 304
+    jupiter_alt: 21.0
+    jupiter_az: 282
+  - time_cest: 01:30
+    moon_alt: 2.1
+    moon_az: 309
+    jupiter_alt: 16.4
+    jupiter_az: 287
+method: Skyfield with JPL DE421; topocentric apparent altitude/azimuth at 140 m; no refraction.
+inputs:
+  - Ramillies 50.635 N, 4.905 E, 140 m (hand-set)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_belgium1989.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: The first caller looked toward Thorembais-Gembloux (roughly south to south-west of Ramillies), and the formation
+  was later reported moving slowly against the stars; directions to individual lights are not given in the sources read,
+  so the table cannot be matched to them. Bright stars are not listed.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
