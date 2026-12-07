@@ -1,0 +1,98 @@
+id: ctx-astro-1997-03-13-phoenix
+record_type: context
+layer: astronomy
+about:
+  - evt-phoenix-lights-1997
+site:
+  name: Prescott, Phoenix and Tucson, Arizona (city centres)
+  lat: 33.45
+  lon: -112.07
+  uncertainty_mi: 120
+  note: Three hand-set city-centre points along the reported path (Prescott 34.54N 112.47W; Phoenix 33.45N 112.07W;
+    Tucson 32.22N 110.97W); the Hale-Bopp figures are for Phoenix only.
+time_window:
+  start: 1997-03-13T19:30-07:00
+  end: 1997-03-13T22:30-07:00
+  timezone: MST (UTC-7); Arizona keeps no daylight saving time
+fact: Sunset at Phoenix was 18:34 MST and astronomical darkness began at 19:57, so the 20:00-20:30 reports fall in
+  full night. The Moon, a waxing crescent about one-third lit, stood about 45 deg up in the west-south-west (azimuth
+  about 257) at 20:00 and about 21 deg up in the west (azimuth about 275) at 22:00; it set at 23:51. Mars was about
+  15 deg up in the east at 20:00 and about 39 deg up in the east-south-east at 22:00. Venus, Jupiter and Saturn were
+  below the horizon (Saturn set about 19:40). Comet Hale-Bopp, six days after its closest approach to Earth, was low
+  in the north-west from Phoenix, about 7 deg up at azimuth 317 at 19:30, 3 deg up at azimuth 321 at 20:00, and set
+  at about 20:25.
+rows:
+  - site: Phoenix
+    time_mst: '19:30'
+    sun_alt: -12.3
+    moon_alt: 51.4
+    moon_az: 252
+    mars_alt: 8.6
+    mars_az: 91
+    hale_bopp_alt: 7.2
+    hale_bopp_az: 317
+  - site: Phoenix
+    time_mst: '20:00'
+    sun_alt: -18.5
+    moon_alt: 45.5
+    moon_az: 257
+    mars_alt: 14.9
+    mars_az: 95
+    hale_bopp_alt: 3.1
+    hale_bopp_az: 321
+  - site: Phoenix
+    time_mst: '20:30'
+    sun_alt: -24.7
+    moon_alt: 39.5
+    moon_az: 262
+    mars_alt: 21.1
+    mars_az: 99
+    hale_bopp_alt: -0.7
+    hale_bopp_az: 325
+  - site: Phoenix
+    time_mst: '22:00'
+    sun_alt: -41.9
+    moon_alt: 21.4
+    moon_az: 275
+    mars_alt: 39.1
+    mars_az: 115
+  - site: Prescott
+    time_mst: '20:00'
+    sun_alt: -18.0
+    moon_alt: 45.6
+    moon_az: 256
+    mars_alt: 14.4
+    mars_az: 95
+  - site: Tucson
+    time_mst: '20:30'
+    sun_alt: -25.9
+    moon_alt: 38.7
+    moon_az: 264
+    mars_alt: 22.2
+    mars_az: 99
+method: Skyfield 1.55 with JPL DE421 for the Sun, Moon and planets (topocentric apparent altitude/azimuth, no refraction);
+  rise, set and twilight times from Skyfield's almanac for Phoenix. Hale-Bopp (C/1995 O1) from the JPL Horizons API
+  (observer table, airless apparent azimuth/elevation, site 112.07W 33.45N 340 m), queried 6 Dec 2026.
+inputs:
+  - Sites (city centres, hand-set) Prescott 34.54N 112.47W 1640 m; Phoenix 33.45N 112.07W 340 m; Tucson 32.22N 110.97W
+    730 m
+  - Times 19:30-22:30 MST at 30-minute steps
+  - JPL DE421 (skyfield-data); JPL Horizons solution JPL#226 for C/1995 O1
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+  - name: JPL Horizons
+    url: https://ssd.jpl.nasa.gov/horizons/
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_phoenix1997.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun, Moon, planets and comet were from three city centres; it does not say what anyone
+  saw. Witnesses were spread over several hundred miles, so positions differ by a degree or two from place to place.
+  Horizons' model magnitude for the comet (about 5.4) comes from a generic formula and is not its observed brightness,
+  so it is left out. The 22:00 lights were reported over the Estrella mountains south-west of Phoenix; the Moon was
+  then about 21 deg up due west, to the right of that direction.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
