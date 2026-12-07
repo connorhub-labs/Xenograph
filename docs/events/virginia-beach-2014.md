@@ -107,7 +107,7 @@ No context facts were computed. Most reports are daytime radar and visual contac
 
 ### Verified (read in clean text or on the image)
 
-`doc-nyt-2019-05-26-wow-what-is-that`, `doc-twz-2019-05-27-pilots-disclose`, `doc-twz-2019-06-20-multiple-squadrons`, `doc-twz-2019-06-22-radar-reflectors`, `doc-metabunk-2019-06-22-cube-in-sphere`, `doc-history-2019-04-25-navy-guidelines`, `doc-aerospaceamerica-2019-10-31-damn-things`, `doc-twz-2020-05-12-hazard-reports`, `doc-blackvault-2020-10-09-nyt-unreported`, `doc-twz-2021-04-15-adversary-drones`, `doc-cbs-2021-05-16-60-minutes-ufo-transcript`, `doc-graves-2023-07-26-written-testimony`, `doc-house-2023-07-26-uap-hearing`, `doc-gallaudet-2024-11-13-written-statement`, `doc-debrief-2021-06-24-graves-atlantic`.
+`doc-nyt-2019-05-26-wow-what-is-that`, `doc-twz-2019-05-27-pilots-disclose`, `doc-twz-2019-06-20-multiple-squadrons`, `doc-twz-2019-06-22-radar-reflectors`, `doc-metabunk-2019-06-22-cube-in-sphere`, `doc-history-2019-04-25-navy-guidelines`, `doc-aerospaceamerica-2019-10-31-damn-things`, `doc-twz-2020-05-12-hazard-reports`, `doc-blackvault-2020-10-09-nyt-unreported`, `doc-twz-2021-04-15-rogoway-adversary-drones`, `doc-cbs-2021-05-16-60-minutes-ufo-transcript`, `doc-graves-2023-07-26-written-testimony`, `doc-house-2023-07-26-uap-hearing`, `doc-gallaudet-2024-11-13-written-statement`, `doc-debrief-2021-06-24-graves-atlantic`.
 
 ### OCR or transcription only (verified_ocr)
 
