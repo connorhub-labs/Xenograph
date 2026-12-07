@@ -19,7 +19,7 @@ The event was filed in this archive as a stub because a questioner at the June 2
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 67 | 55 verified, 6 secondary_only, 3 located, 2 known_unlocated, 1 verified_ocr |
+| Documents | 69 | 55 verified, 6 secondary_only, 3 located, 2 sought, 2 known_unlocated, 1 verified_ocr |
 | People | 28 | 25 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 17 different authors |
 | Links | 0 |  |
@@ -55,7 +55,7 @@ Officials are named in their roles with an `agency`: Transportation Secretary Se
 - **Through a verbatim copy** (`verified_ocr`): NOTAM FDC 6/2233 (`doc-faa-2026-02-11-notam-fdc-6-2233`), whose FAA page is gone; the fields were checked against Flightradar24, El Paso Matters and CNN.
 - **Known through quotation** (`secondary_only`): the administration's statement blaming the FAA Administrator, the DHS field intelligence assessment (NOTUS), the JIATF-401 test announcement, the Fort Hancock NOTAM, the LiveATC audio, and the New York Times story of 11 February.
 - **Not obtained** (`known_unlocated` / `located`): the FAA-Defense emails of 23 January-10 February (`doc-faa-dod-2026-01-02-laser-emails`), the Senate Armed Services hearing of 26 February, Reuters' 13 February New Mexico story (headline only), and two explainers collected but not read closely (Scientific American, The Debrief). Bloomberg's 15 February story was read only to the paywall.
-- **Newspapers.com:** the newspaper-page folder for this event was empty when re-listed before finishing, so no newspaper page images were read. The El Paso Times, KTSM and Border Report were not reached (`oq-elp26-local-press`).
+- **Newspapers.com:** the newspaper-page folder for this event was empty when re-listed before finishing, so no newspaper page images were read. The El Paso Times, KTSM and Border Report were not reached (`oq-elp26-local-press`); the El Paso Times and Las Cruces Sun-News pages of 11-14 February are recorded as `sought` leads (`doc-elpasotimes-2026-02-11-airspace-closure-coverage`, `doc-lcsun-2026-02-11-airspace-closure-coverage`).
 
 Evidence copies are in the archive copy under `a local archive copy` (press/, official/, analyses/, later/, extracted text, source list); records hold pointers only. Video and audio (news conferences, LiveATC) were not downloaded and are listed as leads.
 
