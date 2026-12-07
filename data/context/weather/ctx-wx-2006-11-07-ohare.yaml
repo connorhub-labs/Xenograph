@@ -1,0 +1,52 @@
+id: ctx-wx-2006-11-07-ohare
+record_type: context
+layer: weather
+about:
+  - evt-ohare-chicago-2006-11-07
+site:
+  name: O'Hare International Airport ASOS (KORD); soundings at Lincoln IL (KILX) and Davenport IA (KDVN)
+  lat: 41.995
+  lon: -87.934
+time_window:
+  start: 2006-11-07T15:51-06:00
+  end: 2006-11-07T18:00-06:00
+  timezone: CST (UTC-6)
+fact: 'O''Hare observations at 15:51 and 16:51 CST: overcast at 1,900 ft, visibility 4-5 miles in haze, no precipitation
+  reported, wind west-south-west to west 4-7 kt, temperature 11.7 C (53 F), dew point 8.9 C; the overcast base had risen
+  from 1,100 ft at midday. The 18:00 CST soundings at Lincoln IL and Davenport IA show air above about 1.5 km much drier,
+  the temperature first below 0 C at about 3,150-3,260 m MSL (roughly 10,300-10,700 ft), and at Davenport a near-saturated
+  layer at about 3,150 m with temperatures of -0.5 to -0.9 C.'
+values:
+  ord_metar_2151z: KORD 072151Z 27007KT 4SM HZ OVC019 12/09 A2980
+  ord_metar_2251z: KORD 072251Z 23004KT 5SM HZ OVC019 12/09 A2980
+  ceiling_ft_agl: 1900
+  temp_c: 11.7
+  dewpoint_c: 8.9
+  freezing_level_m_msl:
+    KILX: 3260
+    KDVN: 3153
+method: METARs read from the Iowa Environmental Mesonet ASOS archive; radiosonde profiles from the IEM RAOB service; first
+  level below 0 C taken from the reported levels.
+inputs:
+  - ORD ASOS METARs 7 Nov 2006 19:00-24:00 UTC
+  - KILX and KDVN soundings 00Z 8 Nov 2006
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive (NOAA/FAA observations)
+    identifier: ORD
+    url: https://mesonet.agron.iastate.edu/request/download.phtml
+    license: public domain (NOAA)
+  - name: Iowa Environmental Mesonet RAOB archive (NOAA soundings)
+    identifier: KILX, KDVN
+    url: https://mesonet.agron.iastate.edu/archive/raob/
+    license: public domain (NOAA)
+generated_by:
+  script: context/wx_ohare2006.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: 'A ceilometer sees only the lowest layer: whether there was a second, higher layer over O''Hare cannot be read
+  from the METARs; NARCAP''s Puckett put a second layer at about 8,000-9,000 ft from the Davenport sounding. The soundings
+  are 110-140 miles away and 90 minutes after the sightings. The research plan mentioned light rain; the 15:51-16:51 observations
+  report haze only (NARCAP says a few light showers fell earlier in the day).'
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

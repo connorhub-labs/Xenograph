@@ -1,0 +1,45 @@
+id: ctx-astro-2006-11-07-ohare
+record_type: context
+layer: astronomy
+about:
+  - evt-ohare-chicago-2006-11-07
+site:
+  name: Concourse C, O'Hare International Airport
+  lat: 41.9787
+  lon: -87.902
+time_window:
+  start: 2006-11-07T16:00-06:00
+  end: 2006-11-07T17:00-06:00
+  timezone: CST (UTC-6)
+fact: Sunset at O'Hare was 16:38 CST; civil twilight lasted to 17:07. The Sun stood 5.7 deg up at 16:00, 3.2 deg at 16:15,
+  0.6 deg at 16:30 (geometric), low in the west-south-west (azimuth 242-249). The Moon (92% lit) was below the horizon.
+rows:
+  - time_cst: '16:00'
+    sun_alt: 5.7
+    sun_az: 242
+  - time_cst: '16:15'
+    sun_alt: 3.2
+    sun_az: 244
+  - time_cst: '16:30'
+    sun_alt: 0.6
+    sun_az: 247
+  - time_cst: '16:45'
+    sun_alt: -2.0
+    sun_az: 249
+method: Skyfield with JPL DE421; geometric altitudes; sunset and twilight with standard refraction.
+inputs:
+  - Site 41.9787 N 87.9020 W, 200 m (hand-set on Concourse C)
+  - Times 16:00-17:00 CST
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_ohare2006.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Under the overcast the Sun itself was hidden; the figures say how much daylight remained, not what anyone saw.
+  Sources give sunset as 4:38 (Arlington Cardinal, Weather Underground) and 'shortly after 16:43' (NARCAP, from the radar
+  sun spike).
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
