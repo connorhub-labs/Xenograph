@@ -1,0 +1,112 @@
+id: rpt-1942-02-25-long-beach-planes
+record_type: report
+source: document
+source_ref:
+  document: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+  pages: '2'
+  also:
+    - ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+      pages: '283'
+    - ref: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+    - ref: doc-detroittimes-1942-02-25-guns-rout-plane
+    - ref: doc-mcallen-1942-02-26-stimson-15-planes
+    - ref: doc-laexaminer-1942-02-25-air-raiders-repelled
+category: aerial
+observed:
+  start:
+    as_written: At 0243, planes were reported near Long Beach
+    value: 1942-02-25T02:43-07:00
+    status: known
+    origin: secondary
+    ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+    verification: verified_ocr
+    precision: approx_minute
+    note: Time the information center logged the report; the police accounts give no time.
+location:
+  as_written: coastal Los Angeles County, Long Beach
+  lat: 33.77
+  lon: -118.19
+  precision: city
+  uncertainty_mi: 8
+  status: known
+  origin: press
+  ref: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+witnesses:
+  count:
+    status: not_stated
+  kind:
+    - law_enforcement
+    - civilian
+  people:
+    - ref: group:long-beach-1942-02-25-police-observers
+      role: witness
+      origin: press
+      source: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+      verification: verified_ocr
+    - ref: group:la-1942-02-25-public-observers
+      role: witness
+      origin: press
+      source: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+      verification: verified
+features:
+  motion:
+    - term: formation
+      as_written: two separate flights, or the same one twice
+      origin: press
+      ref: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+      verification: verified_ocr
+      attributed_to: group:long-beach-1942-02-25-police-observers
+    - term: transit
+      as_written: veered south and disappeared
+      origin: press
+      ref: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+      verification: verified_ocr
+      attributed_to: group:long-beach-1942-02-25-police-observers
+  object_count:
+    as_written: Some observers claimed to have seen two planes over Long Beach
+    value: 2
+    status: conflicting
+    candidates:
+      - value: 2
+        as_written: Some observers claimed to have seen two planes over Long Beach
+        origin: press
+        ref: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+        verification: verified
+      - value: several in each of two flights
+        as_written: Witnesses said they saw several planes in each flight
+        origin: press
+        ref: doc-detroittimes-1942-02-25-guns-rout-plane
+        verification: verified_ocr
+      - value: one, very high
+        as_written: Only one unidentified plane flew over Los Angeles
+        origin: press
+        ref: doc-detroittimes-1942-02-25-guns-rout-plane
+        verification: verified_ocr
+      - value: at least 50 (Long Beach police estimate)
+        as_written: police estimated there must have been at least 50 planes in the sky
+        origin: press
+        ref: doc-laexaminer-1942-02-25-air-raiders-repelled
+        verification: verified
+details:
+  - text: 'UP route: the first flight came in over Redondo Beach toward the municipal airport and the North American plant,
+      then turned south toward Long Beach; the second came over the Palos Verdes hills and went out to sea near Seal Beach.'
+    origin: press
+    ref: doc-detroittimes-1942-02-25-guns-rout-plane
+    verification: verified_ocr
+  - text: Police in Long Beach, Huntington Park and Inglewood said they saw planes at the apex of the searchlights.
+    origin: press
+    ref: doc-mcallen-1942-02-26-stimson-15-planes
+    verification: verified_ocr
+  - text: 'Examiner: observers at Long Beach described two flights about 20 minutes apart, the first from the Downey area
+      (having come from Santa Monica), the second from the sea over Signal Hill; heavy firing there about 4 a.m.'
+    origin: press
+    ref: doc-laexaminer-1942-02-25-air-raiders-repelled
+    verification: verified
+summary: Long Beach police and other observers said they saw planes caught in the searchlight beams over coastal Los Angeles
+  County, in two flights (or one seen twice) that came a few miles inland and turned south. The AAF history logs planes
+  reported near Long Beach at 0243.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

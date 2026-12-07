@@ -1,0 +1,143 @@
+id: rpt-1942-02-25-santa-monica-balloon
+record_type: report
+source: document
+source_ref:
+  document: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+  pages: '283'
+  also:
+    - ref: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+    - ref: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+    - ref: doc-aaj-1949-05-murphy-ninth-army-aaa
+      pages: '5'
+    - ref: doc-harnisch-2011-03-11-saucers-over-la-part5
+    - ref: doc-skeptoid-2009-09-15-battle-of-los-angeles
+    - ref: doc-laexaminer-1942-02-25-kinsler-no-hysteria
+    - ref: doc-laexaminer-1942-02-25-air-raiders-repelled
+category: aerial
+observed:
+  start:
+    as_written: At 0306 a balloon carrying a red flare was seen over Santa Monica
+    value: 1942-02-25T03:06-07:00
+    status: conflicting
+    candidates:
+      - value: 1942-02-25T03:06-07:00
+        as_written: At 0306 a balloon carrying a red flare was seen over Santa Monica
+        origin: secondary
+        ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+        verification: verified_ocr
+        precision: approx_minute
+        pages: '283'
+      - value: 1942-02-25T03:06-07:00
+        as_written: At 3:06 a.m., an object resembling a balloon was sighted over Santa Monica
+        origin: secondary
+        ref: doc-harnisch-2011-03-11-saucers-over-la-part5
+        verification: verified
+        precision: approx_minute
+        note: Military report as quoted in the Los Angeles Times of 25 Feb 1962, as quoted by Harnisch.
+      - value: 1942-02-25T01:00-07:00
+        as_written: sent up a meteorological balloon about 1:00 A.M.
+        origin: source_text
+        ref: doc-aaj-1949-05-murphy-ninth-army-aaa
+        verification: verified
+        precision: approx_hour
+        pages: '5'
+        note: Murphy's time for the balloon release, not for a sighting.
+location:
+  as_written: over Santa Monica; moving slowly down the coast from Santa Monica
+  lat: 34.02
+  lon: -118.49
+  precision: city
+  uncertainty_mi: 5
+  status: known
+  origin: secondary
+  ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+witnesses:
+  count:
+    status: not_stated
+  kind:
+    - military
+    - civilian
+  people:
+    - ref: anon:gardena-1942-02-25-air-raid-warden
+      role: witness
+      origin: press
+      source: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+      verification: verified_ocr
+      note: Describes a balloon-like bag at the centre of the fire, place in the sky not given.
+    - ref: group:la-1942-02-25-public-observers
+      role: witness
+      origin: press
+      source: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+      verification: verified
+    - ref: person:jules-kinsler
+      role: witness
+      origin: press
+      source: doc-laexaminer-1942-02-25-kinsler-no-hysteria
+      verification: verified
+      note: Red flares, not the balloon itself.
+features:
+  shape:
+    - term: sphere
+      as_written: a balloon carrying a red flare
+      origin: secondary
+      ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+      verification: verified_ocr
+    - term: sphere
+      as_written: a bag that looked something like a balloon
+      origin: press
+      ref: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+      verification: verified_ocr
+      attributed_to: anon:gardena-1942-02-25-air-raid-warden
+      detail: He said he saw it torn to shreds by the gunfire and settle slowly to earth.
+  light:
+    - color: red
+      as_written: a balloon carrying a red flare
+      origin: secondary
+      ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+      verification: verified_ocr
+    - color: red
+      as_written: Red flares were sent up at one time
+      origin: press
+      ref: doc-laexaminer-1942-02-25-kinsler-no-hysteria
+      verification: verified
+      attributed_to: person:jules-kinsler
+      detail: Climbing slowly in groups of eight or ten, like a lighted kite.
+  motion:
+    - term: slow_steady
+      as_written: An unidentified object moving slowly down the coast from Santa Monica
+      origin: press
+      ref: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+      verification: verified
+      detail: Variously reported as a balloon and an airplane.
+    - term: descending
+      as_written: settle slowly to earth
+      origin: press
+      ref: doc-wdnews-1942-02-25-los-angeles-guns-block-planes
+      verification: verified_ocr
+      attributed_to: anon:gardena-1942-02-25-air-raid-warden
+details:
+  - text: Four batteries opened fire, whereupon 'the air over Los Angeles erupted like a volcano'.
+    origin: secondary
+    ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+    verification: verified_ocr
+    pages: '283'
+  - text: Murphy's board found that the firing was ordered by a young Air Force controller in the Fighter Command operations
+      room after someone reported a balloon; told it was not that kind of balloon, he ordered firing anyway, without authority.
+    origin: source_text
+    ref: doc-aaj-1949-05-murphy-ninth-army-aaa
+    verification: verified
+    pages: '5'
+    attributed_to: person:john-g-murphy-aaa
+  - text: A Hollywood Hills resident reported what looked like balloons, apparently sent up in the west end of the city.
+    origin: press
+    ref: doc-laexaminer-1942-02-25-air-raiders-repelled
+    verification: verified
+summary: At about 3:06 a.m. a balloon carrying a red flare was reported over Santa Monica and four batteries opened fire.
+  The AP described an object moving slowly down the coast from Santa Monica, reported both as a balloon and as a plane;
+  a Gardena air raid warden described the fire centring on a balloon-like bag that he saw torn up and settle to earth. Murphy
+  (1949) wrote that an AA regiment had released a weather balloon about 1 a.m.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

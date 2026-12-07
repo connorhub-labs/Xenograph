@@ -1,0 +1,66 @@
+id: ctx-astro-1942-02-25-los-angeles
+record_type: context
+layer: astronomy
+about:
+  - evt-battle-of-los-angeles-1942-02-25
+  - rpt-1942-02-25-barrage-searchlight-objects
+  - rpt-1942-02-25-santa-monica-balloon
+  - rpt-1942-02-25-murphy-hotel-roof
+site:
+  name: Downtown Los Angeles
+  lat: 34.05
+  lon: -118.25
+  uncertainty_mi: 10
+  note: Hand-set city centre; Santa Monica (34.02 N, 118.49 W) gives times within a minute or two.
+time_window:
+  start: 1942-02-24T19:00-07:00
+  end: 1942-02-25T07:30-07:00
+  timezone: Pacific War Time (UTC-7). War Time began nationally on 9 Feb 1942; the 1942 press gives times as P.W.T.
+fact: On the night of 24-25 February 1942 the Moon was a waxing gibbous, about 70 per cent lit (first quarter 22 Feb, full
+  Moon 2 Mar). At Los Angeles it rose at 13:22 PWT on the 24th and set at about 03:28 PWT on the 25th, in the west (azimuth
+  about 291). It was 12 deg up at the 02:25 blackout, 4 deg at 03:06 and 2 deg at 03:16, and below the horizon by 04:14.
+  The Sun rose at about 07:28 PWT (civil twilight from 07:01); astronomical twilight began at 06:03. Jupiter set at about
+  02:20; no bright planet was up during the firing.
+rows:
+  - site: Los Angeles
+    date: '1942-02-25'
+    time_local: 02:25 PWT
+    moon_alt: 11.6
+    moon_az: 283.9
+    moon_illum_pct: 71
+  - site: Los Angeles
+    date: '1942-02-25'
+    time_local: 03:06 PWT
+    moon_alt: 3.7
+    moon_az: 289.1
+    moon_illum_pct: 71
+  - site: Los Angeles
+    date: '1942-02-25'
+    time_local: 03:16 PWT
+    moon_alt: 1.9
+    moon_az: 290.4
+    moon_illum_pct: 71
+  - site: Los Angeles
+    date: '1942-02-25'
+    time_local: 04:14 PWT
+    moon_alt: -8.7
+    moon_az: 298.5
+    moon_illum_pct: 71
+method: Skyfield with JPL DE421 (topocentric apparent altitude, no refraction); rise/set and twilight from Skyfield's almanac.
+inputs:
+  - Site 34.05N 118.25W (hand-set)
+  - Clock times from the records read as PWT (UTC-7)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_battlela1942.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Moon and Sun were, not what anyone saw. Murphy's 'beautiful moonlight night' and Jack Smith's
+  'clear moonlit night' fit a Moon low in the west early in the alert; Skeptoid's moonset at 2:30 a.m. does not match the
+  computation. Weather and cloud cover that night have not been checked.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
