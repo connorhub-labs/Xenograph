@@ -1,0 +1,67 @@
+id: rpt-2024-12-14-boston-logan-long-island
+record_type: report
+source: document
+source_ref:
+  document: doc-bpd-2024-12-15-long-island-drone-arrests
+category: aerial
+observed:
+  start:
+    as_written: at 4:30 PM
+    value: 2024-12-14T16:30-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-bpd-2024-12-15-long-island-drone-arrests
+    verification: verified
+location:
+  as_written: Long Island, part of the Boston Harbor Islands ... near Logan Airport's airspace
+  precision: locality
+  status: known
+  origin: source_text
+  ref: doc-bpd-2024-12-15-long-island-drone-arrests
+  note: 'Place: Long Island, Boston Harbor, Massachusetts'
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bpd-2024-12-15-long-island-drone-arrests
+    verification: verified
+  kind:
+    - law_enforcement
+  people:
+    - ref: group:boston-2024-12-14-bpd-officer
+      role: witness
+      origin: source_text
+    - ref: group:boston-2024-12-14-drone-operators
+      role: other
+      origin: source_text
+      note: Operators; two arrested.
+features:
+  object_count:
+    as_written: an Unmanned Aircraft System (UAS)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bpd-2024-12-15-long-island-drone-arrests
+    verification: verified
+sensors:
+  - kind: other
+    status: known
+    detail: Drone-monitoring technology gave the drone's location, altitude, flight history and the operators' position.
+    refs:
+      - ref: doc-bpd-2024-12-15-long-island-drone-arrests
+        verification: verified
+details:
+  - text: Harbor patrol found three people in the decommissioned Long Island Health Campus; two were caught; a drone was
+      in one man's backpack; trespass charges.
+    origin: source_text
+    ref: doc-bpd-2024-12-15-long-island-drone-arrests
+    verification: verified
+summary: Boston Police detected a drone flying close to Logan Airport at 4:30 p.m. on 14 Dec 2024, traced its operators
+  to Long Island in Boston Harbor and arrested two of three people there at about 10:22 p.m. for trespassing.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
