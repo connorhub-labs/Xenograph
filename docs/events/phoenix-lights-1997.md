@@ -8,14 +8,14 @@ Reports say what was reported. The Air National Guard's flare statement, Luke AF
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 55 | 31 verified, 13 known_unlocated, 8 located, 3 verified_ocr |
+| Documents | 54 | 34 verified, 10 known_unlocated, 7 located, 3 verified_ocr |
 | People | 45 | 37 named (public role or publicly tied to the case), 7 groups, 1 pseudonymous individuals |
 | Analyses | 24 | 21 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 22 | 22 open |
 | Open questions | 12 |  |
-| Timeline entries | 41 |  |
+| Timeline entries | 43 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -69,7 +69,7 @@ Private witnesses are kept as unnamed groups. The people named are journalists, 
 | `doc-cnn-2007-11-09-symington-commentary`, `doc-ap-2007-03-23-symington-ufo-claims`, `doc-abcnews-2007-03-30-symington` | saved web copies, full text |
 | Printy, Bullard (two), Skeptoid, Plait, Sheaffer (two), McGaha and Nickell, New Times 2014/2022/2024, Phoenix magazine, Wikipedia | saved web copies or PDFs (delegated reads; figures used rechecked on the saved text) |
 
-All the reading was done on text: HTML, PDF text layers or OCR. No scans or page images were read for this event. Newspaper pages of 1997 (USA Today, 18 June; the Arizona Republic of about 18 March, 20 June and July; "UFO Mania") were not reached and are filed as `known_unlocated` or `located`. None of the videos, broadcasts or books was seen (`doc-kpnx-1997-06-flare-drop-footage`, `doc-discovery-1997-10-26-ufos-over-phoenix`, `doc-kitei-2004-phoenix-lights-book`, `doc-kitei-2005-phoenix-lights-film`, `doc-showtime-2021-ufo-phoenix-episode`, `doc-hamilton-2001-phoenix-lights-mystery`, `doc-kean-2010-ufos-generals-pilots`). NUFORC's own report index refused automated access (`doc-nuforc-1997-03-report-index`).
+The Local copy read everything as text (HTML, PDF text layers or OCR). Afterwards the archive read the Arizona Republic of 18 March (B1-B2), 20 June (A1, A15, including the timeline graphic) and 25 July 1997 (A1-A2) on Newspapers.com page images and filed them as `verified`; the "UFO Mania" front page Ortega mentions is the 20 June front page. USA Today of 18 June is still unread. None of the videos, broadcasts or books was seen (`doc-kpnx-1997-06-flare-drop-footage`, `doc-discovery-1997-10-26-ufos-over-phoenix`, `doc-kitei-2004-phoenix-lights-book`, `doc-kitei-2005-phoenix-lights-film`, `doc-showtime-2021-ufo-phoenix-episode`, `doc-hamilton-2001-phoenix-lights-mystery`, `doc-kean-2010-ufos-generals-pilots`). NUFORC's own report index refused automated access (`doc-nuforc-1997-03-report-index`).
 
 ### PURSUE and AARO
 

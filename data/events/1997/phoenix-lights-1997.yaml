@@ -47,7 +47,6 @@ members:
     - doc-azrepublic-1997-03-18-lights-story
     - doc-azrepublic-1997-06-20-front-page-timeline
     - doc-azrepublic-1997-07-ruelas-snowbird-flares
-    - doc-azrepublic-1997-ufo-mania
     - doc-azrepublic-2004-03-19-kitei
     - doc-azrepublic-2007-ed-jones-interview
     - doc-ball-2000-maryland-ang-history
@@ -302,12 +301,14 @@ timeline:
         strength: secondary_only
       - ref: doc-motzer-1997-07-phoenix-lights-real-investigation
         strength: verified_primary
-  - when: about 18 Mar 1997
+  - when: 18 Mar 1997
     start: '1997-03-18'
-    what: The Arizona Republic runs a short story (as recalled in 2022).
+    what: 'The Arizona Republic''s first story (B1-B2): calls from a former police officer near Paulden shortly after 8 p.m., then Prescott, Dewey, Chino Valley, Glendale and Phoenix; a red-orange boomerang; Luke says not its planes; Davenport calls it dramatic.'
     records:
       - doc-azrepublic-1997-03-18-lights-story
     sources:
+      - ref: doc-azrepublic-1997-03-18-lights-story
+        strength: verified_primary
       - ref: doc-pnt-2022-03-phoenix-lights-oral-history
         strength: secondary_only
   - when: May 1997
@@ -356,6 +357,14 @@ timeline:
         strength: verified_primary
       - ref: doc-tucsonweekly-1997-06-26-flights-of-fancy
         strength: verified_primary
+  - when: 20 Jun 1997
+    start: '1997-06-20'
+    what: 'The Arizona Republic''s front page ("UFO mania!", "Phoenix UFO sighting in spotlight") reports the network coverage and the spoof news conference and prints a timeline graphic: Paulden 8:16, Prescott 8:17, Tucson 8:45 p.m.'
+    records:
+      - doc-azrepublic-1997-06-20-front-page-timeline
+    sources:
+      - ref: doc-azrepublic-1997-06-20-front-page-timeline
+        strength: verified_primary
   - when: 26 Jun 1997
     start: '1997-06-26'
     what: New Times publishes Stanley's telescope sighting and the Sky Harbor and Luke radar statements.
@@ -375,14 +384,12 @@ timeline:
         strength: verified_primary
   - when: mid-July 1997
     start: '1997-07-15'
-    what: Capt. Eileen Bienz finds Operation Snowbird in Davis-Monthan's visiting flight logs; the Arizona Republic reports
-      it on its front page.
+    what: Capt. Eileen Bienz finds Operation Snowbird in Davis-Monthan's visiting flight logs.
     records:
       - ana-bienz-1997-07-north-tac-flares
-      - doc-azrepublic-1997-07-ruelas-snowbird-flares
     sources:
-      - ref: doc-printy-1998-arizona-ufos
-        strength: secondary_only
+      - ref: doc-azrepublic-1997-07-ruelas-snowbird-flares
+        strength: verified_primary
       - ref: doc-young-1997-08-05-sullins-interview
         strength: verified_primary
   - when: 24 Jul 1997
@@ -392,6 +399,14 @@ timeline:
       - ana-davis-monthan-1997-07-shepherd-a10s
     sources:
       - ref: doc-tucsonweekly-1997-07-24-case-closed
+        strength: verified_primary
+  - when: 25 Jul 1997
+    start: '1997-07-25'
+    what: 'The Arizona Republic''s front page (Ruelas, "Air Guard unit sheds light on Valley''s UFOs"): Snowbird A-10 flares, schedule 8:15-10:30 p.m., range slot 9:30-10; Bienz says the planes do not explain the lights from the north; Dilettoso disputes flares.'
+    records:
+      - doc-azrepublic-1997-07-ruelas-snowbird-flares
+    sources:
+      - ref: doc-azrepublic-1997-07-ruelas-snowbird-flares
         strength: verified_primary
   - when: 25 Jul 1997
     start: '1997-07-25'
@@ -561,8 +576,11 @@ conflicts:
       - value: around 8:00 p.m. MST for the first north-western reports (Motzer)
         refs:
           - doc-motzer-1997-07-phoenix-lights-real-investigation
-    next_step: 'Lean: none. Next: the NUFORC index (doc-nuforc-1997-03-report-index) and the Republic''s 20 June timeline
-      graphic (doc-azrepublic-1997-06-20-front-page-timeline), which shows 8:16 Paulden.'
+      - value: first call shortly after 8 p.m. from near Paulden (Republic, 18 Mar 1997); Paulden 8:16, Prescott and Prescott Valley 8:17 p.m. (Republic graphic from NUFORC and MUFON, 20 Jun 1997)
+        refs:
+          - doc-azrepublic-1997-03-18-lights-story
+          - doc-azrepublic-1997-06-20-front-page-timeline
+    next_step: 'Lean: none. The two 1997 Republic stories agree with NUFORC on a first Arizona call a little after 8 p.m. Next: the NUFORC index (doc-nuforc-1997-03-report-index) for the Henderson time and zone.'
   - id: cf-phoenix-formation-phoenix-time
     record: rpt-1997-03-13-phoenix-area-formation
     field: observed.start
@@ -624,6 +642,10 @@ conflicts:
       - value: up to six or seven per side with two red lights trailing (Motzer)
         refs:
           - doc-motzer-1997-07-phoenix-lights-real-investigation
+      - value: four or five bright white lights over Prescott; a larger group in front and a single light behind (Republic, March and June 1997)
+        refs:
+          - doc-azrepublic-1997-03-18-lights-story
+          - doc-azrepublic-1997-06-20-front-page-timeline
   - id: cf-phoenix-one-object-or-several
     record: rpt-1997-03-13-phoenix-area-formation
     field: features.shape
@@ -853,6 +875,7 @@ conflicts:
           - doc-tucsonweekly-1997-07-24-case-closed
       - value: left 8:15 p.m., returned 10:30 p.m.; range slot 9:30-10 p.m. (schedule and Luke spokesman, via Ruelas)
         refs:
+          - doc-azrepublic-1997-07-ruelas-snowbird-flares
           - doc-printy-1998-arizona-ufos
       - value: a separate five-plane flight landed about 8:45 (Sheaffer)
         refs:
@@ -897,6 +920,9 @@ conflicts:
       - value: nothing showed on radar; a formation might not (Capt. Cotton)
         refs:
           - doc-pnt-1997-06-26-great-ufo-cover-up
+      - value: not one of its planes; many things can make lights (Lt. Col. Mike Hauser, to the Republic, 17-18 Mar 1997)
+        refs:
+          - doc-azrepublic-1997-03-18-lights-story
   - id: cf-phoenix-flare-announcement
     record: ana-maryland-ang-1997-07-snowbird-flares
     field: date
@@ -910,8 +936,9 @@ conflicts:
           1 May 1997)
         refs:
           - doc-luke-afb-1997-05-01-foia-reply
-      - value: mid-July 1997, after Bienz checked the visiting logs (Republic; Tucson Weekly; AP 25 July)
+      - value: mid-July 1997, after Bienz checked the visiting logs (Republic, 25 July, says it "turned up Thursday", 24 July; Tucson Weekly; AP 25 July)
         refs:
+          - doc-azrepublic-1997-07-ruelas-snowbird-flares
           - doc-printy-1998-arizona-ufos
           - doc-tucsonweekly-1997-07-24-case-closed
           - doc-ap-1997-07-26-flares-not-ufos
@@ -1053,12 +1080,11 @@ open_questions:
     next_sources:
       - doc-nuforc-1997-03-report-index
   - id: oq-phoenix-contemporary-press
-    question: What did the Arizona Republic print on about 18 March, on 20 June (timeline graphic) and in July 1997, and
-      what did USA Today print on 18 June?
+    question: What did USA Today print on 18 June 1997 (page 1A and the inside page)? The Arizona Republic's 18 March, 20
+      June and 25 July 1997 stories have now been read on the page images.
     next_sources:
       - doc-azrepublic-1997-03-18-lights-story
       - doc-azrepublic-1997-06-20-front-page-timeline
-      - doc-azrepublic-1997-ufo-mania
       - doc-azrepublic-1997-07-ruelas-snowbird-flares
       - doc-usatoday-1997-06-18-phoenix-lights
   - id: oq-phoenix-cobb-triangulation
@@ -1165,6 +1191,11 @@ narrative_drift:
       - doc-nuforc-1999-03-13-phoenix-lights-two-years-later
       - doc-printy-1998-arizona-ufos
       - doc-pnt-2024-06-03-phoenix-lights-explained
+  - topic: What the flares were said to explain
+    earliest: the 10 p.m. lights in the west only; the planes do not match the lights from the north (Bienz and the Republic's inside page, 25 July 1997)
+    later: the Republic's own front-page lead and background box the same day speak of the March 13 lights in general; later summaries often treat the whole night as flares
+    refs:
+      - doc-azrepublic-1997-07-ruelas-snowbird-flares
   - topic: Size of the formation
     earliest: five lights in a V, seemingly very high; one writer saw a boomerang, the other did not (New Times, June 1997)
     later: a 747 could land on it (Davenport 1999); two miles wide (Bullard's list); 'massive' (Symington 2007); mile-wide
