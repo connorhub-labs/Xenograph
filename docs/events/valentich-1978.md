@@ -8,13 +8,13 @@ Reports say what was reported. The Department of Transport's opinions (the publi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 50 | 16 verified, 13 known_unlocated, 11 verified_ocr, 10 located |
+| Documents | 50 | 17 verified, 12 known_unlocated, 11 verified_ocr, 10 located |
 | People | 33 | 26 named (public role or publicly tied to the case), 4 groups, 3 pseudonymous individuals |
 | Analyses | 21 | 20 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 16 | 12 open, 4 resolved_by_primary |
-| Open questions | 11 |  |
+| Open questions | 12 |  |
 | Timeline entries | 53 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -51,7 +51,7 @@ The radio report carries its disputed values as value objects: `observed.end` (t
 - **OCR text of the scans (verified_ocr):** the whole B1497 file (`doc-naa-b1497-v116-783-1047`) and Part 1 (`doc-naa-b638-m116-783-1047-part1`); in Part 2, the investigators' notes (`doc-dot-1978-10-investigators-notes`), the human-factors report (`doc-mahony-1981-08-24-human-factors-report`), the radar minute (`doc-harwood-1981-09-17-radar-minute`), the water-sample report (`doc-mrl-1978-11-water-samples`), the interim report (`doc-dot-1978-interim-report`), the RAN Research Laboratory reply (`doc-ranrl-1983-10-14-drift-reply`), the 1982 salvage note (`doc-basi-1982-12-15-note-for-file-salvage`) and a clipped US magazine piece (`doc-ideal-ufo-quarterly-c1979-alleged-transcript`). The B1497 and Part 1 PDFs were downloaded to the archive copy's `/tmp`, the pages above were viewed, and the copies deleted; the Part 2 PDF is kept.
 - **Read as text (verified):** the Canberra Times of 29 October 1978 and 8 April 1992 (Trove), the Skeptical Inquirer article of 2013, Basterfield's 2013 catalogue and his two 2012 blog posts, Paul Norman's VUFORS page (from a mirror), Snopes (2021) and Wikipedia (Dec 2026).
 - **Located, not read:** the MARSAR file A4703 1978/1205 and the RAAF file A9755/4 (NAA); the AP story of 24 October 1978 (Google News image only); Skeptoid #385, the ABC programme, MarvMelb, Fear of Landing and Discovery UK pages (fetched, not read); The Advertiser 2012 and Herald Sun 2014 (HTTP 403).
-- **Known, not found (pointers only):** Haines, *Melbourne Episode* (1987); Haines and Norman, JSE 14(1) 2000; Chalker, *The Oz Files* (1996) and the 1998 encyclopedia entry; Good, *Above Top Secret* (1988); Sheaffer's 2013 column; Norman's MUFON Journal article (Nov 1979); Killey and Lester (1980); The Age of 24 October 1978; the Nanaimo Daily Free Press of 20 January 1982; the King Island News of 1978; the Manifold photographs and the Ground Saucer Watch analysis; the Flight Service recording.
+- **Known, not found (pointers only):** Haines, *Melbourne Episode* (1987); Haines and Norman, JSE 14(1) 2000; Chalker, *The Oz Files* (1996) and the 1998 encyclopedia entry; Good, *Above Top Secret* (1988; pp. 178-180 read on 7 December 2026, the rest not); Sheaffer's 2013 column; Norman's MUFON Journal article (Nov 1979); Killey and Lester (1980); The Age of 24 October 1978; the Nanaimo Daily Free Press of 20 January 1982; the King Island News of 1978; the Manifold photographs and the Ground Saucer Watch analysis; the Flight Service recording.
 
 ## 4. People
 
