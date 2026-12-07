@@ -1,0 +1,245 @@
+id: rpt-2023-01-28-prc-balloon-alaska-to-south-carolina
+record_type: report
+source: document
+source_ref:
+  document: doc-senate-2023-02-09-approps-prc-balloon-hearing
+category: aerial
+observed:
+  start:
+    as_written: on Saturday January 28
+    value: '2023-01-28'
+    precision: day
+    status: known
+    origin: source_text
+    ref: doc-senate-2023-02-09-approps-prc-balloon-hearing
+    verification: verified
+    attestations:
+      - value: '2023-01-28'
+        as_written: first detected the balloon and its payload on January 28
+        origin: source_text
+        ref: doc-dodnews-2023-02-04-f22-shoots-down-balloon
+        verification: verified
+      - value: '2023-01-28'
+        as_written: entered U.S. airspace on Jan. 28 north of the Aleutian Islands
+        origin: press
+        ref: doc-nbc-2023-02-04-balloon-downed-carolina
+        verification: verified
+    note: Date the balloon entered the U.S. air defense identification zone and airspace over Alaska (Dalton); Sims dates
+      the radar acquisition to the same day.
+  end:
+    as_written: 2:39 p.m.
+    value: 2023-02-04T14:39-05:00
+    precision: minute
+    status: known
+    origin: press
+    ref: doc-nbc-2023-02-04-balloon-downed-carolina
+    verification: verified
+    attestations:
+      - value: '2023-02-04'
+        as_written: This afternoon
+        precision: part_of_day
+        origin: source_text
+        ref: doc-dod-2023-02-04-austin-statement-balloon
+        verification: verified
+    note: Time given by a senior defense official; Austin's statement says 'this afternoon'.
+location:
+  as_written: traversed Alaska, Canada and re-entered U.S. airspace over Idaho
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-dodnews-2023-02-04-f22-shoots-down-balloon
+  note: 'Route as given by officials: Alaska (28 Jan), Canada (from 30 Jan), northern Idaho (31 Jan), Montana (1 Feb), east
+    across the country, brought down about six miles off South Carolina (4 Feb).'
+witnesses:
+  count:
+    status: not_stated
+    origin: source_text
+    ref: doc-dod-2023-02-02-balloon-background-briefing
+    note: NORAD crews, pilots and members of the public saw it; no count is given.
+  kind:
+    - military
+    - pilot
+    - civilian
+  people:
+    - ref: group:shootdowns-2023-balloon-trackers
+      role: witness
+      origin: source_text
+      source: doc-dod-2023-02-06-vanherck-briefing-recovery
+    - ref: group:shootdowns-2023-montana-balloon-observers
+      role: witness
+      origin: source_text
+      source: doc-dod-2023-02-10-ryder-press-briefing
+      note: A reporter's question at the 10 Feb briefing; Ryder answered about photos on 3 Feb.
+    - ref: person:glen-vanherck
+      role: other
+      origin: source_text
+      source: doc-dod-2023-02-06-vanherck-briefing-recovery
+    - ref: person:pat-ryder
+      role: other
+      origin: source_text
+      source: doc-dod-2023-02-03-ryder-press-briefing
+features:
+  shape:
+    - term: envelope_with_payload
+      as_written: a balloon that has a payload underneath it
+      origin: source_text
+      ref: doc-dod-2023-02-03-ryder-press-briefing
+      attributed_to: person:pat-ryder
+      verification: verified
+    - term: envelope_with_payload
+      as_written: up to 200 feet tall for the actual balloon
+      detail: 'VanHerck: solar panels and batteries on the payload.'
+      origin: source_text
+      ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+      attributed_to: person:glen-vanherck
+      verification: verified
+  motion:
+    - term: transit
+      detail: Alaska, then Canada, then east across the continental United States.
+      origin: source_text
+      ref: doc-senate-2023-02-09-approps-prc-balloon-hearing
+      attributed_to: person:melissa-dalton
+      verification: verified
+    - term: course_change_reported
+      as_written: The balloon has changed its course
+      origin: source_text
+      ref: doc-dod-2023-02-03-ryder-press-briefing
+      attributed_to: person:pat-ryder
+      verification: verified
+    - term: course_change_reported
+      as_written: slowed down, sped up, maneuvered a little bit
+      origin: source_text
+      ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+      attributed_to: person:john-kirby
+      verification: verified
+  size:
+    status: conflicting
+    note: The payload's size as officials compared it; the envelope is consistently up to 200 feet tall (VanHerck, Dalton).
+      See cf-sd23-payload-size.
+    candidates:
+      - value: regional jet
+        as_written: a jet airliner type of size, maybe a regional jet
+        origin: source_text
+        ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+        verification: verified
+      - value: jetliner
+        as_written: a jetliner size payload
+        origin: source_text
+        ref: doc-senate-2023-02-09-approps-prc-balloon-hearing
+        verification: verified
+      - value: three school buses
+        as_written: the size of three school buses
+        origin: source_text
+        ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+        verification: verified
+      - value: roughly three school buses
+        as_written: the size of, roughly, three school busses
+        origin: source_text
+        ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+        verification: verified
+      - value: multiple school buses
+        as_written: the size of multiple schoolbuses
+        origin: source_text
+        ref: doc-wh-2023-02-16-biden-remarks-aerial-objects
+        verification: verified
+  altitude:
+    as_written: between 60,000 and 65,000 feet
+    value: 60,000-65,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-dodnews-2023-02-04-f22-shoots-down-balloon
+    verification: verified
+    attestations:
+      - value: about 60,000 ft
+        as_written: about 60,000 feet
+        origin: source_text
+        ref: doc-dod-2023-02-03-ryder-press-briefing
+        verification: verified
+      - value: 60,000-65,000 ft
+        as_written: between 60,000 to 65,000 feet
+        origin: press
+        ref: doc-nbc-2023-02-04-balloon-downed-carolina
+        verification: verified
+      - value: over 60,000 ft
+        as_written: 60,000-plus
+        origin: source_text
+        ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+        verification: verified
+  object_count:
+    as_written: one balloon
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+    verification: verified
+    note: 'VanHerck: NORAD could not corroborate a second balloon over Canada.'
+sensors:
+  - kind: radar
+    status: known
+    detail: Radar acquisition as it approached Alaska (Sims).
+    refs:
+      - ref: doc-senate-2023-02-09-approps-prc-balloon-hearing
+        verification: verified
+  - kind: photo
+    status: known
+    detail: Photographs from the ground posted online (Ryder, 3 Feb; a reporter's question, 10 Feb).
+    refs:
+      - ref: doc-dod-2023-02-03-ryder-press-briefing
+        verification: verified
+      - ref: doc-dod-2023-02-10-ryder-press-briefing
+        verification: verified
+  - kind: video
+    status: known
+    detail: The missile strike was shown on television (VanHerck).
+    refs:
+      - ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+        verification: verified
+  - kind: other
+    status: known
+    detail: Followed by manned planes and, under specific authorities, intelligence collection against the balloon.
+    refs:
+      - ref: doc-dod-2023-02-02-balloon-background-briefing
+        verification: verified
+      - ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+        verification: verified
+details:
+  - text: '1 Feb: an option to shoot it down over sparsely populated Montana was weighed; Billings airport had a ground
+      stop and F-22s were readied, but commanders judged the debris risk too high.'
+    origin: source_text
+    ref: doc-dod-2023-02-02-balloon-background-briefing
+    verification: verified
+  - text: Biden authorised the takedown on Wednesday 1 Feb, to be done when it posed no undue risk to people below (Austin);
+      Dalton told senators the President asked for options on 31 Jan and approved the plan on 3 Feb (cf-sd23-authorisation).
+    origin: source_text
+    ref: doc-dod-2023-02-04-austin-statement-balloon
+    verification: verified
+  - text: '4 Feb: airports at Charleston, Myrtle Beach and Wilmington closed; a 150 x 150 mile box cleared of air traffic;
+      one F-22 of the 1st Fighter Wing fired one AIM-9X from 58,000 feet; the balloon fell about six miles off the coast
+      in about 47 feet of water.'
+    origin: source_text
+    ref: doc-dodnews-2023-02-04-f22-shoots-down-balloon
+    verification: verified
+  - text: 'Call signs: the first flight Frank 01, the second Luke 01 (VanHerck); FRANK01 and FRANK02 (an official to NBC)
+      (cf-sd23-callsigns).'
+    origin: source_text
+    ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+    attributed_to: person:glen-vanherck
+    verification: verified
+  - text: 'Recovery: USS Carter Hall, USNS Pathfinder and EOD teams with underwater drones mapped a debris field of about
+      1,500 by 1,500 m; recovery ended 16 Feb and the debris went to an FBI laboratory.'
+    origin: source_text
+    ref: doc-dod-2023-02-06-vanherck-briefing-recovery
+    verification: verified
+  - text: Recovery ended on 16 Feb; the debris went to an FBI laboratory for counterintelligence exploitation.
+    origin: press
+    ref: doc-nbc-2023-02-18-search-ends
+    verification: verified
+summary: A large balloon with a payload hanging beneath it, tracked by NORAD from 28 Jan 2023 as it crossed Alaska, Canada
+  and the continental United States at about 60,000-65,000 feet and seen from the ground in Montana, was shot down by an
+  F-22 about six miles off South Carolina on 4 Feb; its debris was recovered from the sea floor.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

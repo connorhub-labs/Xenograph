@@ -7,7 +7,7 @@ The Department of War's continuing publication of UAP files from several agencie
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
 | Documents | 553 | 510 located, 37 verified, 6 verified_ocr |
-| Events | 134 | 130 stubs, 4 compiled |
+| Events | 135 | 130 stubs, 5 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -59,11 +59,11 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 
 Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department of War 52, NASA 7, Department of Energy 3.
 
-- Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
+- Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
 - **Records listed (files and documents about the release):** 64 (64 located)
-- **Events with files in this release (16):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
+- **Events with files in this release (17):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
 

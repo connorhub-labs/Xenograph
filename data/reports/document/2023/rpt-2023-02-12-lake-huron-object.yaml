@@ -1,0 +1,157 @@
+id: rpt-2023-02-12-lake-huron-object
+record_type: report
+source: document
+source_ref:
+  document: doc-dod-2023-02-12-statement-lake-huron
+category: aerial
+observed:
+  start:
+    status: conflicting
+    note: When the Lake Huron object was first detected; see cf-sd23-lake-huron-detection.
+    candidates:
+      - value: '2023-02-12'
+        as_written: North American Aerospace Defense Command detected the object Sunday morning
+        precision: part_of_day
+        origin: source_text
+        ref: doc-dod-2023-02-12-statement-lake-huron
+        verification: verified
+      - value: '2023-02-12'
+        as_written: overnight, we began seeing an intermittent radar contact
+        precision: part_of_day
+        origin: source_text
+        ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+        verification: verified
+      - value: 2023-02-11T16:45-05:00
+        as_written: It's likely, but we have not confirmed
+        precision: approx_minute
+        origin: source_text
+        ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+        verification: verified
+        note: If the Montana contact was the same object.
+  end:
+    as_written: Today at 2:42 p.m. ET
+    value: 2023-02-12T14:42-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-12-statement-lake-huron
+    verification: verified
+location:
+  as_written: in U.S. airspace over Lake Huron in the State of Michigan
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-dod-2023-02-12-statement-lake-huron
+  attestations:
+    - value: about 15 nautical miles east of the Upper Peninsula, in Lake Huron
+      as_written: about 15 nautical miles east of the Upper Peninsula in Lake Huron
+      origin: source_text
+      ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+      verification: verified
+  note: 'VanHerck: it most likely came down in Canadian waters.'
+witnesses:
+  count:
+    status: not_stated
+    origin: source_text
+    ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+  kind:
+    - military
+    - pilot
+  people:
+    - ref: group:shootdowns-2023-lake-huron-aircrew
+      role: witness
+      origin: source_text
+      source: doc-dod-2023-02-12-dalton-vanherck-briefing
+    - ref: person:glen-vanherck
+      role: other
+      origin: source_text
+      source: doc-dod-2023-02-12-dalton-vanherck-briefing
+features:
+  shape:
+    - term: octagonal
+      as_written: this octagonal object
+      detail: A reporter's question at the 13 Feb briefing, citing earlier press reports; Kirby replied that they did not
+        know exactly what it looked like.
+      origin: press
+      ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+      verification: verified
+    - term: octagonal
+      as_written: an octagonal shape with strings hanging from it
+      detail: TWZ (2024) on earlier official statements and pilots' radio audio; perhaps a small dark payload below.
+      origin: secondary
+      ref: doc-twz-2024-11-15-lake-huron-search-details
+      verification: verified
+  motion:
+    - term: slow_steady
+      as_written: very, very slow ... going at the speed of the wind essentially
+      detail: Said of all three objects.
+      origin: source_text
+      ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+      attributed_to: person:glen-vanherck
+      verification: verified
+  altitude:
+    as_written: approximately 20,000 feet altitude
+    value: 20,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-12-statement-lake-huron
+    verification: verified
+    attestations:
+      - value: about 20,000 ft
+        as_written: about 20,000 feet
+        origin: source_text
+        ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+        verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: NORAD radar and visual tracking; AWACS on station.
+    refs:
+      - ref: doc-dod-2023-02-12-statement-lake-huron
+        verification: verified
+      - ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+        verification: verified
+  - kind: video
+    status: known
+    detail: An infrared video titled as the F-16C shoot-down over Lake Huron, uploaded to a classified network in Feb 2023
+      and released in 2026 (not yet viewed).
+    refs:
+      - ref: doc-pursue-dow-uap-pr071
+        verification: unverified
+details:
+  - text: F-16s from the Madison, Wisconsin, Air National Guard unit intercepted it over eastern Wisconsin, followed it
+      over Lake Michigan and the Upper Peninsula; a Pittsburgh ANG tanker and an AWACS from Tinker AFB supported; Canada
+      launched two F-18s and a tanker.
+    origin: source_text
+    ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+    attributed_to: person:glen-vanherck
+    verification: verified
+  - text: Milley said the first missile missed and fell harmlessly in the lake (cf-sd23-lake-huron-shots).
+    origin: press
+    ref: doc-nbc-2023-02-14-leading-explanation-benign
+    attributed_to: person:mark-milley
+    verification: verified
+  - text: The location was chosen to avoid people on the ground and help debris recovery; a flight-safety hazard and a possible
+      surveillance threat, not a kinetic military threat.
+    origin: source_text
+    ref: doc-dod-2023-02-12-statement-lake-huron
+    verification: verified
+  - text: '16 Feb: the RCMP suspended its search (weather, low chance of recovery); 17 Feb: NORTHCOM ended the U.S. search
+      without debris.'
+    origin: secondary
+    ref: doc-twz-2024-11-15-lake-huron-search-details
+    verification: verified
+  - text: '13 Mar 2023: the RCMP held debris found on the Lake Huron shore, material and a weather-equipment module, its
+      link to the shootdown uncertain (cf-sd23-lake-huron-debris).'
+    origin: secondary
+    ref: doc-twz-2024-11-15-lake-huron-search-details
+    verification: verified
+summary: A small, slow object at about 20,000 feet, followed by radar and fighters from Wisconsin across Michigan's Upper
+  Peninsula on 12 Feb 2023, was shot down over Lake Huron by an F-16 at 2:42 p.m. ET (the first missile missed); it fell
+  probably in Canadian waters and no debris was tied to it.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

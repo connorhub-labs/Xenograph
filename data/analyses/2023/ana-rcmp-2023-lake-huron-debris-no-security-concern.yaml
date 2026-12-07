@@ -1,0 +1,45 @@
+id: ana-rcmp-2023-lake-huron-debris-no-security-concern
+record_type: analysis
+kind: data_quality
+title: 'RCMP, 2023-2024: debris from the Lake Huron shore held no national-security concern; its link to the shootdown uncertain'
+author:
+  type: person
+  ref: person:mark-flynn
+acting_for:
+  type: organization
+  name: Royal Canadian Mounted Police
+date: '2023-03-13'
+method: Internal email of 13 Mar 2023 and a later RCMP statement to CTV News, known through TWZ.
+evidence_docs:
+  - doc-rcmp-2023-03-13-flynn-email-lake-huron-debris
+  - doc-twz-2024-11-15-lake-huron-search-details
+points:
+  - claim: Debris found on the Lake Huron shore included material and a module from a company selling weather monitoring
+      equipment.
+    evidence:
+      - ref: doc-rcmp-2023-03-13-flynn-email-lake-huron-debris
+        verification: secondary_only
+      - ref: doc-twz-2024-11-15-lake-huron-search-details
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: After analysis it was judged not to be of national-security concern.
+    evidence:
+      - ref: doc-twz-2024-11-15-lake-huron-search-details
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: Whether it came from the object shot down on 12 Feb is uncertain, and the RCMP would not say.
+    evidence:
+      - ref: doc-rcmp-2023-03-13-flynn-email-lake-huron-debris
+        verification: secondary_only
+      - ref: doc-twz-2024-11-15-lake-huron-search-details
+        verification: verified
+    bearing: complicates
+    verification: verified
+verification: secondary_only
+about:
+  - rpt-2023-02-12-lake-huron-object
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

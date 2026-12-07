@@ -1,0 +1,140 @@
+id: rpt-2023-02-10-alaska-north-coast-object
+record_type: report
+source: document
+source_ref:
+  document: doc-dod-2023-02-10-ryder-press-briefing
+category: aerial
+observed:
+  start:
+    as_written: On February 9, North American Aerospace Defense Command detected an object on ground radar
+    value: '2023-02-09'
+    precision: day
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+    verification: verified
+    note: First radar detection; fighters then identified it.
+  end:
+    as_written: at 1:45 pm Eastern Standard Time today
+    value: 2023-02-10T13:45-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+    verification: verified
+location:
+  as_written: off the northern coast of Alaska ... within U.S. sovereign airspace over U.S. territorial water
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-dod-2023-02-10-ryder-press-briefing
+  attestations:
+    - value: near Deadhorse, Alaska
+      as_written: near Deadhorse, Alaska
+      origin: press
+      ref: doc-nbc-2023-02-18-search-ends
+      verification: verified
+      note: NBC's wording for the NORTHCOM statement of 17 Feb.
+witnesses:
+  count:
+    status: not_stated
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+  kind:
+    - military
+    - pilot
+  people:
+    - ref: group:shootdowns-2023-alaska-aircrew
+      role: witness
+      origin: source_text
+      source: doc-dod-2023-02-10-ryder-press-briefing
+    - ref: person:pat-ryder
+      role: other
+      origin: source_text
+      source: doc-dod-2023-02-10-ryder-press-briefing
+features:
+  shape:
+    - status: not_stated
+      detail: Ryder had seen no imagery, gave only the verbal description passed to him and would not say whether it was
+        a balloon.
+      origin: source_text
+      ref: doc-dod-2023-02-10-ryder-press-briefing
+      attributed_to: person:pat-ryder
+      verification: verified
+  motion:
+    - term: transit
+      as_written: traveling in a northeasterly direction when it was taken down
+      detail: No indication it could manoeuvre; speed not known to him.
+      origin: source_text
+      ref: doc-dod-2023-02-10-ryder-press-briefing
+      attributed_to: person:pat-ryder
+      verification: verified
+  size:
+    as_written: about the size of a small car
+    value: about the size of a small car
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+    verification: verified
+    attestations:
+      - value: a Volkswagen Beetle or an ATV
+        origin: secondary
+        ref: doc-twz-2023-02-15-wreckage-hard-to-find
+        verification: verified
+        note: TWZ's summary of officials' and pilots' comparisons for the three objects.
+  altitude:
+    as_written: an altitude of 40,000 feet
+    value: 40,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+    verification: verified
+    attestations:
+      - value: about 40,000 ft
+        as_written: about 40,000 feet
+        origin: source_text
+        ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+        verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: Ground radar detection on 9 Feb.
+    refs:
+      - ref: doc-dod-2023-02-10-ryder-press-briefing
+        verification: verified
+  - kind: other
+    status: known
+    detail: Visual identification by fighter pilots.
+    refs:
+      - ref: doc-dod-2023-02-10-ryder-press-briefing
+        verification: verified
+details:
+  - text: Two F-22s from Joint Base Elmendorf-Richardson; one fired an AIM-9X. Alaska Command coordinated with the Alaska
+      Air National Guard, the FAA and the FBI.
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+    verification: verified
+  - text: 'Ryder: a reasonable threat to civil flights at that altitude; very unlikely to be manned; origin, purpose and
+      capabilities unknown.'
+    origin: source_text
+    ref: doc-dod-2023-02-10-ryder-press-briefing
+    attributed_to: person:pat-ryder
+    verification: verified
+  - text: '12 Feb: not yet found; a Navy P-8 and helicopters searching (VanHerck); 13 Feb: lies on sea ice (Kirby).'
+    origin: source_text
+    ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+    attributed_to: person:glen-vanherck
+    verification: verified
+  - text: '17 Feb: NORTHCOM ended the search without finding debris; Arctic conditions and sea-ice instability.'
+    origin: press
+    ref: doc-nbc-2023-02-18-search-ends
+    verification: verified
+summary: An object about the size of a small car flying at about 40,000 feet, detected on radar on 9 Feb 2023 and identified
+  by fighters, was shot down by an F-22 off Alaska's north coast at 1:45 p.m. EST on 10 Feb; no debris was found before
+  the search ended on 17 Feb.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

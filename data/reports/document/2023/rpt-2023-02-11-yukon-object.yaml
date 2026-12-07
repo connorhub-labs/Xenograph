@@ -1,0 +1,155 @@
+id: rpt-2023-02-11-yukon-object
+record_type: report
+source: document
+source_ref:
+  document: doc-dnd-2023-02-11-anand-national-security-update
+category: aerial
+observed:
+  start:
+    as_written: NORAD detected the object over Alaska late Friday evening
+    value: '2023-02-10'
+    precision: day
+    status: known
+    origin: source_text
+    ref: doc-dod-2023-02-11-ryder-statement-yukon
+    verification: verified
+    note: Late evening of 10 Feb, over Alaska; a Canadian government source told CBC that Canada was alerted that night
+      and the object entered the Yukon on Saturday morning.
+  end:
+    as_written: at approximately 3:41 pm Eastern Standard Time
+    value: 2023-02-11T15:41-05:00
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-dnd-2023-02-11-anand-national-security-update
+    verification: verified
+    attestations:
+      - value: 2023-02-11T15:40-05:00
+        as_written: around 3:40 p.m. ET
+        precision: approx_minute
+        origin: press
+        ref: doc-cbc-2023-02-11-norad-yukon
+        verification: verified
+location:
+  status: conflicting
+  candidates:
+    - value: central Yukon, about 100 miles from the border
+      as_written: approximately 100 miles from the Canada, United States Border, over Canadian territory, in central Yukon
+      origin: source_text
+      ref: doc-dnd-2023-02-11-anand-national-security-update
+      verification: verified
+    - value: the Yukon, in the Canadian Rockies
+      as_written: in the Canadian Rockies and the Yukon
+      origin: press
+      ref: doc-nbc-2023-02-14-leading-explanation-benign
+      verification: verified
+      note: Milley, 14 Feb.
+  note: See cf-sd23-yukon-place.
+witnesses:
+  count:
+    status: not_stated
+    origin: source_text
+    ref: doc-dod-2023-02-11-ryder-statement-yukon
+  kind:
+    - military
+    - pilot
+  people:
+    - ref: group:shootdowns-2023-yukon-aircrew
+      role: witness
+      origin: source_text
+      source: doc-dod-2023-02-11-ryder-statement-yukon
+    - ref: person:anita-anand
+      role: other
+      origin: source_text
+      source: doc-dnd-2023-02-11-anand-national-security-update
+    - ref: person:justin-trudeau
+      role: other
+      origin: press
+      source: doc-cbc-2023-02-11-norad-yukon
+features:
+  shape:
+    - term: elongated_cylinder
+      as_written: a small, cylindrical object
+      detail: Smaller than the balloon.
+      origin: source_text
+      ref: doc-dnd-2023-02-11-anand-national-security-update
+      attributed_to: person:anita-anand
+      verification: verified
+  motion:
+    - term: transit
+      detail: From Alaska into Canadian airspace.
+      origin: source_text
+      ref: doc-dod-2023-02-11-ryder-statement-yukon
+      verification: verified
+  size:
+    as_written: a small, cylindrical object, smaller than the one downed off the coast of North Carolina
+    value: small; smaller than the balloon
+    status: known
+    origin: source_text
+    ref: doc-dnd-2023-02-11-anand-national-security-update
+    verification: verified
+    note: Anand's statement says 'North Carolina'; the balloon came down off South Carolina.
+  altitude:
+    as_written: an altitude of approximately 40,000 feet
+    value: 40,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-dnd-2023-02-11-anand-national-security-update
+    verification: verified
+    attestations:
+      - value: about 40,000 ft
+        as_written: about 40,000 feet
+        origin: source_text
+        ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+        verification: verified
+sensors:
+  - kind: other
+    status: known
+    detail: Visually identified by NORAD fighters; F-22s, CF-18s and a CP-140 flew with it.
+    refs:
+      - ref: doc-dnd-2023-02-11-anand-national-security-update
+        verification: verified
+      - ref: doc-dod-2023-02-11-ryder-statement-yukon
+        verification: verified
+  - kind: radar
+    status: not_stated
+    refs:
+      - ref: doc-dod-2023-02-11-ryder-statement-yukon
+        verification: verified
+    note: The statements say NORAD detected it but do not name the sensor.
+details:
+  - text: Two F-22s from Joint Base Elmendorf-Richardson, refuelled by the Alaska Air National Guard, tracked it; Canadian
+      CF-18 and CP-140 planes joined in Canadian airspace; a U.S. F-22 fired an AIM-9X after Austin and Anand spoke.
+    origin: source_text
+    ref: doc-dod-2023-02-11-ryder-statement-yukon
+    verification: verified
+  - text: Trudeau said he ordered the takedown of an unidentified object that violated Canadian airspace and that Canadian
+      forces would recover and analyse the wreckage.
+    origin: press
+    ref: doc-cbc-2023-02-11-norad-yukon
+    attributed_to: person:justin-trudeau
+    verification: verified
+  - text: NORAD spokesman Maj. Olivier Gallant told AP the military had determined what it was but would not say (cf-sd23-yukon-identified).
+    origin: press
+    ref: doc-cbc-2023-02-11-norad-yukon
+    attributed_to: person:olivier-gallant
+    verification: verified
+  - text: 'Anand: to her knowledge the first time a NORAD operation downed an aerial object; recovery by the Canadian Armed
+      Forces with the RCMP.'
+    origin: source_text
+    ref: doc-dnd-2023-02-11-anand-national-security-update
+    attributed_to: person:anita-anand
+    verification: verified
+  - text: '17 Feb: the RCMP ended the search after covering the highest-probability area.'
+    origin: press
+    ref: doc-npr-2023-02-18-pico-balloon-k9yo
+    verification: verified
+summary: A small cylindrical object at about 40,000 feet, detected over Alaska late on 10 Feb 2023 and followed by U.S.
+  and Canadian planes into Canada, was shot down by a U.S. F-22 over central Yukon at about 3:41 p.m. EST on 11 Feb; the
+  RCMP ended its search on 17 Feb without recovering it.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
