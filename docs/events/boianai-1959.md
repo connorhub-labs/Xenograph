@@ -133,7 +133,7 @@ Not read: the August 1959 press (Trove and Papers Past refused automated searche
 
 `doc-cruttwell-1960-03-flying-saucers-over-papua` (chapters III, V, VI), `doc-hynek-1972-ufo-experience` (pp. 189-194, 305-307), `doc-hynek-1977-hynek-ufo-report` (pp. 216-223), `doc-jordan-fsr-boainai-revisited`.
 
-### Located or sought, not read
+### Not read (located: copy known; known_unlocated: known to exist, no copy found)
 
 Press: `doc-sun-1959-08-17-12-saw-a-saucer`, `doc-nzherald-1959-08-17-saucer-activity-new-guinea`, `doc-taranaki-daily-news-1959-08-17-priest-reports-saucers`, `doc-courier-mail-1959-09-18-gill-interview`, `doc-nyt-1959-09-29-flying-saucer-spotted`, `doc-sun-1959-10-29-gill-mystery-sky`. Journals: `doc-fsr-1959-09-cruttwell-saucer-concentration-papua`, `doc-fsr-1971-08-special-4-cruttwell-report`, `doc-apro-1959-11-bulletin-gill`, `doc-hendry-1977-11-iur-papua-gill-revisited`, `doc-clark-1978-02-fate-history-best-case`. Official: `doc-hansard-1959-11-24-cash-ufo-question`, `doc-naa-mt1131-a31-1-133-unidentified-aircraft-png`, `doc-dept-air-1970-01-28-letter-boainai`. Other: `doc-vfsrs-1959-10-28-gill-talk-transcript`, `doc-cufos-boiani-files`, `doc-sagan-page-1972-menzel-ufos-modern-myth`, `doc-menzel-taves-1977-ufo-enigma`, `doc-hendry-1979-ufo-handbook`, `doc-klass-1974-ufos-explained`, `doc-chalker-1996-oz-files`, `doc-campbell-1994-ufo-mystery-solved`, `doc-seers-1983-case-for-scientific-myopia`, `doc-basterfield-1980-australian-entity-reports`, `doc-stow-1979-visitants`.
 
