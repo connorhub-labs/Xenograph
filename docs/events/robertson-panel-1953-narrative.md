@@ -50,7 +50,7 @@ The analysis record also notes what complicates it: the Navy analysts' view that
 
 Durant's Part II carries "comments and suggestions of the Panel Members which they believed were inappropriate for inclusion in the formal report". Some of its lines have been quoted for decades:
 
-- "The Panel concluded unanimously that there was no evidence of a direct threat to national security in the objects sighted"; wartime "Foo Fighters" were cited as an earlier case of unexplained sightings that did no harm (p. 7).
+- "The Panel concluded unanimously that there was no evidence of a direct threat to national security in the objects sighted"; wartime "Foo Fighters" were cited as an earlier case of unexplained sightings that did no harm (pp. 8-9; see `evt-foo-fighters-1944-1945`).
 - None of the members were "loath to accept" that the earth might some day be visited by beings from elsewhere; what they did not find was evidence relating the sightings to such visits (p. 9).
 - On scientific standards: "the burden of proof is on the sighter, not the explainer" (p. 13).
 - Potential related dangers: misidentification of real enemy artifacts, overloading of emergency channels with false information (Berkner's "noise to signal ratio" analogy), and public susceptibility to mass hysteria (p. 14).
