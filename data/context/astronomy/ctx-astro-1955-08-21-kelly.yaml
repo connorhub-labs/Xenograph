@@ -1,0 +1,65 @@
+id: ctx-astro-1955-08-21-kelly
+record_type: context
+layer: astronomy
+about:
+  - evt-kelly-hopkinsville-kentucky-1955-08-21
+site:
+  name: Near Kelly, about 8 miles north of Hopkinsville, Christian County, Kentucky
+  lat: 36.98
+  lon: -87.47
+  uncertainty_mi: 3
+  note: Hand-set point on US 41 near Kelly; the farmhouse's exact position is not recorded here.
+time_window:
+  start: 1955-08-21T18:30-06:00
+  end: 1955-08-22T05:15-06:00
+  timezone: CST (UTC-6). The 1955 sources do not say whether their clock times are standard or daylight time.
+fact: 'On 21 August 1955 the Sun set at 18:34 CST near Kelly (geometric, no refraction); civil twilight ended at 19:01,
+  nautical twilight at 19:34 and astronomical twilight at 20:08 CST. A crescent Moon about 20% lit (four days before first
+  quarter) stood about 14 deg up in the west-south-west (azimuth 241) at 19:00 and 9 deg up at 19:30, and set at 20:23
+  CST. Saturn was the only bright planet up in the evening (about 30 deg up in the south-west at 19:00, setting before
+  22:30); Venus and Mars had set with the Sun, and Jupiter rose shortly before dawn. The night was dark from about 20:08
+  until astronomical dawn at 03:37 CST on 22 August; sunrise was at 05:11. For comparison, the Madisonville Messenger''s
+  sky box for 22 August gives sunset 6:34 p.m. (computed here for Madisonville: 18:33 CST) and moonset 8:37 p.m. (computed:
+  20:55 CST).'
+rows:
+  - time_cst: 21 Aug 19:00
+    sun_alt: -5.7
+    moon_alt: 14.5
+    moon_az: 241.0
+    saturn_alt: 29.7
+    saturn_az: 218.0
+  - time_cst: 21 Aug 19:30
+    sun_alt: -11.3
+    moon_alt: 9.2
+    moon_az: 245.9
+    saturn_alt: 25.7
+    saturn_az: 224.9
+  - time_cst: 21 Aug 20:00
+    sun_alt: -16.6
+    moon_alt: 3.8
+    moon_az: 250.5
+    saturn_alt: 21.2
+    saturn_az: 231.2
+  - time_cst: 21 Aug 23:00
+    sun_alt: -39.4
+    moon_alt: -30.7
+    saturn_alt: -11.5
+  - time_cst: 22 Aug 03:30
+    sun_alt: -19.3
+    moon_alt: -67.0
+    jupiter_alt: -6.9
+method: Skyfield with JPL DE421; topocentric apparent altitude/azimuth without refraction; rise, set and twilight times
+  from Skyfield's almanac for the hand-set site.
+inputs:
+  - 'Site (hand-set): near Kelly 36.98N 87.47W; Madisonville 37.33N 87.50W for the comparison with the Messenger sky box'
+  - Times 19:00 21 Aug to 03:30 22 Aug 1955 CST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_kelly1955.py
+  script_status: in_repo
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
