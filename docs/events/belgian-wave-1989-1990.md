@@ -8,14 +8,14 @@ Reports say what was reported. The Air Force report, Col. De Brouwer's statement
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 66 | 28 verified, 22 verified_ocr, 9 known_unlocated, 7 located |
+| Documents | 66 | 28 verified, 23 verified_ocr, 9 known_unlocated, 6 located |
 | People | 44 | 37 named (public role or publicly tied to the case), 7 groups, 0 pseudonymous individuals |
-| Analyses | 23 | 18 different authors |
+| Analyses | 24 | 18 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 2 |
 | Conflicts | 21 | 20 open, 1 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 54 |  |
+| Timeline entries | 55 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
