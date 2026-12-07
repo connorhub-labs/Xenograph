@@ -313,13 +313,13 @@ timeline:
         strength: secondary_only
   - when: May 1997
     start: 1997-05
-    what: Hamilton's article in the MUFON UFO Journal sorts the reports into seven types.
+    what: Hamilton's article in the MUFON UFO Journal sorts the night into four or five separate events.
     records:
       - doc-hamilton-1997-05-mufon-ufo-journal-mass-sightings
       - ana-hamilton-king-1997-lights-before-estrellas
     sources:
-      - ref: doc-bullard-cufos-skeptical-successes
-        strength: secondary_only
+      - ref: doc-hamilton-1997-05-mufon-ufo-journal-mass-sightings
+        strength: verified_primary
   - when: 1 May 1997
     start: '1997-05-01'
     what: 'Luke AFB FOIA reply: no records; its planes had nothing to do with the lights; it never said flares.'
@@ -1055,6 +1055,19 @@ conflicts:
       - value: up to 10 percent of Arizonans (a Rocky Mountain Poll, as reported in 2022)
         refs:
           - doc-pnt-2022-03-phoenix-lights-oral-history
+  - id: cf-phoenix-hamilton-categories
+    record: doc-hamilton-1997-05-mufon-ufo-journal-mass-sightings
+    field: summary
+    description: How Hamilton's May 1997 article sorted the reports.
+    status: open
+    candidates:
+      - value: seven types of object (Bullard)
+        refs:
+          - doc-bullard-cufos-skeptical-successes
+      - value: four, perhaps more, separate events (the article, p. 6)
+        refs:
+          - doc-hamilton-1997-05-mufon-ufo-journal-mass-sightings
+    next_step: Bullard may be counting kinds of object within the events; check Bullard's note 36 and any later Hamilton list.
 open_questions:
   - id: oq-phoenix-formation-flight-records
     question: Whose planes, if planes, made the 20:00-20:45 formation? Is there any flight plan, log or unit history of
@@ -1121,10 +1134,9 @@ open_questions:
     next_sources:
       - doc-pnt-2022-03-phoenix-lights-oral-history
   - id: oq-phoenix-investigator-originals
-    question: What do Hamilton's May 1997 article, Motzer's printed July 1997 article and Hamilton and King's analysis say
-      in their own words?
+    question: What do Motzer's printed July 1997 article and Hamilton and King's later flare analysis say in their own words
+      (Hamilton's May 1997 article has been read)?
     next_sources:
-      - doc-hamilton-1997-05-mufon-ufo-journal-mass-sightings
       - doc-motzer-1997-07-phoenix-lights-real-investigation
       - doc-hamilton-2001-phoenix-lights-mystery
 claims_ledger:

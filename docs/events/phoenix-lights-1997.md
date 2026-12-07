@@ -8,12 +8,12 @@ Reports say what was reported. The Air National Guard's flare statement, Luke AF
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 54 | 34 verified, 10 known_unlocated, 7 located, 3 verified_ocr |
+| Documents | 54 | 35 verified, 9 known_unlocated, 7 located, 3 verified_ocr |
 | People | 45 | 37 named (public role or publicly tied to the case), 7 groups, 1 pseudonymous individuals |
 | Analyses | 24 | 21 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 22 | 22 open |
+| Conflicts | 23 | 23 open |
 | Open questions | 12 |  |
 | Timeline entries | 43 |  |
 
