@@ -1,0 +1,119 @@
+id: rpt-1990-03-30-ramillies-renquin
+record_type: report
+source: document
+source_ref:
+  document: doc-baf-1990-05-31-lambrechts-report
+  pages: p. 3 (scan)
+  also:
+    - ref: doc-baf-1990-07-11-de-brouwer-summary-report
+    - ref: doc-defense-be-salmon-f16-radar-echoes-report
+category: aerial
+observed:
+  start:
+    status: conflicting
+    origin: source_text
+    candidates:
+      - value: 1990-03-30T22:50+02:00
+        as_written: 2?.50 Hr
+        origin: source_text
+        ref: doc-baf-1990-05-31-lambrechts-report
+        pages: p. 3
+        verification: verified
+        note: 'Scan: a hand-corrected second digit, read as 22.50 (possibly 21.50).'
+      - value: 1990-03-30T23:00+02:00
+        as_written: at 23.00 Hr
+        origin: source_text
+        ref: doc-baf-1990-07-11-de-brouwer-summary-report
+        verification: verified_ocr
+      - value: 1990-03-30T23:00+02:00
+        as_written: 30 mars 1990, 23 heures locales
+        origin: source_text
+        ref: doc-defense-be-salmon-f16-radar-echoes-report
+        pages: p. 6
+        verification: verified
+      - value: 1990-03-30T23:00+02:00
+        as_written: 23h00
+        origin: secondary
+        ref: doc-baf-1990-05-31-lambrechts-report
+        verification: verified_ocr
+        note: Gross's transcription of the same report.
+location:
+  as_written: de sa maison a RAMILLIES ... dans la direction TORENBAIS-GEMBLOUX
+  precision: locality
+  status: known
+  origin: source_text
+  ref: doc-baf-1990-05-31-lambrechts-report
+  lat: 50.635
+  lon: 4.905
+  uncertainty_mi: 2
+  note: 'Place: From his home at Ramillies, looking toward Thorembais-Gembloux. Source pages: p. 3.'
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-baf-1990-05-31-lambrechts-report
+    verification: verified
+  kind:
+    - law_enforcement
+  people:
+    - ref: person:a-renquin
+      role: reporting_person
+      origin: source_text
+      source: doc-baf-1990-05-31-lambrechts-report
+      verification: verified
+features:
+  shape:
+    - term: triangle
+      as_written: forment un triangle equilateral
+      detail: Three point lights in a triangle; no outline.
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      pages: p. 3
+      verification: verified
+  light:
+    - color: red
+      behavior: color_change
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      as_written: une couleur changeante rouge, verte et jaune
+      verification: verified
+    - color: green
+      behavior: color_change
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      verification: verified
+    - color: yellow
+      behavior: color_change
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      verification: verified
+  motion:
+    - term: stationary
+      as_written: ne bougent pas
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      verification: verified
+    - term: joining_reported
+      as_written: 3 autres lumieres se rendent dans la direction du triangle
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      pages: p. 3
+      verification: verified
+  object_count:
+    as_written: 3 lumieres inhabituelles
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-baf-1990-05-31-lambrechts-report
+    verification: verified
+    note: Six after 23:15.
+summary: 'An off-duty gendarme phoned the Glons master controller to say that from his home at Ramillies he saw three
+  unusual lights toward Thorembais-Gembloux, much brighter than stars and planets, not moving, in an equilateral triangle,
+  changing colour (red, green, yellow). At 23:15 he called again: three more lights were moving toward the first triangle,
+  one much brighter than the others.'
+privacy:
+  names_removed: false
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

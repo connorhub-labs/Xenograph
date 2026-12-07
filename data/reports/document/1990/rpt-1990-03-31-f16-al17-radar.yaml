@@ -1,0 +1,232 @@
+id: rpt-1990-03-31-f16-al17-radar
+record_type: report
+source: document
+source_ref:
+  document: doc-baf-1990-05-31-lambrechts-report
+  pages: p. 4 and annexes as transcribed
+  also:
+    - ref: doc-baf-1990-07-11-de-brouwer-summary-report
+    - ref: doc-baf-1990-crc-glons-radio-transcript
+    - ref: doc-defense-be-salmon-f16-radar-echoes-report
+    - ref: doc-parismatch-1990-07-05-ovni-radar-f16
+    - ref: doc-petit-1990-enquete-sur-les-ovnis
+    - ref: doc-rtbf-2023-07-06-pilotes-contre-attaquent
+    - ref: doc-dh-2026-06-10-meelbergs
+category: aerial
+observed:
+  start:
+    status: conflicting
+    origin: source_text
+    candidates:
+      - value: 1990-03-31T00:05+02:00
+        as_written: 00.05 Hr Deux F 16 ... decollent
+        origin: source_text
+        ref: doc-baf-1990-05-31-lambrechts-report
+        pages: p. 4
+        verification: verified
+        note: Take-off; first lock 00:13.
+      - value: 1990-03-30T22:07Z
+        as_written: 22:07 (TIME is GMT)
+        origin: source_text
+        ref: doc-baf-1990-crc-glons-radio-transcript
+        verification: verified_ocr
+        note: First radio exchange, = 00:07 local.
+      - value: 1990-03-30T22:30+02:00
+        as_written: vers 22-23 heures
+        origin: press
+        ref: doc-dh-2026-06-10-meelbergs
+        verification: verified
+        note: Meelbergs in 2026.
+  end:
+    as_written: '01h02: AL 17 and AL 23 leave the frequency'
+    value: 1990-03-31T01:02+02:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-baf-1990-05-31-lambrechts-report
+    verification: verified_ocr
+location:
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-baf-1990-05-31-lambrechts-report
+  lat: 50.72
+  lon: 4.75
+  uncertainty_mi: 20
+  note: 'Place: Over Brabant and Hesbaye between Beauvechain, Nivelles and Bierset; first lock "on the nose" at 9,000
+    ft heading 250.'
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-baf-1990-05-31-lambrechts-report
+    verification: verified
+    note: One pilot per F-16 (single-seat).
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:yves-meelbergs
+      role: witness
+      origin: press
+      source: doc-rtbf-2023-07-06-pilotes-contre-attaquent
+      verification: verified
+features:
+  motion:
+    - term: rapid_departure
+      as_written: La vitesse de l'objectif change en un minimum de temps de 150 a 970 noeuds
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      pages: p. 4
+      verification: verified
+    - term: descending
+      as_written: soudainement au niveau du sol
+      origin: source_text
+      ref: doc-baf-1990-05-31-lambrechts-report
+      pages: p. 4
+      verification: verified
+  altitude:
+    status: conflicting
+    origin: source_text
+    candidates:
+      - value: 9,000 ft to 5,000 ft, back to 11,000 ft, then down to ground level (first lock)
+        origin: source_text
+        ref: doc-baf-1990-05-31-lambrechts-report
+        pages: p. 4
+        verification: verified
+      - value: 7,000 ft falling to 0000 (200-500 ft) in about 22 s (listed lock)
+        origin: source_text
+        ref: doc-baf-1990-crc-glons-radio-transcript
+        verification: verified_ocr
+      - value: about 2,000 m (7,000 ft) to below the 200 m radar floor in about one second
+        origin: press
+        ref: doc-parismatch-1990-07-05-ovni-radar-f16
+        verification: verified_ocr
+      - value: 3,000 m to 1,200 m in two seconds
+        origin: press
+        ref: doc-parool-1990-07-12-ufos-luchtmacht-te-snel-af
+        verification: verified_ocr
+      - value: 3,000 m to 1,500 m in 4 s
+        origin: press
+        ref: doc-rtbf-2023-07-06-pilotes-contre-attaquent
+        verification: verified
+sensors:
+  - kind: radar
+    status: conflicting
+    detail: Number and nature of the F-16 radar lock-ons.
+    candidates:
+      - value: nine interception attempts; three lock-ons of a few seconds, each followed by a drastic change in the
+          target
+        as_written: Dans 3 cas, les pilotes reussirent a braquer (LOCK ON)
+        origin: source_text
+        ref: doc-baf-1990-05-31-lambrechts-report
+        pages: p. 4
+        verification: verified
+      - value: nine interceptions; six lock-ons at 5-8 NM lasting 10-60 s; three simultaneous on both F-16s
+        as_written: At 6 occasions the pilots could establish a lock-on
+        origin: source_text
+        ref: doc-baf-1990-07-11-de-brouwer-summary-report
+        verification: verified_ocr
+      - value: 13 radar contacts recorded on one F-16 (0.1-45.9 s, five groups, 00:13-00:46)
+        origin: source_text
+        ref: doc-baf-1990-crc-glons-radio-transcript
+        verification: verified_ocr
+      - value: 13 radar contacts between 00:13 and 00:50, the subject of the technical study
+        as_written: 13 contacts radar
+        origin: source_text
+        ref: doc-defense-be-salmon-f16-radar-echoes-report
+        pages: p. 6
+        verification: verified
+      - value: three lock-ons, which were the F-16s locking on each other
+        origin: secondary
+        ref: doc-skeptoid-2016-09-27-538-belgian-ufo-wave
+        verification: verified
+      - value: 3 lock-ons of 3-6 s in 9 attempts
+        origin: secondary
+        ref: doc-petit-1990-enquete-sur-les-ovnis
+        verification: unverified
+        note: Via Gross.
+  - kind: radar
+    status: conflicting
+    detail: Highest target speed displayed.
+    candidates:
+      - value: 970 kt
+        origin: source_text
+        ref: doc-baf-1990-05-31-lambrechts-report
+        pages: p. 4
+        verification: verified
+      - value: 1010 kt (150-1010 kt range)
+        origin: source_text
+        ref: doc-baf-1990-07-11-de-brouwer-summary-report
+        verification: verified_ocr
+      - value: 1010 kt in the listed lock (three digits only, so higher values ambiguous)
+        origin: source_text
+        ref: doc-baf-1990-crc-glons-radio-transcript
+        verification: verified_ocr
+      - value: 990 kt (1,830 km/h) in Petit's HUD sketches
+        origin: secondary
+        ref: doc-petit-1990-enquete-sur-les-ovnis
+        verification: unverified
+      - value: 1,830 km/h (ANP)
+        origin: press
+        ref: doc-nvhn-1990-07-12-ufos-op-radar
+        verification: verified_ocr
+      - value: 1,900 km/h
+        origin: press
+        ref: doc-ld-1990-07-12-luchtmacht-zag-ufos
+        verification: verified_ocr
+      - value: nearly 2,000 km/h (leaked report)
+        origin: press
+        ref: doc-ld-1990-06-13-toch-ufo-waargenomen
+        verification: verified_ocr
+      - value: beyond 999 kt, where the lock broke
+        origin: press
+        ref: doc-dh-2026-06-10-meelbergs
+        verification: verified
+        note: Meelbergs 2026.
+  - kind: video
+    status: known
+    value: HUD/radar video of one F-16; 13 contacts registered
+    refs:
+      - ref: doc-baf-1990-crc-glons-radio-transcript
+      - ref: doc-baf-1990-al17-video-analysis
+details:
+  - text: Shortly after take-off the pilot reported a blinking orange light on the ground, then a steady light overflown
+      at 50.32.08 / 04.11.08 that the transcript page says was a chimney-stack light.
+    origin: source_text
+    ref: doc-baf-1990-crc-glons-radio-transcript
+    verification: verified_ocr
+  - text: Several contacts were identified by the controller as civil traffic.
+    origin: source_text
+    ref: doc-baf-1990-crc-glons-radio-transcript
+    verification: verified_ocr
+  - text: 'De Brouwer (1991): when a pilot locks on, the display shows where the target should be, and nothing was seen
+      there; the F-16 radar rejects targets moving at less than about 100 km/h.'
+    origin: source_text
+    ref: doc-debrouwer-1991-postface-vob1
+    attributed_to: person:wilfried-de-brouwer
+    verification: verified_ocr
+  - text: 'Meelbergs (2023): erratic target, contact held after about 20 minutes at 7-8 km; still convinced it was a
+      solid object.'
+    origin: press
+    ref: doc-rtbf-2023-07-06-pilotes-contre-attaquent
+    attributed_to: person:yves-meelbergs
+    verification: verified
+  - text: Printy says the wingman locked on the lead F-16 at 00:30.
+    origin: secondary
+    ref: doc-printy-2009-belgium-1990-radar-visual
+    verification: verified
+summary: 'The recorded F-16 (AL 17 per the report''s video annex) made radar contact repeatedly with targets the Glons
+  controller designated. First lock at 00:13: a target ''on the nose'' at 6 NM, 9,000 ft, heading 250, whose speed went
+  from 150 to 970 kt in a minimum of time while it dropped to 5,000 ft, rose to 11,000 ft and fell to ground level; the
+  lock broke after a few seconds as the jets passed over its position. At 00:30 a contact at 5,000 ft 20 NM from Beauvechain
+  toward Nivelles moving at 740 kt; the 6-second lock ended with a jamming indication on the screen. At 00:39-00:41 a
+  contact from 7 NM accelerating from 100 to 600 kt; lock of a few seconds. The pilots never saw anything. The video
+  shows 13 contacts on this jet; one listing goes from 150 kt at 7,000 ft to about 1,000 kt at ground level in 22.5 seconds.'
+privacy:
+  names_removed: false
+  note: The pilot is named from his own later interviews; which jet he flew is not stated.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
