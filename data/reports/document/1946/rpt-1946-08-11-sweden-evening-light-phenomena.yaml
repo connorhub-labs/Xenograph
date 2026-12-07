@@ -1,0 +1,141 @@
+id: rpt-1946-08-11-sweden-evening-light-phenomena
+record_type: report
+source: document
+source_ref:
+  document: doc-fst-1946-12-vpm
+  also:
+    - ref: doc-fst-1946-12-vpm-draft
+    - ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+    - ref: doc-fst-1946-08-12-jonkoping-report
+    - ref: doc-alusna-1946-08-16-naval-attache-report
+    - ref: doc-fst-1946-08-report-count-tables
+    - ref: doc-wikipedia-ghost-rockets
+category: aerial
+observed:
+  start:
+    as_written: kl 1920
+    value: 1946-08-11T19:20+01:00
+    status: conflicting
+    candidates:
+      - value: 1946-08-11T19:20+01:00
+        as_written: kl 1920 iakttagit ett klotformigt gulaktigt föremål
+        origin: source_text
+        ref: doc-fst-1946-08-12-jonkoping-report
+        verification: verified_ocr
+        precision: approx_minute
+        note: Jönköping telephone exchange.
+      - value: 1946-08-11T19:00+01:00
+        as_written: omkring kl 1900
+        origin: source_text
+        ref: doc-fst-1946-08-12-jonkoping-report
+        verification: verified_ocr
+        precision: approx_quarter_hour
+        note: Jönköping salesman.
+      - value: '1946-08-11'
+        as_written: last night's swarm of projectiles over central Sweden
+        origin: press
+        ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+        verification: verified_ocr
+        precision: day
+location:
+  as_written: så gott som över hela landet (VPM); central Sweden (NYT)
+  precision: country
+  status: known
+  origin: source_text
+  ref: doc-fst-1946-12-vpm
+witnesses:
+  count:
+    as_written: more than 1,000 reports
+    value: more than 1,000 reports
+    status: conflicting
+    candidates:
+      - value: more than 1,000 reports
+        as_written: more than 1,000 reports on the rocket bombs last night and this morning
+        origin: press
+        ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+        verification: verified_ocr
+        precision: lower_bound
+      - value: about 530 reports for 9 July and 11 August together
+        as_written: c:a 530 rapporter
+        origin: source_text
+        ref: doc-fst-1946-12-vpm
+        verification: verified_ocr
+        precision: approx
+  kind:
+    - civilian
+    - astronomer
+  people:
+    - ref: group:sweden-1946-08-11-observers
+      role: witness
+      origin: source_text
+      source: doc-fst-1946-12-vpm
+      verification: verified_ocr
+    - ref: group:jonkoping-1946-08-11-observers
+      role: witness
+      origin: source_text
+      source: doc-fst-1946-08-12-jonkoping-report
+      verification: verified_ocr
+    - ref: anon:sweden-1946-08-11-astronomer-meteorologist
+      role: witness
+      origin: press
+      source: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+      verification: verified_ocr
+features:
+  shape:
+    - term: sphere
+      as_written: ett klotformigt gulaktigt föremål i storlek som en fotboll
+      origin: source_text
+      ref: doc-fst-1946-08-12-jonkoping-report
+      verification: verified_ocr
+      attributed_to: group:jonkoping-1946-08-11-observers
+    - term: elongated_cylinder
+      as_written: The body was torpedo-shaped and shining like metal
+      origin: press
+      ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+      verification: verified_ocr
+      attributed_to: anon:sweden-1946-08-11-astronomer-meteorologist
+  light:
+    - color: yellow
+      as_written: gulaktigt
+      origin: source_text
+      ref: doc-fst-1946-08-12-jonkoping-report
+      verification: verified_ocr
+    - color: white
+      as_written: a terrific light flashed up that for a moment completely blinded me
+      origin: press
+      ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+      verification: verified_ocr
+  motion:
+    - term: fast_steady
+      as_written: på ganska hög höjd och med stor hastighet
+      origin: source_text
+      ref: doc-fst-1946-08-12-jonkoping-report
+      verification: verified_ocr
+  sound:
+    - term: none_reported
+      as_written: No sound could be heard, although the bomb was only two kilometres away
+      origin: press
+      ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+      verification: verified_ocr
+      attributed_to: anon:sweden-1946-08-11-astronomer-meteorologist
+details:
+  - text: The US Naval Attaché notes that the 11 August sightings over Stockholm caused a furore in the press, yet the Air
+      Force recalled no officers from leave.
+    origin: secondary
+    ref: doc-alusna-1946-08-16-naval-attache-report
+    verification: verified_ocr
+  - text: The Defence Staff tally excluding 9-11 July and 11 August separates those mass days from the rest.
+    origin: source_text
+    ref: doc-fst-1946-08-report-count-tables
+    verification: verified_ocr
+summary: On the evening of 11 August light phenomena were reported at the same time across Sweden; the New York Times cable
+  spoke of more than 1,000 reports overnight. At Jönköping two exchange staff saw a round yellowish object the size of a
+  football at 19:20, fast, SSW to NNE, no fire or smoke; a salesman saw a yellowish ball with a white tail at about 19:00.
+  An unnamed astronomer described a silent, metal-shining torpedo shape at least 90 ft long that burst in a blinding flash.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; other private witnesses are grouped or pseudonymous, and
+    no addresses are given.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

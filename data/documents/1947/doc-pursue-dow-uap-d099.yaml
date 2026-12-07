@@ -6,23 +6,45 @@ author:
   type: organization
   name: U.S. Department of War
 date:
-  as_written: '1947'
-  value: '1947'
-  precision: year
-  status: known
-  origin: source_text
-  note: Year taken from the catalog title; the file's own date is not checked.
+  as_written: 2 O JAN 1~47 (cover stamp, OCR)
+  value: '1947-01-20'
+  precision: day
+  status: conflicting
+  candidates:
+    - value: '1947-01-09'
+      as_written: 1/9/47
+      origin: source_field
+      ref: doc-pursue-dow-uap-d099
+      verification: verified
+      note: PURSUE catalog incident date (uap-data.csv).
+    - value: '1947-01-20'
+      as_written: 2 O JAN 1~47
+      origin: source_text
+      ref: doc-pursue-dow-uap-d099
+      verification: verified_ocr
+      note: Date stamp on the cover page, read in the text layer; image not checked.
+    - value: '1947-01-23'
+      as_written: 23 Jan 47 - US War Department WDGS Intelligence Division 'Intelligence Review'
+      origin: secondary
+      ref: doc-carpenter-ghost-rocket-chronology
+      verification: verified
+  note: See cf-d099-date. The feature runs on pp. 17-20 of the Intelligence Review issue (copy no. 597).
 license: public domain
-summary: 'Catalog description: "This document is a U.S. Department of War General Staff intelligence review assessing
-  incidents involving unidentified “Ghost Rockets” reported over Sweden and other Scandinavian countries beginning
-  in May 1946. The review includes an analysis of observational reports, statements from the Swedish government,
-  and reporting from the U.S. military attaché in Stockholm. The review highlights the inconclusive nature of the
-  contemporary evidence available to substantiate reports from civilian and military observers. The review also
-  documents a change in the public stance of the Swedish Defense Staff, which privately attributed the objects to
-  Soviet V-1 missile tests launched from Peenemünde. Peenemünde is a then-occupied municipality in northeastern
-  Germany that had been associated with the development of the V-1 and V-2 rocket program during World War II."'
+summary: 'Catalog description: "This document is a U.S. Department of War General Staff intelligence review assessing incidents
+  involving unidentified “Ghost Rockets” reported over Sweden and other Scandinavian countries beginning in May 1946. The
+  review includes an analysis of observational reports, statements from the Swedish government, and reporting from the U.S.
+  military attaché in Stockholm. The review highlights the inconclusive nature of the contemporary evidence available to
+  substantiate reports from civilian and military observers. The review also documents a change in the public stance of
+  the Swedish Defense Staff, which privately attributed the objects to Soviet V-1 missile tests launched from Peenemünde.
+  Peenemünde is a then-occupied municipality in northeastern Germany that had been associated with the development of the
+  V-1 and V-2 rocket program during World War II." Read 2026-12-06: feature ''Ghost Rockets over Scandinavia'', pp. 17-20
+  of the WDGS Intelligence Review (Secret, copy no. 597): first press reports late May 1946; ball of fire with a tail or
+  shiny cigar; altitudes to 160,000 ft mostly from Finland; only non-metallic slag found; the Swedish pilot''s 14 August
+  sighting; partial press restrictions in August; Defence Staff officers privately blamed Soviet launches from Peenemünde
+  without evidence; communiqués of 6 August and 10 October differ; conclusion: perhaps 2-10 real low V-1-type incidents,
+  high-altitude objects meteors or fireworks, and political use by the Defence Staff.'
 availability:
-  status: located
+  status: verified
   access: open
   locations:
     - holder: U.S. Department of War, PURSUE R05 (2026-08-07)
@@ -30,9 +52,10 @@ availability:
       form: PDF
       retrieved: '2026-12-06'
     - holder: Local evidence copy (not published)
-      form: PDF (downloaded copy), text extracted
-  notes: 'Catalog entry (uap-data.csv): agency Department of War; incident date "1/9/47"; place "Sweden"; catalog
-    Redaction column: no. Downloaded and text-extracted; searched for Roswell terms; not otherwise read yet.'
+      form: PDF (downloaded copy)
+  notes: 'Catalog entry (uap-data.csv): agency Department of War; incident date "1/9/47"; place "Sweden"; catalog Redaction
+    column: no. All eight PDF pages read from the text layer for the ghost-rockets event (2026-12-06); the feature''s four
+    pages are cleanly legible in the text layer.'
   checked_by: xenograph (claude)
   checked_on: '2026-12-06'
 record_meta:

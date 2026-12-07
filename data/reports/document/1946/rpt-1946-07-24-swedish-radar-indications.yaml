@@ -1,0 +1,97 @@
+id: rpt-1946-07-24-swedish-radar-indications
+record_type: report
+source: document
+source_ref:
+  document: doc-fst-1946-12-vpm
+  also:
+    - ref: doc-fst-1946-12-vpm-draft
+    - ref: doc-carpenter-ghost-rocket-chronology
+    - ref: doc-ff-1946-committee-minutes-sep-dec
+    - ref: doc-gazette-1946-08-13-sweden-plans-rocket-radar
+    - ref: doc-wikipedia-ghost-rockets
+category: aerial
+observed:
+  start:
+    as_written: Genom FV försorg igångsattes 24/7 ekoradiospaning
+    value: '1946-07-24'
+    status: conflicting
+    candidates:
+      - value: '1946-07-24'
+        as_written: igångsattes 24/7 ekoradiospaning med ERstn typ III b
+        origin: source_text
+        ref: doc-fst-1946-12-vpm
+        verification: verified_ocr
+        precision: day
+      - value: '1946-07-21'
+        as_written: Swedes reactivate wartime radars and immediately begin getting GR tracks
+        origin: secondary
+        ref: doc-carpenter-ghost-rocket-chronology
+        verification: verified
+        precision: day
+        note: Carpenter citing a 22 Aug 1946 memo by Group Captain Simpson (PRO).
+  end:
+    as_written: återigen börja den 6/11 ... sedan den 15/11 (Mälsten)
+    value: 1946-12
+    precision: month
+    status: known
+    origin: source_text
+    ref: doc-fst-1946-12-vpm-draft
+    verification: verified
+    note: Watch ran to 14 September, resumed 6 November; still running at the time of the December memo.
+location:
+  as_written: Stockholm archipelago, F 16 Uppsala, F 1 Västerås, later Gotland, Öland, Simrishamn, Mälsten
+  precision: country
+  status: known
+  origin: source_text
+  ref: doc-fst-1946-12-vpm
+witnesses:
+  count:
+    status: not_stated
+  kind:
+    - military
+  people:
+    - ref: group:swedish-radar-crews-1946
+      role: witness
+      origin: source_text
+      source: doc-fst-1946-12-vpm
+      verification: verified_ocr
+sensors:
+  - kind: radar
+    status: conflicting
+    detail: How many radar returns there were is disputed; see cf-ghostrockets-radar-count.
+    candidates:
+      - value: a number of unexplained indications, one matched visually
+        as_written: indikationer, som icke kunnat förklaras som flygplan
+        origin: source_text
+        ref: doc-fst-1946-12-vpm
+        verification: verified_ocr
+      - value: 200 sightings verified with radar returns
+        as_written: Two hundred sightings were verified with radar returns
+        origin: secondary
+        ref: doc-wikipedia-ghost-rockets
+        verification: verified
+      - value: a four-minute plot NW of Uppsala at 3,800 m on 29 July; tracks plotted 22 July
+        as_written: four minute radar plot of GR NW of Uppsala at 3800 m altitude
+        origin: secondary
+        ref: doc-carpenter-ghost-rocket-chronology
+        verification: verified
+details:
+  - text: Observation journals of the F 16 Uppsala radar station for 19-22 August 1946 were sent to the Defence Staff on
+      27 August (archive items 002799-002809; not read).
+    origin: source_text
+    ref: doc-fst-1946-12-vpm
+    verification: verified_ocr
+  - text: '21 November minutes: returns at the Ottenby station may be birds; an ornithologist to be consulted.'
+    origin: source_text
+    ref: doc-ff-1946-committee-minutes-sep-dec
+    verification: verified_ocr
+summary: From late July Swedish Air Force radar sets (type III b) and later a Navy station watched for the objects. The
+  December 1946 memo says radar gave a number of indications that could not be put down to planes, only one of them matched
+  by a visual sighting; the committee thought some returns at Ottenby might be birds.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; other private witnesses are grouped or pseudonymous, and
+    no addresses are given.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
