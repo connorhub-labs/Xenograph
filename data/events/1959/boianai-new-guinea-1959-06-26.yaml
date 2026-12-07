@@ -43,6 +43,8 @@ members:
     - doc-basterfield-1980-australian-entity-reports
     - doc-basterfield-2018-11-02-boiani-cufos-documents
     - doc-bb-casefile-1959-06-new-guinea
+    - doc-bundaberg-news-mail-1959-09-18-saucer-not-star
+    - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
     - doc-campbell-1994-ufo-mystery-solved
     - doc-chalker-1996-oz-files
     - doc-chalker-undated-boianai-visitants
@@ -74,6 +76,7 @@ members:
     - doc-naa-a703-554-1-30-pt1
     - doc-naa-mt1131-a31-1-133-unidentified-aircraft-png
     - doc-nyt-1959-09-29-flying-saucer-spotted
+    - doc-nt-news-1959-11-13-saucer-tape
     - doc-nzherald-1959-08-17-saucer-activity-new-guinea
     - doc-pim-1959-10-ngs-flying-saucer-man-in-town
     - doc-png-admin-1959-07-22-cleland-sightings-memo
@@ -83,6 +86,7 @@ members:
     - doc-stow-1979-visitants
     - doc-sun-1959-08-17-12-saw-a-saucer
     - doc-sun-1959-10-29-gill-mystery-sky
+    - doc-sunraysia-daily-1959-08-17-men-from-space-lit-up
     - doc-taranaki-daily-news-1959-08-17-priest-reports-saucers
     - doc-vfsrs-1959-10-28-gill-talk-transcript
     - doc-vfsrs-1959-11-gill-reports-boianai
@@ -364,11 +368,20 @@ timeline:
         strength: verified_primary
       - ref: doc-naa-a452-1969-4393
         strength: verified_primary
-  - when: mid-August 1959
-    start: '1959-08-17'
-    what: First press reports in Australia and New Zealand (headlines listed by Basterfield; not read).
-    records: []
+  - when: 16-17 August 1959
+    start: '1959-08-16'
+    what: 'First press: a Brisbane wire story dated Sunday 16 August is printed on 17 August (Canberra Times p. 1, read; Sunraysia
+      Daily p. 1, snippet): groups saw saucers with "illuminated men" who waved and signalled, up to eight with a "mother
+      ship", placed inland from Port Moresby; Gill''s report said to have gone to London. Melbourne and New Zealand papers
+      the same day (headlines listed by Basterfield; not read).'
+    records:
+      - rpt-1959-06-26-boianai-mission-figures
+      - rpt-1959-06-27-boianai-waving
     sources:
+      - ref: doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+        strength: verified_primary
+      - ref: doc-sunraysia-daily-1959-08-17-men-from-space-lit-up
+        strength: located
       - ref: doc-sun-1959-08-17-12-saw-a-saucer
         strength: located
       - ref: doc-basterfield-2018-11-02-boiani-cufos-documents
@@ -381,15 +394,19 @@ timeline:
     sources:
       - ref: doc-naa-a703-554-1-30-pt1
         strength: verified_primary
-  - when: September 1959
-    start: '1959-09-18'
-    what: Gill, leaving Papua for Melbourne, is interviewed in Brisbane (Courier-Mail, 18 Sept, via Pacific Islands Monthly).
+  - when: 17-18 September 1959
+    start: '1959-09-17'
+    what: Gill, leaving Papua for Melbourne, arrives in Brisbane on Thursday 17 Sept and is interviewed (Courier-Mail, 18
+      Sept, via Pacific Islands Monthly); a Brisbane wire story of the 17th, printed in the Bundaberg News-Mail on the 18th,
+      reports him saying something very unusual was obviously seen, not a star or an ordinary plane (Trove snippet).
     records:
       - rpt-1959-06-27-boianai-waving
     sources:
       - ref: doc-pim-1959-10-ngs-flying-saucer-man-in-town
         strength: verified_primary
       - ref: doc-courier-mail-1959-09-18-gill-interview
+        strength: located
+      - ref: doc-bundaberg-news-mail-1959-09-18-saucer-not-star
         strength: located
   - when: 15 October 1959
     start: '1959-10-15'
@@ -406,6 +423,14 @@ timeline:
     records: []
     sources:
       - ref: doc-vfsrs-1959-10-28-gill-talk-transcript
+        strength: located
+  - when: 13 November 1959
+    start: '1959-11-13'
+    what: The Northern Territory News (Darwin) announces that a saucer tape will be played on 20 November (Trove snippet;
+      whether it is a recording of Gill is not established).
+    records: []
+    sources:
+      - ref: doc-nt-news-1959-11-13-saucer-tape
         strength: located
   - when: 16 November 1959
     start: '1959-11-16'
@@ -616,7 +641,11 @@ conflicts:
       - value: 12 (Melbourne Sun headline, 17 Aug 1959; not read)
         refs:
           - doc-sun-1959-08-17-12-saw-a-saucer
-    next_step: '''Gill and 37 others'' and ''38 including Gill'' agree; 12 is Gill''s figure for 27 June.'
+      - value: groups of people, no number (Brisbane wire story, Canberra Times, 17 Aug 1959)
+        refs:
+          - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+    next_step: '''Gill and 37 others'' and ''38 including Gill'' agree; 12 is Gill''s figure for 27 June. The 17 Aug wire
+      story read here gives no count, so where the Sun''s 12 came from is still unknown.'
   - id: cf-boianai59-signatures
     record: rpt-1959-06-26-boianai-mission-figures
     field: details
@@ -865,7 +894,11 @@ conflicts:
           night'' (letter of 30 June)'
         refs:
           - doc-gill-1959-07-14-report-ufo-boianai
-    next_step: The letter's nights may be shifted by one; unresolved.
+      - value: sightings of up to eight with a "mother ship", no dates (Brisbane wire story, 17 Aug 1959)
+        refs:
+          - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+    next_step: The letter's nights may be shifted by one; unresolved. The press figure matches the letter's '1 large and
+      7 small' and the notes' eight on 28 June but gives no night.
   - id: cf-boianai59-pudi-light
     record: rpt-1959-04-09-boianai-pudi-light
     field: observed.start
@@ -967,8 +1000,9 @@ conflicts:
     description: Gill's middle name.
     status: open
     candidates:
-      - value: Booth (Pacific Islands Monthly 1959; Cruttwell; Stow; Wikipedia)
+      - value: Booth (Canberra Times wire story, 17 Aug 1959; Pacific Islands Monthly 1959; Cruttwell; Stow; Wikipedia)
         refs:
+          - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
           - doc-pim-1959-10-ngs-flying-saucer-man-in-town
           - doc-cruttwell-1960-03-flying-saucers-over-papua
           - doc-wikipedia-2026-australian-ufology
@@ -1010,6 +1044,39 @@ conflicts:
       - value: from the north heading north-east (Hynek 1977)
         refs:
           - doc-hynek-1977-hynek-ufo-report
+  - id: cf-boianai59-press-location
+    record: evt-boianai-new-guinea-1959-06-26
+    field: region
+    description: Where the sightings took place, in the first press report.
+    status: open
+    candidates:
+      - value: Boianai mission on the shore of Goodenough Bay, Milne Bay District (Gill's report; the Administrator's memo)
+        refs:
+          - doc-gill-1959-07-14-report-ufo-boianai
+          - doc-png-admin-1959-07-22-cleland-sightings-memo
+          - doc-bb-casefile-1959-06-new-guinea
+      - value: over mountain areas inland from Port Moresby; mission spelled 'Baianai' (Brisbane wire story, 17 Aug 1959)
+        refs:
+          - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+    next_step: Boianai is on the north-east coast, roughly 300 km east of Port Moresby across the main range; the wire placing
+      may be a desk addition, but who wrote the Brisbane story is not known.
+  - id: cf-boianai59-report-destination
+    record: doc-gill-1959-07-14-report-ufo-boianai
+    field: details
+    description: Where Gill's report went after he wrote it.
+    status: open
+    candidates:
+      - value: the originals to Cruttwell, 15 July 1959 (Gill's covering letter, via Cruttwell)
+        refs:
+          - doc-cruttwell-1960-03-flying-saucers-over-papua
+      - value: made public by his superior at Dogura (Gill to Lang, Dec 1959)
+        refs:
+          - doc-raaf-1960-01-lang-report-boianai
+      - value: report with dates, specifications and drawings passed on to London (Brisbane wire story, 17 Aug 1959)
+        refs:
+          - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+    next_step: Not exclusive. 'London' may mean Cruttwell's channel to Flying Saucer Review (his article there is dated Sept-Oct
+      1959) or the Administration's reports, which Defence sent to London after 4 August; the wire does not say.
   - id: cf-boianai59-official-conclusion
     record: evt-boianai-new-guinea-1959-06-26
     field: description
@@ -1054,21 +1121,26 @@ open_questions:
       - doc-cufos-boiani-files
       - doc-cruttwell-1960-03-flying-saucers-over-papua
   - id: oq-boianai59-first-press
-    question: What did the first press reports of 17 August 1959 say, and who released Gill's report (Gill told Lang it
-      was his superior at Dogura)?
+    question: Who released Gill's report to the press in Brisbane on 16 August 1959 (Gill told Lang it was his superior at
+      Dogura), who in London received it, and where did the Melbourne Sun's figure of 12 and the New Zealand versions come
+      from? (The Canberra Times printing of the Brisbane wire story has been read; it names no source.)
     records:
       - rpt-1959-06-26-boianai-mission-figures
     next_sources:
+      - doc-sunraysia-daily-1959-08-17-men-from-space-lit-up
+      - doc-fsr-1959-09-cruttwell-saucer-concentration-papua
       - doc-sun-1959-08-17-12-saw-a-saucer
       - doc-nzherald-1959-08-17-saucer-activity-new-guinea
       - doc-taranaki-daily-news-1959-08-17-priest-reports-saucers
   - id: oq-boianai59-talk
-    question: What exactly did Gill say in his 28 October 1959 talk about Venus, the elevation and the waving night?
+    question: What exactly did Gill say in his 28 October 1959 talk about Venus, the elevation and the waving night? Was
+      the saucer tape announced in Darwin for 20 November 1959 a recording of it?
     records:
       - rpt-1959-06-26-boianai-mission-figures
       - rpt-1959-06-27-boianai-waving
     next_sources:
       - doc-vfsrs-1959-10-28-gill-talk-transcript
+      - doc-nt-news-1959-11-13-saucer-tape
       - doc-basterfield-1980-australian-entity-reports
   - id: oq-boianai59-hendry
     question: What bearings, elevations and optometric history did Hendry's 1977 re-interview record?
@@ -1177,6 +1249,15 @@ claims_ledger:
     refs:
       - doc-png-admin-1959-07-22-cleland-sightings-memo
       - doc-cruttwell-1960-03-flying-saucers-over-papua
+  - claim: Gill's report was sent to London.
+    status_as_written: Said by the Brisbane wire story of 16-17 August 1959, without naming a recipient; Gill's covering
+      letter sent the originals to Cruttwell on 15 July, Cruttwell wrote for the London Flying Saucer Review that autumn,
+      and Defence sent the Administration's (not Gill's) reports to London after 4 August.
+    refs:
+      - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+      - doc-cruttwell-1960-03-flying-saucers-over-papua
+      - doc-fsr-1959-09-cruttwell-saucer-concentration-papua
+      - doc-naa-a452-1969-4393
 narrative_drift:
   - topic: Number of signers
     earliest: 27 of 38 (Gill, 14 July 1959); 25 names on the typed sheet
@@ -1190,10 +1271,11 @@ narrative_drift:
       - doc-jordan-fsr-boainai-revisited
   - topic: The figures
     earliest: '''Men 1 & 2'', ''three men - moving, glowing'' (notes); human-looking (27 June)'
-    later: projections resembling human forms (RAAF 1960); 'man-like beings ... WHO WAVED BACK' (Post 1959); humanoid beings
-      manning advanced objects (VFSRS)
+    later: '"illuminated men" aboard who waved and signalled (Brisbane wire, 17 Aug 1959); projections resembling human
+      forms (RAAF 1960); ''man-like beings ... WHO WAVED BACK'' (Post 1959); humanoid beings manning advanced objects (VFSRS)'
     refs:
       - doc-gill-1959-07-14-report-ufo-boianai
+      - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
       - doc-raaf-1960-01-lang-report-boianai
       - doc-australasian-post-1959-10-15-amazing-flying-saucer-report
       - doc-vfsrs-1959-11-gill-reports-boianai
@@ -1248,6 +1330,27 @@ narrative_drift:
     refs:
       - doc-raaf-1960-01-lang-report-boianai
       - doc-cruttwell-1960-03-flying-saucers-over-papua
+  - topic: Where and how many
+    earliest: Boianai, on the shore of Goodenough Bay; 38 on 26 June, about a dozen on 27 June; one large object and up
+      to eight lights on 28 June (Gill, July 1959)
+    later: 'groups of people, up to eight with a "mother ship", over mountains inland from Port Moresby (Brisbane wire,
+      17 Aug 1959); ''12 saw a saucer'' (Melbourne Sun headline, same day)'
+    refs:
+      - doc-gill-1959-07-14-report-ufo-boianai
+      - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+      - doc-sun-1959-08-17-12-saw-a-saucer
+  - topic: Gill's own reading
+    earliest: changed his views; activity 'handled by beings of some kind' (letter, 27 June); lists hallucination, suggestion
+      and illusion to weigh (report, 14 July)
+    later: no doubt they were handled by beings of some kind (Brisbane wire, 17 Aug 1959); not a star or an ordinary plane
+      (Brisbane, 17 Sept 1959, headline); makes no claim of outer space and has no theories (Post, 15 Oct 1959); still not
+      convinced they were UFOs (to Lang, Dec 1959)
+    refs:
+      - doc-gill-1959-07-14-report-ufo-boianai
+      - doc-canberratimes-1959-08-17-flying-saucers-papuan-mission
+      - doc-bundaberg-news-mail-1959-09-18-saucer-not-star
+      - doc-australasian-post-1959-10-15-amazing-flying-saucer-report
+      - doc-raaf-1960-01-lang-report-boianai
   - topic: Gill's name
     earliest: William Booth Gill (1959)
     later: William Bruce Gill (Hynek 1972); William Melchior Gill (Hynek 1977)

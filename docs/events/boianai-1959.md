@@ -18,14 +18,14 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 50 | 21 verified, 16 known_unlocated, 9 located, 4 verified_ocr |
+| Documents | 54 | 22 verified, 16 known_unlocated, 12 located, 4 verified_ocr |
 | People | 35 | 26 named (public role or publicly tied to the case), 5 groups, 4 pseudonymous individuals |
 | Analyses | 27 | 25 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 23 | 21 open, 2 resolved_by_primary |
+| Conflicts | 25 | 23 open, 2 resolved_by_primary |
 | Open questions | 10 |  |
-| Timeline entries | 47 |  |
+| Timeline entries | 48 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -61,7 +61,9 @@ Named in their role or as publicly tied to the case: Gill (`person:william-booth
 
 The core is the **Blue Book case file** (`doc-bb-casefile-1959-06-new-guinea`). All 18 pages were read on the images. It holds Air Intelligence Information Report 1,403,022, which reproduces Gill's report with names blacked out, together with the RAAF officer's report. The **National Archives of Australia files** A703 554/1/30 Part 1 (`doc-naa-a703-554-1-30-pt1`) and A452 1969/4393 (`doc-naa-a452-1969-4393`) were downloaded from UFOScans. A Sonnet reader read them on the images, and the key pages were rechecked here: Lang's report, the covering letter, Gilson's reply, Norris's first letter, the 22 Feb 1960 letter, the signature sheet, the 28 June page and the two press cuttings. Gill's own report (`doc-gill-1959-07-14-report-ufo-boianai`) is therefore read in typed copies; the pencilled original was not seen. Cruttwell's 1960 report (`doc-cruttwell-1960-03-flying-saucers-over-papua`) is `verified_ocr`, read in Malcolm Smith's 2012 transcription of three chapters. Hynek's two books were read through archive.org OCR texts. The Magonia exchange of 1995-96, Chalker's article, Patrick Gross's pages, Basterfield's 2018 post and a Metabunk thread were read in full on the web.
 
-Not read: the August 1959 press (Trove and Papers Past refused automated searches), the Courier-Mail interview, the Flying Saucer Review articles, Hendry's 1977 IUR articles and 1979 handbook, Menzel's 1972 and 1977 versions, Klass's 1974 chapter, Gill's October 1959 talk, Hansard, and the CUFOS files.
+Australian press on Trove, found through a browser by the archive: the Canberra Times of 17 August 1959 (`doc-canberratimes-1959-08-17-flying-saucers-papuan-mission`) was read in full text and is the earliest Australian print found, a Brisbane wire story dated Sunday 16 August. Three later Trove items are in copyright and show only a headline and snippet: the Sunraysia Daily printing of the same wire story (`doc-sunraysia-daily-1959-08-17-men-from-space-lit-up`), the Bundaberg News-Mail of 18 September on Gill's arrival in Brisbane (`doc-bundaberg-news-mail-1959-09-18-saucer-not-star`), and a Darwin note of 13 November about a saucer tape (`doc-nt-news-1959-11-13-saucer-tape`). These three are `located`.
+
+Not read: the other August 1959 press (Melbourne Sun, New Zealand Herald, Taranaki Daily News), the Courier-Mail interview, the Flying Saucer Review articles, Hendry's 1977 IUR articles and 1979 handbook, Menzel's 1972 and 1977 versions, Klass's 1974 chapter, Gill's October 1959 talk, Hansard, and the CUFOS files.
 
 ## 5. Analyses
 
@@ -101,7 +103,7 @@ Not read: the August 1959 press (Trove and Papers Past refused automated searche
 
 | Conflict | Field | In short |
 |---|---|---|
-| `cf-boianai59-witness-total` | witnesses | 38 (Gill), 40 (Salisbury), about three dozen (McDonald), 12 (a headline) |
+| `cf-boianai59-witness-total` | witnesses | 38 (Gill), 40 (Salisbury), about three dozen (McDonald), 12 (a headline), "groups" with no number (first wire story) |
 | `cf-boianai59-signatures` | signers | 27 of 38 (Gill), 25 names on the sheet, 28 adults (Salisbury), 24, 38 |
 | `cf-boianai59-signing-time` | signing | 7.30 and 7.45 p.m. in Gill's sheets; "the next day" (Jordan) |
 | `cf-boianai59-duration` | duration | 6.45-11.04 p.m.; main object 25 minutes; "overhead three hours" |
@@ -113,7 +115,9 @@ Not read: the August 1959 press (Trove and Papers Past refused automated searche
 | `cf-boianai59-waving-night` | waving | 27 June (Gill) or 26 June (RAAF report) |
 | `cf-boianai59-bay-crossing` | motion | 26 June toward Giwa (notes) or 27 June in under a second (VFSRS) |
 | `cf-boianai59-28june-times` | times | 9.10/11.00, 9:10/11:10, 9.00/11.00 in three copies |
-| `cf-boianai59-object-counts` | count | notes against Gill's 30 June letter |
+| `cf-boianai59-object-counts` | count | notes against Gill's 30 June letter; up to eight with a large one, no night (wire, 17 Aug 1959) |
+| `cf-boianai59-press-location` | place | Goodenough Bay coast (Gill, Administration) or mountains inland from Port Moresby (wire, 17 Aug 1959) |
+| `cf-boianai59-report-destination` | report | originals to Cruttwell; released by his superior; "passed on to London" (wire) |
 | `cf-boianai59-pudi-light` / `cf-boianai59-pudi-witnesses` | April light | 9 April or March/April; launch crew or his wife |
 | `cf-boianai59-stephen-time` | 21 June | 1 a.m. or the evening of 21 June |
 | `cf-boianai59-first-letter-date` | letter | undated in the copies; 27/6/59 in Chalker |
@@ -127,7 +131,7 @@ Not read: the August 1959 press (Trove and Papers Past refused automated searche
 
 ### Verified (read on the image or in clean text)
 
-`doc-bb-casefile-1959-06-new-guinea`, `doc-gill-1959-07-14-report-ufo-boianai` (typed copies), `doc-vfsrs-1959-11-gill-reports-boianai`, `doc-raaf-1960-01-lang-report-boianai`, `doc-dept-air-1960-01-08-macfarlane-letter-boianai`, `doc-dafi-1960-02-22-letter-norris`, `doc-naa-a703-554-1-30-pt1`, `doc-naa-a452-1969-4393`, `doc-png-admin-1959-07-22-cleland-sightings-memo`, `doc-pim-1959-10-ngs-flying-saucer-man-in-town`, `doc-australasian-post-1959-10-15-amazing-flying-saucer-report`, `doc-apro-1960-03-raaf-statement-gill-sightings`, `doc-hssa-1968-07-29-symposium`, `doc-kottmeyer-1995-11-magonia-54-gill-again`, `doc-magonia-1996-03-55-more-views-gill-case`, `doc-kottmeyer-1996-09-magonia-57-gill-yet-again`, `doc-chalker-undated-boianai-visitants`, `doc-gross-2002-01-25-papua-1959-casebook`, `doc-basterfield-2018-11-02-boiani-cufos-documents`, `doc-metabunk-2022-11-03-gill-brocken-spectre`, `doc-wikipedia-2026-australian-ufology`.
+`doc-bb-casefile-1959-06-new-guinea`, `doc-gill-1959-07-14-report-ufo-boianai` (typed copies), `doc-vfsrs-1959-11-gill-reports-boianai`, `doc-raaf-1960-01-lang-report-boianai`, `doc-dept-air-1960-01-08-macfarlane-letter-boianai`, `doc-dafi-1960-02-22-letter-norris`, `doc-naa-a703-554-1-30-pt1`, `doc-naa-a452-1969-4393`, `doc-png-admin-1959-07-22-cleland-sightings-memo`, `doc-pim-1959-10-ngs-flying-saucer-man-in-town`, `doc-australasian-post-1959-10-15-amazing-flying-saucer-report`, `doc-canberratimes-1959-08-17-flying-saucers-papuan-mission` (Trove text), `doc-apro-1960-03-raaf-statement-gill-sightings`, `doc-hssa-1968-07-29-symposium`, `doc-kottmeyer-1995-11-magonia-54-gill-again`, `doc-magonia-1996-03-55-more-views-gill-case`, `doc-kottmeyer-1996-09-magonia-57-gill-yet-again`, `doc-chalker-undated-boianai-visitants`, `doc-gross-2002-01-25-papua-1959-casebook`, `doc-basterfield-2018-11-02-boiani-cufos-documents`, `doc-metabunk-2022-11-03-gill-brocken-spectre`, `doc-wikipedia-2026-australian-ufology`.
 
 ### OCR or transcription only (verified_ocr)
 
@@ -135,17 +139,17 @@ Not read: the August 1959 press (Trove and Papers Past refused automated searche
 
 ### Not read (located: copy known; known_unlocated: known to exist, no copy found)
 
-Press: `doc-sun-1959-08-17-12-saw-a-saucer`, `doc-nzherald-1959-08-17-saucer-activity-new-guinea`, `doc-taranaki-daily-news-1959-08-17-priest-reports-saucers`, `doc-courier-mail-1959-09-18-gill-interview`, `doc-nyt-1959-09-29-flying-saucer-spotted`, `doc-sun-1959-10-29-gill-mystery-sky`. Journals: `doc-fsr-1959-09-cruttwell-saucer-concentration-papua`, `doc-fsr-1971-08-special-4-cruttwell-report`, `doc-apro-1959-11-bulletin-gill`, `doc-hendry-1977-11-iur-papua-gill-revisited`, `doc-clark-1978-02-fate-history-best-case`. Official: `doc-hansard-1959-11-24-cash-ufo-question`, `doc-naa-mt1131-a31-1-133-unidentified-aircraft-png`, `doc-dept-air-1970-01-28-letter-boainai`. Other: `doc-vfsrs-1959-10-28-gill-talk-transcript`, `doc-cufos-boiani-files`, `doc-sagan-page-1972-menzel-ufos-modern-myth`, `doc-menzel-taves-1977-ufo-enigma`, `doc-hendry-1979-ufo-handbook`, `doc-klass-1974-ufos-explained`, `doc-chalker-1996-oz-files`, `doc-campbell-1994-ufo-mystery-solved`, `doc-seers-1983-case-for-scientific-myopia`, `doc-basterfield-1980-australian-entity-reports`, `doc-stow-1979-visitants`.
+Press: `doc-sunraysia-daily-1959-08-17-men-from-space-lit-up`, `doc-bundaberg-news-mail-1959-09-18-saucer-not-star` and `doc-nt-news-1959-11-13-saucer-tape` (Trove headline and snippet only), `doc-sun-1959-08-17-12-saw-a-saucer`, `doc-nzherald-1959-08-17-saucer-activity-new-guinea`, `doc-taranaki-daily-news-1959-08-17-priest-reports-saucers`, `doc-courier-mail-1959-09-18-gill-interview`, `doc-nyt-1959-09-29-flying-saucer-spotted`, `doc-sun-1959-10-29-gill-mystery-sky`. Journals: `doc-fsr-1959-09-cruttwell-saucer-concentration-papua`, `doc-fsr-1971-08-special-4-cruttwell-report`, `doc-apro-1959-11-bulletin-gill`, `doc-hendry-1977-11-iur-papua-gill-revisited`, `doc-clark-1978-02-fate-history-best-case`. Official: `doc-hansard-1959-11-24-cash-ufo-question`, `doc-naa-mt1131-a31-1-133-unidentified-aircraft-png`, `doc-dept-air-1970-01-28-letter-boainai`. Other: `doc-vfsrs-1959-10-28-gill-talk-transcript`, `doc-cufos-boiani-files`, `doc-sagan-page-1972-menzel-ufos-modern-myth`, `doc-menzel-taves-1977-ufo-enigma`, `doc-hendry-1979-ufo-handbook`, `doc-klass-1974-ufos-explained`, `doc-chalker-1996-oz-files`, `doc-campbell-1994-ufo-mystery-solved`, `doc-seers-1983-case-for-scientific-myopia`, `doc-basterfield-1980-australian-entity-reports`, `doc-stow-1979-visitants`.
 
 ## 9. Timeline (UTC+10)
 
-The event record's timeline runs from November 1958 to November 2022. The core: Gill's light on Mount Pudi (9 April 1959); the teacher's sighting (1 a.m., 21 June); the three nights (26-28 June) with the Giwa, Baniara and Sideia reports alongside; Dogura (6 and 8 July); Gill's report (14 July); the Administrator's memo (22 July); press from mid-August; the VFSRS approach to the RAAF (12 Sept); Australasian Post (15 Oct); the question in the House (24 Nov); Lang's interview (29 Dec); the RAAF letter (22 Feb 1960); Cruttwell's report (March 1960); and the re-examinations of 1967-1996.
+The event record's timeline runs from November 1958 to November 2022. The core: Gill's light on Mount Pudi (9 April 1959); the teacher's sighting (1 a.m., 21 June); the three nights (26-28 June) with the Giwa, Baniara and Sideia reports alongside; Dogura (6 and 8 July); Gill's report (14 July); the Administrator's memo (22 July); the first press, a Brisbane wire story of 16 August printed on 17 August; the VFSRS approach to the RAAF (12 Sept); Gill's arrival in Brisbane (17 Sept); Australasian Post (15 Oct); the question in the House (24 Nov); Lang's interview (29 Dec); the RAAF letter (22 Feb 1960); Cruttwell's report (March 1960); and the re-examinations of 1967-1996.
 
 ## 10. Claims ledger and drift
 
-The ledger checks eight common claims against the records: 38 signers (25-27 by the record); the figures waved back (Gill's written account for 27 June, confirmed to Cruttwell by Papuan witnesses); it was Venus (a hypothesis assuming no spectacles; Gill said he also saw Venus); the RAAF never interviewed Gill (it did, on 29 Dec 1959); the official explanation was planets (several official positions); Hynek's six witnesses (yes, year from other sources); the half-second bay crossing (not in the notes for that night); and other reports around the bay (yes, of different appearance).
+The ledger checks nine common claims against the records: the report was sent to London (said by the first wire story, recipient unnamed); 38 signers (25-27 by the record); the figures waved back (Gill's written account for 27 June, confirmed to Cruttwell by Papuan witnesses); it was Venus (a hypothesis assuming no spectacles; Gill said he also saw Venus); the RAAF never interviewed Gill (it did, on 29 Dec 1959); the official explanation was planets (several official positions); Hynek's six witnesses (yes, year from other sources); the half-second bay crossing (not in the notes for that night); and other reports around the bay (yes, of different appearance).
 
-Twelve drift rows trace how details moved between the first written versions and later retellings: signers, the figures, the apparent size, the duration, Venus, the waving night, the bay crossing, the hover height, the interviewing officer, Gill's middle name, the explanations offered, and the third night.
+Fourteen drift rows trace how details moved between the first written versions and later retellings: signers, the figures, the apparent size, the duration, Venus, the waving night, the bay crossing, the hover height, the interviewing officer, where and how many (the first wire story moves the sightings inland from Port Moresby and gives no count), Gill's own reading of what he saw, Gill's middle name, the explanations offered, and the third night.
 
 ## 11. What this example adds to the design
 
