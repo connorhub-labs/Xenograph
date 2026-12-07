@@ -132,7 +132,7 @@ The event record's `narrative_drift` holds these rows with their sources.
 - The FAA report, the Army Reserve headquarters statement, any Mansfield tower tapes and Cleveland radar records (`oq-coyne-official-records`).
 - Whether any tanker or other military aircraft flew near Mansfield at 23:00 that night (`oq-coyne-other-aircraft`), and whether any bright meteor was reported over Ohio that evening (`oq-coyne-fireball-reports`).
 - Klass's own texts, including the radio test flight he says Coyne made (`oq-coyne-klass-texts`).
-- The magazine and symposium items (FSR 22(4), MUFON 1989) and the copy of the form in *Clear Intent* (`oq-coyne-magazines`).
+- The magazine and symposium items (FSR 22(4), MUFON 1989) (`oq-coyne-magazines`). The copy of the form in *Clear Intent* (p. 239, figure 5) was seen on 7 December 2026.
 - What the crew said on the Cavett show and in Serling's documentary (`oq-coyne-broadcasts`).
 - Thirteen conflicts remain open, from the time (`cf-coyne-time`) to the copilot's accounts (`cf-coyne-jezzi-account`).
 
