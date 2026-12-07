@@ -1,0 +1,108 @@
+id: rpt-2004-11-14-e2c-hawkeye-return
+record_type: report
+source: document
+source_ref:
+  document: doc-unk-2009-nimitz-aav-executive-report
+  pages: 4-5
+  also:
+    - ref: doc-twz-2018-05-22-detailed-report
+    - ref: doc-fightersweep-2015-03-14-x-files-edition
+    - ref: doc-catalano-2020-12-nimitz-incident
+    - ref: doc-popmech-2019-11-12-five-sailors
+    - ref: doc-brobible-2020-02-16-hawkeye-nda
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2004-11-14T10:00-08:00
+        as_written: around 10:00AM local time
+        precision: approx_hour
+        origin: secondary
+        ref: doc-twz-2018-05-22-detailed-report
+        verification: secondary_only
+      - value: 2004-11-14T14:00-08:00
+        precision: approx_hour
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+        note: SCU puts the hand-off from the E-2 to the Princeton just before the 1410 engagement.
+    note: Before the FASTEAGLE intercept.
+location:
+  as_written: airborne over the training area
+  verbatim: false
+  lat: 31.2
+  lon: -117.6
+  precision: region
+  uncertainty_mi: 60
+  status: known
+  origin: manual
+  ref: doc-unk-2009-nimitz-aav-executive-report
+witnesses:
+  count:
+    status: not_stated
+    note: The ACO is the described source; an E-2C carries five crew.
+  kind:
+    - military
+  people:
+    - ref: witness:nimitz-2004-e2c-aco
+      role: witness
+      origin: source_text
+      source: doc-unk-2009-nimitz-aav-executive-report
+      verification: verified
+    - ref: person:patrick-hughes
+      role: other
+      origin: secondary
+      source: doc-catalano-2020-12-nimitz-incident
+      verification: secondary_only
+      note: Relays what an E-2 pilot told him; not aboard.
+features:
+  altitude:
+    as_written: initially reported the target to be at 15,000 - 20,000 feet MSL
+    value: 15,000-20,000 ft MSL (as the Princeton first reported it)
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '4'
+sensors:
+  - kind: radar
+    status: known
+    value: 'AN/APS-145: a very faint, intermittent return with no velocity, first taken for a wave'
+    refs:
+      - ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '4'
+    note: The ACO says there was no recording of this event.
+details:
+  - text: The ACO did not see it on raw video until the Princeton gave a general direction; it was so low and faint it would
+      otherwise have been missed.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '4'
+    attributed_to: witness:nimitz-2004-e2c-aco
+    verification: verified
+  - text: The Princeton then took control of the F/A-18s; the E-2 stayed on the net and was puzzled by the 'merge' calls.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '5'
+    verification: verified
+  - text: Hughes says an E-2 pilot told him a Tic Tac appeared next to their plane for 5-10 seconds (Catalano), and that
+      E-2 crew were made to sign non-disclosure agreements (Popular Mechanics could not verify).
+    origin: secondary
+    ref: doc-catalano-2020-12-nimitz-incident
+    attributed_to: person:patrick-hughes
+    verification: secondary_only
+  - text: Dave Beaty relays an anonymous E-2 technician who says he signed a document and was told not to talk.
+    origin: secondary
+    ref: doc-brobible-2020-02-16-hawkeye-nda
+    attributed_to: anon:nimitz-2004-e2-technician
+    verification: secondary_only
+summary: The VAW-117 E-2C's air control officer, asked by the Princeton to look down, found only a very faint intermittent
+  return without velocity that he first took for a wave; the Princeton had given 15-20,000 ft. The executive report says
+  the E-2C made no recording. Later second-hand stories say E-2 crew saw the object and signed non-disclosure forms.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

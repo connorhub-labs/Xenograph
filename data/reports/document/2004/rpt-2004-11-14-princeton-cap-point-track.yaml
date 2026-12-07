@@ -1,0 +1,125 @@
+id: rpt-2004-11-14-princeton-cap-point-track
+record_type: report
+source: document
+source_ref:
+  document: doc-unk-2009-nimitz-aav-executive-report
+  pages: '8'
+  also:
+    - ref: doc-nyt-2017-12-16-two-navy-airmen
+    - ref: doc-house-2023-07-26-uap-hearing
+    - ref: doc-lexfridman-2020-122-fravor
+    - ref: doc-fightersweep-2015-03-14-x-files-edition
+    - ref: doc-cbs-2021-05-16-60-minutes
+    - ref: doc-catalano-2020-12-nimitz-incident
+    - ref: doc-scu-2019-03-forensic-analysis-csg11
+    - ref: doc-abc-2017-12-18-fravor
+category: aerial
+observed:
+  start:
+    status: not_stated
+    note: 'Right after the FASTEAGLE engagement: ''in less than a minute'' (hearing), ''Seconds later'' (CBS), under two
+      seconds (Day). The engagement time is disputed (cf-nimitz-intercept-time).'
+location:
+  status: conflicting
+  as_written: the flight's CAP point in the southern end of the training area
+  verbatim: false
+  lat: 30.6
+  lon: -117.7
+  precision: region
+  uncertainty_mi: 60
+  note: Coordinate set by hand south of the engagement; no source gives the CAP coordinates.
+  candidates:
+    - value: their training CAP, in the southern end of the training area (no distance)
+      as_written: located in the southern end of the training area
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '8'
+      verification: verified
+    - value: the cap point, 60 miles away; at least 40 miles from where it left
+      as_written: at least 40 miles away
+      origin: press
+      ref: doc-nyt-2017-12-16-two-navy-airmen
+      verification: verified
+    - value: roughly 60 miles away, in less than a minute
+      as_written: roughly 60 miles away in less than a minute
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      verification: verified
+    - value: about 60 nm (SCU main text); 40 miles (SCU appendix I)
+      origin: secondary
+      ref: doc-scu-2019-03-forensic-analysis-csg11
+      verification: verified
+    - value: about 90 km away, about 10 s later
+      origin: secondary
+      ref: doc-catalano-2020-12-nimitz-incident
+      verification: secondary_only
+    - value: '''our hold point'' (no distance)'
+      as_written: That thing is at your half point, which is our hold point
+      origin: press
+      ref: doc-abc-2017-12-18-fravor
+      verification: verified
+witnesses:
+  count:
+    status: not_stated
+    note: Princeton air controllers; Kevin Day says he was air intercept control supervisor.
+  kind:
+    - military
+  people:
+    - ref: person:kevin-day
+      role: witness
+      origin: secondary
+      source: doc-catalano-2020-12-nimitz-incident
+      verification: secondary_only
+features:
+  altitude:
+    as_written: had climbed to approximately 24,000 feet
+    value: about 24,000 ft
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '8'
+    note: Chierici also gives 24K.
+  motion:
+    - term: disappearing_reappearing_reported
+      as_written: you're not going to believe this, its at your CAP
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '8'
+      verification: verified
+    - term: hovering
+      detail: 'Chierici: the Princeton had it hovering at 24K.'
+      origin: secondary
+      ref: doc-fightersweep-2015-03-14-x-files-edition
+      verification: verified
+sensors:
+  - kind: radar
+    status: known
+    value: SPY-1 track reported by the Princeton's controller
+    detail: Day says it carried the same track number at the CAP's exact position and altitude.
+    refs:
+      - ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '8'
+      - ref: doc-catalano-2020-12-nimitz-incident
+        verification: secondary_only
+      - ref: doc-scu-2019-03-forensic-analysis-csg11
+details:
+  - text: The flight swung through the CAP and saw nothing; the water disturbance was also gone.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '8'
+    verification: verified
+  - text: 'Fravor (Lex Fridman): the CAP was a waypoint in the jets'' systems, not broadcast, used day after day.'
+    origin: secondary
+    ref: doc-lexfridman-2020-122-fravor
+    attributed_to: person:david-fravor
+    verification: verified
+summary: Moments after the object left the FASTEAGLE jets, the Princeton's controller reported it at the flight's CAP point
+  at about 24,000 ft ('you're not going to believe this'). The executive report gives no distance; Fravor and the NYT say
+  about 60 miles, reached in under a minute. The jets went there and saw nothing.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

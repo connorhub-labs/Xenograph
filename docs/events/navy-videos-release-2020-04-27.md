@@ -6,7 +6,7 @@ This is a proceeding (`evt-navy-videos-release-2020-04-27`, type `report_release
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 39 | 34 verified, 4 located, 1 verified_ocr |
+| Documents | 39 | 35 verified, 3 located, 1 verified_ocr |
 | People | 14 | 14 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |

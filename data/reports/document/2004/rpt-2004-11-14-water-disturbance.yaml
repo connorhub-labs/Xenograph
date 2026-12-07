@@ -1,0 +1,185 @@
+id: rpt-2004-11-14-water-disturbance
+record_type: report
+source: document
+source_ref:
+  document: doc-unk-2009-nimitz-aav-executive-report
+  pages: 6-8
+  also:
+    - ref: doc-fightersweep-2015-03-14-x-files-edition
+    - ref: doc-nyt-2017-12-16-two-navy-airmen
+    - ref: doc-abc-2017-12-18-fravor
+    - ref: doc-lexfridman-2020-122-fravor
+    - ref: doc-house-2023-07-26-uap-hearing
+    - ref: doc-cbs-2021-05-16-60-minutes
+    - ref: doc-twz-2018-05-22-detailed-report
+    - ref: doc-cvw11-2004-11-14-event-summary
+    - ref: doc-klas-2018-05-confidential-report-tic-tac
+    - ref: doc-cbc-2021-05-26-dietrich
+    - ref: doc-scu-2019-03-forensic-analysis-csg11
+category: water
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2004-11-14T11:00-08:00
+        as_written: approximately 1030L ... About 30 minutes into the flight
+        precision: approx_hour
+        origin: normalized
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '6'
+        verification: verified
+      - value: 2004-11-14T14:30-08:00
+        as_written: AT 1430L SPOTTED LARGE UNID OBJECT IN WATER
+        precision: minute
+        origin: source_text
+        ref: doc-cvw11-2004-11-14-event-summary
+        verification: secondary_only
+      - value: 2004-11-14T14:00-08:00
+        as_written: About 1400
+        precision: approx_hour
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+    note: Kurth's overflight came before or during the FASTEAGLE arrival; the time follows the intercept candidates (cf-nimitz-intercept-time).
+location:
+  as_written: below the object, open ocean off Baja California
+  verbatim: false
+  lat: 31.1
+  lon: -117.5
+  precision: region
+  uncertainty_mi: 50
+  status: known
+  origin: manual
+  ref: doc-unk-2009-nimitz-aav-executive-report
+  note: Same place as the FASTEAGLE engagement (see that report's candidates).
+witnesses:
+  count:
+    value: 5
+    status: known
+    origin: normalized
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: 6-8
+    note: Kurth alone in his F/A-18C, then the four in the two F/A-18Fs.
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:douglas-kurth
+      role: witness
+      origin: secondary
+      source: doc-fightersweep-2015-03-14-x-files-edition
+      verification: verified
+    - ref: person:david-fravor
+      role: witness
+      origin: source_text
+      source: doc-unk-2009-nimitz-aav-executive-report
+      verification: verified
+    - ref: witness:nimitz-2004-fasteagle01-wso
+      role: witness
+      origin: source_text
+      source: doc-unk-2009-nimitz-aav-executive-report
+      verification: verified
+    - ref: person:alex-dietrich
+      role: witness
+      origin: press
+      source: doc-cbc-2021-05-26-dietrich
+      verification: verified
+    - ref: person:jim-slaight
+      role: witness
+      origin: secondary
+      source: doc-scu-2019-03-forensic-analysis-csg11
+      verification: verified
+features:
+  size:
+    status: conflicting
+    candidates:
+      - value: 50 to 100 m across, close to round
+        as_written: 50 to 100 meters in diameter and close to round
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '6'
+        verification: verified
+      - value: the size of a 737
+        as_written: the size of a 737
+        origin: secondary
+        ref: doc-lexfridman-2020-122-fravor
+        verification: verified
+        note: Fravor; also CBS 2021 ('the size of a Boeing 737').
+      - value: 150-300 ft
+        origin: secondary
+        ref: doc-twz-2018-05-22-detailed-report
+        verification: secondary_only
+      - value: about 100 yards across, round
+        origin: press
+        ref: doc-klas-2018-05-confidential-report-tic-tac
+        verification: verified
+      - value: much larger than a submarine; first likened to a downed airliner
+        as_written: MUCH LARGER THAN A SUBMARINE
+        origin: source_text
+        ref: doc-cvw11-2004-11-14-event-summary
+        verification: secondary_only
+    note: cf-nimitz-disturbance-size
+  shape:
+    - term: not_stated
+      detail: Round patch of whitewater; no object seen above, on or below it (Kurth).
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '6'
+      verification: verified
+    - term: not_stated
+      detail: 'Fravor (Lex Fridman): shaped ''like a cross''; nothing seen below the water.'
+      origin: secondary
+      ref: doc-lexfridman-2020-122-fravor
+      attributed_to: person:david-fravor
+      verification: verified
+  motion:
+    - term: disappearing_reappearing_reported
+      detail: Clearing as Kurth left; ceased when the object turned toward Fravor; afterwards 'just blue' (ABC).
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: 6, 8
+      verification: verified
+details:
+  - text: Fravor described it as localized under the object, not a trail or wake, like frothy waves and foam as if boiling.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '7'
+    verification: verified
+  - text: Kurth was told to stay above 10,000 ft and then to 'skip it', but overflew it; it reminded him of something rapidly
+      submerging or of breakers over a reef; sea state calm.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '6'
+    attributed_to: person:douglas-kurth
+    verification: verified
+  - text: 'NYT: waves breaking over something just below the surface, big enough to make the sea churn.'
+    origin: press
+    ref: doc-nyt-2017-12-16-two-navy-airmen
+    verification: verified
+  - text: 'Event summary: ''steam/smoke/churning'' around the object in the water.'
+    origin: source_text
+    ref: doc-cvw11-2004-11-14-event-summary
+    verification: secondary_only
+  - text: USS Louisville reported no unidentified sonar contacts; a live-fire exercise by the submarine took place in the
+      period and area, with a weapon that did not match.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: 11-12
+    verification: verified
+  - text: 'Burchett asked about an object under the water; Fravor: they saw no object, something caused the whitewater,
+      and when they turned around it was gone.'
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    attributed_to: person:david-fravor
+    verification: verified
+summary: A round patch of whitewater on an otherwise calm sea, 50-100 m across by the VMFA-232 pilot's account (the 'size
+  of a 737' to Fravor), seen first by Lt Col Douglas Kurth, who overflew it and saw no object, and then by the FASTEAGLE
+  crews, who saw the white object low over it. It stopped or cleared as the object left. The submarine Louisville reported
+  no unusual sonar contacts.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
