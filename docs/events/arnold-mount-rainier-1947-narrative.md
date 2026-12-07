@@ -374,7 +374,7 @@ Galley proofs of that chapter are in the Blue Book file (BB pp. 42-47). Sheaffer
 
 Philip Klass in 1997 proposed a train of daytime meteor fireballs (`ana-klass-1997-arnold-meteors`). The newsletter (`doc-klass-1997-07-sun-46`, no. 46, July 1997, read on the scan) credits research by Keay Davidson of the San Francisco Examiner and points to the 3 p.m. and June peaks in meteorite falls, the flash that first drew Arnold's eye and the reported length of about 20 times the width. Maccabee answers that a 102-second timed passage is far too long for a meteor; Shough, that Arnold's sketch shows the path crossing in front of Mount Adams.
 
-James Easton in 2000 proposed a flock of American White Pelicans, building on Martin Kottmeyer's earlier suggestion of swans (`ana-easton-2000-arnold-pelicans`, known from Shough). In 2016 Robert Sheaffer added that white pelicans soar on thermals and flash when they bank, and pointed to a Northwest Airlines crew who in July 1947 found that nine "discs" they saw were pelicans; commenters on his post raised the one differently shaped object and the lack of a second witness to the same formation (`ana-sheaffer-2016-arnold-pelicans`). Kottmeyer's own papers, and Easton's newsletter, are not in the archive (`oq-arnold-kottmeyer`).
+James Easton in 2000 proposed a flock of American White Pelicans, building on Martin Kottmeyer's earlier suggestion of swans (`ana-easton-2000-arnold-pelicans`; `doc-easton-2000-04-07-voyager-10-pelicans`, read as posted to UFO UpDates on 7 April 2000). Easton argued that the peak Arnold used to judge distance was Little Tahoma, on Rainier's far side, so the objects were nearer than Arnold thought; the issue says Easton had published pelican research before it. In 2016 Robert Sheaffer added that white pelicans soar on thermals and flash when they bank, and pointed to a Northwest Airlines crew who in July 1947 found that nine "discs" they saw were pelicans; commenters on his post raised the one differently shaped object and the lack of a second witness to the same formation (`ana-sheaffer-2016-arnold-pelicans`). Kottmeyer's own papers are not in the archive (`oq-arnold-kottmeyer`).
 
 ### Maccabee and Shough
 
@@ -423,6 +423,6 @@ The stub of this event carried the date as a conflict. A compiled event needs an
 - How the Air Intelligence report of December 1948 treats the case, and whether the mirage verdict began there (`oq-arnold-air-intelligence-203`).
 - Which other reports of 24 June can be found in 1947 print, and who the Ukiah man was (`oq-arnold-other-same-day`); whether the Joliet report is recorded elsewhere (`oq-arnold-joliet-time`).
 - Where the prospector's report sits in the Air Force files (`cf-prospector-incident-number`).
-- Kottmeyer's and Easton's own papers on birds and pelicans (`oq-arnold-kottmeyer`).
+- Kottmeyer's papers, and Easton's earlier research, on birds and pelicans (`oq-arnold-kottmeyer`).
 - What the handwritten notes on the FBI copy of Arnold's drawing say, and how they compare with the Idaho Statesman silhouette (`oq-arnold-fbi-drawing`).
 - Whether the Oregon Journal's 27 June crescent story was UP on page 8 or AP on page 1 (`cf-arnold-oj27-wire`).

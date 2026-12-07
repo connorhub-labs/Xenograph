@@ -12,7 +12,7 @@ Reports say what was reported. The Air Force readings (known aircraft, mirage, n
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 10 | 0 Project Blue Book, 10 from other documents |
-| Documents | 66 | 44 verified, 11 verified_ocr, 8 located, 2 known_unlocated, 1 sought |
+| Documents | 66 | 45 verified, 11 verified_ocr, 8 located, 1 sought, 1 known_unlocated |
 | People | 32 | 24 named (public role or publicly tied to the case), 1 groups, 7 pseudonymous individuals |
 | Analyses | 20 | 19 different authors |
 | Links | 0 |  |
@@ -76,8 +76,9 @@ Named because publicly tied to the case or acting in an official role: Arnold; A
 | `doc-fbi-1947-08-27-butte-memo-arnold-tacoma` | located; mapped in a delegated pass |
 | `doc-menzel-boyd-1963-world-of-flying-saucers`, `doc-ruppelt-1956-report-on-ufos`, `doc-cia-1966-quintanilla-investigation-of-ufos`, `doc-shough-2010-singular-adventure`, `doc-maccabee-2002-ultimate-arnold`, `doc-sheaffer-2016-arnold-and-pelicans` | read from the saved texts (passages by the compiler, the rest by helpers) |
 | `doc-fate-1948-arnold-i-did-see`, `doc-arnold-1950-flying-saucer-as-i-saw-it`, `doc-arnold-1977-chicago-ufo-congress-talk`, `doc-pratt-1978-conversations-kenneth-arnold`, `doc-gross-arnold-kwrc-page` | the passages used were read in Patrick Gross's transcriptions and images |
-| `doc-arnold-palmer-1952-coming-of-the-saucers`, `doc-menzel-1953-flying-saucers`, `doc-easton-2000-04-07-voyager-10-pelicans`, `doc-gross-1988-ufos-history-1947` | not read: known from the writers who cite them (located, known_unlocated or sought) |
+| `doc-arnold-palmer-1952-coming-of-the-saucers`, `doc-menzel-1953-flying-saucers`, `doc-gross-1988-ufos-history-1947` | not read: known from the writers who cite them (located, known_unlocated or sought) |
 | `doc-klass-1997-07-sun-46`, `doc-klass-2003-sun74` | read on the page images, 7 Dec 2026 |
+| `doc-easton-2000-04-07-voyager-10-pelicans` | read as posted to UFO UpDates, 7 Dec 2026 |
 | FBI Vault parts 2-5 (`doc-fbi-vault-ufo-part-02` to `doc-fbi-vault-ufo-part-05`) | only the pages listed in the records were read |
 
 The Air Intelligence study of 1948 is `doc-pursue-dow-uap-d093` (located, `oq-arnold-air-intelligence-203`); AARO's report and The Debrief's reply are `doc-aaro-2024-historical-record-vol1` and `doc-debrief-2024-03-14-tale-of-factual-errors`. Evidence copies (scans, PDFs, audio, press transcriptions and clipping scans, reading notes) are on the archive host under `a local archive copy`; the downloaded Newspapers.com pages are in the archive copy under `a local archive copy`. Copyrighted pages are pointers only.
@@ -101,7 +102,7 @@ The Air Intelligence study of 1948 is `doc-pursue-dow-uap-d093` (located, `oq-ar
 | `ana-menzel-boyd-1963-arnold-mirage` | Menzel and Boyd, 1963 (revises Menzel 1953) | probably a mirage; wave clouds less likely |
 | `ana-quintanilla-arnold-mirage` | Quintanilla, about 1966 (agrees with the Air Force) | scientists concluded mirage |
 | `ana-klass-1997-arnold-meteors` | Klass, 1997 | daytime meteor fireballs |
-| `ana-easton-2000-arnold-pelicans` | Easton, 2000 (second-hand) | American white pelicans |
+| `ana-easton-2000-arnold-pelicans` | Easton, 2000 | American white pelicans |
 | `ana-maccabee-2002-arnold` | Maccabee, 2002 (disagrees with Hynek, Menzel, Klass, Easton) | real specular objects, lower than Arnold thought; the explanations fail |
 | `ana-shough-2010-arnold` | Shough, 2010 (disagrees with Hynek, Menzel, Klass, Easton; partly agrees with Maccabee) | the account is consistent; each prosaic explanation fails; "skipping" is a late attestation |
 | `ana-sheaffer-2016-arnold-pelicans` | Sheaffer, 2016 (agrees with Easton; disagrees with Menzel and Boyd, Shough) | American white pelicans |
