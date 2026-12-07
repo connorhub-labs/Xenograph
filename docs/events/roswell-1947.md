@@ -15,7 +15,7 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 86 | 55 verified, 19 verified_ocr, 6 known_unlocated, 4 secondary_only, 2 located |
+| Documents | 86 | 56 verified, 19 verified_ocr, 6 known_unlocated, 3 secondary_only, 2 located |
 | People | 42 | 36 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
 | Analyses | 36 | 32 different authors |
 | Links | 0 |  |
@@ -109,7 +109,7 @@ Phase 2 records the accounts that surfaced after Jesse Marcel's 1978 phone calls
 
 - **Transcriptions read** (Patrick Gross's site, `verified_ocr`): Stringfield 1989 (`doc-stringfield-1989-02-status-report-v`), the Pratt interview (`doc-pratt-1979-12-08-marcel-interview`), MUFON UFO Journal notes of 1980-81 (`doc-farish-1980-04-muj`, `doc-stacy-1981-09-muj`), the affidavits of Marcel Jr., Dennis, Haut and Brazel's daughter, Randle in IUR 1994 and Universe 1995, the Larry King transcript of 1 July 2003.
 - **Read as published:** the 2002 IUR Kaufmann articles (PDF); the Air Force's 1997 report (`doc-usaf-1997-case-closed`, Project Gutenberg) for its nurse research; AP 30 June 1997; Randle's 2015 blog post on Ragsdale (the last two read in a delegated pass).
-- **Not read by us:** Berlitz-Moore 1980, recorded as `secondary_only`; Randle-Schmitt 1991 beyond selected pages; Friedman-Berliner 1992 beyond selected pages; Randle-Schmitt 1994 beyond selected pages; Carey-Schmitt 2007, cited only for the nurse's name (it belongs mostly to part 4); the 1979 film "UFOs Are Real", the 1980 Enquirer article and Stringfield's 1978 report.
+- **Not read by us:** Berlitz-Moore 1980, recorded as `secondary_only`; Randle-Schmitt 1991 beyond selected pages; Friedman-Berliner 1992 beyond selected pages; Randle-Schmitt 1994 beyond selected pages; Carey-Schmitt 2007 beyond p. 135 and the printed affidavit; the 1979 film "UFOs Are Real", the 1980 Enquirer article and Stringfield's 1978 report.
 - Brazel's daughter is named in the sources; she appears in the 1947 record as a child, so this archive keeps her pseudonymous (`anon:brazel-daughter-adult`).
 
 ### 7.4 Conflicts added
