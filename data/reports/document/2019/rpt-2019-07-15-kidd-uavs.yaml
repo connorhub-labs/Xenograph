@@ -1,0 +1,76 @@
+id: rpt-2019-07-15-kidd-uavs
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-07-kidd-deck-log
+  also:
+    - ref: doc-twz-2021-03-23-destroyers-swarmed
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2019-07-15T20:56-07:00
+        as_written: 2056 AWAY THE SNOOPY TEAM STBD SIDE
+        precision: minute
+        origin: source_text
+        ref: doc-navy-2019-07-kidd-deck-log
+        verification: verified
+        note: Time read as 2056 on the excerpt.
+      - value: 2019-07-15T21:00-07:00
+        as_written: By 9:00 PM, the USS Kidd had also spotted the drones
+        precision: approx_quarter_hour
+        origin: press
+        ref: doc-twz-2021-03-23-destroyers-swarmed
+        verification: verified
+  end:
+    as_written: 2137 MAN MARK 87 STATIONS
+    value: 2019-07-15T21:37-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-kidd-deck-log
+    verification: verified
+location:
+  as_written: SOCAL OPAREA between San Clemente Island and San Diego (per The War Zone's reconstruction)
+  lat: 32.75
+  lon: -118.0
+  precision: region
+  uncertainty_mi: 25
+  status: known
+  origin: press
+  ref: doc-twz-2021-03-23-destroyers-swarmed
+witnesses:
+  count:
+    status: not_stated
+    note: Watch and lookout personnel; no number given.
+  kind:
+    - military
+  people:
+    - ref: group:socal-2019-kidd-crew
+      role: witness
+      origin: source_text
+features:
+  object_count:
+    as_written: MULTIPLE UAV'S ABOVE AROUND SHIP
+    value: multiple
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-kidd-deck-log
+    verification: verified
+    note: '''ABOVE'' crossed out in the log.'
+details:
+  - text: 21:20 multiple UAVs logged around the destroyer, with 'above' struck through; 21:37 'man Mark 87 stations', which
+      The War Zone reads as the Mk 20 electro-optical sight.
+    origin: source_text
+    ref: doc-navy-2019-07-kidd-deck-log
+    verification: verified
+summary: Kidd sent its SNOOPIE team to the starboard side about 21:00 PDT, logged multiple UAVs around the destroyer at
+  21:20 and manned its Mark 87 stations at 21:37.
+privacy:
+  names_removed: true
+  note: Navy personnel are grouped by vessel; names in the logs are redacted. Officials and people publicly tied to the
+    case are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

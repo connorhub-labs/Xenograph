@@ -1,0 +1,77 @@
+id: ctx-wx-1966-04-06-melbourne-surface
+record_type: context
+layer: weather
+about:
+  - rpt-1966-04-06-westall-students-press
+  - rpt-1966-04-06-westall-greenwood
+  - rpt-1966-04-06-westall-report-form
+  - rpt-1966-04-06-westall-calendar-account
+site:
+  name: Laverton RAAF (ISD 948650), Essendon (948640) and Melbourne Regional Office (948680)
+  lat: -37.867
+  lon: 144.75
+  note: Laverton is 34 km WNW of Westall, Melbourne Regional Office about 22 km NW, Essendon about 30 km NW.
+time_window:
+  start: 1966-04-06T06:00+10:00
+  end: 1966-04-06T15:00+10:00
+  timezone: AEST (UTC+10); no summer time in Victoria in 1966
+fact: 'Three-hourly synoptic reports for the morning of 6 April 1966: no precipitation codes; Essendon visibility 24 km.
+  At 09:00 AEST Laverton W 5.1 m/s, 14.2 C, 6 oktas with lowest cloud about 1,200 m; Melbourne Regional Office SSW 2.6 m/s,
+  14.4 C, 1 okta at about 1,350 m; Essendon WSW 4.1 m/s, 14.4 C, 3 oktas. At 12:00 Laverton SW 6.2 m/s, 17.2 C; Melbourne
+  SE 4.1 m/s, 16.6 C; Essendon SSW 4.6 m/s, 16.1 C, 7 oktas. Light to moderate west to south-west winds in the morning turning
+  southerly by noon; partly cloudy skies.'
+values:
+  laverton_0900:
+    wind_dir_deg: 270
+    wind_ms: 5.1
+    temp_c: 14.2
+    cloud_oktas: 6
+    low_cloud_base_m: 1200
+  laverton_1200:
+    wind_dir_deg: 225
+    wind_ms: 6.2
+    temp_c: 17.2
+  melbourne_ro_0900:
+    wind_dir_deg: 203
+    wind_ms: 2.6
+    temp_c: 14.4
+    cloud_oktas: 1
+    low_cloud_base_m: 1350
+  melbourne_ro_1200:
+    wind_dir_deg: 135
+    wind_ms: 4.1
+    temp_c: 16.6
+    cloud_oktas: 2
+  essendon_0900:
+    wind_dir_deg: 250
+    wind_ms: 4.1
+    temp_c: 14.4
+    cloud_oktas: 3
+    visibility_m: 24000
+  essendon_1200:
+    wind_dir_deg: 200
+    wind_ms: 4.6
+    temp_c: 16.1
+    cloud_oktas: 7
+method: Fixed-width fields and GF1 (sky cover) groups read from the NOAA ISD raw files for 1966 by context/wx_westall1966.py;
+  UTC converted to AEST.
+inputs:
+  - ISD 948650-99999-1966 (Laverton RAAF)
+  - ISD 948640-99999-1966 (Essendon)
+  - ISD 948680-99999-1966 (Melbourne Regional Office)
+data_source:
+  - name: NOAA Integrated Surface Database (raw)
+    url: https://www.ncei.noaa.gov/pub/data/noaa/1966/
+    identifier: 948650, 948640, 948680 (1966)
+    license: public domain (NOAA)
+    retrieved: '2026-12-06'
+    stored: local the archive copy (not in git)
+generated_by:
+  script: context/wx_westall1966.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Stations are 22-34 km from the school; reports are three-hourly (no 10:00-11:00 report). Cloud coverage codes
+  read as oktas.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

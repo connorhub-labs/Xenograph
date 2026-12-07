@@ -70,7 +70,7 @@ A stub is a placeholder record: a title, a period and a one-paragraph descriptio
 | Barksdale Air Force Base drones, March 2026 | Mellon | `evt-barksdale-drones-2026-03` (new stub) |
 | A senior intelligence official's sighting at a military facility, late 2025 | Mellon ("this fall"; provisional, `oq-forum26-test-range`), von Rennenkampff | `evt-senior-usic-official-facility-2025` (stub) |
 | Drone swarms over Colorado, Nebraska and Kansas, December 2019 - January 2020 | Ford (Ord, Nebraska 911 calls) | `evt-colorado-nebraska-drone-swarms-2019-12` (new stub) |
-| El Paso airspace closure, 10-11 February 2026 | Ford | `evt-el-paso-airspace-2026-02-10` (new stub) |
+| El Paso airspace closure, 10-11 February 2026 | Ford | `evt-el-paso-airspace-2026-02-10` (stub when added; since compiled, see [el-paso-2026.md](el-paso-2026.md)) |
 | Objects around Navy warships off Southern California, July 2019 | von Rennenkampff | `evt-southern-california-navy-swarms-2019-07` (new stub) |
 | Wright-Patterson Air Force Base drones, December 2024 | von Rennenkampff | `evt-wright-patterson-drones-2024-12` (new stub) |
 | Washington, D.C., July 1952 | Burlison, von Rennenkampff | `evt-washington-dc-1952-07` (stub) |
@@ -80,7 +80,7 @@ A stub is a placeholder record: a title, a period and a one-paragraph descriptio
 | Go Fast and Gimbal videos, January 2015 | Gallaudet, von Rennenkampff | `evt-gofast-roosevelt-2015-01`, `evt-gimbal-2015-01-21` (stubs) |
 | Nimitz "Tic Tac", 14 November 2004 | McConnell | `evt-nimitz-tic-tac-2004-11-14` (stub) |
 | Federal agents' sightings near a sensitive site, western United States, October 2023 | von Rennenkampff, Loeb | `evt-western-us-event-2023-10` (stub) |
-| Reported levitation, Boston, 1693 | Eire | `evt-boston-levitation-1693` (new stub) |
+| Reported levitation, Boston, 1693 | Eire | `evt-boston-levitation-1693` (compiled: [boston-1693.md](boston-1693.md); his remarks are `ana-eire-2026-forum-rule-testimony`) |
 
 Also raised, without a place and date specific enough for a record: a 1950s fighter lost over the Great Lakes (Mellon), a triangle near Norfolk (McConnell), submarine contacts (Gallaudet), the New Jersey drone sightings as a war-game model (Winterberg), an image of lights in a triangle in the first PURSUE release (Gold), and missing scientists (Malmgren).
 

@@ -1,0 +1,83 @@
+id: rpt-2019-07-14-john-finn-red-light
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-07-14-john-finn-deck-log
+  also:
+    - ref: doc-navy-2019-07-rafael-peralta-deck-log
+    - ref: doc-twz-2021-03-23-destroyers-swarmed
+    - ref: doc-twz-2022-02-10-paul-hamilton-timeline
+category: aerial
+observed:
+  start:
+    as_written: 2303 PORT TO STARBOARD MARKED ON TOP RED FLASHING LIGHT SPOTTED
+    value: 2019-07-14T23:03-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-14-john-finn-deck-log
+    verification: verified
+location:
+  as_written: LAT 32 29.398 LONG 119 23.963 (as logged by Rafael Peralta)
+  lat: 32.49
+  lon: -119.4
+  precision: site
+  uncertainty_mi: 3
+  status: known
+  origin: source_text
+  ref: doc-navy-2019-07-rafael-peralta-deck-log
+witnesses:
+  count:
+    status: not_stated
+    note: Watch and lookout personnel; no number given.
+  kind:
+    - military
+  people:
+    - ref: group:socal-2019-john-finn-crew
+      role: witness
+      origin: source_text
+features:
+  light:
+    - color: red
+      behavior: flashing
+      as_written: RED FLASHING LIGHT
+      origin: source_text
+      ref: doc-navy-2019-07-14-john-finn-deck-log
+      verification: verified
+  motion:
+    - term: transit
+      as_written: PORT TO STARBOARD
+      origin: source_text
+      ref: doc-navy-2019-07-14-john-finn-deck-log
+      verification: verified
+  altitude:
+    as_written: AT 1000FT OF ELEVATION
+    value: 1000 ft
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-14-john-finn-deck-log
+    verification: verified
+details:
+  - text: 22:31 AIS secured because of possible UAV activity.
+    as_written: SECURED AIS DUE TO POSSIBLE UAV ACTIVITY IN THE AREA
+    origin: source_text
+    ref: doc-navy-2019-07-14-john-finn-deck-log
+    verification: verified
+  - text: 'Two later entries: a possible UAV off the port beam, then off the stern, each at 1000 ft; 23:33 SNOOPIE team
+      away.'
+    origin: source_text
+    ref: doc-navy-2019-07-14-john-finn-deck-log
+    verification: verified
+  - text: About 22:10 John Finn reported two drones overhead (Rafael Peralta's log).
+    origin: source_text
+    ref: doc-navy-2019-07-rafael-peralta-deck-log
+    verification: verified
+summary: John Finn turned off its AIS at 22:31 PDT for possible UAV activity; at 23:03 a red flashing light crossed from
+  port to starboard, and possible UAVs were then seen off the port beam and the stern at about 1000 ft.
+privacy:
+  names_removed: true
+  note: Navy personnel are grouped by vessel; names in the logs are redacted. Officials and people publicly tied to the
+    case are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

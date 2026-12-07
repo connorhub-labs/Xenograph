@@ -1,0 +1,88 @@
+id: ana-xenograph-2026-ariel-context-review
+record_type: analysis
+kind: context_review
+title: 'Xenograph, 2026: sky, weather and the rocket-body track against the 14 and 16 September reports'
+about:
+  - rpt-1994-09-14-southern-africa-bright-object
+  - rpt-1994-09-16-ruwa-ariel-school
+responds_to:
+  - ana-herald-1994-10-08-russian-rocket
+  - ana-hind-1995-14-september-nose-cone
+response_stance:
+  ana-herald-1994-10-08-russian-rocket: partly_agrees
+  ana-hind-1995-14-september-nose-cone: partly_agrees
+author:
+  type: model
+  name: xenograph (claude)
+  version: claude-opus-5-5
+extractor: claude-opus-5-5@2026-12-06
+date: '2026-12-06'
+method: 'Hypothesis tested: the context layers fit the 14 September display being the re-entry of rocket body 23219, and
+  say nothing direct about what the pupils saw on 16 September. Computed with the scripts named in the context records.'
+evidence_docs:
+  - doc-celestrak-satcat-1994-053
+  - doc-ncei-1994-09-harare-synop
+  - doc-herald-1994-09-15-meteor-showers-light-up-sky
+  - doc-herald-1994-09-17-meteor-shower-moved-almost-due-south
+  - doc-herald-1994-10-08-meteor-could-have-been-russian-rocket
+points:
+  - claim: The rocket body's computed track crosses Zimbabwe north-north-west to south-south-east at about 20:52-20:53 CAT,
+      near Lake Kariba and over the Zvishavane area, matching the Herald's 'around 8.50 pm', Nisbet's near-overhead pass
+      and Hind's many Kariba reports; it passes the Pyrenees, as Perry's data reportedly did.
+    evidence:
+      - ref: ctx-launches-1994-09-14-cosmos-2290-rocket-body
+      - ref: doc-herald-1994-09-15-meteor-showers-light-up-sky
+        pages: '1'
+      - ref: doc-herald-1994-09-17-meteor-shower-moved-almost-due-south
+        pages: '1'
+    bearing: supports
+    verification: verified
+  - claim: SGP4 is unreliable an hour before decay; the timing could be off by minutes and the element set was taken from
+      Reid's page, not fetched from space-track.
+    evidence:
+      - ref: ctx-launches-1994-09-14-cosmos-2290-rocket-body
+    bearing: complicates
+    verification: verified
+  - claim: A single pass over Zimbabwe takes one to two minutes; the Herald's 'almost 20 minutes' and a 5-minute account
+      are longer than that.
+    evidence:
+      - ref: doc-herald-1994-09-15-meteor-showers-light-up-sky
+        pages: '1'
+      - ref: doc-bufora-1995-hind-recent-ufo-sightings-africa
+        pages: '36'
+    bearing: complicates
+    verification: verified
+  - claim: Several witnesses describe a low, slow object that rose over hills or changed course, which a re-entry at about
+      120 km would not do (perspective may explain some of this).
+    evidence:
+      - ref: doc-bufora-1995-hind-recent-ufo-sightings-africa
+        pages: 35-36
+    bearing: complicates
+    verification: verified
+  - claim: A bright Moon (75 % lit) stood high in the west during the 14 September display.
+    evidence:
+      - ref: ctx-astro-1994-09-14-harare-evening
+    bearing: neutral
+    verification: verified
+  - claim: At 10:00-10:30 on 16 September the Sun was 56-62 deg up in the north-east, in a cloudless hazy sky; a sunlit
+      glint is physically possible but the direction from the playground to the spot is not fixed, so no glint geometry
+      is computed.
+    evidence:
+      - ref: ctx-astro-1994-09-16-ariel-school
+      - ref: ctx-wx-1994-09-16-harare
+    bearing: neutral
+    verification: verified
+  - claim: The airport maximum on 16 September was 28.2 C, against the headmaster's 'about 38°C that day' in Hind's paper
+      and the newsletter's 33 C for 20 September (not checked).
+    evidence:
+      - ref: ctx-wx-1994-09-16-harare
+      - ref: doc-bufora-1995-hind-recent-ufo-sightings-africa
+        pages: '37'
+      - ref: doc-ufo-afrinews-1995-11-hind-children-of-ariel
+    bearing: neutral
+    verification: verified
+verification: verified
+limitations: Context only. Nothing here identifies what the pupils saw.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

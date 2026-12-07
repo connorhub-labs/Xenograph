@@ -1,0 +1,92 @@
+id: rpt-2026-02-26-fort-hancock-drone-engagement
+record_type: report
+source: document
+source_ref:
+  document: doc-dow-faa-cbp-2026-02-26-joint-statement-fort-hancock
+  also:
+    - ref: doc-kvia-2026-02-26-seemingly-threatening-drone
+    - ref: doc-axios-2026-02-27-fort-hancock
+    - ref: doc-npr-2026-02-27-military-laser-cbp-drone
+    - ref: doc-cnbc-2026-02-27-military-shoots-down-cbp-drone
+    - ref: doc-politico-2026-02-26-fort-hancock
+    - ref: doc-cantwell-2026-03-11-letter-counter-drone
+    - ref: doc-nyt-2026-04-10-faa-says-military-can-use-lasers
+category: aerial
+observed:
+  start:
+    as_written: on Thursday
+    value: '2026-02-26'
+    precision: day
+    status: known
+    origin: press
+    ref: doc-axios-2026-02-27-fort-hancock
+    verification: verified
+    note: No time given. The widened Fort Hancock TFR took effect just after 4:30 p.m. MST that day (KVIA); Politico said
+      it was not clear when the engagement happened.
+location:
+  as_written: the area around Fort Hancock, just over 50 miles southeast of El Paso
+  lat: 31.3
+  lon: -105.85
+  precision: locality
+  uncertainty_mi: 10
+  status: known
+  origin: manual
+  ref: doc-axios-2026-02-27-fort-hancock
+  note: Coordinate set by hand on the town of Fort Hancock (Hudspeth County); the joint statement says only 'within military
+    airspace' and far from populated areas.
+witnesses:
+  count:
+    status: not_stated
+  kind:
+    - military
+  people:
+    - ref: group:fort-hancock-2026-soldiers
+      role: witness
+      origin: source_text
+      source: doc-dow-faa-cbp-2026-02-26-joint-statement-fort-hancock
+      verification: verified
+features:
+  shape:
+    - status: not_stated
+      origin: source_text
+      ref: doc-dow-faa-cbp-2026-02-26-joint-statement-fort-hancock
+      verification: verified
+      detail: Described only as an unmanned aerial system.
+  object_count:
+    value: 1
+    as_written: a Customs and Border Protection drone
+    status: known
+    origin: press
+    ref: doc-npr-2026-02-27-military-laser-cbp-drone
+    verification: verified
+details:
+  - text: 'The joint statement: the Department of War used counter-drone authorities against a seemingly threatening drone
+      operating within military airspace, far from populated areas, with no commercial planes nearby.'
+    as_written: a seemingly threatening unmanned aerial system operating within military airspace
+    origin: source_text
+    ref: doc-dow-faa-cbp-2026-02-26-joint-statement-fort-hancock
+    verification: verified
+  - text: Lawmakers and congressional aides said the drone belonged to CBP and was downed with a laser-based anti-drone system.
+    origin: press
+    ref: doc-cnbc-2026-02-27-military-shoots-down-cbp-drone
+    verification: verified
+  - text: An administration official said CBP had not coordinated its flight with the Defense Department, and neither had
+      coordinated with the FAA.
+    origin: press
+    ref: doc-axios-2026-02-27-fort-hancock
+    verification: verified
+  - text: Senator Cantwell's letter says the Defense, Homeland Security and FAA leaders acknowledged at a 4 Mar classified
+      briefing that CBP failed to notify the military of its drone.
+    origin: source_text
+    ref: doc-cantwell-2026-03-11-letter-counter-drone
+    verification: verified
+summary: On 26 February 2026 soldiers near Fort Hancock, Texas, about 50 miles southeast of El Paso, used counter-drone means,
+  reported as a laser, against what the joint Defense-FAA-CBP statement calls a seemingly threatening drone in military airspace.
+  Lawmakers and officials said it was a CBP drone whose flight had not been coordinated. The FAA widened an existing flight
+  restriction there the same afternoon.
+privacy:
+  names_removed: false
+  note: No private person is involved; the soldiers are not named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

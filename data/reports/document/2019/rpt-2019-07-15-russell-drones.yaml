@@ -1,0 +1,94 @@
+id: rpt-2019-07-15-russell-drones
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-07-russell-deck-log
+  also:
+    - ref: doc-twz-2021-03-23-destroyers-swarmed
+    - ref: doc-nbc-2021-03-24-mystery-drones
+    - ref: doc-skeptoid-2021-04-27-uss-kidd-incident
+category: aerial
+observed:
+  start:
+    as_written: 2115 MULTIPLE DRONES SPOTTED
+    value: 2019-07-15T21:15-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-russell-deck-log
+    verification: verified
+  end:
+    as_written: 2351 DRONE SPOTTED 260 FWD TO AFT
+    value: 2019-07-15T23:51-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-russell-deck-log
+    verification: verified
+location:
+  as_written: 32 43.3 N 119 35.2 W (as read)
+  lat: 32.72
+  lon: -119.59
+  precision: region
+  uncertainty_mi: 30
+  status: known
+  origin: source_text
+  ref: doc-navy-2019-07-russell-deck-log
+  note: The longitude digit is unclear on the image; 117 35 W would put the destroyer near San Diego (oq-socal19-russell-position).
+witnesses:
+  count:
+    status: not_stated
+    note: Watch and lookout personnel; no number given.
+  kind:
+    - military
+  people:
+    - ref: group:socal-2019-russell-crew
+      role: witness
+      origin: source_text
+features:
+  object_count:
+    as_written: MULTIPLE DRONES SPOTTED
+    value: multiple; nine sightings logged 21:15-21:52
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-russell-deck-log
+    verification: verified
+  altitude:
+    as_written: 1000FT ELEVATION ... 900 FT ... 700 FT ELEVATION
+    value: 700-1000 ft
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-russell-deck-log
+    verification: verified
+  motion:
+    - term: transit
+      as_written: MOVING LEFT TO RIGHT
+      origin: source_text
+      ref: doc-navy-2019-07-russell-deck-log
+      verification: verified
+    - term: transit
+      as_written: MOVING FWD TO AFT
+      origin: source_text
+      ref: doc-navy-2019-07-russell-deck-log
+      verification: verified
+details:
+  - text: One drone logged 2 nm out at 21:40.
+    as_written: 2 NM OUT
+    origin: source_text
+    ref: doc-navy-2019-07-russell-deck-log
+    verification: verified
+  - text: Skeptoid cites Mick West that the logged position lay under the Pacific approach to Southern California airports,
+      with airliners passing overhead at that hour.
+    origin: secondary
+    ref: doc-skeptoid-2021-04-27-uss-kidd-incident
+    attributed_to: person:mick-west
+    verification: secondary_only
+summary: Russell logged multiple drones from 21:15 PDT and eight more single sightings by 21:52, at bearings from 030 to
+  280, moving left to right or forward to aft at 700-1000 ft; a last drone was logged at 23:51.
+privacy:
+  names_removed: true
+  note: Navy personnel are grouped by vessel; names in the logs are redacted. Officials and people publicly tied to the
+    case are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

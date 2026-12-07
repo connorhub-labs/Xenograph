@@ -1,0 +1,57 @@
+id: ctx-astro-1966-04-06-westall
+record_type: context
+layer: astronomy
+about:
+  - rpt-1966-04-06-westall-students-press
+  - rpt-1966-04-06-westall-greenwood
+  - rpt-1966-04-06-westall-report-form
+  - rpt-1966-04-06-westall-calendar-account
+site:
+  name: Westall High School / The Grange, Clayton South, Victoria
+  lat: -37.941
+  lon: 145.134
+  uncertainty_mi: 0.5
+time_window:
+  start: 1966-04-06T10:15+10:00
+  end: 1966-04-06T11:00+10:00
+  timezone: AEST (UTC+10)
+fact: 'Daylight: sunrise 06:37, sunset 18:06. At 10:15-11:00 the Sun was 37-42 degrees up in the north-east (azimuth 41
+  to 28). The Moon (full on 5 April, 21:13) had set at 07:02 and was below the horizon. Venus (magnitude -4.5, 46 degrees
+  from the Sun) stood 61-56 degrees up in the north-north-west (azimuth 336 to 317); Jupiter rose at 12:17.'
+values:
+  sunrise: 06:37
+  sunset: '18:06'
+  moonset: 07:02
+  moon_illuminated_pct: 99.5
+  sun_alt_az_1015:
+    - 36.9
+    - 41
+  sun_alt_az_1100:
+    - 41.9
+    - 28
+  venus_alt_az_1015:
+    - 60.8
+    - 336
+  venus_alt_az_1100:
+    - 55.8
+    - 317
+  venus_mag: -4.5
+  sep_sun_venus_deg: 46.4
+method: Skyfield 1.55 with JPL DE421; almanac rise/set; topocentric apparent alt/az (no refraction); Venus magnitude from
+  skyfield.magnitudelib.
+inputs:
+  - Site -37.941, 145.134, 30 m
+  - 6 Apr 1966, 10:15-11:00 AEST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_westall1966.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun, Moon and planets were. The object was reported to the south (1967 notes) or near the power
+  lines to the north-east (2018 account); this record does not say what anyone saw.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

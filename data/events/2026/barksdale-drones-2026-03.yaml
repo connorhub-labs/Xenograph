@@ -1,33 +1,812 @@
 id: evt-barksdale-drones-2026-03
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Drone incursions over Barksdale Air Force Base, Louisiana, March 2026
-category: uap
-period:
-  start:
-    as_written: the week of March 9th
-    value: '2026-03-09'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-ksla-2026-03-20-barksdale-drones
-    note: The base says it first detected a drone on 9 March and confirmed multiple drones during that week; the start is
-      the first detection.
-description: 'The 2nd Bomb Wing confirmed on 20 March 2026 that multiple unauthorized drones operated in Barksdale Air Force
-  Base''s airspace during the week of 9 March; a shelter-in-place order on the morning of 9 March was lifted the same morning,
-  and Air Force Global Strike Command described several incursions that varied in duration and number of drones, under federal
-  investigation (doc-ksla-2026-03-20-barksdale-drones, doc-washtimes-2026-04-02-barksdale-drones, doc-lailluminator-2026-03-27-barksdale-drones).
-  Christopher Mellon cited it at the Disclosure Forum of 25 June 2026 as an incursion of a similar nature to Langley in
-  December 2023. Not compiled yet: nothing beyond these press reports has been checked.'
+title: Drone incursions over Barksdale Air Force Base, Louisiana, March-April 2026
+description: Early on 9 March 2026 Barksdale Air Force Base, home of the 2nd Bomb Wing's B-52s and HQ Air Force Global Strike
+  Command, received a report of an unmanned aerial system over the base and ordered a shelter-in-place that was lifted the
+  same morning or later that day. The base confirmed on 20 March that multiple unauthorized drones entered its airspace that
+  week. A confidential briefing dated 15 March, quoted by ABC News, described waves of 12-15 drones over the flight line on
+  9-15 March (none on 13-14 March) with non-commercial signals and resistance to jamming; Sen. Cassidy was told of five or
+  so incursions, one by a hobbyist, and of two drones perhaps recovered; Air Force Global Strike Command said there were several
+  incursions of varying size and that operations continued unabated. On 8 April the base confirmed further incursions after
+  15 March. In October 2026 a man was indicted for flying a DJI Air 3 near the base on 22-26 March; no source links him to
+  the first week. The operators of the 9-15 March drones had not been publicly identified as of November 2026. No Barksdale
+  incursion in December 2023 was found.
 referenced_by:
   - evt-disclosure-forum-2026-06-25
   - doc-disclosurefoundation-video-7yunjdyrrmu
+period:
+  start: '2026-03-09'
+  end: '2026-04-08'
+  note: 'From the first detection (9 March) to the 8 April confirmation of subsequent incursions, an upper bound for their
+    dates (cf-bks-end-date). The stub''s start date was right. Episodes: 9 March morning; 9-15 March; later incursions before
+    8 April; DJI flights 22-26 March charged in October. The record also covers statements, hearings and the court case to
+    December 2026. Times are Central (CDT, UTC-5).'
+region: Barksdale Air Force Base, Bossier City, Bossier Parish, Louisiana
+category: uap
+write_up: docs/events/barksdale-drones-2026.md
 members:
+  reports:
+    - rpt-2026-03-09-barksdale-shelter-in-place
+    - rpt-2026-03-09-barksdale-week-of-incursions
+    - rpt-2026-03-barksdale-subsequent-incursions
+    - rpt-2026-03-22-barksdale-dji-air-3-flights
   documents:
+    - doc-abc-2026-03-20-multiple-waves-barksdale
+    - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+    - doc-airandspace-2026-03-23-b52-base-incursions
+    - doc-bafb-2026-02-no-drone-zone-notice
+    - doc-bafb-2026-03-09-shelter-in-place-alerts
+    - doc-bafb-2026-03-15-confidential-briefing
+    - doc-barksdale-2024-08-02-no-drone-zone
+    - doc-barksdale-2025-07-08-louisiana-drone-restrictions
+    - doc-barksdale-uas-drone-reporting-page
+    - doc-cassidy-2026-03-27-video-statement
+    - doc-debrief-2026-03-09-mystery-drone-barksdale
+    - doc-defenceblog-2026-05-15-cant-stop-drones
+    - doc-defensescoop-2026-03-24-northcom-jamming
+    - doc-disclosurefoundation-video-7yunjdyrrmu
+    - doc-dronelife-2026-03-30-barksdale-security-risks
+    - doc-droneu-2026-10-22-barksdale-indictment
+    - doc-dronexl-2026-03-20-coordinated-drone-swarm
+    - doc-dronexl-2026-04-06-what-we-actually-know
+    - doc-dronexl-2026-10-24-barksdale-indictment
+    - doc-dronexl-2026-11-08-barksdale-still-open
+    - doc-foreignpolicy-2026-03-31-complacent-america
+    - doc-fox-2026-03-20-unauthorized-drones-b52-base
+    - doc-hasc-2026-05-13-seapower-hearing
+    - doc-keel-2026-03-25-kennedy-barksdale-drones
     - doc-ksla-2026-03-20-barksdale-drones
-    - doc-washtimes-2026-04-02-barksdale-drones
+    - doc-ksla-2026-03-27-cassidy-new-details
+    - doc-ksla-2026-03-31-barksdale-fact-checks
+    - doc-ksla-2026-10-21-federal-charges
+    - doc-ktal-2026-03-09-lockdown-shelter-in-place
+    - doc-ktbs-2026-03-27-senate-briefing-sought
+    - doc-ktbs-2026-03-31-drones-new-questions
     - doc-lailluminator-2026-03-27-barksdale-drones
+    - doc-newsweek-2026-03-27-mystery-drones-barksdale
+    - doc-pbs-2026-03-27-deptula-drone-swarms
+    - doc-sasc-2026-03-19-guillot-written-statement
+    - doc-sbadvocate-2026-03-09-threat-level-raised
+    - doc-sbadvocate-2026-03-31-two-drones-recovered
+    - doc-sbadvocate-2026-04-02-what-we-know-trump
+    - doc-sbadvocate-2026-04-08-more-incursions-confirmed
+    - doc-sbadvocate-2026-10-20-federal-charges
+    - doc-twz-2026-03-24-incursions-after-epic-fury
+    - doc-wapo-2026-03-barksdale-editorial
+    - doc-washexaminer-2026-03-27-barksdale-what-to-know
+    - doc-washtimes-2026-04-02-barksdale-drones
+    - doc-wdla-2026-indictment-barksdale-drone-flights
+    - doc-weapons-substack-2026-03-22-bryen-barksdale
+  people:
+    - anon:barksdale-2026-03-dji-operator
+    - group:barksdale-2026-03-security-forces
+    - person:bill-cassidy
+    - person:charles-hoffman-afgsc
+    - person:christopher-mellon
+    - person:clay-higgins
+    - person:cleo-fields
+    - person:david-deptula
+    - person:david-tabor
+    - person:donald-trump
+    - person:gregory-guillot
+    - person:hunter-rininger
+    - person:john-kennedy-louisiana
+    - person:matt-bertrand-bpso
+    - person:mick-mulroy
+    - person:mike-johnson-speaker
+    - person:stephen-bryen
+  analyses:
+    - ana-bafb-2026-03-15-briefing-deliberate-probing
+    - ana-mulroy-2026-03-20-deliberate-test
+    - ana-bryen-2026-03-22-sophisticated-likely-china
+    - ana-kennedy-2026-03-25-officials-may-know
+    - ana-cassidy-2026-03-27-five-incursions-possible-probing
+    - ana-deptula-2026-03-27-no-mission-impact
+    - ana-afgsc-2026-03-31-several-incursions-operations-unabated
+    - ana-trump-2026-03-31-not-concerned
+    - ana-caryl-2026-03-31-defenses-probed-complacency
+    - ana-tabor-2026-05-13-response-adequate-resources-short
+    - ana-droneu-2026-10-22-indictment-no-link-shown
+    - ana-dronexl-2026-10-24-indictment-hobbyist-case
+timeline:
+  - when: Dec 2023
+    start: 2023-12
+    what: 'Earlier and elsewhere: drone incursions over Langley AFB, Virginia, which TWZ and Air & Space Forces compare to
+      Barksdale (separate stub record). No Barksdale incursion in December 2023 was found in any source (oq-bks-dec-2023).'
+    records:
+      - evt-langley-drones-2023-12
+      - doc-twz-2026-03-24-incursions-after-epic-fury
+    sources:
+      - ref: doc-twz-2026-03-24-incursions-after-epic-fury
+        strength: secondary_only
+      - ref: doc-airandspace-2026-03-23-b52-base-incursions
+        strength: secondary_only
+  - when: 2 Aug 2024
+    start: '2024-08-02'
+    what: 'Background: the base declares itself a No Drone Zone (penalties up to three years and $250,000).'
+    records:
+      - doc-barksdale-2024-08-02-no-drone-zone
+    sources:
+      - ref: doc-barksdale-2024-08-02-no-drone-zone
+        strength: verified_primary
+  - when: 8 Jul 2025
+    start: '2025-07-08'
+    what: 'Background: the base helps amend Louisiana''s drone law to cover military installations, effective 1 Aug 2025.'
+    records:
+      - doc-barksdale-2025-07-08-louisiana-drone-restrictions
+    sources:
+      - ref: doc-barksdale-2025-07-08-louisiana-drone-restrictions
+        strength: verified_primary
+  - when: Feb 2026 (weeks before 9 Mar)
+    start: 2026-02
+    what: The base posts a public no-drone-zone reminder online (per KTAL; not located).
+    records:
+      - doc-bafb-2026-02-no-drone-zone-notice
+    sources:
+      - ref: doc-ktal-2026-03-09-lockdown-shelter-in-place
+        strength: secondary_only
+  - when: 28 Feb 2026
+    start: '2026-02-28'
+    what: Operation Epic Fury against Iran begins; in its first hours NORTHCOM's fly-away kit detects and defeats small drones
+      over an unnamed strategic U.S. installation (Guillot's written testimony; whether Barksdale is not stated).
+    records:
+      - doc-sasc-2026-03-19-guillot-written-statement
+      - doc-airandspace-2026-03-23-b52-base-incursions
+    sources:
+      - ref: doc-airandspace-2026-03-23-b52-base-incursions
+        strength: secondary_only
+      - ref: doc-twz-2026-03-24-incursions-after-epic-fury
+        strength: secondary_only
+  - when: 9-15 Mar 2026 (not 13-14 Mar)
+    start: '2026-03-09'
+    what: Security Forces observe waves of drones over sensitive areas including the flight line, about four hours a day,
+      per the 15 March briefing quoted by ABC (12-15 per wave) or five or so incursions per Cassidy (cf-bks-drone-count).
+    records:
+      - rpt-2026-03-09-barksdale-week-of-incursions
+      - group:barksdale-2026-03-security-forces
+    sources:
+      - ref: doc-abc-2026-03-20-multiple-waves-barksdale
+        strength: secondary_only
+      - ref: doc-ksla-2026-03-27-cassidy-new-details
+        strength: secondary_only
+  - when: 9 Mar 2026, just before 06:00
+    start: 2026-03-09T05:55-05:00
+    what: After a report of an unmanned aerial system over the base, texts order personnel to shelter in place and raise FPCON
+      to Charlie; they are shared on Facebook.
+    records:
+      - rpt-2026-03-09-barksdale-shelter-in-place
+      - doc-bafb-2026-03-09-shelter-in-place-alerts
+    sources:
+      - ref: doc-sbadvocate-2026-03-09-threat-level-raised
+        strength: secondary_only
+      - ref: doc-debrief-2026-03-09-mystery-drone-barksdale
+        strength: secondary_only
+  - when: 9 Mar 2026, morning
+    start: 2026-03-09T09:00-05:00
+    what: The 2nd Bomb Wing's public affairs chief says the base received a report of an unmanned aerial system and is investigating
+      with local authorities and the FAA; the shelter-in-place is lifted (the same morning per AFGSC, later that day per KSLA
+      and ABC; cf-bks-shelter-lifted). The Advocate reports it at 9:49 a.m.
+    records:
+      - rpt-2026-03-09-barksdale-shelter-in-place
+      - person:hunter-rininger
+    sources:
+      - ref: doc-sbadvocate-2026-03-09-threat-level-raised
+        strength: secondary_only
+      - ref: doc-debrief-2026-03-09-mystery-drone-barksdale
+        strength: secondary_only
+      - ref: doc-ktal-2026-03-09-lockdown-shelter-in-place
+        strength: secondary_only
+      - ref: doc-ksla-2026-03-20-barksdale-drones
+        strength: secondary_only
+      - ref: doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+        strength: verified_primary
+  - when: 15 Mar 2026
+    start: '2026-03-15'
+    what: 'Date of the confidential internal briefing later reviewed by ABC News: sophisticated drones, possibly testing security;
+      more expected.'
+    records:
+      - doc-bafb-2026-03-15-confidential-briefing
+      - ana-bafb-2026-03-15-briefing-deliberate-probing
+    sources:
+      - ref: doc-abc-2026-03-20-multiple-waves-barksdale
+        strength: secondary_only
+  - when: 17-19 Mar 2026
+    start: '2026-03-17'
+    what: Gen. Guillot's written testimony to Congress mentions the fly-away kit's defeat of drones over an unnamed strategic
+      installation; in spoken testimony he says about a quarter of detected drones are now defeated.
+    records:
+      - doc-sasc-2026-03-19-guillot-written-statement
+      - person:gregory-guillot
+    sources:
+      - ref: doc-airandspace-2026-03-23-b52-base-incursions
+        strength: secondary_only
+      - ref: doc-twz-2026-03-24-incursions-after-epic-fury
+        strength: secondary_only
+  - when: 20 Mar 2026
+    start: '2026-03-20'
+    what: The base confirms multiple unauthorized drones the week of 9 March (KSLA, Fox, ABC); ABC publishes the briefing's
+      details; Mick Mulroy calls it deliberate; DroneXL headlines a coordinated drone swarm.
+    records:
+      - doc-ksla-2026-03-20-barksdale-drones
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - ana-mulroy-2026-03-20-deliberate-test
+      - doc-dronexl-2026-03-20-coordinated-drone-swarm
+    sources:
+      - ref: doc-ksla-2026-03-20-barksdale-drones
+        strength: secondary_only
+      - ref: doc-abc-2026-03-20-multiple-waves-barksdale
+        strength: secondary_only
+      - ref: doc-fox-2026-03-20-unauthorized-drones-b52-base
+        strength: secondary_only
+  - when: 22 Mar 2026
+    start: '2026-03-22'
+    what: Stephen Bryen writes that the drones attacked the base, delayed B-52 operations against Iran and probably came from
+      China.
+    records:
+      - ana-bryen-2026-03-22-sophisticated-likely-china
+    sources:
+      - ref: doc-weapons-substack-2026-03-22-bryen-barksdale
+        strength: secondary_only
+  - when: 22-26 Mar 2026
+    start: '2026-03-22'
+    what: An unregistered DJI Air 3 is flown around the base, as alleged in an indictment made public in October.
+    records:
+      - rpt-2026-03-22-barksdale-dji-air-3-flights
+      - doc-wdla-2026-indictment-barksdale-drone-flights
+    sources:
+      - ref: doc-sbadvocate-2026-10-20-federal-charges
+        strength: secondary_only
+      - ref: doc-ksla-2026-10-21-federal-charges
+        strength: secondary_only
+      - ref: doc-wdla-2026-indictment-barksdale-drone-flights
+        strength: located
+  - when: 23-24 Mar 2026
+    start: '2026-03-23'
+    what: Air & Space Forces and TWZ confirm the incursions; the wing will not say whether weapons were used or whether incursions
+      continued; NORTHCOM says its kit engaged its jamming protocol against several incursions at an unnamed base, with no
+      nefarious intent determined.
+    records:
+      - doc-airandspace-2026-03-23-b52-base-incursions
+      - doc-twz-2026-03-24-incursions-after-epic-fury
+      - doc-defensescoop-2026-03-24-northcom-jamming
+    sources:
+      - ref: doc-airandspace-2026-03-23-b52-base-incursions
+        strength: secondary_only
+      - ref: doc-twz-2026-03-24-incursions-after-epic-fury
+        strength: secondary_only
+      - ref: doc-defensescoop-2026-03-24-northcom-jamming
+        strength: secondary_only
+  - when: 25 Mar 2026
+    start: '2026-03-25'
+    what: Sen. Kennedy tells KEEL he expects a classified briefing and assumes officials may know what the drones were; Sen.
+      Cassidy tells KTBS he was told, unconfirmed, that the drones took "evasive action".
+    records:
+      - ana-kennedy-2026-03-25-officials-may-know
+      - ana-cassidy-2026-03-27-five-incursions-possible-probing
+    sources:
+      - ref: doc-keel-2026-03-25-kennedy-barksdale-drones
+        strength: secondary_only
+      - ref: doc-newsweek-2026-03-27-mystery-drones-barksdale
+        strength: secondary_only
+  - when: 27 Mar 2026
+    start: '2026-03-27'
+    what: 'The Louisiana delegation is briefed (Speaker Johnson''s office); Cassidy''s video: five or so incursions, one a
+      hobbyist, two drones perhaps recovered; the Illuminator gets no numbers from the base; Deptula on PBS: no mission impact
+      but a serious concern.'
+    records:
+      - ana-cassidy-2026-03-27-five-incursions-possible-probing
+      - doc-cassidy-2026-03-27-video-statement
+      - doc-lailluminator-2026-03-27-barksdale-drones
+      - ana-deptula-2026-03-27-no-mission-impact
+      - person:mike-johnson-speaker
+    sources:
+      - ref: doc-ksla-2026-03-27-cassidy-new-details
+        strength: secondary_only
+      - ref: doc-ktbs-2026-03-27-senate-briefing-sought
+        strength: secondary_only
+      - ref: doc-ksla-2026-03-20-barksdale-drones
+        strength: secondary_only
+      - ref: doc-lailluminator-2026-03-27-barksdale-drones
+        strength: secondary_only
+      - ref: doc-pbs-2026-03-27-deptula-drone-swarms
+        strength: verified_ocr_or_transcription
+  - when: 31 Mar 2026
+    start: '2026-03-31'
+    what: 'AFGSC''s fact check: several incursions varying in duration and number, shelter-in-place lifted the same morning,
+      operations unabated, extra counter-drone capability deployed; Hoffman: a period of drones, not swarm upon swarm; Trump
+      says he is not concerned; KTBS airs Bryen''s view; Foreign Policy column.'
+    records:
+      - ana-afgsc-2026-03-31-several-incursions-operations-unabated
+      - ana-trump-2026-03-31-not-concerned
+      - ana-caryl-2026-03-31-defenses-probed-complacency
+      - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+    sources:
+      - ref: doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+        strength: verified_primary
+      - ref: doc-ksla-2026-03-31-barksdale-fact-checks
+        strength: secondary_only
+      - ref: doc-sbadvocate-2026-04-02-what-we-know-trump
+        strength: secondary_only
+      - ref: doc-ktbs-2026-03-31-drones-new-questions
+        strength: secondary_only
+      - ref: doc-foreignpolicy-2026-03-31-complacent-america
+        strength: secondary_only
+  - when: 2 Apr 2026
+    start: '2026-04-02'
+    what: The Washington Times reports AFGSC's statement but writes that the incursions disrupted operations; the Advocate's
+      explainer collects the competing accounts.
+    records:
+      - doc-washtimes-2026-04-02-barksdale-drones
+      - doc-sbadvocate-2026-04-02-what-we-know-trump
+    sources:
+      - ref: doc-washtimes-2026-04-02-barksdale-drones
+        strength: secondary_only
+      - ref: doc-sbadvocate-2026-04-02-what-we-know-trump
+        strength: secondary_only
+  - when: 8 Apr 2026
+    start: '2026-04-08'
+    what: The 2nd Bomb Wing confirms subsequent incursions after 9-15 March, without dates or details.
+    records:
+      - rpt-2026-03-barksdale-subsequent-incursions
+    sources:
+      - ref: doc-sbadvocate-2026-04-08-more-incursions-confirmed
+        strength: secondary_only
+  - when: 13 May 2026
+    start: '2026-05-13'
+    what: At a House Armed Services subcommittee hearing Rep. Higgins asks about Barksdale; Lt. Gen. Tabor says the response
+      was adequate for the resources but the resources are not sufficient (per Defence Blog).
+    records:
+      - ana-tabor-2026-05-13-response-adequate-resources-short
+      - doc-hasc-2026-05-13-seapower-hearing
+      - person:clay-higgins
+    sources:
+      - ref: doc-defenceblog-2026-05-15-cant-stop-drones
+        strength: secondary_only
+      - ref: doc-hasc-2026-05-13-seapower-hearing
+        strength: located
+  - when: 25 Jun 2026
+    start: '2026-06-25'
+    what: At the Disclosure Forum, Christopher Mellon cites incursions at Barksdale as similar in nature to Langley in December
+      2023 (proceeding record).
+    records:
+      - evt-disclosure-forum-2026-06-25
+      - doc-disclosurefoundation-video-7yunjdyrrmu
+      - person:christopher-mellon
+    sources:
+      - ref: doc-disclosurefoundation-video-7yunjdyrrmu
+        strength: verified_ocr_or_transcription
+  - when: 29 Sep 2026
+    start: '2026-09-29'
+    what: The man later charged over the 22-26 March flights is arrested in Michigan and ordered transferred to Louisiana.
+    records:
+      - rpt-2026-03-22-barksdale-dji-air-3-flights
+      - anon:barksdale-2026-03-dji-operator
+    sources:
+      - ref: doc-sbadvocate-2026-10-20-federal-charges
+        strength: secondary_only
+  - when: 20-24 Oct 2026
+    start: '2026-10-20'
+    what: The indictment is reported (Advocate, KSLA); Drone U and DroneXL note that nothing ties it to the 9-15 March waves.
+    records:
+      - doc-sbadvocate-2026-10-20-federal-charges
+      - doc-ksla-2026-10-21-federal-charges
+      - ana-droneu-2026-10-22-indictment-no-link-shown
+      - ana-dronexl-2026-10-24-indictment-hobbyist-case
+    sources:
+      - ref: doc-sbadvocate-2026-10-20-federal-charges
+        strength: secondary_only
+      - ref: doc-ksla-2026-10-21-federal-charges
+        strength: secondary_only
+      - ref: doc-droneu-2026-10-22-barksdale-indictment
+        strength: secondary_only
+      - ref: doc-dronexl-2026-10-24-barksdale-indictment
+        strength: secondary_only
+  - when: 8 Nov 2026
+    start: '2026-11-08'
+    what: 'DroneXL: no agency has said publicly who flew the March drones.'
+    records:
+      - doc-dronexl-2026-11-08-barksdale-still-open
+    sources:
+      - ref: doc-dronexl-2026-11-08-barksdale-still-open
+        strength: secondary_only
+  - when: 2 Dec 2026
+    start: '2026-12-02'
+    what: Initial appearance set in federal court in Shreveport (outcome not found as of 6 Dec 2026).
+    records:
+      - rpt-2026-03-22-barksdale-dji-air-3-flights
+    sources:
+      - ref: doc-sbadvocate-2026-10-20-federal-charges
+        strength: secondary_only
+conflicts:
+  - id: cf-bks-drone-count
+    record: rpt-2026-03-09-barksdale-week-of-incursions
+    field: features.object_count
+    description: How many drones or incursions there were on 9-15 March.
+    status: open
+    candidates:
+      - value: multiple waves of 12-15 drones (briefing of 15 March, via ABC)
+        refs:
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+      - value: five or so incursions, one a hobbyist, four unclear (Cassidy, 27 March)
+        refs:
+          - doc-ksla-2026-03-27-cassidy-new-details
+          - doc-sbadvocate-2026-03-31-two-drones-recovered
+      - value: approximately five drones (KTBS's wording of Cassidy)
+        refs:
+          - doc-ktbs-2026-03-27-senate-briefing-sought
+      - value: not a swarm upon swarm; a period of drones (AFGSC's Hoffman)
+        refs:
+          - doc-sbadvocate-2026-04-02-what-we-know-trump
+      - value: several incursions varying in duration and number of drones (AFGSC, 31 March)
+        refs:
+          - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - value: will not comment on the number (2nd Bomb Wing)
+        refs:
+          - doc-lailluminator-2026-03-27-barksdale-drones
+    related_analyses:
+      - ana-bafb-2026-03-15-briefing-deliberate-probing
+      - ana-cassidy-2026-03-27-five-incursions-possible-probing
+      - ana-afgsc-2026-03-31-several-incursions-operations-unabated
+    next_step: '"Lean: none; the figures may count different things (drones per wave vs incursion events). Next: the briefing
+      itself (FOIA) or a fuller official account."'
+  - id: cf-bks-mar9-count
+    record: rpt-2026-03-09-barksdale-shelter-in-place
+    field: features.object_count
+    description: What was seen on the morning of 9 March.
+    status: open
+    candidates:
+      - value: a report of one unmanned aerial system (base statement)
+        refs:
+          - doc-debrief-2026-03-09-mystery-drone-barksdale
+          - doc-sbadvocate-2026-03-09-threat-level-raised
+      - value: unidentified drones reported hovering (circulating reports, per KTAL)
+        refs:
+          - doc-ktal-2026-03-09-lockdown-shelter-in-place
+      - value: the first of the 9-15 March waves of 12-15 drones (briefing, via ABC)
+        refs:
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+      - value: the initial event, after which several incursions followed (AFGSC)
+        refs:
+          - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+  - id: cf-bks-shelter-lifted
+    record: rpt-2026-03-09-barksdale-shelter-in-place
+    field: details
+    description: How long the 9 March shelter-in-place lasted.
+    status: open
+    candidates:
+      - value: lifted that same morning (AFGSC, 31 March)
+        refs:
+          - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - value: lifted by 9:49 a.m., when the Advocate reported it had been lifted
+        refs:
+          - doc-sbadvocate-2026-03-09-threat-level-raised
+      - value: lifted later that day (KSLA; ABC)
+        refs:
+          - doc-ksla-2026-03-20-barksdale-drones
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+      - value: lifted shortly after (Fox)
+        refs:
+          - doc-fox-2026-03-20-unauthorized-drones-b52-base
+      - value: the base operated under the order during the initial wave of about four hours (KTBS, giving Bryen's argument)
+        refs:
+          - doc-ktbs-2026-03-31-drones-new-questions
+      - value: temporary lockdown (Washington Times)
+        refs:
+          - doc-washtimes-2026-04-02-barksdale-drones
+    next_step: '"Lean: the same morning; the Advocate''s 9:49 a.m. report already says lifted, and AFGSC''s later correction
+      says morning. Next: the base''s own alert log or posts."'
+  - id: cf-bks-ops-impact
+    record: evt-barksdale-drones-2026-03
+    field: description
+    description: Whether the incursions affected base operations.
+    status: open
+    candidates:
+      - value: they require the flight line to be shut down (briefing, via ABC)
+        refs:
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+      - value: each wave halted operations and delayed B-52 launches against Iran (Bryen)
+        refs:
+          - doc-weapons-substack-2026-03-22-bryen-barksdale
+          - doc-ktbs-2026-03-31-drones-new-questions
+      - value: the incursions disrupted operations (Washington Times paraphrase)
+        refs:
+          - doc-washtimes-2026-04-02-barksdale-drones
+      - value: operations continue unabated (AFGSC, 31 March)
+        refs:
+          - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - value: the drones have not affected operations (Hoffman)
+        refs:
+          - doc-sbadvocate-2026-04-02-what-we-know-trump
+      - value: no mission impact, core functions not disrupted (Deptula)
+        refs:
+          - doc-pbs-2026-03-27-deptula-drone-swarms
+    related_analyses:
+      - ana-bafb-2026-03-15-briefing-deliberate-probing
+      - ana-bryen-2026-03-22-sophisticated-likely-china
+      - ana-afgsc-2026-03-31-several-incursions-operations-unabated
+      - ana-deptula-2026-03-27-no-mission-impact
+  - id: cf-bks-hobbyist
+    record: rpt-2026-03-09-barksdale-week-of-incursions
+    field: details
+    description: Whether the drones were consumer or custom-built.
+    status: open
+    candidates:
+      - value: non-commercial signals, long-range links, jamming resistance; apparently custom-built (briefing, via ABC)
+        refs:
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+      - value: one of the five was a hobbyist; four unclear (Cassidy)
+        refs:
+          - doc-ksla-2026-03-27-cassidy-new-details
+          - doc-ktbs-2026-03-27-senate-briefing-sought
+      - value: the wing declined to say whether hobbyists were suspected
+        refs:
+          - doc-airandspace-2026-03-23-b52-base-incursions
+    related_analyses:
+      - ana-bafb-2026-03-15-briefing-deliberate-probing
+      - ana-cassidy-2026-03-27-five-incursions-possible-probing
+  - id: cf-bks-end-date
+    record: evt-barksdale-drones-2026-03
+    field: period.end
+    description: When the incursions ended.
+    status: open
+    candidates:
+      - value: '15 March (briefing: activity 9-15 March, unclear whether any since)'
+        refs:
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+      - value: a week in March (DroneXL, Nov 2026)
+        refs:
+          - doc-dronexl-2026-11-08-barksdale-still-open
+      - value: subsequent incursions after 15 March, dates not given (2nd Bomb Wing, 8 April)
+        refs:
+          - doc-sbadvocate-2026-04-08-more-incursions-confirmed
+      - value: DJI Air 3 flights 22-26 March (indictment, as reported)
+        refs:
+          - doc-sbadvocate-2026-10-20-federal-charges
+          - doc-ksla-2026-10-21-federal-charges
+    next_step: '"Lean: period.end is set to 8 April 2026, the date the later incursions were confirmed, as an upper bound.
+      Next: dates of the subsequent incursions."'
+  - id: cf-bks-deliberate-quote
+    record: doc-ktbs-2026-03-31-drones-new-questions
+    field: summary
+    description: Who said the activity looked deliberate and intentional, to see how the base would react.
+    status: open
+    candidates:
+      - value: Mick Mulroy, to ABC News (20 March)
+        refs:
+          - doc-abc-2026-03-20-multiple-waves-barksdale
+          - doc-fox-2026-03-20-unauthorized-drones-b52-base
+          - doc-dronexl-2026-03-20-coordinated-drone-swarm
+      - value: Stephen Bryen, to KTBS (31 March)
+        refs:
+          - doc-ktbs-2026-03-31-drones-new-questions
+    related_analyses:
+      - ana-mulroy-2026-03-20-deliberate-test
+      - ana-bryen-2026-03-22-sophisticated-likely-china
+    next_step: '"Lean: Mulroy, who is quoted with the sentence eleven days earlier in three outlets. Next: the KTBS broadcast."'
+  - id: cf-bks-deptula-outlet
+    record: doc-washtimes-2026-04-02-barksdale-drones
+    field: summary
+    description: Where Deptula's remarks were made.
+    status: open
+    candidates:
+      - value: PBS News Hour, 27 March (transcript)
+        refs:
+          - doc-pbs-2026-03-27-deptula-drone-swarms
+      - value: NPR (Washington Times)
+        refs:
+          - doc-washtimes-2026-04-02-barksdale-drones
+    related_analyses:
+      - ana-deptula-2026-03-27-no-mission-impact
+  - id: cf-bks-dji-count
+    record: rpt-2026-03-22-barksdale-dji-air-3-flights
+    field: features.object_count
+    description: One drone or several in the indictment.
+    status: open
+    candidates:
+      - value: one DJI Air 3 (KSLA)
+        refs:
+          - doc-ksla-2026-10-21-federal-charges
+      - value: unregistered drones (Advocate subheading; body says a drone)
+        refs:
+          - doc-sbadvocate-2026-10-20-federal-charges
+open_questions:
+  - id: oq-bks-dec-2023
+    question: 'Were there drone incursions at Barksdale in December 2023, as the compiling brief suggested? None found: TWZ,
+      Air & Space Forces, KSLA, the Advocate, ABC and searches for CBS coverage mention only Langley AFB in December 2023,
+      and Air & Space Forces calls March 2026 the first publicly reported incursion over a U.S. bomber base. Possibly a conflation
+      with Langley.'
+    records:
+      - evt-langley-drones-2023-12
+      - doc-airandspace-2026-03-23-b52-base-incursions
+      - doc-twz-2026-03-24-incursions-after-epic-fury
+  - id: oq-bks-operators
+    question: Who operated the 9-15 March drones, and from where? No agency has said (as of 8 Nov 2026).
+    records:
+      - rpt-2026-03-09-barksdale-week-of-incursions
+      - doc-dronexl-2026-11-08-barksdale-still-open
+    next_sources:
+      - doc-wdla-2026-indictment-barksdale-drone-flights
+  - id: oq-bks-recovered
+    question: What were the two drones recovered by 27 March, and is either the DJI Air 3 in the indictment?
+    records:
+      - ana-cassidy-2026-03-27-five-incursions-possible-probing
+      - rpt-2026-03-22-barksdale-dji-air-3-flights
+    next_sources:
+      - doc-wdla-2026-indictment-barksdale-drone-flights
+  - id: oq-bks-subsequent
+    question: When were the subsequent incursions confirmed on 8 April, how many, and are the 22-26 March DJI flights among
+      them?
+    records:
+      - rpt-2026-03-barksdale-subsequent-incursions
+      - rpt-2026-03-22-barksdale-dji-air-3-flights
+  - id: oq-bks-briefing
+    question: 'The 15 March briefing: who wrote it, what sensors underlie its signal findings, and does it say how the 12-15
+      figure was counted?'
+    records:
+      - doc-bafb-2026-03-15-confidential-briefing
+    next_sources:
+      - doc-bafb-2026-03-15-confidential-briefing
+  - id: oq-bks-strategic-installation
+    question: Was the strategic installation in Guillot's testimony (early hours of Epic Fury, from 28 Feb) Barksdale, or
+      another base? NORTHCOM will not say; the date precedes Barksdale's first reported incursion (9 March).
+    records:
+      - doc-sasc-2026-03-19-guillot-written-statement
+      - doc-defensescoop-2026-03-24-northcom-jamming
+    next_sources:
+      - doc-sasc-2026-03-19-guillot-written-statement
+  - id: oq-bks-faa-restriction
+    question: Was any FAA TFR or NOTAM issued for Barksdale in March-April 2026 beyond the standing national defense airspace
+      restriction? None found in FAA notices searched.
+    records:
+      - doc-barksdale-uas-drone-reporting-page
+  - id: oq-bks-classified-briefings
+    question: What did the classified briefings of the Louisiana delegation (27 March onward) and Kennedy's briefing conclude?
+      Nothing public found.
+    records:
+      - ana-kennedy-2026-03-25-officials-may-know
+      - doc-ksla-2026-03-20-barksdale-drones
+  - id: oq-bks-media-leads
+    question: 'Not reviewed: Cassidy''s video and his 25 March KTBS interview, the PBS and GMA videos, the HASC hearing video
+      of 13 May, the Washington Post editorial, and the base''s Facebook posts of 9 March.'
+    records:
+      - doc-cassidy-2026-03-27-video-statement
+      - doc-hasc-2026-05-13-seapower-hearing
+      - doc-wapo-2026-03-barksdale-editorial
+      - doc-bafb-2026-03-09-shelter-in-place-alerts
+  - id: oq-bks-court-outcome
+    question: Outcome of the 2 Dec 2026 initial appearance and of the case.
+    records:
+      - rpt-2026-03-22-barksdale-dji-air-3-flights
+    next_sources:
+      - doc-wdla-2026-indictment-barksdale-drone-flights
+claims_ledger:
+  - claim: Swarms of 12 to 15 drones flew over the B-52 flight line for a week.
+    status_as_written: From a confidential 15 March briefing quoted only by ABC News; the base confirmed multiple drones but
+      not numbers; Cassidy was told of five or so incursions; AFGSC's spokesman said it was not swarm upon swarm.
+    refs:
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-ksla-2026-03-27-cassidy-new-details
+      - doc-sbadvocate-2026-04-02-what-we-know-trump
+  - claim: The drones resisted jamming and were custom-built.
+    status_as_written: The briefing as quoted by ABC; never stated on the record by the Air Force; Cassidy said one of the
+      five was a hobbyist.
+    refs:
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-ksla-2026-03-27-cassidy-new-details
+  - claim: The incursions disrupted B-52 operations against Iran.
+    status_as_written: Argued by Bryen and written by the Washington Times; AFGSC said operations continued unabated and were
+      not affected; Deptula said there was no mission impact; the briefing said incursions require the flight line to shut.
+    refs:
+      - doc-weapons-substack-2026-03-22-bryen-barksdale
+      - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - doc-pbs-2026-03-27-deptula-drone-swarms
+  - claim: The drones took "evasive action".
+    status_as_written: Cassidy said he was told this but it was not confirmed; later columns state it as fact (Foreign Policy).
+    refs:
+      - doc-newsweek-2026-03-27-mystery-drones-barksdale
+      - doc-foreignpolicy-2026-03-31-complacent-america
+  - claim: Two drones were recovered.
+    status_as_written: Said by Cassidy (and, per the Advocate, a base spokesperson) on 27 March, with the caveat that investigators
+      were not sure they were related.
+    refs:
+      - doc-ksla-2026-03-27-cassidy-new-details
+      - doc-sbadvocate-2026-10-20-federal-charges
+  - claim: A man has been charged over the Barksdale drones.
+    status_as_written: A man is charged over flights of a DJI Air 3 on 22-26 March, after the first wave; no source links
+      him to the 9-15 March incursions; he is presumed innocent.
+    refs:
+      - doc-sbadvocate-2026-10-20-federal-charges
+      - doc-ksla-2026-10-21-federal-charges
+      - doc-dronexl-2026-10-24-barksdale-indictment
+  - claim: Officials have gotten to the bottom of it.
+    status_as_written: The president's words on 31 March; no finding has been published and the investigation was described
+      as active (AFGSC, 31 March; 2nd Bomb Wing, 8 April).
+    refs:
+      - doc-sbadvocate-2026-04-02-what-we-know-trump
+      - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - doc-sbadvocate-2026-04-08-more-incursions-confirmed
+  - claim: Barksdale also had drone incursions in December 2023.
+    status_as_written: Not found in any source read; the December 2023 incursions in the press are at Langley AFB.
+    refs:
+      - doc-airandspace-2026-03-23-b52-base-incursions
+      - doc-twz-2026-03-24-incursions-after-epic-fury
+  - claim: The incursions lasted only one week.
+    status_as_written: The briefing covers 9-15 March; on 8 April the base confirmed subsequent incursions without dates;
+      separate DJI flights on 22-26 March are charged.
+    refs:
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-sbadvocate-2026-04-08-more-incursions-confirmed
+      - doc-sbadvocate-2026-10-20-federal-charges
+narrative_drift:
+  - topic: Number of drones
+    earliest: a report of one unmanned aerial system (9 Mar); multiple drones that week (base, 20 Mar)
+    later: waves of 12-15 (ABC's briefing, 20 Mar); five or so (Cassidy, 27 Mar); a period of drones, not swarms (AFGSC, 31
+      Mar - 2 Apr)
+    refs:
+      - doc-debrief-2026-03-09-mystery-drone-barksdale
+      - doc-ksla-2026-03-20-barksdale-drones
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-ksla-2026-03-27-cassidy-new-details
+      - doc-sbadvocate-2026-04-02-what-we-know-trump
+  - topic: Framing
+    earliest: a report of a drone over the base (9 Mar)
+    later: coordinated drone swarm (DroneXL, 20 Mar); attacked by drone swarms (Bryen, 22 Mar); "evasive action" (Newsweek
+      headline, 27 Mar); swarm hovered repeatedly (PBS, 27 Mar)
+    refs:
+      - doc-sbadvocate-2026-03-09-threat-level-raised
+      - doc-dronexl-2026-03-20-coordinated-drone-swarm
+      - doc-weapons-substack-2026-03-22-bryen-barksdale
+      - doc-newsweek-2026-03-27-mystery-drones-barksdale
+      - doc-pbs-2026-03-27-deptula-drone-swarms
+  - topic: The 9 March statement
+    earliest: received a report of an unmanned aerial system over the installation (Debrief, Advocate, KTAL, 9 Mar)
+    later: got a report of a drone over Barksdale (KSLA's version, kept in the 20-31 Mar rewrites)
+    refs:
+      - doc-debrief-2026-03-09-mystery-drone-barksdale
+      - doc-ksla-2026-03-20-barksdale-drones
+  - topic: Shelter-in-place
+    earliest: issued just before 6 a.m., lifted by mid-morning (Advocate, 9 Mar)
+    later: lifted later that day (KSLA, ABC, 20 Mar); the same morning (AFGSC, 31 Mar); a temporary lockdown (Washington Times,
+      2 Apr); the base under the order through a four-hour first wave (KTBS, 31 Mar)
+    refs:
+      - doc-sbadvocate-2026-03-09-threat-level-raised
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - doc-washtimes-2026-04-02-barksdale-drones
+      - doc-ktbs-2026-03-31-drones-new-questions
+  - topic: Effect on operations
+    earliest: incursions require the flight line to be shut (briefing, via ABC, 20 Mar)
+    later: delayed B-52 missions against Iran (Bryen, 22 and 31 Mar); unabated (AFGSC, 31 Mar); "disrupted operations" (Washington
+      Times, 2 Apr, paraphrasing AFGSC)
+    refs:
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-weapons-substack-2026-03-22-bryen-barksdale
+      - doc-afgsc-2026-03-31-fact-check-barksdale-drone-incursion
+      - doc-washtimes-2026-04-02-barksdale-drones
+  - topic: Who called it deliberate
+    earliest: Mick Mulroy, to ABC (20 Mar)
+    later: the same sentence attributed to Stephen Bryen (KTBS, 31 Mar)
+    refs:
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-ktbs-2026-03-31-drones-new-questions
+  - topic: Length of the episode
+    earliest: 9-15 March, unclear whether any since (briefing, via ABC); base would not say (24-27 Mar)
+    later: subsequent incursions confirmed (8 Apr); separate DJI flights 22-26 March charged (Oct); described again as a week
+      in March (DroneXL, Nov)
+    refs:
+      - doc-abc-2026-03-20-multiple-waves-barksdale
+      - doc-twz-2026-03-24-incursions-after-epic-fury
+      - doc-sbadvocate-2026-04-08-more-incursions-confirmed
+      - doc-sbadvocate-2026-10-20-federal-charges
+      - doc-dronexl-2026-11-08-barksdale-still-open
+  - topic: Recovered drones
+    earliest: two recovered, or perhaps recovered, possibly unrelated (Cassidy, 27 Mar)
+    later: an indictment for DJI Air 3 flights 22-26 March; no report says whether it was one of the two (Oct)
+    refs:
+      - doc-ksla-2026-03-27-cassidy-new-details
+      - doc-dronexl-2026-10-24-barksdale-indictment
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-06'

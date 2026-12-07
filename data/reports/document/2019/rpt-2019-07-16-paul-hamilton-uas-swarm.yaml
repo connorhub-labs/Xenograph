@@ -1,0 +1,111 @@
+id: rpt-2019-07-16-paul-hamilton-uas-swarm
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-07-17-paul-hamilton-uas-slide
+  also:
+    - ref: doc-twz-2022-02-10-paul-hamilton-timeline
+    - ref: doc-blackvault-2022-01-27-uas-swarm-photograph
+    - ref: doc-navy-2019-07-16-paul-hamilton-deck-log
+category: aerial
+observed:
+  start:
+    as_written: '0256-0259Z: UAS @ 1NM'
+    value: 2019-07-16T19:56-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+    verification: verified
+    note: Slide dated 17 JUL 19 (Zulu).
+  end:
+    as_written: '0539Z: BRIDGE REPORTS UAS ~2K FT CROSSING BOW'
+    value: 2019-07-16T22:39-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+    verification: verified
+location:
+  as_written: approximately 80nm SW of San Clemente Island, CA; 3211N 11955W
+  lat: 32.18
+  lon: -119.92
+  precision: region
+  uncertainty_mi: 10
+  status: known
+  origin: source_text
+  ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+witnesses:
+  count:
+    status: not_stated
+    note: Watch and lookout personnel; no number given.
+  kind:
+    - military
+  people:
+    - ref: group:socal-2019-paul-hamilton-crew
+      role: witness
+      origin: source_text
+features:
+  object_count:
+    as_written: UAS SWARM AT 5NM
+    value: multiple; a 'UAS swarm' at 5 nm
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+    verification: verified
+  light:
+    - color: red
+      behavior: flashing
+      as_written: BRIDGE SEE RED FLASHING LIGHTS
+      origin: source_text
+      ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+      verification: verified
+  altitude:
+    as_written: 500-800FT ... 2K FT
+    value: 400 ft to 2000 ft
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+    verification: verified
+  motion:
+    - term: passing_over_observer_reported
+      as_written: UAV DIRECTLY OVERHEAD 2K FT MOVING SE
+      origin: source_text
+      ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+      verification: verified
+    - term: departure_reported
+      as_written: ALL UAVS APPEAR TO BE ON COURSE 152T AT 60KTS
+      origin: source_text
+      ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+      verification: verified
+    - term: descending
+      as_written: 2 UAS BRG 003T; ONE SPLASH IN WATER
+      origin: source_text
+      ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+      verification: verified
+sensors:
+  - kind: photo
+    status: known
+    value: Low-resolution FLIR still with three dots ('[UAS] by PHM'); the Navy says it is the only releasable image
+    refs:
+      - ref: doc-navy-2019-07-17-paul-hamilton-uas-slide
+      - ref: doc-twz-2022-02-10-paul-hamilton-timeline
+details:
+  - text: The destroyer's 1800-2100 deck-log sheet for 16 July has no entry about UAS.
+    origin: source_text
+    ref: doc-navy-2019-07-16-paul-hamilton-deck-log
+    verification: verified
+  - text: The War Zone gives 9:11 PM for the UAV overhead; the slide's 0511Z is 22:11 PDT (cf-socal19-phm-overhead-time).
+    origin: press
+    ref: doc-twz-2022-02-10-paul-hamilton-timeline
+    verification: verified
+summary: 'Paul Hamilton, about 80 nm south-west of San Clemente Island, logged on a briefing slide UAS from 19:56 to 22:39
+  PDT: one at 1 nm, two with one splashing into the water, red flashing lights from the bridge, a ''UAS swarm'' at 5 nm,
+  one directly overhead at 2000 ft, then all heading 152 at 60 kt.'
+privacy:
+  names_removed: true
+  note: Navy personnel are grouped by vessel; names in the logs are redacted. Officials and people publicly tied to the
+    case are named.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

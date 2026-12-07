@@ -1,0 +1,68 @@
+id: ctx-launches-1994-09-14-cosmos-2290-rocket-body
+record_type: context
+layer: launches
+about:
+  - rpt-1994-09-14-southern-africa-bright-object
+site:
+  name: Ground track over Zimbabwe
+  lat: -18.9
+  lon: 30.2
+  uncertainty_mi: 100
+  note: Mid-point of the computed track between 18:52 and 18:53 UTC.
+time_window:
+  start: 1994-09-14T20:30+02:00
+  end: 1994-09-14T21:15+02:00
+  timezone: CAT (UTC+2)
+fact: 'The SL-16 (Zenit-2) rocket body 1994-053B (NORAD 23219), left in a low orbit by the launch of Cosmos 2290 on 26 August
+  1994, decayed on 14 September 1994 (CelesTrak catalogue; last orbit 113 x 120 km). Propagating its last element set (epoch
+  14 Sep 18:04 UTC) with SGP4 puts it over the Pyrenees at about 18:36 UTC, over central Africa at 18:46-18:49 UTC and across
+  Zimbabwe from north-north-west to south-south-east at 18:52-18:53 UTC (20:52-20:53 CAT): over 17.0 S, 29.4 E (near Lake
+  Kariba, about 200 km west-north-west of Harare) at 18:52 and 20.8 S, 31.1 E (near Zvishavane-Masvingo) at 18:53, about
+  120 km up, then on toward Mozambique and the southern Indian Ocean.'
+values:
+  norad_id: 23219
+  intl_designator: 1994-053B
+  launch_date: '1994-08-26'
+  decay_date: '1994-09-14'
+  tle_epoch_utc: '1994-09-14T18:04:09Z'
+  closest_to_harare_utc: '18:52'
+  closest_to_harare_km: 201
+  track_points:
+    - utc: '18:51'
+      lat: -13.29
+      lon: 27.71
+      h_km: 118.6
+    - utc: '18:52'
+      lat: -17.03
+      lon: 29.35
+      h_km: 119.5
+    - utc: '18:53'
+      lat: -20.75
+      lon: 31.07
+      h_km: 120.4
+    - utc: '18:54'
+      lat: -24.45
+      lon: 32.88
+      h_km: 121.4
+method: SGP4 propagation (skyfield EarthSatellite) of the two-line element set for 23219 as printed by Reid (2023) from
+  space-track.org; catalogue rows from CelesTrak SATCAT.
+inputs:
+  - TLE 23219, epoch 94257.75288299 (via doc-reid-2023-11-06-russian-rocket-over-africa)
+  - CelesTrak SATCAT rows for 1994-053 (doc-celestrak-satcat-1994-053)
+data_source:
+  - name: CelesTrak SATCAT
+    url: https://celestrak.org/satcat/records.php?INTDES=1994-053
+    retrieved: '2026-12-06'
+    ref: doc-celestrak-satcat-1994-053
+  - name: space-track.org element set as printed by Gideon Reid
+    ref: doc-reid-2023-11-06-russian-rocket-over-africa
+generated_by:
+  script: context/reentry_cosmos2290_1994.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: 'SGP4 is not reliable in the last hour of a decaying object: the computed heights do not fall as a real re-entry
+  would, and along-track timing may be off by minutes; the cross-track position is better constrained. The element set was
+  not fetched from space-track directly. States where the rocket body''s track lay; it does not say what any witness saw.'
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

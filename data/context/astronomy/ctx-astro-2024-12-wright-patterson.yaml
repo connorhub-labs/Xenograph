@@ -1,0 +1,95 @@
+id: ctx-astro-2024-12-wright-patterson
+record_type: context
+layer: astronomy
+about:
+  - evt-wright-patterson-drones-2024-12
+  - rpt-2024-12-11-wright-patterson-area-a-object
+  - rpt-2024-12-13-wright-patterson-afb
+  - rpt-2024-12-16-wright-patterson-areas-a-b
+site:
+  name: Wright-Patterson AFB airfield, Ohio
+  lat: 39.826
+  lon: -84.048
+time_window:
+  start: 2024-12-11T23:40-05:00
+  end: 2024-12-17T00:10-05:00
+  timezone: EST (UTC-5)
+fact: 'On all three nights a nearly full Moon (87% lit on 11 Dec, 98% on 13 Dec, 96% on 16 Dec; full on 15 Dec at 04:01 EST)
+  stood high over the base: 53 deg up in the south-west at 23:40 on 11 Dec, 70-73 deg in the south-east at 22:10-22:30 on
+  13 Dec, and climbing from 33 deg (east) to 60 deg between 21:45 on 16 Dec and 00:10 on 17 Dec. Jupiter, a few days past
+  opposition, was 59-72 deg up in the east to south; Mars rose in the east-north-east (17-45 deg). Venus had set; Saturn was
+  low in the south-west early in the evening.'
+rows:
+  - time_est: 2024-12-11 23:40
+    moon_alt: 52.7
+    moon_az: 241
+    jupiter_alt: 71.2
+    jupiter_az: 159
+    mars_alt: 35.0
+    mars_az: 90
+    moon_illum: 0.87
+  - time_est: 2024-12-13 22:10
+    moon_alt: 69.9
+    moon_az: 131
+    jupiter_alt: 60.6
+    jupiter_az: 119
+    mars_alt: 19.5
+    mars_az: 77
+    moon_illum: 0.98
+  - time_est: 2024-12-13 22:30
+    moon_alt: 72.6
+    moon_az: 142
+    jupiter_alt: 63.9
+    jupiter_az: 126
+    mars_alt: 23.3
+    mars_az: 80
+    moon_illum: 0.98
+  - time_est: 2024-12-16 21:45
+    moon_alt: 33.1
+    moon_az: 81
+    jupiter_alt: 58.6
+    jupiter_az: 116
+    mars_alt: 17.4
+    mars_az: 75
+    moon_illum: 0.96
+  - time_est: 2024-12-16 22:40
+    moon_alt: 43.2
+    moon_az: 89
+    jupiter_alt: 67.2
+    jupiter_az: 137
+    mars_alt: 27.8
+    mars_az: 83
+    moon_illum: 0.96
+  - time_est: 2024-12-16 23:40
+    moon_alt: 54.4
+    moon_az: 100
+    jupiter_alt: 72.1
+    jupiter_az: 175
+    mars_alt: 39.4
+    mars_az: 93
+    moon_illum: 0.96
+  - time_est: 2024-12-17 00:10
+    moon_alt: 59.8
+    moon_az: 106
+    jupiter_alt: 71.4
+    jupiter_az: 198
+    mars_alt: 45.1
+    mars_az: 98
+    moon_illum: 0.96
+method: Skyfield with JPL DE421; geometric altitudes (no refraction); Moon rise and set and phases from the Skyfield almanac.
+inputs:
+  - Site 39.826 N 84.048 W, 250 m (airfield, hand-set)
+  - Times 11 Dec 23:40, 13 Dec 22:10 and 22:30, 16 Dec 21:45 to 17 Dec 00:10 EST
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_wpafb2024.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says what was in the sky, not what anyone saw; cloud cover on 11 and 13 Dec is not known (on 16 Dec Dayton reported
+  only a few high clouds at 23:56). The meteor shower that the 88 SFS report cites for some 13 Dec sightings is not modelled
+  here.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

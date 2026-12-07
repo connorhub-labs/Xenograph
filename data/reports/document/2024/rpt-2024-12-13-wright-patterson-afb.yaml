@@ -2,61 +2,269 @@ id: rpt-2024-12-13-wright-patterson-afb
 record_type: report
 source: document
 source_ref:
-  document: doc-wosu-2024-12-15-wright-patt-drones
+  document: doc-usaf-2025-07-10-foia-2025-01757-f
+  pages: PDF pp. 14-15, 41-42, 64-66
 category: aerial
 observed:
   start:
-    as_written: between 13 and 14 December
-    value: '2024-12-13'
-    precision: day
+    as_written: On 13 December 2024, at 2208 hours
+    value: 2024-12-13T22:08-05:00
+    precision: minute
     status: known
-    origin: press
-    ref: doc-wosu-2024-12-15-wright-patt-drones
-    verification: verified
+    origin: source_text
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
+    verification: verified_ocr
+    attestations:
+      - value: 2024-12-13T22:08-05:00
+        as_written: At 2208 hours, one sUAS
+        origin: source_text
+        ref: doc-fbi-2026-11-13-foipa-1708151
+        verification: verified_ocr
+      - value: 2024-12-13
+        as_written: between 13 and 14 December
+        origin: press
+        ref: doc-wosu-2024-12-15-wright-patt-drones
+        verification: verified
+    note: The FAA SKYWATCH entry is timed 14 Dec 03:55Z (22:55 EST), when the tower reported to the Domestic Events Network
+      (doc-faa-2025-08-08-foia-2025-04622). AFOSI later judged the 22:08 report mistaken (cf-wpafb-2208-report).
   end:
-    as_written: between 13 and 14 December
-    value: '2024-12-14'
-    precision: day
+    as_written: At 2235 ... the formation flew out of his view
+    value: 2024-12-13T22:35-05:00
+    precision: minute
     status: known
-    origin: press
-    ref: doc-wosu-2024-12-15-wright-patt-drones
+    origin: source_text
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
+    verification: verified_ocr
+    note: Last sighting 22:35, response terminated 22:40 (88 SFS report, PDF p. 66). The airspace closure ran longer (cf-wpafb-closure-window).
   duration:
-    as_written: about four hours
-    value: about four hours (airspace closure)
+    as_written: 2208 to 2235
+    value: about 27 minutes of sightings
     status: known
-    origin: press
-    ref: doc-wosu-2024-12-15-wright-patt-drones
+    origin: computed
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
 location:
-  as_written: Wright-Patterson Air Force Base
+  as_written: vicinity of the Hot Cargo Pads and flying towards the West Ramp
+  lat: 39.826
+  lon: -84.048
+  uncertainty_mi: 2
   precision: locality
   status: known
-  origin: press
-  ref: doc-wosu-2024-12-15-wright-patt-drones
-  note: 'Place: Wright-Patterson Air Force Base, near Dayton, Ohio'
+  origin: source_text
+  ref: doc-usaf-2025-07-10-foia-2025-01757-f
+  note: 'Place: Area A of Wright-Patterson Air Force Base, near Dayton, Ohio, from the Hot Cargo Pads and Fire Station 2
+    on the West Ramp to the Family Camp, Boy Scout Camp and munitions area (coordinates: airfield centre, set by hand). The
+    FAA entry adds the south side of runway 5L, the military
+    ramp and the east perimeter road (doc-faa-2025-08-08-foia-2025-04622).'
 witnesses:
   count:
-    status: not_stated
+    as_written: Security-5A and partner; ATCT personnel
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
+    verification: verified_ocr
   kind:
     - military
   people:
     - ref: group:wpafb-2024-12-13-base-personnel
       role: witness
+      origin: source_text
+      source: doc-usaf-2025-07-10-foia-2025-01757-f
+      verification: verified_ocr
+    - ref: person:robert-purtiman
+      role: reporting_person
       origin: press
+      source: doc-wosu-2024-12-15-wright-patt-drones
+      verification: verified
+features:
+  shape:
+    - term: multirotor
+      as_written: a black small sized quad-copter drone
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 42
+      verification: verified_ocr
+    - term: multirotor
+      as_written: dark gray clover-shaped body, with four propellers housed by black protectors
+      origin: source_text
+      ref: doc-fbi-2026-11-13-foipa-1708151
+      verification: verified
+  size:
+    status: conflicting
+    candidates:
+      - value: about 6 inches
+        as_written: was roughly 6 inches in size
+        origin: source_text
+        ref: doc-usaf-2025-07-10-foia-2025-01757-f
+        verification: verified_ocr
+        note: 88 SFS incident report (PDF p. 66).
+      - value: about 1 to 2 feet long
+        as_written: approximately 1-to-2 feet in length
+        origin: source_text
+        ref: doc-fbi-2026-11-13-foipa-1708151
+        verification: verified
+        note: AFOSI summary of the 14 Dec interview.
+      - value: small, of various sizes
+        as_written: ranged in sizes and configurations
+        origin: press
+        ref: doc-twz-2024-12-15-wpafb-airspace-closed
+        verification: verified
+        note: Base spokesman, 15 Dec.
+  altitude:
+    status: conflicting
+    candidates:
+      - value: about 20 ft over Fire Station 2
+        as_written: flew over Fire Station #2 at roughly 20 feet in the air
+        origin: source_text
+        ref: doc-usaf-2025-07-10-foia-2025-01757-f
+        verification: verified_ocr
+      - value: 50-75 ft above ground, drifting west
+        as_written: hovered at an estimated 50-75 feet above ground level
+        origin: source_text
+        ref: doc-fbi-2026-11-13-foipa-1708151
+        verification: verified_ocr
+      - value: formation near street-light height, then climbing to about 200 ft
+        as_written: at an elevation near the street-light level
+        origin: source_text
+        ref: doc-fbi-2026-11-13-foipa-1708151
+        verification: verified
+  object_count:
+    status: conflicting
+    candidates:
+      - value: one, then three more in a diamond formation
+        as_written: three (3) additional sUAS flying in a diamond formation
+        origin: source_text
+        ref: doc-usaf-2025-07-10-foia-2025-01757-f
+        verification: verified_ocr
+        note: 88 SFS incident report (PDF p. 66).
+      - value: one, then four in a tight diamond formation
+        as_written: four quad-copter drones with red and green lights in a tight diamond formation
+        origin: source_text
+        ref: doc-usaf-2025-07-10-foia-2025-01757-f
+        verification: verified_ocr
+        note: Sworn statement of the patrol member (PDF p. 42); AFOSI also gives four (doc-fbi-2026-11-13-foipa-1708151).
+      - value: fluctuating
+        as_written: The number of systems spotted has fluctuated
+        origin: press
+        ref: doc-ddn-2024-12-15-drones-shut-wright-patt-airspace
+        verification: verified
+      - value: multiple, number not given
+        as_written: He would not say how many drones were flying in the area
+        origin: press
+        ref: doc-ap-2024-12-16-airspace-shutdown-ohio-base
+        verification: verified
+  light:
+    - color: red
+      behavior: flashing
+      as_written: flashing red and green lights
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 42
+      verification: verified_ocr
+    - color: green
+      behavior: flashing
+      as_written: alternating red and green lights
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 66
+      verification: verified_ocr
+    - behavior: lights_out_together
+      as_written: when they spotlighted the sUAS formation, the sUAS lights turned off
+      detail: All four went dark together as the spotlight hit them, per the AFOSI summary; the FAA entry says base security
+        reported UAS turning their lights off and passing close to them.
+      origin: source_text
+      ref: doc-fbi-2026-11-13-foipa-1708151
+      verification: verified
+  motion:
+    - term: fast_steady
+      as_written: flying at a rapid speed towards fire station #2
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 42
+      verification: verified_ocr
+    - term: hovering
+      as_written: hovering in the vicinity of the Hot Cargo Pads
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 66
+      verification: verified_ocr
+    - term: formation
+      as_written: four quad-copter drones ... in a tight diamond formation
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 42
+      verification: verified_ocr
+    - term: signal_response_reported
+      detail: When spotlighted the formation dropped lower, then climbed and left fast (statement); its lights went out and
+        the four banked right together, climbed to about 200 ft and left toward Highway 4 (AFOSI).
+      origin: source_text
+      ref: doc-fbi-2026-11-13-foipa-1708151
+      verification: verified
+    - term: rapid_departure
+      as_written: gained altitude and flew away at a rapid speed
+      origin: source_text
+      ref: doc-usaf-2025-07-10-foia-2025-01757-f
+      pages: PDF p. 42
+      verification: verified_ocr
 details:
-  - text: No effect on residents, facilities or assets, per the base.
-    origin: press
-    ref: doc-wosu-2024-12-15-wright-patt-drones
+  - text: A patrol member chased a small drone with red and green lights from the West Ramp toward Fire Station 2 and the Family
+      Camp, lost it westbound, then saw lights over the munitions area in the rear-view mirror and, closing to about 110 ft,
+      found four in a diamond formation.
+    origin: source_text
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
+    pages: PDF pp. 15, 42
+    verification: verified_ocr
+  - text: 'Per the AFOSI summary of the 14 Dec interview with FBI Dayton: the same member saw the single sUAS fly a vertical
+      loop, and during both sightings, at about 80 ft, neither that member''s radio nor the partner''s would transmit, giving
+      only muffled, distorted sound; both worked again after the sUAS left. The formation sighting lasted about 7 seconds.'
+    as_written: as if the sUAS was "performing tricks."
+    origin: source_text
+    ref: doc-fbi-2026-11-13-foipa-1708151
     verification: verified
-  - text: At the 16 Dec gaggle a reporter asked whether military intelligence fed the assessment, given drones over Langley
-      and Wright-Patterson.
+  - text: At 22:20 the BDOC asked the tower and Base Operations Center about inbound flights; neither knew of any planes
+      coming in. At 22:30 the tower shut the base airspace.
+    origin: source_text
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
+    pages: PDF p. 66
+    verification: verified_ocr
+  - text: 'FAA SKYWATCH: tower personnel themselves saw a UAS over the Hot Cargo Ramp, the south side of runway 5L, the military
+      ramp and the east perimeter road; other base assets also reported; the tower stayed open while NOTAMs M1132/24 and M1133/24
+      closed the airfield.'
+    origin: source_text
+    ref: doc-faa-2025-08-08-foia-2025-04622
+    verification: verified
+  - text: Sweeps of Areas A and B, the perimeter and nearby highways found no operator and nothing dropped; OSI 10 FIS put teams
+      outside Area A at 22:31; the case went to AFOSI.
+    origin: source_text
+    ref: doc-usaf-2025-07-10-foia-2025-01757-f
+    pages: PDF p. 66
+    verification: verified_ocr
+  - text: A MedFlight helicopter crossing the area was told by the tower of UAS activity at lower altitudes under investigation
+      by base security; its crew saw no UAS and finished the mission.
+    origin: press
+    ref: doc-10tv-2024-12-16-temporary-airspace-restrictions
+    verification: verified
+  - text: 'Base spokesman, 15-16 Dec: small unmanned aerial systems near and over the base between 13 and 14 December; airspace
+      closed about four hours; no effect on residents, facilities or assets; first such episode he was aware of.'
+    origin: press
+    ref: doc-ddn-2024-12-15-drones-shut-wright-patt-airspace
+    attributed_to: person:robert-purtiman
+    verification: verified
+  - text: At the 16 Dec White House gaggle a reporter asked whether military intelligence fed the assessment, given drones over
+      Langley and Wright-Patterson.
     origin: source_text
     ref: doc-wh-2024-12-16-kirby-gaggle
     verification: verified
-summary: An 88th Air Base Wing spokesperson confirmed small unmanned aerial systems near and over Wright-Patterson Air Force
-  Base, Ohio, between 13 and 14 Dec 2024, and an airspace closure of about four hours. The episode has its own stub record,
-  evt-wright-patterson-drones-2024-12.
+summary: 'At 22:08 on Friday 13 December 2024 a Security Forces patrol reported a small black quadcopter-type drone with red
+  and green lights near the Hot Cargo Pads and Fire Station 2 on Area A, then four in a tight diamond formation that dropped,
+  went dark under a spotlight and climbed away toward Highway 4 by 22:35. Tower staff also reported a UAS over the airfield.
+  The tower closed the base airspace at 22:30 and NOTAMs closed the airfield overnight, about four hours by the base''s account.
+  AFOSI later found the first 22:08 report mistaken and recorded radio trouble during the formation sighting. Base statements
+  of 15-16 Dec gave no number and reported no effect on the base.'
 privacy:
   names_removed: true
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-06'
