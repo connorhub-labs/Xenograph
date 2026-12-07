@@ -1,0 +1,95 @@
+id: ctx-astro-1969-leary-carter
+record_type: context
+layer: astronomy
+about:
+  - evt-carter-georgia-1969
+  - rpt-1969-01-06-leary-carter
+site:
+  name: Leary, Georgia (town centre)
+  lat: 31.485
+  lon: -84.513
+  uncertainty_mi: 1
+  note: Hand-set; the meeting place is not identified.
+time_window:
+  start: 1969-01-06T18:44-05:00
+  end: 1969-10-20T20:15-04:00
+  as_written: 7:15 PM EST, Oct 1969 (form); 6 January 1969 (Lions records via Sheaffer)
+  timezone: EST (UTC-5) for January; October computed in EDT (UTC-4), assuming daylight time until 26 Oct 1969
+fact: 'On Monday 6 January 1969 the Sun set at Leary at 17:49 EST and astronomical twilight ended at 19:16. At 19:15 EST
+  Venus stood 24.9 deg up at azimuth 236.7 deg (west-south-west), magnitude -4.3, and set at 21:25; at 18:44 it was 30.2
+  deg up at azimuth 230.6. Saturn was high in the south (about 63 deg). The Moon, 90 percent lit, was below the horizon
+  until it rose at 20:36. On the first and third Mondays of October 1969 (6 and 20 October) Venus was not in the evening
+  sky: it set at about 18:08 and 18:00 EDT, before sunset (19:16 and 19:00 EDT), and was 14-29 deg below the horizon at
+  19:15-20:15 EDT. On 6 October the Moon was below the horizon; on 20 October it was 78 percent lit and about 30 deg up
+  in the south-east at 19:15 EDT.'
+rows:
+  - date: '1969-01-06'
+    time_local: 18:44 EST
+    venus_alt: 30.2
+    venus_az: 230.6
+    moon_alt: -21.1
+    moon_illum_pct: 91
+  - date: '1969-01-06'
+    time_local: 19:00 EST
+    venus_alt: 27.5
+    venus_az: 233.8
+    moon_alt: -18.4
+    moon_illum_pct: 90
+  - date: '1969-01-06'
+    time_local: 19:15 EST
+    venus_alt: 24.9
+    venus_az: 236.7
+    venus_mag: -4.3
+    moon_alt: -15.9
+    moon_illum_pct: 90
+  - date: '1969-01-06'
+    time_local: 19:30 EST
+    venus_alt: 22.2
+    venus_az: 239.4
+    moon_alt: -13.2
+    moon_illum_pct: 90
+  - date: '1969-10-06'
+    time_local: 19:15 EDT
+    venus_alt: -14.4
+    venus_az: 287.0
+    moon_alt: -25.9
+    moon_illum_pct: 19
+  - date: '1969-10-06'
+    time_local: 20:15 EDT
+    venus_alt: -26.3
+    venus_az: 296.6
+    moon_alt: -34.4
+    moon_illum_pct: 19
+  - date: '1969-10-20'
+    time_local: 19:15 EDT
+    venus_alt: -16.3
+    venus_az: 280.0
+    moon_alt: 30.3
+    moon_illum_pct: 78
+  - date: '1969-10-20'
+    time_local: 20:15 EDT
+    venus_alt: -28.7
+    venus_az: 289.2
+    moon_alt: 38.8
+    moon_illum_pct: 79
+method: Skyfield 1.55 with JPL DE421 (topocentric apparent altitude and azimuth, no refraction; planetary magnitude from
+  skyfield.magnitudelib); sunset, twilight, moonrise and Venus set from the Skyfield almanac.
+inputs:
+  - Site Leary town centre 31.485 N 84.513 W (hand-set)
+  - 'Dates: 6 January 1969 (Sheaffer, from Lions Clubs records); 6 and 20 October 1969 (first and third Mondays; the form
+    gives only Oct 1969, and Justus 2020 cites Sheaffer 1998 for 1st and 3rd Monday meetings)'
+  - 'Times: 18:44-19:30 EST on 6 January; 19:15 and 20:15 EDT in October (7:15 PM as clock time and as EST)'
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_carter1969.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: Says where Venus, the Moon and the planets were; it says nothing about what anyone saw. Rocket releases are
+  not computed here (their positions are in doc-justus-2020-what-jimmy-carter-saw). The weather on the night is not checked.
+  October dates other than the 6th and 20th are not computed; Venus was a morning object throughout that month.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
