@@ -420,7 +420,7 @@ timeline:
       - rpt-1990-kaufmann-recovery
     sources:
       - ref: doc-randle-schmitt-1994-truth-about
-        strength: secondary_only
+        strength: verified_primary
       - ref: doc-iur-2002-kaufmann-reconsidered
         strength: verified_primary
   - when: '1991'
@@ -474,7 +474,7 @@ timeline:
       - ana-randle-1994-anderson-phone-bill
     sources:
       - ref: doc-randle-schmitt-1994-truth-about
-        strength: secondary_only
+        strength: verified_primary
       - ref: doc-randle-1994-iur-anderson
         strength: verified_ocr_or_transcription
   - when: 8 Jun 1994
@@ -861,6 +861,22 @@ conflicts:
       - value: 20 February 1978, Baton Rouge ('Crash at Corona', p. 8)
         refs:
           - doc-friedman-berliner-1992-crash-at-corona
+  - id: cf-rw-radar-time
+    record: rpt-1990-kaufmann-recovery
+    field: observed.start
+    description: When on 4 July the radar target was lost, in Randle and Schmitt's 1994 account.
+    status: open
+    candidates:
+      - value: about 11:20 p.m. (p. 5)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
+      - value: 11:27 p.m. (chronology, p. 160)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
+      - value: 11:17 p.m. (as first entered from a second-hand reading of an online scan; not on the pages checked)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
+    next_step: Search the 1994 paperback edition and the 1991 book for 11:17.
   - id: cf-rw-ragsdale-site
     record: rpt-1993-ragsdale-crash
     field: location
@@ -1132,8 +1148,8 @@ narrative_drift:
       - doc-marceljr-1991-03-06-affidavit
   - topic: When it came down
     earliest: Found 14 June (Brazel, 1947)
-    later: '''Right around the Fourth'' (his daughter, 1990s); found 5 July, after a radar target was lost on 4
-      July at 11:17 p.m. (Randle and Schmitt, 1994)'
+    later: '''Right around the Fourth'' (his daughter, 1990s); found 5 July, after a radar target was lost late on
+      4 July (Randle and Schmitt, 1994; cf-rw-radar-time)'
     refs:
       - doc-rdr-1947-07-09-harassed-rancher
       - doc-brazel-daughter-affidavit-1990s
