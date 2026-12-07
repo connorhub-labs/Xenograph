@@ -70,7 +70,7 @@ A stub is a placeholder record: a title, a period and a one-paragraph descriptio
 | Barksdale Air Force Base drones, March 2026 | Mellon | `evt-barksdale-drones-2026-03` (new stub) |
 | A senior intelligence official's sighting at a military facility, late 2025 | Mellon ("this fall"; provisional, `oq-forum26-test-range`), von Rennenkampff | `evt-senior-usic-official-facility-2025` (stub) |
 | Drone swarms over Colorado, Nebraska and Kansas, December 2019 - January 2020 | Ford (Ord, Nebraska 911 calls) | `evt-colorado-nebraska-drone-swarms-2019-12` (new stub) |
-| El Paso airspace closure, 10-11 February 2026 | Ford | `evt-el-paso-airspace-2026-02-10` (new stub) |
+| El Paso airspace closure, 10-11 February 2026 | Ford | `evt-el-paso-airspace-2026-02-10` (stub when added; since compiled, see [el-paso-2026.md](el-paso-2026.md)) |
 | Objects around Navy warships off Southern California, July 2019 | von Rennenkampff | `evt-southern-california-navy-swarms-2019-07` (new stub) |
 | Wright-Patterson Air Force Base drones, December 2024 | von Rennenkampff | `evt-wright-patterson-drones-2024-12` (new stub) |
 | Washington, D.C., July 1952 | Burlison, von Rennenkampff | `evt-washington-dc-1952-07` (stub) |
