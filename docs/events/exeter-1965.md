@@ -8,7 +8,7 @@ Reports say what was reported. The Air Force's changing positions and the later 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 32 | 23 verified, 4 verified_ocr, 3 known_unlocated, 2 located |
+| Documents | 32 | 24 verified, 4 verified_ocr, 2 located, 2 known_unlocated |
 | People | 26 | 22 named (public role or publicly tied to the case), 4 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 15 different authors |
 | Links | 0 |  |
@@ -60,7 +60,7 @@ The two officers and Muscarello are named: the officers acted in their role, and
 | `doc-exeter-police-1965-11-03-irvine-letter` | read here on the image |
 | `doc-saucer-news-1965-exeter`, `doc-derry-news-1965-09-reporter-doubts-ufo`, `doc-schuessler-2002-10-exeter-briefing`, `doc-fuller-1966-incident-at-exeter` (passages) | read here from OCR text only |
 | `doc-si-2011-11-mcgaha-nickell-exeter-solved`, `doc-si-2012-03-exeter-letters` | read here |
-| `doc-saturday-review-1966-01-22-fuller-exeter`, `doc-look-1966-02-08-fuller-exeter`, `doc-klass-1968-ufos-identified`, `doc-kottmeyer-1996-exeter-file`, `doc-hynek-1977-hynek-ufo-report` | pointers only, not read |
+| `doc-saturday-review-1966-01-22-fuller-exeter`, `doc-look-1966-02-08-fuller-exeter`, `doc-klass-1968-ufos-identified`, `doc-hynek-1977-hynek-ufo-report` | pointers only, not read |
 
 A delegated pass collected the sources and wrote a summary in the archive copy. Every fact used here was rechecked against the documents above. The collector's notes had Hunt's age as 25, which does not match either source (`cf-exeter-officer-ages`).
 
@@ -81,7 +81,7 @@ A delegated pass collected the sources and wrote a summary in the archive copy. 
 | James McDonald, 1968 | Fuller's book a significant source | `ana-mcdonald-1968-exeter-fuller-source` |
 | Philip Klass, 1968 | power-line corona (secondary only) | `ana-klass-1968-power-line-corona` |
 | J. Allen Hynek, 1977 | the astronomical evaluation untenable (secondary only) | `ana-hynek-1977-astronomical-untenable` |
-| Martin Kottmeyer, 1996 | a lighted kite (secondary only) | `ana-kottmeyer-1996-lighted-kite` |
+| Martin Kottmeyer, 1996 | a lighted kite | `ana-kottmeyer-1996-lighted-kite` |
 | James McGaha and Joe Nickell, 2011 | a KC-97 tanker's sequencing lights | `ana-mcgaha-nickell-2011-kc97-tanker` |
 | Skeptical Inquirer readers, 2012 | the tanker would have been heard and was flown too high | `ana-si-readers-2012-exeter-tanker-objections` |
 

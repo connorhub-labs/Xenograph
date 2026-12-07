@@ -226,7 +226,7 @@ Three later identifications are recorded. Two of them are known here only throug
 
 **Stars and planets revisited.** Hynek, in *The Hynek UFO Report* (1977, pp. 154-166), called the astronomical evaluation "completely untenable" (as McGaha and Nickell quote him; `ana-hynek-1977-astronomical-untenable`, secondary only). He also wrote that Big Blast had ended more than an hour before the incident began. McGaha and Nickell answer that the operation was in progress during the earlier sightings and ended about an hour before Bertrand's.
 
-**A lighted kite.** In The REALL News (1996), Martin Kottmeyer proposed that someone flew a large box kite carrying five strobe flashers on a sequencer, hung along the kite line to give the 60-degree angle (`ana-kottmeyer-1996-lighted-kite`, secondary only). McGaha and Nickell called the idea unsupported, and said it would take a great deal of effort for so deserted a place and time.
+**A lighted kite.** In The REALL News (1996), Martin Kottmeyer proposed that someone flew a large box kite carrying five strobe flashers on a sequencer, hung along the kite line to give the 60-degree angle (`ana-kottmeyer-1996-lighted-kite`; both parts read in the web edition). He cites Air Force records of a west wind against Fuller's statement of no wind, and notes that no confession supports the idea. McGaha and Nickell called the idea unsupported, and said it would take a great deal of effort for so deserted a place and time.
 
 **A KC-97 tanker.** In *Skeptical Inquirer* for November/December 2011, James McGaha, a retired Air Force pilot and astronomer, and Joe Nickell proposed that the lights belonged to a KC-97 refuelling tanker (`doc-si-2011-11-mcgaha-nickell-exeter-solved`; `ana-mcgaha-nickell-2011-kc97-tanker`). Their case:
 
@@ -278,4 +278,4 @@ In the March/April 2012 issue three readers objected (`doc-si-2012-03-exeter-let
   - the *Sunday Telegraph* (London) of 3 October 1965, which Flying Saucer Review says printed a version of Fowler's report.
 - **The Hampton caller** (`oq-exeter-hampton-caller`). Fowler wrote that the man later reported to Pease; no such report was found.
 - **Fuller's radar claim** (`cf-exeter-radar-scramble`). The Fuller passage Rep. Schweiker quoted has not been found.
-- **Unread books.** Fuller's *Incident at Exeter*, Klass's *UFOs—Identified*, Kottmeyer's REALL News articles and Hynek's 1977 book were not read here. The analyses resting on them are secondary only.
+- **Unread books.** Fuller's *Incident at Exeter*, Klass's *UFOs—Identified* and Hynek's 1977 book were not read here. The analyses resting on them are secondary only.
