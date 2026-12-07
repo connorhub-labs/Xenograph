@@ -34,7 +34,7 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 16 | 2 Project Blue Book, 14 from other documents |
-| Documents | 106 | 71 verified, 10 verified_ocr, 8 known_unlocated, 6 located, 6 sought, 5 secondary_only |
+| Documents | 106 | 71 verified, 11 verified_ocr, 8 known_unlocated, 6 sought, 5 located, 5 secondary_only |
 | People | 36 | 24 named (public role or publicly tied to the case), 9 groups, 3 pseudonymous individuals |
 | Analyses | 26 | 19 different authors |
 | Links | 5 |  |
