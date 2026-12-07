@@ -14,6 +14,9 @@ cross-record checks that a schema cannot express:
     checked within 31 days (warning); member documents that none of the collection's events
     lists are a warning
   * every value with status: conflicting carries >= 2 candidates
+  * claims and topics: ids, file names, members and links point at the right record types; every known value
+    object cites a ref; claim statements and topic summaries carry no verdict wording; claims that no topic
+    lists, and claim/topic links that only go one way, are warnings
   * vocabulary terms exist in schema/vocab/*.yaml
   * verification claimed on a reference matches the cited document's availability
   * neutrality lint: banned words in our own text, verdict-like fields
@@ -55,8 +58,12 @@ FOLDER_TYPES = {
     "context": "context",
     "events": "event",
     "collections": "collection",
+    "claims": "claim",
+    "topics": "topic",
     "sources": "source",
 }
+# Record types whose file name is the id without its prefix (data/collections/<slug>.yaml for col-<slug>).
+SLUG_FILES = {"collection": "col-", "claim": "clm-", "topic": "top-"}
 
 
 # --------------------------------------------------------------------------- YAML
@@ -88,6 +95,13 @@ BANNED_REPORT_TEXT = [
     r"\bvehicles?\b", r"\baliens?\b", r"\bextraterrestrial\w*\b", r"\bmisidentif\w*",
     r"\bintelligent\w*\b", r"\bpropulsion\b",
 ]
+# Additionally banned in claim statements and topic summaries/sections: the archive describes a claim, it never
+# grades it. An answer from officials or science goes in status_notes or an analysis, attributed.
+BANNED_CLAIM_TEXT = [
+    r"\bproven\b", r"\bdisproven\b", r"\bbaseless\b", r"\bunfounded\b", r"\bfraud\w*", r"\bfabricat\w*",
+    r"\bliars?\b", r"\bfaked?\b", r"\bmyths?\b", r"\bconspiracy theorists?\b", r"\bfalse(ly)?\b",
+    r"\bnonsense\b", r"\bpseudo-?science\w*", r"\bcrank\w*", r"\bgullible\b", r"\bin fact\b",
+]
 # Forbidden as vocabulary term ids (DESIGN 5).
 FORBIDDEN_TERMS = {"craft", "ship", "vehicle", "anti_gravity", "antigravity", "propulsion", "evasive",
                    "intelligent", "debunked", "explained", "hoax", "genuine", "credible"}
@@ -101,7 +115,8 @@ LINT_EXEMPT_KEYS = {"as_written", "time_as_written", "evaluation_as_written", "s
                     "evidence_docs", "published_in", "records", "derived_from", "next_sources",
                     "made_by_ref", "about_also", "person", "attributed_to", "source",
                     "status_as_written", "earliest", "later", "write_up", "related_events", "referenced_by",
-                    "by", "event", "transcript", "video"}
+                    "by", "event", "transcript", "video", "proponents", "critics", "other_analyses", "relies_on",
+                    "topics", "related_topics", "analysis"}
 # Name-like fields that must not appear on non-public people.
 NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
 # Files that must never be in the repo.
@@ -112,15 +127,18 @@ TLE_LINE2 = re.compile(r"^2 \d{5} +\d{1,3}\.\d{4} +\d{1,3}\.\d{4} \d{7} ", re.M)
 
 # Keys holding references to other record ids.
 REF_KEYS_SCALAR = {"ref", "document", "published_in", "person", "made_by_ref", "attributed_to", "record", "collection",
-                   "by", "event", "transcript", "video"}
+                   "by", "event", "transcript", "video", "analysis"}
 REF_KEYS_LIST = {"members", "about", "responds_to", "evidence_docs", "about_also", "records", "refs",
-                 "next_sources", "related_analyses", "related_events", "referenced_by"}
+                 "next_sources", "related_analyses", "related_events", "referenced_by", "proponents", "critics",
+                 "other_analyses", "relies_on", "topics", "related_topics"}
 # Subtrees that hold free-form data, not references.
 NO_WALK_KEYS = {"record_card", "values", "rows", "measurements", "offset", "stats"}
 
 # Member groups (events and collections) -> the record type each must hold.
 MEMBER_TYPES = {"reports": "report", "documents": "document", "people": "person", "links": "link",
-                "analyses": "analysis", "context": "context", "events": "event"}
+                "analyses": "analysis", "context": "context", "events": "event", "claims": "claim",
+                "collections": "collection"}
+GROUPING_TYPES = ("event", "collection", "topic")   # records with a members block
 
 WARN_QUOTE_WORDS = 15
 READ_STATUSES = {"verified", "verified_ocr"}
@@ -155,7 +173,7 @@ def walk(node, path=()):
 
 # Source wording quoted inside our own prose ("The Roswell Report: Case Closed") is exempt, as on the website.
 QUOTED = re.compile(r'"[^"\n]*"|\u201c[^\u201d\n]*\u201d')
-ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|col|bluebook|person|witness|group|anon)[-:][a-z0-9:.-]+")
+ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|col|clm|top|bluebook|person|witness|group|anon)[-:][a-z0-9:.-]+")
 
 
 def strings_for_lint(node, key=None):
@@ -252,6 +270,49 @@ def check_event_kinds(rep, rel, doc, records, vocab):
                          "or at least one member")
 
 
+CLAIM_LINK_TYPES = {"proponents": {"analysis"}, "critics": {"analysis"}, "other_analyses": {"analysis"},
+                    "relies_on": {"event", "report", "document", "context", "collection"},
+                    "topics": {"topic"}, "related_topics": {"topic"}}
+
+
+def check_claim_topic(rep, rel, rtype, doc, records):
+    """Claims and topics: links point at the right record types; every known value object cites a ref."""
+    def want(path, rid, types):
+        if isinstance(rid, str) and rid in records and records[rid][1] not in types:
+            rep.err(rel, f"{path}: '{rid}' is a {records[rid][1]}, not a {' or '.join(sorted(types))}")
+
+    for key, types in CLAIM_LINK_TYPES.items():
+        for i, x in enumerate(doc.get(key) or []):
+            want(f"{key}/{i}", x, types)
+            if x == doc.get("id"):
+                rep.err(rel, f"{key} names the record itself")
+    for i, x in enumerate(doc.get("originators") or []):
+        want(f"originators/{i}/ref", x.get("ref"), {"person"})
+    for i, x in enumerate(doc.get("versions") or []):
+        want(f"versions/{i}/by", x.get("by"), {"person"})
+    for i, x in enumerate(doc.get("related_claims") or []):
+        want(f"related_claims/{i}/ref", x.get("ref"), {"claim"})
+        if x.get("ref") == doc.get("id"):
+            rep.err(rel, "related_claims names the claim itself")
+    for i, x in enumerate(doc.get("status_notes") or []):
+        want(f"status_notes/{i}/person", x.get("person"), {"person"})
+        want(f"status_notes/{i}/analysis", x.get("analysis"), {"analysis"})
+    sides = {}
+    for key in ("proponents", "critics", "other_analyses"):
+        for x in doc.get(key) or []:
+            if x in sides:
+                rep.err(rel, f"{key}: '{x}' is also listed under {sides[x]}")
+            sides.setdefault(x, key)
+    # every known value object (a dict with a status) cites the record it comes from
+    for path, k, v in walk(doc):
+        if isinstance(v, dict) and v.get("status") == "known" and not v.get("ref") and not v.get("ref_status"):
+            rep.err(rel, f"{fmt_path(path + (k,))}: value object needs a ref (or ref_status: not_identified)")
+    if rtype == "topic":
+        labels = [g.get("label") for g in doc.get("gaps") or []]
+        for x in sorted({x for x in labels if labels.count(x) > 1}):
+            rep.err(rel, f"gaps: label '{x}' is used more than once")
+
+
 # --------------------------------------------------------------------------- main checks
 def collect_files(data_root):
     files = []
@@ -319,9 +380,10 @@ def validate(data_root, scan_media=True):
         # file name matches id
         base = os.path.splitext(os.path.basename(rel))[0]
         expected = rid.replace(":", ".")
-        if rtype == "collection" and base != rid[len("col-"):]:
-            rep.err(rel, f"file name '{base}' should be '{rid[len('col-'):]}' (the id without 'col-')")
-        elif rtype not in ("event", "collection") and base != expected:
+        pfx = SLUG_FILES.get(rtype)
+        if pfx and base != rid[len(pfx):]:
+            rep.err(rel, f"file name '{base}' should be '{rid[len(pfx):]}' (the id without '{pfx}')")
+        elif rtype != "event" and not pfx and base != expected:
             rep.err(rel, f"file name '{base}' should be '{expected}'")
         if rtype == "report":
             parts = rel.split(os.sep)
@@ -348,7 +410,7 @@ def validate(data_root, scan_media=True):
                     rep.err(rel, f"source '{v}' is not a source datasheet")
             elif k == "author" and isinstance(v, dict) and isinstance(v.get("ref"), str):
                 pass  # covered by 'ref'
-        if rtype in ("event", "collection"):
+        if rtype in GROUPING_TYPES:
             for group, lst in (doc.get("members") or {}).items():
                 for x in lst or []:
                     if x not in ids:
@@ -376,6 +438,8 @@ def validate(data_root, scan_media=True):
                 if age is not None and age > 31:
                     rep.warn(rel, f"release_status: ongoing, last checked {rs.get('as_of')} ({age} days ago): check the "
                                   "publisher for new releases and update releases + release_status.as_of")
+        if rtype in ("claim", "topic"):
+            check_claim_topic(rep, rel, rtype, doc, records)
         if rtype == "analysis":
             col = (doc.get("scope") or {}).get("collection")
             if col in records and records[col][1] != "collection":
@@ -448,11 +512,24 @@ def validate(data_root, scan_media=True):
         exempt_doc_title = dict(doc)
         if rtype in ("document", "collection"):     # titles as written by the author / publisher
             exempt_doc_title.pop("title", None)
+        if rtype == "topic":                        # a pointer's label is the outside work's own title
+            exempt_doc_title["background"] = [{k: v for k, v in b.items() if k != "label"}
+                                              for b in doc.get("background") or [] if isinstance(b, dict)]
         for key, s in strings_for_lint(exempt_doc_title):
             for rx in BANNED_ALL:
                 m = re.search(rx, s, re.I)
                 if m:
                     rep.err(rel, f"neutrality: banned word '{m.group(0)}' in '{key}': {s[:80]!r}")
+        if rtype in ("claim", "topic"):
+            texts = [("statement", doc.get("statement") or ""), ("summary", doc.get("summary") or "")]
+            texts += [(f"sections/{i}/text", x.get("text") or "") for i, x in enumerate(doc.get("sections") or [])]
+            for key, s in texts:
+                s = QUOTED.sub(" ", ID_TOKEN.sub(" ", s))
+                for rx in BANNED_CLAIM_TEXT:
+                    m = re.search(rx, s, re.I)
+                    if m:
+                        rep.err(rel, f"neutrality: verdict wording '{m.group(0)}' not allowed in {rtype} {key} "
+                                     f"(attribute it in status_notes or an analysis instead): {s[:80]!r}")
         if rtype == "report":
             texts = [("summary", doc.get("summary") or "")]
             texts += [("details.text", d.get("text", "")) for d in doc.get("details") or []]
@@ -485,13 +562,33 @@ def validate(data_root, scan_media=True):
 
     # orphans: every record should belong to an event or a collection (nothing stands alone)
     in_group = set()
+    topic_members = defaultdict(set)   # claim id -> topics that list it
     for rel, (rtype, doc) in by_path.items():
-        if rtype in ("event", "collection"):
+        if rtype in GROUPING_TYPES:
             for lst in (doc.get("members") or {}).values():
                 in_group.update(lst or [])
+        if rtype == "topic":
+            for c in (doc.get("members") or {}).get("claims") or []:
+                topic_members[c].add(doc.get("id"))
+        if rtype == "claim":   # analyses for, against or about a claim belong to it
+            for key in ("proponents", "critics", "other_analyses"):
+                in_group.update(doc.get(key) or [])
     for rel, (rtype, doc) in sorted(by_path.items()):
-        if rtype not in ("event", "source", "collection") and doc.get("id") and doc["id"] not in in_group:
+        if rtype not in ("event", "source", "collection", "claim", "topic") and doc.get("id") and doc["id"] not in in_group:
             rep.warn(rel, f"{doc['id']} is not a member of any event; add it to the event's members")
+    # claims and topics: a claim belongs to at least one topic, and the claim/topic link goes both ways
+    for rel, (rtype, doc) in sorted(by_path.items()):
+        if rtype == "claim":
+            listed_in, says = topic_members.get(doc.get("id"), set()), set(doc.get("topics") or [])
+            if not listed_in and not says:
+                rep.warn(rel, f"{doc.get('id')} is not in any topic (add it to a topic's members.claims and to its own topics)")
+            for t in sorted(says - listed_in):
+                if t in records:
+                    rep.warn(rel, f"names topic {t}, but {t} does not list it in members.claims")
+            for t in sorted(listed_in - says):
+                rep.warn(rel, f"{t} lists it in members.claims, but its own topics field does not name {t}")
+        if rtype == "topic" and not any(lst for lst in (doc.get("members") or {}).values()):
+            rep.warn(rel, f"{doc.get('id')} has no members yet")
 
     # collections: member documents that none of the collection's own events lists (soft: a collection may
     # hold files that no event covers yet)
@@ -575,7 +672,7 @@ def main():
             for m in rep.warnings[path]:
                 print(f"warning {path}: {m}")
 
-    counts = defaultdict(int, {"collection": 0})   # collections are listed even before the first one exists
+    counts = defaultdict(int, {"collection": 0, "claim": 0, "topic": 0})   # listed even before the first one exists
     for _rel, (t, _d) in by_path.items():
         counts[t] += 1
     summary = ", ".join(f"{counts[t]} {t}" for t in sorted(counts))

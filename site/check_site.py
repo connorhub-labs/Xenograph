@@ -8,6 +8,9 @@ Checks:
   * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet, the collections index and one JSON file
     per event and per collection exist; every sitemap URL maps to a generated page
   * every collection page links to the events it lists, and each of those event pages links back
+  * the topics and claims indexes exist, with a page and a JSON file per topic and per claim; a topic page links
+    to its events and claims and each of those links back ("In topics" / "Claims citing this"); a claim page links
+    to the events it relies on and each links back; claim pages say claims are recorded, not judged
   * the hearings & briefings index exists; every event a proceeding discusses links back to it ("Discussed in");
     category pages list encounters only; stub pages say they are placeholders
   * no banned word (AGENTS.md section 2) in the page text. Source wording is exempt, as in validate.py:
@@ -39,7 +42,7 @@ BANNED = [r"\bcraft\b", r"\bships?\b", r"\bvehicles?\b", r"\banti-?gravity\b", r
           r"\bcrackpot\w*"]
 SKIP_TAGS = {"script", "style", "title", "pre", "code", "q", "cite"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
-ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|col|rpt|bluebook|cf|oq|person|witness|group|anon)[-:][a-z0-9:.-]+")
+ID_TOKEN = re.compile(r"\b(?:ana|doc|ctx|lnk|evt|col|clm|top|rpt|bluebook|cf|oq|person|witness|group|anon)[-:][a-z0-9:.-]+")
 QUOTED = re.compile(r'"[^"\n]*"|“[^”]*”|‘[^’]*’|(?<![\w])\'[^\'\n]*?\'(?![\w])')
 NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
 
@@ -263,8 +266,40 @@ def check(out, site):
             if site.rec_url(e) not in {h for h, _ in pages[rel].anchors}:
                 errors.append(f"{rel}: no link to event {e}")
 
+    # topics and claims: index pages, one page + JSON each, and links both ways with the events they name
+    for kind, recs in (("topic", site.topics), ("claim", site.claims)):
+        if not os.path.exists(os.path.join(out, f"{kind}s", "index.html")):
+            errors.append(f"missing {kind}s/index.html")
+        for r in recs:
+            slug = site.pfx_slug(r["id"])
+            jf = os.path.join(out, "data", f"{kind}s", slug + ".json")
+            if not os.path.exists(jf):
+                errors.append(f"missing data/{kind}s/{slug}.json")
+            else:
+                with open(jf, encoding="utf-8") as fh:
+                    if json.load(fh).get(kind, {}).get("id") != r["id"]:
+                        errors.append(f"data/{kind}s/{slug}.json does not hold {r['id']}")
+            rel = os.path.join(f"{kind}s", slug, "index.html")
+            if rel not in pages:
+                errors.append(f"missing {rel}")
+                continue
+            named = (r.get("members") or {}).get("events") or [] if kind == "topic" else \
+                [x for x in r.get("relies_on") or [] if site.by_id.get(x, ("",))[0] == "event"]
+            if kind == "topic":
+                named = named + ((r.get("members") or {}).get("claims") or [])
+            for e in named:
+                if e not in site.by_id:
+                    continue
+                erel = site.rec_url(e).strip("/").replace("/", os.sep) + os.sep + "index.html"
+                if erel in pages and site.rec_url(r["id"]) not in {h for h, _ in pages[erel].anchors}:
+                    errors.append(f"{erel}: no link back to {kind} {r['id']}")
+                if site.rec_url(e) not in {h for h, _ in pages[rel].anchors}:
+                    errors.append(f"{rel}: no link to {e}")
+            if kind == "claim" and "not judged" not in "".join(pages[rel].text):
+                errors.append(f"{rel}: claim page does not say claims are recorded, not judged")
+
     # privacy
-    private = {r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}
+    private ={r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}
     for pid, r in private.items():
         bad = NAME_FIELDS & set(r)
         if bad:

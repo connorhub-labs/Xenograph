@@ -97,6 +97,30 @@ configs:
     data_files:
       - split: train
         path: parquet/collection_releases.parquet
+  - config_name: claims
+    data_files:
+      - split: train
+        path: parquet/claims.parquet
+  - config_name: claim_versions
+    data_files:
+      - split: train
+        path: parquet/claim_versions.parquet
+  - config_name: claim_analyses
+    data_files:
+      - split: train
+        path: parquet/claim_analyses.parquet
+  - config_name: topics
+    data_files:
+      - split: train
+        path: parquet/topics.parquet
+  - config_name: topic_members
+    data_files:
+      - split: train
+        path: parquet/topic_members.parquet
+  - config_name: topic_gaps
+    data_files:
+      - split: train
+        path: parquet/topic_gaps.parquet
 ---
 
 # Xenograph
@@ -127,11 +151,13 @@ Dexter-Hillsdale, Michigan, March 1966.
 | `collections`, `collection_members`, `collection_releases` | body of records released or held together (a file release, an archive, a database): its members (documents, the events its files cover, analyses about it) and each release with date, file count and records |
 | `proceeding_participants`, `proceeding_statements`, `proceeding_topics` | for proceedings (`events.event_kind = 'proceeding'`: hearings, briefings, press conferences): who took part, what each speaker said (attributed, not findings), and which events or topics they cited |
 | `collection_timeline`, `collection_conflicts`, `collection_open_questions`, `collection_claims`, `collection_drift` | a collection's timeline, source disagreements, open questions, claims ledger and narrative drift (same shapes as the event tables) |
+| `claims`, `claim_versions`, `claim_people`, `claim_analyses`, `claim_links`, `claim_status_notes`, `claim_conflicts`, `claim_open_questions` | a theory, allegation, testimony claim, legend or identification: its statement, first appearance, each version, originators, the analyses for and against it (`side`, same weight), what it relies on, and attributed answers from officials or researchers; no verdict |
+| `topics`, `topic_members`, `topic_gaps`, `topic_timeline` | a hub for a big subject (Area 51, Roswell ...): its members (events, claims, people, documents, collections, analyses), what it does not have yet, and its timeline |
 | `report_people` | person or group named in a report, with role |
 | `analysis_disagreements` (view, SQLite only) | analyses that disagree fully or partly with another analysis |
 | `citations` | one place a record mentions another record's ID (`from_id`, `field`, `to_id`, `to_type`): what supports X, what cites X |
 
-`citations.via = 'member'` marks rows that only come from an event's or a collection's member list.
+`citations.via = 'member'` marks rows that only come from an event's, a collection's or a topic's member list.
 Every record table has a `json` column with the full record from the repository. `xenograph.sqlite` holds the same tables
 in one SQLite file. Example queries: [AGENTS.md §9](https://github.com/connorhub-labs/Xenograph/blob/main/AGENTS.md#9-querying).
 

@@ -12,7 +12,8 @@ Counts block: put these two lines in an event write-up (docs/events/*.md); tidy 
   <!-- /xenograph:counts -->
   A collection write-up can also hold <!-- xenograph:releases col-<slug> --> ... <!-- /xenograph:releases -->:
   one section per release plus a 'Next release' section, regenerated from the record.
-A collection write-up (docs/collections/*.md) takes the same block with the collection's id (col-...).
+A collection write-up (docs/collections/*.md) takes the same block with the collection's id (col-...), and a topic
+write-up (docs/topics/*.md) with the topic's id (top-...). Topic timelines are sorted like event timelines.
 Counts blocks naming a stub event (record_status: stub) are left as they are.
 """
 import argparse, glob, os, re, sys
@@ -21,11 +22,12 @@ from collections import Counter
 import yaml
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GROUP_TYPES = ("event", "collection")   # records with a timeline, conflicts, open questions and a write-up
+GROUP_TYPES = ("event", "collection", "topic")   # records with a timeline, conflicts, open questions and a write-up
+ID_TYPES = GROUP_TYPES + ("claim",)              # records whose cf- / oq- ids can be cited
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
-ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|col|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
+ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|col|clm|top|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
                    r"(?:person|witness|group|anon):[a-z0-9][a-z0-9.-]*[a-z0-9])`")
-COUNTS_RE = re.compile(r"(<!-- xenograph:counts ((?:evt|col)-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
+COUNTS_RE = re.compile(r"(<!-- xenograph:counts ((?:evt|col|top)-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
 
 
 def load_all(data_root):
@@ -44,7 +46,7 @@ def all_ids(recs):
     """Record IDs plus the conflict / open-question IDs inside events and collections."""
     ids = set(recs)
     for _p, d in recs.values():
-        if d.get("record_type") in GROUP_TYPES:
+        if d.get("record_type") in ID_TYPES:
             ids |= {c.get("id") for c in d.get("conflicts") or [] if c.get("id")}
             ids |= {q.get("id") for q in d.get("open_questions") or [] if q.get("id")}
     return ids
@@ -185,6 +187,32 @@ def collection_counts_table(col, recs):
     return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
 
 
+def topic_counts_table(top, recs):
+    mem = top.get("members") or {}
+    get = lambda i: recs.get(i, (None, {}))[1]
+    rows = []
+    evl = mem.get("events") or []
+    stubs = sum(1 for e in evl if get(e).get("record_status") == "stub")
+    procs = sum(1 for e in evl if get(e).get("event_kind") == "proceeding")
+    rows.append(("Events", len(evl), f"{len(evl) - procs} encounters, {procs} proceedings" + (f", {stubs} stubs" if stubs else "")))
+    cl = mem.get("claims") or []
+    kinds = Counter(get(c).get("kind", "?") for c in cl)
+    rows.append(("Claims", len(cl), ", ".join(f"{n} {k}" for k, n in kinds.most_common())))
+    docs = mem.get("documents") or []
+    av = Counter((get(d).get("availability") or {}).get("status", "?") for d in docs)
+    rows.append(("Documents", len(docs), ", ".join(f"{n} {s}" for s, n in av.most_common())))
+    rows.append(("People", len(mem.get("people") or []), ""))
+    rows.append(("Collections", len(mem.get("collections") or []), ""))
+    rows.append(("Analyses", len(mem.get("analyses") or []), ""))
+    gaps = top.get("gaps") or []
+    gk = Counter(g.get("kind", "?") for g in gaps)
+    rows.append(("Gaps (not in the archive yet)", len(gaps), ", ".join(f"{n} {k}" for k, n in gk.most_common())))
+    rows.append(("Timeline entries", len(top.get("timeline") or []), ""))
+    out = ["| Kind | Count | Breakdown |", "|---|---|---|"]
+    out += [f"| {k} | {n} | {b} |" for k, n, b in rows]
+    return "\n".join(out) + "\n\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
+
+
 RELEASES_RE = re.compile(r"(<!-- xenograph:releases (col-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:releases -->)", re.S)
 
 
@@ -262,7 +290,8 @@ def tidy_doc(md_path, recs):
         rec = recs[eid][1]
         if rec.get("record_status") == "stub":       # stubs have no counts to keep up to date
             return m.group(0)
-        new = collection_counts_table(rec, recs) if eid.startswith("col-") else counts_table(rec, recs)
+        new = (collection_counts_table(rec, recs) if eid.startswith("col-") else
+               topic_counts_table(rec, recs) if eid.startswith("top-") else counts_table(rec, recs))
         if m.group(3) != new:
             changes.append(f"counts block for {eid} was out of date (regenerated)")
         return m.group(1) + new + m.group(4)

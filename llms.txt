@@ -9,6 +9,14 @@ This file is for AI agents and language models that read, query, summarize or ex
 - A **context fact** (`data/context/`) says what else was present (Moon, planets, satellites, weather, balloons, terrain). It never says what an object "was".
 - A **collection** (`data/collections/`) is a body of records released or held together (a government file release, Project Blue Book, the FBI's UFO file). It says what was released, when and by whom, and which events its files cover. Being in a collection is not a finding about a file; critiques of a release are analyses about the collection.
 - An **event** is either an **encounter** (`event_kind: encounter`, the default: an occurrence or wave of reports) or a **proceeding** (`event_kind: proceeding`: a hearing, briefing, press conference or release statement where claims were presented or answered). A proceeding's `statements` are attributed to their speakers; they are not findings about the events they cite. An event with `record_status: stub` is a placeholder that has not been compiled: say so, and do not treat its description as checked.
+- A **claim** (`data/claims/`) is a theory, allegation, testimony claim, legend or identification, recorded the way
+  an event is: its statement in our words, where it first appeared, who originated it, every version, who argues for
+  it and against it (`proponents` / `critics`: attributed analyses of equal weight), what it relies on, and what
+  officials, courts or researchers have said (`status_notes`, attributed). A claim record never says whether the
+  claim is so.
+- A **topic** (`data/topics/`) is a hub for a big subject as UFO literature uses it (Area 51, Roswell, abductions):
+  a neutral summary, a scope note, its members (events, claims, people, documents, collections, analyses) and its
+  `gaps` (what it touches that the archive does not have yet). A topic summarizes; its records hold the detail.
 - When you answer, say which kind of record each statement comes from. Do not merge an analysis's conclusion into a description of the sighting.
 - Analyses that point in opposite directions have the same structure and weight. Do not rank them, and do not present one as the answer. `bearing` on a point is relative to that analysis's own hypothesis.
 
@@ -39,6 +47,24 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 - Do not try to re-identify pseudonymous people, even if a linked source document names them. Never name a minor.
 - People with `public: false` have no `display` name in the data. Refer to them by ID or by role ("a 12-year-old witness").
 
+## 4a. Claims and topics: extra rules
+
+1. **Living people.** Record only what a living person said publicly and what was publicly reported about them,
+   attributed to its source. Private individuals stay unnamed (pseudonymous IDs, as in section 4); minors never.
+2. **Answers sit beside the claim.** Where officials, a court, science or the documentary record have answered a
+   claim, that answer is an attributed analysis or `status_notes` entry next to the proponents' case. The archive
+   adds no verdict and does not rank the two.
+3. **Hate material.** Some theories draw on hate material (for example antisemitic "secret rulers" strands of
+   reptilian lore). Document that the strand exists and trace its history through scholarly sources; never reproduce
+   the hate content itself. Mark it with a `cautions` entry (`kind: hate_material`).
+4. **Books, TV, YouTube.** Pointers and short own-words summaries only. When a claim traces back to a single TV
+   episode, broadcast, interview or book, say so in `traces_to`.
+5. **Scope.** Topics cover subjects as UFO and encounter literature uses them. Do not rewrite archaeology,
+   astronomy, history or physics: point to mainstream sources in the topic's `background`.
+
+Claim statements, topic summaries and topic sections are linted for verdict wording ("baseless", "proven",
+"fabricated", "myth", "false" ...) on top of section 2: attribute such judgments to whoever made them.
+
 ## 5. Citing
 
 - Cite records as `xenograph:<id>@<release>`, e.g. `xenograph:ana-usaf-1966-statement@v0.1.0`. Releases are the repo's git tags; between releases cite the commit (`@7303edf`). The Hugging Face card names the commit each upload was built from.
@@ -50,7 +76,9 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 - A new interpretation is a new analysis. Do not edit someone else's analysis; respond to it with `responds_to`.
 - Record what complicates your own hypothesis (`bearing: complicates`).
 - If you extracted a value from text, set `origin: extracted` and `extractor: <model>@<date>`.
-- To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); a hearing or briefing, [docs/HOWTO_add_proceeding.md](docs/HOWTO_add_proceeding.md); a collection, [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md).
+- To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); a hearing or briefing, [docs/HOWTO_add_proceeding.md](docs/HOWTO_add_proceeding.md); a collection, [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md); a claim or a topic, [docs/HOWTO_add_claim_topic.md](docs/HOWTO_add_claim_topic.md).
+- A new argument for or against a claim is a new analysis, listed under the claim's `proponents` or `critics`;
+  link the claim from the records it relies on by listing them in `relies_on`, and add the claim to a topic.
 - When a record mentions an event that has no record yet, add a stub (`record_status: stub`, with `referenced_by`) rather than leaving the mention unlinked ([HOWTO_add_event.md](docs/HOWTO_add_event.md) section 5).
 - Run `python build/tidy.py` (sorts timelines, refreshes write-up counts), then `python validate/validate.py` (must say 0 errors) before proposing changes.
 - People acting in an official role get an `agency` value object (status `not_stated` when no source names it).
@@ -67,6 +95,8 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 | context fact | schema/context.schema.json | data/context/<layer>/ |
 | event snapshot (encounter or proceeding, possibly a stub) | schema/event.schema.json (proceeding types: schema/vocab/proceeding_type.yaml) | data/events/<yyyy>/ |
 | collection | schema/collection.schema.json | data/collections/<slug>.yaml (id `col-<slug>`) |
+| claim | schema/claim.schema.json | data/claims/<slug>.yaml (id `clm-<slug>`) |
+| topic | schema/topic.schema.json | data/topics/<slug>.yaml (id `top-<slug>`) |
 | source datasheet | schema/source.schema.json | data/sources/ |
 
 ## 8. Glossary
@@ -95,6 +125,18 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 | `referenced_by` | records (a proceeding, collection or document) that mention an event; required on a stub without members |
 | collection (`col-` ID) | a body of records released or held together, browsed on its own; its `members.events` are the events its files cover, and each of those events shows it. Not a `source` datasheet (how reports were ingested), though it may point at one |
 | `releases` | a collection's batches, tranches or accessions (`id` such as `R07`, `date`, file `count`, `refs`) |
+| claim (`clm-` ID) | a theory, allegation, testimony claim, legend or identification, with its versions and the arguments on each side; no verdict |
+| `statement` | a claim's one-paragraph summary of what is claimed, in our words |
+| `first_appeared` | a claim's earliest appearance found so far (date value object + `ref`, `medium`); "earliest found", not "earliest" |
+| `traces_to` | whether a claim traces back to a single book, TV episode, broadcast, interview, person or document |
+| `originators` / `versions` | who first put a claim forward (with refs) / each later telling that added, dropped or changed something |
+| `proponents` / `critics` / `other_analyses` | analyses arguing for / against / bearing on a claim; same structure and weight, never ranked |
+| `relies_on` | the events, reports and documents a claim draws on; each of their pages lists the claim |
+| `status_notes` | what officials, courts, scientists or researchers have said about a claim, each attributed with a `ref` |
+| `cautions` | handling notes on a claim (living people, hate material in its lineage, legal matters) |
+| topic (`top-` ID) | a hub for a big subject as UFO literature uses it: summary, `scope_note`, `members`, `gaps` |
+| `gaps` | on a topic: what it touches that the archive does not have yet (`kind`, `label`, `note`); each is a queue item |
+| `background` | on a topic: pointers to mainstream sources the archive does not rewrite |
 
 "Conflicts with" in section 2 is vocabulary for prose; in the data, disagreement is `status: conflicting` (values),
 event `conflicts` (sources) and `response_stance: disagrees` (analyses).
@@ -113,8 +155,12 @@ Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `anal
 `people` (with `agency`), `report_people`, `context`, `links`, `events`, `event_members` (`event_id`, `member_type`, `member_id`: join on it to filter any table to one event), `event_timeline`, `event_conflicts`,
 `event_open_questions`, `event_claims`, `event_drift`, `collections`, `collection_members` (`collection_id`, `member_type`,
 `member_id`), `collection_releases` (one row per release, `refs` as a JSON list), `collection_timeline`,
-`collection_conflicts`, `collection_open_questions`, `collection_claims`, `collection_drift`, `proceeding_participants`,
-`proceeding_statements`, `proceeding_topics` (`events` has `event_kind`, `record_status` and `proceeding_type`), the view
+`collection_conflicts`, `collection_open_questions`, `collection_claims` (a collection's claims ledger, not claim records), `collection_drift`, `proceeding_participants`,
+`proceeding_statements`, `proceeding_topics` (`events` has `event_kind`, `record_status` and `proceeding_type`),
+`claims`, `claim_versions`, `claim_people` (originators), `claim_analyses` (`side`: proponent / critic / other),
+`claim_links` (`relation`: relies_on, topic, or a related-claim relation), `claim_status_notes`, `claim_conflicts`,
+`claim_open_questions`, `topics`, `topic_members` (`topic_id`, `member_type`, `member_id`), `topic_gaps`,
+`topic_timeline`, the view
 `analysis_disagreements`, and `citations` (one row per place
 any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table
 (`reports`, `documents`, `people`, `analyses`, `context`, `links`, `events`, `collections`) has a `json` column with the full record
@@ -172,6 +218,21 @@ select person_id, display, role, affiliation from proceeding_participants where 
 select speaker, display, summary, ref, pages from proceeding_statements where event_id = 'evt-<slug>';
 -- Stubs (placeholders to fill out) and what references them
 select id, title, referenced_by from events where record_status = 'stub';
+-- Topics at a glance, and everything in one topic
+select id, title, claim_count, event_count, gap_count from topics;
+select member_type, member_id from topic_members where topic_id = 'top-area-51' order by member_type;
+-- A claim's versions in order, and the arguments on each side (same weight; list both)
+select date, summary, ref from claim_versions where claim_id = 'clm-<slug>' order by idx;
+select side, analysis_id, author_name, date from claim_analyses where claim_id = 'clm-<slug>' order by date;
+-- What officials, courts or researchers have said about a claim (attributed answers, not verdicts)
+select who, date, summary, ref from claim_status_notes where claim_id = 'clm-<slug>';
+-- Claims that cite an event, and topics that hold it
+select claim_id from claim_links where target_id = 'evt-roswell-1947' and relation = 'relies_on';
+select topic_id from topic_members where member_id = 'evt-roswell-1947';
+-- Claims that trace back to a single book, broadcast or TV episode
+select id, title, traces_to, traces_to_ref from claims where traces_to like 'single_%';
+-- Work queue: every topic gap
+select topic_id, kind, label, note from topic_gaps order by topic_id, idx;
 ```
 
 Event and collection write-ups (`docs/events/`, `docs/collections/`) are readable summaries; the records win if the two

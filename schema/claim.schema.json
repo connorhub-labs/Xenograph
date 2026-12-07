@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:claim",
+  "title": "Claim",
+  "description": "A theory, allegation, testimony claim, legend or identification recorded the way events are recorded: every version, where it first appeared, who originated it, who holds and who disputes it (as attributed analyses), what it relies on, and what official bodies or researchers have said. Holds no verdict: the claim is described, not judged. File: data/claims/<slug>.yaml, id clm-<slug>.",
+  "type": "object",
+  "required": ["id", "record_type", "title", "statement", "kind", "first_appeared", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^clm-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "claim"},
+    "title": {"type": "string", "description": "Short neutral label in our words (e.g. 'Bob Lazar's S-4 account')."},
+    "aliases": {"type": "array", "items": {"type": "string"}, "description": "Names the claim goes by in the literature (exempt from the neutrality lint)."},
+    "statement": {"type": "string", "description": "One neutral paragraph in our words: what is claimed, by whom, never whether it is so. Subject to the neutrality lint and the claim-wording lint."},
+    "kind": {"enum": ["theory", "allegation", "testimony_claim", "legend", "identification", "other"],
+             "description": "theory: an explanatory scheme; allegation: a charge that someone did or hid something; testimony_claim: a first-person account of what the speaker saw or did; legend: a story passed on without a fixed first-hand source; identification: a claim that reports were caused by something specific; other."},
+    "first_appeared": {
+      "type": "object",
+      "description": "The earliest appearance found so far, with the record it rests on. 'Earliest found' is not 'earliest': say so in note.",
+      "required": ["date", "ref"],
+      "additionalProperties": false,
+      "properties": {
+        "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+        "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+        "pages": {"type": "string"},
+        "medium": {"enum": ["book", "tv", "radio", "press", "magazine", "web", "video", "lecture", "official_document", "court_record", "interview", "other"]},
+        "note": {"type": "string"}
+      }
+    },
+    "traces_to": {
+      "type": "object",
+      "description": "AGENTS.md rule: note when a claim traces back to a single book, TV episode, broadcast or interview.",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["single_book", "single_tv_episode", "single_broadcast", "single_interview", "single_person", "single_document", "several_sources", "unknown"]},
+        "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+        "note": {"type": "string"}
+      }
+    },
+    "originators": {
+      "type": "array",
+      "description": "Who first put the claim forward, each with the records that show it.",
+      "items": {
+        "type": "object",
+        "required": ["ref", "refs"],
+        "additionalProperties": false,
+        "properties": {
+          "ref": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+          "role": {"type": "string", "description": "e.g. 'source of the account', 'broadcaster who first aired it'."},
+          "refs": {"type": "array", "minItems": 1, "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "versions": {
+      "type": "array",
+      "description": "How the claim changed over time: one entry per telling that adds, drops or alters something, in date order.",
+      "items": {
+        "type": "object",
+        "required": ["date", "summary", "ref"],
+        "additionalProperties": false,
+        "properties": {
+          "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+          "summary": {"type": "string"},
+          "by": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+          "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+          "pages": {"type": "string"},
+          "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}, "description": "Other records giving this version."},
+          "verification": {"$ref": "urn:xenograph:schema:common#/$defs/verification"},
+          "notes": {"type": "string"}
+        }
+      }
+    },
+    "proponents": {"type": "array", "items": {"type": "string", "pattern": "^ana-"}, "description": "Attributed analyses that argue for the claim."},
+    "critics": {"type": "array", "items": {"type": "string", "pattern": "^ana-"}, "description": "Attributed analyses that argue against it. Same structure and weight as proponents; never ranked."},
+    "other_analyses": {"type": "array", "items": {"type": "string", "pattern": "^ana-"}, "description": "Attributed analyses that bear on the claim without taking a side."},
+    "relies_on": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}, "description": "Events, reports and documents the claim draws on. Each of these pages lists the claim."},
+    "related_claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ref", "relation"],
+        "additionalProperties": false,
+        "properties": {
+          "ref": {"type": "string", "pattern": "^clm-"},
+          "relation": {"enum": ["part_of", "has_part", "builds_on", "built_on_by", "variant_of", "competes_with", "related"]},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "topics": {"type": "array", "items": {"type": "string", "pattern": "^top-"}, "description": "Topic hubs the claim belongs to; each topic should list the claim in members.claims."},
+    "status_notes": {
+      "type": "array",
+      "description": "What official bodies, courts, scientists or researchers have said about the claim, each attributed and sourced. Not a verdict from the archive: an answer from officials or science is an attribution like any other (link the analysis if one exists).",
+      "items": {
+        "type": "object",
+        "required": ["who", "summary", "ref"],
+        "additionalProperties": false,
+        "properties": {
+          "who": {"type": "string", "description": "Name of the body or person, as attributed."},
+          "person": {"$ref": "urn:xenograph:schema:common#/$defs/personId"},
+          "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+          "summary": {"type": "string"},
+          "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+          "pages": {"type": "string"},
+          "analysis": {"type": "string", "pattern": "^ana-"},
+          "verification": {"$ref": "urn:xenograph:schema:common#/$defs/verification"}
+        }
+      }
+    },
+    "cautions": {
+      "type": "array",
+      "description": "Handling notes: living people, hate material in the claim's lineage (document that it exists via scholarly sources, never reproduce it), legal matters.",
+      "items": {
+        "type": "object",
+        "required": ["kind", "note"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {"enum": ["living_people", "hate_material", "legal", "minors", "medical", "other"]},
+          "note": {"type": "string"},
+          "refs": {"type": "array", "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}}
+        }
+      }
+    },
+    "conflicts": {"$ref": "urn:xenograph:schema:common#/$defs/conflicts"},
+    "open_questions": {"$ref": "urn:xenograph:schema:common#/$defs/openQuestions"},
+    "write_up": {"type": "string", "description": "docs/claims/<slug>.md, if any."},
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  }
+}

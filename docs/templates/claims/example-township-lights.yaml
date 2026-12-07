@@ -1,0 +1,54 @@
+# Template: one claim (a theory, allegation, testimony claim, legend or identification). Copy to
+# data/claims/<slug>.yaml (the file name is the id without 'clm-') and replace every value. See docs/HOWTO_add_claim_topic.md.
+# Describe the claim; never grade it. Arguments for and against are analyses (ana-), listed under proponents / critics
+# with the same weight; answers from officials, courts or science are attributed status_notes.
+id: clm-example-township-lights
+record_type: claim
+title: The township lights were a test of a secret aircraft
+aliases: ["the secret test story"]
+statement: A claim, first printed in a 1966 newspaper column, that the lights reported over the township in March 1966
+  were a test flight from a nearby airfield. Later retellings add a named program and a second night of flights.
+kind: theory                       # theory | allegation | testimony_claim | legend | identification | other
+first_appeared:
+  date: {as_written: "March 22, 1966", value: "1966-03-22", precision: day, status: known, origin: source_text,
+         ref: doc-example-1966-03-22-headline}
+  ref: doc-example-1966-03-22-headline
+  medium: press                    # book | tv | radio | press | magazine | web | video | lecture | official_document | court_record | interview | other
+  note: Earliest appearance found so far; not necessarily the first.
+traces_to:
+  kind: single_document            # single_book | single_tv_episode | single_broadcast | single_interview | single_person | single_document | several_sources | unknown
+  ref: doc-example-1966-03-22-headline
+  note: Every later telling found cites this one column.
+originators:
+  - ref: person:example-officer
+    role: quoted as the source of the story
+    refs: [doc-example-1966-03-22-headline]
+versions:
+  - date: "1966-03-22"
+    summary: The lights are said to be a test flight from the nearby airfield.
+    by: person:example-officer
+    ref: doc-example-1966-03-22-headline
+    verification: verified
+  - date: "2026-04-02"
+    summary: A hearing witness repeats the story and adds a second night of flights.
+    ref: doc-example-2026-04-02-hearing-transcript
+    pages: "12"
+    notes: The second night appears here for the first time.
+proponents: [ana-example-2026-claim-case]
+critics: [ana-example-2026-claim-critique]
+relies_on: [evt-example-1966, rpt-1966-03-22-example-township, doc-example-1966-03-22-headline]
+topics: [top-example-secret-tests]
+status_notes:
+  - who: Example Air Base public affairs office
+    date: "1966-03-23"
+    summary: Said no flights left the field that night (as reported in the column's follow-up).
+    ref: doc-example-1966-03-22-headline
+cautions:
+  - kind: living_people
+    note: Name living people only for what they said publicly or what was publicly reported, attributed.
+open_questions:
+  - id: oq-example-claim-1
+    question: Did the airfield keep a flight log for March 1966, and where is it held?
+record_meta:
+  created: "2026-12-06"
+  created_by: your name or tool
