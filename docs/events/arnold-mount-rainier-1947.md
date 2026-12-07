@@ -12,7 +12,7 @@ Reports say what was reported. The Air Force readings (known aircraft, mirage, n
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 10 | 0 Project Blue Book, 10 from other documents |
-| Documents | 66 | 42 verified, 10 verified_ocr, 9 located, 3 known_unlocated, 2 sought |
+| Documents | 66 | 42 verified, 11 verified_ocr, 9 located, 2 sought, 2 known_unlocated |
 | People | 32 | 24 named (public role or publicly tied to the case), 1 groups, 7 pseudonymous individuals |
 | Analyses | 20 | 19 different authors |
 | Links | 0 |  |

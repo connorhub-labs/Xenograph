@@ -1,0 +1,88 @@
+id: ctx-astro-1951-08-25-lubbock
+record_type: context
+layer: astronomy
+about:
+  - evt-lubbock-lights-1951
+  - rpt-1951-08-25-lubbock-professors-first-flights
+  - rpt-1951-08-25-albuquerque-flying-wing
+  - rpt-1951-08-30-lubbock-hart-photographs
+  - rpt-1951-09-01-lubbock-hart-two-formations
+site:
+  name: Lubbock, Texas and Albuquerque, New Mexico (city centres)
+  lat: 33.58
+  lon: -101.85
+  uncertainty_mi: 10
+  note: Lubbock 33.58N 101.85W 990 m; Albuquerque 35.08N 106.62W 1520 m; hand-set city centres.
+time_window:
+  start: 1951-08-25T19:00-06:00
+  end: 1951-09-01T23:59-06:00
+  timezone: Lubbock CST (UTC-6), Albuquerque MST (UTC-7); no daylight saving time in either in 1951
+fact: On 25 August 1951 the Sun set at Lubbock at 19:22 CST and astronomical darkness began at 20:50; the Moon, a waning
+  crescent about one-third lit, had set at 14:59 and did not rise until 00:36, so no Moon was up at 21:10-21:20 or for the
+  rest of the evening. At Albuquerque the Sun set at 18:43 MST, civil twilight ended at 19:09 and astronomical darkness
+  began at 20:12; at 21:58 MST the Sun was 35 deg below the horizon and the Moon (rising 23:50) below it. On 30 August the
+  Moon was two days from new (2 percent lit) and had set at 18:27, so the 23:30 sky at Lubbock was moonless; likewise on
+  1 September at 23:20 (1 percent).
+rows:
+  - site: Lubbock
+    date: '1951-08-25'
+    time_local: '21:10'
+    sun_alt: -21.6
+    moon_alt: -26.2
+    moon_illum_pct: 34
+  - site: Lubbock
+    date: '1951-08-25'
+    time_local: '21:20'
+    sun_alt: -23.4
+    moon_alt: -25.5
+    moon_illum_pct: 34
+  - site: Lubbock
+    date: '1951-08-25'
+    time_local: '22:20'
+    sun_alt: -33.2
+    moon_alt: -19.9
+    moon_illum_pct: 34
+  - site: Albuquerque
+    date: '1951-08-25'
+    time_local: '19:20'
+    sun_alt: -8.1
+    moon_alt: -27.4
+    moon_illum_pct: 34
+  - site: Albuquerque
+    date: '1951-08-25'
+    time_local: '21:58'
+    sun_alt: -34.8
+    moon_alt: -16.6
+    moon_illum_pct: 33
+  - site: Lubbock
+    date: '1951-08-30'
+    time_local: '23:30'
+    sun_alt: -43.6
+    moon_alt: -41.1
+    moon_illum_pct: 2
+  - site: Lubbock
+    date: '1951-09-01'
+    time_local: '23:20'
+    sun_alt: -43.4
+    moon_alt: -43.7
+    moon_illum_pct: 1
+method: Skyfield 1.55 with JPL DE421 (topocentric apparent altitude, no refraction); sunset, twilight and moonrise times
+  from Skyfield's almanac for each city centre.
+inputs:
+  - Sites Lubbock 33.58N 101.85W 990 m; Albuquerque 35.08N 106.62W 1520 m (hand-set)
+  - Times as reported (21:10, 21:20 CST; 21:58 MST; 23:30 CST 30 Aug; 23:20 CST 1 Sept) plus 19:20 MST for Ruppelt's 'dusk'
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_lubbock1951.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: 'Says where the Sun and Moon were; it does not say what anyone saw. Status Report No. 2 compares the lights''
+  brightness to high cirrus ''on a moonlight night'': that is a comparison, since no Moon was up. The Status Reports'' remark
+  that the Albuquerque object''s colour was hidden ''due to the twilight'' does not fit 21:58 MST, which was full night,
+  but would fit Ruppelt''s ''about dusk''.'
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

@@ -1,0 +1,112 @@
+id: rpt-1951-08-26-larson-afb-radar
+record_type: report
+source: document
+source_ref:
+  document: doc-bluebook-1951-08-26-larson-afb-file
+  pages: p01-p06
+  also:
+    - ref: doc-grudge-1951-11-30-status-report-1
+    - ref: doc-ruppelt-1956-report-on-ufos
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 1951-08-26T08:28-08:00
+        as_written: Initial pickup 0828U
+        origin: source_text
+        ref: doc-bluebook-1951-08-26-larson-afb-file
+        verification: verified
+        note: Last plot 0836U; U = PST (handwritten note; card 1628Z).
+      - value: 1951-08-26T08:36-08:00
+        as_written: On 26 August 1951 at 0836 PST
+        origin: source_text
+        ref: doc-grudge-1951-11-30-status-report-1
+        verification: verified
+        note: The last-plot time of the AIIR.
+      - value: early morning of 26 August, just after midnight
+        as_written: the radar picked them up just after midnight
+        origin: secondary
+        ref: doc-ruppelt-1956-report-on-ufos
+        verification: verified
+  duration:
+    status: conflicting
+    candidates:
+      - value: 6 minutes continuous tracking
+        as_written: tracked continuously for a period of six (6) minutes
+        origin: source_text
+        ref: doc-bluebook-1951-08-26-larson-afb-file
+        verification: verified
+      - value: 8 minutes
+        as_written: 8 Min
+        origin: source_text
+        ref: doc-bluebook-1951-08-26-larson-afb-file
+        verification: verified
+        note: Record card; also first pickup to last plot.
+location:
+  as_written: radar sited at Larson Air Force Base, Washington
+  lat: 47.2
+  lon: -119.3
+  precision: locality
+  uncertainty_mi: 2
+  status: known
+  origin: source_text
+  ref: doc-bluebook-1951-08-26-larson-afb-file
+  note: The radar site, not the target; the target approached the station on a course of about 340 degrees.
+witnesses:
+  count:
+    status: not_stated
+    note: The controller on duty (a captain) and crew; numbers not given.
+  kind:
+    - military
+  people:
+    - ref: group:larson-afb-1951-08-26-radar-crew
+      role: witness
+      origin: source_text
+      source: doc-bluebook-1951-08-26-larson-afb-file
+      verification: verified
+    - ref: person:ernest-w-rees
+      role: reporting_person
+      origin: source_text
+      source: doc-bluebook-1951-08-26-larson-afb-file
+      verification: verified
+features:
+  motion:
+    - term: fast_steady
+      as_written: average ground speed of 948 miles per hour
+      origin: source_text
+      ref: doc-bluebook-1951-08-26-larson-afb-file
+      verification: verified
+  altitude:
+    as_written: 13000 MSL ... accuracy questionable
+    value: 13,000 ft (questionable)
+    status: known
+    origin: source_text
+    ref: doc-bluebook-1951-08-26-larson-afb-file
+    verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: AN/CPS-1 (low beam only) and briefly AN/CPS-4; 'rather large irregular shaped blip'; weak Mode One transponder-like
+      returns at about 115 and 80 miles.
+    refs:
+      - ref: doc-bluebook-1951-08-26-larson-afb-file
+details:
+  - text: Two F-86s were scrambled; contact was lost before they were airborne; a visual search at 17,000-25,000 ft found
+      nothing.
+    origin: source_text
+    ref: doc-bluebook-1951-08-26-larson-afb-file
+    verification: verified
+  - text: Speed 948 mph (report), 950 mph (card, Status Report), about 900 mph (Ruppelt).
+    origin: source_text
+    ref: doc-bluebook-1951-08-26-larson-afb-file
+    verification: verified
+summary: Radars at Larson AFB, Washington, tracked a target for six to eight minutes on the morning of 26 August 1951, heading
+  straight for the station at about 950 mph; fighters were scrambled but contact was lost first.
+privacy:
+  names_removed: true
+  note: Private witnesses are grouped or given pseudonymous IDs. Named people are officials in their role, the professors
+    and Carl Hart Jr., who are publicly tied to the case.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
