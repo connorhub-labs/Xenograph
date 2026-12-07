@@ -1,0 +1,55 @@
+id: ctx-astro-1996-01-20-varginha-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1996-01-20-varginha-jardim-andere-creature
+  - rpt-1996-01-20-varginha-reported-captures
+site:
+  name: Jardim Andere district, Varginha, Minas Gerais, Brazil (set by hand on the town)
+  lat: -21.55
+  lon: -45.44
+  uncertainty_mi: 2
+time_window:
+  start: 1996-01-20T00:00-02:00
+  end: 1996-01-21T00:00-02:00
+  timezone: BRST (Brazilian summer time, UTC-2; standard time UTC-3 shown as an alternative)
+fact: 'On Saturday 20 January 1996 the Sun rose at 06:35 and set at 19:49 summer time (UTC-2), which the IANA time-zone
+  database gives as the clock time in use. At the clock times the sources give for the young women''s sighting the Sun was
+  high in the west: 78.9 deg up at 14:00, 64.9 deg at 15:00, 60.3 deg at 15:20 and 58.0 deg at 15:30. At 17:00 (the storm
+  in some accounts) it was 37.2 deg up and at 17:30 30.3 deg; at 20:00 (one time given for an evening capture) it was 3.0
+  deg below the horizon, in civil twilight, which ended at 20:14. Read as standard time (UTC-3), 15:30 puts the Sun 44.1 deg
+  up and 20:00 after the end of nautical twilight.'
+values:
+  sunrise_brst: 06:35
+  sunset_brst: '19:49'
+  civil_twilight_end_brst: '20:14'
+  sun_alt_1400_brst_deg: 78.9
+  sun_alt_1500_brst_deg: 64.9
+  sun_alt_1520_brst_deg: 60.3
+  sun_alt_1530_brst_deg: 58.0
+  sun_az_1530_brst_deg: 266.1
+  sun_alt_1700_brst_deg: 37.2
+  sun_alt_1730_brst_deg: 30.3
+  sun_alt_2000_brst_deg: -3.0
+  sun_alt_1530_brt_deg: 44.1
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az at 950 m; sunrise, sunset and twilight from skyfield.almanac.
+  Clock offset for 20 Jan 1996 checked with Python zoneinfo (tzdata 2026.6, America/Sao_Paulo) = UTC-2.
+inputs:
+  - Site about 21.55 S, 45.44 W, 950 m (set by hand on Varginha; not a surveyed point)
+  - 20 January 1996, 00:00-24:00 BRST
+  - JPL DE421 (skyfield-data); IANA tz database 2026.6
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+  - name: IANA time zone database
+    license: public domain
+generated_by:
+  script: context/sky_varginha1996.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: Says nothing about cloud or rain; several sources describe heavy rain or hail that afternoon (timing disputed),
+  which would darken the sky whatever the Sun's height. Whether the sources' clock times are summer or standard time is not
+  stated in any of them.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
