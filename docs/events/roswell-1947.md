@@ -22,7 +22,7 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Context facts | 2 | astronomy 1, weather 1 |
 | Conflicts | 16 | 15 open, 1 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 61 |  |
+| Timeline entries | 62 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
