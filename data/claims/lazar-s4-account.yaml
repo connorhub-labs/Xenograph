@@ -1,0 +1,170 @@
+id: clm-lazar-s4-account
+record_type: claim
+title: Bob Lazar's account of alien discs at S-4
+aliases:
+  - S-4
+  - the Lazar story
+statement: Bob Lazar's account, first broadcast live on KLAS-TV in Las Vegas in May 1989, that he worked at a site he
+  calls S-4, built into a mountainside near the Groom Lake base, on a program studying flying discs he describes as not
+  made by humans, with the aim of copying how they worked. Later tellings add that there were nine discs, that one, which
+  he calls the sport model, ran on element 115, and that he had studied at MIT and Caltech and worked at Los Alamos.
+kind: testimony_claim
+first_appeared:
+  date: '1989-05-15'
+  ref: doc-klas-1989-05-15-dennis-interview
+  medium: tv
+  note: Live, face hidden, under the name 'Dennis'; the date comes from KLAS's 2019 account.
+traces_to:
+  kind: single_person
+  ref: doc-klas-1989-05-15-dennis-interview
+  note: Every telling found goes back to Lazar himself; KLAS's George Knapp first aired it.
+originators:
+  - ref: person:bob-lazar
+    role: source of the account
+    refs:
+      - doc-klas-1989-05-15-dennis-interview
+      - doc-klas-2019-05-16-lazar-stampede
+  - ref: person:george-knapp
+    role: reporter who first aired it
+    refs:
+      - doc-klas-2019-05-16-lazar-stampede
+      - doc-newsnation-2023-10-23-knapp-files
+  - ref: person:john-lear
+    role: put Lazar in touch with Knapp (as NewsNation reports)
+    refs:
+      - doc-newsnation-2023-10-23-knapp-files
+versions:
+  - date: '1989-05-15'
+    by: person:bob-lazar
+    summary: 'Live interview as ''Dennis'', face hidden: work on alien discs at S-4.'
+    ref: doc-klas-1989-05-15-dennis-interview
+    refs:
+      - doc-klas-2019-05-16-lazar-stampede
+    verification: unverified
+    notes: Known from KLAS's 2019 retrospective; the broadcast itself not located.
+  - date:
+      as_written: another seven months
+      verbatim: true
+      value: 1989-12
+      precision: approx
+      status: known
+      origin: press
+      ref: doc-klas-2019-05-16-lazar-stampede
+    by: person:bob-lazar
+    summary: Lazar appears under his own name in KLAS's series; his background claims (degrees, Los Alamos) become the
+      subject of checks.
+    ref: doc-klas-1989-lazar-named-interview
+    refs:
+      - doc-newsnation-2023-10-23-knapp-files
+    verification: unverified
+    notes: Exact date disputed (cf-lazar-named-broadcast-date).
+  - date: 2018-12
+    by: person:bob-lazar
+    summary: Corbell's documentary retells the account and adds the 2017 search of Lazar's business.
+    ref: doc-corbell-2018-lazar-film
+    refs:
+      - doc-klas-2019-05-16-lazar-stampede
+    verification: unverified
+  - date: 2019-06
+    by: person:bob-lazar
+    summary: Retold on the Joe Rogan Experience with Corbell.
+    ref: doc-jre-2019-06-20-episode-1315
+    verification: unverified
+  - date: '2019'
+    by: person:bob-lazar
+    summary: Lazar's book-length account, Dreamland.
+    ref: doc-lazar-2019-dreamland
+    verification: unverified
+  - date: '2025-09-09'
+    by: person:george-knapp
+    summary: Knapp describes Lazar's 1989 account in testimony to a House Oversight task force.
+    ref: doc-gpo-2025-chrg-119hhrg61718
+    pages: 10-11
+    refs:
+      - doc-knapp-2025-09-09-statement
+    verification: verified
+proponents:
+  - ana-corbell-2018-lazar-film
+critics:
+  - ana-friedman-2012-lazar-education
+other_analyses:
+  - ana-knapp-klas-lazar-background-checks
+relies_on:
+  - doc-klas-1989-05-15-dennis-interview
+  - doc-klas-1989-lazar-named-interview
+  - doc-lamonitor-1982-06-27-jet-set
+  - evt-hearing-2025-09-09
+related_claims:
+  - ref: clm-lazar-element-115
+    relation: has_part
+  - ref: clm-lazar-2017-search-element-115
+    relation: has_part
+  - ref: clm-area-51-alien-technology
+    relation: part_of
+    note: The account that made the wider claim widely known.
+status_notes:
+  - who: Los Alamos officials (as KLAS reported, per NewsNation)
+    summary: Said they had no records of Lazar; KLAS later found him in a 1982 Los Alamos phone book.
+    ref: doc-newsnation-2023-10-23-knapp-files
+    verification: verified
+  - who: MIT and Caltech (as reported by Stanton Friedman)
+    summary: No record of Lazar.
+    ref: doc-friedman-2012-ufos-real-or-imagined
+    pages: 122-124
+    analysis: ana-friedman-2012-lazar-education
+    verification: unverified
+  - who: All-domain Anomaly Resolution Office (AARO)
+    date: '2024-03-08'
+    summary: Found no empirical evidence that the government or contractors reverse-engineered extraterrestrial technology.
+      The report does not name Lazar, S-4 or Area 51 (checked on a third-party transcription).
+    ref: doc-aaro-2024-historical-record-vol1
+    pages: 7-8
+    analysis: ana-aaro-2024-hrr-vol1-findings
+cautions:
+  - kind: living_people
+    note: Living people are named only for what they said publicly or what was publicly reported about them, attributed
+      to the source.
+conflicts:
+  - id: cf-lazar-named-broadcast-date
+    record: doc-klas-1989-lazar-named-interview
+    field: date
+    description: When KLAS first aired Lazar under his own name.
+    status: open
+    candidates:
+      - value: November 1989
+        refs: []
+        note: A search summary of KLAS material; no KLAS page read.
+      - value: 9 December 1989
+        refs: []
+        note: Wikipedia; source not checked.
+      - value: About seven months after 15 May 1989
+        refs:
+          - doc-klas-2019-05-16-lazar-stampede
+    next_step: Find the KLAS broadcast log or a dated recording.
+  - id: cf-lazar-1982-article
+    record: doc-lamonitor-1982-06-27-jet-set
+    field: publication
+    description: Where the 1982 profile calling Lazar a physicist appeared.
+    status: open
+    candidates:
+      - value: The Los Alamos Monitor (town paper), 27 June 1982, pp. A1, A8
+        refs:
+          - doc-lamonitor-1982-06-27-jet-set
+      - value: A lab newspaper
+        refs:
+          - doc-newsnation-2023-10-23-knapp-files
+open_questions:
+  - id: oq-lazar-dates
+    question: On what dates does Lazar say he worked at S-4, and in which primary source does he first give them?
+  - id: oq-lazar-sport-model
+    question: Where does the 'sport model' description first appear in a broadcast or interview, rather than in fan summaries?
+  - id: oq-lazar-tapes
+    question: Do KLAS's 1989 broadcasts survive in a dated, citable form?
+    next_sources:
+      - doc-klas-1989-05-15-dennis-interview
+      - doc-klas-1989-lazar-named-interview
+topics:
+  - top-area-51
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
