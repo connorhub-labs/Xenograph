@@ -1,0 +1,116 @@
+id: ctx-astro-1948-01-07-kentucky
+record_type: context
+layer: astronomy
+about:
+  - evt-mantell-kentucky-1948-01-07
+site:
+  name: Godman Field (Fort Knox), the crash area SW of Franklin, Madisonville and Nashville
+  lat: 37.907
+  lon: -85.972
+  uncertainty_mi: 100
+  note: 'Hand-set points: Godman 37.907N 85.972W; Franklin crash area 36.72N 86.58W; Madisonville 37.33N 87.50W; Nashville
+    36.16N 86.78W.'
+time_window:
+  start: 1948-01-07T13:00-06:00
+  end: 1948-01-07T19:30-06:00
+  timezone: CST (UTC-6); Ohio times in the record are EST (UTC-5)
+fact: 'At Godman Field the Sun stood about 24 deg up in the south-south-west (azimuth 209) at 13:45 CST and set at 16:39
+  CST (geometric, no refraction). Venus, magnitude about -3.9 and 86% lit, was 31 deg east of the Sun: about 35 deg up at
+  azimuth 176 at 13:45, 34 deg up at azimuth 193 at 14:45, 33 deg up at azimuth 197 at 15:00 and 29 deg up at azimuth 210
+  at 15:50, so south to south-south-west through the afternoon. After sunset Venus sank through the west-south-west (16
+  deg up at azimuth 232 at 17:30, 6 deg up at azimuth 243 at 18:30) and set at 19:07 CST at azimuth about 250. The Moon
+  had set at 13:42 CST. Positions from the crash area, Madisonville and Nashville differ by about a degree.'
+rows:
+  - site: Godman Field
+    time_cst: '13:15'
+    sun_alt: 26.4
+    sun_az: 202.0
+    venus_alt: 33.8
+    venus_az: 167.1
+  - site: Godman Field
+    time_cst: '13:45'
+    sun_alt: 23.9
+    sun_az: 209.1
+    venus_alt: 34.7
+    venus_az: 175.7
+  - site: Godman Field
+    time_cst: '14:30'
+    sun_alt: 18.9
+    sun_az: 218.9
+    venus_alt: 34.4
+    venus_az: 188.7
+  - site: Godman Field
+    time_cst: '14:45'
+    sun_alt: 17.0
+    sun_az: 222.0
+    venus_alt: 33.8
+    venus_az: 193.0
+  - site: Godman Field
+    time_cst: '15:00'
+    sun_alt: 14.9
+    sun_az: 224.9
+    venus_alt: 33.0
+    venus_az: 197.2
+  - site: Godman Field
+    time_cst: '15:15'
+    sun_alt: 12.8
+    sun_az: 227.7
+    venus_alt: 32.1
+    venus_az: 201.2
+  - site: Godman Field
+    time_cst: '15:50'
+    sun_alt: 7.5
+    sun_az: 233.9
+    venus_alt: 29.1
+    venus_az: 210.3
+  - site: Godman Field
+    time_cst: '17:30'
+    sun_alt: -9.9
+    sun_az: 249.2
+    venus_alt: 16.1
+    venus_az: 232.0
+  - site: Godman Field
+    time_cst: '18:30'
+    sun_alt: -21.2
+    sun_az: 257.5
+    venus_alt: 6.1
+    venus_az: 242.5
+  - site: Godman Field
+    time_cst: '19:00'
+    sun_alt: -27.0
+    sun_az: 261.6
+    venus_alt: 0.8
+    venus_az: 247.3
+  - site: Franklin KY (crash area)
+    time_cst: '15:15'
+    sun_alt: 14.0
+    sun_az: 227.5
+    venus_alt: 33.4
+    venus_az: 200.9
+  - site: Nashville TN
+    time_cst: '16:45'
+    sun_alt: -0.4
+    sun_az: 242.1
+    venus_alt: 24.3
+    venus_az: 222.8
+method: Skyfield 1.55 with JPL DE421; topocentric apparent altitude/azimuth without refraction; Venus magnitude from Skyfield's
+  planetary_magnitude; rise and set times from Skyfield's almanac for Godman Field.
+inputs:
+  - 'Sites (hand-set): Godman Field 37.907N 85.972W; Franklin crash area 36.72N 86.58W; Madisonville 37.33N 87.50W; Nashville
+    36.16N 86.78W'
+  - Times 13:15-19:00 CST, 7 January 1948
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_mantell1948.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun, Moon and Venus were; it does not say what anyone saw. Whether Venus could be seen by eye
+  in the daytime sky depends on haze and on knowing where to look; that is argued in the analyses (Hynek's -3.4 magnitude
+  and 'six times brighter than the sky' come from his 1949 report; Skyfield's model gives -3.9). Hix's 'sundown at 5:18
+  p.m.' differs from the computed 16:39 CST sunset; refraction and the horizon add only a few minutes.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

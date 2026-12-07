@@ -6,7 +6,7 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 514 located, 34 verified, 5 verified_ocr |
+| Documents | 553 | 513 located, 35 verified, 5 verified_ocr |
 | Events | 134 | 131 stubs, 3 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
@@ -84,7 +84,7 @@ Catalog count; by type: 19 video, 14 PDF, 4 audio, 3 image; largest agencies: De
 
 - STS-80 images, the Pantex report and a 2019 Navy debrief in which the object drifted with the wind (EarthSky). (`evt-sts-80-1996`, `evt-pantex-2015-09-01`, `doc-earthsky-2026-07-12-release-4`)
 
-- **Records listed (files and documents about the release):** 40 (40 located)
+- **Records listed (files and documents about the release):** 40 (39 located, 1 verified)
 - **Events with files in this release (10):** `evt-western-us-event-2023-10`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
 - **Coverage:** `doc-earthsky-2026-07-12-release-4`
 
