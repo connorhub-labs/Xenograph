@@ -1,0 +1,48 @@
+id: ana-trevithick-2024-03-06-sensor-questions
+record_type: analysis
+kind: data_quality
+title: 'Joseph Trevithick (The War Zone), March 2024: the summary mentions no sensor failure but the radar; the plane type
+  is unconfirmed'
+about:
+  - rpt-2023-01-26-eglin-gulf-pilot
+author:
+  type: person
+  ref: person:joseph-trevithick
+  name: Joseph Trevithick
+date: '2024-03-06'
+method: Comparison of the declassified summary with Gaetz's hearing account; notes on F-22 sensors from open sources.
+evidence_docs:
+  - doc-twz-2024-03-06-capsule-like-declassified
+  - doc-afosi-2024-03-04-eglin-foia-release
+  - doc-house-2023-07-26-uap-hearing
+points:
+  - claim: The summary mentions no sensor failure other than the radar, unlike Gaetz's account of the FLIR failing.
+    evidence:
+      - ref: doc-twz-2024-03-06-capsule-like-declassified
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        pages: '23'
+    bearing: neutral
+    verification: verified
+  - claim: The plane has been said to be an F-22, which has no built-in FLIR but has staring infrared missile-warning sensors
+      that might capture nearby imagery; TWZ could not confirm the type.
+    evidence:
+      - ref: doc-twz-2024-03-06-capsule-like-declassified
+    bearing: neutral
+    verification: verified
+  - claim: The four AFOSI reports went mainly to DIA, with no clear sign they went to AARO.
+    evidence:
+      - ref: doc-twz-2024-03-06-capsule-like-declassified
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        pages: 8-22
+    bearing: neutral
+    verification: verified
+  - claim: Without the imagery it is hard to assess what the pilot saw; an Apollo command and service module would be a relatively
+      large object.
+    evidence:
+      - ref: doc-twz-2024-03-06-capsule-like-declassified
+    bearing: complicates
+    verification: verified
+verification: verified
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
