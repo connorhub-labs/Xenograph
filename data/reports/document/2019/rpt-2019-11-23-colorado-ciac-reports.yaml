@@ -1,0 +1,86 @@
+id: rpt-2019-11-23-colorado-ciac-reports
+record_type: report
+source: document
+source_ref:
+  document: doc-cdps-2020-01-13-updates-drone-activity
+category: aerial
+observed:
+  start:
+    as_written: 'From Nov. 23 to Jan. 13: 90 reports of drone activity received by the CIAC'
+    value: '2019-11-23'
+    precision: day
+    status: known
+    origin: source_text
+    ref: doc-cdps-2020-01-13-updates-drone-activity
+    verification: verified
+    note: Start of the CIAC count; most reports came from late December.
+location:
+  as_written: northeastern Colorado (field work along I-76) and statewide
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-cdps-2020-01-13-updates-drone-activity
+witnesses:
+  count:
+    as_written: 90 reports
+    value: 90
+    status: known
+    origin: source_text
+    ref: doc-cdps-2020-01-13-updates-drone-activity
+    verification: verified
+    note: Reports, not individuals; 128 by 29 Jan per the Denver Post.
+  kind:
+    - civilian
+    - law_enforcement
+  people:
+    - ref: group:colorado-2019-2020-public-reporters
+      role: reporting_person
+      origin: source_text
+features:
+  object_count:
+    status: not_stated
+    origin: source_text
+    ref: doc-cdps-2020-01-13-updates-drone-activity
+    note: Aggregate of reports; no per-report counts published.
+sensors:
+  - kind: radar
+    status: known
+    detail: Radar confirmed a plane's approach for one report.
+    refs:
+      - ref: doc-denverpost-2020-01-13-search-empty
+details:
+  - text: 14 of the 90 were visually confirmed by law enforcement as hobbyist drones, operators not identified and not matching
+      the large-group description.
+    origin: source_text
+    ref: doc-cdps-2020-01-13-updates-drone-activity
+    verification: verified
+  - text: One report attributed to atmospheric conditions was sunlight on a plane approaching Denver International Airport
+      from the west, confirmed by radar (CDPS spokeswoman).
+    origin: press
+    ref: doc-denverpost-2020-01-13-search-empty
+    attributed_to: person:micki-trost
+    verification: verified
+  - text: The CIAC list obtained by the Denver Post (128 reports, 23 Nov - 29 Jan) attributes reports to commercial planes,
+      hobby drones, planets, stars, sun reflections and a car's tail lights; none confirmed as large drones in groups.
+    origin: press
+    ref: doc-denverpost-2020-02-06-behind-the-scenes
+    verification: verified
+  - text: 'Sightings were reported farther south and west by 10 Jan: Castle Rock, Parker, Fort Collins, Boulder, Olney Springs
+      and near Pueblo.'
+    origin: press
+    ref: doc-cpr-2020-01-10-mystery-spreads
+    verification: verified
+  - text: A Kiowa-area sighting on 4 Jan and Lincoln County reports are recorded separately (rpt-2020-01-04-kiowa-elbert-county,
+      rpt-2019-12-26-lincoln-county-colorado).
+    origin: source_text
+    ref: doc-cdps-2020-01-13-updates-drone-activity
+    verification: verified
+summary: Colorado's analysis center logged 90 drone reports from 23 Nov 2019 to 13 Jan 2020 (128 to 29 Jan); of 23 checked
+  during field operations on 6-13 Jan, 13 were put down to planets, stars or small hobby drones, six to atmospheric conditions
+  or commercial planes, and four were seen by law enforcement but not identified. By 10 Jan reports also came from Castle
+  Rock, Parker, Fort Collins, Boulder, Olney Springs and the Pueblo area.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
