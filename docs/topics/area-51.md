@@ -8,7 +8,7 @@ This hub lists what the archive holds on Area 51 as UFO literature uses it, and 
 |---|---|---|
 | Events | 9 | 1 encounters, 8 proceedings |
 | Claims | 6 | 2 testimony_claim, 2 allegation, 1 identification, 1 theory |
-| Documents | 45 | 29 verified, 11 located, 3 known_unlocated, 1 verified_ocr, 1 secondary_only |
+| Documents | 45 | 30 verified, 10 located, 3 known_unlocated, 1 verified_ocr, 1 secondary_only |
 | People | 20 |  |
 | Collections | 0 |  |
 | Analyses | 2 |  |
