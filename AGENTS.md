@@ -63,7 +63,8 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
    astronomy, history or physics: point to mainstream sources in the topic's `background`.
 
 Claim statements, topic summaries and topic sections are linted for verdict wording ("baseless", "proven",
-"fabricated", "myth", "false" ...) on top of section 2: attribute such judgments to whoever made them.
+"fabricated", "myth", "false claim(s)", "falsely claim(s/ed)", "is / was / are false" ...) on top of section 2:
+attribute such judgments to whoever made them. Neutral uses ("a false alarm", "false-colour") pass.
 
 ## 5. Citing
 

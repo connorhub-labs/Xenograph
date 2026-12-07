@@ -99,7 +99,9 @@ BANNED_REPORT_TEXT = [
 # grades it. An answer from officials or science goes in status_notes or an analysis, attributed.
 BANNED_CLAIM_TEXT = [
     r"\bproven\b", r"\bdisproven\b", r"\bbaseless\b", r"\bunfounded\b", r"\bfraud\w*", r"\bfabricat\w*",
-    r"\bliars?\b", r"\bfaked?\b", r"\bmyths?\b", r"\bconspiracy theorists?\b", r"\bfalse(ly)?\b",
+    r"\bliars?\b", r"\bfaked?\b", r"\bmyths?\b", r"\bconspiracy theorists?\b",
+    # "false" only as a judgment: neutral uses ("a false alarm", "false-colour") are fine.
+    r"\bfalse\s+claims?\b", r"\bfalsely\s+claim(s|ed)?\b", r"\b(is|was|are)\s+false(?![\w-])",
     r"\bnonsense\b", r"\bpseudo-?science\w*", r"\bcrank\w*", r"\bgullible\b", r"\bin fact\b",
 ]
 # Forbidden as vocabulary term ids (DESIGN 5).

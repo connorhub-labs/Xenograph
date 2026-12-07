@@ -24,7 +24,7 @@ Required: `id`, `record_type: claim`, `title` (short, neutral, ours), `statement
 
 | Field | What goes in it |
 |---|---|
-| `statement` | One paragraph in our words: what is claimed and by whom, never whether it is so. Linted for verdict wording ("baseless", "proven", "fabricated", "myth", "false" ...) on top of the usual banned words. |
+| `statement` | One paragraph in our words: what is claimed and by whom, never whether it is so. Linted for verdict wording ("baseless", "proven", "fabricated", "myth", "false claim", "falsely claimed", "is false" ...; "a false alarm" passes) on top of the usual banned words. |
 | `kind` | `theory` (an explanatory scheme), `allegation` (someone did or hid something), `testimony_claim` (a first-person account), `legend` (passed on, no fixed first-hand source), `identification` (reports were caused by something specific), `other`. |
 | `first_appeared` | `date` (a plain date or a value object with its own `ref`), `ref` (the record), `pages`, `medium` (book, tv, press, court_record ...), `note`. It is the earliest appearance *found*: say so if earlier ones may exist. |
 | `traces_to` | When every telling goes back to one book, TV episode, broadcast, interview, person or document, say which (`kind` + `ref`). `several_sources` or `unknown` otherwise. |
