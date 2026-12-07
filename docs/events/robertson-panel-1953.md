@@ -56,7 +56,7 @@ Also in Part II: "the burden of proof is on the sighter, not the explainer" (p. 
 
 ## 4. Cases cited
 
-Films: `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`. Discussed in detail (p. 6): `evt-bellefontaine-ohio-1952-08-01`, `evt-yaak-montana-1952-09-01`, `evt-washington-dc-1952-07` (19 July 1952), `evt-haneda-japan-1952-08-05`, `evt-port-huron-michigan-1952-07-29`, `evt-presque-isle-maine-1952-10-10`, and about 15 others. Wartime foo fighters cited (p. 7).
+Films: `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`. Discussed in detail (p. 6): `evt-bellefontaine-ohio-1952-08-01`, `evt-yaak-montana-1952-09-01`, `evt-washington-dc-1952-07` (19 July 1952), `evt-haneda-japan-1952-08-05`, `evt-port-huron-michigan-1952-07-29`, `evt-presque-isle-maine-1952-10-10`, and about 15 others. Wartime foo fighters cited (pp. 8-9; `evt-foo-fighters-1944-1945`).
 
 ## 5. Release history
 
