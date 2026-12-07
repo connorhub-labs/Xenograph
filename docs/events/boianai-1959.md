@@ -18,7 +18,7 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 54 | 25 verified, 14 known_unlocated, 11 located, 4 verified_ocr |
+| Documents | 54 | 26 verified, 13 known_unlocated, 11 located, 4 verified_ocr |
 | People | 35 | 26 named (public role or publicly tied to the case), 5 groups, 4 pseudonymous individuals |
 | Analyses | 27 | 25 different authors |
 | Links | 0 |  |
@@ -87,7 +87,7 @@ Not read: the other August 1959 press (Melbourne Sun, New Zealand Herald, Tarana
 | `ana-hynek-1972-gill-classic` | Hynek, 1972 | Menzel overlooked cloud, Venus seen separately, glasses |
 | `ana-hynek-1977-venus-ruled-out` | Hynek, 1977 | site visit; stars and planets ruled out for the main object |
 | `ana-hendry-1977-iur-venus-or-ufo` | Hendry, 1977 (IUR, read on the scans) | lesser objects stars and planets; main object a UFO or a greatly distorted Venus |
-| `ana-campbell-1994-mirage` | Campbell, 1994 (secondary only) | mirages of Mercury, Mars and Venus |
+| `ana-campbell-1994-mirage` | Campbell, 1994 | mirages of Mercury, Mars and Venus |
 | `ana-kottmeyer-1995-11-squid-boat` | Kottmeyer, 1995 | a lit squid boat across a calm bay, false horizon |
 | `ana-klass-1996-03-practical-joke` | Klass, 1996 (restating 1974) | a joke on Cruttwell that went astray |
 | `ana-bullard-1996-03-boat-objections` / `ana-borraz-1996-03-elevation-venus` | Bullard; Borraz, 1996 | the boat fails on elevation, land and Venus |
