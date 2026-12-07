@@ -73,6 +73,8 @@ The Fund for UFO Research text tells it differently at the end: after the red li
 
 The same text adds a woman at home south-east of Mansfield who, just after 11:00 p.m., heard an Army helicopter so loud she feared it would hit the house, for "a long time", while her teenage son, woken by it, saw a bright green light fill his room and thought something must be right above the house (`rpt-1973-10-18-mansfield-householder-green-light`). That account is known only from this text.
 
+That household account first appeared in print in Jennie Zeidman's "Green light over Mansfield" in the International UFO Reporter of November-December 1988, fifteen years after the night: she met the woman and her son at an exhibit that September (`doc-iur-1988-11-coyne`). Both said the sound and the light lasted several minutes; neither saw an object. In March-April 1989 Zeidman corrected a map measurement and put the two ground sites 1.75 miles apart, which at 90 knots gives about 61 seconds as the least duration of the green light, against a median of 8 seconds in the 1979 report; she held that the object was not a meteor (`doc-iur-1989-03-coyne`; `ana-zeidman-1989-coyne-beam-duration`).
+
 Speiser, writing about Klass's lecture, accepted that four ground witnesses later attested to the encounter but called their testimony "flawed in some respects", without saying how (`doc-speiser-paranet-klass-at-asu`).
 
 ## 8. Reports, the press and the prize, October 1973 to 1974
@@ -117,7 +119,7 @@ Jezzi, interviewed for the 30th anniversary, remained unsure what he saw; his fi
 | Radio and compass | tower acknowledged, no answer to the question; no compass (form) | UHF and VHF dead; compass spinning and later replaced (UN 1978, Zeidman, Jezzi) |
 | The flight | Columbus to Cleveland, heading 030, east-south-east of Mansfield Airport (form) | "flying north over Charles Mill Lake" (2023); "stopping in Mansfield to refuel" (2022) |
 | The crew | Army Reserve officers and NCOs of the 316th Medical Detachment (form) | National Guardsmen (Speiser); four enlisted men (2019) |
-| Ground witnesses | none in 1973 sources | a car family and a householder (Zeidman, FUFOR); a stalled car and many civilian reports (unsourced site) |
+| Ground witnesses | none in 1973 sources | a car family (Zeidman 1979); a householder and son, first printed in 1988 (Zeidman, IUR); a stalled car and many civilian reports (unsourced site) |
 | The controls | collective full down (form) | a "throttle stick" pushed forward (2012); the cyclic pushed forward (Randle) |
 | The date | 18 October 1973 | 18 October 1974 in one caption (2019) |
 
@@ -130,7 +132,7 @@ The event record's `narrative_drift` holds these rows with their sources.
 - The FAA report, the Army Reserve headquarters statement, any Mansfield tower tapes and Cleveland radar records (`oq-coyne-official-records`).
 - Whether any tanker or other military aircraft flew near Mansfield at 23:00 that night (`oq-coyne-other-aircraft`), and whether any bright meteor was reported over Ohio that evening (`oq-coyne-fireball-reports`).
 - Klass's own texts, including the radio test flight he says Coyne made (`oq-coyne-klass-texts`).
-- The magazine and symposium items (FSR 22(4), IUR 1988-89, MUFON 1989) and the copy of the form in *Clear Intent* (`oq-coyne-magazines`).
+- The magazine and symposium items (FSR 22(4), MUFON 1989) and the copy of the form in *Clear Intent* (`oq-coyne-magazines`).
 - What the crew said on the Cavett show and in Serling's documentary (`oq-coyne-broadcasts`).
 - Thirteen conflicts remain open, from the time (`cf-coyne-time`) to the copilot's accounts (`cf-coyne-jezzi-account`).
 

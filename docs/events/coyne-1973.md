@@ -8,14 +8,14 @@ Reports say what was reported. The fireball, aircraft and tanker interpretations
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 39 | 17 verified, 12 known_unlocated, 4 located, 4 verified_ocr, 2 sought |
+| Documents | 39 | 20 verified, 10 known_unlocated, 4 verified_ocr, 3 located, 2 sought |
 | People | 14 | 11 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
-| Analyses | 7 | 5 different authors |
+| Analyses | 8 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 13 | 13 open |
 | Open questions | 10 |  |
-| Timeline entries | 27 |  |
+| Timeline entries | 29 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -34,7 +34,7 @@ Times are EDT (UTC-4).
 |---|---|---|---|---|
 | `rpt-1973-10-18-mansfield-coyne-helicopter` | 23:05 (form) / 23:10 (UPI) | Capt. Lawrence J. Coyne, 1LT Arrigo Jezzi, SSG Robert Yanacsek, SSG John Healey | red light from the east on a collision course at over 600 knots; descent to 1,700 ft; object hesitates over the helicopter, leaves west then north-west; climb to 3,500 ft with the collective down | Army form, 23 Nov 1973 |
 | `rpt-1973-10-18-charles-mill-ground-witnesses` | about 23:00-23:05 | a woman and four children in a car (not named) | red light going south; then red and green lights, the helicopter, an object "like a blimp" above it, everything lit green | Zeidman summary; FUFOR text |
-| `rpt-1973-10-18-mansfield-householder-green-light` | just after 23:00 | a woman at home and her teenage son (not named) | very loud helicopter; green light filling the son's room | FUFOR text only |
+| `rpt-1973-10-18-mansfield-householder-green-light` | just after 23:00 | a woman at home and her teenage son (not named) | very loud helicopter; green light filling the son's room | Zeidman, IUR 1988-89; FUFOR |
 | `rpt-1973-10-18-galion-white-light` | about 22:00 | two teenage siblings in Galion (not named) | a brilliant white light; recalled in 2003 | News Journal, 2003 |
 
 Healey's earlier red light to the west is kept in the crew report's `details`, with each source's version (`cf-coyne-healey-light`).
@@ -50,7 +50,8 @@ The four crew are named, with agency U.S. Army Reserve, 316th Medical Detachment
 - **Read on the image here:** the Army disposition form of 23 Nov 1973 (`doc-usarffac-1973-11-23-near-midair-collision-report`; every line read; the typed list spells the copilot "Jozzi"), Klass's memo of 31 Dec 1976 on his 3 Jan 1974 call with Coyne (`doc-klass-1976-12-31-coyne-views-memo`; quotations taken from the image, not the OCR), and, in the UN verbatim record (`doc-un-a-spc-33-pv-35-1978-11-27`, otherwise read from OCR), the pages of Coyne's statement with the altitudes and crew names.
 - **Transcriptions only (verified_ocr):** the UPI story in the Mansfield News Journal of 4 Nov 1973 (`doc-upi-1973-11-04-incident-named-after-pilot`) and the 2003 News Journal piece with Jezzi (`doc-newsjournal-2003-10-18-ufo-still-puzzles`), both from Patrick Gross's transcriptions.
 - **Read as web text (verified):** Zeidman's CUFOS summary, the Fund for UFO Research summary, HuffPost 2013, Parabunk 2018, Randle 2014, 2015 and 2018, Speiser's ParaNet report, Ohio Magazine 2023 and five later local or popular pieces used for drift.
-- **Known, not read:** Zeidman's 1979 monograph, Klass's books and SUN #53 (located), the National Enquirer report of 29 Oct 1973 and the 1974 award, the Cincinnati Enquirer of 22 Oct 1973, the 1976 News Journal review, Clear Intent, FSR 22(4), IUR 1988-89, the MUFON 1989 proceedings, the FAA report and the Army Reserve headquarters statement. First local coverage (Mansfield News Journal, Plain Dealer, 19-20 Oct 1973) is `sought`.
+- **Read later (7 Dec 2026, page images):** `doc-iur-1988-11-coyne`, `doc-iur-1989-03-coyne`, `doc-klass-1998-09-01-sun-53`.
+- **Known, not read:** Zeidman's 1979 monograph, Klass's books, the National Enquirer report of 29 Oct 1973 and the 1974 award, the Cincinnati Enquirer of 22 Oct 1973, the 1976 News Journal review, Clear Intent, FSR 22(4), the MUFON 1989 proceedings, the FAA report and the Army Reserve headquarters statement. First local coverage (Mansfield News Journal, Plain Dealer, 19-20 Oct 1973) is `sought`.
 
 ## 5. Analyses
 
@@ -104,11 +105,11 @@ Each records points that complicate it (for Klass: no fireball report found, Hea
 
 ### Located, not read
 
-- `doc-klass-1998-09-01-sun-53` (CSI archive, not downloaded), `doc-randle-2025-04-24-coyne` (saved; only the opening read), `doc-klass-1983-ufos-the-public-deceived` (borrow-only scan at archive.org)
+- `doc-randle-2025-04-24-coyne` (saved; only the opening read), `doc-klass-1983-ufos-the-public-deceived` (borrow-only scan at archive.org)
 
 ### Known or sought, not found
 
-- `doc-zeidman-1979-helicopter-ufo-encounter-over-ohio`, `doc-klass-1974-ufos-explained`, `doc-national-enquirer-1973-10-29-brown-coyne`, `doc-national-enquirer-1974-blue-ribbon-award`, `doc-cincinnati-enquirer-1973-10-22-coyne`, `doc-mnj-1976-coyne-review`, `doc-fawcett-greenwood-1984-clear-intent`, `doc-fsr-22-4-ufo-helicopter-close-encounter-ohio`, `doc-iur-1988-11-coyne`, `doc-iur-1989-03-coyne`, `doc-mufon-1989-symposium-coyne`, `doc-faa-1973-coyne-near-midair-report`, `doc-usar-hq-coyne-no-investigation-statement`, `doc-mnj-1973-10-19-sought`, `doc-plaindealer-1973-10-coyne-sought`
+- `doc-zeidman-1979-helicopter-ufo-encounter-over-ohio`, `doc-klass-1974-ufos-explained`, `doc-national-enquirer-1973-10-29-brown-coyne`, `doc-national-enquirer-1974-blue-ribbon-award`, `doc-cincinnati-enquirer-1973-10-22-coyne`, `doc-mnj-1976-coyne-review`, `doc-fawcett-greenwood-1984-clear-intent`, `doc-fsr-22-4-ufo-helicopter-close-encounter-ohio`, `doc-mufon-1989-symposium-coyne`, `doc-faa-1973-coyne-near-midair-report`, `doc-usar-hq-coyne-no-investigation-statement`, `doc-mnj-1973-10-19-sought`, `doc-plaindealer-1973-10-coyne-sought`
 
 ## 9. Timeline
 
