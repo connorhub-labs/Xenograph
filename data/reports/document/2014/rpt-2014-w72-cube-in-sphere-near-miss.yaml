@@ -1,0 +1,166 @@
+id: rpt-2014-w72-cube-in-sphere-near-miss
+record_type: report
+source: document
+source_ref:
+  document: doc-nyt-2019-05-26-wow-what-is-that
+  also:
+    - ref: doc-aerospaceamerica-2019-10-31-damn-things
+    - ref: doc-graves-2023-07-26-written-testimony
+      pages: '2'
+    - ref: doc-house-2023-07-26-uap-hearing
+      pages: 10-11, 22, 39, 46-47
+    - ref: doc-twz-2019-06-20-multiple-squadrons
+    - ref: doc-blackvault-2020-10-09-nyt-unreported
+    - ref: doc-nyt-2020-05-14-navy-reports-describe
+    - ref: doc-kean-2020-05-15-facebook-comment
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2014-09/2014-12
+        as_written: In late 2014
+        precision: range
+        origin: press
+        ref: doc-nyt-2019-05-26-wow-what-is-that
+        verification: verified
+      - value: 2014-09/2014-12
+        as_written: He filed a hazard report with the Naval Safety Center in late 2014
+        precision: range
+        origin: press
+        ref: doc-aerospaceamerica-2019-10-31-damn-things
+        verification: verified
+      - value: '2013-06-27'
+        as_written: The incident was documented in a report with few details on June 27, 2013
+        precision: day
+        origin: secondary
+        ref: doc-blackvault-2020-10-09-nyt-unreported
+        verification: secondary_only
+        note: 'The NYT of May 2020 as quoted by The Black Vault; Kean: Graves said it could have been 2013.'
+    note: Graves's 2023 statements give no date for the incident itself. See cf-vb-near-miss-date.
+location:
+  as_written: Warning Area W-72, 10 miles off the coast of Virginia Beach
+  verbatim: false
+  lat: 36.85
+  lon: -75.75
+  precision: region
+  uncertainty_mi: 15
+  status: known
+  origin: manual
+  ref: doc-house-2023-07-26-uap-hearing
+  note: Hearing, p. 10; the written statement places it at the entry point. Point about 10 miles east of Virginia Beach (compiler).
+    The NYT says over the Atlantic east of Virginia Beach.
+witnesses:
+  count:
+    status: conflicting
+    candidates:
+      - value: 1
+        as_written: one of the pilots saw a dark gray cube inside of a clear sphere
+        origin: source_text
+        ref: doc-graves-2023-07-26-written-testimony
+        pages: '2'
+        verification: verified
+      - value: 2
+        as_written: The pilot and his wingman were flying in tandem
+        origin: press
+        ref: doc-nyt-2019-05-26-wow-what-is-that
+        verification: verified
+        note: Two jets; the article does not say whether the wingman saw it.
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: witness:virginia-beach-2014-near-miss-pilot
+      role: witness
+      origin: press
+      source: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+    - ref: person:ryan-graves
+      role: reporting_person
+      origin: press
+      source: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+      note: Not in either jet; heard the pilot's account in the ready room (hearing, p. 47).
+features:
+  size:
+    as_written: estimated to be five to 15 feet in diameter
+    value: 5-15 ft
+    status: known
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    pages: '10'
+    verification: verified
+    note: First given in 2023; earlier accounts give no size.
+  shape:
+    - term: cube_in_sphere
+      as_written: like a sphere encasing a cube
+      origin: press
+      ref: doc-nyt-2019-05-26-wow-what-is-that
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: cube_in_sphere
+      as_written: a dark gray cube inside of a clear sphere
+      origin: source_text
+      ref: doc-graves-2023-07-26-written-testimony
+      pages: '2'
+      attributed_to: person:ryan-graves
+      verification: verified
+  motion:
+    - term: fast_steady
+      as_written: something flew between them, right past the cockpit
+      origin: press
+      ref: doc-nyt-2019-05-26-wow-what-is-that
+      attributed_to: person:ryan-graves
+      verification: verified
+    - term: stationary
+      as_written: motionless against the wind, fixed directly at the entry point
+      origin: source_text
+      ref: doc-graves-2023-07-26-written-testimony
+      pages: '2'
+      attributed_to: person:ryan-graves
+      verification: verified
+details:
+  - text: 'Separation: the jets were about 100 ft apart (NYT; written testimony); the object came within 50 ft of the lead
+      (hearing, p. 10) or the two jets flew within about 50 ft of it (p. 47). See cf-vb-near-miss-geometry.'
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    pages: 10, 47
+    verification: verified
+  - text: The mission was ended at once and the jets returned to base.
+    origin: source_text
+    ref: doc-graves-2023-07-26-written-testimony
+    pages: '2'
+    attributed_to: person:ryan-graves
+    verification: verified
+  - text: 'A safety report was filed: by the squadron (NYT 2019; Graves 2023) or by Graves himself (Aerospace America 2019).
+      The Naval Safety Center found no report for Nov 2014-Feb 2015. See cf-vb-safety-report.'
+    origin: source_text
+    ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    pages: '11'
+    verification: verified_ocr
+  - text: 'Graves: no wings, no infrared signature, nothing tethering it to the ground.'
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    pages: '47'
+    attributed_to: person:ryan-graves
+    verification: verified
+  - text: 'Graves (2023): the Navy took the danger seriously after the incident was reported.'
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    pages: '39'
+    attributed_to: person:ryan-graves
+    verification: verified
+  - text: An unnamed TWZ source (2019) says there were many more close visual encounters, all with the same description.
+    origin: secondary
+    ref: doc-twz-2019-06-20-multiple-squadrons
+    verification: secondary_only
+summary: As relayed by Graves, a VFA-11 pilot flying with a wingman about 100 ft away in W-72 east of Virginia Beach nearly
+  hit an object he described as a dark cube inside a clear sphere, then ended the mission. In 2019 the object passed between
+  the two jets; in 2023 it sat motionless at the area's entry point and came within about 50 ft. The date (late 2014, or the
+  27 June 2013 hazard report) and the safety report are disputed.
+privacy:
+  names_removed: true
+  note: The pilot and his wingman are not named in any source; Graves is named.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
