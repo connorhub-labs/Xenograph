@@ -1,0 +1,83 @@
+id: rpt-1942-02-25-radar-target-west-of-los-angeles
+record_type: report
+source: document
+source_ref:
+  document: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+  pages: '283'
+  also:
+    - ref: doc-smithsonian-2018-01-19-great-la-air-raid
+    - ref: doc-skeptoid-2009-09-15-battle-of-los-angeles
+    - ref: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+    - ref: doc-detroittimes-1942-02-25-guns-rout-plane
+    - ref: doc-latimes-1942-02-26-army-says-alarm-real
+category: aerial
+observed:
+  start:
+    as_written: Radars picked up an unidentified target 120 miles west of Los Angeles
+    value: 1942-02-25T02:00-07:00
+    status: conflicting
+    candidates:
+      - value: 1942-02-25T02:15-07:00
+        as_written: Antiaircraft batteries were alerted at 0215
+        origin: secondary
+        ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+        verification: verified_ocr
+        precision: upper_bound
+        pages: '283'
+        note: The AAF history gives no time for the first radar contact; the batteries' alert at 0215 followed it.
+      - value: 1942-02-25T01:45-07:00
+        as_written: around 1:45 a.m. on February 25 ... radar picked up a blip
+        origin: secondary
+        ref: doc-smithsonian-2018-01-19-great-la-air-raid
+        verification: verified
+        precision: approx_quarter_hour
+        note: 'Also: two more radar sites confirmed it by 2:15.'
+      - value: 1942-02-25T02:00-07:00
+        as_written: Just after 2:00am on the morning of February 25, radar picked up a target
+        origin: secondary
+        ref: doc-skeptoid-2009-09-15-battle-of-los-angeles
+        verification: verified
+        precision: approx_quarter_hour
+location:
+  as_written: 120 miles west of Los Angeles, tracked to within a few miles of the coast
+  precision: region
+  status: known
+  origin: secondary
+  ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+witnesses:
+  count:
+    status: not_stated
+  kind:
+    - military
+sensors:
+  - kind: radar
+    status: known
+    detail: An unidentified target tracked from 120 miles west to within a few miles of the coast; it then seems to have
+      vanished.
+    refs:
+      - ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+        pages: '283'
+        verification: verified_ocr
+      - ref: doc-smithsonian-2018-01-19-great-la-air-raid
+        verification: verified
+details:
+  - text: Batteries put on Green Alert (ready to fire) a few minutes after 0215; the AAF kept its pursuit planes on the
+      ground to wait for the scale and direction of any attack.
+    origin: secondary
+    ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+    verification: verified_ocr
+    pages: '283'
+  - text: 'Blackout: ordered by the regional controller at 0221 (AAF history; Skeptoid 2:21); cities blacked out at 2:25
+      a.m. on 4th Interceptor Command orders (Western Defense Command, AP); sirens 2:25 a.m. P.W.T. (UP); 2:25 to 7:21 a.m.
+      (Los Angeles Times). See cf-bla-blackout-time.'
+    origin: press
+    ref: doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+    verification: verified
+summary: Early on 25 February Army radar tracked an unidentified target from about 120 miles west of Los Angeles to within
+  a few miles of the coast. AA batteries were alerted, pursuit planes were kept on the ground and a blackout was ordered;
+  the radar target then seems to have vanished.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
