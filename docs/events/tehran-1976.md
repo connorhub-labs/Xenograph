@@ -12,7 +12,7 @@ The U.S. account is one message from the Defense Attache Office in Tehran. By it
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 27 | 11 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 located, 1 secondary_only |
+| Documents | 27 | 12 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
 | People | 25 | 20 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
@@ -72,7 +72,7 @@ Sensors: the second F-4's airborne radar lock (`sensors` on the second-F-4 repor
 | `doc-narcap-2002-12-tr6-klass-commentary`, NARCAP TR-6 appendix | verified_ocr | only the first 2 of 15 pages |
 | `doc-skeptoid-2012-06-19-tehran-1976`, `doc-wikipedia-2026-1976-tehran-ufo-incident`, `doc-noufors-parviz-jafari`, `doc-metabunk-2023-05-iran-f4-thread`, `doc-nicap-radcat-tehran-1976` | verified | read here (secondary web pages) |
 | `doc-mercuryrapids-2007-npc-pilots-speak-out`, Jafari's 2007 statement | secondary_only | a web reproduction, not the transcript |
-| `doc-klass-1983-ufos-the-public-deceived`, Klass's chapter | located | borrow-only scan, not read |
+| `doc-klass-1983-ufos-the-public-deceived`, Klass's chapter | verified | pp. 116, 118-124 read |
 | Tehran Journal 20, 21, 22 Sep (`doc-tehranjournal-1976-09-20-jets-chased`, `doc-tehranjournal-1976-09-21-pilot-tape`, `doc-tehranjournal-1976-09-22-pirouzi-interview`), Kayhan International 21 Sep (`doc-kayhan-1976-09-21-real-story`), Iran Times 1 Oct (`doc-irantimes-1976-10-01-jafari-tape`), the Press Club transcript (`doc-npc-2007-11-12-transcript`) | known_unlocated | known only through quotations |
 | `doc-ettelaat-1976-09-ufo-phantoms`, Ettela'at | sought | not looked for in Persian archives |
 | `doc-hansard-1979-01-18-hl-unidentified-flying-objects` (already in the archive) | verified | col. 1249, the Lords mention |
@@ -91,7 +91,7 @@ What reading the images changed:
 |---|---|---|---|
 | DIA, 12 Oct 1976 | an outstanding report and a classic case: several witnesses, radar, effects on three aircraft | `ana-dia-1976-tehran-report-evaluation` | none |
 | Unnamed official in Kayhan International, 21 Sep 1976 | reports exaggerated: no firing attempt, no electronic failure, no chase | `ana-kayhan-1976-official-source-exaggerated` | none |
-| Philip Klass, 1983 (known only through retellings) | Jupiter; a faulty F-4; possible manual track; a C-141 beacon; crews unused to night flying | `ana-klass-1983-tehran-jupiter-equipment` | DIA: disagrees |
+| Philip Klass, 1983 | Jupiter; a faulty F-4; possible manual track; a C-141 beacon; crews unused to night flying | `ana-klass-1983-tehran-jupiter-equipment` | DIA: disagrees |
 | Brian Dunning, 2012 | Jupiter for some of it; meteor showers for the falling lights | `ana-dunning-2012-tehran-jupiter-meteors` | Klass: partly agrees |
 | Bruce Maccabee, 2006 | not identified; no avionics fault found four days later; the lock was too long for ground clutter | `ana-maccabee-2006-tehran-unidentified` | Klass: disagrees |
 | NARCAP (Martin Shough), 2002 | Klass's argument from the lack of follow-up rests on assumptions | `ana-narcap-2002-tehran-klass-commentary` | Klass: disagrees |
@@ -139,7 +139,7 @@ Later versions add hours to the start, objects to the count, a KC-135, a tower b
 - `oq-tehran-evaluator`: who signed the DIA evaluation, at what rank and on what date.
 - `oq-tehran-first-pilot`: who flew the first jet.
 - `oq-tehran-follow-up`: radiation results and any later report.
-- `oq-tehran-klass-chapter`: what Klass's chapter says first-hand.
+- `oq-tehran-klass-chapter`: whether any record bears out the second F-4's fault history.
 - `oq-tehran-jcs-copy`: whether the NSA's JCS copy differs.
 - `oq-tehran-sky`: where Jupiter, the Moon and bright stars were.
 - `oq-tehran-npc-transcript`: Jafari's exact words in 2007.

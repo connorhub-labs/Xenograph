@@ -8,7 +8,7 @@ Reports say what was reported. The fireball, aircraft and tanker interpretations
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 39 | 21 verified, 9 known_unlocated, 4 verified_ocr, 3 located, 2 sought |
+| Documents | 39 | 22 verified, 9 known_unlocated, 4 verified_ocr, 2 located, 2 sought |
 | People | 14 | 11 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 5 different authors |
 | Links | 0 |  |

@@ -8,7 +8,7 @@ Reports say what was reported. The polygraph results, the 1976 dispute between A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 44 | 16 verified, 13 verified_ocr, 8 known_unlocated, 7 located |
+| Documents | 44 | 17 verified, 13 verified_ocr, 8 known_unlocated, 6 located |
 | People | 31 | 31 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 14 | 12 different authors |
 | Links | 0 |  |
