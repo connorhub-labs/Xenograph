@@ -1,9 +1,8 @@
-Four new encounters and more newspaper pages (v0.57.0):
+# v0.58.0
 
-- **Flatwoods, West Virginia, 12 September 1952** (`evt-flatwoods-west-virginia-1952-09-12`): the schoolyard object, the hilltop figure, the sheriff's night visit, next-day traces, the same night's fireball and other nearby reports; four Newspapers.com pages read on the images (Salisbury Post 14 Sep, Hinton Daily News 15-16 Sep, Raleigh Register 21 Sep), the Blue Book card, the fireball plot and soil-sample routing, Fate 1953, CSI 1953, Nickell 2000. 19 reports, 24 analyses, 21 conflicts. Minors in 1952 are not named.
-- **RB-47 radar and ELINT case, 17 July 1957** (`evt-rb47-1957-07-17`): the Blue Book file, Condon Case 5 (Craig, Thayer), McDonald, Klass, Sparks and later radar analyses; 7 reports, 28 analyses, 19 conflicts (2 settled by primary documents).
-- **Falcon Lake (Michalak), Manitoba, 20 May 1967** (`evt-falcon-lake-manitoba-1967-05-20`): Library and Archives Canada scans (RCMP, DND, NRC), Condon Case 22, and four Canadian Newspapers.com pages read on the images (Star-Phoenix 23-24 May, Calgary Herald 23 May, Montreal Star 24 May). 5 reports, 15 analyses, 21 conflicts.
-- **Hudson Valley sightings, New York and Connecticut, 1982-1986** (`evt-hudson-valley-1982-1986`): the wave of V or boomerang lights, with Westchester papers read on the images (Reporter Dispatch, Tarrytown Daily News, Citizen Register, 1983-1984), Night Siege (pointer), the formation-flying pilots explanation and later skeptic and witness accounts. 29 reports, 94 documents.
-- **East Coast drones 2024**: Newspapers.com pages folded in (Star-Ledger 21 Nov 2024 and 30 Jan 2025, Daily Record 29 Nov, Ridgewood News 13 Dec, New Jersey Herald 22 Dec, Jersey Journal 11 Dec): the first print date (Monday night 18 Nov), the FBI case opening (20 Nov), the 22 TFR towns, laser-strike reports; new conflict on the laser-report period.
+Two new worked events:
 
-All built by Claude Code in the archive copy. Shared records touched by two builds (the Condon Report, Klass 1974, Craig 1995, Roy Craig, George Gregory) were merged by hand.
+- **Foo fighters, European theater, 1944-1945** (`evt-foo-fighters-1944-1945`): 26 reports, 15 of them from the 415th Night Fighter Squadron, plus the silver spheres, the IX TAC cylinder and RAF reports. Also 51 documents (45 new) and 32 analyses with response links.
+- **Ghost rockets, Sweden, 1946** (`evt-sweden-ghost-rockets-1946`): 10 reports and 41 member documents (38 new), read from Swedish texts: Swedish Defence (FOA) and committee papers, TT wire texts and the December report. Also 19 analyses and 17 conflicts.
+
+The PURSUE collection page counts were regenerated.
