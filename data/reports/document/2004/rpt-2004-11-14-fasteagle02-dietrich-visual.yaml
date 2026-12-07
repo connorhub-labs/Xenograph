@@ -1,0 +1,219 @@
+id: rpt-2004-11-14-fasteagle02-dietrich-visual
+record_type: report
+source: document
+source_ref:
+  document: doc-cbs-2021-05-16-60-minutes
+  also:
+    - ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: 7-8
+    - ref: doc-cbc-2021-05-26-dietrich
+    - ref: doc-reuters-2021-06-25-dietrich
+    - ref: doc-taskandpurpose-2021-05-25-dietrich
+    - ref: doc-wapo-2021-05-dvorak-dietrich
+    - ref: doc-history-2019-05-16-nimitz
+    - ref: doc-scu-2019-03-forensic-analysis-csg11
+    - ref: doc-lexfridman-2020-122-fravor
+    - ref: doc-metabunk-2021-06-20-missile-hypothesis
+    - ref: doc-globalnews-2021-05-17-pilots
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2004-11-14T11:00-08:00
+        precision: approx_hour
+        origin: normalized
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '6'
+        verification: verified
+        note: Counted from the VMFA-232 pilot's 1030L launch (compiler).
+      - value: 2004-11-14T14:10-08:00
+        as_written: 2:10-2:40 p.m.
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+      - value: 2004-11-14T14:00-08:00
+        as_written: At about 2 p.m.
+        precision: approx_hour
+        origin: press
+        ref: doc-history-2019-05-16-nimitz
+        verification: verified
+    note: Same engagement as rpt-2004-11-14-fasteagle01-fravor-visual; the time candidates are given there (cf-nimitz-intercept-time).
+  duration:
+    status: conflicting
+    candidates:
+      - value: PT8S/PT10S
+        origin: secondary
+        ref: doc-metabunk-2021-06-20-missile-hypothesis
+        verification: secondary_only
+        note: A forum poster citing Dietrich's replies on Twitter for her own visual contact (not checked).
+      - value: PT5M
+        as_written: roughly about five minutes
+        origin: press
+        ref: doc-cbs-2023-07-26-tic-tac-story
+        verification: verified
+        note: Fravor, for the four aircrew.
+location:
+  as_written: above the FASTEAGLE 01 engagement, at about 20,000 ft
+  verbatim: false
+  lat: 31.1
+  lon: -117.5
+  precision: region
+  uncertainty_mi: 50
+  status: known
+  origin: manual
+  ref: doc-unk-2009-nimitz-aav-executive-report
+  note: Same place as rpt-2004-11-14-fasteagle01-fravor-visual (see its candidates).
+witnesses:
+  count:
+    as_written: 'Pilot: LT , USN/WSO: LCDR USN'
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '7'
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:alex-dietrich
+      role: witness
+      origin: press
+      source: doc-cbs-2021-05-16-60-minutes
+      verification: verified
+    - ref: person:jim-slaight
+      role: witness
+      origin: secondary
+      source: doc-scu-2019-03-forensic-analysis-csg11
+      verification: verified
+      note: SCU (from its interviews) and Fravor (Lex Fridman) put Slaight in this jet; the NYT paired him with Fravor (cf-nimitz-crew-pairings).
+features:
+  size:
+    status: conflicting
+    candidates:
+      - value: 40-50 ft long, 10-15 ft wide
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+        note: Slaight's description to SCU.
+      - value: about 46 ft (both crews, in the executive report)
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '7'
+        verification: verified
+  altitude:
+    as_written: FASTEAGLE02, which held at approximately 20,000 feet
+    value: about 20,000 ft (the jet, holding high)
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '8'
+    note: Height of the observing jet, not of the object.
+  shape:
+    - term: capsule
+      as_written: shaped like a Tic-Tac
+      origin: press
+      ref: doc-cbc-2021-05-26-dietrich
+      attributed_to: person:alex-dietrich
+      verification: verified
+    - term: capsule
+      as_written: smooth, white oblong object
+      detail: Reuters' wording for what she and Fravor described.
+      origin: press
+      ref: doc-reuters-2021-06-25-dietrich
+      verification: verified
+  light:
+    - color: white
+      as_written: off-white
+      detail: Surface colour; edges defined but with a wavy border like heat shimmer (Slaight to SCU).
+      origin: secondary
+      ref: doc-scu-2019-03-forensic-analysis-csg11
+      attributed_to: person:jim-slaight
+      verification: verified
+  motion:
+    - term: erratic
+      as_written: No predictable movement, no predictable trajectory
+      origin: press
+      ref: doc-cbs-2021-05-16-60-minutes
+      attributed_to: person:alex-dietrich
+      verification: verified
+    - term: mirroring_reported
+      as_written: It mirrored his movement
+      origin: press
+      ref: doc-cbc-2021-05-26-dietrich
+      attributed_to: person:alex-dietrich
+      verification: verified
+    - term: hovering
+      detail: Hovered a second or two, then left at a slight upward angle.
+      origin: secondary
+      ref: doc-scu-2019-03-forensic-analysis-csg11
+      attributed_to: person:jim-slaight
+      verification: verified
+    - term: rapid_departure
+      as_written: as if the object was shot out of a rifle
+      origin: secondary
+      ref: doc-scu-2019-03-forensic-analysis-csg11
+      attributed_to: person:jim-slaight
+      verification: verified
+    - term: fast_steady
+      detail: 'Forum quotes of the 2017 TTSA pilot report: 300-500 kt in a straight line; Slaight quoted on the forum as
+        ''straight across''.'
+      origin: secondary
+      ref: doc-metabunk-2021-06-20-missile-hypothesis
+      verification: secondary_only
+  sound:
+    - term: none_reported
+      origin: secondary
+      ref: doc-scu-2019-03-forensic-analysis-csg11
+      attributed_to: person:jim-slaight
+      detail: No sound (Slaight to SCU).
+      verification: verified
+details:
+  - text: Dietrich asked the more senior WSO in her back seat what it was; he suggested someone running drugs up the coast.
+    origin: press
+    ref: doc-cbc-2021-05-26-dietrich
+    attributed_to: person:alex-dietrich
+    verification: verified
+  - text: 'Dietrich''s order: the object first, then the merge with nothing seen at once, then the disturbance below (CBC);
+      Reuters and Fravor put the churning water first (cf-nimitz-sequence).'
+    origin: press
+    ref: doc-cbc-2021-05-26-dietrich
+    attributed_to: person:alex-dietrich
+    verification: verified
+  - text: Fravor told her to hang back as his wingman ('keep high cover', her tweet) while he went down.
+    origin: press
+    ref: doc-wapo-2021-05-dvorak-dietrich
+    attributed_to: person:alex-dietrich
+    verification: verified
+  - text: 'Dietrich: she felt vulnerable with nothing to defend themselves, then confused when it disappeared.'
+    origin: press
+    ref: doc-cbs-2021-05-16-60-minutes
+    attributed_to: person:alex-dietrich
+    verification: verified
+  - text: 'Dietrich: ''everybody had heard us on the radio'' and those aboard saw it on radar too.'
+    origin: press
+    ref: doc-wapo-2021-05-dvorak-dietrich
+    attributed_to: person:alex-dietrich
+    verification: verified
+  - text: Slaight says he first thought of a submarine; a junior intelligence officer later told him none was in the area.
+    origin: secondary
+    ref: doc-scu-2019-03-forensic-analysis-csg11
+    attributed_to: person:jim-slaight
+    verification: verified
+  - text: 'HISTORY (2019) quoted the wingman pilot anonymously: ''high G, rapid velocity, rapid acceleration''.'
+    origin: press
+    ref: doc-history-2019-05-16-nimitz
+    verification: verified
+summary: Lt Alex Dietrich, flying FASTEAGLE 02 with a lieutenant-commander WSO (Jim Slaight, by SCU's and Fravor's accounts),
+  held high cover at about 20,000 ft while Fravor went down. She describes a Tic Tac-shaped object with no predictable movement
+  that mirrored Fravor's jet and then disappeared; Slaight described to SCU an off-white object 40-50 ft long that hovered
+  briefly and left 'as if ... shot out of a rifle'. Dietrich first spoke publicly in May 2021 and declines to say what it
+  was.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

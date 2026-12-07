@@ -1,0 +1,122 @@
+id: rpt-2004-11-princeton-deck-visual
+record_type: report
+source: document
+source_ref:
+  document: doc-popmech-2019-11-12-five-sailors
+  also:
+    - ref: doc-nymag-2019-12-19-underwood
+    - ref: doc-catalano-2020-12-nimitz-incident
+    - ref: doc-scu-2019-03-forensic-analysis-csg11
+category: aerial
+observed:
+  start:
+    as_written: between the first tracks (about 10 Nov) and 14 Nov
+    verbatim: false
+    value: '2004-11-10'
+    precision: range
+    status: known
+    origin: press
+    ref: doc-popmech-2019-11-12-five-sailors
+    note: Voorhis gives no date; Catalano puts Cahill's sighting on the night of 13 Nov.
+location:
+  as_written: from the deck and bridge of USS Princeton
+  verbatim: false
+  lat: 32.0
+  lon: -117.9
+  precision: region
+  uncertainty_mi: 100
+  status: known
+  origin: manual
+  ref: doc-popmech-2019-11-12-five-sailors
+  note: Coordinate set by hand inside the operating area.
+witnesses:
+  count:
+    status: not_stated
+    note: Voorhis, Cahill and Day each describe looking.
+  kind:
+    - military
+  people:
+    - ref: person:gary-voorhis
+      role: witness
+      origin: press
+      source: doc-popmech-2019-11-12-five-sailors
+      verification: verified
+    - ref: person:sean-cahill
+      role: witness
+      origin: press
+      source: doc-nymag-2019-12-19-underwood
+      verification: verified
+    - ref: person:kevin-day
+      role: witness
+      origin: secondary
+      source: doc-catalano-2020-12-nimitz-incident
+      verification: secondary_only
+features:
+  light:
+    - color: white
+      behavior: glow
+      as_written: phosphorus glow
+      detail: At night (Voorhis).
+      origin: press
+      ref: doc-popmech-2019-11-12-five-sailors
+      attributed_to: person:gary-voorhis
+      verification: verified
+    - color: white
+      as_written: a boring white light
+      detail: Day, in daylight.
+      origin: secondary
+      ref: doc-catalano-2020-12-nimitz-incident
+      attributed_to: person:kevin-day
+      verification: secondary_only
+  motion:
+    - term: hovering
+      as_written: hovering there
+      origin: press
+      ref: doc-popmech-2019-11-12-five-sailors
+      attributed_to: person:gary-voorhis
+      verification: verified
+    - term: rapid_departure
+      as_written: dart off
+      origin: press
+      ref: doc-popmech-2019-11-12-five-sailors
+      attributed_to: person:gary-voorhis
+      verification: verified
+    - term: joining_reported
+      detail: Five to seven star-like lights moving in a spiral to join (Catalano's summary).
+      origin: secondary
+      ref: doc-catalano-2020-12-nimitz-incident
+      attributed_to: person:sean-cahill
+      verification: secondary_only
+sensors:
+  - kind: other
+    status: known
+    value: magnified binoculars ('Big Eyes') on the bridge
+    refs:
+      - ref: doc-popmech-2019-11-12-five-sailors
+      - ref: doc-catalano-2020-12-nimitz-incident
+        verification: secondary_only
+details:
+  - text: Voorhis used radar bearings, then looked with heavily magnified binoculars, but could not make out details.
+    origin: press
+    ref: doc-popmech-2019-11-12-five-sailors
+    attributed_to: person:gary-voorhis
+    verification: verified
+  - text: Cahill reported what appeared to be another grouping of the objects from the cruiser's deck.
+    origin: press
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:sean-cahill
+    verification: verified
+  - text: Catalano notes Voorhis described day viewing in one interview and night in another.
+    origin: secondary
+    ref: doc-catalano-2020-12-nimitz-incident
+    verification: secondary_only
+summary: 'Princeton crew say they looked for the radar contacts by eye: Gary Voorhis, with big binoculars on the bridge,
+  saw things hover and dart off, with a ''phosphorus glow'' at night; Chief Master-at-Arms Sean Cahill saw a group of star-like
+  lights from the deck (on the night of 13 November, per Catalano); Kevin Day saw only a white light in daylight.'
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

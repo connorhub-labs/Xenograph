@@ -1,0 +1,463 @@
+id: rpt-2004-11-14-fasteagle01-fravor-visual
+record_type: report
+source: document
+source_ref:
+  document: doc-unk-2009-nimitz-aav-executive-report
+  pages: 7-9
+  also:
+    - ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: 1-13
+    - ref: doc-baass-2010-11-23-uap-analysis-capabilities
+      pages: 25-32
+    - ref: doc-nyt-2017-12-16-two-navy-airmen
+    - ref: doc-wapo-2017-12-18-fravor
+    - ref: doc-abc-2017-12-18-fravor
+    - ref: doc-fightersweep-2015-03-14-x-files-edition
+    - ref: doc-twz-2018-05-22-detailed-report
+    - ref: doc-house-2023-07-26-uap-hearing
+    - ref: doc-lexfridman-2020-122-fravor
+    - ref: doc-cbs-2021-05-16-60-minutes
+    - ref: doc-scu-2019-03-forensic-analysis-csg11
+    - ref: doc-cvw11-2004-11-14-event-summary
+    - ref: doc-history-2019-05-16-nimitz
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2004-11-14T11:00-08:00
+        as_written: launched from the USS Nimitz at approximately 1030L ... About 30 minutes into the flight
+        precision: approx_hour
+        origin: normalized
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '6'
+        verification: verified
+        note: 'Counted by the compiler: the VMFA-232 pilot was vectored about 30 minutes after a 1030L launch while ''other
+          fighter traffic'' was being sent; he recovered about 1200L. The report gives no time for Fravor''s intercept.'
+      - value: 2004-11-14T10:00-08:00
+        as_written: started out around 10:00AM local time
+        precision: approx_hour
+        origin: secondary
+        ref: doc-twz-2018-05-22-detailed-report
+        verification: secondary_only
+        note: TWZ's reading of the report, for the Princeton's request to the E-2C.
+      - value: 2004-11-14T11:00-08:00
+        as_written: at around 11:00 a.m. local time
+        precision: approx_hour
+        origin: secondary
+        ref: doc-blackvault-2025-07-29-vault-files-tic-tac
+        verification: secondary_only
+      - value: 2004-11-14T14:10-08:00
+        as_written: VECTORED BY PRINCETON AND BANGER AT 1410L
+        precision: minute
+        origin: source_text
+        ref: doc-cvw11-2004-11-14-event-summary
+        verification: secondary_only
+        note: Text of unestablished provenance; the water object is placed at 1430L.
+      - value: 2004-11-14T14:10-08:00
+        as_written: 2:10-2:40 p.m.
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+        note: SCU's timeline from the Nimitz deck log (FASTEAGLE launch 1332).
+      - value: 2004-11-14T14:00-08:00
+        as_written: At about 2 p.m.
+        precision: approx_hour
+        origin: press
+        ref: doc-history-2019-05-16-nimitz
+        verification: verified
+      - value: '2004-11-14'
+        as_written: that November afternoon
+        precision: part_of_day
+        origin: press
+        ref: doc-nyt-2017-12-16-two-navy-airmen
+        verification: verified
+        note: Also 'one clear afternoon' (Washington Post, 18 Dec 2017).
+      - value: '2004-11-14'
+        as_written: On the morning of 14 November 2004
+        precision: part_of_day
+        origin: secondary
+        ref: doc-fightersweep-2015-03-14-x-files-edition
+        verification: verified
+        note: Chierici also writes 'late morning'.
+    note: 'When the FASTEAGLE flight met the object: the sources range from late morning to mid-afternoon (cf-nimitz-intercept-time).'
+  duration:
+    status: conflicting
+    candidates:
+      - value: PT5M
+        as_written: roughly about five minutes
+        origin: press
+        ref: doc-cbs-2023-07-26-tic-tac-story
+        verification: verified
+        note: Fravor to 60 Minutes, quoted by CBS in 2023; also 'like five minutes' (Lex Fridman).
+      - value: PT5M/PT7M
+        as_written: 5-7 min
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+        note: From the merge plot.
+      - value: PT5M
+        as_written: about 5 minutes
+        origin: secondary
+        ref: doc-wikipedia-pentagon-ufo-videos
+        verification: verified
+location:
+  status: conflicting
+  as_written: SOCAL operating area off northern Baja California, south-west of San Diego
+  verbatim: false
+  lat: 31.1
+  lon: -117.5
+  precision: region
+  uncertainty_mi: 50
+  note: Coordinate set by hand between the executive report's position and the event summary's; the sources place it 30
+    nm to about 150 miles off the coast (cf-nimitz-location). The executive report's coordinate is OCR text and SCU says
+    it puts the object north-east of the carrier.
+  candidates:
+    - value: N31 20' W117 10', about 70 nm south of the U.S.-Mexico border, 30 nm off the Baja coast
+      as_written: about 70nm south of the U.S./Mexico Border 30 nm off the Baja Mexico Coast
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '5'
+      verification: verified_ocr
+    - value: 30 nautical miles off the coast of Mexico, south-west of San Diego
+      as_written: 30 Nautical Miles off the Coast of Mexico (south west of San Diego)
+      origin: source_text
+      ref: doc-navy-2020-08-31-uaptf-nasa-brief
+      verification: verified
+      note: Slide 4.
+    - value: contact at 160 degrees, 40 nm from the carrier (N30 50.8 W117 46.9); carrier at N31 29.3 W117 52.8
+      as_written: 160@40NM (N3050.8 W11746.9)
+      origin: source_text
+      ref: doc-cvw11-2004-11-14-event-summary
+      verification: secondary_only
+    - value: merge plot 60-80 miles south-west of Nimitz (carrier at 31 12.3 N 117 52.2 W at 1130, deck log)
+      origin: secondary
+      ref: doc-scu-2019-03-forensic-analysis-csg11
+      verification: verified
+    - value: about 100 miles south-west of San Diego
+      as_written: about 100 miles southwest of San Diego
+      origin: press
+      ref: doc-cbs-2021-05-16-60-minutes
+      verification: verified
+    - value: 60 to 100 miles off the coast between San Diego and Ensenada
+      as_written: some 60 to 100 miles off the coast between San Diego and Ensenada
+      origin: press
+      ref: doc-wapo-2017-12-18-fravor
+      verification: verified
+    - value: about 30 nm off Baja, roughly 70 nm south-west of Tijuana
+      as_written: about 30NM off the coast of Baja, roughly 70nm southwest of Tijuana
+      origin: secondary
+      ref: doc-fightersweep-2015-03-14-x-files-edition
+      verification: verified
+      note: Given for the Princeton's earlier detections.
+    - value: about 150 miles south-west of the San Diego coastline
+      as_written: about 150 miles southwest of the San Diego coastline
+      origin: secondary
+      ref: doc-kloor-2019-ufos-wont-go-away
+      verification: verified
+witnesses:
+  count:
+    as_written: 'Pilot: CDR David ''Sex'' Fravor, USN/WSO: LT'
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '7'
+    note: Two in this jet; four in the two jets ('four sets of human eyeballs', 2023 hearing).
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:david-fravor
+      role: witness
+      origin: source_text
+      source: doc-unk-2009-nimitz-aav-executive-report
+      verification: verified
+    - ref: witness:nimitz-2004-fasteagle01-wso
+      role: witness
+      origin: source_text
+      source: doc-unk-2009-nimitz-aav-executive-report
+      verification: verified
+      note: Several later accounts put Jim Slaight here; the executive report lists a lieutenant (cf-nimitz-crew-pairings).
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '7'
+  size:
+    status: conflicting
+    candidates:
+      - value: about 46 ft
+        as_written: It was approximately 46 feet in length
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: 1, 7
+        verification: verified
+      - value: around 40 ft
+        as_written: around 40 feet long
+        origin: press
+        ref: doc-nyt-2017-12-16-two-navy-airmen
+        verification: verified
+      - value: 40 ft, about the same size as a Hornet
+        as_written: about the same size as a Hornet, 40-feet long
+        origin: press
+        ref: doc-wapo-2017-12-18-fravor
+        verification: verified
+      - value: about Hornet size, hence 40 ft
+        as_written: that's why I said 40 feet
+        origin: secondary
+        ref: doc-lexfridman-2020-122-fravor
+        verification: verified
+      - value: 40 ft (a member's figure, affirmed)
+        as_written: That is correct
+        origin: source_text
+        ref: doc-house-2023-07-26-uap-hearing
+        verification: verified
+        note: Rep. Langworthy asked about a '40-foot' object; Fravor agreed.
+      - value: about the size of his F/A-18F
+        as_written: about the size of his F/A-18F
+        verbatim: false
+        origin: press
+        ref: doc-cbs-2021-05-16-60-minutes
+        verification: verified
+        note: CBS paraphrase.
+      - value: about 45 ft
+        as_written: roughly 45 feet long
+        origin: secondary
+        ref: doc-twz-2018-05-22-detailed-report
+        verification: secondary_only
+      - value: about 47 ft, about the size of an F-18
+        as_written: about the size of an F-18 ... 47 feet long
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+      - value: 25-30 ft
+        as_written: 25-30 FEET IN LENGTH
+        origin: source_text
+        ref: doc-cvw11-2004-11-14-event-summary
+        verification: secondary_only
+      - value: 50-60 ft
+        as_written: about 50 to 60 feet in size
+        origin: secondary
+        ref: doc-kloor-2019-ufos-wont-go-away
+        verification: verified
+      - value: about 46 ft
+        as_written: about 46 feet long
+        origin: secondary
+        ref: doc-fightersweep-2015-03-14-x-files-edition
+        verification: verified
+    note: Length of the object; see cf-nimitz-object-size.
+  altitude:
+    status: conflicting
+    candidates:
+      - value: hovering about 50 ft above the churning water
+        as_written: hovering 50 feet above the churn
+        origin: press
+        ref: doc-nyt-2017-12-16-two-navy-airmen
+        verification: verified
+      - value: close to the water
+        as_written: Just hanging close to the water
+        origin: press
+        ref: doc-wapo-2017-12-18-fravor
+        verification: verified
+      - value: about 12,000 ft, after climbing, with Fravor at about 15,000 ft
+        as_written: about 15,000 feet and a Tic Tac was about 12,000
+        origin: source_text
+        ref: doc-house-2023-07-26-uap-hearing
+        verification: verified
+      - value: about 3,000 ft below the jet, about a mile across the circle
+        as_written: about 3,000 feet below us and about a mile across the circle
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+      - value: traveling level at about 500-1,000 ft at about 500 kt (the WSO's account)
+        as_written: traveling level at approximately 500-1000 feet at approximately 500 knots
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '8'
+        verification: verified
+      - value: 4,000 ft, passing under the jet at 16,000 ft; last seen at 14,000 ft heading east
+        as_written: CAPSULE AT 4K FT
+        origin: source_text
+        ref: doc-cvw11-2004-11-14-event-summary
+        verification: secondary_only
+    note: Height of the object during the encounter (cf-nimitz-object-altitude).
+  shape:
+    - term: capsule
+      as_written: like an elongated egg or a 'Tic Tac' shape
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '7'
+      verification: verified
+    - term: capsule
+      as_written: this little white Tic Tac
+      origin: press
+      ref: doc-abc-2017-12-18-fravor
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: egg
+      as_written: whitish ... oval
+      origin: press
+      ref: doc-nyt-2017-12-16-two-navy-airmen
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: capsule
+      as_written: CAPSULE SHAPED
+      origin: source_text
+      ref: doc-cvw11-2004-11-14-event-summary
+      verification: secondary_only
+  light:
+    - color: white
+      as_written: uniformly white
+      detail: 'Surface colour, not a light; the WSO: ''almost like a white board'', neither glowing nor reflecting.'
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: 7-8
+      verification: verified
+  motion:
+    - term: hovering
+      as_written: holding like a Harrier
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '8'
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: erratic
+      as_written: moving very abruptly over the water like a ping pong ball
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: erratic
+      as_written: left, right, forward, back, just random
+      origin: press
+      ref: doc-abc-2017-12-18-fravor
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: mirroring_reported
+      as_written: began to mirror the pilots
+      origin: press
+      ref: doc-wapo-2017-12-18-fravor
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: ascending
+      detail: Rose toward Fravor 'as if coming to meet him halfway'.
+      origin: press
+      ref: doc-nyt-2017-12-16-two-navy-airmen
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: rapid_departure
+      as_written: accelerated like nothing I've ever seen
+      origin: press
+      ref: doc-nyt-2017-12-16-two-navy-airmen
+      attributed_to: person:david-fravor
+      verification: verified
+    - term: rapid_departure
+      as_written: ascended quickly
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '8'
+      verification: verified
+    - term: departure_reported
+      as_written: HEADING DUE EAST
+      origin: source_text
+      ref: doc-cvw11-2004-11-14-event-summary
+      verification: secondary_only
+  sound:
+    - status: not_stated
+      origin: source_text
+      ref: doc-house-2023-07-26-uap-hearing
+      as_written: I was in a jet. You cannot hear anything.
+      attributed_to: person:david-fravor
+      verification: verified
+sensors:
+  - kind: radar
+    status: known
+    value: nothing on the jets' APG-73 radars; sporadic Link-16 tracks from an off-board sensor the WSO took to be the SPY-1
+    refs:
+      - ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: 7-8
+      - ref: doc-house-2023-07-26-uap-hearing
+    note: A helmet (JHMCS) lock attempt failed; its recorder was not used.
+  - kind: video
+    status: known
+    value: no video from this jet (no FLIR pod)
+    refs:
+      - ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '7'
+      - ref: doc-lexfridman-2020-122-fravor
+details:
+  - text: Asked by the Princeton (Poison) what they carried, the WSO said two captive training AIM-9s and nothing else.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '7'
+    verification: verified
+  - text: The flight came down to 20-24,000 ft; Fravor detached FASTEAGLE 02 (held about 20,000 ft) and went down to 12-16,000
+      ft.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '8'
+    verification: verified
+  - text: 'Fravor: the wingman was roughly 8,000 ft above when the object disappeared.'
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    attributed_to: person:david-fravor
+    verification: verified
+  - text: When Fravor's jet came close the object 'appeared ... to recognize us' and pointed its axis at the jet, and the
+      water disturbance stopped.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '8'
+    verification: verified
+  - text: Fravor says the closest approach was about half a mile; the executive summary gives visual contact at about one
+      mile; the event summary 4,000-5,000 ft.
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    attributed_to: person:david-fravor
+    verification: verified
+  - text: Asked for a picture, Poison said it was clean, then that the object was at their CAP (see the CAP-point report).
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '8'
+    verification: verified
+  - text: 'Weather: clear skies, light winds, calm seas, no whitecaps.'
+    origin: source_text
+    ref: doc-house-2023-07-26-uap-hearing
+    attributed_to: person:david-fravor
+    verification: verified
+  - text: Both jets were brand new (under 100 hours); no radio interference; no unusual physical or mental effects.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '9'
+    verification: verified
+  - text: Back aboard, CVIC sailors wore tin-foil caps; the WSO was not asked to sign a non-disclosure agreement.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '9'
+    verification: verified
+  - text: Fravor told ABC another aviator said 'Dude, do you see that?' (he did not say who).
+    origin: press
+    ref: doc-abc-2017-12-18-fravor
+    attributed_to: person:david-fravor
+    verification: verified
+  - text: 'Fravor (Lex Fridman): the bearing, range and altitude call was 270 degrees, 30 miles, 20,000 ft.'
+    origin: secondary
+    ref: doc-lexfridman-2020-122-fravor
+    attributed_to: person:david-fravor
+    verification: verified
+    note: Automatic transcript.
+summary: Cdr David Fravor and his WSO in FASTEAGLE 01, vectored by the Princeton to a contact during a training flight on
+  14 November 2004, saw a patch of whitewater on a calm sea and, low over it, a white oblong object with no wings or visible
+  exhaust, about 40-46 ft long by most accounts, moving abruptly 'like a ping pong ball'. As Fravor spiralled down, the
+  object turned its long axis toward him and climbed; when he cut across to close, it accelerated away and was lost to both
+  jets. Neither jet's radar showed it. Times given range from late morning to mid-afternoon.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)

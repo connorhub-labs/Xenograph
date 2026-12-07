@@ -1,0 +1,244 @@
+id: rpt-2004-11-14-flir1-second-section
+record_type: report
+source: document
+source_ref:
+  document: doc-unk-2009-nimitz-aav-executive-report
+  pages: 9-11
+  also:
+    - ref: doc-nymag-2019-12-19-underwood
+    - ref: doc-fightersweep-2015-03-14-x-files-edition
+    - ref: doc-twz-2018-05-22-detailed-report
+    - ref: doc-scu-2019-03-forensic-analysis-csg11
+    - ref: doc-house-2023-07-26-uap-hearing
+    - ref: doc-lexfridman-2020-122-fravor
+    - ref: doc-abc-2017-12-18-fravor
+    - ref: doc-navair-2020-04-27-flir-video
+    - ref: doc-navy-2023-01-2004-tic-tac-slide
+    - ref: doc-popmech-2019-11-12-five-sailors
+    - ref: doc-metabunk-2017-10-23-flir1-thread
+    - ref: doc-metabunk-2025-06-01-baass-analysis
+    - ref: doc-globalnews-2021-05-17-pilots
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2004-11-14T15:00-08:00
+        as_written: The time was approximately 1500L
+        precision: approx_hour
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '10'
+        verification: verified
+      - value: 2004-11-14T15:00-08:00
+        as_written: about 1500
+        precision: approx_hour
+        origin: secondary
+        ref: doc-fightersweep-2015-03-14-x-files-edition
+        verification: verified
+      - value: 2004-11-14T16:20-08:00
+        as_written: '1620'
+        precision: minute
+        origin: secondary
+        ref: doc-scu-2019-03-forensic-analysis-csg11
+        verification: verified
+        note: Deck-log launch cycle used by SCU for the third pair.
+      - as_written: an hour and a half later I went out and saw it
+        origin: press
+        ref: doc-nymag-2019-12-19-underwood
+        verification: verified
+        note: Underwood, relative to Fravor's sighting; Phelan's introduction says 'An hour later'.
+      - as_written: an hour after that first encounter
+        origin: press
+        ref: doc-globalnews-2021-05-17-pilots
+        verification: verified
+    note: cf-nimitz-flir1-timing
+location:
+  as_written: the southern CAP of the working area; initial tracks 30-40 nm to the south
+  verbatim: false
+  lat: 30.6
+  lon: -117.7
+  precision: region
+  uncertainty_mi: 60
+  status: known
+  origin: manual
+  ref: doc-unk-2009-nimitz-aav-executive-report
+  note: Coordinate set by hand; no position is given.
+witnesses:
+  count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '9'
+    note: Pilot and WSO; neither saw the object by eye.
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:chad-underwood
+      role: witness
+      origin: press
+      source: doc-nymag-2019-12-19-underwood
+      verification: verified
+    - ref: witness:nimitz-2004-flir-pilot
+      role: witness
+      origin: source_text
+      source: doc-unk-2009-nimitz-aav-executive-report
+      verification: verified
+features:
+  altitude:
+    status: conflicting
+    candidates:
+      - value: 'co-altitude or a few thousand feet below the jet at 20,000 ft: 15-20,000 ft (WSO''s best guess)'
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '10'
+        verification: verified
+      - value: a few thousand feet below, 15-20K, hovering stationary
+        origin: secondary
+        ref: doc-fightersweep-2015-03-14-x-files-edition
+        verification: verified
+      - value: going from about 50,000 ft to about 100 ft in seconds (behaviour during the engagement)
+        as_written: going from like 50,000 feet to, you know, a hundred feet in like seconds
+        origin: press
+        ref: doc-nymag-2019-12-19-underwood
+        verification: verified
+  shape:
+    - term: not_stated
+      detail: 'Seen only on the FLIR: a white object on a black background (Chierici); an oval blob in the slide''s stills;
+        Fravor says two small things show under it on a big screen.'
+      origin: source_text
+      ref: doc-navy-2023-01-2004-tic-tac-slide
+      verification: verified
+  motion:
+    - term: stationary
+      as_written: the object appeared stationary
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '10'
+      verification: verified
+    - term: departure_reported
+      as_written: began to move out of FLIR field of view to the left
+      origin: source_text
+      ref: doc-unk-2009-nimitz-aav-executive-report
+      pages: '10'
+      verification: verified
+    - term: erratic
+      as_written: its changes in altitude, air speed, and aspect
+      origin: press
+      ref: doc-nymag-2019-12-19-underwood
+      attributed_to: person:chad-underwood
+      verification: verified
+    - term: rapid_departure
+      as_written: takes off and goes right off the side of the screen
+      origin: press
+      ref: doc-abc-2017-12-18-fravor
+      attributed_to: person:david-fravor
+      verification: verified
+sensors:
+  - kind: radar
+    status: conflicting
+    value: APG-73 contact in range-while-search; lock attempts failed
+    candidates:
+      - value: no jamming cues; 'as if the radar couldn't hack it'
+        as_written: any normal EA indications
+        origin: source_text
+        ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '10'
+        verification: verified
+      - value: multiple electronic-attack cues; target aspect turning through 360 degrees
+        origin: secondary
+        ref: doc-fightersweep-2015-03-14-x-files-edition
+        verification: verified
+      - value: 'significant jamming of the APG-73: range, velocity, aspect, then the lock split'
+        as_written: experienced significant jamming to the APG-73 radar
+        origin: source_text
+        ref: doc-house-2023-07-26-uap-hearing
+        verification: verified
+      - value: jamming indications from a single target track (details above the document's classification)
+        origin: secondary
+        ref: doc-metabunk-2025-06-01-baass-analysis
+        verification: unverified
+        note: Kurth's account in the 2009 ten-month report, as quoted by Mick West.
+    note: cf-nimitz-jamming
+  - kind: video
+    status: known
+    value: ATFLIR recording in infrared and TV modes; the public version is about 1 min 16 s
+    refs:
+      - ref: doc-navair-2020-04-27-flir-video
+      - ref: doc-metabunk-2017-10-23-flir1-thread
+      - ref: doc-unk-2009-nimitz-aav-executive-report
+        pages: '10'
+    note: Length of the original disputed (cf-nimitz-video-length).
+details:
+  - text: Fravor's flight told this crew in the paraloft to try to see and record what they could.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '9'
+    verification: verified
+  - text: 'Underwood: Fravor was landing as he suited up and told him to be on the lookout; the Princeton wanted them to
+      find the object.'
+    origin: press
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:chad-underwood
+    verification: verified
+  - text: Underwood got 'this blip on my radar' and tracked it on the FLIR inside 20 miles; never saw it by eye.
+    origin: press
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:chad-underwood
+    verification: verified
+  - text: The WSO could not confirm it was the same object FASTEAGLE saw.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '10'
+    verification: verified
+  - text: 'Underwood: no exhaust plume although the video shows a heat source; nose-on within 10-20 degrees and not manoeuvring
+      hard; he cannot confirm the final dart.'
+    origin: press
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:chad-underwood
+    verification: verified
+  - text: Mick West quotes Underwood (Corbell, 2021) saying he turned hard left to reacquire it when it 'shot off'.
+    origin: secondary
+    ref: doc-metabunk-2017-10-23-flir1-thread
+    attributed_to: person:chad-underwood
+    verification: secondary_only
+  - text: In the CVIC the intelligence section tried to collect his tapes and he refused; copies were made and a set given
+      to intelligence.
+    origin: source_text
+    ref: doc-unk-2009-nimitz-aav-executive-report
+    pages: '11'
+    verification: verified
+  - text: 'Underwood: within about 20 minutes of landing he answered questions by phone from someone he assumed was NORAD;
+      no debrief as for a test project.'
+    origin: press
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:chad-underwood
+    verification: verified
+  - text: Cahill (via NY Magazine) says the shortened file was named '14November_condensed' and shared over SIPRNet.
+    origin: secondary
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:sean-cahill
+    verification: verified
+  - text: Turner and Weigelt say they saw the video on Princeton monitors, and Voorhis a longer, clearer one (8-10 minutes)
+      on a secure network.
+    origin: press
+    ref: doc-popmech-2019-11-12-five-sailors
+    verification: verified
+  - text: Underwood says Kurth also saw the object by eye; the executive report says Kurth saw no object.
+    origin: press
+    ref: doc-nymag-2019-12-19-underwood
+    attributed_to: person:chad-underwood
+    verification: verified
+summary: A second VFA-41 F/A-18F section, launched later on 14 November (about 1500L in the executive report; 1620 per SCU's
+  deck log), was sent toward the southern CAP. Its WSO, Lt Chad Underwood, got a radar contact 30-40 nm south that the radar
+  could not lock, then tracked an object on the ATFLIR, which looked stationary until it moved off the left of the screen.
+  Neither crew member saw it by eye. The recording became the FLIR1 video. Whether the radar showed jamming is disputed.
+privacy:
+  names_removed: true
+  note: Officials and people publicly tied to the case are named; others named only in the 2010 BAASS summary or in social-media
+    posts are given role IDs.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
