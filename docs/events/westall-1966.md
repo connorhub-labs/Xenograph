@@ -107,7 +107,7 @@ Scripts: `context/wx_westall1966.py` (NOAA ISD and IGRA) and `context/sky_westal
 | `cf-westall66-greenwood-departure` | gone when he looked back (1966) vs accelerated away (1967) vs shot away (2018) | open |
 | `cf-westall66-direction` | south vs north-east near the power lines vs west | open |
 | `cf-westall66-tape-interviewer` | McDonald vs Kibel | open |
-| `cf-westall66-aircraft` | small planes, five planes, Moorabbin's dozen vs no planes up vs four companies | open |
+| `cf-westall66-planes` | small planes, five planes, Moorabbin's dozen vs no planes up vs four companies | open |
 | `cf-westall66-trace-size` | 10 yds vs 25-30 ft vs 20 ft vs 60-120 ft vs 15 m vs 10 m / 30 ft | open |
 | `cf-westall66-trace-count` | one vs a couple vs two vs several vs three | open |
 | `cf-westall66-trace-condition` | flattened (1966) vs scorched, burnt, singed, cooked | open |
