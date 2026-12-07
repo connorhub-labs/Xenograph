@@ -1,0 +1,162 @@
+id: rpt-1967-03-16-malmstrom-echo-flight-shutdown
+record_type: report
+source: document
+source_ref:
+  document: doc-341smw-1967-q1-history
+  pages: 32-42
+  also:
+    - ref: doc-sac-1967-03-17-dm02752-echo-message
+      note: SAC's message of the next day
+    - ref: doc-nalty-1969-09-usaf-ballistic-missile-programs-1967-1968
+      pages: 16-17
+    - ref: doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
+    - ref: doc-cufon-2000-05-15-malmstrom-update
+    - ref: doc-hastings-2011-06-04-figel-interviews
+      note: Figel's later estimates of the interval
+  note: The wing history is the earliest account read; it does not name the crew. Later accounts name Capt Eric Carlson
+    and 1st Lt Walter Figel (CUFON 2000).
+category: other
+observed:
+  start:
+    as_written: 16 Mar 67 at 0845
+    value: 1967-03-16T08:45-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: '32'
+    verification: verified
+    attestations:
+      - value: 1967-03-16T08:45-07:00
+        as_written: at 0845L on 16 March
+        origin: source_text
+        ref: doc-sac-1967-03-17-dm02752-echo-message
+        verification: verified
+      - value: 1967-03-16T08:30-07:00
+        as_written: Around 8:30 a.m.
+        origin: secondary
+        ref: doc-cufon-2000-05-15-malmstrom-update
+        verification: verified
+        precision: approx_quarter_hour
+        note: CUFON's time for the first alarm; within the history's 2-3 minutes before the 0845 log entry only approximately.
+    note: Mountain Standard Time. The history says the crew's own time was no more than 2-3 minutes before the 0845 log
+      time.
+  duration:
+    status: conflicting
+    note: How long the ten took to drop off alert (cf-malm67-echo-interval).
+    candidates:
+      - value: PT10S
+        as_written: within ten seconds of each other
+        origin: source_text
+        ref: doc-sac-1967-03-17-dm02752-echo-message
+        verification: verified
+      - value: PT10S/PT40S
+        as_written: between 10 to 40 seconds
+        origin: source_text
+        ref: doc-341smw-1967-q1-history
+        verification: verified
+        pages: 34-35
+        precision: range
+      - value: PT30S
+        as_written: Over the next half-minute
+        origin: secondary
+        ref: doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
+        verification: verified
+        precision: approx
+      - value: PT3M/PT4M
+        as_written: three or four minutes
+        origin: secondary
+        ref: doc-hastings-2011-06-04-figel-interviews
+        verification: verified
+        precision: range
+        note: Figel to Hastings, 8 March 2010, as summarized by Hastings.
+location:
+  as_written: between Winfred and Hilger, about fifteen miles north of Lewistown
+  precision: region
+  status: known
+  origin: secondary
+  ref: doc-cufon-2000-05-15-malmstrom-update
+  note: 'The history names the flight and sites but gives no place names; CUFON 2000 places the LCC. Echo Flight: LCC E-1
+    and launch facilities E-2 to E-11 (history); location per CUFON 2000.'
+witnesses:
+  count:
+    value: 2
+    as_written: the crew
+    status: known
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: 35-36
+    note: The two-officer launch crew; the field teams are a separate report.
+  kind:
+    - military
+  people:
+    - ref: person:eric-carlson
+      role: witness
+      origin: secondary
+      source: doc-cufon-2000-05-15-malmstrom-update
+      note: Named as crew commander in CUFON 2000; the history speaks of the commander without naming him.
+    - ref: person:walter-figel
+      role: witness
+      origin: secondary
+      source: doc-cufon-2000-05-15-malmstrom-update
+sensors:
+  - kind: other
+    status: known
+    value: 'LCC indications: all ten sorties lost strategic alert with LF No-Go on VRSA channels 9 and 12; channel 50 dumps
+      from E-7 and E-8 showed a normal controlled shutdown and external influence on the guidance and control'
+    refs:
+      - ref: doc-341smw-1967-q1-history
+        pages: 32-37
+    note: Launch-control readouts, not detection of any object.
+details:
+  - text: No other Wing I flight lost alert. All ten were returned to alert without replacing launch-facility equipment.
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: 32-33
+    verification: verified
+  - text: 'Only unusual events noted: the failure of the secondary door actuator motor at E-2 and the intermittent diesel
+      generator at E-8.'
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: '33'
+    verification: verified
+  - text: The deputy had turned to brief the commander, who had just woken; the commander saw the faults first.
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: '36'
+    verification: verified_ocr
+  - text: Weather was ruled out; there was no EWO-1 or EWO-2 activity at the time.
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: '37'
+    verification: verified_ocr
+  - text: E-1 had commercial power trouble in the early afternoon that burned out the chiller compressor motor; power problems
+      at 1453 and 1510-1600; commercial power restored at 1921. Fergus Electric said a transformer shorted one phase at
+      1450 at its Winifred substation, two miles south of Winifred, on the line to E-3.
+    origin: source_text
+    ref: doc-341smw-1967-q1-history
+    pages: 33, 39-41
+    verification: verified_ocr
+    note: These afternoon events came about six hours after the 0845 shutdown.
+  - text: 'SAC: both computers in both G&C sets were upset momentarily; the lack of a reason was cause for grave concern.'
+    origin: source_text
+    ref: doc-sac-1967-03-17-dm02752-echo-message
+    verification: verified
+  - text: CUFON 2000 says Capt Don Crawford's relief crew saw maintenance teams work on the missiles all day and late into
+      the night to bring them back on alert.
+    origin: secondary
+    ref: doc-cufon-2000-05-15-malmstrom-update
+    attributed_to: person:don-crawford
+    verification: verified
+    note: cf-malm67-echo-time-off-alert.
+summary: At 0845 MST on 16 March 1967 all ten Minuteman I missiles of Echo Flight, 341st Strategic Missile Wing, lost strategic
+  alert with No-Go indications on VRSA channels 9 and 12, nearly at once; no other flight was affected. The two-officer
+  crew (later named as Capt Eric Carlson and 1st Lt Walter Figel) put the interval at 10 to 40 seconds; SAC's message says
+  within ten seconds. Data from two sites showed an external influence on the guidance and control. All ten were returned
+  to alert without equipment replacement.
+privacy:
+  names_removed: false
+  note: Only officers named in later public accounts appear.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
