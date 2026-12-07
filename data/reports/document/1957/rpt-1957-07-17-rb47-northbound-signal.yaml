@@ -1,0 +1,94 @@
+id: rpt-1957-07-17-rb47-northbound-signal
+record_type: report
+source: document
+source_ref:
+  document: doc-55srw-1957-07-piwetz-wing-summary
+  pages: scans p039-p040
+  also:
+    - ref: doc-mcdonald-1971-07-aa-ufo-encounter-1
+    - ref: doc-klass-1971-12-30-rb47-new-explanation
+    - ref: doc-sparks-1998-ufo-encyclopedia-rb47
+    - ref: doc-condon-1968-scientific-study-ufos
+category: aerial
+observed:
+  start:
+    as_written: AT 1102Z AIRCRAFT TOOK UP HEADING FOR HOME STATION
+    value: 1957-07-17T11:02+00:00
+    precision: minute
+    status: conflicting
+    candidates:
+      - value: 1957-07-17T11:02+00:00
+        as_written: AT 1102Z
+        origin: source_text
+        ref: doc-55srw-1957-07-piwetz-wing-summary
+        verification: verified
+        precision: minute
+        pages: scan p039
+      - value: 1957-07-17T11:20+00:00
+        as_written: At 1120Z
+        origin: secondary
+        ref: doc-mcdonald-1971-07-aa-ufo-encounter-1
+        verification: verified_ocr
+        precision: minute
+        pages: '70'
+  end:
+    as_written: UNTIL 1140Z WHEN AIRCRAFT WAS APPROXIMATELY ABEAM OKLAHOMA CITY
+    value: 1957-07-17T11:40+00:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-55srw-1957-07-piwetz-wing-summary
+    pages: scans p039-p040
+location:
+  as_written: north from the Fort Worth area to approximately abeam Oklahoma City
+  lat: 35.47
+  lon: -97.52
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-55srw-1957-07-piwetz-wing-summary
+  note: Coordinate set by hand on Oklahoma City (end point).
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-55srw-1957-07-piwetz-wing-summary
+  kind:
+    - military
+  people:
+    - ref: person:frank-mcclure
+      role: witness
+      origin: source_text
+      source: doc-55srw-1957-07-piwetz-wing-summary
+      verification: verified
+sensors:
+  - kind: other
+    status: known
+    detail: ECM No. 2 D/F signal between 180 and 190 deg relative (astern), fading rather abruptly near Oklahoma City.
+    refs:
+      - ref: doc-55srw-1957-07-piwetz-wing-summary
+        pages: scans p039-p040
+details:
+  - text: 'Recollections differ on how far it followed: into southern Oklahoma (Chase), to the Oklahoma City area (Hanley),
+      some indefinite distance (the others) (McDonald 1971). McClure believed he may have been picking up the ground radar
+      by then (Craig 1968), and in 1971 told Klass the northbound signals were ''undoubtedly'' air defense radars.'
+    origin: secondary
+    ref: doc-mcdonald-1971-07-aa-ufo-encounter-1
+    verification: verified_ocr
+    pages: '70'
+  - text: The wing's Director of Intelligence had no doubt the D/F bearings coincided exactly with the commander's visual
+      sightings numerous times.
+    origin: source_text
+    ref: doc-55srw-1957-07-piwetz-wing-summary
+    verification: verified
+    pages: scan p040
+summary: After the plane turned for Forbes AFB, ECM operator No. 2 kept a signal astern (180-190 deg relative) until 1140Z,
+  when it faded abruptly with the plane abeam Oklahoma City. No visual sighting is reported on this leg.
+privacy:
+  names_removed: true
+  note: Air Force officers are named in their roles as the sources name them; the 745th ACWRON radar operators and Hensley
+    tower staff are not named in any source read.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
