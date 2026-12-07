@@ -1,0 +1,192 @@
+id: rpt-2022-04-21-kessel-lxj359
+record_type: report
+source: document
+source_ref:
+  document: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+  pages: 1-2
+  also:
+    - ref: doc-faa-2022-04-22-zdc-mor-alert-lxj359
+      note: the MOR alert email, same summary word for word
+    - ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      verification: secondary_only
+      note: anonymous poster's second-hand additions, known through The Black Vault
+    - ref: doc-blackvault-2022-05-19-lxj359-kessel
+    - ref: doc-debrief-2022-12-31-graves-science-not-stigma
+      note: 'Graves''s retelling ("a commercial aircraft over West Virginia"), linking The Black Vault page'
+    - ref: doc-graves-2023-07-26-written-testimony
+      pages: '4'
+      note: Graves's retelling for the July 2023 hearing; no source given there
+  note: The draft MOR from Washington Center (ZDC), released under FOIA on 9 May 2022, is the earliest official account read.
+    The pilot's own words, the ATC audio and any operator record have not been read.
+category: aerial
+observed:
+  start:
+    as_written: 'Apr 22, 2022 - 0152Z'
+    value: 2022-04-21T21:52-04:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-faa-2022-04-22-zdc-mor-alert-lxj359
+    verification: verified
+    attestations:
+      - as_written: 'Date UTC 22/04/2022; Time UTC 0152'
+        value: 2022-04-21T21:52-04:00
+        origin: source_text
+        ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        pages: '1'
+        verification: verified
+      - as_written: at 8:52pm EST
+        value: 2022-04-21T21:52-04:00
+        origin: secondary
+        ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+        verification: secondary_only
+        note: 8:52 pm EST is 01:52 UTC; local clock time that evening was EDT (9:52 pm). See cf-wv22-local-time.
+    note: '01:52 UTC on 22 April is 9:52 pm EDT on 21 April, the local date in the MOR number (2022/04/21). The time is the
+      MOR''s occurrence time; how long the sighting lasted is not stated. cf-wv22-date, cf-wv22-local-time.'
+location:
+  as_written: while traveling at FL450 3 miles SW of ESL
+  lat: 39.19
+  lon: -79.035
+  precision: site
+  uncertainty_mi: 5
+  status: known
+  origin: computed
+  ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+  note: 'ESL is the Kessel VOR/DME, Kessel, West Virginia (39.2255 N, 78.9895 W; doc-airnav-2026-esl-kessel-vor); the point
+    is 3 nautical miles on 225 deg true from it, computed. The same MOR form gives the nearest airport as LWB (Greenbrier Valley,
+    Lewisburg), about 105 nm south-west of ESL (oq-wv22-lwb). The Reddit poster says over Kessel; Graves, over West Virginia.'
+witnesses:
+  count:
+    status: not_stated
+    note: 'One reporting pilot of LXJ359 (''he'') plus crews of numerous other planes, three named by callsign; no numbers
+      of people are given.'
+  kind:
+    - pilot
+  people:
+    - ref: anon:wvairliner-2022-lxj359-pilot
+      role: witness
+      origin: source_text
+      source: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      verification: verified
+    - ref: group:wvairliner-2022-other-aircrews
+      role: witness
+      origin: source_text
+      source: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      verification: verified
+      note: 'Reported seeing the same thing (MOR summary); their own accounts have not been read.'
+features:
+  shape:
+    - term: point_light
+      as_written: an extremely bright light
+      origin: source_text
+      ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      pages: '2'
+      verification: verified
+    - term: row_of_lights
+      as_written: then turned into a string/line of lights
+      origin: source_text
+      ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      pages: '2'
+      verification: verified
+  light:
+    - behavior: lights_out_together
+      as_written: the lights turned off but he could still see something there
+      origin: source_text
+      ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      pages: '2'
+      verification: verified
+  motion:
+    - term: passing_over_observer_reported
+      as_written: While passing underneath of the UFO
+      detail: The jet passed beneath the object; the MOR gives no motion for the object itself.
+      origin: source_text
+      ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      pages: '2'
+      verification: verified
+  altitude:
+    value: 55000
+    unit: ft
+    as_written: reported a UFO at FL550
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    pages: '2'
+    verification: verified
+    attestations:
+      - value: 55000
+        as_written: saw an object 10,000 above them
+        origin: secondary
+        ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+        verification: secondary_only
+        note: 10,000 ft above the jet's 45,000 ft.
+    note: The pilot's estimate as relayed by ATC; how it was judged is not stated. The jet was at FL450.
+sensors:
+  - kind: other
+    status: known
+    value: 'Plane''s systems: a double Attitude Reference System failure and a double autopilot failure while underneath the
+      object'
+    refs:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        pages: '2'
+    note: 'Reported by the pilot to ATC and logged in the MOR; not an instrument detection of the object. No maintenance or
+      operator record has been read (cf-wv22-failure-link).'
+details:
+  - text: 'The plane is LXJ359, type code E55, route given as departed KBOS, destination KHSV, talking to Washington Center
+      sector BRYCE on 118.02 at the time.'
+    origin: source_text
+    ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    pages: '1'
+    verification: verified
+  - text: The Reddit poster identifies LXJ359 as a Flexjet Embraer Phenom business jet.
+    origin: secondary
+    ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+    verification: secondary_only
+    note: See cf-wv22-plane. The operator and model are not named in any FAA document read.
+  - text: While under the object the plane had a double Attitude Reference System failure and a double autopilot failure.
+      The MOR links the two only by time ('Also, while underneath'); it gives no cause, no duration and no outcome.
+    origin: source_text
+    ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    pages: '2'
+    verification: verified
+    note: cf-wv22-failure-link
+  - text: 'On the form, the occurrence is marked significant; ''Did equipment outage potentially contribute to this event?''
+      is marked no; the emergency MOR type is ''other'' (not ''inflight equipment malfunction''); the malfunctioning-equipment,
+      altitude and location boxes are blank.'
+    origin: source_text
+    ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    pages: '1'
+    verification: verified
+    note: The equipment-outage question on an ATC MOR form may concern ATC equipment; the form does not say.
+  - text: Numerous other planes reported seeing it (SWA368, SWA1393, UAL46), and numerous pilots began discussing it on
+      the guard frequency.
+    origin: source_text
+    ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    pages: '2'
+    verification: verified
+  - text: 'The poster''s update, from an FAA supervisor at the facility and a second person: after the lights went out the
+      pilot could still see the object''s silhouette, and the systems failure happened then.'
+    origin: secondary
+    ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+    attributed_to: anon:wvairliner-2022-reddit-poster
+    verification: secondary_only
+  - text: 'Lewisburg weather at 0150Z on the form: calm, 10 miles visibility, scattered cloud at 4,800 ft and broken layers
+      at 6,000 and 7,000 ft, temperature 15 C.'
+    origin: source_text
+    ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    pages: '1'
+    verification: verified
+    note: Surface observation at LWB, far below FL450 and about 105 nm from ESL.
+summary: 'At 9:52 pm EDT on 21 April 2022 (01:52 UTC, 22 April) the pilot of LXJ359, a business jet (type E55) at 45,000
+  ft about 3 miles south-west of the Kessel VOR in West Virginia, told Washington Center of an object at about 55,000 ft:
+  an extremely bright light that became a string or line of lights. As the jet passed underneath, the lights went off but
+  the pilot could still see something there; while underneath, the jet had a double Attitude Reference System failure and
+  a double autopilot failure. Crews of other planes (SWA368, SWA1393, UAL46) reported seeing it, and pilots discussed
+  it on guard.'
+privacy:
+  names_removed: true
+  note: The pilot and crews are unnamed in all sources. The FAA employee who printed the MOR and the anonymous poster's handle
+    are not repeated.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

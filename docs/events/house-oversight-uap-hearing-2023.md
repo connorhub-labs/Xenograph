@@ -94,7 +94,7 @@ Each encounter the speakers or the record inserts named is linked; where the arc
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | Nancy Mace | `doc-house-2023-07-26-uap-hearing`, p. 39 | complete |
 | Chinese balloon and high-altitude objects shot down over North America, early 2023 (`evt-shootdowns-2023`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, pp. 2, 27-28, 35, 39 | stub |
 | Jimmy Carter's UFO report, Georgia, 1969 (`evt-carter-georgia-1969`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, p. 2 | stub |
-| Airliner instrument failures under an unidentified object over West Virginia, April 2022 (`evt-west-virginia-airliner-2022`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | stub |
+| A "commercial aircraft" (in the FAA report, business jet LXJ359) with instrument failures under a light near Kessel, West Virginia, 21 April 2022 (`evt-west-virginia-airliner-2022`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | compiled |
 | 'Go Fast' video email, Theodore Roosevelt strike group exercise, January 2015 (`evt-gofast-roosevelt-2015-01`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | stub |
 | Malmstrom Air Force Base missile shutdowns, Montana, 1967 (`evt-malmstrom-1967`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
 | Reported recovery of an object at Magenta, Italy, 1933 (`evt-magenta-1933`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |

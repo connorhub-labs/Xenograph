@@ -1,0 +1,77 @@
+id: ana-xenograph-2026-wv22-sky-check
+record_type: analysis
+kind: context_review
+title: 'Xenograph, December 2026: what the sky and the same-evening reports say about the Starlink-train hypothesis, and
+  what it leaves open'
+about:
+  - rpt-2022-04-21-kessel-lxj359
+responds_to:
+  - ana-metabunk-2022-05-19-starlink-train
+response_stance:
+  ana-metabunk-2022-05-19-starlink-train: partly_agrees
+author:
+  type: organization
+  name: Xenograph
+date: '2026-12-07'
+method: Sun position and Earth-shadow geometry for the jet's reported position and time (ctx-astro-2022-04-22-kessel),
+  the Starlink 4-14 launch report (ctx-launches-2022-04-21-starlink-4-14), and press reports from the same evening; compared
+  with the MOR wording. No satellite positions were computed.
+evidence_docs:
+  - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+  - doc-spaceflightnow-2022-04-21-starlink-4-14
+  - doc-fox2detroit-2022-04-22-starlink-string
+  - doc-wdiv-2022-04-21-starlink-metro-detroit
+  - doc-wkkj-2022-04-23-ohio-starlink
+  - doc-metabunk-2022-05-19-blackvault-starlink-thread
+points:
+  - claim: Strings of lights were reported over Southeast Michigan (around 9:49 pm) and Cleveland (from about 9:30 pm) the
+      same evening and put down to Starlink by local stations, in the 20 minutes or so before the 9:52 pm EDT report.
+    evidence:
+      - ref: doc-fox2detroit-2022-04-22-starlink-string
+      - ref: doc-wkkj-2022-04-23-ohio-starlink
+      - ref: doc-wdiv-2022-04-21-starlink-metro-detroit
+    bearing: supports
+    verification: verified
+  - claim: At 01:52 UTC the Sun was about 20 degrees below the horizon at the jet; objects at the 4-14 release height (about
+      310 km) would be sunlit only toward the north-west, up to about 42 degrees elevation, and in shadow overhead (the shadow
+      reached about 420 km straight up). A train seen moving across that boundary would appear to go out.
+    evidence:
+      - ref: doc-spaceflightnow-2022-04-21-starlink-4-14
+    bearing: supports
+    verification: verified
+    note: Computed in ctx-astro-2022-04-22-kessel; geometry only, no refraction.
+  - claim: Where the 4-14 train actually was at 01:52 UTC relative to the jet has not been computed; Fox 2 says its path
+      crossed Canada, and the Detroit timing does not transfer to Kessel without orbital data.
+    evidence:
+      - ref: doc-fox2detroit-2022-04-22-starlink-string
+    bearing: complicates
+    verification: verified
+  - claim: The pilot put the object at FL550, about 10,000 ft above the jet, and the jet 'passing underneath'; a train at
+      about 300 km (about 1,000,000 ft) would be some eighteen times higher than FL550. The MOR does not say how the height was judged.
+    evidence:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        pages: '2'
+    bearing: complicates
+    verification: verified
+  - claim: After the lights went off the pilot 'could still see something there' (and, second-hand, a silhouette), which
+      the shadow reading does not cover.
+    evidence:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        pages: '2'
+      - ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+    bearing: complicates
+    verification: verified
+  - claim: The hypothesis concerns what was seen; it does not address the double Attitude Reference System and double autopilot
+      failures, and no record read gives a cause, duration or outcome for those failures.
+    evidence:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        pages: 1-2
+      - ref: doc-metabunk-2022-05-19-blackvault-starlink-thread
+    bearing: neutral
+    verification: verified
+limitations: No ATC audio listened to, no crew or operator account, no Starlink element sets; the sky figures are geometric
+  and for a point 3 nm south-west of ESL.
+verification: verified
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
