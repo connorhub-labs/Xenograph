@@ -15,12 +15,12 @@ At about 17:00 on Thursday 8 January 1981 a man working on his terraced property
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 39 | 17 verified, 10 secondary_only, 7 verified_ocr, 3 located, 2 known_unlocated |
+| Documents | 39 | 18 verified, 9 secondary_only, 7 verified_ocr, 3 located, 2 known_unlocated |
 | People | 16 | 13 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 16 | 15 open, 1 resolved_by_primary |
+| Conflicts | 18 | 17 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
 | Timeline entries | 37 |  |
 
@@ -51,7 +51,7 @@ Named in their official roles: GEPAN's director Alain Esterle (`person:alain-est
 - **Read on the page image:** the gendarmerie file (`doc-gendarmerie-1981-pv-28-trans-en-provence`, image-only): the telex (p. 1), the bordereau with its typed "Vendredi 9 Janvier 1981 à 17 heures" and the handwritten "8.1.81" (p. 2), the procès-verbal (pp. 4-5) and the pasted copy of the statement (p. 6, low resolution); the photo plate (pp. 7-11) on a contact sheet. Also on the image: the ALAT letter (`doc-alat-1981-07-31-letter-cnes`); the Army staff letter with its typed "8 janvier 1980" (`doc-emat-1981-11-26-letter-cnes`); Bounias's letters of 15 January and 13 March 1981 (`doc-inra-1981-bounias-letters-gepan`); the title page of his 60-page report (`doc-inra-1981-bounias-medicago-report`); the conclusion page of NT16 (printed p. 65).
 - **Read through the text layer (OCR)** (`verified_ocr`): NT16 chapters 1-8 (`doc-gepan-1983-03-01-note-technique-16`); the Météo letter, the SNEAP, LDP and Toulouse diffraction reports; the 1983/1985 GEPAN study days with Bounias's review (`doc-gepan-1985-06-journees-etudes`); RR0's transcription of Paris Match (`doc-parismatch-1997-02-13-velasco-sepra`).
 - **Read as web text:** the GEIPAN case page (`doc-geipan-1981-01-00849-case-page`), Rossoni et al.'s chapter 13 with its notes (`doc-rossoni-2007-ovni-du-cnes-ch13-trans`), Abrassart's transcript, Haisch's page, both Wikipedias, NOUFORS (in part), UFOEvidence and Artlark; AP 2007 (existing record).
-- **Known through quotation** (`secondary_only`): Lumières dans la nuit 207 (1981), L'Autre Monde 59 (1982), Nice-Matin of 10-11 January 1981, Le Monde of 6 January 1983, TF1's Ciel, mon mardi ! (1989), Roussel 1994, Monnerie (1984, printed 1995), Figuet's SERPAN booklet (1995), Velasco 2004 and Hallet 2005.
+- **Known through quotation** (`secondary_only`): L'Autre Monde 59 (1982), Nice-Matin of 10-11 January 1981, Le Monde of 6 January 1983, TF1's Ciel, mon mardi ! (1989), Roussel 1994, Monnerie (1984, printed 1995), Figuet's SERPAN booklet (1995), Velasco 2004 and Hallet 2005.
 - **Not obtained** (`known_unlocated` / `located`): Velasco's and Bounias's 1990 papers in the Journal of Scientific Exploration (guessed URLs 404); the Black Vault, Patrick Gross and RR0 dossier pages (collected, not read). The January 1981 local press was not reached (Gallica blocked); no newspapers.com search was made.
 
 Evidence copies are on the archive host under `a local archive copy`; records hold pointers only.
@@ -77,6 +77,8 @@ Evidence copies are on the archive host under `a local archive copy`; records ho
 Every analysis lists what complicates it. None is ranked.
 
 ## 6. Context
+
+Lumières dans la nuit no. 207 (`doc-ldln-1981-207-trans-en-provence`, read on the scan on 7 Dec 2026, pp. 11-17) is the group's own report; its wording matches the 'XYZ' account NT16 quotes. It gives a mistral where the Météo letter gives a south-east wind (`cf-trans81-wind`), and its cover is a drawing after a site photograph (`cf-trans81-ldln-cover`).
 
 No context records yet. The Météo letter gives Le Luc at 17:00: 6.8 degrees, 30 % humidity, wind south-east 2 m/s, cloud 2/8, good visibility, no rain; heavy rain on 10-11 January and none afterwards until 17 February (NT16). The sources disagree on the light: "en plein jour" (NT16's conclusion) against "le soir tombant" (the XYZ account). A sunset computation and a sight-line check over the wall are open (`oq-trans81-sightline`).
 
@@ -113,7 +115,7 @@ No context records yet. The Météo letter gives Le Luc at 17:00: 6.8 degrees, 3
 
 ### Quoted elsewhere (secondary_only)
 
-`doc-ldln-1981-207-trans-en-provence`, `doc-lautremonde-1982-04-59-trans`, `doc-nicematin-1981-01-trans-en-provence`, `doc-lemonde-1983-01-06-trans-en-provence`, `doc-tf1-1989-11-07-ciel-mon-mardi`, `doc-roussel-1994-ovni-verites-cachees`, `doc-monnerie-1995-trans-vous-vous-en-souvenez`, `doc-figuet-1995-serpan-affaire-trans`, `doc-velasco-2004-ovnis-evidence`, `doc-hallet-2005-arcanes-ufologie`.
+`doc-lautremonde-1982-04-59-trans`, `doc-nicematin-1981-01-trans-en-provence`, `doc-lemonde-1983-01-06-trans-en-provence`, `doc-tf1-1989-11-07-ciel-mon-mardi`, `doc-roussel-1994-ovni-verites-cachees`, `doc-monnerie-1995-trans-vous-vous-en-souvenez`, `doc-figuet-1995-serpan-affaire-trans`, `doc-velasco-2004-ovnis-evidence`, `doc-hallet-2005-arcanes-ufologie`.
 
 ### Located or sought, not read
 

@@ -8,7 +8,7 @@ Reports say what was reported. The Venus, balloon and Skyhook explanations, the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 17 | 0 Project Blue Book, 17 from other documents |
-| Documents | 47 | 22 verified, 11 verified_ocr, 9 known_unlocated, 3 sought, 2 located |
+| Documents | 47 | 23 verified, 11 verified_ocr, 9 known_unlocated, 3 sought, 1 located |
 | People | 57 | 43 named (public role or publicly tied to the case), 10 groups, 4 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
@@ -69,7 +69,9 @@ The Sun set at Godman at 16:39 CST. Venus, magnitude about -3.9, stood 31 deg ea
 
 **Read as text (transcriptions, OCR or reprints):** the other 1948 press items (`doc-lexherald-1948-01-09-new-flying-saucers`, `doc-newsjournal-1948-01-08-strange-phenomena`, `doc-tennessean-1948-01-08-comet-over-city-balloon`, `doc-leafchronicle-1948-01-08-anybodys-guess`, `doc-intelligencer-1948-01-07-weather-balloon`, `doc-dixontelegraph-1951-02-13-liddel-skyhook`); Ruppelt's book (`doc-ruppelt-1956-report-on-ufos`, Gutenberg text); Keyhoe's chapters II and V (`doc-keyhoe-1950-flying-saucers-are-real`); Clark's encyclopedia entry (`doc-clark-1998-ufo-encyclopedia-mantell`); Randle's analysis (`doc-randle-mantell-analysis`); Ridge's re-investigation with Sparks's analysis (`doc-ridge-2010-mantell-anatomy`, archive.org OCR); Wikipedia as a lead (`doc-wikipedia-mantell`).
 
-**Not read (pointers):** Shalett's Saturday Evening Post article (`doc-shalett-1949-04-30-sep-what-you-can-believe`), AMC's April 1949 digest (`doc-amc-1949-04-27-project-saucer-digest`), Keyhoe's True article (`doc-keyhoe-1950-01-true-flying-saucers-are-real`), the Just Cause articles (`doc-justcause-1994-mantell-smoking-gun`), Popular Science, May 1948 (`doc-popsci-1948-05-secret-balloons`), the Kentucky ANG history (`doc-kyang-1977-mustangs-to-phantoms`), Ruppelt's manuscript (`doc-ruppelt-manuscript-ch3`, downloaded, one sentence checked), and newspaper leads: `doc-cj-1948-01-08-mantell-destroyed`, `doc-louisvilletimes-1948-01-07-godman-saucer`, `doc-franklinfavorite-1948-01-08-crash`, `doc-kynewera-1948-01-07-hopkinsville-balloon`, `doc-messenger-1948-01-08-madisonville`, `doc-nyt-1948-01-08-ap-flier-killed`, `doc-columbusdispatch-1948-01-08-lockbourne`, `doc-airforcetimes-1948-01-hix-saucer`.
+**Read later (7 Dec 2026, page images):** the Just Cause articles (`doc-justcause-1994-mantell-smoking-gun`, no. 39 pp. 9-10 and no. 40 pp. 8-12).
+
+**Not read (pointers):** Shalett's Saturday Evening Post article (`doc-shalett-1949-04-30-sep-what-you-can-believe`), AMC's April 1949 digest (`doc-amc-1949-04-27-project-saucer-digest`), Keyhoe's True article (`doc-keyhoe-1950-01-true-flying-saucers-are-real`), Popular Science, May 1948 (`doc-popsci-1948-05-secret-balloons`), the Kentucky ANG history (`doc-kyang-1977-mustangs-to-phantoms`), Ruppelt's manuscript (`doc-ruppelt-manuscript-ch3`, downloaded, one sentence checked), and newspaper leads: `doc-cj-1948-01-08-mantell-destroyed`, `doc-louisvilletimes-1948-01-07-godman-saucer`, `doc-franklinfavorite-1948-01-08-crash`, `doc-kynewera-1948-01-07-hopkinsville-balloon`, `doc-messenger-1948-01-08-madisonville`, `doc-nyt-1948-01-08-ap-flier-killed`, `doc-columbusdispatch-1948-01-08-lockbourne`, `doc-airforcetimes-1948-01-hix-saucer`.
 
 ## 4. The radio messages
 
@@ -109,7 +111,7 @@ Air Intelligence (December 1948) quoted Blackwell's version as the last message;
 | `ana-ruppelt-1956-skyhook` | E. J. Ruppelt | could have been a Clinton County Skyhook | Hynek 1949, Shalett (partly agrees) |
 | `ana-usaf-undated-skyhook-venus` | Air Force summary | Navy Skyhook the prime culprit; Venus may have been seen too | |
 | `ana-hendricks-1977-probably-skyhook` | R. K. Hendricks (via Sparks) | probably a Skyhook; lost consciousness | |
-| `ana-greenwood-todd-1994-camp-ripley-skyhook` | Greenwood and Todd (via Clark, Randle) | a Camp Ripley Skyhook, 6 Jan 1948 | Ruppelt (partly agrees) |
+| `ana-greenwood-todd-1994-camp-ripley-skyhook` | Greenwood and Todd | a Camp Ripley Skyhook, 6 Jan 1948 | Ruppelt (partly agrees) |
 | `ana-clark-1998-not-certain-ufo` | J. Clark | not certain a UFO incident; Skyhook surely right | Greenwood (agrees), Keyhoe (disagrees) |
 | `ana-randle-mantell-skyhook-regulations` | K. D. Randle | Skyhook; hypoxia after a regulation breach | accident board, Greenwood (agrees); Ruppelt, Hynek (partly) |
 | `ana-sparks-2008-reinvestigation` | B. Sparks | balloon too far; oxygen in working order; unexplained | Greenwood, Ruppelt, board, Air Force summary, Randle (disagrees) |

@@ -290,7 +290,7 @@ timeline:
     records: []
     sources:
       - ref: doc-ldln-1981-207-trans-en-provence
-        strength: secondary_only
+        strength: verified_primary
   - when: 12-23 Oct
     start: '1981-10-12'
     what: 'Diffraction report (12 Oct); CNES asks the Army staff about the camp (12 Oct); LDP Pau spark mass spectrometry
@@ -847,6 +847,32 @@ conflicts:
         refs:
           - doc-gepan-1985-06-journees-etudes
     next_step: 'Lean: 1985 (the papers cite later work); the cover year may be a slip.'
+  - id: cf-trans81-ldln-cover
+    record: doc-ldln-1981-207-trans-en-provence
+    field: summary
+    description: What the cover of Lumières dans la nuit no. 207 shows.
+    status: open
+    candidates:
+      - value: a cover photograph showing wheel tracks at the entrance of the path (Rossoni et al. 2007)
+        refs:
+          - doc-rossoni-2007-ovni-du-cnes-ch13-trans
+      - value: a drawing after a site photograph, with an object added; the photograph on p. 11 shows the path with lighter traces
+        refs:
+          - doc-ldln-1981-207-trans-en-provence
+    next_step: Check Rossoni et al. notes 3 and 14; they may mean the p. 11 photograph.
+  - id: cf-trans81-wind
+    record: rpt-1981-01-08-trans-en-provence
+    field: details
+    description: The wind at the time.
+    status: open
+    candidates:
+      - value: south-east, 2 m/s at Le Luc at 17:00 (Météo letter)
+        refs:
+          - doc-meteo-1981-07-27-letter-cnes
+      - value: mistral, with clear sky and bright twilight (Lumières dans la nuit, p. 11)
+        refs:
+          - doc-ldln-1981-207-trans-en-provence
+    next_step: Le Luc is some distance from the site; a nearer station record would help.
 open_questions:
   - id: oq-trans81-local-press
     question: What did Nice-Matin, Var-Matin and Le Provençal print on 9-15 January 1981 (first descriptions, the
@@ -857,8 +883,8 @@ open_questions:
     next_sources:
       - doc-nicematin-1981-01-trans-en-provence
   - id: oq-trans81-xyz
-    question: Which group was XYZ, and what does its full report (likely LDLN no. 207) say, including the sketch
-      NT16 compares?
+    question: "The account NT16 attributes to a group it calls XYZ matches the wording of the report in Lumières dans la nuit
+      no. 207 (read). Is that identification confirmed by GEPAN or GEIPAN, and where are the group's infrared and colour photographs?"
     records:
       - rpt-1981-01-08-trans-en-provence
     next_sources:
