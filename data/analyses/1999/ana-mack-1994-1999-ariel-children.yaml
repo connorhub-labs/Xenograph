@@ -14,7 +14,7 @@ date:
   value: '1999'
   precision: year
   status: known
-  origin: secondary
+  origin: source_text
   ref: doc-mack-1999-passport-to-the-cosmos
 method: Videotaped individual interviews with about twelve pupils and talks with the headmaster, teachers and parents over
   two or three days; later book.
@@ -35,11 +35,12 @@ points:
     bearing: supports
     verification: verified_ocr
   - claim: Across experiencer cases he found powerful messages about the human threat to the Earth's ecology (Passport to
-      the Cosmos, as quoted).
+      the Cosmos, chapter 5).
     evidence:
+      - ref: doc-mack-1999-passport-to-the-cosmos
       - ref: doc-mg-2014-09-04-christie-remembering
     bearing: supports
-    verification: secondary_only
+    verification: verified
   - claim: He urged parents and teachers that, whatever they believed, accusing the children of lying was counter-productive.
     evidence:
       - ref: doc-noufors-ariel
@@ -50,9 +51,28 @@ points:
       - ref: doc-wiser-2022-threedollarkit-ariel
     bearing: neutral
     verification: verified_ocr
-verification: secondary_only
-limitations: Mack's own words are known here through press quotations and Wiser's transcripts; his book and the full tapes
-  were not read.
+  - claim: In the book he writes that the children he met told more or less the same story, and that nothing in the way
+      they spoke suggested anything other than what they said (chapter 2).
+    evidence:
+      - ref: doc-mack-1999-passport-to-the-cosmos
+    bearing: supports
+    verification: verified
+  - claim: He put to one pupil that a child might have invented it and had others repeat it as a prank; she said she could
+      see why an adult might think so but that was not what happened (chapter 2).
+    evidence:
+      - ref: doc-mack-1999-passport-to-the-cosmos
+    bearing: neutral
+    verification: verified
+  - claim: He writes that there is no evidence the Ariel children were taken anywhere, though several said they received,
+      mainly through the beings' eyes, information about danger to life on the planet; one said there had been some earlier
+      talk at school about the causes of pollution (chapter 5).
+    evidence:
+      - ref: doc-mack-1999-passport-to-the-cosmos
+    bearing: neutral
+    verification: verified
+verification: verified
+limitations: The Ariel passages of the book were read (2011 reprint); the full interview tapes were not, and the Sunday Mail's
+  report of his view on mass hysteria was not checked against the book.
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

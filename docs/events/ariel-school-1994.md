@@ -15,7 +15,7 @@ At mid-morning break on Friday 16 September 1994, at about 10:15, pupils of Arie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 52 | 27 verified, 15 located, 5 secondary_only, 4 known_unlocated, 1 verified_ocr |
+| Documents | 52 | 28 verified, 14 located, 5 secondary_only, 4 known_unlocated, 1 verified_ocr |
 | People | 24 | 18 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
 | Analyses | 20 | 14 different authors |
 | Links | 0 |  |
@@ -58,7 +58,7 @@ Named in their roles: the headmaster Colin Mackie (`person:colin-mackie`, agency
 - **Read as web text:** Mail & Guardian 2014, Sunday Mail 2014, Witness 2008 (both via the Wayback Machine), Skeptoid 760, Wikipedia (wikitext), Reid's four web posts, the BBC episode and video pages (audio and video not played), Clark's encyclopedia entry (archive.org OCR, existing record `doc-clark-2000-extraordinary-encounters`, p. 67), the CelesTrak catalogue rows.
 - **Read through a reader digest of the saved text** (one read in a delegated pass them and reported back): Sheaffer 2016, Fernandez 2016 and 2019, Reid's journal article (2024) and two Skeptic pieces (2026), Smith's SUNlite article (2023), Reid's 2022 blog, Wiser's analysis and drawings pages.
 - **Known through quotation** (`secondary_only`): the Daily Telegraph of 16 September 1994, BBC Ceefax of 15 September, the Herald's TV listings for 16-17 September, the Herald of 5 July and 20 April 1994, Hind's book UFOs Over Africa (known_unlocated), Hesemann's Magazin 2000 article (known_unlocated), Blumenthal's The Believer.
-- **Located, not watched or read:** the BBC footage of 19 and 20 September, the SABC Agenda segment and ZBC report, Mack's tapes (reported at Rice University's Archives of the Impossible), Sightings (1996), the 1996 Dutch TV programme, The Phenomenon (2020), Ariel Phenomenon (2022), Netflix's Encounters (2023), Mack's Passport to the Cosmos (borrowable on the Internet Archive), the Kettering Group archive (Dana Research Library, KET/B/14), Reid's Skeptical Inquirer review (2025).
+- **Located, not watched or read:** the BBC footage of 19 and 20 September, the SABC Agenda segment and ZBC report, Mack's tapes (reported at Rice University's Archives of the Impossible), Sightings (1996), the 1996 Dutch TV programme, The Phenomenon (2020), Ariel Phenomenon (2022), Netflix's Encounters (2023), the Kettering Group archive (Dana Research Library, KET/B/14), Reid's Skeptical Inquirer review (2025).
 
 No Newspapers.com pages were supplied for this event. Evidence copies are in `a local archive copy` in the archive copy (scans and page images stay out of the repo).
 
