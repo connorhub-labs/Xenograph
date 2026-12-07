@@ -8,7 +8,7 @@ Reports say what was printed. Each of these is an attributed analysis, not a fac
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 19 | 0 Project Blue Book, 19 from other documents |
-| Documents | 73 | 35 verified_ocr, 15 verified, 13 known_unlocated, 10 located |
+| Documents | 73 | 35 verified_ocr, 16 verified, 13 known_unlocated, 9 located |
 | People | 47 | 29 named (public role or publicly tied to the case), 16 groups, 2 pseudonymous individuals |
 | Analyses | 39 | 38 different authors |
 | Links | 0 |  |
@@ -126,7 +126,7 @@ These are not ranked. Each records what complicates its own hypothesis where a s
 | `cf-airship-farmersville-crew` | two men; two men and a dog; three singing men |
 | `cf-airship-leroy-date` | 12 April (1897 dispatch; KANSAS! 2022, at Vernon) or 19 April (modern) |
 | `cf-airship-leroy-text` | occupants, heifer's age, where the hide was found |
-| `cf-airship-leroy-signers` | eleven or twelve signers |
+| `cf-airship-leroy-signers` | eleven or twelve signers (Cohen p. 95 lists twelve) |
 | `cf-airship-leroy-clark-date` | 1977 or 1982 |
 | `cf-airship-aurora-date` | 15, 17 or 19 April |
 | `cf-airship-aurora-windmill` | no windmill; a sealed well beneath one; a windmill base |
