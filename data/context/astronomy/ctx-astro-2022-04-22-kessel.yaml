@@ -1,0 +1,61 @@
+id: ctx-astro-2022-04-22-kessel
+record_type: context
+layer: astronomy
+about:
+  - rpt-2022-04-21-kessel-lxj359
+site:
+  name: 3 nm south-west of the Kessel VOR/DME (ESL), West Virginia, at FL450
+  lat: 39.1902
+  lon: -79.0351
+time_window:
+  start: 2022-04-21T21:30-04:00
+  end: 2022-04-21T22:15-04:00
+  timezone: EDT (UTC-4)
+fact: 'At 21:52 EDT (01:52 UTC, 22 April) the Sun was 20.3 deg below the horizon (azimuth 306, north-west), the same at
+  FL450 and at the surface to 0.1 deg; surface sunset was 19:59 and full night began at 21:37. The Earth''s shadow reached
+  about 420 km straight up (about 380 km at 21:45, 480 km at 22:00). Looking toward the Sun''s azimuth from FL450, objects
+  at 310 km were sunlit only below about 42 deg elevation; at 420 km up to about 89 deg; at 540 km everywhere overhead. The
+  Moon (66% lit) was 44 deg below the horizon.'
+rows:
+  - time_edt: '21:30'
+    sun_alt: -16.8
+    sun_az: 302
+    shadow_height_km: 284
+  - time_edt: '21:45'
+    sun_alt: -19.2
+    sun_az: 305
+    shadow_height_km: 377
+  - time_edt: '21:52'
+    sun_alt: -20.3
+    sun_az: 306
+    shadow_height_km: 423
+  - time_edt: '22:00'
+    sun_alt: -21.6
+    sun_az: 308
+    shadow_height_km: 480
+  - time_edt: '22:15'
+    sun_alt: -23.8
+    sun_az: 311
+    shadow_height_km: 593
+method: Skyfield with JPL DE421; geometric altitudes. Shadow height = (R + h) * (1/cos d - 1) for solar depression d, spherical
+  Earth of radius 6371 km, no refraction or atmosphere; lit/unlit along the Sun's azimuth by 2-D ray geometry.
+inputs:
+  - ESL 39.2254928 N, 78.9895 W (doc-airnav-2026-esl-kessel-vor); site 3 nm on 225 deg true from it (the MOR's '3 miles SW
+    of ESL')
+  - Heights 13,716 m (FL450) and 600 m (surface)
+  - Times 01:30-02:15 UTC, 22 April 2022 (doc-faa-2022-05-09-foia-2022-06785-lxj359-mor gives 0152 UTC)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+  - name: AirNav navaid data for ESL
+    ref: doc-airnav-2026-esl-kessel-vor
+generated_by:
+  script: context/sky_wvairliner2022.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: Ignoring refraction and the atmosphere's own shadow edge moves these figures by some kilometres. States where
+  sunlight could reach; it does not place any satellite or say what the crews saw. The 310 km figure is the Starlink 4-14
+  release orbit (ctx-launches-2022-04-21-starlink-4-14); where those satellites were at 01:52 UTC is not computed.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

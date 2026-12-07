@@ -1,0 +1,40 @@
+id: ctx-launches-2022-04-21-starlink-4-14
+record_type: context
+layer: launches
+about:
+  - rpt-2022-04-21-kessel-lxj359
+site:
+  name: Space Launch Complex 40, Cape Canaveral Space Force Station, Florida
+  note: Launch site as named in the report; no coordinates given. The satellites' later ground track is not computed here.
+time_window:
+  start: 2022-04-21T13:51-04:00
+  end: 2022-04-21T22:15-04:00
+  timezone: EDT (UTC-4)
+fact: A Falcon 9 launched 53 Starlink satellites (mission Starlink 4-14) from Cape Canaveral at 13:51 EDT (17:51 UTC) on
+  21 April 2022, about eight hours before the LXJ359 report. Release was planned just under an hour after launch into an
+  orbit of about 304 x 318 km at 53.2 deg inclination; the satellites were to raise themselves to about 540 km afterwards.
+values:
+  mission: Starlink 4-14
+  satellites: 53
+  launch_utc: '2022-04-21T17:51Z'
+  release_orbit_km: 304 x 318
+  inclination_deg: 53.2
+  operational_altitude_km: 540
+method: Read from the launch report; no orbital computation.
+inputs:
+  - doc-spaceflightnow-2022-04-21-starlink-4-14
+data_source:
+  - name: Spaceflight Now launch report
+    url: https://spaceflightnow.com/2022/04/21/falcon-9-starlink-4-14-live-coverage/
+    retrieved: '2026-12-07'
+    ref: doc-spaceflightnow-2022-04-21-starlink-4-14
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-07'
+  note: Transcribed from the source.
+limitations: Planned figures from the launch report; the satellites' positions on the evening of 21 April need element
+  sets (Space-Track) and were not computed. States what was in orbit, not what anyone saw.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

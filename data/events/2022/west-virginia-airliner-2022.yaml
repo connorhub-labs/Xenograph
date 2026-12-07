@@ -1,23 +1,430 @@
 id: evt-west-virginia-airliner-2022
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Airliner instrument failures under an unidentified object over West Virginia, April 2022
-category: uap
-period:
-  start:
-    as_written: April 2022
-    value: 2022-04
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-graves-2023-07-26-written-testimony
-description: Ryan Graves wrote for the 26 July 2023 House hearing that an FAA alert in April 2022 described a commercial
-  aircraft over West Virginia suffering double attitude and double autopilot failure while flying under a UAP. Not compiled
-  yet; nothing beyond these mentions has been checked.
+title: Business jet LXJ359 reports a bright light above it and instrument failures near Kessel, West Virginia, 21 April 2022
 referenced_by:
   - evt-house-oversight-uap-hearing-2023
-members: {}
+description: At 9:52 pm EDT on 21 April 2022 (01:52 UTC, 22 April) the pilot of LXJ359, a business jet (FAA type code E55)
+  at 45,000 ft near the Kessel VOR in West Virginia, told Washington Center of an extremely bright light at
+  about 55,000 ft that became a string of lights; passing underneath, the lights went off but the pilot could still see something,
+  and the jet had a double Attitude Reference System failure and a double autopilot failure. Crews of three other flights
+  reported seeing it. An FAA occurrence report (MOR) and alert followed; the alert was posted on Reddit on 23 April, and
+  The Black Vault obtained the MOR and ATC audio under FOIA (May 2022). A Metabunk thread proposed the Starlink 4-14 satellite
+  train, launched that afternoon. Ryan Graves retold the case as a "commercial aircraft" in December 2022 and in a written
+  testimony for the July 2023 House hearing; an AIAA committee paper (2025) lists it as a failure 'caused' by a bright light.
+  This record was a stub titled 'airliner', from Graves's wording.
+period:
+  start: '2022-04-21'
+  end: '2022-04-21'
+  note: The sighting, local date (22 April in UTC). The timeline runs from the Starlink launch that afternoon through the
+    FOIA release (May 2022), Graves's retellings (December 2022, July 2023) and the AIAA paper (2025) to a Metabunk post of
+    April 2026.
+region: Near the Kessel VOR/DME (ESL), Kessel, West Virginia, at FL450
+category: uap
+write_up: docs/events/west-virginia-airliner-2022.md
+members:
+  reports:
+    - rpt-2022-04-21-kessel-lxj359
+  documents:
+    - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+    - doc-faa-2022-lxj359-atc-audio
+    - doc-faa-2022-lxj359-cedar-mor-entry
+    - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+    - doc-blackvault-2022-05-19-lxj359-kessel
+    - doc-metabunk-2022-05-19-blackvault-starlink-thread
+    - doc-fox2detroit-2022-04-22-starlink-string
+    - doc-wdiv-2022-04-21-starlink-metro-detroit
+    - doc-wkkj-2022-04-23-ohio-starlink
+    - doc-spaceflightnow-2022-04-21-starlink-4-14
+    - doc-debrief-2022-12-31-graves-science-not-stigma
+    - doc-graves-2023-07-26-written-testimony
+    - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+    - doc-airnav-2026-esl-kessel-vor
+  people:
+    - anon:wvairliner-2022-lxj359-pilot
+    - group:wvairliner-2022-other-aircrews
+    - anon:wvairliner-2022-reddit-poster
+    - anon:wvairliner-2022-metabunk-thread-starter
+    - person:john-greenewald
+    - person:ryan-graves
+  analyses:
+    - ana-faa-zdc-2022-04-mor-classification
+    - ana-reddit-2022-04-23-avionics-disrupted
+    - ana-metabunk-2022-05-19-starlink-train
+    - ana-graves-2022-12-31-uap-safety-incident
+    - ana-graves-2023-07-26-wv-safety-of-flight
+    - ana-aiaa-uapioc-2025-04-electrical-failure-incident
+    - ana-xenograph-2026-wv22-graves-alert-is-lxj359
+    - ana-xenograph-2026-wv22-sky-check
+  context:
+    - ctx-astro-2022-04-22-kessel
+    - ctx-launches-2022-04-21-starlink-4-14
+timeline:
+  - when: 21 Apr 2022, 13:51 EDT
+    start: 2022-04-21T13:51-04:00
+    what: A Falcon 9 launches 53 Starlink satellites (Starlink 4-14) from Cape Canaveral; release planned into a 304 x 318
+      km orbit about an hour later.
+    records:
+      - ctx-launches-2022-04-21-starlink-4-14
+    sources:
+      - ref: doc-spaceflightnow-2022-04-21-starlink-4-14
+        strength: verified_primary
+  - when: 21 Apr 2022, from about 21:30 EDT
+    start: 2022-04-21T21:30-04:00
+    what: Strings of lights are reported over Cleveland (from about 9:30 pm) and Southeast Michigan (Fox 2 gives about 9:49
+      pm for Starlink-G4-14 from Metro Detroit); local stations put them down to Starlink.
+    sources:
+      - ref: doc-wkkj-2022-04-23-ohio-starlink
+        strength: verified_primary
+      - ref: doc-fox2detroit-2022-04-22-starlink-string
+        strength: verified_primary
+      - ref: doc-wdiv-2022-04-21-starlink-metro-detroit
+        strength: verified_primary
+  - when: 21 Apr 2022, 21:52 EDT (22 Apr 01:52 UTC)
+    start: 2022-04-21T21:52-04:00
+    what: LXJ359 at FL450, 3 miles south-west of ESL, reports a bright light at FL550 that becomes a string of lights; passing
+      underneath, the lights go off, something is still visible, and the jet has double ARS and double autopilot failures.
+      Other flights (SWA368, SWA1393, UAL46) report seeing it; pilots discuss it on guard.
+    records:
+      - rpt-2022-04-21-kessel-lxj359
+      - ctx-astro-2022-04-22-kessel
+    sources:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        strength: verified_primary
+      - ref: doc-faa-2022-04-22-zdc-mor-alert-lxj359
+        strength: verified_primary
+  - when: 22 Apr 2022 (time not stated)
+    start: '2022-04-22'
+    what: An FAA MOR alert for ZDC, number ZDC-M-2022/04/21-0001, goes out with the same summary and links to the CEDAR
+      entry; the date it was sent is not shown.
+    records:
+      - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+      - ana-faa-zdc-2022-04-mor-classification
+    sources:
+      - ref: doc-faa-2022-04-22-zdc-mor-alert-lxj359
+        strength: verified_primary
+  - when: 23 Apr 2022
+    start: '2022-04-23'
+    what: An anonymous Reddit poster shares a screenshot of the alert, citing FAA contacts, and calls LXJ359 a Flexjet Embraer
+      Phenom business jet; a later update relays that the pilot saw a silhouette after the lights went out.
+    records:
+      - ana-reddit-2022-04-23-avionics-disrupted
+    sources:
+      - ref: doc-reddit-2022-04-23-faa-memo-ufo-sighting
+        strength: secondary_only
+      - ref: doc-blackvault-2022-05-19-lxj359-kessel
+        strength: verified_primary
+  - when: 25 Apr 2022
+    start: '2022-04-25'
+    what: John Greenewald (The Black Vault) files a FOIA request with the FAA about the 22 April sighting.
+    sources:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        strength: verified_primary
+      - ref: doc-blackvault-2022-05-19-lxj359-kessel
+        strength: verified_primary
+  - when: 26 Apr 2022
+    start: '2022-04-26'
+    what: The draft MOR is printed at the FAA (printer's date on both pages).
+    records:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    sources:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        strength: verified_primary
+  - when: 9 May 2022
+    start: '2022-05-09'
+    what: 'The FAA answers FOIA 2022-06785: Boston Center has no records; Washington Center releases the MOR and ATC audio
+      (the right audio file only on a third send, per The Black Vault).'
+    records:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-faa-2022-lxj359-atc-audio
+    sources:
+      - ref: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+        strength: verified_primary
+      - ref: doc-blackvault-2022-05-19-lxj359-kessel
+        strength: verified_primary
+  - when: 19-20 May 2022
+    start: '2022-05-19'
+    what: The Black Vault posts the release under the headline 'FAA Confirmed UFO Sighting'; a Metabunk thread opened the
+      same day proposes the Starlink 4-14 train and, on 20 May, a video of the pass entering the Earth's shadow.
+    records:
+      - doc-blackvault-2022-05-19-lxj359-kessel
+      - ana-metabunk-2022-05-19-starlink-train
+    sources:
+      - ref: doc-blackvault-2022-05-19-lxj359-kessel
+        strength: verified_primary
+      - ref: doc-metabunk-2022-05-19-blackvault-starlink-thread
+        strength: verified_primary
+  - when: 31 Dec 2022
+    start: '2022-12-31'
+    what: Ryan Graves, in The Debrief, cites the case as an FAA alert about a "commercial aircraft over West Virginia", linking
+      The Black Vault page.
+    records:
+      - ana-graves-2022-12-31-uap-safety-incident
+    sources:
+      - ref: doc-debrief-2022-12-31-graves-science-not-stigma
+        strength: verified_primary
+  - when: 26 Jul 2023
+    start: '2023-07-26'
+    what: Graves's written testimony for the House Oversight subcommittee hearing repeats it as an April 2022 FAA alert to
+      operation managers, without a source; Graves does not raise it in the oral hearing.
+    records:
+      - ana-graves-2023-07-26-wv-safety-of-flight
+      - evt-house-oversight-uap-hearing-2023
+    sources:
+      - ref: doc-graves-2023-07-26-written-testimony
+        strength: verified_primary
+  - when: Apr 2025
+    start: 2025-04
+    what: An AIAA UAP Integration & Outreach Committee opinion paper (Graves a co-author) lists it as an 'incident' in which
+      a bright light passing overhead caused the failures, citing the MOR; a second upload in August 2025 keeps the wording.
+    records:
+      - ana-aiaa-uapioc-2025-04-electrical-failure-incident
+    sources:
+      - ref: doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+        strength: verified_primary
+  - when: 8 Apr 2026
+    start: '2026-04-08'
+    what: A Metabunk member adds a link to the ATC audio in the 2022 thread.
+    sources:
+      - ref: doc-metabunk-2022-05-19-blackvault-starlink-thread
+        strength: verified_primary
+conflicts:
+  - id: cf-wv22-plane
+    record: rpt-2022-04-21-kessel-lxj359
+    field: details (plane)
+    description: What kind of plane LXJ359 was.
+    status: open
+    candidates:
+      - value: LXJ359, type code E55 (no operator or model named)
+        refs:
+          - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+          - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+      - value: a Flexjet Embraer Phenom business jet
+        refs:
+          - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - value: '"a commercial aircraft"'
+        refs:
+          - doc-debrief-2022-12-31-graves-science-not-stigma
+          - doc-graves-2023-07-26-written-testimony
+      - value: an airliner
+        refs: []
+        note: Xenograph's own stub title (December 2026), drawn from Graves's wording; changed when compiled.
+    related_analyses:
+      - ana-xenograph-2026-wv22-graves-alert-is-lxj359
+    next_step: 'Lean: a business jet, as the FAA type code and the only source naming a model agree. ''Commercial'' may describe
+      the operation rather than the plane. Next: the ATC audio (callsign and any company name), an FAA registry or operator
+      check for the callsign that night.'
+  - id: cf-wv22-failure-link
+    record: rpt-2022-04-21-kessel-lxj359
+    field: sensors (plane's systems)
+    description: How the instrument failures are tied to the object.
+    status: open
+    candidates:
+      - value: 'happened while underneath it; no cause stated ("Also, while underneath the aircraft had...")'
+        refs:
+          - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+          - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+      - value: passing beneath it apparently disrupted the avionics; the failure came when the lights went out
+        refs:
+          - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - value: happened while passing beneath (or flying under) a UAP (Graves's wording)
+        refs:
+          - doc-debrief-2022-12-31-graves-science-not-stigma
+          - doc-graves-2023-07-26-written-testimony
+      - value: caused by a bright light passing overhead
+        refs:
+          - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+    related_analyses:
+      - ana-faa-zdc-2022-04-mor-classification
+      - ana-aiaa-uapioc-2025-04-electrical-failure-incident
+      - ana-xenograph-2026-wv22-sky-check
+    next_step: 'Next: the ATC audio, the final MOR, any operator maintenance entry or crew report.'
+  - id: cf-wv22-date
+    record: rpt-2022-04-21-kessel-lxj359
+    field: observed.start (date)
+    description: The date given for the sighting.
+    status: resolved_by_primary
+    candidates:
+      - value: 22 April 2022 (UTC date, 0152Z)
+        refs:
+          - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+          - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+          - doc-blackvault-2022-05-19-lxj359-kessel
+      - value: 21 April 2022 (local date; the MOR number ZDC-M-2022/04/21-0001)
+        refs:
+          - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - value: April 2022
+        refs:
+          - doc-graves-2023-07-26-written-testimony
+      - value: 9 May 2022 (given as the date of the MOR)
+        refs:
+          - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+        note: The date of the FAA's FOIA letter.
+    next_step: 'Lean: one instant, 01:52 UTC on 22 April = 9:52 pm EDT on 21 April. Next: none.'
+  - id: cf-wv22-local-time
+    record: rpt-2022-04-21-kessel-lxj359
+    field: observed.start (local time)
+    description: The local clock time.
+    status: resolved_by_primary
+    candidates:
+      - value: 8:52 pm EST
+        refs:
+          - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - value: 0152Z, which is 9:52 pm EDT (computed)
+        refs:
+          - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    next_step: 'Lean: both are 01:52 UTC; the poster used EST although Eastern Daylight Time applied in April. Next: none.'
+  - id: cf-wv22-release-recipient
+    record: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+    field: availability (who received the FOIA release)
+    description: To whom the FAA released the MOR.
+    status: resolved_by_primary
+    candidates:
+      - value: John Greenewald, The Black Vault (FOIA 2022-06785)
+        refs:
+          - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+          - doc-blackvault-2022-05-19-lxj359-kessel
+      - value: the National Security Archive
+        refs:
+          - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+        note: The paper's own link is to The Black Vault's PDF.
+    next_step: 'Lean: The Black Vault, per the FAA letter. Next: none.'
+  - id: cf-wv22-alert-recipients
+    record: doc-faa-2022-04-22-zdc-mor-alert-lxj359
+    field: summary (who the alert went to)
+    description: Who the FAA alert was addressed to.
+    status: open
+    candidates:
+      - value: 'MOR Alert for ZDC (recipients blacked out in the screenshot; footer refers to the Service Area QA office)'
+        refs:
+          - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+      - value: the FAA's operation managers
+        refs:
+          - doc-debrief-2022-12-31-graves-science-not-stigma
+          - doc-graves-2023-07-26-written-testimony
+    next_step: 'Lean: compatible (an automated MOR alert to facility staff); the screenshot does not show the list. Next:
+      FAA distribution rules for CEDAR MOR alerts.'
+open_questions:
+  - id: oq-wv22-atc-audio
+    question: What do the ATC recordings say (the pilot's words, the controller's, the other flights' reports and the guard
+      chatter), and do they give the object's direction, motion and how long the failures lasted?
+    records:
+      - doc-faa-2022-lxj359-atc-audio
+    next_sources:
+      - doc-faa-2022-lxj359-atc-audio
+  - id: oq-wv22-failures
+    question: Were the double ARS and autopilot failures logged, diagnosed or reported by the operator, and did the flight
+      continue normally to its destination? No FAA or NTSB follow-up has been found.
+    records:
+      - rpt-2022-04-21-kessel-lxj359
+    next_sources:
+      - doc-faa-2022-lxj359-cedar-mor-entry
+  - id: oq-wv22-other-crews
+    question: What did the crews of SWA368, SWA1393 and UAL46 report, where were they, and did any of them file reports of
+      their own?
+    records:
+      - group:wvairliner-2022-other-aircrews
+    next_sources:
+      - doc-faa-2022-lxj359-atc-audio
+  - id: oq-wv22-starlink-position
+    question: Where was the Starlink 4-14 train (and any other satellite train) at 01:52 UTC on 22 April 2022 relative to
+      the jet near ESL, and was it sunlit as seen from there?
+    records:
+      - ctx-launches-2022-04-21-starlink-4-14
+      - ctx-astro-2022-04-22-kessel
+    next_sources: []
+  - id: oq-wv22-lwb
+    question: Why does the MOR give LWB (Lewisburg, about 105 nm south-west of ESL) as the nearest airport when the jet was
+      3 miles from ESL? Is LWB only the chosen weather station, or does the position need checking?
+    records:
+      - rpt-2022-04-21-kessel-lxj359
+    next_sources:
+      - doc-faa-2022-lxj359-cedar-mor-entry
+      - doc-faa-2022-lxj359-atc-audio
+  - id: oq-wv22-final-mor
+    question: Was the draft MOR finalized or amended in CEDAR, and was there a Service Area QA review?
+    records:
+      - doc-faa-2022-lxj359-cedar-mor-entry
+    next_sources:
+      - doc-faa-2022-lxj359-cedar-mor-entry
+claims_ledger:
+  - claim: An airliner (or "commercial aircraft") lost its instruments under a UAP over West Virginia.
+    status_as_written: 'The FAA MOR records a plane with type code E55 (called a Flexjet Phenom business jet by the Reddit poster)
+      reporting double ARS and double autopilot failures while passing beneath a light it reported; "commercial aircraft"
+      is Graves''s term, ''airliner'' was Xenograph''s stub title.'
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - doc-graves-2023-07-26-written-testimony
+  - claim: The object caused the failures.
+    status_as_written: The MOR records them as happening while underneath and states no cause; 'apparently disrupted' is
+      the anonymous poster's, 'caused' the AIAA paper's. No investigation has been found.
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+  - claim: The FAA confirmed a UFO sighting.
+    status_as_written: The Black Vault's headline; the FAA released a MOR recording the pilot's report and ATC audio, without
+      comment on what was seen.
+    refs:
+      - doc-blackvault-2022-05-19-lxj359-kessel
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+  - claim: Other pilots saw it.
+    status_as_written: The MOR names three other callsigns that reported seeing it and a discussion on guard; none of their
+      own accounts has been read.
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+  - claim: It was the Starlink 4-14 satellite train.
+    status_as_written: Proposed on Metabunk from the launch date, the wording and same-evening Starlink sightings in Michigan;
+      the train's position relative to the jet has not been computed, and the failures are not addressed.
+    refs:
+      - doc-metabunk-2022-05-19-blackvault-starlink-thread
+      - doc-fox2detroit-2022-04-22-starlink-string
+narrative_drift:
+  - topic: The plane
+    earliest: LXJ359, type E55 (MOR, Apr 2022); a Flexjet Embraer Phenom business jet (Reddit, 23 Apr 2022)
+    later: '"A commercial aircraft" (Graves, Dec 2022 and Jul 2023); an airliner (Xenograph stub, Dec 2026)'
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - doc-debrief-2022-12-31-graves-science-not-stigma
+      - doc-graves-2023-07-26-written-testimony
+  - topic: Object and failures
+    earliest: 'Failures ''also, while underneath'' (MOR, Apr 2022)'
+    later: Passing beneath apparently disrupted the avionics (Reddit, Apr 2022); failures while passing beneath a UAP (Graves,
+      2022-2023); a bright light that caused the failures (AIAA, 2025)
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - doc-graves-2023-07-26-written-testimony
+      - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+  - topic: What was seen
+    earliest: An extremely bright light that became a string or line of lights; lights off, 'something there' (MOR, Apr 2022)
+    later: A silhouette after the lights went out (Reddit update, second-hand); 'a UAP' (Graves); 'a bright light passing
+      overhead' (AIAA, 2025)
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-reddit-2022-04-23-faa-memo-ufo-sighting
+      - doc-graves-2023-07-26-written-testimony
+      - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
+  - topic: What the FAA did
+    earliest: A MOR and an automated MOR alert for ZDC (Apr 2022); FOIA release with no comment (May 2022)
+    later: '''FAA Confirmed UFO Sighting'' (The Black Vault headline, May 2022); an alert to its operation managers (Graves,
+      2022-2023)'
+    refs:
+      - doc-faa-2022-04-22-zdc-mor-alert-lxj359
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-blackvault-2022-05-19-lxj359-kessel
+      - doc-graves-2023-07-26-written-testimony
+  - topic: Date and release
+    earliest: 22 April 2022 0152Z (MOR); released to The Black Vault on 9 May 2022
+    later: April 2022, no day (Graves, 2023); a MOR dated 9 May 2022, released to the National Security Archive (AIAA, 2025)
+    refs:
+      - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
+      - doc-graves-2023-07-26-written-testimony
+      - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-07'
