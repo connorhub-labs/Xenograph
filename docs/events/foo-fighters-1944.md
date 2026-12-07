@@ -28,7 +28,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **RAF reports (1944):** Mortimer and Simpson (January), Horton (April), No. 178 Squadron (October). Clarke and Roberts give earlier RAF cases (1942-43) that are not compiled here.
 - **Pacific and China (1945):** Chennault's report from China, B-29s over Tachikawa and Kawasaki, Fujiyama and Tokyo, a 549th NFS P-61 at Iwo Jima, and B-24 #616 over Truk.
 
-The extracts give times without a zone. The 415th flew from Dijon, then Ochey; the times are presumably local. The Truk report is in GCT.
+The extracts give times without a zone. The 415th flew from Dijon, then Ochey; the times are presumably local. The Truk report is in GCT. Report IDs use the first date of the night (the Hagenau report of 06:00 on 23 December is `rpt-1944-12-22-hagenau-two-lights`). The fifteen extracts of the 30 January list are grouped by night into ten reports: 23-24 December has two extracts, 26-27 December three and 27-28 December two.
 
 ## 2. Reports
 

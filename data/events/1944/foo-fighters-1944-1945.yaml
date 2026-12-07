@@ -403,7 +403,7 @@ timeline:
       - ana-newsweek-1945-01-15-anti-radar-or-me163
     sources:
       - ref: doc-time-1945-01-15-foo-fighter
-        strength: verified_primary
+        strength: verified_ocr_or_transcription
       - ref: doc-newsweek-1945-01-15-foo-fighters
         strength: verified_ocr_or_transcription
   - when: 16 Jan 1945
@@ -608,6 +608,8 @@ timeline:
       - ana-star-1947-07-06-secret-tests
       - rpt-1945-05-23-tokyo-b29-fireballs
     sources:
+      - ref: doc-keyhoe-1950-flying-saucers-are-real
+        strength: verified_ocr_or_transcription
       - ref: doc-star-1947-07-06-foo-fighters
         strength: located
       - ref: doc-wsj-1947-07-08-veteran-recalls-early-saucers
@@ -644,6 +646,8 @@ timeline:
     sources:
       - ref: doc-controller-1952-02-21-letter-afoin
         strength: verified_ocr_or_transcription
+      - ref: doc-justcause-1992-06-first-official-foo-fighter-records
+        strength: verified_ocr_or_transcription
       - ref: doc-ottinger-1952-04-23-letter
         strength: located
   - when: 14-17 Jan 1953
@@ -666,6 +670,8 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-justcause-1992-09-foo-fighter-records
         strength: verified_ocr_or_transcription
+      - ref: doc-wikipedia-foo-fighter
+        strength: secondary_only
       - ref: doc-lindell-1991-interviews-augspurger-ringwald
         strength: located
   - when: 2003-2016
@@ -782,7 +788,8 @@ conflicts:
         refs:
           - doc-wikipedia-foo-fighter
           - doc-krasney-2016-08-airspace-foo-fighters
-      - value: A pilot in the mess; possibly from French 'feu' (Wilkins 1954)
+      - value: A pilot in the mess; possibly from French 'feu' (Wilkins, 1954 book, excerpted in the same record as his
+          1951 article)
         refs:
           - doc-wilkins-1951-fate-strange-mystery-foo-fighters
       - value: An unknown American airman, probably in 1943 (Clarke and Roberts)
@@ -1039,9 +1046,10 @@ claims_ledger:
       static electricity.
     refs:
       - doc-usafe-1945-10-09-mcdonald-balls-of-fire
-  - claim: The Robertson Panel investigated the foo fighters.
-    status_as_written: The Durant report says foo fighters were cited, that Robertson and Alvarez had been concerned in
-      investigating them, and that Griggs knew most.
+  - claim: Robertson Panel members had investigated the foo fighters.
+    status_as_written: The Durant report says foo fighters were cited and that Robertson and Alvarez had been concerned
+      in investigating them (Griggs knew most); whether SHAEF's 'Mr. Robertson' of February 1945 was H. P. Robertson is
+      not established.
     refs:
       - doc-cia-1953-02-16-durant-report-robertson-panel
   - claim: The foo fighters stopped when the Allies crossed the Rhine.
@@ -1066,8 +1074,8 @@ narrative_drift:
       - doc-patrickgross-acufo-1944-11-23-saverne
   - topic: What the first crew saw
     earliest: One red light that vanished in a red streak (War Diary, as transcribed)
-    later: Eight or ten orange balls in a row (Chamberlin 1945); red balls in formation with invented dialogue and radar
-      banter (Wilkins 1951); 'luminous discs' (later books, per Gross)
+    later: Eight or ten orange balls in a row (Chamberlin 1945); red balls in formation, with dialogue and radar banter
+      added (Wilkins 1951); 'luminous discs' (later books, per Gross)
     refs:
       - doc-justcause-1992-06-first-official-foo-fighter-records
       - doc-chamberlin-1945-12-alm-foo-fighter-mystery
