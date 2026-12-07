@@ -1,9 +1,3 @@
-# v0.59.0
+# v0.60.0
 
-Three new worked events:
-
-- **The airship wave, United States, November 1896 - May 1897** (`evt-airship-wave-1896-1897`): 19 reports, 73 documents, 39 analyses and 23 conflicts, including Aurora, Texas and the Le Roy, Kansas story.
-- **Battle of Los Angeles, 24-25 February 1942** (`evt-battle-of-los-angeles-1942-02-25`): 12 reports, 61 documents (including three Newspapers.com pages from the days after), 18 analyses and 15 conflicts.
-- **Boianai, Papua New Guinea, 26-27 June 1959** (`evt-boianai-new-guinea-1959-06-26`): 12 reports, 50 documents, 27 analyses and 23 conflicts. The Australian press found on Trove is not folded in yet.
-
-New light, motion and sound vocabulary terms from the airship records.
+Kaikoura lights, New Zealand, 1978: the New Zealand press is folded in from Papers Past (National Library of New Zealand), mostly the Press (Christchurch), December 1978 to June 1979. This release adds 24 new documents, 3 new reports and 7 new analyses, plus new versions, conflicts and drift rows in the event, write-up and narrative.
