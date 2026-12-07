@@ -1,0 +1,82 @@
+id: ctx-astro-1983-03-hudson-valley
+record_type: context
+layer: astronomy
+about:
+  - evt-hudson-valley-1982-1986
+  - rpt-1983-03-17-kent-brewster-i84
+  - rpt-1983-03-24-yorktown
+  - rpt-1984-07-24-indian-point
+  - rpt-1984-08-20-mahopac
+site:
+  name: Brewster, Yorktown Heights, Buchanan (Indian Point) and Mahopac, N.Y. (town centres)
+  lat: 41.33
+  lon: -73.78
+  uncertainty_mi: 12
+  note: Brewster 41.40N 73.62W; Yorktown Heights 41.27N 73.78W; Indian Point 41.27N 73.95W; Mahopac 41.37N 73.73W; hand-set.
+time_window:
+  start: 1983-03-17T20:00-05:00
+  end: 1984-08-20T22:00-04:00
+  timezone: EST (UTC-5) in March 1983; EDT (UTC-4) in July-August 1984
+fact: On 17 March 1983 at 20:40 EST at Brewster the sky was fully dark (astronomical darkness from 19:35); a thin crescent
+  Moon (12 percent lit) stood 5 deg up in the west (azimuth 278) and set at 21:10, with Venus on the western horizon. On
+  24 March 1983 at 20:45 EST at Yorktown Heights a gibbous Moon (82 percent lit) was high in the south (68 deg up, azimuth
+  174); Venus was 2 deg up in the west and set soon after. On 24 July 1984 at 22:30 EDT at Indian Point there was no Moon
+  (set 17:06); Jupiter (25 deg up, south), Saturn (20 deg, south-west) and Mars (18 deg, south-west) were up, and astronomical
+  darkness had just begun (22:16). On 20 August 1984 at 21:00 EDT at Mahopac the Sun was 13.5 deg below the horizon (nautical
+  twilight), the Moon below the horizon, and Jupiter, Mars and Saturn up in the south and south-west.
+rows:
+  - site: Brewster
+    date: '1983-03-17'
+    time_local: '20:40'
+    sun_alt: -29.3
+    moon_alt: 5
+    moon_az: 278
+    moon_illum_pct: 12
+    venus_alt: 0
+  - site: Yorktown Heights
+    date: '1983-03-24'
+    time_local: '20:45'
+    sun_alt: -28.3
+    moon_alt: 68
+    moon_az: 174
+    moon_illum_pct: 82
+    venus_alt: 2
+  - site: Indian Point
+    date: '1984-07-24'
+    time_local: '22:30'
+    sun_alt: -19.6
+    moon_alt: -25
+    moon_illum_pct: 14
+    jupiter_alt: 25
+    jupiter_az: 171
+    mars_alt: 18
+    saturn_alt: 20
+  - site: Mahopac
+    date: '1984-08-20'
+    time_local: '21:00'
+    sun_alt: -13.5
+    moon_alt: -24
+    moon_illum_pct: 38
+    jupiter_alt: 25
+    mars_alt: 19
+    saturn_alt: 18
+method: Skyfield 1.55 with JPL DE421 (topocentric apparent altitude, no refraction); twilight and moonrise times from Skyfield's
+  almanac for each town centre.
+inputs:
+  - Hand-set town centres (see site note)
+  - 'Times as reported: 20:40 and 21:00 EST 17 Mar 1983; 20:45 and 21:30 EST 24 Mar 1983; 22:30 EDT 24 Jul 1984; 21:00 EDT
+    20 Aug 1984'
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_hudsonvalley1983.py
+  script_status: in_repo
+  run_on: '2026-12-06'
+limitations: Says where the Sun, Moon and planets were; it does not say what anyone saw. The reports describe several lights
+  in a V moving across the sky, which no single celestial body matches; the record is here so the bright Moon of 24 March
+  1983 and the crescent of 17 March are on file.
+record_meta:
+  created: '2026-12-06'
+  created_by: xenograph (claude)
