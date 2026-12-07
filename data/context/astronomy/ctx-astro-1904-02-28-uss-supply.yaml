@@ -1,0 +1,58 @@
+id: ctx-astro-1904-02-28-uss-supply
+record_type: context
+layer: astronomy
+about:
+  - rpt-1904-02-28-uss-supply-pacific
+site:
+  name: U.S.S. Supply's reported position at the sighting (35 deg 58 min N, 128 deg 36 min W), Pacific Ocean
+  lat: 35.967
+  lon: -128.6
+  uncertainty_mi: 10
+time_window:
+  start: 1904-02-28T06:10-08:34
+  end: 1904-02-28T06:13-08:34
+  timezone: local mean time at 128 deg 36 min W (UTC-8:34); the on-board time convention is not stated
+fact: 'At 6:10 local mean time (14:44 UTC) the Sun was 5.4 deg below the horizon in the east (azimuth 96); sunrise came at
+  about 6:32 local mean time. The Moon, 91 per cent lit, was already below the horizon in the north-west (altitude -18, azimuth
+  304). If the Supply kept local apparent time (12 minutes behind mean time that day) the Sun was 2.9 deg below the horizon;
+  if Pacific standard time, 12.3 deg below. The Review''s ''Greenwich mean time 3 hours 12 minutes'' does not match: 03:12
+  UTC is 6:37 p.m. local mean time; read as an astronomical Greenwich time counted from noon (15:12 UTC civil), it is 6:37
+  a.m. local mean time, 27 minutes after the 6:10 given. The observation position is about 361 statute miles (314 nautical)
+  from the Golden Gate on a bearing of 251 deg (WSW); the dateline position printed above the report is about 300 statute
+  miles (261 nautical), bearing 252, and lies 61 miles ENE of the observation position.'
+values:
+  utc_of_0610_lmt: '1904-02-28T14:44Z'
+  sun_alt_0610_lmt_deg: -5.4
+  sun_az_0610_lmt_deg: 96.4
+  sunrise_lmt: '06:32'
+  moon_alt_0610_lmt_deg: -18.1
+  moon_az_0610_lmt_deg: 304.4
+  moon_illuminated_pct: 91
+  apparent_minus_mean_time_min: -12.3
+  sun_alt_0610_lat_deg: -2.9
+  sun_alt_0610_pst_deg: -12.3
+  gmt_0312_as_lmt: '18:37'
+  gmt_1512_as_lmt: '06:37'
+  golden_gate_to_obs_position_statute_mi: 361
+  golden_gate_to_obs_position_bearing_deg: 251
+  golden_gate_to_dateline_position_statute_mi: 300
+  obs_to_dateline_position_statute_mi: 61
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az at sea level, no refraction (sunrise with skyfield's standard
+  refraction). Great-circle distances on a sphere of radius 3,958.76 mi. The Golden Gate point is rounded (37.807, -122.475).
+inputs:
+  - Position 35 deg 58 min N, 128 deg 36 min W (doc-mwr-1904-03-schofield-remarkable-meteors, paragraph 1)
+  - Dateline position 36 deg 20 min N, 127 deg 36 min W (same page)
+  - 28 Feb 1904, 6:10 a.m. on-board time, run as local mean, local apparent and UTC-8
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_usssupply1904.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: The on-board time convention is not stated in any source read. Altitudes are geometric. The position's accuracy (dead reckoning or observed) is not stated. The 'astronomical
+  day from noon' reading of the Greenwich figure is offered as one possibility; it does not reconcile the figure with 6:10.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)

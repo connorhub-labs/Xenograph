@@ -8,7 +8,7 @@ Reports say what was reported. The Project Grudge status reports, the photo labo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 37 | 14 verified, 12 verified_ocr, 8 known_unlocated, 3 located |
+| Documents | 37 | 15 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
 | People | 30 | 22 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 23 | 19 different authors |
 | Links | 0 |  |
