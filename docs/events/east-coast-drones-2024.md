@@ -7,15 +7,15 @@ Reports say what was reported. The statements of the FBI, DHS, FAA, Pentagon and
 <!-- xenograph:counts evt-east-coast-drones-2024-11 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 17 | 0 Project Blue Book, 17 from other documents |
-| Documents | 81 | 71 verified, 3 sought, 3 secondary_only, 3 located, 1 known_unlocated |
-| People | 51 | 30 named (public role or publicly tied to the case), 19 groups, 2 pseudonymous individuals |
-| Analyses | 25 | 25 different authors |
+| Reports | 18 | 0 Project Blue Book, 18 from other documents |
+| Documents | 89 | 79 verified, 3 sought, 3 secondary_only, 3 located, 1 known_unlocated |
+| People | 57 | 36 named (public role or publicly tied to the case), 19 groups, 2 pseudonymous individuals |
+| Analyses | 28 | 28 different authors |
 | Links | 1 |  |
 | Context facts | 0 |  |
-| Conflicts | 17 | 17 open |
-| Open questions | 12 |  |
-| Timeline entries | 39 |  |
+| Conflicts | 18 | 18 open |
+| Open questions | 13 |  |
+| Timeline entries | 46 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -31,7 +31,7 @@ Related records, linked rather than repeated: `evt-wright-patterson-drones-2024-
 | Report | When (Eastern) | Who | What | Main source |
 |---|---|---|---|---|
 | `rpt-2024-11-13-picatinny-arsenal-reports` | 13 Nov - 6 Dec 2024 | Picatinny personnel; garrison commander Lt. Col. Craig Bonham II | 11 confirmed reports of evening drone activity, seven unconfirmed; the December sightings visual, by trained security staff (Joint Staff) | Fox News citing the Daily Record; News 12; White House background call |
-| `rpt-2024-11-18-morris-county-first-night` | 18 Nov, evening | police on patrol and residents | several drones over Morris County, some near Picatinny; the FAA found no evidence of drones | DroneLife; The War Zone |
+| `rpt-2024-11-18-morris-county-first-night` | 18 Nov, evening | police on patrol and residents | several drones over Morris County, some near Picatinny; the FAA found no evidence of drones | DroneLife; The War Zone; Star-Ledger 21 Nov (first in print); Daily Record 29 Nov |
 | `rpt-2024-11-19-bedminster-trump-national` | 19 Nov, evening | a Bedminster police sergeant (`witness:bedminster-2024-11-19-police-sergeant`) | at least five drones with red and blue strobes over Trump National | 2026 records review (secondary only) |
 | `rpt-2024-11-26-raritan-valley-medevac` | 26 Nov | NorthStar medevac crew and responders | three drones near a landing helicopter, which aborted | DHS FOIA release (TSA slides) |
 | `rpt-2024-12-04-jefferson-township-police-hq` | 4 Dec, about 17:00 | Jefferson Township officers | a gray fixed-wing drone the size of a car low over police headquarters | 2026 records review (secondary only) |
@@ -42,6 +42,7 @@ Related records, linked rather than repeated: `evt-wright-patterson-drones-2024-
 | `rpt-2024-12-12-hunterdon-kim-patrol` | 12 Dec, night | Sen. Andy Kim with Clinton Township police | 5-7 low lights at a time, some hovering or reversing; later judged mostly planes | Kim's X thread and press release |
 | `rpt-2024-12-12-davidsonville-hogan` | 12 Dec, evening | former Maryland governor Larry Hogan | dozens of large drones over his home for about 45 minutes; video | Southern Maryland Chronicle; Futurism |
 | `rpt-2024-12-sea-girt-offshore-drones` | December | observers near a base at Sea Girt | six or seven large drones coming in from the ocean, hovering at the coast | DHS FOIA release |
+| `rpt-2024-12-warren-county-swangin` | about early Dec ("last week" in a story printed 13 Dec) | astronomer Gary Swangin (`person:gary-swangin`), named in the press | one stationary object about 200 ft up with flashing red and green strobes, then moving off north-west, near his Warren County home | Ridgewood News, 13 Dec, p. 2A |
 | `rpt-2024-12-clinton-gray-mist` | December | a witness in Clinton (`witness:clinton-2024-12-gray-mist`) | a drone that dipped and rose and seemed to spray gray mist | DHS FOIA release |
 | `rpt-2024-12-13-stewart-airport-runways` | 13 Dec, 21:40-22:45 | FAA report passed to the airport | drone activity; runways closed about an hour | NBC News; CBS New York |
 | `rpt-2024-12-13-wright-patterson-afb` | 13-14 Dec | base personnel | small drones near and over the base; airspace closed about four hours | WOSU |
@@ -64,9 +65,15 @@ Related records, linked rather than repeated: `evt-wright-patterson-drones-2024-
 | `doc-dhs-2025-05-05-foia-hqfo-01452-nj-drones` | all 10 pages (text layer) |
 | `doc-nygov-2024-12-14-hochul-drone-statement`, `doc-nj-gov-2024-12-12-murphy-letter-biden`, `doc-kim-x-2024-12-14-mostly-planes-thread` | secondary only: quoted at length in press, originals not fetched |
 | `doc-dhs-uap-sightings-nj-page` | sought: named in the FOIA letter, not found |
-| `doc-dailyrecord-2024-11-morris-drones`, `doc-app-2024-12-ocean-county-coast-guard`, `doc-starledger-2024-12-nj-drones` | newspaper leads, not read (known_unlocated / sought) |
+| `doc-starledger-2024-11-21-police-investigating-drones` | Newspapers.com page image (Star-Ledger, 21 Nov 2024, p. A4) |
+| `doc-dailyrecord-2024-11-29-fbi-looks-into-morris` | Newspapers.com page images (Daily Record, 29 Nov 2024, pp. 1A and 3A) |
+| `doc-ridgewood-2024-12-13-drones-astronomers`, `doc-ridgewood-2024-12-13-sightings-legit` | Newspapers.com page image (Ridgewood News, 13 Dec 2024, p. 2A; the first story's front page is missing) |
+| `doc-njherald-2024-12-22-faa-bans-drones`, `doc-njherald-2024-12-22-reuters-laser-strikes` | Newspapers.com page image (New Jersey Herald, 22 Dec 2024, p. 2B) |
+| `doc-starledger-2025-01-30-trump-explanation-dissatisfies` | Newspapers.com page image (Star-Ledger, 30 Jan 2025, p. A5) |
+| `doc-jerseyjournal-2024-12-11-rules-for-flying-drones` | Newspapers.com page image (Jersey Journal, 11 Dec 2024, p. 4; the continuation page is missing) |
+| `doc-dailyrecord-2024-11-morris-drones`, `doc-app-2024-12-ocean-county-coast-guard`, `doc-starledger-2024-12-nj-drones` | newspaper leads, not read (known_unlocated / sought); the Daily Record of 15 Nov 2024, p. 6A, was checked and has no drone story |
 
-Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLife, Flying, AVweb, The Hill, New Jersey Monitor, Inquirer and others) were read in full as saved text. Copyrighted pages are pointers only; local copies are in the archive copy. Video (TV interviews, Kim's and Hogan's videos, hearing video) was not reviewed (`oq-ecd-media-leads`).
+Eight Newspapers.com page images were read on the image: the 21 Nov Star-Ledger brief is the earliest print report read. Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLife, Flying, AVweb, The Hill, New Jersey Monitor, Inquirer and others) were read in full as saved text. Copyrighted pages are pointers only; local copies are in the archive copy. Video (TV interviews, Kim's and Hogan's videos, hearing video) was not reviewed (`oq-ecd-media-leads`).
 
 ## 4. Official statements in order
 
@@ -89,6 +96,7 @@ Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLi
 |---|---|---|
 | `ana-faa-2024-11-19-no-evidence-morris` | FAA | no drones found on the first night |
 | `ana-west-2024-12-planes-misidentified` | Mick West | a flap; high planes taken for low drones |
+| `ana-costello-pedota-2024-12-mostly-planes` | Tom Costello and Chris Pedota (NorthJersey.com drone pilots) | most recent sightings, if not all, look like planes |
 | `ana-smith-2024-12-10-possible-foreign-power` | Rep. Chris Smith | drones from the ocean, possibly a foreign power (disagrees with the 16 Dec assessment) |
 | `ana-van-drew-2024-12-11-iranian-vessel-claim` | Rep. Jeff Van Drew | an Iranian "mothership" offshore (disagrees with the Pentagon) |
 | `ana-dod-singh-2024-12-11-not-military-no-foreign-vessel` | Pentagon (Singh) | not military, no foreign link, no Iranian vessel (disagrees with Van Drew) |
@@ -105,6 +113,8 @@ Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLi
 | `ana-murphy-2024-12-no-public-safety-concern` | Gov. Phil Murphy | no public safety concern; more federal help needed (agrees with 16 Dec) |
 | `ana-tsa-famsnwk-2024-12-17-sightings-review` | TSA air marshals, Newark | four reports matched to planes |
 | `ana-wh-2025-01-28-faa-authorized-research` | White House | FAA-authorized flights plus hobbyists (revises Trump's December view; partly agrees with 16 Dec) |
+| `ana-bergen-2025-01-29-not-buying-it` | Assemblyman Brian Bergen | the FAA-authorized explanation does not fit the December restrictions and detection deployment (disagrees with 28 Jan) |
+| `ana-herd-2025-01-29-not-nuts-but-unanswered` | Ryan Herd, former Pequannock mayor | residents saw real flights, but who and why is unanswered (partly agrees with 28 Jan) |
 | `ana-spedero-2025-04-29-decline-after-tfrs` | Rear Adm. Paul Spedero | sightings fell after the TFRs |
 | `ana-timmons-2025-04-29-public-left-without-answers` | Rep. William Timmons | the public was left without answers (agrees with 28 Jan; disagrees with 16 Dec) |
 | `ana-petti-2025-05-09-feds-knew` | Matthew Petti (Reason) | the government knew by 17 Dec and did not say |
@@ -117,8 +127,9 @@ Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLi
 
 | Conflict | In short |
 |---|---|
-| `cf-ecd-first-date` | 13 Nov (Picatinny count), 18 Nov (first reports), 19 Nov (prosecutor) or "late November" |
-| `cf-ecd-morris-first-night` | patrol officers saw drones vs the FAA found none |
+| `cf-ecd-first-date` | 13 Nov (Picatinny count), 18 Nov (first reports; first in print 21 Nov), 19 Nov (prosecutor), "late November", "in November", or Warren County sightings over the month before late November |
+| `cf-ecd-morris-first-night` | patrol officers saw drones; residents' reports plus patrol officers; observer not stated (first print); Picatinny's "numerous reports"; vs the FAA found none |
+| `cf-ecd-laser-period` | 59 New Jersey laser reports in the first half of December (Reuters) or in all of December (NJ 101.5) |
 | `cf-ecd-picatinny-unconfirmed` | seven unconfirmed: "two by aircraft" or "unconfirmed or airplanes" |
 | `cf-ecd-picatinny-spokesman-name` | Rider or Ryder |
 | `cf-ecd-tip-count` | 3,000+, about 5,000, over 5,000, or 7,000+ logged sightings |
@@ -137,7 +148,8 @@ Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLi
 
 ## 7. Notes for readers
 
-- The earliest record of the wave is the suspicious activity reports of 18 November, known through the FBI official on the 14 December call; the FAA statement of the following day said it found no drones.
+- The earliest record of the wave is the suspicious activity reports of 18 November, known through the FBI official on the 14 December call; the FAA statement of the following day said it found no drones. The earliest print report read is a Star-Ledger brief of 21 November that names no observer. The Daily Record of 15 November was checked because it might have carried an earlier report; its only drones are fire-service drones filming a wildfire. A Warren County college president's late-November remark about sightings "over the past month" is the only pointer read to anything before 13 November, and it gives no dates.
+- The New Jersey Herald (22 Dec) says FBI Newark opened its case after a State Police drone sighting on 20 November; no other source read says what that sighting was (`oq-ecd-fbi-trigger`).
 - The DHS/FBI statement of 12 December says there were no sightings in restricted airspace; the Navy (13 Dec) and the Joint Staff (14 Dec) then confirmed visual sightings over Earle and Picatinny. Both versions are kept.
 - The FBI's "5,000" is a count of tips, not of drones or of people; fewer than 100 became leads.
 - Four reports, and only four, are matched to specific planes in a released federal document (the TSA slides); the federal statements describe the rest in general terms.
