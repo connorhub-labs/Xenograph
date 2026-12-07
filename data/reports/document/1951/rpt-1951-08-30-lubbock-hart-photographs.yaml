@@ -14,6 +14,7 @@ source_ref:
     - ref: doc-ruppelt-1956-report-on-ufos
     - ref: doc-menzel-1953-flying-saucers
     - ref: doc-burleson-2001-iur-new-findings-lubbock
+    - ref: doc-abqjournal-1951-09-01-lubbock-youth-photographs
 category: aerial
 observed:
   start:
@@ -59,6 +60,13 @@ observed:
         origin: secondary
         ref: doc-burleson-2001-iur-new-findings-lubbock
         verification: verified_ocr
+      - value: '1951-08-30'
+        as_written: objects he said he saw flash over Lubbock last night (dateline Aug. 31)
+        origin: press
+        ref: doc-abqjournal-1951-09-01-lubbock-youth-photographs
+        pages: '1'
+        verification: verified
+        note: AP, 31 August; the earliest dated version read.
 location:
   as_written: the back yard of his parents' home, Lubbock
   lat: 33.58
@@ -143,10 +151,21 @@ features:
   object_count:
     as_written: 18 or 20 objects
     value: 18-20
-    status: known
-    origin: source_text
-    ref: doc-bluebook-1951-08-31-matador-file
-    verification: verified
+    status: conflicting
+    candidates:
+      - value: 18-20
+        as_written: 18 or 20 objects
+        origin: source_text
+        ref: doc-bluebook-1951-08-31-matador-file
+        verification: verified
+        note: Hart to OSI, 20 Sept 1951, of what he saw.
+      - value: about 18 in one picture, about 21 in another
+        as_written: about 18 lights or objects in one picture and about 21 in another
+        origin: press
+        ref: doc-abqjournal-1951-09-01-lubbock-youth-photographs
+        pages: '1'
+        verification: verified
+        note: AP, 31 Aug 1951, counting the photographs.
 sensors:
   - kind: photo
     status: known
@@ -167,6 +186,12 @@ details:
     origin: source_text
     ref: doc-grudge-1951-11-lubbock-trip-interviews
     verification: verified_ocr
+  - text: 'To the AP on 31 August: mysterious, shiny objects, faster than any jets he had seen.'
+    origin: press
+    ref: doc-abqjournal-1951-09-01-lubbock-youth-photographs
+    pages: '1'
+    verification: verified
+    attributed_to: person:carl-hart-jr
   - text: He said the formation looked U-shaped but the negatives showed a V (Status Report No. 2).
     origin: source_text
     ref: doc-grudge-1951-12-31-status-report-2

@@ -13,13 +13,14 @@ description: From the evening of 25 August 1951 Texas Technological College prof
 period:
   start: 1951-08-25T21:10-06:00
   end: '1951-11-01'
-  note: From the professors' first flight to the last flights they counted (about 1 November 1951). The Albuquerque (25
+  note: From the professors' first flight to the last flights they counted (about 1 November 1951). An earlier sighting by J. Russell Heitman about four nights before 25 August is mentioned in the first AP story (rpt-1951-08-21-lubbock-heitman). The Albuquerque (25
     Aug), Larson AFB (26 Aug) and Matador (31 Aug) reports fall inside it.
 region: Lubbock and Matador, Texas; Albuquerque, New Mexico; Larson AFB, Washington; United States
 category: uap
 write_up: docs/events/lubbock-1951.md
 members:
   reports:
+    - rpt-1951-08-21-lubbock-heitman
     - rpt-1951-08-25-albuquerque-flying-wing
     - rpt-1951-08-25-lubbock-professors-first-flights
     - rpt-1951-08-26-larson-afb-radar
@@ -34,6 +35,7 @@ members:
     - rpt-1951-09-lubbock-avalanche-rooftop-birds
     - rpt-1951-lubbock-area-plover-observer
   documents:
+    - doc-abqjournal-1951-09-01-lubbock-youth-photographs
     - doc-avalanche-1951-08-26-professors-lights
     - doc-avalanche-1951-08-28-lights-item
     - doc-avalanche-1951-09-01-hart-photographs
@@ -44,6 +46,7 @@ members:
     - doc-bluebook-1951-08-26-larson-afb-file
     - doc-bluebook-1951-08-30-lubbock-photo-files
     - doc-bluebook-1951-08-31-matador-file
+    - doc-beaumont-1951-08-26-ap-three-professors
     - doc-burleson-2001-iur-new-findings-lubbock
     - doc-clark-1998-ufo-encyclopedia-lubbock
     - doc-csi-1952-04-02-meeting-minutes
@@ -89,6 +92,7 @@ members:
     - person:howard-n-bossert
     - person:j-allen-hynek
     - person:j-c-cross
+    - person:j-russell-heitman
     - person:jay-harris
     - person:john-a-farley
     - person:ralph-s-underwood
@@ -126,6 +130,15 @@ members:
   context:
     - ctx-astro-1951-08-25-lubbock
 timeline:
+  - when: about 21 Aug 1951 (four nights before 25 Aug)
+    start: '1951-08-21'
+    what: J. Russell Heitman, head of Texas Tech's journalism department, reports the same sort of thing, per the first
+      AP story; no details are given.
+    records:
+      - rpt-1951-08-21-lubbock-heitman
+    sources:
+      - ref: doc-beaumont-1951-08-26-ap-three-professors
+        strength: verified_primary
   - when: 25 Aug 1951, 19:22-20:50 CST (computed)
     start: 1951-08-25T19:22-06:00
     what: Sunset at Lubbock 19:22, full darkness 20:50; no Moon up all evening (waning crescent, rising 00:36).
@@ -149,6 +162,8 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-life-1952-04-07-have-we-visitors-from-space
         strength: verified_ocr_or_transcription
+      - ref: doc-beaumont-1951-08-26-ap-three-professors
+        strength: verified_primary
       - ref: doc-ruppelt-1956-report-on-ufos
         strength: secondary_only
   - when: 25 Aug 1951, about 21:58 MST (22:58 CST)
@@ -166,10 +181,16 @@ timeline:
         strength: secondary_only
   - when: 25 Aug 1951, night
     start: 1951-08-25T23:00-06:00
-    what: A professor phones the Avalanche-Journal; after clearing names with the college, the story runs on Sunday 26 August.
+    what: 'A professor phones the Avalanche-Journal; after clearing names with the college, the story runs on Sunday 26 August.
+      The AP wire carries it the same night (Lubbock, Aug. 25): three named professors, 9:10 p.m., two crescent formations
+      about three minutes apart, north-east to south-west, no planes per the CAA and Reese towers, 1,800 or 18,000 mph by
+      assumed height.'
     records:
       - doc-avalanche-1951-08-26-professors-lights
+      - rpt-1951-08-25-lubbock-professors-first-flights
     sources:
+      - ref: doc-beaumont-1951-08-26-ap-three-professors
+        strength: verified_primary
       - ref: doc-grudge-1951-11-lubbock-trip-interviews
         strength: verified_ocr_or_transcription
       - ref: doc-menzel-boyd-1963-world-of-flying-saucers
@@ -248,6 +269,15 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-ruppelt-1956-report-on-ufos
         strength: secondary_only
+  - when: 31 Aug - 1 Sept 1951
+    start: '1951-08-31T18:00-06:00'
+    what: 'An AP item (Lubbock, Aug. 31) says Hart photographed shiny objects ''last night'', faster than any jets, about
+      18 lights in one picture and 21 in another; the Albuquerque Journal runs it on its front page on 1 Sept.'
+    records:
+      - rpt-1951-08-30-lubbock-hart-photographs
+    sources:
+      - ref: doc-abqjournal-1951-09-01-lubbock-youth-photographs
+        strength: verified_primary
   - when: 1 Sept 1951
     start: '1951-09-01'
     what: The Morning Avalanche prints the Hart photographs and the Matador story.
@@ -556,12 +586,13 @@ conflicts:
           - doc-tech-professors-1951-report-night-flying-objects
           - doc-ruppelt-1956-report-on-ufos
           - doc-menzel-boyd-1963-world-of-flying-saucers
-      - value: 9:10 p.m. (Life 1952; Hall and Connors)
+      - value: 9:10 p.m. (AP wire, 25 Aug 1951; Life 1952; Hall and Connors)
         refs:
+          - doc-beaumont-1951-08-26-ap-three-professors
           - doc-life-1952-04-07-have-we-visitors-from-space
           - doc-hall-connors-2000-ruppelt-summer-of-saucers
     next_step: 'Lean: none. The professors'' signed report says 9:20; their ''the 9:20'' nickname for the first nightly
-      flight (Nov 1951 notes) fits it. Next: the Avalanche-Journal of 26 Aug 1951.'
+      flight (Nov 1951 notes) fits it; the first AP story, filed that night, says 9:10. Next: the Avalanche-Journal of 26 Aug 1951.'
   - id: cf-lubbock-first-night-sequence
     record: rpt-1951-08-25-lubbock-professors-first-flights
     field: details
@@ -582,6 +613,10 @@ conflicts:
       - value: a second formation a few moments later (Life)
         refs:
           - doc-life-1952-04-07-have-we-visitors-from-space
+      - value: two, about three minutes apart, the first a rough semicircle or crescent and the second similar (AP wire,
+          25 Aug)
+        refs:
+          - doc-beaumont-1951-08-26-ap-three-professors
   - id: cf-lubbock-light-colour
     record: rpt-1951-08-25-lubbock-professors-first-flights
     field: features.light
@@ -626,8 +661,9 @@ conflicts:
     description: Three or four professors on 25 August, and whether George was there.
     status: open
     candidates:
-      - value: 'three: Robinson, Oberg, Ducker (professors'' report; Life; Nov 1951 notes; Hall and Connors)'
+      - value: 'three: Robinson, Oberg, Ducker (AP wire, 25 Aug; professors'' report; Life; Nov 1951 notes; Hall and Connors)'
         refs:
+          - doc-beaumont-1951-08-26-ap-three-professors
           - doc-tech-professors-1951-report-night-flying-objects
           - doc-life-1952-04-07-have-we-visitors-from-space
           - doc-grudge-1951-11-lubbock-trip-interviews
@@ -656,6 +692,9 @@ conflicts:
       - value: about N to S, 15-20 deg west of the zenith; appearing about 50 deg up in the S or SW (Nov 1951 notes)
         refs:
           - doc-grudge-1951-11-lubbock-trip-interviews
+      - value: NE to SW, from horizon to horizon in about three seconds (AP wire, 25 Aug)
+        refs:
+          - doc-beaumont-1951-08-26-ap-three-professors
   - id: cf-lubbock-hart-photo-date
     record: rpt-1951-08-30-lubbock-hart-photographs
     field: observed.start
@@ -663,8 +702,9 @@ conflicts:
     status: open
     candidates:
       - value: Thursday 30 August, 2330-2334 CST (OSI interview of 20 Sept; WADC; ATIC's SAC query; Life; Menzel 1953; Hall
-          and Connors)
+          and Connors); 'last night' in the AP item dated 31 Aug
         refs:
+          - doc-abqjournal-1951-09-01-lubbock-youth-photographs
           - doc-bluebook-1951-08-31-matador-file
           - doc-wadc-1951-11-29-test-report-wcefp-2-4
           - doc-bluebook-1951-08-25-albuquerque-file
@@ -682,7 +722,8 @@ conflicts:
           - doc-menzel-boyd-1963-world-of-flying-saucers
           - doc-grudge-1951-11-lubbock-trip-interviews
     next_step: 'Lean: 30 August. The earliest record (Hart''s own interview of 20 Sept, with a dated photo table) and the
-      laboratory both say 30 August; Friday 31 August is the day the negatives reached the paper. Next: the Morning Avalanche
+      laboratory both say 30 August, and the AP item dated 31 August already says ''last night''; Friday 31 August is the
+      day the negatives reached the paper. Next: the Morning Avalanche
       of 1 Sept 1951.'
   - id: cf-lubbock-hart-formation-shape
     record: rpt-1951-08-30-lubbock-hart-photographs
@@ -941,8 +982,10 @@ conflicts:
       - value: above a cloud taken as 2,000 ft (professors, 5 Sept, via Hall and Connors)
         refs:
           - doc-hall-connors-2000-ruppelt-summer-of-saucers
-      - value: 'very high; 5,000-50,000 ft assumed (Life; Menzel and Boyd: first estimate 50,000 ft)'
+      - value: 'very high; 5,000-50,000 ft assumed (Life; Menzel and Boyd: first estimate 50,000 ft); a mile or 50,000 ft,
+          with no shock wave pointing to the stratosphere (Ducker, AP wire, 25 Aug)'
         refs:
+          - doc-beaumont-1951-08-26-ap-three-professors
           - doc-life-1952-04-07-have-we-visitors-from-space
           - doc-menzel-boyd-1963-world-of-flying-saucers
       - value: low over the city (second triangulation night, Nov 1951 notes)
@@ -1036,8 +1079,10 @@ conflicts:
           a slip)'
         refs:
           - doc-grudge-1951-11-lubbock-trip-interviews
-      - value: story in the Sunday paper of 26 August (Menzel and Boyd; OSI inclosure 1)
+      - value: story in the Sunday paper of 26 August (Menzel and Boyd; OSI inclosure 1); the AP wire version, dated Lubbock
+          25 Aug, was printed in Beaumont on Sunday 26 August
         refs:
+          - doc-beaumont-1951-08-26-ap-three-professors
           - doc-menzel-boyd-1963-world-of-flying-saucers
           - doc-bluebook-1951-08-31-matador-file
 open_questions:
@@ -1050,7 +1095,8 @@ open_questions:
       - doc-nara-bb-casefiles-catalog
   - id: oq-lubbock-avalanche-coverage
     question: What did the Avalanche-Journal and Morning Avalanche print on 26 and 28 Aug and 1, 2 and 6 Sept 1951 (times,
-      names, first wording of the professors' account)?
+      names, first wording of the professors' account)? The AP wire versions of 25 and 31 Aug have been read; the Lubbock
+      paper does not appear to be on Newspapers.com.
     next_sources:
       - doc-avalanche-1951-08-26-professors-lights
       - doc-avalanche-1951-08-28-lights-item
@@ -1108,6 +1154,14 @@ open_questions:
     next_sources:
       - doc-clark-1998-ufo-encyclopedia-lubbock
       - doc-burleson-2001-iur-new-findings-lubbock
+  - id: oq-lubbock-heitman
+    question: What did J. Russell Heitman see about four nights before 25 August 1951, and did he report it to anyone besides
+      the professors or the press? Only the one-line AP mention has been read.
+    records:
+      - rpt-1951-08-21-lubbock-heitman
+    next_sources:
+      - doc-avalanche-1951-08-26-professors-lights
+      - doc-grudge-1951-11-lubbock-trip-interviews
 claims_ledger:
   - claim: Four college professors saw the Lubbock Lights on 25 August 1951.
     status_as_written: The professors' own report, Life and the November 1951 notes name three men that night; the physicist
@@ -1162,8 +1216,10 @@ claims_ledger:
       - doc-life-1952-04-28-letters-lubbock-professors
   - claim: The lights moved at thousands of miles an hour.
     status_as_written: Only the angular speed (about 30 deg per second) was measured; speeds of 1,800-18,000 mph assume
-      heights of 5,000-50,000 ft. Underwood's triangulation gave about 2,100 ft and about 700 mph.
+      heights of 5,000-50,000 ft, and were in the first AP story the same night as Ducker's 'if' figures. Underwood's triangulation
+      gave about 2,100 ft and about 700 mph.
     refs:
+      - doc-beaumont-1951-08-26-ap-three-professors
       - doc-life-1952-04-07-have-we-visitors-from-space
       - doc-underwood-1952-06-01-letter-atic
       - doc-grudge-1951-11-30-status-report-1
@@ -1245,8 +1301,29 @@ narrative_drift:
       - doc-ruppelt-1960-report-on-ufos-revised
       - doc-menzel-boyd-1963-world-of-flying-saucers
       - doc-hall-connors-2000-ruppelt-summer-of-saucers
+  - topic: Time of the first flight
+    earliest: 9:10 p.m. (AP wire, filed the night of 25 Aug)
+    later: 2110 or 2120 CST (Status Reports, Nov-Dec 1951); about 9:20 (professors' report; Ruppelt 1956); 9:10 (Life 1952)
+    refs:
+      - doc-beaumont-1951-08-26-ap-three-professors
+      - doc-grudge-1951-11-30-status-report-1
+      - doc-grudge-1951-12-31-status-report-2
+      - doc-tech-professors-1951-report-night-flying-objects
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-life-1952-04-07-have-we-visitors-from-space
+  - topic: Gap between the first two groups
+    earliest: about three minutes (AP wire, 25 Aug)
+    later: about five minutes (professors' report); about an hour (Status Reports; Ruppelt 1956); a few moments (Life 1952);
+      three groups over the evening (Menzel and Boyd 1963)
+    refs:
+      - doc-beaumont-1951-08-26-ap-three-professors
+      - doc-tech-professors-1951-report-night-flying-objects
+      - doc-grudge-1951-11-30-status-report-1
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-life-1952-04-07-have-we-visitors-from-space
+      - doc-menzel-boyd-1963-world-of-flying-saucers
   - topic: Number of professors on the first night
-    earliest: three (professors' report; Life; Nov 1951 notes)
+    earliest: three, named (AP wire, 25 Aug; professors' report; Life; Nov 1951 notes)
     later: four (Status Reports; Ruppelt 1956; Burleson 2001)
     refs:
       - doc-tech-professors-1951-report-night-flying-objects
@@ -1255,6 +1332,7 @@ narrative_drift:
       - doc-grudge-1951-11-30-status-report-1
       - doc-ruppelt-1956-report-on-ufos
       - doc-burleson-2001-iur-new-findings-lubbock
+      - doc-beaumont-1951-08-26-ap-three-professors
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

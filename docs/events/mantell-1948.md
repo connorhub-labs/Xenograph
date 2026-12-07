@@ -7,15 +7,15 @@ Reports say what was reported. The Venus, balloon and Skyhook explanations, the 
 <!-- xenograph:counts evt-mantell-kentucky-1948-01-07 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 16 | 0 Project Blue Book, 16 from other documents |
-| Documents | 45 | 18 verified, 12 verified_ocr, 9 known_unlocated, 4 sought, 2 located |
-| People | 56 | 42 named (public role or publicly tied to the case), 10 groups, 4 pseudonymous individuals |
+| Reports | 17 | 0 Project Blue Book, 17 from other documents |
+| Documents | 47 | 22 verified, 11 verified_ocr, 9 known_unlocated, 3 sought, 2 located |
+| People | 57 | 43 named (public role or publicly tied to the case), 10 groups, 4 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 16 | 15 open, 1 resolved_by_primary |
-| Open questions | 8 |  |
-| Timeline entries | 38 |  |
+| Conflicts | 18 | 17 open, 1 resolved_by_primary |
+| Open questions | 10 |  |
+| Timeline entries | 40 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -42,7 +42,8 @@ The Sun set at Godman at 16:39 CST. Venus, magnitude about -3.9, stood 31 deg ea
 | `rpt-1948-01-07-godman-tower-afternoon` | 13:20-14:45 to 15:50-16:00 CST (conflicting) | Blackwell, Oliver, Orner, Carter, Duesler, Wood, Hix | white object S-SW, stationary; parachute, cone, umbrella, teardrop, silver disk |
 | `rpt-1948-01-07-mantell-radio-reports` | about 14:45 to about 15:15 CST | Mantell, as heard in the tower | object ahead and above, half then equal speed; "metallic" in Blackwell's account |
 | `rpt-1948-01-07-wingmen-clements-hammond` | not stated | Clements, Hammond | a star-like object; canopy reflection remark; turned back at about 22,500 ft |
-| `rpt-1948-01-07-franklin-crash` | 15:18 CST (conflicting) | crash-site residents, a 14-year-old, police | plane circled, dived, broke up in the air; no fire |
+| `rpt-1948-01-07-franklin-crash` | 15:18 CST (conflicting; 4 p.m. in the 8 Jan papers) | crash-site residents, a 14-year-old, police | plane circled, dived, broke up in the air; no fire |
+| `rpt-1948-01-07-sanders-beaver-dam` | afternoon, time not stated | Lt. Ray H. Sanders, KyANG | followed an object from near Fort Knox to Beaver Dam; decided it was a star |
 | `rpt-1948-01-07-clarksville-bowling-green` | about 14:00-16:00 CST | Clarksville and Bowling Green observers | silver object hovering, moving south |
 | `rpt-1948-01-07-western-kentucky-fliers` | not stated | Hopkinsville and Madisonville fliers | called it a free weather balloon at about 11,000 ft |
 | `rpt-1948-01-07-nashville-seyfert` | 16:30-17:12 CST | Seyfert, Rawls, Wilson, callers | pear-shaped body with rope and instruments; balloon |
@@ -63,11 +64,12 @@ The Sun set at Godman at 16:39 CST. Venus, magnitude about -3.9, stood 31 deg ea
 - An undated Air Force summary attributing the object to a Navy Skyhook (`doc-usaf-undated-mantell-skyhook-summary`, frame 782, read here).
 - Hynek's Incident 33 evaluation in the Project Grudge report (`doc-amc-1949-08-project-grudge-report`, pp. 33 and 73-79, read here).
 - Page 12 of Air Intelligence report 100-203-79 (`doc-pursue-dow-uap-d093`, read here on NICAP's copy).
-- 1948 clippings, from NICAP's copies: `doc-banner-1948-01-08-kentucky-flier-killed`, `doc-cj-1948-01-08-one-touch-of-venus` (the transcript's 9 January date is wrong; `cf-mantell-cj-date`), `doc-cj-1948-01-09-chase-for-flying-disk-blamed` (the image reads 30,000 ft where the transcript has 36,000), and the 1952 INS story `doc-limanews-1952-08-21-saucer-pursuit-report`.
+- 1948 clippings, from NICAP's copies: `doc-banner-1948-01-08-kentucky-flier-killed` and the 1952 INS story `doc-limanews-1952-08-21-saucer-pursuit-report`.
+- Newspapers.com full pages, read here on the page images: the Courier-Journal of 8 January, p. 1 (page 108407828), which carries two separate stories, `doc-cj-1948-01-08-p51-blows-up` (the crash, with no object) and `doc-cj-1948-01-08-one-touch-of-venus` (the chase and Moore's Venus, with no Mantell; the page settles `cf-mantell-cj-date`); the Park City Daily News of 8 January, p. 1 (page 1017581715), `doc-parkcity-1948-01-08-bowling-green`, which links the two on the Guard's word and quotes Tyler and Lt. Ray H. Sanders; the Courier-Journal of 9 January, p. 1 and p. 12 (pages 108407856 and 108407867), `doc-cj-1948-01-09-chase-for-flying-disk-blamed` (30,000 ft on the page where NICAP's transcript has 36,000) and `doc-cj-1948-01-09-spyglasses-search`; and the Danville Advocate-Messenger of 9 January, p. 5 (page 1043389714), `doc-advocatemessenger-1948-01-09-military-funeral-mantell`, which reruns the wingmen's story. The jumps on the Courier-Journal's back page (8 Jan), the Park City p. 7 and the Advocate-Messenger p. 1 were not available (`oq-mantell-jumps`).
 
-**Read as text (transcriptions, OCR or reprints):** the other 1948 press items (`doc-cj-1948-01-09-spyglasses-search`, `doc-lexherald-1948-01-09-new-flying-saucers`, `doc-newsjournal-1948-01-08-strange-phenomena`, `doc-tennessean-1948-01-08-comet-over-city-balloon`, `doc-leafchronicle-1948-01-08-anybodys-guess`, `doc-intelligencer-1948-01-07-weather-balloon`, `doc-dixontelegraph-1951-02-13-liddel-skyhook`); Ruppelt's book (`doc-ruppelt-1956-report-on-ufos`, Gutenberg text); Keyhoe's chapters II and V (`doc-keyhoe-1950-flying-saucers-are-real`); Clark's encyclopedia entry (`doc-clark-1998-ufo-encyclopedia-mantell`); Randle's analysis (`doc-randle-mantell-analysis`); Ridge's re-investigation with Sparks's analysis (`doc-ridge-2010-mantell-anatomy`, archive.org OCR); Wikipedia as a lead (`doc-wikipedia-mantell`).
+**Read as text (transcriptions, OCR or reprints):** the other 1948 press items (`doc-lexherald-1948-01-09-new-flying-saucers`, `doc-newsjournal-1948-01-08-strange-phenomena`, `doc-tennessean-1948-01-08-comet-over-city-balloon`, `doc-leafchronicle-1948-01-08-anybodys-guess`, `doc-intelligencer-1948-01-07-weather-balloon`, `doc-dixontelegraph-1951-02-13-liddel-skyhook`); Ruppelt's book (`doc-ruppelt-1956-report-on-ufos`, Gutenberg text); Keyhoe's chapters II and V (`doc-keyhoe-1950-flying-saucers-are-real`); Clark's encyclopedia entry (`doc-clark-1998-ufo-encyclopedia-mantell`); Randle's analysis (`doc-randle-mantell-analysis`); Ridge's re-investigation with Sparks's analysis (`doc-ridge-2010-mantell-anatomy`, archive.org OCR); Wikipedia as a lead (`doc-wikipedia-mantell`).
 
-**Not read (pointers):** Shalett's Saturday Evening Post article (`doc-shalett-1949-04-30-sep-what-you-can-believe`), AMC's April 1949 digest (`doc-amc-1949-04-27-project-saucer-digest`), Keyhoe's True article (`doc-keyhoe-1950-01-true-flying-saucers-are-real`), the Just Cause articles (`doc-justcause-1994-mantell-smoking-gun`), Popular Science, May 1948 (`doc-popsci-1948-05-secret-balloons`), the Kentucky ANG history (`doc-kyang-1977-mustangs-to-phantoms`), Ruppelt's manuscript (`doc-ruppelt-manuscript-ch3`, downloaded, one sentence checked), and newspaper leads: `doc-cj-1948-01-08-mantell-destroyed`, `doc-louisvilletimes-1948-01-07-godman-saucer`, `doc-franklinfavorite-1948-01-08-crash`, `doc-kynewera-1948-01-07-hopkinsville-balloon`, `doc-messenger-1948-01-08-madisonville`, `doc-parkcity-1948-01-08-bowling-green`, `doc-nyt-1948-01-08-ap-flier-killed`, `doc-columbusdispatch-1948-01-08-lockbourne`, `doc-airforcetimes-1948-01-hix-saucer`.
+**Not read (pointers):** Shalett's Saturday Evening Post article (`doc-shalett-1949-04-30-sep-what-you-can-believe`), AMC's April 1949 digest (`doc-amc-1949-04-27-project-saucer-digest`), Keyhoe's True article (`doc-keyhoe-1950-01-true-flying-saucers-are-real`), the Just Cause articles (`doc-justcause-1994-mantell-smoking-gun`), Popular Science, May 1948 (`doc-popsci-1948-05-secret-balloons`), the Kentucky ANG history (`doc-kyang-1977-mustangs-to-phantoms`), Ruppelt's manuscript (`doc-ruppelt-manuscript-ch3`, downloaded, one sentence checked), and newspaper leads: `doc-cj-1948-01-08-mantell-destroyed`, `doc-louisvilletimes-1948-01-07-godman-saucer`, `doc-franklinfavorite-1948-01-08-crash`, `doc-kynewera-1948-01-07-hopkinsville-balloon`, `doc-messenger-1948-01-08-madisonville`, `doc-nyt-1948-01-08-ap-flier-killed`, `doc-columbusdispatch-1948-01-08-lockbourne`, `doc-airforcetimes-1948-01-hix-saucer`.
 
 ## 4. The radio messages
 
@@ -79,6 +81,8 @@ No recording or transcript exists in the files read. On 13 January 1948 AMC aske
 - Carter: going up and forward as fast as he was; would go to 20,000 ft and abandon the chase if no closer.
 - Hix: very large and very bright.
 - Accident report: in plane-to-plane talk he said he would go to 25,000 ft for about ten minutes.
+
+The first printed word on radio contact went the other way: on 8 January the Guard said nothing was heard from Mantell and there were no radio messages before he crashed (`doc-banner-1948-01-08-kentucky-flier-killed`, `doc-parkcity-1948-01-08-bowling-green`). The next day Clements told the Courier-Journal that Mantell, on the same channel, called "Look, there it is at 12 o'clock" (`doc-cj-1948-01-09-chase-for-flying-disk-blamed`).
 
 Air Intelligence (December 1948) quoted Blackwell's version as the last message; Ruppelt (1956) wrote that no one could remember Mantell's description and that the tower disagreed on "metallic" and "tremendous"; Keyhoe (1950) gave a dramatised version.
 
@@ -124,15 +128,17 @@ These are not ranked. Each records what complicates its own hypothesis where a s
 | `cf-mantell-object-description` | parachute, cone, umbrella, teardrop, disk; 1/10 to 1/2 Moon |
 | `cf-mantell-metallic-message` | whether he said "metallic" and "tremendous" |
 | `cf-mantell-last-message` | words and time of the last message |
-| `cf-mantell-crash-time` | 1518 CST (accident report) vs 1645C (Flight Service) |
-| `cf-mantell-crash-location` | 3.5 or 5 miles SW of Franklin |
+| `cf-mantell-crash-time` | 1518 CST (accident report) vs 1645C (Flight Service) vs 4 p.m. (8 Jan papers) |
+| `cf-mantell-crash-location` | 3.5 or 5 miles SW, or 5 or 5.5 miles south, of Franklin |
 | `cf-mantell-altitude` | 18,000 to 30,000 ft (36,000 in one transcript) |
 | `cf-mantell-oxygen` | no oxygen gear vs a system in working order |
 | `cf-mantell-wingmen-altitude` | 15,000 to 22,500 ft |
 | `cf-mantell-skyhook-launch` | Clinton County vs Camp Ripley vs too far away |
 | `cf-mantell-evening-light-time` | Orner's 240 deg / 8 deg at 1735 or 1400 |
-| `cf-mantell-clinton-start` | 1910 to 1930 EST |
-| `cf-mantell-cj-date` | 8 or 9 January for the "One Touch of Venus" story (resolved by the clipping) |
+| `cf-mantell-clinton-start` | 1910 to 1930 EST; 6:20 p.m. in the Courier-Journal |
+| `cf-mantell-cj-date` | 8 or 9 January for the "One Touch of Venus" story (resolved by the clipping and the page image) |
+| `cf-mantell-flight-size` | three, four or five planes in the flight |
+| `cf-mantell-flight-route` | left Standiford at 10 a.m. for Atlanta vs left Atlanta at 1:45 p.m. vs Marietta |
 
 ## 7. Notes for readers
 
@@ -140,4 +146,5 @@ These are not ranked. Each records what complicates its own hypothesis where a s
 - **Mantell's family.** The press named his wife and mother; the records do not, and his children are not named.
 - **Incident numbers.** Hynek's index uses 30-33 and 48 for the 7 January reports; file 136 on the microfilm holds crash photographs, though the index also lists an incident 136 as astronomical.
 - **Danville.** The microfilm's Incident 49 (Danville, Ky., 9 January 1948, a fireball on a WHIO broadcast) is not part of this event.
-- **Newspapers not yet read.** The Louisville papers of 7-8 January, the Franklin, Madisonville, Hopkinsville and Bowling Green papers, and the New York Times AP story are listed as documents with status `known_unlocated` or `sought`.
+- **How the press first told it.** The morning Courier-Journal of 8 January ran the crash (an in-air explosion with apparent engine trouble, on the way back from Atlanta) and the chase (three pilots, Moore's Venus) as separate stories; the Guard linked them that afternoon (UP, Park City Daily News), and the Courier-Journal did so on 9 January. Ruppelt's quoted headline "F-51 and Capt. Mantell Destroyed Chasing Flying Saucer" is not on the Courier-Journal's 8 January front page (`doc-cj-1948-01-08-mantell-destroyed`, `oq-mantell-first-press`).
+- **Newspapers not yet read.** The Louisville Times of 7-8 January, the Franklin, Madisonville and Hopkinsville papers, and the New York Times AP story are listed as documents with status `known_unlocated` or `sought`.

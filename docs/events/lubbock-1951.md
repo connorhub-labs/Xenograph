@@ -7,15 +7,15 @@ Reports say what was reported. The Project Grudge status reports, the photo labo
 <!-- xenograph:counts evt-lubbock-lights-1951 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 35 | 12 verified_ocr, 12 verified, 8 known_unlocated, 3 located |
-| People | 29 | 21 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
+| Reports | 14 | 0 Project Blue Book, 14 from other documents |
+| Documents | 37 | 14 verified, 12 verified_ocr, 8 known_unlocated, 3 located |
+| People | 30 | 22 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 23 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 25 | 25 open |
-| Open questions | 11 |  |
-| Timeline entries | 42 |  |
+| Open questions | 12 |  |
+| Timeline entries | 44 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -32,7 +32,8 @@ The record covers the professors' series (25 August to about 1 November), the Ha
 
 | Report | When (local) | Who | What | Main source |
 |---|---|---|---|---|
-| `rpt-1951-08-25-lubbock-professors-first-flights` | 25 Aug, 21:10 or 21:20 CST | three (or four) Tech professors | arc of 15-30 faint lights, N to S in about 3 s, then a second group | Status Reports 1-2; professors' report; Life |
+| `rpt-1951-08-21-lubbock-heitman` | about 21 Aug (four nights before) | J. Russell Heitman, Tech journalism head | "the same sort of phenomenon"; no details | AP wire, 25 Aug |
+| `rpt-1951-08-25-lubbock-professors-first-flights` | 25 Aug, 21:10 or 21:20 CST | three (or four) Tech professors | arc of 15-30 faint lights, N to S in about 3 s, then a second group | Status Reports 1-2; professors' report; Life; AP wire 25 Aug |
 | `rpt-1951-08-25-albuquerque-flying-wing` | 25 Aug, 21:58 MST | a Sandia security guard and his wife (unnamed) | silent wing larger than a B-36, 6-8 pairs of white lights on the trailing edge | Blue Book file 7008373 |
 | `rpt-1951-08-26-larson-afb-radar` | 26 Aug, 08:28-08:36 PST | radar crew, Larson AFB | target at about 950 mph heading for the station; F-86s too late | Blue Book file 7008598 |
 | `rpt-1951-08-lubbock-reese-captain-call` | some nights after 25 Aug | a Reese AFB captain (unnamed) | lights much faster than a jet | Nov 1951 trip notes |
@@ -49,6 +50,8 @@ The record covers the professors' series (25 August to about 1 November), the Ha
 ## 3. Documents and how they were read
 
 **Read on page images.** Project Grudge Status Report No. 1 (30 Nov 1951; `doc-grudge-1951-11-30-status-report-1`, cover and Lubbock pp. 7-8) and No. 2 (31 Dec 1951; `doc-grudge-1951-12-31-status-report-2`, pp. 5, 6, 8), from Patrick Gross's scans of the Air Force Historical Research Agency copy and NICAP's page images. The two reports word the first sighting differently, and Patrick Gross's transcript of No. 2 wrongly repeats No. 1's wording; the images were used. The Internet Archive mirrors of four Blue Book microfilm files (`doc-bluebook-1951-08-31-matador-file`, `doc-bluebook-1951-08-25-albuquerque-file`, `doc-bluebook-1951-08-26-larson-afb-file`, `doc-bluebook-1951-08-30-lubbock-photo-files`) were read page by page on the images in a delegated pass; the compiler rechecked the key Hart page (OSI report 24-84, p. 5). The Matador file holds OSI report 24-84, which is mostly about Lubbock and Hart.
+
+**Newspapers.com pages, read on the page images.** The first AP wire story on the professors, filed from Lubbock on the night of 25 August and printed in the Beaumont Sunday Enterprise on 26 August, p. 7-A (Newspapers.com page 1302109230; `doc-beaumont-1951-08-26-ap-three-professors`): three named professors, 9:10 p.m., two crescent formations about three minutes apart moving north-east to south-west, no planes per the Lubbock CAA and Reese AFB towers, Ducker's 1,800 or 18,000 mph depending on assumed height, and a sighting by J. Russell Heitman about four nights earlier. The AP item on Hart's photographs, dated Lubbock 31 August and printed on the Albuquerque Journal's front page on 1 September (`doc-abqjournal-1951-09-01-lubbock-youth-photographs`; image id not recorded): shiny objects seen "last night", about 18 lights in one picture and 21 in another. The Albuquerque page has no item on the Albuquerque wing.
 
 **Read in transcription only (verified_ocr).** The November 1951 trip write-ups, the professors' signed "Report on Night Flying Objects" and WADC Test Report WCEFP-2-4 survive here only in NICAP's transcription of the main Lubbock file (Blue Book case 978), which is not in the Internet Archive mirror. The Civilian Saucer Investigations minutes of 2 April 1952, Life of 7 and 28 April 1952 and the Avalanche-Journal of 1 and 2 September 1951 were read in third-party transcriptions. Menzel's 1953 book was read in the OCR of a Digital Library of India scan.
 
@@ -90,11 +93,11 @@ These analyses point in different directions and carry equal weight here.
 
 The 25 open conflicts are in the event record. The main ones:
 
-- `cf-lubbock-first-flight-time`: 21:10 (Status Report No. 1, Life) or 21:20 (Status Report No. 2, the professors, Ruppelt).
-- `cf-lubbock-first-night-sequence`: the second flight five minutes or an hour after the first; two flights or three.
+- `cf-lubbock-first-flight-time`: 21:10 (the AP wire the same night, Status Report No. 1, Life) or 21:20 (Status Report No. 2, the professors, Ruppelt).
+- `cf-lubbock-first-night-sequence`: the second flight three minutes (AP wire), five minutes or an hour after the first; two flights or three.
 - `cf-lubbock-light-colour`: blue-white, bluish-green, or yellowish-white.
-- `cf-lubbock-observers-first-night`: three or four professors.
-- `cf-lubbock-hart-photo-date`: 30 or 31 August. Hart's own interview of 20 September and the laboratory say 30 August.
+- `cf-lubbock-observers-first-night`: three or four professors; the AP wire of 25 August names three.
+- `cf-lubbock-hart-photo-date`: 30 or 31 August. Hart's own interview of 20 September, the laboratory and the AP item dated 31 August ("last night") say 30 August.
 - `cf-lubbock-hart-formation-shape`: "U or rough V" (Hart, 1951) or "a perfect V" (Ruppelt, 1956).
 - `cf-lubbock-albuquerque-time`: 21:58 MST in the file, after the first Lubbock flight; "about dusk", before it, in Ruppelt.
 - `cf-lubbock-larson-time` and `cf-lubbock-larson-evaluation`: morning, possibly interference (file) or just after midnight, weather (Ruppelt).
@@ -108,5 +111,6 @@ The 25 open conflicts are in the event record. The main ones:
 - Carl Hart Jr. was 18 in 1951 (OSI report, Life, Menzel) and is publicly tied to the case, so he is named. The Albuquerque couple and the Matador women are named in later books and in the 1951 press, but they are private people and are not named here; the Matador child is a minor. No home addresses are recorded.
 - The professors are named from Life and their own letter. Grayson Mead (or Meade) is known here only from Clark's encyclopedia as quoted by Wikipedia.
 - "Bossert", "Bossart" and "Bossartt" are one OSI agent; "Hans" and "Hams" are one newspaper photographer (spelling unsettled).
-- Paywalled newspaper leads (Avalanche-Journal 26 and 28 Aug, Morning Avalanche 1 and 6 Sept 1951, wire copies of the photographs) are listed as `known_unlocated` documents for a later newspaper-archive pass.
+- The Lubbock papers (Avalanche-Journal 26 and 28 Aug, Morning Avalanche 1 and 6 Sept 1951) do not appear to be on Newspapers.com and stay `known_unlocated`; the AP wire versions of 25 and 31 August have been read in other papers.
+- J. Russell Heitman is named because the AP named him with his college post; nothing more is known of his sighting (`oq-lubbock-heitman`).
 - The Condon Report, Hynek's later books and Klass's books were not checked for Lubbock (`oq-lubbock-condon-klass-hynek`).
