@@ -1,7 +1,11 @@
-# v0.88.0
+# v0.89.0
 
-1 build branch merged. New write-ups: 0.
+3 build branches merged. No new worked events.
 
-- **`kiteievents`.** A second pass over reading notes on Kitei (2010), looking for each dated event the book describes. Added: 10 reports of 13 March 1997 and 10 pseudonymous people or groups on `evt-phoenix-lights-1997` (now 28 reports, 110 documents and 102 timeline entries); 34 document records (30 on `evt-phoenix-lights-1997`, 4 on `evt-phoenix-lights-2008-04`); 3 stubs (Rainbow Valley daytime lights of 12 April 1997, a nurse's account of boomerang-shaped lights with no date, and a Coalition for Freedom of Information press event of 2002). Further details on the Henderson, Prescott and I-10 reports and on six other events: three stubs (1995, 2001-2006, Tinley Park) and three events compiled since the branch was started (January-March 1997, January 1998, April 2008). `evt-phoenix-lights-2008-04` keeps its 21 April period; the book's lights of 20 and 22 April are noted there and not compiled.
+- **`bb1953`.** Record files: 1030 added, 3 changed. Commits: Blue Book 1953: 536 light reports, 490 Air Force evaluation analyses; Blue Book write-up: 1953 section.
+- **`bb1954`.** Record files: 1025 added, 2 changed. Commits: Blue Book 1954: 540 light reports, 483 Air Force evaluation analyses; Blue Book write-up: 1954 section; official 1953 count filled in.
+- **`coldfix84`.** Record files: 0 added, 3 changed. Commits: JAL 1628: main page note on Callahan agrees with the record's conflict with the FAA file; JAL 1628: update press coverage statement, fold added-pages sections, add source mix; Varginha 1996 and Vandenberg 2003: add the source-mix line; Alien-technology hub: correct the earliest recovery story from the crash-retrieval records; Cover-up hub: bring Ground Saucer Watch v. CIA up to the compiled event; Drop the Area 51 gap for the existing Roswell hub and stale stub labels on compiled events.
 
-Not done: the book itself was not re-read. The notes behind these additions are a single screenshot pass, and each item is still to be checked on the page. The newly added broadcasts, press items and web pages have not been read. No new reports were added for the January-March 1997, January 1998 or April 2008 events.
+Fold-in citation check (taken from the merged changes): `bb1953`: all 6 added or changed document records are cited by at least one other record under `data/`. `bb1954`: all 3 added or changed document records are cited by at least one other record under `data/`.
+
+These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
