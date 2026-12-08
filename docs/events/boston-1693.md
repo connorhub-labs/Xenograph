@@ -17,7 +17,7 @@ This is a historical report, not a sighting. The event files it under category `
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 25 | 10 verified_ocr, 7 verified, 4 located, 2 secondary_only, 1 sought, 1 known_unlocated |
+| Documents | 25 | 10 verified_ocr, 8 verified, 4 located, 1 sought, 1 known_unlocated, 1 secondary_only |
 | People | 21 | 19 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 15 | 11 different authors |
 | Links | 0 |  |
