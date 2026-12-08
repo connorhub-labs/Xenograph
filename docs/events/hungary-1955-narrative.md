@@ -32,6 +32,8 @@ In April 2015 a Hungarian blog going through Blue Book material mentioned the le
 
 In February 2020 a Hungarian site of paranormal articles wrote that in October 1955 a formation had crossed Hungary from north-east to south-west at about 12,000 km per hour, raising questions in military institutes (`doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek`). It gives no source for this. The speed matches the letter's figure; the month, the course and the military institutes are not in it. The same article goes on to an account of May and June 1956 that follows the other CIA report (`evt-budapest-1957`). A July 2020 article based on László Miskolci's book on Hungarian UFO files describes U.S. Air Force items from 1947 and 1956 and the mocking tone of the party press toward saucer stories, and does not mention this letter (`doc-cseppek-2020-07-13-ufok-magyarorszagon`).
 
+In March 2024 John Greenewald of The Black Vault wrote that a declassification review request filed in 2020 had lifted nothing from the 1978 page but had shown that two further pages existed, withheld in full on national security grounds (`doc-blackvault-2024-03-12-hungary-letter-mdr`). The article presented the case as pointing to a technology beyond what was then known (`ana-greenewald-2024-hungary-letter-withheld-pages`). The release two years later showed what at least one of those pages was: the translation of the family letter.
+
 After the Department of War's release of 12 June 2026, Hungarian and foreign news sites carried the story (`doc-telex-2026-06-13-budapest-moszkva`, `doc-dailynewshungary-2026-06-13-budapest-moscow`). Daily News Hungary wrote that the report suggests several objects were observed travelling between the two capitals, and added that no further evidence was provided. The release catalog lists the two files as separate items, one dated 1955 and one 1956, which is why this archive first held two stubs.
 
 ## 6. Readings
@@ -48,6 +50,7 @@ A separate entry in Project Blue Book's case listing, dated November 1955 with t
 | Direction | sketch: suspected course Budapest to Moscow | from Moscow toward Budapest (2015); north-east to south-west (2020) |
 | Month | letter received November 1955 | formation in October 1955 (2020) |
 | Observers | none described | military institutes puzzled (2020) |
+| Rest of the file | not mentioned on the 1978 page | two pages withheld, presented as great secrecy (2024); a translated letter and a blank page (2026) |
 | First-time mention | the writer's first mention of such things | dropped from the 2016 transcription |
 
 ## Still open
