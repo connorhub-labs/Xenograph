@@ -1,24 +1,236 @@
 id: evt-kislovodsk-1967-08-08
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Kislovodsk, Caucasus, 8 August 1967
-category: uap
-period:
-  start:
-    as_written: August 8, 1967
-    value: '1967-08-08'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 61.
-description: 'Case 24 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 61). Not compiled yet:
-  these details come only from the records that mention it.'
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+description: On the evening of 8 August 1967 staff of a mountain astronomical station near Kislovodsk reported an asymmetric
+  crescent with faint trails and a point of light ahead of it crossing the northern sky. The account reached the West through
+  Feliks Zigel and James McDonald, who held it unexplained; James Oberg later matched it to the re-entry of a Soviet orbital
+  weapon test, Cosmos-171.
+period:
+  start: '1967-08-08'
+  end: '1967-08-08'
+  note: Date as given in the symposium record, p. 61.
+region: North Caucasus, USSR
+category: uap
+write_up: docs/events/kislovodsk-1967-08-08.md
+members:
+  reports:
+    - rpt-1967-08-08-kislovodsk-crescent
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-zigel-1968-02-soviet-life-ufos
+    - doc-gindilis-1979-anomalous-atmospheric-phenomena-ussr
+    - doc-nicap-1967-ufo-chronology
+    - doc-oberg-1982-great-soviet-ufo-coverup
+    - doc-oberg-1994-04-soviet-saucers
+    - doc-oberg-2017-09-airspace-great-soviet-crescent
+  people:
+    - person:anatoli-sazonov
+    - person:feliks-zigel
+    - person:james-mcdonald
+    - person:james-oberg
+  analyses:
+    - ana-zigel-1968-kislovodsk-unexplained
+    - ana-mcdonald-1968-kislovodsk-unexplained
+    - ana-oberg-1982-kislovodsk-cosmos-171
+    - ana-oberg-2017-crescents-retrorocket-exhaust
+timeline:
+  - when: 17 Jul 1967
+    start: '1967-07-17'
+    what: Another reddish crescent is reported in the same area, as Zigel is cited.
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+  - when: 8 Aug 1967, 8:40 p.m.
+    start: '1967-08-08'
+    what: Station staff observe the crescent; it is also said to be seen in Kislovodsk.
+    records:
+      - rpt-1967-08-08-kislovodsk-crescent
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+      - ref: doc-nicap-1967-ufo-chronology
+        strength: secondary_only
+  - when: 8 Aug 1967
+    start: '1967-08-08'
+    what: Cosmos-171 flies one circuit and re-enters, by Oberg's account at 8:45 p.m.
+    records:
+      - rpt-1967-08-08-kislovodsk-crescent
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: Nov 1967
+    start: 1967-11
+    what: The US Department of Defense says the Kosmos launches are tests of an orbital strike weapon, without mentioning
+      the crescents.
+    sources:
+      - ref: doc-oberg-2017-09-airspace-great-soviet-crescent
+        strength: secondary_only
+  - when: 10 Nov 1967
+    start: '1967-11-10'
+    what: A Moscow study group asks television viewers to send in sighting reports.
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: Feb 1968
+    start: 1968-02
+    what: Zigel's article in Soviet Life presents the Kislovodsk account.
+    records:
+      - rpt-1967-08-08-kislovodsk-crescent
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald includes it as Case 24 in his statement to the House symposium.
+    records:
+      - rpt-1967-08-08-kislovodsk-crescent
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: '1979'
+    start: '1979'
+    what: The Gindilis report lists the case, according to Oberg.
+    records:
+      - rpt-1967-08-08-kislovodsk-crescent
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: Oct 1982
+    start: 1982-10
+    what: Oberg publishes the Cosmos-171 identification.
+    records:
+      - rpt-1967-08-08-kislovodsk-crescent
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: verified_primary
+  - when: Apr 1994
+    start: 1994-04
+    what: Oberg restates the explanation for the whole 1967 wave.
+    sources:
+      - ref: doc-oberg-1994-04-soviet-saucers
+        strength: verified_ocr_or_transcription
+  - when: Sep 2017
+    start: 2017-09
+    what: Oberg describes the crescents as retro-rocket exhaust.
+    sources:
+      - ref: doc-oberg-2017-09-airspace-great-soviet-crescent
+        strength: verified_primary
+conflicts:
+  - id: cf-kis-identification
+    record: rpt-1967-08-08-kislovodsk-crescent
+    field: identification
+    description: What the crescent was.
+    status: open
+    candidates:
+      - value: unexplained (Zigel as reported; McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: re-entry of the Cosmos-171 weapon test payload (Oberg)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+    related_analyses:
+      - ana-mcdonald-1968-kislovodsk-unexplained
+      - ana-oberg-1982-kislovodsk-cosmos-171
+      - ana-oberg-2017-crescents-retrorocket-exhaust
+    next_step: Compare an independent reconstruction of the 8 August 1967 descent path and time with the reported sky position.
+  - id: cf-kis-witness-count
+    record: rpt-1967-08-08-kislovodsk-crescent
+    field: witnesses
+    description: How many people at the station saw it.
+    status: open
+    candidates:
+      - value: eleven (Sazanov and ten others)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: ten scientific workers
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+      - value: nine named or counted
+        refs:
+          - doc-nicap-1967-ufo-chronology
+    next_step: Read Zigel's article.
+  - id: cf-kis-time
+    record: rpt-1967-08-08-kislovodsk-crescent
+    field: observed
+    description: How the observation time compares with the overflight time.
+    status: open
+    candidates:
+      - value: observed at 8:40 p.m.
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-nicap-1967-ufo-chronology
+      - value: overflight at 8:45 p.m. (time zone and place not stated)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+    next_step: Fix the time zone and the re-entry timing from launch records.
+open_questions:
+  - id: oq-kis-zigel-article
+    question: 'What exactly does Zigel''s February 1968 article say, including the witness count? Next places to look: library
+      copies of Soviet Life.'
+  - id: oq-kis-station-record
+    question: Did the station keep a written or photographic record? None was found.
+  - id: oq-kis-soviet-press
+    question: How did Soviet or local press report the 8 August observation? No 1967 article was read. The lead list's Russian-language
+      review page gave no text.
+  - id: oq-kis-track
+    question: 'What were the Cosmos-171 descent time and ground track relative to Kislovodsk? Next places to look: independent
+      launch catalogs.'
+  - id: oq-kis-gindilis
+    question: What does the Gindilis report's table entry for this date contain?
+claims_ledger:
+  - claim: Station staff saw a crescent cross the northern sky.
+    status_as_written: Published by Zigel; known here second-hand
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-1967-ufo-chronology
+      - doc-oberg-1982-great-soviet-ufo-coverup
+  - claim: The observation cannot be explained conventionally.
+    status_as_written: McDonald, 1968, on Zigel's account
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The crescent was the Cosmos-171 re-entry.
+    status_as_written: Argued by Oberg from launch records
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+  - claim: The object was also seen in the town.
+    status_as_written: Zigel, as cited; no town witness account found
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-oberg-1982-great-soviet-ufo-coverup
+narrative_drift:
+  - topic: Reading of the case
+    earliest: '1968: unexplained (Zigel, McDonald)'
+    later: '1982 onward: orbital weapon re-entry (Oberg)'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-oberg-1982-great-soviet-ufo-coverup
+  - topic: Witness count
+    earliest: '1968 testimony: Sazanov and ten others'
+    later: 'Later lists: ten workers, or nine people'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-oberg-1982-great-soviet-ufo-coverup
+      - doc-nicap-1967-ufo-chronology
+  - topic: Mechanism
+    earliest: '1982: shock wave of a descending payload'
+    later: '2017: exhaust from retro-firing rockets'
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+      - doc-oberg-2017-09-airspace-great-soviet-crescent
+  - topic: Crescents in Western books
+    earliest: 'Station account: breadth about two-thirds of the Moon'
+    later: '1973 book on related 1967 sightings: giant machines (as quoted by Oberg)'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-oberg-1982-great-soviet-ufo-coverup
+    note: The 1973 passage Oberg quotes concerns the July 1967 Kazan observation, not Kislovodsk.
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
