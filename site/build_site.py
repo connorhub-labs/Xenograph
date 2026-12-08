@@ -1705,6 +1705,9 @@ class Site:
             sections.append(("related", "Related claims and topics", parts))
         if cl.get("conflicts"):
             sections.append(("conflicts", "Where the sources disagree", self.conflicts_html(cl.get("conflicts"))))
+        drift = self.drift_html(cl.get("narrative_drift"))
+        if drift:
+            sections.append(("drift", "How the story changed in the telling", drift))
         oqs = self.questions_html(cl.get("open_questions"))
         if oqs:
             sections.append(("questions", "Open questions", oqs))

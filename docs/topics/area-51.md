@@ -6,14 +6,14 @@ This hub lists what the archive holds on Area 51 as UFO literature uses it, and 
 <!-- xenograph:counts top-area-51 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 9 | 1 encounters, 8 proceedings |
+| Events | 11 | 3 encounters, 8 proceedings, 2 stubs |
 | Claims | 6 | 2 testimony_claim, 2 allegation, 1 identification, 1 theory |
-| Documents | 45 | 29 verified, 11 located, 3 known_unlocated, 1 verified_ocr, 1 secondary_only |
-| People | 20 |  |
+| Documents | 70 | 49 verified, 15 located, 4 known_unlocated, 1 verified_ocr, 1 secondary_only |
+| People | 26 |  |
 | Collections | 0 |  |
-| Analyses | 2 |  |
-| Gaps (not in the archive yet) | 19 | 7 document, 3 event, 3 topic, 2 source_hunt, 2 claim, 1 analysis, 1 collection |
-| Timeline entries | 30 |  |
+| Analyses | 15 |  |
+| Gaps (not in the archive yet) | 22 | 10 document, 3 event, 3 source_hunt, 3 topic, 1 claim, 1 analysis, 1 collection |
+| Timeline entries | 42 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -27,9 +27,9 @@ recorded here as claims with their versions and the arguments on each side:
 | Claim | Kind | First found | Record |
 |---|---|---|---|
 | Spy-plane flights from the site produced many 1950s-60s UFO reports | identification | CIA history, 1992 | `clm-area-51-overflights-ufo-reports` |
-| Alien technology or bodies are held and copied there | theory | Lear statement, 1987 (site not checked) | `clm-area-51-alien-technology` |
+| Alien technology or bodies are held and copied there | theory | Lear statement, 29 Dec 1987 (names Groom Lake) | `clm-area-51-alien-technology` |
 | Bob Lazar's account of work on alien discs at S-4 | testimony claim | KLAS-TV, 15 May 1989 | `clm-lazar-s4-account` |
-| Element 115 as the fuel of those discs | testimony claim | KLAS account, 1989 | `clm-lazar-element-115` |
+| Element 115 as the fuel of those discs | testimony claim | KLAS On the Record, 9 Dec 1989 | `clm-lazar-element-115` |
 | The 2017 search of Lazar's business was about element 115 | allegation | Corbell film, 2018 | `clm-lazar-2017-search-element-115` |
 | Hazardous waste was burned in open pits at the site | allegation | lawsuits filed 1994 | `clm-groom-lake-burn-pits` |
 
@@ -47,6 +47,56 @@ recorded here as claims with their versions and the arguments on each side:
   `doc-iupac-2016-11-30-element-names`).
 
 These answers are attributed in each claim's `status_notes`; the archive adds no verdict of its own.
+
+## The claimants, researchers and watchers
+
+The record now holds the people who made, defended and checked the claims, in their own words and dated. As with the
+official answers, the archive gives no verdict and ranks no side.
+
+- **Lazar's own words, 1989-1993.** ParaNet viewer transcripts of KLAS's November 1989 segments
+  (`doc-paranet-1989-11-11-klas-lazar-transcript`, `doc-paranet-1989-11-13-klas-lazar-transcript`). Two KVEG radio
+  shows (`doc-goodman-1989-11-21-lazar-radio`, `doc-goodman-1989-12-20-lazar-radio`). His May 1993 session in Rachel,
+  transcribed by Glenn Campbell and partly printed in the MUFON UFO Journal (`doc-campbell-1993-06-rachel-lazar-transcript`,
+  `doc-kirby-1993-10-mufon-lazar-interview`). John Lear's December 1987 statement, now read, names Groom Lake but not
+  "Area 51" (`doc-lear-1987-12-29-statement`).
+- **For the account.** Gene Huff, Lazar's friend, went on the 1989 viewing trips. He wrote a synopsis in Lazar's
+  support (`ana-huff-1995-lazar-synopsis`) and answered Campbell and Mahood (`ana-huff-1995-reply-campbell`,
+  `ana-huff-1995-reply-mahood`). Corbell's film is recorded as `ana-corbell-2018-lazar-film`. A 2026 Skeptic essay
+  argues that neither skeptical reading explains the account (`ana-kinley-gauthier-2026-lazar`). Richard Boylan's 1992
+  MUFON report of orbs over the Groom range supports the wider alien-technology claim (`ana-boylan-1992-secret-saucer-sites`).
+- **Against the account.** Tom Mahood checked Lazar's background against public records from 1994
+  (`ana-mahood-1994-lazar-records`). In 2018 he proposed proton-beam plasma for the 1989 lights
+  (`ana-mahood-2018-lazar-perspective`). Glenn Campbell's later profile is `ana-campbell-1996-lazar-profile`;
+  Friedman's is `ana-friedman-2012-lazar-education`. The watchers' Dreamland Resort FAQ is `ana-dreamlandresort-faq-lazar`.
+- **Weighing both.** Campbell's 1994 MUFON essay (`ana-campbell-1994-lazar-fiction`) and KLAS's own 1989 checks
+  (`ana-knapp-klas-lazar-background-checks`).
+- **The watchers.** Campbell's newsletter for the people watching the Groom Lake border (`doc-campbell-1994-09-02-desert-rat-15`)
+  and his Viewer's Guide (`doc-campbell-1995-area-51-viewers-guide`, not read). The 1989 viewing trips and Boylan's
+  1992 sighting are stub events (`evt-groom-lake-road-viewings-1989`, `evt-boylan-groom-range-1992`).
+
+How the Lazar story changed between 1989 and the 1990s is in the S-4 claim's drift table (`narrative_drift` on
+`clm-lazar-s4-account`, also the `claim_drift` table). S-4 moves from "a few miles" south of Groom Lake to beside
+Papoose Lake. The power source goes from an anti-matter reactor to element 115, first named in December 1989. Work
+dates appear from 1991. Accounts differ on how his work there ended (`cf-lazar-departure`). The 2018-2026 tellings
+have not been read yet, so the drift table stops at the 1990s.
+
+## Sources: the mix
+
+Source mix for the topic's documents, sorted by who produced the copy the archive holds (official / press /
+UFO-research and proponent / skeptic / academic):
+
+| | Official | Press | UFO-research and proponent | Skeptic | Academic | Total |
+|---|---|---|---|---|---|---|
+| Before (6 Dec 2026) | 11 | 22 | 7 | 0 | 5 | 45 |
+| After (7 Dec 2026) | 11 | 23 | 30 | 1 | 5 | 70 |
+
+"UFO-research and proponent" covers the claimants' own statements and the work of UFO researchers and Area 51
+watchers, whatever they concluded. About 19 of the 30 carry the claimants' own words or support the claims. Seven
+argue against Lazar: Mahood's four, Campbell's later profile, Friedman's book and the Dreamland Resort FAQ. The rest
+weigh both sides or are about other claims. Skeptic-organisation literature is
+still thin: the only item is the 2026 Skeptic essay, and that one argues against the usual skeptical readings. No
+Skeptical Inquirer piece on Lazar was found. Missing so far: 1989-1991 UFO periodical coverage (MUFON UFO Journal,
+Saucer Smear, International UFO Reporter, UFO Magazine) and the 2018-2026 tellings read in full.
 
 ## Culture
 

@@ -11,32 +11,61 @@ acting_for:
   type: organization
   name: KLAS-TV, Las Vegas
 date:
-  status: not_stated
-  note: From 1989 on, as NewsNation (2023) describes Knapp's files; no dates given.
-method: Inquiries with the universities Lazar named and with Los Alamos; search of lab records (as reported by NewsNation).
+  as_written: last Friday [November 10, 1989]
+  value: '1989-11-10'
+  precision: day
+  status: known
+  origin: source_text
+  ref: doc-paranet-1989-11-13-klas-lazar-transcript
+  note: First reported in the KLAS segment that named Lazar (date as given in the next segment's transcript); NewsNation
+    (2023) describes the same checks from Knapp's files.
+method: Inquiries with the universities Lazar named, Los Alamos and EG&G; search for lab records; polygraph examinations
+  by four examiners; requests to Navy offices (as broadcast in November 1989 and as NewsNation reported in 2023).
 points:
   - claim: The schools Lazar named told KLAS they had never heard of him.
     evidence:
+      - ref: doc-paranet-1989-11-11-klas-lazar-transcript
       - ref: doc-newsnation-2023-10-23-knapp-files
     bearing: complicates
     bearing_relative_to: Lazar's stated education and employment
     verification: verified
-  - claim: Los Alamos officials said they had no records of him.
+  - claim: Los Alamos officials said they had no records of him, and EG&G, where Lazar says he was interviewed, also had
+      none.
     evidence:
+      - ref: doc-paranet-1989-11-11-klas-lazar-transcript
       - ref: doc-newsnation-2023-10-23-knapp-files
     bearing: complicates
     bearing_relative_to: Lazar's stated education and employment
     verification: verified
-  - claim: KLAS later found a 1982 Los Alamos phone book listing Lazar and a 1982 article calling him a physicist there.
+  - claim: KLAS found a 1982 Los Alamos phone book listing Lazar and a 1982 article calling him a physicist there.
     evidence:
+      - ref: doc-paranet-1989-11-11-klas-lazar-transcript
       - ref: doc-newsnation-2023-10-23-knapp-files
       - ref: doc-lamonitor-1982-06-27-jet-set
         verification: secondary_only
     bearing: supports
     bearing_relative_to: Lazar's stated education and employment
     verification: verified
-limitations: Known through a 2023 account of Knapp's files, not from KLAS's 1989 reports themselves.
+  - claim: Of four polygraph examiners, one found the results inconclusive, two read them as truthful and one suggested
+      Lazar might be relating what he had learned from someone else; no final statement was issued.
+    evidence:
+      - ref: doc-paranet-1989-11-11-klas-lazar-transcript
+    bearing: neutral
+    bearing_relative_to: Lazar's account
+    verification: verified
+  - claim: Lazar's prediction of the time and place of a test flight proved correct twice, according to KLAS's off-camera
+      interviews with the other witnesses; KLAS notes the home video proves little by itself.
+    evidence:
+      - ref: doc-paranet-1989-11-13-klas-lazar-transcript
+    bearing: supports
+    bearing_relative_to: Lazar's account
+    about_also:
+      - evt-groom-lake-road-viewings-1989
+    verification: verified
+limitations: The 1989 broadcasts are known from ParaNet viewer transcriptions, not KLAS scripts; the 2023 account comes
+  from Knapp's files as NewsNation described them.
 verification: verified
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-07'
   created_by: xenograph (claude)

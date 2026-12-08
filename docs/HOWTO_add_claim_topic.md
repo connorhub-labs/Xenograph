@@ -37,6 +37,7 @@ Required: `id`, `record_type: claim`, `title` (short, neutral, ours), `statement
 | `status_notes` | What official bodies, courts, scientists or researchers have said: `who`, `person`, `date`, `summary`, `ref` (required), `pages`, `analysis`. An official answer is attributed like anything else. |
 | `cautions` | `living_people`, `hate_material`, `legal`, `minors`, `medical`: a short handling note. For hate material: say the strand exists and cite scholarly sources on its history; never reproduce it. |
 | `conflicts`, `open_questions` | Same shapes as in an event (`cf-` and `oq-` ids). |
+| `narrative_drift` | How a detail changed between the earliest telling found and later ones (`topic`, `earliest`, `later`, `refs`, `note`), same shape as an event's; shown as "How the story changed in the telling" and in the `claim_drift` table. |
 
 Every value object with `status: known` in a claim needs a `ref` (or `ref_status: not_identified`).
 

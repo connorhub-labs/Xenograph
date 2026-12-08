@@ -170,7 +170,7 @@ Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `anal
 `proceeding_statements`, `proceeding_topics` (`events` has `event_kind`, `record_status` and `proceeding_type`),
 `claims`, `claim_versions`, `claim_people` (originators), `claim_analyses` (`side`: proponent / critic / other),
 `claim_links` (`relation`: relies_on, topic, or a related-claim relation), `claim_status_notes`, `claim_conflicts`,
-`claim_open_questions`, `topics`, `topic_members` (`topic_id`, `member_type`, `member_id`), `topic_gaps`,
+`claim_open_questions`, `claim_drift`, `topics`, `topic_members` (`topic_id`, `member_type`, `member_id`), `topic_gaps`,
 `topic_timeline`, the view
 `analysis_disagreements`, and `citations` (one row per place
 any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table

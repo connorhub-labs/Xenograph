@@ -14,7 +14,7 @@ Tables (DESIGN section 9, "AI access"):
   collection_open_questions, collection_claims, collection_drift,
   proceeding_participants, proceeding_statements, proceeding_topics,
   claims, claim_versions, claim_people, claim_analyses, claim_links, claim_status_notes, claim_conflicts,
-  claim_open_questions, topics, topic_members, topic_gaps, topic_timeline,
+  claim_open_questions, claim_drift, topics, topic_members, topic_gaps, topic_timeline,
   report_people, citations
 
 `claims` holds one row per claim (statement, kind, first appearance); `claim_analyses.side` is proponent, critic or
@@ -84,6 +84,7 @@ EMPTY_COLUMNS = {
                            "verification"],
     "claim_conflicts": ["claim_id", "id", "record_id", "field", "status", "description", "next_step", "candidates"],
     "claim_open_questions": ["claim_id", "id", "question", "records", "next_sources"],
+    "claim_drift": ["claim_id", "idx", "topic", "earliest", "later", "refs", "note"],
     "topics": ["id", "title", "aliases", "summary", "scope_note", "member_count", "claim_count", "event_count",
                "gap_count", "related_topics", "write_up", "path", "json"],
     "topic_members": ["topic_id", "member_type", "member_id"],
@@ -239,6 +240,9 @@ def build_claims_topics(T, recs):
         for q in r.get("open_questions") or []:
             T["claim_open_questions"].append({"claim_id": r["id"], "id": q.get("id"), "question": q.get("question"),
                                               "records": js(q.get("records")), "next_sources": js(q.get("next_sources"))})
+        for i, d in enumerate(r.get("narrative_drift") or []):
+            T["claim_drift"].append({"claim_id": r["id"], "idx": i, "topic": d.get("topic"), "earliest": d.get("earliest"),
+                                     "later": d.get("later"), "refs": js(d.get("refs")), "note": d.get("note")})
     for r in recs["topic"]:
         mem = r.get("members") or {}
         T["topics"].append({"id": r["id"], "title": r.get("title"), "aliases": js(r.get("aliases")),
@@ -269,7 +273,7 @@ def build_tables(recs):
                                "collection_open_questions", "collection_claims", "collection_drift",
                                "proceeding_participants", "proceeding_statements", "proceeding_topics",
                                "claims", "claim_versions", "claim_people", "claim_analyses", "claim_links",
-                               "claim_status_notes", "claim_conflicts", "claim_open_questions", "topics",
+                               "claim_status_notes", "claim_conflicts", "claim_open_questions", "claim_drift", "topics",
                                "topic_members", "topic_gaps", "topic_timeline",
                                "report_people", "citations"]}
     PEOPLE.clear()

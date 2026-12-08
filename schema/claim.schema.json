@@ -125,6 +125,7 @@
     },
     "conflicts": {"$ref": "urn:xenograph:schema:common#/$defs/conflicts"},
     "open_questions": {"$ref": "urn:xenograph:schema:common#/$defs/openQuestions"},
+    "narrative_drift": {"$ref": "urn:xenograph:schema:common#/$defs/narrativeDrift", "description": "How details of the claim changed between its earliest telling found and later ones, with where each version first appears (same shape as an event's)."},
     "write_up": {"type": "string", "description": "docs/claims/<slug>.md, if any."},
     "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
   }

@@ -5,16 +5,13 @@ statement: Lazar's claim that the discs he describes ran on element 115, which h
   that moved them, in a stable form. When he first spoke in 1989 no laboratory had made the element.
 kind: testimony_claim
 first_appeared:
-  date:
-    value: '1989'
-    precision: year
-    status: known
-    origin: press
-    ref: doc-klas-2019-05-16-lazar-stampede
-  ref: doc-klas-2019-05-16-lazar-stampede
+  date: '1989-12-09'
+  ref: doc-klas-1989-12-09-on-the-record
   medium: tv
-  note: Earliest found in the archive is KLAS's 2019 retrospective, which places element 115 in the 1989 account; the
-    1989 broadcasts were not reviewed.
+  note: 'Earliest found: KLAS''s On the Record of 9 December 1989, known from Mahood''s transcribed excerpts; the earliest
+    wording read directly is the KVEG radio transcript of 20 December 1989. The KLAS segments of 10 and 13 November 1989
+    (read in ParaNet transcripts) speak of an anti-matter reactor but name no element. KLAS''s 2019 retrospective places
+    element 115 in the 1989 account generally.'
 traces_to:
   kind: single_person
   note: Lazar is the only source of the claim found.
@@ -22,12 +19,35 @@ originators:
   - ref: person:bob-lazar
     role: source of the claim
     refs:
+      - doc-klas-1989-12-09-on-the-record
+      - doc-goodman-1989-12-20-lazar-radio
       - doc-klas-2019-05-16-lazar-stampede
 versions:
-  - date: '1989'
+  - date: '1989-12-09'
     by: person:bob-lazar
-    summary: Element 115 named as the fuel in the KLAS account.
-    ref: doc-klas-2019-05-16-lazar-stampede
+    summary: A chip of element 115 is put into the reactor; 115 sets up the gravitational field that is then amplified.
+    ref: doc-klas-1989-12-09-on-the-record
+    refs:
+      - doc-mahood-word-of-bob
+    verification: secondary_only
+  - date: '1989-12-20'
+    by: person:bob-lazar
+    summary: "'Everything seems to come down to 115': in super-heavy elements the atomic gravity wave extends outside the
+      atom and can be tapped, amplified and used."
+    ref: doc-goodman-1989-12-20-lazar-radio
+    verification: verified
+  - date: '1991'
+    by: person:bob-lazar
+    summary: The Lazar Tape adds that 223 grams of 115 last twenty to thirty years in the reactor and gives a melting point
+      of 1740 C.
+    ref: doc-lazar-1991-lazar-tape
+    refs:
+      - doc-mahood-word-of-bob
+    verification: secondary_only
+  - date: '1993-05-01'
+    by: person:bob-lazar
+    summary: Asked at Rachel whether he has formulas for how 115 emits gravity waves, Lazar says only notes they scribbled.
+    ref: doc-kirby-1993-10-mufon-lazar-interview
     verification: verified
   - date: 2018-12
     by: person:bob-lazar
@@ -39,6 +59,11 @@ versions:
     summary: Discussed on the Joe Rogan Experience.
     ref: doc-jre-2019-06-20-episode-1315
     verification: unverified
+critics:
+  - ana-dreamlandresort-faq-lazar
+other_analyses:
+  - ana-mahood-2018-lazar-perspective
+  - ana-kinley-gauthier-2026-lazar
 related_claims:
   - ref: clm-lazar-s4-account
     relation: part_of
@@ -53,6 +78,14 @@ status_notes:
     summary: Approved the name moscovium (Mc) for element 115 on 28 November 2016.
     ref: doc-iupac-2016-11-30-element-names
     verification: verified
+  - who: Tom Mahood (researcher)
+    person: person:tom-mahood
+    date: '2018'
+    summary: Points out that an 'island of stability' near element 114 had been described in Scientific American in 1969
+      and again in May 1989, the month of Lazar's first KLAS interview.
+    ref: doc-mahood-2018-lazar-perspective
+    analysis: ana-mahood-2018-lazar-perspective
+    verification: verified
 cautions:
   - kind: living_people
     note: Living people are named only for what they said publicly or what was publicly reported about them, attributed
@@ -63,8 +96,25 @@ open_questions:
       the short-lived isotopes made since 2003?
     records:
       - doc-oganessian-2004-prc-element-115
+  - id: oq-lazar-115-first
+    question: Does element 115 appear in any 1989 broadcast before 9 December (the May 'Dennis' interview, the November
+      series, the 25 November compilation)?
+    next_sources:
+      - doc-klas-1989-05-15-dennis-interview
+      - doc-klas-1989-lazar-named-interview
+narrative_drift:
+  - topic: Element 115 in the account
+    earliest: Not named in the KLAS segments of 10 and 13 November 1989, which speak of an anti-matter reactor.
+    later: Named by 9 December 1989 (On the Record) and 20 December 1989 (KVEG); quantities and a melting point added in
+      The Lazar Tape (1991).
+    refs:
+      - doc-paranet-1989-11-11-klas-lazar-transcript
+      - doc-klas-1989-12-09-on-the-record
+      - doc-goodman-1989-12-20-lazar-radio
+      - doc-lazar-1991-lazar-tape
 topics:
   - top-area-51
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-07'
   created_by: xenograph (claude)
