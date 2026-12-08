@@ -1,27 +1,115 @@
 id: evt-sary-shagan-1973-12
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Sary Shagan test range report, December 1973
+title: Sary Shagan range, Site 7, late summer 1973 (CIA information report)
 category: uap
-period:
-  start:
-    as_written: December 1973
-    value: 1973-12
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-cia-uap-011
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''December,
-      1973'').'
-description: 'A CIA intelligence information report and a paper on the Sary Shagan weapons testing range. Place:
-  Sary Shagan, USSR. Covered by 2 files in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing
-  beyond the PURSUE catalog has been checked.'
+description: A CIA information report on the Soviet Sary Shagan weapons testing range, from a former Soviet citizen,
+  includes the source's sight of a bright green round object or mass west of Site 7 one evening in late summer 1973,
+  ringed by concentric circles before fading. First released heavily redacted in 1978, more fully in 2019 and in PURSUE
+  2026. The "1973-12" in the record ID follows the 2026 catalog; the report number points to distribution in 1977.
+period: {start: '1973', end: '1973', note: "Late summer 1973; no day given."}
+region: Sary Shagan test range, Kazakhstan (then USSR)
+write_up: docs/events/sary-shagan-1973.md
 referenced_by:
   - col-pursue
   - doc-pursue-cia-uap-011
   - doc-pursue-cia-uap-d001
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+members:
+  reports: [rpt-1973-summer-sary-shagan-site-7]
+  documents:
+    - doc-pursue-cia-uap-d001
+    - doc-pursue-cia-uap-011
+    - doc-cia-2019-12-19-mdr-eom-2019-00290-sary-shagan
+    - doc-blackvault-2020-01-06-sary-shagan-uap
+    - doc-timesca-2026-05-25-sary-shagan
+    - doc-pursueufotracker-2026-sary-shagan
+    - doc-wikipedia-2026-summit-series
+  people: [witness:sary-shagan-1973-source, person:john-greenewald]
+  analyses: [ana-greenewald-2020-sary-shagan-threat-framing, ana-pursueufotracker-2026-sary-shagan-candidates]
+timeline:
+  - when: Late summer 1973
+    start: '1973'
+    what: At Site 7 the source sees a green round object or mass widen into concentric circles and fade.
+    records: [rpt-1973-summer-sary-shagan-site-7]
+    sources: [{ref: doc-pursue-cia-uap-d001, strength: verified_ocr_or_transcription}]
+  - when: Dec 20, 1977 (from the report number)
+    start: '1977-12-20'
+    what: CIA distributes the information report on the range.
+    sources: [{ref: doc-pursue-cia-uap-d001, strength: verified_ocr_or_transcription}]
+  - when: '1978'
+    start: '1978'
+    what: A heavily redacted version is released with the sighting paragraph legible (as reported).
+    sources: [{ref: doc-blackvault-2020-01-06-sary-shagan-uap, strength: secondary_only}]
+  - when: Dec 19, 2019
+    start: '2019-12-19'
+    what: CIA releases a fuller sanitized copy to John Greenewald under mandatory declassification review.
+    sources: [{ref: doc-cia-2019-12-19-mdr-eom-2019-00290-sary-shagan, strength: verified_ocr_or_transcription}]
+  - when: Jan 6, 2020
+    start: '2020-01-06'
+    what: The Black Vault publishes the fuller copy and its reading of it.
+    records: [ana-greenewald-2020-sary-shagan-threat-framing]
+    sources: [{ref: doc-blackvault-2020-01-06-sary-shagan-uap, strength: verified_primary}]
+  - when: May 22 and Jun 12, 2026
+    start: '2026-05-22'
+    what: PURSUE posts three pages of the report twice, as CIA-UAP-D001 and CIA-UAP-011.
+    sources:
+      - {ref: doc-timesca-2026-05-25-sary-shagan, strength: secondary_only}
+      - {ref: doc-pursue-cia-uap-011, strength: verified_ocr_or_transcription}
+conflicts:
+  - id: cf-sary73-report-date
+    record: doc-pursue-cia-uap-d001
+    field: date
+    description: When the report was distributed.
+    status: open
+    candidates:
+      - {value: December 1973 (PURSUE catalog; PURSUE UFO Tracker), refs: [doc-pursue-cia-uap-011, doc-pursueufotracker-2026-sary-shagan]}
+      - {value: December 1977 (report number ends -77), refs: [doc-pursue-cia-uap-d001, doc-cia-2019-12-19-mdr-eom-2019-00290-sary-shagan]}
+    next_step: Obtain a copy with the year of the distribution date legible.
+  - id: cf-sary73-broadcast
+    record: rpt-1973-summer-sary-shagan-site-7
+    field: observed.start
+    description: The report dates the sight to late summer 1973 and ties it to a televised Canada-USSR sports competition. The
+      best known such series was played in September 1972, before the report's information period begins.
+    status: open
+    candidates:
+      - {value: late summer 1973 (report), refs: [doc-pursue-cia-uap-d001]}
+      - {value: "Canada-USSR hockey series of 2-28 September 1972, if that was the broadcast", refs: [doc-wikipedia-2026-summit-series],
+         note: The report does not name the sport.}
+    next_step: Check Soviet television listings for Canada-USSR events in August and September 1973.
+open_questions:
+  - id: oq-sary73-broadcast
+    question: 'Which Canada-USSR competition was on television that evening, and does it fix the date? Next to check: Soviet television listings, 1972 and 1973.'
+    records: [rpt-1973-summer-sary-shagan-site-7]
+  - id: oq-sary73-launches
+    question: 'Was anything launched or released from the range or elsewhere that evening? The report says firings from Site 35, northwest of the range sites, usually ran from late May to late September. Next to check: Soviet test records, U.S. missile-warning reporting for summer 1973.'
+    records: [doc-cia-2019-12-19-mdr-eom-2019-00290-sary-shagan]
+  - id: oq-sary73-withheld
+    question: What do the withheld paragraphs (including 12 and those after 14) contain?
+    records: [doc-cia-2019-12-19-mdr-eom-2019-00290-sary-shagan]
+  - id: oq-sary73-others
+    question: Did anyone else at Site 7 see it? The source knew of no talk about it.
+    records: [rpt-1973-summer-sary-shagan-site-7]
+claims_ledger:
+  - claim: A green mass over the range widened into concentric circles.
+    status_as_written: One source's account; the report is marked as not finally evaluated.
+    refs: [doc-pursue-cia-uap-d001]
+  - claim: Laser weapons were being tested at the range.
+    status_as_written: Hearsay in the report itself; not part of the sighting.
+    refs: [doc-pursue-cia-uap-d001]
+  - claim: The sight was a missile or motor plume.
+    status_as_written: Offered as an unconfirmed candidate by PURSUE UFO Tracker.
+    refs: [doc-pursueufotracker-2026-sary-shagan]
+narrative_drift:
+  - topic: Date of the report
+    earliest: 'Report: number ending -77; information dated November 1972 to November 1973.'
+    later: '2026 catalog: a December 1973 report.'
+    refs: [doc-pursue-cia-uap-d001, doc-pursue-cia-uap-011]
+  - topic: The laser rumour
+    earliest: 'Report: hearsay, unknown location, no link to the sighting.'
+    later: '2026 page headline places the phenomenon over a "laser range".'
+    refs: [doc-pursue-cia-uap-d001, doc-pursueufotracker-2026-sary-shagan]
+  - topic: Framing
+    earliest: 'Report: a source with no opinion; no rumours followed.'
+    later: '2020 article: part of a threat from unknown objects.'
+    refs: [doc-pursue-cia-uap-d001, doc-blackvault-2020-01-06-sary-shagan-uap]
+record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}
