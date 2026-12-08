@@ -407,7 +407,7 @@ def build_tables(recs):
         T["documents"].append({
             "id": r["id"], "title": r.get("title"), "kind": r.get("kind"),
             "medium": r.get("medium") or ("book" if r.get("kind") == "book" else None),
-            "depth": av.get("depth"),
+            "depth": av.get("depth"), "pages_read": av.get("pages_read"),
             "date": d.get("value") if isinstance(d, dict) else d,
             "date_status": d.get("status") if isinstance(d, dict) else ("known" if d else None),
             "author_type": at, "author_ref": ar, "author_name": an, "publication": r.get("publication"),

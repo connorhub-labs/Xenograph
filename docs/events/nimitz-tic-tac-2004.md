@@ -8,7 +8,7 @@ Reports say what was reported. The undated executive report's 'Key Assessments',
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 108 | 90 verified, 7 located, 5 known_unlocated, 4 sought, 1 secondary_only, 1 verified_ocr |
+| Documents | 108 | 91 verified, 6 located, 5 known_unlocated, 4 sought, 1 secondary_only, 1 verified_ocr |
 | People | 45 | 37 named (public role or publicly tied to the case), 2 groups, 6 pseudonymous individuals |
 | Analyses | 30 | 28 different authors |
 | Links | 0 |  |

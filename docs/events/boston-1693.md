@@ -17,7 +17,7 @@ This is a historical report, not a sighting. The event files it under category `
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 25 | 10 verified_ocr, 6 verified, 6 located, 1 secondary_only, 1 sought, 1 known_unlocated |
+| Documents | 25 | 12 verified_ocr, 7 verified, 4 located, 1 sought, 1 known_unlocated |
 | People | 21 | 19 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 15 | 11 different authors |
 | Links | 0 |  |
@@ -53,8 +53,8 @@ Margaret Rule (`person:margaret-rule`) is a historical figure named in every sou
 - **Read on the page image:** Calef's *More Wonders* (1700), Boston Public Library copy (`doc-calef-1700-more-wonders-invisible-world`): Mather's covering note, pp. 3, 4, 5, 7, 9, 10, 13, 16, 17, 22, 23, 25 and 142. The rest of pp. 1-25 was read in Burr's 1914 reprint, which follows the 1700 text.
 - **Read through the text layer or a transcription** (`verified_ocr`): Burr 1914 (`doc-burr-1914-narratives-witchcraft-cases`), Mather's diary (`doc-mather-diary-1911-vol1`), Ford 1914 (`doc-ford-1914-mather-calef-paper-mhs-proceedings`), Fowler 1861, Drake 1866, Upham 1867 and 1869, Poole 1869 and 1881, Putnam 1880.
 - **Read as web text** (`verified`): the New England Historical Society retelling (`doc-nehs-margaret-rule-smutty-cotton-mather`), the Encyclopedia.com (Gale) entry on Calef (`doc-encyclopedia-com-calef-robert`), and the existing Disclosure Forum recording (`doc-disclosurefoundation-2026-06-25-livestream`, machine transcript).
-- **Known through quotation** (`secondary_only`): Bancroft's *History of the United States* passage (via Poole and Burr). The 1701 *Some Few Remarks* was read in part on 7 Dec 2026 (preface signatures, pp. 35-38 and 50).
-- **Located, not read:** Mather's manuscript at the Massachusetts Historical Society (`doc-mather-1693-another-brand-manuscript`); Eire's *They Flew* (2023); Silverman (1984), Norton (2002), Hansen (1969), all copyrighted and not read; the English Wikipedia article on Calef (fetch refused). **Known but not found:** the original signed testimonies (`doc-rule-1693-levitation-testimonies-originals`). **Sought:** Rosenthal's *Salem Story*.
+- **Checked in part** (7 December 2026): Bancroft's sentence on Mather (1841 abridgment, p. 125); Silverman (1984) and Hansen (1969), their Margaret Rule passages only; the 1701 *Some Few Remarks* (preface signatures, pp. 35-38 and 50). Each document record lists the pages.
+- **Located, not read:** Mather's manuscript at the Massachusetts Historical Society (`doc-mather-1693-another-brand-manuscript`); Eire's *They Flew* (2023); Norton (2002), copyrighted and not read; the English Wikipedia article on Calef (fetch refused). **Known but not found:** the original signed testimonies (`doc-rule-1693-levitation-testimonies-originals`). **Sought:** Rosenthal's *Salem Story*.
 
 No Newspapers.com pages were supplied for this compilation and none were used; there were no newspapers in Boston in 1693. Evidence copies are in the archive copy under `boston1693/`; records hold pointers only.
 
@@ -78,7 +78,7 @@ No Newspapers.com pages were supplied for this compilation and none were used; t
 | `ana-eire-2026-forum-rule-testimony` | Carlos Eire, 2026 | Signed testimony very hard to dismiss | |
 | `ana-xenograph-2026-boston1693-testimony-transmission` | Xenograph compiler, 2026 | How the testimony reached us; what complicates each reading | |
 
-Every analysis lists what complicates it. None is ranked. Silverman, Norton, Rosenthal, Hansen and Eire's book were not read, so they have no analyses (`oq-boston1693-modern-historians`).
+Every analysis lists what complicates it. None is ranked. Norton, Rosenthal and Eire's book were not read, and Silverman and Hansen only in part, so none has an analysis (`oq-boston1693-modern-historians`).
 
 ## 6. Context
 

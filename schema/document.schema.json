@@ -73,6 +73,7 @@
         "places_checked": {"type": "array", "items": {"type": "string"}},
         "next_step": {"type": "string"},
         "depth": {"enum": ["read_in_full", "pages_checked"], "description": "Optional, for a verified or verified_ocr document: read (or watched / heard) in full, or only some pages or parts. When absent, the Books and media section works it out from status and notes."},
+        "pages_read": {"type": "string", "minLength": 1, "description": "With depth: pages_checked, exactly which pages, chapters or parts were read, and how if not on the page image (search-inside text, transcription). Required for a partly-read book. A citation of anything outside this is not verified by the document."},
         "notes": {"type": "string"}
       }
     },

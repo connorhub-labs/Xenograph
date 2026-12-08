@@ -10,13 +10,26 @@ source_ref:
 category: surface
 observed:
   start:
-    as_written: 4 July 1947, 11:17 p.m. (radar target lost)
-    value: 1947-07-04T23:17-07:00
-    precision: approx_minute
-    status: known
-    origin: secondary
-    ref: doc-randle-schmitt-1994-truth-about
-    verification: secondary_only
+    status: conflicting
+    candidates:
+      - value: 1947-07-04T23:20-07:00
+        as_written: about 11:20 P.M.
+        origin: source_text
+        ref: doc-randle-schmitt-1994-truth-about
+        pages: '5'
+        verification: verified
+      - value: 1947-07-04T23:27-07:00
+        as_written: At 11:27 P.M.
+        origin: source_text
+        ref: doc-randle-schmitt-1994-truth-about
+        pages: '160'
+        verification: verified
+      - value: 1947-07-04T23:17-07:00
+        as_written: 11:17 p.m. (radar target lost)
+        origin: secondary
+        ref: doc-randle-schmitt-1994-truth-about
+        verification: secondary_only
+        note: From a second-hand reading of a scan; not found on the pages checked on 7 Dec 2026.
 reported_at:
   value: '1990'
   status: known

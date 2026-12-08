@@ -15,14 +15,14 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 86 | 52 verified, 19 verified_ocr, 8 known_unlocated, 5 secondary_only, 2 located |
+| Documents | 86 | 56 verified, 19 verified_ocr, 6 known_unlocated, 3 secondary_only, 2 located |
 | People | 42 | 36 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
 | Analyses | 36 | 32 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
-| Conflicts | 15 | 14 open, 1 resolved_by_primary |
+| Conflicts | 16 | 15 open, 1 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 61 |  |
+| Timeline entries | 62 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -89,7 +89,7 @@ Phase 2 records the accounts that surfaced after Jesse Marcel's 1978 phone calls
 | `rpt-1989-dennis-mortuary-nurse` | 5 Aug 1989 (to Friedman); affidavit 7 Aug 1991 | Glenn Dennis | Calls about small sealed caskets; wreckage at the base hospital; a nurse's account of three small bodies |
 | `rpt-1991-marceljr-debris` | 20 Sep 1989 (TV); affidavit 6 Mar 1991 | Jesse Marcel Jr., as an adult | Foil, plastic-like pieces, I-beam fragments with purple-violet symbols |
 | `rpt-1990-anderson-san-agustin` | 1990 | Gerald Anderson | A crashed object and bodies at San Agustin, seen at age five |
-| `rpt-1990-kaufmann-recovery` | 1990 | Frank Kaufmann ("Steve MacKenzie") | Radar target lost 4 July 11:17 p.m.; recovery of an object and bodies |
+| `rpt-1990-kaufmann-recovery` | 1990 | Frank Kaufmann ("Steve MacKenzie") | Radar target lost late 4 July (11:20 or 11:27 p.m.); recovery of an object and bodies |
 | `rpt-1993-ragsdale-crash` | 26 Jan 1993 | Jim Ragsdale | Saw something come down around 4 July; site and weather differ 1993 vs 1995 |
 | `rpt-1993-brazel-daughter-debris` | about 1993 | Brazel's daughter, as an adult | Small pieces of foil, rubber-like material, sticks, flowered tape; "just a bunch of garbage" |
 
@@ -109,7 +109,7 @@ Phase 2 records the accounts that surfaced after Jesse Marcel's 1978 phone calls
 
 - **Transcriptions read** (Patrick Gross's site, `verified_ocr`): Stringfield 1989 (`doc-stringfield-1989-02-status-report-v`), the Pratt interview (`doc-pratt-1979-12-08-marcel-interview`), MUFON UFO Journal notes of 1980-81 (`doc-farish-1980-04-muj`, `doc-stacy-1981-09-muj`), the affidavits of Marcel Jr., Dennis, Haut and Brazel's daughter, Randle in IUR 1994 and Universe 1995, the Larry King transcript of 1 July 2003.
 - **Read as published:** the 2002 IUR Kaufmann articles (PDF); the Air Force's 1997 report (`doc-usaf-1997-case-closed`, Project Gutenberg) for its nurse research; AP 30 June 1997; Randle's 2015 blog post on Ragsdale (the last two read in a delegated pass).
-- **Not read by us:** the books (Berlitz-Moore 1980, Randle-Schmitt 1991, Friedman-Berliner 1992), recorded as `secondary_only` or `known_unlocated`; Randle-Schmitt 1994 (`secondary_only`: known in a delegated pass's reading and later summaries); Carey-Schmitt 2007, cited only for the nurse's name (it belongs mostly to part 4); the 1979 film "UFOs Are Real", the 1980 Enquirer article and Stringfield's 1978 report.
+- **Not read by us:** Berlitz-Moore 1980, recorded as `secondary_only`; Randle-Schmitt 1991 beyond selected pages; Friedman-Berliner 1992 beyond selected pages; Randle-Schmitt 1994 beyond selected pages; Carey-Schmitt 2007 beyond p. 135 and the printed affidavit; the 1979 film "UFOs Are Real", the 1980 Enquirer article and Stringfield's 1978 report.
 - Brazel's daughter is named in the sources; she appears in the 1947 record as a child, so this archive keeps her pseudonymous (`anon:brazel-daughter-adult`).
 
 ### 7.4 Conflicts added

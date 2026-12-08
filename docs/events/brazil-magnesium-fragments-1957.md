@@ -16,7 +16,7 @@ On 14 September 1957 the society columnist Ibrahim Sued printed in *O Globo* (Ri
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 41 | 20 verified, 15 verified_ocr, 4 secondary_only, 2 located |
+| Documents | 41 | 21 verified, 14 verified_ocr, 4 secondary_only, 2 located |
 | People | 32 | 31 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 16 different authors |
 | Links | 0 |  |

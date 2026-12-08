@@ -194,6 +194,18 @@ def strings_for_lint(node, key=None):
         yield key, QUOTED.sub(" ", ID_TOKEN.sub(" ", node))
 
 
+def walk_dicts(node, path=()):
+    """Yield (path, dict) for every dict, list items included (walk() only yields dict entries)."""
+    if isinstance(node, dict):
+        yield path, node
+        for k, v in node.items():
+            if k not in NO_WALK_KEYS:
+                yield from walk_dicts(v, path + (k,))
+    elif isinstance(node, list):
+        for i, v in enumerate(node):
+            yield from walk_dicts(v, path + (i,))
+
+
 def fmt_path(p):
     return "/".join(str(x) for x in p) or "(root)"
 
@@ -472,8 +484,30 @@ def validate(data_root, scan_media=True):
                     if ver == "verified" and st == "verified_ocr":
                         rep.warn(rel, f"{fmt_path(path + (k,))}: 'verified' claimed on an OCR-only document {v['ref']}")
 
-        # ---------------------------------------------------------- vocabulary
-        if rtype == "report":
+        # ---------------------------------------------------------- partly-read documents: nothing is inherited
+        # A citation that has room for its own verification must set it, and a "read" one must say where in the work.
+        for here, v in walk_dicts(doc):
+            if not isinstance(v.get("ref"), str):
+                continue
+            target = records.get(v["ref"])
+            if not target or target[1] != "document":
+                continue
+            av = target[2].get("availability") or {}
+            if not av.get("pages_read"):
+                continue
+            if "strength" in v:
+                if v["strength"] == "verified_primary" and av.get("status") == "verified_ocr":
+                    rep.err(rel, f"{fmt_path(here)}: 'verified_primary' on {v['ref']}, which was not read on page images only")
+                continue
+            if rtype == "report" and here == ("location",):
+                continue  # report location has no verification field; the page shows the document's partial read
+            if "evidence" in here or "origin" in v or "pages" in v:
+                ver = v.get("verification")
+                if ver is None:
+                    rep.err(rel, f"{fmt_path(here)}: {v['ref']} was read only in part: this citation needs its own "
+                                 "verification (what was actually read for it)")
+                elif ver in READ_STATUSES and not v.get("pages"):
+                    rep.err(rel, f"{fmt_path(here)}: verification '{ver}' on the partly-read {v['ref']} needs pages")
             feats = doc.get("features") or {}
             for name, key in (("shape", "shape"), ("motion", "motion"), ("sound", "sound")):
                 for i, item in enumerate(feats.get(name) or []):
@@ -501,6 +535,11 @@ def validate(data_root, scan_media=True):
             dp = (doc.get("availability") or {}).get("depth")
             if dp and (doc.get("availability") or {}).get("status") not in ("verified", "verified_ocr"):
                 rep.err(rel, f"availability/depth '{dp}' on a document that was not read (status is not verified / verified_ocr)")
+            pr = (doc.get("availability") or {}).get("pages_read")
+            if pr and dp != "pages_checked":
+                rep.err(rel, "availability/pages_read needs depth: pages_checked")
+            if dp == "pages_checked" and not pr and (doc.get("kind") == "book" or doc.get("medium") == "book"):
+                rep.err(rel, "availability: a partly-read book (depth: pages_checked) must list pages_read")
         if rtype == "link" and doc.get("type") not in vocab["link_types"]:
             rep.err(rel, f"link type '{doc.get('type')}' not in link_types.yaml")
         if rtype == "analysis":

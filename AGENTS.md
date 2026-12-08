@@ -45,6 +45,7 @@ start: {as_written: "around 8:30 p.m.", value: 1966-03-20T20:30-05:00, precision
 - `conflicting` values carry `candidates`, each with its own value, origin, document reference and verification. Nothing is picked. Report all candidates.
 - `origin` says where a value came from (`source_text`, `press`, `secondary`, `normalized`, `computed`, `manual`, `extracted`). `extracted` values name their `extractor`.
 - `verification` (`verified`, `verified_ocr`, `unverified`, `secondary_only`) is inherited from the cited documents. Surface it. A fact resting only on `located`, `known_unlocated` or `sought` documents is unverified.
+- **Partly-read documents.** `availability.depth: pages_checked` with `availability.pages_read` means only those pages or parts were read; `status` then describes them alone (`verified_ocr` when they were all search-inside text or a transcription). Nothing is inherited from such a document: a citation counts only as far as its own `verification` says, and a citation with no such field (a conflict version, ledger or drift entry) is verified only if what it says is on the pages in `pages_read`. The validator requires `pages_read` on a partly-read book, and `verification` (plus `pages` when read) on analysis evidence and sourced values that cite it.
 
 ## 4. Privacy
 
@@ -93,7 +94,8 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
   `recording`). `kind: book` counts as a book without one. That files it in the Books and media list
   ([docs/books-and-media.md](docs/books-and-media.md), `/media/` on the website), which `build/tidy.py` regenerates with
   each work's depth (read in full / pages checked / pointer only / known second-hand / not located, from
-  `availability`). When you read a work in full, set `availability.depth: read_in_full`, and put a write-up in
+  `availability`). A book read only in part gets `depth: pages_checked` and `pages_read` (section 3).
+  When you read a work in full, set `availability.depth: read_in_full`, and put a write-up in
   `docs/sources/<slug>.md` carrying `<!-- xenograph:source doc-<id> -->`; the list links to it
   ([docs/sources/README.md](docs/sources/README.md)).
 
@@ -153,6 +155,7 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 | `background` | on a topic: pointers to mainstream sources the archive does not rewrite |
 | `medium` | on a document: what kind of media work it is (`book`, `documentary`, `tv`, `radio`, `online_video`, `podcast`, `recording` ...), from `schema/vocab/medium.yaml`; files it in the Books and media list |
 | depth (`availability.depth`) | how much of a work the archive read: `read_in_full` or `pages_checked`; the Books and media list adds pointer only, known second-hand and not located from the availability status |
+| `pages_read` (`availability.pages_read`) | with `pages_checked`: exactly which pages or parts were read, and how (page image, search-inside text, transcription); a column in the `documents` table |
 
 "Conflicts with" in section 2 is vocabulary for prose; in the data, disagreement is `status: conflicting` (values),
 event `conflicts` (sources) and `response_stance: disagrees` (analyses).

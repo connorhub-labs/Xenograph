@@ -12,7 +12,7 @@ response_stance:
 author:
   type: person
   ref: person:george-bancroft
-method: History of the United States; known here only through Poole's quotations.
+method: Narrative history; the sentence read in Bancroft's 1841 abridgment (p. 125), his reply context through Poole.
 evidence_docs:
   - doc-bancroft-history-united-states-mather-rule
   - doc-poole-1881-witchcraft-in-boston-memorial-history
@@ -21,10 +21,14 @@ points:
   - claim: '''To cover his confusion, Cotton Mather got up a case of witchcraft in his own parish''; miracles, he said,
       were wrought in Boston.'
     evidence:
+      - ref: doc-bancroft-history-united-states-mather-rule
+        pages: '125'
+        verification: verified
       - ref: doc-poole-1881-witchcraft-in-boston-memorial-history
         pages: 152 n.
     bearing: supports
     verification: secondary_only
+    note: The 1841 abridgment has the first sentence; the remark about miracles is known only through Poole.
   - claim: Poole says Bancroft followed Upham.
     evidence:
       - ref: doc-poole-1869-cotton-mather-salem-witchcraft

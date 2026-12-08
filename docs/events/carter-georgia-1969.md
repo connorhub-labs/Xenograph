@@ -15,7 +15,7 @@ On an evening in 1969, while waiting outside for a Lions Club meeting in Leary, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 34 | 13 verified, 8 located, 5 secondary_only, 4 verified_ocr, 4 known_unlocated |
+| Documents | 34 | 13 verified, 7 located, 5 secondary_only, 5 verified_ocr, 4 known_unlocated |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 12 | 5 different authors |
 | Links | 0 |  |

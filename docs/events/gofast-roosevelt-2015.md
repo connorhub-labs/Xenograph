@@ -25,7 +25,7 @@ The date (2015 or 2016), the size (one metre to 18 feet), the speed and the numb
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 36 | 31 verified, 2 located, 1 sought, 1 known_unlocated, 1 verified_ocr |
+| Documents | 36 | 32 verified, 1 sought, 1 known_unlocated, 1 located, 1 verified_ocr |
 | People | 12 | 11 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 12 different authors |
 | Links | 1 |  |

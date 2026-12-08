@@ -15,9 +15,9 @@ On the evening of Thursday 11 May 1950, by their account, Evelyn Trent was feedi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 41 | 18 verified, 7 located, 7 verified_ocr, 7 known_unlocated, 2 secondary_only |
+| Documents | 41 | 19 verified, 9 verified_ocr, 7 known_unlocated, 5 located, 1 secondary_only |
 | People | 34 | 32 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 16 | 11 different authors |
+| Analyses | 17 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 17 | 17 open |

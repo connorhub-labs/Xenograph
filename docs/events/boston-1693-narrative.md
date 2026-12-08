@@ -100,7 +100,7 @@ Which Robert Calef wrote it was later disputed. A note signed "E. P." and copied
 
 ## 9. Modern historians, and what was not read
 
-The research plan for this record named Kenneth Silverman's biography of Mather (1984), Mary Beth Norton's *In the Devil's Snare* (2002), Bernard Rosenthal's *Salem Story*, and Carlos Eire's *They Flew* (2023). Chadwick Hansen's *Witchcraft at Salem* (1969) was also found. All are in copyright; none was read, and an automated search-inside request to the Internet Archive's lending copies was refused. They are listed as documents with what is known of where they are (`doc-silverman-1984-life-times-cotton-mather`, `doc-norton-2002-in-the-devils-snare`, `doc-hansen-1969-witchcraft-at-salem`, `doc-rosenthal-salem-story`, `doc-eire-2023-they-flew`), and no analysis is written for them, because nothing they say has been checked. How each treats the case is open (`oq-boston1693-modern-historians`).
+The research plan for this record named Kenneth Silverman's biography of Mather (1984), Mary Beth Norton's *In the Devil's Snare* (2002), Bernard Rosenthal's *Salem Story*, and Carlos Eire's *They Flew* (2023). Chadwick Hansen's *Witchcraft at Salem* (1969) was also found. All are in copyright. None was read when the record was compiled; on 7 December 2026 passages of Silverman (pp. 126-131) and Hansen (p. xiv, pp. 229-235) were read in borrowed copies, and the others remain unread. They are listed as documents with what is known of where they are (`doc-silverman-1984-life-times-cotton-mather`, `doc-norton-2002-in-the-devils-snare`, `doc-hansen-1969-witchcraft-at-salem`, `doc-rosenthal-salem-story`, `doc-eire-2023-they-flew`), and no analysis is written for them, because nothing they say has been checked. How each treats the case is open (`oq-boston1693-modern-historians`).
 
 ## 10. The Disclosure Forum, 25 June 2026
 
@@ -136,7 +136,7 @@ The Encyclopedia.com (Gale) entry on Calef (`doc-encyclopedia-com-calef-robert`)
 - Do the original signed papers survive, and do they carry dates or an oath? (`oq-boston1693-testimony-originals`)
 - When was she lifted, how often, and was either Mather in the room? (`oq-boston1693-levitation-date`)
 - Does Mather's manuscript at the MHS differ from Calef's print? (`oq-boston1693-manuscript-collation`)
-- How do Silverman, Hansen, Norton, Rosenthal and Eire's book treat the case? (`oq-boston1693-modern-historians`)
+- How do Norton, Rosenthal and Eire's book treat the case, and what do Silverman (pp. 126-131) and Hansen (pp. xiv, 229-235) argue in full? Hansen's preface holds that Calef misrepresented Mather's treatment of Rule. (`oq-boston1693-modern-historians`)
 - What do the Suffolk court records say about Calef's binding over? (`oq-boston1693-calef-sessions`)
 - Where did the Rule family come from, and what became of Margaret Rule? (`oq-boston1693-family`)
 - On what day was she delivered? (`oq-boston1693-deliverance-date`)

@@ -395,6 +395,20 @@ class Site:
         t, r = self.by_id.get(rid, (None, {}))
         return (r.get("availability") or {}).get("status") if t == "document" else None
 
+    def pages_read(self, rid):
+        """Which pages were read, for a partly-read document; None otherwise."""
+        t, r = self.by_id.get(rid, (None, {}))
+        return (r.get("availability") or {}).get("pages_read") if t == "document" else None
+
+    def doc_badge(self, rid, status=None):
+        """The availability badge for one document: never plain 'Verified' when only part of it was read."""
+        st = status or self.doc_status(rid)
+        part = self.pages_read(rid)
+        if not part:
+            return avail_badge(st)
+        return (f'{badge(AVAIL_LABEL.get(st, st) + ", in part", "warn")} '
+                f'<span class="small muted">Read: {E(part)}</span>')
+
     def md(self, text, md_relpath):
         """Render repository markdown: raw HTML escaped, backticked record IDs linked, relative links -> GitHub."""
         text = text.replace("&", "&amp;").replace("<", "&lt;")
@@ -812,7 +826,7 @@ class Site:
             is_open = c.get("status") == "open"
             cands = []
             for cand in c.get("candidates") or []:
-                refs = "".join(f'<li>{self.rec_link(rf, title=True)} {avail_badge(self.doc_status(rf)) if self.doc_status(rf) else badge(TYPE_LABEL.get(self.by_id.get(rf, ("",))[0], "record"), "plain")}</li>'
+                refs = "".join(f'<li>{self.rec_link(rf, title=True)} {self.doc_badge(rf) if self.doc_status(rf) else badge(TYPE_LABEL.get(self.by_id.get(rf, ("",))[0], "record"), "plain")}</li>'
                                for rf in cand.get("refs") or [])
                 cands.append(f"""<li class="cand">
 <p class="cand-value">{E(cand.get('value'))}</p>
@@ -863,7 +877,7 @@ class Site:
         r = self.by_id[d][1]
         meta = " · ".join(x for x in [E(r.get("publication") or ""), E(self.date_text(r.get("date")))] if x)
         return (f'<li><a href="{self.rec_url(d)}"><cite>{E(r.get("title") or d)}</cite></a>'
-                f'{SMALL.format(meta) if meta else ""} {avail_badge(st)}</li>')
+                f'{SMALL.format(meta) if meta else ""} {self.doc_badge(d, st)}</li>')
 
     def doc_sort_key(self, d):
         dt = self.by_id[d][1].get("date")
@@ -932,7 +946,7 @@ class Site:
             if pr.get(k):
                 st = self.doc_status(pr[k])
                 facts.append(f'<span class="lbl">{lbl}</span> {self.rec_link(pr[k], title=True)}'
-                             + (f" {avail_badge(st)}" if st else ""))
+                             + (f" {self.doc_badge(pr[k])}" if st else ""))
         parts = pr.get("participants") or []
         rows = "".join(f'<tr><th scope="row">{self.person_link(x.get("ref"))}</th><td>{E(humanize(x.get("role") or ""))}</td>'
                        f'<td>{E(x.get("affiliation") or "")}</td><td>{E(x.get("note") or "")}</td></tr>' for x in parts)
@@ -950,7 +964,7 @@ class Site:
             sts.append(f'<li class="card stmt"><p class="ana-author">{self.person_link(x.get("by"))}</p>'
                        f'<p>{E(x.get("summary"))}</p>'
                        + (f'<p class="ana-eval">As written: <q>{E(x["as_written"])}</q></p>' if x.get("as_written") else "")
-                       + (f'<p class="small"><span class="lbl">Source</span> {src} {avail_badge(st) if st else ""}</p>' if src else "")
+                       + (f'<p class="small"><span class="lbl">Source</span> {src} {self.doc_badge(x["ref"]) if st else ""}</p>' if src else "")
                        + "</li>")
         out.append(("statements", "Statements",
                     '<p class="intro">What each speaker said, in our wording unless quoted. A statement is attributed to '
@@ -1560,7 +1574,7 @@ class Site:
         for rf in refs or []:
             st = self.doc_status(rf)
             out.append(f"<li>{self.rec_link(rf, title=True)} "
-                       + (avail_badge(st) if st else badge(TYPE_LABEL.get(self.by_id.get(rf, ('',))[0], "record"), "plain"))
+                       + (self.doc_badge(rf) if st else badge(TYPE_LABEL.get(self.by_id.get(rf, ('',))[0], "record"), "plain"))
                        + "</li>")
         return "".join(out)
 
@@ -1570,7 +1584,7 @@ class Site:
         st = self.doc_status(ref)
         bits = [self.rec_link(ref, title=True)] + ([f'<span class="small muted">p. {E(pages)}</span>'] if pages else [])
         if st:
-            bits.append(avail_badge(st))
+            bits.append(self.doc_badge(ref))
         bits += [self.rec_link(x) for x in extra]
         return '<p class="small"><span class="lbl">Source</span> ' + " ".join(bits) + "</p>"
 
@@ -1882,7 +1896,12 @@ class Site:
             notes.append("A context fact says what else was present. It does not say what anything was.")
         if t == "document":
             st = self.doc_status(rid)
-            notes.append(f"Availability: {AVAIL_LABEL.get(st, st)}. {self.avail_def.get(st, '')}")
+            part = self.pages_read(rid)
+            if part:
+                notes.append(f"Availability: {AVAIL_LABEL.get(st, st)}, in part only. Read: {part}. Nothing else in "
+                             "this work has been checked; a citation of it carries its own verification.")
+            else:
+                notes.append(f"Availability: {AVAIL_LABEL.get(st, st)}. {self.avail_def.get(st, '')}")
         events = self.member_of.get(rid, [])
         ev_html = " ".join(f'<a href="{self.rec_url(e)}">{E(TITLE_MONTH.sub("", self.by_id[e][1].get("title") or e))}</a>'
                            for e in events)

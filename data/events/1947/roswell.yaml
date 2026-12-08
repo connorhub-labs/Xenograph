@@ -358,6 +358,16 @@ timeline:
     sources:
       - ref: doc-509th-1947-07-history
         strength: verified_primary
+  - when: '1966'
+    start: '1966-06-01'
+    what: Frank Edwards's book tells of a rancher near Roswell reporting a crashed, burning disc-shaped object and of the
+      box-kite explanation that followed (pp. 41-42), giving no names or year; Randle and Schmitt (1991) say Edwards had
+      also mentioned it in a 1956 lecture.
+    sources:
+      - ref: doc-edwards-1966-flying-saucers-serious-business
+        strength: verified_primary
+      - ref: doc-randle-schmitt-1991-ufo-crash-at-roswell
+        strength: secondary_only
   - when: Jan/Feb 1978
     start: '1978-01-15'
     what: Stanton Friedman is told to call Jesse Marcel; on 7 April Marcel speaks to Leonard Stringfield by phone.
@@ -441,7 +451,7 @@ timeline:
       - ana-friedman-berliner-1992-two-crashes
     sources:
       - ref: doc-friedman-berliner-1992-crash-at-corona
-        strength: located
+        strength: verified_primary
   - when: '1993'
     start: '1993-01-26'
     what: Jim Ragsdale's first taped interview; Haut's affidavit (14 May); Brazel's daughter's affidavit.
@@ -474,7 +484,7 @@ timeline:
       - ana-randle-1994-anderson-phone-bill
     sources:
       - ref: doc-randle-schmitt-1994-truth-about
-        strength: secondary_only
+        strength: verified_primary
       - ref: doc-randle-1994-iur-anderson
         strength: verified_ocr_or_transcription
   - when: 8 Jun 1994
@@ -640,7 +650,7 @@ timeline:
       - rpt-2002-haut-sealed-affidavit
     sources:
       - ref: doc-carey-schmitt-2007-witness-to-roswell
-        strength: secondary_only
+        strength: verified_primary
   - when: 26 Aug 2007
     start: '2007-08-26'
     what: Randle argues Flight 4 never flew; Printy defends it in 2008.
@@ -767,6 +777,10 @@ conflicts:
       - value: '''right around the Fourth'' (Brazel''s daughter, 1990s)'
         refs:
           - doc-brazel-daughter-affidavit-1990s
+      - value: 3 July, with a neighbour boy, after a storm on the evening of 2 July (Randle and Schmitt, 1991, pp. 28,
+          36-37, 199)
+        refs:
+          - doc-randle-schmitt-1991-ufo-crash-at-roswell
       - value: 5 July, with a neighbour boy (Randle and Schmitt, 1994)
         refs:
           - doc-randle-schmitt-1994-truth-about
@@ -858,9 +872,25 @@ conflicts:
       - value: January 1978
         refs:
           - doc-stacy-1981-09-muj
-      - value: February 1978 (per 'Crash at Corona', secondary)
+      - value: 20 February 1978, Baton Rouge ('Crash at Corona', p. 8)
         refs:
           - doc-friedman-berliner-1992-crash-at-corona
+  - id: cf-rw-radar-time
+    record: rpt-1990-kaufmann-recovery
+    field: observed.start
+    description: When on 4 July the radar target was lost, in Randle and Schmitt's 1994 account.
+    status: open
+    candidates:
+      - value: about 11:20 p.m. (p. 5)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
+      - value: 11:27 p.m. (chronology, p. 160)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
+      - value: 11:17 p.m. (as first entered from a second-hand reading of an online scan; not on the pages checked)
+        refs:
+          - doc-randle-schmitt-1994-truth-about
+    next_step: Search the 1994 paperback edition and the 1991 book for 11:17.
   - id: cf-rw-ragsdale-site
     record: rpt-1993-ragsdale-crash
     field: location
@@ -885,7 +915,7 @@ conflicts:
       - value: a name given in interviews, not found in Army records
         refs:
           - doc-usaf-1997-case-closed
-      - value: the name was fictitious (Carey and Schmitt 2007)
+      - value: Dennis said in the mid-1990s that it was not her real name (Carey and Schmitt 2007, p. 135)
         refs:
           - doc-carey-schmitt-2007-witness-to-roswell
   - id: cf-rw-enquirer-date
@@ -1016,8 +1046,8 @@ open_questions:
     next_sources:
       - doc-uta-1947-07-08-star-telegram-photos
   - id: oq-rw-books-unread
-    question: The 1980 Berlitz-Moore, 1991 Randle-Schmitt and 1992 Friedman-Berliner books are borrow-only and were
-      not read; which claims first appear in each?
+    question: The 1980 Berlitz-Moore book has not been read, and the 1991 Randle-Schmitt and 1992 Friedman-Berliner
+      books only in part; which claims first appear in each?
     next_sources:
       - doc-berlitz-moore-1980-roswell-incident
       - doc-randle-schmitt-1991-ufo-crash-at-roswell
@@ -1132,11 +1162,13 @@ narrative_drift:
       - doc-marceljr-1991-03-06-affidavit
   - topic: When it came down
     earliest: Found 14 June (Brazel, 1947)
-    later: '''Right around the Fourth'' (his daughter, 1990s); found 5 July, after a radar target was lost on 4
-      July at 11:17 p.m. (Randle and Schmitt, 1994)'
+    later: 'Crash in the storm of 2 July, found 3 July (Randle and Schmitt, 1991); ''Right around the Fourth''
+      (his daughter, 1990s); found 5 July, after a radar target was lost late on
+      4 July (Randle and Schmitt, 1994; cf-rw-radar-time)'
     refs:
       - doc-rdr-1947-07-09-harassed-rancher
       - doc-brazel-daughter-affidavit-1990s
+      - doc-randle-schmitt-1991-ufo-crash-at-roswell
       - doc-randle-schmitt-1994-truth-about
   - topic: Bodies
     earliest: None mentioned (1947)

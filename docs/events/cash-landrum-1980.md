@@ -8,7 +8,7 @@ Reports say what the witnesses reported. The radiation survey, the Army inquiry,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 49 | 37 verified, 6 located, 3 known_unlocated, 3 verified_ocr |
+| Documents | 49 | 38 verified, 5 located, 3 known_unlocated, 3 verified_ocr |
 | People | 50 | 42 named (public role or publicly tied to the case), 3 groups, 5 pseudonymous individuals |
 | Analyses | 14 | 14 different authors |
 | Links | 0 |  |
@@ -97,7 +97,7 @@ Investigators and writers: `person:john-f-schuessler`, `person:alan-holt` (VISIT
 
 ### Known but not read
 
-- Located: Schuessler's book `doc-schuessler-1998-cash-landrum-ufo-incident` (pointer; four excerpt pages viewed), the Sprinkle hypnosis papers `doc-sprinkle-1981-landrum-hypnosis-papers` (saved, unread), the Baytown Sun of 22 January 1984 (paywalled), Texas Monthly (`doc-texasmonthly-colloff-close-encounters`, HTTP 403), Elizondo's 2024 book `doc-elizondo-2024-imminent`.
+- Located: Schuessler's book `doc-schuessler-1998-cash-landrum-ufo-incident` (pointer; four excerpt pages viewed), the Sprinkle hypnosis papers `doc-sprinkle-1981-landrum-hypnosis-papers` (saved, unread), the Baytown Sun of 22 January 1984 (paywalled), Texas Monthly (`doc-texasmonthly-colloff-close-encounters`, HTTP 403).
 - Known only from others: the government's motion to dismiss and affidavits (`doc-sdtex-1985-us-motion-to-dismiss`), the National Enquirer of 11 August 1981 (`doc-enquirer-1981-08-11-cash-landrum`), the Weekly World News coverage (`doc-weeklyworldnews-1981-cash-landrum`).
 
 The five 1981 newspaper pages above were downloaded from Newspapers.com and read on the page images (records hold only pointers to them). The court file for H-84-348 was not found.

@@ -31,6 +31,8 @@ availability:
 
 Every claim and field value inherits a `verification` value from the documents it cites: `verified`, `unverified` or `secondary_only`. AI agents and the query layer must surface this.
 
+**Read in part.** A work read only in part is marked `depth: pages_checked` with `pages_read` saying which pages and how. Its status covers only those pages, nothing is inherited from the document as a whole, and each citation carries its own `verification` and `pages` (AGENTS.md section 3).
+
 ---
 
 ## 2. Hunt procedure (per claim)
