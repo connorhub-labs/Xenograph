@@ -508,6 +508,9 @@ def validate(data_root, scan_media=True):
                                  "verification (what was actually read for it)")
                 elif ver in READ_STATUSES and not v.get("pages"):
                     rep.err(rel, f"{fmt_path(here)}: verification '{ver}' on the partly-read {v['ref']} needs pages")
+
+        # ---------------------------------------------------------- vocabulary
+        if rtype == "report":
             feats = doc.get("features") or {}
             for name, key in (("shape", "shape"), ("motion", "motion"), ("sound", "sound")):
                 for i, item in enumerate(feats.get(name) or []):
