@@ -99,7 +99,7 @@ Each encounter the speakers or the record inserts named is linked; where the arc
 | Malmstrom Air Force Base missile shutdowns, Montana, 1967 (`evt-malmstrom-1967`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
 | Reported recovery of an object at Magenta, Italy, 1933 (`evt-magenta-1933`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | complete |
-| Reported UFO incident at a Soviet ICBM base in Ukraine (date not given) (`evt-ukraine-icbm-base`) | (record insert) | `doc-knapp-2023-07-26-statement` | stub |
+| Reported UFO incident at a Soviet ICBM base in Ukraine (date not given) (`evt-ukraine-icbm-base`) | (record insert) | `doc-knapp-2023-07-26-statement` | compiled (Dec 2026) |
 | A multi-decade crash-retrieval and reverse-engineering program (Grusch's claim) | David Grusch | `doc-house-2023-07-26-uap-hearing`, pp. 12, 19, 25-26, 30-31, 36, 40 | text only |
 | Gerald Ford's UFO claim in 1966, as Chairman Grothman described it | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, p. 2 | text only |
 | Commercial pilots' reports north of Hawaii and over the North Atlantic | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 11, 18 | text only |

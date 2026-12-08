@@ -87,7 +87,7 @@ Knapp, chief investigative reporter at KLAS-TV in Las Vegas, was introduced by R
 - negotiations he said took place between Bigelow's company and Lockheed over unusual material.
 
 His Soviet material drew the most follow-up. In 1993, during the post-Soviet opening, Ministry of Defense officers gave him access to their files on UFO reports. He said he removed the stamped classified top pages and carried the rest out (pp. 24-25). From those files he described:
-- an October 1982 incident at an ICBM base: objects maneuvered over it for about four hours, then the launch-control displays lit up as if codes had been entered (p. 25). His written statement places the base in Ukraine. The archive's stub, created after the 2023 hearing without a date, now carries his October 1982 (`evt-ukraine-icbm-base`).
+- an October 1982 incident at an ICBM base: objects maneuvered over it for about four hours, then the launch-control displays lit up as if codes had been entered (p. 25). His written statement places the base in Ukraine. The archive's event (`evt-ukraine-icbm-base`), first a stub from the 2023 hearing, has since been compiled: the depositions as quoted date it 4 October 1982 near Byelokoroviche and Usovo, while the earliest printed version (1993) gives October 1983.
 - about 40 intercepts of objects by Soviet warplanes, in three of which pilots fired and crashed, two of them fatally (p. 46).
 
 He also spoke about how AARO treated witnesses who came to it (p. 38):
