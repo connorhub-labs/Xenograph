@@ -15,7 +15,7 @@ Late on the morning of Wednesday 2 July 1952, about seven miles from Tremonton, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 26 | 11 verified_ocr, 9 verified, 4 secondary_only, 2 located |
+| Documents | 26 | 11 verified_ocr, 10 verified, 3 secondary_only, 2 located |
 | People | 26 | 25 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 22 | 18 different authors |
 | Links | 0 |  |
@@ -51,7 +51,7 @@ Officials in their role: Maj. Dewey J. Fournet Jr. (`person:dewey-fournet`) and 
 - **Inside the Blue Book file:** Baker's 1956 report (`doc-baker-1956-05-16-photogrammetric-analysis-utah-film`, D102 pp. 82-97), read in the text layer.
 - **Other official or contemporary:** the Durant report of the Robertson panel (`doc-cia-1953-02-16-durant-report-robertson-panel`, pp. 11-14), the 1968 House symposium (`doc-hssa-1968-07-29-symposium`, Baker's statement), Condon Case 49 (`doc-condon-1968-scientific-study-ufos`, NCAS web edition).
 - **Books, read as text:** Ruppelt (`doc-ruppelt-1956-report-on-ufos`, chapter 16, Project Gutenberg), NICAP's *The UFO Evidence* (`doc-nicap-1964-the-ufo-evidence`, Sections VIII and IX), Keyhoe 1953 chapter IX (`doc-keyhoe-1953-flying-saucers-from-outer-space`, in NICAP's web transcription).
-- **Transcriptions reproduced by Patrick Gross** (`verified_ocr`): the 1956 Greene-Rouse interview (`doc-greenrouse-1956-ufo-documentary`), Chop's 1957 letter (`doc-chop-1957-11-27-letter-keyhoe`), McDonald's 1970 letter (`doc-mcdonald-1970-05-04-letter-lundahl`), Page's 1998 letters (`doc-page-1998-mufon-letters-robertson-panel`). **Extracts only** (`secondary_only`): GEPAN 1981 (`doc-gepan-1981-04-02-note-information-2`), Paul R. Hill's book (`doc-hill-unconventional-flying-objects`), Emily Jensen's article (`doc-jensen-undated-tremonton-silvery-saucers`), the Deseret News of 1996 (`doc-deseretnews-1996-06-30-frequent-flyers`).
+- **Transcriptions reproduced by Patrick Gross** (`verified_ocr`): the 1956 Greene-Rouse interview (`doc-greenrouse-1956-ufo-documentary`), Chop's 1957 letter (`doc-chop-1957-11-27-letter-keyhoe`), McDonald's 1970 letter (`doc-mcdonald-1970-05-04-letter-lundahl`), Page's 1998 letters (`doc-page-1998-mufon-letters-robertson-panel`). **Extracts only** (`secondary_only`): GEPAN 1981 (`doc-gepan-1981-04-02-note-information-2`), Paul R. Hill's book (`doc-hill-1995-unconventional-flying-objects`, the Tremonton passage), Emily Jensen's article (`doc-jensen-undated-tremonton-silvery-saucers`), the Deseret News of 1996 (`doc-deseretnews-1996-06-30-frequent-flyers`).
 - **Web, read in full:** Gross's casebook (`doc-patrickgross-tremonton-casebook`), Randle's two December 2013 posts (`doc-randle-2013-12-12-tremonton-movie-revisited`, `doc-randle-2013-12-24-newhouse-utah-movie-part-two`), the 2026 press (`doc-livenowfox-2026-09-18-pentagon-sixth-batch`, `doc-ibtimes-2026-09-21-1952-flying-disc-seagulls`).
 - **Not obtained:** contemporary newspapers (Utah Digital Newspapers did not respond; Newspapers.com not used in this compilation), the 1956 documentary film itself, the full Page and McDonald correspondence, Menzel and Boyd's 1963 treatment (Hartmann criticises it; not re-read here), Sagan and Page's 1972 volume (Baker's 1969 remarks), Randle's third December 2013 post.
 
@@ -122,11 +122,11 @@ Evidence copies are in `a local archive copy` in the archive copy (official/ tex
 
 ### OCR or transcription only (verified_ocr)
 
-`doc-pursue-dow-uap-d098` (pp. 3 and 9 checked on the image), `doc-cia-1953-02-16-durant-report-robertson-panel`, `doc-pursue-dow-uap-d102`, `doc-pursue-dow-uap-d103`, `doc-pursue-dow-uap-d105`, `doc-baker-1956-05-16-photogrammetric-analysis-utah-film`, `doc-keyhoe-1953-flying-saucers-from-outer-space`, `doc-greenrouse-1956-ufo-documentary`, `doc-chop-1957-11-27-letter-keyhoe`, `doc-mcdonald-1970-05-04-letter-lundahl`, `doc-page-1998-mufon-letters-robertson-panel`.
+`doc-pursue-dow-uap-d098` (as read for this event; pp. 3 and 9 checked on the image; the record is marked `verified` because the Great Falls compilation read pp. 3-10 on the images), `doc-cia-1953-02-16-durant-report-robertson-panel`, `doc-pursue-dow-uap-d102`, `doc-pursue-dow-uap-d103`, `doc-pursue-dow-uap-d105`, `doc-baker-1956-05-16-photogrammetric-analysis-utah-film`, `doc-keyhoe-1953-flying-saucers-from-outer-space`, `doc-greenrouse-1956-ufo-documentary`, `doc-chop-1957-11-27-letter-keyhoe`, `doc-mcdonald-1970-05-04-letter-lundahl`, `doc-page-1998-mufon-letters-robertson-panel`.
 
 ### Quoted elsewhere (secondary_only)
 
-`doc-gepan-1981-04-02-note-information-2`, `doc-hill-unconventional-flying-objects`, `doc-jensen-undated-tremonton-silvery-saucers`, `doc-deseretnews-1996-06-30-frequent-flyers`.
+`doc-gepan-1981-04-02-note-information-2`, `doc-hill-1995-unconventional-flying-objects` (Tremonton passage only), `doc-jensen-undated-tremonton-silvery-saucers`, `doc-deseretnews-1996-06-30-frequent-flyers`.
 
 ### Located, not read
 

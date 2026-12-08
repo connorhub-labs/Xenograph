@@ -1,13 +1,20 @@
 id: person:john-g-eriksen
 record_type: person
 display: Col. John G. Eriksen
-role: Air Force intelligence officer; the 1 Jun 1956 memo for the press room on the Tremonton film is from him
+role: Air Force intelligence officer (Deputy Commander, Air Technical Intelligence Center, 1956); signed the 1 June 1956
+  memo for the press room on the Tremonton and Great Falls films
 agency:
-  value: Headquarters USAF, Directorate of Intelligence
-  status: known
-  origin: source_text
-  ref: doc-pursue-dow-uap-d102
-  pages: 126-127
+  status: conflicting
+  candidates:
+    - value: Headquarters USAF, Directorate of Intelligence
+      origin: source_text
+      ref: doc-pursue-dow-uap-d102
+      pages: 126-127
+    - value: Air Technical Intelligence Center
+      origin: source_text
+      ref: doc-bb-1950-08-15-great-falls-mariana-file
+      pages: scans p109-p110
+      note: The unit is not typed on the signature page; the memo is in the ATIC case file.
   note: The 24 Oct 1952 memo to the Director of Naval Intelligence (D105 pp. 25-27) is signed 'Erikson' in the text layer;
     whether it is the same officer is not settled by the pages read.
 public: true
@@ -17,6 +24,8 @@ aliases:
 sources:
   - ref: doc-pursue-dow-uap-d102
     pages: 126-127
+  - ref: doc-bb-1950-08-15-great-falls-mariana-file
+    pages: scans p109-p110
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)

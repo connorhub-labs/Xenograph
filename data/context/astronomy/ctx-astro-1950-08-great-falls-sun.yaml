@@ -1,0 +1,52 @@
+id: ctx-astro-1950-08-great-falls-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1950-08-great-falls-mariana-film
+site:
+  name: Great Falls, Montana (Condon Report coordinates for the city)
+  lat: 47.5
+  lon: -111.3
+  uncertainty_mi: 2
+time_window:
+  start: 1950-08-05T11:25-07:00
+  end: 1950-08-15T11:30-07:00
+  timezone: MST (UTC-7)
+fact: At 11:25-11:30 MST on 15 August 1950 the Sun stood 54-54.4 deg up at azimuth 153-155 (south-south-east); the Moon was
+  a thin crescent (5% lit) 34-35 deg up in the east-south-east. On 5 August at the same time the Sun was 56.6-57 deg up at
+  azimuth 150.5-152.5 and a half-lit Moon 19 deg up in the west. Baker's 1956 figures (Sun about 55 deg up at azimuth 154
+  at 11:30) match the 15 August values.
+values:
+  sun_alt_0815_1125_deg: 54.0
+  sun_az_0815_1125_deg: 152.8
+  sun_alt_0815_1130_deg: 54.4
+  sun_az_0815_1130_deg: 154.7
+  moon_alt_0815_1130_deg: 35.0
+  moon_az_0815_1130_deg: 128.0
+  moon_illuminated_0815: 0.05
+  sun_alt_0805_1125_deg: 56.6
+  sun_az_0805_1125_deg: 150.5
+  sun_alt_0805_1130_deg: 57.0
+  sun_az_0805_1130_deg: 152.5
+  moon_alt_0805_1130_deg: 18.6
+  moon_az_0805_1130_deg: 277.0
+  moon_illuminated_0805: 0.51
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az at 1,009 m; altitudes geometric (no refraction).
+inputs:
+  - Site 47 30 N, 111 18 W (Condon Report Case 47), 3,312 ft (Baker 1968)
+  - 5 and 15 August 1950, 11:25 and 11:30 MST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_greatfalls1950.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: Computed for both candidate dates because the sources disagree (cf-mtfilm-date). City coordinates, not the ball
+  park itself (about a mile or two off), which changes the angles by less than 0.1 deg. Says nothing about where the objects
+  were or whether a plane could have reflected sunlight to the observer; Baker (1956) and Hartmann (1968) work that out in
+  their analyses.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
