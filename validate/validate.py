@@ -17,6 +17,7 @@ cross-record checks that a schema cannot express:
   * claims and topics: ids, file names, members and links point at the right record types; every known value
     object cites a ref; claim statements and topic summaries carry no verdict wording; claims that no topic
     lists, and claim/topic links that only go one way, are warnings
+  * a read_in_full document that looks like part of a work has part_of; part_of.document is another document
   * vocabulary terms exist in schema/vocab/*.yaml (document `medium` in medium.yaml; a film without one is a warning)
   * verification claimed on a reference matches the cited document's availability
   * neutrality lint: banned words in our own text, verdict-like fields
@@ -338,6 +339,11 @@ def collect_files(data_root):
     return sorted(files)
 
 
+# Titles and page notes that mark a document as one part of a larger work (checked only against read_in_full).
+PART_TITLE = re.compile(r"\bchapter\b|\bch\.\s*\d|\bepisode\b|\bsegment\b|\bpassage\b|^\d+\.\s", re.I)
+PART_PAGES = re.compile(r"\s*(?:ch\.|chapter\b)", re.I)
+
+
 def media_lint(rep, scan_root):
     for dirpath, dirs, fnames in os.walk(scan_root):
         dirs[:] = [d for d in dirs if d not in {".git", ".venv", "venv", "__pycache__", "node_modules"}]
@@ -543,6 +549,15 @@ def validate(data_root, scan_media=True):
                 rep.err(rel, "availability/pages_read needs depth: pages_checked")
             if dp == "pages_checked" and not pr and (doc.get("kind") == "book" or doc.get("medium") == "book"):
                 rep.err(rel, "availability: a partly-read book (depth: pages_checked) must list pages_read")
+            part = doc.get("part_of")
+            if isinstance(part, dict) and part.get("document"):
+                parent = records.get(part["document"])
+                if part["document"] == doc.get("id") or (parent and parent[1] != "document"):
+                    rep.err(rel, f"part_of/document: '{part['document']}' must be another document")
+            if dp == "read_in_full" and not part and (PART_TITLE.search(str(doc.get("title") or ""))
+                                                      or PART_PAGES.match(str(doc.get("pages") or ""))):
+                rep.err(rel, "availability/depth read_in_full on what looks like a chapter, passage, episode or segment: "
+                             "set part_of (unit, title) so it is not listed as the whole work")
         if rtype == "link" and doc.get("type") not in vocab["link_types"]:
             rep.err(rel, f"link type '{doc.get('type')}' not in link_types.yaml")
         if rtype == "analysis":

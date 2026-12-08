@@ -95,7 +95,10 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
   ([docs/books-and-media.md](docs/books-and-media.md), `/media/` on the website), which `build/tidy.py` regenerates with
   each work's depth (read in full / pages checked / pointer only / known second-hand / not located, from
   `availability`). A book read only in part gets `depth: pages_checked` and `pages_read` (section 3).
-  When you read a work in full, set `availability.depth: read_in_full`, and put a write-up in
+  A document that is only part of a larger work (a chapter, section, volume, episode or programme segment) has
+  `part_of: {unit, title, document?}` naming the larger work (`document` when that work has its own record);
+  `read_in_full` then means that part only, and the list says so.
+  When you read a work in full, set `availability.depth: read_in_full` (notes alone do not count), and put a write-up in
   `docs/sources/<slug>.md` carrying `<!-- xenograph:source doc-<id> -->`; the list links to it
   ([docs/sources/README.md](docs/sources/README.md)).
 
@@ -155,6 +158,7 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 | `background` | on a topic: pointers to mainstream sources the archive does not rewrite |
 | `medium` | on a document: what kind of media work it is (`book`, `documentary`, `tv`, `radio`, `online_video`, `podcast`, `recording` ...), from `schema/vocab/medium.yaml`; files it in the Books and media list |
 | depth (`availability.depth`) | how much of a work the archive read: `read_in_full` or `pages_checked`; the Books and media list adds pointer only, known second-hand and not located from the availability status |
+| `part_of` | on a document that is part of a larger work: `unit` (chapter, section, volume, episode, segment), the work's `title` and its `document` ID if it has one; a full read of it is not a full read of the work |
 | `pages_read` (`availability.pages_read`) | with `pages_checked`: exactly which pages or parts were read, and how (page image, search-inside text, transcription); a column in the `documents` table |
 
 "Conflicts with" in section 2 is vocabulary for prose; in the data, disagreement is `status: conflicting` (values),

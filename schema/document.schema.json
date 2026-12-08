@@ -23,6 +23,17 @@
     "publication": {"type": "string"},
     "holder": {"type": "string"},
     "url": {"type": "string"},
+    "part_of": {
+      "type": "object",
+      "required": ["unit", "title"],
+      "additionalProperties": false,
+      "description": "Set when this document is one part of a larger work. availability.depth: read_in_full then covers this part only.",
+      "properties": {
+        "unit": {"enum": ["chapter", "section", "volume", "episode", "segment"]},
+        "title": {"type": "string", "minLength": 1, "description": "The larger work: book, series or programme."},
+        "document": {"$ref": "urn:xenograph:schema:common#/$defs/recordId", "description": "The larger work's own document record, if it has one."}
+      }
+    },
     "published_in": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
     "pages": {"type": "string", "description": "Pages within published_in, or the document's own page range"},
     "page_count": {"type": "integer"},
@@ -72,7 +83,7 @@
         },
         "places_checked": {"type": "array", "items": {"type": "string"}},
         "next_step": {"type": "string"},
-        "depth": {"enum": ["read_in_full", "pages_checked"], "description": "Optional, for a verified or verified_ocr document: read (or watched / heard) in full, or only some pages or parts. When absent, the Books and media section works it out from status and notes."},
+        "depth": {"enum": ["read_in_full", "pages_checked"], "description": "Optional, for a verified or verified_ocr document: read (or watched / heard) in full, or only some pages or parts. On a document with part_of, read_in_full covers that part only. When absent, the Books and media section shows pages or parts checked."},
         "pages_read": {"type": "string", "minLength": 1, "description": "With depth: pages_checked, exactly which pages, chapters or parts were read, and how if not on the page image (search-inside text, transcription). Required for a partly-read book. A citation of anything outside this is not verified by the document."},
         "notes": {"type": "string"}
       }

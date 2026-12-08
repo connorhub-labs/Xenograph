@@ -7,8 +7,9 @@ Which documents: every document with a `medium` (schema/vocab/medium.yaml) whose
 not a media work, and is left out; it is only counted.
 
 Depth, per document:
-  read_in_full     verified / verified_ocr, and availability.depth says read_in_full or the notes say it was read
-                   (watched, heard) in full
+  read_in_full     verified / verified_ocr and availability.depth: read_in_full, on a whole work
+  part_read_in_full  the same on a document with `part_of` (chapter, section, volume, episode, segment): that part
+                   was read in full, not the whole work
   pages_checked    verified / verified_ocr otherwise: some pages, chapters or parts were read
   pointer_only     located: we know where it is, nothing read
   second_hand      secondary_only: known only from what other sources say about it
@@ -20,6 +21,8 @@ is that document's write-up (a full read or analysis); its row links to it. One 
 
 Cited in: events that hold the document (members) or hold a record that cites it, then topics, claims and
 collections that hold or cite it.
+
+Parts: a row whose `part_of.document` is also listed is placed under that parent.
 """
 from __future__ import annotations
 
@@ -30,10 +33,13 @@ import re
 import yaml
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEPTHS = [("read_in_full", "Read in full"), ("pages_checked", "Pages or parts checked"),
+DEPTHS = [("read_in_full", "Whole work in full"), ("part_read_in_full", "One part in full"),
+          ("pages_checked", "Pages or parts checked"),
           ("pointer_only", "Pointer only"), ("second_hand", "Known second-hand"), ("not_located", "Not located")]
 DEPTH_LABEL = dict(DEPTHS)
-FULL_RE = re.compile(r"(?<!not )\b(?:read|watched|heard|listened to)(?: here)? in full\b|\bfull read\b|cover to cover", re.I)
+TEXT_RE = re.compile(r"transcript|transcription|captions|\btext\b", re.I)
+WATCHED_RE = re.compile(r"(?<!not )\bwatched\b", re.I)
+HEARD_RE = re.compile(r"(?<!not )\b(?:heard|listened)\b", re.I)
 SOURCE_MARK = re.compile(r"<!--\s*xenograph:source\s+(doc-[a-z0-9][a-z0-9-]*)\s*-->")
 
 
@@ -65,10 +71,40 @@ def depth_of(doc):
     av = doc.get("availability") or {}
     st = av.get("status")
     if st in ("verified", "verified_ocr"):
-        if av.get("depth") in ("read_in_full", "pages_checked"):
-            return av["depth"]
-        return "read_in_full" if FULL_RE.search(str(av.get("notes") or "")) else "pages_checked"
+        if av.get("depth") == "read_in_full":
+            return "part_read_in_full" if doc.get("part_of") else "read_in_full"
+        return "pages_checked"
     return {"located": "pointer_only", "secondary_only": "second_hand"}.get(st, "not_located")
+
+
+def depth_label(doc, section):
+    """The row's wording: by medium (read / watched / listened / transcript read) and, for a part, what it is part of."""
+    depth = depth_of(doc)
+    if depth not in ("read_in_full", "part_read_in_full"):
+        return DEPTH_LABEL[depth]
+    notes = str((doc.get("availability") or {}).get("notes") or "")
+    if section == "books":
+        verb = "read"
+    elif doc.get("kind") == "transcription" or TEXT_RE.search(notes):
+        verb = "transcript read"
+    elif WATCHED_RE.search(notes):
+        verb = "watched"
+    elif HEARD_RE.search(notes):
+        verb = "listened to"
+    else:
+        verb = "read, watched or heard"
+    part = doc.get("part_of")
+    if not part:
+        return f"{verb} in full".capitalize()
+    unit = part["unit"]
+    whole = {"episode": "series", "segment": "programme", "volume": "set"}.get(unit) or (
+        "dissertation" if "dissertation" in part["title"].lower() else "book" if section == "books" else "work")
+    return f"{unit.capitalize()} {verb} in full (not the whole {whole})"
+
+
+def part_note(part):
+    """'Chapter of <parent work>', for the title cell."""
+    return f"{part['unit'].capitalize()} of {part['title']}" if part else ""
 
 
 def year_of(doc):
@@ -149,12 +185,29 @@ def rows(recs, docs_root=None, repo=REPO):
     for d, m, sec in picked:
         out.append({"id": d["id"], "title": d.get("title") or d["id"], "maker": maker_of(d, recs), "year": year_of(d),
                     "medium": m, "medium_label": (terms.get(m) or {}).get("label") or m, "section": sec,
-                    "depth": depth_of(d), "availability": (d.get("availability") or {}).get("status"),
+                    "depth": depth_of(d), "depth_label": depth_label(d, sec), "part_of": d.get("part_of"), "availability": (d.get("availability") or {}).get("status"),
                     "access": (d.get("availability") or {}).get("access"), "url": d.get("url"),
                     "events": cites[d["id"]]["event"], "topics": cites[d["id"]]["topic"],
                     "claims": cites[d["id"]]["claim"], "collections": cites[d["id"]]["collection"], "write_up": wu.get(d["id"]), "path": d.get("_path")})
     out.sort(key=lambda r: (order.get(r["section"], 99), r["year"] or "9999", r["title"].lower(), r["id"]))
-    return sections, out, recordings
+    return sections, group_parts(out), recordings
+
+
+def group_parts(rows_):
+    """Move each part whose parent document is listed in the same section to just after that parent."""
+    section = {r["id"]: r["section"] for r in rows_}
+    kids = {}
+    for r in rows_:
+        parent = (r["part_of"] or {}).get("document")
+        r["under"] = parent if parent and section.get(parent) == r["section"] else None
+        if r["under"]:
+            kids.setdefault(parent, []).append(r)
+    out = []
+    for r in rows_:
+        if not r["under"]:
+            out.append(r)
+            out.extend(kids.get(r["id"], ()))
+    return out
 
 
 # ---------------------------------------------------------------- markdown (docs/books-and-media.md)
@@ -201,9 +254,10 @@ def markdown_block(recs, docs_root):
                     [_rec_md(c, recs) for c in r["claims"] + r["collections"]]
             wu = f"[write-up]({os.path.relpath(os.path.join(REPO, r['write_up']), os.path.join(REPO, 'docs')).replace(os.sep, '/')})" \
                 if r["write_up"] else ""
-            lines.append(f"| *{_cell(r['title'])}* (`{r['id']}`) | {_cell(r['maker'])} | {r['year'] or 'n.d.'} | "
+            part = f"<br>{_cell(part_note(r['part_of']))}" if r["part_of"] else ""
+            lines.append(f"| {'↳ ' if r['under'] else ''}*{_cell(r['title'])}* (`{r['id']}`){part} | {_cell(r['maker'])} | {r['year'] or 'n.d.'} | "
                          + (f"{r['medium_label']} | " if many else "")
-                         + f"{DEPTH_LABEL[r['depth']]} | {'; '.join(cited) or '-'} | {wu} |")
+                         + f"{r['depth_label']} | {'; '.join(cited) or '-'} | {wu} |")
         lines.append("")
     return "\n".join(lines) + "_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
 
