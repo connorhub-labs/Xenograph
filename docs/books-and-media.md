@@ -33,9 +33,9 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 2 | 86 | 58 | 14 | 47 | 208 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 0 | 6 | 20 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 8 | 23 | 4 | 28 | 64 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 8 | 24 | 4 | 28 | 65 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 30 | 7 | 1 | 1 | 43 |
-| **All** | 2 | 6 | 125 | 101 | 19 | 82 | **335** |
+| **All** | 2 | 6 | 125 | 102 | 18 | 82 | **335** |
 
 Not listed: 172 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -339,6 +339,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *NewsNation special on Jake Barber's account* (`doc-newsnation-2025-01-18-barber-special`) | not stated | 2025 | Television | Pointer only | [Alien technology and reverse engineering](topics/alien-technology.md); Crash-retrieval and reverse-engineering programs are hidden from Congress (`clm-legacy-crash-retrieval-programs-concealed`) |  |
 | *The UFO Whistleblower (UFOs: Investigating the Unknown)* (`doc-natgeo-2025-ufo-whistleblower`)<br>Episode of UFOs: Investigating the Unknown (National Geographic) | National Geographic | 2025 | Television | Known second-hand | [Red square object reported at Vandenberg Air Force Base, California, 14 October 2003](events/vandenberg-2003.md) |  |
 | *O Mistério de Varginha* (`doc-globo-2026-01-misterio-de-varginha`) | TV Globo / EPTV (dir. Ricardo Calil, Paulo Gonçalves) | 2026 | Television | Pointer only | [Varginha, Brazil, January 1996 (reported creature sightings, captures and transfer)](events/varginha-1996.md) |  |
+| *Released UFO files document 'sightings' in Papua New Guinea* (`doc-abcpacific-2026-05-26-ufo-files-png`)<br>Segment of Pacific Beat | Finau Fonua | 2026 | Radio | Pointer only | [Papua New Guinea overflight reports, 24 January 1985 (Port Moresby embassy cable)](events/papua-new-guinea-1985.md) |  |
 | *Rep. Burlison and Others on UAP Declassification: C-SPAN closed captions (program 680727)* (`doc-cspan-2026-06-09-captions`) | C-SPAN (captions by the National Captioning Institute) | 2026 | Television | Transcript read in full | [Capitol news conference on UAP declassification and whistleblower immunity, 9 June 2026](events/capitol-uap-press-2026-06-09.md); [Chinese balloon and high-altitude objects shot down over North America](events/shootdowns-2023.md); [Varginha, Brazil, January 1996 (reported creature sightings, captures and transfer)](events/varginha-1996.md); [Object tracked by an MQ-9 off Yemen and struck by a Hellfire, 30 October 2024 (video shown in Congress)](events/yemen-mq9-hellfire-2024-10-30.md); [Area 51 (Groom Lake)](topics/area-51.md); Alien technology or bodies held and copied at Area 51 (`clm-area-51-alien-technology`) |  |
 | *Video: Rep. Burlison and Others on UAP Declassification (C-SPAN, 9 June 2026)* (`doc-cspan-2026-06-09-video`) | C-SPAN | 2026 | Television | Pointer only | [Capitol news conference on UAP declassification and whistleblower immunity, 9 June 2026](events/capitol-uap-press-2026-06-09.md) |  |
 | ↳ *UFO Whistleblower Calls for Release of Federal Space Alien Files* (`doc-cspan-2026-06-09-grusch-clip`)<br>Segment of Rep. Burlison and Others on UAP Declassification (C-SPAN program 680727) | C-SPAN | 2026 | Television | Pages or parts checked | [Capitol news conference on UAP declassification and whistleblower immunity, 9 June 2026](events/capitol-uap-press-2026-06-09.md) |  |

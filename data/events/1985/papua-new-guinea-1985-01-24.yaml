@@ -1,26 +1,99 @@
 id: evt-papua-new-guinea-1985-01-24
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Papua New Guinea, 24 January 1985 (diplomatic cable)
+title: Papua New Guinea overflight reports, 24 January 1985 (Port Moresby embassy cable)
 category: uap
-period:
-  start:
-    as_written: 1/24/85
-    value: '1985-01-24'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985
-description: 'A diplomatic cable; the catalog says: "The cable reports that the U.S. Embassy to Papua New Guinea
-  received an inquiry from the host nation’s intelligence services regarding reports of high-altitude, high-speed
-  aircraft in Papua New Guinean airspace on the evening of January 24, 1985." Place: Papua New Guinea. Covered by
-  1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has
-  been checked.'
+description: A U.S. Embassy cable of 28 January 1985 relays the PNG National Intelligence Organization's inquiry about
+  high-altitude, high-speed planes reported on the evening of the 24th, including an Air Niugini pilot's radar return near
+  Angoram, trails seen from several places and alarm at Wewak. The embassy said it knew of no U.S. planes there and asked
+  U.S. Pacific Command to confirm. No reply or later explanation has been found.
+period: {start: '1985-01-24', end: '1985-01-24'}
+region: Papua New Guinea (Wewak and Angoram, East Sepik, among other places)
+write_up: docs/events/papua-new-guinea-1985.md
 referenced_by:
   - col-pursue
   - doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+members:
+  reports: [rpt-1985-01-24-png-air-niugini-radar, rpt-1985-01-24-png-ground-sightings]
+  documents:
+    - doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985
+    - doc-abcpacific-2026-05-26-ufo-files-png
+    - doc-uapledger-2026-png-cable-1985
+    - doc-postcourier-1985-01-png-overflights-sought
+  people: [witness:png-1985-air-niugini-pilot, group:png-1985-observers]
+  analyses: [ana-embassy-port-moresby-1985-no-us-planes, ana-png-nio-1985-pilot-report-weight]
+timeline:
+  - when: Jan 24, 1985, evening
+    start: '1985-01-24'
+    what: An Air Niugini pilot out of Wewak reports a radar return, south to north, over Angoram.
+    records: [rpt-1985-01-24-png-air-niugini-radar]
+    sources: [{ref: doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985, strength: verified_primary}]
+  - when: Jan 24, 1985, 19:00 local
+    start: 1985-01-24T19:00+10:00
+    what: Trails of one plane moving north to south are reported.
+    records: [rpt-1985-01-24-png-ground-sightings]
+    sources: [{ref: doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985, strength: verified_primary}]
+  - when: Jan 24, 1985, 22:00 local
+    start: 1985-01-24T22:00+10:00
+    what: Trails of six to eight planes moving south to north are reported.
+    records: [rpt-1985-01-24-png-ground-sightings]
+    sources: [{ref: doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985, strength: verified_primary}]
+  - when: Jan 28, 1985
+    start: '1985-01-28'
+    what: The NIO makes an informal inquiry; the embassy answers that it knows of no U.S. planes and cables for confirmation.
+    records: [ana-embassy-port-moresby-1985-no-us-planes, ana-png-nio-1985-pilot-report-weight]
+    sources: [{ref: doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985, strength: verified_primary}]
+  - when: May 8, 2026
+    start: '2026-05-08'
+    what: The cable is published in PURSUE Release 01.
+    sources: [{ref: doc-uapledger-2026-png-cable-1985, strength: secondary_only}]
+  - when: May 26, 2026
+    start: '2026-05-26'
+    what: ABC Pacific reports the file as an unknown plane caught on radar.
+    sources: [{ref: doc-abcpacific-2026-05-26-ufo-files-png, strength: located}]
+conflicts:
+  - id: cf-png85-addressee
+    record: doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985
+    field: addressee
+    description: The released file names two different commands.
+    status: open
+    candidates:
+      - {value: "To USCINCPAC Honolulu (message body)", refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]}
+      - {value: "Action USCINCLANT (retrieval header)", refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]}
+  - id: cf-png85-direction
+    record: rpt-1985-01-24-png-ground-sightings
+    field: features.motion
+    description: Directions of flight differ between reports, and the embassy says the sources were unsure.
+    status: open
+    candidates:
+      - {value: north to south at 1900, refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]}
+      - {value: south to north at 2200 and in the pilot's radar report, refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]}
+open_questions:
+  - id: oq-png85-reply
+    question: 'What did USCINCPAC or the 43rd Strategic Wing reply? Next to check: FOIA to U.S. Indo-Pacific Command and Air Force historical agency, State Department files.'
+    records: [ana-embassy-port-moresby-1985-no-us-planes]
+  - id: oq-png85-other-states
+    question: 'Did Australia, Indonesia or another state record flights over PNG that evening? Next to check: National Archives of Australia, PNG civil aviation records.'
+    records: [rpt-1985-01-24-png-ground-sightings]
+  - id: oq-png85-press
+    question: 'What did PNG newspapers report, including about the public meeting? Next to check: Post-Courier, January-February 1985.'
+    records: [doc-postcourier-1985-01-png-overflights-sought]
+  - id: oq-png85-radar
+    question: What kind of radar did the pilot use, and what did Port Moresby air traffic control see?
+    records: [rpt-1985-01-24-png-air-niugini-radar]
+claims_ledger:
+  - claim: Planes flew over Papua New Guinea on the evening of 24 January.
+    status_as_written: Reported through the NIO; the embassy calls the information very sketchy.
+    refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]
+  - claim: They were not U.S. planes.
+    status_as_written: The embassy knew of none and asked for confirmation; no confirmation is in the file.
+    refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]
+  - claim: Radar recorded the objects.
+    status_as_written: One pilot's account of a radar return; no recording is cited.
+    refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985]
+narrative_drift:
+  - topic: What was reported
+    earliest: 'Cable, 1985: high-altitude, high-speed planes; "overflights"; some reports of lights, trails and noise.'
+    later: '2026 release: filed as unidentified anomalous phenomena; ABC Pacific: an unknown plane caught on radar.'
+    refs: [doc-pursue-state-department-uap-cable-001-papua-new-guinea-january-28-1985, doc-abcpacific-2026-05-26-ufo-files-png]
+record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}

@@ -1,24 +1,89 @@
 id: evt-harare-2008-07
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Harare, Zimbabwe, July 2008 (report)
+title: Harare International Airport, 2 July 2008 (CIA information report)
 category: uap
-period:
-  start:
-    as_written: July, 2008
-    value: 2008-07
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-cia-uap-017
-description: 'A report; the catalog says: "A never before released July 2008 report on a UFO sighting at the Harare
-  International Airport." Place: Harare, Zimbabwe. Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
-referenced_by:
-  - col-pursue
-  - doc-pursue-cia-uap-017
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+description: A heavily redacted CIA information report distributed on 3 July 2008 relays reporting of a disc-like object
+  with rotating lights hovering over Harare airport on the afternoon of 2 July, possibly seen on radar. It records a
+  debate over a foreign reconnaissance device or an extraterrestrial object and says the incident led to a Zimbabwean body
+  being placed on high alert. Released in PURSUE in June 2026; no Zimbabwean account from 2008 has been found.
+period: {start: '2008-07-02', end: '2008-07-02'}
+region: Harare, Zimbabwe
+write_up: docs/events/harare-2008.md
+referenced_by: [col-pursue, doc-pursue-cia-uap-017]
+members:
+  reports: [rpt-2008-07-02-harare-airport-object]
+  documents:
+    - doc-pursue-cia-uap-017
+    - doc-nypost-2026-06-14-harare-ufo-hirunews
+    - doc-zambianobserver-2026-06-harare-ufo
+    - doc-uapcodex-2026-harare-airport-2008
+  people: [group:harare-2008-observers]
+  analyses: [ana-cia-2008-harare-observers-debate, ana-uapcodex-2026-harare-candidates]
+timeline:
+  - when: Jul 2, 2008, afternoon
+    start: '2008-07-02'
+    what: An object is reported hovering over Harare airport; it later rises out of sight.
+    records: [rpt-2008-07-02-harare-airport-object]
+    sources: [{ref: doc-pursue-cia-uap-017, strength: verified_primary}]
+  - when: Jul 3, 2008
+    start: '2008-07-03'
+    what: CIA distributes the information report to its standard list, including the White House Situation Room.
+    records: [ana-cia-2008-harare-observers-debate]
+    sources: [{ref: doc-pursue-cia-uap-017, strength: verified_primary}]
+  - when: Jun 15, 2009
+    start: '2009-06-15'
+    what: Date printed on the copy that was later released.
+    sources: [{ref: doc-pursue-cia-uap-017, strength: verified_primary}]
+  - when: Jun 2026
+    start: '2026-06'
+    what: Press accounts say the CIA, or CIA assets, went on high alert.
+    sources:
+      - {ref: doc-nypost-2026-06-14-harare-ufo-hirunews, strength: verified_primary}
+      - {ref: doc-zambianobserver-2026-06-harare-ufo, strength: verified_primary}
+  - when: Jun 12, 2026
+    start: '2026-06-12'
+    what: The report is published in PURSUE Release 03.
+    sources: [{ref: doc-nypost-2026-06-14-harare-ufo-hirunews, strength: secondary_only}]
+conflicts:
+  - id: cf-harare08-alert
+    record: rpt-2008-07-02-harare-airport-object
+    field: who was placed on high alert
+    description: Who the report says was put on high alert.
+    status: resolved_by_primary
+    candidates:
+      - {value: "a Zimbabwean body, name blacked out (report)", refs: [doc-pursue-cia-uap-017]}
+      - {value: CIA or its assets in Zimbabwe (press), refs: [doc-nypost-2026-06-14-harare-ufo-hirunews, doc-zambianobserver-2026-06-harare-ufo]}
+open_questions:
+  - id: oq-harare08-local
+    question: 'Did Zimbabwean newspapers, the civil aviation authority or air traffic control record anything on 2 July 2008? Next to check: The Herald (Harare), 3-10 July 2008, Civil Aviation Authority of Zimbabwe.'
+    records: [rpt-2008-07-02-harare-airport-object]
+  - id: oq-harare08-radar
+    question: Was there a radar return, and on whose set?
+    records: [rpt-2008-07-02-harare-airport-object]
+  - id: oq-harare08-redactions
+    question: 'Which body was placed on high alert, and what was the reporting channel? Next to check: Further declassification review.'
+    records: [doc-pursue-cia-uap-017]
+  - id: oq-harare08-followup
+    question: Was there any later report correcting or explaining this one?
+    records: [doc-pursue-cia-uap-017]
+claims_ledger:
+  - claim: An object hovered over Harare airport on 2 July 2008.
+    status_as_written: Relayed reporting in a CIA report marked not finally evaluated.
+    refs: [doc-pursue-cia-uap-017]
+  - claim: It was seen on radar.
+    status_as_written: '"possibly" in the report; no data.'
+    refs: [doc-pursue-cia-uap-017]
+  - claim: The CIA went on high alert.
+    status_as_written: Press wording; the report names a redacted Zimbabwean body.
+    refs: [doc-nypost-2026-06-14-harare-ufo-hirunews, doc-zambianobserver-2026-06-harare-ufo, doc-pursue-cia-uap-017]
+narrative_drift:
+  - topic: Who went on alert
+    earliest: 'Report, 2008: a decision to place a Zimbabwean body on high alert.'
+    later: '2026 press: the CIA, or CIA assets in Zimbabwe, went on high alert.'
+    refs: [doc-pursue-cia-uap-017, doc-nypost-2026-06-14-harare-ufo-hirunews, doc-zambianobserver-2026-06-harare-ufo]
+  - topic: Departure
+    earliest: 'Report: quickly ascended out of visual range.'
+    later: 'Zambian Observer: remained suspended before suddenly disappearing.'
+    refs: [doc-pursue-cia-uap-017, doc-zambianobserver-2026-06-harare-ufo]
+record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}

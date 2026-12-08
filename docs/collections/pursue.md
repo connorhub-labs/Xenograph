@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 484 located, 46 verified, 23 verified_ocr |
-| Events | 135 | 120 stubs, 15 compiled |
+| Documents | 553 | 484 located, 48 verified, 21 verified_ocr |
+| Events | 135 | 121 stubs, 14 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -50,7 +50,7 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 - New Mexico items: the Roswell teletype, a 1950 green fireballs memo and the 1964 Socorro case (Albuquerque Journal). (`doc-abqjournal-2026-05-10-new-mexico`)
 - A NASA copy of the 1999 French COMETA report. (`doc-cometa-1999-ufos-and-defense`)
 
-- **Records listed (files and documents about the release):** 158 (147 located, 6 verified_ocr, 5 verified)
+- **Records listed (files and documents about the release):** 158 (146 located, 6 verified_ocr, 6 verified)
 - **Events with files in this release (49):** `evt-roswell-1947`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-greece-2024`, `evt-gulf-of-aden-2024-07-14`, `evt-gulf-of-aden-2020-09-04` and 24 more
 - **Coverage:** `doc-debrief-2026-05-08-pursue-launch`, `doc-ap-2026-05-08-pentagon-ufo-files`, `doc-twz-2026-05-08-shrugging`, `doc-tnw-2026-05-08-pursue-redacted`, `doc-aljazeera-2026-05-08-make-up-own-minds`, `doc-thewrap-2026-05-08-pursue-statements`, `doc-burlison-2026-05-08-press-release`, `doc-engadget-2026-05-08-ufo-website`, `doc-sciam-2026-05-08-skeptics`, `doc-abqjournal-2026-05-10-new-mexico`, `doc-blackvault-2026-05-11-pursue-archive`, `doc-defensescoop-2026-05-14-first-pursue-drop`, `doc-theweek-2026-05-18-dud-disclosure`
 - **Where sources disagree:** `cf-pursue-r01-count`
@@ -62,8 +62,8 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
-- **Records listed (files and documents about the release):** 64 (62 located, 2 verified)
-- **Events with files in this release (18):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-pantex-2015-09-01`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
+- **Records listed (files and documents about the release):** 64 (63 located, 1 verified_ocr)
+- **Events with files in this release (17):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
 
@@ -74,7 +74,7 @@ Catalog count; by type: 53 PDF, 10 image, 6 video, 3 audio; largest agencies: FB
 - The 2022 Colorado Springs object, a 2008 Harare report, the 1952-53 CIA scientific advisory panel (Robertson panel) and the October 2023 western U.S. event with FBI renderings. (`evt-colorado-springs-2022-02`, `evt-western-us-event-2023-10`, `doc-pursue-cia-uap-002`, `evt-robertson-panel-1953-01`)
 - Forum readers said the renderings are illustrations and two catalogued videos are recreations; Quartz reported 1.7 billion site visits. (`doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`)
 
-- **Records listed (files and documents about the release):** 72 (57 located, 12 verified_ocr, 3 verified)
+- **Records listed (files and documents about the release):** 72 (59 located, 9 verified_ocr, 4 verified)
 - **Events with files in this release (20):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1956`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
 - **Coverage:** `doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`, `doc-debrief-2026-06-14-what-learned`
 
@@ -253,15 +253,15 @@ One per incident with a specific place and date, in date order; each needs compi
 - Apollo 16 crew observations, 1972 (`evt-apollo-16-1972`)
 - Apollo 17 crew observations and images, 1972 (`evt-apollo-17-1972`)
 - Skylab crew observations, 1973 (`evt-skylab-1973`)
-- Sary Shagan test range report, December 1973 (`evt-sary-shagan-1973-12`)
-- Papua New Guinea, 24 January 1985 (diplomatic cable) (`evt-papua-new-guinea-1985-01-24`)
-- Kazakhstan, 27 January 1994 (diplomatic cable) (`evt-kazakhstan-1994-01-27`)
+- Sary Shagan range, Site 7, late summer 1973 (CIA information report) (`evt-sary-shagan-1973-12`)
+- Papua New Guinea overflight reports, 24 January 1985 (Port Moresby embassy cable) (`evt-papua-new-guinea-1985-01-24`)
+- Tajik Air 747SP over Kazakhstan, 27 January 1994 (Dushanbe embassy cable) (`evt-kazakhstan-1994-01-27`)
 - STS-80 unidentified object images, 1996 (`evt-sts-80-1996`)
 - Georgia, 2001 (diplomatic cable) (`evt-georgia-2001`)
 - Airborne triangle, Afghanistan, 2002 (`evt-afghanistan-airborne-triangle-2002`)
 - Mexico, 12 September 2003 (diplomatic cable) (`evt-mexico-2003-09-12`)
 - Turkmenistan, 5 November 2004 (diplomatic cable) (`evt-turkmenistan-2004-11-05`)
-- Harare, Zimbabwe, July 2008 (report) (`evt-harare-2008-07`)
+- Harare International Airport, 2 July 2008 (CIA information report) (`evt-harare-2008-07`)
 - Pantex plant object, September 2015 (`evt-pantex-2015-09-01`)
 - Syria, 18 November 2016 (mission report) (`evt-syria-2016-11-18`)
 - AFSOC video, Kabul, July 2017 (`evt-kabul-2017-07`)

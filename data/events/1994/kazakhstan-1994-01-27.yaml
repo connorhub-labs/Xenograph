@@ -1,24 +1,145 @@
 id: evt-kazakhstan-1994-01-27
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Kazakhstan, 27 January 1994 (diplomatic cable)
+title: Tajik Air 747SP over Kazakhstan, 27 January 1994 (Dushanbe embassy cable)
 category: uap
-period:
-  start:
-    as_written: 1/27/94
-    value: '1994-01-27'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994
-description: 'A diplomatic cable; the catalog says: "On January 27, 1994 one Tajik pilot and three American citizens
-  encountered an UAP flying a 747 jet at 41,000 feet over Kazakhstan." Place: Kazakhstan. Covered by 1 file in the
-  Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+description: Tajik Air's chief pilot, Ed Rhodes, and two American pilot colleagues told the U.S. Embassy in Dushanbe that
+  on 27 January 1994, at 41,000 feet over Kazakhstan, they watched a very bright light circle and turn for about forty
+  minutes and later flew under its trails. The embassy suggested a meteor and offered no opinion; Printy (2022) proposed
+  the Progress M-21 launch of 28 January; Kazakhstan's defence ministry said in 2026 it has no record of such objects.
+period: {start: '1994-01-27', end: '1994-01-28', note: The cable gives the 27th; Printy argues for the 28th.}
+region: Western Kazakhstan, about 45 N, 55 E
+write_up: docs/events/kazakhstan-1994.md
 referenced_by:
   - col-pursue
   - doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+members:
+  reports: [rpt-1994-01-27-kazakhstan-tajik-air-747]
+  documents:
+    - doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994
+    - doc-printy-2022-sunlite-14-1-kazakhstan
+    - doc-timesca-2026-05-11-tajik-air-1994
+    - doc-profile-2026-05-kazakh-mod-1994-ufo
+    - doc-uapcodex-2026-tajik-air-1994
+    - doc-mcdowell-2026-gcat-launch-list
+  people: [person:ed-rhodes, group:tajik-air-1994-pilot-colleagues, person:tim-printy]
+  context: [ctx-launches-progress-m21-1994-01-28]
+  analyses:
+    - ana-embassy-dushanbe-1994-meteor-suggestion
+    - ana-rhodes-1994-extraterrestrial-view
+    - ana-printy-2022-tajik-progress-m21
+    - ana-uapcodex-2026-tajik-launch-geometry
+    - ana-kazakh-mod-2026-no-record-1994
+timeline:
+  - when: Jan 27, 1994 (cable date)
+    start: '1994-01-27'
+    what: In darkness over Kazakhstan the crew watches a very bright light for about forty minutes; at sunrise they fly
+      under its trails.
+    records: [rpt-1994-01-27-kazakhstan-tajik-air-747]
+    sources: [{ref: doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994, strength: verified_primary}]
+  - when: Jan 28, 1994, 02:12 UTC
+    start: '1994-01-28T02:12Z'
+    what: Progress M-21 lifts off from Baikonur (launch catalog).
+    records: [ctx-launches-progress-m21-1994-01-28]
+    sources: [{ref: doc-mcdowell-2026-gcat-launch-list, strength: verified_primary}]
+  - when: Jan 29, 1994
+    start: '1994-01-29'
+    what: Rhodes and the two colleagues report the encounter; the embassy suggests a meteor and the crew rejects it.
+    records: [ana-embassy-dushanbe-1994-meteor-suggestion, ana-rhodes-1994-extraterrestrial-view]
+    sources: [{ref: doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994, strength: verified_primary}]
+  - when: Jan 31, 1994
+    start: '1994-01-31'
+    what: Embassy Dushanbe sends cable 94 DUSHANBE 259 to State, with copies to other posts, CIA and DIA.
+    sources: [{ref: doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994, strength: verified_primary}]
+  - when: '2000'
+    start: '2000'
+    what: The cable appears in a CUFON compilation of State Department records released under FOIA (as reported).
+    sources: [{ref: doc-timesca-2026-05-11-tajik-air-1994, strength: secondary_only}]
+  - when: Jan-Feb 2022
+    start: '2022-01'
+    what: Printy proposes the Progress M-21 launch and moves the date to the 28th.
+    records: [ana-printy-2022-tajik-progress-m21]
+    sources: [{ref: doc-printy-2022-sunlite-14-1-kazakhstan, strength: verified_ocr_or_transcription}]
+  - when: May 2026
+    start: '2026-05'
+    what: Kazakhstan's defence ministry says it has no record of such objects (reported).
+    records: [ana-kazakh-mod-2026-no-record-1994]
+    sources: [{ref: doc-profile-2026-05-kazakh-mod-1994-ufo, strength: secondary_only}]
+  - when: May 8, 2026
+    start: '2026-05-08'
+    what: The cable is published in PURSUE Release 01, stamped released in full on 25 February 2026.
+    sources:
+      - {ref: doc-timesca-2026-05-11-tajik-air-1994, strength: secondary_only}
+      - {ref: doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994, strength: verified_primary}
+conflicts:
+  - id: cf-kz94-date
+    record: rpt-1994-01-27-kazakhstan-tajik-air-747
+    field: observed.start
+    description: Date of the sighting.
+    status: open
+    candidates:
+      - {value: 27 January 1994 (cable), refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]}
+      - {value: "28 January 1994 (Printy, from the timetable)", refs: [doc-printy-2022-sunlite-14-1-kazakhstan]}
+    related_analyses: [ana-printy-2022-tajik-progress-m21, ana-uapcodex-2026-tajik-launch-geometry]
+    next_step: Find a Tajik Air flight log or roster for 26-28 January 1994.
+  - id: cf-kz94-crew
+    record: rpt-1994-01-27-kazakhstan-tajik-air-747
+    field: witnesses.count
+    description: Who was on the flight deck account.
+    status: resolved_by_primary
+    candidates:
+      - {value: an American chief pilot and two American colleagues (cable), refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]}
+      - {value: "one Tajik pilot and three Americans (catalog description, repeated by Profile)", refs: [doc-profile-2026-05-kazakh-mod-1994-ufo]}
+  - id: cf-kz94-identification
+    record: rpt-1994-01-27-kazakhstan-tajik-air-747
+    field: identification
+    description: What the light was. Readings are listed side by side.
+    status: open
+    candidates:
+      - {value: meteor skipping off the atmosphere (embassy suggestion), refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]}
+      - {value: extraterrestrial and controlled (Rhodes), refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]}
+      - {value: probably the Progress M-21 launch (Printy), refs: [doc-printy-2022-sunlite-14-1-kazakhstan]}
+      - {value: no object registered by Kazakh air defence (ministry statement), refs: [doc-profile-2026-05-kazakh-mod-1994-ufo]}
+    related_analyses:
+      - ana-embassy-dushanbe-1994-meteor-suggestion
+      - ana-rhodes-1994-extraterrestrial-view
+      - ana-printy-2022-tajik-progress-m21
+      - ana-kazakh-mod-2026-no-record-1994
+open_questions:
+  - id: oq-kz94-photos
+    question: 'Did Rhodes''s photographs come out, and did copies reach the embassy or the Tajikistan desk? Next to check: State Department Tajikistan desk files, 1994.'
+    records: [rpt-1994-01-27-kazakhstan-tajik-air-747]
+  - id: oq-kz94-flight
+    question: 'What were the flight number, route, heading and departure date? Next to check: Tajik Air or UK Civil Aviation Authority movement records.'
+    records: [doc-printy-2022-sunlite-14-1-kazakhstan]
+  - id: oq-kz94-other-observers
+    question: 'Did anyone on the ground or in other planes report a launch or lights that morning? Next to check: Kazakh, Russian and Uzbek press, 28 January to early February 1994.'
+    records: [ctx-launches-progress-m21-1994-01-28]
+  - id: oq-kz94-followup
+    question: Was there any reply to the cable from State, CIA or DIA?
+    records: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]
+claims_ledger:
+  - claim: Photographs of the object were taken.
+    status_as_written: The cable says Rhodes took several and would send copies if they came out; none has been published.
+    refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994, doc-printy-2022-sunlite-14-1-kazakhstan]
+  - claim: The trails were at about 100,000 feet.
+    status_as_written: Rhodes's visual estimate; no measurement.
+    refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]
+  - claim: The sight was a rocket launch.
+    status_as_written: Printy's conclusion ("probably"); UAP Codex finds it fits in part; it needs the date to be the 28th.
+    refs: [doc-printy-2022-sunlite-14-1-kazakhstan, doc-uapcodex-2026-tajik-air-1994]
+narrative_drift:
+  - topic: The crew
+    earliest: 'Cable, 31 Jan 1994: an American chief pilot and two American colleagues.'
+    later: '2026 catalog description and Profile: one Tajik pilot and three American citizens.'
+    refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994, doc-profile-2026-05-kazakh-mod-1994-ufo]
+  - topic: Shape
+    earliest: 'Cable: too dark to discern a shape; the light was likened to a high-speed photo of a bullet.'
+    later: '2026 catalog description: the object was reported as resembling a bullet in flight.'
+    refs: [doc-pursue-state-department-uap-cable-002-kazakhstan-january-31-1994]
+    note: The later wording moves the comparison from the light to the object.
+  - topic: Date
+    earliest: 'Cable: 27 January.'
+    later: 'Printy, 2022: 28 January.'
+    refs: [doc-printy-2022-sunlite-14-1-kazakhstan]
+record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}

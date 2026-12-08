@@ -1,18 +1,124 @@
 id: evt-kapustin-yar-1989-07-28
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Kapustin Yar missile base, Astrakhan region, 28-29 July 1989
+title: Kapustin Yar, Astrakhan region, 28-29 July 1989 (military accounts in a KGB file)
 category: uap
-period:
-  start: {as_written: "on the night of July 28-29, 1989", value: "1989-07-28", precision: day, status: known,
-          origin: secondary, ref: doc-huneeus-2010-01-26-openminds-soviet-nukes}
-description: Huneeus (2010), drawing on the 1995 UFO Briefing Document, describes a KGB file released in 1991 with
-  depositions of seven military witnesses at an army missile base in the Kapustin Yar district who reported a disc
-  with a lit dome hovering over a rocket-weapons depot from about 23:30 to 01:30, and a fighter sent up. Not compiled
-  yet; nothing beyond this mention has been checked.
+description: Accounts by servicemen of two units near the Kapustin Yar range, kept in a 124-page set of material the KGB
+  sent to cosmonaut Pavel Popovich in 1991. They describe up to three lights and a domed disc moving and hovering near a
+  rocket weapons depot, and a fighter sent up. Known through the 1995 UFO Briefing Document, a 2003 Komsomolskaya Pravda
+  article and later retellings; the file itself was not seen. No official finding on the night has been located.
+period: {start: '1989-07-28', end: '1989-07-29'}
+region: Kapustin Yar district, Astrakhan region, Russia (then USSR)
+write_up: docs/events/kapustin-yar-1989.md
 referenced_by: [doc-huneeus-2010-01-26-openminds-soviet-nukes]
-members: {}
-record_meta:
-  created: "2026-12-07"
-  created_by: xenograph (claude)
+members:
+  reports: [rpt-1989-07-28-kapustin-yar-signal-center, rpt-1989-07-28-kapustin-yar-depot]
+  documents:
+    - doc-berliner-1995-12-briefing-document-kapustin-yar
+    - doc-kp-2003-02-04-kgb-blue-package-kapustin-yar
+    - doc-huneeus-2010-01-26-openminds-soviet-nukes
+    - doc-rostovsky-chitalnya-kapustin-yar-recollection
+    - doc-auraz-1993-03-kgb-archives-kapustin-yar
+    - doc-mcdowell-2026-gcat-launch-list
+  people: [witness:kapustin-yar-1989-duty-ensign, group:kapustin-yar-1989-servicemen, person:pavel-popovich]
+  context: [ctx-launches-gcat-kapustin-yar-1989-07-28]
+  analyses: [ana-kgb-1991-cover-letter-no-systematic-study, ana-berliner-1995-kapustin-yar-briefing]
+timeline:
+  - when: Jul 28, 1989, about 22:10
+    start: 1989-07-28T22:10
+    what: Servicemen at a transmitting centre begin seeing three unidentified objects at 3-5 km.
+    records: [rpt-1989-07-28-kapustin-yar-signal-center]
+    sources: [{ref: doc-kp-2003-02-04-kgb-blue-package-kapustin-yar, strength: verified_primary}]
+  - when: Jul 28, about 23:30 to Jul 29, 01:30
+    start: 1989-07-28T23:30
+    what: A domed disc is reported moving and hovering near a rocket weapons depot; a fighter is sent up; it leaves toward
+      Akhtubinsk.
+    records: [rpt-1989-07-28-kapustin-yar-depot]
+    sources: [{ref: doc-kp-2003-02-04-kgb-blue-package-kapustin-yar, strength: verified_primary}]
+  - when: Oct 24, 1991
+    start: '1991-10-24'
+    what: The KGB sends 124 pages on anomalous-phenomena reports to Popovich with a covering letter.
+    records: [ana-kgb-1991-cover-letter-no-systematic-study]
+    sources: [{ref: doc-kp-2003-02-04-kgb-blue-package-kapustin-yar, strength: secondary_only}]
+  - when: Mar 1993
+    start: '1993-03'
+    what: AURA-Z prints English excerpts from the KGB material (cited by the Briefing Document).
+    sources: [{ref: doc-auraz-1993-03-kgb-archives-kapustin-yar, strength: located}]
+  - when: Dec 1995
+    start: '1995-12'
+    what: The UFO Briefing Document presents the case.
+    records: [ana-berliner-1995-kapustin-yar-briefing]
+    sources: [{ref: doc-berliner-1995-12-briefing-document-kapustin-yar, strength: verified_ocr_or_transcription}]
+  - when: Feb 4, 2003
+    start: '2003-02-04'
+    what: Komsomolskaya Pravda prints Russian excerpts and Popovich's recollection.
+    sources: [{ref: doc-kp-2003-02-04-kgb-blue-package-kapustin-yar, strength: verified_primary}]
+  - when: Jan 26, 2010
+    start: '2010-01-26'
+    what: Huneeus retells the case, noting it is absent from Platov and Sokolov's account of Soviet military studies.
+    sources: [{ref: doc-huneeus-2010-01-26-openminds-soviet-nukes, strength: verified_primary}]
+conflicts:
+  - id: cf-ky89-first-time
+    record: rpt-1989-07-28-kapustin-yar-signal-center
+    field: observed.start
+    description: First time in the KGB summary.
+    status: open
+    candidates:
+      - {value: "22:12 (1995 English translation)", refs: [doc-berliner-1995-12-briefing-document-kapustin-yar]}
+      - {value: "22:10 (2003 Russian excerpt)", refs: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]}
+  - id: cf-ky89-depot-distance
+    record: rpt-1989-07-28-kapustin-yar-depot
+    field: distance from observer
+    description: Distance from the duty ensign's post to the depot.
+    status: open
+    candidates:
+      - {value: "300 m (1995 and 2003 texts)", refs: [doc-berliner-1995-12-briefing-document-kapustin-yar, doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]}
+      - {value: "5 km (quotation on chitalnya.ru)", refs: [doc-rostovsky-chitalnya-kapustin-yar-recollection]}
+  - id: cf-ky89-object-count
+    record: rpt-1989-07-28-kapustin-yar-depot
+    field: features.object_count
+    description: How many objects the depot-side accounts describe.
+    status: open
+    candidates:
+      - {value: one domed disc followed in detail (ensign), refs: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]}
+      - {value: up to three (guard shift), refs: [doc-berliner-1995-12-briefing-document-kapustin-yar]}
+      - {value: "a first, a second rising from the ground and a third (corporal, as quoted)", refs: [doc-rostovsky-chitalnya-kapustin-yar-recollection]}
+open_questions:
+  - id: oq-ky89-file
+    question: 'Where are the original 124 pages, and can the depositions, drawings and the summary be read in full? Next to check: Popovich or Ufological Association papers, AURA-Z 1993.'
+    records: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]
+  - id: oq-ky89-fighter
+    question: Which unit sent the fighter, what did its pilot report and did any radar see anything?
+    records: [rpt-1989-07-28-kapustin-yar-depot]
+  - id: oq-ky89-range-activity
+    question: What tests, flares, helicopter or plane activity were scheduled at the range that night?
+    records: [ctx-launches-gcat-kapustin-yar-1989-07-28]
+  - id: oq-ky89-press-1989
+    question: 'Was anything printed about the night before the 1991 release? Next to check: Astrakhan and Akhtubinsk newspapers, August 1989.'
+    records: [doc-rostovsky-chitalnya-kapustin-yar-recollection]
+claims_ledger:
+  - claim: A domed disc hovered over a rocket weapons depot for about two hours.
+    status_as_written: Servicemen's written accounts as excerpted by later publications; the file not seen.
+    refs: [doc-berliner-1995-12-briefing-document-kapustin-yar, doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]
+  - claim: A fighter tried to intercept and could not close.
+    status_as_written: Stated in the KGB summary and a lieutenant's deposition; no flight record released.
+    refs: [doc-berliner-1995-12-briefing-document-kapustin-yar]
+  - claim: The depot held nuclear warheads.
+    status_as_written: The newspaper's own supposition about the second unit; not in the quoted summary.
+    refs: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]
+narrative_drift:
+  - topic: What was at the site
+    earliest: 'KGB summary and ensign''s report as excerpted: a transmitting centre, a unit marked as a liquidation base
+      and rocket weapons stores.'
+    later: '2003 newspaper: probably nuclear warheads; its closing, as quoted on chitalnya.ru: a secret store of
+      intercontinental missile warheads.'
+    refs: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar, doc-rostovsky-chitalnya-kapustin-yar-recollection]
+  - topic: The fighter
+    earliest: 'Summary: could not view the object closely because it kept away.'
+    later: '2003 newspaper closing, as quoted: the fighter attacks the disc without success.'
+    refs: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar, doc-rostovsky-chitalnya-kapustin-yar-recollection]
+  - topic: Flashes
+    earliest: 'Ensign: flashes irregular, as though photographs were being taken.'
+    later: '2003 headline: the disc "photographed" missile stores.'
+    refs: [doc-kp-2003-02-04-kgb-blue-package-kapustin-yar]
+record_meta: {created: '2026-12-07', updated: '2026-12-08', created_by: xenograph (claude)}

@@ -1,0 +1,16 @@
+id: ctx-launches-gcat-kapustin-yar-1989-07-28
+record_type: context
+layer: launches
+about: [rpt-1989-07-28-kapustin-yar-depot, rpt-1989-07-28-kapustin-yar-signal-center]
+site: {name: Kapustin Yar, lat: 48.57, lon: 46.25, note: Approximate range coordinates.}
+time_window: {start: '1989-07-27', end: '1989-07-29', timezone: UTC}
+fact: McDowell's launch list shows no launch from Kapustin Yar between 27 and 29 July 1989.
+method: Read the catalog rows for those dates.
+inputs: ["GCAT launch.tsv, retrieved 2026-12-08"]
+data_source:
+  - {name: GCAT launch list, url: https://planet4589.org/space/gcat/tsv/launch/launch.tsv, retrieved: '2026-12-08',
+     ref: doc-mcdowell-2026-gcat-launch-list}
+generated_by: {script: null, script_status: manual}
+limitations: The list's coverage of Soviet short-range and air-defence test firings was not assessed; planes, flares and
+  balloons are not covered.
+record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
