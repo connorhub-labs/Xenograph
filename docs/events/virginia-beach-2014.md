@@ -19,7 +19,7 @@ Super Hornet crews flying from Naval Air Station Oceana, Virginia, reported unid
 | Documents | 24 | 17 verified, 5 located, 1 verified_ocr, 1 secondary_only |
 | People | 11 | 8 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
 | Analyses | 12 | 10 different authors |
-| Links | 0 |  |
+| Links | 1 |  |
 | Context facts | 0 |  |
 | Conflicts | 8 | 7 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
@@ -30,7 +30,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The core is W-72 and the other warning areas off Virginia, North Carolina and (in the Times's telling) Florida, from the first released hazard report (27 June 2013) to the Roosevelt's deployment in March 2015. The 2019 Growler report in W-386 off Maryland (a red weather balloon) and the unserialed 2018 VFA-106 report in W-122 (a quadcopter-type drone) are described in the documents but not made reports here: they fall outside the period and area. The Gimbal (21 January 2015) and Go Fast videos, and the January 2015 "urgent safety of flight" email Rear Adm. Tim Gallaudet describes, belong to the same work-ups but have their own stub records; this event links them and lists their release documents as members without copying their analyses. Graves's later statements about commercial pilots, other veterans and other places are left to the 2023 hearing record.
+The core is W-72 and the other warning areas off Virginia, North Carolina and (in the Times's telling) Florida, from the first released hazard report (27 June 2013) to the Roosevelt's deployment in March 2015. The 2019 Growler report in W-386 off Maryland (a red weather balloon) and the unserialed 2018 VFA-106 report in W-122 (a quadcopter-type drone) are described in the documents but not made reports here: they fall outside the period and area. The Gimbal (21 January 2015) and Go Fast videos, and the January 2015 "urgent safety of flight" email Rear Adm. Tim Gallaudet describes, belong to the same work-ups but have their own records (Gimbal compiled in December 2026, Go Fast still a stub); this event links them and lists their release documents as members without copying their analyses. Graves's later statements about commercial pilots, other veterans and other places are left to the 2023 hearing record.
 
 ## 2. Reports
 

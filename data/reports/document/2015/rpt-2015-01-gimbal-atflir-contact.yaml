@@ -1,0 +1,234 @@
+id: rpt-2015-01-gimbal-atflir-contact
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-2019-01-18-ola-aar-sasc-brief
+  pages: 5-7
+  also:
+  - ref: doc-secnav-2023-01-range-fouler-forms-2015
+    pages: 26-27
+  - ref: doc-navair-2020-04-27-gimbal-video
+  - ref: doc-metabunk-2017-12-16-gimbal-thread
+  - ref: doc-arxiv-2023-06-14-peings-gimbal-flight-paths
+    pages: 2-5
+  note: No Navy record read here names the video; the match of the 2019 brief and form 2015-002 to the Gimbal video rests
+    on their content and on Peings and von Rennenkampff (2023) (ana-xenograph-2026-gimbal-navy-records-correspondence).
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+    - value: '2015-01-21'
+      as_written: 21 January 2015
+      verbatim: false
+      precision: day
+      origin: secondary
+      ref: doc-blackvault-2019-09-11-navy-video-dates
+      verification: verified
+      note: Navy spokesman Joseph Gradisher to The Black Vault (Sept 2019), for both 2015 videos; Aerospace America (Oct 2019)
+        gives the same day.
+    - value: '2015-01-20'
+      as_written: 20 January 2015
+      verbatim: false
+      precision: day
+      origin: press
+      ref: doc-nyt-2019-05-26-wow-what-is-that
+      verification: verified
+    - value: 2015-01
+      as_written: January 2015
+      verbatim: false
+      precision: month
+      origin: source_text
+      ref: doc-dod-2020-04-27-navy-videos-statement
+      verification: verified
+    - value: '2015-01-24'
+      as_written: the evening of January 24
+      verbatim: false
+      precision: day
+      origin: secondary
+      ref: doc-arxiv-2023-06-14-peings-gimbal-flight-paths
+      pages: '5'
+      verification: verified
+      note: Inferred by the authors from the released file's encoding date (25 Jan 2015 02:29 UTC), an unclassified DoD e-mail
+        they say dates the event to 25 January (not seen here) and ERA5 winds.
+    - value: '2015-01-01'
+      as_written: 'Date Taken: 01.01.2015'
+      precision: day
+      origin: source_field
+      ref: doc-dvids-2025-03-31-gimbal-uap
+      verification: verified
+      note: DVIDS posting of 2025; the first of the month may be a placeholder (compiler).
+    note: 'Time of day: night (''one of the night flights'', AAR p. 6; ''Night'', form 2015-002 p. 26); ''one evening'' and
+      ''after sunset'' (Peings and von Rennenkampff, citing Graves). See cf-gimbal-date.'
+location:
+  as_written: off the coast of Jacksonville
+  verbatim: true
+  lat: 30.3
+  lon: -76.0
+  precision: region
+  uncertainty_mi: 150
+  status: known
+  origin: manual
+  ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+  attestations:
+  - value: about 300 miles off the coast of Jacksonville
+    origin: secondary
+    ref: doc-arxiv-2023-06-14-peings-gimbal-flight-paths
+    pages: '2'
+    verification: verified
+  - value: off Jacksonville, Florida
+    origin: press
+    ref: doc-nyt-2019-05-26-wow-what-is-that
+    verification: verified
+  - value: roughly 300 miles off the coast of Florida
+    origin: press
+    ref: doc-debrief-2021-06-24-graves-atlantic
+    verification: verified
+  note: Point placed about 300 statute miles east of Jacksonville (compiler); the forms' coordinates and working area are
+    redacted. No Navy or DoD statement to the public gave a place (cf-gimbal-place).
+witnesses:
+  count:
+    value: 2
+    as_written: he and his pilot
+    status: known
+    origin: source_text
+    ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+    pages: '6'
+    verification: verified
+  kind:
+  - pilot
+  - military
+  people:
+  - ref: witness:gimbal-2015-wso
+    role: witness
+    origin: source_text
+    source: doc-navy-2019-01-18-ola-aar-sasc-brief
+    verification: verified
+    note: Weapon Systems Officer (Naval Flight Officer) in 2015, later a pilot; briefed Senate staff on 16 Jan 2019.
+  - ref: witness:gimbal-2015-pilot
+    role: witness
+    origin: source_text
+    source: doc-navy-2019-01-18-ola-aar-sasc-brief
+    verification: verified
+features:
+  shape:
+  - status: redacted
+    as_written: The air vehicle appeared to be shaped like
+    origin: source_text
+    ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+    pages: '6'
+    verification: verified
+    detail: The comparison is redacted in both Navy copies; form 2015-002 adds 'resembling some type of' (also redacted).
+  motion:
+  - term: transit
+    as_written: coming from the east and heading towards the ship
+    origin: source_text
+    ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+    pages: '6'
+    verification: verified
+  - term: formation
+    as_written: air vehicles flying (redacted) type formation
+    origin: source_text
+    ref: doc-secnav-2023-01-range-fouler-forms-2015
+    pages: '27'
+    verification: verified
+    detail: Form 2015-002; the number in the formation is redacted.
+  - term: course_change_reported
+    as_written: headed back towards the east, away from the
+    origin: source_text
+    ref: doc-secnav-2023-01-range-fouler-forms-2015
+    pages: '27'
+    verification: verified
+    detail: Said of 'all of the aerial' (next word redacted).
+  - term: rotating_reported
+    as_written: traveling at high speed and rotating as it moves
+    origin: press
+    ref: doc-metabunk-2017-12-16-gimbal-thread
+    verification: verified
+    detail: The New York Times's description of the video (16 Dec 2017), quoted in the Metabunk thread the same day; the Navy
+      records read here do not describe a rotation (their wording is redacted).
+  object_count:
+    as_written: multiple
+    status: known
+    origin: source_field
+    ref: doc-secnav-2023-01-range-fouler-forms-2015
+    pages: '26'
+    verification: verified
+    note: '''# of Contacts in Group'' on form 2015-002. The video shows one object; the audio speaks of a fleet (details).'
+sensors:
+- kind: radar
+  status: known
+  value: radar lock and a stable trackfile on the contact
+  detail: The crew judged it not a 'false hit'; the lock mode and second sensor are redacted.
+  refs:
+  - ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+    pages: '6'
+    verification: verified
+  - ref: doc-secnav-2023-01-range-fouler-forms-2015
+    pages: '27'
+    verification: verified
+- kind: video
+  status: known
+  value: ATFLIR infrared video, about 34.5 s (released as GIMBAL.wmv)
+  detail: The released file was located but not viewed here; length from the file metadata.
+  refs:
+  - ref: doc-navair-2020-04-27-gimbal-video
+  - ref: doc-metabunk-2020-04-27-raw-files-thread
+    verification: verified
+details:
+- text: Thinking at first it might be a simulated adversary in the COMPTUEX scenario, the WSO locked it to investigate; the
+    pilot manoeuvred to keep the lock and try to identify it.
+  origin: source_text
+  ref: doc-secnav-2023-01-range-fouler-forms-2015
+  pages: '27'
+  verification: verified
+- text: Because it was night the closest point of intercept was found by a sensor (redacted); the closest approach to the
+    carrier is redacted.
+  origin: source_text
+  ref: doc-secnav-2023-01-range-fouler-forms-2015
+  pages: '27'
+  verification: verified
+- text: Weather cloudy, unrestricted visibility.
+  origin: source_text
+  ref: doc-secnav-2023-01-range-fouler-forms-2015
+  pages: '26'
+  verification: verified
+- text: After landing the video was viewed (by whom is redacted), but nothing more was discussed or analysed.
+  origin: source_text
+  ref: doc-secnav-2023-01-range-fouler-forms-2015
+  pages: '27'
+  verification: verified
+- text: On the audio a crew member gives the wind as 120 knots to the west.
+  as_written: 120 knots to the west
+  origin: secondary
+  ref: doc-arxiv-2023-06-14-peings-gimbal-flight-paths
+  pages: '5'
+  verification: verified
+  note: The audio was not heard here.
+- text: On the audio a crew member calls it a drone, then says there is a whole fleet of them and to look on the SA (or 'ASA'
+    in TTSA's transcription); see cf-gimbal-audio-sa.
+  origin: secondary
+  ref: doc-brewer-2018-07-27-gimbal-fleet
+  verification: verified
+- text: In December 2017 part of the video was shown by the press (the 2019 brief).
+  origin: source_text
+  ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+  pages: '6'
+  verification: verified
+- text: Senate staff asked about the debrief by intelligence personnel and the chain of command's response, the video's chain
+    of custody and whether he was drug-tested or harassed; they were disappointed the Navy does not save such video.
+  origin: source_text
+  ref: doc-navy-2019-01-18-ola-aar-sasc-brief
+  pages: 6-7
+  verification: verified
+summary: An F/A-18 crew from the Theodore Roosevelt group, on a night COMPTUEX flight off Jacksonville in January 2015 (the
+  day is disputed), locked a radar contact coming from the east towards the carrier, judged it not a false hit and recorded
+  it on the ATFLIR; the Navy's redacted form describes several contacts in a formation that turned back east. The 34-second
+  infrared clip, later called 'Gimbal', shows one object whose image turns; the crew's audio speaks of a drone, a fleet and
+  a 120-knot wind. The WSO briefed Senate staff in January 2019.
+privacy:
+  names_removed: true
+  note: The pilot and WSO are not named in any source read; the Navy records redact their names.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
