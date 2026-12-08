@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 16 | 12 located, 3 verified_ocr, 1 secondary_only |
-| Events | 18 | 14 stubs, 4 compiled |
-| Analyses | 1649 | 1 different authors |
-| Reports | 1878 |  |
+| Documents | 18 | 14 located, 3 verified_ocr, 1 secondary_only |
+| Events | 20 | 16 stubs, 4 compiled |
+| Analyses | 2132 | 1 different authors |
+| Reports | 2418 |  |
 | Conflicts | 0 |  |
 | Open questions | 2 |  |
 | Timeline entries | 0 |  |
@@ -36,6 +36,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-1976-t1206-roll-1-index` | NARA's 1976 roll 1 index: the roll table and a copy of the same listing with observer names blacked out and file numbers written in the margin | Page images; the margin numbers transcribed by a model and checked as below |
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
+| `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -78,13 +79,14 @@ Haneda, Yaak, Bellefontaine, Presque Isle, Odessa, Catalina Island and Barra da 
   names are one record each. There is no "not cases" list for the year. In all, 536 light reports and 490 evaluation
   analyses. NARA's copy also has four handwritten additions under July that are not in the Black Vault scan; they are
   not added yet.
-- **Coverage.** The year-by-year table in the Air Force fact sheet (`doc-usaf-ufo-fact-sheet-attachment-2`) was not
-  read for 1953, so the entries are not compared with an official yearly total. The file numbers read for the year run
+- **Coverage.** The Air Force's yearly count for 1953 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 509 reports and 42
+  unidentified. The 488 entries not marked INFO are about 96% of 509. The file numbers read for the year run
   from 2312 to 2851, and 520 reports carry one: 153 were read in NARA's margin and agree with a count between two
   numbered cases on the Gross list, 367 rest on the margin reading alone and may be off by one entry.
 - **Evaluations as written** (the 488 entries not marked INFO): astronomical 156, insufficient data 78, balloon 75,
   aircraft 68, "Other (...)" 50, includes unidentified 42, two or more other evaluations 14, other wording 4, none 1.
-- **Unidentified.** 42 entries have "unidentified" as the evaluation or as one of several. The Air Force's separate
+- **Unidentified.** 42 entries have "unidentified" as the evaluation or as one of several, the same number as the
+  fact sheet gives. The Air Force's separate
   1953 unidentified list (`doc-usaf-bb-sightings-statistics-1947-1969`, pp. 19-20) has 40: it lacks California Area
   (20 August) and Hassleholm, Sweden (17 December). 30 of the 42 are matched to the Gross list
   (`oq-bb-1953-unidentified-lists`).
@@ -102,4 +104,36 @@ Entries without an event that stand out: Albany, Georgia, 28 January (visual and
 evaluations, one unidentified); Port Austin, 17 February (the same pattern); Rapid City, 5-6 August (astronomical and
 anomalous propagation, while the statistics pages mark a Bismarck case of 5 August unidentified); and an
 information-only line "KINROSS INCIDENT" dated 23 November.
+
+## 1954
+
+- **Entries.** The listing has 540 entries under its 1954 headings (PDF pp. 98-112): 523 case entries, of which 41 are
+  marked "(INFO)" and 482 are not, and 17 "additional reported sightings (not cases)". In all, 540 light reports and
+  483 evaluation analyses (the INFO entries have no evaluation; of the not-case entries one has).
+- **Coverage.** The Air Force's yearly count for 1954 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 487 reports and 46
+  unidentified. The 482 case entries not marked INFO are about 99% of 487.
+- **Evaluations as written** (those 482 entries): astronomical 134, insufficient data 100, aircraft 79, balloon 62,
+  "Other (...)" 53, includes unidentified 46, two or more other evaluations 7, other wording 1.
+- **Unidentified.** 46 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
+  sheet gives. 41 are matched to the Gross list by date and place. For Chicago and Texarkana the listing has 8 April
+  and 8 June where Gross has 9, so those two are not linked.
+- **File numbers.** 482 reports carry a Blue Book file number, from 2852 to 3376, on rolls 20-22
+  (`doc-nara-t1206-roll-20` to `-22`): 233 were read in NARA's margin and agree with a count between two numbered cases
+  on the Gross list, 21 rest on that count alone, 228 on the margin reading alone (these may be off by one entry). The
+  margin writes 2867 and 2868 twice each. Many September numbers are hidden by the binding.
+- **Days.** Where the clean scan shows no legible day and NARA's copy does, the day is taken from NARA's copy and the
+  record says so. Date cells that give only a month or a year are kept to the month of their heading.
+- **Privacy.** Names in the observer column or beside information entries were not transcribed; 269 records say "a
+  named private observer".
+
+Entries that match existing stubs, with the evaluation in the listing: Boston, 1 June, balloon
+(`evt-boston-massachusetts-1954-06-01`); Cape Province, South Africa, 7 December, unidentified, marked "case missing"
+(`evt-upington-south-africa-1954-12-07`; the listing names no town, so the match is by date and province). The listing
+also has a Campinas, Brazil not-case entry dated 20 December, six days after the date in
+`evt-campinas-brazil-1954-12-14`; the two are not linked.
+
+Entries without an event that stand out: three unidentified entries at Nouasseur, French Morocco (5 and 12 March, 13
+October; the first has radar and air-visual lines with three different evaluations); Butler, Missouri, unidentified on
+4 and 5 September; Athens, Georgia, 26 April, and Kingfisher, Oklahoma, 15-17 October, both unidentified; and
+Sylacauga, Alabama, 30 November, evaluated "Astro (METEOR)".
 

@@ -31,7 +31,7 @@ BANNED = [r"\bdebunk\w*", r"\bhoax\w*", r"\bexplained\b", r"\bcrackpot\w*", r"\b
           r"\bcraft\b", r"\bevasive\b", r"\bgenuine\b", r"\bcredible\b", r"\bsolved\b", r"\bspaceships?\b",
           r"\bspacecraft\b", r"\bships?\b", r"\bvehicles?\b", r"\baliens?\b", r"\bextraterrestrial\w*\b",
           r"\bmisidentif\w*", r"\bintelligent\w*\b", r"\bpropulsion\b", r"\bcase closed\b"]
-MILITARY_WORDS = r"\b(milit\w*|navy|naval|army|marine|marines|usaf|usn|usmc|af|afb|air force|coast guard|rcaf|raf|" \
+MILITARY_WORDS = r"\b(milit\w*|mil|navy|naval|army|marine|marines|usaf|usn|usmc|af|afb|air force|coast guard|rcaf|raf|" \
                  r"ground observer corps|goc|sac|adc|atic|osi|wing|squadron|sqdn|group)\b"
 PILOT_WORDS = r"\b(pilot|pilots|airline|airlines|air lines|pan am|pan american|twa|united|american|capital|" \
               r"northwest|eastern|western|braniff|delta|continental|crew)\b"
@@ -64,7 +64,8 @@ def slugify(s, words=5, maxlen=40):
 
 def firstday(d):
     m = re.match(r"\s*(\d{1,2})\b", d or "")
-    return int(m.group(1)) if m else None
+    # a date cell can hold years ("54-56"): only 1-31 is a day of the month
+    return int(m.group(1)) if m and 1 <= int(m.group(1)) <= 31 else None
 
 
 def parse_coords(loc):
@@ -91,7 +92,8 @@ def looks_like_name(obs):
                  + r"|\b(multiple|multi|various|several|unknown|newspaper|press|digest|magazine|letter|report|"
                  r"radar|photo|ltr|letter|bulletin|message|newsclipping|clipping|ground|air|stated|reported|scientist|meteor|inc|co|corp|company|laboratory|lab|rsch|research|university|observatory|club|"
                  r"station|tower|crew|personnel|staff|family|students|employees|wire|news|times|journal|"
-                 r"fsia|wx|official|visual|boys|eskimo|witnesses|miners|residents|observers|ship|boac)\b",
+                 r"fsia|wx|official|visual|boys|eskimo|witnesses|miners|residents|observers|ship|boac|"
+                 r"photos|pilots|medical|doctor)\b",
                  o, re.I):
         return False
     return bool(re.fullmatch(r"[A-Z][a-zA-Z'\-]+(,?\s*(&|and)?\s*[A-Z][a-zA-Z'\-]+){0,3}", o))

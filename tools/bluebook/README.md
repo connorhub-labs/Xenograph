@@ -38,6 +38,13 @@ Notes from 1953:
 - One entry typed over two place lines must be joined into one row of `merged.tsv` by hand before generating (look for
   a second line with no file number in NARA's copy).
 
+Notes from 1954:
+- A date cell can hold years ("54-56") or a year alone; the generator takes a day only when it is 1-31.
+- NARA's copy has a handwritten continuation page for July with no heading: give its rows the month heading in
+  `nara_rows.tsv` before merging.
+- Faded lines the merge cannot align (but whose file numbers are legible and in order) were matched by hand in
+  `merged.tsv`, as `read_only`.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape
