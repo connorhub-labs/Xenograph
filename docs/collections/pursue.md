@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 501 located, 42 verified, 10 verified_ocr |
-| Events | 134 | 125 stubs, 9 compiled |
+| Documents | 553 | 499 located, 43 verified, 11 verified_ocr |
+| Events | 134 | 124 stubs, 10 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -62,8 +62,8 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
-- **Records listed (files and documents about the release):** 64 (63 located, 1 verified)
-- **Events with files in this release (17):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
+- **Records listed (files and documents about the release):** 64 (62 located, 2 verified)
+- **Events with files in this release (18):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-pantex-2015-09-01`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
 
@@ -84,7 +84,7 @@ Catalog count; by type: 19 video, 14 PDF, 4 audio, 3 image; largest agencies: De
 
 - STS-80 images, the Pantex report and a 2019 Navy debrief in which the object drifted with the wind (EarthSky). (`evt-sts-80-1996`, `evt-pantex-2015-09-01`, `doc-earthsky-2026-07-12-release-4`)
 
-- **Records listed (files and documents about the release):** 40 (39 located, 1 verified)
+- **Records listed (files and documents about the release):** 40 (38 located, 1 verified_ocr, 1 verified)
 - **Events with files in this release (10):** `evt-western-us-event-2023-10`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
 - **Coverage:** `doc-earthsky-2026-07-12-release-4`
 
