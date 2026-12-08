@@ -51,7 +51,7 @@ Jimmy Carter (`person:jimmy-carter`) is the witness; the case is known by his na
 - **Known through quotation** (`secondary_only`): the 1973 tape (in a 1978 recording, quoted by Sheaffer), an Atlanta item of 8 January 1969, Inside Edition 2016, Forbes 2017 (Harzan) and the Carter Center email (all via Oberg).
 - **Not obtained** (`located` / `known_unlocated`): the AFCRL flight report (DTIC AD724099, site down) and the COSPAR 1970 report; Sheaffer's 1981 and 1998 books and Rhodes 2016 (pointers only); the National Enquirer (1976), Argosy UFO (1976), NICAP UFO Investigator (1977) and Washington Post (1977) items; Good 1989; the 2007 podcast audio and a CNN clip (audio and video were out of scope). No newspaper archive was searched.
 
-Evidence copies are kept locally under `a local archive copy`; records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

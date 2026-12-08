@@ -32,11 +32,11 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Release day | Friday 8 March: the report, Maj. Gen. Pat Ryder's statement and a DoD News story by C. Todd Lopez (`doc-dodnews-2024-03-08-lopez-report-discounts`). |
 | After | AARO released the KONA BLUE documents in April 2024 (`doc-aaro-2024-04-kona-blue-release`), after DHS agreed on 5 February to declassify them (`doc-dhs-2024-02-05-kona-blue-cover-letter`). |
 
-Xenograph's the archive copy (not public) holds copies of the report (FAS and Black Vault copies), the KONA BLUE releases, both FOIA files, the Ryder statement, the DoD News story, the roundtable transcript and about 50 press and response pages, under `evidence/aaro-hrr-2024/`.
+Local evidence copies (not published) include copies of the report (FAS and Black Vault copies), the KONA BLUE releases, both FOIA files, the Ryder statement, the DoD News story, the roundtable transcript and about 50 press and response pages.
 
 ## 2. What the report says (pages)
 
-- **Scope.** Official U.S. government UAP efforts from 1945 to 31 October 2023; material from 1 November 2023 to 15 April 2024 is left to a Volume II (scope section, p. 6; p. 11 per a delegated pass).
+- **Scope.** Official U.S. government UAP efforts from 1945 to 31 October 2023; material from 1 November 2023 to 15 April 2024 is left to a Volume II (scope section, p. 6; p. 11 per a delegated reading).
 - **Interviews.** About 30 people who said they had knowledge of government involvement with off-world technology (p. 6). The press secretary's statement says "dozens of interviews".
 - **Extraterrestrial technology.** No empirical evidence that any UAP sighting represented extraterrestrial technology (p. 7).
 - **Reverse-engineering.** No empirical evidence for claims that the government or private companies reverse-engineered such technology (pp. 7-8).
@@ -45,7 +45,7 @@ Xenograph's the archive copy (not public) holds copies of the report (FAS and Bl
 - **KONA BLUE.** A DHS prospective special access program, proposed and never approved (p. 9, pp. 34-35).
 - **Programs.** Project SAUCER through AARO (programs section, pp. 13-27), including Project Blue Book's 12,618 sightings, 1947-1969 (p. 18), and AAWSAP/AATIP (p. 22).
 - **Roswell.** Restates the Air Force and GAO conclusions; recorded as `ana-aaro-2024-roswell-review` on the Roswell event.
-- **Not in the report.** According to a delegated pass's search, it does not mention MJ-12, Holloman, Skinwalker Ranch, Bigelow, Grusch or Elizondo by name.
+- **Not in the report.** According to a delegated search, it does not mention MJ-12, Holloman, Skinwalker Ranch, Bigelow, Grusch or Elizondo by name.
 
 ## 3. What was said with it
 

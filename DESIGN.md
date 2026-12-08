@@ -38,14 +38,14 @@ Scope v1: UFO/UAP reports. Ghosts, cryptids and other categories come later on t
               build/xenograph.sqlite         Parquet exports                 Zenodo snapshot
                          │                             │                       (tagged releases)
                          ▼                             ▼
-          Datasette + MCP server on Pi      Hugging Face dataset
+          Datasette + MCP server      Hugging Face dataset
           (query UI, AI tools)              (bulk / ML access)
 ```
 
 - **GitHub** holds the schema, code and all reviewed data. Pull requests are the review trail.
 - **CI** validates every PR against the schema and the neutrality lint (section 10), then builds the outputs on merge.
 - **Hugging Face** hosts the Parquet exports and the dataset card.
-- **The archive copy** serves Datasette for interactive queries and, later, the MCP server.
+- **A small self-hosted server** serves Datasette for interactive queries and, later, the MCP server.
 - **Zenodo** stores citable, DOI-stamped snapshots of tagged releases (optional).
 
 ---
@@ -427,10 +427,10 @@ This is the highest-value part for AI analysis. Build it after the first source 
 |---|---|---|
 | **0. Foundation** | Repo skeleton, JSON Schemas (incl. documents, people), starter vocabulary, validator + neutrality lint, CI, AGENTS.md, CONTRIBUTING.md, and the Dexter–Hillsdale 1966 worked example as hand-written records | CI passes on examples and fails on deliberately bad ones |
 | **1. First source** | Project Blue Book ingester: index first, then case files split by voice; people registry; source datasheet | Full ingest is reproducible with zero diff on re-run |
-| **2. Outputs** | SQLite + Parquet builders; Datasette in the archive copy; Hugging Face publish workflow | Push to main → updated dataset on HF and Pi within one CI run |
+| **2. Outputs** | SQLite + Parquet builders; Datasette on a server; Hugging Face publish workflow | Push to main → updated dataset on HF and the server within one CI run |
 | **3. Second source + linking** | Second source; `linker/` spatiotemporal + text-similarity candidates as reviewable PRs | Cross-source `possible_same_occurrence` links appear with evidence |
 | **4. Context layers** | Launches, astronomy, satellites first; then meteors, aviation, weather | Every report has its context computed |
-| **5. Analyses + MCP** | Organization analyses imported (Blue Book, AARO); MCP server in the archive copy; analysis-draft PR flow | A Claude session can query and draft an analysis end to end |
+| **5. Analyses + MCP** | Organization analyses imported (Blue Book, AARO); MCP server; analysis-draft PR flow | A Claude session can query and draft an analysis end to end |
 | **6. Expand** | More sources; then new categories (ghosts, cryptids) on the same model | — |
 
 ---

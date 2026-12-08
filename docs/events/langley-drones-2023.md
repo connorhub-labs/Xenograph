@@ -56,7 +56,7 @@ One vocabulary term was added: shape `fixed_wing` (a plane-like body with fixed 
 
 ## 3. Documents and how they were read
 
-Everything was read as text (web pages, PDF text extracts, transcripts). No images or video were examined. Copies are in the archive copy (`a local archive copy`, with `source list`).
+Everything was read as text (web pages, PDF text extracts, transcripts). No images or video were examined. Local copies are kept (not published).
 
 - **Primary, verified:**
   - TWZ's first report with the base statement (`doc-twz-2024-03-15-mysterious-drones-swarmed-langley`).

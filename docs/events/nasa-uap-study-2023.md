@@ -61,7 +61,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Director | Announced at the briefing but not named; NASA's updated Release 23-106 names Mark McInerney (`doc-nasa-2023-09-14-release-23-106`). |
 | After | Member-only briefing for House Oversight, 21 September (`doc-house-oversight-2023-09-21-nasa-briefing-notice`). A NASA spokesperson said in 2025 that McInerney's detail ended in September 2024 (`doc-snead-2025-02-10-nasa-uap-hope-vs-reality`). NASA's UAP page (2026) names no director (`doc-nasa-uap-page`). |
 
-Xenograph's the archive copy (not public) holds the report, the release, agenda, notice, terms of reference, both transcripts and about 120 press pages.
+Local evidence copies (not published) include the report, the release, agenda, notice, terms of reference, both transcripts and about 120 press pages.
 
 ## 2. The public meeting: what was said
 

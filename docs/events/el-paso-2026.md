@@ -57,7 +57,7 @@ Officials are named in their roles with an `agency`: Transportation Secretary Se
 - **Not obtained** (`known_unlocated` / `located`): the FAA-Defense emails of 23 January-10 February (`doc-faa-dod-2026-01-02-laser-emails`), the Senate Armed Services hearing of 26 February, Reuters' 13 February New Mexico story (headline only), and two explainers collected but not read closely (Scientific American, The Debrief). Bloomberg's 15 February story was read only to the paywall.
 - **Newspapers.com:** the newspaper-page folder for this event was empty when re-listed before finishing, so no newspaper page images were read. The El Paso Times, KTSM and Border Report were not reached (`oq-elp26-local-press`); the El Paso Times and Las Cruces Sun-News pages of 11-14 February are recorded as `sought` leads (`doc-elpasotimes-2026-02-11-airspace-closure-coverage`, `doc-lcsun-2026-02-11-airspace-closure-coverage`).
 
-Evidence copies are in the archive copy under `a local archive copy` (press/, official/, analyses/, later/, extracted text, source list); records hold pointers only. Video and audio (news conferences, LiveATC) were not downloaded and are listed as leads.
+Local evidence copies are kept (not published); records hold pointers only. Video and audio (news conferences, LiveATC) were not downloaded and are listed as leads.
 
 ## 5. Analyses
 

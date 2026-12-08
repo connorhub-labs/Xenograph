@@ -62,7 +62,7 @@ Named as authors: the LDLN investigators J.-C. Dadone, J.-L. Pala and J. Chassei
 - **Not obtained:** Nice-Matin of 3 March 1974 (`doc-nicematin-1974-03-03-draguignan`, `known_unlocated`), FSR vol. 19 no. 3 in full, and LDLN Contact Lecteurs no. 4 (November 1971).
 - **Searched without result:** LDLN 124, 126 and 133-144 (May 1973 to 1975), scanned for Draguignan, Trans, Valbourgès, Peïcal, Nartuby and Nourradons. None carries the Valbourgès, Le Peïcal or Nartuby testimonies; 139 and 143 mention Les Nourradons only in passing. Web searches for the witnesses' names and places found nothing more.
 
-Evidence copies are in `a local archive copy` in the archive copy. The records hold pointers only.
+Local evidence copies are kept (not published). The records hold pointers only.
 
 ## 5. Analyses
 

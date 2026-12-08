@@ -149,4 +149,4 @@ The event record's `narrative_drift` holds these rows with their sources.
 
 ## Sources
 
-Every record cited above is a member of `evt-mansfield-ohio-helicopter-1973-10-18`. The Army form, Klass's memo and Coyne's UN statement were read on their page images; the 1973 UPI story and the 2003 News Journal piece were read from transcriptions; the rest from web text. Copies are kept on the project's the archive copy; copyrighted scans are not in the repository.
+Every record cited above is a member of `evt-mansfield-ohio-helicopter-1973-10-18`. The Army form, Klass's memo and Coyne's UN statement were read on their page images; the 1973 UPI story and the 2003 News Journal piece were read from transcriptions; the rest from web text. Local copies are kept (not published); copyrighted scans are not in the repository.

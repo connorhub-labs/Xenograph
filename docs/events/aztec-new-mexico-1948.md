@@ -88,7 +88,7 @@ Everyone named here is a public figure tied to the case by name in the press, th
 - **Variety, 12 October and 23 November 1949**: read on the page images of the Internet Archive scans (leaves 116 and 219). These are the earliest printed tellings found.
 - **FBI file 62-83894, Sections 5 and 6** (Black Vault mirror of the Pursue release): the 9, 30 and 31 March 1950 teletypes and memo and the October 1950 Hoover teletypes, read on the page images. The handwritten note on the 31 March memo is partly illegible.
 - **FBI Silas Newton file** (six parts, FBI Vault): Parts 01-02 read on the page; Part 03 (the 1969-1971 mining case) read in a delegated pass, with key lines checked.
-- **Cahn, True, 1952 and 1956**: read in the SMU-hosted scans. A delegated pass read them in full; the pages that support records (1952 pp. 18-19, 102, 106-112; 1956 pp. 69-72) were rechecked on the images.
+- **Cahn, True, 1952 and 1956**: read in the SMU-hosted scans. A delegated Sonnet pass read them in full; the pages that support records (1952 pp. 18-19, 102, 106-112; 1956 pp. 69-72) were rechecked on the images.
 - **Time, 27 October 1952**: read in full text.
 - **Keyhoe, *The Flying Saucers Are Real* (1950)**: Gutenberg text (chapters XVI and XVIII), so `verified_ocr`.
 - **Meade Layne, BSRA Release 10-A-50**: Internet Archive OCR text.
@@ -229,7 +229,7 @@ All are open.
 
 ## 8. Source register
 
-The documents table in section 4 is the register, grouped by availability. The leads needing a library, a purchase or a newspaper archive are listed in the research log. The main ones are the Denver Post (9 March 1950, March 1950, 14 October 1952, 14 June 1954 p. 3), the Rocky Mountain News (15 June 1954 p. 10), the Summerside Journal (March 1950), the Wyandotte Echo (January 1950), the Dayton Daily News (12 October 1974), the Aztec Independent Review (1948) and the Aztec paper of 1999.
+The documents table in section 4 is the register, grouped by availability. The leads needing a library, a purchase or a newspaper archive were noted during compilation. The main ones are the Denver Post (9 March 1950, March 1950, 14 October 1952, 14 June 1954 p. 3), the Rocky Mountain News (15 June 1954 p. 10), the Summerside Journal (March 1950), the Wyandotte Echo (January 1950), the Dayton Daily News (12 October 1974), the Aztec Independent Review (1948) and the Aztec paper of 1999.
 
 ## 9. Timeline
 

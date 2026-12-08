@@ -147,7 +147,7 @@ GEIPAN's public case page (`doc-geipan-1981-01-00849-case-page`), last updated 2
 
 ## Still open
 
-- **Local press.** What did Nice-Matin, Var-Matin and Le Provençal print on 9-15 January 1981 about the first descriptions, the planks and the call? Gallica was blocked from the archive host (`oq-trans81-local-press`).
+- **Local press.** What did Nice-Matin, Var-Matin and Le Provençal print on 9-15 January 1981 about the first descriptions, the planks and the call? Gallica blocked automated access (`oq-trans81-local-press`).
 - **XYZ.** Which group was XYZ, and what does its full report say, including the sketch NT16 compares (`oq-trans81-xyz`)?
 - **The view and the light.** Could the object be seen over the 2-2.5 m wall from the witness's two positions, and how much light was left at 17:00 on 8 January? No sunset computation is recorded yet (`oq-trans81-sightline`).
 - **The helicopter.** What was the Alouette II's route at about 16:30, and did its crew see anything (`oq-trans81-helicopter`)?

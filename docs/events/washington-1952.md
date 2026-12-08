@@ -58,7 +58,7 @@ Named: officials and aircrew in their role, as the sources name them: CAA contro
 - **Located, not read:** the Blue Book case file 'Washington DC Area' (NARA), a 26 July Blue Book trip memo and Status Report 8's appendix (DocsTeach descriptions only).
 - **Sought:** Barnes's own article (New York World-Telegram, 29 July) and the Washington Post of 21-22 and 27-28 July.
 
-The collector's report on the archive host (`a local archive copy`) leaned on Gross and was not taken on trust: every value in the records was checked against the text or image of the source it cites. Evidence copies stay on the archive host; records hold pointers only.
+The collector's report leaned on Gross and was not taken on trust: every value in the records was checked against the text or image of the source it cites. Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

@@ -43,7 +43,7 @@ All times are Central Standard Time (UTC-06:00): Texas kept standard time in 196
 
 ## 3. Documents and how they were read
 
-Everything below was read for this compilation on 7 December 2026 unless marked otherwise. Copies are in the archive copy (`a local archive copy`); copyrighted pages are not in the repo.
+Everything below was read for this compilation on 7 December 2026 unless marked otherwise. Local copies are kept (not published); copyrighted pages are not in the repo.
 
 | Document | Status | How read |
 |---|---|---|
@@ -129,7 +129,7 @@ The claims ledger (8 claims) and the drift table (9 topics) are in the event rec
 
 ## 9. Not yet searched or reached
 
-- Newspapers.com (Local copy): Houston Chronicle 4-6 September 1965; Houston Post 6 February and 10 April 1966; Houston Tribune 9 March 1967; Brazosport Facts 7-10 September 1965 and the 2009 McCoy interview (paper not named).
+- Newspapers.com: Houston Chronicle 4-6 September 1965; Houston Post 6 February and 10 April 1966; Houston Tribune 9 March 1967; Brazosport Facts 7-10 September 1965 and the 2009 McCoy interview (paper not named).
 - Archives: the Brazoria County Historical Museum oral history; CUFOS/NICAP files (the officers' signed report to NICAP, Hynek's memo, Wuliger's APRO report).
 - Books not read for Damon: Edwards 1966, Blum 1974, Keel 1970, Look's 1967 special, Clark's 4th edition, Flying Saucer Review vol. 12 no. 2.
 - Audio (not downloaded): the 'Cops and Saucers' archive.org file and Wendy Connors's Audio Primer II segment with McCoy.

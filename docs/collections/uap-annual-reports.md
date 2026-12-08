@@ -12,7 +12,7 @@ This is a collection (`col-uap-annual-reports`): the reports to Congress that th
 | FY2024 Consolidated (AARO) | 14 Nov 2024 | 1 May 2023 to 1 Jun 2024 | 757 | 1,652 as of 24 Oct 2024 | `doc-aaro-2024-11-14-fy2024-consolidated-report-uap` |
 | FY2025 Consolidated (AARO) | about 20 Jul 2026 | 2 Jun 2024 to 30 May 2025 | 319 | 1,870 | `doc-aaro-2026-07-20-fy2025-consolidated-report-uap` |
 
-Copies of all five reports are saved in the archive copy, under `evidence/uap-annual-reports/` and the two earlier event folders. Also saved there: the FY2024 release (`doc-dod-2024-11-14-fy2024-report-release`), Jon Kosloski's roundtable transcript of the same day (`doc-dod-2024-11-14-kosloski-roundtable-transcript`), Sean Kirkpatrick's off-camera roundtable of 31 October 2023 (`doc-dod-2023-10-31-kirkpatrick-roundtable-transcript`), and the ODNI's FY2023 web notice. No release statement or briefing has been found for FY2025.
+Copies of all five reports are saved locally (not published). Also saved: the FY2024 release (`doc-dod-2024-11-14-fy2024-report-release`), Jon Kosloski's roundtable transcript of the same day (`doc-dod-2024-11-14-kosloski-roundtable-transcript`), Sean Kirkpatrick's off-camera roundtable of 31 October 2023 (`doc-dod-2023-10-31-kirkpatrick-roundtable-transcript`), and the ODNI's FY2023 web notice. No release statement or briefing has been found for FY2025.
 
 ## 2. What each report found (pages)
 

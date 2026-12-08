@@ -8,7 +8,7 @@ Requirements: python3, skyfield, skyfield-data (pip install skyfield skyfield-da
 Ephemeris path assumption: the JPL DE421 kernel is loaded from the copy bundled
 with the `skyfield_data` package (<site-packages>/skyfield_data/data/de421.bsp).
 The original run (4-5 Dec 2026) used the absolute path
-/usr/local/lib/python3.13/site-packages/skyfield_data/data/de421.bsp in the archive copy;
+/usr/local/lib/python3.13/site-packages/skyfield_data/data/de421.bsp by default;
 set XENOGRAPH_DE421 to point at another copy if needed.
 
 Site coordinates for the Mannor farm and Lima Twp. are approximate (+/-2 mi).

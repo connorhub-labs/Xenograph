@@ -53,7 +53,7 @@ Spellings differ across sources and are kept as notes on the person records: Byr
 - **Known through quotation** (`secondary_only`): El Defensor Chieftain of 28 and 30 April 1964 (Harden 2008); Menzel's letters (Randle 2009, Hynek 1965); Klass's 1974 book; Bragalia's 2012 post; Sheaffer's 2010 column.
 - **Not obtained** (`located` / `sought`): Holder's typed report; the Dubuque Telegraph-Herald of 29 April 1964; Stanford's 1976 book. Newspapers.com was not used for this pass.
 
-Evidence copies are kept on the archive host under `a local archive copy`; records hold pointers only.
+Evidence copies are kept locally (not published); records hold pointers only.
 
 ## 5. Analyses
 

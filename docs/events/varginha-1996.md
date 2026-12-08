@@ -67,7 +67,7 @@ Military policeman Marco Eli Chereze (died 15 February 1996) is named, as the pr
 ## 4. Documents and how they were read
 
 - **Read on page images (read in a delegated pass; key pages rechecked)** (`verified_ocr`):
-  - IPM 18/97, both volumes (`doc-essa-1997-ipm-18-97-varginha`): 208 + 157 scanned images, no text layer. They were rendered to images and read page by page in a delegated pass, whose notes are kept with the evidence. On the image I rechecked the IstoÉ cover story (vol. 1, fls. 050-054), the sindicância's finding (fl. 072) and the identification passage of the inquiry report (vol. 2, fl. 334).
+  - IPM 18/97, both volumes (`doc-essa-1997-ipm-18-97-varginha`): 208 + 157 scanned images, no text layer. They were rendered to images and read page by page in a Sonnet reading pass, whose notes are kept with the evidence. On the image I rechecked the IstoÉ cover story (vol. 1, fls. 050-054), the sindicância's finding (fl. 072) and the identification passage of the inquiry report (vol. 2, fl. 334).
   - Through this file: IstoÉ nº 1390 (`doc-istoe-1996-05-22-caso-et-varginha`) and the photocopy of the book (`doc-pacaccini-portes-1996-incidente-em-varginha`, poor, rotated, partly legible).
   - Also through this file: many 1996-1997 regional clippings (Sul de Minas, Correio do Sul, Folha do Sul, Gazeta de Varginha, Jornal dos Lagos, Jornal da Cidade, Notícias Populares, Planeta), cited by folio rather than as separate documents.
 - **Read as text** (`verified`):
@@ -88,7 +88,7 @@ Military policeman Marco Eli Chereze (died 15 February 1996) is named, as the pr
   - the FAB files in the Arquivo Nacional (login).
 - **Known only from mention:** the Metrópoles interview of 12 June 2026 (`known_unlocated`).
 
-Evidence copies are in the local the archive copy under `a local archive copy`; records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 **Source mix** (official / press / UFO-research and proponent / skeptic / academic). Official: the Army's inquiry file (IPM 18/97), the closing decisions and later US letters; the Air Force files were not searched. Press: Brazilian and foreign coverage of 1996 and 2016-2026, with the 1996 Estado de Minas reports read from a reprint. UFO-research and proponent: Rodrigues, Covo and the Pacaccini-Portes book (mostly through copies in the Army file), Petit and Fox; no UFO-group periodical was read directly, and the films were not watched. Skeptic: Dunning. Academic: thin, with only Suenaga's 1996 newspaper commentary on rumour.
 

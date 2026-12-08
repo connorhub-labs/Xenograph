@@ -90,7 +90,7 @@ About 40 cases, nearly all of 1985.
 
 ### R2007-07: New cases, 2007-07-25 (30 files in the publisher's count)
 
-About 30 cases of 1983-1984 (the delegated pass's reading).
+About 30 cases of 1983-1984 (delegated reading).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 

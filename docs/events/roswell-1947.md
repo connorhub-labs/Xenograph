@@ -27,7 +27,7 @@ The best-known UFO case in the world, built in four phases, each a release:
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-## 1. Reports (phase 1)
+## 1. Reports (first pass)
 
 | Report | When | Where | What |
 |---|---|---|---|
@@ -46,20 +46,20 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `ana-marcel-1947-not-army-or-navy` | Marcel (reported by UP) | "nothing to do with army or navy so far as I can tell" | |
 | `ana-509th-history-1947-radar-balloon` | 509th monthly history | "turned out to be a radar tracking balloon" | revises the release |
 
-## 3. Sources read (phase 1)
+## 3. Sources read (first pass)
 
 - **Read on the image:** the FBI Dallas teletype (`doc-fbi-1947-07-08-dallas-teletype`); the 509th history page (`doc-509th-1947-07-history`); Vandenberg's appointment pages (`doc-vandenberg-1947-07-appointments-diary`, typed diary via OCR); the Roswell Daily Record of 8 July (`doc-rdr-1947-07-08-raaf-captures`, only as a photo of the paper's modern re-typeset reprint, so `verified_ocr`); ten wire-service pages on Newspapers.com (AP and UP, 8-10 July).
 - **Transcription only:** the Brazel interview, Roswell Daily Record 9 July (`doc-rdr-1947-07-09-harassed-rancher`); the FBI memo of 10 July.
 - **Located, not examined:** the Fort Worth Star-Telegram negatives at UT Arlington (`doc-uta-1947-07-08-star-telegram-photos`); the ABC radio bulletin (`doc-abc-1947-07-08-radio-bulletin`).
 - **Not found:** the original 8 July press release (it survives only as quoted); the Roswell Daily Record and Roswell Morning Dispatch on Newspapers.com; July 1947 magazine coverage; any 1947 newsreel.
-- Evidence copies: `a local archive copy` on the archive host. Records hold pointers only.
+- Local evidence copies are kept (not published). Records hold pointers only.
 
 ## 4. Context
 
 - **Sky** (`ctx-astro-1947-07-02-roswell`, `context/sky_roswell1947.py`): at the Wilmot sighting the Moon was full, 23 degrees up in the south-south-east; Jupiter in the south-south-west.
 - **Weather** (`ctx-wx-1947-06-07-roswell`, `context/wx_roswell1947.py`): Roswell logged thunder on 8, 15 and 18 June and on 1 and 10 July, none on 2-4 July or 14 June; Albuquerque had storms on 1 and 5 July. Roswell is about 60 miles from the debris field.
 
-## 5. Conflicts (phase 1)
+## 5. Conflicts (first pass)
 
 | ID | About | Status |
 |---|---|---|
@@ -70,7 +70,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `cf-rw-newton-hometown` | Medford vs Stetsonville, Wis. | open |
 | `cf-rw-sheriff-name` | Wilcox vs Wilson | resolved |
 
-## 6. What phase 1 adds to the design
+## 6. What the first pass added to the design
 
 - Shape term `hexagonal`.
 - The validator now treats text in double quotation marks as source wording (as the website check already did), so official titles such as "The Roswell Report: Case Closed" can be cited.
@@ -171,4 +171,4 @@ The event's `narrative_drift` rows trace six topics from 1947 to the revival: wh
 | Slides of a body | Mexico City, 5 May 2015 | `ana-roswell-slides-2015-placard` | the enhanced placard identifies a museum display of a child's mummified body |
 | Government releases | war.gov/UFO, 8 May 2026 (eight releases, 521 files by 20 Nov) | `doc-pursue-catalog-2026`, `doc-baass-2008-12-02-project-management-plan`, `doc-fbi-1947-07-08-dallas-teletype` | no file title mentions Roswell; DOW-UAP-D168 (release 07) carries the 2002 affidavit, public since 2007, as appendix 2 of a 2008 contractor plan; the FBI file's teletype copy shows the caller's name |
 
-Also recorded: the 26 July 2023 House hearing, where Roswell came up only in members' remarks (`doc-house-2023-07-26-uap-hearing`). Two drift rows (Haut's account; physical evidence offered) and open questions `oq-rw-haut-2002-text` and `oq-rw-memo-scan` close the event. The 2026 files were downloaded from war.gov through a browser session (the site refuses plain downloads) and are kept in the archive copy; a full-text search of all 338 of them (Dec 2026) found three that bear on the case: the FBI's 62-HQ-83894 file, whose copy of the Dallas teletype leaves in the caller's name, "Major Curtan", blacked out in the Vault copy (`doc-fbi-1947-07-08-dallas-teletype`; the name already appeared in a 1995 transcription, `doc-encounters-1995-teletype-transcription`; who he was is `oq-rw-curtan`); a NASA file holding an English translation of the 1999 French COMETA report, whose Roswell appendix calls the Air Force explanations disinformation (`doc-cometa-1999-ufos-and-defense`, `ana-cometa-1999-roswell-disinformation`); and D168 above. Other hits were unrelated (Roswell Gilpatric, a 1949 meteor seen from Roswell, a 1951 posting to Walker AFB) or passing mentions.
+Also recorded: the 26 July 2023 House hearing, where Roswell came up only in members' remarks (`doc-house-2023-07-26-uap-hearing`). Two drift rows (Haut's account; physical evidence offered) and open questions `oq-rw-haut-2002-text` and `oq-rw-memo-scan` close the event. The 2026 files were downloaded from war.gov through a browser session (the site refuses plain downloads) and are kept locally; a full-text search of all 338 of them (Dec 2026) found three that bear on the case: the FBI's 62-HQ-83894 file, whose copy of the Dallas teletype leaves in the caller's name, "Major Curtan", blacked out in the Vault copy (`doc-fbi-1947-07-08-dallas-teletype`; the name already appeared in a 1995 transcription, `doc-encounters-1995-teletype-transcription`; who he was is `oq-rw-curtan`); a NASA file holding an English translation of the 1999 French COMETA report, whose Roswell appendix calls the Air Force explanations disinformation (`doc-cometa-1999-ufos-and-defense`, `ana-cometa-1999-roswell-disinformation`); and D168 above. Other hits were unrelated (Roswell Gilpatric, a 1949 meteor seen from Roswell, a 1951 posting to Walker AFB) or passing mentions.

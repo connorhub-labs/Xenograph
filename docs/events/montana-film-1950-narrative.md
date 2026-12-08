@@ -88,7 +88,7 @@ The single report record, `rpt-1950-08-great-falls-mariana-film`, keeps both ver
 - Patrick Gross's press page (`doc-gross-montana50-dossier`) gives the same text under the Berkshire Eagle of 6 August 1950. He says the first article put the sighting on the day before, so 5 August.
 - Roy Craig of the Condon project wrote that neither Great Falls paper mentioned the sighting before 12 September 1950 (`doc-condon-1968-scientific-study-ufos`, Case 47).
 
-Only the page image can settle this. Newspapers.com holds the Leader; that is a lead for the maintainers.
+Only the page image can settle this. Newspapers.com holds the Leader; that is a lead still to be followed.
 
 **The following weeks.** By mid-September the film had become local news:
 

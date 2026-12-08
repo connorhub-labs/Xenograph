@@ -67,7 +67,7 @@ A new motion term was added for the briefing's wording: `dispersing_reported` (s
 | `doc-bafb-2026-03-15-confidential-briefing`, `doc-bafb-2026-03-09-shelter-in-place-alerts`, `doc-bafb-2026-02-no-drone-zone-notice`, `doc-cassidy-2026-03-27-video-statement`, `doc-sasc-2026-03-19-guillot-written-statement`, `doc-hasc-2026-05-13-seapower-hearing`, `doc-wapo-2026-03-barksdale-editorial` | known_unlocated: known only from press descriptions |
 | `doc-wdla-2026-indictment-barksdale-drone-flights` | located (PACER), not read |
 
-Leads not recorded as documents: syndicated retellings on AOL, Yahoo, the Daily Beast, Mediaite and Anadolu (all repeat ABC); opinion pieces in RedState (24 Mar) and the Patriot Post (28 Apr), not read in full; Good Morning America's video. These are listed in the archive copy's source list.
+Leads not recorded as documents: syndicated retellings on AOL, Yahoo, the Daily Beast, Mediaite and Anadolu (all repeat ABC); opinion pieces in RedState (24 Mar) and the Patriot Post (28 Apr), not read in full; Good Morning America's video. 
 
 ## 4. Official statements in order
 

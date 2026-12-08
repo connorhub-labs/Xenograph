@@ -30,7 +30,3 @@ thin record: it rests on one redacted report.
 |---|---|---|
 | `ana-cia-2008-harare-observers-debate` | unnamed people, as relayed by CIA | foreign device or extraterrestrial; no outcome |
 | `ana-uapcodex-2026-harare-candidates` | UAP Codex | no identification possible from what is published |
-
-## Evidence
-
-`a local archive copy`.

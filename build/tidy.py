@@ -5,6 +5,9 @@
                                  `start` from its `when` text, and regenerate the counts block in every write-up
   python build/tidy.py --check   report what --fix would change, plus dead record IDs in docs (exit 1 if any)
 
+Both modes also report private details in data/ and docs/ (local paths, machine names, the people behind the
+project, workflow words: PRIVATE_RE). Those are never rewritten automatically.
+
 validate/validate.py runs the same checks, so a commit that skips tidy fails validation.
 
 Counts block: put these two lines in an event write-up (docs/events/*.md); tidy fills in between them.
@@ -332,6 +335,32 @@ def dead_ids(md_path, ids):
     return sorted(found - ids)
 
 
+# ---------------------------------------------------------------- private details
+# Public text (data/, docs/) never mentions local paths, the machines or people behind the project, or workflow words.
+# Matched against each file with runs of whitespace collapsed, so a phrase wrapped over two lines is still found.
+# Not matched on purpose: the public repository owner in GitHub URLs, "Claude Desktop", "Dell Rd", Dell the publisher.
+PRIVATE_RE = [(kind, re.compile(rx)) for kind, rx in (
+    ("local path", r"(?i)xenograph-evidence|%USERPROFILE%|\b[A-Z]:[\\/]+Users\b|/opt/research"),
+    ("private host", r"(?i)\b[a-z0-9-]+\.connorhub\.com|connorcentral"),
+    ("machine", r"\b[Tt]he Pi\b|\(Pi\)|Raspberry Pi|\b[Tt]he Dell\b(?! (?:Rd|Road|Books?|Publishing|paperback))"
+                r"|\bDell (?:laptop|copy|copies|route|evidence|build)\b|\bdesktop (?:evidence|machine|store)\b"
+                r"|\bon the desktop\b|\(desktop\)|\bcompiling machine\b|\bproject server\b|\bevidence (?:store|folder)\b"),
+    ("person or account", r"\bChris(?:'s|’s)|\bChristopher Connor\b|\bCat Finder\b|(?i:maintainer(?:'s|s'|’s) "
+                          r"(?:evidence|local|phone|account|copy)|newspapers\.com account|by the maintainer\b)"),
+    ("workflow word", r"(?i)\bmain chat\b|\bmajordomo\b|\bjob(?:'s)? (?:notes|brief|result|inventory)\b|\bthis job\b"
+                      r"|\bresearch helpers?\b|\bhelper[- ](?:read|reads|collected|notes|summar\w+)\b"
+                      r"|\bthe helper\b|\bby a helper\b|\b(?:sonnet|opus|fetch) helpers?\b"
+                      r"|\bphase[- ]1 (?:brief|helper|research|notes)\b|\bNP-(?:QUEUE|NOTES)\b"),
+)]
+
+
+def private_details(path):
+    """['kind: ...context...'] for each private detail in one public file."""
+    text = " ".join(open(path, encoding="utf-8").read().split()).replace("''", "'")
+    return [f"private detail ({kind}), reword by hand: '{text[max(0, m.start() - 40):m.end() + 20]}'"
+            for kind, rx in PRIVATE_RE for m in rx.finditer(text)]
+
+
 # ---------------------------------------------------------------- driver
 def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO, "docs")):
     """Returns {file: [messages]}. check=True: write nothing."""
@@ -366,6 +395,14 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
         dead = dead_ids(md, ids)
         if dead:
             out.setdefault(rel, []).append("record IDs that don't exist: " + ", ".join(dead))
+    public = glob.glob(os.path.join(data_root, "**", "*.yaml"), recursive=True)
+    if docs_root:
+        for ext in ("md", "yaml"):
+            public += glob.glob(os.path.join(docs_root, "**", "*." + ext), recursive=True)
+    for p in sorted(set(public)):
+        found = private_details(p)
+        if found:
+            out.setdefault(os.path.relpath(p, REPO), []).extend(found)
     return out
 
 
@@ -378,7 +415,7 @@ def main():
         for m in msgs:
             print(f"{f}: {m}")
     left = {f: [m for m in ms if a.check or "don't exist" in m or "by hand" in m or "none can be read" in m
-                or "unknown record" in m] for f, ms in res.items()}
+                or "unknown record" in m or "private detail" in m] for f, ms in res.items()}
     left = {f: m for f, m in left.items() if m}
     print("tidy: nothing to do" if not res else ("tidy: done" if not left else "tidy: needs attention"))
     return 1 if left else 0

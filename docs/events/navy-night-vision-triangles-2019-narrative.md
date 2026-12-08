@@ -55,8 +55,7 @@ leaked footage (`doc-twz-2022-06-10-swarms-demystified`, `ana-kehoe-cecotti-2022
 
 In later posts on the Metabunk thread, members discussed night-vision models with three-blade apertures, and West
 identified stars in a frame used on a Navy slide. The thread also records Corbell and Knapp saying in a recap
-broadcast that the shapes are not bokeh (`doc-metabunk-2021-04-pyramids-bokeh`, `ana-corbell-knapp-triangles-not-bokeh`). Those later posts were read only through the delegated pass's
-summary, and the broadcast was not seen.
+broadcast that the shapes are not bokeh (`doc-metabunk-2021-04-pyramids-bokeh`, `ana-corbell-knapp-triangles-not-bokeh`). Those later posts were read only through a delegated summary, and the broadcast was not seen.
 
 ## Where the readings differ
 

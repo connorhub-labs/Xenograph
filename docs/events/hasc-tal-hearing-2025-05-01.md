@@ -37,6 +37,4 @@ Two web searches found no press article read on this hearing and no UFO-research
 
 `evt-langley-drones-2023-12` and `evt-east-coast-drones-2024-11`.
 
-## Evidence
-
-`a local archive copy` on the local copy; nothing copyrighted is in the repository.
+## Evidence Local evidence copies are kept (not published); nothing copyrighted is in the repository.

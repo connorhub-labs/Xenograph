@@ -125,4 +125,4 @@ The two lines share most of their facts and differ on one number: the range. The
 
 ## Sources not used
 
-The New York Times of 16 December 2017, 26 May 2019 and 28 October 2022 refused automated copies during this compilation; the first two are used through the existing verified records, the third only as cited by the preprint. The Lex Fridman interview with Graves (August 2022), his AIAA talk of 2021, von Rennenkampff's April 2026 video, HISTORY's *Unidentified* (2019) and Joe Rogan's episode with Graves (2022) were not watched; they are listed as leads in the research log. No newspaper-archive pages were used.
+The New York Times of 16 December 2017, 26 May 2019 and 28 October 2022 refused automated copies during this compilation; the first two are used through the existing verified records, the third only as cited by the preprint. The Lex Fridman interview with Graves (August 2022), his AIAA talk of 2021, von Rennenkampff's April 2026 video, HISTORY's *Unidentified* (2019) and Joe Rogan's episode with Graves (2022) were not watched; they are listed as leads in the compilation notes. No newspaper-archive pages were used.

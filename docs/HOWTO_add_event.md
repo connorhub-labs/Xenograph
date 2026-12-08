@@ -70,7 +70,7 @@ write-up counts or timelines that tidy would change.
 ## 4. Publish and release
 
 - Maintainers draft in the private staging repo (`a private staging repository`); everyone else opens a pull request here. Either way, nothing reaches `main` unreviewed.
-- Every push runs `validate.yml`. A publishing job on the archive host checks `main` every 15 minutes and, when
+- Every push runs `validate.yml`. A scheduled publishing task checks `main` every 15 minutes and, when
   validation passes, uploads the Parquet tables, `xenograph.sqlite` and the dataset card to Hugging Face
   (`xenograph-org/xenograph`). It is not a GitHub workflow.
 - To release: put the next version in `VERSION` (one minor version per new event: v0.2.0, v0.3.0...) and describe it in
