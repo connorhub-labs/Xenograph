@@ -11,11 +11,11 @@ have their own write-up, [af1994-gao1995-roswell-reports.md](../events/af1994-ga
 |---|---|---|
 | Events | 10 | 5 encounters, 5 proceedings, 3 stubs |
 | Claims | 11 | 3 testimony_claim, 3 identification, 2 allegation, 2 other, 1 theory |
-| Documents | 96 | 40 verified, 21 located, 13 known_unlocated, 13 secondary_only, 9 verified_ocr |
+| Documents | 96 | 40 verified, 22 located, 13 secondary_only, 12 known_unlocated, 9 verified_ocr |
 | People | 59 |  |
 | Collections | 2 |  |
 | Analyses | 41 |  |
-| Gaps (not in the archive yet) | 19 | 9 document, 2 analysis, 2 source_hunt, 2 other, 2 topic, 1 event, 1 claim |
+| Gaps (not in the archive yet) | 18 | 9 document, 2 analysis, 2 source_hunt, 2 other, 1 event, 1 topic, 1 claim |
 | Timeline entries | 38 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
