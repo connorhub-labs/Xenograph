@@ -1,26 +1,173 @@
 id: evt-grafton-filament-fall-1969
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Grafton, New South Wales: fall of white filaments over the Clarence River and an elongated white mass'
+title: 'Grafton, New South Wales, August 1969: a fall of white filaments over the Clarence River and an elongated white
+  mass'
 category: uap
 period:
-  start:
-    as_written: August 30th, 1969
-    value: '1969-08-30'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-chalker-angel-hair-accounts
-description: 'On the afternoon of 30 August 1969 Bill Chalker, on a surfboard in the Clarence River at Grafton, saw streams
-  of fine white filament coming down, gathered some and found it seemed to vanish in his hands; at the same time other
-  Grafton people reported an elongated white mass in the sky (Chalker, Project 1947 ''Angel hair'' page). In 2019 he wondered
-  whether a HIBAL balloon launched from Wilcannia the day before explained the mass. Not compiled yet: these details come
-  only from the records that mention it.'
+  start: '1969-08-29'
+  end: '1969-08-30'
+  note: Chalker gives 30 August; his words as catalogued by Basterfield stand under 29 August. The timeline runs on to 2020.
+region: Grafton, New South Wales, Australia
+write_up: docs/events/grafton-filament-fall-1969.md
+description: One mid afternoon at the end of August 1969 Bill Chalker, on the Clarence River at Grafton, saw streams of
+  fine white filament come down; the material shrank to nothing in the hands and had gone from the bank minutes later. Others
+  in Grafton reported an elongated white mass in the sky at the same time. Chalker took the fall first for spider web, then
+  argued it did not behave like it; he first wondered whether the mass was compacted filament and later whether it was a
+  high-altitude balloon. No sample, official report or newspaper account was found.
 referenced_by:
   - doc-chalker-angel-hair-accounts
   - doc-chalker-2019-03-10-beaufort-1969
-members: {}
+members:
+  reports:
+    - rpt-1969-08-30-grafton-filament-fall
+    - rpt-1969-08-30-grafton-elongated-white-mass
+  documents:
+    - doc-chalker-angel-hair-accounts
+    - doc-chalker-2019-03-10-beaufort-1969
+    - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+    - doc-stratocat-mildura-launch-table
+    - doc-chalker-1996-the-oz-files
+  people:
+    - person:bill-chalker
+    - group:grafton-1969-white-mass-observers
+    - person:keith-basterfield
+  analyses:
+    - ana-chalker-grafton-not-spider-web
+    - ana-chalker-grafton-mass-as-compacted-filaments
+    - ana-chalker-2019-grafton-hibal
+timeline:
+  - when: 29 August 1969
+    start: '1969-08-29'
+    what: A compiled list shows an Ashcan balloon launch from the Mildura station.
+    records:
+      - doc-stratocat-mildura-launch-table
+    sources:
+      - ref: doc-stratocat-mildura-launch-table
+        strength: secondary_only
+  - when: 30 August 1969 (or 29), mid afternoon
+    start: '1969-08-30'
+    what: The filament fall at the river, and an elongated white mass reported by others.
+    records:
+      - rpt-1969-08-30-grafton-filament-fall
+      - rpt-1969-08-30-grafton-elongated-white-mass
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: verified_primary
+      - ref: doc-basterfield-2001-03-australasian-angel-hair-catalogue
+        strength: verified_primary
+  - when: December 2000
+    start: '2000-12-30'
+    what: Chalker sends the account to Basterfield, who catalogues it in 2001.
+    records:
+      - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+    sources:
+      - ref: doc-basterfield-2001-03-australasian-angel-hair-catalogue
+        strength: verified_primary
+  - when: March 2019
+    start: '2019-03-10'
+    what: Chalker raises the HIBAL balloon idea for the white mass.
+    records:
+      - doc-chalker-2019-03-10-beaufort-1969
+    sources:
+      - ref: doc-chalker-2019-03-10-beaufort-1969
+        strength: verified_primary
+  - when: September 2020
+    start: '2020-09-19'
+    what: The account is repeated in a retrospective on 1969.
+    records:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: verified_primary
+conflicts:
+  - id: cf-grafton69-date
+    record: evt-grafton-filament-fall-1969
+    field: date
+    description: The day of the fall.
+    status: open
+    candidates:
+      - value: 30 August 1969
+        refs:
+          - doc-chalker-angel-hair-accounts
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - value: 29 August 1969
+        refs:
+          - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+    next_step: Grafton newspaper reports of the white mass would fix the day.
+  - id: cf-grafton69-launch-site
+    record: evt-grafton-filament-fall-1969
+    field: balloon
+    description: Where the balloon of the later idea was launched, if it was the flight of 29 August.
+    status: open
+    candidates:
+      - value: Wilcannia
+        refs:
+          - doc-chalker-2019-03-10-beaufort-1969
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - value: listed in the table of Mildura station launches
+        refs:
+          - doc-stratocat-mildura-launch-table
+    related_analyses:
+      - ana-chalker-2019-grafton-hibal
+    next_step: HIBAL flight logs in the National Archives of Australia. The station is also said to have launched from other
+      sites.
+open_questions:
+  - id: oq-grafton69-flight
+    question: Is there a flight log or track for a balloon launched on 29 August 1969?
+    records:
+      - evt-grafton-filament-fall-1969
+      - ana-chalker-2019-grafton-hibal
+    next_sources:
+      - doc-stratocat-mildura-launch-table
+  - id: oq-grafton69-others
+    question: Who else reported the white mass, and what did the Kyogle reports say?
+    records:
+      - evt-grafton-filament-fall-1969
+      - rpt-1969-08-30-grafton-elongated-white-mass
+    next_sources:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - id: oq-grafton69-oz-files
+    question: What does the 1996 book add or change?
+    records:
+      - evt-grafton-filament-fall-1969
+    next_sources:
+      - doc-chalker-1996-the-oz-files
+claims_ledger:
+  - claim: White filaments fell and vanished on handling
+    status_as_written: one witness, a UFO researcher, writing years later; no sample
+    refs:
+      - doc-chalker-angel-hair-accounts
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+  - claim: The fall was not spider web
+    status_as_written: Chalker's judgement from handling it; Basterfield's catalogue lists other falls identified as spider
+      web
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+  - claim: The elongated white mass was a balloon
+    status_as_written: offered by Chalker as a possibility; no track found
+    refs:
+      - doc-chalker-2019-03-10-beaufort-1969
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+narrative_drift:
+  - topic: date
+    earliest: 29 August (words sent in 2000, as catalogued)
+    later: 30 August (2019 and 2020 posts; also the undated Project 1947 page)
+    refs:
+      - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-chalker-angel-hair-accounts
+  - topic: the white mass
+    earliest: perhaps a compacted mass of the filaments
+    later: perhaps a high-altitude balloon, possibly unconnected with the fall
+    refs:
+      - doc-basterfield-2001-03-australasian-angel-hair-catalogue
+      - doc-chalker-2019-03-10-beaufort-1969
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude, Opus 5.5)
+  updated: '2026-12-08'
