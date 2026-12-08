@@ -4,7 +4,7 @@
 
 A Navy F/A-18F's infrared targeting pod recorded a small white object that seemed to race low over the Atlantic. After two failed attempts, the weapons systems officer locked the pod onto it and the crew reacted out loud. The Navy dates the clip 21 January 2015. It falls in the USS Theodore Roosevelt strike group's pre-deployment exercise off the East Coast, the same work-ups that produced the Virginia Beach pilots' accounts (`evt-virginia-beach-2014`) and the Gimbal video (`evt-gimbal-2015-01-21`).
 
-To The Stars Academy (TTSA) published the clip as "GO FAST" on 9 March 2018. It described high-speed flight very low over the water, with no wings, tail or exhaust plume. The same day, Mick West worked from the readouts on the display and put the object near 13,000 feet. He attributed its apparent speed to parallax: the jet's own motion against the distant sea. The Navy called the object an unidentified aerial phenomenon in 2019, and the Defense Department released the clip in April 2020 as unidentified. NASA's study team in 2023 and AARO in 2024-2025 repeated the trigonometry. AARO put the object at about 13,000 feet, moving at 5-92 mph above a 69 mph wind, one metre or less across, with high confidence of no anomalous performance.
+To The Stars Academy (TTSA) published the clip as "GO FAST" on 9 March 2018. It described high-speed flight very low over the water, with no wings, tail or exhaust plume. The same day, Mick West worked from the readouts on the display and put the object near 13,000 feet. He attributed its apparent speed to parallax: the jet's own motion against the distant sea. The Navy called the object an unidentified aerial phenomenon in 2019, and the Defense Department released the clip in April 2020 as unidentified. NASA's study team in 2023 and AARO in 2024-2025 did their own trigonometry on the same readouts. AARO put the object at about 13,000 feet, moving at 5-92 mph above a 69 mph wind, one metre or less across, with high confidence of no anomalous performance.
 
 The retellings disagree on several points:
 
@@ -108,8 +108,11 @@ The release proceeding's `cf-navyvid-gofast-date` and `cf-navyvid-gofast-public`
 ### Verified (read in clean text or on the page)
 `doc-ttsa-2018-03-09-go-fast-footage`, `doc-wapo-2018-03-09-mellon-military-ufos`, `doc-militarytimes-2018-03-13-video-shows`, `doc-vice-2018-03-13-declassified-footage`, `doc-openminds-2018-03-21-third-dod-video`, `doc-metabunk-2018-03-09-go-fast-thread`, `doc-usni-2015-01-12-roosevelt-comptuex`, `doc-history-2019-05-13-uss-roosevelt-gofast-video` (page metadata only), `doc-liberationtimes-2024-11-20-broken-aaro`, `doc-dailygrail-2025-02-19-not-so-gofast`, `doc-aaro-2025-02-06-gofast-case`, `doc-nasa-2023-09-14-uap-ist-report`, `doc-sasc-2024-11-19-subcommittee-transcript`, `doc-gpo-2025-hearing-118-135`, `doc-gallaudet-2024-11-13-written-statement`, `doc-pbs-2025-04-24-math-ufo-videos`, `doc-dod-2020-04-27-navy-videos-statement`, `doc-graves-2023-07-26-written-testimony` (read by an earlier job).
 
+### Verified by earlier compilations (not re-read here)
+`doc-aaro-2024-11-19-sasc-slides`, `doc-kosloski-2024-11-19-sasc-statement`, `doc-cbs-2024-11-19-gofast-parallax`, `doc-navy-2022-09-07-foia-denial`, `doc-nyt-2019-05-26-wow-what-is-that`, `doc-metabunk-2020-04-27-explained`, `doc-metabunk-2023-09-19-go-fast-thread`, `doc-abc-2020-04-27-declassifies`, `doc-livescience-2020-04-28-declassified`, `doc-disclosurefoundation-2026-06-25-livestream` (machine transcript of the recording), `doc-house-2023-07-26-uap-hearing` (its govinfo text was rechecked here for Rep. Luna's question).
+
 ### OCR or transcription only
-`doc-osd-2017-08-24-dopsr-email`; `doc-disclosurefoundation-2026-06-25-livestream` (machine transcript).
+`doc-osd-2017-08-24-dopsr-email`.
 
 ### Quoted elsewhere
 `doc-blackvault-2019-09-11-navy-video-dates` and `doc-blackvault-2019-09-10-navy-confirms-uap` (Navy statements via The Black Vault). Elizondo's book `doc-elizondo-2024-imminent` is `located` only, and its Go Fast passages are read through The Daily Grail.
