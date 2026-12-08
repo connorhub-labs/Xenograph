@@ -17,6 +17,7 @@
                "encyclopedia_article", "magazine_article", "web_page", "transcription", "complaint_log", "map", "photograph",
                "drawing", "film", "catalog_entry", "data_record", "newsletter", "other"]
     },
+    "medium": {"type": "string", "description": "For books, films, broadcasts, videos and podcasts: a term in schema/vocab/medium.yaml (book, documentary, tv, radio, online_video, podcast, recording ...). Files the document in the Books and media section (docs/books-and-media.md). A kind: book document without it counts as book."},
     "author": {"$ref": "urn:xenograph:schema:common#/$defs/author"},
     "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
     "publication": {"type": "string"},
@@ -71,6 +72,7 @@
         },
         "places_checked": {"type": "array", "items": {"type": "string"}},
         "next_step": {"type": "string"},
+        "depth": {"enum": ["read_in_full", "pages_checked"], "description": "Optional, for a verified or verified_ocr document: read (or watched / heard) in full, or only some pages or parts. When absent, the Books and media section works it out from status and notes."},
         "notes": {"type": "string"}
       }
     },

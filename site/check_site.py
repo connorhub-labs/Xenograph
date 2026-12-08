@@ -11,6 +11,9 @@ Checks:
   * the topics and claims indexes exist, with a page and a JSON file per topic and per claim; a topic page links
     to its events and claims and each of those links back ("In topics" / "Claims citing this"); a claim page links
     to the events it relies on and each links back; claim pages say claims are recorded, not judged
+  * the Books and media page (/media/) and data/media.json exist and list the same documents; the page links to
+    every listed document's page and to each source write-up page (/media/sources/<slug>/), which exists; the main
+    nav links to /media/
   * the hearings & briefings index exists; every event a proceeding discusses links back to it ("Discussed in");
     category pages list encounters only; stub pages say they are placeholders
   * no banned word (AGENTS.md section 2) in the page text. Source wording is exempt, as in validate.py:
@@ -297,6 +300,33 @@ def check(out, site):
                     errors.append(f"{rel}: no link to {e}")
             if kind == "claim" and "not judged" not in "".join(pages[rel].text):
                 errors.append(f"{rel}: claim page does not say claims are recorded, not judged")
+
+    # books and media: the index, its JSON, a link to every listed document's page and to every source write-up
+    _sections, mrows, _rec = site.media_rows()
+    mrel = os.path.join("media", "index.html")
+    if mrel not in pages:
+        errors.append("missing media/index.html (the Books and media page)")
+    else:
+        mlinks = {h for h, _ in pages[mrel].anchors}
+        for r in mrows:
+            if site.rec_url(r["id"]) not in mlinks:
+                errors.append(f"{mrel}: no link to {r['id']}")
+            if r["write_up"]:
+                wurl = f"/media/sources/{site.source_slug(r['write_up'])}/"
+                if wurl not in mlinks:
+                    errors.append(f"{mrel}: no link to the write-up of {r['id']} ({wurl})")
+                if os.path.join("media", "sources", site.source_slug(r["write_up"]), "index.html") not in pages:
+                    errors.append(f"missing write-up page {wurl}")
+    if '<a href="/media/">' not in home_html:
+        errors.append("index.html: no nav link to /media/")
+    jf = os.path.join(out, "data", "media.json")
+    if not os.path.exists(jf):
+        errors.append("missing data/media.json")
+    else:
+        with open(jf, encoding="utf-8") as fh:
+            items = json.load(fh).get("items") or []
+        if sorted(i["id"] for i in items) != sorted(r["id"] for r in mrows):
+            errors.append("data/media.json does not list the same documents as /media/")
 
     # privacy
     private ={r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}

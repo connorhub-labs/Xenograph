@@ -3,7 +3,7 @@
 
 Reads data/ (every record), schema/vocab/ (labels) and docs/events/ + docs/collections/ *-narrative.md, and
 writes a static site: home, one page per category with events (encounters), one page per event (+ its narrative),
-a hearings & briefings index with one page per proceeding (event_kind: proceeding, under /proceedings/), a short
+a Books and media page (/media/, /data/media.json, one page per source write-up in docs/sources/), a hearings & briefings index with one page per proceeding (event_kind: proceeding, under /proceedings/), a short
 placeholder page per stub event and a stubs index (stubs listed apart from compiled events), a Popular section from site/featured.yaml, a collections index and one page per collection (+ its narrative), a topics index
 and one page per topic (hubs), a claims index and one page per claim, one page per record, a records index,
 llms.txt, robots.txt, sitemap.xml, machine-readable event, collection, topic and claim JSON and a 404 page.
@@ -49,6 +49,8 @@ def _load_module(name, path):
 
 # The loader and the citations table come from build/build.py, so the site and the tables agree.
 XB = _load_module("xenograph_build", os.path.join(REPO, "build", "build.py"))
+# The Books and media list comes from build/media.py, so the site and docs/books-and-media.md agree.
+XM = _load_module("xenograph_media", os.path.join(REPO, "build", "media.py"))
 
 LOGO = ('<svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false">'
         '<circle cx="32" cy="32" r="29" fill="none" stroke="#121417" stroke-width="3"/>'
@@ -167,6 +169,7 @@ class Site:
         self.base = base_url.rstrip("/")
         self.repo = repo_url.rstrip("/")
         self.release = release
+        self.data_root = data_root
         self.recs = XB.load_records(data_root)
         self.by_id = {r["id"]: (t, r) for t, lst in self.recs.items() for r in lst}
         tables = XB.build_tables(self.recs)
@@ -488,6 +491,7 @@ class Site:
 <li><a href="/stubs/">Stubs</a></li>
 <li><a href="/proceedings/">Hearings &amp; briefings</a></li>
 <li><a href="/collections/">Collections</a></li>
+<li><a href="/media/">Books &amp; media</a></li>
 <li><a href="/#method">Method</a></li>
 <li><a href="/#for-ai-agents">For AI agents</a></li>
 <li><a href="{E(self.repo)}">Repository</a></li>
@@ -1928,6 +1932,102 @@ class Site:
         self.page("/records/", "Every record", "All Xenograph records by type, each with its citations.", body,
                   crumbs=[("Home", "/"), ("Records", None)], sidebar=self.ai_box())
 
+    # ------------------------------------------------------------------ books and media
+    def media_rows(self):
+        if not hasattr(self, "_media"):
+            own = os.path.abspath(self.data_root) == os.path.join(REPO, "data")
+            recs = {r["id"]: r for lst in self.recs.values() for r in lst}
+            self._media = XM.rows(recs, os.path.join(REPO, "docs") if own else None)
+        return self._media
+
+    @staticmethod
+    def source_slug(path):
+        return os.path.splitext(os.path.basename(path))[0]
+
+    def build_media(self):
+        sections, rows, recordings = self.media_rows()
+        depth_kind = {"read_in_full": "ok", "pages_checked": "ok", "second_hand": "warn"}
+        for wu in sorted({r["write_up"] for r in rows if r["write_up"]}):
+            self.build_source_writeup(wu, [r for r in rows if r["write_up"] == wu])
+        head = "".join(f'<th scope="col">{E(lbl)}</th>' for _k, lbl in XM.DEPTHS)
+        summ = []
+        for sec in sections:
+            sr = [r for r in rows if r["section"] == sec["id"]]
+            summ.append(f'<tr><th scope="row"><a href="#{E(sec["id"])}">{E(sec["label"])}</a></th>'
+                        + "".join(f'<td>{sum(1 for r in sr if r["depth"] == k)}</td>' for k, _l in XM.DEPTHS)
+                        + f"<td>{len(sr)}</td></tr>")
+        summ.append('<tr><th scope="row">All</th>' + "".join(f'<td>{sum(1 for r in rows if r["depth"] == k)}</td>'
+                                                             for k, _l in XM.DEPTHS) + f"<td>{len(rows)}</td></tr>")
+        parts, toc = [], []
+        for sec in sections:
+            sr = [r for r in rows if r["section"] == sec["id"]]
+            toc.append(f'<li><a href="#{E(sec["id"])}">{E(sec["label"])} ({len(sr)})</a></li>')
+            trs = []
+            for r in sr:
+                cited = [c for c in r["events"] + r["topics"] + r["claims"] + r["collections"] if c in self.by_id]
+                cited_html = ", ".join(f'<a href="{self.rec_url(c)}">{E(TITLE_MONTH.sub("", self.title_of(c)))}</a>'
+                                       for c in cited)
+                wu = (f'<a href="/media/sources/{E(self.source_slug(r["write_up"]))}/">Write-up</a>'
+                      if r["write_up"] else "")
+                trs.append(f'<tr id="{E(r["id"])}"><th scope="row"><a href="{self.rec_url(r["id"])}"><cite>{E(r["title"])}</cite></a></th>'
+                           f'<td>{E(r["maker"])}</td><td class="mono">{E(r["year"] or "n.d.")}</td>'
+                           f'<td>{E(r["medium_label"])}</td>'
+                           f'<td>{badge(XM.DEPTH_LABEL[r["depth"]], depth_kind.get(r["depth"], "muted"))}</td>'
+                           f'<td>{cited_html or "-"}</td><td>{wu}</td></tr>')
+            table = ('<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Title</th>'
+                     '<th scope="col">Author or maker</th><th scope="col">Year</th><th scope="col">Medium</th>'
+                     '<th scope="col">Depth</th><th scope="col">Cited in</th><th scope="col">Write-up</th></tr></thead>'
+                     f'<tbody>{"".join(trs)}</tbody></table></div>') if trs else '<p class="muted">None yet.</p>'
+            parts.append(f'<section class="block" id="{E(sec["id"])}" aria-labelledby="{E(sec["id"])}-h">'
+                         f'<h2 id="{E(sec["id"])}-h">{E(sec["label"])} ({len(sr)})</h2>{table}</section>')
+        lead = ("Every book, film, TV or radio broadcast, online video and podcast the archive has used, with how far "
+                "each was read, watched or heard, and the events, topics and claims that cite it.")
+        body = (f'<p class="eyebrow">Books &amp; media</p><h1>Books and media</h1><p class="lead">{E(lead)}</p>'
+                '<p class="muted small">Generated from the document records. Depth comes from each document\'s '
+                'availability: read in full; pages or parts checked; pointer only (located, not read); known '
+                'second-hand; not located. A listing is not a finding about a work. Footage and official recordings '
+                f'({recordings}) are evidence and are listed on their events, not here.</p>'
+                '<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Section</th>'
+                f'{head}<th scope="col">Total</th></tr></thead><tbody>{"".join(summ)}</tbody></table></div>'
+                f'<nav class="toc" aria-label="Sections"><ul>{"".join(toc)}</ul></nav>' + "".join(parts))
+        self.page("/media/", "Books and media", lead, body,
+                  ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Books and media",
+                      "description": lead, "url": f"{self.base}/media/"},
+                  crumbs=[("Home", "/"), ("Books & media", None)], sidebar=self.ai_box(),
+                  extra_alt=[("application/json", "/data/media.json", "Books and media as JSON")])
+        payload = {"release": self.release, "repository": self.repo, "rules": self.gh_blob("AGENTS.md"),
+                   "write_up": self.gh_blob("docs/books-and-media.md"),
+                   "note": "Generated from the document records (build/media.py); the records in the repository win "
+                           "if they differ. Depth says how much of a work the archive read; it is not a rating.",
+                   "sections": sections, "depths": [{"id": k, "label": lbl} for k, lbl in XM.DEPTHS],
+                   "recordings_not_listed": recordings,
+                   "items": [dict(r, cite_as=f"xenograph:{r['id']}@{self.release}",
+                                  page=f"{self.base}{self.rec_url(r['id'])}",
+                                  write_up_page=(f"{self.base}/media/sources/{self.source_slug(r['write_up'])}/"
+                                                 if r["write_up"] else None))
+                             for r in rows]}
+        self.write("/data/media.json", json.dumps(payload, ensure_ascii=False, indent=1) + "\n")
+
+    def build_source_writeup(self, rel, rows):
+        """A docs/sources/ write-up as a page under /media/sources/<file name>/."""
+        with open(os.path.join(REPO, rel), encoding="utf-8") as fh:
+            text = XM.SOURCE_MARK.sub("", fh.read())
+        m = re.search(r"^#\s+(.+)$", text, re.M)
+        title = m.group(1).strip() if m else rows[0]["title"]
+        if m:
+            text = text[:m.start()] + text[m.end():]
+        works = "".join(f"<li>{self.rec_link(r['id'], title=True)} "
+                        f"{badge(XM.DEPTH_LABEL[r['depth']], 'ok' if r['depth'] in ('read_in_full', 'pages_checked') else 'muted')}</li>"
+                        for r in rows)
+        body = (f'<p class="eyebrow">Source write-up</p><h1>{E(title)}</h1>'
+                f'<ul class="plain-list">{works}</ul>'
+                f'<p class="btn-row"><a class="btn btn-ghost" href="{E(self.gh_blob(rel))}">Write-up on GitHub</a>'
+                f'<a class="btn btn-ghost" href="/media/">Books and media</a></p>'
+                f'<article class="prose">{self.md(text, rel)}</article>')
+        self.page(f"/media/sources/{self.source_slug(rel)}/", title, f"Write-up of {rows[0]['title']}.", body,
+                  yaml_paths=[r["path"] for r in rows if r.get("path")],
+                  crumbs=[("Home", "/"), ("Books & media", "/media/"), (title, None)], sidebar=self.ai_box(rows[0]["id"]))
+
     # ------------------------------------------------------------------ text files
     def build_text_files(self):
         with open(os.path.join(REPO, "AGENTS.md"), encoding="utf-8") as fh:
@@ -1980,6 +2080,9 @@ class Site:
                          f"{self.base}/data/claims/{sl}.json ; record: {self.gh_blob(cl['_path'])}")
         if not self.claims:
             lines.append("- none yet")
+        lines += ["", f"Books and media (books, films, TV and radio, online video and podcasts the archive used, with how far "
+                      f"each was read): {self.base}/media/ ; machine-readable: {self.base}/data/media.json ; "
+                      f"write-up: {self.gh_blob('docs/books-and-media.md')}"]
         self.write("/llms.txt", "\n".join(lines) + "\n")
         self.write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {self.base}/sitemap.xml\n")
         urls = "".join(f"<url><loc>{E(self.base + p)}</loc></url>\n" for p in sorted(set(self.pages)))
@@ -2018,6 +2121,7 @@ class Site:
         self.build_claims_index()
         for cl in self.claims:
             self.build_claim(cl)
+        self.build_media()
         for rid, (t, _r) in sorted(self.by_id.items()):
             if t not in ("event", "collection", "claim", "topic"):
                 self.build_record(rid)

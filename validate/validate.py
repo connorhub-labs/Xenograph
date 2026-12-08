@@ -17,7 +17,7 @@ cross-record checks that a schema cannot express:
   * claims and topics: ids, file names, members and links point at the right record types; every known value
     object cites a ref; claim statements and topic summaries carry no verdict wording; claims that no topic
     lists, and claim/topic links that only go one way, are warnings
-  * vocabulary terms exist in schema/vocab/*.yaml
+  * vocabulary terms exist in schema/vocab/*.yaml (document `medium` in medium.yaml; a film without one is a warning)
   * verification claimed on a reference matches the cited document's availability
   * neutrality lint: banned words in our own text, verdict-like fields
   * privacy lint: no name fields on non-public people; minors never public
@@ -217,6 +217,7 @@ def load_vocab():
         "availability": ids(v["availability"]["terms"]),
         "category": ids(v["category"]["terms"]),
         "proceeding_type": ids(v["proceeding_type"]["terms"]),
+        "medium": ids(v["medium"]["terms"]),
         "_raw": v,
     }
 
@@ -491,6 +492,15 @@ def validate(data_root, scan_media=True):
             rep.err(rel, f"event category '{doc['category']}' not in schema/vocab/category.yaml")
         if rtype == "event":
             check_event_kinds(rep, rel, doc, records, vocab)
+        if rtype == "document":
+            if "medium" in doc and doc["medium"] not in vocab["medium"]:
+                rep.err(rel, f"medium '{doc['medium']}' not in schema/vocab/medium.yaml")
+            if doc.get("kind") == "film" and "medium" not in doc:
+                rep.warn(rel, "film document has no medium (documentary, tv, online_video, recording ...): "
+                              "set one so the Books and media section files it")
+            dp = (doc.get("availability") or {}).get("depth")
+            if dp and (doc.get("availability") or {}).get("status") not in ("verified", "verified_ocr"):
+                rep.err(rel, f"availability/depth '{dp}' on a document that was not read (status is not verified / verified_ocr)")
         if rtype == "link" and doc.get("type") not in vocab["link_types"]:
             rep.err(rel, f"link type '{doc.get('type')}' not in link_types.yaml")
         if rtype == "analysis":
