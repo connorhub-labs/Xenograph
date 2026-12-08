@@ -22,6 +22,8 @@ cross-record checks that a schema cannot express:
   * verification claimed on a reference matches the cited document's availability
   * neutrality lint: banned words in our own text, verdict-like fields
   * privacy lint: no name fields on non-public people; minors never public
+  * private details (validate/privacy.py, privacy_patterns.yaml): no people or machines behind the project, local
+    paths, workflow words, emails or phone numbers in records or public text; no name from the XENO_PRIVATE_NAMES file
   * media lint: no images/PDFs/ephemeris/raw orbit element sets in the repo
 
 Usage:
@@ -119,7 +121,7 @@ LINT_EXEMPT_KEYS = {"as_written", "time_as_written", "evaluation_as_written", "s
                     "made_by_ref", "about_also", "person", "attributed_to", "source",
                     "status_as_written", "earliest", "later", "write_up", "related_events", "referenced_by",
                     "by", "event", "transcript", "video", "proponents", "critics", "other_analyses", "relies_on",
-                    "topics", "related_topics", "analysis"}
+                    "topics", "related_topics", "analysis", "internal_notes"}
 # Name-like fields that must not appear on non-public people.
 NAME_FIELDS = {"display", "name", "full_name", "first_name", "last_name", "surname", "given_name", "aliases"}
 # Files that must never be in the repo.
@@ -705,6 +707,13 @@ def validate(data_root, scan_media=True):
                 for t in terms:
                     if isinstance(t, dict) and str(t.get("id", "")).lower() in FORBIDDEN_TERMS:
                         rep.err(f"schema/vocab/{fname}.yaml", f"forbidden vocabulary term '{t['id']}'")
+
+    # ---------------------------------------------------------- private details (records; with the repo scan, docs too)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import privacy
+    for f, msgs in privacy.run(data_root, repo_files=scan_media).items():
+        for m in msgs:
+            rep.err(f, m)
 
     if scan_media:
         media_lint(rep, REPO)

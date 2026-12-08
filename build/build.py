@@ -34,7 +34,8 @@ one query; `via = 'member'` marks rows that only come from an event's or a colle
 relates to the one it answers; `analysis_disagreements` is a view of the disagreements.
 
 Every table that holds a record also has a `json` column with the full record,
-so nothing in the YAML is lost. Run `python validate/validate.py` first; the
+so nothing in the YAML is lost except
+`internal_notes` (PRIVATE_FIELDS), which is never exported. Run `python validate/validate.py` first; the
 builder assumes valid data.
 
 Dependencies: pyyaml, pyarrow (Parquet). SQLite uses the standard library.
@@ -51,6 +52,9 @@ import sys
 import yaml
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# Record fields that never leave the repository YAML: the loader drops them, so no table, page or export holds them.
+PRIVATE_FIELDS = ("internal_notes",)
 
 FOLDER_TYPES = {"reports": "report", "documents": "document", "people": "person", "links": "link",
                 "analyses": "analysis", "context": "context", "events": "event", "collections": "collection",
@@ -115,6 +119,8 @@ def load_records(data_root):
                 continue
             with open(os.path.join(dirpath, fn), encoding="utf-8") as fh:
                 doc = yaml.load(fh, Loader=XenoLoader)
+            for k in PRIVATE_FIELDS:
+                doc.pop(k, None)
             doc["_path"] = "data/" + rel.replace(os.sep, "/")
             recs[t].append(doc)
     for t in recs:

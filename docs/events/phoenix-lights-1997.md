@@ -175,4 +175,4 @@ The timing of the A-10s does not line up across sources (`cf-phoenix-a10-schedul
 - Stanley's telescope sighting is the only first-hand identification of the formation recorded here, and it rests on one interview, given three months later.
 - Symington's own sighting is known only from 2007 on. His 1997 press conference does not mention it.
 - No document from the FAA, Luke AFB, Davis-Monthan or the Maryland ANG that records flight times has been read. Every time for the A-10s comes from spokesmen quoted in the press.
-- The source register (source list) and copies are kept locally, not in the repo.
+- A source register and copies are kept outside the repository.

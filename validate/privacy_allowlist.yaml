@@ -1,0 +1,10 @@
+# Legitimate hits of validate/privacy_patterns.yaml. Prefer rewording over allowlisting.
+# Each entry: pattern (id), file (repository path, * allowed), text (the exact wording that holds the match,
+# on one line), reason. Only a match inside `text` is let through.
+allow:
+  - pattern: machine
+    file: README.md
+    text: "rebuilt by a publishing job on the project server within"
+    reason: >-
+      Wording that names no machine, host or person. README.md is written by the release step; drop this entry when
+      the sentence is reworded to "by a publishing job".

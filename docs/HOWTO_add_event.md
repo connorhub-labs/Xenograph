@@ -67,9 +67,14 @@ No `sqlite3` command needed: `python -c "import sqlite3; c = sqlite3.connect('bu
 Validation also fails on dead record IDs in docs (write retired IDs struck through, ~~`old-id`~~) and on
 write-up counts or timelines that tidy would change.
 
+It fails too on private details in records and public text: the people or machines behind the project, local paths,
+words about how the work was organised, email addresses and phone numbers ([AGENTS.md](../AGENTS.md) section 4b). Put
+working notes in the record's `internal_notes` (not exported, but still public in the repository). Check the guard
+itself with `python validate/test_privacy.py`.
+
 ## 4. Publish and release
 
-- Maintainers draft in the private staging repo (`a private staging repository`); everyone else opens a pull request here. Either way, nothing reaches `main` unreviewed.
+- Maintainers draft in a private staging repo; everyone else opens a pull request here. Either way, nothing reaches `main` unreviewed.
 - Every push runs `validate.yml`. A scheduled publishing task checks `main` every 15 minutes and, when
   validation passes, uploads the Parquet tables, `xenograph.sqlite` and the dataset card to Hugging Face
   (`xenograph-org/xenograph`). It is not a GitHub workflow.
