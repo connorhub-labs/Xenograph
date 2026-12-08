@@ -17,7 +17,7 @@ The date (2015 or 2016), the size (one metre to 18 feet), the speed and the numb
 - **one display, many calculations.** Five analyses take the same on-screen numbers and agree on the altitude but differ on speed and meaning. `ana-xenograph-2026-gofast-figures-compared` lines up their inputs (indicated versus true airspeed, 13 versus 22 seconds) and the internal differences in AARO's own document (`cf-gofast-aaro-figures`).
 - **a report that holds appearance, not computation.** The report keeps the object "very low over the water" as TTSA saw it on the display. The 13,000-foot figure belongs to the analyses (`cf-gofast-altitude`).
 - **testimony about a document nobody has.** The 2015 e-mail is a `sought` document. Gallaudet's account is its own report (`rpt-2015-01-fleet-forces-near-midair-email`).
-- **links instead of duplicates.** A `part_of_wave` link (`lnk-roosevelt-workups-2014-2015`) joins the clip and the e-mail to the Virginia Beach reports. The Gimbal stub and the 2020 release proceeding keep their own records, and both now point here.
+- **links instead of duplicates.** A `part_of_wave` link (`lnk-roosevelt-workups-2014-2015`) joins the clip and the e-mail to the Virginia Beach reports. The Gimbal event and the 2020 release proceeding keep their own records, and both point here.
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2015/gofast-roosevelt-2015-01.yaml`, `evt-gofast-roosevelt-2015-01`). Where the two disagree, the records win. The event was promoted from a stub created from the November 2024 House hearing and other records; its ID and `referenced_by` are kept. Its status is `in_progress`: the video itself was not viewed, and Graves's 2023 written statement was not re-read here.
 
@@ -39,7 +39,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-This event covers the recording (January 2015), the e-mail Gallaudet describes, and every later telling and analysis found up to 2026. It does not cover the Virginia Beach sightings of 2013-2015 (`evt-virginia-beach-2014`), the Gimbal video (`evt-gimbal-2015-01-21`, still a stub) or the 2020 release as a proceeding (`evt-navy-videos-release-2020-04-27`). Those are linked, not copied.
+This event covers the recording (January 2015), the e-mail Gallaudet describes, and every later telling and analysis found up to 2026. It does not cover the Virginia Beach sightings of 2013-2015 (`evt-virginia-beach-2014`), the Gimbal video (`evt-gimbal-2015-01-21`, [its own write-up](gimbal-2015-01-21.md)) or the 2020 release as a proceeding (`evt-navy-videos-release-2020-04-27`). Those are linked, not copied.
 
 ## 2. Reports
 
@@ -118,7 +118,7 @@ The release proceeding's `cf-navyvid-gofast-date` and `cf-navyvid-gofast-public`
 `doc-blackvault-2019-09-11-navy-video-dates` and `doc-blackvault-2019-09-10-navy-confirms-uap` (Navy statements via The Black Vault). Elizondo's book `doc-elizondo-2024-imminent` is `located` only, and its Go Fast passages are read through The Daily Grail.
 
 ### Located, known unlocated or sought
-`doc-navair-2020-04-27-gofast-video` (file downloaded by an earlier job, not viewed), `doc-navy-2015-01-gofast-original-recording` (known unlocated; AARO says it no longer exists), `doc-usff-2015-01-urgent-safety-of-flight-email` (sought).
+`doc-navair-2020-04-27-gofast-video` (file downloaded by an earlier job, not viewed), `doc-navy-2015-01-gofast-original-recording` (known unlocated; AARO says it is no longer available), `doc-usff-2015-01-urgent-safety-of-flight-email` (sought).
 
 ### Leads not yet made records
 - HISTORY's *Unidentified* (2019): the GoFast segment itself.
