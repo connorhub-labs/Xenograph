@@ -1,24 +1,138 @@
 id: evt-rouen-france-1954-03
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Rouen, France, photograph by a French military pilot, March 1954
+title: Rouen, France, photograph published in 1957 and often dated March 1954
 category: uap
+region: Rouen, Seine-Maritime, France
 period:
-  start:
-    as_written: March 1954
-    value: 1954-03
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 230.
-description: 'Cited by Roger Shepard for its resemblance to the McMinnville photograph at the 1968 House symposium
-  on UFOs. Not compiled yet: these details come only from the records that mention it.'
-referenced_by:
-  - evt-house-ufo-symposium-1968-07-29
-  - doc-hssa-1968-07-29-symposium
-members: {}
+  start: 1954-03
+  end: 1957-03
+  note: The earliest captions point to 5 March 1957; the 1954 date, kept in the record ID, first appears in NICAP's 1964 report
+    (cf-rouen-date).
+description: A single photograph of a disc-like shape with a small projection, captioned as taken over Rouen, France. It was
+  printed in British magazines in 1957 without a photographer's name, and from 1964 was often dated March 1954 and credited
+  to a French military pilot. Writers have compared it with the 1950 McMinnville photographs; some argue it is a retouched
+  copy of one, others that the differences leave that open. No source, negative or French record has been found.
+referenced_by: [evt-house-ufo-symposium-1968-07-29, doc-hssa-1968-07-29-symposium]
+write_up: docs/events/rouen-france-1954-03.md
+members:
+  reports: [rpt-1957-03-05-rouen-photograph]
+  documents: [doc-boltonobserver-1957-04-rouen-photo, doc-fsr-1957-05-rouen-photo-caption, doc-rafflyingreview-1957-07-norris-something-in-the-sky,
+    doc-nicap-1964-the-ufo-evidence, doc-hssa-1968-07-29-symposium, doc-powell-1997-11-rouen-disk-reconstruction, doc-nicap-2004-11-rouen-photo-directory,
+    doc-patrickgross-rouen-1954-03-case-page]
+  people: [witness:rouen-1957-photographer, person:geoffrey-norris, person:richard-hall, person:roger-shepard, person:martin-j-powell,
+    person:vicente-juan-ballester-olmos, person:brad-sparks, person:bruce-maccabee, person:joel-carpenter, person:patrick-gross]
+  analyses: [ana-hall-1964-rouen-nicap-rating, ana-shepard-1968-rouen-mcminnville-resemblance, ana-powell-1997-rouen-reconstruction,
+    ana-ballester-olmos-2004-rouen-reproduction, ana-sparks-2004-rouen-retouched-trent, ana-maccabee-2004-rouen-unprovable]
+timeline:
+  - when: April 1957
+    start: 1957-04
+    what: A Bolton Observer item is listed by a 1975 catalogue as a source for the picture; it has not been seen.
+    sources: [{ref: doc-boltonobserver-1957-04-rouen-photo, strength: secondary_only}]
+  - when: May-June 1957
+    start: 1957-05
+    what: Flying Saucer Review prints it, captioned over Rouen at 08.13 on 5 March, with no year.
+    records: [rpt-1957-03-05-rouen-photograph]
+    sources: [{ref: doc-fsr-1957-05-rouen-photo-caption, strength: secondary_only}]
+  - when: July 1957
+    start: 1957-07
+    what: RAF Flying Review prints it with Geoffrey Norris's article, dating it to March of that year.
+    records: [rpt-1957-03-05-rouen-photograph]
+    sources: [{ref: doc-rafflyingreview-1957-07-norris-something-in-the-sky, strength: secondary_only}]
+  - when: '1964'
+    start: '1964'
+    what: NICAP's report lists it under March 1954 and compares it with the McMinnville pictures.
+    records: [ana-hall-1964-rouen-nicap-rating]
+    sources: [{ref: doc-nicap-1964-the-ufo-evidence, strength: verified_primary}]
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: Roger Shepard shows it beside a McMinnville picture at the House symposium, as allegedly taken by a French military pilot.
+    records: [ana-shepard-1968-rouen-mcminnville-resemblance]
+    sources: [{ref: doc-hssa-1968-07-29-symposium, strength: verified_ocr_or_transcription}]
+  - when: November-December 1997
+    start: 1997-11
+    what: Powell publishes a reconstruction of the pictured object in UFO Magazine.
+    records: [ana-powell-1997-rouen-reconstruction]
+    sources: [{ref: doc-powell-1997-11-rouen-disk-reconstruction, strength: verified_ocr_or_transcription}]
+  - when: January 2002
+    start: 2002-01
+    what: A group of researchers reviews the picture and an overlay with McMinnville, as recalled in 2004.
+    sources: [{ref: doc-nicap-2004-11-rouen-photo-directory, strength: verified_primary}]
+  - when: November 2004
+    start: 2004-11
+    what: NICAP's directory page sets the picture aside for lack of backup; Ballester-Olmos, Sparks and Maccabee give their views.
+    records: [ana-ballester-olmos-2004-rouen-reproduction, ana-sparks-2004-rouen-retouched-trent, ana-maccabee-2004-rouen-unprovable]
+    sources: [{ref: doc-nicap-2004-11-rouen-photo-directory, strength: verified_primary}]
+  - when: 9 November 2006 (updated 2025)
+    start: '2006-11-09'
+    what: Patrick Gross publishes a case file tracing the printed appearances.
+    sources: [{ref: doc-patrickgross-rouen-1954-03-case-page, strength: verified_primary}]
+conflicts:
+  - id: cf-rouen-date
+    record: rpt-1957-03-05-rouen-photograph
+    field: observed.start
+    description: When the photograph is said to have been taken.
+    status: open
+    candidates:
+      - {value: '5 March, 08.13, year not given (Flying Saucer Review, May-June 1957)', refs: [doc-fsr-1957-05-rouen-photo-caption]}
+      - {value: 'March 1957 (RAF Flying Review, July 1957; Ballester-Olmos)', refs: [doc-rafflyingreview-1957-07-norris-something-in-the-sky, doc-nicap-2004-11-rouen-photo-directory]}
+      - {value: 'March 1954 (NICAP 1964; Shepard 1968)', refs: [doc-nicap-1964-the-ufo-evidence, doc-hssa-1968-07-29-symposium]}
+    related_analyses: [ana-ballester-olmos-2004-rouen-reproduction]
+    next_step: Read the April 1957 newspaper item and the two magazine pages.
+  - id: cf-rouen-origin-of-1954
+    record: doc-nicap-1964-the-ufo-evidence
+    field: summary
+    description: Where NICAP got the year 1954.
+    status: open
+    candidates:
+      - {value: 'A mistake first made in the 1964 report (Ballester-Olmos; Gross)', refs: [doc-nicap-2004-11-rouen-photo-directory, doc-patrickgross-rouen-1954-03-case-page]}
+      - {value: 'Richard Hall, 2004: he got it somewhere, very possibly from the editors of the RAF magazine', refs: [doc-nicap-2004-11-rouen-photo-directory]}
+  - id: cf-rouen-copy
+    record: rpt-1957-03-05-rouen-photograph
+    field: features.shape
+    description: Whether the picture derives from a McMinnville photograph.
+    status: open
+    candidates:
+      - {value: 'A copy or retouched copy of a Trent picture (Smith via Ballester-Olmos; Sparks)', refs: [doc-nicap-2004-11-rouen-photo-directory]}
+      - {value: 'Not a simple rephotograph; origin unprovable (Maccabee; Powell)', refs: [doc-nicap-2004-11-rouen-photo-directory, doc-powell-1997-11-rouen-disk-reconstruction]}
+    related_analyses: [ana-sparks-2004-rouen-retouched-trent, ana-maccabee-2004-rouen-unprovable, ana-powell-1997-rouen-reconstruction]
+open_questions:
+  - id: oq-rouen-first-print
+    question: What do the April 1957 Bolton Observer item, the Flying Saucer Review page and the RAF Flying Review pages say, and who supplied the picture?
+    next_sources: [doc-boltonobserver-1957-04-rouen-photo, doc-fsr-1957-05-rouen-photo-caption, doc-rafflyingreview-1957-07-norris-something-in-the-sky]
+  - id: oq-rouen-french-record
+    question: Is there any French press or Air Force trace? Accounts of 2004 say inquiries by Claude Poher with the French Air Force
+      found nothing, and a file of 1954 French clippings held nothing on Rouen.
+    next_sources: [doc-nicap-2004-11-rouen-photo-directory]
+  - id: oq-rouen-negative
+    question: Does a print or negative better than the magazine halftones exist anywhere?
+claims_ledger:
+  - claim: A French military pilot took the photograph.
+    status_as_written: In later retellings; the two 1957 captions as transcribed name no photographer. Shepard wrote "allegedly".
+    refs: [doc-hssa-1968-07-29-symposium, doc-patrickgross-rouen-1954-03-case-page]
+  - claim: The picture was taken in March 1954.
+    status_as_written: Printed by NICAP in 1964 and widely repeated; the 1957 captions point to 1957.
+    refs: [doc-nicap-1964-the-ufo-evidence, doc-nicap-2004-11-rouen-photo-directory]
+  - claim: The pilot had been sent to intercept a radar contact and photographed the object with a gun-sight camera.
+    status_as_written: Found only in undated web retellings; Hall asked in 2004 for any documentation of it.
+    refs: [doc-patrickgross-rouen-1954-03-case-page, doc-nicap-2004-11-rouen-photo-directory]
+  - claim: It is a copy of a McMinnville photograph.
+    status_as_written: Argued by several researchers; questioned by others on orientation and detail.
+    refs: [ana-ballester-olmos-2004-rouen-reproduction, ana-sparks-2004-rouen-retouched-trent, ana-maccabee-2004-rouen-unprovable]
+narrative_drift:
+  - topic: The year
+    earliest: '1957: 5 March with no year, then "this year".'
+    later: '1964 onward: March 1954.'
+    refs: [doc-fsr-1957-05-rouen-photo-caption, doc-rafflyingreview-1957-07-norris-something-in-the-sky, doc-nicap-1964-the-ufo-evidence]
+  - topic: The photographer
+    earliest: '1957 captions: nobody named or described.'
+    later: 'A French military pilot (by 1968); a fighter pilot (Edwards 1967, via Gross); a French Air Marshal (Vesco and Childress 1994, via Gross).'
+    refs: [doc-fsr-1957-05-rouen-photo-caption, doc-hssa-1968-07-29-symposium, doc-patrickgross-rouen-1954-03-case-page]
+  - topic: Circumstances
+    earliest: '1957: a time and a town only.'
+    later: 'A radar interception with a gun-sight camera, and a chase of several minutes (undated web retellings).'
+    refs: [doc-fsr-1957-05-rouen-photo-caption, doc-patrickgross-rouen-1954-03-case-page]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
