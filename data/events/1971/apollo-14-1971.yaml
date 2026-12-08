@@ -1,27 +1,199 @@
 id: evt-apollo-14-1971
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Apollo 14 crew observations, 1971
-category: uap
-period:
-  start:
-    as_written: 2/18/71
-    value: '1971'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d026
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 2 files in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d026
   - doc-pursue-nasa-uap-d027
-members: {}
+description: Apollo 14 (31 January to 9 February 1971). The observations in the released files are light flashes the three
+  crewmen saw in the dark, studied in a timed session on the way home and in debriefings. A 2026 claim about a blue orb
+  in a surface photograph and Mitchell's later UFO statements are recorded separately.
+period:
+  start: '1971-01-31'
+  end: '1971-02-09'
+  note: Launch to splashdown.
+region: Cislunar space, lunar orbit and the Moon
+category: uap
+write_up: docs/events/apollo-14-1971.md
+members:
+  reports:
+    - rpt-1971-02-apollo-14-light-flashes
+    - rpt-1971-02-08-apollo-14-timed-flash-session
+  documents:
+    - doc-pursue-nasa-uap-d026
+    - doc-pursue-nasa-uap-d027
+    - doc-nasa-1971-02-17-apollo-14-technical-crew-debriefing
+    - doc-nasa-1971-05-apollo-14-mission-report
+    - doc-afj-apollo-14-day8-light-flashes
+    - doc-nasa-sp-4029-apollo-14-summary
+    - doc-universetoday-2008-07-25-mitchell-aliens
+    - doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
+    - doc-pursuetracker-astronaut-light-flashes
+    - doc-svecova-2026-08-12-arxiv-cherenkov-light-flashes
+  people:
+    - person:alan-shepard
+    - person:edgar-mitchell
+    - person:stuart-roosa
+    - person:bruce-mccandless
+    - person:maaneli-derakhshani
+  analyses:
+    - ana-nasa-1971-apollo-14-flashes-external-radiation
+    - ana-dow-2026-apollo-14-flashes-retina
+    - ana-svecova-2026-light-flashes-cherenkov
+    - ana-pursuetracker-apollo-14-flashes-known-cause
+    - ana-derakhshani-2026-apollo-14-blue-orb-frame
+    - ana-mitchell-2008-no-sightings-from-flight
+timeline:
+  - when: 31 Jan 1971, 21:03 UTC
+    start: 1971-01-31T21:03Z
+    what: Apollo 14 launches with Shepard, Roosa and Mitchell.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-14-summary
+        strength: verified_primary
+  - when: 8 Feb 1971, about 19:43 UTC
+    start: 1971-02-08T19:43Z
+    what: Timed light-flash observation session on the return coast.
+    records:
+      - rpt-1971-02-08-apollo-14-timed-flash-session
+    sources:
+      - ref: doc-afj-apollo-14-day8-light-flashes
+        strength: verified_primary
+  - when: 9 Feb 1971
+    start: '1971-02-09'
+    what: Splashdown.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-14-summary
+        strength: verified_primary
+  - when: 17 Feb 1971
+    start: '1971-02-17'
+    what: Technical crew debriefing; the flashes are noted as already reported in real time.
+    records:
+      - rpt-1971-02-apollo-14-light-flashes
+    sources:
+      - ref: doc-nasa-1971-02-17-apollo-14-technical-crew-debriefing
+        strength: verified_ocr_or_transcription
+  - when: 18 Feb 1971
+    start: '1971-02-18'
+    what: A recorded debriefing discusses the flashes (date as given by the 2026 release).
+    records:
+      - rpt-1971-02-apollo-14-light-flashes
+    sources:
+      - ref: doc-pursue-nasa-uap-d026
+        strength: located
+  - when: May 1971
+    start: 1971-05
+    what: The mission report summarizes the flashes.
+    records:
+      - rpt-1971-02-apollo-14-light-flashes
+    sources:
+      - ref: doc-nasa-1971-05-apollo-14-mission-report
+        strength: verified_ocr_or_transcription
+  - when: 25 Jul 2008
+    start: '2008-07-25'
+    what: Mitchell says no sightings came from the flight while repeating claims heard from others.
+    sources:
+      - ref: doc-universetoday-2008-07-25-mitchell-aliens
+        strength: verified_primary
+  - when: 10 Jul 2026
+    start: '2026-07-10'
+    what: PURSUE Release 04 posts the two debriefing recordings.
+    sources:
+      - ref: doc-pursue-nasa-uap-d026
+        strength: located
+      - ref: doc-pursue-nasa-uap-d027
+        strength: located
+  - when: 23 Jul 2026
+    start: '2026-07-23'
+    what: IBTimes UK reports a claim about a blue orb in an Apollo 14 surface frame.
+    sources:
+      - ref: doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
+        strength: verified_primary
+conflicts:
+  - id: cf-ap14-flash-mechanism
+    record: rpt-1971-02-apollo-14-light-flashes
+    field: identification
+    description: How firmly the cause of the flashes is established.
+    status: open
+    candidates:
+      - value: a now well-documented effect of cosmic rays striking the retina (2026 release)
+        refs:
+          - doc-pursue-nasa-uap-d026
+      - value: associated with cosmic rays, underlying mechanism still uncertain (2026 preprint)
+        refs:
+          - doc-svecova-2026-08-12-arxiv-cherenkov-light-flashes
+      - value: external particles indicated only if the two-man coincidences are true (1971 report)
+        refs:
+          - doc-nasa-1971-05-apollo-14-mission-report
+    related_analyses:
+      - ana-nasa-1971-apollo-14-flashes-external-radiation
+      - ana-dow-2026-apollo-14-flashes-retina
+      - ana-svecova-2026-light-flashes-cherenkov
+    next_step: Read NASA's biomedical results on the Apollo light-flash studies.
+  - id: cf-ap14-debriefing-date
+    record: evt-apollo-14-1971
+    field: timeline
+    description: Which debriefing carries which date.
+    status: open
+    candidates:
+      - value: technical crew debriefing dated 17 February 1971
+        refs:
+          - doc-nasa-1971-02-17-apollo-14-technical-crew-debriefing
+      - value: released recording of a post-mission crew debriefing dated 18 February 1971
+        refs:
+          - doc-pursue-nasa-uap-d026
+    next_step: Hear the recording and compare it with the typed debriefing.
+open_questions:
+  - id: oq-ap14-audio
+    question: What do the crew say on the two released recordings? They were not heard.
+    records:
+      - doc-pursue-nasa-uap-d026
+      - doc-pursue-nasa-uap-d027
+  - id: oq-ap14-photo
+    question: Which surface frame does the blue-orb claim concern, and what does the original film show?
+    records:
+      - ana-derakhshani-2026-apollo-14-blue-orb-frame
+  - id: oq-ap14-follow-claim
+    question: A 2026 article mentions claims that something followed the rocket. Who first said this of Apollo 14, and where?
+    records:
+      - doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
+  - id: oq-ap14-press-1971
+    question: 'How did the February 1971 press report the flashes? No contemporary article was read. Next places to look:
+      newspaper archives.'
+claims_ledger:
+  - claim: The crew saw flashes of light in the dark.
+    status_as_written: Transcript, crew debriefing note and mission report
+    refs:
+      - doc-afj-apollo-14-day8-light-flashes
+      - doc-nasa-1971-02-17-apollo-14-technical-crew-debriefing
+      - doc-nasa-1971-05-apollo-14-mission-report
+  - claim: The flashes were objects outside the cabin.
+    status_as_written: No source read says so; they were reported as seen with eyes closed as well as open
+    refs:
+      - doc-nasa-1971-05-apollo-14-mission-report
+  - claim: A blue orb is in the sky in a surface photograph.
+    status_as_written: One researcher's claim, reported second-hand; no response about this frame was found
+    refs:
+      - doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
+  - claim: The crew saw UFOs on the flight.
+    status_as_written: Mitchell said in 2008 that no sightings came from the flight
+    refs:
+      - doc-universetoday-2008-07-25-mitchell-aliens
+narrative_drift:
+  - topic: What the observations were
+    earliest: '1971: flashes perceived by each crewman, a radiation-biology question'
+    later: '2026: posted in a release of records on unidentified anomalous phenomena, with a description naming cosmic rays'
+    refs:
+      - doc-nasa-1971-05-apollo-14-mission-report
+      - doc-pursue-nasa-uap-d026
+  - topic: Mitchell and UFOs
+    earliest: '1971 records read: no report of an unidentified object'
+    later: '2008: Mitchell asserts visits on others'' word while saying no sightings came from the flight'
+    refs:
+      - doc-nasa-1971-05-apollo-14-mission-report
+      - doc-universetoday-2008-07-25-mitchell-aliens
+    note: Only parts of the 1971 records were read.
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
