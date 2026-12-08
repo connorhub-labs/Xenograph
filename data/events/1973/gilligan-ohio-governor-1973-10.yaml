@@ -1,28 +1,106 @@
 id: evt-gilligan-ohio-governor-1973-10
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Ohio Governor John Gilligan's UFO sighting, October 1973
 category: uap
-period:
-  start:
-    as_written: the days and weeks before
-    value: 1973-10
-    precision: month
-    status: known
-    origin: press
-    ref: doc-newsjournal-2003-10-18-ufo-still-puzzles
-    note: Before 18 October 1973; exact date not given in the sources read.
-description: 'Governor John Gilligan of Ohio reported seeing a UFO in October 1973; Ohio Magazine says it was over
-  Michigan while driving through Ann Arbor with his wife, and Parabunk says Walter Cronkite reported it the day
-  before the Coyne encounter; Jezzi recalled the crew had discussed it. Not compiled yet: these details come only
-  from the records that mention it.'
+region: Southeast Michigan or northwest Ohio, United States
+period: {start: '1973-10-15', end: '1973-10-18', note: 'Sighting (Monday 15 October by the Citizen-Journal) and the first publicity. Dates conflict (cf-gilligan-date).'}
+description: Governor John J. Gilligan of Ohio reported a vertical light seen while travelling back from Ann Arbor, Michigan,
+  in mid-October 1973, during a wave of reports. The remark drew national news and a television invitation. No investigation
+  and no proposed identification of this light was found.
 referenced_by:
-  - evt-mansfield-ohio-helicopter-1973-10-18
-  - doc-newsjournal-2003-10-18-ufo-still-puzzles
-  - doc-ohiomagazine-2023-coyne-best-documented-ufo
-  - doc-parabunk-2018-04-02-coyne-mansfield-explained
-members: {}
+- evt-mansfield-ohio-helicopter-1973-10-18
+- doc-newsjournal-2003-10-18-ufo-still-puzzles
+- doc-ohiomagazine-2023-coyne-best-documented-ufo
+- doc-parabunk-2018-04-02-coyne-mansfield-explained
+write_up: docs/events/gilligan-ohio-governor-1973-10.md
+members:
+  reports: [rpt-1973-10-15-gilligan-ann-arbor]
+  documents: [doc-columbuscitizenjournal-1973-10-18-skygazer, doc-columbuscitizenjournal-1973-10-17-beckley, doc-columbusdispatch-1973-10-10-two-ufos,
+    doc-cbs-1973-10-17-cronkite-ufo-report, doc-newsjournal-2003-10-18-ufo-still-puzzles, doc-columbusfreepress-2013-ohio-ufo-flap-40-years,
+    doc-citybeat-space-invaders-1973-ufo-hysteria, doc-ufocasebook-2010-technoir-october-1973, doc-roundtownufosociety-ufo-sightings-october-1973,
+    doc-parabunk-2018-04-02-coyne-mansfield-explained, doc-richlandhistory-2019-09-02-ufos-richland-county-1973, doc-ohiomagazine-2023-coyne-best-documented-ufo,
+    doc-wikipedia-john-j-gilligan-2026]
+  people: [person:john-gilligan, person:bob-tenenbaum, person:arrigo-jezzi, group:gilligan-1973-spouse]
+timeline:
+  - when: Mon 15 October 1973
+    start: '1973-10-15'
+    what: Travelling back to Ohio from Ann Arbor, Gilligan sees a vertical beam of light (day as given by the Citizen-Journal).
+    records: [rpt-1973-10-15-gilligan-ann-arbor]
+    sources: [{ref: doc-columbuscitizenjournal-1973-10-18-skygazer, strength: verified_ocr_or_transcription}]
+  - when: Wed 17 October 1973
+    start: '1973-10-17'
+    what: National television news reports the governor's sighting, according to later accounts.
+    sources: [{ref: doc-richlandhistory-2019-09-02-ufos-richland-county-1973, strength: secondary_only}, {ref: doc-parabunk-2018-04-02-coyne-mansfield-explained, strength: secondary_only}, {ref: doc-cbs-1973-10-17-cronkite-ufo-report, strength: located}]
+  - when: Thu 18 October 1973
+    start: '1973-10-18'
+    what: The Citizen-Journal reports the sighting and an invitation to the Dick Cavett Show of 2 November, not yet answered.
+    sources: [{ref: doc-columbuscitizenjournal-1973-10-18-skygazer, strength: verified_ocr_or_transcription}]
+  - when: late 18 October 1973
+    start: '1973-10-18'
+    what: A crew member of the Army Reserve helicopter later recalls that talk of the governor's sighting had come up on their flight.
+    sources: [{ref: doc-parabunk-2018-04-02-coyne-mansfield-explained, strength: secondary_only}]
+  - when: '2013'
+    start: '2013'
+    what: An anniversary feature gives a half-hour sighting with Gilligan's wife and a longer quotation.
+    sources: [{ref: doc-columbusfreepress-2013-ohio-ufo-flap-40-years, strength: secondary_only}]
+  - when: September 2023
+    start: '2023-09'
+    what: Ohio Magazine mentions the sighting, over Michigan, while driving through Ann Arbor with Gilligan's wife.
+    sources: [{ref: doc-ohiomagazine-2023-coyne-best-documented-ufo, strength: secondary_only}]
+conflicts:
+- id: cf-gilligan-date
+  record: rpt-1973-10-15-gilligan-ann-arbor
+  field: observed.start
+  description: When the sighting happened.
+  status: open
+  candidates:
+  - {value: 'Monday 15 October (paper of 18 October)', refs: [doc-columbuscitizenjournal-1973-10-18-skygazer]}
+  - {value: '17 October', refs: [doc-wikipedia-john-j-gilligan-2026]}
+  - {value: 'Early October', refs: [doc-ufocasebook-2010-technoir-october-1973]}
+  next_step: Find the first Associated Press or United Press story and the governor's office transcript.
+- id: cf-gilligan-what-was-seen
+  record: rpt-1973-10-15-gilligan-ann-arbor
+  field: summary
+  description: How the thing seen is described.
+  status: open
+  candidates:
+  - {value: 'A vertical beam of light', refs: [doc-columbuscitizenjournal-1973-10-18-skygazer, doc-roundtownufosociety-ufo-sightings-october-1973]}
+  - {value: 'An amber vertical object, with a close approach', refs: [doc-columbusfreepress-2013-ohio-ufo-flap-40-years]}
+open_questions:
+- id: oq-gilligan-own-words
+  question: What did Gilligan say, where and on what day? Places to try are the governor's papers, wire copy, and the Columbus,
+    Toledo and Cincinnati papers of 16-18 October 1973.
+- id: oq-gilligan-circumstances
+  question: What time of day, on which road, in which direction and for how long was the light seen?
+- id: oq-gilligan-cavett
+  question: Did Gilligan appear on the Dick Cavett Show or refuse the invitation? Only one later page says it was refused.
+  records: [doc-ufocasebook-2010-technoir-october-1973]
+claims_ledger:
+- claim: The governor of Ohio reported seeing an unidentified light on the way back from Ann Arbor.
+  status_as_written: Reported by a Columbus paper three days later, with the press secretary quoted on a follow-up invitation.
+  independent_sources: One contemporary item read; later retellings depend on the same publicity.
+  refs: [doc-columbuscitizenjournal-1973-10-18-skygazer]
+- claim: Gilligan said at a press conference, "I saw one (UFO) the other night, so help me."
+  status_as_written: Repeated by later pages; no 1973 text with this wording was read.
+  refs: [doc-citybeat-space-invaders-1973-ufo-hysteria, doc-columbusfreepress-2013-ohio-ufo-flap-40-years, doc-wikipedia-john-j-gilligan-2026]
+- claim: Gilligan told the country that the UFO threat was real.
+  status_as_written: A later feature's framing; the quoted words do not speak of a threat.
+  refs: [doc-citybeat-space-invaders-1973-ufo-hysteria]
+narrative_drift:
+- topic: The thing seen
+  earliest: '18 October 1973: a vertical beam of light in the sky.'
+  later: '2013: an amber vertical object watched for 30 minutes at close range.'
+  refs: [doc-columbuscitizenjournal-1973-10-18-skygazer, doc-columbusfreepress-2013-ohio-ufo-flap-40-years]
+- topic: Who was there
+  earliest: '1973 item: only the governor mentioned.'
+  later: 'Later: driving with Gilligan''s wife.'
+  refs: [doc-columbuscitizenjournal-1973-10-18-skygazer, doc-columbusfreepress-2013-ohio-ufo-flap-40-years, doc-ohiomagazine-2023-coyne-best-documented-ufo]
+- topic: What the governor meant by it
+  earliest: '1973: reports a light; undecided about a television invitation.'
+  later: 'Undated and 2010 pages: an emotional press conference telling the nation of a threat; invitation refused.'
+  refs: [doc-citybeat-space-invaders-1973-ufo-hysteria, doc-ufocasebook-2010-technoir-october-1973]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

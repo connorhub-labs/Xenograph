@@ -6,7 +6,7 @@ This hub lists what the archive holds on Area 51 as UFO literature uses it, and 
 <!-- xenograph:counts top-area-51 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 11 | 3 encounters, 8 proceedings, 2 stubs |
+| Events | 11 | 3 encounters, 8 proceedings, 1 stubs |
 | Claims | 6 | 2 testimony_claim, 2 allegation, 1 identification, 1 theory |
 | Documents | 70 | 50 verified, 14 located, 4 known_unlocated, 1 verified_ocr, 1 secondary_only |
 | People | 26 |  |
@@ -72,7 +72,8 @@ official answers, the archive gives no verdict and ranks no side.
   (`ana-knapp-klas-lazar-background-checks`).
 - **The watchers.** Campbell's newsletter for the people watching the Groom Lake border (`doc-campbell-1994-09-02-desert-rat-15`)
   and his Viewer's Guide (`doc-campbell-1995-area-51-viewers-guide`, not read). The 1989 viewing trips and Boylan's
-  1992 sighting are stub events (`evt-groom-lake-road-viewings-1989`, `evt-boylan-groom-range-1992`).
+  1992 sighting are events of their own: the trips are compiled (`evt-groom-lake-road-viewings-1989`) and the sighting
+  is still a stub (`evt-boylan-groom-range-1992`).
 
 How the Lazar story changed between 1989 and the 1990s is in the S-4 claim's drift table (`narrative_drift` on
 `clm-lazar-s4-account`, also the `claim_drift` table). S-4 moves from "a few miles" south of Groom Lake to beside

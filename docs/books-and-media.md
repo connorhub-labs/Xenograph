@@ -33,11 +33,11 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 2 | 86 | 58 | 16 | 49 | 212 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 1 | 6 | 21 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 4 | 28 | 66 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 28 | 67 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 8 | 1 | 1 | 46 |
-| **All** | 2 | 6 | 128 | 103 | 22 | 84 | **345** |
+| **All** | 2 | 6 | 128 | 104 | 22 | 84 | **346** |
 
-Not listed: 172 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
+Not listed: 173 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
 ## Books
 
@@ -293,6 +293,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *CBS Reports: UFO - Friend, Foe or Fantasy?* (`doc-cbs-1966-05-10-ufo-friend-foe-fantasy`)<br>Episode of CBS Reports | CBS News | 1966 | Television | Pointer only | [Dexter-Hillsdale, Michigan](events/dexter-hillsdale-1966.md) |  |
 | *GTV-9 evening news item on the Westall sighting, April 1966* (`doc-gtv9-1966-04-06-news-westall`) | GTV-9 (Nine Network), Melbourne | 1966 | Television | Not located | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Object in the Woods (WHJB radio documentary)* (`doc-whjb-1966-object-in-the-woods`) | John Murphy (WHJB, Greensburg) | 1966 | Radio | Not located | [Kecksburg, Pennsylvania, and the Great Lakes fireball, 9 December 1965](events/kecksburg-1965.md) |  |
+| *CBS Evening News report on UFO sightings, 17 October 1973* (`doc-cbs-1973-10-17-cronkite-ufo-report`) | CBS News | 1973 | Television | Pointer only | [Ohio Governor John Gilligan's UFO sighting](events/gilligan-ohio-governor-1973-10.md) |  |
 | *UFOs Discussed by Spaulding and Zackle of Ground Saucer Watch (Today Show)* (`doc-rtvr-1979-01-24-today-show-gsw`) | Radio TV Reports, Inc. | 1979 | Television | Pages or parts checked | [Ground Saucer Watch FOIA lawsuit against the CIA, 1977-1981](events/gsw-v-cia-foia-1977.md) |  |
 | *Horizon: The Case of the UFOs (BBC, 1982)* (`doc-bbc-1982-horizon-case-of-the-ufos`)<br>Episode of Horizon (BBC) | BBC | 1982 | Television | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *UFO's: What's Going On?* (`doc-hbo-1985-ufos-whats-going-on`) | HBO (Guenette) | 1985 | Television | Not located | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
