@@ -10,7 +10,7 @@ From mid-1977 people along the coast of Pará reported lights at night, and from
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 23 | 9 verified, 8 secondary_only, 4 verified_ocr, 2 known_unlocated |
+| Documents | 26 | 10 verified, 8 secondary_only, 6 verified_ocr, 2 known_unlocated |
 | People | 15 | 9 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |

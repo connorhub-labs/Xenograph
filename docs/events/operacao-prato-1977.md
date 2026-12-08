@@ -10,7 +10,7 @@ The intelligence section of the Brazilian Air Force's First Regional Air Command
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 21 | 11 verified, 5 verified_ocr, 3 secondary_only, 2 located |
+| Documents | 24 | 12 verified, 9 verified_ocr, 2 secondary_only, 1 located |
 | People | 10 | 9 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
@@ -28,7 +28,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - The 2012 appeals decision (`doc-cmri-2012-decisao-0035-operacao-prato`), through its text layer.
 - Parts of Pratt's translated entries, the opening of the 1997 officer interview, the sergeant's son's 2007 interview, Revista UFO's account of the released files, and both Wikipedias.
 
-**No original 1977 operation paper was read.** Everything about their contents is at one or two removes.
+**No original 1977 operation paper has been read in full.** The intelligence-service report and the first part of the I COMAR register were opened in the Arquivo Nacional's scans to check their numbers, dates and headings (`doc-sni-1977-ovni-informe-belem`, `doc-fab-1979-registros-observacoes-ovni`); otherwise what they say is known at one or two removes.
 
 ## Source mix
 
@@ -36,4 +36,4 @@ Official: the 2009 BAASS report (a contractor's reading of Brazilian papers), th
 
 ## Next sources
 
-National Archive fonds BR DFANBSB ARX (including the 1979 compilation, `doc-fab-1979-registros-observacoes-ovni`), the intelligence-service files ACE 3253/83 and ACE 3370/83, and Revista UFO issues 54-55.
+National Archive fonds BR DFANBSB ARX (including the 1979 compilation, `doc-fab-1979-registros-observacoes-ovni`), the intelligence-service files ACE 3252/83 (`doc-sni-1977-ovni-informe-belem`, read in part) and ACE 3370/83, and Revista UFO issues 54-55.
