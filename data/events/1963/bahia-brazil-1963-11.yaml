@@ -1,27 +1,122 @@
 id: evt-bahia-brazil-1963-11
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Bahia, Brazil incident, November 1963
+title: Conde, Bahia "metal sphere" broadcast, Brazil, November 1963
 category: uap
-period:
-  start:
-    as_written: November 1963
-    value: 1963-11
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-dos-uap-d001
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''11/14/63'').'
-description: 'A National Aeronautics and Space Council inquiry and two diplomatic cables; release-5 coverage says
-  a CIA report later called the account unsubstantiated. Place: Bahia, Brazil. Covered by 3 files in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
-referenced_by:
-  - col-pursue
-  - doc-pursue-dos-uap-d001
-  - doc-pursue-dos-uap-d002
-  - doc-pursue-eop-uap-d001
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+description: >-
+  A Rio radio item of 8 November 1963 said a large metal sphere with a body inside had fallen in Conde, Bahia. The US
+  space council asked about it; the consul in Salvador replied that the story was apparently made up in Rio and that
+  nobody in the area had seen such an object. Released in PURSUE in August 2026.
+period: {start: '1963-11-08', end: '1963-11-20'}
+region: "Conde and Salvador, Bahia, Brazil"
+write_up: docs/events/bahia-1963.md
+referenced_by: [col-pursue, doc-pursue-dos-uap-d001, doc-pursue-dos-uap-d002, doc-pursue-eop-uap-d001]
+members:
+  reports: [rpt-1963-11-08-conde-radio-sphere, rpt-1963-11-08-salvador-object-aloft]
+  documents:
+    - doc-pursue-eop-uap-d001
+    - doc-pursue-dos-uap-d001
+    - doc-pursue-dos-uap-d002
+    - doc-diariodenoticias-salvador-1963-11-09-conde
+    - doc-jornaldabahia-1963-11-11-conde
+    - doc-declassifiedtoday-2026-08-07-bahia
+    - doc-jovempan-2026-08-conde-ovni
+    - doc-watchthestars-2026-08-10-conde-sphere
+  people: [person:harold-midkiff, person:andre-c-simonpietri, person:edward-c-welsh]
+  analyses:
+    - ana-state-1963-conde-consul
+    - ana-brazil-aeronautics-1963-conde-denial
+    - ana-bahia-security-secretary-1963-balloon
+    - ana-clayton-2026-conde-sphere
+timeline:
+  - when: Nov 8, 1963, 23:30
+    start: '1963-11-08T23:30'
+    what: Rio's Radio Tupi item on a fallen sphere is monitored.
+    records: [rpt-1963-11-08-conde-radio-sphere]
+    sources: [{ref: doc-pursue-eop-uap-d001, strength: verified_primary}]
+  - when: Nov 9, 1963
+    start: '1963-11-09'
+    what: A Salvador newspaper reports the Aeronautics Ministry's denial.
+    records: [ana-brazil-aeronautics-1963-conde-denial]
+    sources: [{ref: doc-pursue-dos-uap-d002, strength: verified_primary}]
+  - when: Nov 11, 1963
+    start: '1963-11-11'
+    what: Jornal da Bahia reports from Conde that nothing was there.
+    sources: [{ref: doc-pursue-dos-uap-d002, strength: verified_primary}]
+  - when: Nov 13, 1963
+    start: '1963-11-13'
+    what: A note on the monitored text records that State was asked to pass on any embassy information; the embassy and consulate speak by radiotelephone that night.
+    sources: [{ref: doc-pursue-eop-uap-d001, strength: verified_primary}, {ref: doc-pursue-dos-uap-d001, strength: verified_primary}]
+  - when: Nov 14, 1963
+    start: '1963-11-14'
+    what: The embassy asks the consul to confirm; the consul replies; the telegram is passed to Defense and NASA.
+    records: [ana-state-1963-conde-consul]
+    sources: [{ref: doc-pursue-dos-uap-d001, strength: verified_primary}, {ref: doc-pursue-dos-uap-d002, strength: verified_primary}]
+  - when: Nov 20, 1963
+    start: '1963-11-20'
+    what: Embassy airgram A-628 sends the negative report to Washington.
+    sources: [{ref: doc-pursue-dos-uap-d002, strength: verified_primary}]
+  - when: Aug 7, 2026
+    start: '2026-08-07'
+    what: The three documents are published in PURSUE Release 05.
+    sources: [{ref: doc-jovempan-2026-08-conde-ovni, strength: secondary_only}]
+conflicts:
+  - id: cf-bahia63-date
+    record: rpt-1963-11-08-conde-radio-sphere
+    field: observed.start
+    description: Date attached to the story.
+    status: resolved_by_primary
+    candidates:
+      - {value: 8 November 1963 (broadcast and embassy telegram), refs: [doc-pursue-eop-uap-d001, doc-pursue-dos-uap-d001]}
+      - {value: 8 November 1964 (airgram subject line), refs: [doc-pursue-dos-uap-d002]}
+      - {value: 13 November 1963, refs: [doc-declassifiedtoday-2026-08-07-bahia]}
+  - id: cf-bahia63-object
+    record: rpt-1963-11-08-conde-radio-sphere
+    field: shape
+    description: What the story said had come down.
+    status: open
+    candidates:
+      - {value: large metal sphere (radio), refs: [doc-pursue-eop-uap-d001]}
+      - {value: large metal manned balloon (newspaper report as the embassy put it), refs: [doc-pursue-dos-uap-d001]}
+      - {value: strange object (consul), refs: [doc-pursue-dos-uap-d002]}
+  - id: cf-bahia63-aloft
+    record: rpt-1963-11-08-salvador-object-aloft
+    field: object sighted aloft
+    description: Whether anything was seen in the sky.
+    status: open
+    candidates:
+      - {value: "an object had been sighted aloft, tentatively a weather-type balloon", refs: [doc-pursue-dos-uap-d001]}
+      - {value: a balloon was speculation and no such sighting was verified, refs: [doc-pursue-dos-uap-d002]}
+open_questions:
+  - id: oq-bahia63-origin
+    question: 'Where did the Radio Tupi item come from? Next to check: Rio and Salvador newspapers and station archives, 8-11 November 1963.'
+    records: [rpt-1963-11-08-conde-radio-sphere]
+  - id: oq-bahia63-clippings
+    question: 'What did Diario de Noticias (9 November) and Jornal da Bahia (11 November) print? Next to check: Bahia public library or the Hemeroteca Digital Brasileira.'
+    records: [doc-diariodenoticias-salvador-1963-11-09-conde, doc-jornaldabahia-1963-11-11-conde]
+  - id: oq-bahia63-balloon
+    question: Was any balloon released or tracked near Salvador about 8 November 1963?
+    records: [rpt-1963-11-08-salvador-object-aloft]
+claims_ledger:
+  - claim: A metal sphere with a body fell in Conde.
+    status_as_written: Radio item with no named witness; consul, ministry (as reported) and a newspaper said nothing was there.
+    refs: [doc-pursue-eop-uap-d001, doc-pursue-dos-uap-d002]
+  - claim: The story was made up in Rio.
+    status_as_written: '"apparently fabricated in Rio" (consul); no author is identified.'
+    refs: [doc-pursue-dos-uap-d002]
+  - claim: A balloon was in the sky near Salvador.
+    status_as_written: Tentative in the 14 November telegram; unverified in the airgram.
+    refs: [doc-pursue-dos-uap-d001, doc-pursue-dos-uap-d002]
+  - claim: The US space council investigated a crash.
+    status_as_written: The documents show a request to be told of any embassy information, and an embassy check.
+    refs: [doc-pursue-eop-uap-d001, doc-pursue-dos-uap-d001]
+narrative_drift:
+  - topic: The body
+    earliest: 'Radio, 1963: a human body inside the sphere, as reported to the station.'
+    later: '2026 web summary: authorities found a human body.'
+    refs: [doc-pursue-eop-uap-d001, doc-declassifiedtoday-2026-08-07-bahia]
+  - topic: Date
+    earliest: 'Broadcast stamped 8 November 1963.'
+    later: '2026 web summary: the crash on 13 November.'
+    refs: [doc-pursue-eop-uap-d001, doc-declassifiedtoday-2026-08-07-bahia]
+record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}

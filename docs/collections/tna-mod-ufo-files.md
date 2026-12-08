@@ -8,8 +8,8 @@ Being in the collection is not a finding about a file. Views on the files and on
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
-| Documents | 277 | 221 located, 51 verified, 4 verified_ocr, 1 secondary_only |
-| Events | 7 | 1 stubs, 6 compiled |
+| Documents | 277 | 220 located, 51 verified, 5 verified_ocr, 1 secondary_only |
+| Events | 7 |  |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |

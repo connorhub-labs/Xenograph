@@ -9,7 +9,7 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
 | Documents | 47 | 19 verified, 14 located, 14 verified_ocr |
-| Events | 5 | 1 stubs, 4 compiled |
+| Events | 5 |  |
 | Analyses | 6 | 5 different authors |
 | People | 8 |  |
 | Conflicts | 4 | 4 open |
@@ -170,7 +170,7 @@ Related, in another fundo of the same archive: the intelligence service's (SNI) 
 
 ## 5. Cases linked so far
 
-- `evt-barra-da-tijuca-1952-05-07` (stub): ARX.0.0.1-2.
+- `evt-barra-da-tijuca-1952-05-07`: ARX.0.0.1-2.
 - `evt-operacao-prato-1977` and `evt-colares-1977`: the I COMAR register and its covering letter, the 1997-98 letters, and the SNI report in fundo V8.
 - `evt-brazil-official-ufo-night-1986`: the Air Defence Command report, the pilots' accounts and CINDACTA papers, and the cassettes.
 - `evt-varginha-1996`: three press-cutting dossiers. EBC counted seven Varginha items.

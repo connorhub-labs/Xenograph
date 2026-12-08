@@ -1,15 +1,160 @@
 id: evt-campinas-brazil-1954-12-14
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Campinas discs and fallen metal, Brazil, 14 December 1954
+title: Campinas "silver rain", Brazil, December 1954
 category: uap
-period:
-  start: {as_written: "December 14, 1954", value: "1954-12-14", precision: day, status: known, origin: secondary,
-          ref: doc-edwards-1966-flying-saucers-serious-business, pages: "42", verification: verified}
-description: Edwards writes that many people at Campinas saw three disc-shaped objects, one oscillating and giving off a silvery liquid, and that metal was then collected from the area. Only his telling was read; not compiled or checked.
+description: >-
+  Three grey objects were reported over Campinas in December 1954, one of them said to have released a liquid that
+  hardened into metal near a woman's house. A local chemist reported tin and oxygen; Menzel and Boyd later wrote that the
+  Brazilian Air Force found solder, while UFO writers said the Air Force released nothing or agreed with the chemist.
+  Dates given run from 12 to 19 December.
+period: {start: '1954-12-12', end: '1954-12-24'}
+region: "Campinas, São Paulo, Brazil"
+write_up: docs/events/campinas-1954.md
 referenced_by: [doc-edwards-1966-flying-saucers-serious-business]
-members: {}
-record_meta:
-  created: "2026-12-07"
-  created_by: xenograph (claude)
+members:
+  reports: [rpt-1954-12-13-campinas-silver-rain]
+  documents:
+    - doc-correiopopular-1954-12-21-chuva-de-prata
+    - doc-correiopopular-1954-12-23-analysis
+    - doc-paysdauge-1954-12-31-interplanetary-chronicle
+    - doc-apro-1957-07-bulletin-we-have-visitors
+    - doc-project1947-fontes-papers-inventory
+    - doc-maney-1962-fsr-campinas-sighting
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-edwards-1966-flying-saucers-serious-business
+    - doc-sifete-arquivo-ufo-alerta-brasil
+    - doc-vallee-1998-physical-analyses-ten-cases
+    - doc-project1947-kbcat-fragment-analyses
+    - doc-vieira-2010-chuva-de-prata-campinas
+    - doc-acidadeon-2026-01-09-campinas-ovnis
+  people:
+    - witness:campinas-1954-woman
+    - group:campinas-1954-observers
+    - person:benedito-goncalves-do-nascimento
+    - person:visvaldo-maffei
+    - person:olavo-fontes
+    - person:jacques-vallee
+  analyses:
+    - ana-maffei-1954-campinas-tin
+    - ana-fab-1954-campinas-solder
+    - ana-fontes-1957-campinas-coolant
+    - ana-fontes-1958-campinas-letter
+    - ana-menzel-boyd-1963-campinas
+    - ana-sifete-1976-campinas-reanalysis
+    - ana-vallee-1998-campinas
+timeline:
+  - when: Dec 13, 1954, evening (date disputed)
+    start: '1954-12-13'
+    what: Three objects are reported over the city and metal is found near a woman's house.
+    records: [rpt-1954-12-13-campinas-silver-rain]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Dec 21, 1954
+    start: '1954-12-21'
+    what: Correio Popular reports the fall (as a later compilation says).
+    sources: [{ref: doc-sifete-arquivo-ufo-alerta-brasil, strength: secondary_only}]
+  - when: Dec 22-24, 1954
+    start: '1954-12-22'
+    what: The chemist's figures are published and discussed, in Campinas and in Rio newspapers.
+    records: [ana-maffei-1954-campinas-tin]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: secondary_only}]
+  - when: Dec 31, 1954
+    start: '1954-12-31'
+    what: A French newspaper repeats the tin figures from a Rio paper.
+    sources: [{ref: doc-paysdauge-1954-12-31-interplanetary-chronicle, strength: verified_ocr_or_transcription}]
+  - when: Jul 1957
+    start: '1957-07'
+    what: Fontes publishes a long account in the APRO Bulletin.
+    records: [ana-fontes-1957-campinas-coolant]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: '1963'
+    start: '1963'
+    what: Menzel and Boyd publish a critique and report an Air Force finding of solder.
+    records: [ana-menzel-boyd-1963-campinas, ana-fab-1954-campinas-solder]
+    sources: [{ref: doc-menzel-boyd-1963-world-of-flying-saucers, strength: verified_primary}]
+  - when: Aug 3, 1976
+    start: '1976-08-03'
+    what: SIFETE reports a re-analysis of samples.
+    records: [ana-sifete-1976-campinas-reanalysis]
+    sources: [{ref: doc-sifete-arquivo-ufo-alerta-brasil, strength: verified_ocr_or_transcription}]
+  - when: '1998'
+    start: '1998'
+    what: Vallee lists the case among ten with material samples.
+    records: [ana-vallee-1998-campinas]
+    sources: [{ref: doc-vallee-1998-physical-analyses-ten-cases, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-campinas54-date
+    record: rpt-1954-12-13-campinas-silver-rain
+    field: observed.start
+    description: The day of the fall.
+    status: open
+    candidates:
+      - {value: 12 December, refs: [doc-project1947-fontes-papers-inventory]}
+      - {value: 13 December, refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-menzel-boyd-1963-world-of-flying-saucers]}
+      - {value: 14 December, refs: [doc-vallee-1998-physical-analyses-ten-cases, doc-edwards-1966-flying-saucers-serious-business]}
+      - {value: about 19 December, refs: [doc-sifete-arquivo-ufo-alerta-brasil]}
+  - id: cf-campinas54-time-of-day
+    record: rpt-1954-12-13-campinas-silver-rain
+    field: observed.start
+    description: Whether it was evening or full daylight in the morning.
+    status: open
+    candidates:
+      - {value: "after sunset, or about 18:15", refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-vieira-2010-chuva-de-prata-campinas]}
+      - {value: morning in daylight (called the more probable version), refs: [doc-menzel-boyd-1963-world-of-flying-saucers]}
+  - id: cf-campinas54-air-force
+    record: rpt-1954-12-13-campinas-silver-rain
+    field: Air Force analysis
+    description: What the Brazilian Air Force found.
+    status: open
+    candidates:
+      - {value: solder, refs: [doc-menzel-boyd-1963-world-of-flying-saucers]}
+      - {value: "never released; said privately to agree with Maffei", refs: [doc-apro-1957-07-bulletin-we-have-visitors]}
+  - id: cf-campinas54-composition
+    record: rpt-1954-12-13-campinas-silver-rain
+    field: composition
+    description: Reported composition of the metal samples.
+    status: open
+    candidates:
+      - {value: "88.91 per cent tin, rest oxygen, nothing else", refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-paysdauge-1954-12-31-interplanetary-chronicle]}
+      - {value: solder, refs: [doc-menzel-boyd-1963-world-of-flying-saucers]}
+      - {value: "94 per cent tin, 2 per cent iron, 4 per cent impurities (1976)", refs: [doc-sifete-arquivo-ufo-alerta-brasil]}
+open_questions:
+  - id: oq-campinas54-newspapers
+    question: 'What did Correio Popular print on 14-24 December 1954, and which date does it give? Next to check: the newspaper issues in a Campinas archive or the Hemeroteca Digital Brasileira.'
+    records: [doc-correiopopular-1954-12-21-chuva-de-prata]
+  - id: oq-campinas54-fab
+    question: 'Is there a Brazilian Air Force report on the samples? Next to check: the UFO files at the Arquivo Nacional.'
+    records: [ana-fab-1954-campinas-solder]
+  - id: oq-campinas54-custody
+    question: Which samples reached the United States, Europe and SIFETE, and can any be tied to the 1954 collection?
+    records: [ana-sifete-1976-campinas-reanalysis, ana-menzel-boyd-1963-campinas]
+  - id: oq-campinas54-maney
+    question: 'What do Maney (Flying Saucer Review, 1962) and Fontes''s unpublished items add? Next to check: those items.'
+    records: [doc-maney-1962-fsr-campinas-sighting, doc-project1947-fontes-papers-inventory]
+claims_ledger:
+  - claim: Metal fell near a house in Campinas and was collected.
+    status_as_written: Reported by press and later writers; critics do not dispute that fragments were analysed.
+    refs: [doc-paysdauge-1954-12-31-interplanetary-chronicle, doc-apro-1957-07-bulletin-we-have-visitors, doc-menzel-boyd-1963-world-of-flying-saucers]
+  - claim: The metal was tin of a purity unknown on Earth.
+    status_as_written: The chemist's statement as reprinted; disputed by Menzel and Boyd; SIFETE called its own figure normal.
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-menzel-boyd-1963-world-of-flying-saucers, doc-sifete-arquivo-ufo-alerta-brasil]
+  - claim: The Air Force found solder.
+    status_as_written: Second-hand (1963); no Air Force document found.
+    refs: [doc-menzel-boyd-1963-world-of-flying-saucers]
+  - claim: One object wobbled, lost height to about 300 feet and spread liquid over a wide area.
+    status_as_written: Frank Edwards's telling, repeated by Vallee.
+    refs: [doc-vallee-1998-physical-analyses-ten-cases, doc-edwards-1966-flying-saucers-serious-business]
+narrative_drift:
+  - topic: The objects
+    earliest: 'French column, 31 Dec 1954 (from a Rio paper): three conical objects, one leaving a luminous trail.'
+    later: '1966 onward (Edwards, Vallee): three discs, one oscillating and losing height before releasing liquid.'
+    refs: [doc-paysdauge-1954-12-31-interplanetary-chronicle, doc-edwards-1966-flying-saucers-serious-business, doc-vallee-1998-physical-analyses-ten-cases]
+  - topic: Where the metal fell
+    earliest: '1954 and 1957: a patch in one garden or yard (the 1957 account adds nearby houses).'
+    later: '1998: a wide area including roofs, streets, sidewalks and drying clothes.'
+    refs: [doc-paysdauge-1954-12-31-interplanetary-chronicle, doc-apro-1957-07-bulletin-we-have-visitors, doc-vallee-1998-physical-analyses-ten-cases]
+  - topic: Who analysed it
+    earliest: '1954: chemists of a nearby factory.'
+    later: '1957 names Maffei at the Young laboratories; 1998 speaks of a government laboratory and a private chemist.'
+    refs: [doc-paysdauge-1954-12-31-interplanetary-chronicle, doc-apro-1957-07-bulletin-we-have-visitors, doc-vallee-1998-physical-analyses-ten-cases]
+record_meta: {created: '2026-12-07', updated: '2026-12-08', created_by: xenograph (claude)}
