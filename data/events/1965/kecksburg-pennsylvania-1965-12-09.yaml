@@ -85,6 +85,12 @@ members:
     - doc-usspacecom-1991-cosmos-96-statement
     - doc-whjb-1966-object-in-the-woods
     - doc-wired-2007-10-29-nasa-reopen-kecksburg-files
+    - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+    - doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+    - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+    - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+    - doc-newsherald-franklin-1965-12-10-meteor-hunted
+    - doc-patriotnews-1965-12-11-fiery-object-a-meteor
   people:
     - anon:toronto-airline-passenger-1965-12-09
     - group:great-lakes-fireball-1965-12-09-observers
@@ -132,6 +138,8 @@ members:
     - ana-gordon-kecksburg-unidentified-object
     - ana-ventre-2015-ge-mark-2
     - ana-dunning-2019-skeptoid-kecksburg
+    - ana-annear-1965-bolide
+    - ana-hess-bidelman-1965-fireball-meteor
 timeline:
   - when: 22 Nov 1965
     start: '1965-11-22'
@@ -206,8 +214,8 @@ timeline:
         strength: verified_primary
   - when: 9 Dec, ~6 p.m. (7 p.m. in the Evening Standard)
     start: 1965-12-09T18:00-05:00
-    what: The Mount Pleasant search gets under way after seven residents report a smoldering object (Press); the Evening
-      Standard has the search run from 7 p.m.
+    what: The Mount Pleasant search gets under way after seven residents report a smoldering object (Press); the
+      Evening Standard has the search run from 7 p.m.
     records:
       - rpt-1965-12-09-kecksburg-object-reported
     sources:
@@ -286,6 +294,26 @@ timeline:
         strength: verified_primary
       - ref: doc-iur-2005-kean-forty-years-of-secrecy
         strength: secondary_only
+  - when: 10 Dec 1965
+    start: '1965-12-10'
+    what: UPI's Pittsburgh story, in several Pennsylvania evening papers, reports the Mount Pleasant Township search
+      and the blue light; astronomers Wagman and Annear suggest meteors.
+    records:
+      - rpt-1965-12-09-great-lakes-fireball
+      - rpt-1965-12-10-kecksburg-blue-light
+      - ana-wagman-1965-geminid-meteor
+      - ana-annear-1965-bolide
+    sources:
+      - ref: doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+        strength: verified_primary
+      - ref: doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+        strength: verified_primary
+      - ref: doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+        strength: verified_primary
+      - ref: doc-leadertimes-1965-12-10-fireball-sighting-triggers
+        strength: verified_primary
+      - ref: doc-newsherald-franklin-1965-12-10-meteor-hunted
+        strength: verified_primary
   - when: 10 Dec, ~1 a.m.
     start: 1965-12-10T01:00-05:00
     what: Search called off (UPI page); news calls stop.
@@ -323,6 +351,14 @@ timeline:
         strength: verified_primary
       - ref: doc-si-1991-young-kecksburg-incident
         strength: secondary_only
+  - when: 11 Dec 1965
+    start: '1965-12-11'
+    what: 'AP roundup: astronomers Hess and Bidelman call it a meteor; the search near Kecksburg turned up nothing.'
+    records:
+      - ana-hess-bidelman-1965-fireball-meteor
+    sources:
+      - ref: doc-patriotnews-1965-12-11-fiery-object-a-meteor
+        strength: verified_primary
   - when: 28 Dec
     start: '1965-12-28'
     what: Foreign Technology Division identifies the Lapeer material as chaff.
@@ -491,6 +527,8 @@ conflicts:
         refs:
           - doc-bct-1965-12-10-countians-see-mystery-fireball
           - doc-pittsburgh-press-1965-12-10-fireball
+          - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
       - value: about 5:15 p.m. for the Kecksburg-area residents (Uniontown Evening Standard)
         refs:
           - doc-eveningstandard-1965-12-10-meteorite-search-fails
@@ -501,6 +539,9 @@ conflicts:
       - value: 4:?5 p.m. with the middle digit overwritten (duty log)
         refs:
           - doc-bb-dutylog-1965-12-09-kecksburg
+      - value: 4:46 p.m. in Indiana (UPI as printed by the Leader-Times)
+        refs:
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
     next_step: 'Lean: 4:15 looks like a slip carried through Blue Book''s papers, since every other source puts
       it at 4:40-4:50. Next: the JRASC paper''s time and the FAA logs it may cite.'
   - id: cf-kecksburg-trajectory
@@ -543,8 +584,8 @@ conflicts:
           - doc-bb-dutylog-1965-12-09-kecksburg
           - doc-bb-memos-1965-12-10-kecksburg
       - value: Kecksburg, Mount Pleasant Twp., about 30 miles south-east of Pittsburgh (press); woods off Route
-          982 about five miles from Route 31 (Pittsburgh Press); woods just outside Kecksburg near Mt. Pleasant, a small
-          fire (AP)
+          982 about five miles from Route 31 (Pittsburgh Press); woods just outside Kecksburg near Mt. Pleasant,
+          a small fire (AP)
         refs:
           - doc-bct-1965-12-10-countians-see-mystery-fireball
           - doc-pittsburgh-press-1965-12-10-fireball
@@ -570,9 +611,9 @@ conflicts:
     description: Whether anything was recovered at Kecksburg.
     status: open
     candidates:
-      - value: nothing found; search ended about 2 a.m. (Blue Book memos, UPI page, State Police per Young; Capt. Dussia
-          in the Uniontown Evening Standard, no fire, no marks, nothing on Geiger counters; the Air Force's three-man
-          team found no remnants, Pittsburgh Press)
+      - value: nothing found; search ended about 2 a.m. (Blue Book memos, UPI page, State Police per Young; Capt.
+          Dussia in the Uniontown Evening Standard, no fire, no marks, nothing on Geiger counters; the Air Force's
+          three-man team found no remnants, Pittsburgh Press)
         refs:
           - doc-bb-memo-1965-12-10-oakdale-calls
           - doc-bb-memos-1965-12-10-kecksburg
@@ -580,6 +621,12 @@ conflicts:
           - doc-si-1991-young-kecksburg-incident
           - doc-eveningstandard-1965-12-10-meteorite-search-fails
           - doc-pittsburgh-press-1965-12-10-fireball
+          - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+          - doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+          - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+          - doc-newsherald-franklin-1965-12-10-meteor-hunted
+          - doc-patriotnews-1965-12-11-fiery-object-a-meteor
       - value: residents, contrary to the State Police, said they saw something flash in the ground at three different
           times (Uniontown Evening Standard, 10 Dec 1965); a fireman reported blue flashes close to the ground (Indiana
           Gazette)
@@ -685,12 +732,18 @@ conflicts:
       - value: 25 men in the official party, 150 onlookers (UPI page)
         refs:
           - doc-bct-1965-12-10-countians-see-mystery-fireball
+          - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+          - doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+          - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+          - doc-newsherald-franklin-1965-12-10-meteor-hunted
       - value: Kecksburg firemen, a State Police detail and four members of 'the Army's 662nd Radar Unit from Pittsburgh',
           over 15 square miles from 7 p.m. to 2 a.m. (Uniontown Evening Standard)
         refs:
           - doc-eveningstandard-1965-12-10-meteorite-search-fails
-      - value: State Police from Greensburg, Army and Air Force officials, scientists and Kecksburg firemen over 75 acres,
-          150 onlookers; the Air Force said a three-man team from its 662nd Radar Squadron at Oakdale (Pittsburgh Press)
+      - value: State Police from Greensburg, Army and Air Force officials, scientists and Kecksburg firemen over
+          75 acres, 150 onlookers; the Air Force said a three-man team from its 662nd Radar Squadron at Oakdale
+          (Pittsburgh Press)
         refs:
           - doc-pittsburgh-press-1965-12-10-fireball
       - value: a team dispatched from the Pittsburgh area (Quintanilla, via AP)
@@ -750,11 +803,37 @@ conflicts:
       - value: about an hour after the search was called off at 1 a.m. (UPI page)
         refs:
           - doc-bct-1965-12-10-countians-see-mystery-fireball
+          - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+          - doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+          - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+          - doc-newsherald-franklin-1965-12-10-meteor-hunted
       - value: shortly before the search broke off about 2 a.m. (Pittsburgh Press)
         refs:
           - doc-pittsburgh-press-1965-12-10-fireball
     next_step: 'Lean: both near 2 a.m.; the end of the search is 1 a.m. in one and 2 a.m. in the other. Next: the
       Tribune-Review and the Press page one.'
+  - id: cf-kecksburg-states-count
+    record: rpt-1965-12-09-great-lakes-fireball
+    field: location
+    description: Over how many states the 10 December 1965 press said the fireball was seen.
+    status: open
+    candidates:
+      - value: six states and Canada (Daily Notes headline)
+        refs:
+          - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+      - value: seven states and Canada (Daily Notes text; New Castle News)
+        refs:
+          - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+          - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+      - value: nine states and Canada (Daily Republican; Leader-Times)
+        refs:
+          - doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+      - value: at least ten states and southern Canada, from California east (News-Herald)
+        refs:
+          - doc-newsherald-franklin-1965-12-10-meteor-hunted
+    next_step: 'Lean: none needed; the counts differ by edition of one UPI story.'
 narrative_drift:
   - topic: What came down at Kecksburg
     earliest: a smoldering object reported by residents; a blue light and an odor; nothing found (1965)
@@ -775,9 +854,9 @@ narrative_drift:
       - doc-wired-2007-10-29-nasa-reopen-kecksburg-files
       - doc-ap-2005-12-09-nasa-under-pressure
   - topic: Who searched
-    earliest: a three-man Oakdale team with the State Police (Blue Book; the Air Force in the Pittsburgh Press, 10 Dec
-      1965); four men of 'the Army's 662nd Radar Unit' with firemen and State Police (Uniontown Evening Standard, same
-      day)
+    earliest: a three-man Oakdale team with the State Police (Blue Book; the Air Force in the Pittsburgh Press,
+      10 Dec 1965); four men of 'the Army's 662nd Radar Unit' with firemen and State Police (Uniontown Evening Standard,
+      same day)
     later: hundreds of the 'Army's' radar squadron (1966); armed soldiers and men in suits, radiation suits (2003-2015)
     refs:
       - doc-bb-dutylog-1965-12-09-kecksburg
@@ -787,8 +866,8 @@ narrative_drift:
       - doc-triblive-2003-kecksburg-ufo-debate-renewed
       - doc-post-gazette-2015-12-06-kecksburg-ufo-identified
   - topic: Time
-    earliest: 2115Z / 4:15 p.m. (Blue Book); 4:40-4:50 p.m. (press, magazine); about 5:15 p.m. for the Kecksburg residents
-      (Uniontown Evening Standard, 10 Dec 1965)
+    earliest: 2115Z / 4:15 p.m. (Blue Book); 4:40-4:50 p.m. (press, magazine); about 5:15 p.m. for the Kecksburg
+      residents (Uniontown Evening Standard, 10 Dec 1965)
     later: 4:45-4:47 p.m. as the landing time at Kecksburg (2005-2015)
     refs:
       - doc-bb-card-1965-12-09-kecksburg
@@ -807,8 +886,8 @@ narrative_drift:
       - doc-post-gazette-2015-12-06-kecksburg-ufo-identified
   - topic: Contemporary media
     earliest: no acorn shape and no recovery in the 1965 sources read (UPI page; Uniontown Evening Standard 'Meteorite
-      Search Fails'; Pittsburgh Press; AP in the Post-Gazette); a smoldering object, blue smoke, a small fire, a flash
-      in the ground
+      Search Fails'; Pittsburgh Press; AP in the Post-Gazette); a smoldering object, blue smoke, a small fire, a
+      flash in the ground
     later: an acorn-shaped object landed gently 'according to media accounts at the time' (AP, 2005)
     refs:
       - doc-bct-1965-12-10-countians-see-mystery-fireball
@@ -816,6 +895,12 @@ narrative_drift:
       - doc-pittsburgh-press-1965-12-10-fireball
       - doc-post-gazette-1965-12-10-fireball
       - doc-ap-2005-12-09-nasa-under-pressure
+      - doc-newcastlenews-1965-12-10-ball-of-fire-poses-mystery
+      - doc-dailyrepublican-monongahela-1965-12-10-fireball-nine-states
+      - doc-dailynotes-canonsburg-1965-12-10-reports-of-fireball
+      - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+      - doc-newsherald-franklin-1965-12-10-meteor-hunted
+      - doc-patriotnews-1965-12-11-fiery-object-a-meteor
   - topic: NASA on Cosmos 96
     earliest: no space debris entered that day (Air Force, 1965)
     later: could not have been Cosmos 96 (Johnson, 2003), then appeared to be a Russian satellite (NASA spokesperson,
@@ -830,7 +915,8 @@ open_questions:
       the Pittsburgh Press of 11 December, the Indiana Gazette page one, other pages or editions of the Post-Gazette (the
       three-man team sent to Kecksburg and Erie that Young cites), the Erie Daily Times and the Beaver County Times front
       page say on 10-11 December 1965? The Press pp. 1 and 6, the Post-Gazette p. 6, the Evening Standard (both editions,
-      with p. 5), the Harrisburg Patriot, the Somerset Daily American and the Indiana Gazette p. 4 are now read.
+      with p. 5), the Harrisburg Patriot, the Somerset Daily American and the Indiana Gazette p. 4 are now read. (Six
+      further Pennsylvania papers with 10 Dec stories and the AP roundup of 11 Dec were read on 7 Dec 2026.)
     next_sources:
       - doc-tribune-review-1965-12-10-county-ufo-falls-near-kecksburg
       - doc-tribune-review-1965-12-10-city-searchers-fail
@@ -875,8 +961,9 @@ claims_ledger:
       - doc-bct-1965-12-10-countians-see-mystery-fireball
   - claim: An object crashed in the woods at Kecksburg.
     status_as_written: Reported by residents in 1965 (a smoldering object, blue smoke, a boy who said it struck the
-      ground, flashes in the ground at three times, a wire story that the object was found); the searches found nothing and the State Police and Air Force
-      called it a meteor the next day; astronomers put the fireball's end over Lake Erie.
+      ground, flashes in the ground at three times, a wire story that the object was found); the searches found nothing
+      and the State Police and Air Force called it a meteor the next day; astronomers put the fireball's end over Lake
+      Erie.
     refs:
       - doc-bct-1965-12-10-countians-see-mystery-fireball
       - doc-eveningstandard-1965-12-10-meteorite-search-fails

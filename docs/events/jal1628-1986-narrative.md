@@ -92,6 +92,8 @@ On 30 December 1986 FAA Public Affairs handed out Derry's notes in list form (`d
 
 The case became public in late December, after inquiries by Japanese news media, according to Maccabee (`doc-maccabee-1987-03-iur-fantastic-flight`). A statement attributed to the FAA on 29 December is quoted by Hall: the FAA was "accepting the descriptions of the crew" but "unable to support what they saw" (`doc-faa-1986-12-29-jal1628-statement`, not seen). The FAA then interviewed each crew member separately.
 
+AP stories of 5 January, read on the page in four Alaska papers, printed FAA spokesman Paul Steucke's account of the re-interview: three lights seen at 6:19 p.m. AST (an hour later than the transcript's 0219Z, `cf-jal1628-first-sighting-time`), two small and one a darkened globe about two aircraft carriers across, only the large one on the weather radar, a full circle flown south of Fairbanks, the military returns taken as clutter and the FAA blip as a split image, and alcohol and drugs ruled out (`doc-juneauempire-1987-01-05-faa-steps-up-inquiry-ufo`, `doc-adn-1987-01-05-public-interest-spurs-faa-ufo-investigation`, `doc-peninsulaclarion-1987-01-05-faa-steps-up-alaska-ufo-inquiry`, `doc-sitkasentinel-1987-01-05-faa-checking-into-ufo-over-alaska`). On the 12th the Juneau Empire reported the captain's sighting of the 11th and Steucke's speculation about village lights on ice crystals (`doc-juneauempire-1987-01-12-ufo-returns-pilot-sees-lights-again`; stub `evt-jal628-alaska-1987-01-11`).
+
 ### The captain, 2 January 1987
 
 Richard O. Gordon of the Anchorage Flight Standards office interviewed the captain, with interpreters from the FAA (Sayoko Mimoto) and JAL (Frank Fujii) (`doc-faa-1987-01-02-terauchi-interview`):

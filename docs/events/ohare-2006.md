@@ -8,14 +8,14 @@ Reports say what was reported. The FAA's "weather phenomenon", United's "no reco
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 41 | 23 verified, 10 known_unlocated, 3 secondary_only, 3 verified_ocr, 2 located |
+| Documents | 42 | 26 verified, 8 known_unlocated, 3 secondary_only, 3 verified_ocr, 2 located |
 | People | 33 | 22 named (public role or publicly tied to the case), 7 groups, 4 pseudonymous individuals |
-| Analyses | 15 | 14 different authors |
+| Analyses | 16 | 15 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
 | Conflicts | 16 | 16 open |
 | Open questions | 10 |  |
-| Timeline entries | 44 |  |
+| Timeline entries | 45 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -27,6 +27,8 @@ All times are Central Standard Time (CST, UTC-6) unless marked UTC. The core is 
 Weather (`ctx-wx-2006-11-07-ohare`): the ORD observations at 15:51 and 16:51 report overcast at 1,900 ft, 4-5 miles visibility in haze, no precipitation, a light west wind and 12 C (53 F). The overcast had risen from 1,100 ft at midday. The nearest soundings (Lincoln IL and Davenport IA, 18:00) put the first sub-zero level near 3,150-3,260 m (about 10,300-10,700 ft). The brief that set up this compilation mentioned light rain; the afternoon observations report haze only, and NARCAP says a few light showers fell earlier in the day.
 
 Daylight (`ctx-astro-2006-11-07-ohare`): sunset was at 16:38, with civil twilight lasting until 17:07. The Sun stood 3.2 degrees up at 16:15 and 0.6 degrees at 16:30, behind the overcast. The Moon was below the horizon.
+
+**Added 7 December 2026 (read on Newspapers.com page images):** the AP story in the Moline Dispatch of 2 January 2007, Kean's op-ed as printed in the Sacramento Bee of 25 February, Hilkevitch's Perspective essay of 7 January (first part) and Eric Zorn's column of the same day, now an attributed analysis.
 
 ## 2. Reports
 

@@ -8,14 +8,14 @@ Reports say what was reported. The Blue Book verdict, the astronomers' trajector
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 58 | 33 verified, 14 known_unlocated, 5 verified_ocr, 3 sought, 3 located |
+| Documents | 64 | 39 verified, 14 known_unlocated, 5 verified_ocr, 3 sought, 3 located |
 | People | 31 | 26 named (public role or publicly tied to the case), 4 groups, 1 pseudonymous individuals |
-| Analyses | 14 | 13 different authors |
+| Analyses | 16 | 15 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 11 | 10 open, 1 resolved_by_primary |
+| Conflicts | 12 | 11 open, 1 resolved_by_primary |
 | Open questions | 6 |  |
-| Timeline entries | 32 |  |
+| Timeline entries | 34 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -27,6 +27,8 @@ The event covers the fireball of 9 December 1965 (about 4:40-4:50 p.m. EST in mo
 Times are Eastern Standard Time (UTC-05:00). Kecksburg is about 40.18 N, 79.46 W (set by hand).
 
 Stubs for events mentioned along the way: `evt-westall-victoria-1966` (cited by Skeptoid), `evt-harrisburg-pennsylvania-1989` and `evt-east-coast-fireball-1990-01-28` (both cited by Young 1991). The Beaver County Times page also mentions Gemini 7 (`evt-gemini-7-1965`).
+
+**Added 7 December 2026 (read on Newspapers.com page images):** UPI's story of 10 December in the New Castle News, Monongahela Daily Republican, Canonsburg Daily Notes, Kittanning Leader-Times and Franklin News-Herald, and the AP roundup of 11 December in the Harrisburg Patriot. They add three astronomers' same-week meteor readings as analyses, a conflict over the number of states, and two stubs (`evt-humboldt-county-california-fireball-1965-12-09`, `evt-butler-county-pennsylvania-meteorite-1938`).
 
 ## 2. Reports
 

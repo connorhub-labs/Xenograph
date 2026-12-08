@@ -8,13 +8,15 @@ description: Two days after a Japanese submarine shelled the Ellwood oil field n
   beams. Observers reported anything from a balloon with a red flare to two, ten, twenty-five or hundreds of planes; others
   saw none. No bombs fell and nothing was shot down; shell fragments damaged property and two to five deaths (traffic, heart
   attacks) were blamed on the alarm. Navy Secretary Knox called it a false alarm (25 Feb); Army Chief of Staff Marshall's
-  memo to Roosevelt and War Secretary Stimson spoke of up to fifteen planes, perhaps flown by enemy agents (26 Feb). Later
-  official accounts (1945-1949) put it down to weather balloons and shell bursts; from the late 1980s the heavily retouched
-  Los Angeles Times photograph was retold as a UFO.
+  memo to Roosevelt and War Secretary Stimson spoke of up to fifteen planes, perhaps flown by enemy agents (26 Feb). On
+  2 March Maj. Gen. Mark Clark told West Coast legislators of three to five light planes, probably from submarines; on 5
+  March Stimson said the commercial-plane theory was a report's, not necessarily his. Later official accounts (1945-1949)
+  put it down to weather balloons and shell bursts; from the late 1980s the heavily retouched Los Angeles Times photograph
+  was retold as a UFO.
 period:
   start: 1942-02-23T19:05-07:00
-  end: '1942-02-27'
-  note: From the Ellwood shelling to the editorials of 27-28 Feb; later records run to 2018.
+  end: '1942-03-05'
+  note: From the Ellwood shelling to the War Department statements of 2-5 March; later records run to 2018.
 region: Los Angeles County and Santa Barbara County, California, United States
 category: uap
 write_up: docs/events/battle-of-los-angeles-1942.md
@@ -32,6 +34,8 @@ members:
     - rpt-1942-02-25-shell-damage
     - rpt-1942-02-25-blackout-deaths
     - rpt-1942-02-25-hoover-street-plane-shot-down
+    - rpt-1942-02-25-inglewood-police-plane-counts
+    - rpt-1942-02-25-redondo-beach-no-planes-seen
   documents:
     - doc-wd-1942-02-26-marshall-memo-air-alarm
     - doc-fdr-1942-02-26-letter-to-stimson-air-alarms
@@ -95,6 +99,17 @@ members:
     - doc-laexaminer-1942-02-25-front-page
     - doc-longbeach-1942-02-25-press-telegram
     - doc-santamonica-1942-02-25-evening-outlook
+    - doc-latimes-1942-02-26-information-please-editorial
+    - doc-latimes-1942-02-26-gunfire-routs-complacency
+    - doc-latimes-1942-02-26-zeman-reporter-police-see-planes
+    - doc-latimes-1942-02-27-stimson-says-15-planes
+    - doc-latimes-1942-02-27-enemy-bases-hunted
+    - doc-latimes-1942-02-27-editorial-no-time-for-squabbling
+    - doc-latimes-1942-02-28-raid-inquiries-demanded
+    - doc-latimes-1942-02-28-letter-from-one-on-duty
+    - doc-latimes-1942-03-03-raiders-planes-off-subs
+    - doc-latimes-1942-03-06-stimson-clarifies
+    - doc-latimes-1992-02-25-night-of-wartime-infamy
   people:
     - person:henry-l-stimson
     - person:frank-knox
@@ -126,6 +141,9 @@ members:
     - group:ellwood-1942-02-23-witnesses
     - person:jules-kinsler
     - anon:la-1942-02-25-hoover-street-motorist
+    - person:mark-w-clark
+    - group:inglewood-1942-02-25-police-observers
+    - anon:redondo-beach-1942-02-25-sailor-observer
   analyses:
     - ana-gillette-1942-02-28-ball-lightning
     - ana-knox-1942-02-25-false-alarm
@@ -146,6 +164,8 @@ members:
     - ana-harnisch-2011-03-13-negatives-partly-authentic
     - ana-holman-2011-04-20-small-cloud
     - ana-boissoneault-2018-radar-weather-balloon
+    - ana-clark-1942-03-02-submarine-planes
+    - ana-stimson-1942-03-05-theory-from-report
   context:
     - ctx-astro-1942-02-25-los-angeles
 timeline:
@@ -426,6 +446,35 @@ timeline:
         strength: verified_primary
       - ref: doc-eveningstar-1942-02-26-stimson-hints-rented-planes
         strength: verified_primary
+  - when: 26 Feb 1942
+    start: '1942-02-26'
+    what: 'The Times prints the searchlight photograph (caption: an ''object'' over the Culver City area, the blobs being
+      shell bursts), a front-page editorial asking for information, and eyewitness stories by Sherman and Zeman.'
+    records:
+      - rpt-1942-02-25-barrage-searchlight-objects
+      - rpt-1942-02-25-inglewood-police-plane-counts
+    sources:
+      - ref: doc-latimes-1942-02-26-information-please-editorial
+        strength: verified_primary
+      - ref: doc-latimes-1942-02-26-searchlight-photograph
+        strength: verified_primary
+      - ref: doc-latimes-1942-02-26-gunfire-routs-complacency
+        strength: verified_primary
+      - ref: doc-latimes-1942-02-26-zeman-reporter-police-see-planes
+        strength: verified_primary
+  - when: 26-27 Feb 1942
+    start: '1942-02-26'
+    what: Authorities begin searching southern California for hidden air bases; West Coast members of Congress attack the
+      conflicting accounts and on 27 Feb press for inquiries.
+    records:
+      - rpt-1942-02-25-barrage-searchlight-objects
+    sources:
+      - ref: doc-latimes-1942-02-27-enemy-bases-hunted
+        strength: verified_primary
+      - ref: doc-latimes-1942-02-27-knox-assailed
+        strength: verified_primary
+      - ref: doc-latimes-1942-02-28-raid-inquiries-demanded
+        strength: verified_primary
   - when: 27-28 Feb 1942
     start: '1942-02-27'
     what: Editorials in the Evening Star, the Washington Post and the New York Times criticize the conflicting statements;
@@ -444,12 +493,23 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: 28 Feb 1942
     start: '1942-02-28'
-    what: The Times prints readers' letters on the alarm, one proposing ball lightning for the photographed object.
+    what: 'The Times prints readers'' letters on the alarm: a Redondo Beach reader reports a clear sky with no plane;
+      Gillette proposes, from the photograph, a globular cloud or ball lightning.'
     records:
       - doc-latimes-1942-02-28-questions-answered
+      - rpt-1942-02-25-redondo-beach-no-planes-seen
       - ana-gillette-1942-02-28-ball-lightning
     sources:
       - ref: doc-latimes-1942-02-28-questions-answered
+        strength: verified_primary
+  - when: 2 Mar 1942
+    start: '1942-03-02'
+    what: Maj. Gen. Mark Clark tells West Coast legislators three to five light planes, probably from submarines, flew over;
+      Knox says the Army should have the last word.
+    records:
+      - ana-clark-1942-03-02-submarine-planes
+    sources:
+      - ref: doc-latimes-1942-03-03-raiders-planes-off-subs
         strength: verified_primary
   - when: 5 Mar 1942
     start: '1942-03-05'
@@ -461,6 +521,14 @@ timeline:
         strength: located
       - ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
         strength: verified_ocr_or_transcription
+  - when: 5 Mar 1942
+    start: '1942-03-05'
+    what: Stimson says the commercial-plane theory came from a report and did not necessarily represent his own views.
+    records:
+      - ana-stimson-1942-03-05-theory-from-report
+    sources:
+      - ref: doc-latimes-1942-03-06-stimson-clarifies
+        strength: verified_primary
   - when: 29 Oct - 2 Nov 1945
     start: '1945-10-29'
     what: The Times reports the Fourth Air Force history's unidentified planes, possibly Japanese, and Japanese statements
@@ -545,6 +613,14 @@ timeline:
         strength: secondary_only
       - ref: doc-mj12-1942-03-05-marshall-roosevelt-memo
         strength: located
+  - when: 25 Feb 1992
+    start: '1992-02-25'
+    what: Jack Smith's 50th-anniversary column (1,433 rounds, five deaths, weather balloons).
+    records:
+      - rpt-1942-02-25-blackout-deaths
+    sources:
+      - ref: doc-latimes-1992-02-25-night-of-wartime-infamy
+        strength: verified_primary
   - when: 15 Sep 2009
     start: '2009-09-15'
     what: 'Skeptoid #171: jittery nerves; the photo shows smoke; the UFO version dates from the 1980s.'
@@ -644,9 +720,10 @@ conflicts:
         refs:
           - doc-wd-1942-02-26-marshall-memo-air-alarm
           - doc-eveningstar-1942-02-26-stimson-hints-rented-planes
-      - value: 4:14 a.m. (Wikipedia)
+      - value: 4:14 a.m. (AP printing Marshall's memorandum in the Times, 27 Feb; Wikipedia)
         refs:
           - doc-wikipedia-battle-of-los-angeles
+          - doc-latimes-1942-02-27-stimson-says-15-planes
       - value: intermittent for nearly two hours (UP, 25 Feb)
         refs:
           - doc-detroittimes-1942-02-25-guns-rout-plane
@@ -666,6 +743,7 @@ conflicts:
           - doc-wdnews-1942-02-26-planes-piloted-by-enemy-agents
           - doc-eveningstar-1942-02-27-spreading-alarm
           - doc-skeptoid-2009-09-15-battle-of-los-angeles
+          - doc-latimes-1942-02-27-stimson-says-15-planes
       - value: 1,440 (AAF history; Airminded)
         refs:
           - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
@@ -673,6 +751,7 @@ conflicts:
       - value: 1,433 (Jack Smith, 1992)
         refs:
           - doc-latimes-2017-02-25-battle-of-la-turns-75
+          - doc-latimes-1992-02-25-night-of-wartime-infamy
       - value: over 1,400 (Wikipedia; Smithsonian; LAist)
         refs:
           - doc-wikipedia-battle-of-los-angeles
@@ -683,7 +762,7 @@ conflicts:
   - id: cf-bla-plane-count
     record: rpt-1942-02-25-barrage-searchlight-objects
     field: features.object_count
-    description: How many planes the Army said were over Los Angeles.
+    description: How many planes were over Los Angeles, as the Army and observers gave it.
     status: open
     candidates:
       - value: as many as fifteen (GHQ via Marshall, 26 Feb; Stimson to the press)
@@ -692,6 +771,7 @@ conflicts:
           - doc-eveningstar-1942-02-26-stimson-hints-rented-planes
           - doc-wdnews-1942-02-26-planes-piloted-by-enemy-agents
           - doc-mcallen-1942-02-26-stimson-15-planes
+          - doc-latimes-1942-02-27-stimson-says-15-planes
       - value: one to five (local commanders after the hearings, WDC report of 26 Feb; announced by Stimson per the AAF
           history; 'up to five' in Airminded)
         refs:
@@ -702,6 +782,7 @@ conflicts:
           - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
           - doc-eveningstar-1942-02-25-knox-calls-raid-false-alarm
           - doc-aaj-1949-05-murphy-ninth-army-aaa
+          - doc-latimes-1942-02-28-questions-answered
       - value: about 25 (a coast artillery colonel); ten in V formation (a flier); fifteen, then smoke (the acting brigade
           commander)
         refs:
@@ -715,12 +796,23 @@ conflicts:
         refs:
           - doc-laexaminer-1942-02-25-air-raiders-repelled
           - doc-dailybreeze-1942-02-25-lights-sweep-skies
+      - value: three to five light planes, no more than five at once (Maj. Gen. Clark, 2 Mar)
+        refs:
+          - doc-latimes-1942-03-03-raiders-planes-off-subs
+      - value: seven to nine, or 150-200 (Inglewood police and a jail matron)
+        refs:
+          - doc-latimes-1942-02-26-zeman-reporter-police-see-planes
+      - value: nine silvery-looking planes (a naval observer, per the Long Beach police chief)
+        refs:
+          - doc-latimes-1942-02-27-enemy-bases-hunted
     related_analyses:
       - ana-marshall-1942-02-26-commercial-planes
       - ana-stimson-1942-02-26-fifteen-planes
       - ana-wdc-1942-02-26-one-to-five-planes
-    next_step: 'Lean: none. The 1942 press reports Stimson''s 15; the AAF history''s statement that he announced one to
-      five has no 1942 source read here. Next: transcript of Stimson''s 26 Feb press conference; the WDC report of 26 Feb.'
+      - ana-clark-1942-03-02-submarine-planes
+      - ana-stimson-1942-03-05-theory-from-report
+    next_step: 'Lean: none. The War Department figure moved from up to fifteen (26 Feb) to three to five (2 Mar). Next:
+      the record of Clark''s briefing; the joint Army-Navy statement the Times expected that week.'
   - id: cf-bla-deaths
     record: rpt-1942-02-25-blackout-deaths
     field: features.object_count
@@ -738,11 +830,14 @@ conflicts:
           Angeles Times p. 1, 26 Feb)'
         refs:
           - doc-latimes-1942-02-26-army-says-alarm-real
+          - doc-latimes-1942-02-26-alarm-real-raid-mystery-unsolved
+          - doc-latimes-1942-02-26-five-deaths-laid-to-blackouts
       - value: 'five: three car accidents, two heart attacks (Jack Smith 1992; Wikipedia; Harnisch 2011)'
         refs:
           - doc-latimes-2017-02-25-battle-of-la-turns-75
           - doc-wikipedia-battle-of-los-angeles
           - doc-harnisch-2011-02-21-battle-of-los-angeles
+          - doc-latimes-1992-02-25-night-of-wartime-infamy
       - value: at least one from heart failure, plus traffic accidents (AAF history)
         refs:
           - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
@@ -753,8 +848,11 @@ conflicts:
         refs:
           - doc-latimes-1942-02-26-alarm-real-raid-mystery-unsolved
           - doc-latimes-1942-02-26-five-deaths-laid-to-blackouts
-    next_step: 'Lean: the Times'' p. 1 (read at full resolution) accounts for all five. Counts rose from 2 to 5 over 25-26
-      Feb as reports came in. Next: coroner''s records.'
+      - value: six (Los Angeles Times editorial, 27 Feb)
+        refs:
+          - doc-latimes-1942-02-27-editorial-no-time-for-squabbling
+    next_step: 'Lean: the Times'' p. 1 (read at full resolution) accounts for five, and counts rose from 2 to 5 over 25-26
+      Feb as reports came in; the 27 Feb editorial''s six is unexplained. Next: coroner''s records.'
   - id: cf-bla-dead-ages
     record: rpt-1942-02-25-blackout-deaths
     field: details
@@ -794,12 +892,16 @@ conflicts:
         refs:
           - doc-aaj-1949-05-murphy-ninth-army-aaa
           - doc-latimes-2017-02-25-battle-of-la-turns-75
+          - doc-latimes-1992-02-25-night-of-wartime-infamy
       - value: the Moon had set at 2:30 a.m. (Skeptoid, 2009)
         refs:
           - doc-skeptoid-2009-09-15-battle-of-los-angeles
       - value: 'computed: Moon 71 per cent lit, 12 deg up at 02:25, set about 03:28 PWT'
         refs:
           - ctx-astro-1942-02-25-los-angeles
+      - value: a clear, star-filled sky seen by starlight; no cloud (Sherman, Times, 26 Feb; no Moon mentioned)
+        refs:
+          - doc-latimes-1942-02-26-gunfire-routs-complacency
     related_analyses:
       - ana-dunning-2009-smoke-and-nerves
     next_step: 'Lean: the computation fits the ''moonlit'' accounts for the first part of the alert; the Moon set during
@@ -851,6 +953,9 @@ conflicts:
       - value: 7:15 p.m. (Wikipedia)
         refs:
           - doc-wikipedia-battle-of-los-angeles
+      - value: 7:05 p.m., first flash (Los Angeles Times, 25 Feb)
+        refs:
+          - doc-latimes-1942-02-25-readiness-ellwood
   - id: cf-bla-ellwood-shells
     record: rpt-1942-02-23-ellwood-shelling
     field: details
@@ -861,6 +966,7 @@ conflicts:
         refs:
           - doc-eveningstar-1942-02-24-sub-hurled-25-shells
           - doc-skeptoid-2009-09-15-battle-of-los-angeles
+          - doc-latimes-1942-02-25-readiness-ellwood
       - value: about 15 (refinery superintendent via the Navy)
         refs:
           - doc-eveningstar-1942-02-24-sub-hurled-25-shells
@@ -918,6 +1024,9 @@ conflicts:
           - doc-wd-1942-02-26-marshall-memo-air-alarm
           - doc-dailybreeze-1942-02-25-lights-sweep-skies
           - doc-latimes-1942-02-26-miles-air-raid-story
+          - doc-latimes-1942-02-27-stimson-says-15-planes
+          - doc-latimes-1942-02-27-enemy-bases-hunted
+          - doc-latimes-1992-02-25-night-of-wartime-infamy
     next_step: 'Lean: none. No wreckage is reported in any source read. Next: police logs.'
   - id: cf-bla-ellwood-distance
     record: rpt-1942-02-23-ellwood-shelling
@@ -934,6 +1043,31 @@ conflicts:
       - value: 2,500 yards (AAF history)
         refs:
           - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+      - value: less than a mile off the loading piers (Los Angeles Times, 25 Feb)
+        refs:
+          - doc-latimes-1942-02-25-readiness-ellwood
+  - id: cf-bla-interceptors
+    record: rpt-1942-02-25-barrage-searchlight-objects
+    field: details
+    description: Whether US planes went up during the alarm.
+    status: open
+    candidates:
+      - value: American planes went into action quickly (an unnamed official source, Times 26 Feb); an officer believed
+          he saw dogfights
+        refs:
+          - doc-latimes-1942-02-26-alarm-real-raid-mystery-unsolved
+          - doc-latimes-1942-02-26-zeman-reporter-police-see-planes
+      - value: no US Army planes took off, because of the anti-aircraft fire (another source, Times 26 Feb)
+        refs:
+          - doc-latimes-1942-02-26-alarm-real-raid-mystery-unsolved
+      - value: no American Army or Navy planes were in action (Marshall's memorandum, read by Stimson)
+        refs:
+          - doc-wd-1942-02-26-marshall-memo-air-alarm
+          - doc-latimes-1942-02-27-stimson-says-15-planes
+      - value: interceptors waited with motors running for a larger attack (Clark, 2 Mar)
+        refs:
+          - doc-latimes-1942-03-03-raiders-planes-off-subs
+    next_step: 'Next: 4th Interceptor Command operations records.'
 open_questions:
   - id: oq-bla-4thaa-history
     question: What does the History of the 4th AA Command (pp. 113-121) say about the balloons released, the witness hearings
@@ -982,13 +1116,15 @@ open_questions:
       - doc-4thaf-1945-historical-study-iii-2
       - doc-aaf-1942-02-a2-daily-summaries
   - id: oq-bla-deaths
-    question: Do coroner's records bear out the five deaths the Times attributed to the blackout, and their causes?
+    question: The Times of 26 Feb lists five dead (three traffic, two heart attacks) and its editorial of 27 Feb says six.
+      Who was the sixth, if there was one, and do coroner's records tie each death to the alarm?
     records:
       - rpt-1942-02-25-blackout-deaths
     next_sources:
-      - doc-latimes-1942-02-26-army-says-alarm-real
+      - doc-latimes-1942-02-27-editorial-no-time-for-squabbling
   - id: oq-bla-photo
     question: Who took the searchlight photograph, from where and at what time, and what exactly do the UCLA negatives show?
+      The 26 Feb caption places the 'object' over the Culver City area and names no photographer.
     records:
       - ana-harnisch-2011-03-13-negatives-partly-authentic
       - ana-holman-2011-04-20-small-cloud
@@ -996,7 +1132,8 @@ open_questions:
       - doc-latimes-1942-02-26-searchlight-photograph
       - doc-harnisch-2011-03-13-saucers-over-la-part7
   - id: oq-bla-miles
-    question: What does Marvin Miles's full 26 February story say about the 'objects' and where he watched from?
+    question: Where did Marvin Miles watch from? His 26 Feb story, now read in full, describes 'objects' in the beams but
+      gives no vantage point.
     records:
       - rpt-1942-02-25-barrage-searchlight-objects
     next_sources:
@@ -1029,16 +1166,30 @@ open_questions:
       - ctx-astro-1942-02-25-los-angeles
       - ana-holman-2011-04-20-small-cloud
     next_sources: []
+  - id: oq-bla-clark-briefing
+    question: Does a record survive of Clark's 2 Mar briefing, what detection data did it rest on, and was the joint Army-Navy
+      statement the Times expected ever issued?
+    records:
+      - ana-clark-1942-03-02-submarine-planes
+    next_sources:
+      - doc-latimes-1942-03-03-raiders-planes-off-subs
+  - id: oq-bla-congress
+    question: Did the House Military Affairs Committee or the Pacific Coast committee question Stimson and Knox on the record?
+    records:
+      - rpt-1942-02-25-barrage-searchlight-objects
+    next_sources:
+      - doc-latimes-1942-02-28-raid-inquiries-demanded
 claims_ledger:
   - claim: Enemy planes, perhaps fifteen, flew over Los Angeles.
     status_as_written: GHQ's report to Marshall and Stimson's statement of 26 Feb 1942 said probably, up to fifteen; local
-      commanders said one to five; Knox and the Fourth Air Force said none; the Japanese said after the war that they sent
-      none.
+      commanders said one to five; Clark said three to five on 2 Mar; Knox and the Fourth Air Force said none; the Japanese
+      said after the war that they sent none.
     refs:
       - doc-wd-1942-02-26-marshall-memo-air-alarm
       - doc-eveningstar-1942-02-26-stimson-hints-rented-planes
       - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
       - doc-eveningstar-1942-02-25-knox-calls-raid-false-alarm
+      - doc-latimes-1942-03-03-raiders-planes-off-subs
   - claim: Four Japanese planes were shot down, one in flames at a Hollywood intersection.
     status_as_written: In a WDC report of 25 Feb as summarized by the AAF history, and in a motorist's account to the Examiner;
       the WDC also said none were shot down, Marshall's memo says none, a reported crash at 190th and Vermont proved false,
@@ -1058,12 +1209,14 @@ claims_ledger:
       - doc-latimes-2017-02-25-battle-of-la-turns-75
   - claim: Five people died.
     status_as_written: Two in the first wire reports, four in UP's of 26 Feb, five in the Times of 26 Feb and later
-      accounts (three traffic, two heart attacks); none attributed to shell fragments in the sources read.
+      accounts (three traffic, two heart attacks), six in its editorial of 27 Feb; none attributed to shell fragments
+      in the sources read.
     refs:
       - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
       - doc-wdnews-1942-02-26-planes-piloted-by-enemy-agents
       - doc-latimes-1942-02-26-army-says-alarm-real
       - doc-latimes-2017-02-25-battle-of-la-turns-75
+      - doc-latimes-1942-02-27-editorial-no-time-for-squabbling
   - claim: A weather balloon set off the firing.
     status_as_written: Murphy (1949) says an AA regiment's weather balloon released about 1 a.m.; the AAF history says meteorological
       balloons may well have caused the initial alarm; no release record has been read.
@@ -1098,7 +1251,7 @@ narrative_drift:
     earliest: Two over Long Beach, or two flights; at least 50 (Long Beach police, per the Examiner); up to 200 in civilian
       reports (25 Feb press)
     later: As many as fifteen (GHQ and Stimson, 26 Feb); one to five (commanders, per the 1948 AAF history); 27 bombers
-      in formation (as recalled by the Times, 1947); none (Fourth Air Force, Murphy)
+      in formation (as recalled by the Times, 1947); none (Fourth Air Force, Murphy); three to five (Clark, 2 Mar)
     refs:
       - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
       - doc-wdnews-1942-02-25-los-angeles-guns-block-planes
@@ -1108,12 +1261,16 @@ narrative_drift:
       - doc-harnisch-2011-03-12-saucers-over-la-part6
       - doc-aaj-1949-05-murphy-ninth-army-aaa
       - doc-laexaminer-1942-02-25-air-raiders-repelled
+      - doc-latimes-1942-02-27-stimson-says-15-planes
+      - doc-latimes-1942-03-03-raiders-planes-off-subs
+      - doc-latimes-1942-02-26-zeman-reporter-police-see-planes
   - topic: What the object was
     earliest: A slow object down the coast, called both a balloon and a plane (AP, 25 Feb); planes in the searchlight cone
       (police)
-    later: Commercial planes run by enemy agents (Marshall, Stimson, 26 Feb); ball lightning (a reader's letter in the
-      Times, 28 Feb 1942); meteorological balloons (Army 1945 per Smith;
-      AAF 1948; Murphy 1949; Henry 1952); a flying saucer or alien object (UFO literature from the late 1980s, per Skeptoid)
+    later: Commercial planes run by enemy agents (Marshall, Stimson, 26 Feb); a globular cloud or ball lightning (Gillette,
+      letter in the Times, 28 Feb 1942); light planes from submarines (Clark, 2 Mar); meteorological balloons (Army 1945
+      per Smith; AAF 1948; Murphy 1949; Henry 1952); a flying saucer or alien object (UFO literature from the late 1980s,
+      per Skeptoid)
     refs:
       - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
       - doc-wd-1942-02-26-marshall-memo-air-alarm
@@ -1124,14 +1281,17 @@ narrative_drift:
       - doc-aaj-1949-05-murphy-ninth-army-aaa
       - doc-harnisch-2011-03-12-saucers-over-la-part6
       - doc-skeptoid-2009-09-15-battle-of-los-angeles
+      - doc-latimes-1942-03-03-raiders-planes-off-subs
   - topic: Deaths
     earliest: 'Two: a traffic death and a heart attack (25 Feb wire stories)'
-    later: Four (UP, 26 Feb); five (Times, 26 Feb; most later accounts); five 'killed during the shooting' (2011 film trailer)
+    later: Four (UP, 26 Feb); five (Times, 26 Feb; most later accounts); six (Times editorial, 27 Feb); five 'killed during
+      the shooting' (2011 film trailer)
     refs:
       - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
       - doc-wdnews-1942-02-26-planes-piloted-by-enemy-agents
       - doc-latimes-1942-02-26-army-says-alarm-real
       - doc-harnisch-2011-02-21-battle-of-los-angeles
+      - doc-latimes-1942-02-27-editorial-no-time-for-squabbling
   - topic: Rounds fired
     earliest: 1,430 (GHQ report and Stimson, 26 Feb 1942)
     later: 1,440 (AAF history, 1948); 1,433 (Jack Smith, 1992); over 1,400 (Wikipedia)
@@ -1142,7 +1302,8 @@ narrative_drift:
       - doc-latimes-2017-02-25-battle-of-la-turns-75
       - doc-wikipedia-battle-of-los-angeles
   - topic: The photograph
-    earliest: Published 26 Feb 1942 with the dots identified as AA bursts (Harnisch)
+    earliest: Published 26 Feb 1942 on page B, captioned as beams converging on an 'object' over the Culver City area, the
+      blobs being anti-aircraft shell bursts
     later: Republished in 1945; used as evidence of a UFO; shown to be heavily retouched (2011); the bright patch read as
       a cloud (Holman 2011) or smoke (Dunning 2009)
     refs:
@@ -1153,6 +1314,7 @@ narrative_drift:
       - doc-harnisch-2011-03-13-saucers-over-la-part7
       - doc-airminded-2011-04-20-new-light
       - doc-skeptoid-2009-09-15-battle-of-los-angeles
+      - doc-latimes-1942-02-28-questions-answered
   - topic: First link to flying saucers
     earliest: A Times editorial compares the 1947 saucers with the 1942 object (8 Jul 1947, per Harnisch); Bill Henry, 1952
     later: The purported 5 March 1942 memo of interplanetary origin (late 1980s), named by Skeptoid as the earliest UFO
@@ -1177,6 +1339,16 @@ narrative_drift:
     refs:
       - doc-aaj-1949-05-murphy-ninth-army-aaa
       - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
+  - topic: Stimson's fifteen planes
+    earliest: 'A report from the Chief of Staff, read out: as many as fifteen planes may have been involved and, if so,
+      some may have been commercial ones run by enemy agents (26 Feb)'
+    later: Stimson's own conclusion (Times editorial, 27 Feb); not necessarily his view (Stimson, 5 Mar); an attempt to
+      save face, worded as if no enemy planes were up (Jack Smith, 1992)
+    refs:
+      - doc-latimes-1942-02-27-stimson-says-15-planes
+      - doc-latimes-1942-02-27-editorial-no-time-for-squabbling
+      - doc-latimes-1942-03-06-stimson-clarifies
+      - doc-latimes-1992-02-25-night-of-wartime-infamy
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

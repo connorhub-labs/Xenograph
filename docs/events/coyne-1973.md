@@ -8,14 +8,14 @@ Reports say what was reported. The fireball, aircraft and tanker interpretations
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 43 | 26 verified, 9 known_unlocated, 5 verified_ocr, 2 sought, 1 located |
+| Documents | 47 | 30 verified, 9 known_unlocated, 5 verified_ocr, 2 sought, 1 located |
 | People | 14 | 11 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 13 | 13 open |
 | Open questions | 10 |  |
-| Timeline entries | 29 |  |
+| Timeline entries | 30 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -53,6 +53,8 @@ The four crew are named, with agency U.S. Army Reserve, 316th Medical Detachment
 - **Read later (7 Dec 2026, page images):** `doc-iur-1988-11-coyne`, `doc-iur-1989-03-coyne`, `doc-klass-1998-09-01-sun-53`.
 - **Read on page images (7 December 2026):** the AP story of 22 Oct 1973 in the Columbus Dispatch, Akron Beacon Journal and Dayton Daily News, and a Dispatch item on central Ohio UFO calls.
 - **Known, not read:** Zeidman's 1979 monograph, Klass's books, the National Enquirer report of 29 Oct 1973 and the 1974 award, the Cincinnati Enquirer of 22 Oct 1973, the 1976 News Journal review, Clear Intent beyond p. 239 (the form there was seen on 7 December 2026), FSR 22(4), the MUFON 1989 proceedings, the FAA report and the Army Reserve headquarters statement. First local coverage (Mansfield News Journal, Plain Dealer, 19-20 Oct 1973) is `sought`.
+
+**Added 7 December 2026 (read on Newspapers.com page images):** the AP story of 22 October 1973 in the Toledo Blade (p. 2, the longest copy), Lima News (p. 3), Marion Star (p. 11) and Newark Advocate (p. 7). It predates the Army form and the UPI story and already has the cigar shape, red and green lights, a stop overhead, 3,800 feet on the altimeter and a departure to the northeast.
 
 ## 5. Analyses
 
