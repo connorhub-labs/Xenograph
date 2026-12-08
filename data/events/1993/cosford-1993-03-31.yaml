@@ -1,27 +1,280 @@
 id: evt-cosford-1993-03-31
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Lights over central England (RAF Cosford), 30-31 March 1993
 category: uap
+region: Southwest and central England and South Wales
 period:
-  start:
-    as_written: 30/31 March 1993
-    value: '1993-03-31'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-tna-defe-24-2086-1
-    note: Night of 30/31 March 1993 per the catalogue title; the August 2009 highlights guide dates it 31 March
-      1993 (early hours).
-description: 'More than 30 sightings of bright lights across central England in about six hours, including by a
-  police patrol at RAF Cosford; the MoD asked the RAF to replay radar (DEFE 24/2086, opened August 2009, per TNA''s
-  highlights guide). Not compiled yet: these details come only from the records that mention it.'
+  start: '1993-03-30'
+  end: '1993-03-31'
 referenced_by:
   - col-tna-mod-ufo-files
   - doc-tna-2009-08-highlights-guide
   - doc-tna-defe-24-2086-1
-members: {}
+  - evt-npc-pilots-press-conference-2007-11-12
+members:
+  reports:
+    - rpt-1993-03-31-southwest-england-and-wales
+    - rpt-1993-03-31-raf-cosford-patrol
+    - rpt-1993-03-31-rugeley
+    - rpt-1993-03-31-raf-shawbury
+  documents:
+    - doc-tna-defe-24-2086-1
+    - doc-tna-2009-08-highlights-guide
+    - doc-tna-2009-08-clarke-transcript
+    - doc-rafpolice-cosford-1993-03-31-possible-ufo-sightings
+    - doc-mod-1993-03-31-sighting-signals-and-police-statements
+    - doc-mod-secas-1993-04-16-sightings-unidentified-object
+    - doc-mod-secas-1993-04-notes-of-witness-and-agency-calls
+    - doc-aism-1993-04-19-radar-replay-memorandum
+    - doc-mod-1993-04-secas-acas-exchange-31-march
+    - doc-mod-secas-1993-05-07-di55-minute-decay
+    - doc-duforo-1993-report-31-march-sightings
+    - doc-clarke-substack-2023-case-closed-cosford
+    - doc-shropshirestar-2013-03-30-20-years-cosford
+    - doc-huffpost-uk-2012-07-03-the-cosford-ufo-witness
+    - doc-cfi-2007-11-12-panelist-statements
+  people:
+    - group:cosford-1993-03-31-raf-police-patrol
+    - group:rugeley-1993-03-31-observers
+    - group:southwest-1993-03-31-observers
+    - person:wayne-elliott
+    - person:nick-pope
+    - person:david-clarke
+    - person:gary-anthony
+  analyses:
+    - ana-secas-1993-04-16-unidentified-object
+    - ana-aism-1993-04-19-radar-nothing-unusual
+    - ana-bufora-1993-rocket-decay
+    - ana-secas-1993-05-07-decay-explains-some
+    - ana-duforo-1993-rocket-explains-0110
+    - ana-tna-2009-cosmos-2238-reentry
+    - ana-clarke-2023-rocket-and-police-helicopter
+timeline:
+  - when: 31 Mar, ~01:09 BST
+    start: 1993-03-31T01:09+01:00
+    what: Rugeley reports a large oval form with a hum.
+    records:
+      - rpt-1993-03-31-rugeley
+    sources:
+      - ref: doc-mod-1993-03-31-sighting-signals-and-police-statements
+        strength: verified_ocr_or_transcription
+  - when: ~01:10
+    start: 1993-03-31T01:10+01:00
+    what: Reports of lights with trails from Devon, Cornwall, South Wales and elsewhere.
+    records:
+      - rpt-1993-03-31-southwest-england-and-wales
+    sources:
+      - ref: doc-mod-secas-1993-04-16-sightings-unidentified-object
+        strength: verified_primary
+  - when: 01:15
+    start: 1993-03-31T01:15+01:00
+    what: The RAF Cosford police patrol sees two lights, then phones other stations.
+    records:
+      - rpt-1993-03-31-raf-cosford-patrol
+    sources:
+      - ref: doc-rafpolice-cosford-1993-03-31-possible-ufo-sightings
+        strength: verified_primary
+  - when: ~02:40
+    start: 1993-03-31T02:40+01:00
+    what: The Shawbury meteorological officer watches lights with a beam.
+    records:
+      - rpt-1993-03-31-raf-shawbury
+    sources:
+      - ref: doc-mod-secas-1993-04-notes-of-witness-and-agency-calls
+        strength: verified_ocr_or_transcription
+  - when: 16 Apr
+    start: '1993-04-16'
+    what: The MoD desk officer recommends further inquiry.
+    records:
+      - ana-secas-1993-04-16-unidentified-object
+    sources:
+      - ref: doc-mod-secas-1993-04-16-sightings-unidentified-object
+        strength: verified_primary
+  - when: 19 Apr
+    start: '1993-04-19'
+    what: The radar replay finds nothing unusual.
+    records:
+      - ana-aism-1993-04-19-radar-nothing-unusual
+    sources:
+      - ref: doc-aism-1993-04-19-radar-replay-memorandum
+        strength: verified_primary
+  - when: 22-27 Apr
+    start: '1993-04-22'
+    what: The matter is put to the Assistant Chief of the Air Staff, who has nothing to add.
+    sources:
+      - ref: doc-mod-1993-04-secas-acas-exchange-31-march
+        strength: verified_ocr_or_transcription
+  - when: 7 May
+    start: '1993-05-07'
+    what: The desk forwards radar video to DI55 and records BUFORA's rocket-decay suggestion.
+    records:
+      - ana-bufora-1993-rocket-decay
+      - ana-secas-1993-05-07-decay-explains-some
+    sources:
+      - ref: doc-mod-secas-1993-05-07-di55-minute-decay
+        strength: verified_primary
+  - when: 12 Nov 2007
+    start: '2007-11-12'
+    what: Nick Pope raises the sightings at a Washington press conference.
+    sources:
+      - ref: doc-cfi-2007-11-12-panelist-statements
+        strength: located
+  - when: Aug 2009
+    start: 2009-08
+    what: The National Archives releases DEFE 24/2086.
+    records:
+      - ana-tna-2009-cosmos-2238-reentry
+    sources:
+      - ref: doc-tna-2009-08-highlights-guide
+        strength: verified_primary
+  - when: '2023'
+    start: 2023-03
+    what: David Clarke argues for the booster and a police helicopter.
+    records:
+      - ana-clarke-2023-rocket-and-police-helicopter
+    sources:
+      - ref: doc-clarke-substack-2023-case-closed-cosford
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-cosford-count
+    record: evt-cosford-1993-03-31
+    field: witness count
+    description: How many people saw something.
+    status: open
+    candidates:
+      - value: at least 30 or 40
+        refs:
+          - doc-mod-secas-1993-04-16-sightings-unidentified-object
+      - value: at least 70
+        refs:
+          - doc-mod-1993-04-secas-acas-exchange-31-march
+      - value: more than 30 sightings
+        refs:
+          - doc-tna-2009-08-highlights-guide
+    related_analyses:
+      - ana-secas-1993-04-16-unidentified-object
+  - id: cf-cosford-decay-time
+    record: evt-cosford-1993-03-31
+    field: re-entry time
+    description: When the rocket body came down, as seen from Britain.
+    status: open
+    candidates:
+      - value: 12.10 a.m. (a rocket re-entry first mentioned by Fylingdales)
+        refs:
+          - doc-mod-secas-1993-04-16-sightings-unidentified-object
+      - value: 2.20 a.m. local, give or take an hour
+        refs:
+          - doc-mod-secas-1993-05-07-di55-minute-decay
+      - value: 1.07 to 1.15 a.m. BST (simulation)
+        refs:
+          - doc-clarke-substack-2023-case-closed-cosford
+    related_analyses:
+      - ana-secas-1993-04-16-unidentified-object
+      - ana-secas-1993-05-07-decay-explains-some
+      - ana-clarke-2023-rocket-and-police-helicopter
+  - id: cf-cosford-shawbury-form
+    record: rpt-1993-03-31-raf-shawbury
+    field: description
+    description: What the Shawbury officer saw.
+    status: open
+    candidates:
+      - value: two lights moving erratically, with a low hum
+        refs:
+          - doc-rafpolice-cosford-1993-03-31-possible-ufo-sightings
+      - value: red lights and a narrow white beam; C-130 to 747 in size
+        refs:
+          - doc-mod-secas-1993-04-notes-of-witness-and-agency-calls
+      - value: a vast triangular object at about 200 ft
+        refs:
+          - doc-shropshirestar-2013-03-30-20-years-cosford
+    related_analyses:
+      - ana-clarke-2023-rocket-and-police-helicopter
+  - id: cf-cosford-explanation
+    record: evt-cosford-1993-03-31
+    field: explanation
+    description: How much of the night the rocket decay accounts for.
+    status: open
+    candidates:
+      - value: most of the sightings
+        refs:
+          - doc-tna-2009-08-highlights-guide
+          - doc-tna-2009-08-clarke-transcript
+          - doc-duforo-1993-report-31-march-sightings
+          - doc-clarke-substack-2023-case-closed-cosford
+      - value: some high sightings only
+        refs:
+          - doc-mod-secas-1993-05-07-di55-minute-decay
+    related_analyses:
+      - ana-secas-1993-05-07-decay-explains-some
+      - ana-duforo-1993-rocket-explains-0110
+      - ana-tna-2009-cosmos-2238-reentry
+      - ana-clarke-2023-rocket-and-police-helicopter
+open_questions:
+  - id: oq-cosford-helicopter
+    question: Was a police or other helicopter with a searchlight near Shawbury at about 02:40? Police flight logs
+      are reported destroyed.
+    records:
+      - rpt-1993-03-31-raf-shawbury
+      - ana-clarke-2023-rocket-and-police-helicopter
+  - id: oq-cosford-low-reports
+    question: Which reports of low or hovering forms fall outside the booster's few minutes, and what are their
+      logged times?
+    records:
+      - doc-mod-1993-03-31-sighting-signals-and-police-statements
+      - doc-duforo-1993-report-31-march-sightings
+  - id: oq-cosford-press
+    question: What did the 1993 local and national press print? None was read.
+  - id: oq-cosford-pope-later
+    question: What do Nick Pope's books and 2007 statement say, compared with the 1993 minutes? Neither was read.
+    records:
+      - doc-cfi-2007-11-12-panelist-statements
+claims_ledger:
+  - claim: Police and military personnel reported fast lights at about 1.10-1.15 a.m.
+    status_as_written: Recorded the same night
+    refs:
+      - doc-rafpolice-cosford-1993-03-31-possible-ufo-sightings
+      - doc-mod-1993-03-31-sighting-signals-and-police-statements
+  - claim: A large object with a beam was at low height near Shawbury.
+    status_as_written: One observer; read by Clarke as probably a police helicopter, not by the 1993 desk officer
+    refs:
+      - rpt-1993-03-31-raf-shawbury
+      - ana-clarke-2023-rocket-and-police-helicopter
+      - ana-secas-1993-05-07-decay-explains-some
+  - claim: Radar detected nothing.
+    status_as_written: Nothing unusual found; one head had no primary radar and another showed slow contacts put
+      down to likely clutter
+    refs:
+      - doc-aism-1993-04-19-radar-replay-memorandum
+      - doc-mod-secas-1993-05-07-di55-minute-decay
+  - claim: The sightings were caused by the Cosmos 2238 rocket body.
+    status_as_written: Most of them, per TNA and Clarke; the 1993 desk officer held it did not explain all
+    refs:
+      - ana-tna-2009-cosmos-2238-reentry
+      - ana-clarke-2023-rocket-and-police-helicopter
+      - ana-secas-1993-05-07-decay-explains-some
+narrative_drift:
+  - topic: Shawbury form
+    earliest: '31 March 1993 police report: two lights and a hum; April notes add red lights and a beam.'
+    later: '2013 press: a vast triangular object at about 200 ft.'
+    refs:
+      - doc-rafpolice-cosford-1993-03-31-possible-ufo-sightings
+      - doc-mod-secas-1993-04-notes-of-witness-and-agency-calls
+      - doc-shropshirestar-2013-03-30-20-years-cosford
+  - topic: witness count
+    earliest: '16 April 1993: at least 30 or 40.'
+    later: '22 April: at least 70.'
+    refs:
+      - doc-mod-secas-1993-04-16-sightings-unidentified-object
+      - doc-mod-1993-04-secas-acas-exchange-31-march
+  - topic: new accounts
+    earliest: '1993 file: lights, mostly after 1 a.m.'
+    later: '2012: a first report of a black triangle at about 11 p.m. the evening before.'
+    refs:
+      - doc-mod-1993-03-31-sighting-signals-and-police-statements
+      - doc-huffpost-uk-2012-07-03-the-cosford-ufo-witness
+write_up: docs/events/cosford-1993.md
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
