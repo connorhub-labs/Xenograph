@@ -30,11 +30,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Read in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|
-| [Books](#books) | 2 | 64 | 64 | 15 | 36 | 181 |
+| [Books](#books) | 2 | 64 | 64 | 16 | 37 | 183 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 1 | 11 | 0 | 6 | 18 |
 | [TV and radio](#tv-and-radio) | 1 | 8 | 18 | 4 | 27 | 58 |
 | [Online video and podcasts](#online-video-and-podcasts) | 4 | 29 | 6 | 1 | 1 | 41 |
-| **All** | 7 | 102 | 99 | 20 | 70 | **298** |
+| **All** | 7 | 102 | 99 | 21 | 71 | **300** |
 
 Not listed: 172 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -86,6 +86,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *The Unidentified: Notes Toward Solving the UFO Mystery* (`doc-clark-coleman-1975-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs, An Air Force Dilemma* (`doc-quintanilla-1975-air-force-dilemma`) | Hector Quintanilla, Jr. | 1975 | Pages or parts checked | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
 | *Socorro 'Saucer' in a Pentagon Pantry* (`doc-stanford-1976-socorro-saucer`) | Ray Stanford | 1976 | Not located | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
+| *The Fire Came By: The Riddle of the Great Siberian Explosion* (`doc-baxter-atkins-1976-the-fire-came-by`) | John Baxter and Thomas Atkins | 1976 | Not located | [Tunguska event, Central Siberia, 30 June 1908](events/tunguska-1908.md) |  |
 | *The Zeta Reticuli Incident (with related commentary)* (`doc-astromedia-1976-zeta-reticuli-incident`) | Terence Dickinson, with Jeffrey L. Kretsch, Carl Sagan, Steven Soter, Robert Sheaffer, Marjorie Fish, David Saunders and Michael Peck | 1976 | Pages or parts checked | [Betty and Barney Hill, New Hampshire, 19-20 September 1961: the Route 3 sighting and its retellings](events/hill-1961.md) |  |
 | *Mustangs to Phantoms (Kentucky Air National Guard history 1947-77), 'The Mustang Years 1947-56'* (`doc-kyang-1977-mustangs-to-phantoms`) | Kentucky Air National Guard (Kinnaird, Hendricks, Cooper) | 1977 | Not located | [Mantell incident, Godman Field and Franklin, Kentucky, 7 January 1948](events/mantell-1948.md) |  |
 | *The Hynek UFO Report* (`doc-hynek-1977-hynek-ufo-report`) | J. Allen Hynek | 1977 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Exeter, New Hampshire, 3 September 1965](events/exeter-1965.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
@@ -108,6 +109,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: The Image Hypothesis* (`doc-basterfield-1981-ufos-image-hypothesis`) | Keith Basterfield | 1981 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Let's Hope They're Friendly!* (`doc-fogarty-1982-lets-hope-theyre-friendly`) | Quentin Fogarty | 1982 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *The Airship File: A Collection of Texts Concerning Phantom Airships and Other UFOs* (`doc-bullard-1982-airship-file`) | Thomas E. Bullard | 1982 | Pages or parts checked | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
+| *UFOs and Outer Space Mysteries* (`doc-oberg-1982-ufos-and-outer-space-mysteries`) | James Oberg | 1982 | Known second-hand | [Tunguska event, Central Siberia, 30 June 1908](events/tunguska-1908.md) |  |
 | *UFO Contact at Pascagoula* (`doc-hickson-mendez-1983-ufo-contact-at-pascagoula`) | Charles Hickson and William Mendez | 1983 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *UFOs: The Case for Scientific Myopia* (`doc-seers-1983-case-for-scientific-myopia`) | Stanley Seers | 1983 | Not located | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *UFOs: The Public Deceived* (`doc-klass-1983-ufos-the-public-deceived`) | Philip J. Klass | 1983 | Pointer only | [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [Tehran, Iran, night of 18-19 September 1976 (Iranian Air Force F-4 intercepts)](events/tehran-1976.md); [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
