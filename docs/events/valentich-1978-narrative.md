@@ -114,6 +114,17 @@ Some of the press raised the possibility that he had disappeared on purpose (`an
 
 What radar showed is unclear (`cf-valentich-radar`). Wikipedia, citing The Australian, says the aircraft was never plotted. The Department's file holds a 1981 minute by M. J. Harwood (`doc-harwood-1981-09-17-radar-minute`) saying the radar controller's notes showed returns typical of anomalous propagation and "second time round" returns in fine, settled weather, and that a return noted as weather might come from a feature of Tasmania (`ana-harwood-1981-radar-returns`). Basterfield lists a radar plot among the attachments of the 1981 report; it was not found in the pages read here (`oq-valentich-radar-plot`).
 
+### At the United Nations, 27 November 1978
+
+Five weeks after the flight, Prime Minister Sir Eric Gairy of Grenada opened his country's statement to the UN Special
+Political Committee on unidentified flying objects (`evt-grenada-un-1978`). He called "the recent report of the
+abduction of a Cessna aircraft in Australia" a compelling reason for the United Nations to act, and said the incident
+had been given world-wide publicity and was one of tens of thousands of reports (`doc-un-a-spc-33-pv-35-1978-11-27`; the same sentence is
+summarised in `doc-un-a-spc-33-sr-35-1978-11-27`, para. 1). Neither record names the pilot, the date or the place beyond Australia. Matching the
+remark to this event is the compiler's reading, resting on the aircraft type, the country and the date of the speech.
+"Abduction" is Gairy's word; the Flight Service transcript records a radio exchange that ended without further
+contact.
+
 ## 5. Other witnesses, then and later
 
 How many other people saw something that evening, and what, is the most disputed part of the record (`cf-valentich-other-witnesses`).
@@ -196,6 +207,7 @@ Jordan Liles's Snopes article transcribed the 1982 summary, gathered the 1978 wi
 
 | Topic | Earliest | Later |
 |---|---|---|
+| The outcome, as told at the UN | radio contact lost after the pilot's account (transcript, 1978) | "the abduction of a Cessna aircraft in Australia" (Gairy, 27 Nov 1978) |
 | What he saw | four bright lights like landing lights, a long shape, a green light, metallic and shiny (transcript, 1978) | "a large craft with numerous lights" (1981 specialist); a long windowless metallic tube (US magazine, c.1979); green lights in the plural (online, per SI 2013) |
 | His last transmission | 19:12:28, call sign and 17 s open microphone (transcript) | ended 19:12:49 (SI 2013); last call 19:11:09 (Snopes 2021) |
 | The final noise | not described (transcript); "metallic", drink cans or microphone keying (1978 press) | staccato (SI); scraping (Wikipedia); metal on metal (US magazine) |

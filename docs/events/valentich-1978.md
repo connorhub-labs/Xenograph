@@ -8,14 +8,14 @@ Reports say what was reported. The Department of Transport's opinions (the publi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 50 | 17 verified, 12 known_unlocated, 11 verified_ocr, 10 located |
-| People | 33 | 26 named (public role or publicly tied to the case), 4 groups, 3 pseudonymous individuals |
+| Documents | 52 | 17 verified, 13 verified_ocr, 12 known_unlocated, 10 located |
+| People | 34 | 27 named (public role or publicly tied to the case), 4 groups, 3 pseudonymous individuals |
 | Analyses | 21 | 20 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 16 | 12 open, 4 resolved_by_primary |
 | Open questions | 12 |  |
-| Timeline entries | 53 |  |
+| Timeline entries | 54 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -154,3 +154,8 @@ See the record's `narrative_drift`: what he saw, the other witnesses, the Apollo
 - The recording itself was not heard; transcripts disagree in small places.
 - The 1978 Melbourne press, the RAAF and MARSAR files, Haines's book and the Haines-Norman paper were not read; several analyses are known only through quotations.
 - The pilot's position after 19:00 is not known, so the sky computation gives directions from the cape and a point south of it.
+
+## Absorbed stub
+
+This record absorbs the stub first made for the Cessna remark in the 1978 UN debate (~~`evt-australia-cessna-1978-10`~~), which named no
+pilot or date; `evt-grenada-un-1978` now points here. The match is the compiler's reading of `doc-un-a-spc-33-pv-35-1978-11-27` and `doc-un-a-spc-33-sr-35-1978-11-27`.
