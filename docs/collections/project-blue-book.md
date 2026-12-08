@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 20 | 16 located, 3 verified_ocr, 1 secondary_only |
-| Events | 23 | 18 stubs, 5 compiled |
-| Analyses | 2633 | 1 different authors |
-| Reports | 2945 |  |
+| Documents | 23 | 19 located, 3 verified_ocr, 1 secondary_only |
+| Events | 27 | 22 stubs, 5 compiled |
+| Analyses | 3252 | 1 different authors |
+| Reports | 3736 |  |
 | Conflicts | 0 |  |
-| Open questions | 3 |  |
+| Open questions | 4 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -38,6 +38,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
 | `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
 | `doc-nara-t1206-roll-22` ... `-24` | The microfilm rolls holding the 1955 case files (roll 22 also holds late 1954, roll 24 early 1956) | Pointers only |
+| `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -170,4 +171,38 @@ undated November entry for Hungary, "Insufficient Data"; it is not linked to `ev
 Entries without an event that stand out, all unidentified: Cochise, New Mexico, 1 January ("case missing") and 1
 February (typed "Chochise"); Miramar NAS, California, 2 February; Keflavik Airport, Iceland (typed "Keflavic"), 4 May;
 Arlington, Virginia, 23 August; and Washington, D.C., 7 September.
+
+## 1956
+
+- **Entries.** 791 records: 638 case entries and 153 "additional reported sightings (not cases)". In all, 791 light
+  reports and 619 evaluation analyses (618 for case entries, 1 for a not-case entry).
+- **Two copies.** The Black Vault scan has no pages for 20 July to 12 September 1956. The 243 entries for those weeks
+  (190 of them cases) are read from NARA's copy of the listing alone (PDF pp. 148-154, a second model, Claude Sonnet),
+  and their records cite that copy. The other 548 come from the scan, with NARA's copy used for file numbers.
+- **Faded pages.** The film is badly faded for 10-18 August (PDF p. 151) and in part for 1-9 August. Only what could be
+  read is recorded; places, days and evaluations that could not are marked as not legible. Entries read from this film
+  are less secure than the rest.
+- **Coverage.** The Air Force's yearly count for 1956 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 670 reports and 14
+  unidentified. The 638 case entries are about 95% of 670.
+- **Evaluations as written** (case entries): astronomical 208, aircraft 130, insufficient data 121, balloon 85,
+  "Other (...)" 55, unidentified 11, two or more evaluations 6, other wording 2, none or not legible 20.
+- **Unidentified.** 11 entries are typed "unidentified" (`oq-bb-1956-unidentified-lists`). Ten of them are on the Gross
+  list. The eleventh, Wheelus AB, Libya, 18 October, is struck through in NARA's copy with a handwritten "Other (...)"
+  above it. The Gross list also has file 4270, near Quartzsite, Arizona, whose evaluation cannot be read on the film.
+- **File numbers.** 611 reports carry a Blue Book file number, from 3901 to 4578, on rolls 24-27
+  (`doc-nara-t1206-roll-24` to `-27`): 9 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, the rest rest on the margin reading alone and may be off by one entry. Not-case entries carry none.
+- **Privacy.** Names in the observer column or beside entries were not transcribed; 466 records mark the observer's
+  name as left out.
+
+Entries that match existing stubs, with the evaluation in the listing: Bentwaters and Lakenheath, England, from 13
+August, two lines, anomalous propagation and "Astro (MARS)" (`evt-lakenheath-bentwaters-1956-08-13`; faded entry,
+`bluebook-1956-08-13-bentwaters-lakenheath-england`); Fontana, 21 August, "Aircraft" (`evt-california-1956-08-21`);
+Fontana and La Jolla, 22 August, "Aircraft" (`evt-california-1956-08-22`); Guam, 31 December, unidentified
+(`evt-guam-1956-12-31`). The listing has an Itazuke, Japan, entry for 17 December; it is not linked to
+`evt-japan-1956-12-17`, which places its report near Ube.
+
+Entries without an event that stand out: Goose Bay, Labrador, 12 February (radar and air-visual), Houston, 19 February
+(civilian pilot), Dallas, 4 September, Juniata, Pennsylvania, 27 August, and Charleston AFB, 30 November, all
+unidentified.
 
