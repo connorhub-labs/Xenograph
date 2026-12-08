@@ -1,0 +1,202 @@
+id: rpt-2015-01-gofast-atflir-object
+record_type: report
+source: document
+source_ref:
+  document: doc-ttsa-2018-03-09-go-fast-footage
+  also:
+    - ref: doc-navair-2020-04-27-gofast-video
+    - ref: doc-vice-2018-03-13-declassified-footage
+    - ref: doc-aaro-2025-02-06-gofast-case
+      pages: '1'
+    - ref: doc-dod-2020-04-27-navy-videos-statement
+    - ref: doc-blackvault-2019-09-11-navy-video-dates
+    - ref: doc-nasa-2023-09-14-uap-ist-report
+      pages: '28'
+    - ref: doc-liberationtimes-2024-11-20-broken-aaro
+    - ref: doc-history-2019-05-13-uss-roosevelt-gofast-video
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: '2015-01-21'
+        as_written: 21 January 2015
+        precision: day
+        origin: secondary
+        ref: doc-blackvault-2019-09-11-navy-video-dates
+        verification: secondary_only
+        note: Navy spokesman Joseph Gradisher, as published by The Black Vault (same date for Gimbal).
+      - value: 2015-01
+        as_written: In January 2015
+        precision: month
+        origin: source_text
+        ref: doc-aaro-2025-02-06-gofast-case
+        pages: '1'
+        verification: verified
+        note: Also the DoD release (two videos from January 2015) and Gallaudet's testimony.
+      - value: 2016-01
+        as_written: January 2016
+        precision: month
+        origin: source_text
+        ref: doc-aaro-2024-11-19-sasc-slides
+        verification: verified
+        note: AARO's Senate slide; repeated by Liberation Times the next day.
+      - value: '2015'
+        as_written: 2015 GO FAST FOOTAGE
+        precision: year
+        origin: source_text
+        ref: doc-ttsa-2018-03-09-go-fast-footage
+        verification: verified
+        note: TTSA's title; its text says the date was removed before release.
+    note: No clock time is given anywhere; the display's time reference (seconds) is not a time of day. See cf-gofast-date.
+location:
+  as_written: above the Atlantic Ocean off the coast of Florida
+  lat: 30.0
+  lon: -80.0
+  precision: region
+  uncertainty_mi: 200
+  status: known
+  origin: source_text
+  ref: doc-aaro-2025-02-06-gofast-case
+  note: 'AARO''s case card. Point placed off north-east Florida by the compiler; AARO says the jet''s exact position is unknown.
+    Earlier sources: removed before release (TTSA 2018), off the East Coast (Mellon 2018), near the Florida coast (HISTORY
+    2019).'
+witnesses:
+  count:
+    value: 2
+    as_written: two pilots conversing
+    status: known
+    origin: press
+    ref: doc-vice-2018-03-13-declassified-footage
+    verification: verified
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: group:gofast-2015-aircrew
+      role: witness
+      origin: press
+      source: doc-vice-2018-03-13-declassified-footage
+      verification: verified
+features:
+  shape:
+    - term: oval
+      as_written: a white oval shape
+      origin: source_text
+      ref: doc-ttsa-2018-03-09-go-fast-footage
+      verification: verified
+      detail: TTSA's description of the infrared image.
+    - term: round
+      as_written: 'Object Shape (reported): Round'
+      origin: source_text
+      ref: doc-aaro-2025-02-06-gofast-case
+      pages: '1'
+      verification: verified
+      detail: AARO's 'reported' column; its assessed shape (spherical or oblate ellipsoid) is in ana-aaro-2025-gofast-parallax.
+    - term: egg
+      as_written: rounded, smooth, and egg-shaped
+      origin: secondary
+      ref: doc-dailygrail-2025-02-19-not-so-gofast
+      attributed_to: person:luis-elizondo
+      verification: secondary_only
+      detail: Elizondo's 2024 book as quoted by The Daily Grail.
+  motion:
+    - term: fast_steady
+      as_written: moving at high speed from top right to lower left of the screen
+      origin: source_text
+      ref: doc-ttsa-2018-03-09-go-fast-footage
+      verification: verified
+      detail: How the object appears on the display; the computed speeds are analyses (cf-gofast-speed).
+    - term: formation
+      as_written: a four-object formation flying line abreast
+      origin: press
+      ref: doc-liberationtimes-2024-11-20-broken-aaro
+      attributed_to: person:ryan-graves
+      verification: verified
+      detail: Graves relaying the crew in November 2024; only one object is visible in the released video.
+  altitude:
+    as_written: flying very low over the water
+    status: known
+    origin: source_text
+    ref: doc-ttsa-2018-03-09-go-fast-footage
+    verification: verified
+    note: 'The impression on the display as TTSA described it (AARO''s ''reported'' altitude: near the ocean''s surface).
+      Altitudes computed from the readouts (about 13,000 feet) are analyses: cf-gofast-altitude.'
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 1
+        as_written: one object on the released video
+        origin: source_text
+        ref: doc-ttsa-2018-03-09-go-fast-footage
+        verification: verified
+      - value: 4
+        as_written: part of a four-object formation
+        origin: press
+        ref: doc-liberationtimes-2024-11-20-broken-aaro
+        verification: verified
+        note: Graves relaying the aircrew, November 2024.
+sensors:
+  - kind: video
+    status: known
+    value: ATFLIR targeting pod (AN/ASQ-228), mid-wave infrared, black-hot, 34-second public file GOFAST.wmv
+    detail: The pod's display shows the jet's altitude and speed, the sensor's angles and a range to the target once tracking;
+      the original file and metadata are no longer available (AARO).
+    refs:
+      - ref: doc-ttsa-2018-03-09-go-fast-footage
+        verification: verified
+      - ref: doc-aaro-2025-02-06-gofast-case
+        pages: 4, 6
+        verification: verified
+      - ref: doc-navair-2020-04-27-gofast-video
+        verification: unverified
+details:
+  - text: 'Display readouts at the start (TTSA): the jet at 25,000 feet and 259 knots indicated (Mach 0.61), level; the pod
+      22 degrees below the horizon and 36 degrees left; at lock-on a slant range of 4.4 nautical miles.'
+    origin: source_text
+    ref: doc-ttsa-2018-03-09-go-fast-footage
+    verification: verified
+  - text: The operator fails twice to capture the object, steers ahead of it and holds it in autotrack on the third attempt;
+      the jet then turns left to keep it in view (TTSA).
+    origin: source_text
+    ref: doc-ttsa-2018-03-09-go-fast-footage
+    verification: verified
+  - text: 'Cockpit audio as transcribed by VICE: exclamations at lock-on, then one crew member asks what the thing is.'
+    as_written: What is that, man? Look at it flying!
+    origin: press
+    ref: doc-vice-2018-03-13-declassified-footage
+    verification: verified
+  - text: 'TTSA quotes the exchange at 0:22: asked whether he boxed a moving target, the operator says it is in autotrack.'
+    as_written: No, it's in autotrack.
+    origin: source_text
+    ref: doc-ttsa-2018-03-09-go-fast-footage
+    verification: verified
+  - text: No wings, tail or exhaust plume are visible (TTSA; repeated by VICE and Elizondo's book).
+    origin: source_text
+    ref: doc-ttsa-2018-03-09-go-fast-footage
+    verification: verified
+  - text: 'Graves (2024): recorded minutes apart from the Gimbal video, by the crew he spoke with; AARO did not interview
+      the weapons systems officer who recorded it.'
+    origin: press
+    ref: doc-liberationtimes-2024-11-20-broken-aaro
+    attributed_to: person:ryan-graves
+    verification: verified
+  - text: Recorded during the Theodore Roosevelt strike group's January 2015 pre-deployment exercise off the East Coast (Gallaudet's
+      testimony; NASA says recorded by aviators from the USS Theodore Roosevelt). No Navy statement read here names the carrier
+      or squadron.
+    origin: source_text
+    ref: doc-gallaudet-2024-11-13-written-statement
+    pages: 1-2
+    attributed_to: person:tim-gallaudet
+    verification: verified
+summary: A Navy F/A-18F crew's infrared targeting pod recorded a small white object that seemed to race low over the ocean;
+  after two failed attempts the operator locked on and the crew reacted with excitement. The 34-second clip, published by
+  To The Stars Academy in March 2018 and released by the Defense Department in April 2020, is dated January 2015 by the Navy
+  and AARO and placed off the East Coast or Florida. Later Graves relayed the crew as saying the object was one of four in
+  line abreast.
+privacy:
+  names_removed: true
+  note: The pilot and weapons systems officer have not been named in any source read.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
