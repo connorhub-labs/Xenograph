@@ -7,15 +7,15 @@ Reports say what was reported. "False alarm", "fifteen planes", "one to five pla
 <!-- xenograph:counts evt-battle-of-los-angeles-1942-02-25 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 61 | 36 verified, 13 located, 7 verified_ocr, 3 known_unlocated, 2 sought |
-| People | 30 | 20 named (public role or publicly tied to the case), 5 groups, 5 pseudonymous individuals |
-| Analyses | 18 | 17 different authors |
+| Reports | 14 | 0 Project Blue Book, 14 from other documents |
+| Documents | 73 | 50 verified, 11 located, 7 verified_ocr, 3 known_unlocated, 2 sought |
+| People | 33 | 21 named (public role or publicly tied to the case), 6 groups, 6 pseudonymous individuals |
+| Analyses | 21 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 15 | 15 open |
-| Open questions | 12 |  |
-| Timeline entries | 34 |  |
+| Conflicts | 16 | 16 open |
+| Open questions | 14 |  |
+| Timeline entries | 40 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -31,6 +31,8 @@ The record covers:
 - **Statements and retellings:** Knox (25 Feb), the GHQ report in Marshall's memo and Stimson's press conference (26 Feb), the press and congressional reaction, the postwar Japanese statement and Army accounts (1945), the AAF history (1948), Murphy's memoir (1949), the Los Angeles Times photograph and its retouching (1942, 2011), and the UFO retellings.
 
 The Moon, a waxing gibbous about 71 per cent lit, was 12 deg up in the west at the 02:25 blackout and set at about 03:28 PWT, during the firing; the Sun rose at about 07:28 (`ctx-astro-1942-02-25-los-angeles`, from `context/sky_battlela1942.py`).
+
+**Added 7 December 2026:** nineteen Los Angeles Times articles read on ProQuest Historical Newspapers images (via LAPL), 25 February to 6 March 1942 and Jack Smith's column of 25 February 1992, and the 26 February front page on Newspapers.com. New since the first build: the picture page's own caption (an 'object' over the Culver City area, the blobs being shell bursts); Maj. Gen. Mark Clark's 2 March account of three to five planes from submarines (`ana-clark-1942-03-02-submarine-planes`); Stimson's 5 March disclaimer (`ana-stimson-1942-03-05-theory-from-report`); a reader's cloud proposal (`ana-gillette-1942-02-28-globular-cloud`); Inglewood police counts of 7 to 200 planes; and a new conflict on whether US planes went up (`cf-bla-interceptors`).
 
 ## 2. Reports
 

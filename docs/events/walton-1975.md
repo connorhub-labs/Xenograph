@@ -8,14 +8,14 @@ Reports say what was reported. The polygraph results, the 1976 dispute between A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 44 | 17 verified, 13 verified_ocr, 8 known_unlocated, 6 located |
-| People | 31 | 31 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 14 | 12 different authors |
+| Documents | 53 | 27 verified, 13 verified_ocr, 8 known_unlocated, 5 located |
+| People | 33 | 33 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 17 | 15 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 18 | 16 open, 2 resolved_by_primary |
+| Conflicts | 21 | 19 open, 2 resolved_by_primary |
 | Open questions | 12 |  |
-| Timeline entries | 37 |  |
+| Timeline entries | 41 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -79,6 +79,8 @@ Investigators and commentators: Jim and Coral Lorenzen, Raymond Jordan, James Ha
 - Known only from others: the sheriff's file (`doc-navajo-sheriff-1975-11-walton-file`), the DPS charts (`doc-azdps-1975-11-10-polygraph-charts`), McCarthy's report (`doc-mccarthy-1975-11-16-report-to-enquirer`), Klass's 1976 report (`doc-klass-1976-07-walton-report`), the Phoenix Gazette stories (`doc-phoenix-gazette-1975-11-walton-stories`), Walton's 1978 book (`doc-walton-1978-the-walton-experience`), the 2008 TV episode (`doc-fox-2008-moment-of-truth-walton`) and Jennifer Stein's 2015 documentary (`doc-stein-2015-walton-documentary`).
 
 No official sheriff, DPS or Forest Service record was found online. Newspapers.com was not used.
+
+**Added 7 December 2026 (read on Newspapers.com page images):** the Casa Grande Dispatch of 10 and 11 November, Tucson Citizen of 11 November, Arizona Republic of 11, 12 and 15 November, Arizona Daily Star of 14 and 16 November and Yuma Daily Sun of 14 November 1975. They add the first printed version of Walton's experience (from relatives, 12 November), the missed state polygraph of 14 November, and three attributed 1975 interpretations (the town marshal, the undersheriff, a hypnotist). A Daily Star story about followers of 'The Two' became a stub, `evt-the-two-human-individual-metamorphosis-1975`.
 
 ## 5. Analyses
 

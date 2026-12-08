@@ -6,11 +6,12 @@ description: 'On the night of 18 October 1973 a four-man U.S. Army Reserve UH-1H
   Detachment, flying from Columbus to Cleveland, reported a near midair collision east-south-east of Mansfield,
   Ohio: a red light on the east horizon closed at high speed, the pilot, Capt. Lawrence Coyne, dived from 2,500
   to 1,700 feet, the object hesitated over the helicopter and left to the west, and the crew then found themselves
-  climbing at 3,500 feet with the collective down (Army form, 23 Nov 1973). Later accounts add a gray cigar shape,
-  a green beam into the cockpit, radio loss, a spinning compass, an earlier light seen by the medic, and ground
-  witnesses in a car; the copilot saw only a white light. Philip Klass proposed an Orionid fireball, Jennie Zeidman
-  of CUFOS rejected meteor and aircraft, and a 2018 blogger proposed a refuelling tanker. The crew won the National
-  Enquirer''s 1973 award, and Coyne told the UN about it in 1978.'
+  climbing at 3,500 feet with the collective down (Army form, 23 Nov 1973). AP stories of 22 October already give
+  a cigar shape, a green light filling the cabin and a climb to 3,800 feet (radio loss in the longest copy); later
+  accounts add a gray hull, a beam, a spinning compass, an earlier light seen by the medic, and ground witnesses
+  in a car; the copilot saw only a white light. Philip Klass proposed an Orionid fireball, Jennie Zeidman of CUFOS
+  rejected meteor and plane, and a 2018 blogger proposed a refuelling tanker. The crew won the National Enquirer''s
+  1973 award, and Coyne told the UN about it in 1978.'
 period:
   start: 1973-10-18T22:00-04:00
   end: 1973-10-18T23:15-04:00
@@ -68,6 +69,10 @@ members:
     - doc-usarffac-1973-11-23-near-midair-collision-report
     - doc-zeidman-1979-helicopter-ufo-encounter-over-ohio
     - doc-zeidman-cufos-coyne-helicopter-summary
+    - doc-toledoblade-1973-10-22-near-collision-with-ufo
+    - doc-limanews-1973-10-22-army-men-see-strange-ufo
+    - doc-marionstar-1973-10-22-ufo-baffles-copter-crew
+    - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
   people:
     - group:charles-mill-1973-10-18-car-witnesses
     - group:galion-1973-10-18-siblings
@@ -204,6 +209,22 @@ timeline:
       - ref: doc-cincinnati-enquirer-1973-10-22-coyne
         strength: located
         text: Known from a reference list; not read.
+  - when: 22 Oct
+    start: '1973-10-22'
+    what: 'AP story from Cleveland in the Toledo, Lima, Marion and Newark papers: cigar shape, red and green lights,
+      a stop overhead and a departure to the northeast; 3,800 feet on the altimeter (three of the four copies);
+      radio silent for about 10 minutes (Toledo).'
+    records:
+      - rpt-1973-10-18-mansfield-coyne-helicopter
+    sources:
+      - ref: doc-toledoblade-1973-10-22-near-collision-with-ufo
+        strength: verified_primary
+      - ref: doc-limanews-1973-10-22-army-men-see-strange-ufo
+        strength: verified_primary
+      - ref: doc-marionstar-1973-10-22-ufo-baffles-copter-crew
+        strength: verified_primary
+      - ref: doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
+        strength: verified_primary
   - when: 29 Oct
     start: '1973-10-29'
     what: Gerry Brown's National Enquirer report on the crew (in the CUFOS file, per podcastufo).
@@ -317,7 +338,8 @@ timeline:
         strength: secondary_only
   - when: November-December 1988
     start: 1988-11
-    what: Zeidman prints the account of a woman and her son who heard the helicopter and saw a green light from their home.
+    what: Zeidman prints the account of a woman and her son who heard the helicopter and saw a green light from
+      their home.
     records:
       - rpt-1973-10-18-mansfield-householder-green-light
     sources:
@@ -334,7 +356,8 @@ timeline:
         strength: verified_primary
   - when: March-April 1989
     start: 1989-03
-    what: Zeidman corrects the distance between the ground sites and puts the green light's least duration at about 61 seconds.
+    what: Zeidman corrects the distance between the ground sites and puts the green light's least duration at about
+      61 seconds.
     records:
       - ana-zeidman-1989-coyne-beam-duration
     sources:
@@ -413,6 +436,11 @@ conflicts:
     description: How high the helicopter climbed, how fast, and whether the controls were moved.
     status: open
     candidates:
+      - value: altimeter 3,800 ft after the stop, no pull felt, then a bounce (AP, 22 Oct 1973)
+        refs:
+          - doc-toledoblade-1973-10-22-near-collision-with-ufo
+          - doc-limanews-1973-10-22-army-men-see-strange-ufo
+          - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
       - value: altimeter 3,500 ft, 1,000 fpm climb, collective full down; no peak or bump (form)
         refs:
           - doc-usarffac-1973-11-23-near-midair-collision-report
@@ -455,6 +483,9 @@ conflicts:
       - value: a controlled free fall of about 2,000 ft in a couple of seconds (Jezzi 2003)
         refs:
           - doc-newsjournal-2003-10-18-ufo-still-puzzles
+      - value: dropped to 2,000 ft, and was at 1,500 ft when the object stopped overhead (AP, 22 Oct 1973)
+        refs:
+          - doc-toledoblade-1973-10-22-near-collision-with-ufo
     next_step: 'Lean: about 800 ft, 2,500 to 1,700 (form, UN, Zeidman agree on the end points). Next: Zeidman 1979.'
   - id: cf-coyne-duration
     record: rpt-1973-10-18-mansfield-coyne-helicopter
@@ -528,8 +559,13 @@ conflicts:
       - value: 'ground: moved with the helicopter south-west to north-east; light went out, object gone (FUFOR)'
         refs:
           - doc-fufor-coyne-ufo-beams-green-light
-    next_step: 'Lean: crew accounts agree on west then north-west; the FUFOR ground wording differs from Zeidman''s.
-      Next: Zeidman 1979 ground interviews.'
+      - value: to the northeast (AP, 22 Oct 1973)
+        refs:
+          - doc-toledoblade-1973-10-22-near-collision-with-ufo
+          - doc-limanews-1973-10-22-army-men-see-strange-ufo
+          - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
+    next_step: 'Lean: none. The AP story of 22 Oct says northeast; the form and later crew accounts say west then
+      north-west. Next: Zeidman 1979 ground interviews.'
   - id: cf-coyne-speed
     record: rpt-1973-10-18-mansfield-coyne-helicopter
     field: features
@@ -550,12 +586,22 @@ conflicts:
       - value: capable of more than 1,000 knots (Coyne 1975)
         refs:
           - doc-huffpost-2013-10-18-army-helicopter-ufo-scare
+      - value: more than 600 miles per hour, estimated by the crew (AP, 22 Oct 1973)
+        refs:
+          - doc-toledoblade-1973-10-22-near-collision-with-ufo
+          - doc-limanews-1973-10-22-army-men-see-strange-ufo
+          - doc-marionstar-1973-10-22-ufo-baffles-copter-crew
+          - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
   - id: cf-coyne-radio
     record: rpt-1973-10-18-mansfield-coyne-helicopter
     field: details
     description: What happened to the radio.
     status: open
     candidates:
+      - value: no response from Mansfield Airport; about 10 minutes until contact with Akron-Canton (AP, 22 Oct
+          1973)
+        refs:
+          - doc-toledoblade-1973-10-22-near-collision-with-ufo
       - value: tower acknowledged, then no response to his question (form)
         refs:
           - doc-usarffac-1973-11-23-near-midair-collision-report
@@ -621,6 +667,11 @@ conflicts:
     description: What the copilot saw, by his own accounts, against the others'.
     status: open
     candidates:
+      - value: could not see the approach; saw it pass slightly above and leave to the northeast (AP, 22 Oct 1973)
+        refs:
+          - doc-toledoblade-1973-10-22-near-collision-with-ufo
+          - doc-limanews-1973-10-22-army-men-see-strange-ufo
+          - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
       - value: signed the form describing a converging object that hesitated over the helicopter
         refs:
           - doc-usarffac-1973-11-23-near-midair-collision-report
@@ -653,8 +704,8 @@ conflicts:
       - value: a police officer and Army veteran still in the reserves (Ohio Magazine 2023)
         refs:
           - doc-ohiomagazine-2023-coyne-best-documented-ufo
-    next_step: 'Ranks may reflect later promotion. Only Ohio Magazine calls Coyne a police officer; Zeidman says
-      Healey was a Cleveland policeman. Next: a contemporary profile.'
+    next_step: 'Ranks may reflect later promotion. Only Ohio Magazine calls Coyne a police officer; the AP (22 Oct
+      1973) and Zeidman say Healey was a Cleveland police officer. Next: a contemporary profile.'
   - id: cf-coyne-faa-visit
     record: doc-faa-1973-coyne-near-midair-report
     field: date
@@ -671,7 +722,8 @@ conflicts:
 open_questions:
   - id: oq-coyne-first-press
     question: What did the Mansfield News Journal, Plain Dealer, Akron Beacon Journal and Columbus Dispatch print
-      on 19-20 October 1973, and the Cincinnati Enquirer on 22 October?
+      on 19-20 October 1973, and the Cincinnati Enquirer on 22 October? The AP story of 22 October has now been
+      read in four Ohio papers.
     next_sources:
       - doc-mnj-1973-10-19-sought
       - doc-plaindealer-1973-10-coyne-sought
@@ -715,8 +767,8 @@ open_questions:
     records:
       - ana-klass-1974-coyne-fireball
   - id: oq-coyne-magazines
-    question: What do the FSR 22(4) and MUFON 1989 items and Clear Intent add (and is Clear Intent's copy of the form the
-      same as the FOIA scan)?
+    question: What do the FSR 22(4) and MUFON 1989 items and Clear Intent add (and is Clear Intent's copy of the
+      form the same as the FOIA scan)?
     next_sources:
       - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
       - doc-mufon-1989-symposium-coyne
@@ -769,9 +821,11 @@ claims_ledger:
       - doc-national-enquirer-1974-blue-ribbon-award
 narrative_drift:
   - topic: The climb
-    earliest: Altimeter 3,500 ft and 1,000 fpm with the collective down (form, 1973)
-    later: 1,700 to 3,500 ft in a couple of seconds with no power (UPI 1973); 3,800 peak and a bump (UN 1978; Coyne 1975 via HuffPost), nearly 3,800 (Zeidman);
-      'as if the object was dragging it' for ten seconds (Richland Source 2020, podcastufo, Ohio Magazine)
+    earliest: Altimeter 3,800 ft after the stop, no pull felt, a bounce (AP, 22 Oct 1973)
+    later: 3,500 ft and 1,000 fpm with the collective down, no peak (form, 23 Nov 1973); 1,700 to 3,500 ft in a
+      couple of seconds with no power (UPI 1973); 3,800 peak and a bump (UN 1978; Coyne 1975 via HuffPost), nearly
+      3,800 (Zeidman); 'as if the object was dragging it' for ten seconds (Richland Source 2020, podcastufo, Ohio
+      Magazine)
     refs:
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-upi-1973-11-04-incident-named-after-pilot
@@ -780,11 +834,14 @@ narrative_drift:
       - doc-richlandsource-2020-10-04-coyne-charles-mill
       - doc-podcastufo-2021-coyne-helicopter-crew
       - doc-ohiomagazine-2023-coyne-best-documented-ufo
+      - doc-toledoblade-1973-10-22-near-collision-with-ufo
+      - doc-limanews-1973-10-22-army-men-see-strange-ufo
+      - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
   - topic: The green light
-    earliest: Not in the form (1973)
-    later: A green light at the rear that swivelled into the cabin (UPI 1973); a green pyramid-shaped beam (UN 1978,
-      Zeidman); 'UFO beams green light onto helicopter' (FUFOR); the beam hit the ground like an anchor (Stronghold
-      Nation)
+    earliest: A green light from the rear that filled the cabin with a glow (AP, 22 Oct 1973)
+    later: Not in the form (23 Nov 1973); a green light at the rear that swivelled into the cabin (UPI 1973); a
+      green pyramid-shaped beam (UN 1978, Zeidman); 'UFO beams green light onto helicopter' (FUFOR); the beam hit
+      the ground like an anchor (Stronghold Nation)
     refs:
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-upi-1973-11-04-incident-named-after-pilot
@@ -793,15 +850,23 @@ narrative_drift:
       - doc-fufor-coyne-ufo-beams-green-light
       - doc-iur-1988-11-coyne
       - doc-strongholdnation-coyne-incident
+      - doc-toledoblade-1973-10-22-near-collision-with-ufo
+      - doc-limanews-1973-10-22-army-men-see-strange-ufo
+      - doc-marionstar-1973-10-22-ufo-baffles-copter-crew
+      - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
   - topic: The object's form
-    earliest: A red light and an 'object' (form)
-    later: A 60-ft gray hull, cigar, centre dome (UPI 1973); a suggestion of windows (Zeidman); two rows of windows
-      (podcastufo)
+    earliest: A cigar shape with a red light in front and a hull on top (AP, 22 Oct 1973)
+    later: Only a red light and an 'object' (form, 23 Nov); a 60-ft gray hull, cigar, centre dome (UPI 1973); a
+      suggestion of windows (Zeidman); two rows of windows (podcastufo)
     refs:
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-upi-1973-11-04-incident-named-after-pilot
       - doc-zeidman-cufos-coyne-helicopter-summary
       - doc-podcastufo-2021-coyne-helicopter-crew
+      - doc-toledoblade-1973-10-22-near-collision-with-ufo
+      - doc-limanews-1973-10-22-army-men-see-strange-ufo
+      - doc-marionstar-1973-10-22-ufo-baffles-copter-crew
+      - doc-newarkadvocate-1973-10-22-eerie-ufo-buzzes-pilots
   - topic: Healey's earlier light
     earliest: Not in the form
     later: Commented over the intercom (UN 1978); not mentioned at the time (Zeidman); three or four minutes before
@@ -812,13 +877,15 @@ narrative_drift:
       - doc-zeidman-cufos-coyne-helicopter-summary
       - doc-fufor-coyne-ufo-beams-green-light
   - topic: Compass and radio
-    earliest: Tower acknowledged, no answer to the question; no compass mentioned (form)
-    later: Radio dead on UHF and VHF; compass spinning, later replaced (UN 1978, Zeidman, Jezzi 2003)
+    earliest: No answer from Mansfield and about 10 minutes without contact; no compass mentioned (AP, 22 Oct 1973)
+    later: Tower acknowledged but did not answer the question (form, 23 Nov); radio dead on UHF and VHF; compass
+      spinning, later replaced (UN 1978, Zeidman, Jezzi 2003)
     refs:
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-un-a-spc-33-pv-35-1978-11-27
       - doc-zeidman-cufos-coyne-helicopter-summary
       - doc-newsjournal-2003-10-18-ufo-still-puzzles
+      - doc-toledoblade-1973-10-22-near-collision-with-ufo
   - topic: The flight
     earliest: Returning from Columbus to Cleveland, heading 030, east-south-east of Mansfield Airport (form)
     later: Stopping in Mansfield to refuel (Richland Source 2022); flying north over Charles Mill Lake (Ohio Magazine).
@@ -837,8 +904,8 @@ narrative_drift:
       - doc-richlandcountyhistory-2019-09-02-ufos-1973
   - topic: Ground witnesses
     earliest: None in 1973 sources
-    later: A car family (Zeidman 1979); a householder and son, first printed 1988 (Zeidman, IUR); a motorist whose car lost power, and many civilian
-      reports (Stronghold Nation, unsourced)
+    later: A car family (Zeidman 1979); a householder and son, first printed 1988 (Zeidman, IUR); a motorist whose
+      car lost power, and many civilian reports (Stronghold Nation, unsourced)
     refs:
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-upi-1973-11-04-incident-named-after-pilot
@@ -846,6 +913,7 @@ narrative_drift:
       - doc-fufor-coyne-ufo-beams-green-light
       - doc-iur-1988-11-coyne
       - doc-strongholdnation-coyne-incident
+      - doc-toledoblade-1973-10-22-near-collision-with-ufo
   - topic: The controls
     earliest: Collective in the full down position (form)
     later: A 'throttle stick' pressed forward (CityBeat 2012); the cyclic pushed forward (Randle 2014-15)
