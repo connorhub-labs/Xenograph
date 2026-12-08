@@ -8,7 +8,7 @@ Reports say what was printed. Each of these is an attributed analysis, not a fac
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 19 | 0 Project Blue Book, 19 from other documents |
-| Documents | 73 | 35 verified_ocr, 16 verified, 13 known_unlocated, 9 located |
+| Documents | 73 | 35 verified_ocr, 17 verified, 13 known_unlocated, 8 located |
 | People | 47 | 29 named (public role or publicly tied to the case), 16 groups, 2 pseudonymous individuals |
 | Analyses | 39 | 38 different authors |
 | Links | 0 |  |
