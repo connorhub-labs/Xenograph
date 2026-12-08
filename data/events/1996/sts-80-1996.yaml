@@ -1,28 +1,222 @@
 id: evt-sts-80-1996
 record_type: event
 event_kind: encounter
-record_status: stub
-title: STS-80 unidentified object images, 1996
-category: uap
-period:
-  start:
-    as_written: '1996'
-    value: '1996'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d030
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 3 files in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: STS-80 object photographs and video, Space Shuttle Columbia, 1996
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d030
   - doc-pursue-nasa-uap-d031
   - doc-pursue-nasa-uap-d032
-members: {}
+description: During flight STS-80 (19 November to 7 December 1996) Columbia's crew took film frames of a small bright object,
+  released in 2026 as unidentified, and payload-bay camera video showed objects near the orbiter that UFO writers have discussed
+  since the 1990s. Crew member Thomas Jones attributes the video to ice and debris, and in July 2026 said the object in
+  the released photos is frost.
+period:
+  start: '1996-11-19'
+  end: '1996-12-07'
+  note: The mission dates; no source read gives the day of the photos or video.
+region: Low-Earth orbit
+category: uap
+write_up: docs/events/sts-80-1996.md
+members:
+  reports:
+    - rpt-1996-11-sts-80-window-photos
+    - rpt-1996-11-sts-80-payload-camera-video
+  documents:
+    - doc-pursue-nasa-uap-d030
+    - doc-pursue-nasa-uap-d031
+    - doc-pursue-nasa-uap-d032
+    - doc-earthsky-2026-07-12-release-4
+    - doc-nasa-1997-sts-80-space-shuttle-mission-report
+    - doc-nasa-1997-01-tm-112189-sts-80-debris-ice-photo
+    - doc-jones-2016-06-23-did-ufos-visit-sts-80
+    - doc-pursueufotracker-2026-sts-80-photos
+    - doc-mcclelland-ufos-demonstrating-orbit-columbia
+    - doc-carlotto-2001-anomalous-phenomena-sts-80-video
+    - doc-oberg-strange-shuttle-sights
+  people:
+    - person:kenneth-cockrell
+    - person:kent-rominger
+    - person:tamara-jernigan
+    - person:thomas-d-jones
+    - person:story-musgrave
+    - person:clark-mcclelland
+    - person:james-oberg
+  analyses:
+    - ana-dow-2026-sts-80-catalog-description
+    - ana-jones-2016-sts-80-video-ice-debris
+    - ana-jones-2026-sts-80-photos-frost
+    - ana-oberg-2016-sts-80-shuttle-operations
+    - ana-mcclelland-sts-80-disc
+    - ana-pursueufotracker-2026-sts-80-limits
+timeline:
+  - when: 19 Nov 1996, 14:55 EST
+    start: 1996-11-19T14:55-05:00
+    what: Columbia launches on STS-80 with five crew.
+    sources:
+      - ref: doc-nasa-1997-sts-80-space-shuttle-mission-report
+        strength: verified_primary
+  - when: 19 Nov - 7 Dec 1996
+    start: '1996-11-20'
+    what: Film frames of a small object and payload-bay video of drifting objects are recorded.
+    records:
+      - rpt-1996-11-sts-80-window-photos
+      - rpt-1996-11-sts-80-payload-camera-video
+    sources:
+      - ref: doc-pursue-nasa-uap-d030
+        strength: secondary_only
+      - ref: doc-jones-2016-06-23-did-ufos-visit-sts-80
+        strength: secondary_only
+  - when: 7 Dec 1996
+    start: '1996-12-07'
+    what: Columbia lands.
+    sources:
+      - ref: doc-nasa-1997-sts-80-space-shuttle-mission-report
+        strength: verified_primary
+  - when: Jan 1997
+    start: 1997-01
+    what: Kennedy's debris, ice and photography assessment of the flight is issued.
+    sources:
+      - ref: doc-nasa-1997-01-tm-112189-sts-80-debris-ice-photo
+        strength: verified_primary
+  - when: 23 Jun 2016
+    start: '2016-06-23'
+    what: Jones writes that the circulated video shows ice and debris.
+    records:
+      - rpt-1996-11-sts-80-payload-camera-video
+    sources:
+      - ref: doc-jones-2016-06-23-did-ufos-visit-sts-80
+        strength: verified_primary
+  - when: 10 Jul 2026
+    start: '2026-07-10'
+    what: Three STS-80 images appear in PURSUE Release 04 as an unidentified object.
+    records:
+      - rpt-1996-11-sts-80-window-photos
+    sources:
+      - ref: doc-pursue-nasa-uap-d030
+        strength: verified_primary
+      - ref: doc-pursue-nasa-uap-d031
+        strength: verified_primary
+      - ref: doc-pursue-nasa-uap-d032
+        strength: verified_primary
+  - when: 12 Jul 2026
+    start: '2026-07-12'
+    what: 'Jones answers a reader: the triangular feature in the released photos is frost.'
+    records:
+      - rpt-1996-11-sts-80-window-photos
+    sources:
+      - ref: doc-jones-2016-06-23-did-ufos-visit-sts-80
+        strength: verified_primary
+conflicts:
+  - id: cf-sts80-object
+    record: rpt-1996-11-sts-80-window-photos
+    field: identification
+    description: What the object in the released photos is.
+    status: open
+    candidates:
+      - value: unidentified object (catalog)
+        refs:
+          - doc-pursue-nasa-uap-d030
+      - value: a large piece of frost (crew member)
+        refs:
+          - doc-jones-2016-06-23-did-ufos-visit-sts-80
+    related_analyses:
+      - ana-dow-2026-sts-80-catalog-description
+      - ana-jones-2026-sts-80-photos-frost
+  - id: cf-sts80-video
+    record: rpt-1996-11-sts-80-payload-camera-video
+    field: identification
+    description: What the payload-bay video shows.
+    status: open
+    candidates:
+      - value: ice particles or debris near the orbiter
+        refs:
+          - doc-jones-2016-06-23-did-ufos-visit-sts-80
+      - value: a large rotating disc
+        refs:
+          - doc-mcclelland-ufos-demonstrating-orbit-columbia
+    related_analyses:
+      - ana-jones-2016-sts-80-video-ice-debris
+      - ana-mcclelland-sts-80-disc
+  - id: cf-sts80-frost-remark-date
+    record: evt-sts-80-1996
+    field: date of a statement
+    description: When Jones identified a triangular object as frost.
+    status: open
+    candidates:
+      - value: '2016'
+        refs:
+          - doc-earthsky-2026-07-12-release-4
+          - doc-pursueufotracker-2026-sts-80-photos
+      - value: 12 July 2026, in a comment under the 2016 post
+        refs:
+          - doc-jones-2016-06-23-did-ufos-visit-sts-80
+    next_step: Check an archived copy of the comment thread.
+  - id: cf-sts80-crew-watching
+    record: rpt-1996-11-sts-80-payload-camera-video
+    field: witnesses
+    description: Whether crew watched the objects.
+    status: open
+    candidates:
+      - value: the astronauts stared in amazement at the disc
+        refs:
+          - doc-mcclelland-ufos-demonstrating-orbit-columbia
+      - value: camera run from Houston; no crew member recalled watching
+        refs:
+          - doc-jones-2016-06-23-did-ufos-visit-sts-80
+open_questions:
+  - id: oq-sts80-photo-day
+    question: 'On which day and revolution were the three frames exposed, and what are their NASA frame numbers? Next places
+      to look: NASA JSC Gateway to Astronaut Photography of Earth, STS-80 rolls; crew photo logs.'
+  - id: oq-sts80-frost-report
+    question: 'Did any 1996-1997 engineering record log the frost the crew is said to have photographed? Next places to
+      look: post-flight crew debriefing; in-flight anomaly records.'
+  - id: oq-sts80-video-time
+    question: 'When was the circulated video recorded, and where is the full downlink? Next places to look: NASA video logs.'
+  - id: oq-sts80-image3
+    question: 'What does the third frame show? It was not viewed here. Next places to look: war.gov release 04, D032.'
+  - id: oq-sts80-musgrave
+    question: 'Where and when did Musgrave give the remarks quoted by McClelland? Next places to look: the original broadcast
+      interview.'
+  - id: oq-sts80-studies
+    question: What do Carlotto's study and Oberg's paper conclude?
+claims_ledger:
+  - claim: Three film frames from STS-80 show a small bright object.
+    status_as_written: Released files; two viewed here
+    refs:
+      - doc-pursue-nasa-uap-d030
+      - doc-pursue-nasa-uap-d031
+  - claim: The object in the frames is frost.
+    status_as_written: Stated by one crew member in 2026
+    independent_sources: one witness; no engineering record found here
+    refs:
+      - doc-jones-2016-06-23-did-ufos-visit-sts-80
+  - claim: The video shows a large disc-shaped object.
+    status_as_written: Argued by McClelland; answered by Jones and Oberg
+    refs:
+      - doc-mcclelland-ufos-demonstrating-orbit-columbia
+      - doc-jones-2016-06-23-did-ufos-visit-sts-80
+narrative_drift:
+  - topic: Which images
+    earliest: '1990s-2016: the discussion is about payload-bay video.'
+    later: '2026: three still frames are released; coverage links them to the older video case.'
+    refs:
+      - doc-mcclelland-ufos-demonstrating-orbit-columbia
+      - doc-jones-2016-06-23-did-ufos-visit-sts-80
+      - doc-pursueufotracker-2026-sts-80-photos
+  - topic: Musgrave's remark
+    earliest: Quoted as not knowing whether it was a washer, debris or ice.
+    later: The same article presents Musgrave as knowing of alien life.
+    refs:
+      - doc-mcclelland-ufos-demonstrating-orbit-columbia
+  - topic: When Jones spoke of frost
+    earliest: 12 July 2026 comment.
+    later: Reported by EarthSky and a tracker as said in 2016.
+    refs:
+      - doc-jones-2016-06-23-did-ufos-visit-sts-80
+      - doc-earthsky-2026-07-12-release-4
+      - doc-pursueufotracker-2026-sts-80-photos
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-07'

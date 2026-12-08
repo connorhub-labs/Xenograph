@@ -1,22 +1,7 @@
 id: evt-apollo-17-1972
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Apollo 17 crew observations and images, 1972
-category: uap
-period:
-  start:
-    as_written: '1972'
-    value: '1972'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d002
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 7 files in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: Apollo 17 crew observations and photograph, 1972
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d002
@@ -26,7 +11,283 @@ referenced_by:
   - doc-pursue-nasa-uap-d028
   - doc-pursue-nasa-uap-d029
   - doc-pursue-nasa-uap-vm006
-members: {}
+description: During Apollo 17 (7 to 19 December 1972) the crew reported bright fragments around separation from the S-IVB
+  stage, distant flashing objects they suggested might be that stage or its panels, a flash on the lunar surface, and flashes
+  of light seen in the dark. A surface photograph with three small dots, public for decades, was listed by the Department
+  of War in 2026 as under investigation; others read the dots as film artifacts.
+period:
+  start: '1972-12-07'
+  end: '1972-12-19'
+  note: Launch to splashdown.
+region: Cislunar space and the Moon
+category: uap
+write_up: docs/events/apollo-17-1972.md
+members:
+  reports:
+    - rpt-1972-12-07-apollo-17-fragments
+    - rpt-1972-12-09-apollo-17-flashing-objects
+    - rpt-1972-12-10-apollo-17-lunar-flash
+    - rpt-1972-12-apollo-17-light-flashes
+    - rpt-1972-12-apollo-17-photo-three-dots
+  documents:
+    - doc-pursue-nasa-uap-d002
+    - doc-pursue-nasa-uap-d005
+    - doc-pursue-nasa-uap-d006
+    - doc-pursue-nasa-uap-d009
+    - doc-pursue-nasa-uap-d028
+    - doc-pursue-nasa-uap-d029
+    - doc-pursue-nasa-uap-vm006
+    - doc-nasa-sp-4029-apollo-17-summary
+    - doc-pinsky-1975-alfmed-light-flash-correlation
+    - doc-fernando-2026-apollo-impact-flashes-preprint
+    - doc-cbsnews-2026-05-08-apollo-17-crew-objects
+    - doc-foxnews-2026-05-08-apollo-transcripts
+    - doc-aol-2026-05-08-apollo-17-three-dots
+    - doc-space-com-2026-05-18-apollo-images-public
+    - doc-west-2026-11-skeptical-inquirer-ufo-circus
+    - doc-uapglobe-2026-apollo-17-lights
+    - doc-otherworlders-2026-05-12-apollo-17-dots
+    - doc-ibtimes-2026-05-09-apollo-17-never-return
+    - doc-ap-2026-05-08-pentagon-ufo-files
+  people:
+    - person:eugene-cernan
+    - person:ronald-evans-astronaut
+    - person:harrison-schmitt
+    - person:mick-west
+    - person:grant-tremblay
+    - person:dan-farah
+    - person:takano-jousen
+  analyses:
+    - ana-apollo-17-crew-1972-fragments-ice-paint
+    - ana-apollo-17-crew-1972-flashers-s-ivb-panels
+    - ana-cernan-1972-flasher-distant-physical-object
+    - ana-pinsky-1975-apollo-light-flashes-cosmic-rays
+    - ana-dow-2026-apollo-17-light-flash-description
+    - ana-fernando-2026-apollo-17-flashes-geminids
+    - ana-dow-2026-apollo-17-photo-potential-physical-object
+    - ana-west-2026-apollo-17-dots-film-artifacts
+    - ana-tremblay-major-2026-apollo-dots-film-defects
+    - ana-uapglobe-2026-apollo-17-disputed
+    - ana-farah-2026-apollo-17-photo-triangle
+    - ana-takano-2026-apollo-17-never-return-claim
+timeline:
+  - when: 7 Dec 1972, 05:33 GMT
+    start: 1972-12-07T05:33Z
+    what: Apollo 17 launches.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-17-summary
+        strength: verified_primary
+  - when: 7 Dec 1972, about 09:07 GMT
+    start: 1972-12-07T09:07Z
+    what: Crew report bright drifting fragments around separation from the S-IVB.
+    records:
+      - rpt-1972-12-07-apollo-17-fragments
+    sources:
+      - ref: doc-pursue-nasa-uap-d002
+        strength: verified_ocr_or_transcription
+  - when: 9-10 Dec 1972
+    start: '1972-12-09'
+    what: Crew describe distant flashing objects and Cernan's sleep-period flashes; a light-flash session is held.
+    records:
+      - rpt-1972-12-09-apollo-17-flashing-objects
+      - rpt-1972-12-apollo-17-light-flashes
+    sources:
+      - ref: doc-pursue-nasa-uap-d002
+        strength: verified_ocr_or_transcription
+      - ref: doc-nasa-sp-4029-apollo-17-summary
+        strength: verified_ocr_or_transcription
+  - when: 10 Dec 1972
+    start: '1972-12-10'
+    what: Schmitt reports a flash on the lunar surface north of Grimaldi.
+    records:
+      - rpt-1972-12-10-apollo-17-lunar-flash
+    sources:
+      - ref: doc-pursue-nasa-uap-d002
+        strength: verified_ocr_or_transcription
+  - when: 19 Dec 1972
+    start: '1972-12-19'
+    what: Splashdown.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-17-summary
+        strength: verified_primary
+  - when: 4 Jan 1973
+    start: '1973-01-04'
+    what: 'Technical debriefing: Schmitt describes light flashes during the flight and one thought to be on the Moon.'
+    records:
+      - rpt-1972-12-10-apollo-17-lunar-flash
+      - rpt-1972-12-apollo-17-light-flashes
+    sources:
+      - ref: doc-pursue-nasa-uap-d006
+        strength: verified_primary
+  - when: '1975'
+    start: '1975'
+    what: Experimenters report correlations between flashes and cosmic-ray tracks.
+    records:
+      - rpt-1972-12-apollo-17-light-flashes
+    sources:
+      - ref: doc-pinsky-1975-alfmed-light-flash-correlation
+        strength: verified_ocr_or_transcription
+  - when: 21 Feb 2026
+    start: '2026-02-21'
+    what: Preprint on the 1972 lunar flashes and seismic data, with Schmitt among the authors.
+    records:
+      - rpt-1972-12-10-apollo-17-lunar-flash
+    sources:
+      - ref: doc-fernando-2026-apollo-impact-flashes-preprint
+        strength: secondary_only
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 lists Apollo 17 transcript, debriefings and the three-dot photograph.
+    records:
+      - rpt-1972-12-apollo-17-photo-three-dots
+    sources:
+      - ref: doc-pursue-nasa-uap-d002
+        strength: verified_primary
+      - ref: doc-pursue-nasa-uap-d006
+        strength: verified_primary
+      - ref: doc-pursue-nasa-uap-vm006
+        strength: verified_primary
+      - ref: doc-ap-2026-05-08-pentagon-ufo-files
+        strength: verified_primary
+  - when: Nov 2026
+    start: 2026-11
+    what: Skeptical Inquirer article argues the dots are film artifacts.
+    records:
+      - rpt-1972-12-apollo-17-photo-three-dots
+    sources:
+      - ref: doc-west-2026-11-skeptical-inquirer-ufo-circus
+        strength: verified_primary
+conflicts:
+  - id: cf-ap17-photo-dots
+    record: rpt-1972-12-apollo-17-photo-three-dots
+    field: identification
+    description: What the three dots in the photograph are.
+    status: open
+    candidates:
+      - value: potentially a physical object in the scene; no consensus (catalog)
+        refs:
+          - doc-pursue-nasa-uap-vm006
+      - value: most likely film artifacts (West)
+        refs:
+          - doc-west-2026-11-skeptical-inquirer-ufo-circus
+      - value: an object over the Moon (Farah)
+        refs:
+          - doc-west-2026-11-skeptical-inquirer-ufo-circus
+    related_analyses:
+      - ana-dow-2026-apollo-17-photo-potential-physical-object
+      - ana-west-2026-apollo-17-dots-film-artifacts
+      - ana-farah-2026-apollo-17-photo-triangle
+  - id: cf-ap17-flasher
+    record: rpt-1972-12-09-apollo-17-flashing-objects
+    field: identification
+    description: What the distant flashing object was.
+    status: open
+    candidates:
+      - value: the S-IVB stage or its panels, suggested by crew
+        refs:
+          - doc-pursue-nasa-uap-d002
+      - value: something physical in the distance, left unnamed (Cernan)
+        refs:
+          - doc-pursue-nasa-uap-d002
+    related_analyses:
+      - ana-apollo-17-crew-1972-flashers-s-ivb-panels
+      - ana-cernan-1972-flasher-distant-physical-object
+  - id: cf-ap17-blindfold-flashes
+    record: rpt-1972-12-apollo-17-light-flashes
+    field: observation
+    description: Whether flashes were seen while blindfolded for the detector. The two sources may refer to different sessions.
+    status: open
+    candidates:
+      - value: seventeen flashes reported in the Apollo 17 detector session
+        refs:
+          - doc-pinsky-1975-alfmed-light-flash-correlation
+      - value: no visible flashes while blindfolded for the experiment (Schmitt)
+        refs:
+          - doc-pursue-nasa-uap-d006
+    next_step: Compare the air-to-ground transcript for both light-flash sessions.
+  - id: cf-ap17-declassified
+    record: evt-apollo-17-1972
+    field: release status
+    description: Whether the Apollo material was newly declassified in 2026.
+    status: open
+    candidates:
+      - value: declassified documents released (press)
+        refs:
+          - doc-foxnews-2026-05-08-apollo-transcripts
+      - value: already public for decades, with highlighting added
+        refs:
+          - doc-space-com-2026-05-18-apollo-images-public
+          - doc-west-2026-11-skeptical-inquirer-ufo-circus
+    next_step: The debriefing carries a declassification stamp of May 2026 and a 1973 automatic-declassification line; check
+      what was public when.
+open_questions:
+  - id: oq-ap17-film-analysis
+    question: 'What does the full NASA and Department of War analysis of the original film find? Next places to look: later
+      PURSUE releases.'
+  - id: oq-ap17-frame
+    question: 'Does the frame number AS17-147-22470 match the released picture, and what do adjacent frames show? Next places
+      to look: Apollo 17 magazine 147 scans.'
+  - id: oq-ap17-sivb-position
+    question: 'Were the S-IVB stage or the adapter panels in the direction the crew described? Next places to look: flight
+      trajectory data.'
+  - id: oq-ap17-impact-flashes
+    question: 'Which two Apollo 17 flashes does the 2026 preprint model, and who reported the second? Next places to look:
+      full preprint or journal text; air-to-ground transcript.'
+  - id: oq-ap17-clock
+    question: 'What are the UTC times of the day 2 and day 3 remarks, given the launch delay? Next places to look: flight
+      journal.'
+  - id: oq-ap17-audio
+    question: Do the released audio excerpts match the transcript, and what else do they contain?
+claims_ledger:
+  - claim: The crew reported bright fragments, distant flashing objects and a lunar flash.
+    status_as_written: In the mission transcript
+    refs:
+      - doc-pursue-nasa-uap-d002
+  - claim: The three dots are a physical object.
+    status_as_written: Preliminary government statement; disputed
+    independent_sources: no published analysis
+    refs:
+      - doc-pursue-nasa-uap-vm006
+      - doc-west-2026-11-skeptical-inquirer-ufo-circus
+      - doc-space-com-2026-05-18-apollo-images-public
+  - claim: Eye flashes in flight are linked to cosmic rays.
+    status_as_written: Experimenters' result and catalog description
+    refs:
+      - doc-pinsky-1975-alfmed-light-flash-correlation
+      - doc-pursue-nasa-uap-d028
+  - claim: The crew were told by others not to return to the Moon.
+    status_as_written: Single second-hand claim; no record found
+    independent_sources: one claimant
+    refs:
+      - doc-ibtimes-2026-05-09-apollo-17-never-return
+narrative_drift:
+  - topic: The photograph
+    earliest: '1973: printed in a NASA science report with no mention of unidentified objects (according to West).'
+    later: '2021 forum discussion, then 2026: listed by the government as under investigation and described by some as a
+      triangle over the Moon.'
+    refs:
+      - doc-west-2026-11-skeptical-inquirer-ufo-circus
+      - doc-pursue-nasa-uap-vm006
+  - topic: The fragments
+    earliest: '1972: the crew suggest ice or paint from the stage.'
+    later: '2026: press headlines present them as mysterious objects.'
+    refs:
+      - doc-pursue-nasa-uap-d002
+      - doc-cbsnews-2026-05-08-apollo-17-crew-objects
+  - topic: Release status
+    earliest: 1973 debriefing marked to declassify automatically after 90 days.
+    later: '2026: coverage calls the Apollo files newly declassified; others dispute that.'
+    refs:
+      - doc-pursue-nasa-uap-d006
+      - doc-foxnews-2026-05-08-apollo-transcripts
+      - doc-space-com-2026-05-18-apollo-images-public
+  - topic: Crew silence about aliens
+    earliest: 1972-73 records contain no warning or message.
+    later: '2026: a second-hand claim of a mental warning is reported.'
+    refs:
+      - doc-pursue-nasa-uap-d002
+      - doc-ibtimes-2026-05-09-apollo-17-never-return
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-07'
