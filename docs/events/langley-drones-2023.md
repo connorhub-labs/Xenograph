@@ -183,7 +183,7 @@ See `open_questions` in the event record. The main ones:
 
 ## 10. Related events (stubs added)
 
-- `evt-langley-afb-drone-2017`: Holmes's account of a drone over the Langley gate and flight line, before 2017.
+- `evt-langley-afb-drone-2017`: Holmes's account of a drone over a gate and flight line in July 2017, placed at Langley by later accounts.
 - `evt-nevada-nnss-drones-2023-10`: five drones over the Nevada National Security Site, October 2023. This may or may not be the same as `evt-western-us-event-2023-10`.
 - `evt-newport-news-yard-drone-2024-01`: Fengyun Shi's drone at the Huntington Ingalls yard at Newport News, January 2024. No link to Langley has been shown.
 - `evt-plant-42-drones-2024` and `evt-edwards-afb-drones-2024`: California incursions cited alongside Langley.
