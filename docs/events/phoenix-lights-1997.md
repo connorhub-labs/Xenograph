@@ -7,15 +7,15 @@ Reports say what was reported. The Air National Guard's flare statement, Luke AF
 <!-- xenograph:counts evt-phoenix-lights-1997 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 18 | 0 Project Blue Book, 18 from other documents |
-| Documents | 80 | 36 verified, 31 known_unlocated, 8 located, 3 verified_ocr, 2 sought |
-| People | 55 | 43 named (public role or publicly tied to the case), 8 groups, 4 pseudonymous individuals |
+| Reports | 28 | 0 Project Blue Book, 28 from other documents |
+| Documents | 110 | 36 verified, 32 sought, 31 known_unlocated, 8 located, 3 verified_ocr |
+| People | 65 | 43 named (public role or publicly tied to the case), 11 groups, 11 pseudonymous individuals |
 | Analyses | 33 | 24 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 27 | 27 open |
 | Open questions | 14 |  |
-| Timeline entries | 63 |  |
+| Timeline entries | 102 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

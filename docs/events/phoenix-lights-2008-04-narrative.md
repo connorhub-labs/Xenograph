@@ -33,4 +33,4 @@ Writers also set the evening beside 13 March 1997 (`evt-phoenix-lights-1997`). T
 - The radar records New Times asked for (`oq-phx08-radar-request`).
 - Whether claimant and neighbour are one person, and whether anything was recovered (`oq-phx08-claimant`).
 - The three jets and the plane (`oq-phx08-jets`).
-- What Kitei says of 20 and 22 April (`oq-phx08-other-dates`).
+- Kitei's afterword reports lights on 20 April and a videotaped V on 22 April; the page is to be checked and no other source for them has been read (`oq-phx08-other-dates`).

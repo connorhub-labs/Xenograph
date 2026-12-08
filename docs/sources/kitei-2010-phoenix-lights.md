@@ -117,6 +117,19 @@ Opinions she reports from others, each filed as `secondary_only` because only he
 - **Event `evt-phoenix-lights-1997`:** 20 timeline entries (one rewritten), new conflicts `cf-phoenix-january-1997-formation`, `cf-phoenix-discovery-airdate`, `cf-phoenix-reenactment-2000` and `cf-phoenix-city-calls`, new candidates in eight existing conflicts, two open questions (`oq-phoenix-ngb-foia-2003`, `oq-phoenix-kitei-photo-dates`), two claims-ledger entries extended, and five narrative-drift rows.
 - **Stubs** for events the book describes that the archive did not have: `evt-phoenix-paradise-valley-1995-02-06`, `evt-phoenix-lights-january-march-1997`, `evt-phoenix-lights-january-1998`, `evt-phoenix-flare-reenactment-2000-03`, `evt-phoenix-kitei-sightings-2001-2006`, `evt-phoenix-lights-2008-04`, `evt-stephenville-texas-2008-01-08`, `evt-tinley-park-illinois-2004-2006`, `evt-van-buren-arkansas-2007-01-09`, `evt-st-petersburg-russia-1997-02-19`, `evt-bariloche-argentina-1995-07-31`, `evt-disclosure-project-npc-2001-05-09`, `evt-cseti-congressional-briefing-1997-04`.
 
+### Event-by-event check, 8 December 2026
+
+A second pass over the reading notes (not the book) looked for every dated sighting, official action, broadcast and publication. It added:
+
+- **13 March reports** for accounts that had none: `rpt-1997-03-13-squaw-peak-pilot-five-lights`, `rpt-1997-03-13-glendale-couple-v-of-seven`, `rpt-1997-03-13-ahwatukee-five-amber-triangle`, `rpt-1997-03-13-couple-triangle-grey-panels`, `rpt-1997-03-13-chandler-black-v`, `rpt-1997-03-13-i17-truck-driver-jets`, `rpt-1997-03-13-luke-cement-truck-driver`, `rpt-1997-03-13-boy-triangle`, `rpt-1997-03-13-carefree-couple-orange-ball`, `rpt-1997-03-13-veteran-pilot-v-of-five`.
+- **Book details** on the Henderson, Prescott and I-10 reports.
+- **Broadcast and press leads** (`sought`): `doc-ksaz-1997-03-14-newscasts`, `doc-ktvk-1997-03-14-newscast`, `doc-knxv-1997-03-14-newscasts`, `doc-tv-1997-03-14-guard-flares-report`, `doc-ktvk-1997-03-19-dilettoso-segment`, `doc-cbs-1997-04-01-evening-news`, `doc-fox-1997-05-26-mufon-flares-report`, `doc-abc-1997-06-19-good-morning-america`, `doc-ktar-1997-06-24-mcmahon`, `doc-azrepublic-1997-07-13-ropp-ufology`, `doc-ksaz-1997-08-01-rainbow-valley-video`, `doc-uforeality-sherwood-arizona-lights`, `doc-hamilton-1997-phoenix-lights-update`, `doc-azrepublic-1998-01-13-fog-flights`, `doc-azrepublic-1998-01-14-willey-column`, `doc-tv-1998-01-14-mccain-interview`, `doc-extra-1998-01-return-of-phoenix-lights`, `doc-hardcopy-1998-01-20-new-footage`, `doc-scifi-1998-03-sightings-cover-ups`, `doc-ktar-1998-03-13-mcmahon`, `doc-dailycourier-2007-03-18-symington-confirms`, `doc-ktvk-2008-04-22-lights-reports`, `doc-ap-2008-04-22-phoenix-lights`, `doc-kpho-2008-04-22-lights-report`, `doc-cnn-affiliate-2008-05-02-lights-report`.
+- **Stubs:** `evt-rainbow-valley-daytime-lights-1997-04-12`, `evt-phoenix-nurse-boomerang-lights-undated`, `evt-cfi-podesta-press-event-2002`.
+- **More broadcast and web leads:** `doc-artbell-1997-03-14-dreamland`, `doc-strangeuniverse-1997-village-labs-witnesses`, `doc-hardcopy-1997-06-19-phoenix-lights`, `doc-et-1997-06-19-phoenix-lights`, `doc-knxv-1997-07-rairden-video`, `doc-ktvk-1997-07-west-valley-video`, `doc-extra-1997-07-tanaka-flares`, `doc-tv-1997-08-dilettoso-visitors-report`, `doc-lantz-debunking-the-debunkers`.
+- **Timeline entries** on `evt-phoenix-lights-1997` for dated items from January 1997 to April 2008.
+
+The notes are a single screenshot pass: check each item on the page before relying on it.
+
 ## 6. Where the book differs from other sources
 
 | Point | The book | Elsewhere | Record |
@@ -139,4 +152,4 @@ Narrative drift across her retellings (2004 Republic profile, 2010 book, 2017 Ph
 
 - Private people the book names (a cement truck driver, the 911 operator, witnesses' first names, her husband and son, a neighbour in 2008) are not named here. Allegations about the 2008 neighbour are left out altogether.
 - The UFO-history chapter (ch. 10) and Appendices B and C are general literature. Only datable events the archive lacked became stubs. Others it mentions, such as Arnold, Roswell, Washington 1952, Hudson Valley, Belgium, Cosford and Malmstrom, already have records.
-- Unrecorded leads: the 1 April 1997 CBS Evening News item, the 1997 *Strange Universe* and *Hard Copy* segments, the 1998 Sci-Fi Channel *Sightings* special, a Fox affiliate report of 26 May 1997, the KSAZ report of 1 August 1997 on a 12 April daytime video, the *UFO Reality* article by Jilaen Sherwood, a Steve Lantz web document answering skeptics, and the Daily Courier (Prescott) of 18 March 2007 on Symington.
+- Still without a record: two news items of 15 February 2003 that do not concern the Phoenix events, and personal experiences or accounts with no usable date or place.
