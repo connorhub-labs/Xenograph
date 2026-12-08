@@ -1,22 +1,7 @@
 id: evt-gemini-7-1965
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gemini 7 crew observation, 1965
-category: uap
-period:
-  start:
-    as_written: 12/5/65
-    value: '1965'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d003
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 3 files in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: Gemini 7 'bogey' and particle reports, 1965
 referenced_by:
   - evt-kecksburg-pennsylvania-1965-12-09
   - col-pursue
@@ -24,8 +9,273 @@ referenced_by:
   - doc-pursue-nasa-uap-d003a
   - doc-pursue-nasa-uap-d021
   - doc-bct-1965-12-10-countians-see-mystery-fireball
-members: {}
+description: In December 1965 Frank Borman radioed a 'bogey' and hundreds of particles from Gemini 7, with the spent booster
+  also in sight. A 1968 University of Colorado chapter left the 'bogey' unexplained; later writers read it as booster
+  debris and frozen propellant; the 2026 PURSUE release published the transcript and audio.
+period:
+  start: '1965-12-04'
+  end: '1965-12-18'
+  note: The flight. The 'bogey' exchange is dated 4 December by one reconstruction and 5 December by the 2026 catalog.
+region: Low Earth orbit
+category: uap
+write_up: docs/events/gemini-7-1965.md
+members:
+  reports:
+    - rpt-1965-12-04-gemini-7-bogey-and-particles
+    - rpt-1965-12-04-gemini-7-burn-through-debris
+    - rpt-1965-12-gemini-7-two-satellites
+  documents:
+    - doc-pursue-nasa-uap-d003
+    - doc-pursue-nasa-uap-d003a
+    - doc-pursue-nasa-uap-d021
+    - doc-oberg-1995-09-15-gemini-7-lessons-legends
+    - doc-oberg-1978-astronaut-ufo-sightings
+    - doc-condon-1968-scientific-study-ufos
+    - doc-dunning-2010-08-10-astronauts-and-aliens
+    - doc-pursueufotracker-2026-borman-incident
+    - doc-hynek-vallee-1975-edge-of-reality
+    - doc-steiger-1994-alien-efforts-space-programs
+    - doc-nasa-1966-01-gemini-vii-mission-report
+  people:
+    - person:frank-borman
+    - person:james-a-lovell
+    - person:james-oberg
+    - person:franklin-roach
+    - person:brian-dunning
+    - person:j-allen-hynek
+    - person:brad-steiger
+  analyses:
+    - ana-dow-2026-gemini-7-catalog-description
+    - ana-roach-1968-gemini-7-bogey-unexplained
+    - ana-oberg-1995-gemini-7-booster-debris
+    - ana-oberg-1978-gemini-7-photo-retouched
+    - ana-dunning-2010-gemini-7-frozen-propellant
+    - ana-pursueufotracker-2026-gemini-7-booster-timing
+timeline:
+  - when: 4 Dec 1965, 2:30 p.m. EST
+    start: 1965-12-04T14:30-05:00
+    what: Gemini 7 is launched with Borman and Lovell.
+    sources:
+      - ref: doc-oberg-1995-09-15-gemini-7-lessons-legends
+        strength: secondary_only
+  - when: 4 Dec 1965, first orbit
+    start: 1965-12-04T15:00-05:00
+    what: The crew keep station with the tumbling, venting second stage; pieces of debris are noticed.
+    records:
+      - rpt-1965-12-04-gemini-7-burn-through-debris
+    sources:
+      - ref: doc-pursue-nasa-uap-d021
+        strength: verified_ocr_or_transcription
+  - when: About 1 h 44 min elapsed (Oberg); 'start of the second revolution' (Roach)
+    start: 1965-12-04T16:14-05:00
+    what: Borman reports a 'bogey' and particles; Lovell reports the booster. The date is disputed.
+    records:
+      - rpt-1965-12-04-gemini-7-bogey-and-particles
+    sources:
+      - ref: doc-pursue-nasa-uap-d003
+        strength: verified_primary
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-oberg-1995-09-15-gemini-7-lessons-legends
+        strength: secondary_only
+  - when: About 3 h 48 min elapsed
+    start: 1965-12-04T18:18-05:00
+    what: During a perigee burn the crew seem to fly through lit venting and debris.
+    records:
+      - rpt-1965-12-04-gemini-7-burn-through-debris
+    sources:
+      - ref: doc-pursue-nasa-uap-d021
+        strength: verified_ocr_or_transcription
+      - ref: doc-oberg-1995-09-15-gemini-7-lessons-legends
+        strength: secondary_only
+  - when: 4 h 24 min elapsed
+    start: 1965-12-04T18:54-05:00
+    what: Gemini Control replays the tape for reporters and says the third object was a 'bogey'.
+    records:
+      - rpt-1965-12-04-gemini-7-bogey-and-particles
+    sources:
+      - ref: doc-pursue-nasa-uap-d003
+        strength: verified_primary
+  - when: 19-23 Dec 1965
+    start: '1965-12-19'
+    what: Crew technical debriefing; the transcript is dated 23 December.
+    records:
+      - rpt-1965-12-04-gemini-7-burn-through-debris
+      - rpt-1965-12-gemini-7-two-satellites
+    sources:
+      - ref: doc-pursue-nasa-uap-d021
+        strength: verified_ocr_or_transcription
+  - when: 31 Oct 1968
+    start: '1968-10-31'
+    what: The Colorado study lists the 'bogey' as not adequately explained.
+    records:
+      - rpt-1965-12-04-gemini-7-bogey-and-particles
+    sources:
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_ocr_or_transcription
+  - when: Fall 1978
+    start: '1978'
+    what: Oberg treats the 'two ovals' picture as retouched.
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+  - when: 15 Sep 1995
+    start: '1995-09-15'
+    what: Oberg publishes a trajectory reconstruction.
+    records:
+      - rpt-1965-12-04-gemini-7-bogey-and-particles
+      - rpt-1965-12-04-gemini-7-burn-through-debris
+    sources:
+      - ref: doc-oberg-1995-09-15-gemini-7-lessons-legends
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the transcript and audio, dated 5 December.
+    records:
+      - rpt-1965-12-04-gemini-7-bogey-and-particles
+    sources:
+      - ref: doc-pursue-nasa-uap-d003
+        strength: verified_primary
+      - ref: doc-pursue-nasa-uap-d003a
+        strength: located
+conflicts:
+  - id: cf-gem7-date
+    record: rpt-1965-12-04-gemini-7-bogey-and-particles
+    field: observed.start
+    description: When the 'bogey' exchange took place.
+    status: open
+    candidates:
+      - value: 4 December 1965, within the first hours (about 1 h 44 min elapsed; start of the second revolution)
+        refs:
+          - doc-oberg-1995-09-15-gemini-7-lessons-legends
+          - doc-condon-1968-scientific-study-ufos
+      - value: 5 December 1965
+        refs:
+          - doc-pursue-nasa-uap-d003a
+          - doc-pursueufotracker-2026-borman-incident
+      - value: about 50 hours into the flight
+        refs:
+          - doc-pursueufotracker-2026-borman-incident
+    related_analyses:
+      - ana-pursueufotracker-2026-gemini-7-booster-timing
+      - ana-oberg-1995-gemini-7-booster-debris
+    next_step: Check the timed air-to-ground transcript (GT 7/6 tape 51).
+  - id: cf-gem7-distance
+    record: rpt-1965-12-04-gemini-7-bogey-and-particles
+    field: distance of particles
+    description: How far out the particles were said to be.
+    status: open
+    candidates:
+      - value: about three or four miles
+        refs:
+          - doc-pursue-nasa-uap-d003
+          - doc-oberg-1995-09-15-gemini-7-lessons-legends
+      - value: about 3 to 7 miles
+        refs:
+          - doc-condon-1968-scientific-study-ufos
+    next_step: Listen to the released audio.
+  - id: cf-gem7-houston-question
+    record: rpt-1965-12-04-gemini-7-bogey-and-particles
+    field: wording
+    description: Houston's question about the booster.
+    status: open
+    candidates:
+      - value: '''is that the booster or is that a natural sighting'''
+        refs:
+          - doc-pursue-nasa-uap-d003
+      - value: '''is that the booster or is that an actual sighting'''
+        refs:
+          - doc-condon-1968-scientific-study-ufos
+          - doc-oberg-1995-09-15-gemini-7-lessons-legends
+    next_step: Listen to the released audio.
+  - id: cf-gem7-identification
+    record: rpt-1965-12-04-gemini-7-bogey-and-particles
+    field: identification
+    description: What the 'bogey' and particles were.
+    status: open
+    candidates:
+      - value: not adequately explained
+        refs:
+          - doc-condon-1968-scientific-study-ufos
+      - value: booster debris and frozen vented propellant
+        refs:
+          - doc-oberg-1995-09-15-gemini-7-lessons-legends
+          - doc-dunning-2010-08-10-astronauts-and-aliens
+      - value: booster reading plausible but not conclusive
+        refs:
+          - doc-pursueufotracker-2026-borman-incident
+    related_analyses:
+      - ana-roach-1968-gemini-7-bogey-unexplained
+      - ana-oberg-1995-gemini-7-booster-debris
+      - ana-dunning-2010-gemini-7-frozen-propellant
+      - ana-pursueufotracker-2026-gemini-7-booster-timing
+open_questions:
+  - id: oq-gem7-audio
+    question: What do the released audio (D003A) and the original tape say, word for word and at what elapsed time? The
+      audio was not heard here.
+  - id: oq-gem7-debriefing
+    question: Does any unread part of the 223-page debriefing discuss the 'bogey'? A text search of rough OCR found no
+      such word.
+  - id: oq-gem7-crew
+    question: Where are the 1994 letters from Borman and Lovell that Oberg reports, and did either crew member comment
+      publicly on the reconstruction?
+  - id: oq-gem7-press
+    question: 'How did the newspapers of 5-6 December 1965 report the replayed tape? Next places to look: Houston, New
+      York and wire-service papers.'
+  - id: oq-gem7-mission-report
+    question: Does the Gemini VII mission report (MSC-G-R-66-1) mention the exchange?
+claims_ledger:
+  - claim: Borman reported a 'bogey' and hundreds of particles, with the booster also in sight.
+    status_as_written: In the released transcript; printed in 1968
+    independent_sources: two transcripts of one exchange
+    refs:
+      - doc-pursue-nasa-uap-d003
+      - doc-condon-1968-scientific-study-ufos
+  - claim: The 'bogey' was a piece of booster debris.
+    status_as_written: Argued by Oberg and Dunning; not agreed by all
+    independent_sources: Dunning relies on later analysis
+    refs:
+      - doc-oberg-1995-09-15-gemini-7-lessons-legends
+      - doc-dunning-2010-08-10-astronauts-and-aliens
+  - claim: The booster explanation fails on timing.
+    status_as_written: Stated by one tracker; its time figure is unsupported there
+    refs:
+      - doc-pursueufotracker-2026-borman-incident
+  - claim: The crew photographed two glowing ovals.
+    status_as_written: Not in the crew debriefing pages read; Oberg says retouched
+    refs:
+      - doc-hynek-vallee-1975-edge-of-reality
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-oberg-1995-09-15-gemini-7-lessons-legends
+narrative_drift:
+  - topic: Relation of the bogey to the capsule
+    earliest: '1965: a ''bogey at ten o''clock high'' and particles going by.'
+    later: '1968: described as ''flying in formation with the capsule''.'
+    refs:
+      - doc-pursue-nasa-uap-d003
+      - doc-condon-1968-scientific-study-ufos
+  - topic: Size and shape
+    earliest: '1965: no size or shape given for the bogey.'
+    later: '1994: a ''massive spherical object'' crossing in front, as Oberg quotes Steiger.'
+    refs:
+      - doc-pursue-nasa-uap-d003
+      - doc-oberg-1995-09-15-gemini-7-lessons-legends
+      - doc-steiger-1994-alien-efforts-space-programs
+  - topic: Photograph
+    earliest: '1965: the released exchange mentions no photograph of the bogey.'
+    later: '1970s: a list entry says the crew photographed two oval objects with glowing undersides.'
+    refs:
+      - doc-pursue-nasa-uap-d003
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-hynek-vallee-1975-edge-of-reality
+  - topic: Date
+    earliest: '1965 tape: replayed 4 h 24 min into a flight launched on 4 December.'
+    later: '2026: catalog and tracker give 5 December; the tracker says about 50 hours in.'
+    refs:
+      - doc-pursue-nasa-uap-d003
+      - doc-pursue-nasa-uap-d003a
+      - doc-pursueufotracker-2026-borman-incident
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-08'
