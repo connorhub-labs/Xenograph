@@ -1,24 +1,227 @@
 id: evt-phoenix-lights-2008-04
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Lights over north Phoenix (Deer Valley), 20-22 April 2008
+title: Red lights over north Phoenix (Deer Valley), 21 April 2008
 category: uap
+region: North Phoenix, Arizona, USA
 period:
-  start:
-    as_written: Monday 21 April 2008, about 8 p.m.
-    value: '2008-04-21'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-kitei-2010-phoenix-lights-revised
-    note: Kitei 2010, afterword.
-description: 'Four red lights seen changing from a line to a square to a triangle near Deer Valley Airport, widely reported;
-  the Air Force said they were not its operations; a man then said he had released balloons carrying flares. Kitei records
-  her doubts about that account. Not compiled yet: these details come only from the records that mention it.'
+  start: '2008-04-21'
+  end: '2008-04-21'
+  note: The stub, from Kitei's book, gave 20-22 April; every observation read here is of Monday 21 April.
+description: About 8 p.m. on Monday 21 April 2008 people across north Phoenix watched red lights, mostly reported as four,
+  that stood in a line, then a square and a triangle, and went out. Luke AFB, Davis-Monthan, NORAD and the FAA reported
+  no activity or radar target of their own to account for them. A police helicopter pilot thought they were flares on balloons;
+  a resident said he saw a neighbour launch such balloons, and an unnamed man told a television station he had done it.
+  Kitei doubts that account.
+write_up: docs/events/phoenix-lights-2008-04.md
 referenced_by:
   - doc-kitei-2010-phoenix-lights-revised
-members: {}
+members:
+  reports:
+    - rpt-2008-04-21-deer-valley-square-triangle
+    - rpt-2008-04-21-north-phoenix-line-jets
+    - rpt-2008-04-21-deer-valley-airport-sky-harbor
+    - rpt-2008-04-21-police-helicopter
+    - rpt-2008-04-21-balloon-launch-seen
+    - rpt-2008-04-21-loop101-clusters
+  documents:
+    - doc-azrepublic-2008-04-21-strange-red-lights
+    - doc-azcentral-2008-04-22-neighbor-caused-lights
+    - doc-ktvk-2008-04-23-man-admits-launching-flares
+    - doc-statepress-2008-04-mysterious-lights
+    - doc-foxnews-2008-04-red-light-sightings
+    - doc-newtimes-2008-04-22-controllers-muzzled
+    - doc-newtimes-2008-04-22-police-pilot-balloons
+    - doc-livescience-2008-04-radford-phoenix-lights
+    - doc-fortson-2008-04-22-orbs-over-phoenix
+    - doc-kitei-2010-phoenix-lights-revised
+  people:
+    - person:ian-gregor
+    - person:bruce-bates
+    - person:chadwick-eiring
+    - person:tim-beckham
+    - person:mike-fortson
+    - person:benjamin-radford
+    - person:lynne-kitei
+    - anon:phoenix-2008-04-balloon-claimant
+    - witness:phoenix-2008-04-21-neighbor
+    - witness:phoenix-2008-04-21-resident-line
+    - witness:phoenix-2008-04-21-republic-reporter
+    - group:phoenix-2008-04-21-couple-loop101
+  analyses:
+    - ana-phoenix-police-2008-flares-on-balloons
+    - ana-anonymous-2008-04-balloon-claim
+    - ana-radford-2008-balloons-flares
+    - ana-fortson-2008-open-until-proof
+    - ana-kitei-2010-doubts-2008-balloon-account
+timeline:
+  - when: 21 Apr 2008, ~20:00
+    start: 2008-04-21T20:00-07:00
+    what: Red lights are watched from several parts of north Phoenix; they change shape, drift and go out.
+    records:
+      - rpt-2008-04-21-deer-valley-square-triangle
+      - rpt-2008-04-21-north-phoenix-line-jets
+      - rpt-2008-04-21-loop101-clusters
+    sources:
+      - ref: doc-azrepublic-2008-04-21-strange-red-lights
+        strength: verified_primary
+      - ref: doc-azcentral-2008-04-22-neighbor-caused-lights
+        strength: verified_ocr_or_transcription
+  - when: 21 Apr, same time
+    start: 2008-04-21T20:00-07:00
+    what: A resident says he watches a neighbour release balloons carrying flares.
+    records:
+      - rpt-2008-04-21-balloon-launch-seen
+    sources:
+      - ref: doc-azcentral-2008-04-22-neighbor-caused-lights
+        strength: verified_ocr_or_transcription
+  - when: 21 Apr, night
+    start: 2008-04-21T21:00-07:00
+    what: Luke AFB says it has no planes up; Deer Valley airport and the FAA cannot name a cause.
+    records:
+      - rpt-2008-04-21-deer-valley-airport-sky-harbor
+    sources:
+      - ref: doc-azrepublic-2008-04-21-strange-red-lights
+        strength: verified_primary
+  - when: 22 Apr
+    start: '2008-04-22'
+    what: The FAA says several tower controllers saw the lights, nothing was on radar and it will not investigate.
+    records:
+      - rpt-2008-04-21-deer-valley-airport-sky-harbor
+    sources:
+      - ref: doc-newtimes-2008-04-22-controllers-muzzled
+        strength: verified_primary
+      - ref: doc-statepress-2008-04-mysterious-lights
+        strength: verified_primary
+  - when: 22 Apr
+    start: '2008-04-22'
+    what: Fortson objects to Kitei's television reading of the lights before anything is checked.
+    records:
+      - ana-fortson-2008-open-until-proof
+    sources:
+      - ref: doc-fortson-2008-04-22-orbs-over-phoenix
+        strength: verified_primary
+  - when: 22 Apr, afternoon
+    start: 2008-04-22T16:00-07:00
+    what: Phoenix police relay their pilot's view that the lights were flares on balloons and decline to investigate.
+    records:
+      - rpt-2008-04-21-police-helicopter
+      - ana-phoenix-police-2008-flares-on-balloons
+    sources:
+      - ref: doc-newtimes-2008-04-22-police-pilot-balloons
+        strength: verified_primary
+  - when: 23 Apr
+    start: '2008-04-23'
+    what: KTVK reports an unnamed man's account of releasing road flares on four balloons.
+    records:
+      - ana-anonymous-2008-04-balloon-claim
+    sources:
+      - ref: doc-ktvk-2008-04-23-man-admits-launching-flares
+        strength: verified_primary
+  - when: late Apr 2008
+    start: '2008-04-24'
+    what: Radford writes that the confession fits what was seen.
+    records:
+      - ana-radford-2008-balloons-flares
+    sources:
+      - ref: doc-livescience-2008-04-radford-phoenix-lights
+        strength: verified_primary
+  - when: '2010'
+    start: '2010'
+    what: Kitei's revised edition records the lights and her doubts about the balloon account.
+    records:
+      - ana-kitei-2010-doubts-2008-balloon-account
+    sources:
+      - ref: doc-kitei-2010-phoenix-lights-revised
+        strength: verified_primary
+conflicts:
+  - id: cf-phx08-duration
+    record: rpt-2008-04-21-deer-valley-square-triangle
+    field: observed.duration
+    description: How long the lights were visible.
+    status: open
+    candidates:
+      - value: about 13 minutes (one witness)
+        refs:
+          - doc-azrepublic-2008-04-21-strange-red-lights
+      - value: 15 to 30 minutes (witnesses collectively)
+        refs:
+          - doc-ktvk-2008-04-23-man-admits-launching-flares
+  - id: cf-phx08-number
+    record: evt-phoenix-lights-2008-04
+    field: reports
+    description: How many lights there were and how they were arranged.
+    status: open
+    candidates:
+      - value: four, in a line, then a square, then a triangle
+        refs:
+          - doc-ktvk-2008-04-23-man-admits-launching-flares
+          - doc-foxnews-2008-04-red-light-sightings
+      - value: four or five in an evenly spaced straight line
+        refs:
+          - doc-azrepublic-2008-04-21-strange-red-lights
+      - value: clusters of three or five red lights in each bundle
+        refs:
+          - doc-azcentral-2008-04-22-neighbor-caused-lights
+open_questions:
+  - id: oq-phx08-radar-request
+    question: What did the FAA return on Phoenix New Times' request for radar records from the Albuquerque and Phoenix-area
+      centres?
+    next_sources:
+      - doc-newtimes-2008-04-22-controllers-muzzled
+  - id: oq-phx08-claimant
+    question: Are the man who spoke to KTVK and the neighbour described by the resident the same person? Was any balloon
+      or flare casing recovered?
+    records:
+      - rpt-2008-04-21-balloon-launch-seen
+      - ana-anonymous-2008-04-balloon-claim
+  - id: oq-phx08-jets
+    question: What were the three jets one witness saw heading toward the lights, and the plane the claimant says passed
+      near? Luke and Davis-Monthan reported no known flights there.
+    records:
+      - rpt-2008-04-21-north-phoenix-line-jets
+  - id: oq-phx08-other-dates
+    question: The earlier stub, from Kitei's book, gave 20-22 April. Did she report lights on 20 or 22 April as well?
+    next_sources:
+      - doc-kitei-2010-phoenix-lights-revised
+claims_ledger:
+  - claim: The red lights were road flares carried by helium balloons.
+    status_as_written: A police pilot's impression, a resident's account of a launch and an unnamed man's own account; police
+      did not investigate; Kitei doubts it.
+    refs:
+      - doc-newtimes-2008-04-22-police-pilot-balloons
+      - doc-azcentral-2008-04-22-neighbor-caused-lights
+      - doc-ktvk-2008-04-23-man-admits-launching-flares
+      - doc-kitei-2010-phoenix-lights-revised
+  - claim: No military or civil flights accounted for the lights.
+    status_as_written: Luke AFB, Davis-Monthan and an unnamed NORAD official reported no known activity; the FAA saw no
+      unidentified targets.
+    refs:
+      - doc-statepress-2008-04-mysterious-lights
+      - doc-ktvk-2008-04-23-man-admits-launching-flares
+      - doc-azrepublic-2008-04-21-strange-red-lights
+  - claim: The lights moved with purpose.
+    status_as_written: Fortson reports Kitei saying so on television on 22 April; the broadcast has not been seen.
+    refs:
+      - doc-fortson-2008-04-22-orbs-over-phoenix
+narrative_drift:
+  - topic: What the lights were
+    earliest: cause unknown (first-night report, 21 April)
+    later: flares on balloons per police pilot and resident (22 April), a man's own account (23 April), called a prank by
+      writers from then on; doubted by Kitei (2010)
+    refs:
+      - doc-azrepublic-2008-04-21-strange-red-lights
+      - doc-newtimes-2008-04-22-police-pilot-balloons
+      - doc-azcentral-2008-04-22-neighbor-caused-lights
+      - doc-ktvk-2008-04-23-man-admits-launching-flares
+      - doc-livescience-2008-04-radford-phoenix-lights
+      - doc-kitei-2010-phoenix-lights-revised
+  - topic: Dates
+    earliest: Monday 21 April (all 2008 sources read)
+    later: 20-22 April (archive stub taken from Kitei's 2010 afterword)
+    refs:
+      - doc-azrepublic-2008-04-21-strange-red-lights
+      - doc-kitei-2010-phoenix-lights-revised
 record_meta:
-  created: '2026-12-07'
+  created: '2026-12-08'
   created_by: xenograph (claude)
