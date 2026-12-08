@@ -1,23 +1,183 @@
 id: evt-beaufort-victoria-1969
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Beaufort, Victoria: close encounter, July 1969'
+title: 'Beaufort, Victoria, July 1969: two objects with red-lit windows along power lines'
 category: uap
 period:
-  start:
-    as_written: 1969, mid July (either Friday 11 or 18 July)
-    value: 1969-07
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-chalker-2019-03-10-beaufort-1969
-description: A close encounter at Beaufort, Victoria, in mid-July 1969 (11 or 18 July), reported to Bill Chalker for UFOIC
-  in 1971 by the main witness, whose mother also saw it, and revisited with both in 2019 (Chalker, theozfiles blog, 10
-  March 2019). Not compiled yet; nothing beyond the mention has been checked.
+  start: '1969-07-11'
+  end: '1969-07-18'
+  note: A Friday, 11 or 18 July, as told in 1971; a 2019 letter says August. The timeline runs on to 2020.
+region: Beaufort, Victoria, Australia
+write_up: docs/events/beaufort-victoria-1969.md
+description: On a Friday evening in mid July 1969 a student, 16, out near the golf course at Beaufort, reported a red light
+  that proved to be a saucer-shaped object, fetched a parent by car, and the two then watched two such objects with red-lit
+  windows move slowly and silently along power lines towards Ballarat, apparently turning towards the car when its engine
+  ran. Bill Chalker heard of it in 1971 and re-contacted both in 2019. The versions differ on month, time and size. No official,
+  press or skeptical account was found.
 referenced_by:
   - doc-chalker-2019-03-10-beaufort-1969
-members: {}
+members:
+  reports:
+    - rpt-1969-07-beaufort-two-objects-power-lines
+  documents:
+    - doc-chalker-1971-08-31-letter-ufoic-beaufort
+    - doc-witness-2019-02-01-letter-beaufort
+    - doc-chalker-2019-03-10-beaufort-1969
+    - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  people:
+    - witness:beaufort-1969-student
+    - witness:beaufort-1969-mother
+    - person:bill-chalker
+  analyses:
+    - ana-chalker-1971-beaufort-assessment
+    - ana-chalker-2019-beaufort-recheck
+timeline:
+  - when: A Friday in mid July 1969 (11 or 18), about 8.30 p.m.
+    start: '1969-07-11'
+    what: The sighting.
+    records:
+      - rpt-1969-07-beaufort-two-objects-power-lines
+    sources:
+      - ref: doc-chalker-1971-08-31-letter-ufoic-beaufort
+        strength: secondary_only
+  - when: 31 August 1971
+    start: '1971-08-31'
+    what: Chalker writes to UFOIC about what the student told him.
+    records:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+    sources:
+      - ref: doc-chalker-1971-08-31-letter-ufoic-beaufort
+        strength: secondary_only
+  - when: 1 February 2019
+    start: '2019-02-01'
+    what: The witness writes to Chalker.
+    records:
+      - doc-witness-2019-02-01-letter-beaufort
+    sources:
+      - ref: doc-witness-2019-02-01-letter-beaufort
+        strength: secondary_only
+  - when: 9 and 10 March 2019
+    start: '2019-03-09'
+    what: Chalker speaks with the witness and the mother and publishes the account.
+    records:
+      - doc-chalker-2019-03-10-beaufort-1969
+    sources:
+      - ref: doc-chalker-2019-03-10-beaufort-1969
+        strength: verified_primary
+  - when: September 2020
+    start: '2020-09-19'
+    what: The account is repeated in a retrospective on 1969.
+    records:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: verified_primary
+conflicts:
+  - id: cf-beaufort69-month
+    record: evt-beaufort-victoria-1969
+    field: date
+    description: The month of the sighting.
+    status: open
+    candidates:
+      - value: mid July 1969, a Friday
+        refs:
+          - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - value: August 1969
+        refs:
+          - doc-witness-2019-02-01-letter-beaufort
+    related_analyses:
+      - ana-chalker-2019-beaufort-recheck
+    next_step: Chalker judges the 1971 date more reliable.
+  - id: cf-beaufort69-time
+    record: evt-beaufort-victoria-1969
+    field: time
+    description: The time of evening.
+    status: open
+    candidates:
+      - value: around 8.30
+        refs:
+          - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - value: 8.00 p.m.
+        refs:
+          - doc-witness-2019-02-01-letter-beaufort
+  - id: cf-beaufort69-size
+    record: evt-beaufort-victoria-1969
+    field: size
+    description: How big the objects were.
+    status: open
+    candidates:
+      - value: about 30 ft across
+        refs:
+          - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - value: the size of an airliner
+        refs:
+          - doc-witness-2019-02-01-letter-beaufort
+      - value: bigger than cars (the mother)
+        refs:
+          - doc-chalker-2019-03-10-beaufort-1969
+  - id: cf-beaufort69-spin
+    record: evt-beaufort-victoria-1969
+    field: motion
+    description: Whether the objects spun.
+    status: open
+    candidates:
+      - value: did not spin
+        refs:
+          - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - value: apparently spinning (the mother, 2019)
+        refs:
+          - doc-chalker-2019-03-10-beaufort-1969
+open_questions:
+  - id: oq-beaufort69-full-report
+    question: Where is the fuller report Chalker says he made in 1971?
+    records:
+      - evt-beaufort-victoria-1969
+    next_sources:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+  - id: oq-beaufort69-friend
+    question: 'A friend is said to have seen two or three objects north of Beaufort three weeks later: is there any account
+      of it?'
+    records:
+      - evt-beaufort-victoria-1969
+    next_sources:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+  - id: oq-beaufort69-power-lines
+    question: Which power line, and was any plane, helicopter or line work in the area that evening?
+    records:
+      - evt-beaufort-victoria-1969
+    next_sources:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+claims_ledger:
+  - claim: Two people saw two objects along the power lines
+    status_as_written: two witnesses, both confirming to the same researcher; the first written trace is from 1971
+    refs:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - doc-chalker-2019-03-10-beaufort-1969
+  - claim: The objects responded to the car engine
+    status_as_written: told in 1971 and 2019; Chalker calls the interpretation a maybe
+    refs:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - doc-chalker-2019-03-10-beaufort-1969
+narrative_drift:
+  - topic: month
+    earliest: mid July 1969 (told 1971)
+    later: August 1969 (2019 letter)
+    refs:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - doc-witness-2019-02-01-letter-beaufort
+  - topic: size
+    earliest: about 30 ft across (1971)
+    later: the size of an airliner (2019 letter)
+    refs:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - doc-witness-2019-02-01-letter-beaufort
+  - topic: departure
+    earliest: disappeared towards Ballarat (1971)
+    later: accelerated east at great speed (2019 letter)
+    refs:
+      - doc-chalker-1971-08-31-letter-ufoic-beaufort
+      - doc-witness-2019-02-01-letter-beaufort
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude, Opus 5.5)
+  updated: '2026-12-08'
