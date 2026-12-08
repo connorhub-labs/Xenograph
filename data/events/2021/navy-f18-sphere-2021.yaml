@@ -1,26 +1,188 @@
 id: evt-navy-f18-sphere-2021
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Spherical object passing a Navy F-18, 2021 (video shown in Congress)
 category: uap
-period:
-  start:
-    as_written: Navy 2021 Flyby video
-    value: '2021'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-dvids-2022-05-17-navy-2021-flyby
-    note: Year from the DVIDS title only; place undisclosed.
-description: 'A Navy aircraft''s video of a spherical object passing the cockpit in a training area, shown at the
-  17 May 2022 hearing; Scott Bray said he had no explanation for it. Not compiled yet: nothing beyond the records
-  that mention it has been checked.'
 referenced_by:
   - evt-hearing-2022-05-17
   - doc-dvids-2022-05-17-navy-2021-flyby
   - doc-hpsci-2022-05-17-uap-hearing-transcript
-members: {}
+period:
+  start: '2021-01-01'
+  end: '2021-12-31'
+write_up: docs/events/navy-f18-sphere-2021.md
+members:
+  reports:
+    - rpt-2021-navy-training-range-flyby-sphere
+  documents:
+    - doc-hpsci-2022-05-17-uap-hearing-transcript
+    - doc-dvids-2022-05-17-navy-2021-flyby
+    - doc-aaro-2024-official-uap-imagery-page
+    - doc-cbs-2022-05-17-first-hearing
+    - doc-twz-2022-05-17-down-to-earth
+    - doc-debrief-2022-05-17-highlights
+    - doc-taskandpurpose-2022-05-17-spherical-object
+    - doc-livescience-2022-05-17-metallic-sphere
+    - doc-nbcphiladelphia-2022-05-17-new-video
+    - doc-nyt-2022-05-18-house-panel-videos
+    - doc-space-2022-05-18-whats-next
+    - doc-metabunk-2022-05-hearing-thread
+    - doc-metabunk-2022-05-17-flyby-thread
+    - doc-skepticalinquirer-2022-05-great-expectations
+  people:
+    - person:scott-bray
+    - person:mick-west
+  analyses:
+    - ana-bray-2022-sphere-unexplained
+    - ana-west-2022-sphere-balloon-triangles-bokeh
+    - ana-west-2022-flyby-out-of-focus-mylar
+    - ana-sheaffer-2022-flyby-balloon
+timeline:
+  - when: 2021, date not given
+    start: '2021'
+    what: A video from a Navy F-18 in a training range records a small spherical object passing.
+    records:
+      - rpt-2021-navy-training-range-flyby-sphere
+    sources:
+      - ref: doc-dvids-2022-05-17-navy-2021-flyby
+        strength: located
+      - ref: doc-hpsci-2022-05-17-uap-hearing-transcript
+        strength: verified_primary
+  - when: May 2022
+    start: 2022-05
+    what: West's Skeptical Inquirer review calls a mylar balloon the most likely answer.
+    records:
+      - ana-west-2022-flyby-out-of-focus-mylar
+    sources:
+      - ref: doc-skepticalinquirer-2022-05-great-expectations
+        strength: verified_primary
+  - when: 17 May 2022
+    start: '2022-05-17'
+    what: Bray shows the clip to a House Intelligence subcommittee and says he has no explanation for the object.
+    records:
+      - ana-bray-2022-sphere-unexplained
+      - evt-hearing-2022-05-17
+    sources:
+      - ref: doc-hpsci-2022-05-17-uap-hearing-transcript
+        strength: verified_primary
+  - when: 17 May 2022
+    start: '2022-05-17'
+    what: Press describes a spherical or metallic object; a Metabunk thread examines the frames that evening.
+    records:
+      - ana-west-2022-flyby-out-of-focus-mylar
+    sources:
+      - ref: doc-livescience-2022-05-17-metallic-sphere
+        strength: verified_primary
+      - ref: doc-cbs-2022-05-17-first-hearing
+        strength: verified_primary
+      - ref: doc-metabunk-2022-05-17-flyby-thread
+        strength: verified_primary
+  - when: 18 May 2022
+    start: '2022-05-18'
+    what: West (in the New York Times account) and Sheaffer (Space.com) suggest a balloon.
+    records:
+      - ana-west-2022-sphere-balloon-triangles-bokeh
+      - ana-sheaffer-2022-flyby-balloon
+    sources:
+      - ref: doc-nyt-2022-05-18-house-panel-videos
+        strength: secondary_only
+      - ref: doc-space-2022-05-18-whats-next
+        strength: verified_primary
+  - when: By 2024
+    start: '2024'
+    what: AARO's imagery page lists the clip as an unresolved case.
+    records:
+      - doc-aaro-2024-official-uap-imagery-page
+    sources:
+      - ref: doc-aaro-2024-official-uap-imagery-page
+        strength: verified_primary
+conflicts:
+  - id: cf-navyf18-sensors
+    record: rpt-2021-navy-training-range-flyby-sphere
+    field: sensors
+    description: Whether anything besides the cockpit video recorded the object.
+    status: open
+    candidates:
+      - value: 'Bray: ''at least that'', with the multisensor question left to a closed session'
+        refs:
+          - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - value: Picked up by the plane's sensors (Live Science)
+        refs:
+          - doc-livescience-2022-05-17-metallic-sphere
+    next_step: The closed-session record or an AARO case file.
+  - id: cf-navyf18-frames
+    record: rpt-2021-navy-training-range-flyby-sphere
+    field: features.object_count
+    description: How long the object is on screen.
+    status: open
+    candidates:
+      - value: About one frame (Bray)
+        refs:
+          - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - value: Three frames in the last second (Metabunk)
+        refs:
+          - doc-metabunk-2022-05-17-flyby-thread
+    related_analyses:
+      - ana-west-2022-flyby-out-of-focus-mylar
+    next_step: A frame count on the DVIDS file.
+open_questions:
+  - id: oq-navyf18-data
+    question: What were the date, range, altitude, speed and any sensor data?
+    records:
+      - rpt-2021-navy-training-range-flyby-sphere
+      - doc-dvids-2022-05-17-navy-2021-flyby
+  - id: oq-navyf18-pilot
+    question: What did the crew report seeing, if they saw it at all apart from the video?
+    records:
+      - rpt-2021-navy-training-range-flyby-sphere
+  - id: oq-navyf18-aaro
+    question: Has AARO resolved the case since listing it as unresolved?
+    records:
+      - doc-aaro-2024-official-uap-imagery-page
+claims_ledger:
+  - claim: The object in the clip is unexplained.
+    status_as_written: Bray (2022); AARO's page lists it as unresolved
+    refs:
+      - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - doc-aaro-2024-official-uap-imagery-page
+  - claim: The object is a balloon.
+    status_as_written: West and Sheaffer; not demonstrated
+    refs:
+      - doc-skepticalinquirer-2022-05-great-expectations
+      - doc-space-2022-05-18-whats-next
+      - doc-nyt-2022-05-18-house-panel-videos
+  - claim: The plane's sensors also recorded it.
+    status_as_written: Press reading of an ambiguous answer
+    refs:
+      - doc-livescience-2022-05-17-metallic-sphere
+      - doc-hpsci-2022-05-17-uap-hearing-transcript
+narrative_drift:
+  - topic: Description
+    earliest: '''a spherical object'', ''somewhat reflective'' (testimony, 17 May 2022)'
+    later: '''metallic sphere zooming across the flight path'' (Live Science, same day)'
+    refs:
+      - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - doc-livescience-2022-05-17-metallic-sphere
+  - topic: Sensors
+    earliest: '''we have at least that'' to a question on pilot and instruments (testimony)'
+    later: Seen by the pilot and picked up by the plane's sensors (Live Science)
+    refs:
+      - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - doc-livescience-2022-05-17-metallic-sphere
+  - topic: Purpose of the clip
+    earliest: An example of how little a report may hold (testimony, opening)
+    later: An example of the speed of an approach to an unknown object (AARO page)
+    refs:
+      - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - doc-aaro-2024-official-uap-imagery-page
+  - topic: Identification
+    earliest: No explanation (Bray, 17 May 2022)
+    later: Likely balloon (West, Sheaffer, 18 May 2022)
+    refs:
+      - doc-hpsci-2022-05-17-uap-hearing-transcript
+      - doc-nyt-2022-05-18-house-panel-videos
+      - doc-space-2022-05-18-whats-next
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

@@ -1,0 +1,116 @@
+id: rpt-2022-07-12-middle-east-mq9-sphere
+record_type: report
+source: document
+source_ref:
+  document: doc-aaro-2023-04-19-sasc-slides
+  also:
+    - ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+      pages: '17'
+    - ref: doc-sasc-2023-04-19-middle-east-clip
+    - ref: doc-aaro-2024-official-uap-imagery-page
+  note: The observation is a sensor recording released by AARO; no operator's account has been published.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: '2022-07-12'
+        as_written: 07.12.2022
+        precision: day
+        origin: source_text
+        ref: doc-sasc-2023-04-19-middle-east-clip
+        verification: secondary_only
+        note: DVIDS 880273 date field; also Bellingcat.
+      - value: '2022'
+        as_written: Middle East, 2022
+        precision: year
+        origin: source_text
+        ref: doc-aaro-2023-04-19-sasc-slides
+        verification: verified
+      - as_written: from some years ago
+        origin: source_text
+        ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+        pages: '17'
+        verification: verified
+        note: Kirkpatrick, April 2023.
+    note: cf-me-mq9-date. No time of day has been published.
+  duration:
+    value: 25
+    as_written: 24.8-second clip
+    status: known
+    origin: source_text
+    ref: doc-sasc-2023-04-19-middle-east-clip
+    unit: s
+    precision: approx
+    note: Length of the released clip, not of the observation.
+location:
+  as_written: Middle East
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-aaro-2023-04-19-sasc-slides
+  note: 'No official source read gives a country. Bellingcat''s geolocation (northeast of Deir ez-Zor, Syria) is an
+    analysis: ana-bellingcat-2023-middle-east-balloon.'
+witnesses:
+  count:
+    status: not_stated
+    note: The sensor operator or crew is not described.
+  kind:
+    - military
+features:
+  shape:
+    - term: sphere
+      as_written: apparent spherical object
+      origin: source_text
+      ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+      pages: '17'
+      verification: verified
+    - term: sphere
+      as_written: apparent silver, orb-like object
+      origin: source_text
+      ref: doc-sasc-2023-04-19-middle-east-clip
+      verification: secondary_only
+  motion:
+    - term: transit
+      as_written: cross the sensor's field of view
+      origin: source_text
+      ref: doc-sasc-2023-04-19-middle-east-clip
+      verification: secondary_only
+      detail: The camera then slews to follow it; it passes in and out of the frame (transcript p. 17).
+  object_count:
+    value: 1
+    as_written: an apparent spherical object
+    status: known
+    origin: source_text
+    ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+    pages: '17'
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    value: MQ-9 electro-optical video (not infrared), 24.8 s as released
+    refs:
+      - ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+        pages: '17'
+      - ref: doc-sasc-2023-04-19-middle-east-clip
+    note: Parts of the on-screen data are redacted; the drone's altitude and speed are not published.
+details:
+  - text: Kirkpatrick said the clip is essentially all the data associated with the event.
+    origin: source_text
+    ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+    pages: '17'
+    verification: verified
+  - text: The sensor was electro-optical, not infrared.
+    origin: source_text
+    ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+    pages: '17'
+    verification: verified
+summary: An MQ-9 drone's electro-optical camera over the Middle East recorded an apparently spherical, silver-looking
+  object passing through the frame; the camera turned to follow it. AARO released a short clip in April 2023. No operator
+  account, altitude, speed or official country has been published.
+privacy:
+  names_removed: true
+  note: No operator is named in any source.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)

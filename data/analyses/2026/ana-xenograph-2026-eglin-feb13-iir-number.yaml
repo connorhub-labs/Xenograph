@@ -1,0 +1,43 @@
+id: ana-xenograph-2026-eglin-feb13-iir-number
+record_type: analysis
+kind: compiler_interpretation
+title: 'Compiler, 2026: what the shared report number does and does not show'
+about:
+  - evt-eglin-afb-2023-02-13
+author:
+  type: model
+  name: Claude
+  version: xenograph compile, December 2026
+date: '2026-12-08'
+method: Comparison of the number in the file title with the headers in the Air Force FOIA release.
+evidence_docs:
+  - doc-dvids-2026-05-22-pr070-catalog-page
+  - doc-afosi-2024-03-04-eglin-foia-release
+points:
+  - claim: The title carries IIR 1 655 S0301 23, the number of an AFOSI Detachment 104 information report sent from
+      Eglin on 20 March 2023.
+    evidence:
+      - ref: doc-dvids-2026-05-22-pr070-catalog-page
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        pages: '8'
+    bearing: supports
+    verification: verified
+  - claim: That report's body is redacted, so its link to this video, and its subject, cannot be read.
+    evidence:
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        pages: 8-11
+    bearing: complicates
+    verification: verified
+  - claim: The FOIA set was released in answer to requests about the Eglin UAP and a congressional visit; its readable
+      summary describes 26 January 2023, not 13 February.
+    evidence:
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        pages: '23'
+    bearing: complicates
+    verification: verified
+limitations: No statement by any official connects or separates the two dates.
+extractor: claude-sonnet-5-5
+verification: verified
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)

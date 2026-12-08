@@ -75,7 +75,7 @@ A stub is a placeholder record: a title, a period and a one-paragraph descriptio
 | Wright-Patterson Air Force Base drones, December 2024 | von Rennenkampff | `evt-wright-patterson-drones-2024-12` (new stub) |
 | Washington, D.C., July 1952 | Burlison, von Rennenkampff | `evt-washington-dc-1952-07` (stub) |
 | Varginha, Brazil, January 1996 | Burlison | `evt-varginha-1996` (stub) |
-| Triangular object over Langley Air Force Base, summer 2012 | McConnell (Borland's account) | `evt-langley-triangle-2012` (stub) |
+| Triangular object over Langley Air Force Base, summer 2012 | McConnell (Borland's account) | `evt-langley-triangle-2012` |
 | The 2023 balloon and shoot-downs, incl. Alaska | Gallaudet | `evt-shootdowns-2023` (stub) |
 | Go Fast and Gimbal videos, January 2015 | Gallaudet, von Rennenkampff | `evt-gofast-roosevelt-2015-01`, `evt-gimbal-2015-01-21` (stubs) |
 | Nimitz "Tic Tac", 14 November 2004 | McConnell | `evt-nimitz-tic-tac-2004-11-14` (stub) |

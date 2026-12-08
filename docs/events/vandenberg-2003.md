@@ -9,7 +9,7 @@ At 08:45 on 14 October 2003 the 30th Security Forces Squadron's blotter at Vande
 - a **detail that moved between incidents**: the "about 45 seconds" first given for the morning object is later given for the night object;
 - **sought records** (witness statements, a night blotter page, an AARO case file) that the main source says were destroyed or lost.
 
-> **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2003/vandenberg-2003.yaml`, `evt-vandenberg-2003`). Where the two disagree, the records win. Times are Pacific Daylight Time (UTC-7). The event was a stub referenced by the 2023 and 2025 hearings (`evt-house-oversight-uap-hearing-2023`, `evt-hearing-2025-09-09`); it keeps its ID and those references. Nuccetelli's own 2005 sighting and the 2005 patrol report belong to `evt-vandenberg-2005` (still a stub).
+> **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2003/vandenberg-2003.yaml`, `evt-vandenberg-2003`). Where the two disagree, the records win. Times are Pacific Daylight Time (UTC-7). The event was a stub referenced by the 2023 and 2025 hearings (`evt-house-oversight-uap-hearing-2023`, `evt-hearing-2025-09-09`); it keeps its ID and those references. Nuccetelli's own 2005 sighting and the 2005 patrol report belong to `evt-vandenberg-2005` (compiled separately).
 
 <!-- xenograph:counts evt-vandenberg-2003 -->
 | Kind | Count | Breakdown |

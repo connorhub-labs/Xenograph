@@ -129,6 +129,6 @@ Timestamps come from Rev's transcript, which misspells some names. Statements we
 ## 9. Events referenced
 
 - Go Fast video, January 2015 (`evt-gofast-roosevelt-2015-01`), stub.
-- Middle East MQ-9 sphere, 2022 (`evt-middle-east-mq9-sphere-2022`), stub.
+- Middle East MQ-9 sphere, 2022 (`evt-middle-east-mq9-sphere-2022`).
 - Senate hearing on AARO, April 2023 (`evt-hearing-2023-04-19`), full.
 - House Oversight hearing, July 2023 (`evt-house-oversight-uap-hearing-2023`), full.
