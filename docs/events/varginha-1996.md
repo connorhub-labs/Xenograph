@@ -8,7 +8,7 @@ The case exercises:
 
 - an **official file released 29 years later** (two scanned volumes, read page by page from images), which holds the Army's whole paper trail: the May 1996 sindicância, gate logs, a purchase order and invoice, depositions, press clippings, the ufologists' website and book, and a photographic comparison;
 - **minor witnesses** who were named and photographed by the press then and since, and are never named here;
-- an identification hypothesis that **names a private, vulnerable person** (kept pseudonymous: `anon:varginha-1996-local-man-mudinho`);
+- an identification hypothesis that **names a private, vulnerable person** (kept pseudonymous: `anon:varginha-1996-local-man`);
 - **unnamed informants** behind every capture and transport claim, against named soldiers who each denied a part;
 - a story that **grows for thirty years**: the number of creatures, an earlier crash, a policeman's death, the smell, the eyes, a hospital patient and a US transfer;
 - a first investigator who **revises his own view** (`ana-rodrigues-2026-no-longer-believes`, stance `revises`).
@@ -48,7 +48,7 @@ The core is the young women's sighting of 20 January 1996, the capture and trans
 
 ## 3. People
 
-**Witnesses.** The adult witness, Kátia Andrade Xavier (`person:katia-andrade-xavier`), is named. She was named, photographed and interviewed from February 1996 and has spoken publicly under her name since. The two sisters were minors in 1996. They are `witness:varginha-1996-older-sister` and `witness:varginha-1996-younger-sister`, `minor: true`, never named, though nearly every source names them. Their mother is `anon:varginha-1996-sisters-mother`. The farm couple are a pseudonymous group, as are the enlisted soldiers the ufologists named (`group:essa-1996-enlisted-named-by-ufologists`). The local man the 1997 inquiry proposed the women had seen is `anon:varginha-1996-local-man-mudinho`, referred to by role. His full name appears in 2026 press and is not used. No street or house number is recorded; the case file and the ufologists' chronology give several.
+**Witnesses.** The adult witness, Kátia Andrade Xavier (`person:katia-andrade-xavier`), is named. She was named, photographed and interviewed from February 1996 and has spoken publicly under her name since. The two sisters were minors in 1996. They are `witness:varginha-1996-older-sister` and `witness:varginha-1996-younger-sister`, `minor: true`, never named, though nearly every source names them. Their mother is `anon:varginha-1996-sisters-mother`. The farm couple are a pseudonymous group, as are the enlisted soldiers the ufologists named (`group:essa-1996-enlisted-named-by-ufologists`). The local man the 1997 inquiry proposed the women had seen is `anon:varginha-1996-local-man`, referred to by role. His full name appears in 2026 press and is not used. No street or house number is recorded; the case file and the ufologists' chronology give several.
 
 **Named in their roles.** These are:
 - EsSA commanders Gen. Sérgio Pedro Coelho Lima and Gen. Marco Antônio Tilscher Saraiva;
