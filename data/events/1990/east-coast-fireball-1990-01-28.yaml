@@ -1,24 +1,98 @@
 id: evt-east-coast-fireball-1990-01-28
 record_type: event
 event_kind: encounter
-record_status: stub
-title: East Coast fireball, 28 January 1990
+title: East Coast fireball, 27 January 1990
 category: uap
-period:
-  start:
-    as_written: a bright fireball had been seen over much of the East Coast
-    value: '1990-01-28'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-si-1991-young-kecksburg-incident
-description: 'A bright fireball seen over much of the East Coast at 7:10 p.m. EST on 28 January 1990, after which
-  a television host relayed a claim that an object had landed near Greensburg (Young 1991). Not compiled yet: these
-  details come only from the records that mention it.'
-referenced_by:
-  - evt-kecksburg-pennsylvania-1965-12-09
-  - doc-si-1991-young-kecksburg-incident
-members: {}
+region: Eastern United States
+period: {start: '1990-01-27', end: '1990-01-28', note: 'Saturday evening 27 January in the contemporary wire story; Young 1991 gives 28 January (cf-ecf-date).'}
+description: A bright coloured fireball with a tail, reported shortly after 7 p.m. from Pennsylvania, the Washington area, Virginia
+  and North Carolina. A meteor was proposed the same evening. A Pennsylvania television host relayed a claim that night that
+  an object had landed near Greensburg. The record ID keeps the date first filed.
+referenced_by: [evt-kecksburg-pennsylvania-1965-12-09, doc-si-1991-young-kecksburg-incident]
+write_up: docs/events/east-coast-fireball-1990-01-28.md
+members:
+  reports: [rpt-1990-01-27-pennsylvania-fireball, rpt-1990-01-27-washington-virginia-fireball, rpt-1990-01-27-pilot-mountain,
+    rpt-1990-01-27-greensburg-landing-relay]
+  documents: [doc-upi-1990-01-27-fiery-object-east, doc-sciencefrontiers-1990-05-trio-of-strange-meteors, doc-winstonsalemjournal-1990-01-29-in-the-dark,
+    doc-patriotnews-1990-01-28-fireball, doc-si-1991-young-kecksburg-incident]
+  people: [person:john-french-buhl, person:robert-d-barry, group:east-coast-1990-fireball-callers]
+  analyses: [ana-french-1990-fireball-bolide, ana-corliss-1990-fireball-direction-changes, ana-young-1991-barry-landing-relay]
+timeline:
+  - when: Sat 27 January 1990, about 7 p.m. EST
+    start: '1990-01-27'
+    what: A coloured fireball is reported across Pennsylvania, the Washington area and Virginia.
+    records: [rpt-1990-01-27-pennsylvania-fireball, rpt-1990-01-27-washington-virginia-fireball]
+    sources: [{ref: doc-upi-1990-01-27-fiery-object-east, strength: verified_ocr_or_transcription}]
+  - when: Sat 27 January 1990, 7 to 7:30 p.m.
+    start: '1990-01-27'
+    what: A pilot over Pilot Mountain, North Carolina, reports a glowing light that levels off and turns.
+    records: [rpt-1990-01-27-pilot-mountain]
+    sources: [{ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors, strength: secondary_only}]
+  - when: 27 January 1990, same evening
+    start: '1990-01-27'
+    what: The Buhl Observatory director and a weather service spokesman say it was or sounded like a meteor.
+    sources: [{ref: doc-upi-1990-01-27-fiery-object-east, strength: verified_ocr_or_transcription}]
+  - when: night of 27-28 January 1990
+    start: '1990-01-27'
+    what: On ET Monitor the host relays a call that an object landed near Greensburg at about 7:20 p.m. (Young dates it 28 January).
+    records: [rpt-1990-01-27-greensburg-landing-relay]
+    sources: [{ref: doc-si-1991-young-kecksburg-incident, strength: secondary_only}]
+  - when: 29 January 1990
+    start: '1990-01-29'
+    what: The Winston-Salem Journal carries the pilot's account.
+    sources: [{ref: doc-winstonsalemjournal-1990-01-29-in-the-dark, strength: secondary_only}]
+  - when: May 1990
+    start: 1990-05
+    what: Science Frontiers lists the light among three strange meteors.
+    sources: [{ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors, strength: verified_primary}]
+  - when: Spring 1991
+    start: '1991'
+    what: Young mentions the fireball and the broadcast claim in Skeptical Inquirer.
+    sources: [{ref: doc-si-1991-young-kecksburg-incident, strength: verified_primary}]
+conflicts:
+- id: cf-ecf-date
+  record: evt-east-coast-fireball-1990-01-28
+  field: period.start
+  description: The date of the fireball. Young cites a Sunday paper dated 28 January for an evening event; by the calendar a
+    paper of that date would be reporting Saturday evening, when the wire story and Science Frontiers place it. 7:10 p.m. EST
+    on the 27th is also just after midnight on the 28th in Universal Time.
+  status: open
+  candidates:
+  - {value: 'Saturday 27 January 1990', refs: [doc-upi-1990-01-27-fiery-object-east, doc-sciencefrontiers-1990-05-trio-of-strange-meteors]}
+  - {value: '28 January 1990', refs: [doc-si-1991-young-kecksburg-incident]}
+  next_step: Read the Patriot-News of 28 January.
+- id: cf-ecf-path
+  record: rpt-1990-01-27-pennsylvania-fireball
+  field: features.motion
+  description: Whether the light kept a straight course.
+  status: open
+  candidates:
+  - {value: 'Crossed fast toward the south', refs: [doc-upi-1990-01-27-fiery-object-east]}
+  - {value: 'Changed direction (a Slippery Rock caller; a pilot over Pilot Mountain)', refs: [doc-upi-1990-01-27-fiery-object-east, doc-sciencefrontiers-1990-05-trio-of-strange-meteors]}
+  related_analyses: [ana-french-1990-fireball-bolide, ana-corliss-1990-fireball-direction-changes]
+open_questions:
+- id: oq-ecf-trajectory
+  question: What was the path? No trajectory, photograph, meteorite recovery or re-entry check was found. A catalogue of satellite
+    and rocket re-entries for 28 January 1990 about 00:10 UTC would test the other main kind of slow bright light.
+- id: oq-ecf-broadcast
+  question: Does a recording of the ET Monitor programme survive, and was anything ever said about the landing call afterwards?
+claims_ledger:
+- claim: A bright fireball was seen over a wide area of the eastern states shortly after 7 p.m.
+  status_as_written: Contemporary wire story with accounts from several states.
+  independent_sources: Wire story; a North Carolina newspaper item quoted by Science Frontiers.
+  refs: [doc-upi-1990-01-27-fiery-object-east, doc-sciencefrontiers-1990-05-trio-of-strange-meteors]
+- claim: It was a meteor.
+  status_as_written: Same-evening judgement of an observatory director and a weather service spokesman; no measured path.
+  refs: [ana-french-1990-fireball-bolide]
+- claim: An object landed near Greensburg and the area was cordoned off.
+  status_as_written: A relayed call mentioned on one television programme; nothing found that bears it out.
+  refs: [rpt-1990-01-27-greensburg-landing-relay, ana-young-1991-barry-landing-relay]
+narrative_drift:
+- topic: The date
+  earliest: '27 January 1990: Saturday evening (wire story).'
+  later: '1991: 28 January (Young), the date then carried into this archive''s first filing.'
+  refs: [doc-upi-1990-01-27-fiery-object-east, doc-si-1991-young-kecksburg-incident]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
