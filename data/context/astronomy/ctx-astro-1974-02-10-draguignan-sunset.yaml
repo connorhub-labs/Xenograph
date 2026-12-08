@@ -1,0 +1,42 @@
+id: ctx-astro-1974-02-10-draguignan-sunset
+record_type: context
+layer: astronomy
+about:
+  - rpt-1974-02-10-draguignan-orange-light-trails
+site:
+  name: Draguignan town centre (hand-set)
+  lat: 43.536
+  lon: 6.464
+  uncertainty_mi: 1.5
+time_window:
+  start: 1974-02-10T17:45+01:00
+  end: 1974-02-10T18:15+01:00
+  timezone: CET (UTC+1)
+fact: Sunset (end of day) 17:57 CET; at 18:00 the Sun was 1.3 deg below the horizon at azimuth 251 (west-south-west); civil
+  twilight ended 18:26. Jupiter was setting at azimuth 250; the Moon (82% lit) was below the horizon.
+rows:
+  - time_cet: '17:45'
+    sun_alt: 1.2
+    sun_az: 249
+  - time_cet: '18:00'
+    sun_alt: -1.3
+    sun_az: 251
+  - time_cet: '18:15'
+    sun_alt: -3.9
+    sun_az: 254
+method: Skyfield with JPL DE421; topocentric apparent altitude/azimuth; no refraction; almanac twilight times. France kept
+  CET (UTC+1) all year until 1976.
+inputs:
+  - Observer 43.536 N, 6.464 E, 180 m (hand-set)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_draguignan1972_1974.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: Says where the Sun was; no air-traffic or weather data for the evening were found.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)

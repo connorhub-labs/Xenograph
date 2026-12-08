@@ -1,0 +1,55 @@
+id: ctx-astro-1972-01-25-draguignan
+record_type: context
+layer: astronomy
+about:
+  - rpt-1972-01-25-draguignan-south-grey-sphere
+site:
+  name: About 5 km south of Draguignan (hand-set)
+  lat: 43.495
+  lon: 6.46
+  uncertainty_mi: 2
+time_window:
+  start: 1972-01-25T20:50+01:00
+  end: 1972-01-25T21:50+01:00
+  timezone: CET (UTC+1)
+fact: The Moon, 76% lit, was 72 deg up at azimuth 192 (south) at 20:50 and 67 deg at 227 at 21:50. Mars was 34 deg up in
+  the west-south-west and Saturn 63 deg up near the south at 20:50; Venus had set; the Sun was 35 deg below the horizon.
+rows:
+  - time_cet: '20:50'
+    moon_alt: 71.8
+    moon_az: 192
+    mars_alt: 33.7
+    mars_az: 246
+    saturn_alt: 63.2
+    saturn_az: 202
+  - time_cet: '21:20'
+    moon_alt: 69.8
+    moon_az: 211
+    mars_alt: 28.6
+    mars_az: 253
+    saturn_alt: 60.5
+    saturn_az: 216
+  - time_cet: '21:50'
+    moon_alt: 66.5
+    moon_az: 227
+    mars_alt: 23.4
+    mars_az: 258
+    saturn_alt: 56.9
+    saturn_az: 228
+method: Skyfield with JPL DE421; topocentric apparent altitude/azimuth; no refraction; almanac twilight times. France kept
+  CET (UTC+1) all year until 1976.
+inputs:
+  - Observer 43.495 N, 6.460 E, 200 m (hand-set)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_draguignan1972_1974.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: The witness reported an overcast sky, so the Moon may not have been visible. Says where bodies were, not what
+  was seen.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)

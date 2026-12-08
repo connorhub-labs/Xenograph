@@ -1,0 +1,87 @@
+id: ana-xenograph-2026-draguignan-sky-comparison
+record_type: analysis
+kind: compiler_interpretation
+title: 'Xenograph compiler, 2026: where the Sun, Moon and bright planets were at four of the reported times'
+about:
+  - rpt-1973-11-26-figanieres-bright-object
+  - rpt-1974-03-02-draguignan-dawn-object
+  - rpt-1974-02-10-draguignan-orange-light-trails
+  - rpt-1972-01-25-draguignan-south-grey-sphere
+responds_to:
+  - ana-gross-2007-draguignan-1974-jet-trails
+  - ana-varmatin-1974-03-03-balloon-question
+response_stance:
+  ana-gross-2007-draguignan-1974-jet-trails: partly_agrees
+  ana-varmatin-1974-03-03-balloon-question: partly_agrees
+author:
+  type: model
+  name: xenograph (claude)
+  version: Opus 5.5
+date: '2026-12-07'
+method: Skyfield with JPL DE421 for hand-set observer points (context/sky_draguignan1972_1974.py), compared with the reported
+  times and directions. Says where bodies were, not what anyone saw.
+evidence_docs:
+  - doc-varmatin-1973-11-29-figanieres
+  - doc-varmatin-1974-02-12-draguignan-orange-light
+  - doc-varmatin-1974-03-03-draguignan-object
+  - doc-ldln-1974-06-136-nouvelles-draguignan
+  - doc-ldln-1973-05-125-nourradons-landing
+points:
+  - claim: 'Figanières, 26 Nov 1973, 18:15-18:30: Venus was about 13 degrees up in the south-west (azimuth 215) and Jupiter
+      about 25 degrees up to the south-south-west; the sky was darkening (end of civil twilight 17:32). A stable bright
+      light seen at the same hour on several evenings fits a planet.'
+    evidence:
+      - ref: ctx-astro-1973-11-26-figanieres
+      - ref: doc-varmatin-1973-11-29-figanieres
+    bearing: supports
+    verification: verified_ocr
+  - claim: 'Figanières: the article gives no direction; the light switching on and off, the dark ball moving over it and
+      the beam sweeping the hill are not what a planet does, though binoculars and low altitude can produce odd effects.'
+    evidence:
+      - ref: doc-varmatin-1973-11-29-figanieres
+    bearing: complicates
+    verification: verified_ocr
+  - claim: 'Draguignan, 2 Mar 1974: Venus rose in the east-south-east and was about 10 degrees up at 06:00, 18 degrees at
+      07:00 and 28 degrees (azimuth 154) at 08:30; sunrise was 07:09. A bright star-like object fairly high and visible
+      from 06:00 until lost at 08:30 matches its timing.'
+    evidence:
+      - ref: ctx-astro-1974-03-02-draguignan-dawn
+      - ref: doc-varmatin-1974-03-03-draguignan-object
+      - ref: doc-ldln-1974-06-136-nouvelles-draguignan
+    bearing: supports
+    verification: verified_ocr
+  - claim: 'Draguignan, 2 Mar 1974: Var-Matin says it moved very fast and climbed obliquely east to west before shrinking
+      to a point; it went out for seconds at a camera flash, leaving a mist-like halo; it was trapezoid or pear-shaped;
+      the direction of the fire-service buildings from the flat is not given.'
+    evidence:
+      - ref: doc-varmatin-1974-03-03-draguignan-object
+      - ref: doc-ldln-1974-06-136-nouvelles-draguignan
+    bearing: complicates
+    verification: verified_ocr
+  - claim: 'Draguignan, 10 Feb 1974: the Sun set at 17:57 at azimuth about 250; at 18:00 it was just below the horizon in
+      the west-south-west, where the witness looked. High trails would still catch sunlight then, which fits Gross''s reading.'
+    evidence:
+      - ref: ctx-astro-1974-02-10-draguignan-sunset
+      - ref: doc-varmatin-1974-02-12-draguignan-orange-light
+    bearing: supports
+    verification: verified_ocr
+  - claim: 'Draguignan, 10 Feb 1974: no flight records were found; the trail vanishing and reappearing is described but
+      not explained by this.'
+    evidence:
+      - ref: doc-varmatin-1974-02-12-draguignan-orange-light
+    bearing: complicates
+    verification: verified_ocr
+  - claim: 'South of Draguignan, 25 Jan 1972, 20:50: a 76%-lit Moon stood about 72 degrees up in the south, the way the
+      witness looked; the sky was overcast. The object''s descent into the woods and rise from the same spot an hour later
+      do not fit a Moon seen through cloud.'
+    evidence:
+      - ref: ctx-astro-1972-01-25-draguignan
+      - ref: doc-ldln-1973-05-125-nourradons-landing
+    bearing: neutral
+    verification: verified
+limitations: Observer points are approximate and the hilly horizon is not modelled. A body's position says nothing certain
+  about any report; this analysis does not settle any of them.
+verification: verified_ocr
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)
