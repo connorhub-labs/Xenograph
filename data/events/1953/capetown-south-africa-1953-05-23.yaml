@@ -1,24 +1,124 @@
 id: evt-capetown-south-africa-1953-05-23
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Cape Town, South Africa, 23 May 1953
+title: Youngsfield radar echoes, Cape Town, 23 May 1953 (or 1952)
 category: uap
-period:
-  start:
-    as_written: May 23, 1953
-    value: '1953-05-23'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 70.
-description: 'Case 37 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 70). Not compiled yet:
-  these details come only from the records that mention it.'
+region: Cape Town, South Africa
+period: {start: '1953-05-23', end: '1953-05-23', note: 'The Outspan dates it 23 May 1952; McDonald gives 23 May 1953.'}
+description: Men at the Youngsfield radar school in Cape Town reported six very fast radar echoes over about an hour during a training
+  exercise, with nothing seen in the sky. A magazine account of January 1954 dates it 1952; James McDonald, in 1968, dates it 1953.
+  No official South African record has been read.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+write_up: docs/events/capetown-south-africa-1953-05-23.md
+members:
+  reports: [rpt-1953-05-23-youngsfield-radar-echoes]
+  documents: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-wilkins-1955-flying-saucers-uncensored,
+    doc-hssa-1968-07-29-symposium, doc-bourgogne-1953-11-22-south-africa-saucer, doc-udf-1953-youngsfield-radar-statements]
+  people: [person:j-verburg-youngsfield, person:a-snoek-youngsfield, person:b-groenewald-youngsfield, person:van-niekerk-youngsfield-major,
+    person:james-mcdonald]
+  analyses: [ana-van-niekerk-1954-youngsfield-radar, ana-mcdonald-1968-case-37-capetown]
+timeline:
+  - when: 23 May, 11:45 to 12:45 (year disputed)
+    start: '1953-05-23T11:45'
+    what: Six echoes are picked up during a radar training exercise at Youngsfield.
+    records: [rpt-1953-05-23-youngsfield-radar-echoes]
+    sources: [{ref: doc-outspan-1954-01-01-marais-are-we-being-watched, strength: verified_ocr_or_transcription}]
+  - when: about 19 November 1953
+    start: '1953-11-19'
+    what: A defence spokesman in Pretoria is reported to have spoken of saucer-like objects seen by airmen and others; the dispatch
+      read mentions no radar.
+    sources: [{ref: doc-bourgogne-1953-11-22-south-africa-saucer, strength: verified_ocr_or_transcription}]
+  - when: 1 January 1954
+    start: '1954-01-01'
+    what: The Outspan prints the radar story with names and quotations.
+    records: [ana-van-niekerk-1954-youngsfield-radar]
+    sources: [{ref: doc-outspan-1954-01-01-marais-are-we-being-watched, strength: verified_ocr_or_transcription}]
+  - when: '1955'
+    start: '1955'
+    what: Wilkins lists a radar team at Cape Point and an object that made six turns.
+    sources: [{ref: doc-wilkins-1955-flying-saucers-uncensored, strength: verified_ocr_or_transcription}]
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents it as Case 37, citing a November 1953 Air Force announcement and a 1967 shortwave broadcast.
+    records: [ana-mcdonald-1968-case-37-capetown]
+    sources: [{ref: doc-hssa-1968-07-29-symposium, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-capetown-year
+    record: rpt-1953-05-23-youngsfield-radar-echoes
+    field: observed.start
+    description: The year.
+    status: open
+    candidates:
+      - {value: '1952', refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: '1953', refs: [doc-hssa-1968-07-29-symposium, doc-wilkins-1955-flying-saucers-uncensored]}
+  - id: cf-capetown-site
+    record: rpt-1953-05-23-youngsfield-radar-echoes
+    field: location
+    description: Where the radar team was.
+    status: open
+    candidates:
+      - {value: Youngsfield radar school, refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: Cape Point, refs: [doc-wilkins-1955-flying-saucers-uncensored]}
+  - id: cf-capetown-motion
+    record: rpt-1953-05-23-youngsfield-radar-echoes
+    field: features.object_count
+    description: What the six were.
+    status: open
+    candidates:
+      - {value: Six separate echoes on the same straight path, refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: Six passes by one or more objects, refs: [doc-hssa-1968-07-29-symposium]}
+      - {value: One object making six turns, refs: [doc-wilkins-1955-flying-saucers-uncensored]}
+  - id: cf-capetown-range
+    record: rpt-1953-05-23-youngsfield-radar-echoes
+    field: details
+    description: How near the echoes came.
+    status: open
+    candidates:
+      - {value: 'Entering at 15,000 yards and leaving at 11,000 yards', refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: Closest approach between 7 and 10 miles, refs: [doc-hssa-1968-07-29-symposium]}
+      - {value: 'Under 5,000 yards', refs: [doc-wilkins-1955-flying-saucers-uncensored]}
+  - id: cf-capetown-altitude
+    record: rpt-1953-05-23-youngsfield-radar-echoes
+    field: features.altitude
+    description: Height.
+    status: open
+    candidates:
+      - {value: '5,000 to 15,000 feet', refs: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-hssa-1968-07-29-symposium]}
+      - {value: '5,000 to 10,000 feet', refs: [doc-wilkins-1955-flying-saucers-uncensored]}
+open_questions:
+  - id: oq-capetown-file
+    question: Do the signed statements and the school head's report survive, and what date do they carry?
+    records: [rpt-1953-05-23-youngsfield-radar-echoes]
+    next_sources: [doc-udf-1953-youngsfield-radar-statements]
+  - id: oq-capetown-announcement
+    question: What exactly did the Air Force announce in November 1953, and did it mention radar?
+    records: [ana-mcdonald-1968-case-37-capetown, doc-bourgogne-1953-11-22-south-africa-saucer]
+  - id: oq-capetown-radar-check
+    question: Has anyone tested the echo behaviour against interference, second-time-around returns or other radar effects? No such
+      study was found.
+    records: [ana-van-niekerk-1954-youngsfield-radar]
+claims_ledger:
+  - claim: Six fast echoes were seen on a training radar at Cape Town
+    status_as_written: A magazine account with named operators; no official record read.
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-hssa-1968-07-29-symposium]
+  - claim: The speed was 1,278 miles an hour
+    status_as_written: A calculation attributed to the head of the radar school.
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]
+  - claim: The South African Air Force announced the radar tracking in November 1953
+    status_as_written: Stated by McDonald; the announcement itself has not been seen.
+    refs: [doc-hssa-1968-07-29-symposium]
+narrative_drift:
+  - topic: Place and movement
+    earliest: Six echoes on one straight path, at the Youngsfield school (January 1954).
+    later: An object making six turns, tracked at Cape Point (Wilkins, 1955); six passes over the Cape (McDonald, 1968).
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-wilkins-1955-flying-saucers-uncensored, doc-hssa-1968-07-29-symposium]
+  - topic: Distance
+    earliest: 15,000 to 11,000 yards (January 1954).
+    later: Under 5,000 yards (1955); closest approach 7 to 10 miles (1968).
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-wilkins-1955-flying-saucers-uncensored, doc-hssa-1968-07-29-symposium]
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
