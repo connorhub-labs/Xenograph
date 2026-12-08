@@ -1,28 +1,97 @@
 id: evt-northeastern-orbs-2024-10
 record_type: event
 event_kind: encounter
-record_status: stub
 title: '''Orbs Over the Pond'', northeastern United States, October 2024'
 category: uap
-period:
-  start:
-    as_written: October 2024
-    value: 2024-10
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d004
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''October, 2024'').'
-description: 'FBI FD-1057 reports and a video of orbs, October 2024. Place: northeastern United States. Covered
-  by 3 files in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
-referenced_by:
-  - evt-east-coast-drones-2024-11
-  - col-pursue
-  - doc-pursue-fbi-uap-d004
-  - doc-pursue-fbi-uap-d005
-  - doc-pursue-fbi-uap-pr003
-members: {}
+region: Northeastern United States (place withheld)
+period: {start: 2024-10, end: 2024-10}
+description: A resident told the FBI of recurring lights near home since November 2021, including renewed activity filmed on
+  two October 2024 evenings. One released video, of about 45 minutes of observation by its description, shows a light over a
+  pond. Released in 2026 under PURSUE. Visits and observations by FBI agents later in 2024 are separate events.
+referenced_by: [evt-east-coast-drones-2024-11, col-pursue, doc-pursue-fbi-uap-d004, doc-pursue-fbi-uap-d005, doc-pursue-fbi-uap-pr003]
+write_up: docs/events/northeastern-orbs-2024-10.md
+members:
+  reports: [rpt-2024-10-northeastern-renewed-activity, rpt-2024-10-northeastern-pond-orbs]
+  documents: [doc-pursue-fbi-uap-d004, doc-pursue-fbi-uap-d005, doc-pursue-fbi-uap-pr003, doc-kutv-2026-06-12-northeast-orb-files,
+    doc-metabunk-2026-06-12-northeastern-orb-cases]
+  people: ['witness:northeastern-orbs-resident']
+  analyses: [ana-usg-2026-northeastern-pond-video-statement, ana-west-2026-northeastern-pond-distant-light, ana-ferriter-2026-northeastern-pond-drone-practical]
+timeline:
+  - when: November 2021
+    start: 2021-11
+    what: By the resident's account, the first observation (a separate event record).
+    sources: [{ref: doc-pursue-fbi-uap-d005, strength: verified_primary}]
+  - when: August 2024
+    start: 2024-08
+    what: The resident is referred to the FBI by a liaison contact.
+    sources: [{ref: doc-pursue-fbi-uap-d004, strength: verified_primary}]
+  - when: two evenings in October 2024
+    start: 2024-10
+    what: Renewed activity is filmed and clips are given to the FBI.
+    records: [rpt-2024-10-northeastern-renewed-activity]
+    sources: [{ref: doc-pursue-fbi-uap-d004, strength: verified_primary}]
+  - when: October 2024, about 1851 local time
+    start: 2024-10
+    what: The light over the pond recorded in the released video.
+    records: [rpt-2024-10-northeastern-pond-orbs]
+    sources: [{ref: doc-pursue-fbi-uap-pr003, strength: verified_primary}]
+  - when: October 2024
+    start: 2024-10
+    what: The resident is interviewed at an FBI office.
+    sources: [{ref: doc-pursue-fbi-uap-d005, strength: verified_primary}]
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: PURSUE Release 03 publishes the files; press and forum readings follow the same day.
+    sources: [{ref: doc-kutv-2026-06-12-northeast-orb-files, strength: verified_primary}, {ref: doc-metabunk-2026-06-12-northeastern-orb-cases, strength: verified_primary}]
+conflicts:
+- id: cf-ne-orbs-residence-since
+  record: evt-northeastern-orbs-2024-10
+  field: description
+  description: How long the resident had lived at the property from which the lights were seen. Both forms are dated October
+    2024.
+  status: open
+  candidates:
+  - {value: 'Since 2006, with nothing seen before November 2021', refs: [doc-pursue-fbi-uap-d004]}
+  - {value: 'Since 2021, having lived about five miles away before', refs: [doc-pursue-fbi-uap-d005]}
+- id: cf-ne-orbs-2025-video-source
+  record: evt-northeastern-orbs-2024-10
+  field: members
+  description: Whether the 2025 video in the release came from the same resident.
+  status: open
+  candidates:
+  - {value: 'Yes: one resident gave four videos, including that of 2025', refs: [doc-kutv-2026-06-12-northeast-orb-files]}
+  - {value: 'The official wording groups only PR001 to PR003 with forms D004 to D008; the 2025 video is not in that group', refs: [doc-pursue-fbi-uap-pr003]}
+open_questions:
+- id: oq-ne-orbs-which-evening
+  question: Is the released video from one of the two October evenings in the first FBI form? No day is given for either.
+  records: [doc-pursue-fbi-uap-d004, doc-pursue-fbi-uap-pr003]
+- id: oq-ne-orbs-terrain-sky
+  question: Where did the light stand against the terrain and sky? Day, place and viewing direction are withheld.
+- id: oq-ne-orbs-sensors
+  question: What do the trail-camera, radiation and other sensor data show? None was released with these forms.
+  records: [doc-pursue-fbi-uap-d004]
+- id: oq-ne-orbs-other-witnesses
+  question: Did the neighbour, household members or visitors the resident mentions give any account of their own?
+  records: [doc-pursue-fbi-uap-d004, doc-pursue-fbi-uap-d005]
+claims_ledger:
+- claim: Lights like orbs have recurred near the resident's home since November 2021.
+  status_as_written: The resident's statements to the FBI; videos released; one neighbour and others mentioned but not recorded.
+  refs: [doc-pursue-fbi-uap-d004, doc-pursue-fbi-uap-d005]
+- claim: Spikes in gamma radiation and effects on electronics and GPS data accompanied the lights.
+  status_as_written: Reported by the resident; no data released.
+  refs: [doc-pursue-fbi-uap-d004]
+- claim: The resident checked flight-tracking data to rule out planes.
+  status_as_written: The resident's own description of a method; results not released.
+  refs: [doc-pursue-fbi-uap-d005]
+- claim: The released video is unaltered apart from cropping.
+  status_as_written: Government statement with the video.
+  refs: [ana-usg-2026-northeastern-pond-video-statement]
+narrative_drift:
+- topic: How many videos the one resident supplied
+  earliest: '12 June 2026 official wording: three videos (PR001 to PR003) belong to one area group with the 2024 forms.'
+  later: 'Same day, press: four videos from the resident, counting the 2025 one.'
+  refs: [doc-pursue-fbi-uap-pr003, doc-kutv-2026-06-12-northeast-orb-files]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
