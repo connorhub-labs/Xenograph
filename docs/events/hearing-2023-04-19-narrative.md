@@ -100,7 +100,7 @@ The record therefore holds two conflicts on this clip:
 - whether the case was resolved at the hearing (`cf-hearing-2023-04-south-asia-status`);
 - what produced the trail (`cf-hearing-2023-04-trail-cause`).
 
-The stub is `evt-south-asia-mq9-trail-2023`.
+The event record is `evt-south-asia-mq9-trail-2023`.
 
 ## 4. The questions
 

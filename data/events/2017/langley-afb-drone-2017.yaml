@@ -1,24 +1,162 @@
 id: evt-langley-afb-drone-2017
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Small drone over the gate and flight line at Langley AFB, before 2017
-category: uap
-period:
-  start:
-    as_written: said back in 2017
-    value: '2017'
-    precision: upper_bound
-    status: known
-    origin: press
-    ref: doc-twz-2024-10-09-protective-nets-f22
-description: 'Gen. James Holmes, then head of Air Combat Command, said in 2017 that a gate guard at Langley watched a small
-  drone fly over the gate, then over the flight line, before it left (as recalled by The War Zone in October 2024). Date of
-  the drone flight not given. Not compiled yet: the 2017 remarks themselves were not read.'
+title: Small drone over a gate and flight line, Langley AFB, early July 2017
 referenced_by:
   - evt-langley-drones-2023-12
   - doc-twz-2024-10-09-protective-nets-f22
-members: {}
+description: In early July 2017, on Gen. Mike Holmes's account a few days later, a gate guard watched a small drone fly
+  over a base gate and the flight line and leave, and an F-22 had a near collision with a small drone. Holmes headed Air
+  Combat Command and raised both to argue for counter-drone authority. The July 2017 quotations say only "At one base";
+  later accounts name Langley. No operator or investigation result was found.
+period:
+  start: '2017-07-03'
+  end: '2017-07-07'
+  note: The week before Holmes's 11 July 2017 remarks; the day is not given.
+region: Joint Base Langley-Eustis, Virginia (per later accounts)
+category: uap
+write_up: docs/events/langley-afb-drone-2017.md
+members:
+  reports:
+    - rpt-2017-07-langley-gate-drone
+    - rpt-2017-07-f22-near-collision-drone
+  documents:
+    - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+    - doc-uasvision-2017-07-13-drone-defences-f22
+    - doc-commercialuavnews-2017-07-14-close-call-f22
+    - doc-airandspaceforces-2018-12-20-gatwick-drone-threat
+    - doc-twz-2024-10-09-protective-nets-f22
+  people:
+    - person:james-m-holmes
+  analyses:
+    - ana-holmes-2017-small-civil-drones
+timeline:
+  - when: week of 3 July 2017
+    start: '2017-07-03'
+    what: 'A drone crosses a gate and flight line; an F-22 has a near collision with a small drone (Holmes: the same day).'
+    records:
+      - rpt-2017-07-langley-gate-drone
+      - rpt-2017-07-f22-near-collision-drone
+    sources:
+      - ref: doc-militarytimes-2017-07-14-small-drones-air-force-bases
+        strength: verified_primary
+      - ref: doc-commercialuavnews-2017-07-14-close-call-f22
+        strength: verified_primary
+  - when: 11 July 2017
+    start: '2017-07-11'
+    what: Holmes describes both at an Air Force Association event in Washington and asks for authority to act.
+    records:
+      - ana-holmes-2017-small-civil-drones
+    sources:
+      - ref: doc-militarytimes-2017-07-14-small-drones-air-force-bases
+        strength: verified_primary
+      - ref: doc-uasvision-2017-07-13-drone-defences-f22
+        strength: verified_primary
+  - when: 13-14 July 2017
+    start: '2017-07-13'
+    what: Trade and military press report the remarks.
+    sources:
+      - ref: doc-uasvision-2017-07-13-drone-defences-f22
+        strength: verified_primary
+      - ref: doc-militarytimes-2017-07-14-small-drones-air-force-bases
+        strength: verified_primary
+      - ref: doc-commercialuavnews-2017-07-14-close-call-f22
+        strength: verified_primary
+  - when: 20 Dec 2018
+    start: '2018-12-20'
+    what: Air & Space Forces recalls them during the Gatwick closure, naming Joint Base Langley-Eustis.
+    sources:
+      - ref: doc-airandspaceforces-2018-12-20-gatwick-drone-threat
+        strength: verified_primary
+  - when: 9 Oct 2024
+    start: '2024-10-09'
+    what: The War Zone quotes them, adding [Langley] in brackets, after the December 2023 drone flights over the base.
+    sources:
+      - ref: doc-twz-2024-10-09-protective-nets-f22
+        strength: verified_primary
+conflicts:
+  - id: cf-langley17-base
+    record: rpt-2017-07-langley-gate-drone
+    field: location
+    description: Which base the gate sighting was at.
+    status: open
+    candidates:
+      - value: '"one base", an Air Combat Command base not named (July 2017 reports)'
+        refs:
+          - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+          - doc-uasvision-2017-07-13-drone-defences-f22
+      - value: Langley (2018 and 2024 accounts)
+        refs:
+          - doc-airandspaceforces-2018-12-20-gatwick-drone-threat
+          - doc-twz-2024-10-09-protective-nets-f22
+    next_step: '"Lean: Langley, named by two later outlets; neither says how it knows. Next: a recording or transcript of
+      the 11 July 2017 event."'
+  - id: cf-langley17-day
+    record: rpt-2017-07-f22-near-collision-drone
+    field: observed.start
+    description: Whether the two incidents were the same day.
+    status: open
+    candidates:
+      - value: the same day (Holmes as quoted; FlightGlobal; Air & Space Forces)
+        refs:
+          - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+          - doc-uasvision-2017-07-13-drone-defences-f22
+          - doc-airandspaceforces-2018-12-20-gatwick-drone-threat
+      - value: the gate drone a few days before the near collision
+        refs:
+          - doc-commercialuavnews-2017-07-14-close-call-f22
+    next_step: '"Lean: same day, the direct quotation."'
+open_questions:
+  - id: oq-langley17-transcript
+    question: Is there a recording or transcript of the 11 July 2017 event, and did Holmes name the base?
+    records:
+      - ana-holmes-2017-small-civil-drones
+    next_sources:
+      - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+  - id: oq-langley17-records
+    question: Do FAA near mid-air collision, base security or FOIA records give the day, time and description of either
+      drone?
+    records:
+      - rpt-2017-07-langley-gate-drone
+      - rpt-2017-07-f22-near-collision-drone
+    next_sources:
+      - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+  - id: oq-langley17-operator
+    question: Was either operator ever identified?
+    records:
+      - rpt-2017-07-langley-gate-drone
+    next_sources:
+      - doc-airandspaceforces-2018-12-20-gatwick-drone-threat
+claims_ledger:
+  - claim: A drone overflew the Langley flight line in July 2017.
+    status_as_written: The overflight rests on Holmes's remarks; the base name on later accounts.
+    refs:
+      - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+      - doc-twz-2024-10-09-protective-nets-f22
+  - claim: This was an earlier case of what happened at Langley in December 2023.
+    status_as_written: The War Zone sets them side by side; nothing read links the operators.
+    refs:
+      - doc-twz-2024-10-09-protective-nets-f22
+narrative_drift:
+  - topic: Base
+    earliest: '"At one base" (July 2017)'
+    later: Joint Base Langley-Eustis (2018); [Langley] inserted in the quotation (2024)
+    refs:
+      - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+      - doc-airandspaceforces-2018-12-20-gatwick-drone-threat
+      - doc-twz-2024-10-09-protective-nets-f22
+  - topic: The F-22
+    earliest: a near collision on approach (Holmes, 2017)
+    later: '"F-22 Overflight" in a 2017 headline'
+    refs:
+      - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+      - doc-uasvision-2017-07-13-drone-defences-f22
+  - topic: Gate drone
+    earliest: over the gate check and flight line
+    later: crossed base fencing (2018)
+    refs:
+      - doc-militarytimes-2017-07-14-small-drones-air-force-bases
+      - doc-airandspaceforces-2018-12-20-gatwick-drone-threat
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)

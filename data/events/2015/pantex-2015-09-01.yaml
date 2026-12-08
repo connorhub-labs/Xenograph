@@ -1,25 +1,216 @@
 id: evt-pantex-2015-09-01
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Pantex plant object, September 2015
-category: uap
-period:
-  start:
-    as_written: 1 September 2015
-    value: '2015-09-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-doe-uap-d005
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''9/1/15'').'
-description: 'A Department of Energy incident report of an unidentified object at the Pantex nuclear weapons plant.
-  Place: Pantex Plant, Texas. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet:
-  nothing beyond the PURSUE catalog has been checked.'
 referenced_by:
   - col-pursue
   - doc-pursue-doe-uap-d005
-members: {}
+description: Shortly after 7 a.m. on 1 September 2015 (the cover letter says 2 September) ground surveillance radar at the
+  Pantex nuclear weapons plant near Amarillo picked up a slow object; security officers followed it, described a silent
+  object about 4 by 2 feet, diamond-like, 100 to 200 feet up, and lost it north of the plant. Their report records no identification.
+  It surfaced through FOIA releases in 2024 and 2025 and in fuller form in the 2026 PURSUE release. Forum members have proposed
+  a coaxial drone or a helicopter.
+period:
+  start: '2015-09-01'
+  end: '2015-09-02'
+region: Pantex Plant, Carson County, Texas
+category: uap
+write_up: docs/events/pantex-2015-09-01.md
+members:
+  reports:
+    - rpt-2015-09-01-pantex-object
+  documents:
+    - doc-pursue-doe-uap-d005
+    - doc-pursue-doe-uap-d001
+    - doc-uapregister-2024-06-06-pantex-incursion
+    - doc-uapregister-2025-01-16-pantex-image
+    - doc-metabunk-2025-01-pantex-coaxial-drone
+    - doc-blackvault-2025-07-12-pantex-drone-incursions
+    - doc-statesman-2026-07-15-pantex-report
+    - doc-intereng-2026-07-10-pantex-files
+    - doc-disclosurearchives-2026-09-20-pantex
+  analyses:
+    - ana-pantex-2015-object-no-threat
+    - ana-metabunk-2025-pantex-coaxial-drone
+    - ana-metabunk-2025-pantex-helicopter
+    - ana-uapregister-2025-pantex-diamond-history
+timeline:
+  - when: 1 Sep 2015, 0708-0713
+    start: '2015-09-01'
+    what: Radar detects the object and records track points; officers are sent after it and gates to security areas are
+      secured.
+    records:
+      - rpt-2015-09-01-pantex-object
+    sources:
+      - ref: doc-pursue-doe-uap-d005
+        strength: verified_ocr_or_transcription
+  - when: 1 Sep 2015, after 0713
+    start: '2015-09-01'
+    what: Officers follow it north off site until road access ends; a sheriff's deputy does not see it.
+    records:
+      - rpt-2015-09-01-pantex-object
+    sources:
+      - ref: doc-pursue-doe-uap-d005
+        strength: verified_ocr_or_transcription
+  - when: 9 Sep 2015
+    start: '2015-09-09'
+    what: Pantex sends the complete report to the NNSA Production Office.
+    records:
+      - ana-pantex-2015-object-no-threat
+    sources:
+      - ref: doc-pursue-doe-uap-d005
+        strength: verified_primary
+  - when: 6 Jun 2024
+    start: '2024-06-06'
+    what: The UAP Register publishes a partly redacted report obtained through FOIA.
+    sources:
+      - ref: doc-uapregister-2024-06-06-pantex-incursion
+        strength: verified_primary
+  - when: 16 Jan 2025
+    start: '2025-01-16'
+    what: The UAP Register publishes an enhanced image; Metabunk members discuss it on 21-22 January.
+    records:
+      - ana-metabunk-2025-pantex-coaxial-drone
+      - ana-metabunk-2025-pantex-helicopter
+    sources:
+      - ref: doc-uapregister-2025-01-16-pantex-image
+        strength: verified_primary
+      - ref: doc-metabunk-2025-01-pantex-coaxial-drone
+        strength: verified_primary
+  - when: 12 Jul 2025
+    start: '2025-07-12'
+    what: The Black Vault reports a fuller FOIA release, with later drone reports from the plant.
+    sources:
+      - ref: doc-blackvault-2025-07-12-pantex-drone-incursions
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: PURSUE Release 02 publishes two image pages (DOE-UAP-D001), partly greyed out.
+    sources:
+      - ref: doc-pursue-doe-uap-d001
+        strength: verified_primary
+  - when: 10-15 Jul 2026
+    start: '2026-07-10'
+    what: Release 04 publishes the report with fewer redactions (DOE-UAP-D005); press coverage follows.
+    sources:
+      - ref: doc-pursue-doe-uap-d005
+        strength: verified_primary
+      - ref: doc-intereng-2026-07-10-pantex-files
+        strength: verified_primary
+      - ref: doc-statesman-2026-07-15-pantex-report
+        strength: verified_primary
+conflicts:
+  - id: cf-pantex15-date
+    record: rpt-2015-09-01-pantex-object
+    field: observed.start
+    description: The day of the incident.
+    status: open
+    candidates:
+      - value: 1 September 2015 (report narrative; release catalog)
+        refs:
+          - doc-pursue-doe-uap-d005
+          - doc-statesman-2026-07-15-pantex-report
+      - value: 2 September 2015 (cover letter, title page; UAP Register)
+        refs:
+          - doc-pursue-doe-uap-d005
+          - doc-uapregister-2024-06-06-pantex-incursion
+          - doc-uapregister-2025-01-16-pantex-image
+    next_step: '"Lean: 1 September, the date in the narrative with clock times; 2 September is the date on the title page''s
+      review stamp and may be when the report was written."'
+  - id: cf-pantex15-colour
+    record: rpt-2015-09-01-pantex-object
+    field: features
+    description: The colour of the object.
+    status: open
+    candidates:
+      - value: black (some personnel)
+        refs:
+          - doc-pursue-doe-uap-d005
+      - value: silver, red and blue (others)
+        refs:
+          - doc-pursue-doe-uap-d005
+    next_step: '"Next: officer statements given to the FBI."'
+  - id: cf-pantex15-airspace
+    record: rpt-2015-09-01-pantex-object
+    field: location
+    description: How far into the site it came.
+    status: open
+    candidates:
+      - value: west of the facilities, over open unpopulated areas, near no sensitive asset (report)
+        refs:
+          - doc-pursue-doe-uap-d005
+      - value: intruded restricted airspace or breached the facility (UAP Register, Disclosure Archives, release catalog)
+        refs:
+          - doc-uapregister-2025-01-16-pantex-image
+          - doc-disclosurearchives-2026-09-20-pantex
+    next_step: '"Both can hold if open ground inside the site boundary counts as breach. Next: the map''s boundary lines."'
+open_questions:
+  - id: oq-pantex15-sandia
+    question: What did Sandia National Laboratories conclude from the tower video?
+    records:
+      - doc-pursue-doe-uap-d005
+    next_sources:
+      - doc-pursue-doe-uap-d005
+  - id: oq-pantex15-fbi
+    question: What did the FBI do with the statements and video?
+    records:
+      - doc-pursue-doe-uap-d005
+    next_sources:
+      - doc-pursue-doe-uap-d005
+  - id: oq-pantex15-video
+    question: Do the full tower and CROWS camera videos survive?
+    records:
+      - rpt-2015-09-01-pantex-object
+    next_sources:
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+  - id: oq-pantex15-wind
+    question: What were the surface winds at about 0710, and does the track match drift? No source examines this.
+    records:
+      - rpt-2015-09-01-pantex-object
+    next_sources:
+      - doc-pursue-doe-uap-d005
+  - id: oq-pantex15-foia
+    question: What do the 2024-2025 FOIA releases themselves contain? They are known here through the UAP Register and The
+      Black Vault.
+    records:
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+    next_sources:
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+      - doc-uapregister-2024-06-06-pantex-incursion
+claims_ledger:
+  - claim: An object was tracked by radar and watched by security officers.
+    status_as_written: Recorded in the site's own report.
+    refs:
+      - doc-pursue-doe-uap-d005
+  - claim: The object was a coaxial drone.
+    status_as_written: A forum suggestion from a blurry enhanced image; not tested.
+    refs:
+      - doc-metabunk-2025-01-pantex-coaxial-drone
+  - claim: Diamond-shaped objects have visited Pantex since the 1950s.
+    status_as_written: Rests on undated recollections filed to a reporting site; not checked.
+    refs:
+      - doc-uapregister-2025-01-16-pantex-image
+narrative_drift:
+  - topic: Where it went
+    earliest: west of the facilities over open ground (2015 report)
+    later: violated the perimeter (UAP Register, 2025); intruded restricted airspace (2026 catalog and archive sites)
+    refs:
+      - doc-pursue-doe-uap-d005
+      - doc-uapregister-2025-01-16-pantex-image
+      - doc-disclosurearchives-2026-09-20-pantex
+  - topic: The camera
+    earliest: video from the ground surveillance radar tower (2015)
+    later: a radar tower likely at the Amarillo airport (UAP Register, 2024); radar imagery (Disclosure Archives)
+    refs:
+      - doc-pursue-doe-uap-d005
+      - doc-uapregister-2024-06-06-pantex-incursion
+      - doc-disclosurearchives-2026-09-20-pantex
+  - topic: Who saw it
+    earliest: several groups of officers (2015 report)
+    later: two security officers responded (Interesting Engineering, 2026)
+    refs:
+      - doc-pursue-doe-uap-d005
+      - doc-intereng-2026-07-10-pantex-files
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
