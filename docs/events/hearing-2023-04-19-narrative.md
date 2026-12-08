@@ -18,7 +18,7 @@ AARO had existed for nine months. The Deputy Secretary of Defense created it in 
 
 The months before the hearing had been unusual for the subject:
 
-- In February 2023 a Chinese high-altitude balloon and several other objects were shot down over North America (`evt-shootdowns-2023`, a stub; one of them is `evt-lake-huron-shootdown-2023-02-12`).
+- In February 2023 a Chinese high-altitude balloon and several other objects were shot down over North America (`evt-shootdowns-2023`; one of them is `evt-lake-huron-shootdown-2023-02-12`).
 - The same month, sixteen senators led by Gillibrand and Marco Rubio wrote asking for full funding of AARO, which the administration's budget request had left without money for research (`doc-gillibrand-2023-02-16-funding-letter`; `doc-militarytimes-2023-03-31-more-funding`).
 - In January an annual report had counted 510 reports, as Roll Call recalled (`doc-rollcall-2023-04-19-gillibrand-budget`); Gillibrand referred to it at the hearing (p. 21).
 
@@ -83,7 +83,7 @@ The slide gives more:
 
 DoD News, the next day, described the object as not exhibiting anomalous behaviour and still unidentified (`doc-dodnews-2023-04-20-aaro-hearing`). The Defense Department's own DVIDS copy of the clip (880273) gives the date taken as 12 July 2022.
 
-So the sources give three versions of when it was filmed: "some years ago" in testimony, 2022 on the slide, and 12 July 2022 on DVIDS. Bellingcat later gave 12 July 2022 as well (`cf-hearing-2023-04-middle-east-date`). The stub for the sighting, `evt-middle-east-mq9-sphere-2022`, keeps the slide's year.
+So the sources give three versions of when it was filmed: "some years ago" in testimony, 2022 on the slide, and 12 July 2022 on DVIDS. Bellingcat later gave 12 July 2022 as well (`cf-hearing-2023-04-middle-east-date`). The record for the sighting, `evt-middle-east-mq9-sphere-2022`, keeps the slide's year in its ID.
 
 Vice headlined the clip as a "metallic orb" seen by a Reaper drone, the slide's wording, and called it the first public case of a military drone filming such an object (`doc-vice-2023-04-19-metallic-orb`).
 

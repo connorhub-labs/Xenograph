@@ -53,4 +53,4 @@ On 14 November AARO released its FY2024 report: 757 cases, none showing foreign 
 
 - `cf-hearing-2024-start`, `cf-hearing-2024-report-entered-by`, `cf-hearing-2024-report-length`, `cf-hearing-2024-imagery-date`, `cf-hearing-2024-report-origin`.
 - `oq-hearing-2024-imagery`, `oq-hearing-2024-ic-author`, `oq-hearing-2024-omaha`.
-- The three stub events: `evt-nimitz-tic-tac-2004-11-14`, `evt-gofast-roosevelt-2015-01`, `evt-langley-drones-2023-12`.
+- The three events: `evt-nimitz-tic-tac-2004-11-14`, `evt-gofast-roosevelt-2015-01`, `evt-langley-drones-2023-12`.

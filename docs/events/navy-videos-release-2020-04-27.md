@@ -36,9 +36,9 @@ The archive copy holds copies of the three video files, the release, the NAVAIR 
 
 | When | What | Record |
 |---|---|---|
-| 14 Nov 2004 | FLIR1 recorded by USS Nimitz aircraft | `evt-nimitz-tic-tac-2004-11-14` (stub) |
+| 14 Nov 2004 | FLIR1 recorded by USS Nimitz aircraft | `evt-nimitz-tic-tac-2004-11-14` |
 | 2007 | A crewmember posts FLIR1 online, according to the Navy | `doc-blackvault-2019-09-17-flir1-leak` |
-| 21 Jan 2015 | Gimbal and Go Fast recorded | `evt-gimbal-2015-01-21` (stub, new); `evt-gofast-roosevelt-2015-01` (stub) |
+| 21 Jan 2015 | Gimbal and Go Fast recorded | `evt-gimbal-2015-01-21`; `evt-gofast-roosevelt-2015-01` |
 | 24 Aug 2017 | Prepublication-review e-mail listing the three files | `doc-osd-2017-08-24-dopsr-email` |
 | 16 Dec 2017 | The New York Times reveals the Pentagon program, and two videos are published | `doc-nyt-2017-12-16-pentagon-ufo-program` (pointer), `doc-npr-2017-12-17-secret-program` |
 | Mar 2018 | Go Fast published by To The Stars Academy | `doc-abc-2020-04-27-declassifies` |

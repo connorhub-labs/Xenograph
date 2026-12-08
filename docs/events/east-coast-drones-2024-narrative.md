@@ -6,7 +6,7 @@ This narrative follows the sources in the order things were reported. Statements
 
 ## 1. Before the wave
 
-Two episodes recur in the arguments about New Jersey. One is the series of drone incursions over Langley Air Force Base in Virginia in December 2023, which the chairman of the House Homeland Security hearing of 10 December 2024 raised as the reason for that hearing (`doc-house-2024-12-10-hearing-uas-chrg-118hhrg60350`) and which the Joint Staff called in April 2025 the longest and largest series of incursions to date (`doc-house-2025-04-29-hearing-drone-incursions-chrg-119hhrg60196`). It has its own stub record, `evt-langley-drones-2023-12`.
+Two episodes recur in the arguments about New Jersey. One is the series of drone incursions over Langley Air Force Base in Virginia in December 2023, which the chairman of the House Homeland Security hearing of 10 December 2024 raised as the reason for that hearing (`doc-house-2024-12-10-hearing-uas-chrg-118hhrg60350`) and which the Joint Staff called in April 2025 the longest and largest series of incursions to date (`doc-house-2025-04-29-hearing-drone-incursions-chrg-119hhrg60196`). It has its own record, `evt-langley-drones-2023-12`.
 
 The other is a set of FBI files released in June 2026 in the Department of War's PURSUE collection: FD-1057 forms from October to December 2024 describing site surveys at the home of a person who reported objects over three years, and observations by two FBI agents, all in what the catalog calls the "same general area in the northeastern United States" (`doc-pursue-fbi-uap-d006`, `doc-pursue-fbi-uap-d007`, `doc-pursue-fbi-uap-d008`). The place is withheld. These files have stub records (`evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`); nothing read for this record ties them to New Jersey, and the question is left open (`oq-ecd-pursue-files`).
 
@@ -106,7 +106,7 @@ On 13 December Naval Weapons Station Earle, in Colts Neck, said through its publ
 
 That night Stewart International Airport, in New Windsor, New York, received an FAA report of drone activity at about 21:40 and closed its runways until 22:45, the Port Authority said; no flights were affected (`doc-nbcnews-2024-12-14-hochul-stewart`; `rpt-2024-12-13-stewart-airport-runways`). Governor Kathy Hochul said the next morning that the runways had been shut for about an hour because of drone activity, that this had gone too far, and asked Congress for counter-drone powers for the states (`doc-nygov-2024-12-14-hochul-drone-statement`, quoted in `doc-cbsny-2024-12-14-stewart-airfield`). Who saw the drones at Stewart is not stated in any source read (`oq-ecd-stewart`).
 
-Between 13 and 14 December Wright-Patterson Air Force Base in Ohio confirmed small drones near and over the base and closed its airspace for about four hours (`doc-wosu-2024-12-15-wright-patt-drones`; `rpt-2024-12-13-wright-patterson-afb`). That episode has its own stub record, `evt-wright-patterson-drones-2024-12`, to be compiled from the base releases and the Air Force FOIA file (`oq-ecd-wright-patterson`).
+Between 13 and 14 December Wright-Patterson Air Force Base in Ohio confirmed small drones near and over the base and closed its airspace for about four hours (`doc-wosu-2024-12-15-wright-patt-drones`; `rpt-2024-12-13-wright-patterson-afb`). That episode has its own record, `evt-wright-patterson-drones-2024-12`; see also the open question on the base releases and the Air Force FOIA file (`oq-ecd-wright-patterson`).
 
 ### What the rules allowed
 

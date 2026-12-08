@@ -96,5 +96,5 @@ Ross Coulthart's 9 March post and Tom Rogan's Washington Examiner column (`doc-w
 ## 8. Events referenced
 
 - Roswell, 1947 (`evt-roswell-1947`), full.
-- Kenneth Arnold's sighting, June 1947 (`evt-arnold-mount-rainier-1947-06`), new stub.
+- Kenneth Arnold's sighting, June 1947 (`evt-arnold-mount-rainier-1947-06`).
 - House Oversight hearing, July 2023 (`evt-house-oversight-uap-hearing-2023`), full: Grusch's claims are the backdrop for the interview questions.

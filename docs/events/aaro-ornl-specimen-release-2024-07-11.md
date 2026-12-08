@@ -76,7 +76,7 @@ The Roswell event already holds the joint reading `ana-ornl-aaro-2024-specimen-t
 ## 7. Events referenced
 
 - Roswell, 1947 (`evt-roswell-1947`), full: the claimed origin, in later reporting.
-- Brazil magnesium fragments (`evt-brazil-magnesium-fragments`), new stub: ORNL's comparison point.
+- Brazil magnesium fragments (`evt-brazil-magnesium-fragments`): ORNL's comparison point.
 - AARO historical report release, March 2024 (`evt-aaro-hrr-release-2024-03-08`), full.
 
 Major outlets (AP, Reuters, the networks, the big papers) were searched for and no stories about this release were found; coverage came from The Black Vault, Gizmodo, The Debrief, smaller sites and forums.

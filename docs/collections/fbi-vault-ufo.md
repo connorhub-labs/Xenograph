@@ -69,5 +69,5 @@ All three are open.
 ## 7. Events covered
 
 - Roswell, 1947 (`evt-roswell-1947`), full.
-- Reported saucer crash near Aztec, New Mexico, 1948 (`evt-aztec-new-mexico-1948`), new stub.
+- Reported saucer crash near Aztec, New Mexico, 1948 (`evt-aztec-new-mexico-1948`).
 - Animal mutilation reports, 1970s (`evt-animal-mutilations-1970s`), new stub.

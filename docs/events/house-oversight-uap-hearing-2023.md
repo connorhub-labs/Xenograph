@@ -81,23 +81,23 @@ Use the `proceeding_statements` table for the full list (AGENTS.md section 9).
 
 ## 4. Events cited
 
-Each encounter the speakers or the record inserts named is linked; where the archive had no record, a **stub** was created (`record_status: stub`, `referenced_by: evt-house-oversight-uap-hearing-2023`). Stubs are placeholders: their one-paragraph descriptions repeat what the hearing said and have not been checked further.
+Each encounter the speakers or the record inserts named is linked; where the archive had no record, a **stub** was created (`record_status: stub`, `referenced_by: evt-house-oversight-uap-hearing-2023`). Stubs are placeholders: their one-paragraph descriptions repeat what the hearing said and have not been checked further. Rows marked "compiled since" are no longer stubs.
 
 | Topic | Raised by | Source, pages | Record status |
 |---|---|---|---|
-| Nimitz carrier group 'Tic Tac' encounter, 14 November 2004 (`evt-nimitz-tic-tac-2004-11-14`) | David Fravor | `doc-house-2023-07-26-uap-hearing`, pp. 12-16, 20-21, 25, 41-42 | stub |
-| UAP reports by Navy aircrew off Virginia Beach and the East Coast, 2014-2015 (`evt-virginia-beach-2014`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 10-11, 17, 19, 22, 38-39, 46-47 | stub |
-| Red square object reported at Vandenberg Air Force Base, California, about 2003 (`evt-vandenberg-2003`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 24, 32 | stub |
+| Nimitz carrier group 'Tic Tac' encounter, 14 November 2004 (`evt-nimitz-tic-tac-2004-11-14`) | David Fravor | `doc-house-2023-07-26-uap-hearing`, pp. 12-16, 20-21, 25, 41-42 | compiled since |
+| UAP reports by Navy aircrew off Virginia Beach and the East Coast, 2014-2015 (`evt-virginia-beach-2014`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 10-11, 17, 19, 22, 38-39, 46-47 | compiled since |
+| Red square object reported at Vandenberg Air Force Base, California, about 2003 (`evt-vandenberg-2003`) | Ryan Graves | `doc-house-2023-07-26-uap-hearing`, pp. 24, 32 | compiled since |
 | Objects reported by an Eglin Air Force Base pilot over the Gulf of Mexico, 26 January 2023 (`evt-eglin-gulf-2023`) | Matt Gaetz | `doc-house-2023-07-26-uap-hearing`, pp. 3, 30, 37-39 | compiled |
-| Phoenix Lights, Arizona, 1997 (`evt-phoenix-lights-1997`) | Andy Biggs | `doc-house-2023-07-26-uap-hearing`, p. 34 | stub |
+| Phoenix Lights, Arizona, 1997 (`evt-phoenix-lights-1997`) | Andy Biggs | `doc-house-2023-07-26-uap-hearing`, p. 34 | compiled since |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | Anna Paulina Luna | `doc-house-2023-07-26-uap-hearing`, p. 4 | complete |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | Nancy Mace | `doc-house-2023-07-26-uap-hearing`, p. 39 | complete |
-| Chinese balloon and high-altitude objects shot down over North America, early 2023 (`evt-shootdowns-2023`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, pp. 2, 27-28, 35, 39 | stub |
-| Jimmy Carter's UFO report, Georgia, 1969 (`evt-carter-georgia-1969`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, p. 2 | stub |
+| Chinese balloon and high-altitude objects shot down over North America, early 2023 (`evt-shootdowns-2023`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, pp. 2, 27-28, 35, 39 | compiled since |
+| Jimmy Carter's UFO report, Georgia, 1969 (`evt-carter-georgia-1969`) | Glenn Grothman | `doc-house-2023-07-26-uap-hearing`, p. 2 | compiled since |
 | A "commercial aircraft" (in the FAA report, business jet LXJ359) with instrument failures under a light near Kessel, West Virginia, 21 April 2022 (`evt-west-virginia-airliner-2022`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | compiled |
-| 'Go Fast' video email, Theodore Roosevelt strike group exercise, January 2015 (`evt-gofast-roosevelt-2015-01`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | stub |
-| Malmstrom Air Force Base missile shutdowns, Montana, 1967 (`evt-malmstrom-1967`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
-| Reported recovery of an object at Magenta, Italy, 1933 (`evt-magenta-1933`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | stub |
+| 'Go Fast' video email, Theodore Roosevelt strike group exercise, January 2015 (`evt-gofast-roosevelt-2015-01`) | Ryan Graves | `doc-graves-2023-07-26-written-testimony` | compiled since |
+| Malmstrom Air Force Base missile shutdowns, Montana, 1967 (`evt-malmstrom-1967`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | compiled since |
+| Reported recovery of an object at Magenta, Italy, 1933 (`evt-magenta-1933`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | compiled since |
 | Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings (`evt-roswell-1947`) | (record insert) | `doc-newsnation-2023-06-11-grusch-interview` | complete |
 | Reported UFO incident at a Soviet ICBM base in Ukraine (date not given) (`evt-ukraine-icbm-base`) | (record insert) | `doc-knapp-2023-07-26-statement` | compiled (Dec 2026) |
 | A multi-decade crash-retrieval and reverse-engineering program (Grusch's claim) | David Grusch | `doc-house-2023-07-26-uap-hearing`, pp. 12, 19, 25-26, 30-31, 36, 40 | text only |

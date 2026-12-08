@@ -29,7 +29,7 @@ The answers came quickly:
 - **Emspak.** In the International Business Times, Jesse Emspak traced the story to a January 1950 item in the Wyandotte Echo (`doc-ibtimes-2011-04-11-emspak-hottel`; `ana-emspak-2011-hottel-wyandotte`). It was part of the Newton and Leo GeBauer tale that Frank Scully popularized and J.P. Cahn exposed in True in 1952.
 - **Others.** NBC, The Week and Universe Today ran similar explanations.
 
-The Aztec story has no record of its own yet; it gets a stub here (`evt-aztec-new-mexico-1948`).
+The Aztec story has its own record (`evt-aztec-new-mexico-1948`).
 
 ## 4. The FBI explains, March 2013
 

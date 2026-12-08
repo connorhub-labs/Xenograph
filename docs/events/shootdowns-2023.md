@@ -33,7 +33,7 @@ The core runs from 28 January 2023, when the balloon entered U.S. airspace, to 1
 
 Two things are linked rather than repeated:
 - The hearings are separate proceeding events. Their statements are cited here by document.
-- The Lake Huron video in the 2026 PURSUE release keeps its own stub (`evt-lake-huron-shootdown-2023-02-12`), which points here. The PURSUE collection (`col-pursue`) now lists this event as well.
+- The Lake Huron video in the 2026 PURSUE release keeps its own record (`evt-lake-huron-shootdown-2023-02-12`), which points here. The PURSUE collection (`col-pursue`) now lists this event as well.
 
 ## 2. Reports
 

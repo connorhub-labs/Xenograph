@@ -232,7 +232,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Case | File | Event |
 |---|---|---|
-| Rendlesham Forest, December 1980 | DEFE 24/1948/1 (R04) | `evt-rendlesham-forest-1980-12` (stub) |
+| Rendlesham Forest, December 1980 | DEFE 24/1948/1 (R04) | `evt-rendlesham-forest-1980-12` |
 | Alitalia near miss over Lydd, Kent, 21 April 1991 | DEFE 24/1953/1 (R02) | `evt-lydd-alitalia-near-miss-1991-04-21` (stub) |
 | Lights over central England and RAF Cosford, 30-31 March 1993 | DEFE 24/2086/1 (R04) | `evt-cosford-1993-03-31` (stub) |
 | Report near Belfast Airport, December 1989 | DEFE 24/1938/1 (R03) | `evt-belfast-airport-1989-12` (stub) |
