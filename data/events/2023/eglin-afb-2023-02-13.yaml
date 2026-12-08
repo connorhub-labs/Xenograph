@@ -1,29 +1,139 @@
 id: evt-eglin-afb-2023-02-13
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Eglin AFB aircrew observation, 13 February 2023
 category: uap
-period:
-  start:
-    as_written: 13 February 2023
-    value: '2023-02-13'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr070
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2023'').'
-description: 'Video and intelligence report title: Eglin AFB aircrew observed UAP on 13 February 2023. Place: Eglin
-  AFB, Florida. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond
-  the PURSUE catalog has been checked. The IIR number in the title (1655S0301 23) matches a heavily redacted AFOSI Det
-  104 report of 20 March 2023 in the Air Force''s 2024 FOIA release on the 26 January 2023 Eglin sighting
-  (evt-eglin-gulf-2023); whether the two observations are related is open (oq-eglin23-pursue-link).'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr070
   - evt-eglin-gulf-2023
   - doc-afosi-2024-03-04-eglin-foia-release
-members: {}
+period:
+  start: '2023-02-13'
+  end: '2023-02-13'
+write_up: docs/events/eglin-afb-2023-02-13.md
+members:
+  reports:
+    - rpt-2023-02-13-eglin-aircrew-infrared
+  documents:
+    - doc-pursue-dow-uap-pr070
+    - doc-dvids-2026-05-22-pr070-catalog-page
+    - doc-afosi-2024-03-04-eglin-foia-release
+    - doc-pursueufotracker-2026-pr070-page
+    - doc-midbaynews-2023-07-21-eglin-general
+  analyses:
+    - ana-aaro-2026-05-22-pr070-provenance
+    - ana-xenograph-2026-eglin-feb13-iir-number
+timeline:
+  - when: 13 Feb 2023
+    start: '2023-02-13'
+    what: Date of the aircrew observation, according to the title a user later gave the video file.
+    records:
+      - rpt-2023-02-13-eglin-aircrew-infrared
+    sources:
+      - ref: doc-dvids-2026-05-22-pr070-catalog-page
+        strength: verified_primary
+  - when: 21 Feb 2023
+    start: '2023-02-21'
+    what: Three House members visit Eglin about a different report (26 January); shown here for sequence only.
+    records:
+      - evt-eglin-gulf-2023
+    sources:
+      - ref: doc-midbaynews-2023-07-21-eglin-general
+        strength: verified_primary
+  - when: Mar 2023
+    start: 2023-03
+    what: A user uploads the video to a classified network.
+    records:
+      - ana-aaro-2026-05-22-pr070-provenance
+    sources:
+      - ref: doc-dvids-2026-05-22-pr070-catalog-page
+        strength: verified_primary
+  - when: 20 Mar 2023
+    start: '2023-03-20'
+    what: AFOSI Detachment 104 sends IIR 1655S0301 23, the number in the video's title.
+    records:
+      - ana-xenograph-2026-eglin-feb13-iir-number
+    sources:
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        strength: verified_primary
+  - when: 4 Mar 2024
+    start: '2024-03-04'
+    what: The report's header pages are released under FOIA with the body redacted.
+    records:
+      - doc-afosi-2024-03-04-eglin-foia-release
+    sources:
+      - ref: doc-afosi-2024-03-04-eglin-foia-release
+        strength: verified_primary
+  - when: 6 Mar 2026
+    start: '2026-03-06'
+    what: Eight House members request 51 records, the batch the release note refers to.
+    sources:
+      - ref: doc-dvids-2026-05-22-pr070-catalog-page
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: The video is published in the second PURSUE release as DOW-UAP-PR070.
+    records:
+      - ana-aaro-2026-05-22-pr070-provenance
+      - col-pursue
+    sources:
+      - ref: doc-dvids-2026-05-22-pr070-catalog-page
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr070
+        strength: located
+conflicts: []
+open_questions:
+  - id: oq-eglin-feb13-account
+    question: 'What did the aircrew report seeing on 13 February 2023: how many objects, what shape, where and for
+      how long?'
+    records:
+      - rpt-2023-02-13-eglin-aircrew-infrared
+      - doc-pursue-dow-uap-pr070
+  - id: oq-eglin-feb13-iir
+    question: Is IIR 1655S0301 23 the report on this video, and does it concern 13 February only or also the 26 January
+      sighting? (See oq-eglin23-pursue-link.)
+    records:
+      - ana-xenograph-2026-eglin-feb13-iir-number
+      - doc-afosi-2024-03-04-eglin-foia-release
+    next_sources:
+      - doc-afosi-2024-03-04-eglin-foia-release
+  - id: oq-eglin-feb13-platform
+    question: What platform and sensor recorded it, and where in the Northern Command area?
+    records:
+      - ana-aaro-2026-05-22-pr070-provenance
+      - doc-pursue-dow-uap-pr070
+claims_ledger:
+  - claim: Eglin aircrew observed unidentified aerial phenomena on 13 February 2023.
+    status_as_written: Uploader-defined file title; AARO does not restate it as fact
+    refs:
+      - doc-dvids-2026-05-22-pr070-catalog-page
+  - claim: The video likely comes from a military infrared sensor in the Northern Command area in 2023.
+    status_as_written: AARO assessment
+    refs:
+      - doc-dvids-2026-05-22-pr070-catalog-page
+  - claim: The video belongs to Air Force report IIR 1655S0301 23.
+    status_as_written: Number match only
+    refs:
+      - doc-dvids-2026-05-22-pr070-catalog-page
+      - doc-afosi-2024-03-04-eglin-foia-release
+narrative_drift:
+  - topic: Who saw what
+    earliest: A header with a report number and a redacted body (FOIA, March 2024)
+    later: '''Eglin AFB Aircrew Observed'' in the file title (published May 2026); a third-party index adds trained
+      military personnel on an operational mission'
+    refs:
+      - doc-afosi-2024-03-04-eglin-foia-release
+      - doc-dvids-2026-05-22-pr070-catalog-page
+      - doc-pursueufotracker-2026-pr070-page
+    note: The title was set by an uploader in March 2023 but became public in 2026.
+  - topic: Place
+    earliest: '''Eglin AFB'' (uploader title)'
+    later: '''Southeastern United States'' (release catalog) and the Northern Command area (AARO)'
+    refs:
+      - doc-dvids-2026-05-22-pr070-catalog-page
+      - doc-pursue-dow-uap-pr070
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
