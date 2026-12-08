@@ -1,0 +1,44 @@
+# Blue Book light records: pipeline
+
+Builds one light report per Project Blue Book case (date, place, observer category, index-only summary, pointers to
+the listing, NARA's file number and the T1206 roll) and one Air Force evaluation analysis per case, for one year at a
+time. 1952 was the pilot (December 2026). Records and rules: AGENTS.md; collection: `data/collections/project-blue-book.yaml`.
+
+## Inputs (not in the repo)
+
+| Input | What | Where it came from |
+|---|---|---|
+| Clean scan of the Air Force case listing | `doc-usaf-bb-case-listing-1947-1958` (and the 1959-1965, 1966-1969 parts for later years) | The Black Vault, "From the Desks of Project Blue Book: Complete Case Listing" PDFs |
+| NARA copy with file numbers and the roll table | `doc-nara-1976-t1206-roll-1-index` | NARA microfilm T1206 roll 1 (1976), copy on ufoscans.com |
+| Cross-check of the unidentified cases | `doc-patrickgross-2015-bluebook-unknowns-list` | Saved copy of Patrick Gross's list (case number, date, place) |
+
+The PDFs' text layers are poor OCR (columns run together). Do not parse them: render the page images and transcribe.
+
+## Steps
+
+1. **Render** the year's pages (PyMuPDF): `render.py`-style loop at 110 dpi for the clean scan, 130 dpi for the NARA
+   copy (the handwritten numbers are small). Find the pages by grepping the text layer for the month headings.
+2. **Transcribe** (model reading page images; Haiku is enough for this typed listing): two prompts kept with the
+   pilot job, one per copy. Output `rows.tsv` (clean scan: page, section, year, month, day, location, observer,
+   evaluation, remark) and `nara_rows.tsv` (NARA copy: page, heading, section, file_no, day, location, evaluation,
+   remark). Observer names are written as `[name]` at transcription time and never stored.
+3. **Cross-check list**: `python -I tools/bluebook/gross_unknowns.py <blulst.htm> <year> gross.tsv`.
+4. **Merge**: `python -I tools/bluebook/merge_rows.py rows.tsv nara_rows.tsv gross.tsv merged.tsv merge_report.txt`
+   aligns the two readings month by month (file numbers, agreement flags) and matches the Gross rows.
+5. **Generate**: `python -I tools/bluebook/generate.py merged.tsv <year> . --extractor <model>@<date>` writes
+   `data/reports/bluebook/<year>/`, `data/analyses/<year>/ana-bluebook-<year>-...-af-evaluation.yaml`, the roll
+   documents (`doc-nara-t1206-roll-NN`) and refreshes the year's members of the collection. It never overwrites a
+   hand-built report: map such rows by file number in `existing_reports.tsv`.
+6. `python build/tidy.py`, `python validate/validate.py` (0 errors), `python site/check_site.py`.
+
+`t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
+
+## Light record shape
+
+- Report: `observed.start` (day, or month when no day is printed), `location.as_written` (coordinates converted when
+  the listing gives them), `witnesses.kind` from the observer category, `witnesses.count` not stated (lower bound 2
+  for "Multiple"), `sensors` for RADAR / PHOTO marks, `details` for the observer column and "case missing" /
+  "cards missing", a fixed index-only `summary`. Values: `origin: extracted`, `extractor`, `verification: verified_ocr`.
+- Analysis: author U.S. Air Force, Project Blue Book; `evaluation_as_written` verbatim; one point glossing it in
+  neutral words; a second point when the Gross list carries the file (bearing `complicates` if the listing does not
+  say unidentified).
