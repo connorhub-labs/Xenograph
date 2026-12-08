@@ -4,7 +4,7 @@
 
 ## The detection
 
-The report narrative opens at approximately 0710 hours on 1 September 2015: the ground surveillance radar identified an unknown object flying in a non-threatening manner west of Pantex facilities on a northerly course (`doc-pursue-doe-uap-d005`, p. 1). The detailed account starts at about 0708, with an object about 1.75 miles southwest of a point named as Z-12 South, moving at 10 to 15 mph, followed by further radar hits as it went north-northwest (p. 2). The map of radar tracks shows five points at 07:09 to 07:13 on a nearly straight northbound line (p. 4). Gates into and out of security areas were secured and patrols moved to protect assets, under the plant's response plan for unmanned aerial systems.
+The report narrative opens at approximately 0710 hours on 1 September 2015: the ground surveillance radar identified an unknown object flying in a non-threatening manner west of Pantex facilities on a northerly course (`doc-pursue-doe-uap-d005`, p. 2). The detailed account starts at about 0708, with an object about 1.75 miles southwest of a point named as Z-12 South, moving at 10 to 15 mph, followed by further radar hits as it went north-northwest (p. 2). The map of radar tracks shows five points at 07:09 to 07:13 on a nearly straight northbound line (p. 4). Gates into and out of security areas were secured and patrols moved to protect assets, under the plant's response plan for unmanned aerial systems.
 
 ## The pursuit
 
