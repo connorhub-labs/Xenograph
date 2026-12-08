@@ -7,18 +7,49 @@ edited by hand, and the records win if a page and the records disagree.
 
 ```
 pip install -r site/requirements.txt
-python site/build_site.py        # writes build/site/ (gitignored)
+python site/build_site.py        # writes build/site/ (gitignored), with the search index in build/site/pagefind/
 python site/check_site.py        # builds into a temp folder and checks it; must report 0 problems
+python site/check_site.py --checked-build build/site   # checks the build you already made (faster)
 ```
 
-`site/build_site.py` options: `--out`, `--base-url`, `--repo-url`, `--release`, `--data`. The base URL defaults to
+To try search locally, serve the folder over HTTP (search does not work from `file://`):
+`python -m http.server 8000 --directory build/site`, then open http://localhost:8000/.
+
+`site/build_site.py` options: `--out`, `--base-url`, `--repo-url`, `--release`, `--data`, `--no-search` (skip the
+search index; the search box then says the index is unavailable). The base URL defaults to
 `https://xenograph.org` (or `$XENOGRAPH_BASE_URL` when set) and is used only for absolute URLs: canonical links,
 Open Graph tags, JSON-LD, `sitemap.xml`, `robots.txt` and `llms.txt`. Every link inside the site is root-relative
 (`/records/...`), so the same build works on any host. `check_site.py` takes the same `--base-url` and fails if a
 page's canonical link or `og:url` is not on the base URL, or if an in-page link hard-codes it.
 
-On Windows, `check_site.py` reports one problem, `missing stubs/index.html`; it is a Windows path issue that does not
-occur on Linux (where the deploy runs).
+## Navigation and search
+
+- **Top level** (every page, from `NAV` in `site/build_site.py`): Events, Topics, Claims, Government, Books & media,
+  About, Data & API, Search, plus a search box in the header. On phones the menu folds behind a Menu button.
+  Breadcrumbs run from Home on every other page.
+- **Events** (`/events/`): compiled events by decade, by country and A to Z, with stubs kept apart; a page per
+  decade (`/events/decades/1960s/`) and per country (`/events/countries/<country>/`). Countries are read from each
+  event's `region` (or its title) by `site/places.py`, a small gazetteer; if a new event's place is not picked up,
+  add the name there. The events page lists compiled events whose place was not recognised.
+- **Event pages**: a sticky "On this page" table of contents (summary, reports, timeline, analyses, conflicts,
+  drift, questions, sources) with the counts, related events (same topic, year, place and people) and previous / next
+  by date (compiled events, stubs and proceedings each in their own sequence).
+- **Government** (`/government/`) gathers hearings and briefings (`/proceedings/`) and collections (`/collections/`).
+  **About** (`/about/`) is the method; **Data & API** (`/data/`) lists the JSON files, including `/data/ids.json`
+  (every record ID with its page, title and type).
+- **Categories** appear in navigation only when they hold a compiled (non-stub) encounter. The page of a category
+  with only stubs still builds, but nothing links to it, it is `noindex` and it is left out of the sitemap and
+  `llms.txt`; it appears by itself on the build after one of its events is compiled.
+- **Search** is [Pagefind](https://pagefind.app/): after the pages are written, `build_site.py` runs it over the
+  output (`python -m pagefind`, from the `pagefind` pip package; no Node needed), writing a static index to
+  `/pagefind/`. `site/search.js` drives the header box (results as you type), the search page (`/search/?q=...`) and
+  its filters: type, decade / year range, country or region, compiled event vs stub, and source depth (how far a
+  document was read). A full record ID typed in any box goes straight to the record. Only pages built with a
+  `search=` argument are indexed (records, events, stubs, topics, claims, collections, narratives, write-ups), not
+  the index pages. Everything except search works without JavaScript.
+
+URLs did not move with the navigation change: old home-page anchors (`/#events`, `/#categories`, `/#method`,
+`/#for-ai-agents` ...) still land on the matching home section.
 
 ## What the build generates for search engines and AI systems
 
@@ -28,13 +59,13 @@ edited by hand.
 | File or feature | What it is |
 |---|---|
 | `/robots.txt` | Allows everything to every crawler, names Googlebot, Bingbot, Google-Extended, Applebot-Extended, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot and CCBot explicitly (each `Allow: /`), and links the sitemap. To change the list, edit `CRAWLERS` in `site/site_seo.py`. |
-| `/sitemap.xml` | A sitemap index. The URLs are in `sitemap-site.xml` (home, indexes, topics, claims, collections, media), `sitemap-events.xml` (events, proceedings, narratives) and `sitemap-records.xml`, each split into `-1`, `-2` ... files once it passes 5,000 URLs (`SITEMAP_CHUNK`). Every page except 404 is listed. |
+| `/sitemap.xml` | A sitemap index. The URLs are in `sitemap-site.xml` (home, indexes, topics, claims, collections, media), `sitemap-events.xml` (events, proceedings, narratives) and `sitemap-records.xml`, each split into `-1`, `-2` ... files once it passes 5,000 URLs (`SITEMAP_CHUNK`). Every page is listed except 404 and the pages of categories with no compiled events (both `noindex`). |
 | `<title>` and meta description | On every page, unique: a title or description another page already uses gets the page's identifier added. Descriptions are cut at a word boundary near 200 characters. |
 | Canonical and social tags | `<link rel="canonical">`, Open Graph (`og:type` `article` on narratives and write-ups, else `website`) and Twitter card (`summary_large_image`) tags with the card image `/assets/og-image.png`. The image is drawn on every build by `site/make_og_image.py` (pure Python, logo + wordmark + the base URL's domain); binary files are not committed. |
 | JSON-LD (schema.org) | Home: `Organization`, `WebSite` with a `SearchAction` (`/search/?q=`) and `Dataset` (licence CC BY 4.0; distributions: GitHub, Hugging Face, the JSON API, the search index). Events and proceedings: `Event` (name, start and end date, place from `region` or the proceeding's venue, organizer = the body that held it) plus a `Dataset` of its records; stubs say so. Narratives and source write-ups: `Article` (dates from git history, which is why the workflow checks out with `fetch-depth: 0`). Collections and the API page: `Dataset`. Topics, claims and records: `CreativeWork`. `Person` only on the page of a person with `public: true` (officials and public figures), never for private people or minors. Every page with a breadcrumb trail has a `BreadcrumbList`. There is no `ClaimReview` anywhere: the archive gives no verdicts, and `check_site.py` fails if one appears. |
 | `/llms.txt` | AGENTS.md plus a site map, as before, now also linking llms-full.txt, the API and search. |
 | `/llms-full.txt` | The expanded guide: what the archive is, the record types, where the data is, how to cite, AGENTS.md and SOURCING.md in full, then every topic (summary), claim (statement), collection, compiled event (description, page, JSON, narrative), proceeding and stub with its URLs. |
-| `/search/` | A client-side search page (`site/search.js`, the site's only JavaScript) over `/api/v1/search.json`: every term must match a record's ID, title or summary; filter by type; `?q=` and `?t=` in the URL. Linked from the main nav. |
+| `/search/` | The Pagefind search page (see "Navigation and search" above); `?q=` and the filters are kept in the URL. Linked from the main nav. |
 | `/api/` | The read-only JSON API, below. |
 
 ## Read-only API
@@ -54,7 +85,7 @@ directly. Documented for people on https://xenograph.org/api/ and for machines i
 | `/api/v1/records/<file_id>.json` | One file per record: the record as in the repository, `cite_as`, page and YAML URLs, `cites` and `cited_by` (ID, type, fields), and the events, collections, topics and claims that hold or cite it. `file_id` is the record ID with every character outside `A-Z a-z 0-9 . _ -` replaced by `-` (`person:j-allen-hynek` -> `person-j-allen-hynek`), the same rule as the `/records/` pages. |
 | `/api/v1/conflicts.json` | Every conflict (`cf-` ID) across events, collections, claims and topics, with its parent and page anchor; `open` counts the open ones. |
 | `/api/v1/open-questions.json` | Every open question (`oq-` ID), the same way. |
-| `/api/v1/search.json` | `fields: [id, type, title, text, page]` and one compact row per record, for client-side search. |
+| `/api/v1/search.json` | `fields: [id, type, title, text, page]` and one compact row per record, for client-side search by API users (the MCP servers use it; the site's own search is Pagefind). |
 | `/api/v1/openapi.json` | The OpenAPI description of all of the above. |
 
 The older per-event JSON with every member embedded stays where it was: `/data/events/<slug>.json`, likewise
@@ -96,8 +127,8 @@ formats with dummy codes on every run.
 ## Deploy
 
 `.github/workflows/pages.yml` runs on every push to `main` (releases land there) and on manual dispatch (Actions >
-pages > Run workflow). It installs `site/requirements.txt`, builds the site with `--base-url https://xenograph.org`,
-runs `check_site.py` (a failure stops the deploy, and the live site stays as it was), writes `CNAME` containing
+pages > Run workflow). It installs `site/requirements.txt`, builds the site and its search index with
+`--base-url https://xenograph.org`, runs `check_site.py --checked-build` on that build (a failure stops the deploy, and the live site stays as it was), writes `CNAME` containing
 `xenograph.org` into the build, uploads it with `actions/upload-pages-artifact` and deploys it with
 `actions/deploy-pages`. Deployments are serialized by the `pages` concurrency group.
 

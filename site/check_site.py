@@ -30,15 +30,26 @@ Checks:
     narratives, Person only on public people's pages, never ClaimReview); the home page has Dataset (licence,
     distribution to GitHub and Hugging Face), WebSite and SearchAction; llms.txt links llms-full.txt and the
     API; llms-full.txt holds AGENTS.md, SOURCING.md, citing and every compiled event, topic, claim, collection
-    and proceeding; 404 is noindex
+    and proceeding; 404 is noindex (hidden category pages are the one exception to the sitemap rule)
   * the API: /api/index.json and /api/v1/index.json, every endpoint and OpenAPI path exists, each list holds
     exactly the records of its type with working page/api links (private people by label), one
     records/<id>.json per record, conflicts.json counts every conflict, search.json has one row per record;
     /search/ and /api/ pages exist and are in the nav
   * verification files: none while site/verification.yaml is empty; test tokens give the right Google HTML
     file, BingSiteAuth.xml and meta tags
+  * navigation: every page has the header search box and the main navigation (build_site.NAV), every page but the
+    home page has breadcrumbs from Home to itself; the top-level pages exist; /events/ lists every compiled event
+    A to Z (and no stub there) and links every shown category; every encounter is on its decade page and on the page
+    of each country it is in; each compiled event page has the sticky table of contents (summary, reports, timeline,
+    conflicts, drift when it has drift, sources) and previous / next links by date
+  * search: the Pagefind index (/pagefind/), assets/search.js and data/ids.json exist; the index holds exactly the
+    pages marked for indexing, each with a search type; event, report, document, person, topic, claim and collection
+    pages are indexed; the search page has every type filter and the year, country, event-depth and source-depth
+    filters; data/ids.json lists every record ID, each pointing at an existing page
+  * hidden categories (no compiled events): no page links to them, their pages are noindex and they are not in
+    any sitemap or llms.txt; shown categories are linked from the home page
 
-Usage: python site/check_site.py [--keep DIR] [--base-url URL]   (exit 1 on any failure)
+Usage: python site/check_site.py [--keep DIR | --checked-build DIR] [--base-url URL]   (exit 1 on any failure)
 """
 from __future__ import annotations
 
@@ -192,13 +203,17 @@ def target_file(out, page_rel, href):
 def check(out, site):
     errors = []
     pages = {}
+    raw = {}
     for dirpath, _d, files in os.walk(out):
+        if os.path.relpath(dirpath, out).split(os.sep)[0] == "pagefind":
+            continue                       # Pagefind's own UI files are not site pages
         for fn in files:
             if fn.endswith(".html"):
                 full = os.path.join(dirpath, fn)
                 p = Page()
                 with open(full, encoding="utf-8") as fh:
-                    p.feed(fh.read())
+                    raw[os.path.relpath(full, out)] = txt = fh.read()
+                p.feed(txt)
                 pages[os.path.relpath(full, out)] = p
     if not pages:
         return ["no HTML pages were generated"]
@@ -258,7 +273,7 @@ def check(out, site):
     home_html = open(os.path.join(out, "index.html"), encoding="utf-8").read()
     m = re.search(r'id="events".*?</section>', home_html, re.S)
     home_events = m.group(0) if m else ""
-    if "stubs/index.html" not in pages:
+    if os.path.join("stubs", "index.html") not in pages:
         errors.append("missing stubs/index.html (the stubs index)")
     for ev in site.events:
         slug = site.slug(ev["id"])
@@ -380,6 +395,8 @@ def check(out, site):
         if sorted(i["id"] for i in items) != sorted(r["id"] for r in mrows):
             errors.append("data/media.json does not list the same documents as /media/")
 
+    errors += check_nav_search(out, site, pages, raw)
+
     # privacy
     private ={r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}
     for pid, r in private.items():
@@ -468,8 +485,9 @@ def check_seo(out, site, pages):
             in_maps.add(path)
             if not page_exists(out, path):
                 errors.append(f"sitemap URL has no page: {u}")
+    hidden = {rel_of(f"/categories/{c['id']}/") for c in site.hidden_cats}
     for rel in pages:
-        if rel == "404.html":
+        if rel == "404.html" or rel in hidden:
             continue
         path = "/" + rel.replace(os.sep, "/")
         path = path[: -len("index.html")] if path.endswith("/index.html") or path == "/index.html" else path
@@ -652,6 +670,146 @@ def check_seo(out, site, pages):
     return errors
 
 
+SEARCH_FORM = re.compile(r'<form class="search-form[^"]*" role="search" action="/search/" method="get">.*?name="q"', re.S)
+CRUMBS = re.compile(r'<nav class="crumbs" aria-label="Breadcrumb"[^>]*><ol>(.*?)</ol></nav>', re.S)
+MAIN_NAV = re.compile(r'<nav class="site-nav" id="site-nav" aria-label="Main"><ul>(.*?)</ul></nav>', re.S)
+
+
+def rel_of(url):
+    rel = url.lstrip("/")
+    return os.path.join(*((rel + "index.html") if rel.endswith("/") or not rel else rel).split("/"))
+
+
+def check_nav_search(out, site, pages, raw):
+    """Header search box, main navigation and breadcrumbs on every page; the search index and page; the events
+    hub; event-page table of contents, related links and previous/next; hidden categories never linked."""
+    errors = []
+    nav_hrefs = [h for _l, h, _p in build_site.NAV]
+    for rel, txt in sorted(raw.items()):
+        if not SEARCH_FORM.search(txt):
+            errors.append(f"{rel}: no search box (form role=search action=/search/ with input q)")
+        m = MAIN_NAV.search(txt)
+        if not m:
+            errors.append(f"{rel}: no main navigation")
+        elif re.findall(r'href="([^"]+)"', m.group(1)) != nav_hrefs:
+            errors.append(f"{rel}: main navigation differs from build_site.NAV")
+        if rel in ("index.html",):
+            continue
+        c = CRUMBS.search(txt)
+        if not c:
+            errors.append(f"{rel}: no breadcrumbs")
+        elif not c.group(1).startswith('<li><a href="/">Home</a></li>') or 'aria-current="page"' not in c.group(1):
+            errors.append(f"{rel}: breadcrumbs do not run from Home to the current page")
+        if "data-pagefind-body" in txt and 'data-pagefind-filter="type"' not in txt:
+            errors.append(f"{rel}: indexed for search but has no search type")
+    # search: the Pagefind index, the client script, the search page and its filters, the record-id index
+    for f in (os.path.join("pagefind", "pagefind.js"), os.path.join("pagefind", "pagefind-entry.json"),
+              os.path.join("assets", "search.js"), os.path.join("data", "ids.json")):
+        if not os.path.exists(os.path.join(out, f)):
+            errors.append(f"missing {f} (search)")
+    indexed = sum(1 for t in raw.values() if "data-pagefind-body" in t)
+    ef = os.path.join(out, "pagefind", "pagefind-entry.json")
+    if os.path.exists(ef):
+        with open(ef, encoding="utf-8") as fh:
+            n = sum(v.get("page_count", 0) for v in json.load(fh).get("languages", {}).values())
+        if n != indexed:
+            errors.append(f"search index holds {n} pages; {indexed} pages are marked for indexing")
+    for need in ("event", "report", "document", "person", "topic", "claim", "collection"):
+        lst = site.recs.get(need) or []
+        if lst and not any(f'<span data-pagefind-meta="rid">{html.escape(r["id"])}</span>' in raw.get(rel_of(site.rec_url(r["id"])), "")
+                           for r in lst[:5]):
+            errors.append(f"no {need} page is indexed for search")
+    srel = os.path.join("search", "index.html")
+    if srel not in raw:
+        errors.append("missing search/index.html")
+    else:
+        for nm in ('name="type"', 'name="from"', 'name="to"', 'name="country"', 'name="event"', 'name="source"',
+                   "data-search-results"):
+            if nm not in raw[srel]:
+                errors.append(f"search/index.html: no {nm} filter or results list")
+        for t in build_site.SEARCH_TYPES:
+            if f'value="{html.escape(t)}"' not in raw[srel]:
+                errors.append(f"search/index.html: no type filter for {t}")
+    idf = os.path.join(out, "data", "ids.json")
+    if os.path.exists(idf):
+        with open(idf, encoding="utf-8") as fh:
+            ids = json.load(fh).get("ids") or {}
+        if set(ids) != set(site.by_id):
+            errors.append(f"data/ids.json lists {len(ids)} ids; the archive has {len(site.by_id)}")
+        for rid, v in list(ids.items()):
+            if not os.path.exists(os.path.join(out, rel_of(v[0]))):
+                errors.append(f"data/ids.json: {rid} points at a missing page {v[0]}")
+    # top-level pages and the events hub
+    for u in ("/events/", "/government/", "/about/", "/data/", "/search/", "/media/", "/topics/", "/claims/",
+              "/collections/", "/proceedings/", "/stubs/"):
+        if rel_of(u) not in pages:
+            errors.append(f"missing top-level page {u}")
+    ev_idx = pages.get(rel_of("/events/"))
+    if ev_idx:
+        links = {h for h, _ in ev_idx.anchors}
+        m = re.search(r'id="a-z".*?</section>', raw[rel_of("/events/")], re.S)
+        az = m.group(0) if m else ""
+        for e in site.full_encounters:
+            if f'href="{site.rec_url(e["id"])}"' not in az:
+                errors.append(f"events/index.html: compiled event {e['id']} missing from A to Z")
+        for e in site.stub_encounters:
+            if f'href="{site.rec_url(e["id"])}"' in az:
+                errors.append(f"events/index.html: stub {e['id']} listed among compiled events (A to Z)")
+        for c in site.visible_cats:
+            if f"/categories/{c['id']}/" not in links:
+                errors.append(f"events/index.html: no link to shown category {c['id']}")
+        for e in site.encounters:
+            y = site.ev_year.get(e["id"])
+            if y:
+                d = rel_of(f"/events/decades/{site.decade(y)}/")
+                if d not in pages or site.rec_url(e["id"]) not in {h for h, _ in pages[d].anchors}:
+                    errors.append(f"{d}: does not list {e['id']}")
+            for c in site.ev_countries.get(e["id"], []):
+                cr = rel_of(f"/events/countries/{site.country_slug[c]}/")
+                if cr not in pages or site.rec_url(e["id"]) not in {h for h, _ in pages[cr].anchors}:
+                    errors.append(f"{cr}: does not list {e['id']}")
+    # event pages: sticky table of contents, related links, previous / next by date
+    for e in site.full_encounters:
+        rel = rel_of(site.rec_url(e["id"]))
+        txt = raw.get(rel, "")
+        m = re.search(r'<nav class="side-box toc-side"[^>]*data-toc>(.*?)</nav>', txt, re.S)
+        if not m:
+            errors.append(f"{rel}: no sticky table of contents")
+            continue
+        for sec in ("summary", "reports", "timeline", "conflicts", "sources") + (("drift",) if e.get("narrative_drift") else ()):
+            if f'href="#{sec}"' not in m.group(1):
+                errors.append(f"{rel}: table of contents has no #{sec}")
+        prev, nxt = site.seq.get(e["id"], (None, None))
+        for x, r_ in ((prev, "prev"), (nxt, "next")):
+            if x and f'rel="{r_}" href="{site.rec_url(x)}"' not in txt:
+                errors.append(f"{rel}: no {r_} link to {x}")
+    # hidden categories: built, but no page links to them, noindex, not in the sitemap or llms.txt
+    hidden = {f"/categories/{c['id']}/" for c in site.hidden_cats}
+    if hidden:
+        for rel, p in pages.items():
+            for h, _t in p.anchors:
+                if h in hidden:
+                    errors.append(f"{rel}: links to hidden category {h} (no compiled events)")
+        smap = "".join(read(out, f) for f in sorted(os.listdir(out)) if f.startswith("sitemap") and f.endswith(".xml"))
+        llms = open(os.path.join(out, "llms.txt"), encoding="utf-8").read()
+        for h in hidden:
+            r = rel_of(h)
+            if r in raw and 'name="robots" content="noindex' not in raw[r]:
+                errors.append(f"{r}: hidden category page is not noindex")
+            if site.base + h in smap:
+                errors.append(f"sitemap.xml lists hidden category {h}")
+            if site.base + h in llms:
+                errors.append(f"llms.txt lists hidden category {h}")
+    for c in site.visible_cats:
+        if f'href="/categories/{c["id"]}/"' not in raw.get("index.html", ""):
+            errors.append(f"index.html: no link to shown category {c['id']}")
+    llms = open(os.path.join(out, "llms.txt"), encoding="utf-8").read()
+    for u in ("/search/", "/events/", "/media/", "/data/"):
+        if site.base + u not in llms:
+            errors.append(f"llms.txt does not mention {u}")
+    return errors
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--keep", help="build into this folder instead of a temporary one (kept afterwards)")
@@ -659,12 +817,17 @@ def main():
                     help="data root to build from (e.g. docs/templates, to check the site scales to other data)")
     ap.add_argument("--base-url", default=build_site.DEFAULT_BASE_URL,
                     help="absolute URL to build for (default: the site builder's, https://xenograph.org)")
+    ap.add_argument("--checked-build", help="check a site already built into this folder by build_site.py (same data "
+                                            "and base URL) instead of building one")
     a = ap.parse_args()
     with tempfile.TemporaryDirectory(prefix="xenograph-site-") as tmp:
-        out = os.path.abspath(a.keep) if a.keep else os.path.join(tmp, "site")
+        out = os.path.abspath(a.checked_build or a.keep or os.path.join(tmp, "site"))
         site = build_site.Site(out, a.base_url, "https://github.com/connorhub-labs/Xenograph",
                                build_site.read_version(), os.path.abspath(a.data))
-        n = site.build()
+        if a.checked_build:
+            n = len([1 for _d, _s, fs in os.walk(out) for f in fs if f.endswith(".html")])
+        else:
+            n = site.build()
         errors = check(out, site)
     for e in errors:
         print("FAIL", e)

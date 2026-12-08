@@ -7,7 +7,6 @@ Called by site/build_site.py (class Site) after the pages are built. Everything 
   llms-full.txt       the expanded plain-text guide: what the archive is, record types, citing, the neutrality and
                       sourcing rules, the API, and every topic, claim, collection and event with its URLs
   /api/               a read-only JSON API made of static files (documented on /api/ and in /api/v1/openapi.json)
-  /search/            a client-side search page over /api/v1/search.json
   verification files  Google Search Console and Bing Webmaster, from site/verification.yaml (empty = none written)
 
 The API is versioned: paths under /api/v1/ and the fields they carry only grow. A change that renames or removes a
@@ -476,32 +475,9 @@ curl -s {E(s.base)}{E(s.seo.api_url(ex_id))}</pre>
                                 "contentUrl": f"{s.base}{API}/{k}.json"} for k in ("index", "events", "search")]
               + [{"@type": "DataDownload", "name": "OpenAPI description", "encodingFormat": "application/vnd.oai.openapi+json",
                   "contentUrl": f"{s.base}{API}/openapi.json"}]}
-        s.page("/api/", "Read-only API", lead, body, ld=ld, crumbs=[("Home", "/"), ("API", None)], sidebar=s.ai_box(),
+        s.page("/api/", "Read-only API", lead, body, ld=ld, crumbs=[("Home", "/"), ("Data & API", "/data/"), ("API", None)], sidebar=s.ai_box(),
                extra_alt=[("application/json", f"{API}/index.json", "API index"),
                           ("application/vnd.oai.openapi+json", f"{API}/openapi.json", "OpenAPI description")])
-
-    # ------------------------------------------------------------------ search page
-    def build_search_page(self):
-        s = self.s
-        lead = ("Search every record by ID, title or summary: events, topics, claims, reports, analyses, documents and "
-                "people. The search runs in your browser over a single index file.")
-        body = f"""<p class="eyebrow">Search</p>
-<h1>Search the archive</h1>
-<p class="lead">{E(lead)}</p>
-<form class="search-form" role="search" action="/search/" method="get" data-search-form>
-<label for="q" class="lbl">Search terms</label>
-<input id="q" name="q" type="search" autocomplete="off" placeholder="e.g. Dexter, radar, Blue Book" data-search-input>
-<label for="t" class="lbl">Type</label>
-<select id="t" name="t" data-search-type><option value="">All types</option><option value="event">Events</option><option value="proceeding">Hearings &amp; briefings</option><option value="topic">Topics</option><option value="claim">Claims</option><option value="collection">Collections</option><option value="report">Reports</option><option value="analysis">Analyses</option><option value="document">Documents</option><option value="person">People</option><option value="context">Context facts</option></select>
-<button class="btn" type="submit">Search</button>
-</form>
-<p class="small muted" data-search-status aria-live="polite">Type at least two characters.</p>
-<ol class="plain-list search-results" data-search-results></ol>
-<noscript><p class="note">The search needs JavaScript. Without it, browse the <a href="/records/">records index</a> or download the index at <a href="{API}/search.json">{API}/search.json</a>.</p></noscript>
-<p class="small muted">The index is <a href="{API}/search.json"><code>{API}/search.json</code></a> (release {E(s.release)}); see the <a href="/api/">API</a>.</p>
-<script src="/assets/search.js" defer></script>"""
-        ld = {"@type": "SearchResultsPage", "name": "Search the Xenograph", "url": f"{s.base}/search/", "description": lead}
-        s.page("/search/", "Search", lead, body, ld=ld, crumbs=[("Home", "/"), ("Search", None)], sidebar=s.ai_box())
 
     # ------------------------------------------------------------------ robots, sitemaps, verification
     def build_robots(self):

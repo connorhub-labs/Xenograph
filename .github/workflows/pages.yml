@@ -34,10 +34,11 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r site/requirements.txt
-      - name: Build the site
+      # Builds the pages, then runs Pagefind over them for the static search index (build/site/pagefind/).
+      - name: Build the site and its search index
         run: python site/build_site.py --out build/site --base-url "$SITE_URL"
-      - name: Check the site
-        run: python site/check_site.py --base-url "$SITE_URL"
+      - name: Check the site (links, navigation, search, hidden categories, wording, privacy)
+        run: python site/check_site.py --checked-build build/site --base-url "$SITE_URL"
       - name: Custom domain
         run: echo "$SITE_DOMAIN" > build/site/CNAME
       - uses: actions/configure-pages@v5
