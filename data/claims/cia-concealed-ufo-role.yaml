@@ -1,0 +1,136 @@
+id: clm-cia-concealed-ufo-role
+record_type: claim
+title: The CIA hid its interest in UFOs and its UFO records
+aliases:
+  - the CIA UFO files
+  - Ground Saucer Watch v. CIA
+statement: The claim that the Central Intelligence Agency concealed its involvement with UFO reports, from its sponsorship
+  of the 1953 Robertson panel to its later monitoring, and withheld its records until forced by lawsuits under the Freedom
+  of Information Act in the late 1970s; some tellings extend it to the NSA and to misleading statements made to protect
+  secret reconnaissance flights.
+kind: allegation
+first_appeared:
+  date: '1958-04-04'
+  ref: doc-cia-1958-04-04-comments-letters-ufos
+  medium: official_document
+  note: 'Earliest found: the CIA''s own reply to 1958 letters from Leon Davidson and Donald Keyhoe about the panel. The
+    letters themselves are not read.'
+traces_to:
+  kind: several_sources
+originators:
+  - ref: person:donald-keyhoe
+    role: wrote to the Director of Central Intelligence in 1958
+    refs:
+      - doc-cia-1958-04-04-comments-letters-ufos
+  - ref: person:william-h-spaulding
+    role: Ground Saucer Watch director; FOIA requester and plaintiff
+    refs:
+      - doc-nyt-1979-01-01-cia-papers-ufo-surveillance
+versions:
+  - date: '1958-04-04'
+    summary: Keyhoe and Davidson press the CIA about the panel; it declines to release the full report.
+    ref: doc-cia-1958-04-04-comments-letters-ufos
+    verification: verified_ocr
+  - date: '1979-01-01'
+    summary: Ground Saucer Watch says the documents released after its suit show CIA involvement since 1949.
+    ref: doc-nyt-1979-01-01-cia-papers-ufo-surveillance
+    verification: verified_ocr
+  - date: '1980-11-18'
+    summary: Citizens Against UFO Secrecy's suit against the NSA ends in summary judgment for the agency, which keeps its
+      records withheld.
+    ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+    refs:
+      - doc-nsa-1980-09-30-yeates-affidavit
+  - date: '1984'
+    summary: Clear Intent prints and discusses the released CIA, FBI and NSA papers.
+    ref: doc-fawcett-greenwood-1984-clear-intent
+  - date: '1997'
+    by: person:gerald-haines
+    summary: The CIA's historian writes that the agency hid its interest and that Air Force statements misled the public
+      partly to protect U-2 and OXCART flights; the press reports it as the CIA admitting the government lied.
+    ref: doc-haines-1997-cia-role-study-ufos
+    refs:
+      - doc-nyt-1997-08-03-cia-admits-lied
+    verification: verified
+proponents:
+  - ana-gsw-1979-01-cia-involvement-since-1949
+  - ana-hall-pike-1997-reactions
+critics: []
+other_analyses:
+  - ana-haines-1997-cia-role
+  - ana-haines-1997-robertson-panel-recommendations
+  - ana-rodeghier-cia-u2-claim
+relies_on:
+  - evt-robertson-panel-1953-01
+  - evt-gsw-v-cia-foia-1977
+  - evt-caus-v-nsa-foia-1980
+  - evt-cia-haines-study-release-1997
+  - doc-haines-1997-cia-role-study-ufos
+  - doc-nyt-1979-01-01-cia-papers-ufo-surveillance
+related_claims:
+  - ref: clm-area-51-overflights-ufo-reports
+    relation: related
+    note: The reason Haines gives for misleading statements.
+  - ref: clm-robertson-panel-set-ufo-policy
+    relation: has_part
+  - ref: clm-air-force-withholding-ufo-facts
+    relation: related
+topics:
+  - top-cover-up-claims
+status_notes:
+  - who: U.S. Court of Appeals, D.C. Circuit
+    date: '1981-08-17'
+    summary: Affirmed the district court's judgment for the CIA in the Ground Saucer Watch suit.
+    ref: doc-gsw-v-cia-1981-665-f2d-394
+  - who: U.S. District Court for the District of Columbia
+    date: '1980-11-18'
+    summary: Granted the NSA summary judgment, upholding its withholding of UFO-related records.
+    ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+  - who: CIA historian Gerald Haines
+    date: '1997'
+    summary: Said the agency's concealment of its interest contributed to later charges of conspiracy and cover-up.
+    ref: doc-haines-1997-cia-role-study-ufos
+    analysis: ana-haines-1997-cia-role
+    verification: verified
+conflicts:
+  - id: cf-gsw-filing-date
+    record: evt-gsw-v-cia-foia-1977
+    field: period.start
+    description: When Ground Saucer Watch's suit against the CIA was filed.
+    status: open
+    candidates:
+      - value: September 1977
+        refs:
+          - doc-haines-1997-cia-role-study-ufos
+      - value: 1978 (district docket C.A. No. 78-859)
+        refs:
+          - doc-cia-gsw-78-859-memo
+        note: Search snippet only; the docket number implies a 1978 filing.
+    next_step: '"Lean: request or first suit in 1977, docketed (or refiled) in 1978. Next: read CIA reading-room item 534089
+      and the 665 F.2d 394 opinion."'
+  - id: cf-gsw-release-size
+    record: evt-gsw-v-cia-foia-1977
+    field: release size
+    description: How many pages the CIA released in December 1978.
+    status: open
+    candidates:
+      - value: About 900 pages
+        refs:
+          - doc-haines-1997-cia-role-study-ufos
+      - value: About 1,000 pages (Ground Saucer Watch's count)
+        refs:
+          - doc-nyt-1979-01-01-cia-papers-ufo-surveillance
+      - value: Almost 900 pages plus 355 further documents
+        refs: []
+        note: A secondary source seen in a search snippet; not read.
+    next_step: '"Lean: about 900 pages of documents, counted differently. Next: the CIA''s release letter."'
+open_questions:
+  - id: oq-cu-gsw-dismissal
+    question: Who was the district judge in GSW v. CIA, and when was the suit dismissed?
+    next_sources:
+      - doc-gsw-v-cia-1981-665-f2d-394
+  - id: oq-cu-caus-appeal
+    question: What is the citation of the CAUS v. NSA appeal, and when did the Supreme Court deny review?
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)

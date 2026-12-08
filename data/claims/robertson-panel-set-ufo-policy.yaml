@@ -1,0 +1,110 @@
+id: clm-robertson-panel-set-ufo-policy
+record_type: claim
+title: The 1953 Robertson panel set the government's policy of playing down UFOs
+aliases:
+  - the Robertson panel
+  - the special-status recommendation
+statement: The claim that the CIA-sponsored scientific panel of January 1953, chaired by H. P. Robertson, set a policy of
+  reducing public interest in UFOs and explaining reports away, through a public education effort and the watching of civilian
+  groups, and that this policy shaped Project Blue Book from then on, while the CIA kept its own part hidden for years.
+kind: allegation
+first_appeared:
+  date: '1958-04-04'
+  ref: doc-cia-1958-04-04-comments-letters-ufos
+  medium: official_document
+  note: 'Earliest found: the CIA''s internal answer to 1958 letters from Leon Davidson and Donald Keyhoe pressing for the
+    panel''s report; their letters are not read. John Lear''s 1966 Saturday Review article on the sanitized report is the
+    earliest press telling recorded (not located).'
+traces_to:
+  kind: single_document
+  ref: doc-cia-1953-02-16-durant-report-robertson-panel
+  note: Every telling rests on the panel report and Durant's memorandum, released in stages from 1958 to 1975.
+originators:
+  - ref: person:donald-keyhoe
+    role: pressed for release of the panel report in 1958
+    refs:
+      - doc-cia-1958-04-04-comments-letters-ufos
+      - doc-haines-1997-cia-role-study-ufos
+versions:
+  - date: '1958-04-04'
+    summary: Davidson and Keyhoe write to the Director of Central Intelligence about the panel; the CIA declines to release
+      the full report.
+    ref: doc-cia-1958-04-04-comments-letters-ufos
+    refs:
+      - doc-haines-1997-cia-role-study-ufos
+    verification: verified_ocr
+  - date: '1966-09-03'
+    summary: Lear's Saturday Review article criticizes the sanitized version of the report released that year.
+    ref: doc-lear-1966-09-03-disputed-cia-document
+    refs:
+      - doc-haines-1997-cia-role-study-ufos
+    notes: Article not located; content as Haines cites it (fn. 73).
+  - date: '1975'
+    by: person:david-m-jacobs
+    summary: Academic history of the Air Force and the civilian groups (view on the panel not read).
+    ref: doc-jacobs-1975-ufo-controversy-in-america
+  - date: '1997'
+    by: person:gerald-haines
+    summary: The CIA's historian confirms the panel's recommendations and the agency's concealment of its sponsorship, without
+      saying the recommendations became a program.
+    ref: doc-haines-1997-cia-role-study-ufos
+    verification: verified
+proponents: []
+critics: []
+other_analyses:
+  - ana-robertson-panel-1953-conclusions
+  - ana-ruppelt-1956-robertson-panel-account
+  - ana-haines-1997-robertson-panel-recommendations
+relies_on:
+  - evt-robertson-panel-1953-01
+  - doc-cia-1953-02-16-durant-report-robertson-panel
+  - doc-cia-1958-04-04-comments-letters-ufos
+related_claims:
+  - ref: clm-air-force-withholding-ufo-facts
+    relation: builds_on
+  - ref: clm-cia-concealed-ufo-role
+    relation: part_of
+topics:
+  - top-cover-up-claims
+status_notes:
+  - who: Edward Ruppelt, former head of Blue Book
+    date: '1956'
+    summary: Wrote that the panel recommended a much larger Blue Book staffed by experts, which never happened.
+    ref: doc-ruppelt-1960-report-on-ufos-revised
+    analysis: ana-ruppelt-1956-robertson-panel-account
+  - who: CIA historian Gerald Haines
+    date: '1997'
+    summary: Set out the recommendations, the 1957 sanitized version and the CIA's wish to keep its sponsorship out of view.
+    ref: doc-haines-1997-cia-role-study-ufos
+    analysis: ana-haines-1997-robertson-panel-recommendations
+    verification: verified
+conflicts:
+  - id: cf-robertson-1966-version
+    record: doc-lear-1966-09-03-disputed-cia-document
+    field: what was released in 1966
+    description: Whether a near-complete or only a sanitized version of the panel report reached the public in 1966.
+    status: open
+    candidates:
+      - value: Lear criticized the sanitized version
+        refs:
+          - doc-haines-1997-cia-role-study-ufos
+        note: Haines fn. 73.
+      - value: Saturday Review printed a near-full version
+        refs: []
+        note: Wikipedia and Clark (1998) as reported in a delegated pass; not checked.
+      - value: A declassified complete version went to the Air Force on 15 August 1966
+        refs: []
+        note: CIA reading-room search snippet only.
+    next_step: '"Lean: the sanitized text was public in 1966 and the Durant memo only with Condon in 1969. Next: locate
+      Lear''s article (Saturday Review, 3 Sept 1966, pp. 45-50)."'
+open_questions:
+  - id: oq-cu-durant-page
+    question: On which page of the Durant report does the panel's wording on stripping the subject of its special status
+      appear?
+    next_sources:
+      - doc-cia-1953-02-16-durant-report-robertson-panel
+  - id: oq-cu-robertson-effect
+    question: Which Air Force orders after 1953 (AFR 200-2, JANAP 146) cite or follow the panel's recommendations?
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
