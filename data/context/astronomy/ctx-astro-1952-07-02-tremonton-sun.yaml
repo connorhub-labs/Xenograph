@@ -1,0 +1,42 @@
+id: ctx-astro-1952-07-02-tremonton-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1952-07-02-tremonton-newhouse
+site:
+  name: About 7 miles from Tremonton, Utah, on the highway to the north-west (approximate point)
+  lat: 41.79
+  lon: -112.24
+  uncertainty_mi: 5
+time_window:
+  start: 1952-07-02T10:45-07:00
+  end: 1952-07-02T11:30-07:00
+  timezone: MST (UTC-7)
+fact: At 11:10 MST on 2 July 1952 the Sun stood 64.5 deg above the horizon at azimuth 131 (south-east); at 11:00 MST, 63.1
+  deg at azimuth 127. Moving the site to Tremonton itself changes this by 0.1 deg. The Air Force obtained the same figures
+  from the Naval Observatory in 1952 (64.5 deg, 131 deg at 1810Z).
+values:
+  sun_alt_1100_mst_deg: 63.1
+  sun_az_1100_mst_deg: 126.9
+  sun_alt_1110_mst_deg: 64.5
+  sun_az_1110_mst_deg: 131.0
+  sun_alt_1130_mst_deg: 67.1
+  sun_az_1130_mst_deg: 140.3
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az with standard refraction.
+inputs:
+  - Approximate site 41.79 N, 112.24 W, 1340 m (stated distance along US 30S; exact spot unknown)
+  - 2 July 1952, 10:45-11:30 MST
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_tremonton1952.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: The Sun's position only. It says nothing about where the objects were relative to the Sun; the 1952 interview
+  puts the objects about 70 deg up while the camera swung from east to west. Matches the Naval Observatory figure in the
+  Blue Book file (D102 p. 116).
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
