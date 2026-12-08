@@ -16,7 +16,7 @@ This record is a proceeding (`evt-condon-report-release-1969-01`, type `report_r
 | Timeline entries | 14 |  |
 | Participants | 2 |  |
 | Statements | 2 |  |
-| Topics cited | 6 | 6 related events |
+| Topics cited | 6 | 7 related events |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
