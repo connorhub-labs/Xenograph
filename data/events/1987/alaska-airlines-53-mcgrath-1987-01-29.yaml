@@ -1,29 +1,221 @@
 id: evt-alaska-airlines-53-mcgrath-1987-01-29
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Alaska Airlines flight 53 radar target west of McGrath, Alaska, 29 January 1987
 category: uap
+region: Western Alaska, west of McGrath
 period:
-  start:
-    as_written: on January 29, 1987 ... at about 6:39 pm
-    value: 1987-01-29T18:39-09:00
-    precision: approx_minute
-    status: known
-    origin: source_text
-    ref: doc-faa-1987-03-05-news-release-87-09
-    verification: verified_ocr
-description: 'The crew of an Alaska Airlines Boeing 737 from Nome to Anchorage at 35,000 ft saw a target on their
-  weather radar move about 5 miles per sweep, 60 miles west of McGrath, and saw nothing outside; outside FAA radar
-  coverage; the military had no aircraft there; the FAA drew no conclusions (FAA releases 87-06 and 87-09). Klass
-  recalled that Callahan told him about ''the C130 (SAC Military flight) and Alaska Airlines sighting''. Not compiled
-  yet: these details come only from the records that mention it.'
+  start: '1987-01-29'
+  end: '1987-01-29'
 referenced_by:
   - evt-jal1628-alaska-1986-11-17
   - doc-faa-1987-03-05-news-release-87-09
   - doc-faa-1987-01-29-alaska-airlines-53-incident-record
   - doc-faa-1987-jal1628-release-inquiry-file
-members: {}
+members:
+  reports:
+    - rpt-1987-01-29-mcgrath-alaska-airlines-53
+  documents:
+    - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    - doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+    - doc-faa-1987-03-05-news-release-87-09
+    - doc-faa-1987-jal1628-release-inquiry-file
+    - doc-upi-1987-03-06-final-faa-report-cant-explain
+    - doc-noufors-captain-kenju-terauchi
+  people:
+    - group:as53-1987-01-29-flight-crew
+    - person:richard-o-gordon
+    - person:briggs-willoughby
+    - person:paul-steucke
+    - person:philip-klass
+    - person:john-callahan-faa
+  analyses:
+    - ana-as53-captain-1987-01-29-usaf-plane
+    - ana-willoughby-1987-02-03-as53-radar-data
+    - ana-faa-1987-03-05-as53-no-conclusion
+timeline:
+  - when: 29 Jan, 18:00 AKST
+    start: 1987-01-29T18:00-09:00
+    what: Flight 53, a Boeing 737, leaves Nome for Anchorage.
+    sources:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        strength: verified_primary
+  - when: ~18:35-18:40
+    start: 1987-01-29T18:35-09:00
+    what: Both pilots see a strong return ahead on weather radar that draws away; nothing is seen outside.
+    records:
+      - rpt-1987-01-29-mcgrath-alaska-airlines-53
+    sources:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        strength: verified_primary
+  - when: 18:39:29-18:45
+    start: 1987-01-29T18:39-09:00
+    what: Radio exchange with Anchorage Center; the controller says no military activity is shown there.
+    records:
+      - rpt-1987-01-29-mcgrath-alaska-airlines-53
+    sources:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        strength: verified_primary
+  - when: ~19:00-19:30
+    start: 1987-01-29T19:30-09:00
+    what: The center calls the FAA Flight Standards office; Richard O. Gordon interviews the crew at Anchorage, where the captain suggests an Air Force plane.
+    records:
+      - ana-as53-captain-1987-01-29-usaf-plane
+    sources:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        strength: verified_primary
+  - when: 3 Feb 1987
+    start: '1987-02-03'
+    what: Willoughby states that recorded radar data show nothing performing as reported.
+    records:
+      - ana-willoughby-1987-02-03-as53-radar-data
+    sources:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        strength: verified_primary
+  - when: 6 Feb 1987 (revised 21 Feb)
+    start: '1987-02-06'
+    what: FAA news release on the sighting, announcing that material will follow about 5 March.
+    sources:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        strength: verified_primary
+  - when: 18 Feb 1987
+    start: '1987-02-18'
+    what: An FAA record of a call with Philip Klass says John Callahan had told Klass of the sighting when inviting Klass to see JAL 1628 material.
+    sources:
+      - ref: doc-faa-1987-jal1628-release-inquiry-file
+        strength: verified_ocr_or_transcription
+  - when: 5 Mar 1987
+    start: '1987-03-05'
+    what: FAA releases its JAL 1628 package with a handout on three sightings; it gives no opinion on flight 53.
+    records:
+      - ana-faa-1987-03-05-as53-no-conclusion
+    sources:
+      - ref: doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+        strength: verified_ocr_or_transcription
+  - when: 6 Mar 1987
+    start: '1987-03-06'
+    what: UPI reports the sighting in its story on the FAA release.
+    sources:
+      - ref: doc-upi-1987-03-06-final-faa-report-cant-explain
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-as53-time
+    record: rpt-1987-01-29-mcgrath-alaska-airlines-53
+    field: observed.start
+    description: Three times for the observation within one FAA file.
+    status: open
+    candidates:
+      - value: about 18:35 AKST
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        note: Crew interview statement and the form's weather box.
+      - value: about 18:39 AKST
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+          - doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+        note: News releases.
+      - value: 18:40 AKST
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+          - doc-noufors-captain-kenju-terauchi
+        note: Incident form.
+  - id: cf-as53-position
+    record: rpt-1987-01-29-mcgrath-alaska-airlines-53
+    field: location
+    description: Distance west of McGrath.
+    status: open
+    candidates:
+      - value: 60 miles west of McGrath
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+          - doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+        note: Form, interview statement and releases.
+      - value: about 40 miles west of McGrath
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        note: Willoughby's statement (PDF p. 7), at 03:40 UTC.
+  - id: cf-as53-speed
+    record: rpt-1987-01-29-mcgrath-alaska-airlines-53
+    field: features.motion
+    description: How fast the return drew away.
+    status: open
+    candidates:
+      - value: about a mile a second
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        note: Crew on the radio (PDF p. 4).
+      - value: about 5 miles per sweep of about 1 second
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+          - doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+        note: Crew interview and releases; UPI words it as 300 miles a minute.
+  - id: cf-as53-ground-radar
+    record: evt-alaska-airlines-53-mcgrath-1987-01-29
+    field: ground radar
+    description: The releases say the area is outside the center's radar coverage; Willoughby reports reviewing recorded radar data covering the time and location.
+    status: open
+    candidates:
+      - value: not within radar coverage of the Anchorage center
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        note: Interview statement and releases (PDF pp. 6, 8).
+      - value: recorded data covering the location reviewed, nothing found
+        refs:
+          - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        note: PDF p. 7. The statement uses a position about 40 miles west of McGrath.
+    related_analyses:
+      - ana-willoughby-1987-02-03-as53-radar-data
+open_questions:
+  - id: oq-as53-controller-remark
+    question: The controller said they were about to ask the crew about UFO reports. What prompted that?
+    records:
+      - rpt-1987-01-29-mcgrath-alaska-airlines-53
+  - id: oq-as53-military
+    question: Were the exercises the captain mentioned under way that evening, and where? No Air Force record was found.
+    records:
+      - ana-as53-captain-1987-01-29-usaf-plane
+  - id: oq-as53-radar-set
+    question: What weather radar did the plane carry, what was its sweep period, and was the set checked afterwards?
+    records:
+      - rpt-1987-01-29-mcgrath-alaska-airlines-53
+  - id: oq-as53-skeptic
+    question: Has any radar specialist or skeptic writer proposed a cause for the return? None was found; Klass's 1987 article has not been checked for it.
+claims_ledger:
+  - claim: A target on the plane's weather radar drew away ahead of it and left the display.
+    status_as_written: Reported by both pilots; recorded the same evening
+    independent_sources: One crew; no other sensor
+    refs:
+      - rpt-1987-01-29-mcgrath-alaska-airlines-53
+  - claim: Ground radar confirmed the target.
+    status_as_written: No source read says so; Willoughby found nothing and the releases say there was no coverage
+    refs:
+      - ana-willoughby-1987-02-03-as53-radar-data
+  - claim: It was a military plane.
+    status_as_written: Suggested by the captain; the controller reported that Alaska Air Command had no planes there
+    refs:
+      - ana-as53-captain-1987-01-29-usaf-plane
+narrative_drift:
+  - topic: speed
+    earliest: On the radio, minutes afterwards, about a mile a second.
+    later: At the interview and in the releases, 5 miles per sweep (5 miles per second); UPI on 6 March, 300 miles a minute; NOUFORS works it out as 18,000 mph.
+    refs:
+      - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+      - doc-upi-1987-03-06-final-faa-report-cant-explain
+      - doc-noufors-captain-kenju-terauchi
+  - topic: how far it was followed
+    earliest: 29 January interview statement, off the display at 50 miles.
+    later: February release and 5 March handout, range changed to 100 miles and the target seen briefly again before ground clutter.
+    refs:
+      - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+      - doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+  - topic: what it was taken to be
+    earliest: The captain thought it was probably an Air Force plane; the radio call asks about UFO reports.
+    later: The FAA handout files it under unidentified air traffic sightings; a NOUFORS page calls it an object.
+    refs:
+      - doc-faa-1987-01-29-alaska-airlines-53-incident-record
+      - doc-noufors-captain-kenju-terauchi
+write_up: docs/events/alaska-airlines-53-mcgrath-1987.md
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

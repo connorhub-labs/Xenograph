@@ -1,0 +1,135 @@
+id: rpt-1987-01-29-mcgrath-alaska-airlines-53
+record_type: report
+source: document
+source_ref:
+  document: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+  pages: PDF pp. 2-9
+  also:
+    - ref: doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
+      pages: PDF pp. 100-101
+    - ref: doc-faa-1987-03-05-news-release-87-09
+      note: The February release on this sighting, as copied into the 5 March package.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    note: All Alaska Standard Time (cf-as53-time).
+    candidates:
+      - value: 1987-01-29T18:35-09:00
+        as_written: At approximately 1835 AST
+        origin: source_text
+        ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        pages: PDF p. 6
+        verification: verified
+        note: Crew interview statement.
+      - value: 1987-01-29T18:39-09:00
+        as_written: at about 6:39 pm
+        origin: source_text
+        ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        pages: PDF p. 8
+        verification: verified_ocr
+        note: News release.
+      - value: 1987-01-29T18:40-09:00
+        as_written: 1840AST
+        origin: source_text
+        ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        pages: PDF p. 2
+        verification: verified
+        note: Incident record form.
+reported_at:
+  value: 1987-01-29T18:39-09:00
+  as_written: 0339:29 UTC
+  status: known
+  origin: source_text
+  ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+  pages: PDF p. 3
+  precision: minute
+  note: First radio call of the transcribed exchange (30 January UTC).
+location:
+  as_written: 60 miles west of McGrath
+  lat: 63.333
+  lon: -157.5
+  precision: region
+  uncertainty_mi: 25
+  status: known
+  origin: source_text
+  ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+  note: Form gives 63.20N 157.30W (read as degrees and minutes) and 272 degrees, 60 miles from McGrath. A controller-center statement says about 40 miles west (cf-as53-position).
+witnesses:
+  count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    pages: PDF p. 6
+    verification: verified
+    note: Both pilots. 17 passengers and 2 cabin crew were aboard; no source gives any account from them.
+  kind:
+    - pilot
+  people:
+    - ref: group:as53-1987-01-29-flight-crew
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+      verification: verified
+    - ref: person:richard-o-gordon
+      role: investigator
+      origin: source_text
+      source: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+      verification: verified
+features:
+  motion:
+    - term: rapid_departure
+      detail: Radar return drew ahead of the plane and left the display.
+      as_written: just pulls out straight ahead of us
+      origin: source_text
+      ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+      pages: PDF p. 4
+      verification: verified
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    as_written: a return on the weather radar
+    verbatim: false
+sensors:
+  - kind: radar
+    status: known
+    detail: Airborne weather radar. Strong, bright return at 12 o'clock, 25 miles; about 5 miles farther on each sweep of about 1 second; off the display at 50 miles; the releases add a brief view on the 100-mile range before ground clutter from the Alaska Range. No ground radar coverage there.
+    refs:
+      - ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+        pages: PDF pp. 6, 8-9
+details:
+  - text: Departed Nome at 18:00 for Anchorage; heading east at 35,000 ft, Mach .73; clear, unlimited visibility.
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    pages: PDF p. 6
+    verification: verified
+  - text: Neither pilot saw any light or object outside.
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    pages: PDF pp. 4, 6
+    verification: verified
+  - text: Asked Anchorage Center about traffic, then whether it had had any UFO reports lately; the controller answered that they were about to ask the crew about that.
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    pages: PDF p. 4
+    verification: verified
+  - text: On the radio the crew described a blip below and ahead, moving about a mile a second. Parts of this transmission are marked unclear or unintelligible.
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    pages: PDF p. 4
+    verification: verified
+  - text: Anchorage Center knew of a Piper Navajo at 12,000 ft and a Ryan Air Beech due over McGrath, and told the crew it had no military activity there.
+    origin: source_text
+    ref: doc-faa-1987-01-29-alaska-airlines-53-incident-record
+    pages: PDF pp. 4-5
+    verification: verified
+summary: The two pilots of Alaska Airlines flight 53, a Boeing 737 flying from Nome to Anchorage at 35,000 ft on the evening of 29 January 1987, reported a strong return on their weather radar ahead of the plane that drew away at about 5 miles per sweep and left the display; they saw nothing outside.
+privacy:
+  names_removed: true
+  note: The pilots are not named in the sources read.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
