@@ -1,26 +1,159 @@
 id: evt-afghanistan-airborne-triangle-2002
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Airborne triangle, Afghanistan, 2002
+title: Dark triangle reported over Bagram, Afghanistan, June 2002
 category: uap
 period:
-  start:
-    as_written: '2002'
-    value: '2002'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d024
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2002, 2023-2024'').'
-description: 'An FBI interview (with later northeastern U.S. sightings, 2023-2024) and a rendering of an airborne
-  triangle seen in Afghanistan in 2002. Place: Afghanistan. Covered by 2 files in the Department of War''s 2026
-  PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2002-06
+  end: 2002-06
+  note: Month only; the timeline runs to the 2024 interview and 2026 release.
+region: Bagram, Parwan, Afghanistan
+description: A former U.S. military pilot told the FBI in March 2024 that about 04:30 one night in June 2002, as a reservist
+  deployed to Afghanistan, he and another pilot saw stars over Bagram blacked out as a silent, unlit, triangle-shaped object
+  passed overhead. The FBI released the interview form and a 2026 digital rendering in the PURSUE release of 7 August 2026.
+  No contemporaneous record of the sighting is known.
+write_up: docs/events/afghanistan-airborne-triangle-2002.md
 referenced_by:
   - col-pursue
   - doc-pursue-fbi-uap-d024
   - doc-pursue-fbi-uap-d025
-members: {}
+members:
+  reports:
+    - rpt-2002-06-bagram-dark-triangle
+  documents:
+    - doc-pursue-fbi-uap-d024
+    - doc-pursue-fbi-uap-d025
+    - doc-newsnation-2026-08-black-triangle-files
+    - doc-disclosurearchives-2026-09-20-bagram-triangle
+    - doc-hackernoon-2026-trianguloid-reports
+  people:
+    - anon:fbi-d024-former-military-pilot
+    - anon:bagram-2002-second-pilot
+    - person:avi-loeb
+  analyses:
+    - ana-witness-2024-bagram-no-explanation
+    - ana-loeb-2026-bagram-larger-than-planes
+    - ana-hackernoon-2026-bagram-medium-trust
+    - ana-xenograph-2026-bagram-distance-unknown
+timeline:
+  - when: Jun 2002, about 04:30
+    start: 2002-06
+    what: Two pilots at Bagram see stars blacked out by a passing shape (recalled in 2024).
+    records:
+      - rpt-2002-06-bagram-dark-triangle
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+  - when: Mar 2024
+    start: 2024-03
+    what: The FBI interviews one of them.
+    records: []
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+  - when: Aug 2026
+    start: 2026-08
+    what: NewsNation reports the account with Avi Loeb's remarks.
+    records: []
+    sources:
+      - ref: doc-newsnation-2026-08-black-triangle-files
+        strength: verified_primary
+  - when: 7 Aug 2026
+    start: '2026-08-07'
+    what: The interview form and an FBI digital rendering are released in PURSUE release 5.
+    records: []
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+      - ref: doc-pursue-fbi-uap-d025
+        strength: located
+  - when: 20 Sep 2026
+    start: '2026-09-20'
+    what: Disclosure Archives publishes a case page.
+    records: []
+    sources:
+      - ref: doc-disclosurearchives-2026-09-20-bagram-triangle
+        strength: verified_primary
+conflicts:
+  - id: cf-bagram-motion
+    record: rpt-2002-06-bagram-dark-triangle
+    field: features.motion
+    description: Whether the shape moved or hovered.
+    status: open
+    candidates:
+      - value: It passed overhead from west to east at a consistent speed.
+        refs:
+          - doc-pursue-fbi-uap-d024
+      - value: A large triangle hovering over the base.
+        refs:
+          - doc-newsnation-2026-08-black-triangle-files
+  - id: cf-bagram-witnesses
+    record: rpt-2002-06-bagram-dark-triangle
+    field: witnesses.count
+    description: How many witnesses the account rests on.
+    status: open
+    candidates:
+      - value: Two pilots saw it; one gave the account.
+        refs:
+          - doc-pursue-fbi-uap-d024
+          - doc-hackernoon-2026-trianguloid-reports
+      - value: A single witness's recollection.
+        refs:
+          - doc-disclosurearchives-2026-09-20-bagram-triangle
+open_questions:
+  - id: oq-bagram-second-pilot
+    question: Has the second pilot given an account?
+    records:
+      - anon:bagram-2002-second-pilot
+  - id: oq-bagram-logs
+    question: Do flight, air-defence or unit logs for June 2002 record any plane or other object over Bagram about 04:30,
+      and on which night was it?
+  - id: oq-bagram-redaction
+    question: What data did the interviewee look through, in the redacted passage?
+    records:
+      - doc-pursue-fbi-uap-d024
+  - id: oq-bagram-rendering
+    question: How does the FBI rendering depict size, height and the stars? The image was not obtained for this record.
+    records:
+      - doc-pursue-fbi-uap-d025
+  - id: oq-bagram-official
+    question: Has AARO assessed the 2002 account? No assessment was found.
+claims_ledger:
+  - claim: A triangle about 500 feet in size passed over Bagram.
+    status_as_written: One interviewee's estimate 22 years later; he could not fully see the shape.
+    refs:
+      - doc-pursue-fbi-uap-d024
+  - claim: The object hovered over the base.
+    status_as_written: NewsNation's wording; the FD-302 describes it passing over.
+    refs:
+      - doc-newsnation-2026-08-black-triangle-files
+      - doc-pursue-fbi-uap-d024
+  - claim: The rendering is a picture of what was there.
+    status_as_written: The FBI calls it an artistic interpretation made in 2026 from the description.
+    refs:
+      - doc-pursue-fbi-uap-d025
+narrative_drift:
+  - topic: Motion
+    earliest: '2024 FD-302: passed overhead west to east at steady speed and height.'
+    later: '2026 press: hovering over the base.'
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-newsnation-2026-08-black-triangle-files
+  - topic: Witnesses
+    earliest: '2024 FD-302: two pilots watched.'
+    later: '2026 case page: a single witness''s recollection.'
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-disclosurearchives-2026-09-20-bagram-triangle
+  - topic: Shape
+    earliest: '2024 FD-302: equilateral triangle, not fully visible.'
+    later: '2026 rendering and coverage: an enormous dark triangle filling much of the sky.'
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-pursue-fbi-uap-d025
+      - doc-newsnation-2026-08-black-triangle-files
+      - doc-disclosurearchives-2026-09-20-bagram-triangle
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
