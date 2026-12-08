@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 12 | 9 located, 2 verified_ocr, 1 secondary_only |
-| Events | 12 | 8 stubs, 4 compiled |
-| Analyses | 1159 | 1 different authors |
-| Reports | 1342 |  |
+| Documents | 16 | 12 located, 3 verified_ocr, 1 secondary_only |
+| Events | 18 | 14 stubs, 4 compiled |
+| Analyses | 1649 | 1 different authors |
+| Reports | 1878 |  |
 | Conflicts | 0 |  |
-| Open questions | 1 |  |
+| Open questions | 2 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -35,6 +35,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-usaf-bb-case-listing-1947-1958` | The Air Force's typed case listing (date, location, observer, evaluation), clean scan from The Black Vault's "From the Desks of Project Blue Book" papers | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-1976-t1206-roll-1-index` | NARA's 1976 roll 1 index: the roll table and a copy of the same listing with observer names blacked out and file numbers written in the margin | Page images; the margin numbers transcribed by a model and checked as below |
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
+| `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
+| `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
 Source mix for this collection so far: official (the listing, NARA's index, the fact sheet) and one secondary
@@ -68,3 +70,36 @@ Cases from 1952 that already have events (and whose listing entries are matched 
 July 1952 (`evt-washington-dc-1952-07`), Tremonton (`evt-tremonton-film-1952-07-02`), Flatwoods
 (`evt-flatwoods-west-virginia-1952-09-12`), O'Hare (`evt-ohare-tower-sighting-1951`), and the stubs for Newport News,
 Haneda, Yaak, Bellefontaine, Presque Isle, Odessa, Catalina Island and Barra da Tijuca.
+
+## 1953
+
+- **Entries.** The listing has 536 entries under its 1953 headings (PDF pp. 81-97): 48 marked "(INFO)" (items such as
+  bulletin or newsletter notes, nearly all without an evaluation) and 488 others. Three entries that run over two place
+  names are one record each. There is no "not cases" list for the year. In all, 536 light reports and 490 evaluation
+  analyses. NARA's copy also has four handwritten additions under July that are not in the Black Vault scan; they are
+  not added yet.
+- **Coverage.** The year-by-year table in the Air Force fact sheet (`doc-usaf-ufo-fact-sheet-attachment-2`) was not
+  read for 1953, so the entries are not compared with an official yearly total. The file numbers read for the year run
+  from 2312 to 2851, and 520 reports carry one: 153 were read in NARA's margin and agree with a count between two
+  numbered cases on the Gross list, 367 rest on the margin reading alone and may be off by one entry.
+- **Evaluations as written** (the 488 entries not marked INFO): astronomical 156, insufficient data 78, balloon 75,
+  aircraft 68, "Other (...)" 50, includes unidentified 42, two or more other evaluations 14, other wording 4, none 1.
+- **Unidentified.** 42 entries have "unidentified" as the evaluation or as one of several. The Air Force's separate
+  1953 unidentified list (`doc-usaf-bb-sightings-statistics-1947-1969`, pp. 19-20) has 40: it lacks California Area
+  (20 August) and Hassleholm, Sweden (17 December). 30 of the 42 are matched to the Gross list
+  (`oq-bb-1953-unidentified-lists`).
+- **Days.** Where the clean scan shows no legible day and NARA's copy does, the day is taken from NARA's copy and the
+  record says so.
+- **Privacy.** Names in the observer column were not transcribed; 300 records say "a named private observer".
+
+Entries that match existing events or stubs, with the evaluation in the listing: Larson AFB / Moses Lake, 8 January,
+unidentified (`evt-moses-lake-washington-1953-01-08`); Yuma, 4 February, unidentified (`evt-yuma-arizona-1953-02-04`);
+Rosalia, 6 February, balloon (`evt-rosalia-washington-1953-02-06`); Catalina, 16 November, astronomical (Jupiter)
+(`evt-catalina-island-1953-11-16`); Agoura, 16 December, "Other (LENTICULAR CLOUD)" (`evt-california-1953-12-16`);
+Hassleholm, 17 December, unidentified (`evt-sweden-1953-12-17`).
+
+Entries without an event that stand out: Albany, Georgia, 28 January (visual and radar lines with different
+evaluations, one unidentified); Port Austin, 17 February (the same pattern); Rapid City, 5-6 August (astronomical and
+anomalous propagation, while the statistics pages mark a Bismarck case of 5 August unidentified); and an
+information-only line "KINROSS INCIDENT" dated 23 November.
+
