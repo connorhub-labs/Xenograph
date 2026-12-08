@@ -8,14 +8,14 @@ Reports say what was reported. "False alarm", "fifteen planes", "one to five pla
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 61 | 36 verified, 13 located, 7 verified_ocr, 3 known_unlocated, 2 sought |
+| Documents | 62 | 37 verified, 13 located, 7 verified_ocr, 3 known_unlocated, 2 sought |
 | People | 30 | 20 named (public role or publicly tied to the case), 5 groups, 5 pseudonymous individuals |
-| Analyses | 18 | 17 different authors |
+| Analyses | 19 | 18 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 15 | 15 open |
+| Conflicts | 16 | 16 open |
 | Open questions | 12 |  |
-| Timeline entries | 34 |  |
+| Timeline entries | 35 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -57,7 +57,7 @@ The Moon, a waxing gibbous about 71 per cent lit, was 12 deg up in the west at t
 - Col. John G. Murphy, "Activities of the Ninth Army AAA", Antiaircraft Journal, May-June 1949, pp. 3-5 (`doc-aaj-1949-05-murphy-ninth-army-aaa`), from the Wayback copy of the Fort Sill PDF.
 - Library of Congress (Chronicling America) pages: Evening Star, 24 Feb (`doc-eveningstar-1942-02-24-sub-hurled-25-shells`, OCR), 25 Feb home edition (`doc-eveningstar-1942-02-25-army-guns-shell-los-angeles`, AP) and Night Final (`doc-eveningstar-1942-02-25-knox-calls-raid-false-alarm`), 26 Feb (`doc-eveningstar-1942-02-26-stimson-hints-rented-planes`), 27 Feb editorial (`doc-eveningstar-1942-02-27-spreading-alarm`, OCR); Detroit Evening Times, 25 Feb (`doc-detroittimes-1942-02-25-guns-rout-plane`, UP); Washington Daily News, 25 and 26 Feb (`doc-wdnews-1942-02-25-los-angeles-guns-block-planes`, `doc-wdnews-1942-02-26-planes-piloted-by-enemy-agents`, OCR); McAllen Daily Press, 26 Feb (`doc-mcallen-1942-02-26-stimson-15-planes`, OCR).
 - Newspapers.com full pages downloaded by the archive and read here on the images: the Los Angeles Examiner, 25 Feb, Section I p. 3 (image 1345641586: `doc-laexaminer-1942-02-25-air-raiders-repelled`, `doc-laexaminer-1942-02-25-kinsler-no-hysteria`, `doc-laexaminer-1942-02-25-couple-sees-plane-shot-down`, `doc-laexaminer-1942-02-25-ellwood-witnesses`); the Redondo Beach Daily Breeze, 25 Feb, p. 1 (image 1093294741: `doc-dailybreeze-1942-02-25-lights-sweep-skies`, `doc-dailybreeze-1942-02-25-ap-balloon-or-plane`, `doc-dailybreeze-1942-02-25-axis-blimp`, `doc-dailybreeze-1942-02-25-blackout-snarls-traffic`, `doc-dailybreeze-1942-02-25-ellwood-it-cant-happen-here`); the Los Angeles Times, 26 Feb, Part I p. 2 (image 380685052: `doc-latimes-1942-02-26-miles-air-raid-story`, `doc-latimes-1942-02-26-alarm-real-raid-mystery-unsolved`, `doc-latimes-1942-02-26-five-deaths-laid-to-blackouts`, `doc-latimes-1942-02-26-faulty-shells-blast-homes`, `doc-latimes-1942-02-26-knox-jittery-nerves`).
-- The Times front page of 26 Feb (`doc-latimes-1942-02-26-army-says-alarm-real`) only on a 500-pixel copy: headlines and one opening paragraph legible. The searchlight photograph (`doc-latimes-1942-02-26-searchlight-photograph`) only as low-resolution copies of the published, retouched version.
+- The Times front page of 26 Feb (`doc-latimes-1942-02-26-army-says-alarm-real`) at full resolution (Newspapers.com image, 7 December 2026), and the readers' column of 28 Feb (`doc-latimes-1942-02-28-questions-answered`, ProQuest image). The searchlight photograph (`doc-latimes-1942-02-26-searchlight-photograph`) only as low-resolution copies of the published, retouched version.
 
 **Read as text (transcriptions, OCR or web pages):** the AAF history, vol. I, ch. 8 (`doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere`, three web transcriptions, not the printed book; the HyperWar copy's bracketed transcriber comment is filed as `ana-hyperwar-transcriber-weather-balloons-comment`); Larry Harnisch's Daily Mirror posts of 2011 (`doc-harnisch-2011-02-21-battle-of-los-angeles`, `doc-harnisch-2011-03-07-saucers-over-la-part1` to `doc-harnisch-2011-03-13-saucers-over-la-part7`, text only, images not seen); Airminded (`doc-airminded-2011-04-20-new-light`); Skeptoid #171 (`doc-skeptoid-2009-09-15-battle-of-los-angeles`); the Times' 2017 anniversary piece with Jack Smith's 1992 column (`doc-latimes-2017-02-25-battle-of-la-turns-75`); LAist (`doc-laist-2017-02-26-battle-of-la-75`); Smithsonian (`doc-smithsonian-2018-01-19-great-la-air-raid`); Wikipedia as a lead (`doc-wikipedia-battle-of-los-angeles`).
 
@@ -133,4 +133,4 @@ The event record holds the full timeline (from the Ellwood shelling to the 2018 
 - **The photograph.** The image usually shown is the retouched print the Times published; what the UCLA negatives show is known here only from Harnisch's 2011 descriptions (`oq-bla-photo`).
 - **Two memos.** Marshall's memo of 26 Feb 1942 (read on a scan) and the "Marshall/Roosevelt memo" of 5 March 1942 (not read; known from Skeptoid) are different documents; only the first has a known archival source.
 - **Roosevelt's letter.** It is shown online as his response to the Los Angeles alarm, but it refers to "the two alarms last night", written the morning after Washington's own alert (`cf-bla-fdr-letter-occasion`).
-- **Newspapers not yet read.** The Times' own front page at full resolution, the Examiner's front page, the Long Beach and Santa Monica papers, the Times of 27 Feb 1942, and the 1945 and 1947 Times items are listed as documents with status `located` or `sought`.
+- **Newspapers not yet read.** The Examiner's front page, the Long Beach and Santa Monica papers, the Times of 27 Feb 1942, and the 1945 and 1947 Times items are listed as documents with status `located` or `sought`.

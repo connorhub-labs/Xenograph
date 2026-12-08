@@ -56,6 +56,7 @@ members:
     - doc-latimes-1942-03-05-ernie-pyle-column
     - doc-latimes-1942-02-25-readiness-ellwood
     - doc-latimes-1942-02-27-knox-assailed
+    - doc-latimes-1942-02-28-questions-answered
     - doc-nyt-1942-02-26-knox-press-conference
     - doc-nyt-1942-02-28-editorial
     - doc-wapo-1942-02-27-recipe-for-jitters
@@ -126,6 +127,7 @@ members:
     - person:jules-kinsler
     - anon:la-1942-02-25-hoover-street-motorist
   analyses:
+    - ana-gillette-1942-02-28-ball-lightning
     - ana-knox-1942-02-25-false-alarm
     - ana-wdc-1942-02-25-reports-exaggerated
     - ana-marshall-1942-02-26-commercial-planes
@@ -440,6 +442,15 @@ timeline:
         strength: located
       - ref: doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
         strength: verified_ocr_or_transcription
+  - when: 28 Feb 1942
+    start: '1942-02-28'
+    what: The Times prints readers' letters on the alarm, one proposing ball lightning for the photographed object.
+    records:
+      - doc-latimes-1942-02-28-questions-answered
+      - ana-gillette-1942-02-28-ball-lightning
+    sources:
+      - ref: doc-latimes-1942-02-28-questions-answered
+        strength: verified_primary
   - when: 5 Mar 1942
     start: '1942-03-05'
     what: 'Ernie Pyle''s column: he could never make out a plane (per the AAF history).'
@@ -723,7 +734,8 @@ conflicts:
       - value: 'four: three traffic, one heart failure (UP, 26 Feb)'
         refs:
           - doc-wdnews-1942-02-26-planes-piloted-by-enemy-agents
-      - value: five (Los Angeles Times headline, 26 Feb)
+      - value: 'five: three traffic (a woman at Arcadia, a Long Beach police sergeant, a pedestrian), two heart attacks (Los
+          Angeles Times p. 1, 26 Feb)'
         refs:
           - doc-latimes-1942-02-26-army-says-alarm-real
       - value: 'five: three car accidents, two heart attacks (Jack Smith 1992; Wikipedia; Harnisch 2011)'
@@ -737,12 +749,25 @@ conflicts:
       - value: five killed during the shooting (Maccabee in the 2011 trailer, per Harnisch)
         refs:
           - doc-harnisch-2011-02-21-battle-of-los-angeles
-      - value: five in the headline; four named in the p. 2 continuation (two heart, two traffic)
+      - value: four of the five named in the p. 2 continuation (two heart, two traffic); the fifth is on p. 1
         refs:
           - doc-latimes-1942-02-26-alarm-real-raid-mystery-unsolved
           - doc-latimes-1942-02-26-five-deaths-laid-to-blackouts
-    next_step: 'Lean: none. Counts rise from 2 to 5 over 25-26 Feb as reports came in. Next: the Times'' p. 1 portion of
-      ''Five Deaths Laid to Blackouts'' at full resolution; coroner''s records.'
+    next_step: 'Lean: the Times'' p. 1 (read at full resolution) accounts for all five. Counts rose from 2 to 5 over 25-26
+      Feb as reports came in. Next: coroner''s records.'
+  - id: cf-bla-dead-ages
+    record: rpt-1942-02-25-blackout-deaths
+    field: details
+    description: The ages of the police sergeant and the State Guardsman who died.
+    status: open
+    candidates:
+      - value: sergeant 59, guardsman 63 (AP, 25 Feb)
+        refs:
+          - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
+      - value: sergeant 55, guardsman 60 (Los Angeles Times, 26 Feb)
+        refs:
+          - doc-latimes-1942-02-26-army-says-alarm-real
+    next_step: Death certificates or the coroner's records.
   - id: cf-bla-murphy-date
     record: rpt-1942-02-25-murphy-hotel-roof
     field: observed.start
@@ -957,7 +982,7 @@ open_questions:
       - doc-4thaf-1945-historical-study-iii-2
       - doc-aaf-1942-02-a2-daily-summaries
   - id: oq-bla-deaths
-    question: Who were the five dead the Times counted, and how did each die? The early wire stories give two.
+    question: Do coroner's records bear out the five deaths the Times attributed to the blackout, and their causes?
     records:
       - rpt-1942-02-25-blackout-deaths
     next_sources:
@@ -1032,7 +1057,7 @@ claims_ledger:
       - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
       - doc-latimes-2017-02-25-battle-of-la-turns-75
   - claim: Five people died.
-    status_as_written: Two in the first wire reports, four in UP's of 26 Feb, five in the Times headline of 26 Feb and later
+    status_as_written: Two in the first wire reports, four in UP's of 26 Feb, five in the Times of 26 Feb and later
       accounts (three traffic, two heart attacks); none attributed to shell fragments in the sources read.
     refs:
       - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
@@ -1086,12 +1111,14 @@ narrative_drift:
   - topic: What the object was
     earliest: A slow object down the coast, called both a balloon and a plane (AP, 25 Feb); planes in the searchlight cone
       (police)
-    later: Commercial planes run by enemy agents (Marshall, Stimson, 26 Feb); meteorological balloons (Army 1945 per Smith;
+    later: Commercial planes run by enemy agents (Marshall, Stimson, 26 Feb); ball lightning (a reader's letter in the
+      Times, 28 Feb 1942); meteorological balloons (Army 1945 per Smith;
       AAF 1948; Murphy 1949; Henry 1952); a flying saucer or alien object (UFO literature from the late 1980s, per Skeptoid)
     refs:
       - doc-eveningstar-1942-02-25-army-guns-shell-los-angeles
       - doc-wd-1942-02-26-marshall-memo-air-alarm
       - doc-eveningstar-1942-02-26-stimson-hints-rented-planes
+      - doc-latimes-1942-02-28-questions-answered
       - doc-latimes-2017-02-25-battle-of-la-turns-75
       - doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere
       - doc-aaj-1949-05-murphy-ninth-army-aaa

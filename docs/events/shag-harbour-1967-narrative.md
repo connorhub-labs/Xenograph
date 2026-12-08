@@ -311,6 +311,12 @@ The archive records the complications to Dunning's analysis:
 - Skeptoid attributes the telex to the Coast Guard cutter, but the scan shows it came from RCC Halifax (`cf-shag-skeptoid-telex-origin`, resolved by the scan).
 - It names the co-author "Doug Ledger".
 
+## Newspaper pages added 7 December 2026
+
+A Canadian Press story from Shelburne ran on British Columbia front pages on 7 October 1967 (`doc-nanaimo-daily-free-press-1967-10-07-front-page`, `doc-victoria-daily-times-1967-10-07-saw-saucer-same-sank`): seven Navy divers searching, Constable O'Brien's floating light, a wide patch of yellow foam gone before divers arrived, a naval spokesman ruling out a fall from a plane or a passing vessel, and at least a dozen people reporting the object glide into the water. The Nanaimo printing adds that fishermen had searched on Thursday.
+
+The Toronto Daily Star of 12 October (`doc-torontostar-1967-10-12-flying-saucers-puzzle-village`) reports the household sighting of 11 October (`rpt-1967-10-11-woods-harbour-household`) at about 10 p.m. and recalls the boats going through a thick yellow foam the week before.
+
 ## 6. What changed between first report and retelling
 
 | Topic | 1967 papers | Later versions |

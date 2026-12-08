@@ -8,7 +8,7 @@ Reports say what was reported. The 1967 military finding ("no known object"), th
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 52 | 22 verified, 10 verified_ocr, 10 located, 7 known_unlocated, 3 sought |
+| Documents | 54 | 25 verified, 10 verified_ocr, 9 located, 7 known_unlocated, 3 sought |
 | People | 24 | 16 named (public role or publicly tied to the case), 6 groups, 2 pseudonymous individuals |
 | Analyses | 10 | 10 different authors |
 | Links | 0 |  |
@@ -68,7 +68,7 @@ The 1967 official and police papers were read here by eye from scan images (cont
 | NICAP, CBC 2012 and 2026, Canadian Press 2017, Skeptoid, Wikipedia, The Coast, the Barrington page, roswellproof.com, Ledger's companion page | saved web copies |
 | LAC files: `doc-lac-rg77-vol311-1967-10-05-barrington-passage-report`, `doc-lac-rg77-vol310-uar-n-126-137-pt13` (item 1765108), `doc-dnd-1967-10-07-telex-helicopter-divers`, `doc-dnd-1967-10-08-telex-two-days-search`, `doc-dnd-1967-10-09-telex-search-continued`, `doc-dnd-1967-10-25-turner-memo-reply`, `doc-lac-rg24-g-1-file-2000-4-106`, `doc-lac-rg18-vol3779-rcmp-flying-saucers-pt2`, `doc-lac-film-418947-shag-harbour-incident` | located, not read (LAC pages blocked; reel T-1744 on site only) |
 | `doc-nrc-n67-403-ufo-file`, `doc-chronicle-herald-1967-10-06-strange-lights-halifax-harbour`, `doc-apro-1967-lorenzen-report-shag-harbour`, books (`doc-ledger-styles-2001-dark-object`, `doc-styles-simms-2013-impact-to-contact`, `doc-ledger-1998-maritime-ufo-files`, `doc-hayes-2021-search-for-the-unknown`) | known, not found or not read |
-| `doc-nanaimo-daily-free-press-1967-10-07-front-page` | located (Newspapers.com), not read |
+| `doc-nanaimo-daily-free-press-1967-10-07-front-page`, `doc-victoria-daily-times-1967-10-07-saw-saucer-same-sank`, `doc-torontostar-1967-10-12-flying-saucers-puzzle-village` | read on Newspapers.com page images (7 December 2026) |
 | `doc-mail-star-1967-10-shag-harbour-coverage`, `doc-yarmouth-vanguard-1967-10-shag-harbour`, `doc-shelburne-coast-guard-1967-10-shag-harbour` | sought |
 
 ## 4. Analyses

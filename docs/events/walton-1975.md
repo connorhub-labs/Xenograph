@@ -8,14 +8,14 @@ Reports say what was reported. The polygraph results, the 1976 dispute between A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 44 | 17 verified, 13 verified_ocr, 8 known_unlocated, 6 located |
-| People | 31 | 31 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 14 | 12 different authors |
+| Documents | 51 | 26 verified, 13 verified_ocr, 8 known_unlocated, 4 located |
+| People | 33 | 33 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 16 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 18 | 16 open, 2 resolved_by_primary |
+| Conflicts | 20 | 17 open, 3 resolved_by_primary |
 | Open questions | 12 |  |
-| Timeline entries | 37 |  |
+| Timeline entries | 40 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -56,7 +56,8 @@ Investigators and commentators: Jim and Coral Lorenzen, Raymond Jordan, James Ha
 
 ### Read on the page image or the original web page (verified)
 
-- `doc-ap-1975-11-13-sheriff-skeptical-of-story`: the AP story from Holbrook in the Victoria Advocate of 13 November 1975, p. 28, read on the Google News Archive page image. The earliest press text held.
+- `doc-ap-1975-11-13-sheriff-skeptical-of-story`: the AP story from Holbrook in the Victoria Advocate of 13 November 1975, p. 28, read on the Google News Archive page image.
+- Arizona Daily Sun of 10 and 15 November and Arizona Republic of 11-14 November 1975, read on Newspapers.com page images (7 December 2026); the Republic's continuations on pp. B-3 and B-8 are not read.
 - `doc-pnt-1993-03-03-wheres-walton`, `doc-pnt-2025-12-12-fire-in-the-sky-50-years`, `doc-kjzz-2025-07-03-walton-50-years`: press interviews.
 - `doc-skeptoid-2008-04-01-fire-in-the-sky`, `doc-shermer-2012-08-14-walton-lie-detection-test` (Wayback copy), `doc-walton-2012-08-21-muddle-of-truth`, `doc-walton-travis-walton-com-return`, `doc-budinger-2017-04-04-ut095-walton-soil`, `doc-si-1984-krai-review-klass`, and Sheaffer's four blog posts (`doc-sheaffer-2021-03-21-rogers-no-longer-a-witness`, `doc-sheaffer-2021-07-03-rogers-confesses`, `doc-sheaffer-2021-07-17-walton-story-meltdown`, `doc-sheaffer-2026-08-16-pierce-confesses`).
 - `doc-wikipedia-travis-walton-incident`: read, but used only as a pointer to dates and newspaper leads.
@@ -74,7 +75,7 @@ Investigators and commentators: Jim and Coral Lorenzen, Raymond Jordan, James Ha
 
 ### Known but not read
 
-- Located (paywalled or not yet obtained): Arizona Daily Sun of 8, 10 and 12 November 1975 and the Arizona Republic of 11 November (`doc-ap-1975-11-08-arizona-daily-sun-walton`, `doc-azdailysun-1975-11-10-lie-detector-tests-face-6`, `doc-ap-1975-11-12-5-of-6-pass-test`, `doc-azrepublic-1975-11-11-mom-believes`); Klass's 1983 book (`doc-klass-1983-ufos-the-public-deceived`); Walton's 1996 book (`doc-walton-1996-fire-in-the-sky`); the 1993 film (`doc-paramount-1993-03-12-fire-in-the-sky`).
+- Located (paywalled or not yet obtained): Arizona Daily Sun of 8 and 12 November 1975 (`doc-ap-1975-11-08-arizona-daily-sun-walton`, `doc-ap-1975-11-12-5-of-6-pass-test`); Klass's 1983 book (`doc-klass-1983-ufos-the-public-deceived`); Walton's 1996 book (`doc-walton-1996-fire-in-the-sky`); the 1993 film (`doc-paramount-1993-03-12-fire-in-the-sky`).
 - Read later (7 Dec 2026, page image): NICAP's January 1976 article (`doc-nicap-1976-01-ufo-investigator-walton`, p. 3).
 - Known only from others: the sheriff's file (`doc-navajo-sheriff-1975-11-walton-file`), the DPS charts (`doc-azdps-1975-11-10-polygraph-charts`), McCarthy's report (`doc-mccarthy-1975-11-16-report-to-enquirer`), Klass's 1976 report (`doc-klass-1976-07-walton-report`), the Phoenix Gazette stories (`doc-phoenix-gazette-1975-11-walton-stories`), Walton's 1978 book (`doc-walton-1978-the-walton-experience`), the 2008 TV episode (`doc-fox-2008-moment-of-truth-walton`) and Jennifer Stein's 2015 documentary (`doc-stein-2015-walton-documentary`).
 

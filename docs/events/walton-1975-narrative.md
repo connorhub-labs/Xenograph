@@ -148,6 +148,17 @@ In July 2025 Walton and the filmmaker Jennifer Stein, whose 2015 documentary abo
 
 Every one of these rests in part on documents that have not been read: the DPS charts, McCarthy's and Pfeifer's reports, Klass's 1976 report, the 2008 charts, the recordings of 2021 and 2026.
 
+## Newspaper pages added 7 December 2026
+
+Arizona newspaper pages of 10-15 November 1975 were read.
+
+- 10 November, AP in the Arizona Daily Sun (`doc-azdailysun-1975-11-10-lie-detector-tests-face-6`): Sheriff Gillespie said Walton had been interested in UFOs for years, was not known as a practical joker, and that he himself was "riding the fence". The crew described "a ray of bluish light".
+- 11 November, Arizona Republic (`doc-azrepublic-1975-11-11-mom-believes`): Mary Kellett believed her son had been taken up; the crew said he leaped from the moving truck toward the object; Kenneth Peterson said the light seemed to lift Walton off the ground.
+- 12 November (`doc-azrepublic-1975-11-12-snowflake-ufo-rider`): the return, as told by Carol and Duane Walton. A second story (`doc-azrepublic-1975-11-12-many-in-area-doubt`) reports that many residents took it for a "hoax", and gives Snowflake Town Marshal Sanford Flake's view that the Waltons engineered the disappearance and the six crewmen knew nothing (`ana-flake-1975-walton-engineered`). Duane Walton rejected this as biased.
+- 13 November (`doc-azrepublic-1975-11-13-passenger-striking-captors`, `doc-azrepublic-1975-11-13-sheriff-fields-ufo-calls`): Walton's account as relayed from the sheriff's interview, with examiners in tight blue coveralls (`cf-walton-figures-clothing`).
+- 14 November (`doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff`): Gillespie doubted the part about going into the saucer, on a general impression and not on contradictions (`ana-gillespie-1975-walton-doubts`). The story set out the evidence on each side.
+- 15 November, Arizona Daily Sun (`doc-ap-1975-11-15-ufo-story-doubted`, `doc-azdailysun-1975-11-15-saucer-man-offered-stress-test`): Walton did not appear on 14 November for a scheduled state lie-detector test, and the sheriff said no further attempt would be made; a university professor offered a voice-stress test.
+
 ## 15. What changed between the first reports and the retellings
 
 | Topic | 1975-76 sources | 1993-2000 | 2008-2026 |
