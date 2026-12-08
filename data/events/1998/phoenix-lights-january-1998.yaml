@@ -1,26 +1,114 @@
 id: evt-phoenix-lights-january-1998
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Amber lights south of Phoenix during Michigan ANG flare training, 12-14 January 1998
 category: uap
+region: Phoenix, Arizona, USA
 period:
-  start:
-    as_written: Monday 12 January 1998
-    value: '1998-01-12'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-kitei-2010-phoenix-lights-revised
-    note: Kitei 2010, ch. 9.
+  start: '1998-01-12'
   end: '1998-01-14'
-description: 'Kitei and other 1997 videographers filmed arrays of amber lights toward the Estrellas on 12-14 January 1998;
-  a visiting Michigan Air National Guard unit told her it had dropped illumination flares that week; a "return of the Phoenix
-  Lights" aired on TV. Not compiled yet: these details come only from the records that mention it.'
-referenced_by:
-  - doc-kitei-2010-phoenix-lights-revised
-  - evt-phoenix-lights-1997
-members: {}
+  note: Kitei gives 12-14 January; Maccabee and Printy discuss only the 14th.
+description: 'On 14 January 1998 numerous Phoenix-area witnesses reported bright orange lights south of the city, going out
+  over the Sierra Estrella; Lynne Kitei reports similar arrays on the two evenings before. A visiting Michigan Air National
+  Guard unit is reported to have said it was dropping illumination flares. Bruce Maccabee triangulated videos of the 14th to
+  positions 40 to 85 miles out over the Air Force range; Kitei does not accept flares as the answer. No contemporary news
+  text or Guard record has been read.'
+write_up: docs/events/phoenix-lights-january-1998.md
+referenced_by: [doc-kitei-2010-phoenix-lights-revised, evt-phoenix-lights-1997]
+members:
+  reports:
+    - rpt-1998-01-12-13-estrella-arrays-kitei
+    - rpt-1998-01-14-estrella-light-arrays
+  documents:
+    - doc-kitei-2010-phoenix-lights-revised
+    - doc-maccabee-1999-02-mufon-journal-phoenix-revisited
+    - doc-maccabee-1998-phoenix-light-arrays
+    - doc-printy-1998-arizona-ufos
+    - doc-pnt-1998-03-05-hack-and-quack
+    - doc-azrepublic-1998-01-13-barwood-pushes-ufos
+    - doc-azrepublic-1998-01-14-ufos-invade-barwood-race
+  people:
+    - person:lynne-kitei
+    - person:bruce-maccabee
+    - person:tim-printy
+  analyses:
+    - ana-michigan-ang-1998-01-illumination-flares
+    - ana-maccabee-1999-january-1998-arrays
+    - ana-printy-1998-michigan-drop-as-test
+    - ana-kitei-2010-january-1998-not-accepted
+timeline:
+  - when: 12-13 Jan 1998, evenings
+    start: '1998-01-12'
+    what: Kitei and other videographers film amber arrays toward the Estrellas (her account).
+    records: [rpt-1998-01-12-13-estrella-arrays-kitei]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: verified_primary}]
+  - when: 14 Jan 1998, evening
+    start: '1998-01-14'
+    what: Press and television phones ring with reports of orange lights south of Phoenix; several sites video them. Kitei gives 20:46 for the last light.
+    records: [rpt-1998-01-14-estrella-light-arrays]
+    sources: [{ref: doc-maccabee-1999-02-mufon-journal-phoenix-revisited, strength: verified_ocr_or_transcription}, {ref: doc-kitei-2010-phoenix-lights-revised, strength: verified_primary}]
+  - when: 15 Jan 1998
+    start: '1998-01-15'
+    what: The Michigan unit tells Kitei it dropped dozens of flares.
+    records: [ana-michigan-ang-1998-01-illumination-flares]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: Apr 1998 onward
+    start: '1998-04'
+    what: A witness wishing anonymity asks Maccabee to analyse photographs and video, including those of 14 January.
+    records: [ana-maccabee-1999-january-1998-arrays]
+    sources: [{ref: doc-maccabee-1999-02-mufon-journal-phoenix-revisited, strength: verified_ocr_or_transcription}]
+  - when: Feb 1999
+    start: '1999-02'
+    what: Maccabee publishes the triangulation in the MUFON UFO Journal.
+    records: [ana-maccabee-1999-january-1998-arrays]
+    sources: [{ref: doc-maccabee-1999-02-mufon-journal-phoenix-revisited, strength: verified_ocr_or_transcription}]
+  - when: Feb 2009
+    start: '2009-02'
+    what: Printy withdraws his earlier statement that the drop was announced in advance.
+    records: [ana-printy-1998-michigan-drop-as-test]
+    sources: [{ref: doc-printy-1998-arizona-ufos, strength: verified_primary}]
+conflicts:
+  - id: cf-phx98-announced
+    record: evt-phoenix-lights-january-1998
+    field: timeline
+    description: Whether the Michigan drop was announced to the press beforehand.
+    status: open
+    candidates:
+      - {value: 'announced to the press in advance (Printy, original wording)', refs: [doc-printy-1998-arizona-ufos]}
+      - {value: 'probably identified only after the event (Printy, February 2009 correction)', refs: [doc-printy-1998-arizona-ufos]}
+  - id: cf-phx98-distance
+    record: rpt-1998-01-14-estrella-light-arrays
+    field: location
+    description: How far from Phoenix the lights were.
+    status: open
+    candidates:
+      - {value: 'close to the city side of the Estrellas; witnesses likened them to lights they put 15-20 miles away in 1997', refs: [doc-maccabee-1999-02-mufon-journal-phoenix-revisited]}
+      - {value: '40 to about 85 miles from the filming sites, over the Air Force range (triangulation)', refs: [doc-maccabee-1999-02-mufon-journal-phoenix-revisited]}
+open_questions:
+  - id: oq-phx98-guard-record
+    question: What do Michigan Air National Guard or Davis-Monthan records show for 12-15 January 1998 (unit, planes, flare times and numbers)?
+  - id: oq-phx98-press
+    question: What did Phoenix newspapers and television report on 13-16 January 1998? The two Arizona Republic stories Kitei cites concern the Barwood campaign and are unread.
+    next_sources: [doc-azrepublic-1998-01-13-barwood-pushes-ufos, doc-azrepublic-1998-01-14-ufos-invade-barwood-race]
+  - id: oq-phx98-straight-line
+    question: How did a line of flares come out straight, a point Maccabee raises himself?
+    records: [ana-maccabee-1999-january-1998-arrays]
+claims_ledger:
+  - claim: The lights of 14 January 1998 were illumination flares.
+    status_as_written: Guard statement known through Kitei; Maccabee's triangulation and Printy's essay agree; Kitei does not accept it.
+    refs: [doc-kitei-2010-phoenix-lights-revised, doc-maccabee-1999-02-mufon-journal-phoenix-revisited, doc-printy-1998-arizona-ufos]
+  - claim: Village Labs took the January 1998 lights for something unidentified despite notice.
+    status_as_written: Printy's statement; its premise of advance notice he later withdrew.
+    refs: [doc-printy-1998-arizona-ufos]
+narrative_drift:
+  - topic: Whether the flare drop was announced
+    earliest: announced to the press in advance (Printy's page as first written)
+    later: probably stated only afterwards (Printy, 2009)
+    refs: [doc-printy-1998-arizona-ufos]
+  - topic: Which nights
+    earliest: 14 January (Maccabee, 1999)
+    later: 12 to 14 January (Kitei, book)
+    refs: [doc-maccabee-1999-02-mufon-journal-phoenix-revisited, doc-kitei-2010-phoenix-lights-revised]
 record_meta:
-  created: '2026-12-07'
+  created: '2026-12-08'
   created_by: xenograph (claude)

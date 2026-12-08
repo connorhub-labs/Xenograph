@@ -1,26 +1,281 @@
 id: evt-lake-huron-shootdown-2023-02-12
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Object shot down over Lake Huron, 12 February 2023
 category: uap
+region: Lake Huron, off Michigan's Upper Peninsula (USA and Canada)
 period:
-  start:
-    as_written: 12 February 2023
-    value: '2023-02-12'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr071
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2023'').'
-description: 'Video catalogued as an Air National Guard F-16C shooting down a UAP over Lake Huron; one of the February
-  2023 shoot-downs. Place: Lake Huron. Covered by 1 file in the Department of War''s 2026 PURSUE release. The shoot-down
-  is compiled in evt-shootdowns-2023 (report rpt-2023-02-12-lake-huron-object), which also lists this file; this stub
-  is kept as the PURSUE catalog entry. The video itself has not been viewed.'
+  start: '2023-02-12'
+  end: '2023-02-12'
+  note: The timeline runs on to the 2026 video release.
+description: On 12 February 2023 a U.S. F-16 shot down a small, slow object at about 20,000 ft over Lake Huron. It was described
+  then as octagonal with strings; no debris was officially tied to it, though Canadian police later held shore debris including
+  a weather-equipment module. In May 2026 an infrared video titled as the shoot-down was released in PURSUE; several writers
+  read it as a balloon. The wider sequence of February 2023 shoot-downs is compiled in evt-shootdowns-2023, which shares
+  the main report.
+write_up: docs/events/lake-huron-shootdown-2023-02-12.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr071
-members: {}
+members:
+  reports:
+    - rpt-2023-02-12-lake-huron-object
+    - rpt-2023-02-12-lake-huron-pr071-infrared
+    - rpt-2023-02-12-lake-huron-pilot-radio
+  documents:
+    - doc-dod-2023-02-12-statement-lake-huron
+    - doc-dod-2023-02-12-dalton-vanherck-briefing
+    - doc-wh-2023-02-13-press-briefing-kjp-kirby
+    - doc-nbc-2023-02-14-leading-explanation-benign
+    - doc-wh-2023-02-16-biden-remarks-aerial-objects
+    - doc-rcmp-2023-02-16-lake-huron-search-suspended
+    - doc-rcmp-2023-03-13-flynn-email-lake-huron-debris
+    - doc-twz-2024-11-15-lake-huron-search-details
+    - doc-ctv-2024-11-15-lake-huron-atia
+    - doc-pursue-dow-uap-pr071
+    - doc-dvids-2026-05-22-pr071-description
+    - doc-twz-2026-05-22-lake-huron-video
+    - doc-aviationist-2026-05-23-lake-huron-video
+    - doc-metabunk-2026-05-pr071-thread
+    - doc-dailygrail-2026-05-shootdown-hype
+    - doc-fox2detroit-2026-05-lake-huron-video
+  people:
+    - group:shootdowns-2023-lake-huron-aircrew
+    - person:glen-vanherck
+    - person:john-kirby
+    - person:joe-biden
+  analyses:
+    - ana-dod-2023-02-12-objects-not-identified
+    - ana-wh-2023-02-14-leading-explanation-commercial-benign
+    - ana-biden-2023-02-16-likely-private-research-balloons
+    - ana-rcaf-2023-02-16-weather-and-pico-balloons
+    - ana-rcmp-2023-lake-huron-debris-no-security-concern
+    - ana-twz-2026-05-lake-huron-video-balloon
+    - ana-metabunk-2026-05-pr071-balloon
+    - ana-dailygrail-2026-05-video-shows-balloon
+timeline:
+  - when: 12 Feb 2023
+    start: '2023-02-12'
+    what: NORAD follows a radar contact over Wisconsin and Michigan; Guard F-16s intercept it.
+    records:
+      - rpt-2023-02-12-lake-huron-object
+      - rpt-2023-02-12-lake-huron-pilot-radio
+    sources:
+      - ref: doc-dod-2023-02-12-statement-lake-huron
+        strength: verified_primary
+      - ref: doc-dod-2023-02-12-dalton-vanherck-briefing
+        strength: verified_primary
+  - when: 12 Feb, 14:42 EST
+    start: 2023-02-12T14:42-05:00
+    what: The object is shot down over Lake Huron.
+    records:
+      - rpt-2023-02-12-lake-huron-object
+    sources:
+      - ref: doc-dod-2023-02-12-statement-lake-huron
+        strength: verified_primary
+  - when: 13 Feb
+    start: '2023-02-13'
+    what: At the White House a reporter asks about an 'octagonal object'; Kirby says its look is not exactly known.
+    records:
+      - rpt-2023-02-12-lake-huron-object
+    sources:
+      - ref: doc-wh-2023-02-13-press-briefing-kjp-kirby
+        strength: verified_primary
+  - when: 14 Feb
+    start: '2023-02-14'
+    what: The leading explanation is given as commercial or benign balloons; a first missile is said to have missed.
+    records:
+      - ana-wh-2023-02-14-leading-explanation-commercial-benign
+    sources:
+      - ref: doc-nbc-2023-02-14-leading-explanation-benign
+        strength: verified_primary
+  - when: 16-17 Feb
+    start: '2023-02-16'
+    what: Biden says the three objects were most likely private or research balloons; searches of the lake end without debris.
+    records:
+      - ana-biden-2023-02-16-likely-private-research-balloons
+    sources:
+      - ref: doc-wh-2023-02-16-biden-remarks-aerial-objects
+        strength: verified_primary
+      - ref: doc-rcmp-2023-02-16-lake-huron-search-suspended
+        strength: secondary_only
+  - when: 13 Mar
+    start: '2023-03-13'
+    what: An RCMP email records shore debris including a weather-equipment module, link uncertain.
+    records:
+      - ana-rcmp-2023-lake-huron-debris-no-security-concern
+    sources:
+      - ref: doc-rcmp-2023-03-13-flynn-email-lake-huron-debris
+        strength: secondary_only
+      - ref: doc-twz-2024-11-15-lake-huron-search-details
+        strength: verified_primary
+  - when: 15 Nov 2024
+    start: '2024-11-15'
+    what: Canadian records on the search and debris are published; an air force report speaks of a possible weather balloon.
+    records:
+      - ana-rcaf-2023-02-16-weather-and-pico-balloons
+    sources:
+      - ref: doc-ctv-2024-11-15-lake-huron-atia
+        strength: secondary_only
+      - ref: doc-twz-2024-11-15-lake-huron-search-details
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: PURSUE releases the infrared video; TWZ reads it as a balloon the same day.
+    records:
+      - rpt-2023-02-12-lake-huron-pr071-infrared
+      - ana-twz-2026-05-lake-huron-video-balloon
+    sources:
+      - ref: doc-dvids-2026-05-22-pr071-description
+        strength: verified_primary
+      - ref: doc-twz-2026-05-22-lake-huron-video
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr071
+        strength: located
+  - when: 23 May 2026 onward
+    start: '2026-05-23'
+    what: Aviation-press, Fortean and skeptic sites read the clip; a Detroit station also describes a second bright object.
+    records:
+      - ana-metabunk-2026-05-pr071-balloon
+      - ana-dailygrail-2026-05-video-shows-balloon
+    sources:
+      - ref: doc-aviationist-2026-05-23-lake-huron-video
+        strength: verified_primary
+      - ref: doc-metabunk-2026-05-pr071-thread
+        strength: verified_primary
+      - ref: doc-dailygrail-2026-05-shootdown-hype
+        strength: verified_primary
+      - ref: doc-fox2detroit-2026-05-lake-huron-video
+        strength: verified_primary
+conflicts:
+  - id: cf-lh23-unit
+    record: rpt-2023-02-12-lake-huron-object
+    field: details
+    description: Which Air National Guard F-16s took part in the shoot-down.
+    status: open
+    candidates:
+      - value: F-16s of the Madison, Wisconsin, Guard unit (12 February 2023 briefing)
+        refs:
+          - doc-dod-2023-02-12-dalton-vanherck-briefing
+      - value: Minnesota Air National Guard F-16s (2026 coverage of the video)
+        refs:
+          - doc-twz-2026-05-22-lake-huron-video
+          - doc-aviationist-2026-05-23-lake-huron-video
+          - doc-metabunk-2026-05-pr071-thread
+  - id: cf-lh23-airspace
+    record: rpt-2023-02-12-lake-huron-object
+    field: location
+    description: On which side of the border the object was when hit.
+    status: open
+    candidates:
+      - value: in U.S. airspace over Lake Huron, Michigan
+        refs:
+          - doc-dod-2023-02-12-statement-lake-huron
+      - value: in Canadian airspace above Lake Huron
+        refs:
+          - doc-aviationist-2026-05-23-lake-huron-video
+  - id: cf-lh23-shape
+    record: rpt-2023-02-12-lake-huron-object
+    field: features.shape
+    description: The object's form.
+    status: open
+    candidates:
+      - value: octagonal with strings and no discernible payload (2023)
+        refs:
+          - doc-wh-2023-02-13-press-briefing-kjp-kirby
+          - doc-twz-2024-11-15-lake-huron-search-details
+      - value: roughly spherical, balloon-like, one line below (2026 reading of the video)
+        refs:
+          - doc-twz-2026-05-22-lake-huron-video
+          - doc-metabunk-2026-05-pr071-thread
+  - id: cf-lh23-bright-spot
+    record: rpt-2023-02-12-lake-huron-pr071-infrared
+    field: details
+    description: Whether a small bright object seen in the clip is a separate object of interest.
+    status: open
+    candidates:
+      - value: a bright white object moves about the crosshairs and disappears
+        refs:
+          - doc-fox2detroit-2026-05-lake-huron-video
+      - value: the official description does not make it the subject of the footage
+        refs:
+          - doc-metabunk-2026-05-pr071-thread
+          - doc-dvids-2026-05-22-pr071-description
+open_questions:
+  - id: oq-lh23-video-chain
+    question: Does the PR071 clip record the 12 February engagement, and from which plane and pod? AARO says only that it
+      is likely from a military infrared sensor in 2023 and notes weak chain of custody for the set.
+    records:
+      - rpt-2023-02-12-lake-huron-pr071-infrared
+    next_sources:
+      - doc-pursue-dow-uap-pr071
+      - doc-dvids-2026-05-22-pr071-description
+  - id: oq-lh23-unit
+    question: Which squadron fired, and how does that square with the Wisconsin unit named at the 2023 briefing?
+    records:
+      - rpt-2023-02-12-lake-huron-object
+    next_sources:
+      - doc-dod-2023-02-12-dalton-vanherck-briefing
+  - id: oq-lh23-debris
+    question: Did the shore debris, including the weather-equipment module, come from this object? A weather-service balloon
+      launch record for 12 February would help.
+    records:
+      - rpt-2023-02-12-lake-huron-object
+    next_sources:
+      - doc-rcmp-2023-03-13-flynn-email-lake-huron-debris
+      - doc-ctv-2024-11-15-lake-huron-atia
+  - id: oq-lh23-kirkpatrick
+    question: Which shoot-down did Kirkpatrick's April 2026 'Boy Scout' balloon remark refer to? The quoted words do not
+      name Lake Huron.
+    next_sources:
+      - doc-dailygrail-2026-05-shootdown-hype
+      - doc-twz-2026-05-22-lake-huron-video
+claims_ledger:
+  - claim: The object was a balloon.
+    status_as_written: Officially 'most likely' balloons for the three objects (16 Feb 2023); a possible weather balloon
+      in a Canadian report; read as a balloon by several writers of the 2026 video; no official identification of this object
+      has been read.
+    refs:
+      - doc-wh-2023-02-16-biden-remarks-aerial-objects
+      - doc-ctv-2024-11-15-lake-huron-atia
+      - doc-twz-2026-05-22-lake-huron-video
+      - doc-metabunk-2026-05-pr071-thread
+      - doc-dailygrail-2026-05-shootdown-hype
+  - claim: The released video shows the Lake Huron shoot-down.
+    status_as_written: Uploader's title; AARO assesses it is likely from a military infrared sensor in 2023.
+    refs:
+      - doc-pursue-dow-uap-pr071
+      - doc-dvids-2026-05-22-pr071-description
+  - claim: The Lake Huron object was a Boy Scout group's balloon.
+    status_as_written: Relayed on a forum as Kirkpatrick's identification; the quotation as printed by the Daily Grail names
+      no particular shoot-down.
+    refs:
+      - doc-metabunk-2026-05-pr071-thread
+      - doc-dailygrail-2026-05-shootdown-hype
+narrative_drift:
+  - topic: Shape
+    earliest: octagonal object with strings (press and officials, February 2023)
+    later: spherical balloon with a line (readings of the 2026 video)
+    refs:
+      - doc-wh-2023-02-13-press-briefing-kjp-kirby
+      - doc-twz-2024-11-15-lake-huron-search-details
+      - doc-twz-2026-05-22-lake-huron-video
+      - doc-metabunk-2026-05-pr071-thread
+  - topic: Which Guard
+    earliest: Wisconsin F-16s (12 February 2023)
+    later: Minnesota F-16s (May 2026 coverage)
+    refs:
+      - doc-dod-2023-02-12-dalton-vanherck-briefing
+      - doc-twz-2026-05-22-lake-huron-video
+      - doc-aviationist-2026-05-23-lake-huron-video
+  - topic: Debris
+    earliest: search suspended, none recovered (16-17 February 2023)
+    later: shore debris held by police (records published 2024); 'Canadian authorities subsequently recovered debris' (2026)
+    refs:
+      - doc-rcmp-2023-02-16-lake-huron-search-suspended
+      - doc-twz-2024-11-15-lake-huron-search-details
+      - doc-twz-2026-05-22-lake-huron-video
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

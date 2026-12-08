@@ -1,27 +1,131 @@
 id: evt-phoenix-lights-january-march-1997
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Amber lights south of Phoenix, 22 January - 10 March 1997
 category: uap
+region: Phoenix and Paradise Valley, Arizona, USA
 period:
-  start:
-    as_written: 22 Jan 1997, about 8 p.m.
-    value: '1997-01-22'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-kitei-2010-phoenix-lights-revised
-    note: Kitei 2010, ch. 2.
+  start: '1997-01-22'
   end: '1997-03-10'
-description: 'Kitei reports rows and arrays of amber lights over the basin between South Mountain and the Sierra Estrella
-  on several evenings (22, 23, 24 and 30 January; 4, 5 and 10 March 1997), filmed or photographed from Paradise Valley; Sky
-  Harbor controllers said they watched the 23 January lights, with nothing on radar. Not compiled yet: these details come
-  only from the records that mention it.'
-referenced_by:
-  - doc-kitei-2010-phoenix-lights-revised
-  - evt-phoenix-lights-1997
-members: {}
+  note: The run of dates in Kitei's account; the 13 March sightings are compiled in evt-phoenix-lights-1997.
+description: 'Lynne Kitei, a Phoenix physician, reports rows and groups of amber lights south of the city on several evenings
+  between 22 January and 10 March 1997, some filmed from Paradise Valley, and a Sky Harbor controller who told her he had
+  watched six lights on 23 January with nothing on radar. All of it rests on Kitei''s own tellings (2004 to 2022). No
+  contemporary press report, official record or second published first-hand account was found. Skeptic writers have commented
+  on Kitei''s case in general, not on these dates.'
+write_up: docs/events/phoenix-lights-january-march-1997.md
+referenced_by: [doc-kitei-2010-phoenix-lights-revised, evt-phoenix-lights-1997]
+members:
+  reports:
+    - rpt-1997-01-22-paradise-valley-three-lights
+    - rpt-1997-01-23-paradise-valley-formation
+    - rpt-1997-01-23-sky-harbor-controller
+    - rpt-1997-03-04-paradise-valley-telescope
+    - rpt-1997-03-10-paradise-valley-crossing-lights
+  documents:
+    - doc-kitei-2010-phoenix-lights-revised
+    - doc-azrepublic-2004-03-19-kitei
+    - doc-phoenixmag-2017-kitei-qa
+    - doc-pnt-2022-03-phoenix-lights-oral-history
+    - doc-sheaffer-2016-si-phoenix-lights-incident
+    - doc-sheaffer-2014-badufos-phoenix-posts
+    - doc-kitei-2005-phoenix-lights-film
+  people:
+    - person:lynne-kitei
+    - person:vern-latham
+    - person:robert-sheaffer
+    - witness:paradise-valley-1997-household-member
+  analyses:
+    - ana-latham-1997-01-not-flares
+    - ana-kitei-2010-10pm-lights-not-flares
+    - ana-kitei-2004-2017-not-flares
+    - ana-sheaffer-2016-two-snowbird-incidents
+timeline:
+  - when: 22 Jan 1997, ~20:00
+    start: '1997-01-22T20:00-07:00'
+    what: Kitei sees three amber lights in a row to the west that fade from right to left.
+    records: [rpt-1997-01-22-paradise-valley-three-lights]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: verified_primary}, {ref: doc-azrepublic-2004-03-19-kitei, strength: verified_ocr_or_transcription}]
+  - when: 23 Jan 1997, evening
+    start: '1997-01-23'
+    what: Kitei films lights in front of South Mountain, later sees six more above them and phones the Arizona Republic city desk.
+    records: [rpt-1997-01-23-paradise-valley-formation]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: verified_primary}]
+  - when: 24 Jan 1997
+    start: '1997-01-24'
+    what: A Luke AFB lieutenant tells her the lights were not from Luke; a Sky Harbor controller says he watched six lights about 20:30 the night before. That evening she films two lights.
+    records: [rpt-1997-01-23-sky-harbor-controller, ana-latham-1997-01-not-flares]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: 30 Jan; 4 and 5 Mar 1997
+    start: '1997-01-30'
+    what: Further lights south of the city; on 4 March she watches them through a telescope for about seven minutes.
+    records: [rpt-1997-03-04-paradise-valley-telescope]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: verified_primary}]
+  - when: 10 Mar 1997
+    start: '1997-03-10'
+    what: A member of her household sees three lights crossing four.
+    records: [rpt-1997-03-10-paradise-valley-crossing-lights]
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: 19 Mar 2004
+    start: '2004-03-19'
+    what: An Arizona Republic profile on her book names 22 January 1997 as one of her three sightings.
+    sources: [{ref: doc-azrepublic-2004-03-19-kitei, strength: verified_ocr_or_transcription}]
+  - when: '2017'
+    start: '2017'
+    what: In a magazine interview she describes a mile-wide formation in January 1997 that became a V, also seen by a group of Sky Harbor controllers.
+    sources: [{ref: doc-phoenixmag-2017-kitei-qa, strength: verified_primary}]
+  - when: Mar 2022
+    start: '2022-03'
+    what: In an oral history she describes six lights about 1,000 ft up over the airport's restricted airspace, filmed in January.
+    sources: [{ref: doc-pnt-2022-03-phoenix-lights-oral-history, strength: verified_primary}]
+conflicts:
+  - id: cf-phxjan97-large-formation
+    record: rpt-1997-01-23-paradise-valley-formation
+    field: observed.start
+    description: Which night and what shape the large January formation was.
+    status: open
+    candidates:
+      - {value: 'a sighting on 22 January, one of three she saw (newspaper profile, 2004)', refs: [doc-azrepublic-2004-03-19-kitei]}
+      - {value: '23 January: lights in front of South Mountain, then six more in a line above the first three (book, 2010)', refs: [doc-kitei-2010-phoenix-lights-revised]}
+      - {value: 'January 1997: a mile-wide formation of equidistant lights that turned into a V (2017)', refs: [doc-phoenixmag-2017-kitei-qa]}
+      - {value: 'January: six lights hovering at 1,000 ft (2022)', refs: [doc-pnt-2022-03-phoenix-lights-oral-history]}
+  - id: cf-phxjan97-controllers
+    record: rpt-1997-01-23-sky-harbor-controller
+    field: witnesses.count
+    description: Whether one controller or a group of them watched the January lights, and what they described.
+    status: open
+    candidates:
+      - {value: 'one controller: six evenly spaced orange lights, nothing on radar (book)', refs: [doc-kitei-2010-phoenix-lights-revised]}
+      - {value: 'a group of controllers: six points turning as a unit against the wind, rising together, moving behind South Mountain (2017)', refs: [doc-phoenixmag-2017-kitei-qa]}
+open_questions:
+  - id: oq-phxjan97-independent-record
+    question: Did any newspaper, FAA log, police log or other witness record the lights of 22-24 January or 4-10 March 1997? None was found; the Arizona Republic city desk she says she phoned is a lead.
+    records: [rpt-1997-01-23-paradise-valley-formation]
+    next_sources: [doc-kitei-2010-phoenix-lights-revised]
+  - id: oq-phxjan97-military-activity
+    question: Which military units flew or dropped flares over the ranges south-west of Phoenix on these dates? No flight or range record for January to 10 March 1997 has been read.
+  - id: oq-phxjan97-footage
+    question: Which of Kitei's video and still frames date from these nights? She later re-dated one print first taken to be from January 1997 (see oq-phoenix-kitei-photo-dates).
+    next_sources: [doc-kitei-2005-phoenix-lights-film]
+claims_ledger:
+  - claim: Amber lights appeared south of Phoenix on several evenings before 13 March 1997.
+    status_as_written: Rests on Kitei's accounts; one controller's observation is known only through her.
+    refs: [doc-kitei-2010-phoenix-lights-revised, doc-azrepublic-2004-03-19-kitei]
+  - claim: Air traffic controllers confirmed the January lights.
+    status_as_written: Reported by Kitei; no controller statement about January has been read from another source.
+    refs: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa]
+  - claim: Some of Kitei's photographs show lights on the ground.
+    status_as_written: Sheaffer's impression from a conference talk; he does not name which photographs or nights.
+    refs: [doc-sheaffer-2016-si-phoenix-lights-incident]
+narrative_drift:
+  - topic: The large January formation
+    earliest: 22 January 1997 (newspaper profile of her book, 2004)
+    later: 23 January, three lights then six more, over a mile across (book, 2010); a mile-wide formation turning into a V (2017); six lights at 1,000 ft (2022)
+    refs: [doc-azrepublic-2004-03-19-kitei, doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa, doc-pnt-2022-03-phoenix-lights-oral-history]
+  - topic: Controller witnesses
+    earliest: one controller reached by phone (account of 24 January, in the 2010 book)
+    later: a group of controllers, quoted describing a turn against the wind and a climb (2017)
+    refs: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa]
 record_meta:
-  created: '2026-12-07'
+  created: '2026-12-08'
   created_by: xenograph (claude)
