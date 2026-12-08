@@ -31,6 +31,13 @@ The PDFs' text layers are poor OCR (columns run together). Do not parse them: re
    hand-built report: map such rows by file number in `existing_reports.tsv`.
 6. `python build/tidy.py`, `python validate/validate.py` (0 errors), `python site/check_site.py`.
 
+Notes from 1953:
+- Entries marked "(INFO)" stay `section: case` (NARA numbers them) with `INFO` in `remark`; the generator words them as
+  information only.
+- `merge_rows.py` takes the day from NARA's copy when the clean scan has none (`day_from: nara`).
+- One entry typed over two place lines must be joined into one row of `merged.tsv` by hand before generating (look for
+  a second line with no file number in NARA's copy).
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape
