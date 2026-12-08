@@ -1,11 +1,9 @@
-# v0.89.0
+# v0.90.0
 
-3 build branches merged. No new worked events.
+1 build branch merged. No new worked events.
 
-- **`bb1953`.** Record files: 1030 added, 3 changed. Commits: Blue Book 1953: 536 light reports, 490 Air Force evaluation analyses; Blue Book write-up: 1953 section.
-- **`bb1954`.** Record files: 1025 added, 2 changed. Commits: Blue Book 1954: 540 light reports, 483 Air Force evaluation analyses; Blue Book write-up: 1954 section; official 1953 count filled in.
-- **`coldfix84`.** Record files: 0 added, 3 changed. Commits: JAL 1628: main page note on Callahan agrees with the record's conflict with the FAA file; JAL 1628: update press coverage statement, fold added-pages sections, add source mix; Varginha 1996 and Vandenberg 2003: add the source-mix line; Alien-technology hub: correct the earliest recovery story from the crash-retrieval records; Cover-up hub: bring Ground Saucer Watch v. CIA up to the compiled event; Drop the Area 51 gap for the existing Roswell hub and stale stub labels on compiled events.
+- **`privsweep`.** Public wording cleanup: local file paths, machine names, account and phone mentions and workflow words in `data/`, `docs/`, `DESIGN.md` and one script under `context/` are reworded. 3551 data records and 107 files under `docs/` changed; no record files were added or deleted. 2723 location `identifier` values holding local paths were removed, and in 68 records the list of locations is shorter because duplicate local-copy entries were merged. No location URL was removed. `build/tidy.py` now reports such details in `data/` and `docs/`, and `validate/validate.py` counts each report as an error.
 
-Fold-in citation check (taken from the merged changes): `bb1953`: all 6 added or changed document records are cited by at least one other record under `data/`. `bb1954`: all 3 added or changed document records are cited by at least one other record under `data/`.
+Not done yet: bare folder labels such as "text in extracted text" remain in the location or reading notes of several hundred document records, and a few notes still name a source list or folder kept outside the repository. The new check does not report these. Earlier commits and tags keep the previous wording.
 
-These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
+No sources were added or re-read for this release.
