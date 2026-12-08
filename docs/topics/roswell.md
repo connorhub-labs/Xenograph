@@ -11,7 +11,7 @@ have their own write-up, [af1994-gao1995-roswell-reports.md](../events/af1994-ga
 |---|---|---|
 | Events | 10 | 5 encounters, 5 proceedings, 3 stubs |
 | Claims | 11 | 3 testimony_claim, 3 identification, 2 allegation, 2 other, 1 theory |
-| Documents | 96 | 36 verified, 21 located, 15 known_unlocated, 15 secondary_only, 9 verified_ocr |
+| Documents | 96 | 40 verified, 21 located, 13 known_unlocated, 13 secondary_only, 9 verified_ocr |
 | People | 59 |  |
 | Collections | 2 |  |
 | Analyses | 41 |  |
@@ -260,15 +260,17 @@ UFO-research and proponent / skeptic / academic):
   Norris and Richelson, and the 1997-2001 books by Klass, Korff and Pflock.
 - **Academic** covers Saler, Ziegler and Moore (1997) and the UNM dig summary.
 
-**Where the record is thin.** Only 16 of the 55 UFO-research and proponent documents have been read (verified or
-verified_ocr). The 1980-1992 books that built the claim (Berlitz and Moore, Randle and Schmitt 1991, Friedman and
-Berliner) are known only through secondary summaries, and so is most of the 1991-2002 MUFON UFO Journal material. Most
+**Where the record is thin.** When this hub was compiled, only 16 of its 55 UFO-research and proponent documents had been
+read (verified or verified_ocr); that count does not include the book pages read separately in release v0.80.0. Of the
+1980-1992 books that built the claim, Berlitz and Moore is known only through secondary summaries, and Randle and
+Schmitt (1991) and Friedman and Berliner were read only on selected pages, which this hub's versions do not yet draw on.
+Most of the 1991-2002 MUFON UFO Journal material is also known only second-hand. Most
 of the IUR run is located but unread; only IUR 19:5 (1994), the 1994 Anderson article and the 2002 Kaufmann piece were
 read. On the skeptic side, the articles were read (Klass, Thomas, Gildenberg, Printy, Day), but none of the four books
 of 1997-2001 has been, so Klass's and Korff's arguments have no analysis yet, and Pflock's is a secondary_only status
 note. The academic side is the thinnest: Saler, Ziegler and Moore is recorded from secondary summaries only, and the UNM
-dig summary is unread. Corso, Redfern, Jacobsen, Marcel Jr. (2008), *Witness to Roswell* (2007) and *The Ultimate Cold
-Case* (2020) are also unread. Every one of these is queued as a topic gap.
+dig summary is unread. Corso, Redfern, Jacobsen, Marcel Jr. (2008) and *The Ultimate Cold
+Case* (2020) are also unread, and *Witness to Roswell* (2007) was read only on selected pages. Every one of these is queued as a topic gap.
 
 ## Not in the archive yet
 

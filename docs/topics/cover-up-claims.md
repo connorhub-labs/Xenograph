@@ -10,7 +10,7 @@ any government hid anything.
 |---|---|---|
 | Events | 35 | 3 encounters, 32 proceedings, 6 stubs |
 | Claims | 7 | 6 allegation, 1 identification |
-| Documents | 52 | 27 verified, 12 located, 8 verified_ocr, 5 known_unlocated |
+| Documents | 52 | 30 verified, 11 located, 7 verified_ocr, 4 known_unlocated |
 | People | 56 |  |
 | Collections | 4 |  |
 | Analyses | 41 |  |
@@ -266,7 +266,8 @@ full press record of 1947-1949, so the first row may start too late.
 ## Sources: the mix
 
 The topic's 52 documents, sorted by who produced the copy the archive holds (official / press / UFO-research and
-proponent / skeptic / academic). "Read" means verified or verified_ocr.
+proponent / skeptic / academic). "Read" means verified or verified_ocr. The table was counted before the part-reads of
+books in release v0.80.0 were merged in.
 
 | | Official | Press | UFO-research and proponent | Skeptic | Academic | Total |
 |---|---|---|---|---|---|---|
@@ -278,16 +279,16 @@ proponent / skeptic / academic). "Read" means verified or verified_ocr.
   located, not read.
 - **UFO-research and proponent** covers Keyhoe's three books and his *True* article, Ruppelt, NICAP, Saunders and
   Harkins, McDonald, Hynek, *Clear Intent*, Good, Rodeghier, Dolan and Grusch's statement. Hynek, and Rodeghier's
-  interview with Friend, argue against parts of the claim from inside UFO research. Good, Dolan and the *True* article
-  are pointers only. The early *Just Cause* issues are a source hunt.
-- **Skeptic** is read for Klass (1986), West (2023) and Kirkpatrick (2024). Klass (1983) and Peebles (1994) are located
-  but not read.
+  interview with Friend, argue against parts of the claim from inside UFO research. Dolan and the *True* article are
+  pointers only, and Good was read only on pages about another case. The early *Just Cause* issues are a source hunt.
+- **Skeptic** is read for Klass (1986), West (2023) and Kirkpatrick (2024). Peebles (1994) is located but not read, and
+  Klass (1983) was read only on pages about another case.
 - **Academic** is the thinnest side. Jacobs, Dorsch, Eghigian and Bowman's review are located or known but none has
   been read for its view of the claim. The only historian's words in hand are Greg Eghigian's 2023 opinion piece,
   counted under press (`doc-latimes-2023-07-28-eghigian`).
 
-Several items need a login, a library or a purchase: Eghigian 2024, Dolan, Peebles and Klass 1983 (archive.org borrow),
-Good 1988, the full *Wall Street Journal* text and the 1979 *New York Times* page. An OCR pass on the CAUS order scan
+Several items need a login, a library or a purchase: Eghigian 2024, Dolan, Peebles, and the unread parts of Klass 1983 and
+Good 1988 (archive.org borrow), the full *Wall Street Journal* text and the 1979 *New York Times* page. An OCR pass on the CAUS order scan
 is also needed.
 
 ## Not in the archive yet
