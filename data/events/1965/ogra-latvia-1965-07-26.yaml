@@ -1,24 +1,168 @@
 id: evt-ogra-latvia-1965-07-26
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Ogre (Ogra), Latvia, 26 July 1965
+title: 'Ogre (Ogra), Latvia, 26 July 1965: observers of noctilucent clouds report a group of spheres'
 category: uap
-period:
-  start:
-    as_written: July 26, 1965
-    value: '1965-07-26'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 60.
-description: 'Case 23 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 60). Not compiled yet:
-  these details come only from the records that mention it.'
+region: Ogre, Latvia (then Latvian SSR)
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+description: Observers studying noctilucent clouds at Ogre reported a slowly moving point that a telescope showed as a central
+  body with three spheres around it. Known from later publications; no report from 1965 has been found.
+period:
+  start: '1965-07-26'
+  end: '1965-07-26'
+write_up: docs/events/ogre-1965.md
+members:
+  reports:
+    - rpt-1965-07-26-ogre-observers
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-zigel-1968-02-soviet-life-ufos
+    - doc-washingtonpost-1968-01-05-soviet-ufo-study
+    - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+    - doc-gershtein-zabludivshiesya-vo-vremeni
+    - doc-mysterioustimes-2024-07-01-july-ufo-history
+  people:
+    - witness:ogre-1965-first-named-observer
+    - group:ogre-1965-station-observers
+    - person:feliks-zigel
+    - person:james-mcdonald
+    - person:donald-menzel
+  analyses:
+    - ana-zigel-1968-ogre-not-atmospheric-optics
+    - ana-mcdonald-1968-ogre-no-mirage
+    - ana-ogre-observers-not-rocket-or-satellite
+timeline:
+  - when: 26 July 1965, about 9:35-10:00 p.m.
+    start: 1965-07-26T21:35
+    what: The observation at Ogre.
+    records:
+      - rpt-1965-07-26-ogre-observers
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+  - when: 5 January 1968
+    start: '1968-01-05'
+    what: A U.S. newspaper reports Zigel's call for study (item not read).
+    sources:
+      - ref: doc-washingtonpost-1968-01-05-soviet-ufo-study
+        strength: located
+  - when: February 1968
+    start: 1968-02
+    what: Zigel's article in Soviet Life cites the account (known through McDonald).
+    records:
+      - ana-zigel-1968-ogre-not-atmospheric-optics
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents it as Case 23 to the House symposium.
+    records:
+      - ana-mcdonald-1968-ogre-no-mirage
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 28 February 2003
+    start: '2003-02-28'
+    what: A Russian newspaper quotes a first-person account with a disc, a size and a height.
+    records:
+      - ana-ogre-observers-not-rocket-or-satellite
+    sources:
+      - ref: doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+        strength: verified_primary
+  - when: 1 July 2024
+    start: '2024-07-01'
+    what: A web chronology places the observers at Baldone.
+    sources:
+      - ref: doc-mysterioustimes-2024-07-01-july-ufo-history
+        strength: verified_primary
+conflicts:
+  - id: cf-ogre-form
+    record: rpt-1965-07-26-ogre-observers
+    field: features.shape
+    status: open
+    description: Whether there was a disc.
+    candidates:
+      - value: a central sphere and three outer spheres; no disc mentioned (McDonald, from Zigel)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: a lens-shaped disc about 100 m across with a central sphere and three outer spheres (quoted account)
+        refs:
+          - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+          - doc-gershtein-zabludivshiesya-vo-vremeni
+    next_step: Read Zigel's article and find where the first-person account first appeared.
+  - id: cf-ogre-place
+    record: rpt-1965-07-26-ogre-observers
+    field: location
+    status: open
+    description: Which observing site.
+    candidates:
+      - value: Ogre (an observation station there)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+      - value: Baldone Astrophysical Observatory
+        refs:
+          - doc-mysterioustimes-2024-07-01-july-ufo-history
+open_questions:
+  - id: oq-ogre-first-print
+    question: Where did the first-person account first appear, and was it written in 1965, 1967 or later?
+    records:
+      - rpt-1965-07-26-ogre-observers
+    next_sources:
+      - doc-gershtein-zabludivshiesya-vo-vremeni
+      - doc-zigel-1968-02-soviet-life-ufos
+  - id: oq-ogre-log
+    question: Does the Latvian radio astrophysical observatory keep an observing log or note for 26 July 1965, with photographs
+      of the noctilucent clouds?
+    records:
+      - rpt-1965-07-26-ogre-observers
+  - id: oq-ogre-press
+    question: Did Latvian newspapers (Cīņa, Padomju Jaunatne, the Ogre district paper) report it in 1965?
+    records:
+      - rpt-1965-07-26-ogre-observers
+  - id: oq-ogre-explanation
+    question: Was a launch, balloon flight or upper-atmosphere experiment under way that evening? No case-specific explanation
+      was found.
+    records:
+      - rpt-1965-07-26-ogre-observers
+claims_ledger:
+  - claim: Observers at Ogre saw a group of four bodies on 26 July 1965.
+    status_as_written: 'Second-hand: McDonald from Zigel; later quotations without a stated source.'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+  - claim: The object was about 100 m across and about 100 km up.
+    status_as_written: Only in the later quoted account; no method of ranging given.
+    refs:
+      - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+      - doc-gershtein-zabludivshiesya-vo-vremeni
+  - claim: Mirage and telescope distortion do not account for it.
+    status_as_written: McDonald, 1968, who had no first-hand information.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+narrative_drift:
+  - topic: Form
+    earliest: '1968: a central sphere with three spheres around it'
+    later: A lens-shaped disc about 100 m across carrying the central sphere (2003 quotation)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
+  - topic: Place
+    earliest: '1968: Ogra'
+    later: '2024 chronology: Baldone observatory'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-mysterioustimes-2024-07-01-july-ufo-history
+  - topic: Distance
+    earliest: '1968: no size or height given by McDonald'
+    later: About 100 m across at about 100 km (quoted account)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

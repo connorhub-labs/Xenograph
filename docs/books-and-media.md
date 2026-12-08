@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 88 | 58 | 16 | 49 | 214 |
+| [Books](#books) | 1 | 2 | 89 | 58 | 16 | 49 | 215 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 1 | 6 | 21 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 54 | 93 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 8 | 1 | 1 | 46 |
-| **All** | 2 | 6 | 130 | 104 | 22 | 110 | **374** |
+| **All** | 2 | 6 | 131 | 104 | 22 | 110 | **375** |
 
 Not listed: 173 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -256,6 +256,7 @@ Not listed: 173 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A History, 1956 (January-April)* (`doc-gross-1956-ufos-history-jan-apr-russell`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Senator Russell's party sighting near Baku, 4 October 1955](events/russell-baku-1955.md) |  |
 | *UFOs: A History, 1956 (May-July)* (`doc-gross-1956-ufos-history-may-july-hungary`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Hungary, May-June 1956: a formation said to be seen on radar, and countrywide saucer reports (CIA report of 1957)](events/hungary-1956-radar.md) |  |
 | *UFOs: A History. 1946: The Ghost Rockets* (`doc-gross-ufos-history-1946-ghost-rockets`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
+| *Zabludivshiesya vo vremeni (Lost in Time)* (`doc-gershtein-zabludivshiesya-vo-vremeni`) | Mikhail Gershtein | n.d. | Pages or parts checked | [Ogre (Ogra), Latvia, 26 July 1965: observers of noctilucent clouds report a group of spheres](events/ogre-1965.md) |  |
 | *По ту сторону НЛО (On the Other Side of the UFO)* (`doc-gershtein-po-tu-storonu-nlo`) | Mikhail B. Gershtein | n.d. | Known second-hand | [Missile division near Byelokoroviche and Usovo, Ukraine, 4 October 1982 (reported lights and command-post board)](events/ukraine-icbm-base-1982.md) |  |
 
 ## Films and documentaries
