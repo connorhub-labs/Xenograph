@@ -14,7 +14,7 @@ any government hid anything.
 | People | 56 |  |
 | Collections | 4 |  |
 | Analyses | 42 |  |
-| Gaps (not in the archive yet) | 21 | 5 event, 4 document, 4 analysis, 3 claim, 2 collection, 1 source_hunt, 1 topic, 1 person |
+| Gaps (not in the archive yet) | 20 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt, 1 topic, 1 person |
 | Timeline entries | 33 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
