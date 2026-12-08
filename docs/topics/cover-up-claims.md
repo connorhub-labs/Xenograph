@@ -14,7 +14,7 @@ any government hid anything.
 | People | 56 |  |
 | Collections | 4 |  |
 | Analyses | 42 |  |
-| Gaps (not in the archive yet) | 20 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt, 1 topic, 1 person |
+| Gaps (not in the archive yet) | 19 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt, 1 person |
 | Timeline entries | 33 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -35,11 +35,11 @@ or courts have said (`status_notes`).
 | The University of Colorado study was set up to reach a negative result | *Washington Star*, 1 May 1968 (NICAP's break of 30 Apr) | `clm-condon-study-predetermined` |
 | Blue Book was the public face, while security-relevant reports went elsewhere | Fawcett and Greenwood, *Clear Intent*, 1984 | `clm-blue-book-a-front` |
 | The CIA hid its UFO role and records until lawsuits forced them out | CIA reply to Davidson and Keyhoe, 4 Apr 1958 | `clm-cia-concealed-ufo-role` |
-| Crash-retrieval and reverse-engineering programs are hidden from Congress | NewsNation, 11 Jun 2023 (Grusch) | `clm-legacy-crash-retrieval-programs-concealed` |
+| Crash-retrieval and reverse-engineering programs are hidden from Congress | The Debrief, 5 Jun 2023 (Grusch) | `clm-legacy-crash-retrieval-programs-concealed` |
 
 "First found" means the earliest the archive has found, not the earliest there is. Each claim's `first_appeared` note
-names the leads for something earlier. Some are not collected yet: press doubts about Air Force statements in 1947-49,
-the early issues of the CAUS newsletter *Just Cause*, and the Debrief article of 5 June 2023. The topic also links the
+names the leads for something earlier. Some are not collected yet: press doubts about Air Force statements in 1947-49
+and the early issues of the CAUS newsletter *Just Cause*. The topic also links the
 Area 51 spy-plane claim (`clm-area-51-overflights-ufo-reports`), because the CIA historian gives it as the reason for
 misleading Air Force statements. The older recovered-technology story is linked from the crash-retrieval claim
 (`clm-area-51-alien-technology`, in `top-area-51`).
@@ -96,7 +96,7 @@ not say the recommendations became a program. Which Air Force orders after 1953 
 
 After the March 1966 Michigan reports, the House Armed Services Committee held a hearing on 5 April 1966
 (`evt-hasc-ufo-hearing-1966-04-05`). The Air Force then contracted the University of Colorado
-(`evt-condon-study-1966-1969`; the O'Brien committee that preceded it is still a stub, `evt-obrien-committee-1966`).
+(`evt-condon-study-1966-1969`; the O'Brien committee that preceded it is `evt-obrien-committee-1966`).
 The claim that the study was arranged to reach a negative result (`clm-condon-study-predetermined`) has the fullest set
 of arguments on both sides of any claim here:
 
@@ -146,7 +146,7 @@ Who first applied the word to Blue Book is open (`oq-cu-front-first`, `oq-cu-fro
 
 The claim that the CIA hid its role (`clm-cia-concealed-ufo-role`) took court form in the late 1970s.
 
-- **Ground Saucer Watch v. CIA** (`evt-gsw-v-cia-foia-1977`, still a stub). Sources give different filing dates
+- **Ground Saucer Watch v. CIA** (`evt-gsw-v-cia-foia-1977`). Sources give different filing dates
   (`cf-gsw-filing-date`, open). Haines dates the start of the suit to September 1977. A CIA reading-room item, seen only
   as a search snippet, cites Civil Action No. 78-859, which points to 1978 (`doc-cia-gsw-78-859-memo`, located). The
   CIA released its UFO papers in December 1978, but sources give different totals (`cf-gsw-release-size`, open): about
@@ -159,7 +159,7 @@ The claim that the CIA hid its role (`clm-cia-concealed-ufo-role`) took court fo
 - **Citizens Against UFO Secrecy v. NSA** (`evt-caus-v-nsa-foia-1980`, new stub). The NSA withheld its records on an
   affidavit by Eugene Yeates dated 30 September 1980 (`doc-nsa-1980-09-30-yeates-affidavit`, located). The district
   court granted the NSA summary judgment on 18 November 1980 (`doc-caus-v-nsa-1980-11-18-memorandum-order`, located). The
-  scan of the order has no text layer and has not been read, so the outcome rests on the delegated pass's reading of the
+  scan of the order has no text layer and has not been read, so the outcome rests on the
   document's title and secondary reports. The appeal citation and the Supreme Court denial have not been found
   (`oq-cu-caus-appeal`).
 - **FBI.** The FBI's UFO file has been online since 2011 (`col-fbi-vault-ufo`). It includes Guy Hottel's memo of
@@ -187,7 +187,7 @@ Official statements answer the claims in different ways, and the archive keeps e
   disputed the U-2 part (`ana-rodeghier-cia-u2-claim`).
 - The Air Force Roswell reports (`evt-usaf-roswell-report-release-1994-09-08`, `evt-usaf-case-closed-briefing-1997-06-24`)
   and the GAO's 1995 records search (`evt-gao-roswell-report-release-1995-07-28`) answer the Roswell form of the claim
-  (`evt-roswell-1947`). Roswell is queued as its own topic.
+  (`evt-roswell-1947`). Roswell has its own hub (`top-roswell`).
 
 These answers sit in the claims' `status_notes` and among their analyses. The archive does not treat them as settling
 the claims, and it does not treat the claims as settling them.
@@ -196,7 +196,7 @@ the claims, and it does not treat the claims as settling them.
 
 From 1997 Steven Greer's groups held briefings for officials and a National Press Club event with former officials
 (`evt-cseti-congressional-briefing-1997-04`, `evt-disclosure-project-npc-2001-05-09`, both stubs). A 2007 pilots' press
-conference followed (`evt-npc-pilots-press-conference-2007-11-12`, stub). The *New York Times* story of 16 December 2017
+conference followed (`evt-npc-pilots-press-conference-2007-11-12`). The *New York Times* story of 16 December 2017
 on the Pentagon's AATIP program (`doc-nyt-2017-12-16-two-navy-airmen`) opened the present period. That period includes
 the Navy video release (`evt-navy-videos-release-2020-04-27`), the ODNI assessment (`evt-odni-preliminary-assessment-2021-06-25`),
 the hearings of 2022-2025 (`evt-hearing-2022-05-17`, `evt-hearing-2023-04-19`, `evt-house-oversight-uap-hearing-2023`,
@@ -301,5 +301,4 @@ It covers, among other things:
 - Grusch's 2022 Inspector General complaint;
 - the MJ-12 and Bennewitz strands;
 - the Blue Book records at the National Archives (RG 341);
-- the CIA reading-room UFO collection;
-- a Roswell topic hub.
+- the CIA reading-room UFO collection.

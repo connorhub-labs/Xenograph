@@ -122,7 +122,7 @@ record physicist Eric Davis's conversation with Vice Adm. Thomas R. Wilson, form
 Agency, in which Wilson says he was refused access to a contractor's program on recovered non-human technology. They
 were online by 2019; who first posted them has not been found (`oq-wd-first-posting`). Rep. Mike Gallagher had the 15
 pages entered into the record of the House hearing of 17 May 2022 (`doc-hpsci-2022-05-17-gallagher-submission`, read as
-OCR text; event `evt-hearing-2022-05-17`). That settles a question the research plan left open.
+OCR text; event `evt-hearing-2022-05-17`).
 
 - **Supporting the notes.** Richard Dolan called them the "leak of the century", as reported in 2021
   (`ana-dolan-2021-wilson-davis-notes`, via `doc-observer-2021-04-15-being-eric-davis-2`). Luis Elizondo was quoted in

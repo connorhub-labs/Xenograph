@@ -15,7 +15,7 @@ academic literature side by side. Being listed here is not a finding about any c
 | People | 60 |  |
 | Collections | 0 |  |
 | Analyses | 95 |  |
-| Gaps (not in the archive yet) | 22 | 8 document, 4 source_hunt, 3 claim, 3 analysis, 2 event, 2 topic |
+| Gaps (not in the archive yet) | 21 | 8 document, 4 source_hunt, 3 claim, 3 analysis, 2 event, 1 topic |
 | Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -68,7 +68,7 @@ from a crash were kept at Wright-Patterson Air Force Base, and the Air Force den
 look inside a building there (`doc-goldwater-1975-03-28-letter-arnon`, second-hand only); retellings tie this to the
 story. A later letter to Lee Graham carries the date 11 April 1979 in the one source found, while common retellings say
 1981, with no source identified (`cf-goldwater-graham-date`, open; lean 1979). A letter to a "Shirley McDonald" in 1975,
-named in the research notes, was not found in any source (`oq-cr-goldwater-letters`).
+mentioned as a lead, was not found in any source (`oq-cr-goldwater-letters`).
 
 Leonard Stringfield gave the subject its name. At the MUFON symposium in Dayton in July 1978 he presented informants'
 accounts as "retrievals of the third kind" (`doc-stringfield-1978-status-report`, located, not opened; printed in the
@@ -225,4 +225,4 @@ built cases hold several hundred more, with a similar spread.
 The topic's `gaps` list is the work queue: `select kind, label, note from topic_gaps where topic_id = 'top-crash-retrievals'`.
 It includes the unread Stringfield reports and catalogs, the Goldwater letters in an archive, Grusch's inspector-general
 complaint, AARO's Volume II, Barber's primary video, Aurora 1897 as its own event, Dalnegorsk 1986, the Soviet "KGB file"
-stories, the "Blue Room" variants, MJ-12 and a physical-evidence hub.
+stories, the "Blue Room" variants and a physical-evidence hub.

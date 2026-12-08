@@ -283,10 +283,9 @@ The main items:
 - the 2002 dig's findings
 - the museum's history and the 1997 festival
 - the Time/CNN poll in the original
-- MJ-12 and crash-retrieval claims after 2017 (future topic hubs)
 - Willingham's Del Rio story (not a Roswell claim unless a source ties it in)
 - Bill Brazel Jr.'s account
 - Exon's 1990 interviews as an analysis of their own
 
 The claim-level open questions are `oq-rwc-*` on the claim records; the event's are `oq-rw-*` on `evt-roswell-1947`.
-Related hub: `top-area-51`.
+Related hubs: `top-alien-technology`, `top-area-51`, `top-crash-retrievals` and `top-mj-12`.
