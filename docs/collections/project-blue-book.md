@@ -39,6 +39,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
 | `doc-nara-t1206-roll-22` ... `-24` | The microfilm rolls holding the 1955 case files (roll 22 also holds late 1954, roll 24 early 1956) | Pointers only |
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
+| `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -206,3 +207,43 @@ Entries without an event that stand out: Goose Bay, Labrador, 12 February (radar
 (civilian pilot), Dallas, 4 September, Juniata, Pennsylvania, 27 August, and Charleston AFB, 30 November, all
 unidentified.
 
+## 1957
+
+- **Entries.** The listing has 1,160 entries under its 1957 headings (PDF pp. 147-178): 987 case entries and 173
+  "additional reported sightings (not cases)". In all, 1,160 light reports and 986 evaluation analyses (the not-case
+  entries and one case entry have no evaluation). November has 357 of the case entries.
+- **Coverage.** The Air Force's yearly count for 1957 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 1,006 reports and 14
+  unidentified. The 987 case entries are about 98% of 1,006.
+- **Evaluations as written** (case entries): astronomical 326, aircraft 210, insufficient data 191, balloon 113,
+  "Other (...)" 110, two or more evaluations 19, unidentified 14, other wording 3, none 1.
+- **Unidentified.** 14 entries, the same number as the fact sheet, and all 14 match the Gross list by file number, date
+  and place: Ringgold, Louisiana (25 April); Milan, Italy (12 June); Longmont, Colorado (27 July); Cleveland, Ohio and
+  Oldsmar, Florida (29 July); Kadena AFB, Okinawa (20 September); Seattle (8 October); Boerne, Texas and Radium Springs,
+  New Mexico (6 November); Merrick, New York (8 November); Robins AFB, Georgia (26 November); New Orleans (30 November);
+  Col Anahuac, Mexico (13 December); Fruita, Colorado (17 December).
+- **File numbers.** 964 case reports carry a Blue Book file number, from 4580 to 5586, on rolls 27-31: 34 were read in
+  NARA's margin and agree with a count between two numbered cases on the Gross list, 2 rest on that count alone, 928 on
+  the margin reading alone (these may be off by one entry). The margin writes 4643 twice. Not-case lists carry one
+  number for a whole group, which is not copied to the records.
+- **Days.** The clean scan hides or cuts a number of date cells; where NARA's copy shows the day, it is taken from there
+  and the record says so (76 records). Entries with no usable day are dated to the month of their heading.
+- **Not added.** NARA's copy has handwritten not-case additions (for example Calhoun, Georgia, 15 November) that are not
+  in the Black Vault scan.
+- **Privacy.** Names in the observer column were not transcribed; 662 records say "a named private observer".
+
+Entries that match existing events or stubs, with the evaluation in the listing: Levelland, 2-3 November, "Other (BALL
+LIGHTNING)" (`evt-levelland-texas-1957-11-02`); White Sands, 3 November, "Astro (MOON/VENUS)"
+(`evt-white-sands-1957-11-03`); Kearney, 5 November, "Other (HOAX)" (`evt-kearney-nebraska-1957-11-05`); Teheran, 23
+October, "Other (CONTRAILS)" (`evt-iran-1957-10-23`); and a not-case line for Ubatuba Beach in early September
+(`evt-brazil-magnesium-fragments`). The Dallas-Fort Worth entry of 17 July, observer "Military (Vis & RADAR)", evaluated
+"Aircraft", is taken to belong to the RB-47 case (`evt-rb47-1957-07-17`) on date, place and observer category; its case
+file has not been compared.
+
+Close but not linked, because the date or detail differs: Edwards AFB, 2 May, "Balloon (PHOTO)" (the stub
+`evt-edwards-afb-california-1957-05-03` has 3 May); Scotia, Nebraska, 5 November (the stub has 3 November); and a
+not-case line for Amarillo on 3 November (the stub has 2 November).
+
+Entries without an event that stand out: the 14 unidentified above; radar and visual entries with two evaluations, such
+as Montauk and Benson (20 September), Mildenhall, England (19 October) and Parkersburg, West Virginia (11 December); a
+single entry for 21 reports across the United States on 6 November, evaluated "Astro (AURORA)". The November entries
+have not been reviewed case by case.
