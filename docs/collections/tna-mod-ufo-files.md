@@ -8,8 +8,8 @@ Being in the collection is not a finding about a file. Views on the files and on
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
-| Documents | 277 | 221 located, 51 verified, 4 verified_ocr, 1 secondary_only |
-| Events | 7 | 4 stubs, 3 compiled |
+| Documents | 277 | 220 located, 51 verified, 5 verified_ocr, 1 secondary_only |
+| Events | 7 | 3 stubs, 4 compiled |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |
@@ -81,7 +81,7 @@ Seven files: DEFE 24/1938 and DEFE 31/176-181, 1987-1993. TNA's own media post o
 - A December 1989 report near Belfast Airport and its investigation. (`evt-belfast-airport-1989-12`, `doc-tna-2009-03-highlights-guide`)
 
 - **Records listed (files and documents about the release):** 11 (7 located, 4 verified)
-- **Events with files in this release (1):** `evt-belfast-airport-1989-12`
+- **Events with files in this release (2):** `evt-lightning-f6-crash-1970-09-08`, `evt-belfast-airport-1989-12`
 - **Where sources disagree:** `cf-tna-r03-date`
 
 ### R04: Release 4 (August 2009), 2009-08-17 (14 files in the publisher's count)
@@ -122,8 +122,8 @@ Thirty-five files, 2000-2005, including DEFE 24/2032/1 (papers released to David
 - The briefing for the Government's reply in the House of Lords UFO debate of 18 January 1979. (`doc-tna-defe-24-2032-1-lords-debate-papers`, `evt-lords-ufo-debate-1979-01-18`)
 - 35 files of 8,500 pages, per RIA Novosti citing Sky News. (`doc-ria-2011-03-04-british-archives-more-ufo-files`)
 
-- **Records listed (files and documents about the release):** 36 (33 located, 1 verified_ocr, 1 secondary_only, 1 verified)
-- **Events with files in this release (2):** `evt-lords-ufo-debate-1979-01-18`, `evt-rendlesham-forest-1980-12`
+- **Records listed (files and documents about the release):** 36 (32 located, 2 verified_ocr, 1 secondary_only, 1 verified)
+- **Events with files in this release (3):** `evt-lords-ufo-debate-1979-01-18`, `evt-rendlesham-forest-1980-12`, `evt-lightning-f6-crash-1970-09-08`
 - **Coverage:** `doc-ria-2011-03-04-british-archives-more-ufo-files`
 - **Where sources disagree:** `cf-tna-page-counts`
 
