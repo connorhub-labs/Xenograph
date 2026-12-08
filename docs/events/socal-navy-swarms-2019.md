@@ -15,7 +15,7 @@ Between 14 and 30 July 2019, at least nine U.S. Navy vessels training in the Sou
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 20 | 0 Project Blue Book, 20 from other documents |
-| Documents | 55 | 44 verified, 4 known_unlocated, 2 secondary_only, 2 located, 2 sought, 1 verified_ocr |
+| Documents | 55 | 45 verified, 4 known_unlocated, 2 secondary_only, 2 sought, 1 verified_ocr, 1 located |
 | People | 27 | 15 named (public role or publicly tied to the case), 10 groups, 2 pseudonymous individuals |
 | Analyses | 16 | 13 different authors |
 | Links | 0 |  |
