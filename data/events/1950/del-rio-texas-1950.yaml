@@ -1,0 +1,51 @@
+id: evt-del-rio-texas-1950
+record_type: event
+event_kind: encounter
+record_status: stub
+title: Reported crash near Del Rio, Texas (Robert Willingham's account)
+category: other
+period:
+  start:
+    status: conflicting
+    value: '1950'
+    precision: year
+    origin: secondary
+    candidates:
+      - value: '1950'
+        origin: secondary
+        ref: doc-stringfield-1980-status-report-ii
+      - value: '1948'
+        origin: secondary
+        ref: doc-randle-2025-12-willingham-del-rio
+      - value: '1955'
+        origin: secondary
+        ref: doc-randle-2025-12-willingham-del-rio
+description: 'Robert Willingham''s account of a crashed object near Del Rio (also placed at Laredo), Texas, with differing
+  years. Kevin Randle (2025) argues that Willingham made it up. Not compiled yet: nothing beyond the records that mention
+  it has been checked.'
+referenced_by:
+  - doc-randle-2025-12-willingham-del-rio
+  - doc-stringfield-1980-status-report-ii
+  - clm-crash-retrieval-tradition
+members: {}
+conflicts:
+  - id: cf-delrio-year
+    record: evt-del-rio-texas-1950
+    field: period.start
+    description: The year given for the reported crash.
+    status: open
+    candidates:
+      - value: '1950'
+        refs:
+          - doc-stringfield-1980-status-report-ii
+        note: Neither document was read.
+      - value: '1948'
+        refs:
+          - doc-randle-2025-12-willingham-del-rio
+      - value: '1955'
+        refs:
+          - doc-randle-2025-12-willingham-del-rio
+    next_step: 'Lean: none. Next: read Status Report II and Randle''s posts.'
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
