@@ -14,7 +14,7 @@ any government hid anything.
 | People | 56 |  |
 | Collections | 4 |  |
 | Analyses | 42 |  |
-| Gaps (not in the archive yet) | 19 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt, 1 person |
+| Gaps (not in the archive yet) | 18 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt |
 | Timeline entries | 33 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -146,16 +146,20 @@ Who first applied the word to Blue Book is open (`oq-cu-front-first`, `oq-cu-fro
 
 The claim that the CIA hid its role (`clm-cia-concealed-ufo-role`) took court form in the late 1970s.
 
-- **Ground Saucer Watch v. CIA** (`evt-gsw-v-cia-foia-1977`). Sources give different filing dates
-  (`cf-gsw-filing-date`, open). Haines dates the start of the suit to September 1977. A CIA reading-room item, seen only
-  as a search snippet, cites Civil Action No. 78-859, which points to 1978 (`doc-cia-gsw-78-859-memo`, located). The
-  CIA released its UFO papers in December 1978, but sources give different totals (`cf-gsw-release-size`, open): about
-  900 pages per Haines, about 1,000 per Ground Saucer Watch as quoted in the *New York Times*, and "almost 900" plus 355
-  more documents per a snippet. Ground Saucer Watch told the *Times* the papers showed CIA involvement since 1949
-  (`ana-gsw-1979-01-cia-involvement-since-1949`, `doc-nyt-1979-01-01-cia-papers-ufo-surveillance`, verified_ocr from a
-  transcription). The group's own statement has not been read. The D.C. Circuit affirmed for the CIA on 17 August 1981
-  (`doc-gsw-v-cia-1981-665-f2d-394`, located: only the caption was read). The district judge and the dismissal date are
-  open (`oq-cu-gsw-dismissal`).
+- **Ground Saucer Watch v. CIA** (`evt-gsw-v-cia-foia-1977`; [write-up](../events/gsw-v-cia-foia-1977.md)). The Phoenix
+  group sued in September 1977, at first mainly for the papers on the Mayher film and the Robertson panel report; a 1978
+  stipulation widened the search to all CIA records on UFOs. Sources differ on when the suit began (`cf-gsw-filing-date`,
+  open): the group's bulletin gives 21 September 1977, a CIA counsel memo says December 1977, and the district docket
+  number, 78-0859, has the form of a 1978 case. The CIA released papers in December 1978 and withheld 57 documents;
+  counts of the pages differ (`cf-gsw-release-size`, open): about 900 (Haines), over 900 (the appeals court), 1,000
+  (Ground Saucer Watch, as reported). The group told the *New York Times* the papers showed CIA involvement since 1949
+  (`ana-gsw-1979-01-cia-involvement-since-1949`, `doc-nyt-1979-01-01-cia-papers-ufo-surveillance`, read as a
+  transcription and compared with the text of a clipping). Todd Zechel wrote in the group's bulletin that the suit had
+  prevailed on the Mayher papers (`ana-zechel-1979-04-gsw-suit-prevailed`). The district court gave judgment for the CIA
+  on 30 May 1980, and the D.C. Circuit affirmed on 17 August 1981, finding no evidence that put the search in doubt
+  (`ana-cadc-1981-08-17-gsw-search-adequate`, `doc-gsw-v-cia-1981-665-f2d-394`, appeals memorandum read). The CIA
+  historian's 1997 account is `ana-haines-1997-gsw-release-low-level-interest`. The district opinion has not been read,
+  and who wrote it is open (`oq-cu-gsw-dismissal`).
 - **Citizens Against UFO Secrecy v. NSA** (`evt-caus-v-nsa-foia-1980`, new stub). The NSA withheld its records on an
   affidavit by Eugene Yeates dated 30 September 1980 (`doc-nsa-1980-09-30-yeates-affidavit`, located). The district
   court granted the NSA summary judgment on 18 November 1980 (`doc-caus-v-nsa-1980-11-18-memorandum-order`, located). The
@@ -253,8 +257,8 @@ full press record of 1947-1949, so the first row may start too late.
 
 ## Still open
 
-- When Ground Saucer Watch's suit was filed, who the district judge was, and when it ended (`cf-gsw-filing-date`,
-  `oq-cu-gsw-dismissal`).
+- Why Ground Saucer Watch's suit, begun in 1977, carries a 1978 docket number, and who wrote the district opinion
+  (`cf-gsw-filing-date`, `oq-cu-gsw-dismissal`).
 - The CAUS v. NSA appeal and Supreme Court denial (`oq-cu-caus-appeal`).
 - What version of the Robertson report reached the public in 1966 (`cf-robertson-1966-version`).
 - Who first called Blue Book a front (`oq-cu-front-first`), and Friedman's first dated "Cosmic Watergate"
