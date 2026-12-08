@@ -1,0 +1,290 @@
+id: rpt-1904-02-28-uss-supply-pacific
+record_type: report
+source: document
+source_ref:
+  document: doc-mwr-1904-03-schofield-remarkable-meteors
+  pages: '115'
+  also:
+    - ref: doc-usn-1904-02-28-uss-supply-deck-log
+      note: The 4-8 a.m. log remarks signed by Acting Boatswain F. Garvey, the officer of the deck who saw the objects; read
+        on the photocopy reproduced by Maccabee.
+    - ref: doc-eveningstar-1904-03-09-observed-three-meteors
+      pages: '1'
+      verification: verified_ocr
+      note: Washington wire story of 8 March 1904, summarizing the report to the Navy Department.
+    - ref: doc-nyt-1904-03-09-navy-officer-sees-meteors
+    - ref: doc-schofield-1904-report-navy-department-meteors
+      verification: unverified
+      note: The original report, not located; known through the Review and the press.
+  note: Schofield compiled the Review text from the accounts of three observers; he reached the bridge after the objects
+    were gone. The log entry is the only account written by a witness. No account by the other two observers is known.
+category: aerial
+observed:
+  start:
+    as_written: 6:10 a. m. (Greenwich mean time 3 hours 12 minutes) February 28, 1904
+    value: 1904-02-28T06:10-08:34
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    verification: verified
+    attestations:
+      - as_written: At 6:10 three large bodies appeared in the sky
+        value: 1904-02-28T06:10-08:34
+        origin: source_text
+        ref: doc-usn-1904-02-28-uss-supply-deck-log
+        verification: verified
+    note: 'On-board time; which time the Supply kept is not stated. The offset (-08:34) assumes local mean time at the reported
+      longitude, 128 deg 36 min W (computed; ctx-astro-1904-02-28-uss-supply). The Greenwich figure printed with it (3 h 12
+      min) does not match 6:10 a.m. at that longitude (6:10 local mean time is 14:44 UTC); see oq-usssupply-greenwich-time.
+      Sparks (2006) reads 6:10 as possibly a rounded time. Fort (1919) gives the date as 24 February (cf-usssupply-date).'
+  duration:
+    status: conflicting
+    note: Nobody is said to have timed it. See cf-usssupply-duration.
+    candidates:
+      - as_written: in sight for over two minutes
+        value: PT2M
+        precision: lower_bound
+        origin: source_text
+        ref: doc-mwr-1904-03-schofield-remarkable-meteors
+        pages: '115'
+        verification: verified
+        note: Schofield's summary of the three observers' accounts.
+      - as_written: were in sight about three minutes
+        value: PT3M
+        precision: approx
+        origin: source_text
+        ref: doc-usn-1904-02-28-uss-supply-deck-log
+        verification: verified
+        note: Garvey's log entry.
+      - as_written: were in sight for two minutes
+        value: PT2M
+        precision: approx
+        origin: press
+        ref: doc-eveningstar-1904-03-09-observed-three-meteors
+        verification: verified_ocr
+        note: The wire story of 8 March 1904 drops 'over'.
+location:
+  as_written: latitude 35 deg 58 min north, longitude 128 deg 36 min west
+  lat: 35.967
+  lon: -128.6
+  precision: site
+  uncertainty_mi: 10
+  status: known
+  origin: source_text
+  ref: doc-mwr-1904-03-schofield-remarkable-meteors
+  attestations:
+    - as_written: latitude 35 degrees 58 minutes north, longitude 128 degrees 36 minutes west
+      value: 35.967, -128.6
+      origin: press
+      ref: doc-eveningstar-1904-03-09-observed-three-meteors
+      verification: verified_ocr
+  note: 'Pacific Ocean, about 361 statute miles (314 nautical miles) WSW of the Golden Gate (computed; ctx-astro-1904-02-28-uss-supply).
+    The same page of the Review heads the report with a different position, 36 deg 20 min N, 127 deg 36 min W, about 61
+    miles ENE of the first; it is the position given with the report''s date, not with the sighting. Later accounts use
+    either one, or a misprinted 33 deg 58 min N (cf-usssupply-position). The Supply was steaming NE 1/4 E at about 9.8 knots
+    (log), so it moved about a third of a mile during the sighting. How the position was fixed (noon sight, dead reckoning)
+    is not stated.'
+witnesses:
+  count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    as_written: carefully observed by three people, whose accounts agree as to details
+    attestations:
+      - as_written: They were observed by three persons
+        value: 3
+        origin: press
+        ref: doc-eveningstar-1904-03-09-observed-three-meteors
+        verification: verified_ocr
+  kind:
+    - military
+  people:
+    - ref: person:frank-garvey
+      role: witness
+      origin: source_text
+      source: doc-mwr-1904-03-schofield-remarkable-meteors
+      verification: verified
+      note: Officer of the deck; sighted the objects, watched them until they disappeared, sent a messenger to Schofield,
+        and wrote the log entry.
+    - ref: group:usssupply-1904-02-28-other-observers
+      role: witness
+      origin: source_text
+      source: doc-mwr-1904-03-schofield-remarkable-meteors
+      verification: verified
+    - ref: person:frank-h-schofield
+      role: investigator
+      origin: source_text
+      source: doc-mwr-1904-03-schofield-remarkable-meteors
+      verification: verified
+      note: Not a witness. He arrived on the bridge about half a minute after the objects had been hidden, and wrote the
+        report from the observers' accounts. Press headlines of 1904 and later retellings say he saw them (cf-usssupply-who-saw).
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    as_written: three somewhat remarkable meteors
+    attestations:
+      - as_written: three large bodies
+        value: 3
+        origin: source_text
+        ref: doc-usn-1904-02-28-uss-supply-deck-log
+        verification: verified
+  shape:
+    - term: egg
+      as_written: egg-shaped, the sharper end forward. This end was jagged in outline.
+      detail: The largest object, in the lead; the after end regular and full in outline. The log has 'egg or pear shaped'
+        with a sharp point and ragged edge, full body aft.
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+    - term: sphere
+      as_written: The second and third meteors were round and showed no imperfections in shape.
+      detail: The two smaller objects. The log calls both round.
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+  light:
+    - color: red
+      as_written: color a rather bright red
+      detail: At first, near the horizon. The log says 'a dull red' (cf-usssupply-color).
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+    - behavior: color_change
+      as_written: the color became less pronounced as the meteors gained in angular elevation
+      detail: The colour weakened as they rose; paragraph 8 says the colour faded.
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+  motion:
+    - term: formation
+      as_written: They appeared to be traveling in echelon, and so continued as long as in sight.
+      detail: Largest leading, the second less than twice the largest one's diameter behind, the third a similar distance
+        behind the second; no change of relative position when they rose, and no rotation or tumbling of the largest. The
+        log has 'in echelon when first seen'.
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+    - term: approaching_reported
+      as_written: traveling in a group from northwest by north (true) directly toward the ship
+      detail: Near the horizon and below the clouds at first, with rapid angular motion. The log gives the direction as from
+        NW 1/2 W (cf-usssupply-direction).
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+    - term: ascending
+      as_written: they appeared to soar, passing above the clouds at an elevation of about 45 deg.
+      detail: The log has 'traveling fast and rising to directly overhead'.
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+    - term: departure_reported
+      as_written: moving directly away from the earth at an elevation of about 75 deg.
+      detail: After rising above the clouds their angular motion became less and less until it ceased, in the west-north-west
+        (true). The clouds passing between then hid them; blue sky showed between the clouds. Whether they were last seen
+        through gaps or behind cloud is read differently by later analysts.
+      origin: source_text
+      ref: doc-mwr-1904-03-schofield-remarkable-meteors
+      pages: '115'
+      verification: verified
+  size:
+    as_written: The largest meteor had an apparent area of about six suns.
+    value: about six suns (apparent area of the largest); about twice the sun (second); about the sun (third)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    verification: verified
+    attestations:
+      - as_written: six times the size of the Sun ... about the size of the Sun
+        value: six, two and one times the size of the sun
+        origin: source_text
+        ref: doc-usn-1904-02-28-uss-supply-deck-log
+        verification: verified
+        note: Read on the reproduced log page. Maccabee's typed transcriptions (1997, 2005) give the third as about twice
+          the size of the sun.
+    note: Apparent sizes compared with the sun's disc (about half a degree); the Review says 'area' for the largest, the log
+      'size'. The log adds that the largest would about cover all of them.
+  altitude:
+    as_written: below the clouds ... I estimated the clouds to be not over one mile high
+    value: 1
+    unit: mi
+    precision: upper_bound
+    status: known
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    verification: verified
+    note: 'Schofield estimates the cloud height, and the objects were first seen below the clouds; no height is given for
+      the objects themselves. The wire story turns this into "the meteors were about a mile above the ship" (doc-eveningstar-1904-03-09-observed-three-meteors).
+      Whether ''below the clouds'' meant in front of the cloud layer or only lower in the sky than the cloud bank is the
+      main point in dispute between later analyses.'
+details:
+  - text: 'Weather in the log at 6 a.m.: stratus moving from the north, amount 9 (of 10), having been 8 or 9 since 2 a.m.;
+      wind force 2 (light breeze from WSW, shifting to SW at 6:00); barometer 30.38; air 62, water 58; cloudy to fair. The
+      midnight-4 a.m. watch records bright moonlight.'
+    origin: source_text
+    ref: doc-usn-1904-02-28-uss-supply-deck-log
+    verification: verified
+  - text: 'The Sun was about 5 degrees below the eastern horizon at 6:10 local mean time (sunrise about 6:32), and the Moon,
+      91 per cent lit, had set in the west-north-west to north-west (computed).'
+    origin: computed
+    ref: ctx-astro-1904-02-28-uss-supply
+    verification: verified
+  - text: When first seen, the log says, they were like an "airship".
+    origin: source_text
+    ref: doc-usn-1904-02-28-uss-supply-deck-log
+    verification: verified
+    note: The log's own wording; "airship" in 1904 usage.
+  - text: Garvey sent a messenger to Schofield, whose message Schofield could not make out; when Schofield reached the bridge
+      the objects had been hidden for about half a minute.
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    verification: verified
+  - text: 'Schofield writes that the near approach to the surface and the flight away appear most remarkable, as their actual
+      size could not have been great, and that they came below the clouds and soared instead of keeping on a south-easterly
+      course, since the angular motion ceased and the colour faded as they rose.'
+    origin: source_text
+    ref: doc-mwr-1904-03-schofield-remarkable-meteors
+    pages: '115'
+    attributed_to: person:frank-h-schofield
+    verification: verified
+    note: Schofield's reading of the observers' accounts; see ana-schofield-1904-remarkable-meteors.
+  - text: 'The Supply, a Navy station vessel, was making passage from Honolulu to San Francisco (log header); the press says
+      from Guam for San Francisco. The log page is headed as under the command of Commander W. E. Sewell; the press calls
+      Schofield commanding (cf-usssupply-command).'
+    origin: source_text
+    ref: doc-usn-1904-02-28-uss-supply-deck-log
+    verification: verified
+summary: 'At about 6:10 a.m. on-board time on 28 February 1904, before sunrise, the officer of the deck of the U.S.S. Supply
+  (Acting Boatswain Frank Garvey) and two others saw three red objects near the horizon and below the clouds, coming
+  as a group from the north-west straight toward the Supply, in echelon: the largest in the lead, egg-shaped with a jagged
+  sharper end forward and an apparent area of about six suns, followed by two round ones of about twice and about once
+  the sun''s size. Nearing the Supply they seemed to soar, passing above the cloud layer (estimated at not over a mile) at
+  about 45 degrees elevation; their motion across the sky slowed and stopped at about 75 degrees in the west-north-west,
+  as if moving straight away from the earth, while the colour faded, and the clouds then hid them. They were in sight
+  over two minutes (Review) or about three minutes (log). The Supply was about 360 miles west-south-west of San Francisco,
+  bound there; Lieut. Frank H. Schofield, who arrived after they were hidden, reported them as three somewhat remarkable
+  meteors.'
+privacy:
+  names_removed: true
+  note: The two other observers are not named in any source. Garvey and Schofield are named in their official roles.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)
