@@ -1,0 +1,59 @@
+id: ctx-astro-1974-03-02-draguignan-dawn
+record_type: context
+layer: astronomy
+about:
+  - rpt-1974-03-02-draguignan-dawn-object
+site:
+  name: Draguignan town centre (hand-set)
+  lat: 43.536
+  lon: 6.464
+  uncertainty_mi: 1.5
+time_window:
+  start: 1974-03-02T06:00+01:00
+  end: 1974-03-02T08:30+01:00
+  timezone: CET (UTC+1)
+fact: Venus was 9.6 deg up at azimuth 121 at 06:00, 18.3 deg at 133 at 07:00 and 28.0 deg at 154 at 08:30. Astronomical
+  twilight began 05:34, nautical 06:08, civil 06:41; sunrise 07:09. Jupiter rose about 06:50 in the east; the Moon (55%
+  lit) and Mars and Saturn were below the horizon.
+rows:
+  - time_cet: 06:00
+    venus_alt: 9.6
+    venus_az: 121
+    sun_alt: -13.5
+  - time_cet: 06:30
+    venus_alt: 14.1
+    venus_az: 127
+    sun_alt: -8.0
+  - time_cet: 07:00
+    venus_alt: 18.3
+    venus_az: 133
+    sun_alt: -2.6
+  - time_cet: 07:30
+    venus_alt: 22.1
+    venus_az: 140
+    sun_alt: 2.7
+  - time_cet: 08:00
+    venus_alt: 25.3
+    venus_az: 147
+    sun_alt: 8.0
+  - time_cet: 08:30
+    venus_alt: 28.0
+    venus_az: 154
+    sun_alt: 13.1
+method: Skyfield with JPL DE421; topocentric apparent altitude/azimuth; no refraction; almanac twilight times. France kept
+  CET (UTC+1) all year until 1976.
+inputs:
+  - Observer 43.536 N, 6.464 E, 180 m (hand-set)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_draguignan1972_1974.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: The direction of the fire-service buildings from the witnesses' flat is not given. Says where Venus was, not
+  what the family saw.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)

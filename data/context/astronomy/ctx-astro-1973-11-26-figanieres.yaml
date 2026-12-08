@@ -1,0 +1,55 @@
+id: ctx-astro-1973-11-26-figanieres
+record_type: context
+layer: astronomy
+about:
+  - rpt-1973-11-26-figanieres-bright-object
+site:
+  name: Figanières village (hand-set)
+  lat: 43.569
+  lon: 6.497
+  uncertainty_mi: 1
+time_window:
+  start: 1973-11-26T18:00+01:00
+  end: 1973-11-26T18:30+01:00
+  timezone: CET (UTC+1)
+fact: At 18:15 Venus was 13.2 deg up at azimuth 215 (south-west) and Jupiter 24.6 deg up at 201; Mars was 33 deg up in the
+  east; the Moon (3% lit) set about 18:05. Civil twilight ended 17:32, nautical 18:08, astronomical 18:42.
+rows:
+  - time_cet: '18:00'
+    venus_alt: 14.7
+    venus_az: 212
+    jupiter_alt: 25.5
+    jupiter_az: 198
+    mars_alt: 30.8
+    mars_az: 107
+  - time_cet: '18:15'
+    venus_alt: 13.2
+    venus_az: 215
+    jupiter_alt: 24.6
+    jupiter_az: 201
+    mars_alt: 33.4
+    mars_az: 110
+  - time_cet: '18:30'
+    venus_alt: 11.6
+    venus_az: 218
+    jupiter_alt: 23.5
+    jupiter_az: 205
+    mars_alt: 35.9
+    mars_az: 113
+method: Skyfield with JPL DE421; topocentric apparent altitude/azimuth; no refraction; almanac twilight times. France kept
+  CET (UTC+1) all year until 1976.
+inputs:
+  - Observer 43.569 N, 6.497 E, 370 m (hand-set)
+  - JPL DE421 (skyfield-data)
+data_source:
+  - name: JPL DE421 ephemeris
+    license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_draguignan1972_1974.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: The article gives no direction of view, and the three earlier evenings are undated. Hills may hide a body 10-15
+  deg up in some directions.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude, Opus 5.5)

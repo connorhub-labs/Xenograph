@@ -78,7 +78,7 @@ Every analysis lists what complicates it. None is ranked.
 
 ## 6. Context
 
-Lumières dans la nuit no. 207 (`doc-ldln-1981-207-trans-en-provence`, read on the scan on 7 Dec 2026, pp. 11-17) is the group's own report; its wording matches the 'XYZ' account NT16 quotes. It gives a mistral where the Météo letter gives a south-east wind (`cf-trans81-wind`), and its cover is a drawing after a site photograph (`cf-trans81-ldln-cover`).
+Lumières dans la nuit no. 207 (`doc-ldln-1981-207-trans-en-provence`, read on the scan on 7 Dec 2026, pp. 11-17) is the group's own report; its wording matches the 'XYZ' account NT16 quotes. It gives a mistral where the Météo letter gives a south-east wind (`cf-trans81-wind`), and its cover is a drawing after a site photograph (`cf-trans81-ldln-cover`). Lagarde's comments (pp. 16-17) list earlier sightings within about 12 km; the four he describes, with three more from the press of 1973-74, are compiled as `evt-draguignan-area-sightings-1972-1974`.
 
 No context records yet. The Météo letter gives Le Luc at 17:00: 6.8 degrees, 30 % humidity, wind south-east 2 m/s, cloud 2/8, good visibility, no rain; heavy rain on 10-11 January and none afterwards until 17 February (NT16). The sources disagree on the light: "en plein jour" (NT16's conclusion) against "le soir tombant" (the XYZ account). A sunset computation and a sight-line check over the wall are open (`oq-trans81-sightline`).
 
