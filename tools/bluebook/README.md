@@ -52,6 +52,13 @@ Notes from 1955:
   digit).
 - NARA's copy repeats some frames (October and November 1955): drop the second frame from `nara_rows.tsv`.
 
+Notes from 1956:
+- The clean scan has no pages for 20 July to 12 September: those NARA pages are transcribed with all columns and
+  appended to `merged.tsv` with `reading: nara_listing`, `nara_page`, `file_no_final` and (optionally) `extractor`,
+  `struck` (note on a struck-through evaluation) and `remark: illegible: day|location|evaluation`. The generator then
+  cites NARA's copy and words what is not legible. Merge only the other NARA pages with the scan reading.
+- Faded film pages can be read far better after a gamma darkening of the rendered page.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape

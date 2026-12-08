@@ -206,7 +206,9 @@ def main():
     used, rep_ids, ana_ids, rolls_used = set(hand_built), [], [], set()
     stats = {"rows": 0, "case": 0, "not_case": 0, "with_file_no": 0, "names_removed": 0, "no_day": 0}
     page_row = {}
+    default_extractor = extractor
     for r in rows:
+        extractor = r.get("extractor") or default_extractor
         stats["rows"] += 1
         stats[r["section"]] = stats.get(r["section"], 0) + 1
         month = int(r["month"])
@@ -224,11 +226,16 @@ def main():
         used.add(rid)
         heading = f"{MONTH_NAMES[month - 1]} {year}"
         nara_only = r.get("reading") == "nara_only"
-        src = NARA_INDEX if nara_only else LISTING
+        # pages the clean scan lacks: the whole entry is read from NARA's copy of the listing
+        nara_list = r.get("reading") == "nara_listing"
+        src = NARA_INDEX if nara_only or nara_list else LISTING
+        flags = [x.strip() for x in (r.get("remark") or "").split(";")]
+        bad_day, bad_loc, bad_ev = (f"illegible: {k}" in flags for k in ("day", "location", "evaluation"))
+        no_day_words = "day not legible" if bad_day else "no day printed"
         if nara_only:
             pages = f"PDF p. {r['nara_page']}, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file {r['file_no']}"
         else:
-            pages = f"PDF p. {r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + f", entry {rowno}"
+            pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + f", entry {rowno}"
         file_no = (r.get("file_no_final") or "").strip()
         basis = r.get("file_no_basis") or ""
         BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
@@ -261,10 +268,13 @@ def main():
         else:
             stats["no_day"] += 1
             printed = (r.get("day") or "").strip()
-            start = {"as_written": f"{printed or 'no day printed'} (entry under the heading for {heading})", "value": f"{year}-{month:02d}",
+            start = {"as_written": f"{printed or no_day_words} (entry under the heading for {heading})", "value": f"{year}-{month:02d}",
                      "precision": "month", "status": "known", **vo}
         location = {"as_written": loc, "status": "known" if loc else "not_stated", "origin": "extracted", "ref": src,
                     "note": f"Read from the page image by {extractor} ({pages})."}
+        if bad_loc:
+            location["status"] = "known" if loc else "unknown"
+            location["note"] += " Part or all of the place is not legible on the copy read."
         if loc.count('"') % 2 == 1:
             location["as_written"] = loc.replace('"', "")
             location["note"] += " The listing types an unmatched quotation mark in this place name; it is left out here."
@@ -285,7 +295,10 @@ def main():
         report = {
             "id": rid, "record_type": "report", "source": "bluebook",
             "source_ref": {"document": src, "pages": pages, "also": [], "note":
-                           ("Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
+                           ("Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages for 20 July to 12 September 1956). The case file itself was not opened. "
+                            + BASIS_NOTE.get(basis, "")
+                            if nara_list else
+                            "Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
                             if nara_only else "Light record from Blue Book's own case listing (index only). The case file itself was not opened.")},
             "category": "not_stated",
             "observed": {"start": start},
@@ -296,7 +309,7 @@ def main():
             "record_meta": {"created": TODAY, "created_by": "xenograph (claude), bb-pilot", "extractor": extractor,
                             "derived_from": "tools/bluebook/generate.py from a transcription of the case listing (index only)"},
         }
-        if r.get("nara_page") and not nara_only:
+        if r.get("nara_page") and not nara_only and not nara_list:
             item = f"file {file_no}" if file_ok else "file number not read"
             report["source_ref"]["also"].append({"ref": NARA_INDEX, "pages": f"PDF p. {r['nara_page']}", "item": item,
                                                  "note": "NARA's copy of the same listing, with the Blue Book file number written in the margin. " + BASIS_NOTE.get(basis, ""),
@@ -317,6 +330,8 @@ def main():
             del report["source_ref"]["also"]
         details = []
         if obs:
+            if nara_list:
+                obs_clean = obs_clean.replace("a named private observer", "a private observer (name blacked out on this copy)")
             det = {"text": f"Observer column: {obs_clean}." if lint_ok(obs_clean) else "Observer column: a source named in the listing (as written).",
                    "origin": "extracted", "ref": src, "pages": pages,
                    "verification": "verified_ocr"}
@@ -330,6 +345,9 @@ def main():
         if info:
             stats["info"] = stats.get("info", 0) + 1
             details.append({"text": "The listing marks this entry '(INFO)' (information only).", "as_written": "INFO",
+                            "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
+        if bad_ev:
+            details.append({"text": "The evaluation cell is wholly or partly illegible on the copy read.",
                             "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
         if r["section"] == "not_case":
             details.append({"text": "Listed under additional reported sightings that Blue Book did not count as cases.",
@@ -348,13 +366,14 @@ def main():
                             "refs": [{"ref": src, "pages": pages, "verification": "verified_ocr"}]})
         if sensors:
             report["sensors"] = sensors
-        when = f"{day} {MONTH_NAMES[month - 1]} {year}" if day else f"{MONTH_NAMES[month - 1]} {year} (no day printed)"
-        place = prose_place(loc) if loc and lint_ok(loc) else "a place given in the listing"
+        when = f"{day} {MONTH_NAMES[month - 1]} {year}" if day else f"{MONTH_NAMES[month - 1]} {year} ({no_day_words})"
+        place = prose_place(loc) if loc and lint_ok(loc) else "a place not legible on the copy read" if bad_loc else "a place given in the listing"
         kind_word = "an additional reported sighting (not a case)" if r["section"] == "not_case" else "an entry marked information only" if info else "a case"
         report["summary"] = (f"Index-only record. Blue Book's case listing has {kind_word} dated {when} at {place}"
                              + (f", Blue Book file {file_no}" if file_ok else "") + ". The listing gives no description of what was seen;"
                              
                              + (" the Air Force evaluation is kept as a separate analysis." if ev else
+                                " and its evaluation is not legible on the copy read." if bad_ev else
                                 " and no evaluation for this entry."))
         if named:
             report["privacy"]["note"] = "The listing names a private observer; the name is left out."
@@ -377,16 +396,23 @@ def main():
             "author": {"type": "organization", "name": "U.S. Air Force, Project Blue Book"},
             "date": {"status": "not_stated", "note": "The case listing is undated; the evaluation date is on the record card, not read."},
             "method": "Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not read.",
-            "evidence_docs": [LISTING],
+            "evidence_docs": [src],
             "evaluation_as_written": ev,
             "points": [{"claim": f"Blue Book's case listing evaluates this entry as {gloss(ev)}.", "as_written": ev,
-                        "evidence": [{"ref": LISTING, "pages": pages, "verification": "verified_ocr"}],
+                        "evidence": [{"ref": src, "pages": pages, "verification": "verified_ocr"}],
                         "bearing": "supports", "verification": "verified_ocr"}],
             "limitations": "Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.",
             "verification": "verified_ocr",
             "record_meta": {"created": TODAY, "created_by": "xenograph (claude), bb-pilot", "extractor": extractor,
                             "derived_from": "tools/bluebook/generate.py from a transcription of the case listing"},
         }
+        if r.get("struck"):
+            ana["points"].append({"claim": r["struck"],
+                                  "evidence": [{"ref": NARA_INDEX, "pages": f"PDF p. {r['nara_page']}",
+                                                "verification": "verified_ocr"}],
+                                  "bearing": "complicates", "verification": "verified_ocr"})
+            if NARA_INDEX not in ana["evidence_docs"]:
+                ana["evidence_docs"].append(NARA_INDEX)
         if r.get("gross_file_no"):
             ana["points"].append({"claim": "A later list of the cases Blue Book left unexplained includes this file.",
                                   "evidence": [{"ref": "doc-patrickgross-2015-bluebook-unknowns-list",
