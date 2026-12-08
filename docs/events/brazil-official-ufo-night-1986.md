@@ -10,7 +10,7 @@ On the evening of 19 May 1986 a tower controller at São José dos Campos, the c
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 19 | 10 verified, 6 secondary_only, 2 verified_ocr, 1 located |
+| Documents | 24 | 13 verified, 6 secondary_only, 3 located, 2 verified_ocr |
 | People | 16 | 14 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
