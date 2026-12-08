@@ -116,6 +116,10 @@ def main():
             else:
                 a["file_no_unconfirmed"] = n.get("file_no", "")
             matched += 1
+            # the clean scan shows no day (blank or faded cell) but NARA's copy of the same line does
+            if not re.match(r"\s*\d{1,2}(?!\d)", a["day"]) and re.match(r"\s*\d{1,2}(?!\d)", n.get("day", "")) \
+                    and a["loc_agrees"] == "True":
+                a["day"], a["day_from"] = n["day"], "nara"
         report.append(f"month {m}: scan rows {len(A)}, NARA rows {len(N)}, aligned {matched}")
     # Gross unexplained list: matched to scan rows by date and place only (independent of the NARA reading)
     used = set()
@@ -182,7 +186,7 @@ def main():
                       f"{a['month']}/{a['day']} {a['location']}")
     cols = list(a_rows[0].keys())
     for extra in ["file_no", "file_no_unconfirmed", "nara_page", "nara_section", "day_agrees", "loc_agrees", "eval_agrees", "nara_location",
-                  "nara_evaluation", "align", "gross_file_no", "gross_place", "file_no_counted", "file_no_final", "file_no_basis", "reading"]:
+                  "nara_evaluation", "align", "gross_file_no", "gross_place", "file_no_counted", "file_no_final", "file_no_basis", "reading", "day_from"]:
         if extra not in cols:
             cols.append(extra)
     cols.remove("_i")

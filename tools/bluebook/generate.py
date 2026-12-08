@@ -90,7 +90,8 @@ def looks_like_name(obs):
     if re.search(MILITARY_WORDS + "|" + PILOT_WORDS + "|" + LAW_WORDS + "|" + OFFICIAL_WORDS + "|" + CIVILIAN_WORDS
                  + r"|\b(multiple|multi|various|several|unknown|newspaper|press|digest|magazine|letter|report|"
                  r"radar|photo|ltr|letter|bulletin|message|newsclipping|clipping|ground|air|stated|reported|scientist|meteor|inc|co|corp|company|laboratory|lab|rsch|research|university|observatory|club|"
-                 r"station|tower|crew|personnel|staff|family|students|employees|wire|news|times|journal)\b",
+                 r"station|tower|crew|personnel|staff|family|students|employees|wire|news|times|journal|"
+                 r"fsia|wx|official|visual|boys|eskimo|witnesses|miners|residents|observers|ship|boac)\b",
                  o, re.I):
         return False
     return bool(re.fullmatch(r"[A-Z][a-zA-Z'\-]+(,?\s*(&|and)?\s*[A-Z][a-zA-Z'\-]+){0,3}", o))
@@ -117,7 +118,8 @@ def gloss(ev):
     e = ev.upper()
     parts = [p.strip() for p in re.split(r"\|", e) if p.strip()]
     if len(parts) > 1:
-        return "two or more evaluations, numbered in the listing"
+        return "two or more evaluations, " + ("numbered in the listing" if re.match(r"1\.", parts[0])
+                                              else "one for each observer line in the listing")
     if re.search(r"UNI\w*DENTIFIED", e) or "UNKNOWN" in e:
         return "unidentified"
     if "INSUFFICIENT" in e:
@@ -130,7 +132,7 @@ def gloss(ev):
         return "an astronomical source (star, planet or similar)"
     if "BALLOON" in e:
         return "a balloon"
-    if "AIRCRAFT" in e:
+    if "AIRCRAFT" in e or e.startswith("A/C"):
         return "a plane"
     if "SATELLITE" in e:
         return "a satellite"
@@ -239,6 +241,7 @@ def main():
         if named and "[name]" not in obs:
             obs_clean = "a named private observer" + (" " + " ".join(re.findall(r"\(.*?\)", obs)) if "(" in obs else "")
         remarks = [x.strip() for x in (r.get("remark") or "").split(";") if x.strip()]
+        info = any(x.upper() == "INFO" for x in remarks)
         ev = (r.get("evaluation") or "").strip()
         vo = {"origin": "extracted", "extractor": extractor, "ref": src, "pages": pages, "verification": "verified_ocr"}
 
@@ -248,9 +251,14 @@ def main():
                      "precision": "day" if re.fullmatch(r"\s*\d{1,2}\s*", r["day"]) else "range", "status": "known", **vo}
             if start["precision"] == "range":
                 start["note"] = "The listing gives more than one day; value is the first."
+            if r.get("day_from") == "nara":
+                start["ref"], start["pages"] = NARA_INDEX, f"PDF p. {r['nara_page']}"
+                start["note"] = ("No day is legible beside this entry in the clean scan; the day is read from NARA's copy "
+                                 "of the same listing.")
         else:
             stats["no_day"] += 1
-            start = {"as_written": f"no day printed (entry under the heading for {heading})", "value": f"{year}-{month:02d}",
+            printed = (r.get("day") or "").strip()
+            start = {"as_written": f"{printed or 'no day printed'} (entry under the heading for {heading})", "value": f"{year}-{month:02d}",
                      "precision": "month", "status": "known", **vo}
         location = {"as_written": loc, "status": "known" if loc else "not_stated", "origin": "extracted", "ref": src,
                     "note": f"Read from the page image by {extractor} ({pages})."}
@@ -316,6 +324,10 @@ def main():
             if rm.upper() in ("CASE MISSING", "CARDS MISSING"):
                 details.append({"text": f"The listing marks this entry '{rm.upper()}'.", "as_written": rm.upper(),
                                 "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
+        if info:
+            stats["info"] = stats.get("info", 0) + 1
+            details.append({"text": "The listing marks this entry '(INFO)' (information only).", "as_written": "INFO",
+                            "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
         if r["section"] == "not_case":
             details.append({"text": "Listed under additional reported sightings that Blue Book did not count as cases.",
                             "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
@@ -335,10 +347,12 @@ def main():
             report["sensors"] = sensors
         when = f"{day} {MONTH_NAMES[month - 1]} {year}" if day else f"{MONTH_NAMES[month - 1]} {year} (no day printed)"
         place = prose_place(loc) if loc and lint_ok(loc) else "a place given in the listing"
-        kind_word = "an additional reported sighting (not a case)" if r["section"] == "not_case" else "a case"
+        kind_word = "an additional reported sighting (not a case)" if r["section"] == "not_case" else "an entry marked information only" if info else "a case"
         report["summary"] = (f"Index-only record. Blue Book's case listing has {kind_word} dated {when} at {place}"
                              + (f", Blue Book file {file_no}" if file_ok else "") + ". The listing gives no description of what was seen;"
-                             " the Air Force evaluation is kept as a separate analysis.")
+                             
+                             + (" the Air Force evaluation is kept as a separate analysis." if ev else
+                                " and no evaluation for this entry."))
         if named:
             report["privacy"]["note"] = "The listing names a private observer; the name is left out."
         if r.get("existing_report"):
