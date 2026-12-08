@@ -1,28 +1,182 @@
 id: evt-harwood-island-beam-1969
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Harwood Island, New South Wales: beam of light over sugar cane and a nearby object'
+title: 'Harwood Island, New South Wales, 20 April 1969: a beam of light over sugar cane and a nearby object'
 category: uap
 period:
-  start:
-    as_written: April 20th, 1969
-    value: '1969-04-20'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-chalker-1998-trace-review-nest-milieu
-description: 'At about 7.30 p.m. on 20 April 1969 a woman walking at Harwood Island on the Clarence River saw cane rustling
-  violently on a still night, a powerful beam of light that seemed to draw her towards it, then a dark grey object with
-  coloured inner lights 40-50 ft away just above the cane; a woman and her daughter fishing near the Harwood bridge saw
-  a bright red light about half an hour later (Bill Chalker, Project 1947 trace review, 1998, from the witness''s letter
-  some years later). Basterfield''s 2005 catalogue lists Harwood Island under May 1969. Not compiled yet: these details
-  come only from the records that mention it.'
+  start: '1969-04-20'
+  end: '1969-04-20'
+  note: The date Chalker gives. Basterfield lists May 1969. The account surfaced some years later; the timeline runs on
+    to 2020.
+region: Harwood Island, Clarence River, northern New South Wales, Australia
+write_up: docs/events/harwood-island-beam-1969.md
+description: At about 7.30 p.m. on 20 April 1969 a woman walking at Harwood Island reported cane waving violently on a still
+  night, a powerful beam of light that turned towards her and a feeling of being lifted and drawn to it, then a dark grey
+  helmet-shaped object with coloured light a little above the cane, 40 to 50 ft away, for about a minute. A woman and her
+  daughter fishing nearby reported a red light over the Harwood bridge around 8 p.m. The account reached Bill Chalker by
+  letter some years later; he published it in 1998. One catalogue dates it May 1969. No official, press or skeptical account
+  was found.
 referenced_by:
   - doc-chalker-1998-trace-review-nest-milieu
   - doc-chalker-2007-01-12-ufoic-1969-north-coast
   - doc-basterfield-2005-05-15-trace-catalogue
-members: {}
+members:
+  reports:
+    - rpt-1969-04-20-harwood-island-beam
+    - rpt-1969-04-20-harwood-bridge-red-light
+  documents:
+    - doc-chalker-1998-trace-review-nest-milieu
+    - doc-basterfield-chalker-1998-trace-catalogue-index
+    - doc-basterfield-2005-05-15-trace-catalogue
+    - doc-chalker-2007-01-12-ufoic-1969-north-coast
+    - doc-chalker-2019-03-10-beaufort-1969
+    - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  people:
+    - witness:harwood-1969-woman
+    - group:harwood-1969-bridge-anglers
+    - person:bill-chalker
+    - person:keith-basterfield
+  analyses:
+    - ana-chalker-1998-harwood-bridge-light
+    - ana-chalker-1998-harwood-bears-on-bungawalbyn
+timeline:
+  - when: 20 April 1969, about 7.30 p.m.
+    start: 1969-04-20T19:30
+    what: A woman walking at Harwood Island reports moving cane, a beam of light and an object above the cane.
+    records:
+      - rpt-1969-04-20-harwood-island-beam
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: 20 April 1969, about 8 p.m.
+    start: 1969-04-20T20:00
+    what: A woman and her daughter fishing report a red light over the Harwood bridge.
+    records:
+      - rpt-1969-04-20-harwood-bridge-red-light
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: February 1998
+    start: 1998-02
+    what: Chalker publishes the account, saying the woman wrote to him some years after the event.
+    records:
+      - doc-chalker-1998-trace-review-nest-milieu
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: verified_primary
+  - when: May 2005
+    start: '2005-05-15'
+    what: Basterfield's catalogue lists the case under May 1969 and adds the witness's view that some cane was flattened.
+    records:
+      - doc-basterfield-2005-05-15-trace-catalogue
+    sources:
+      - ref: doc-basterfield-2005-05-15-trace-catalogue
+        strength: verified_primary
+  - when: January 2007
+    start: '2007-01-12'
+    what: Chalker writes that UFOIC investigated the encounter.
+    records:
+      - doc-chalker-2007-01-12-ufoic-1969-north-coast
+    sources:
+      - ref: doc-chalker-2007-01-12-ufoic-1969-north-coast
+        strength: verified_primary
+  - when: September 2020
+    start: '2020-09-19'
+    what: Chalker republishes the account with a drawing based on the witness's sketch and description.
+    records:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: verified_primary
+conflicts:
+  - id: cf-harwood69-date
+    record: evt-harwood-island-beam-1969
+    field: date
+    description: Which month the encounter took place.
+    status: open
+    candidates:
+      - value: 20 April 1969
+        refs:
+          - doc-chalker-1998-trace-review-nest-milieu
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - value: May 1969
+        refs:
+          - doc-basterfield-2005-05-15-trace-catalogue
+    next_step: The witness's letter or the UFOIC file.
+  - id: cf-harwood69-shape
+    record: evt-harwood-island-beam-1969
+    field: shape
+    description: How the object is described.
+    status: open
+    candidates:
+      - value: helmet shaped, with a brim and a head part (the witness's account)
+        refs:
+          - doc-chalker-1998-trace-review-nest-milieu
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - value: a disc-shaped object (short summaries)
+        refs:
+          - doc-chalker-2019-03-10-beaufort-1969
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    next_step: The witness's sketch and letter.
+open_questions:
+  - id: oq-harwood69-letter
+    question: When did the woman write to Chalker, and what do the letter and sketch say?
+    records:
+      - evt-harwood-island-beam-1969
+    next_sources:
+      - doc-chalker-1998-trace-review-nest-milieu
+  - id: oq-harwood69-ufoic
+    question: What did the UFOIC inquiry find, and did anyone examine the cane?
+    records:
+      - evt-harwood-island-beam-1969
+    next_sources:
+      - doc-chalker-2007-01-12-ufoic-1969-north-coast
+  - id: oq-harwood69-press
+    question: Did the Grafton Daily Examiner or Maclean papers print anything in April or May 1969?
+    records:
+      - evt-harwood-island-beam-1969
+    next_sources:
+      - doc-dailyexaminer-1969-04-19-bungawalban-crop
+claims_ledger:
+  - claim: A woman saw an object above cane at Harwood Island after a beam of light
+    status_as_written: one witness, by letter some years later; known only through Chalker's account and one catalogue entry
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+      - doc-basterfield-2005-05-15-trace-catalogue
+  - claim: She felt herself being lifted
+    status_as_written: her account as Chalker gives it; he adds she found herself still on the ground
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+  - claim: Cane was flattened
+    status_as_written: the witness was sure of it but did not check (Basterfield); no one is reported to have examined the
+      site
+    refs:
+      - doc-basterfield-2005-05-15-trace-catalogue
+  - claim: The bridge light was the same thing
+    status_as_written: called a weak connection by Chalker
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+narrative_drift:
+  - topic: shape
+    earliest: a large helmet-shaped object (1998)
+    later: a disc-shaped object in short summaries (2007 text repeated in 2019 and 2020)
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+      - doc-chalker-2019-03-10-beaufort-1969
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - topic: date
+    earliest: 20 April 1969 (1998)
+    later: May 1969 in the 2005 catalogue
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+      - doc-basterfield-2005-05-15-trace-catalogue
+  - topic: physical effect
+    earliest: cane movement only (1998 account)
+    later: the witness sure of some flattening, unverified (2005)
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+      - doc-basterfield-2005-05-15-trace-catalogue
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude, Opus 5.5)
+  updated: '2026-12-08'
