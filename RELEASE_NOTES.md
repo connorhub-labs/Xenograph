@@ -1,14 +1,11 @@
-# v0.81.0
+# v0.82.0
 
-Two topic hubs (cover-up claims, Roswell) and finer depth labels in the Books and media list. No new worked events.
+3 build branches merged. No new worked events.
 
-- **Cover-up claims hub (`hub-coverup`).** New topic `top-cover-up-claims` with a write-up (`docs/topics/cover-up-claims.md`). It holds 7 claims, 6 of them new (Air Force withholding, Robertson panel policy, Blue Book as a front, Condon study predetermined, CIA concealment, concealed crash-retrieval programs). Adds 9 analyses, 14 documents, 10 people and a stub (`evt-caus-v-nsa-foia-1980`). Topic members: 35 events, 52 documents, 41 analyses, 56 people, 4 collections; 22 gaps are listed. **Not done:** `clm-robertson-panel-set-ufo-policy` has no proponent or critic analysis and `clm-cia-concealed-ufo-role` no critic analysis; of the 14 new documents, 10 are `located` or `known_unlocated`; no academic history has been read for its view of these claims; the new stub is not compiled.
-- **Roswell hub (`hub-roswell`).** New topic `top-roswell` with a write-up (`docs/topics/roswell.md`) and 11 new claims. Adds 8 analyses, 47 documents, 23 people, a stub for the 2002 dig (`evt-roswell-dig-2002`) and additions to `evt-roswell-1947`. Topic members: 10 events, 96 documents, 41 analyses, 59 people, 2 collections; 19 gaps are listed. **Not done:** of the 47 new documents, only 9 were read (`verified` or `verified_ocr`); 11 are `secondary_only` and 27 `located` or `known_unlocated`. `clm-roswell-reverse-engineering-corso` has no proponent or critic analysis and `clm-roswell-human-test-subjects` no proponent analysis. The hub was compiled before v0.80.0's part-reads of several Roswell books, and its claim versions do not yet draw on those pages. The new stub is not compiled.
-- **Depth labels (`mediadepth`).** A document that is part of a larger work now carries `part_of`, so reading a chapter or episode in full is no longer listed as reading the whole work. Full depth requires `availability.depth: read_in_full` (notes alone no longer count). Adds the schema field and a validator check. The list now shows 2 works read in full as a whole and 6 where one part was read in full.
+- **`seollm`.** Commits: Website: search engines, AI crawlers, static read-only API and search.
+- **`npfold6`.** Record files: 34 added, 31 changed. Commits: Fold in newspaper pages read 7 Dec 2026 (Kecksburg, Coyne, Walton, Shag Harbour, JAL 1628, O'Hare, Battle of LA).
+- **`mcpserver`.** Commits: MCP servers for AI assistants: local stdio (Python) and remote Streamable HTTP (Cloudflare Worker).
 
-Changes made while merging:
+Fold-in citation check (taken from the merged changes): `npfold6`: all 31 added or changed document records are cited by at least one other record under `data/`.
 
-- `doc-fawcett-greenwood-1984-clear-intent`: the v0.80.0 page reading (p. 239, figure 6 caption) and the hub's OCR reading (preface, p. 14) are recorded together; citations in `ana-fawcett-greenwood-1984-bolender-bypass` now carry their own verification, and the page for `clm-blue-book-a-front`'s first appearance moved into its note. The write-up now says "the pages read", not "the book", do not use the word "front".
-- Hub text that called Good (1988), Klass (1983), Randle and Schmitt (1991), Friedman and Berliner (1992) or *Witness to Roswell* unread or pointer-only now says they were read in part. The source-count figures in both write-ups were not recounted and are labelled as earlier counts.
-
-Fold-in citation check: each of the 61 new document records in the two hubs is cited by at least one other record under `data/`. The build jobs' own result files were not read, so sources they may name beyond the committed records are not checked.
+These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
