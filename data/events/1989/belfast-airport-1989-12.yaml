@@ -1,26 +1,101 @@
 id: evt-belfast-airport-1989-12
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Report near Belfast Airport, December 1989
 category: uap
+region: Near Belfast International Airport (Aldergrove), Northern Ireland
 period:
-  start:
-    as_written: December 1989
-    value: 1989-12
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-tna-2009-03-highlights-guide
-    note: March 2009 highlights guide.
-description: 'Investigation papers on a report near Belfast Airport in December 1989 (DEFE 24/1938 pp. 2-9; DEFE
-  31/179 pp. 209-217), opened March 2009. Not compiled yet: these details come only from the records that mention
-  it.'
+  start: 1989-12
+  end: 1989-12
 referenced_by:
   - col-tna-mod-ufo-files
   - doc-tna-2009-03-highlights-guide
   - doc-tna-defe-24-1938-1
-members: {}
+members:
+  reports:
+    - rpt-1989-12-belfast-international-airport
+  documents:
+    - doc-tna-2009-03-highlights-guide
+    - doc-tna-defe-24-1938-1
+    - doc-tna-defe-31-179-1
+    - doc-tna-defe-24-1949-1
+    - doc-dailymail-2009-03-22-mod-informed-ministers-ufo-scotland
+    - doc-ulsterstar-2008-10-24-glenavy-ufo
+    - doc-bbc-2008-10-20-ni-ufo-files-released
+  analyses:
+    - ana-mod-1990-belfast-airport-weapon-discharge
+timeline:
+  - when: Dec 1989
+    start: 1989-12
+    what: A report of a missile-shaped object with a muffled bang near Belfast Airport (day not stated).
+    records:
+      - rpt-1989-12-belfast-international-airport
+    sources:
+      - ref: doc-dailymail-2009-03-22-mod-informed-ministers-ufo-scotland
+        strength: secondary_only
+  - when: Oct 2008
+    start: '2008-10-20'
+    what: Second release of MoD files; press accounts mention three objects near the airport in December 1989 and January 1990, and quote MoD letters about a muffled sound.
+    sources:
+      - ref: doc-bbc-2008-10-20-ni-ufo-files-released
+        strength: verified_primary
+      - ref: doc-ulsterstar-2008-10-24-glenavy-ufo
+        strength: verified_ocr_or_transcription
+  - when: Mar 2009
+    start: '2009-03'
+    what: The National Archives' highlights guide points to investigation papers in DEFE 24/1938 and DEFE 31/179.
+    sources:
+      - ref: doc-tna-2009-03-highlights-guide
+        strength: verified_primary
+conflicts:
+  - id: cf-belfast-year
+    record: rpt-1989-12-belfast-international-airport
+    field: observed.start
+    description: When the report with the muffled sound near the airport was made.
+    status: open
+    candidates:
+      - value: December 1989
+        refs:
+          - doc-dailymail-2009-03-22-mod-informed-ministers-ufo-scotland
+          - doc-tna-2009-03-highlights-guide
+        note: The guide dates the airport investigation without mentioning a bang.
+      - value: '1990'
+        refs:
+          - doc-ulsterstar-2008-10-24-glenavy-ufo
+        note: Wording of the 2008 article; it may be a different report.
+open_questions:
+  - id: oq-belfast-file
+    question: What do the investigation papers say (DEFE 24/1938 pp. 2-9, DEFE 31/179 pp. 209-217)? They were not read; The National Archives asks for a sign-in or fee to download.
+    records:
+      - doc-tna-defe-24-1938-1
+      - doc-tna-defe-31-179-1
+  - id: oq-belfast-police
+    question: Did the Royal Ulster Constabulary investigate, and what did it find?
+    records:
+      - ana-mod-1990-belfast-airport-weapon-discharge
+  - id: oq-belfast-three
+    question: Is this one of the three objects near the airport in December 1989 and January 1990, and what were the other two?
+    records:
+      - doc-bbc-2008-10-20-ni-ufo-files-released
+      - doc-tna-defe-24-1949-1
+claims_ledger:
+  - claim: A missile-shaped object and a muffled bang were reported near the airport.
+    status_as_written: Second-hand; the file was not read
+    independent_sources: One press list for the shape; a second article for the sound only
+    refs:
+      - doc-dailymail-2009-03-22-mod-informed-ministers-ufo-scotland
+      - doc-ulsterstar-2008-10-24-glenavy-ufo
+narrative_drift:
+  - topic: what the file holds
+    earliest: October 2008 press, three objects near the airport in December 1989 and January 1990, and a muffled sound.
+    later: March 2009, one investigation of a report in December 1989 (TNA guide); the Daily Mail, a missile-shaped object with a muffled bang.
+    refs:
+      - doc-bbc-2008-10-20-ni-ufo-files-released
+      - doc-ulsterstar-2008-10-24-glenavy-ufo
+      - doc-tna-2009-03-highlights-guide
+      - doc-dailymail-2009-03-22-mod-informed-ministers-ufo-scotland
+write_up: docs/events/belfast-airport-1989.md
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
