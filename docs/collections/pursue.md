@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 506 located, 38 verified, 9 verified_ocr |
-| Events | 135 | 128 stubs, 7 compiled |
+| Documents | 553 | 501 located, 42 verified, 10 verified_ocr |
+| Events | 134 | 125 stubs, 9 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -50,8 +50,8 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 - New Mexico items: the Roswell teletype, a 1950 green fireballs memo and the 1964 Socorro case (Albuquerque Journal). (`doc-abqjournal-2026-05-10-new-mexico`)
 - A NASA copy of the 1999 French COMETA report. (`doc-cometa-1999-ufos-and-defense`)
 
-- **Records listed (files and documents about the release):** 158 (153 located, 3 verified_ocr, 2 verified)
-- **Events with files in this release (49):** `evt-roswell-1947`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-greece-2024`, `evt-gulf-of-aden-2024-07-14`, `evt-gulf-of-aden-2020-09-04` and 24 more
+- **Records listed (files and documents about the release):** 158 (149 located, 5 verified, 4 verified_ocr)
+- **Events with files in this release (48):** `evt-roswell-1947`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-greece-2024`, `evt-gulf-of-aden-2024-07-14`, `evt-gulf-of-aden-2020-09-04` and 23 more
 - **Coverage:** `doc-debrief-2026-05-08-pursue-launch`, `doc-ap-2026-05-08-pentagon-ufo-files`, `doc-twz-2026-05-08-shrugging`, `doc-tnw-2026-05-08-pursue-redacted`, `doc-aljazeera-2026-05-08-make-up-own-minds`, `doc-thewrap-2026-05-08-pursue-statements`, `doc-burlison-2026-05-08-press-release`, `doc-engadget-2026-05-08-ufo-website`, `doc-sciam-2026-05-08-skeptics`, `doc-abqjournal-2026-05-10-new-mexico`, `doc-blackvault-2026-05-11-pursue-archive`, `doc-defensescoop-2026-05-14-first-pursue-drop`, `doc-theweek-2026-05-18-dud-disclosure`
 - **Where sources disagree:** `cf-pursue-r01-count`
 
@@ -62,7 +62,7 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
-- **Records listed (files and documents about the release):** 64 (64 located)
+- **Records listed (files and documents about the release):** 64 (63 located, 1 verified)
 - **Events with files in this release (17):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
@@ -279,12 +279,11 @@ One per incident with a specific place and date, in date order; each needs compi
 - East China Sea observation, 9 June 2021 (`evt-east-china-sea-2021-06-09`)
 - Gulf of Oman encounter, 8 September 2021 (`evt-gulf-of-oman-2021-09-08`)
 - 'Triangle Orbs', northeastern United States, November 2021 (`evt-northeastern-triangle-orbs-2021-11`)
-- Iraq, 2022 (unresolved UAP report) (`evt-iraq-2022`)
+- Iraq, 20 May 2022 (mission report and circled still) (`evt-iraq-2022`)
 - Kazakhstan, 2022 (report) (`evt-kazakhstan-2022`)
 - Colorado Springs object, February 2022 (`evt-colorado-springs-2022-02`)
 - 'Red Orb Rotation', northeastern United States, March 2022 (`evt-northeastern-red-orb-2022-03`)
 - Iraq, 6 May 2022 (mission report) (`evt-iraq-2022-05-06`)
-- Iraq, 20 May 2022 (mission report) (`evt-iraq-2022-05-20`)
 - Syria, 29 May 2022 (mission report) (`evt-syria-2022-05-29`)
 - Syria, 31 July 2022 (mission report) (`evt-syria-2022-07-31`)
 - Four objects in formation off Iran, 26 August 2022 (`evt-iran-formation-2022-08-26`)

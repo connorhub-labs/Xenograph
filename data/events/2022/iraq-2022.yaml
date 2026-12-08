@@ -1,26 +1,190 @@
 id: evt-iraq-2022
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Iraq, 2022 (unresolved UAP report)
-category: uap
-period:
-  start:
-    as_written: N/A
-    value: '2022'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr020
-description: 'An unresolved UAP report; the catalog says: "The United States Central Command submitted a report
-  of an unidentified anomalous phenomenon (UAP) to the All-domain Anomaly Resolution Office (AARO) consisting of
-  a still image derived from a U.S. military system in 2022." Place: Iraq (catalog place; the title says Kuwait).
-  Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE
-  catalog has been checked.'
+title: Object seen from a U.S. reconnaissance mission over Iraq, 20 May 2022 (mission report and circled still)
 referenced_by:
   - col-pursue
+  - doc-pursue-dow-uap-d012
   - doc-pursue-dow-uap-pr020
-members: {}
+description: A declassified U.S. mission report records that at 2043Z on 20 May 2022 a screener observed one unidentified
+  object fly north to north-east, followed it as long as possible and could not identify it. The release catalog pairs the
+  report (DOW-UAP-D012) with a still image (DOW-UAP-PR020) on which the original reporter circled a small elongated mark
+  in red. The PR020 title says Kuwait while its catalog place says Iraq. Released in PURSUE Release 01 on 8 May 2026; no
+  later analysis of the object was found.
+period:
+  start: '2022-05-20'
+  end: '2022-05-20'
+region: Iraq (partly redacted military grid)
+category: uap
+write_up: docs/events/iraq-2022.md
+members:
+  reports:
+    - rpt-2022-05-20-iraq-uap
+  documents:
+    - doc-pursue-dow-uap-d012
+    - doc-pursue-dow-uap-pr020
+    - doc-pursue-catalog-2026
+    - doc-metabunk-2026-05-pursue-release-1-thread
+  analyses:
+    - ana-dow-2026-iraq-may-2022-unresolved
+    - ana-metabunk-2026-iraq-may-2022-location
+timeline:
+  - when: 20 May 2022, 0542Z
+    start: '2022-05-20'
+    what: The mission takes off late from OKAS with communication issues.
+    records:
+      - rpt-2022-05-20-iraq-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d012
+        strength: verified_primary
+  - when: 20 May 2022, 0927Z-2121Z
+    start: '2022-05-20'
+    what: The aircraft is on its reconnaissance task (full-motion video and signals collection) for a supported unit given
+      as MAG.
+    records:
+      - rpt-2022-05-20-iraq-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d012
+        strength: verified_primary
+  - when: 20 May 2022, 2043Z
+    start: '2022-05-20'
+    what: 'Initial contact: one object flies north to north-east; followed as long as possible; no positive identification.'
+    records:
+      - rpt-2022-05-20-iraq-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d012
+        strength: verified_primary
+  - when: 21 May 2022, 0036Z
+    start: '2022-05-21'
+    what: The aircraft lands at OKAS.
+    records:
+      - rpt-2022-05-20-iraq-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d012
+        strength: verified_primary
+  - when: 8-17 Oct 2025
+    start: '2025-10-08'
+    what: USCENTCOM declassifies the report and recommends release (8 October); pages are stamped approved for release to
+      AARO (17 October).
+    records:
+      - doc-pursue-dow-uap-d012
+      - doc-pursue-dow-uap-pr020
+    sources:
+      - ref: doc-pursue-dow-uap-d012
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr020
+        strength: verified_primary
+  - when: 10 Mar 2026
+    start: '2026-03-10'
+    what: The still is cleared for open publication by the Office of Prepublication and Security Review.
+    records:
+      - doc-pursue-dow-uap-pr020
+    sources:
+      - ref: doc-pursue-dow-uap-pr020
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report and the still.
+    records:
+      - ana-dow-2026-iraq-may-2022-unresolved
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: 12-13 May 2026
+    start: '2026-05-12'
+    what: Metabunk posters note the Kuwait/Iraq mismatch in the catalog and offer a reason.
+    records:
+      - ana-metabunk-2026-iraq-may-2022-location
+    sources:
+      - ref: doc-metabunk-2026-05-pursue-release-1-thread
+        strength: verified_primary
+conflicts:
+  - id: cf-iraq22-place
+    record: doc-pursue-dow-uap-pr020
+    field: place
+    description: Where the report is from.
+    status: open
+    candidates:
+      - value: Kuwait (file title of PR020)
+        refs:
+          - doc-pursue-dow-uap-pr020
+      - value: Iraq (catalog place field; title of the mission report D012)
+        refs:
+          - doc-pursue-dow-uap-pr020
+          - doc-pursue-dow-uap-d012
+    related_analyses:
+      - ana-metabunk-2026-iraq-may-2022-location
+    next_step: '"Lean: the contact was over Iraq, by the mission report; OKAS and the Kuwait title may reflect where the
+      unit was based. Next: an AARO case card, if one is published."'
+  - id: cf-iraq22-direction
+    record: rpt-2022-05-20-iraq-uap
+    field: features.motion
+    description: How the direction of travel is worded.
+    status: open
+    candidates:
+      - value: flew north to north-east (mission report; catalog entry for D012)
+        refs:
+          - doc-pursue-dow-uap-d012
+      - value: moving "from north to northeast" (catalog entry for PR020)
+        refs:
+          - doc-pursue-dow-uap-pr020
+    next_step: '"Lean: the mission report wording, a heading between north and north-east. Next: none."'
+open_questions:
+  - id: oq-iraq22-pairing
+    question: Is the circled still a frame of the 2043Z contact? It shows no legible date, time or position, and the mission
+      report mentions no still; the pairing rests on the release catalog.
+    records:
+      - doc-pursue-dow-uap-pr020
+      - doc-pursue-dow-uap-d012
+    next_sources:
+      - doc-pursue-catalog-2026
+  - id: oq-iraq22-video
+    question: Does full-motion video of the contact exist, and was it ever reviewed by AARO?
+    records:
+      - rpt-2022-05-20-iraq-uap
+    next_sources:
+      - doc-pursue-catalog-2026
+  - id: oq-iraq22-dark-mark
+    question: The still also carries a small dark mark right of centre, outside the red outline (compiler viewing); no source
+      says what it is.
+    records:
+      - doc-pursue-dow-uap-pr020
+    next_sources:
+      - doc-pursue-dow-uap-pr020
+  - id: oq-iraq22-disposition
+    question: Has AARO issued any finding on this report? None was found.
+    records:
+      - ana-dow-2026-iraq-may-2022-unresolved
+    next_sources:
+      - doc-pursue-catalog-2026
+claims_ledger:
+  - claim: One unidentified object was observed flying north to north-east at 2043Z on 20 May 2022.
+    status_as_written: Stated in the mission report; no corroborating report found.
+    refs:
+      - doc-pursue-dow-uap-d012
+  - claim: The circled still shows that object.
+    status_as_written: Rests on the release catalog pairing; neither file says so itself.
+    refs:
+      - doc-pursue-dow-uap-pr020
+narrative_drift:
+  - topic: Observer
+    earliest: a screener (mission report, 2022)
+    later: a U.S. military operator or observer (2026 catalog)
+    refs:
+      - doc-pursue-dow-uap-d012
+      - doc-pursue-dow-uap-pr020
+  - topic: Direction
+    earliest: fly north to north-east (mission report)
+    later: moving from north to northeast (PR020 catalog text)
+    refs:
+      - doc-pursue-dow-uap-d012
+      - doc-pursue-dow-uap-pr020
+  - topic: Place
+    earliest: grid in square 38S MC (mission report)
+    later: Iraq (catalog place); Kuwait (PR020 title)
+    refs:
+      - doc-pursue-dow-uap-d012
+      - doc-pursue-dow-uap-pr020
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
