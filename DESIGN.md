@@ -90,7 +90,7 @@ xenograph/
 ├── validate/                ← schema validation + neutrality lint
 ├── mcp/                     ← MCP server   (planned, not built)
 └── .github/workflows/       ← validate on every push; release.yml tags a release when VERSION changes
-                               (Hugging Face publishing runs on the archive host, not in GitHub Actions)
+                               (Hugging Face publishing runs as a separate publishing job, not in GitHub Actions)
 ```
 
 Records are sharded by source and year so that no folder grows to hundreds of thousands of files.
@@ -437,7 +437,7 @@ This is the highest-value part for AI analysis. Build it after the first source 
 
 ## 12. Open questions
 
-- GitHub: repo `connorhub-labs/Xenograph` (drafts go through the private `a private staging repository`). Hugging Face: `xenograph-org/xenograph`.
+- GitHub: repo `connorhub-labs/Xenograph` (drafts go through a private staging repository). Hugging Face: `xenograph-org/xenograph`.
 - Blue Book route: which digitized copy of the case files to point at (NARA catalog vs. other mirrors).
 - Geocoder choice: offline GeoNames (reproducible) vs an API (more accurate).
 - Whether `as_written` snippets are allowed per source, or pointer-only.

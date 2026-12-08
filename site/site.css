@@ -192,7 +192,7 @@ a.chip-link:hover { text-decoration: underline; color: var(--ink); }
 .toc ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .toc a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; background: var(--panel); border-radius: var(--r); color: var(--sec); font-size: 14px; font-weight: 500; text-decoration: none; }
 .toc a:hover { color: var(--ink); background: var(--line); }
-/* event pages: the sidebar's table of contents stays in view; the inline one serves phones */
+/* event pages: the sidebar's table of contents stays in view (wide screens); the inline one serves phones */
 .with-side.has-toc .side-col { align-self: stretch; align-content: start; }
 .toc-side { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto; }
 .toc-side ul { list-style: none; margin: 0; padding: 0; }

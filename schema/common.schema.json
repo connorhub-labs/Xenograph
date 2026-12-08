@@ -3,6 +3,7 @@
   "$id": "urn:xenograph:schema:common",
   "title": "Xenograph shared definitions",
   "$defs": {
+    "internalNotes": {"description": "Working notes: how a copy was obtained, access details, relative paths in a private evidence copy. Left out of the website, the JSON API, SQLite and Parquet. NOT secret: the YAML is in the public repository, so no names, contacts, private hosts, user-profile paths or credentials.", "anyOf": [{"type": "string"}, {"type": "array", "items": {"type": "string"}}]},
     "date": {
       "description": "ISO 8601 date or partial date (YYYY, YYYY-MM, YYYY-MM-DD), or date-time with offset.",
       "type": "string",

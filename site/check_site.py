@@ -46,6 +46,7 @@ Checks:
     pages marked for indexing, each with a search type; event, report, document, person, topic, claim and collection
     pages are indexed; the search page has every type filter and the year, country, event-depth and source-depth
     filters; data/ids.json lists every record ID, each pointing at an existing page
+  * internal_notes: no output file has the field or its wording
   * hidden categories (no compiled events): no page links to them, their pages are noindex and they are not in
     any sitemap or llms.txt; shown categories are linked from the home page
 
@@ -414,6 +415,42 @@ def check(out, site):
             for h, txt in p.anchors:
                 if h == href and txt not in (pid, f"{pid} {' '.join(label.split())}"):
                     errors.append(f"{prel}: link to {pid} reads {txt!r} (expected its ID / label)")
+    errors += check_internal_notes(out, site)
+    return errors
+
+
+def check_internal_notes(out, site):
+    """internal_notes (build.PRIVATE_FIELDS) never reaches the output: not as a field, and none of its wording."""
+    probes = {}   # a long plain run of each note (survives HTML / JSON escaping) -> record path
+    for dirpath, _d, files in os.walk(site.data_root):
+        for fn in files:
+            if not fn.endswith((".yaml", ".yml")):
+                continue
+            path = os.path.join(dirpath, fn)
+            with open(path, encoding="utf-8") as fh:
+                txt = fh.read()
+            if "internal_notes" not in txt:
+                continue
+            notes = (build_site.XB.yaml.safe_load(txt) or {}).get("internal_notes")
+            for note in [notes] if isinstance(notes, str) else notes or []:
+                run = max(re.findall(r"[A-Za-z0-9 ,.;:()_-]+", note), key=len, default="").strip()
+                if len(run) >= 24:
+                    probes[run] = os.path.relpath(path, site.data_root)
+    wording = re.compile("|".join(map(re.escape, sorted(probes, key=len, reverse=True)))) if probes else None
+    field = re.compile(r'(?:"|&quot;)internal_notes(?:"|&quot;)\s*:')
+    errors = []
+    for dirpath, _d, files in os.walk(out):
+        for fn in files:
+            if not fn.endswith((".html", ".json", ".txt", ".xml", ".js")):
+                continue
+            path = os.path.join(dirpath, fn)
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                txt = fh.read()
+            if field.search(txt):
+                errors.append(f"{os.path.relpath(path, out)}: carries an internal_notes field")
+            m = wording and wording.search(txt)
+            if m:
+                errors.append(f"{os.path.relpath(path, out)}: carries internal_notes wording from {probes[m.group(0)]}")
     return errors
 
 

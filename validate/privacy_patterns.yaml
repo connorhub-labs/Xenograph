@@ -1,0 +1,93 @@
+# Patterns for the privacy check (validate/privacy.py, run by validate/validate.py). A match is an ERROR.
+# Public text never mentions the people or machines behind the project, local paths or workflow words.
+#
+# Text is matched with runs of whitespace collapsed (and YAML's '' read as '), so a phrase wrapped over two lines is
+# still found. Python regex syntax; use (?i) for case-insensitive.
+# Legitimate hits go in privacy_allowlist.yaml with a reason. Prefer rewording.
+#
+# in_internal_notes: forbid  -> also refused inside a record's internal_notes. internal_notes is left out of the
+#                               website, API, SQLite and Parquet, but the YAML itself is in the public repository.
+# in_internal_notes: allow   -> refused everywhere else.
+
+# Files scanned (repository paths; ** = any depth). Records under data/ are always scanned.
+scan:
+  - "docs/**/*.md"
+  - "docs/**/*.yaml"
+  - "*.md"
+  - "llms.txt"
+  - "build/README_dataset.md"
+  - "tools/mcp/README.md"
+  - "site/*.py"
+  - "site/*.js"
+  - "site/*.css"
+  - "site/*.yaml"
+
+patterns:
+  # ------------------------------------------------------------- people behind the project
+  - id: maintainer-name
+    kind: person
+    in_internal_notes: forbid
+    regex: "\\bChris(?:'s|’s)|\\bChris\\b(?!['’]| [A-Z])|\\bChristopher Connor\\b|(?i:chris\\.connor)"
+  - id: maintainer-surname
+    kind: person
+    in_internal_notes: forbid
+    regex: "(?i:maintainers?)[ ,:(]{1,3}Connor\\b|\\bConnor,? (?:the )?maintainer\\b|\\bConnor(?:'s|’s)? (?:approved|approval|decided|phone|laptop|desktop|account|machine)\\b"
+  - id: maintainer-reference
+    kind: person
+    in_internal_notes: forbid
+    regex: "(?i)\\bmaintainer(?:'s|s'|’s) (?:evidence|local|copy|copies)\\b|\\bby the maintainer\\b|\\bCat Finder\\b"
+  - id: maintainer-device
+    kind: person or device
+    in_internal_notes: forbid
+    regex: "(?i)\\b(?:maintainer(?:'s|s'|’s)?|the project(?:'s)?) (?:phone|laptop|tablet|computer|PC|desktop|device|machine)\\b"
+  - id: database-account
+    kind: person or account
+    in_internal_notes: forbid
+    regex: "(?i)newspapers\\.com account\\b|\\b(?:the|our|his|my|maintainer(?:'s|s'|’s)|project(?:'s)?) (?:newspapers\\.com|newspaperarchive|ancestry|fold3|jstor|proquest|genealogybank|hathitrust|scribd|academia\\.edu|internet archive)(?:'s)? (?:account|subscription|login|sign-in)\\b|\\bmaintainer(?:'s|s'|’s) (?:\\S+ )?account\\b"
+
+  # ------------------------------------------------------------- machines and private hosts
+  - id: private-host
+    kind: private host
+    in_internal_notes: forbid
+    # connorhub-labs is the public GitHub owner of this repository and is not matched.
+    regex: "(?i)connorcentral|\\b[a-z0-9-]+\\.connorhub\\.com|\\bconnorhub\\b(?!-labs)"
+  - id: machine
+    kind: machine
+    in_internal_notes: allow
+    # Not matched on purpose: "Claude Desktop", "Dell Rd", Dell the publisher.
+    regex: "\\b[Tt]he Pi\\b|\\(Pi\\)|\\bRaspberry Pi\\b|\\bPi (?:evidence|store|copy|server|gateway)\\b|\\b[Tt]he Dell\\b(?! (?:Rd|Road|Books?|Publishing|paperback))|\\bDell (?:laptop|copy|copies|route|evidence|build|desktop)\\b|\\bdesktop (?:evidence|machine|store)\\b|\\bon the desktop\\b|\\(desktop\\)|\\bcompiling machine\\b|\\bproject server\\b|\\bevidence (?:store|folder)\\b"
+
+  # ------------------------------------------------------------- local paths
+  - id: user-path
+    kind: local path
+    in_internal_notes: forbid        # a user-profile path names the account holder
+    regex: "(?i)\\b[A-Z]:[\\\\/]+Users\\b|%USERPROFILE%|(?<![\\w.~/-])/(?:home|Users)/[A-Za-z]"
+  - id: local-path
+    kind: local path
+    in_internal_notes: allow
+    regex: "(?i)xenograph-evidence|xenograph-staging|/opt/research|(?<![\\w/.-])(?:pursue/)?txt/|\\bpursue/txt\\b|\\bSOURCES\\.tsv\\b|`np/`"
+
+  # ------------------------------------------------------------- workflow words
+  - id: workflow
+    kind: workflow word
+    in_internal_notes: allow
+    regex: "(?i)\\bmain chat\\b|\\bmajordomo\\b|\\bClaude Code job\\b|\\bjob(?:'s|’s)? (?:notes|brief|result|inventory)\\b|\\bthis job\\b|\\bresearch helpers?\\b|\\bhelper(?:'s|’s)\\b|\\bhelper[- ](?:read|reads|collected|notes|summar\\w+)\\b|\\bthe helper\\b|\\bby a helper\\b|\\b(?:sonnet|opus|fetch) helpers?\\b|\\bphase[- ][123] (?:brief|helper|research|notes)\\b|\\bNP-(?:QUEUE|NOTES)\\b"
+
+  # ------------------------------------------------------------- credentials and contacts
+  - id: vault-slot
+    kind: vault slot
+    in_internal_notes: forbid
+    regex: "(?i)\\bvault[ _-]slot\\b|\\bvault:[a-z0-9_.-]+|\\{\\{ ?vault\\b"
+  - id: email
+    kind: email address
+    in_internal_notes: forbid
+    # Published official contacts go in official_emails below.
+    regex: "(?<![\\w.+/-])[A-Za-z0-9._%+-]+@(?:[A-Za-z0-9-]+\\.)+(?:com|org|net|edu|gov|mil|int|io|info|uk|us|ca|au|nz|de|fr|be|br|it|es|se|no|dk|nl|ch|at|jp|cn|ru|za|zw|ar|cl|mx|pe|uy)\\b"
+  - id: phone
+    kind: phone number
+    in_internal_notes: forbid
+    regex: "(?<![\\w/.=#-])(?:\\+1[ .-]?)?(?:\\(\\d{3}\\) ?|\\d{3}[.-])\\d{3}[.-]\\d{4}(?![\\w/-])|(?<![\\w/.=#-])\\+\\d{1,3}[ .-]\\(?\\d{1,4}\\)?[ .-]\\d{3,4}[ .-]?\\d{3,4}(?![\\w-])"
+
+# Addresses published by an office as its public contact (exact match, lower case).
+official_emails:
+  - noreply@anthropic.com

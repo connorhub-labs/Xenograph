@@ -73,7 +73,7 @@ Context: `ctx-astro-2024-12-wright-patterson` (computed with `context/sky_wpafb2
 | `doc-usaf-2025-01757-f-videos`, `doc-twz-2024-12-15-wpafb-tower-audio` | located; video and audio not downloaded (out of scope) |
 | `doc-wdtn-2024-12-drones-shut-down-wpafb` | located only (site refused, Wayback copy empty) |
 
-No Newspapers.com pages were supplied for this event (the newspaper-page folder was empty when re-listed at the end); none were image-read.
+No Newspapers.com page images were read for this event.
 
 ## 4. Official statements in order
 

@@ -81,6 +81,24 @@ Claim statements, topic summaries and topic sections are linted for verdict word
 "fabricated", "myth", "false claim(s)", "falsely claim(s/ed)", "is / was / are false" ...) on top of section 2:
 attribute such judgments to whoever made them. Neutral uses ("a false alarm", "false-colour") pass.
 
+## 4b. Nothing about who or what is behind the project
+
+- Public text (records, write-ups, README files, site templates) names no person or machine behind the project, no
+  local path, private host, account, credential, email address or phone number (published official contacts aside),
+  and uses no words about how the work was organised. Say "an archive copy was consulted", or name the holder as
+  "Local evidence copy (not published)".
+- Working notes that must stay with a record go in `internal_notes` (documents, events, reports, analyses; a string or
+  a list of strings, as a top-level key). It is left out of the website, the API, SQLite and Parquet. **It is not
+  secret**: the YAML is in the public repository, so contacts, private hosts, names of the people behind the project,
+  user-profile paths and credentials are refused there too. Do not repeat `internal_notes` in an answer or a record.
+- `validate/validate.py` refuses all of this as an **error**. Patterns: `validate/privacy_patterns.yaml`; a legitimate
+  hit (a source's own wording, say) goes in `validate/privacy_allowlist.yaml` with a reason, but reword first.
+- **Private names.** Real names behind pseudonyms are never in this repository. Whoever holds them can set the
+  environment variable `XENO_PRIVATE_NAMES` to a file outside the repository (one name per line, `#` comments);
+  `validate/validate.py` then refuses any of those names in a scanned file, `internal_notes` included, and reports the
+  line of the names file, not the name. When the variable is not set the check is skipped, so a pass without it (as in
+  CI) says nothing about names.
+
 ## 5. Citing
 
 - Cite records as `xenograph:<id>@<release>`, e.g. `xenograph:ana-usaf-1966-statement@v0.1.0`. Releases are the repo's git tags; between releases cite the commit (`@7303edf`). The Hugging Face card names the commit each upload was built from.
