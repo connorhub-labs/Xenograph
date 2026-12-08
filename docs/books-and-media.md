@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 86 | 58 | 16 | 49 | 212 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 1 | 6 | 21 |
+| [Books](#books) | 1 | 2 | 86 | 58 | 16 | 50 | 213 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 1 | 7 | 22 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 28 | 67 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 8 | 1 | 1 | 46 |
-| **All** | 2 | 6 | 128 | 104 | 22 | 84 | **346** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 9 | 1 | 1 | 47 |
+| **All** | 2 | 6 | 128 | 105 | 22 | 86 | **349** |
 
 Not listed: 173 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -194,6 +194,7 @@ Not listed: 173 footage and recording documents (medium `recording`: sensor vide
 | *Lynne D. Kitei, The Phoenix Lights: A Skeptic's Discovery That We Are Not Alone (2004)* (`doc-kitei-2004-phoenix-lights-book`) | Lynne D. Kitei | 2004 | Pointer only | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md); [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md); [Amber lights south of Phoenix during Michigan ANG flare training, 12-14 January 1998](events/phoenix-lights-january-1998.md); [Amber lights south of Phoenix, 22 January - 10 March 1997](events/phoenix-lights-january-march-1997.md) |  |
 | *Ovnis : l'évidence* (`doc-velasco-2004-ovnis-evidence`) | Jean-Jacques Velasco | 2004 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *The Braxton County Monster: The Cover-Up of the Flatwoods Monster Revealed* (`doc-feschino-2004-braxton-county-monster`) | Frank C. Feschino Jr. | 2004 | Pointer only | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
+| *The Roswell Dig Diaries* (`doc-doleman-carey-schmitt-2004-roswell-dig-diaries`) | SCI FI Channel (with William H. Doleman, Thomas J. Carey, Donald R. Schmitt) | 2004 | Not located | [Archaeological dig at the Roswell debris field](events/roswell-dig-2002.md) |  |
 | *Body Snatchers in the Desert* (`doc-redfern-2005-body-snatchers`) | Nick Redfern | 2005 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); The Roswell bodies were people used in a secret project (`clm-roswell-human-test-subjects`) |  |
 | *Faded Giant* (`doc-salas-klotz-2005-faded-giant`) | Robert Salas and James Klotz | 2005 | Pointer only | [Malmstrom Air Force Base missile shutdowns, Montana, 1967](events/malmstrom-1967.md) |  |
 | *Les arcanes de l'ufologie* (`doc-hallet-2005-arcanes-ufologie`) | Marc Hallet | 2005 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
@@ -201,7 +202,7 @@ Not listed: 173 footage and recording documents (medium `recording`: sensor vide
 | *13. « Trans-en-Provence » (1981)* (`doc-rossoni-2007-ovni-du-cnes-ch13-trans`)<br>Chapter of Les OVNI du CNES: 30 ans d'études officielles 1977-2007 (Rossoni, Maillot and Déguillaume, 2007) | David Rossoni, Éric Maillot and Éric Déguillaume | 2007 | Chapter read in full (not the whole book) | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *Shoot Them Down! The Flying Saucer Air Wars of 1952* (`doc-feschino-2007-shoot-them-down`) | Frank C. Feschino Jr. | 2007 | Pointer only | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *Strange Company: Military Encounters with UFOs in WWII* (`doc-chester-2007-strange-company`) | Keith Chester | 2007 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
-| *Witness to Roswell* (`doc-carey-schmitt-2007-witness-to-roswell`) | Thomas J. Carey and Donald R. Schmitt | 2007 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
+| *Witness to Roswell* (`doc-carey-schmitt-2007-witness-to-roswell`) | Thomas J. Carey and Donald R. Schmitt | 2007 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Archaeological dig at the Roswell debris field](events/roswell-dig-2002.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
 | *The Roswell Legacy* (`doc-marceljr-2008-roswell-legacy`) | Jesse Marcel Jr. and Linda Marcel | 2008 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
 | *UFOs and Nukes: Extraordinary Encounters at Nuclear Weapons Sites* (`doc-hastings-2008-ufos-and-nukes`) | Robert Hastings | 2008 | Pointer only | [Malmstrom Air Force Base missile shutdowns, Montana, 1967](events/malmstrom-1967.md) |  |
 | *Crash: When UFOs Fall from the Sky* (`doc-randle-2010-crash`) | Kevin D. Randle | 2010 | Not located | [Crash retrievals](topics/crash-retrievals.md) |  |
@@ -266,6 +267,7 @@ Not listed: 173 footage and recording documents (medium `recording`: sensor vide
 | *Hangar 18* (`doc-hangar18-1980-film`) | Sunn Classic Pictures (director James L. Conway) | 1980 | Feature film | Pointer only | [Crash retrievals](topics/crash-retrievals.md); The U.S. military has recovered and stores crashed discs and bodies (`clm-crash-retrieval-tradition`) |  |
 | *The Lazar Tape (video, Tri-Dot Productions)* (`doc-lazar-1991-lazar-tape`) | Bob Lazar | 1991 | Documentary film | Not located | [Area 51 (Groom Lake)](topics/area-51.md); Element 115 as the fuel of the discs Lazar describes (`clm-lazar-element-115`); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Fire in the Sky (Paramount Pictures film)* (`doc-paramount-1993-03-12-fire-in-the-sky`) | Paramount Pictures (writer Tracy Torme, director Robert Lieberman) | 1993 | Feature film | Pointer only | [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
+| *The Roswell Crash: Startling New Evidence* (`doc-scifi-2002-11-22-roswell-crash-documentary`) | SCI FI Channel; MPH Entertainment | 2002 | Documentary film | Not located | [Archaeological dig at the Roswell debris field](events/roswell-dig-2002.md) |  |
 | *Kecksburg: The Untold Story* (`doc-gordon-2004-kecksburg-untold-story`) | Stan Gordon | 2004 | Documentary film | Not located | [Kecksburg, Pennsylvania, and the Great Lakes fireball, 9 December 1965](events/kecksburg-1965.md) |  |
 | *First on the Moon: The Untold Story* (`doc-first-on-the-moon-untold-story-2005`) | Atlantic Productions (broadcast on Science Channel and Channel Five) | 2005 | Documentary film | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
 | *The Phoenix Lights... We Are Not Alone (documentary, 2005)* (`doc-kitei-2005-phoenix-lights-film`) | Lynne D. Kitei (producer); Steve Lantz (director) | 2005 | Documentary film | Pointer only | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md); [Amber lights south of Phoenix, 22 January - 10 March 1997](events/phoenix-lights-january-march-1997.md) |  |
@@ -358,6 +360,7 @@ Not listed: 173 footage and recording documents (medium `recording`: sensor vide
 
 | Title | Author or maker | Year | Medium | Depth | Cited in | Write-up |
 |---|---|---|---|---|---|---|
+| *Extraterrestrial archaeology? An interview with Dr. Bill Doleman* (`doc-archaeologychannel-2002-11-26-doleman-interview`) | The Archaeology Channel | 2002 | Podcast | Pointer only | [Archaeological dig at the Roswell debris field](events/roswell-dig-2002.md) |  |
 | *The Skeptics' Guide to the Universe, episode 105 (interview with Jimmy Carter)* (`doc-sgu-2007-07-25-episode-105`)<br>Episode of The Skeptics' Guide to the Universe | The Skeptics' Guide to the Universe | 2007 | Podcast | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
 | *Jon Hilkevitch interview on the O'Hare story (2010)* (`doc-hilkevitch-2010-interview`) | Jon Hilkevitch | 2010 | Online video | Known second-hand | [O'Hare International Airport, Chicago, 7 November 2006](events/ohare-2006.md) |  |
 | *The Westall '66 UFO (Skeptoid #208)* (`doc-skeptoid-2010-06-01-westall-66`)<br>Episode of Skeptoid | Brian Dunning | 2010 | Podcast | Pages or parts checked | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
