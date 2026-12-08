@@ -1,6 +1,6 @@
 # Condon Report and National Academy of Sciences review made public, January 1969
 
-This record is a proceeding (`evt-condon-report-release-1969-01`, type `report_release`): the public release of the University of Colorado's "Scientific Study of Unidentified Flying Objects" with the National Academy of Sciences panel review the Air Force asked for. The study itself (1966-69) is the stub `evt-condon-study-1966-1969`. Conclusions are attributed analyses (`ana-condon-1969-conclusions`, `ana-nas-1969-review`). Narrative: [condon-report-release-1969-01-narrative.md](condon-report-release-1969-01-narrative.md).
+This record is a proceeding (`evt-condon-report-release-1969-01`, type `report_release`): the public release of the University of Colorado's "Scientific Study of Unidentified Flying Objects" with the National Academy of Sciences panel review the Air Force asked for. The study itself (1966-69) is `evt-condon-study-1966-1969` ([condon-study-1966-1969.md](condon-study-1966-1969.md)). Conclusions are attributed analyses (`ana-condon-1969-conclusions`, `ana-nas-1969-review`). Narrative: [condon-report-release-1969-01-narrative.md](condon-report-release-1969-01-narrative.md).
 
 <!-- xenograph:counts evt-condon-report-release-1969-01 -->
 | Kind | Count | Breakdown |
@@ -51,7 +51,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Cases and events cited
 
-`evt-mcminnville-oregon-1950-05-11` (Case 46; added as a stub, since compiled: [mcminnville-1950.md](mcminnville-1950.md)), `evt-montana-film-1950` (Case 47), `evt-tremonton-film-1952-07-02` (Case 49), `evt-zanesville-ohio-photographs` (new stub, Section II); Case 4's 1957 magnesium fragment (place not named in the report, so not linked to `evt-brazil-magnesium-fragments`); the study `evt-condon-study-1966-1969`; and the Blue Book termination it led to, `evt-usaf-blue-book-termination-1969-12-17`.
+`evt-mcminnville-oregon-1950-05-11` (Case 46; added as a stub, since compiled: [mcminnville-1950.md](mcminnville-1950.md)), `evt-montana-film-1950` (Case 47), `evt-tremonton-film-1952-07-02` (Case 49), `evt-zanesville-ohio-photographs` (new stub, Section II); Case 4's 1957 magnesium fragment (`evt-brazil-magnesium-fragments`: the case gives only 'Greenwich +3', but Section II names Ubatuba, Brazil; whether it is ORNL's specimen is not checked); the study `evt-condon-study-1966-1969`; and the Blue Book termination it led to, `evt-usaf-blue-book-termination-1969-12-17`.
 
 ## 5. Conflicts and drift
 
