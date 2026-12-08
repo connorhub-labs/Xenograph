@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 456 located, 65 verified, 32 verified_ocr |
-| Events | 134 | 103 stubs, 31 compiled |
+| Documents | 553 | 445 located, 76 verified, 32 verified_ocr |
+| Events | 134 | 101 stubs, 33 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -74,7 +74,7 @@ Catalog count; by type: 53 PDF, 10 image, 6 video, 3 audio; largest agencies: FB
 - The 2022 Colorado Springs object, a 2008 Harare report, the 1952-53 CIA scientific advisory panel (Robertson panel) and the October 2023 western U.S. event with FBI renderings. (`evt-colorado-springs-2022-02`, `evt-western-us-event-2023-10`, `doc-pursue-cia-uap-002`, `evt-robertson-panel-1953-01`)
 - Forum readers said the renderings are illustrations and two catalogued videos are recreations; Quartz reported 1.7 billion site visits. (`doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`)
 
-- **Records listed (files and documents about the release):** 72 (49 located, 15 verified_ocr, 8 verified)
+- **Records listed (files and documents about the release):** 72 (45 located, 15 verified_ocr, 12 verified)
 - **Events with files in this release (20):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1956`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
 - **Coverage:** `doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`, `doc-debrief-2026-06-14-what-learned`
 
@@ -94,7 +94,7 @@ Catalog count; by type: 22 PDF, 16 video, 3 image; largest agencies: Department 
 
 - Six videos of a 2021 Gulf of Oman encounter, the Navy's 1953 memo on the Montana and Tremonton films, and the 1963 Bahia reports (EarthSky). (`evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-bahia-brazil-1963-11`, `doc-earthsky-2026-08-11-release-5`)
 
-- **Records listed (files and documents about the release):** 41 (39 located, 2 verified)
+- **Records listed (files and documents about the release):** 41 (32 located, 9 verified)
 - **Events with files in this release (9):** `evt-colorado-springs-triangles-2023`, `evt-afghanistan-airborne-triangle-2002`, `evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-sweden-ghost-rockets-1946`, `evt-bahia-brazil-1963-11`, `evt-puerto-rico-1964-11-19`, `evt-caribbean-sea-1965-02-01`
 - **Coverage:** `doc-earthsky-2026-08-11-release-5`
 
