@@ -1,28 +1,376 @@
 id: evt-operacao-prato-1977
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Operação Prato, Colares (Pará), Brazil, 1977
 category: uap
 period:
-  start:
-    as_written: nos anos 1970, especialmente em 1977
-    value: '1977'
-    precision: year
-    status: known
-    origin: press
-    ref: doc-em-2026-01-08-versao-oficial
-    note: Year as given by Estado de Minas (2026); no primary record checked yet.
-description: 'A Brazilian Air Force (FAB) investigation in the 1970s, mainly 1977, of reports of lights and objects around
-  Colares, Pará, that local people said attacked them (called "chupa-chupa"); Estado de Minas (2026) says the FAB logged
-  more than a hundred reports and photographed objects, and closed the operation without conclusions. Marco Antonio Petit
-  compares the Varginha case to it, and Aldo Rebelo cited it in 2026 among cases in Brazil''s military files. Not compiled
-  yet: nothing beyond the records that mention it has been checked.'
+  start: '1977-10-20'
+  end: 1978-11
+  note: Two formal missions (20 October to 11 November and 25 November to 5 December 1977); further monitoring to
+    November 1978.
+region: Pará, Brazil
+description: The Brazilian Air Force's field investigation, run by the intelligence section of the First Regional
+  Air Command (I COMAR) in Belém, of the 1977 reports of lights around Colares. Agents logged civilian accounts
+  and their own observations, photographed and filmed; parts of the papers leaked from 1991 and parts were released
+  from 2008-2009.
 referenced_by:
   - doc-em-2026-01-08-versao-oficial
   - doc-spacemoney-2026-06-14-rebelo-nega-segredos
   - doc-migalhas-2026-01-07-et-varginha-caso-judicial
-members: {}
+write_up: docs/events/operacao-prato-1977.md
+members:
+  reports:
+    - rpt-1977-11-01-colares-team-light
+    - rpt-1977-11-27-colares-two-yellow
+    - rpt-1977-12-10-colares-military-photograph
+    - rpt-1977-12-17-sao-domingos-do-capim
+  documents:
+    - doc-em-2026-01-08-versao-oficial
+    - doc-spacemoney-2026-06-14-rebelo-nega-segredos
+    - doc-migalhas-2026-01-07-et-varginha-caso-judicial
+    - doc-michels-2026-06-11-rebelo-interview
+    - doc-pursue-dow-uap-d172
+    - doc-pratt-2009-operacao-prato-files
+    - doc-gross-1997-hollanda-interview
+    - doc-wikipedia-pt-operacao-prato
+    - doc-wikipedia-en-operacao-prato
+    - doc-revistaufo-novos-dados-operacao-prato
+    - doc-vigilia-2007-fernando-costa-interview
+    - doc-vigilia-2026-11-baass-colares
+    - doc-diariodopara-2026-11-20-d172
+    - doc-dol-2014-06-01-operacao-prato-arquivos
+    - doc-cmri-2012-decisao-0035-operacao-prato
+    - doc-fab-1979-registros-observacoes-ovni
+    - doc-sni-1977-ovni-informe-belem
+    - doc-aeronautica-1977-relatorio-medico-prato
+    - doc-gross-2005-cecim-interview
+    - doc-metabunk-2021-colares-thread
+    - doc-provinciapara-1977-11-05-comar-ilusao
+  people:
+    - person:uyrange-hollanda
+    - person:camillo-ferraz-de-barros
+    - person:joao-flavio-de-freitas-costa
+    - person:protasio-lopes-de-oliveira
+    - person:pedro-ernesto-povoa
+    - person:fernando-costa-prato
+    - person:ademar-gevaerd
+    - person:bob-pratt
+    - person:marco-antonio-petit
+    - group:operacao-prato-a2-team
+  analyses:
+    - ana-flavio-costa-1977-mission-report
+    - ana-sni-1977-informe
+    - ana-hollanda-1997-account
+    - ana-fernando-costa-2007-photographs
+    - ana-baass-2009-colares-database
+    - ana-gevaerd-2014-files-incomplete
+timeline:
+  - when: Oct 20 1977
+    start: '1977-10-20'
+    what: Three agents of the second section leave Belém for Santo Antônio do Tauá; first mission.
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+      - ref: doc-revistaufo-novos-dados-operacao-prato
+        strength: secondary_only
+  - when: Oct 26-29 1977
+    start: '1977-10-26'
+    what: Two Air Force physicians arrive; the field base settles in Colares.
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: Nov 1 1977
+    start: '1977-11-01'
+    what: Captain Hollanda takes operational charge; a helicopter flight; a light logged by agents, crew and residents
+      at 19:00.
+    records:
+      - rpt-1977-11-01-colares-team-light
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+      - ref: doc-pursue-dow-uap-d172
+        strength: verified_ocr_or_transcription
+  - when: Nov 11 1977
+    start: '1977-11-11'
+    what: First mission ends; a mission report summarises and analyses the situation.
+    sources:
+      - ref: doc-revistaufo-novos-dados-operacao-prato
+        strength: secondary_only
+      - ref: doc-pursue-dow-uap-d172
+        strength: verified_ocr_or_transcription
+  - when: Nov 25 - Dec 5 1977
+    start: '1977-11-25'
+    what: Second mission in Colares; its report is signed by Hollanda.
+    records:
+      - rpt-1977-11-27-colares-two-yellow
+    sources:
+      - ref: doc-revistaufo-novos-dados-operacao-prato
+        strength: secondary_only
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: Dec 10 1977
+    start: '1977-12-10'
+    what: A team photograph of a point of light later reproduced by BAASS.
+    records:
+      - rpt-1977-12-10-colares-military-photograph
+    sources:
+      - ref: doc-pursue-dow-uap-d172
+        strength: verified_ocr_or_transcription
+  - when: Dec 16-20 1977
+    start: '1977-12-16'
+    what: Agents examine ground holes and keep watches at a farm in São Domingos do Capim.
+    records:
+      - rpt-1977-12-17-sao-domingos-do-capim
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: '1978'
+    start: '1978'
+    what: Further reports and missions, some unofficial; leaked papers run to August 1978 and the logs to November
+      1978.
+    sources:
+      - ref: doc-pursue-dow-uap-d172
+        strength: verified_ocr_or_transcription
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: Feb 1979
+    start: 1979-02
+    what: I COMAR sends a compilation of observation records to the Air Staff.
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: Sep 1991
+    start: 1991-09
+    what: A UFO magazine publishes the first leaked document.
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: '1997'
+    start: '1997'
+    what: Hollanda, retired, speaks publicly, including to Revista UFO.
+    sources:
+      - ref: doc-gross-1997-hollanda-interview
+        strength: verified_ocr_or_transcription
+  - when: May 2005
+    start: '2005-05-20'
+    what: Ufologists are shown operation photographs and documents at Air Force headquarters in Brasília.
+    sources:
+      - ref: doc-pratt-2009-operacao-prato-files
+        strength: verified_ocr_or_transcription
+  - when: 2008-2009
+    start: '2008'
+    what: Air Force and intelligence-service papers reach the National Archive and the ufologists' commission.
+    sources:
+      - ref: doc-pursue-dow-uap-d172
+        strength: verified_ocr_or_transcription
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+  - when: Apr-Jul 2009
+    start: '2009-04-16'
+    what: BAASS, under a US Defense Intelligence Agency contract, enters Colares cases into a database and sends
+      teams to Brazil.
+    sources:
+      - ref: doc-pursue-dow-uap-d172
+        strength: verified_ocr_or_transcription
+  - when: '2012'
+    start: '2012'
+    what: An appeals commission upholds the Air Force's answer that the public material is at the National Archive.
+    sources:
+      - ref: doc-cmri-2012-decisao-0035-operacao-prato
+        strength: verified_ocr_or_transcription
+  - when: Jun 2014
+    start: '2014-06-01'
+    what: The Air Force says all the operation files had already been released.
+    sources:
+      - ref: doc-dol-2014-06-01-operacao-prato-arquivos
+        strength: verified_primary
+  - when: Jan 2026
+    start: '2026-01-08'
+    what: Brazilian press recalls the operation as closed without conclusions.
+    sources:
+      - ref: doc-em-2026-01-08-versao-oficial
+        strength: secondary_only
+  - when: Nov 20 2026
+    start: '2026-11-20'
+    what: The US Department of War releases the BAASS report (DOW-UAP-D172).
+    sources:
+      - ref: doc-diariodopara-2026-11-20-d172
+        strength: verified_primary
+      - ref: doc-vigilia-2026-11-baass-colares
+        strength: verified_primary
+conflicts:
+  - id: cf-prato-start
+    record: evt-operacao-prato-1977
+    field: when the operation began
+    description: Start dates differ.
+    status: open
+    candidates:
+      - value: 20 October 1977
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+          - doc-wikipedia-en-operacao-prato
+      - value: September 1977, after an earlier smaller inquiry
+        refs:
+          - doc-revistaufo-novos-dados-operacao-prato
+      - value: October 1977, lasting to January 1978
+        refs:
+          - doc-pratt-2009-operacao-prato-files
+  - id: cf-prato-team-size
+    record: evt-operacao-prato-1977
+    field: size of the team
+    description: Numbers differ.
+    status: open
+    candidates:
+      - value: Leader and five sergeants
+        refs:
+          - doc-gross-1997-hollanda-interview
+      - value: Leader and six sergeants
+        refs:
+          - doc-pratt-2009-operacao-prato-files
+      - value: No more than ten men
+        refs:
+          - doc-pursue-dow-uap-d172
+      - value: More than two dozen military personnel
+        refs:
+          - doc-dol-2014-06-01-operacao-prato-arquivos
+  - id: cf-prato-helicopter
+    record: rpt-1977-11-01-colares-team-light
+    field: what the 1 November flight showed
+    description: Accounts of the helicopter flight differ.
+    status: open
+    candidates:
+      - value: Residents recognised the helicopter and did not confuse it with the lights
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+      - value: Lights were reported following the helicopter
+        refs:
+          - doc-revistaufo-novos-dados-operacao-prato
+          - doc-pratt-2009-operacao-prato-files
+  - id: cf-prato-files-released
+    record: evt-operacao-prato-1977
+    field: whether the files have all been released
+    description: The Air Force and others differ.
+    status: open
+    candidates:
+      - value: 'Air Force: the material went to the National Archive / all had been released'
+        refs:
+          - doc-cmri-2012-decisao-0035-operacao-prato
+          - doc-dol-2014-06-01-operacao-prato-arquivos
+      - value: 'A requester: the items sought are not at the National Archive'
+        refs:
+          - doc-cmri-2012-decisao-0035-operacao-prato
+      - value: 'Researchers: only parts of the logs and final report are out'
+        refs:
+          - doc-pursue-dow-uap-d172
+          - doc-dol-2014-06-01-operacao-prato-arquivos
+  - id: cf-prato-volume
+    record: evt-operacao-prato-1977
+    field: size of the record
+    description: Page and image counts differ.
+    status: open
+    candidates:
+      - value: Final report of 500-1,000 pages with several hundred photographs
+        refs:
+          - doc-pursue-dow-uap-d172
+      - value: About 500 pages
+        refs:
+          - doc-pratt-2009-operacao-prato-files
+      - value: 300 pages and 150 photographs at the National Archive
+        refs:
+          - doc-dol-2014-06-01-operacao-prato-arquivos
+      - value: About 300 photographs taken
+        refs:
+          - doc-pursue-dow-uap-d172
+          - doc-diariodopara-2026-11-20-d172
+  - id: cf-prato-outcome
+    record: evt-operacao-prato-1977
+    field: how the investigation ended
+    description: Summaries of its result differ.
+    status: open
+    candidates:
+      - value: Closed finding no unusual phenomena
+        refs:
+          - doc-wikipedia-en-operacao-prato
+      - value: Closed without conclusions
+        refs:
+          - doc-em-2026-01-08-versao-oficial
+      - value: Shut down by the commander; results never made public
+        refs:
+          - doc-pratt-2009-operacao-prato-files
+      - value: A field report proposed the objects were directed and asked for better-equipped follow-up
+        refs:
+          - doc-pursue-dow-uap-d172
+open_questions:
+  - id: oq-prato-final-report
+    question: Where is the complete final report, and does it state a conclusion?
+  - id: oq-prato-films
+    question: Do the 8 mm and 16 mm films that several accounts mention survive?
+  - id: oq-prato-photos-altered
+    question: Which published operation photographs, if any, are among those the sergeant's son says he altered?
+    records:
+      - ana-fernando-costa-2007-photographs
+  - id: oq-prato-sni-date
+    question: Is the intelligence-service report dated 9 or 29 November 1977, or are there two?
+    records:
+      - doc-sni-1977-ovni-informe-belem
+claims_ledger:
+  - claim: The Air Force ran a field investigation of the lights in 1977.
+    status_as_written: Supported by released papers (as described), the 1997 officer account and Air Force answers
+      on the files.
+    refs:
+      - doc-pursue-dow-uap-d172
+      - doc-cmri-2012-decisao-0035-operacao-prato
+      - doc-dol-2014-06-01-operacao-prato-arquivos
+      - doc-gross-1997-hollanda-interview
+  - claim: Agents themselves observed many of the lights.
+    status_as_written: BAASS counts 94 observed by the team among 151 military entries; the entries are the team's
+      own.
+    refs:
+      - doc-pursue-dow-uap-d172
+  - claim: Hundreds of photographs and hours of film were made.
+    status_as_written: Stated by later accounts; BAASS held 122 photographs.
+    refs:
+      - doc-pursue-dow-uap-d172
+      - doc-pratt-2009-operacao-prato-files
+  - claim: The files are complete in the National Archive.
+    status_as_written: The Air Force's position; disputed.
+    refs:
+      - doc-cmri-2012-decisao-0035-operacao-prato
+      - doc-dol-2014-06-01-operacao-prato-arquivos
+      - doc-pursue-dow-uap-d172
+  - claim: The operation reached no conclusion.
+    status_as_written: Press and encyclopedia summaries differ on the wording; no final official conclusion has
+      been read.
+    refs:
+      - doc-wikipedia-en-operacao-prato
+      - doc-em-2026-01-08-versao-oficial
+      - doc-pratt-2009-operacao-prato-files
+narrative_drift:
+  - topic: the team's view
+    earliest: 'November 1977 intelligence report: no consensus, one striking photograph identified as Venus.'
+    later: '1997: the leader describes close observations of large objects.'
+    refs:
+      - doc-wikipedia-pt-operacao-prato
+      - doc-gross-1997-hollanda-interview
+  - topic: who was in charge
+    earliest: Papers of the first mission signed by Sergeant Flávio Costa.
+    later: Later retellings present Captain Hollanda as commander of the whole operation.
+    refs:
+      - doc-revistaufo-novos-dados-operacao-prato
+      - doc-wikipedia-en-operacao-prato
+  - topic: photographs
+    earliest: '1977 report: photographed several times, little concluded.'
+    later: 'Later accounts: hundreds of photographs (one 1997-based retelling: over 500) and many hours of film.'
+    refs:
+      - doc-wikipedia-pt-operacao-prato
+      - doc-pursue-dow-uap-d172
+  - topic: US interest
+    earliest: '1970s: an American reporter interviews team members and witnesses.'
+    later: 2009 a US contractor builds a database from the material; released in 2026.
+    refs:
+      - doc-pratt-2009-operacao-prato-files
+      - doc-pursue-dow-uap-d172
 record_meta:
   created: '2026-12-07'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
