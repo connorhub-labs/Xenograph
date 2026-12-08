@@ -1,24 +1,193 @@
 id: evt-budapest-1957
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Budapest, Hungary, 1957 (report)
+title: 'Hungary, May-June 1956: a formation said to be seen on radar, and countrywide saucer reports (CIA report of 1957)'
 category: uap
-period:
-  start:
-    as_written: '1957'
-    value: '1957'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-cia-uap-009
-description: 'A report; the catalog says: "This is a 1957 CIA Information Report regarding UFO sightings over Budapest."
-  Place: Budapest, Hungary. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet:
-  nothing beyond the PURSUE catalog has been checked.'
+region: Hungary (report titled for Budapest)
 referenced_by:
   - col-pursue
   - doc-pursue-cia-uap-009
-members: {}
+description: A CIA information report of 1 April 1957 relays what a source was told about a formation of unknown objects
+  observed by air defence radar in May 1956, a few weeks of saucer reports across Hungary in May and June, and official
+  denials. No first-hand account, radar record or newspaper text has been found.
+period:
+  start: 1956-05
+  end: 1956-06
+write_up: docs/events/hungary-1956-radar.md
+members:
+  reports:
+    - rpt-1956-05-hungary-formation-radar-hearsay
+    - rpt-1956-05-hungary-saucer-reports
+  documents:
+    - doc-pursue-cia-uap-009
+    - doc-gross-patrick-foia73-budapest-1957
+    - doc-gross-1956-ufos-history-may-july-hungary
+    - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+    - doc-cseppek-2020-07-13-ufok-magyarorszagon
+    - doc-cia-1954-11-02-hungarian-radio-saucers
+    - doc-szabadnep-1956-flying-saucer-announcement
+    - doc-cia-1956-stalingrad-flying-objects-report
+  people:
+    - anon:hungary-1956-cia-source
+    - group:hungary-1956-engineers
+  analyses:
+    - ana-hungary-1956-engineers-intruders-out-of-reach
+    - ana-war-technical-institute-1956-saucers-did-not-exist
+    - ana-szabadnep-1956-saucer-scare-myth
+    - ana-cia-1957-04-01-budapest-unevaluated
+timeline:
+  - when: Early May 1956
+    start: 1956-05
+    what: The source is told by engineers that the Ministry of Defence was alerted about a formation.
+    records:
+      - rpt-1956-05-hungary-formation-radar-hearsay
+    sources:
+      - ref: doc-pursue-cia-uap-009
+        strength: verified_primary
+  - when: May-June 1956
+    start: 1956-05
+    what: Saucer reports from across Hungary, almost daily for two or three weeks.
+    records:
+      - rpt-1956-05-hungary-saucer-reports
+    sources:
+      - ref: doc-pursue-cia-uap-009
+        strength: verified_primary
+  - when: 1 April 1957
+    start: '1957-04-01'
+    what: CIA distributes the information report.
+    records:
+      - ana-cia-1957-04-01-budapest-unevaluated
+    sources:
+      - ref: doc-pursue-cia-uap-009
+        strength: verified_primary
+  - when: '1978'
+    start: 1978-11
+    what: A redacted copy is approved for release.
+    sources:
+      - ref: doc-pursue-cia-uap-009
+        strength: verified_primary
+  - when: 14 December 2002
+    start: '2002-12-14'
+    what: Date of a web transcription that differs from the page image.
+    sources:
+      - ref: doc-gross-patrick-foia73-budapest-1957
+        strength: verified_primary
+  - when: 13 February 2020
+    start: '2020-02-13'
+    what: A Hungarian site retells the account with an alert ordered by the ministry and continuous tracking.
+    sources:
+      - ref: doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+        strength: verified_primary
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: The Department of War lists the report in PURSUE release 3.
+    sources:
+      - ref: doc-pursue-cia-uap-009
+        strength: verified_primary
+conflicts:
+  - id: cf-hu56-direction
+    record: rpt-1956-05-hungary-formation-radar-hearsay
+    field: details
+    status: open
+    description: The direction the formation flew.
+    candidates:
+      - value: easterly (page image; Loren Gross)
+        refs:
+          - doc-pursue-cia-uap-009
+          - doc-gross-1956-ufos-history-may-july-hungary
+      - value: '"westernly" (web transcription)'
+        refs:
+          - doc-gross-patrick-foia73-budapest-1957
+    next_step: The page image reads easternly, preceded by "an"; a clean copy of the 2026 release would confirm it.
+  - id: cf-hu56-date
+    record: rpt-1956-05-hungary-formation-radar-hearsay
+    field: observed.start
+    status: open
+    description: When the source was told.
+    candidates:
+      - value: early part of May 1956 (page image)
+        refs:
+          - doc-pursue-cia-uap-009
+      - value: early part of 1956 (web transcription)
+        refs:
+          - doc-gross-patrick-foia73-budapest-1957
+  - id: cf-hu56-number
+    record: rpt-1956-05-hungary-formation-radar-hearsay
+    field: details
+    status: open
+    description: The handwritten report number.
+    candidates:
+      - value: 00-K-3077200 (this reading of the image)
+        refs:
+          - doc-pursue-cia-uap-009
+      - value: 00-W-3011200 / 00-K-3011200 (web transcription)
+        refs:
+          - doc-gross-patrick-foia73-budapest-1957
+open_questions:
+  - id: oq-hu56-szabad-nep
+    question: On what day did Szabad Nép print the announcement, and what did it say?
+    records:
+      - rpt-1956-05-hungary-saucer-reports
+    next_sources:
+      - doc-szabadnep-1956-flying-saucer-announcement
+  - id: oq-hu56-radar
+    question: Do Hungarian military archives hold an air defence log or Ministry of Defence note for May 1956?
+    records:
+      - rpt-1956-05-hungary-formation-radar-hearsay
+    next_sources:
+      - doc-pursue-cia-uap-009
+  - id: oq-hu56-press
+    question: Which of the reports from May and June 1956 reached Hungarian print, and from where?
+    records:
+      - rpt-1956-05-hungary-saucer-reports
+    next_sources:
+      - doc-szabadnep-1956-flying-saucer-announcement
+  - id: oq-hu56-redactions
+    question: What does the less redacted 2026 copy show about the source?
+    records:
+      - rpt-1956-05-hungary-formation-radar-hearsay
+    next_sources:
+      - doc-pursue-cia-uap-009
+claims_ledger:
+  - claim: Hungarian air defence radar observed a formation at about 25,000 m.
+    status_as_written: Third-hand, from unnamed engineers via an unnamed source; unevaluated; no radar record found.
+    refs:
+      - doc-pursue-cia-uap-009
+  - claim: There was a wave of saucer reports across Hungary in May and June 1956.
+    status_as_written: Stated by the same source; no individual report from it has been located.
+    refs:
+      - doc-pursue-cia-uap-009
+  - claim: Official bodies concluded the objects did not exist.
+    status_as_written: The source says friends told of such discussions and that a newspaper announcement followed; neither
+      document has been seen.
+    refs:
+      - doc-pursue-cia-uap-009
+narrative_drift:
+  - topic: The ministry
+    earliest: Was alerted to an overflight, as told to the source
+    later: Ordered a state of alert (2020 Hungarian site)
+    refs:
+      - doc-pursue-cia-uap-009
+      - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+  - topic: The radar
+    earliest: Radar units observed what appeared to be planes
+    later: Air defence followed the passage continuously and could do nothing against the objects (2020)
+    refs:
+      - doc-pursue-cia-uap-009
+      - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+  - topic: The announcement
+    earliest: Called the scare a myth (1957 report)
+    later: Called it a product of imagination and hallucination (2020)
+    refs:
+      - doc-pursue-cia-uap-009
+      - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+  - topic: The report in UFO literature
+    earliest: Four paragraphs including the denial (CIA)
+    later: Quoted without the institute discussion or the newspaper announcement (Loren Gross)
+    refs:
+      - doc-pursue-cia-uap-009
+      - doc-gross-1956-ufos-history-may-july-hungary
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
