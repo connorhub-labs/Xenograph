@@ -1,25 +1,15 @@
 id: evt-government-point-shelburne-1967-10
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Government Point / Shelburne Harbour underwater search claim, October 1967 (later claim)
 category: uap
-period:
-  start:
-    as_written: about a week after 4 October 1967 (as later claimed)
-    value: 1967-10
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-roswellproof-2024-shag-harbour-pages
-description: 'A later claim, first collected by Chris Styles from 1993 and published in Dark Object (2001): that
-  the Shag Harbour object went underwater about 25-30 miles north-east to the mouth of Shelburne Harbour near Government
-  Point, over a submarine detection grid, where six or seven Canadian and U.S. vessels watched it and a second object
-  for about a week, divers brought up foam-like material, and the vessels left to chase a Soviet submarine. The
-  sources are anonymous or first-name-only people interviewed decades later; no 1967 document seen here records
-  such a search (the closest are Capt. Mersey''s remark about a search off Shelburne and a Shelburne station as
-  an information addressee on the diving telex). Not compiled yet: these details come only from the records that
-  mention it.'
+period: {start: '1967-10-05', end: '1967-10-12'}
+description: >-
+  A later account (dates of the claimed watch are approximate), collected by Chris Styles from 1993 and published in Dark Object (2001): the Shag Harbour object is
+  said to have moved underwater to near Government Point at Shelburne, where Canadian and U.S. naval vessels watched it
+  and a second object for about a week. No 1967 record seen here describes such a watch.
+region: "Shelburne Harbour, Government Point, Nova Scotia, Canada"
+write_up: docs/events/government-point-1967.md
 referenced_by:
   - evt-shag-harbour-nova-scotia-1967-10-04
   - doc-roswellproof-2024-shag-harbour-pages
@@ -28,7 +18,135 @@ referenced_by:
   - doc-skeptoid-2017-04-04-shag-harbour-ufo
   - doc-coast-2008-09-otherworldly-media-coverage
   - doc-hayes-2019-history-canadas-ufo-investigation
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+members:
+  reports: [rpt-1967-10-government-point-flotilla-claim]
+  documents:
+    - doc-roswellproof-2024-shag-harbour-pages
+    - doc-barrington-municipality-shag-harbour-ufo-incident
+    - doc-cp-2017-09-21-best-documented-ufo-sighting
+    - doc-skeptoid-2017-04-04-shag-harbour-ufo
+    - doc-coast-2008-09-otherworldly-media-coverage
+    - doc-ledger-styles-2001-dark-object
+    - doc-chronicle-herald-1967-10-13-furnace-barge-photo
+    - doc-shelburne-coast-guard-1967-10-12-us-barge
+    - doc-rcmp-1967-10-07-lunenburg-mersey-statement
+    - doc-canmarcom-1967-10-05-diving-assistance-telex
+    - doc-cp-1967-10-09-search-for-object-called-off
+    - doc-shelburne-coast-guard-1967-10-shag-harbour
+  people: [person:chris-styles, person:don-ledger]
+  analyses:
+    - ana-ledger-styles-2001-dark-object
+    - ana-styles-ledger-2001-shelburne-barge
+    - ana-dunning-2017-skeptoid-shag-harbour
+timeline:
+  - when: Oct 5, 1967
+    start: '1967-10-05'
+    what: A telex orders divers to Shag Harbour; a Shelburne station appears to be among the information addressees.
+    sources: [{ref: doc-canmarcom-1967-10-05-diving-assistance-telex, strength: verified_primary}]
+  - when: Oct 6, 1967
+    start: '1967-10-06'
+    what: A barge carrying furnaces puts into Shelburne with a leak, as the local weekly is reported to have printed.
+    sources: [{ref: doc-shelburne-coast-guard-1967-10-12-us-barge, strength: secondary_only}]
+  - when: Oct 7, 1967
+    start: '1967-10-07'
+    what: A fishing captain, describing a sighting elsewhere, mentions something being searched for off Shelburne or Barrington Passage.
+    sources: [{ref: doc-rcmp-1967-10-07-lunenburg-mersey-statement, strength: verified_primary}]
+  - when: Oct 9, 1967
+    start: '1967-10-09'
+    what: The press reports that the navy divers' search off Shag Harbour has ended without result.
+    sources: [{ref: doc-cp-1967-10-09-search-for-object-called-off, strength: verified_ocr_or_transcription}]
+  - when: Oct 13, 1967
+    start: '1967-10-13'
+    what: A Halifax picture caption shows the furnace barge at Shelburne.
+    sources: [{ref: doc-chronicle-herald-1967-10-13-furnace-barge-photo, strength: verified_ocr_or_transcription}]
+  - when: '1993'
+    start: '1993'
+    what: Styles hears the first account of a watch off Shelburne, from a former diver.
+    records: [rpt-1967-10-government-point-flotilla-claim]
+    sources: [{ref: doc-roswellproof-2024-shag-harbour-pages, strength: secondary_only}]
+  - when: Mar 2001
+    start: '2001-03'
+    what: Dark Object publishes the account.
+    records: [ana-ledger-styles-2001-dark-object]
+    sources: [{ref: doc-ledger-styles-2001-dark-object, strength: located}]
+  - when: Apr 4, 2017
+    start: '2017-04-04'
+    what: Skeptoid says no evidence has been put forward for the Shelburne account.
+    records: [ana-dunning-2017-skeptoid-shag-harbour]
+    sources: [{ref: doc-skeptoid-2017-04-04-shag-harbour-ufo, strength: verified_primary}]
+  - when: Sep 21, 2017
+    start: '2017-09-21'
+    what: A Canadian Press anniversary story retells it and notes there is no hard evidence.
+    sources: [{ref: doc-cp-2017-09-21-best-documented-ufo-sighting, strength: verified_primary}]
+conflicts:
+  - id: cf-govpoint-distance
+    record: rpt-1967-10-government-point-flotilla-claim
+    field: location
+    description: How far the spot is said to be from Shag Harbour (the retellings may measure differently).
+    status: open
+    candidates:
+      - {value: about 25 miles, refs: [doc-barrington-municipality-shag-harbour-ufo-incident]}
+      - {value: about 30 miles north-east, refs: [doc-roswellproof-2024-shag-harbour-pages]}
+      - {value: about 50 km north, refs: [doc-cp-2017-09-21-best-documented-ufo-sighting]}
+      - {value: some 70 km north-east, refs: [doc-skeptoid-2017-04-04-shag-harbour-ufo]}
+  - id: cf-govpoint-departure
+    record: rpt-1967-10-government-point-flotilla-claim
+    field: how the account ends
+    description: What happened when the flotilla left.
+    status: open
+    candidates:
+      - {value: the two objects moved to the Gulf of Maine and rose into the sky, refs: [doc-barrington-municipality-shag-harbour-ufo-incident]}
+      - {value: "they vanished; the authors speculate about lights seen at Woods Harbour on 11 October", refs: [doc-roswellproof-2024-shag-harbour-pages]}
+  - id: cf-govpoint-second
+    record: rpt-1967-10-government-point-flotilla-claim
+    field: second object
+    description: When there were two objects.
+    status: open
+    candidates:
+      - {value: a second joined the first at Shelburne, refs: [doc-roswellproof-2024-shag-harbour-pages, doc-barrington-municipality-shag-harbour-ufo-incident]}
+      - {value: a former radio officer is said to have told the authors two went into the water that night, refs: [doc-roswellproof-2024-shag-harbour-pages]}
+  - id: cf-govpoint-barge
+    record: rpt-1967-10-government-point-flotilla-claim
+    field: barge at Shelburne
+    description: Why a barge was at Shelburne.
+    status: open
+    candidates:
+      - {value: leaking while carrying furnaces to Rochester (1967 press), refs: [doc-chronicle-herald-1967-10-13-furnace-barge-photo, doc-shelburne-coast-guard-1967-10-12-us-barge]}
+      - {value: brought to recover the object (Styles and Ledger), refs: [doc-roswellproof-2024-shag-harbour-pages]}
+open_questions:
+  - id: oq-govpoint-records
+    question: 'Do any 1967 logs of vessels, the Shelburne station or maritime patrol flights record activity off Government Point? Next to check: Library and Archives Canada RG 24; U.S. Navy deck logs.'
+    records: [rpt-1967-10-government-point-flotilla-claim]
+  - id: oq-govpoint-weekly
+    question: 'What did the Shelburne weekly print on 12 October 1967 and nearby issues? Next to check: Nova Scotia Archives microfilm.'
+    records: [doc-shelburne-coast-guard-1967-10-12-us-barge]
+  - id: oq-govpoint-book
+    question: 'What does Dark Object itself say about each informant and when each spoke? Next to check: a library copy.'
+    records: [doc-ledger-styles-2001-dark-object]
+claims_ledger:
+  - claim: A naval flotilla watched an object off Government Point for about a week.
+    status_as_written: Accounts by first-name or unnamed informants from 1993; no 1967 record seen.
+    refs: [doc-roswellproof-2024-shag-harbour-pages, doc-cp-2017-09-21-best-documented-ufo-sighting]
+  - claim: Divers brought up foam-like material.
+    status_as_written: One diver's account as retold; no sample or record is cited.
+    refs: [doc-roswellproof-2024-shag-harbour-pages]
+  - claim: The RCAF officer who handled the case knew of a Shelburne operation.
+    status_as_written: The site reports he said he knew nothing of it, while allowing that suspicion was understandable.
+    refs: [doc-roswellproof-2024-shag-harbour-pages]
+  - claim: Nothing has been put forward in support.
+    status_as_written: Skeptoid's wording of its view; Canadian Press writes that there is no hard evidence.
+    refs: [doc-skeptoid-2017-04-04-shag-harbour-ufo, doc-cp-2017-09-21-best-documented-ufo-sighting]
+narrative_drift:
+  - topic: A search off Shelburne
+    earliest: 'October 1967: one captain''s passing mention; no description of a naval watch.'
+    later: 'From 1993: a week-long flotilla over one and then two objects.'
+    refs: [doc-rcmp-1967-10-07-lunenburg-mersey-statement, doc-roswellproof-2024-shag-harbour-pages]
+  - topic: Barge
+    earliest: '1967: a leaking barge with furnaces.'
+    later: 'Dark Object as retold: a recovery barge with a cover story.'
+    refs: [doc-chronicle-herald-1967-10-13-furnace-barge-photo, doc-roswellproof-2024-shag-harbour-pages]
+  - topic: Timing of the underwater movement
+    earliest: 'Dark Object as retold: after submerging off Shag Harbour, then watched for a week.'
+    later: 'Skeptoid 2017: puts the movement to Shelburne about a week later.'
+    refs: [doc-roswellproof-2024-shag-harbour-pages, doc-skeptoid-2017-04-04-shag-harbour-ufo]
+record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}
