@@ -66,7 +66,7 @@ The same question is `cf-hl79-grenada` in the House of Lords record, now marked 
 
 ## 6. Cases cited
 
-`evt-mansfield-ohio-helicopter-1973-10-18` (Coyne) and `evt-australia-cessna-1978-10` (Gairy, no date given); the 1977 Acapulco congress; the French CNES group under Claude Poher (Vallee).
+`evt-mansfield-ohio-helicopter-1973-10-18` (Coyne) and `evt-valentich-bass-strait-1978-10-21` (Gairy, no pilot or date named; compiler's match); the 1977 Acapulco congress; the French CNES group under Claude Poher (Vallee).
 
 ## 7. Still open
 

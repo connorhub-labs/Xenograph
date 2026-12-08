@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 500 located, 42 verified, 11 verified_ocr |
-| Events | 135 | 126 stubs, 9 compiled |
+| Documents | 553 | 489 located, 45 verified, 19 verified_ocr |
+| Events | 135 | 125 stubs, 10 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -50,7 +50,7 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 - New Mexico items: the Roswell teletype, a 1950 green fireballs memo and the 1964 Socorro case (Albuquerque Journal). (`doc-abqjournal-2026-05-10-new-mexico`)
 - A NASA copy of the 1999 French COMETA report. (`doc-cometa-1999-ufos-and-defense`)
 
-- **Records listed (files and documents about the release):** 158 (149 located, 5 verified_ocr, 4 verified)
+- **Records listed (files and documents about the release):** 158 (148 located, 6 verified_ocr, 4 verified)
 - **Events with files in this release (49):** `evt-roswell-1947`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-greece-2024`, `evt-gulf-of-aden-2024-07-14`, `evt-gulf-of-aden-2020-09-04` and 24 more
 - **Coverage:** `doc-debrief-2026-05-08-pursue-launch`, `doc-ap-2026-05-08-pentagon-ufo-files`, `doc-twz-2026-05-08-shrugging`, `doc-tnw-2026-05-08-pursue-redacted`, `doc-aljazeera-2026-05-08-make-up-own-minds`, `doc-thewrap-2026-05-08-pursue-statements`, `doc-burlison-2026-05-08-press-release`, `doc-engadget-2026-05-08-ufo-website`, `doc-sciam-2026-05-08-skeptics`, `doc-abqjournal-2026-05-10-new-mexico`, `doc-blackvault-2026-05-11-pursue-archive`, `doc-defensescoop-2026-05-14-first-pursue-drop`, `doc-theweek-2026-05-18-dud-disclosure`
 - **Where sources disagree:** `cf-pursue-r01-count`
@@ -74,7 +74,7 @@ Catalog count; by type: 53 PDF, 10 image, 6 video, 3 audio; largest agencies: FB
 - The 2022 Colorado Springs object, a 2008 Harare report, the 1952-53 CIA scientific advisory panel (Robertson panel) and the October 2023 western U.S. event with FBI renderings. (`evt-colorado-springs-2022-02`, `evt-western-us-event-2023-10`, `doc-pursue-cia-uap-002`, `evt-robertson-panel-1953-01`)
 - Forum readers said the renderings are illustrations and two catalogued videos are recreations; Quartz reported 1.7 billion site visits. (`doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`)
 
-- **Records listed (files and documents about the release):** 72 (71 located, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 72 (61 located, 8 verified_ocr, 3 verified)
 - **Events with files in this release (20):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1956`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
 - **Coverage:** `doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`, `doc-debrief-2026-06-14-what-learned`
 
@@ -85,7 +85,7 @@ Catalog count; by type: 19 video, 14 PDF, 4 audio, 3 image; largest agencies: De
 - STS-80 images, the Pantex report and a 2019 Navy debrief in which the object drifted with the wind (EarthSky). (`evt-sts-80-1996`, `evt-pantex-2015-09-01`, `doc-earthsky-2026-07-12-release-4`)
 
 - **Records listed (files and documents about the release):** 40 (37 located, 3 verified)
-- **Events with files in this release (10):** `evt-western-us-event-2023-10`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
+- **Events with files in this release (9):** `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
 - **Coverage:** `doc-earthsky-2026-07-12-release-4`
 
 ### R05, 2026-08-07 (41 files in the publisher's count)
