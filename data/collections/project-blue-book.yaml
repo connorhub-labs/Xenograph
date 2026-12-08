@@ -14,7 +14,7 @@ period:
 summary: 'The Air Force''s UFO case files from Projects Sign, Grudge and Blue Book, June 1947 to December 1969: 12,618 sightings
   by the Air Force''s own count (701 left unidentified), on 94 rolls of NARA microfilm T1206. Xenograph adds each case as
   a light report record built from Blue Book''s own case listing (date, place, observer category, an index-only summary) with
-  the Air Force evaluation kept as a separate attributed analysis, one year at a time. 1952 and 1953 are done.'
+  the Air Force evaluation kept as a separate attributed analysis, one year at a time. 1952, 1953 and 1954 are done.'
 write_up: docs/collections/project-blue-book.md
 source: bluebook
 members:
@@ -40,6 +40,7 @@ members:
   events:
   - evt-barra-da-tijuca-1952-05-07
   - evt-bellefontaine-ohio-1952-08-01
+  - evt-boston-massachusetts-1954-06-01
   - evt-california-1953-12-16
   - evt-catalina-island-1952-06-25
   - evt-catalina-island-1953-11-16
@@ -53,6 +54,7 @@ members:
   - evt-rosalia-washington-1953-02-06
   - evt-sweden-1953-12-17
   - evt-tremonton-film-1952-07-02
+  - evt-upington-south-africa-1954-12-07
   - evt-washington-dc-1952-07
   - evt-yaak-montana-1952-09-01
   - evt-yuma-arizona-1953-02-04
@@ -4621,6 +4623,10 @@ stats:
   official_unidentified: 701
   official_1952_reports: 1501
   official_1952_unidentified: 303
+  official_1953_reports: 509
+  official_1953_unidentified: 42
+  official_1954_reports: 487
+  official_1954_unidentified: 46
   note: Official totals from the Air Force UFO fact sheet (doc-usaf-ufo-fact-sheet-attachment-2). Per-year counts of the light
     records are in the write-up, docs/collections/project-blue-book.md. light_records_1952 counts come from tools/bluebook
     (generate.py, year_stats.py); for 1952 case_entries includes the 27 entries from the Washington-area list in the NARA
@@ -4640,6 +4646,15 @@ stats:
     evaluation_analyses: 490
     with_file_number: 520
     entries_with_unidentified: 42
+  light_records_1954:
+    listing_entries: 540
+    information_only_entries: 41
+    other_case_entries: 482
+    not_case_entries: 17
+    reports: 540
+    evaluation_analyses: 483
+    with_file_number: 482
+    entries_with_unidentified: 46
 open_questions:
 - id: oq-bb-listing-vs-official-count
   question: Why does the Air Force case listing for 1952 hold fewer entries than the fact sheet's 1,501 reports for the year?
@@ -4651,7 +4666,7 @@ open_questions:
   - doc-nara-1976-t1206-roll-1-index
 - id: oq-bb-1953-unidentified-lists
   question: The 1953 case listing has 42 entries whose evaluation includes "unidentified"; the Air Force's separate 1953 unidentified
-    list has 40, leaving out California Area (20 August) and Hassleholm, Sweden (17 December). Its page of additional information
+    list has 40 (the fact sheet's yearly table says 42), leaving out California Area (20 August) and Hassleholm, Sweden (17 December). Its page of additional information
     also marks a Bismarck case of 5 August unidentified, which is on neither list under that name. Which count did Blue Book
     use, and is the Bismarck entry the listing's Rapid City entry of 5-6 August?
   records:
