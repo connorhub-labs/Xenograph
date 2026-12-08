@@ -5,6 +5,8 @@ Checks:
   * every internal link (href/src, including #fragments) resolves to a generated file / element id
   * every HTML page has the "For AI agents" box, the llms.txt alternate link, a meta description
     and the AI-agent comment at the top of <body>
+  * every HTML page has a canonical link and an og:url on the base URL (--base-url), and the two agree; no
+    in-page link (<a>, <img>, <form>...) points at the base URL, so a copy served elsewhere still works
   * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet, the collections index and one JSON file
     per event and per collection exist; every sitemap URL maps to a generated page
   * every collection page links to the events it lists, and each of those event pages links back
@@ -22,7 +24,7 @@ Checks:
   * privacy: no person with public: false (or any minor) shows a name: their page heading is their
     label, they have no name field in the data, and every link to them reads as their label
 
-Usage: python site/check_site.py [--keep DIR]   (exit 1 on any failure)
+Usage: python site/check_site.py [--keep DIR] [--base-url URL]   (exit 1 on any failure)
 """
 from __future__ import annotations
 
@@ -59,6 +61,8 @@ class Page(HTMLParser):
         self.ai_box = False
         self.llms_alt = False
         self.meta_desc = False
+        self.canonical = None
+        self.og_url = None
         self.first_in_body = None   # first thing seen after <body>: ("comment", text) or ("tag", name)
         self.in_body = False
         self.h1 = None
@@ -83,6 +87,10 @@ class Page(HTMLParser):
             self.llms_alt = True
         if tag == "meta" and a.get("name") == "description" and a.get("content"):
             self.meta_desc = True
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical = a.get("href")
+        if tag == "meta" and a.get("property") == "og:url":
+            self.og_url = a.get("content")
         if tag == "h1":
             self._h1 = []
         if tag == "a":
@@ -168,6 +176,13 @@ def check(out, site):
             errors.append(f"{rel}: <body> does not start with the comment for AI agents")
         if not p.h1:
             errors.append(f"{rel}: no <h1>")
+        if not (p.canonical or "").startswith(site.base + "/"):
+            errors.append(f"{rel}: canonical link {p.canonical!r} is not on {site.base}")
+        elif p.og_url != p.canonical:
+            errors.append(f"{rel}: og:url {p.og_url!r} differs from the canonical link {p.canonical!r}")
+        for tag, href in p.links:
+            if tag != "link" and href.startswith(site.base):
+                errors.append(f"{rel}: <{tag}> link hard-codes the base URL ({href}); use a root-relative link")
         for tag, href in p.links:
             t = target_file(out, rel, href)
             if t is None:
@@ -353,10 +368,12 @@ def main():
     ap.add_argument("--keep", help="build into this folder instead of a temporary one (kept afterwards)")
     ap.add_argument("--data", default=os.path.join(build_site.REPO, "data"),
                     help="data root to build from (e.g. docs/templates, to check the site scales to other data)")
+    ap.add_argument("--base-url", default=build_site.DEFAULT_BASE_URL,
+                    help="absolute URL to build for (default: the site builder's, https://xenograph.org)")
     a = ap.parse_args()
     with tempfile.TemporaryDirectory(prefix="xenograph-site-") as tmp:
         out = os.path.abspath(a.keep) if a.keep else os.path.join(tmp, "site")
-        site = build_site.Site(out, "https://xenograph.org", "https://github.com/connorhub-labs/Xenograph",
+        site = build_site.Site(out, a.base_url, "https://github.com/connorhub-labs/Xenograph",
                                build_site.read_version(), os.path.abspath(a.data))
         n = site.build()
         errors = check(out, site)

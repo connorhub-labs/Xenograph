@@ -125,6 +125,8 @@ configs:
 
 # Xenograph
 
+Browse the same records at **[xenograph.org](https://xenograph.org)**, the public website built from the repository (one page per record, event, collection, topic and claim; `/llms.txt` for AI readers).
+
 Generated from the source repository [connorhub-labs/Xenograph](https://github.com/connorhub-labs/Xenograph) by a publishing job that checks for new commits every 15 minutes; the repository is the source of truth and this card names the commit each upload was built from.
 
 An open archive of UFO/UAP records, the links between them, and analyses of
