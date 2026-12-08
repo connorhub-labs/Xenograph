@@ -1,29 +1,219 @@
 id: evt-les-nourradons-1971
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Les Nourradons, near Draguignan: reddish disc and ground circle reported, 29 March 1971'
+title: 'Les Nourradons, near Draguignan: red object over a vineyard (March 1971) and ground circles (September 1971)'
 category: uap
 period:
-  start:
-    as_written: le 29 mars 1971
-    value: '1971-03-29'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-ldln-1973-05-125-nourradons-landing
-    pages: '10'
-region: Var, France
-description: 'Two dance-band musicians arriving at a rented house at Les Nourradons near Draguignan reported a reddish plate-shaped
-  disc over a vineyard that zigzagged, stopped about 10 m up and 50 m away, then left toward Flayosc; a 5.6 m circle of
-  discoloured grass was found there on 11 September 1971 (J.-C. Dufour in Flying Saucer Review vol. 19 no. 3, as excerpted
-  by NOUFORS; first reported by Chasseigne and Moll in LDLN Contact Lecteurs no. 4, November 1971, not seen). LDLN no. 125
-  (May 1973) uses it to call the area a recurrent site. Not compiled yet: nothing beyond these mentions has been checked.'
+  start: '1971-03-29'
+  end: '1971-09-11'
+  note: The sighting and the later find of ground marks; the timeline runs to later retellings.
+region: Draguignan, Var, Provence-Alpes-Côte d'Azur, France
+description: On 29 March 1971 two musicians arriving at a house by the hamlet of Les Nourradons reported a silent dark red
+  object that zigzagged and stopped over a vineyard before leaving toward Flayosc (Chasseigne and Moll, LDLN Contact Lecteurs,
+  November 1971). On 11 September 1971 circles of discoloured grass were found next to the vineyard (J.-C. Dufour, LDLN, June
+  1972), who judged them no more than about two weeks old. LDLN and Flying Saucer Review writers then presented the place
+  as a site of recurrent reports.
+write_up: docs/events/les-nourradons-1971.md
 referenced_by:
   - doc-ldln-1973-05-125-nourradons-landing
   - doc-noufors-draguignan-1971-nourradons
   - evt-draguignan-area-sightings-1972-1974
-members: {}
+members:
+  reports:
+    - rpt-1971-03-29-les-nourradons-red-disc
+    - rpt-1971-09-11-les-nourradons-ground-circle
+  documents:
+    - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+    - doc-ldln-1972-06-118-dufour-nourradons
+    - doc-noufors-draguignan-1971-nourradons
+    - doc-fsr-1973-v19n3-dufour-nourradons
+    - doc-ldln-1973-05-125-nourradons-landing
+    - doc-ldln-1975-03-143-north-charlatans
+    - doc-ldln-1981-207-trans-en-provence
+  people:
+    - group:nourradons-1971-musicians
+    - person:j-chasseigne
+    - person:francois-moll
+    - person:jean-claude-dufour
+    - person:pierre-north
+    - person:f-lagarde
+  analyses:
+    - ana-chasseigne-moll-1971-nourradons-faults
+    - ana-dufour-1972-nourradons-repeat-site
+    - ana-ldln-1973-nourradons-recurrent-site
+    - ana-north-1975-malmont-nourradons-doubt
+timeline:
+  - when: 29 Mar 1971, about 21:00
+    start: 1971-03-29T21:00
+    what: Two musicians report a red object over a vineyard at Les Nourradons.
+    records:
+      - rpt-1971-03-29-les-nourradons-red-disc
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: 11 Sep 1971
+    start: '1971-09-11'
+    what: Circles of discoloured grass are found next to the vineyard.
+    records:
+      - rpt-1971-09-11-les-nourradons-ground-circle
+    sources:
+      - ref: doc-ldln-1972-06-118-dufour-nourradons
+        strength: verified_primary
+  - when: Nov 1971
+    start: 1971-11
+    what: LDLN Contact Lecteurs prints Chasseigne and Moll's inquiry.
+    records: []
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: Jun 1972
+    start: 1972-06
+    what: LDLN 118 puts the site on its cover as a place of recurrent cases, with the ground marks.
+    records: []
+    sources:
+      - ref: doc-ldln-1972-06-118-dufour-nourradons
+        strength: verified_primary
+  - when: '1973'
+    start: '1973'
+    what: Flying Saucer Review prints Dufour's article in English (known through an excerpt).
+    records: []
+    sources:
+      - ref: doc-noufors-draguignan-1971-nourradons
+        strength: secondary_only
+  - when: May 1973
+    start: 1973-05
+    what: LDLN 125 refers a January 1972 report to the 'recurrent' Les Nourradons site.
+    records: []
+    sources:
+      - ref: doc-ldln-1973-05-125-nourradons-landing
+        strength: verified_primary
+  - when: Mar 1975
+    start: 1975-03
+    what: Pierre North's essay cites haunting phenomena at Les Nourradons among doubtful stories.
+    records: []
+    sources:
+      - ref: doc-ldln-1975-03-143-north-charlatans
+        strength: verified_primary
+  - when: Aug 1981
+    start: 1981-08
+    what: Lagarde's list gives several dates for Les Nourradons from 1961 to 1975.
+    records: []
+    sources:
+      - ref: doc-ldln-1981-207-trans-en-provence
+        strength: verified_primary
+conflicts:
+  - id: cf-nourradons-shape
+    record: rpt-1971-03-29-les-nourradons-red-disc
+    field: features.shape
+    description: The two witnesses' shapes.
+    status: open
+    candidates:
+      - value: Lens-shaped, like two plates one on the other.
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: Close to a half-sphere, a plate seen from below.
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - id: cf-nourradons-mark-date
+    record: rpt-1971-09-11-les-nourradons-ground-circle
+    field: analysis
+    description: Whether the September marks belong to the March object.
+    status: open
+    candidates:
+      - value: They are called the traces left by this object.
+        refs:
+          - doc-ldln-1972-06-118-dufour-nourradons
+          - doc-noufors-draguignan-1971-nourradons
+      - value: They were probably no more than two weeks old and not made in March.
+        refs:
+          - doc-ldln-1972-06-118-dufour-nourradons
+open_questions:
+  - id: oq-nourradons-marks
+    question: What made the circles, and when? No soil or plant analysis is reported.
+    records:
+      - rpt-1971-09-11-les-nourradons-ground-circle
+  - id: oq-nourradons-trees
+    question: Was the analysis of the two dead trees ever carried out?
+    records:
+      - doc-ldln-1972-06-118-dufour-nourradons
+  - id: oq-nourradons-watch
+    question: Who tested the watch and found it magnetised, and how?
+    records:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - id: oq-nourradons-fsr
+    question: What does the full Flying Saucer Review article contain beyond the excerpt?
+    records:
+      - doc-fsr-1973-v19n3-dufour-nourradons
+  - id: oq-nourradons-1965
+    question: What did Le Provençal print in 1965 about the same place?
+    records:
+      - doc-noufors-draguignan-1971-nourradons
+  - id: oq-nourradons-august
+    question: What is the 20 August 1971 date that Lagarde's 1981 list gives for Les Nourradons, and is it connected with
+      the age of the marks?
+    records:
+      - doc-ldln-1981-207-trans-en-provence
+claims_ledger:
+  - claim: A dark red object about 12 m across hung over the vineyard for about two minutes.
+    status_as_written: Two witnesses, one inquiry; no other observer is reported.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - claim: The ground marks were left by the object seen in March.
+    status_as_written: Stated by Dufour, who also dates the marks to late August or later.
+    refs:
+      - doc-ldln-1972-06-118-dufour-nourradons
+  - claim: A witness's watch was magnetised.
+    status_as_written: Chasseigne and Moll; no test is described.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - claim: Poltergeist or haunting phenomena occurred at the house or site.
+    status_as_written: A caption on the NOUFORS page and a mention by North; no account of them was read.
+    refs:
+      - doc-noufors-draguignan-1971-nourradons
+      - doc-ldln-1975-03-143-north-charlatans
+  - claim: Les Nourradons is a site of recurrent reports.
+    status_as_written: LDLN and FSR writers' framing.
+    refs:
+      - doc-ldln-1972-06-118-dufour-nourradons
+      - doc-ldln-1973-05-125-nourradons-landing
+      - doc-ldln-1981-207-trans-en-provence
+narrative_drift:
+  - topic: Distance
+    earliest: '1971: vineyard 150 m off; then watched from 40-50 m.'
+    later: '1972: stops 150 m off and 10 m up (no 40-50 m); the English excerpt gives about 50 m.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ldln-1972-06-118-dufour-nourradons
+      - doc-noufors-draguignan-1971-nourradons
+  - topic: Ground marks
+    earliest: 'November 1971 inquiry: none mentioned.'
+    later: '1972: circles found in September are presented as the object''s traces.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ldln-1972-06-118-dufour-nourradons
+  - topic: Shape
+    earliest: '1971: two differing descriptions, lens and half-sphere.'
+    later: '1972 onward: a large reddish disc shaped like a plate.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ldln-1972-06-118-dufour-nourradons
+      - doc-noufors-draguignan-1971-nourradons
+  - topic: Physical effects
+    earliest: '1971: one witness''s breathing difficulty and a magnetised watch.'
+    later: '1972 article and English excerpt: neither is mentioned; dead trees and circles are.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ldln-1972-06-118-dufour-nourradons
+      - doc-noufors-draguignan-1971-nourradons
+  - topic: The place
+    earliest: '1971: one sighting near an uninhabited house.'
+    later: '1972-1981: a recurrent site with reports from 1961 to 1975.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ldln-1972-06-118-dufour-nourradons
+      - doc-ldln-1973-05-125-nourradons-landing
+      - doc-ldln-1981-207-trans-en-provence
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude, Opus 5.5)
+  updated: '2026-12-08'

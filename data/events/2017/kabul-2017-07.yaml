@@ -1,24 +1,154 @@
 id: evt-kabul-2017-07
 record_type: event
 event_kind: encounter
-record_status: stub
-title: AFSOC video, Kabul, July 2017
+title: Infrared video titled "AFSOC Kabul UAP Jul 2017" (DOW-UAP-PR064)
 category: uap
 period:
-  start:
-    as_written: July 2017
-    value: 2017-07
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr064
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''blank'').'
-description: 'A video titled ''AFSOC Kabul UAP Jul 2017''. Place: Kabul, Afghanistan. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2017-07
+  end: '2021'
+  note: The uploader's title says July 2017; AARO's assessment says the platform was operating in 2021. The span covers both;
+    neither is picked.
+region: Afghanistan (United States Central Command area)
+description: A 17-second video released on 22 May 2026 in the PURSUE release, titled by its uploader "AFSOC Kabul UAP Jul
+  2017". Its description says an area of contrast crosses the frame at 0:14-0:15. AARO assesses it is likely from a U.S. military
+  infrared sensor in the Central Command area in 2021, and that many materials in the collection lack a substantiated chain
+  of custody. No witness account was released.
+write_up: docs/events/kabul-2017-07.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr064
-members: {}
+members:
+  reports:
+    - rpt-afsoc-kabul-video-pr064
+  documents:
+    - doc-pursue-dow-uap-pr064
+    - doc-dvids-1007741-afsoc-kabul-listing
+    - doc-declassifiedtoday-2026-09-24-kabul-video
+    - doc-disclosdex-2026-05-pr064
+  people:
+    - anon:pr064-uploader
+  analyses:
+    - ana-aaro-2026-kabul-video-source
+    - ana-declassifiedtoday-2026-kabul-performance
+    - ana-disclosdex-2026-kabul-no-anomaly-shown
+timeline:
+  - when: Jul 2017
+    start: 2017-07
+    what: The date in the uploader's title.
+    records:
+      - rpt-afsoc-kabul-video-pr064
+    sources:
+      - ref: doc-dvids-1007741-afsoc-kabul-listing
+        strength: verified_primary
+  - when: '2021'
+    start: '2021'
+    what: The year AARO gives for the platform's operation.
+    records: []
+    sources:
+      - ref: doc-dvids-1007741-afsoc-kabul-listing
+        strength: verified_primary
+  - when: Jun 2024
+    start: 2024-06
+    what: A user uploads the video to a classified network.
+    records: []
+    sources:
+      - ref: doc-dvids-1007741-afsoc-kabul-listing
+        strength: verified_primary
+  - when: 6 Mar 2026
+    start: '2026-03-06'
+    what: Eight House members request 51 records.
+    records: []
+    sources:
+      - ref: doc-dvids-1007741-afsoc-kabul-listing
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: The video is posted in PURSUE release 2.
+    records: []
+    sources:
+      - ref: doc-dvids-1007741-afsoc-kabul-listing
+        strength: verified_primary
+  - when: 24 Sep 2026
+    start: '2026-09-24'
+    what: A web article describes radar data and manoeuvres.
+    records: []
+    sources:
+      - ref: doc-declassifiedtoday-2026-09-24-kabul-video
+        strength: verified_primary
+conflicts:
+  - id: cf-kabul-video-date
+    record: rpt-afsoc-kabul-video-pr064
+    field: observed.start
+    description: When the video was recorded.
+    status: open
+    candidates:
+      - value: July 2017 (uploader's title; date field 07.01.2017).
+        refs:
+          - doc-dvids-1007741-afsoc-kabul-listing
+      - value: 2021 (AARO's assessment).
+        refs:
+          - doc-dvids-1007741-afsoc-kabul-listing
+  - id: cf-kabul-video-content
+    record: rpt-afsoc-kabul-video-pr064
+    field: details
+    description: How long the video is and what it shows.
+    status: open
+    candidates:
+      - value: 17 seconds; an area of contrast crosses the frame.
+        refs:
+          - doc-dvids-1007741-afsoc-kabul-listing
+          - doc-disclosdex-2026-05-pr064
+      - value: 45 seconds of tracking, radar detection and sharp manoeuvres.
+        refs:
+          - doc-declassifiedtoday-2026-09-24-kabul-video
+open_questions:
+  - id: oq-kabul-date
+    question: Why does the assessment say 2021 when the title and date field say 2017?
+    records:
+      - doc-dvids-1007741-afsoc-kabul-listing
+  - id: oq-kabul-place
+    question: Is there anything besides the uploader's title that places the video at Kabul?
+  - id: oq-kabul-video
+    question: What do the frames show? The file has not been viewed for this record.
+    records:
+      - doc-pursue-dow-uap-pr064
+  - id: oq-kabul-report
+    question: Does the report quoted by Declassified Today exist, and does it concern this video?
+    records:
+      - doc-declassifiedtoday-2026-09-24-kabul-video
+  - id: oq-kabul-custody
+    question: Who recorded the footage and who uploaded it?
+    records:
+      - anon:pr064-uploader
+claims_ledger:
+  - claim: The video was recorded over Kabul in July 2017.
+    status_as_written: Uploader-defined title; AARO's assessment gives 2021 and only the command area.
+    refs:
+      - doc-dvids-1007741-afsoc-kabul-listing
+  - claim: The object was detected on radar and outperformed known planes.
+    status_as_written: One web article; not in the publisher's listing.
+    refs:
+      - doc-declassifiedtoday-2026-09-24-kabul-video
+      - doc-dvids-1007741-afsoc-kabul-listing
+  - claim: The video shows something anomalous.
+    status_as_written: Not stated by AARO in the listing; Disclosdex says the record does not establish it.
+    refs:
+      - doc-dvids-1007741-afsoc-kabul-listing
+      - doc-disclosdex-2026-05-pr064
+narrative_drift:
+  - topic: Content
+    earliest: 'May 2026 release: 17 seconds, an area of contrast crossing.'
+    later: 'September 2026 article: 45 seconds, metallic object, radar, climb and turn.'
+    refs:
+      - doc-dvids-1007741-afsoc-kabul-listing
+      - doc-declassifiedtoday-2026-09-24-kabul-video
+  - topic: Date
+    earliest: 'Uploader title: July 2017.'
+    later: 'AARO listing as read December 2026: 2021; some retellings keep 2017.'
+    refs:
+      - doc-dvids-1007741-afsoc-kabul-listing
+      - doc-declassifiedtoday-2026-09-24-kabul-video
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

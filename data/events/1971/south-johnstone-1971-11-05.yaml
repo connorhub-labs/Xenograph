@@ -1,23 +1,150 @@
 id: evt-south-johnstone-1971-11-05
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'South Johnstone, Queensland: sugar-mill train crew and a bright light, 5 November 1971'
+title: 'South Johnstone, Queensland: sugar-mill locomotive crew and a bright light, 5 November 1971'
 category: uap
 period:
-  start:
-    as_written: At about 10 pm, on November 5th, 1971
-    value: 1971-11-05T22:00+10:00
-    precision: approx_hour
-    status: known
-    origin: secondary
-    ref: doc-chalker-1997-tully-saucer-nest
-description: 'Chalker (1997), citing Ted Phillips''s physical-trace catalogue (from the Evening Advocate) and UFOIC files:
-  two locomotive men of the South Johnstone mill were found dazed after garbled radio calls, a dazzling light was seen and
-  burnt cane found; they were hospitalised. Not compiled yet: these details come only from the records that mention it.'
+  start: '1971-11-05'
+  end: '1971-11-05'
+  note: The date rests on a 1975 catalogue as quoted in 1997.
+region: South Johnstone, near Innisfail, Queensland, Australia
+description: 'A thinly sourced report: two sugar-mill locomotive men found dazed, a dazzling light and burnt cane, known here
+  only through Bill Chalker''s quotations of Ted Phillips''s 1975 catalogue (which cites the Evening Advocate) and of a letter
+  in UFO Investigation Centre files. No contemporary document was read.'
+write_up: docs/events/south-johnstone-1971-11-05.md
 referenced_by:
   - doc-chalker-1997-tully-saucer-nest
-members: {}
+members:
+  reports:
+    - rpt-1971-11-05-south-johnstone-loco-light
+  documents:
+    - doc-chalker-1997-tully-saucer-nest
+    - doc-chalker-2017-07-tully-nest-revisited
+    - doc-phillips-1975-physical-traces-catalogue
+    - doc-eveningadvocate-1971-11-south-johnstone
+    - doc-ufoic-1970s-correspondent-south-johnstone
+  people:
+    - group:south-johnstone-1971-loco-crew
+    - anon:ufoic-correspondent-south-johnstone
+    - person:ted-phillips
+    - person:bill-chalker
+  analyses:
+    - ana-chalker-1997-south-johnstone-partial-confirmation
+    - ana-ufoic-correspondent-south-johnstone-hysteria
+timeline:
+  - when: Nov 1971
+    start: 1971-11
+    what: The Evening Advocate carries the item that Phillips cites (not read).
+    records: []
+    sources:
+      - ref: doc-eveningadvocate-1971-11-south-johnstone
+        strength: located
+  - when: 5 Nov 1971, about 22:00
+    start: 1971-11-05T22:00
+    what: Locomotive crew found dazed after garbled radio calls; a light and burnt cane reported (as retold).
+    records:
+      - rpt-1971-11-05-south-johnstone-loco-light
+    sources:
+      - ref: doc-chalker-1997-tully-saucer-nest
+        strength: secondary_only
+  - when: '1975'
+    start: '1975'
+    what: Phillips's catalogue lists the case (not read).
+    records: []
+    sources:
+      - ref: doc-phillips-1975-physical-traces-catalogue
+        strength: located
+  - when: '1997'
+    start: '1997'
+    what: Chalker quotes the entry and a UFOIC correspondent's version.
+    records: []
+    sources:
+      - ref: doc-chalker-1997-tully-saucer-nest
+        strength: verified_primary
+  - when: Jul 2017
+    start: 2017-07
+    what: Chalker repeats the passage on his blog.
+    records: []
+    sources:
+      - ref: doc-chalker-2017-07-tully-nest-revisited
+        strength: verified_primary
+conflicts:
+  - id: cf-south-johnstone-who-saw
+    record: rpt-1971-11-05-south-johnstone-loco-light
+    field: witnesses.count
+    description: Who saw the light, and what the crew did.
+    status: open
+    candidates:
+      - value: One of a rescue party saw a dazzling light; the crew were found stupefied.
+        refs:
+          - doc-chalker-1997-tully-saucer-nest
+        note: Phillips as quoted.
+      - value: The driver and his mate saw a light, investigated and are reported to have seen an object.
+        refs:
+          - doc-chalker-1997-tully-saucer-nest
+        note: UFOIC correspondent as quoted.
+  - id: cf-south-johnstone-hospital
+    record: rpt-1971-11-05-south-johnstone-loco-light
+    field: details
+    description: The hospital stay.
+    status: open
+    candidates:
+      - value: Both were taken to a hospital; no length given.
+        refs:
+          - doc-chalker-1997-tully-saucer-nest
+      - value: In hospital under sedation for about two weeks.
+        refs:
+          - doc-chalker-1997-tully-saucer-nest
+open_questions:
+  - id: oq-south-johnstone-press
+    question: What did the Evening Advocate print, and on what date?
+    records:
+      - doc-eveningadvocate-1971-11-south-johnstone
+  - id: oq-south-johnstone-phillips
+    question: Does the 1975 catalogue entry read as Chalker quotes it?
+    records:
+      - doc-phillips-1975-physical-traces-catalogue
+  - id: oq-south-johnstone-records
+    question: Do mill, hospital, police or RAAF records mention the incident, and who made the burnt-cane observation?
+  - id: oq-south-johnstone-cane
+    question: Was the burnt cane examined, by whom, and could it have had another source?
+claims_ledger:
+  - claim: Burnt cane scarred by great heat was found where the light was.
+    status_as_written: One catalogue entry as quoted; no examination is reported.
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+  - claim: Both crew were taken to hospital.
+    status_as_written: Two quoted accounts agree on hospital; no record read.
+    independent_sources: 'Unknown: the letter may depend on the same press item.'
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+  - claim: The men saw an object.
+    status_as_written: Only in the correspondent's second-hand version.
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+narrative_drift:
+  - topic: What was seen
+    earliest: 'Catalogue entry (1975, citing the press) as quoted: a light seen by a rescuer; one crewman pointing to the
+      sky.'
+    later: 'Correspondent''s version: the crew saw a light in a field and reportedly an object.'
+    refs:
+      - doc-phillips-1975-physical-traces-catalogue
+      - doc-ufoic-1970s-correspondent-south-johnstone
+      - doc-chalker-1997-tully-saucer-nest
+    note: The order in which the two versions were written is not known.
+  - topic: Hospital
+    earliest: Taken to a hospital.
+    later: About two weeks under sedation, probably hysteria.
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+  - topic: Context
+    earliest: A trace-catalogue entry.
+    later: '1997 and 2017: set among suggestive but unconfirmed accounts around Tully.'
+    refs:
+      - doc-phillips-1975-physical-traces-catalogue
+      - doc-chalker-1997-tully-saucer-nest
+      - doc-chalker-2017-07-tully-nest-revisited
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

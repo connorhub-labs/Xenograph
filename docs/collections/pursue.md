@@ -94,8 +94,8 @@ Catalog count; by type: 22 PDF, 16 video, 3 image; largest agencies: Department 
 
 - Six videos of a 2021 Gulf of Oman encounter, the Navy's 1953 memo on the Montana and Tremonton films, and the 1963 Bahia reports (EarthSky). (`evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-bahia-brazil-1963-11`, `doc-earthsky-2026-08-11-release-5`)
 
-- **Records listed (files and documents about the release):** 41 (39 located, 2 verified)
-- **Events with files in this release (9):** `evt-colorado-springs-triangles-2023`, `evt-afghanistan-airborne-triangle-2002`, `evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-sweden-ghost-rockets-1946`, `evt-bahia-brazil-1963-11`, `evt-puerto-rico-1964-11-19`, `evt-caribbean-sea-1965-02-01`
+- **Records listed (files and documents about the release):** 41 (38 located, 3 verified)
+- **Events with files in this release (10):** `evt-colorado-springs-triangles-2023`, `evt-afghanistan-airborne-triangle-2002`, `evt-fbi-pilot-lights-2023-2024`, `evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-sweden-ghost-rockets-1946`, `evt-bahia-brazil-1963-11`, `evt-puerto-rico-1964-11-19`, `evt-caribbean-sea-1965-02-01`
 - **Coverage:** `doc-earthsky-2026-08-11-release-5`
 
 ### R06, 2026-09-18 (75 files in the publisher's count)

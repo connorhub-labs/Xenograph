@@ -15,7 +15,7 @@ Between January 1972 and March 1974 people within about 12 km of Trans-en-Proven
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 10 | 5 verified_ocr, 4 verified, 1 known_unlocated |
+| Documents | 10 | 5 verified, 4 verified_ocr, 1 known_unlocated |
 | People | 11 | 4 named (public role or publicly tied to the case), 5 groups, 2 pseudonymous individuals |
 | Analyses | 7 | 6 different authors |
 | Links | 0 |  |
@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The event covers the seven sightings within about 12 km of the 1981 Trans-en-Provence site between January 1972 and March 1974 that a read source describes. Lagarde's 1981 list has many more dates in the area, from 1945 to 1978, but they come with no descriptions, so they are not reports here. Two neighbouring cases have their own stubs because they have their own literature: the Malmont events of 19 October 1973 (`evt-draguignan-malmont-1973`) and the Les Nourradons sighting of 29 March 1971 (`evt-les-nourradons-1971`). The 1981 Trans-en-Provence case itself is `evt-trans-en-provence-1981-01`.
+The event covers the seven sightings within about 12 km of the 1981 Trans-en-Provence site between January 1972 and March 1974 that a read source describes. Lagarde's 1981 list has many more dates in the area, from 1945 to 1978, but they come with no descriptions, so they are not reports here. Two neighbouring cases have their own records because they have their own literature: the Malmont events of 19 October 1973 (`evt-draguignan-malmont-1973`) and the Les Nourradons sighting of 29 March 1971 (`evt-les-nourradons-1971`). The 1981 Trans-en-Provence case itself is `evt-trans-en-provence-1981-01`.
 
 ## 2. Reports
 
@@ -56,7 +56,7 @@ Named as authors: the LDLN investigators J.-C. Dadone, J.-L. Pala and J. Chassei
 ## 4. Documents and how they were read
 
 - **Read on the page image:** LDLN 125, May 1973, cover and pp. 10-11 (`doc-ldln-1973-05-125-nourradons-landing`); LDLN 207, pp. 16-17 (`doc-ldln-1981-207-trans-en-provence`, existing record); the Draguignan item in LDLN 136, June-July 1974 (`doc-ldln-1974-06-136-nouvelles-draguignan`). All from AFU scans via the Wayback Machine.
-- **Read through the text layer (OCR):** LDLN 132, February 1974, the Malmont inquiry and the p. 23 chronology (`doc-ldln-1974-02-132-draguignan-malmont`, `verified_ocr`).
+- **Read through the text layer (OCR):** LDLN 132, February 1974, the Malmont inquiry and the p. 23 chronology (`doc-ldln-1974-02-132-draguignan-malmont`; since checked on the page images for `evt-draguignan-malmont-1973`, where the chronology is p. 26, not p. 23).
 - **Read in a third-party transcription:** four Var-Matin articles in Patrick Gross's French transcriptions, checked against his English translations (`doc-varmatin-1973-11-29-figanieres`, `doc-varmatin-1974-02-12-draguignan-orange-light`, `doc-varmatin-1974-02-17-balloon-le-cannet`, `doc-varmatin-1974-03-03-draguignan-object`; all `verified_ocr`, since no page image was seen).
 - **Read as web text:** NOUFORS's page on Les Nourradons 1971, with its FSR excerpt (`doc-noufors-draguignan-1971-nourradons`).
 - **Not obtained:** Nice-Matin of 3 March 1974 (`doc-nicematin-1974-03-03-draguignan`, `known_unlocated`), FSR vol. 19 no. 3 in full, and LDLN Contact Lecteurs no. 4 (November 1971).
@@ -97,8 +97,8 @@ There are four computed astronomy records (`context/sky_draguignan1972_1974.py`,
 
 ## 8. Source register
 
-- **Verified:** `doc-ldln-1973-05-125-nourradons-landing`, `doc-ldln-1974-06-136-nouvelles-draguignan`, `doc-ldln-1981-207-trans-en-provence`, `doc-noufors-draguignan-1971-nourradons`.
-- **OCR or transcription only:** `doc-ldln-1974-02-132-draguignan-malmont`, `doc-varmatin-1973-11-29-figanieres`, `doc-varmatin-1974-02-12-draguignan-orange-light`, `doc-varmatin-1974-02-17-balloon-le-cannet`, `doc-varmatin-1974-03-03-draguignan-object`.
+- **Verified:** `doc-ldln-1973-05-125-nourradons-landing`, `doc-ldln-1974-02-132-draguignan-malmont`, `doc-ldln-1974-06-136-nouvelles-draguignan`, `doc-ldln-1981-207-trans-en-provence`, `doc-noufors-draguignan-1971-nourradons`.
+- **OCR or transcription only:** `doc-varmatin-1973-11-29-figanieres`, `doc-varmatin-1974-02-12-draguignan-orange-light`, `doc-varmatin-1974-02-17-balloon-le-cannet`, `doc-varmatin-1974-03-03-draguignan-object`.
 - **Known, not located:** `doc-nicematin-1974-03-03-draguignan`.
 
 ## 9. Timeline (CET)
@@ -107,7 +107,7 @@ The full timeline, with sources and their strength, is in the event record. In b
 
 - 1971: background, the Les Nourradons sighting of 29 March.
 - 1972: 25 January, 20:50 descent and 21:50 departure; the repeat departure about three weeks later.
-- 1973: May, LDLN 125. 19 October, Le Malmont (stub). November, Figanières on three evenings and on 26 November. 29 November, Var-Matin and the Radio Monte-Carlo item. 19 December, Valbourgès.
+- 1973: May, LDLN 125. 19 October, Le Malmont (`evt-draguignan-malmont-1973`). November, Figanières on three evenings and on 26 November. 29 November, Var-Matin and the Radio Monte-Carlo item. 19 December, Valbourgès.
 - 1974: Le Peïcal (year only). 10 February, Draguignan, with Var-Matin on 12 and 17 February. February, LDLN 132. Late February, the Nartuby valley. 2 March, the Draguignan dawn object, with Var-Matin and Nice-Matin on 3 March. June-July, LDLN 136.
 - Later: August-September 1981, LDLN 207 with Lagarde's comments. 2007, Gross's note. 2026, the sky computation.
 
@@ -122,6 +122,6 @@ See `claims_ledger` and `narrative_drift` in the event record, and the narrative
 
 ## 11. What this example adds to the design
 
-- A **grouped stub promoted to a short write-up**, with the grouping argument kept as an analysis (Lagarde) and the neighbouring cases split off as stubs (`evt-draguignan-malmont-1973`, `evt-les-nourradons-1971`).
+- A **grouped stub promoted to a short write-up**, with the grouping argument kept as an analysis (Lagarde) and the neighbouring cases split off as their own events (`evt-draguignan-malmont-1973`, `evt-les-nourradons-1971`).
 - An **earliest-found print seven to eight years after the sighting** (three reports first printed in 1981), stated in each report's `source_ref` note and in `oq-drag-ldln-files`, with the LDLN issues searched in between listed.
 - A **compiler analysis built on computed context** that names its own complications for each report it touches.
