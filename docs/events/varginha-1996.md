@@ -90,6 +90,8 @@ Military policeman Marco Eli Chereze (died 15 February 1996) is named, as the pr
 
 Evidence copies are in the local the archive copy under `a local archive copy`; records hold pointers only.
 
+**Source mix** (official / press / UFO-research and proponent / skeptic / academic). Official: the Army's inquiry file (IPM 18/97), the closing decisions and later US letters; the Air Force files were not searched. Press: Brazilian and foreign coverage of 1996 and 2016-2026, with the 1996 Estado de Minas reports read from a reprint. UFO-research and proponent: Rodrigues, Covo and the Pacaccini-Portes book (mostly through copies in the Army file), Petit and Fox; no UFO-group periodical was read directly, and the films were not watched. Skeptic: Dunning. Academic: thin, with only Suenaga's 1996 newspaper commentary on rumour.
+
 ## 5. Analyses
 
 | Analysis | Author, year | Reading | Responds to |

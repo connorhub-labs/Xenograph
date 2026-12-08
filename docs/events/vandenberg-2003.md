@@ -58,6 +58,8 @@ The red-square report of the morning of 14 October 2003 and the two later report
 - **Sought or not located**: the contractors' AF Form 1168 statements (`doc-30sfs-2003-10-af1168-statements`), the night and late-October blotter entries (`doc-30sfs-2003-10-blotter-night-and-later-entries`), AARO's case records (`doc-aaro-vandenberg-2003-case-records`), range and radar records (`doc-vafb-2003-10-14-range-radar-records`), local papers of October 2003 (`doc-local-press-2003-10-vandenberg`), Nuccetelli's FOIA reply (`doc-usaf-foia-reply-nuccetelli-police-records`) and the Daily Mail story OutKick credits (`doc-dailymail-2023-11-vandenberg-nuccetelli`).
 - No Newspapers.com pages were downloaded for this event, and no contemporary article has been found.
 
+**Source mix** (official / press / UFO-research and proponent / skeptic / academic). Official: one internal blotter (a private copy released by a podcast) and the 2023 and 2025 hearing record; Air Force and AARO case records are missing. Press: 2023-2025 coverage; no article of 2003 found. UFO-research and proponent: Nuccetelli's own accounts, Graves and the podcasts; no investigator's or UFO group's report from the time is among the sources. Skeptic: thin, a Metabunk thread. Academic: none beyond astronomers quoted in the Los Angeles Times.
+
 ## 5. Analyses
 
 | Analysis | Author, year | Reading | Responds to |
