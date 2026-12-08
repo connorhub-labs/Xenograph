@@ -15,9 +15,9 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 86 | 52 verified, 19 verified_ocr, 8 known_unlocated, 5 secondary_only, 2 located |
-| People | 42 | 36 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
-| Analyses | 36 | 32 different authors |
+| Documents | 132 | 59 verified, 20 located, 20 verified_ocr, 17 known_unlocated, 16 secondary_only |
+| People | 65 | 59 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
+| Analyses | 44 | 38 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
 | Conflicts | 15 | 14 open, 1 resolved_by_primary |
