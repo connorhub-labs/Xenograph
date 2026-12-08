@@ -7,7 +7,7 @@ This is a collection (`col-fbi-vault-ufo`): the UFO-related files in the FBI's o
 |---|---|---|
 | Releases | 6 | 23 files in the publisher's counts |
 | Documents | 47 | 27 located, 20 verified |
-| Events | 4 | 2 stubs, 2 compiled |
+| Events | 4 | 1 stubs, 3 compiled |
 | Analyses | 5 | 5 different authors |
 | People | 8 |  |
 | Conflicts | 3 | 3 open |
