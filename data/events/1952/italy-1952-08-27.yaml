@@ -1,25 +1,97 @@
 id: evt-italy-1952-08-27
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Italy, 27 August 1952 (air intelligence report)
+title: Luminous sphere reported at Sassari, Sardinia, 27 August 1952
 category: uap
-period:
-  start:
-    as_written: 8/27/52
-    value: '1952-08-27'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d157
-description: 'An air intelligence report; the catalog says: "This AIIR records an August 27, 1952, incident near
-  Sassari, Italy, that was reported in the local Italian press the following day." Place: Italy. Covered by 1 file
-  in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been
-  checked.'
+region: Sassari, Sardinia, Italy
+period: {start: '1952-08-27', end: '1952-08-27', note: 'Evening, about 21:45 local time.'}
+description: A professor in Sassari reported a very bright sphere, larger in appearance than the full moon, that crossed the sky
+  in a few seconds on the evening of 27 August 1952. He published an account the next day and in November 1953 sent a translation
+  with further reasoning to the United States Embassy; the acting air attaché interviewed him and forwarded it. The only source
+  read is that air intelligence report.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d157
-members: {}
+write_up: docs/events/italy-1952-08-27.md
+members:
+  reports: [rpt-1952-08-27-sassari-sias-sphere, rpt-1952-08-27-sassari-orphans-window, rpt-1952-08-27-sassari-guard]
+  documents: [doc-pursue-dow-uap-d157, doc-corriere-dellisola-1952-08-28-sias-article]
+  people: [person:giovanni-battista-sias, person:joseph-woida, person:junkes-vatican-observatory, 'witness:sassari-1952-orphan',
+    'witness:sassari-1952-guard']
+  analyses: [ana-woida-1953-sassari-comments, ana-sias-1953-sassari-illuminated-sphere, ana-junkes-sassari-distance-size-as-relayed]
+timeline:
+  - when: 27 August 1952, 21:45
+    start: '1952-08-27T21:45'
+    what: Sias sees the sphere for three to five seconds.
+    records: [rpt-1952-08-27-sassari-sias-sphere]
+    sources: [{ref: doc-pursue-dow-uap-d157, strength: verified_primary}]
+  - when: 28 August 1952
+    start: '1952-08-28'
+    what: His article appears in Corriere dell'Isola (not seen; quoted in translation).
+    sources: [{ref: doc-pursue-dow-uap-d157, strength: verified_primary}]
+  - when: 3 July 1953
+    start: '1953-07-03'
+    what: Date of an earlier letter to Sias from a colonel, answering his letter to the American ambassador.
+    sources: [{ref: doc-pursue-dow-uap-d157, strength: verified_primary}]
+  - when: 19 November 1953
+    start: '1953-11-19'
+    what: Sias signs the account addressed to the United States Embassy.
+    records: [ana-sias-1953-sassari-illuminated-sphere]
+    sources: [{ref: doc-pursue-dow-uap-d157, strength: verified_primary}]
+  - when: 15 December 1953
+    start: '1953-12-15'
+    what: The acting air attaché in Rome dates report IR-700-53, with a copy to the aerial phenomena section.
+    records: [ana-woida-1953-sassari-comments]
+    sources: [{ref: doc-pursue-dow-uap-d157, strength: verified_primary}]
+conflicts:
+  - id: cf-sassari-date
+    record: rpt-1952-08-27-sassari-sias-sphere
+    field: observed.start
+    description: Date of the observation within the same report.
+    status: open
+    candidates:
+      - {value: '27 August 1952 (the translated article)', refs: [doc-pursue-dow-uap-d157]}
+      - {value: '28 August 1952 (cover-sheet summary; this is the date the article was printed)', refs: [doc-pursue-dow-uap-d157]}
+  - id: cf-sassari-direction
+    record: rpt-1952-08-27-sassari-sias-sphere
+    field: features.motion
+    description: Direction of travel.
+    status: open
+    candidates:
+      - {value: East to west (the article), refs: [doc-pursue-dow-uap-d157]}
+      - {value: In a south-west direction (later list of data in the same account), refs: [doc-pursue-dow-uap-d157]}
+  - id: cf-sassari-sent-date
+    record: doc-pursue-dow-uap-d157
+    field: summary
+    description: When the account reached the Air Force.
+    status: open
+    candidates:
+      - {value: 'Relayed in November 1953 (release catalogue; the date Sias signed is 19 November)', refs: [doc-pursue-dow-uap-d157]}
+      - {value: 'Report dated 15 December 1953 (the form itself)', refs: [doc-pursue-dow-uap-d157]}
+open_questions:
+  - id: oq-sassari-article
+    question: Does the printed article of 28 August 1952 match the translation, and did the paper print anything further?
+    records: [doc-corriere-dellisola-1952-08-28-sias-article]
+    next_sources: [doc-corriere-dellisola-1952-08-28-sias-article]
+  - id: oq-sassari-sketch
+    question: Where is the sketch that was sent on to the Air Technical Intelligence Center?
+    records: [rpt-1952-08-27-sassari-sias-sphere]
+  - id: oq-sassari-others
+    question: Did anyone else in Sardinia or beyond record something at 21:45 that evening, and are the astronomer's letters preserved?
+    records: [rpt-1952-08-27-sassari-guard, ana-junkes-sassari-distance-size-as-relayed]
+claims_ledger:
+  - claim: A bright sphere crossed the sky over Sassari in a few seconds
+    status_as_written: Sias's account; two others mentioned by him, with no statements of their own.
+    refs: [doc-pursue-dow-uap-d157]
+  - claim: The object was kilometres across and very far above the Earth
+    status_as_written: Calculation attributed to an astronomer, resting on the assumption that it left the Earth's shadow.
+    refs: [doc-pursue-dow-uap-d157]
+narrative_drift:
+  - topic: What the account is about
+    earliest: A newspaper description with the writer's astronomical reasoning (28 August 1952, as translated).
+    later: A letter adding religious and political reflections and a request for a reward for the orphans' institute (19 November 1953).
+    refs: [doc-pursue-dow-uap-d157]
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
