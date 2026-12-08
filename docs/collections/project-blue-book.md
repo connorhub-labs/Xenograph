@@ -18,11 +18,11 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 20 | 16 located, 3 verified_ocr, 1 secondary_only |
-| Events | 20 | 16 stubs, 4 compiled |
+| Events | 23 | 18 stubs, 5 compiled |
 | Analyses | 2633 | 1 different authors |
 | Reports | 2945 |  |
 | Conflicts | 0 |  |
-| Open questions | 2 |  |
+| Open questions | 3 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -37,6 +37,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
 | `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
+| `doc-nara-t1206-roll-22` ... `-24` | The microfilm rolls holding the 1955 case files (roll 22 also holds late 1954, roll 24 early 1956) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -136,4 +137,37 @@ Entries without an event that stand out: three unidentified entries at Nouasseur
 October; the first has radar and air-visual lines with three different evaluations); Butler, Missouri, unidentified on
 4 and 5 September; Athens, Georgia, 26 April, and Kingfisher, Oklahoma, 15-17 October, both unidentified; and
 Sylacauga, Alabama, 30 November, evaluated "Astro (METEOR)".
+
+## 1955
+
+- **Entries.** The 1955 headings of the listing (PDF pp. 113-130) give 527 records: 491 case entries and 36 "additional
+  reported sightings (not cases)". Sixteen entries typed over two to four place lines under one file number or brace are
+  one record each. In all, 527 light reports and 501 evaluation analyses (491 for the case entries, 10 for not-case
+  entries that carry a wording). Six not-case entries on PDF p. 123 have no printed heading and are filed under August,
+  the month written by hand on the page.
+- **Coverage.** The Air Force's yearly count for 1955 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 545 reports and 24
+  unidentified. The 491 case entries are about 90% of 545 (527 entries with the not-case ones, about 97%).
+- **Evaluations as written** (case entries): aircraft 114, astronomical 113, insufficient data 93, balloon 82,
+  "Other (...)" 61, unidentified 20, two or more evaluations 8.
+- **Unidentified.** 20 entries are evaluated "unidentified", four fewer than the fact sheet's 24
+  (`oq-bb-1955-unidentified-lists`). All 20 are on the Gross list; for Iceland in August the day is unreadable in the
+  listing, and the match rests on the place and the file number 3699.
+- **File numbers.** 479 reports carry a Blue Book file number, from 3381 to 3896, on rolls 22-24
+  (`doc-nara-t1206-roll-22` to `-24`): 89 were read in NARA's margin and agree with a count between two numbered cases
+  on the Gross list, 366 rest on the margin reading alone (these may be off by one entry), and in 24 October numbers a
+  mark on the film hides the second digit, which is supplied from the page's number range. Not-case entries carry none.
+- **Not added.** NARA's copy has handwritten and struck-out lines that are not in the clean scan (among them lines
+  under March, May and October). They have no light record yet.
+- **Privacy.** Names in the observer column or beside entries were not transcribed; 376 records say "a named private
+  observer" or mark the observer's name as left out.
+
+Entries that match existing events or stubs, with the evaluation in the listing: Avalon, Catalina Island, 15 March,
+"Astro (METEOR)" (`evt-catalina-island-1955-03-15`, `evt-california-1955-03-15`). Hopkinsville, Kentucky, 21-22 August,
+is listed under the sightings that were not cases, marked "FOLDER", with no evaluation
+(`evt-kelly-hopkinsville-kentucky-1955-08-21` records what other sources say Blue Book's card reads). The listing has an
+undated November entry for Hungary, "Insufficient Data"; it is not linked to `evt-hungary-1955`.
+
+Entries without an event that stand out, all unidentified: Cochise, New Mexico, 1 January ("case missing") and 1
+February (typed "Chochise"); Miramar NAS, California, 2 February; Keflavik Airport, Iceland (typed "Keflavic"), 4 May;
+Arlington, Virginia, 23 August; and Washington, D.C., 7 September.
 

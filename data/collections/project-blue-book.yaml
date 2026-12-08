@@ -14,7 +14,7 @@ period:
 summary: 'The Air Force''s UFO case files from Projects Sign, Grudge and Blue Book, June 1947 to December 1969: 12,618 sightings
   by the Air Force''s own count (701 left unidentified), on 94 rolls of NARA microfilm T1206. Xenograph adds each case as
   a light report record built from Blue Book''s own case listing (date, place, observer category, an index-only summary) with
-  the Air Force evaluation kept as a separate attributed analysis, one year at a time. 1952, 1953 and 1954 are done.'
+  the Air Force evaluation kept as a separate attributed analysis, one year at a time. 1952, 1953, 1954 and 1955 are done.'
 write_up: docs/collections/project-blue-book.md
 source: bluebook
 members:
@@ -44,10 +44,13 @@ members:
   - evt-bellefontaine-ohio-1952-08-01
   - evt-boston-massachusetts-1954-06-01
   - evt-california-1953-12-16
+  - evt-california-1955-03-15
   - evt-catalina-island-1952-06-25
   - evt-catalina-island-1953-11-16
+  - evt-catalina-island-1955-03-15
   - evt-flatwoods-west-virginia-1952-09-12
   - evt-haneda-japan-1952-08-05
+  - evt-kelly-hopkinsville-kentucky-1955-08-21
   - evt-moses-lake-washington-1953-01-08
   - evt-newport-news-virginia-1952-07-14
   - evt-odessa-washington-1952-12-10
@@ -5657,6 +5660,8 @@ stats:
   official_1953_unidentified: 42
   official_1954_reports: 487
   official_1954_unidentified: 46
+  official_1955_reports: 545
+  official_1955_unidentified: 24
   note: Official totals from the Air Force UFO fact sheet (doc-usaf-ufo-fact-sheet-attachment-2). Per-year counts of the light
     records are in the write-up, docs/collections/project-blue-book.md. light_records_1952 counts come from tools/bluebook
     (generate.py, year_stats.py); for 1952 case_entries includes the 27 entries from the Washington-area list in the NARA
@@ -5685,6 +5690,13 @@ stats:
     evaluation_analyses: 483
     with_file_number: 482
     entries_with_unidentified: 46
+  light_records_1955:
+    case_entries: 491
+    not_case_entries: 36
+    reports: 527
+    evaluation_analyses: 501
+    with_file_number: 479
+    entries_with_unidentified: 20
 open_questions:
 - id: oq-bb-listing-vs-official-count
   question: Why does the Air Force case listing for 1952 hold fewer entries than the fact sheet's 1,501 reports for the year?
@@ -5702,6 +5714,14 @@ open_questions:
   records:
   - doc-usaf-bb-case-listing-1947-1958
   - doc-usaf-bb-sightings-statistics-1947-1969
+- id: oq-bb-1955-unidentified-lists
+  question: The 1955 case listing has 20 entries evaluated "unidentified"; the fact sheet's yearly table gives 24 for 1955.
+    Which four cases make up the difference? NARA's copy of the listing has handwritten additions that are not in the clean
+    scan and have no light record; the case files and the Blue Book status reports for 1955 are the next places to look.
+  records:
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-usaf-ufo-fact-sheet-attachment-2
+  - doc-nara-1976-t1206-roll-1-index
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
