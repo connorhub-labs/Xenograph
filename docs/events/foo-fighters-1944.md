@@ -8,7 +8,7 @@ The record is a series: one report per documented incident or sortie group. Repo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 26 | 0 Project Blue Book, 26 from other documents |
-| Documents | 51 | 26 verified_ocr, 11 verified, 10 located, 4 known_unlocated |
+| Documents | 51 | 25 verified_ocr, 12 verified, 10 located, 4 known_unlocated |
 | People | 49 | 40 named (public role or publicly tied to the case), 7 groups, 2 pseudonymous individuals |
 | Analyses | 32 | 30 different authors |
 | Links | 0 |  |

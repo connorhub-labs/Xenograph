@@ -17,7 +17,7 @@ This is a historical report, not a sighting. The event files it under category `
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 25 | 10 verified_ocr, 6 located, 5 verified, 2 secondary_only, 1 sought, 1 known_unlocated |
+| Documents | 25 | 10 verified_ocr, 6 verified, 6 located, 1 secondary_only, 1 sought, 1 known_unlocated |
 | People | 21 | 19 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 15 | 11 different authors |
 | Links | 0 |  |
@@ -53,7 +53,7 @@ Margaret Rule (`person:margaret-rule`) is a historical figure named in every sou
 - **Read on the page image:** Calef's *More Wonders* (1700), Boston Public Library copy (`doc-calef-1700-more-wonders-invisible-world`): Mather's covering note, pp. 3, 4, 5, 7, 9, 10, 13, 16, 17, 22, 23, 25 and 142. The rest of pp. 1-25 was read in Burr's 1914 reprint, which follows the 1700 text.
 - **Read through the text layer or a transcription** (`verified_ocr`): Burr 1914 (`doc-burr-1914-narratives-witchcraft-cases`), Mather's diary (`doc-mather-diary-1911-vol1`), Ford 1914 (`doc-ford-1914-mather-calef-paper-mhs-proceedings`), Fowler 1861, Drake 1866, Upham 1867 and 1869, Poole 1869 and 1881, Putnam 1880.
 - **Read as web text** (`verified`): the New England Historical Society retelling (`doc-nehs-margaret-rule-smutty-cotton-mather`), the Encyclopedia.com (Gale) entry on Calef (`doc-encyclopedia-com-calef-robert`), and the existing Disclosure Forum recording (`doc-disclosurefoundation-2026-06-25-livestream`, machine transcript).
-- **Known through quotation** (`secondary_only`): Bancroft's *History of the United States* passage and the 1701 *Some Few Remarks* (both via Poole and Burr).
+- **Known through quotation** (`secondary_only`): Bancroft's *History of the United States* passage (via Poole and Burr). The 1701 *Some Few Remarks* was read in part on 7 Dec 2026 (preface signatures, pp. 35-38 and 50).
 - **Located, not read:** Mather's manuscript at the Massachusetts Historical Society (`doc-mather-1693-another-brand-manuscript`); Eire's *They Flew* (2023); Silverman (1984), Norton (2002), Hansen (1969), all copyrighted and not read; the English Wikipedia article on Calef (fetch refused). **Known but not found:** the original signed testimonies (`doc-rule-1693-levitation-testimonies-originals`). **Sought:** Rosenthal's *Salem Story*.
 
 No Newspapers.com pages were supplied for this compilation and none were used; there were no newspapers in Boston in 1693. Evidence copies are in the archive copy under `boston1693/`; records hold pointers only.
@@ -123,7 +123,7 @@ No context records. Boston in 1693 had no newspaper. The Salem trials had ended;
 
 ### Quoted elsewhere (secondary_only)
 
-`doc-bancroft-history-united-states-mather-rule`, `doc-some-few-remarks-1701`.
+`doc-bancroft-history-united-states-mather-rule`.
 
 ### Located, unlocated or sought, not read
 
