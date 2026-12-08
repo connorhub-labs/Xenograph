@@ -121,7 +121,7 @@ Knapp said he had heard of the event, from conversations with Jeremy Corbell, bu
 
 Luna replayed the clip and asked each witness whether anything in the U.S. arsenal could do that (pp. 41-43). Nuccetelli and Wiggins said no (`ana-witnesses-2025-yemen-not-us-tech`). Borland deferred to a SCIF. Asked whether it scared them, every witness but Knapp said yes; Knapp said he was glad it was out.
 
-**The clip itself.** The copy Burlison posted to X is 50 seconds long (`doc-burlison-2025-09-09-yemen-clip`). No official release has been found. Defense officials declined to authenticate it. A defense official told The War Zone the department had nothing to provide, and a Pentagon spokesperson told The Washington Times the same (`doc-abc-2025-09-09-never-before-seen`, `doc-twz-2025-09-09-mq9-engaging`, `doc-washtimes-2025-09-10-hellfire`). The New York Post called it radar footage. Every other source describes drone sensor video (`cf-hearing-2025-yemen-footage-type`). The stub is `evt-yemen-mq9-hellfire-2024-10-30`.
+**The clip itself.** The copy Burlison posted to X is 50 seconds long (`doc-burlison-2025-09-09-yemen-clip`). No official release has been found. Defense officials declined to authenticate it. A defense official told The War Zone the department had nothing to provide, and a Pentagon spokesperson told The Washington Times the same (`doc-abc-2025-09-09-never-before-seen`, `doc-twz-2025-09-09-mq9-engaging`, `doc-washtimes-2025-09-10-hellfire`). The New York Post called it radar footage. Every other source describes drone sensor video (`cf-hearing-2025-yemen-footage-type`). The event record is `evt-yemen-mq9-hellfire-2024-10-30`.
 
 **Readings that followed.** These sit side by side, unranked.
 
@@ -138,7 +138,8 @@ Luna replayed the clip and asked each witness whether anything in the U.S. arsen
   - They suggested the missile may have passed through a soft target.
   - A preliminary 3D reconstruction gave an object of roughly 70 by 25 cm, nearly static in light wind and descending after the hit. They noted the result is very sensitive to angle errors.
   - Others in the thread suggested a balloon.
-  - Metabunk's opening post may date the clip to 20 October; the record keeps that as a question to check, not a conflict (`oq-hearing-2025-yemen-source`).
+  - Metabunk's opening post dates the clip to 20 October 2024. The compiled event now records this as a conflict with Burlison's 30 October (`cf-yemen24-date`).
+- The full account of the clip, with the later readings (Luna, Elizondo, Corbell, Barbi) and the drift in how it was retold, is in the event's own write-up and narrative ([yemen-mq9-hellfire-2024-10-30-narrative.md](yemen-mq9-hellfire-2024-10-30-narrative.md)).
 
 ## 5. The members
 
