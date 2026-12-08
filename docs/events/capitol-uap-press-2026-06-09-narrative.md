@@ -34,7 +34,7 @@ He then turned to what he called a less discussed side of the subject: close enc
 
 His example was a case he said he had investigated for 16 years: Varginha, Brazil, in 1996. He described dozens of first-hand reports of UAP and of "direct contact with living intelligent non-human beings", who, according to multiple Brazilian witnesses, were flown out of Brazil to the United States in January 1996. He said Brazil's former minister of defence, Aldo Rebelo, had recently confirmed that the incident occurred and had said that if the U.S. disclosed its information on the case, Brazil could do the same. Fox then addressed the President directly, asking him to declassify and release all files on that case and others like it.
 
-The archive has no record of Varginha beyond these mentions. A stub, `evt-varginha-1996`, now holds the case with the month as Fox gave it; nothing in it has been checked. C-SPAN's captions spell the town "Virginia"; the YouTube captions have "Varginha". Rebelo's own statement has not been located (claims ledger).
+The case has since been compiled as its own event (`evt-varginha-1996`). C-SPAN's captions spell the town "Virginia"; the YouTube captions have "Varginha". Rebelo's own statement has not been located (claims ledger).
 
 ## 4. The members
 
@@ -141,4 +141,4 @@ By September the administration had issued a waiver letting current and former p
 - Which 1971 Australian assessment Grusch meant (`oq-capitol26-australian`).
 - Print coverage beyond the first Newspapers.com pass (`oq-capitol26-print`).
 - Grusch's line on political appointees quoted by NewsNation (`oq-capitol26-political-appointees`).
-- Varginha itself, now a stub to be compiled (`evt-varginha-1996`).
+- Varginha itself, since compiled (`evt-varginha-1996`).

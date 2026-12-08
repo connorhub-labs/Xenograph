@@ -50,7 +50,7 @@ Nuccetelli served in security forces at Vandenberg, where launches for the Natio
 4. In 2005 a patrol reported a silent triangle larger than a C-130 floating over the base.
 5. Later in 2005, off duty in his backyard with two other officers, he watched what first looked like a satellite become a pulsing light.
 
-The 2023 hearing had already mentioned a red square at Vandenberg "about 2003". That stub (`evt-vandenberg-2003`) now carries Nuccetelli's date. The 2005 reports have a new stub (`evt-vandenberg-2005`).
+The 2023 hearing had already mentioned a red square at Vandenberg "about 2003". That record (`evt-vandenberg-2003`) carries Nuccetelli's date. The 2005 reports have their own record (`evt-vandenberg-2005`).
 
 Asked what happened when he sought the records, he said AARO told him it could find none. A FOIA answer told him Air Force police records are destroyed on a three-year schedule (pp. 26-27). He said dozens of people on duty saw the incursions. He also recalled a similar 1960s incursion over a base in New England (p. 48).
 
@@ -98,7 +98,7 @@ He raised the 1952 flights over Washington, seen on radar and chased by jets and
 
 ### Dylan Borland: Langley, 2012, and what followed
 
-Borland was a geospatial intelligence specialist in the Air Force from 2010 to 2013, stationed at Langley from 2011 (p. 12). At about 01:30 one night in summer 2012 he said he stood beneath a silent equilateral triangle of about 100 feet that rose from near the base's NASA hangar, interfered with his phone, and climbed to airliner height in seconds. He said no one else saw it (p. 20). The stub is `evt-langley-triangle-2012`.
+Borland was a geospatial intelligence specialist in the Air Force from 2010 to 2013, stationed at Langley from 2011 (p. 12). At about 01:30 one night in summer 2012 he said he stood beneath a silent equilateral triangle of about 100 feet that rose from near the base's NASA hangar, interfered with his phone, and climbed to airliner height in seconds. He said no one else saw it (p. 20). The record is `evt-langley-triangle-2012`.
 
 UPI gave the year as 2021 (`doc-upi-2025-09-10-congress-probes`; `cf-hearing-2025-borland-year`). His service dates make 2012 the likelier reading, but both are kept.
 

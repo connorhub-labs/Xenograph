@@ -92,7 +92,12 @@ On 30 December 1986 FAA Public Affairs handed out Derry's notes in list form (`d
 
 The case became public in late December, after inquiries by Japanese news media, according to Maccabee (`doc-maccabee-1987-03-iur-fantastic-flight`). A statement attributed to the FAA on 29 December is quoted by Hall: the FAA was "accepting the descriptions of the crew" but "unable to support what they saw" (`doc-faa-1986-12-29-jal1628-statement`, not seen). The FAA then interviewed each crew member separately.
 
-AP stories of 5 January, read on the page in four Alaska papers, printed FAA spokesman Paul Steucke's account of the re-interview: three lights seen at 6:19 p.m. AST (an hour later than the transcript's 0219Z, `cf-jal1628-first-sighting-time`), two small and one a darkened globe about two aircraft carriers across, only the large one on the weather radar, a full circle flown south of Fairbanks, the military returns taken as clutter and the FAA blip as a split image, and alcohol and drugs ruled out (`doc-juneauempire-1987-01-05-faa-steps-up-inquiry-ufo`, `doc-adn-1987-01-05-public-interest-spurs-faa-ufo-investigation`, `doc-peninsulaclarion-1987-01-05-faa-steps-up-alaska-ufo-inquiry`, `doc-sitkasentinel-1987-01-05-faa-checking-into-ufo-over-alaska`). On the 12th the Juneau Empire reported the captain's sighting of the 11th and Steucke's speculation about village lights on ice crystals (`doc-juneauempire-1987-01-12-ufo-returns-pilot-sees-lights-again`; stub `evt-jal628-alaska-1987-01-11`).
+AP stories of 5 January, read on the page in five Alaska papers, printed FAA spokesman Paul Steucke's account of the re-interview: three lights seen at 6:19 p.m. AST (an hour later than the transcript's 0219Z, `cf-jal1628-first-sighting-time`), two small and one a darkened globe about two aircraft carriers across, only the large one on the weather radar, a full circle flown south of Fairbanks, the military returns taken as clutter and the FAA blip as a split image, and alcohol and drugs ruled out (`doc-juneauempire-1987-01-05-faa-steps-up-inquiry-ufo`, `doc-adn-1987-01-05-public-interest-spurs-faa-ufo-investigation`, `doc-anchoragetimes-1987-01-05-second-look`, `doc-peninsulaclarion-1987-01-05-faa-steps-up-alaska-ufo-inquiry`, `doc-sitkasentinel-1987-01-05-faa-checking-into-ufo-over-alaska`). On the 12th the Juneau Empire and the Anchorage Times (`doc-anchoragetimes-1987-01-12-jal-captain-2nd-sighting`) reported the captain's sighting of the 11th and Steucke's speculation about village lights on ice crystals (`doc-juneauempire-1987-01-12-ufo-returns-pilot-sees-lights-again`; stub `evt-jal628-alaska-1987-01-11`).
+
+Two other Anchorage Daily News stories carry accounts of their own:
+
+- 4 January, Scripps Howard (`doc-adn-1987-01-04-ufo-sighting-still-a-mystery`): the radar replay showed only the airliner; the Alaskan Air Command put its own signal down to electronic clutter (`ana-aac-1987-01-electronic-clutter`); NORAD had nothing matching. The story already says a controller directed "evasive action".
+- 15 January (`doc-adn-1987-01-15-flight-to-remember`, continuation page): the captain's interview, with a walnut-shaped object; he held that the November lights were "spaceships". The same story reports controller Sam Rich saying that no controller took the return for a split image at the time.
 
 ### The captain, 2 January 1987
 
@@ -202,7 +207,7 @@ He also relays Richard Haines: JAL's chief medical officer told Haines the capta
 
 The editor's summary at the head of his testimony adds that the object also "trailed a United Airlines flight until the flight landed" and that the briefing was held "the next day".
 
-The FAA file differs on the time (17:19-17:53), the ROCC's bearing (10 o'clock), the captain's size figure (a carrier) and United 69, which saw nothing and was cleared to Fairbanks. The file mentions no briefing. It does show Callahan as the source of the early release to Klass (`cf-jal1628-callahan-vs-file`). Sceptical writers cite second-hand reports that other attendees remembered a meeting but no secrecy order (`ana-dunning-2020-skeptoid-jal1628`, `ana-sheaffer-2014-badufos-jal1628`). Their own words were not seen here.
+The FAA file differs on the time (17:19-17:53), the ROCC's bearing (10 o'clock), the captain's size figure (twice a carrier) and United 69, which saw nothing and was cleared to Fairbanks. The file mentions no briefing. It does show Callahan as the source of the early release to Klass (`cf-jal1628-callahan-vs-file`). Sceptical writers cite second-hand reports that other attendees remembered a meeting but no secrecy order (`ana-dunning-2020-skeptoid-jal1628`, `ana-sheaffer-2014-badufos-jal1628`). Their own words were not seen here.
 
 On 3 May 2001 Leslie Kean's Providence Journal article quoted Terauchi's description of the two objects and said he "was grounded for speaking out". It announced Callahan's appearance at a National Press Club briefing the next Wednesday (`doc-providencejournal-2001-05-03-kean-pilots-uap`). A copy of that newspaper page sits in a NASA file released in PURSUE in 2026 (`doc-cometa-1999-ufos-and-defense`, PDF p. 90). It is the only PURSUE item found that mentions the case.
 
@@ -213,17 +218,6 @@ On 3 May 2001 Leslie Kean's Providence Journal article quoted Terauchi's descrip
 ## 10. A C-130 in January?
 
 The November C-130 was TOTEM71. It had been diverted from Elmendorf to Eielson by fog that morning (facility log, 1130Z), and in the evening it was flying back south. Klass told the FAA that Callahan had told him about "the C130 (SAC Military flight) and Alaska Airlines sighting" of 29 January 1987 (`doc-faa-1987-jal1628-release-inquiry-file`). The FAA's own account of 29 January describes only the Alaska Airlines 737 and its radar target, with nothing seen outside and no C-130. Whether a C-130 had any part in the January report, or whether the two were run together, is open (`cf-jal1628-c130-conflation`).
-
-## Newspaper pages added 7 December 2026
-
-Four Anchorage newspaper stories of January 1987 were read.
-
-- 4 January, Scripps Howard in the Anchorage Daily News (`doc-adn-1987-01-04-ufo-sighting-still-a-mystery`): the radar replay showed only the airliner; the Alaskan Air Command put its own signal down to electronic clutter (`ana-aac-1987-01-electronic-clutter`); NORAD had nothing matching. The story already says a controller directed "evasive action".
-- 5 January, AP in the Anchorage Times (`doc-anchoragetimes-1987-01-05-second-look`): FAA spokesman Paul Steucke relays a darkened globe perhaps two aircraft carriers end to end, and says a blip on FAA screens was analysed as a "split image".
-- 15 January, Anchorage Daily News (`doc-adn-1987-01-15-flight-to-remember`): the captain's interview, with a walnut-shaped object; he held that the November lights were "spaceships". The same story says controller Sam Rich noted that no controller took the return for a split image at the time.
-- 12 January, AP in the Anchorage Times (`doc-anchoragetimes-1987-01-12-jal-captain-2nd-sighting`): the separate sighting of 11 January (`evt-jal628-alaska-1987-01-11`).
-
-So "two aircraft carriers", the walnut shape and the phrase "evasive action" were all in print in January 1987, before the later retellings listed below.
 
 ## 11. What changed between first report and retelling
 
@@ -239,6 +233,8 @@ So "two aircraft carriers", the walnut shape and the phrase "evasive action" wer
 | The captain afterwards | "third time" (interview); "UFO repeater" (Klass) | not permitted to fly, then reinstated (Harper via Haines); "grounded for speaking out" (Kean 2001); grounded (The Debrief, Spooky Valley) |
 | Secrecy | an internal inquiry into an early release of the material | a CIA instruction at a briefing (Callahan 2000; Kean 2001) |
 | Interviews | separately, 2-15 January 1987 | "in 1988" (Wikipedia) |
+
+The figure of two aircraft carriers, the walnut shape and the phrase "evasive action" were all in print in January 1987, before the later retellings in section 9.
 
 ## 12. Still open
 

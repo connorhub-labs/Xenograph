@@ -50,7 +50,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Events the article cites
 
-`evt-robertson-panel-1953-01` (new stub), `evt-washington-dc-1952-07`, `evt-arnold-mount-rainier-1947-06`, `evt-roswell-1947`, `evt-sweden-ghost-rockets-1946`, `evt-tremonton-film-1952-07-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-condon-study-1966-1969` (new stub), `evt-gsw-v-cia-foia-1977` (new stub).
+`evt-robertson-panel-1953-01`, `evt-washington-dc-1952-07`, `evt-arnold-mount-rainier-1947-06`, `evt-roswell-1947`, `evt-sweden-ghost-rockets-1946`, `evt-tremonton-film-1952-07-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-condon-study-1966-1969` (new stub), `evt-gsw-v-cia-foia-1977`.
 
 ## 5. Conflicts and drift
 

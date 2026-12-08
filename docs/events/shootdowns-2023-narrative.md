@@ -194,7 +194,7 @@ Later Canadian records complicate "no debris" (`cf-sd23-lake-huron-debris`):
 
 These come through The War Zone's account of CTV's access-to-information documents (`doc-twz-2024-11-15-lake-huron-search-details`, `doc-ctv-2024-11-15-lake-huron-atia`). They are recorded as `ana-rcmp-2023-lake-huron-debris-no-security-concern`, marked `secondary_only`.
 
-In May 2026 the PURSUE release included an infrared video titled as an Air National Guard F-16C shooting down a UAP over Lake Huron on 12 February 2023 (`doc-pursue-dow-uap-pr071`; collection `col-pursue`). The file is located but has not been viewed for this record. It keeps its own catalog stub (`evt-lake-huron-shootdown-2023-02-12`), which now points here.
+In May 2026 the PURSUE release included an infrared video titled as an Air National Guard F-16C shooting down a UAP over Lake Huron on 12 February 2023 (`doc-pursue-dow-uap-pr071`; collection `col-pursue`). The file is located but has not been viewed for this record. It keeps its own catalog record (`evt-lake-huron-shootdown-2023-02-12`), which points here.
 
 ## 9. What the three objects were: four days of official readings (12-16 February)
 

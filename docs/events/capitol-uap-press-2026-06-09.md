@@ -49,14 +49,14 @@ All 25 statements are in the proceeding record. No documents, images or videos w
 
 ## 3. Events cited
 
-A stub is a placeholder record: a title, a period and a one-paragraph description, not yet checked against sources.
+A stub is a placeholder record: a title, a period and a one-paragraph description, not yet checked against sources. Events without that label have been compiled.
 
 | Event | Raised by | Record |
 |---|---|---|
-| Varginha, Brazil, January 1996 | Fox, Burlison | `evt-varginha-1996` (new stub) |
-| MQ-9 video off Yemen, 30 October 2024 | Burlison | `evt-yemen-mq9-hellfire-2024-10-30` (stub) |
+| Varginha, Brazil, January 1996 | Fox, Burlison | `evt-varginha-1996` |
+| MQ-9 video off Yemen, 30 October 2024 | Burlison | `evt-yemen-mq9-hellfire-2024-10-30` |
 | The House Oversight hearing of 26 July 2023 | Kean, Burchett | `evt-house-oversight-uap-hearing-2023` |
-| The 2023 balloon and shoot-downs | Burchett | `evt-shootdowns-2023` (stub) |
+| The 2023 balloon and shoot-downs | Burchett | `evt-shootdowns-2023` |
 
 Also raised, not encounter events: Matthew Sullivan's death (an open federal investigation), missing scientists and retired Gen. Neil McCasland (reporters' questions), the bin Laden raid helicopter, the 1971 Australian assessment, Immaculate Constellation, the PURSUE releases. The proceeding also relates to the September 2025 task force hearing (`evt-hearing-2025-09-09`), where Burlison first showed the Yemen video.
 

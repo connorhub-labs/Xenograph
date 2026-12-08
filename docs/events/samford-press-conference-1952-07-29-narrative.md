@@ -6,7 +6,7 @@ Record: `evt-samford-press-conference-1952-07-29`. Write-up: [samford-press-conf
 
 ## 1. Before the conference
 
-The Washington sightings themselves (`evt-washington-dc-1952-07`) are still a stub in the archive; this record covers what was said about them in public at the end of the month. The minutes refer to two Saturday nights: the weekend of 19-20 July and that of 26-27 July (p. 13). The Robertson panel later discussed the first of these (Durant report p. 6; see `evt-robertson-panel-1953-01`).
+The Washington sightings themselves (`evt-washington-dc-1952-07`) have their own record; this one covers what was said about them in public at the end of the month. The minutes refer to two Saturday nights: the weekend of 19-20 July and that of 26-27 July (p. 13). The Robertson panel later discussed the first of these (Durant report p. 6; see `evt-robertson-panel-1953-01`).
 
 On 28 July, the day before the conference, Samford answered an inquiry from the State Department. Two State memos of that date, now in the PURSUE release (`doc-pursue-59-64634-711-5612-7-2852`), pass on his view for Paul Nitze: the flying saucer business was "still a complete enigma"; such phenomena had been reported for over a hundred years; the rise in reports came partly from better observation and partly from publicity; there was no question that "credible observers are reporting the incredible"; radar observations might include electronic flukes but were tied in with pilot reports; and the Air Force saw a threat only because the phenomena were not understood.
 

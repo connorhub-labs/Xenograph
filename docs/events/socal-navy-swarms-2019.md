@@ -7,7 +7,7 @@ Between 14 and 30 July 2019, at least nine U.S. Navy vessels training in the Sou
 - **Zulu versus local time**: the slides are dated in Zulu, the logs in zone T (UTC-7). Several retellings moved the first nights from 14-15 to 15-16 July (`cf-socal19-night-dates`) and turned 22:11 into 9:11 PM (`cf-socal19-phm-overhead-time`);
 - **primary records read as images reprinted by a news site**: deck-log excerpts, full log sheets and ten Navy briefing slides, as The War Zone printed them;
 - **an authentication that is not an identification**: DoD confirmed *who* recorded the 2021 leaks, not *what* they show;
-- **one clip, three framings**: Corbell's "pyramids", Bray's 2022 testimony that the triangles are drones seen through goggles, and Mick West's bokeh. The clip shown in Congress is filed separately as a stub, and whether it is the same footage is open.
+- **one clip, three framings**: Corbell's "pyramids", Bray's 2022 testimony that the triangles are drones seen through goggles, and Mick West's bokeh. The clip shown in Congress is filed separately, and whether it is the same footage is open.
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2019/southern-california-navy-swarms-2019-07.yaml`, `evt-southern-california-navy-swarms-2019-07`). Where the two disagree, the records win. Times are Pacific daylight time (UTC-7) unless marked Z. The event was a stub referenced by the 2024 and 2026 proceedings (`evt-hearing-2024-11-13`, `evt-disclosure-forum-2026-06-25`) and a Disclosure Foundation video; it keeps its ID and those references.
 
@@ -29,7 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The core is the night sightings logged by Navy vessels in the SOCAL OPAREA on 14, 15 and 16 July 2019 (local). The War Zone and the Navy's own slides add 20, 23, 24-25 and 30 July. Also in scope: the Navy's investigation (17-25 July), the FOIA releases of 2020-2022, the 2021 leaks of the Russell and Omaha material and the DoD statements on them, the CNO's April 2021 remarks, and the interpretations offered from 2021 to 2025. Two earlier 2019 incidents that The War Zone describes from the same release (Harpers Ferry on 30 March and Zumwalt on 24 April) are mentioned but not compiled. Scott Bray's 2022 night-vision triangles are the stub `evt-navy-night-vision-triangles-2019`; this event links to it through the Russell report and an open question.
+The core is the night sightings logged by Navy vessels in the SOCAL OPAREA on 14, 15 and 16 July 2019 (local). The War Zone and the Navy's own slides add 20, 23, 24-25 and 30 July. Also in scope: the Navy's investigation (17-25 July), the FOIA releases of 2020-2022, the 2021 leaks of the Russell and Omaha material and the DoD statements on them, the CNO's April 2021 remarks, and the interpretations offered from 2021 to 2025. Two earlier 2019 incidents that The War Zone describes from the same release (Harpers Ferry on 30 March and Zumwalt on 24 April) are mentioned but not compiled. Scott Bray's 2022 night-vision triangles are the separate record `evt-navy-night-vision-triangles-2019`; this event links to it through the Russell report and an open question.
 
 ## 2. Reports
 
@@ -95,7 +95,7 @@ Evidence copies are in `a local archive copy` (source list lists 41 items, 40 MB
 | `ana-kehoe-cecotti-2022-06-drones-documented` | Kehoe and Cecotti, 2022 | drones beyond doubt; operators unknown | revises their 2021 view; partly agrees with Gilday |
 | `ana-gallaudet-2024-11-13-omaha-trans-medium` | Gallaudet, 2024 | a UAP seen from the bridge entering the sea | |
 
-Each analysis records what complicates it, and none is ranked above another. Bray's analysis is filed under the triangles stub; it is listed here because The War Zone reads it as covering this footage.
+Each analysis records what complicates it, and none is ranked above another. Bray's analysis is filed under the triangles event; it is listed here because The War Zone reads it as covering this footage.
 
 ## 6. Context
 

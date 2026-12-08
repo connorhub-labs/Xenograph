@@ -22,7 +22,7 @@ Everything below is attributed; record IDs are in backticks. The release text wa
 
 **FLIR1.** By the Navy's account, given by its spokesman Joseph Gradisher to The Black Vault in September 2019, FLIR1 was recorded on 14 November 2004 by aircraft from USS Nimitz (`doc-blackvault-2019-09-11-navy-video-dates`, `doc-blackvault-2019-09-17-flir1-leak`). The file is 76 seconds of infrared footage (not viewed for this record).
 
-The aviator who recorded it, Chad Underwood, later described changes in altitude and speed that he found abnormal (`doc-gizmodo-2019-12-19-underwood`). David Fravor, who flew the visual intercept that day, has described an object that accelerated away and the jamming of another pilot's radar (`doc-fox-2020-09-14-fravor`). The encounter itself is a stub in the archive, not yet compiled.
+The aviator who recorded it, Chad Underwood, later described changes in altitude and speed that he found abnormal (`doc-gizmodo-2019-12-19-underwood`). David Fravor, who flew the visual intercept that day, has described an object that accelerated away and the jamming of another pilot's radar (`doc-fox-2020-09-14-fravor`). The encounter itself has its own record (`evt-nimitz-tic-tac-2004-11-14`).
 
 **Gimbal and Go Fast.** Gradisher dated both to 21 January 2015. He said the Navy refers to the videos by date rather than by their popular names and would not discuss individual reports.
 
