@@ -1,0 +1,66 @@
+# Media: what kind of published work a document is, for documents that are books, films, broadcasts, videos or
+# podcasts. Optional on documents (field `medium`); a document of kind `book` without one counts as `book`.
+# Used to file documents in the Books and media section (docs/books-and-media.md and /media/ on the site).
+# `section` says which part of that section a term goes in; `recording` is not listed there (it is evidence, not a
+# published media work). A medium says what form the work takes, never how much weight it carries.
+vocab: medium
+sections:
+  - id: books
+    label: Books
+  - id: films
+    label: Films and documentaries
+  - id: tv_radio
+    label: TV and radio
+  - id: online
+    label: Online video and podcasts
+terms:
+  - id: book
+    label: Book
+    section: books
+    definition: A printed or electronic book, monograph, book chapter, dissertation or self-published compilation.
+    examples: ["Ruppelt, The Report on Unidentified Flying Objects (1956)"]
+  - id: audiobook
+    label: Audiobook
+    section: books
+    definition: A book published as an audio recording.
+    examples: []
+  - id: feature_film
+    label: Feature film
+    section: films
+    definition: A dramatised film released to cinemas or to video, based on or drawing on a case.
+    examples: ["Fire in the Sky (Paramount, 1993)"]
+  - id: documentary
+    label: Documentary film
+    section: films
+    definition: A stand-alone documentary film or video documentary (not an episode of a TV series), released to cinemas, festivals, video or streaming.
+    examples: ["The Phenomenon (James Fox, 2020)", "Westall '66: A Suburban UFO Mystery (2010)"]
+  - id: newsreel
+    label: Newsreel
+    section: films
+    definition: A cinema newsreel or newsreel item.
+    examples: ["La Settimana Incom 01166 (1954)"]
+  - id: tv
+    label: Television
+    section: tv_radio
+    definition: A television programme, series episode, news item or interview, including streaming-service series and TV coverage carried on a broadcaster's site.
+    examples: ["CBS Reports: UFO - Friend, Foe or Fantasy? (1966)", "Unsolved Mysteries (NBC) segments"]
+  - id: radio
+    label: Radio
+    section: tv_radio
+    definition: A radio broadcast, bulletin, interview or radio documentary.
+    examples: ["The Case for the Flying Saucers (CBS radio, 1950)"]
+  - id: online_video
+    label: Online video
+    section: online
+    definition: A video published online (YouTube channels, news outlets' web video, livestreams of forums and press events, web interviews) that was not first broadcast on TV.
+    examples: ["Disclosure Forum 2026 session videos"]
+  - id: podcast
+    label: Podcast
+    section: online
+    definition: An episode of a podcast, audio or video, or its published transcript.
+    examples: ["Skeptoid episodes", "The Skeptics' Guide to the Universe"]
+  - id: recording
+    label: Footage or recording
+    section: null
+    definition: Raw or official footage and audio (sensor and gun-camera video, amateur film, official recordings of hearings, archive footage, air traffic audio). Evidence, not a published media work; not listed in the Books and media section.
+    examples: ["GIMBAL.wmv (Navy video released 27 April 2020)", "PURSUE release videos"]

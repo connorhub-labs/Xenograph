@@ -15,6 +15,9 @@ Counts block: put these two lines in an event write-up (docs/events/*.md); tidy 
 A collection write-up (docs/collections/*.md) takes the same block with the collection's id (col-...), and a topic
 write-up (docs/topics/*.md) with the topic's id (top-...). Topic timelines are sorted like event timelines.
 Counts blocks naming a stub event (record_status: stub) are left as they are.
+
+Books and media: docs/books-and-media.md holds <!-- xenograph:media --> ... <!-- /xenograph:media -->; tidy fills it
+with every book, film, broadcast, video and podcast document, by section and depth (build/media.py).
 """
 import argparse, glob, os, re, sys
 from collections import Counter
@@ -27,6 +30,7 @@ ID_TYPES = GROUP_TYPES + ("claim",)              # records whose cf- / oq- ids c
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 ID_RE = re.compile(r"`((?:doc|rpt|ana|ctx|lnk|evt|col|clm|top|src|bluebook|cf|oq)-[a-z0-9][a-z0-9.-]*[a-z0-9]|"
                    r"(?:person|witness|group|anon):[a-z0-9][a-z0-9.-]*[a-z0-9])`")
+MEDIA_RE = re.compile(r"(<!-- xenograph:media -->\n)(.*?)(<!-- /xenograph:media -->)", re.S)
 COUNTS_RE = re.compile(r"(<!-- xenograph:counts ((?:evt|col|top)-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
 
 
@@ -278,9 +282,18 @@ def releases_sections(col, recs):
     return "\n".join(out) + "\n_Generated from the records by `python build/tidy.py`; do not edit by hand._\n"
 
 
-def tidy_doc(md_path, recs):
+def tidy_doc(md_path, recs, media_block=None):
+    """media_block: a function returning the Books and media block (called only if the file has one)."""
     text = open(md_path, encoding="utf-8").read()
     changes = []
+
+    def rep_media(m):
+        if media_block is None:
+            return m.group(0)
+        new = media_block()
+        if m.group(2) != new:
+            changes.append("books and media block was out of date (regenerated)")
+        return m.group(1) + new + m.group(3)
 
     def rep(m):
         eid = m.group(2)
@@ -306,7 +319,7 @@ def tidy_doc(md_path, recs):
             changes.append(f"releases block for {cid} was out of date (regenerated)")
         return m.group(1) + new + m.group(4)
 
-    return RELEASES_RE.sub(rep_rel, COUNTS_RE.sub(rep, text)), changes
+    return MEDIA_RE.sub(rep_media, RELEASES_RE.sub(rep_rel, COUNTS_RE.sub(rep, text))), changes
 
 
 def dead_ids(md_path, ids):
@@ -334,8 +347,17 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
             if not check and not any("by hand" in c or "none can be read" in c for c in ch):
                 open(p, "w", encoding="utf-8").write(new)
     recs = load_all(data_root)   # counts after any timeline fix
+    cache = {}
+
+    def media_block():
+        if "media" not in cache:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import media
+            cache["media"] = media.markdown_block({k: v[1] for k, v in recs.items()}, docs_root)
+        return cache["media"]
+
     for md in (sorted(glob.glob(os.path.join(docs_root, "**", "*.md"), recursive=True)) if docs_root else []):
-        new, ch = tidy_doc(md, recs)
+        new, ch = tidy_doc(md, recs, media_block)
         rel = os.path.relpath(md, REPO)
         if ch:
             out.setdefault(rel, []).extend(ch)
