@@ -1976,7 +1976,7 @@ class Site:
 
     def build_media(self):
         sections, rows, recordings = self.media_rows()
-        depth_kind = {"read_in_full": "ok", "pages_checked": "ok", "second_hand": "warn"}
+        depth_kind = {"read_in_full": "ok", "part_read_in_full": "ok", "pages_checked": "ok", "second_hand": "warn"}
         for wu in sorted({r["write_up"] for r in rows if r["write_up"]}):
             self.build_source_writeup(wu, [r for r in rows if r["write_up"] == wu])
         head = "".join(f'<th scope="col">{E(lbl)}</th>' for _k, lbl in XM.DEPTHS)
@@ -1999,10 +1999,12 @@ class Site:
                                        for c in cited)
                 wu = (f'<a href="/media/sources/{E(self.source_slug(r["write_up"]))}/">Write-up</a>'
                       if r["write_up"] else "")
-                trs.append(f'<tr id="{E(r["id"])}"><th scope="row"><a href="{self.rec_url(r["id"])}"><cite>{E(r["title"])}</cite></a></th>'
+                part = (f'<br><span class="muted small">{E(XM.part_note(r["part_of"]))}</span>' if r["part_of"] else "")
+                under = "\u21b3 " if r["under"] else ""
+                trs.append(f'<tr id="{E(r["id"])}"><th scope="row">{under}<a href="{self.rec_url(r["id"])}"><cite>{E(r["title"])}</cite></a>{part}</th>'
                            f'<td>{E(r["maker"])}</td><td class="mono">{E(r["year"] or "n.d.")}</td>'
                            f'<td>{E(r["medium_label"])}</td>'
-                           f'<td>{badge(XM.DEPTH_LABEL[r["depth"]], depth_kind.get(r["depth"], "muted"))}</td>'
+                           f'<td>{badge(r["depth_label"], depth_kind.get(r["depth"], "muted"))}</td>'
                            f'<td>{cited_html or "-"}</td><td>{wu}</td></tr>')
             table = ('<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Title</th>'
                      '<th scope="col">Author or maker</th><th scope="col">Year</th><th scope="col">Medium</th>'
@@ -2014,7 +2016,7 @@ class Site:
                 "each was read, watched or heard, and the events, topics and claims that cite it.")
         body = (f'<p class="eyebrow">Books &amp; media</p><h1>Books and media</h1><p class="lead">{E(lead)}</p>'
                 '<p class="muted small">Generated from the document records. Depth comes from each document\'s '
-                'availability: read in full; pages or parts checked; pointer only (located, not read); known '
+                'availability: the whole work in full; one part (a chapter, episode ...) in full; pages or parts checked; pointer only (located, not read); known '
                 'second-hand; not located. A listing is not a finding about a work. Footage and official recordings '
                 f'({recordings}) are evidence and are listed on their events, not here.</p>'
                 '<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Section</th>'
@@ -2047,7 +2049,7 @@ class Site:
         if m:
             text = text[:m.start()] + text[m.end():]
         works = "".join(f"<li>{self.rec_link(r['id'], title=True)} "
-                        f"{badge(XM.DEPTH_LABEL[r['depth']], 'ok' if r['depth'] in ('read_in_full', 'pages_checked') else 'muted')}</li>"
+                        f"{badge(r['depth_label'], 'ok' if r['depth'] in ('read_in_full', 'part_read_in_full', 'pages_checked') else 'muted')}</li>"
                         for r in rows)
         body = (f'<p class="eyebrow">Source write-up</p><h1>{E(title)}</h1>'
                 f'<ul class="plain-list">{works}</ul>'
