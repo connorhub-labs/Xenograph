@@ -1,26 +1,312 @@
 id: evt-apollo-11-1969
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Apollo 11 crew observations, 1969
-category: uap
-period:
-  start:
-    as_written: '1969'
-    value: '1969'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d004
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d004
-members: {}
+description: During Apollo 11 (16 to 24 July 1969) the crew reported a tumbling object on the outbound coast, flashes of
+  light inside the darkened cabin and a bright light that seemed to come from the Earth. The object has since been the subject
+  of crew, editor and writer identifications and of a large body of retellings that go well beyond the mission record. The
+  2026 PURSUE release includes the debriefing pages.
+period:
+  start: '1969-07-16'
+  end: '1969-07-24'
+  note: Launch to splashdown.
+region: Cislunar space and lunar orbit
+category: uap
+write_up: docs/events/apollo-11-1969.md
+members:
+  reports:
+    - rpt-1969-07-19-apollo-11-tumbling-object
+    - rpt-1969-07-apollo-11-cabin-flashes
+    - rpt-1969-07-21-apollo-11-light-from-earth
+  documents:
+    - doc-pursue-nasa-uap-d004
+    - doc-afj-apollo-11-day3-flashing-object
+    - doc-nasa-sp-4029-apollo-11-summary
+    - doc-day-2014-08-25-space-review-apollo-11
+    - doc-oberg-1982-apollo-11-ufo-incidents
+    - doc-hynek-vallee-1975-edge-of-reality
+    - doc-apro-bulletin-1976-02-apollo-11-informant
+    - doc-first-on-the-moon-untold-story-2005
+    - doc-barbree-2014-neil-armstrong-life-of-flight
+    - doc-gross-2006-apollo-11-documentary
+    - doc-attivissimo-2017-aldrin-ufo
+    - doc-csmonitor-2014-07-10-aldrin-ufo
+    - doc-spacecom-2018-04-aldrin-aliens-claim
+    - doc-fortune-2026-05-09-ap-apollo-11-files
+  people:
+    - person:neil-armstrong
+    - person:buzz-aldrin
+    - person:michael-collins-astronaut
+    - person:charles-duke
+    - person:james-oberg
+    - person:dwayne-day
+    - person:j-allen-hynek
+    - person:patrick-gross
+    - person:paolo-attivissimo
+    - person:jay-barbree
+  analyses:
+    - ana-apollo-11-crew-1969-object-origin
+    - ana-afj-apollo-11-sla-panel
+    - ana-aldrin-2014-apollo-11-adapter-panel
+    - ana-barbree-2014-apollo-11-failed-satellite
+    - ana-day-2014-apollo-11-adapter-panel
+    - ana-hynek-1975-apollo-11-film-frames
+    - ana-oberg-1982-apollo-11-stories
+    - ana-gross-2006-apollo-11-documentary
+    - ana-attivissimo-2017-apollo-11-adapter-panel
+    - ana-apollo-11-crew-1969-cabin-flashes
+    - ana-apollo-11-crew-1969-light-lake-reflection
+timeline:
+  - when: 16 Jul 1969, 13:32 UTC
+    start: 1969-07-16T13:32Z
+    what: Apollo 11 launches.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-11-summary
+        strength: verified_ocr_or_transcription
+  - when: 16 Jul 1969, 17:49 UTC
+    start: 1969-07-16T17:49Z
+    what: The command and lunar modules are pulled away from the S-IVB stage, after the adapter panels open.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-11-summary
+        strength: verified_ocr_or_transcription
+  - when: 19 Jul 1969, about 02:17 UTC
+    start: 1969-07-19T02:17Z
+    what: Armstrong asks where the S-IVB is; about three minutes later Duke answers that it is about 6,000 nautical miles
+      away.
+    records:
+      - rpt-1969-07-19-apollo-11-tumbling-object
+    sources:
+      - ref: doc-afj-apollo-11-day3-flashing-object
+        strength: verified_ocr_or_transcription
+  - when: 21 Jul 1969
+    start: '1969-07-21'
+    what: After lunar liftoff a bright light seems to come from the Earth; the crew mention it to the ground.
+    records:
+      - rpt-1969-07-21-apollo-11-light-from-earth
+    sources:
+      - ref: doc-pursue-nasa-uap-d004
+        strength: verified_ocr_or_transcription
+      - ref: doc-nasa-sp-4029-apollo-11-summary
+        strength: verified_ocr_or_transcription
+  - when: 24 Jul 1969, 16:50 UTC
+    start: 1969-07-24T16:50Z
+    what: Splashdown.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-11-summary
+        strength: verified_ocr_or_transcription
+  - when: 31 Jul 1969
+    start: '1969-07-31'
+    what: Technical crew debriefing records the object, the cabin flashes and the light from the Earth.
+    records:
+      - rpt-1969-07-19-apollo-11-tumbling-object
+      - rpt-1969-07-apollo-11-cabin-flashes
+      - rpt-1969-07-21-apollo-11-light-from-earth
+    sources:
+      - ref: doc-pursue-nasa-uap-d004
+        strength: verified_ocr_or_transcription
+  - when: '1975'
+    start: '1975'
+    what: The Edge of Reality (as quoted by Oberg) calls some Apollo 11 film frames interesting and without a NASA explanation.
+    sources:
+      - ref: doc-hynek-vallee-1975-edge-of-reality
+        strength: secondary_only
+  - when: Feb 1976
+    start: 1976-02
+    what: APRO Bulletin carries an unnamed informant's account of objects in lunar orbit (known through Oberg).
+    sources:
+      - ref: doc-apro-bulletin-1976-02-apollo-11-informant
+        strength: secondary_only
+  - when: '1982'
+    start: '1982'
+    what: Oberg's chapter traces the stories through UFO books and tabloids.
+    sources:
+      - ref: doc-oberg-1982-apollo-11-ufo-incidents
+        strength: verified_primary
+  - when: 2005-2006
+    start: '2005'
+    what: A documentary airs an Aldrin interview about the object; in July 2006 many outlets report it before the Channel
+      Five broadcast.
+    records:
+      - rpt-1969-07-19-apollo-11-tumbling-object
+    sources:
+      - ref: doc-first-on-the-moon-untold-story-2005
+        strength: secondary_only
+      - ref: doc-gross-2006-apollo-11-documentary
+        strength: verified_primary
+  - when: Jul 2014
+    start: 2014-07
+    what: Aldrin writes that he is convinced it was sunlight off an adapter panel.
+    records:
+      - rpt-1969-07-19-apollo-11-tumbling-object
+    sources:
+      - ref: doc-csmonitor-2014-07-10-aldrin-ufo
+        strength: verified_primary
+  - when: 25 Aug 2014
+    start: '2014-08-25'
+    what: Day reviews the panel and satellite accounts.
+    records:
+      - rpt-1969-07-19-apollo-11-tumbling-object
+    sources:
+      - ref: doc-day-2014-08-25-space-review-apollo-11
+        strength: verified_primary
+  - when: 8 Apr 2018
+    start: '2018-04-08'
+    what: A British tabloid report about a voice-analysis study of astronauts is answered by Space.com.
+    sources:
+      - ref: doc-spacecom-2018-04-aldrin-aliens-claim
+        strength: verified_primary
+  - when: 8-9 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 includes debriefing pages; AP reports the object and the light.
+    records:
+      - rpt-1969-07-19-apollo-11-tumbling-object
+      - rpt-1969-07-apollo-11-cabin-flashes
+      - rpt-1969-07-21-apollo-11-light-from-earth
+    sources:
+      - ref: doc-fortune-2026-05-09-ap-apollo-11-files
+        strength: verified_primary
+      - ref: doc-pursue-nasa-uap-d004
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-ap11-object-identity
+    record: rpt-1969-07-19-apollo-11-tumbling-object
+    field: identification
+    description: What the tumbling object was.
+    status: open
+    candidates:
+      - value: considered to be the S-IVB; origin from their own modules suspected; no conclusion (crew, 1969)
+        refs:
+          - doc-pursue-nasa-uap-d004
+      - value: sunlight off one of the adapter panels (Aldrin later; Day; journal editors say quite possibly)
+        refs:
+          - doc-csmonitor-2014-07-10-aldrin-ufo
+          - doc-day-2014-08-25-space-review-apollo-11
+          - doc-afj-apollo-11-day3-flashing-object
+      - value: a failed, tumbling reconnaissance satellite (Barbree, via Day)
+        refs:
+          - doc-day-2014-08-25-space-review-apollo-11
+    related_analyses:
+      - ana-apollo-11-crew-1969-object-origin
+      - ana-aldrin-2014-apollo-11-adapter-panel
+      - ana-barbree-2014-apollo-11-failed-satellite
+    next_step: Compare the panel trajectories with the viewing direction and time.
+  - id: cf-ap11-light-when
+    record: rpt-1969-07-21-apollo-11-light-from-earth
+    field: observed.start
+    description: When the light ascribed to a possible laser was seen.
+    status: open
+    candidates:
+      - value: in lunar orbit after ascent, approaching the CDH manoeuvre (debriefing text)
+        refs:
+          - doc-pursue-nasa-uap-d004
+      - value: on the return trip (release catalog description)
+        refs:
+          - doc-pursue-nasa-uap-d004
+    next_step: The debriefing says a similar light was seen on the return; the catalog may merge the two.
+  - id: cf-ap11-silence
+    record: evt-apollo-11-1969
+    field: claim
+    description: Whether the crew were kept from speaking about the object.
+    status: open
+    candidates:
+      - value: the crew asked about the S-IVB on the open loop and discussed it at debriefing; no order is stated
+        refs:
+          - doc-afj-apollo-11-day3-flashing-object
+          - doc-pursue-nasa-uap-d004
+          - doc-gross-2006-apollo-11-documentary
+      - value: the crew chose not to describe it over the radio for fear of how it would be taken (Aldrin, documentary)
+        refs:
+          - doc-attivissimo-2017-aldrin-ufo
+      - value: 2006 coverage said NASA ordered silence (as reported by Gross)
+        refs:
+          - doc-gross-2006-apollo-11-documentary
+    related_analyses:
+      - ana-gross-2006-apollo-11-documentary
+  - id: cf-ap11-film-frames
+    record: evt-apollo-11-1969
+    field: claim
+    description: What the circulated Apollo 11 film frames and 'snowman' pictures show.
+    status: open
+    candidates:
+      - value: window reflections, retouched in the published stills (Oberg)
+        refs:
+          - doc-oberg-1982-apollo-11-ufo-incidents
+      - value: frames without a NASA explanation (Hynek, as quoted)
+        refs:
+          - doc-oberg-1982-apollo-11-ufo-incidents
+      - value: pictures of visitors from space (a Japanese UFO group, as quoted by Oberg)
+        refs:
+          - doc-oberg-1982-apollo-11-ufo-incidents
+    related_analyses:
+      - ana-oberg-1982-apollo-11-stories
+      - ana-hynek-1975-apollo-11-film-frames
+    next_step: View magazine F frames in the flight film archive.
+open_questions:
+  - id: oq-ap11-panel-geometry
+    question: 'Were any of the four adapter panels where the crew were looking at about 060:45 mission time? Next places
+      to look: trajectory reconstructions.'
+  - id: oq-ap11-light-exchange
+    question: 'What did the crew tell the ground about the light from the Earth, and at what time? Next places to look:
+      the air-to-ground transcript for the rendezvous.'
+  - id: oq-ap11-contemporary-press
+    question: 'Did newspapers in July and August 1969 report the object? None was read. Next places to look: newspaper archives.'
+  - id: oq-ap11-ufo-periodicals
+    question: What did APRO, NICAP and Flying Saucer Review print in 1969-1980? Only Oberg's summaries were read.
+claims_ledger:
+  - claim: The crew reported an unidentified tumbling object on the way to the Moon.
+    status_as_written: In the debriefing; the radio question is in the flight journal
+    refs:
+      - doc-pursue-nasa-uap-d004
+      - doc-afj-apollo-11-day3-flashing-object
+  - claim: The object was an adapter panel.
+    status_as_written: Later view of one witness and of writers; not established from tracking
+    refs:
+      - doc-csmonitor-2014-07-10-aldrin-ufo
+      - doc-day-2014-08-25-space-review-apollo-11
+      - doc-attivissimo-2017-aldrin-ufo
+  - claim: Armstrong reported large objects on a crater rim.
+    status_as_written: Circulated transcript; Oberg and a Pravda writer (as quoted) say it is not in the mission record
+    refs:
+      - doc-oberg-1982-apollo-11-ufo-incidents
+  - claim: NASA ordered the crew to keep silent.
+    status_as_written: In 2006 coverage; Aldrin's quoted words do not say so
+    refs:
+      - doc-gross-2006-apollo-11-documentary
+      - doc-attivissimo-2017-aldrin-ufo
+narrative_drift:
+  - topic: The object's identity
+    earliest: '1969: no conclusion; S-IVB considered, origin from their own modules suspected'
+    later: '2014: the witness is convinced it was an adapter panel'
+    refs:
+      - doc-pursue-nasa-uap-d004
+      - doc-csmonitor-2014-07-10-aldrin-ufo
+  - topic: Radio traffic
+    earliest: '1969 transcript: a question about where the S-IVB is, answered with a distance'
+    later: '2006 coverage: a sighting NASA ordered hidden'
+    refs:
+      - doc-afj-apollo-11-day3-flashing-object
+      - doc-gross-2006-apollo-11-documentary
+  - topic: Collins's white object
+    earliest: 'Transcript as quoted by Oberg: one small white object on a crater wall while searching for the lunar module'
+    later: '1974 newsletter retelling: several white objects'
+    refs:
+      - doc-oberg-1982-apollo-11-ufo-incidents
+    note: Both known here through Oberg.
+  - topic: Film
+    earliest: Window reflections in flight film (Oberg's reading)
+    later: '1974-1980 retellings: two objects hovering and moving, with a trail'
+    refs:
+      - doc-oberg-1982-apollo-11-ufo-incidents
+  - topic: The light from Earth
+    earliest: '1969: possibly a laser, more probably a reflection off a lake'
+    later: '2026 press headline: a light the crew felt could be a laser'
+    refs:
+      - doc-pursue-nasa-uap-d004
+      - doc-fortune-2026-05-09-ap-apollo-11-files
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

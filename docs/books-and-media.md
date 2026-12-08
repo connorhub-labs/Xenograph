@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 86 | 58 | 13 | 47 | 207 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 0 | 6 | 20 |
+| [Books](#books) | 1 | 2 | 86 | 58 | 15 | 47 | 209 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 1 | 6 | 21 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 23 | 4 | 28 | 65 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 8 | 1 | 1 | 46 |
-| **All** | 2 | 6 | 128 | 102 | 18 | 82 | **338** |
+| **All** | 2 | 6 | 128 | 102 | 21 | 82 | **341** |
 
 Not listed: 172 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -85,6 +85,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *Beyond Earth: Man's Contact with UFOs* (`doc-blum-1974-beyond-earth`) | Ralph Blum, with Judy Blum | 1974 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Philip J. Klass, UFOs Explained (Random House, 1974)* (`doc-klass-1974-ufos-explained`) | Philip Klass | 1974 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Great Falls, Montana film (Mariana)](events/montana-film-1950.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
 | *Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study, chapter 3: The Condon Study* (`doc-mccarthy-dissertation-ch3-condon-study`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | 1975 | Chapter read in full (not the whole dissertation) | [Condon Report and National Academy of Sciences review made public](events/condon-report-release-1969-01.md); [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md) |  |
+| *The Edge of Reality* (`doc-hynek-vallee-1975-edge-of-reality`) | J. Allen Hynek and Jacques Vallee | 1975 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
 | *The UFO Controversy in America* (`doc-jacobs-1975-ufo-controversy-in-america`) | David M. Jacobs | 1975 | Pointer only | [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); The 1953 Robertson panel set the government's policy of playing down UFOs (`clm-robertson-panel-set-ufo-policy`) |  |
 | *The Unidentified: Notes Toward Solving the UFO Mystery* (`doc-clark-coleman-1975-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs, An Air Force Dilemma* (`doc-quintanilla-1975-air-force-dilemma`) | Hector Quintanilla, Jr. | 1975 | Pages or parts checked | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
@@ -211,6 +212,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: Real or Imagined? A Scientist Investigates* (`doc-friedman-2012-ufos-real-or-imagined`) | Stanton T. Friedman | 2012 | Pages or parts checked | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Impact to Contact: The Shag Harbour Incident* (`doc-styles-simms-2013-impact-to-contact`) | Chris Styles and Graham Simms | 2013 | Not located | [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
 | *Triangular UFOs: An Estimate of the Situation (Damon passage)* (`doc-marler-2013-triangular-ufos-damon`)<br>Section of Triangular UFOs: An Estimate of the Situation (Marler, 2013) | David Marler | 2013 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
+| *Neil Armstrong: A Life of Flight* (`doc-barbree-2014-neil-armstrong-life-of-flight`) | Jay Barbree | 2014 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
 | *Georgia Myths & Legends* (`doc-rhodes-2016-georgia-myths-legends`) | Don Rhodes | 2016 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
 | *The Aztec UFO Incident: The Case, Evidence, and Elaborate Cover-up of One of the Most Perplexing Crashes in History* (`doc-ramsey-thayer-2016-aztec-ufo-incident`) | Scott Ramsey, Suzanne Ramsey and Frank Thayer | 2016 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
 | *When They Appeared: Falcon Lake 1967 - The Inside Story of a Close Encounter* (`doc-michalak-rutkowski-2017-when-they-appeared`) | Stan Michalak and Chris Rutkowski | 2017 | Pointer only | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
@@ -262,6 +264,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *The Lazar Tape (video, Tri-Dot Productions)* (`doc-lazar-1991-lazar-tape`) | Bob Lazar | 1991 | Documentary film | Not located | [Area 51 (Groom Lake)](topics/area-51.md); Element 115 as the fuel of the discs Lazar describes (`clm-lazar-element-115`); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Fire in the Sky (Paramount Pictures film)* (`doc-paramount-1993-03-12-fire-in-the-sky`) | Paramount Pictures (writer Tracy Torme, director Robert Lieberman) | 1993 | Feature film | Pointer only | [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
 | *Kecksburg: The Untold Story* (`doc-gordon-2004-kecksburg-untold-story`) | Stan Gordon | 2004 | Documentary film | Not located | [Kecksburg, Pennsylvania, and the Great Lakes fireball, 9 December 1965](events/kecksburg-1965.md) |  |
+| *First on the Moon: The Untold Story* (`doc-first-on-the-moon-untold-story-2005`) | Atlantic Productions (broadcast on Science Channel and Channel Five) | 2005 | Documentary film | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
 | *The Phoenix Lights... We Are Not Alone (documentary, 2005)* (`doc-kitei-2005-phoenix-lights-film`) | Lynne D. Kitei (producer); Steve Lantz (director) | 2005 | Documentary film | Pointer only | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
 | *Westall '66: A Suburban UFO Mystery* (`doc-jones-2010-westall-66-documentary`) | Rosie Jones (director), with Shane Ryan | 2010 | Documentary film | Pointer only | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Mirage Men (film)* (`doc-pilkington-2013-mirage-men-film`) | Mirage Men documentary makers | 2013 | Documentary film | Pointer only | [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |
