@@ -38,6 +38,4 @@ with a case study was found in three searches. Proponent and skeptic coverage is
 The witnesses are unnamed in the released files and stay so here. Redacted places, dates and names were not
 reconstructed.
 
-## Evidence
-
-`a local archive copy` (Wayback copies of the war.gov files).
+## Evidence Local evidence copies (not published) include Wayback copies of the war.gov files.

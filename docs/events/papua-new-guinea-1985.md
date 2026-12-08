@@ -30,7 +30,3 @@ thin record: it rests on a single three-page cable.
 |---|---|---|
 | `ana-png-nio-1985-pilot-report-weight` | PNG NIO | gave some weight to the pilot's report |
 | `ana-embassy-port-moresby-1985-no-us-planes` | U.S. Embassy | no known U.S. planes; confirmation asked |
-
-## Evidence
-
-`a local archive copy`.

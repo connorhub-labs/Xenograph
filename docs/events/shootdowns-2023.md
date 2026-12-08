@@ -105,7 +105,7 @@ Everything was read as text. No page image or video was read for this event.
   - The transcript of Ryder's briefing of 29 Jun 2023. Its substance is known through CBS and Military Times.
 - **Located, not viewed:** the PURSUE PR071 infrared video (`doc-pursue-dow-uap-pr071`).
 
-Evidence copies are in the archive copy under `a local archive copy`. The records hold pointers only.
+Local evidence copies are kept (not published). The records hold pointers only.
 
 ## 5. Analyses
 

@@ -35,7 +35,3 @@ who filmed it was read; the proponent response on bokeh is known only as quoted 
 | `ana-west-2022-sphere-balloon-triangles-bokeh` | Mick West | agrees the triangles are an optical effect |
 | `ana-corbell-knapp-triangles-not-bokeh` | Corbell and Knapp | not bokeh (second-hand) |
 | `ana-kehoe-cecotti-2022-06-drones-documented` | Kehoe and Cecotti | the 2019 swarms are documented as drones |
-
-## Evidence
-
-`a local archive copy`.

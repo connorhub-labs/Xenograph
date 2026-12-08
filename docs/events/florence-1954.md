@@ -61,7 +61,7 @@ The contemporary Italian pages survive online only as low-resolution reproductio
 - **Known through quotation only** (`secondary_only`): the 1980 catalogue `doc-tedeschi-1980-ufo-in-italia-vol2`; Canneri's 1955 letter `doc-canneri-1955-03-14-letter-vesco`.
 - **Not yet read** (`located` / `sought`): l'Unità p.7 (`doc-unita-1954-10-28-p7`), La Stampa, Il Messaggero, Il Giornale del Mattino of 28 Oct; the Incom newsreel; the 2003 La Nazione retrospective.
 
-Evidence copies (page images, transcriptions, station data) are kept on the archive host under `a local archive copy`; records hold pointers only.
+Evidence copies (page images, transcriptions, station data) are kept locally (not published); records hold pointers only.
 
 ## 5. Analyses
 
@@ -112,7 +112,7 @@ Every analysis lists what complicates it. None is ranked.
 | `doc-lemonde-1954-10-29-disques-volants` | clipping image |
 | `doc-courrier-saone-loire-1954-10-30-escadrille` | clipping image |
 | `doc-nordlittoral-1954-10-29-engins-celestes` | clipping image |
-| `doc-smh-1954-10-30-thousands-see-saucers` | Newspapers.com page image (read in a delegated pass, rechecked) |
+| `doc-smh-1954-10-30-thousands-see-saucers` | Newspapers.com page image (delegated reading, rechecked) |
 | `doc-bbc-2014-10-24-day-ufos-stopped-play` | web page |
 | `doc-queryonline-2014-11-10-grassi-bambagia` | web page and comments |
 | `doc-metabunk-2021-florence-thread` | web page |

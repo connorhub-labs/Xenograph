@@ -71,7 +71,7 @@ Parker's 2013 and 2018 accounts are kept as their own reports, so each version s
 | `doc-klass-1974-ufos-explained`, `doc-hickson-mendez-1983-ufo-contact-at-pascagoula`, `doc-parker-2018-closest-encounter`, `doc-parker-2019-story-continues`, `doc-mantle-scott-2023-beyond-reasonable-doubt`, `doc-usm-1979-hickson-oral-history` | not read; known through other sources |
 | `doc-ap-2001-10-21-new-witness`, `doc-eszterhas-rolling-stone-pascagoula` | not found |
 
-The collector's notes (REPORT.md in the archive copy) were rechecked against the sources. Two of its points did not hold: the published "polygraph" images are not shown to be the 1973 test (§7, `cf-pascagoula-chart-images`), and its rough sunset of 6:10-6:20 p.m. is 18:27 by computation.
+The collector's notes were rechecked against the sources. Two of its points did not hold: the published "polygraph" images are not shown to be the 1973 test (§7, `cf-pascagoula-chart-images`), and its rough sunset of 6:10-6:20 p.m. is 18:27 by computation.
 
 ## 4. People
 

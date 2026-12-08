@@ -54,7 +54,7 @@ Named in their official roles: GEPAN's director Alain Esterle (`person:alain-est
 - **Known through quotation** (`secondary_only`): L'Autre Monde 59 (1982), Nice-Matin of 10-11 January 1981, Le Monde of 6 January 1983, TF1's Ciel, mon mardi ! (1989), Roussel 1994, Monnerie (1984, printed 1995), Figuet's SERPAN booklet (1995), Velasco 2004 and Hallet 2005.
 - **Not obtained** (`known_unlocated` / `located`): Velasco's and Bounias's 1990 papers in the Journal of Scientific Exploration (guessed URLs 404); the Black Vault, Patrick Gross and RR0 dossier pages (collected, not read). The January 1981 local press was not reached (Gallica blocked); no newspapers.com search was made.
 
-Evidence copies are on the archive host under `a local archive copy`; records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

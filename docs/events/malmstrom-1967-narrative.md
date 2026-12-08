@@ -6,7 +6,7 @@
 
 ## 1. Before Echo: Alpha Flight, December 1966
 
-The story begins three months earlier, in a page of the wing history written after the Echo event. On 19 December 1966 three missiles of Alpha Flight, A-6, A-7 and A-10, lost alert. The historian raised this while looking for causes of the Echo shutdown and noted it was the same crew (`rpt-1966-12-19-malmstrom-alpha-flight-shutdown`, `doc-341smw-1967-q1-history` pp. 40-41). The page was read in a delegated pass and is held as `verified_ocr`. It does not record any UFO report. Tim Hebert later used this precedent as evidence that such losses happened without anything in the sky (`ana-hebert-2010-power-anomaly-and-rumour`).
+The story begins three months earlier, in a page of the wing history written after the Echo event. On 19 December 1966 three missiles of Alpha Flight, A-6, A-7 and A-10, lost alert. The historian raised this while looking for causes of the Echo shutdown and noted it was the same crew (`rpt-1966-12-19-malmstrom-alpha-flight-shutdown`, `doc-341smw-1967-q1-history` pp. 40-41). The page was read in a research pass and is held as `verified_ocr`. It does not record any UFO report. Tim Hebert later used this precedent as evidence that such losses happened without anything in the sky (`ana-hebert-2010-power-anomaly-and-rumour`).
 
 ## 2. Echo Flight, 16 March 1967
 
@@ -100,7 +100,7 @@ Dunning's reading in 2022 is that Salas and Klotz re-dated a real memory of Echo
 
 ## 5. The investigation, March 1967 to January 1968
 
-Four of the five released histories follow the engineering work (`doc-341smw-1967-q2-history`, `doc-341smw-1967-q3-history`, `doc-341smw-1967-q4-history`, `doc-341smw-1968-q1-history`). A delegated pass read them; Xenograph rechecked the two key pages.
+Four of the five released histories follow the engineering work (`doc-341smw-1967-q2-history`, `doc-341smw-1967-q3-history`, `doc-341smw-1967-q4-history`, `doc-341smw-1968-q1-history`). A delegated research pass read them; Xenograph rechecked the two key pages.
 
 - **March 1967.** The 28 March power switching test was negative. On 30 March an OOAMA message (OONE 01012) found too little data and called the problem peculiar to Wing I, the first Minuteman wing. The footnotes give that message's date as "3 Mar 67" (Q1) and "30 May 67" (Q2), both apparently slips (`cf-malm67-ooama-message-date`).
 - **Spring 1967.** At Boeing, a 30-microsecond pulse on the self-test command line at the C-53P logic coupler produced the same channel 9 and 12 shutdown in most trials, and Autonetics explained the sequence error. The secure intersite network lines were suspected, with the Winifred transformer failure as the best candidate source. Power tests at Malmstrom in the week of 15 May found no significant noise.

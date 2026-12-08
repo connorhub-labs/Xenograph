@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The event covers the encounter as the crew and the ground witnesses described it (about 22:00 to 23:15 EDT on 18 October 1973; Ohio kept daylight time until 28 October that year), the reports and interviews that followed, and the interpretations from 1974 to 2018. Coyne's 1978 UN statement belongs to the proceeding `evt-grenada-un-1978` and is used here as one of his accounts (`doc-un-a-spc-33-pv-35-1978-11-27`). Two stubs were added for events the sources mention: the 1969 St. Louis fireball Klass cited (`evt-st-louis-fireball-1969-06-05`) and Governor Gilligan's October 1973 sighting (`evt-gilligan-ohio-governor-1973-10`).
 
-Collection rules for this build: no Newspapers.com and no phone browser; copyrighted scans stay in the archive copy (`a local archive copy`); minors are never named, and private ground witnesses are recorded as groups.
+Newspapers.com was not used; copyrighted scans are not published; minors are never named, and private ground witnesses are recorded as groups.
 
 ## 2. Reports
 
@@ -96,7 +96,7 @@ Each records points that complicate it (for Klass: no fireball report found, Hea
 
 ### Verified (read)
 
-- `doc-usarffac-1973-11-23-near-midair-collision-report`: Army disposition form, image (public domain; scan on NICAP and the archive copy)
+- `doc-usarffac-1973-11-23-near-midair-collision-report`: Army disposition form, image (public domain; scan on NICAP; local copy)
 - `doc-klass-1976-12-31-coyne-views-memo`: Klass memo, image
 - `doc-zeidman-cufos-coyne-helicopter-summary`, `doc-fufor-coyne-ufo-beams-green-light`, `doc-huffpost-2013-10-18-army-helicopter-ufo-scare`, `doc-parabunk-2018-04-02-coyne-mansfield-explained`, `doc-randle-2014-08-05-coyne-helicopter-case`, `doc-randle-2015-06-22-coyne-and-klass`, `doc-randle-2018-05-01-coyne-explained`, `doc-speiser-paranet-klass-at-asu`, `doc-ohiomagazine-2023-coyne-best-documented-ufo`
 - Later pieces used for drift: `doc-richlandsource-2020-10-04-coyne-charles-mill`, `doc-richlandsource-2022-04-29-coyne-ufo-attention`, `doc-richlandcountyhistory-2019-09-02-ufos-1973`, `doc-podcastufo-2021-coyne-helicopter-crew`, `doc-citybeat-2012-01-31-1973-ufo-hysteria`, `doc-strongholdnation-coyne-incident`

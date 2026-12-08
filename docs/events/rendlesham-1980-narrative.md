@@ -173,4 +173,4 @@ The analyses in the record answer each other; none is ranked here.
 
 ## Sources
 
-All sources are listed, with how each was read, in section 8 of the [write-up](rendlesham-1980.md) and in the `availability` of each document record. Copies of the scans and pages are kept on the project's the archive copy, not in this repository.
+All sources are listed, with how each was read, in section 8 of the [write-up](rendlesham-1980.md) and in the `availability` of each document record. Copies of the scans and pages are kept locally, not in this repository.

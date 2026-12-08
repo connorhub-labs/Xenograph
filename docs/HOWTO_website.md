@@ -132,9 +132,8 @@ pages > Run workflow). It installs `site/requirements.txt`, builds the site and 
 `xenograph.org` into the build, uploads it with `actions/upload-pages-artifact` and deploys it with
 `actions/deploy-pages`. Deployments are serialized by the `pages` concurrency group.
 
-The private preview on the archive host (https://xenograph.org) is a separate copy and keeps working: build it
-with `--base-url https://xenograph.org` if its canonical links should point at itself, or leave the default
-so search engines treat xenograph.org as the original.
+A preview copy hosted elsewhere is built with its own `--base-url` if its canonical links should point at itself;
+leave the default so search engines treat xenograph.org as the original.
 
 ## One-time repository setting
 

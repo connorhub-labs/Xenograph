@@ -65,7 +65,7 @@ Not named: the pilot in the near miss (`witness:virginia-beach-2014-near-miss-pi
 - **Located, not read:** the Times's follow-up of 14 May 2020 (`doc-nyt-2020-05-14-navy-reports-describe`; refused automated copies; content known from The Black Vault's quotation), Politico's first report of the April 2019 guidance (`doc-politico-2019-04-23-navy-guidelines`; the Navy statement read via HISTORY), and HISTORY's series *Unidentified* (`doc-history-2019-05-31-unidentified-series`; video, not watched).
 - **Existing records reused:** the video release documents (`doc-navair-2020-04-27-gimbal-video`, `doc-navair-2020-04-27-gofast-video`, `doc-dod-2020-04-27-navy-videos-statement`, `doc-blackvault-2019-09-11-navy-video-dates`), The War Zone of 27 May 2019 (`doc-twz-2019-05-27-pilots-disclose`) and The Debrief's Graves interview (`doc-debrief-2021-06-24-graves-atlantic`).
 
-No Newspapers.com pages were supplied for this event (the archive copy had no newspaper-page directory). Evidence copies are in `a local archive copy` in the archive copy.
+No Newspapers.com pages were supplied for this event. Local evidence copies are kept (not published).
 
 ## 5. Analyses
 
@@ -128,7 +128,7 @@ No context facts were computed. Most reports are daytime radar and visual contac
 - A FOIA to the Naval Safety Center for Aviation Safety Awareness Program (ASAP) entries and to Strike Fighter Wing Atlantic for squadron safety files, 2014-2015 (`oq-vb-late-2014-report`).
 - The 2015 fleet reporting message Gradisher mentions (`oq-vb-2015-guidance`).
 - The War Zone's other 2019 pieces in the series (for example its Middle East deployment follow-up, TWZ 28453) and Live Science's 2019 summary of Graves on *Unidentified*.
-- Local newspapers (the Virginian-Pilot, the Daily Press) for May 2019 coverage at Oceana, and any 2014-2015 local notice about range closures: listed in the research log notes as newspaper leads.
+- Local newspapers (the Virginian-Pilot, the Daily Press) for May 2019 coverage at Oceana, and any 2014-2015 local notice about range closures: noted as newspaper leads.
 
 ## 9. Timeline (hazard-report times as printed)
 

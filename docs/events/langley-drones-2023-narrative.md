@@ -221,4 +221,4 @@ What complicates each view is recorded with it:
 
 ## 10. Sources and how they were read
 
-All sources were read as text: web pages, PDF text extracts and transcripts. No image, video or audio was examined. Three documents are `located` but not read: the WSJ article, the Washington Times explainer and the SAM.gov netting notice. Every WSJ detail is `secondary_only`. The Newspapers.com archive was not used for this record; local press leads are listed as an open question. Copies of the pages read are in the archive copy (`a local archive copy`), listed in its `source list`.
+All sources were read as text: web pages, PDF text extracts and transcripts. No image, video or audio was examined. Three documents are `located` but not read: the WSJ article, the Washington Times explainer and the SAM.gov netting notice. Every WSJ detail is `secondary_only`. The Newspapers.com archive was not used for this record; local press leads are listed as an open question. Local copies are kept (not published).

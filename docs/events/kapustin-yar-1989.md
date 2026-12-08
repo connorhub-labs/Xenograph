@@ -30,7 +30,3 @@ resident's later recollection. The witnesses are not named here.
 |---|---|---|
 | `ana-kgb-1991-cover-letter-no-systematic-study` | KGB | no systematic study; copies of what reached it |
 | `ana-berliner-1995-kapustin-yar-briefing` | UFO Briefing Document authors | depositions appear to confirm unusual behaviour; file incomplete |
-
-## Evidence
-
-`a local archive copy`.

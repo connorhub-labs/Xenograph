@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Questioners named | Tara Copp (AP), David Martin (CBS), Phil Stewart (Reuters), Bryan Bender (Politico), Luis Martinez (ABC), Oren Liebermann (CNN). Others are named only by first name in the transcript (Julian, Dan, Moshe), or asked by phone (Chris Sharp, Jeff Schogol). |
 | Followed by | The ODNI's 2022 Annual Report on UAP, 12 January 2023 (`doc-odni-2023-01-12-2022-annual-report-uap`). |
 
-The archive copy holds copies of the transcript (Wayback copy, with a text version and paragraph index), the ODNI report, the AARO memos and the coverage, under `evidence/briefing-2022-12-16/`.
+Local copies are kept of the transcript (Wayback copy, with a text version and paragraph index), the ODNI report, the AARO memos and the coverage.
 
 ## 2. What was said
 

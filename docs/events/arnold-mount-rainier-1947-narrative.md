@@ -170,7 +170,7 @@ A United Press story of 26 June quotes a Pendleton businessman to whom Arnold sa
 
 The radio interview on KWRC went out on 26 June (`doc-kwrc-1947-06-26-ted-smith-interview`). Arnold told the same story, with a heading of about 160 degrees and a shape "something like a pie plate that was cut in half" with a convex triangle at the rear (machine transcript). He said the best calculation even allowing for error was around 1,200 mph, and still more than 800 if he gave them three or four minutes.
 
-On 27 June a Pendleton story in the Oregon Journal had Arnold describing "crescent-shaped planes or pilotless missiles" (`doc-up-1947-06-27-oregon-journal-arnold-insists`). A read in a delegated pass it on the page image as a UP story on page 8; Gross's transcription of the same text calls it AP and puts it on page 1 (`cf-arnold-oj27-wire`). It quotes him that they were half-moon shaped, oval in front and convex at the rear, looked like a big flat disk, and were slightly smaller than a DC-4. They travelled "48 to 50 miles", came south not more than 500 feet over the plateau, and he was flying at right angles to their line.
+On 27 June a Pendleton story in the Oregon Journal had Arnold describing "crescent-shaped planes or pilotless missiles" (`doc-up-1947-06-27-oregon-journal-arnold-insists`). It was read on the page image in a delegated pass as a UP story on page 8; Gross's transcription of the same text calls it AP and puts it on page 1 (`cf-arnold-oj27-wire`). It quotes him that they were half-moon shaped, oval in front and convex at the rear, looked like a big flat disk, and were slightly smaller than a DC-4. They travelled "48 to 50 miles", came south not more than 500 feet over the plateau, and he was flying at right angles to their line.
 
 ## 5. "Saucer-like" and the skipping saucer
 
@@ -181,7 +181,7 @@ The most quoted detail of the case is that Arnold said the objects moved like a 
 - Every 25-26 June story read here uses "saucer-like", "saucer-shaped" or "shaped like saucers" to describe the objects themselves (`doc-eo-1947-06-25-seein-is-believin`; `doc-ap-1947-06-25-corvallis-mystery-airplanes`; `doc-up-1947-06-26-saucer-shaped-abilene`).
 - Arnold's own July report calls them "saucer like objects" and "saucer-like disks" (BB pp. 33-34).
 - The motion similes of 1947 are a Chinese kite's tail, geese, a fish flipping in the sun, and, in one later story, fish skimming through water.
-- The delegated pass's search of the 216 clippings transcribed in Patrick Gross's press file found no occurrence of "skip" at all. "Skimming" first appears in the UP story of 26 June, describing the objects skimming along at 10,000 feet.
+- A delegated search of the 216 clippings transcribed in Patrick Gross's press file found no occurrence of "skip" at all. "Skimming" first appears in the UP story of 26 June, describing the objects skimming along at 10,000 feet.
 - The skipping simile is absent from Bequette's 26 June story and from the KWRC recording.
 
 ### Arnold's later statements
@@ -314,7 +314,7 @@ The letter speaks of "the same flying objects"; the FBI memo of five or six (`cf
 
 ## 11. Tacoma, and the deaths of Brown and Davidson
 
-From 30 July 1947 Arnold was in Tacoma at the request of a Chicago-area magazine editor, looking into two men's story of objects over Maury Island and fragments that fell on a boat. According to the FBI memo of 27 August, which a read in a delegated pass but which has not been read here (`doc-fbi-1947-08-27-butte-memo-arnold-tacoma`, located), Brown and Davidson came to his hotel on 31 July and took fragments with them. They were killed early the next morning when their B-25 crashed near Kelso.
+From 30 July 1947 Arnold was in Tacoma at the request of a Chicago-area magazine editor, looking into two men's story of objects over Maury Island and fragments that fell on a boat. According to the FBI memo of 27 August, which was read in a delegated pass but not here (`doc-fbi-1947-08-27-butte-memo-arnold-tacoma`, located), Brown and Davidson came to his hotel on 31 July and took fragments with them. They were killed early the next morning when their B-25 crashed near Kelso.
 
 FBI papers of August say the two Tacoma men later admitted the material had nothing to do with the objects. This is outside the scope of the sighting and has its own stub, `evt-maury-island-1947-06-21`.
 
@@ -398,7 +398,7 @@ The drift from a roundish drawing to crescents is set out in `cf-arnold-shape` a
 
 ## 15. The radio recording
 
-The only recording of Arnold from the week of the sighting is the KWRC interview. Pierre Lagrange found it in 1988 (`doc-gross-arnold-kwrc-page`). Many websites present it as an interview by Bill Bequette on WKPG on 25 June, and one local copy is labelled that way.
+The only recording of Arnold from the week of the sighting is the KWRC interview. Pierre Lagrange found it in 1988 (`doc-gross-arnold-kwrc-page`). Many websites present it as an interview by Bill Bequette on WKPG on 25 June, and one saved copy is labelled that way.
 
 Gross, following Lagrange, identifies the interviewer as Ted Smith of KWRC and the date as 26 June. The recording itself names neither. The announcer's reference to the hotel talk "last night" and to calls in the last 24 hours fits 26 June (`cf-kwrc-date`).
 

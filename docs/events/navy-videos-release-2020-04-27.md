@@ -30,7 +30,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Said | The department authorized release of three unclassified Navy videos, one from November 2004 and two from January 2015. They had circulated after "unauthorized releases in 2007 and 2017". The release reveals no sensitive capabilities or systems. The phenomena "remain characterized as 'unidentified.'" |
 | Navy dates | 14 November 2004 (FLIR1) and 21 January 2015 (Gimbal and Go Fast). These come from the spokesman Joseph Gradisher in September 2019, as published by The Black Vault (`doc-blackvault-2019-09-11-navy-video-dates`). |
 
-The archive copy holds copies of the three video files, the release, the NAVAIR pages, the FOIA letters, the AARO Go Fast case card and slides, and The Black Vault's pages, under `evidence/navy-videos-2020/` with an index. The live defense.gov and navair.navy.mil sites refuse downloads, so the copies come from Wayback captures; their hashes match The Black Vault's copies.
+Local copies are kept of the three video files, the release, the NAVAIR pages, the FOIA letters, the AARO Go Fast case card and slides, and The Black Vault's pages, with an index (not published). The live defense.gov and navair.navy.mil sites refuse downloads, so the copies come from Wayback captures; their hashes match The Black Vault's copies.
 
 ## 2. Before and after (timeline)
 

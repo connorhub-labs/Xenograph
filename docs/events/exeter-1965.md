@@ -62,7 +62,7 @@ The two officers and Muscarello are named: the officers acted in their role, and
 | `doc-si-2011-11-mcgaha-nickell-exeter-solved`, `doc-si-2012-03-exeter-letters` | read here |
 | `doc-saturday-review-1966-01-22-fuller-exeter`, `doc-look-1966-02-08-fuller-exeter`, `doc-klass-1968-ufos-identified`, `doc-hynek-1977-hynek-ufo-report` | pointers only, not read |
 
-A delegated pass collected the sources and wrote a summary in the archive copy. Every fact used here was rechecked against the documents above. The collector's notes had Hunt's age as 25, which does not match either source (`cf-exeter-officer-ages`).
+A delegated research pass collected the sources and wrote a summary. Every fact used here was rechecked against the documents above. The collector's notes had Hunt's age as 25, which does not match either source (`cf-exeter-officer-ages`).
 
 ## 4. Analyses
 

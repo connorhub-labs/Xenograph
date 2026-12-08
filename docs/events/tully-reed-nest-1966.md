@@ -55,7 +55,7 @@ Not named: the cane farmer and school teacher who found the second and third nes
 - **Known through quotation** (`secondary_only`): the Sunday Mail and Sun-Herald of 23 Jan, the Sun of 24 Jan and the Courier-Mail of 25 Jan 1966, and the Air Office letter of 17 Dec 1973, all as quoted by Chalker.
 - **Not obtained** (`known_unlocated`): the Tully Times issue with the witness's statement; Magee's "Queensland Again" (FSR 1966); Chalker's 1980 encyclopedia entry; Seers's 1983 book (chapter 4); Randles 1987; Meaden 1989; the BUFORA booklet of 1989; Van Tiggelen 2003.
 
-Evidence copies are in the job's the archive copy (`a local archive copy`); records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

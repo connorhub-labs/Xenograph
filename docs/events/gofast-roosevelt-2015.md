@@ -55,7 +55,7 @@ This event covers the recording (January 2015), the e-mail Gallaudet describes, 
 
 ## 4. Documents and how they were read
 
-Read here on 7 Dec 2026 and saved to the archive copy (`a local archive copy`, with `source list`):
+Read here on 7 Dec 2026 and saved locally (not published):
 
 - AARO's 26-page case resolution with Appendix A, read in full as text: `doc-aaro-2025-02-06-gofast-case`. Figures were not inspected.
 - NASA's report, p. 28: `doc-nasa-2023-09-14-uap-ist-report`.

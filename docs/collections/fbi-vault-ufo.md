@@ -21,7 +21,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Vault entry | Contents | Records |
 |---|---|---|
-| UFO, parts 1-16 | Memos, letters and teletypes, 1940s-1970s, mostly file 62-HQ-83894 (years and file numbers in a delegated pass's scan of the text). Pages per part: 70, 80, 112, 78, 75, 130, 85, 67, 68, 57, 128, 143, 149, 142, 78, 170. That is 1,632 by pdfinfo; The Black Vault lists 1,616. | `doc-fbi-vault-ufo-part-01` ... `-16`; mirror page `doc-blackvault-2020-11-24-fbi-ufo-collection` |
+| UFO, parts 1-16 | Memos, letters and teletypes, 1940s-1970s, mostly file 62-HQ-83894 (years and file numbers from a delegated scan of the text). Pages per part: 70, 80, 112, 78, 75, 130, 85, 67, 68, 57, 128, 143, 149, 142, 78, 170. That is 1,632 by pdfinfo; The Black Vault lists 1,616. | `doc-fbi-vault-ufo-part-01` ... `-16`; mirror page `doc-blackvault-2020-11-24-fbi-ufo-collection` |
 | Guy Hottel, part 1 of 1 | Memo of 22 March 1950 (one page per the FBI; The Black Vault lists two) | `doc-fbi-1950-03-22-hottel-memo` |
 | Roswell UFO | Dallas teletype, 8 July 1947 | `doc-fbi-1947-07-08-dallas-teletype` (also on the Roswell event) |
 | Majestic 12 | 24 pages | `doc-fbi-vault-majestic-12` |

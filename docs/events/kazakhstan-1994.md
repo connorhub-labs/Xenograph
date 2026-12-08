@@ -34,7 +34,3 @@ three pilots was found.
 | `ana-printy-2022-tajik-progress-m21` | Tim Printy | probably the Progress M-21 launch |
 | `ana-uapcodex-2026-tajik-launch-geometry` | UAP Codex | the launch fits in part |
 | `ana-kazakh-mod-2026-no-record-1994` | Kazakh defence ministry | no national record |
-
-## Evidence
-
-`a local archive copy`.
