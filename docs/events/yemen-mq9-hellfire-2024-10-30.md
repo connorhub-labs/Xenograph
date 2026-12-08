@@ -6,7 +6,7 @@ On 9 September 2025, at a hearing of the House Oversight Committee's Task Force 
 
 - **an encounter known only from a video given to a member of Congress**: there is no witness account, no official record, and no named source. Every fact about the engagement comes from the clip and from what Burlison said about it (`rpt-2024-10-30-yemen-mq9-object`);
 - **a date that splits on day one**: Burlison said 30 October 2024, while the opening post of the Metabunk thread, written the same day, gave 20 October 2024, and Complex transcribed the year as 2025 (`cf-yemen24-date`);
-- **headline drift within a week**: the clip was called radar footage, declassified, absorbing the missile and dodging it, in headlines whose own article bodies do not support those words (`cf-yemen24-footage`, `cf-yemen24-outcome`);
+- **headline drift within a week**: the clip was called radar footage, declassified, absorbing the missile and dodging it, in headlines whose article bodies use different wording (`cf-yemen24-footage`, `cf-yemen24-outcome`);
 - **amateur photogrammetry on a phone recording of a screen**: Metabunk's reading of the on-screen ranges and a 3D reconstruction give an altitude and a size that conflict with Loeb's size estimate (`cf-yemen24-size`).
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2024/yemen-mq9-hellfire-2024-10-30.yaml`, `evt-yemen-mq9-hellfire-2024-10-30`). Where the two disagree, the records win. The event was a stub created from the 2025 hearing (`evt-hearing-2025-09-09`) and the June 2026 Capitol press conference (`evt-capitol-uap-press-2026-06-09`). It keeps its ID and those references.
