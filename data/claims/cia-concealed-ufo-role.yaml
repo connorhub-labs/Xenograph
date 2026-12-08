@@ -36,8 +36,8 @@ versions:
     ref: doc-nyt-1979-01-01-cia-papers-ufo-surveillance
     verification: verified_ocr
   - date: '1980-11-18'
-    summary: Citizens Against UFO Secrecy's suit against the NSA ends in summary judgment for the agency, which keeps its
-      records withheld.
+    summary: Citizens Against UFO Secrecy's suit against the NSA ends in summary judgment for the agency, which keeps
+      its records withheld.
     ref: doc-caus-v-nsa-1980-11-18-memorandum-order
     refs:
       - doc-nsa-1980-09-30-yeates-affidavit
@@ -99,34 +99,37 @@ conflicts:
     description: When Ground Saucer Watch's suit against the CIA was filed.
     status: open
     candidates:
-      - value: September 1977
+      - value: 21 September 1977
         refs:
+          - doc-gsw-1978-12-news-bulletin
           - doc-haines-1997-cia-role-study-ufos
-      - value: 1978 (district docket C.A. No. 78-859)
+      - value: in litigation since December 1977
         refs:
           - doc-cia-gsw-78-859-memo
-        note: Search snippet only; the docket number implies a 1978 filing.
-    next_step: '"Lean: request or first suit in 1977, docketed (or refiled) in 1978. Next: read CIA reading-room item 534089
-      and the 665 F.2d 394 opinion."'
+      - value: district docket C.A. No. 78-859
+        refs:
+          - doc-gsw-v-cia-1981-665-f2d-394
+    next_step: Read the district court docket sheet.
   - id: cf-gsw-release-size
     record: evt-gsw-v-cia-foia-1977
     field: release size
     description: How many pages the CIA released in December 1978.
     status: open
     candidates:
-      - value: About 900 pages
+      - value: About 900 pages (355 documents found, 57 withheld)
         refs:
           - doc-haines-1997-cia-role-study-ufos
-      - value: About 1,000 pages (Ground Saucer Watch's count)
+      - value: Over 900 pages
+        refs:
+          - doc-gsw-v-cia-1981-665-f2d-394
+      - value: 1,000 pages (Ground Saucer Watch's count)
         refs:
           - doc-nyt-1979-01-01-cia-papers-ufo-surveillance
-      - value: Almost 900 pages plus 355 further documents
-        refs: []
-        note: A secondary source seen in a search snippet; not read.
-    next_step: '"Lean: about 900 pages of documents, counted differently. Next: the CIA''s release letter."'
+    next_step: The CIA's release letter.
 open_questions:
   - id: oq-cu-gsw-dismissal
-    question: Who was the district judge in GSW v. CIA, and when was the suit dismissed?
+    question: Who was the district judge who decided GSW v. CIA? The memorandum opinion is dated 30 May 1980; a bulletin
+      names Judge John Pratt for the 1978 stipulation order only. See also oq-gsw-es-district-opinion.
     next_sources:
       - doc-gsw-v-cia-1981-665-f2d-394
   - id: oq-cu-caus-appeal
@@ -134,3 +137,4 @@ open_questions:
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
