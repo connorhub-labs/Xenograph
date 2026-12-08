@@ -8,21 +8,21 @@ Reports say what was printed. Each of these is an attributed analysis, not a fac
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 19 | 0 Project Blue Book, 19 from other documents |
-| Documents | 73 | 35 verified_ocr, 15 verified, 13 known_unlocated, 10 located |
+| Documents | 75 | 39 verified_ocr, 15 verified, 13 known_unlocated, 8 located |
 | People | 47 | 29 named (public role or publicly tied to the case), 16 groups, 2 pseudonymous individuals |
-| Analyses | 39 | 38 different authors |
+| Analyses | 40 | 39 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 23 | 23 open |
-| Open questions | 8 |  |
-| Timeline entries | 29 |  |
+| Open questions | 9 |  |
+| Timeline entries | 30 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. Scope and time
 
-The record covers the two phases of the wave, from the first Sacramento night (17 Nov 1896) to the end of the spring reports (May 1897). It also follows the two stories that were re-investigated later: Aurora (1966, 1973, 2008) and Le Roy (1943, 1976, 1977). There are thousands of 1896-97 newspaper items (Bullard collected over 1,000). The reports here are the notable incidents the sources read here support. They are not a census of the wave.
+The record covers the two phases of the wave, from the first Sacramento night (17 Nov 1896) to the end of the spring reports (May 1897). It also follows the two stories that were re-investigated later: Aurora (1966, 1973, 2008) and Le Roy (1943, 1976, 1977). There are thousands of 1896-97 newspaper items (Bartholomew counts about 1,000 stories in Bullard's file). The reports here are the notable incidents the sources read here support. They are not a census of the wave.
 
 **Clock times.** Times are given as printed. The 1896-97 papers do not name a time zone. Values use Pacific time (UTC-8) for California and Central time (UTC-6) for the Midwest and Texas, and each value notes this. Standard railway time existed, but many towns still kept local time.
 
@@ -48,7 +48,7 @@ The record covers the two phases of the wave, from the first Sacramento night (1
 | `rpt-1897-04-16-dallas-light` | 16 Apr 1897, 8 p.m. | hundreds, a former judge, a physician | object about 200 ft up passing north of Dallas, east to west |
 | `rpt-1897-04-16-farmersville-two-men` | 16 Apr 1897, 9 p.m. | the city marshal; townspeople | passed 200 ft over the marshal; two men (and, in one version, a dog); talk heard |
 | `rpt-1897-04-17-aurora-windmill` | 17 Apr 1897, about 6 a.m. (conflicting) | "the early risers of Aurora" (Haydon's item) | slow, settling airship hits Proctor's windmill and explodes; pilot "not an inhabitant of this world" |
-| `rpt-1897-04-19-le-roy-hamilton-calf` | Mon 12 Apr 1897, 10:30 p.m. (or 19 Apr) | Alexander Hamilton, his tenant, son, family | lighted cigar-shaped body with a glass carriage and six figures lifts a heifer by a red cable |
+| `rpt-1897-04-19-le-roy-hamilton-calf` | Mon 19 Apr 1897, 10:30 p.m. (or 12 Apr) | Alexander Hamilton, his tenant, son, family | lighted cigar-shaped body with a glass carriage and six figures lifts a heifer by a red cable |
 | `rpt-1897-04-19-beaumont-landing-claim` | Mon 19 Apr 1897, 11 p.m. | a brewery agent and his son | four men by a landed winged object ask for water; bound for Iowa |
 | `rpt-1973-aurora-recollections` | 1897, recalled 1966 and 1973 | elderly residents | second-hand memories of the wreck and burial; later said not to check out |
 | `rpt-1973-aurora-cemetery-stone` | spring 1973 | Bill Case, IUFOB, MUFON | a marked stone and metal readings in the cemetery; the stone stolen 14 June 1973 |
@@ -58,11 +58,13 @@ The record covers the two phases of the wave, from the first Sacramento night (1
 
 **Read on an image (public domain):** `doc-dmn-1897-04-19-windmill-demolishes-it`, Haydon's column on the Wikimedia Commons scan. The clipping shows the dateline "April 17". The paper date (19 April) and page (5) come from the file description. `doc-thc-1976-aurora-cemetery-marker` was read on a 2007 photograph of the plate.
 
-**Read as Library of Congress OCR (verified_ocr):** the 1896 wire stories (`doc-silverstate-1896-11-21-voices-in-the-sky`, `doc-coppercountry-1896-11-20-saw-an-airship`, `doc-omahabee-1896-11-23-say-they-saw-an-air-ship` and its copies, `doc-stpaulglobe-1896-11-24-air-ship-a-fake`, `doc-eveningstar-1896-11-23-patent-office-airship`, `doc-eveningtimes-1896-12-03-langley-scouts-it`, `doc-nytribune-1896-11-17-to-california-by-air` and others). Also the 1897 items (`doc-omahabee-1897-02-06-inavale`, `doc-kcjournal-1897-04-02-this-do-settle-it`, `doc-eveningtimes-1897-04-13-airship-coming`, `doc-coppercountry-1897-04-15-airship-is-no-more`, `doc-austinstatesman-1897-04-22-heavenly-mystery`, `doc-houstonpost-1897-04-21-beaumont-landing`). The earliest copy of Hamilton's statement read here is a Kentucky reprint (`doc-paducahsun-1897-04-29-air-ship-steals`) of a Topeka dispatch dated 20 April.
+**Read as Library of Congress OCR (verified_ocr):** the 1896 wire stories (`doc-silverstate-1896-11-21-voices-in-the-sky`, `doc-coppercountry-1896-11-20-saw-an-airship`, `doc-omahabee-1896-11-23-say-they-saw-an-air-ship` and its copies, `doc-stpaulglobe-1896-11-24-air-ship-a-fake`, `doc-eveningstar-1896-11-23-patent-office-airship`, `doc-eveningtimes-1896-12-03-langley-scouts-it`, `doc-nytribune-1896-11-17-to-california-by-air` and others). Also the 1897 items (`doc-omahabee-1897-02-06-inavale`, `doc-kcjournal-1897-04-02-this-do-settle-it`, `doc-eveningtimes-1897-04-13-airship-coming`, `doc-coppercountry-1897-04-15-airship-is-no-more`, `doc-austinstatesman-1897-04-22-heavenly-mystery`, `doc-houstonpost-1897-04-21-beaumont-landing`). The earliest copy of Hamilton's statement read here is a Kentucky reprint (`doc-paducahsun-1897-04-29-air-ship-steals`, dateline checked on the page image) of a Topeka dispatch dated 26 April.
+
+**Read in part (7 Dec 2026):** Bullard's *The Airship File* (`doc-bullard-1982-airship-file`; introduction, guide and pp. 71-72, 90, 104). Through its typed copies: the Hastings item of 2 February (`doc-omahabee-1897-02-02-hastings`), the Kansas City Times story of 27 April (`doc-kctimes-1897-04-27-air-ship-steals-calf`) and the Atchison County Mail item of 7 May 1897 (`doc-atchisoncountymail-1897-05-07-airship-in-kansas`).
 
 **Read in full as web text or PDF:** Bartholomew 1990 (`doc-bartholomew-1990-si-airship-hysteria`), Watson 1992 (`doc-watson-1992-07-magonia-down-to-earth`), Kingston 1990 (`doc-texasalmanac-1990-when-airships-invaded-texas`), Time 1979, Stowers 2003, Skeptoid 2011, Colavito 2015, HistoryNet 2016, KANSAS! 2022, and the Dallas Morning News 2018. The Wikipedia articles (`doc-wikipedia-mystery-airship`, `doc-wikipedia-aurora-ufo-incident`) were used as leads only.
 
-**Not read (pointers):** the Sacramento papers of 17-18 Nov 1896 (`doc-sacbee-1896-11-17-inventor-telegram`, `doc-sacbee-1896-11-18-sacramento-interviews`), the San Francisco Call drawings, and the Examiner editorial. Also the Yates Center Farmer's Advocate (`doc-farmersadvocate-1897-04-23-hamilton-statement`), the 1943 Buffalo Enterprise item and Clark's 1977 Fate article. Then Bullard's Airship File, Cohen's 1981 book (located as an Internet Archive loan) and Porterfield 1978. Then the MUFON case file, Case's 1973 Times Herald series (`doc-timesherald-1973-case-aurora`, `doc-timesherald-1973-06-01-curley`), the 1973 UPI story, Buckle, Hewes 1976, Hanlon and Vallee (`doc-hanlon-vallee-1967-fsr-airships-over-texas`), Neeley 1979, Clark and Coleman 1975, the Hastings item of 2 Feb 1897, the Chicago Tribune's McCann engraving, and the 2005 and 2008 television episodes.
+**Not read (pointers):** the Sacramento papers of 17-18 Nov 1896 (`doc-sacbee-1896-11-17-inventor-telegram`, `doc-sacbee-1896-11-18-sacramento-interviews`), the San Francisco Call drawings, and the Examiner editorial. Also the Yates Center Farmer's Advocate (`doc-farmersadvocate-1897-04-23-hamilton-statement`), the 1943 Buffalo Enterprise item and Clark's 1977 Fate article. Then Cohen's 1981 book (located as an Internet Archive loan) and Porterfield 1978. Then the MUFON case file, Case's 1973 Times Herald series (`doc-timesherald-1973-case-aurora`, `doc-timesherald-1973-06-01-curley`), the 1973 UPI story, Buckle, Hewes 1976, Hanlon and Vallee (`doc-hanlon-vallee-1967-fsr-airships-over-texas`), Neeley 1979, Clark and Coleman 1975, the Chicago Tribune's McCann engraving, and the 2005 and 2008 television episodes.
 
 ## 4. Analyses
 
@@ -86,6 +88,7 @@ The record covers the two phases of the wave, from the first Sacramento night (1
 | `ana-weems-1897-04-17-native-of-mars` | T. J. Weems (as printed) | the pilot was from Mars | |
 | `ana-affidavit-1897-04-hamilton-truthful` | affidavit signers | Hamilton is truthful | |
 | `ana-chicagotribune-1897-04-aerial-pirate` | Chicago Tribune | an excuse for a stolen heifer | |
+| `ana-hamilton-1897-05-lied-about-it` | letter signed A. Hamilton | 'I lied about it', jokingly | |
 | `ana-hudson-1943-made-up` | E. F. Hudson | he and Hamilton made it up | |
 | `ana-kraus-1966-nothing-unusual` | Alfred E. Kraus | only scrap at the site | |
 | `ana-hynek-investigator-1966-blacksmith-no-windmill` | a Hynek associate | Weems a blacksmith; no windmill | |
@@ -124,7 +127,7 @@ These are not ranked. Each records what complicates its own hypothesis where a s
 | `cf-airship-chicago-time` | the hours on 9 April |
 | `cf-airship-chicago-identity` | Alpha Orionis, Betelgeuse, kites, a paper airship |
 | `cf-airship-farmersville-crew` | two men; two men and a dog; three singing men |
-| `cf-airship-leroy-date` | 12 April (1897 dispatch; KANSAS! 2022, at Vernon) or 19 April (modern) |
+| `cf-airship-leroy-date` | 19 April (1897 dispatch; modern accounts) or 12 April (KANSAS! 2022, at Vernon) |
 | `cf-airship-leroy-text` | occupants, heifer's age, where the hide was found |
 | `cf-airship-leroy-signers` | eleven or twelve signers |
 | `cf-airship-leroy-clark-date` | 1977 or 1982 |
@@ -140,7 +143,9 @@ These are not ranked. Each records what complicates its own hypothesis where a s
 
 ## 6. Notes for readers
 
-- **The date of Hamilton's story.** Modern accounts give 19 April 1897. The earliest copy read here is a Topeka dispatch dated 20 April, reprinted on 29 April. It says the airship came "a week ago tonight" and that the news reached Yates Center on the Saturday, which puts the night at 12-13 April (`cf-airship-leroy-date`).
+- **The date of Hamilton's story.** The 1897 Topeka dispatch is dated 26 April (checked on the page image; this record first read it as 20 April from OCR text). "A week ago tonight" is then 19 April, as modern accounts give. A 2022 feature gives 12 April (`cf-airship-leroy-date`).
+- **Hamilton's letter.** A Missouri weekly printed a reply signed A. Hamilton on 7 May 1897 saying he had lied about the airship, in a joking vein. It was read as a typed copy in Bullard's file (`oq-airship-leroy-letter`).
+- **Source mix for the Le Roy items.** 1897 newspapers; a folklorist's compilation (Bullard); later accounts by a UFO researcher (Clark, not read) and skeptical or popular writers (Colavito, KANSAS!, HistoryNet).
 - **Aurora in 1897.** No other 1897 account of Aurora has been found here. The clipping says only that the funeral would be "at noon to-morrow". The Christian burial, the well and the gravestone come from later retellings (see the drift table in the record).
 - **Not found in the free archives searched:** Col. H. G. Shaw's Lodi encounter, the Knights Ferry ministers, Tulare, the Springfield, Mo., "Mars" couple, Topeka and Governor Leedy at first hand, Battle Creek and the other Michigan towns except Pavilion, and Rice Lake (only editorial comment). See `oq-airship-shaw-lodi`.
 - **Newspapers.com.** No pages were supplied for this event while it was built. The Sacramento, San Francisco, Dallas and Chicago papers of the period are the obvious next reads.
