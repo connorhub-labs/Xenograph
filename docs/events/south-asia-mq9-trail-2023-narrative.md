@@ -1,6 +1,6 @@
 # South Asia, 15 January 2023: narrative
 
-**Summary.** An MQ-9's infrared video from South Asia shows a fast object with an apparent trail, filmed while the sensor was recording another MQ-9. The All-domain Anomaly Resolution Office presented it to Congress on 19 April 2023 as likely a commercial aircraft whose trail is a video artifact. The office's written wording stayed at "likely"; the flight data it relied on are not published; no outside test of the reading was found. The public record is almost entirely AARO's own, so this account is short.
+**Summary.** An MQ-9's infrared video from South Asia shows a fast object with an apparent trail, filmed while the sensor was recording another MQ-9. The All-domain Anomaly Resolution Office presented it to Congress on 19 April 2023 as likely a commercial plane whose trail is a video artifact. The office's written wording stayed at "likely"; the flight data it relied on are not published; no outside test of the reading was found. The public record is almost entirely AARO's own, so this account is short.
 
 ## The recording
 
@@ -10,9 +10,9 @@ No statement from the crew is public (`rpt-2023-01-15-south-asia-mq9-trail`).
 
 ## The slide and the hearing
 
-AARO's slide, cleared for open publication on 17 April 2023, calls it a potentially anomalous atmospheric wake; says the phenomenon was seen in other infrared video from the same platform; says the trail looks like cavitation but is a camera-software artifact, produced when compression overlays a frame on the previous one and reconciles the infrared grey levels; and says shape and traffic-control data suggest a commercial aircraft on a known flight path. It is marked pending peer review of mission partners' findings (`doc-aaro-2023-04-19-sasc-slides`).
+AARO's slide, cleared for open publication on 17 April 2023, calls it a potentially anomalous atmospheric wake; says the phenomenon was seen in other infrared video from the same platform; says the trail looks like cavitation but is a camera-software artifact, produced when compression overlays a frame on the previous one and reconciles the infrared grey levels; and says shape and traffic-control data suggest a commercial plane on a known flight path. It is marked pending peer review of mission partners' findings (`doc-aaro-2023-04-19-sasc-slides`).
 
-At the hearing Sean Kirkpatrick said the object at first looked anomalous: fast, in view of two MQ-9s, with a trail. He said the trail is not real: each blob is the object at an earlier moment, and as the camera slews the trail follows the camera's direction, not the object's. Later in the video the blob resolves into an aircraft, he said, with a tail visible, and what the infrared shows is the engine heat of a commuter aircraft flying near the two MQ-9s. He contrasted it with the Middle East sphere shown just before, which he said was unresolved (`doc-sasc-2023-04-19-aaro-hearing-transcript`, pp. 18-19; `ana-kirkpatrick-2023-04-south-asia-aircraft`).
+At the hearing Sean Kirkpatrick said the object at first looked anomalous: fast, in view of two MQ-9s, with a trail. He said the trail is not real: each blob is the object at an earlier moment, and as the camera slews the trail follows the camera's direction, not the object's. Later in the video the blob resolves into a plane, he said, with a tail visible, and what the infrared shows is the engine heat of a commuter plane flying near the two MQ-9s. He contrasted it with the Middle East sphere shown just before, which he said was unresolved (`doc-sasc-2023-04-19-aaro-hearing-transcript`, pp. 18-19; `ana-kirkpatrick-2023-04-south-asia-aircraft`).
 
 ## Coverage
 
@@ -20,9 +20,9 @@ Fox News reported on 24 April that the sighting was later determined to be a sen
 
 ## Later official material
 
-An imagery page copy from 2024 gives the assessment as likely a commercial aircraft and a compression artifact, and adds that commercial flight data were analyzed. Beneath each South Asia clip it links an "Atmospheric Wakes" case resolution. That two-page report, dated 8 May 2023, describes three cases from the Middle East and the Mediterranean in 2022 and 2023, assessed as sensor artifacts on ordinary planes, one identified as an Airbus A380. It does not name South Asia (`doc-aaro-2023-05-08-atmospheric-wakes-resolution`, `ana-compiler-2026-south-asia-wake-report-scope`). Its method may be relevant, but it should not be cited as the resolution of this case without something that ties them.
+An imagery page copy from 2024 gives the assessment as likely a commercial plane and a compression artifact, and adds that commercial flight data were analyzed. Beneath each South Asia clip it links an "Atmospheric Wakes" case resolution. That two-page report, dated 8 May 2023, describes three cases from the Middle East and the Mediterranean in 2022 and 2023, assessed as sensor artifacts on ordinary planes, one identified as an Airbus A380. It does not name South Asia (`doc-aaro-2023-05-08-atmospheric-wakes-resolution`, `ana-compiler-2026-south-asia-wake-report-scope`). Its method may be relevant, but it should not be cited as the resolution of this case without something that ties them.
 
-The 2025 AARO mission brief gives the case a page: an object that appeared to show anomalous propulsion; a trail consistent in look with cavitation, which in air would imply an extremely high-energy system; analysis finding a compression artifact; and a likely commercial airliner (`doc-aaro-2025-mission-brief`, p. 10).
+The 2025 AARO mission brief gives the case a page: an object that appeared to be driven in an anomalous way; a trail consistent in look with cavitation, which in air would imply an extremely high-energy system; analysis finding a compression artifact; and a likely commercial airliner (`doc-aaro-2025-mission-brief`, p. 10).
 
 ## What is and is not shown
 
@@ -33,7 +33,7 @@ The office has described its mechanism and named the kinds of data used. It has 
 | Detail | First | Later |
 |---|---|---|
 | Certainty | likely, pending review (slide) | resolved (hearing, Fox); likely (2025) |
-| The plane | commercial aircraft (slide) | commuter aircraft (spoken); commercial airliner (2025) |
+| The plane | commercial plane (slide) | commuter plane (spoken); commercial airliner (2025) |
 | What is seen | trail is a software artifact | heat signature left by a plane (Jerusalem Post) |
 | Place | South Asia | a site suggests Afghanistan or Pakistan, by its own reasoning |
 

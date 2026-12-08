@@ -2,7 +2,7 @@
 
 > **Narrative:** the full account, with how the wording shifted, is in [south-asia-mq9-trail-2023-narrative.md](south-asia-mq9-trail-2023-narrative.md).
 
-An MQ-9 infrared sensor filming another MQ-9 recorded a fast object with what looked like a trail. AARO showed it to a Senate subcommittee on 19 April 2023 as a worked example: the trail a compression artifact, the object likely a commercial aircraft.
+An MQ-9 infrared sensor filming another MQ-9 recorded a fast object with what looked like a trail. AARO showed it to a Senate subcommittee on 19 April 2023 as a worked example: the trail a compression artifact, the object likely a commercial plane.
 
 > **Records are authoritative** (`data/events/2023/south-asia-mq9-trail-2023.yaml`, `evt-south-asia-mq9-trail-2023`). Compiled from a stub; the ID and references are kept. The hearing itself is `evt-hearing-2023-04-19`.
 
@@ -32,14 +32,14 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Analysis | Author | Reading |
 |---|---|---|
-| `ana-kirkpatrick-2023-04-south-asia-aircraft` | Sean Kirkpatrick | sensor artifact on a commuter aircraft |
-| `ana-aaro-2023-south-asia-likely-airliner` | AARO | likely commercial aircraft; compression artifact |
+| `ana-kirkpatrick-2023-04-south-asia-aircraft` | Sean Kirkpatrick | sensor artifact on a commuter plane |
+| `ana-aaro-2023-south-asia-likely-airliner` | AARO | likely commercial plane; compression artifact |
 | `ana-compiler-2026-south-asia-wake-report-scope` | compiler | the "Atmospheric Wakes" resolution names other regions |
 
 ## Conflicts
 
 - `cf-sasia23-status`: resolved, or likely and pending review.
-- `cf-sasia23-plane`: commuter or commercial aircraft.
+- `cf-sasia23-plane`: commuter or commercial plane.
 
 The hearing record keeps its own `cf-hearing-2023-04-south-asia-status` and `cf-hearing-2023-04-trail-cause`.
 

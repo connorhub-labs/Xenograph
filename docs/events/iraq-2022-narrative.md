@@ -4,11 +4,11 @@
 
 ## The mission
 
-The mission report is a U.S. military reporting form. It lists Operation Inherent Resolve, a reconnaissance tasking, originator 196 ATKS and wing 163 AW (`doc-pursue-dow-uap-d012`, pp. 1-2). Aircraft type, callsign and tail number are redacted. The narrative says the aircraft took off late from OKAS at 0542Z with communication issues, was handed over from the launch and recovery element at 0551Z, collected signals intelligence from 0614Z, supported an operation from 0927Z to 2121Z, was cleared to return and landed at OKAS at 0036Z on 21 May (pp. 1, 4). The targeting pod is listed as "ANDAS4" (p. 3). The full-motion video was exploited by a unit given as DGS 1, and weather is recorded as not a factor (p. 5).
+The mission report is a U.S. military reporting form. It lists Operation Inherent Resolve, a reconnaissance tasking, originator 196 ATKS and wing 163 AW (`doc-pursue-dow-uap-d012`, pp. 1-2). Plane type, callsign and tail number are redacted. The narrative says the plane took off late from OKAS at 0542Z with communication issues, was handed over from the launch and recovery element at 0551Z, collected signals intelligence from 0614Z, supported an operation from 0927Z to 2121Z, was cleared to return and landed at OKAS at 0036Z on 21 May (pp. 1, 4). The targeting pod is listed as "ANDAS4" (p. 3). The full-motion video was exploited by a unit given as DGS 1, and weather is recorded as not a factor (p. 5).
 
 ## The contact
 
-The report's UAP section gives initial contact at 202043:00ZMAY22 (p. 6). The friendly aircraft was at 18,000 feet at a partly redacted grid position in square 38S MC. The place where the object was first seen is another partly redacted grid in the same square. One object is counted. Fields for its signatures, radio emissions and effects on persons are blank or dashed, and its altitude, speed and trajectory are given as unknown (`rpt-2022-05-20-iraq-uap`).
+The report's UAP section gives initial contact at 202043:00ZMAY22 (p. 6). The friendly plane was at 18,000 feet at a partly redacted grid position in square 38S MC. The place where the object was first seen is another partly redacted grid in the same square. One object is counted. Fields for its signatures, radio emissions and effects on persons are blank or dashed, and its altitude, speed and trajectory are given as unknown (`rpt-2022-05-20-iraq-uap`).
 
 The free text is one sentence in substance: the object was observed at 2043Z flying north to north-east, it was followed as long as possible, and the screener could not get a positive identification (p. 6). The report does not say how long it was followed, how it was lost, or what it looked like.
 
