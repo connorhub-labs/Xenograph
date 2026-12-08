@@ -1,0 +1,92 @@
+id: clm-blue-book-a-front
+record_type: claim
+title: Project Blue Book was a public front while significant reports went elsewhere
+aliases:
+  - Blue Book as a front
+  - the Bolender memo
+statement: The claim that Project Blue Book handled the public side of UFO reports while the reports that mattered to national
+  security went through other channels, so that Blue Book's files and its 1969 closure say little about what the government
+  knew. It rests mainly on the October 1969 Air Staff summary approved by Brig. Gen. C. H. Bolender, released in 1979.
+kind: allegation
+first_appeared:
+  date: '1984'
+  ref: doc-fawcett-greenwood-1984-clear-intent
+  pages: xv
+  medium: book
+  note: Earliest found. Earlier tellings are likely after the Bolender paper was released to Robert Todd in January 1979
+    (CAUS's newsletter Just Cause, lectures), but none has been read. In 1969 David Saunders was quoted calling the Colorado
+    study, not Blue Book, a front.
+traces_to:
+  kind: single_document
+  ref: doc-usaf-1969-10-20-bolender-staff-summary
+  note: The tellings found read the same paragraph of the Bolender summary.
+originators:
+  - ref: person:lawrence-fawcett
+    role: co-author of Clear Intent
+    refs:
+      - doc-fawcett-greenwood-1984-clear-intent
+  - ref: person:barry-greenwood
+    role: co-author of Clear Intent
+    refs:
+      - doc-fawcett-greenwood-1984-clear-intent
+versions:
+  - date: '1984'
+    summary: Clear Intent reads the Bolender summary as showing reports bypassed Blue Book and calls Blue Book hollow.
+    ref: doc-fawcett-greenwood-1984-clear-intent
+    pages: xv, 14
+    verification: verified_ocr
+proponents:
+  - ana-fawcett-greenwood-1984-bolender-bypass
+critics:
+  - ana-hynek-1977-foul-up-not-cover-up
+other_analyses:
+  - ana-usaf-1969-blue-book-termination
+  - ana-rodeghier-cia-u2-claim
+relies_on:
+  - doc-usaf-1969-10-20-bolender-staff-summary
+  - evt-usaf-blue-book-termination-1969-12-17
+related_claims:
+  - ref: clm-air-force-withholding-ufo-facts
+    relation: builds_on
+topics:
+  - top-cover-up-claims
+status_notes:
+  - who: Headquarters U.S. Air Force (Bolender staff summary)
+    date: '1969-10-20'
+    summary: The summary itself says reports that could affect national security are handled under JANAP 146 or AFM 55-11
+      and are not part of the Blue Book system.
+    ref: doc-usaf-1969-10-20-bolender-staff-summary
+    analysis: ana-usaf-1969-blue-book-termination
+    verification: verified_ocr
+  - who: Robert Friend, former head of Blue Book (as interviewed by Mark Rodeghier)
+    summary: Said Blue Book did not cover up spy flights, while concealment of classified activities reported as UFOs happened
+      on a few occasions.
+    ref: doc-rodeghier-cia-ufo-history
+    analysis: ana-rodeghier-cia-u2-claim
+    verification: verified
+conflicts:
+  - id: cf-bolender-form
+    record: doc-usaf-1969-10-20-bolender-staff-summary
+    field: form
+    description: Whether the Bolender paper is a memorandum or a draft staff summary sheet.
+    status: open
+    candidates:
+      - value: A memo (the Bolender memo)
+        refs:
+          - doc-fawcett-greenwood-1984-clear-intent
+      - value: A draft Air Staff summary sheet
+        refs:
+          - doc-usaf-1969-10-20-bolender-staff-summary
+        note: NICAP transcription notes, as recorded on the document.
+    next_step: '"Lean: a staff summary sheet with 16 attachments, called a memo in later literature. Next: find the attachments
+      and the signed copy."'
+open_questions:
+  - id: oq-cu-front-first
+    question: Who first called Blue Book a front, and when (Just Cause after 1979, Friedman's lectures, Clear Intent 1984)?
+  - id: oq-cu-bolender-attachments
+    question: Where are the 16 attachments to the Bolender summary?
+    next_sources:
+      - doc-usaf-1969-10-20-bolender-staff-summary
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
