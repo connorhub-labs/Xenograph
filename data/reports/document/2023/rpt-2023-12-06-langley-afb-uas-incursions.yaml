@@ -1,0 +1,351 @@
+id: rpt-2023-12-06-langley-afb-uas-incursions
+record_type: report
+source: document
+source_ref:
+  document: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+category: aerial
+observed:
+  start:
+    as_written: first observed UAS activities the evening of December 6
+    value: '2023-12-06'
+    precision: part_of_day
+    status: known
+    origin: press
+    ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+    verification: verified
+    attestations:
+      - value: '2023-12-06'
+        as_written: began operating around Joint Base Langley-Eustis on Dec. 6, 2023
+        origin: press
+        ref: doc-epochtimes-2024-10-17-military-confirms-swarm
+        verification: verified
+        note: Air Force spokeswoman Ann Stefanek, email of 15 Oct 2024.
+      - value: 2023-12
+        as_written: experienced incursions by unauthorized UAS in December of 2023
+        origin: source_text
+        ref: doc-dod-2024-10-15-singh-press-briefing
+        verification: verified
+    note: 'Base statement of 15 Mar 2024 as quoted by TWZ (part of day: evening).'
+  end:
+    status: conflicting
+    candidates:
+      - value: '2023-12-23'
+        as_written: The drones last visited the base Dec. 23.
+        origin: press
+        ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+        verification: secondary_only
+        precision: day
+        note: From the WSJ report (not read), as summarized by The Hill; also The Register and Sandboxx.
+      - value: 2023-12
+        as_written: multiple incursions throughout the month of December
+        origin: press
+        ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+        verification: verified
+        precision: month
+        note: Base statement; gives no end date.
+      - value: not before about 19 Jan 2024
+        as_written: This platform was there for over 45 days repeatedly
+        origin: source_text
+        ref: doc-wittman-2025-05-01-tal-hearing-qa
+        verification: verified
+        precision: lower_bound
+        note: Rep. Wittman, 1 May 2025; 45 days from 6 Dec would run to about 20 Jan 2024. Computed here, not stated by him;
+          his source is not given.
+  duration:
+    status: conflicting
+    candidates:
+      - value: 17 days (6-23 Dec 2023)
+        as_written: for 17 days
+        origin: press
+        ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+        verification: secondary_only
+        note: WSJ via The Hill; also Fox 13 Oct, 60 Minutes ('17 nights'), Hearing of 29 Apr 2025 (Timmons, Subramanyam).
+      - value: multiple incursions through December
+        as_written: throughout the month of December
+        origin: press
+        ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+        verification: verified
+      - value: over two weeks
+        as_written: an over-2-week UAP frenzy
+        origin: source_text
+        ref: doc-gpo-2025-hearing-118-135
+        verification: verified
+        note: Rep. Timmons, 13 Nov 2024 (hearing pp. 40-42); Fox 21 Oct 2024 says 'more than two weeks'.
+      - value: over a week
+        as_written: for over a week
+        origin: source_text
+        ref: doc-house-2024-12-10-hearing-uas-chrg-118hhrg60350
+        verification: verified
+        note: Rep. Pfluger, 10 Dec 2024.
+      - value: over 45 days
+        as_written: This platform was there for over 45 days repeatedly
+        origin: source_text
+        ref: doc-wittman-2025-05-01-tal-hearing-qa
+        verification: verified
+        note: Rep. Wittman, 1 May 2025.
+      - value: nearly three weeks
+        as_written: nearly three weeks
+        origin: press
+        ref: doc-fox-2026-02-04-pentagon-watchdog-drone-incursions
+        verification: verified
+        note: Fox News, 4 Feb 2026.
+location:
+  as_written: Langley Air Force Base, part of Joint Base Langley-Eustis, Hampton, Virginia
+  lat: 37.083
+  lon: -76.36
+  uncertainty_mi: 3
+  precision: locality
+  status: known
+  origin: manual
+  ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+  note: 'Coordinates: centre of the Langley airfield, set by hand. Sources place the route over the base, Chesapeake Bay,
+    Naval Station Norfolk and the SEAL Team Six base (cf-langley-approach-direction).'
+witnesses:
+  count:
+    status: not_stated
+    origin: press
+    ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+    note: No source gives a number of witnesses; base personnel, local police and others are said to have watched. Gen. Kelly's
+      own sighting is rpt-2023-12-langley-afb-kelly-rooftop; a civilian's is rpt-2023-12-14-james-river-butner.
+  kind:
+    - military
+    - law_enforcement
+  people:
+    - ref: group:langley-2023-12-base-personnel
+      role: witness
+      origin: press
+      source: doc-whro-2025-07-23-scrambling-defenses
+      verification: verified
+    - ref: person:ann-stefanek
+      role: reporting_person
+      origin: press
+      source: doc-epochtimes-2024-10-17-military-confirms-swarm
+      verification: verified
+    - ref: person:sabrina-singh
+      role: reporting_person
+      origin: source_text
+      source: doc-dod-2024-10-15-singh-press-briefing
+      verification: verified
+features:
+  shape:
+    - term: fixed_wing
+      as_written: 20-foot long fixed-wing drones
+      detail: From the WSJ via The Register; Sandboxx and DroneXL also describe larger fixed-wing drones.
+      origin: press
+      ref: doc-register-2024-10-15-pentagon-stumped-langley
+      verification: secondary_only
+    - term: multirotor
+      as_written: smaller quad-copters
+      detail: Sandboxx, citing witnesses through the WSJ.
+      origin: press
+      ref: doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms
+      verification: secondary_only
+  size:
+    status: conflicting
+    candidates:
+      - value: varied
+        as_written: they ranged in size/configuration
+        origin: press
+        ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+        verification: verified
+        note: Base statement, 15 Mar 2024.
+      - value: about 20 ft long (the larger ones)
+        as_written: about 20 feet long
+        origin: press
+        ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+        verification: secondary_only
+        note: WSJ via The Hill.
+      - value: wingspans over 20 ft
+        as_written: some with wingspans of over 20 feet
+        origin: press
+        ref: doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms
+        verification: secondary_only
+      - value: from a commercial quadcopter to a bass boat or small car
+        as_written: size what I would call a bass boat or a small car
+        origin: press
+        ref: doc-cbs-2025-03-16-60-minutes-drone-swarms-transcript
+        verification: verified
+        note: Gen. Kelly (retired) on 60 Minutes, 16 Mar 2025.
+  altitude:
+    status: conflicting
+    candidates:
+      - value: about 3,000-4,000 ft
+        as_written: roughly 3,000 to 4,000 feet
+        origin: press
+        ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+        verification: secondary_only
+        note: WSJ via The Hill.
+      - value: larger ones as low as about 100 ft, quadcopters a few dozen ft below
+        as_written: as low as just one hundred feet off the ground
+        origin: press
+        ref: doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms
+        verification: secondary_only
+        note: Sandboxx, attributing it to witnesses.
+      - value: larger ones over 100 ft, quadcopters below
+        as_written: larger fixed-wing drones over 100 feet up
+        origin: press
+        ref: doc-dronexl-2024-10-13-pentagon-baffled-17-day-swarm
+        verification: secondary_only
+      - value: above 3,000 ft
+        as_written: above 3,000 feet
+        origin: source_text
+        ref: doc-gpo-2025-hearing-118-135
+        verification: verified
+        note: Rep. Grothman, 13 Nov 2024 (p. 6).
+      - value: varied
+        as_written: different altitudes
+        origin: press
+        ref: doc-cbs-2025-03-16-60-minutes-drone-swarms-transcript
+        verification: verified
+        note: Gen. Kelly (retired), 2025.
+  object_count:
+    status: conflicting
+    candidates:
+      - value: fluctuating
+        as_written: The number of UASs fluctuated
+        origin: press
+        ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+        verification: verified
+        note: Base statement, 15 Mar 2024; Singh repeated it on 15 Oct 2024 (doc-dod-2024-10-15-singh-press-briefing).
+      - value: a dozen or more
+        as_written: as many as a dozen or more drones
+        origin: press
+        ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+        verification: secondary_only
+        note: WSJ via The Hill.
+      - value: 20-30 sightings an evening
+        as_written: 20-to-30 sightings, same time every evening
+        origin: press
+        ref: doc-cbs-2025-03-16-60-minutes-drone-swarms-transcript
+        verification: verified
+        note: Gen. Kelly (retired), 60 Minutes.
+      - value: dozens
+        as_written: dozens of UAS
+        origin: press
+        ref: doc-cbs-2025-06-29-challenge-stopping-drone-swarms
+        verification: verified
+        note: 60 Minutes Overtime, 29 Jun 2025.
+      - value: one platform
+        as_written: This platform was there
+        origin: source_text
+        ref: doc-wittman-2025-05-01-tal-hearing-qa
+        verification: verified
+        note: Rep. Wittman speaks of a single platform, 1 May 2025.
+  motion:
+    - term: transit
+      as_written: approach Langley from the north ... then south across the Chesapeake Bay
+      detail: Nightly route per the WSJ as retold; WHRO's summary of the WSJ has the drones over Naval Station Norfolk before
+        crossing the James River toward Hampton and Langley (cf-langley-approach-direction).
+      origin: press
+      ref: doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms
+      verification: secondary_only
+    - term: formation
+      as_written: They flew in formation with larger fixed-wing drones over 100 feet up
+      origin: press
+      ref: doc-dronexl-2024-10-13-pentagon-baffled-17-day-swarm
+      verification: secondary_only
+    - term: fast_steady
+      as_written: flying at over 100 mph
+      detail: Speed of the first drone Kelly saw, WSJ via Fox (cf-langley-speed).
+      origin: press
+      ref: doc-fox-2024-10-13-unknown-drone-fleet-17-days
+      verification: secondary_only
+    - term: departure_reported
+      as_written: usually until around midnight, when they'd disappear
+      origin: press
+      ref: doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms
+      verification: secondary_only
+  sound:
+    - term: other
+      as_written: like a parade of lawn mowers
+      detail: 'Kelly via the WSJ; DroneXL gives the sound to the smaller quadcopters. Kelly on 60 Minutes: some loud, some
+        not.'
+      origin: press
+      ref: doc-dronexl-2024-10-13-pentagon-baffled-17-day-swarm
+      verification: secondary_only
+sensors:
+  - kind: radar
+    status: conflicting
+    candidates:
+      - value: not detected by NORAD radars
+        as_written: were unable to detect low flying drones
+        origin: press
+        ref: doc-cbs-2025-03-16-60-minutes-drone-swarms-transcript
+        verification: verified
+        note: 60 Minutes narration on NORAD's radars, 16 Mar 2025.
+      - value: smaller drones not always shown; radar filters then adjusted
+        as_written: set to filter out anything that appeared to be small
+        origin: press
+        ref: doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms
+        verification: secondary_only
+      - value: some systems did not pick up certain drones
+        as_written: some systems that didn't pick up certain drones
+        origin: press
+        ref: doc-twz-2025-08-15-feddersen-foreign-nexus
+        verification: verified
+        note: Brett Feddersen, Aug 2025.
+  - kind: other
+    status: known
+    detail: A NASA WB-57F (N927NA) flew orbits centred on Langley the week after 12 Dec; NASA's calendar lists 'Imagery Support'
+      on 18-19 Dec. No imagery has been released.
+    refs:
+      - ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+        verification: verified
+details:
+  - text: 'Base statement (15 Mar 2024): no incursion appeared to show hostile intent, but anything in the restricted airspace
+      can threaten flight safety; the FAA was informed; the base does not discuss operational impacts or force protection
+      and works with local law enforcement and other federal agencies.'
+    origin: press
+    ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+    verification: verified
+  - text: NORAD/NORTHCOM public affairs told TWZ in December 2023 that NORAD flew over Virginia several times in the past
+      couple of weeks and that NORTHCOM was coordinating with the FBI; flight trackers showed what looked like F-16 patrols
+      with tankers around 12 Dec.
+    origin: press
+    ref: doc-twz-2024-03-15-mysterious-drones-swarmed-langley
+    verification: verified
+  - text: 'Per the WSJ as retold: arrivals 45 minutes to an hour after sunset; route from the north over the base, then south
+      over Chesapeake Bay toward Norfolk, looping until about midnight; two weeks of White House meetings; night training
+      cancelled and F-22s moved to another base; the Coast Guard boarded a vessel offshore and found nothing linked to the
+      drones; local police could not find where they landed.'
+    origin: press
+    ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+    verification: secondary_only
+    note: Also doc-register-2024-10-15-pentagon-stumped-langley and doc-sandboxx-2024-10-31-why-cant-us-stop-drone-swarms.
+  - text: 'VanHerck (retired) on 60 Minutes: fighters, AWACS and helicopters were sent; he has seen video of drones over the
+      F-22 flightline. In June 2025 he said a jamming attempt, approved and coordinated by the FAA with NASA and Coast Guard
+      assets, had no success he knew of.'
+    origin: press
+    ref: doc-cbs-2025-03-16-60-minutes-drone-swarms-transcript
+    attributed_to: person:glen-vanherck
+    verification: verified
+    note: 'Jamming: doc-cbs-2025-06-29-challenge-stopping-drone-swarms (cf-langley-jamming).'
+  - text: 'VanHerck (July 2025): fighters, AWACS and ground sensors were used and vessels were sought offshore; nothing did
+      better than the eye; he asked the White House for authority to track the drones'' signals and was denied.'
+    origin: press
+    ref: doc-whro-2025-07-23-scrambling-defenses
+    attributed_to: person:glen-vanherck
+    verification: verified
+  - text: 'Rep. Wittman (May 2025): the base commander asked his superiors whether they would back him if he used his authority
+      against the drones and was told only that he had the authority.'
+    origin: source_text
+    ref: doc-wittman-2025-05-01-tal-hearing-qa
+    attributed_to: person:rob-wittman
+    verification: verified
+  - text: 'Mellon (May 2024): fighter planes were moved from Langley because of collision hazards, security was raised, fighter
+      patrols flown and a NASA plane with special sensors borrowed; the intrusions went on for weeks.'
+    origin: press
+    ref: doc-mellon-2024-05-21-who-is-operating-mystery-drones
+    attributed_to: person:christopher-mellon
+    verification: verified
+summary: From the evening of 6 December 2023 Langley Air Force Base, Virginia, reported repeated incursions by unmanned aerial
+  systems of varying size and number, which its statement (made public 15 March 2024) said showed no hostile intent but threatened
+  flight safety. Later accounts, chiefly the Wall Street Journal of October 2024 (known here through rewrites) and 60 Minutes
+  of March 2025, describe drones arriving each night after dusk, some about 20 feet long, over 17 days ending 23 December,
+  with fighters, a NASA WB-57F and other assets brought in and F-22s moved; officials, lawmakers and retellings give the span
+  as anything from over a week to over 45 days. No operator has been publicly identified.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
