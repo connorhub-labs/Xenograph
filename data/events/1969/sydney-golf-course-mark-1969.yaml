@@ -1,24 +1,208 @@
 id: evt-sydney-golf-course-mark-1969
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Sydney: triangular mark found on a golf course'
+title: 'St Michaels Golf Club, La Perouse, Sydney, 23 June 1969: ground marks on a fairway'
 category: uap
 period:
-  start:
-    as_written: 23rd June 1969
-    value: '1969-06-23'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-afsr-1970-07-nests-landing-pads
-region: Sydney, New South Wales, Australia
-description: 'Two greenkeepers found a triangular burnt impression, with its three points 16 feet apart, on a fairway
-  of St Michael''s golf course in Sydney (Judith Magee, Australian Flying Saucer Review, July 1970, p. 14). Not compiled
-  yet: these details come only from the records that mention it.'
+  start: '1969-06-23'
+  end: '1969-07-04'
+  note: From the morning the marks were found to the RAAF covering letter. The marks were made, if on one night, between
+    the evening of 22 June and the morning of 23 June.
+region: La Perouse, Sydney, New South Wales, Australia
+write_up: docs/events/sydney-golf-course-mark-1969.md
+description: 'On the morning of 23 June 1969 marks were found on a fairway of St Michaels Golf Club at La Perouse: an oily,
+  roughly triangular patch, a scorched centre and three wedge-shaped indentations, in a dry circle on dew-covered grass
+  without footprints. No object was reported. A RAAF officer who visited two days later thought the marks could have been
+  made by someone but that it would have been very difficult; a UFO group suspected kerosene in its samples; a 1970 article
+  treated them as a possible landing trace. Civil aviation reported similar marks at East Lakes golf club a few days later.'
 referenced_by:
   - doc-afsr-1970-07-nests-landing-pads
-members: {}
+members:
+  reports:
+    - rpt-1969-06-23-st-michaels-golf-ground-marks
+  documents:
+    - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+    - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+    - doc-ufoic-1969-07-newsletter-24
+    - doc-afsr-1970-07-nests-landing-pads
+    - doc-basterfield-2005-05-15-trace-catalogue
+    - doc-ufos-sr-2013-01-atsb-foi-occurrences
+    - doc-ufos-sr-2013-05-car-pacing-landing-traces
+  people:
+    - witness:st-michaels-1969-assistant-greenkeeper
+    - witness:st-michaels-1969-club-secretary
+    - person:p-w-hays-raaf
+    - person:j-c-luker-raaf
+    - person:judith-magee
+    - person:keith-basterfield
+  analyses:
+    - ana-raaf-1969-hays-st-michaels-opinion
+    - ana-ufoic-1969-st-michaels-kerosene
+    - ana-magee-1970-st-michaels-landing-question
+timeline:
+  - when: Evening of 22 June 1969
+    start: '1969-06-22'
+    what: No marks reported by golfers at the close of play.
+    records:
+      - rpt-1969-06-23-st-michaels-golf-ground-marks
+    sources:
+      - ref: doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+        strength: verified_primary
+  - when: 23 June 1969, about 8 a.m.
+    start: 1969-06-23T08:00
+    what: The marks are found by greenkeeping staff.
+    records:
+      - rpt-1969-06-23-st-michaels-golf-ground-marks
+    sources:
+      - ref: doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+        strength: verified_primary
+      - ref: doc-afsr-1970-07-nests-landing-pads
+        strength: secondary_only
+  - when: 25 June 1969, 10.30 to 11.30 a.m.
+    start: 1969-06-25T10:30
+    what: A RAAF officer from Richmond visits and draws the marks.
+    records:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+    sources:
+      - ref: doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+        strength: verified_primary
+  - when: 27 June 1969
+    start: '1969-06-27'
+    what: The officer reports to Operational Command.
+    records:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+    sources:
+      - ref: doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+        strength: verified_primary
+  - when: July 1969
+    start: 1969-07
+    what: UFOIC reports its site examination and samples.
+    records:
+      - doc-ufoic-1969-07-newsletter-24
+    sources:
+      - ref: doc-ufoic-1969-07-newsletter-24
+        strength: verified_ocr_or_transcription
+  - when: 2 July 1969
+    start: '1969-07-02'
+    what: A civil aviation occurrence report notes burn marks on two golf courses and that the RAAF was told.
+    records:
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+    sources:
+      - ref: doc-ufos-sr-2013-01-atsb-foi-occurrences
+        strength: secondary_only
+  - when: 4 July 1969
+    start: '1969-07-04'
+    what: Operational Command sends the report to the Department of Air and mentions East Lakes.
+    records:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+    sources:
+      - ref: doc-raaf-opcom-1969-07-04-unusual-ground-markings
+        strength: verified_primary
+  - when: July 1970
+    start: 1970-07
+    what: Magee's article describes the marks.
+    records:
+      - doc-afsr-1970-07-nests-landing-pads
+    sources:
+      - ref: doc-afsr-1970-07-nests-landing-pads
+        strength: verified_primary
+conflicts:
+  - id: cf-golf69-finder
+    record: evt-sydney-golf-course-mark-1969
+    field: witnesses
+    description: Who found the marks and when.
+    status: open
+    candidates:
+      - value: the assistant greenkeeper, about 8 a.m.
+        refs:
+          - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - value: two greenkeepers, about 7 a.m.
+        refs:
+          - doc-afsr-1970-07-nests-landing-pads
+    next_step: Sydney newspapers of 23-26 June 1969.
+  - id: cf-golf69-size
+    record: evt-sydney-golf-course-mark-1969
+    field: size
+    description: The size of the figure and of the indentations.
+    status: open
+    candidates:
+      - value: oily area about 11 ft on a side; indentations about 10 in long, 2 to 3 in deep
+        refs:
+          - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - value: three points 16 ft apart; impressions about 8 in wide, 2.5 in deep
+        refs:
+          - doc-afsr-1970-07-nests-landing-pads
+    next_step: The distances may be between different points; the diagram's edges are cut off in the scan.
+  - id: cf-golf69-raaf-told
+    record: evt-sydney-golf-course-mark-1969
+    field: handling
+    description: Whether the RAAF was called in.
+    status: open
+    candidates:
+      - value: a RAAF officer visited on 25 June
+        refs:
+          - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - value: the club secretary did not bother to call the RAAF
+        refs:
+          - doc-afsr-1970-07-nests-landing-pads
+    next_step: Who told the RAAF is not stated in the pages read.
+open_questions:
+  - id: oq-golf69-samples
+    question: What did the samples show, and who at Sydney University examined them?
+    records:
+      - evt-sydney-golf-course-mark-1969
+      - ana-ufoic-1969-st-michaels-kerosene
+    next_sources:
+      - doc-ufoic-1969-07-newsletter-24
+  - id: oq-golf69-east-lakes
+    question: Were the East Lakes details and photographs ever sent, and were the two sets of marks alike?
+    records:
+      - evt-sydney-golf-course-mark-1969
+      - evt-east-lakes-golf-course-marks-1969
+    next_sources:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+  - id: oq-golf69-press
+    question: What did Sydney newspapers print at the time?
+    records:
+      - evt-sydney-golf-course-mark-1969
+    next_sources:
+      - doc-afsr-1970-07-nests-landing-pads
+claims_ledger:
+  - claim: Marks appeared overnight with no footprints in the dew
+    status_as_written: the assistant greenkeeper's account to the RAAF officer; the officer saw the marks two days later
+    refs:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+  - claim: The marks were staged
+    status_as_written: an officer's personal opinion that they could have been, with difficulties noted; UFOIC's suspicion
+      from samples
+    refs:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - doc-ufoic-1969-07-newsletter-24
+  - claim: Something landed
+    status_as_written: the club secretary's description as Magee quotes it, and Magee's general question; no object was
+      reported
+    refs:
+      - doc-afsr-1970-07-nests-landing-pads
+narrative_drift:
+  - topic: who found them
+    earliest: the assistant greenkeeper (June 1969)
+    later: two greenkeepers (July 1970)
+    refs:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - doc-afsr-1970-07-nests-landing-pads
+  - topic: size
+    earliest: an area about 11 ft on a side (June 1969 diagram)
+    later: points 16 ft apart (July 1970)
+    refs:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - doc-afsr-1970-07-nests-landing-pads
+  - topic: official involvement
+    earliest: a RAAF visit and report (June 1969)
+    later: told as a case the RAAF was not called to (July 1970)
+    refs:
+      - doc-raaf-richmond-1969-06-27-st-michaels-ground-markings
+      - doc-afsr-1970-07-nests-landing-pads
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-08'
