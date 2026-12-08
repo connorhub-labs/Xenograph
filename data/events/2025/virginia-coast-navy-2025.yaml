@@ -1,25 +1,120 @@
 id: evt-virginia-coast-navy-2025
 record_type: event
 event_kind: encounter
-record_status: stub
 title: About 100 airborne objects and two surface systems reported by Navy assets off Virginia, 2024-2025
 category: uap
+region: Atlantic off Virginia, United States
 period:
-  start:
-    as_written: reporting period 2 June 2024 to 30 May 2025
-    status: not_stated
-    origin: source_text
-    ref: doc-aaro-2026-07-20-fy2025-consolidated-report-uap
-    note: The report gives no date for the event, only that it fell in the FY2025 reporting period or was reported
-      then.
-description: 'AARO''s FY2025 report describes a single maritime case: U.S. Navy assets off the coast of Virginia
-  reported about 100 airborne UAP and two likely uncrewed surface systems; AARO is investigating with the reporting
-  unit. Not compiled yet: nothing beyond the records that mention it has been checked.'
+  start: '2024'
+  end: '2025'
+  note: The date of the observation has not been published. AARO's FY2025 report covers 2 June 2024 to 30 May 2025 plus
+    earlier events not in a previous report (back to 2010), so these years are the likely window, not a stated date.
+description: 'AARO''s FY2025 annual report says its one maritime-domain case was a report from U.S. Navy assets off the coast
+  of Virginia describing approximately 100 airborne UAP and two likely uncrewed surface systems, and that AARO was
+  investigating with the reporting unit. No date, place within that water, sensor, duration or behaviour has been published.'
 referenced_by:
   - col-uap-annual-reports
   - doc-aaro-2026-07-20-fy2025-consolidated-report-uap
   - doc-defensescoop-2026-07-21-virginia-event
-members: {}
+write_up: docs/events/virginia-coast-navy-2025.md
+members:
+  reports: [rpt-2025-virginia-coast-navy-assets]
+  documents: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap, doc-defensescoop-2026-07-21-virginia-event,
+    doc-blackvault-2026-07-21-fy2025-report, doc-wavy-2026-07-23-virginia-beach-sighting,
+    doc-dailywire-2026-07-22-virginia-swarm, doc-otherworlders-2026-07-30-virginia-event,
+    doc-uapdigest-2026-08-01-virginia-swarm]
+  people: ['group:virginia-coast-2025-navy-assets', 'person:tim-kaine']
+  analyses: [ana-aaro-2026-virginia-under-investigation, ana-otherworlders-2026-virginia-text-limits,
+    ana-uapdigest-2026-virginia-drone-reading]
+timeline:
+  - when: 2 June 2024 to 30 May 2025
+    start: '2024-06-02'
+    what: The reporting period of AARO's FY2025 report. The Virginia observation itself is not dated.
+    sources: [{ref: doc-aaro-2026-07-20-fy2025-consolidated-report-uap, strength: verified_primary}]
+  - when: 20-21 July 2026
+    start: '2026-07-20'
+    what: The FY2025 annual report, with a three-sentence account of the case, is reported as released.
+    records: [rpt-2025-virginia-coast-navy-assets]
+    sources:
+      - {ref: doc-aaro-2026-07-20-fy2025-consolidated-report-uap, strength: verified_primary}
+      - {ref: doc-blackvault-2026-07-21-fy2025-report, strength: verified_primary}
+  - when: 21 July 2026
+    start: '2026-07-21'
+    what: DefenseScoop reports the case; it says a Pentagon spokesperson did not immediately respond.
+    sources: [{ref: doc-defensescoop-2026-07-21-virginia-event, strength: verified_primary}]
+  - when: 23 July 2026
+    start: '2026-07-23'
+    what: WAVY reports it with comments Sen. Tim Kaine made on a Thursday call with reporters; Kaine had no further details
+      about the case.
+    sources: [{ref: doc-wavy-2026-07-23-virginia-beach-sighting, strength: verified_primary}]
+  - when: 30 July and 1 August 2026
+    start: '2026-07-30'
+    what: Two UAP-subject sites publish readings of what the report's wording does and does not support.
+    sources:
+      - {ref: doc-otherworlders-2026-07-30-virginia-event, strength: verified_primary}
+      - {ref: doc-uapdigest-2026-08-01-virginia-swarm, strength: verified_primary}
+conflicts:
+  - id: cf-virginia-coast-report-publication-date
+    record: evt-virginia-coast-navy-2025
+    field: timeline
+    description: When the report carrying the case was published. This dates the publication, not the observation.
+    status: open
+    candidates:
+      - {value: July 2026, refs: [doc-blackvault-2026-07-21-fy2025-report]}
+      - {value: Added to AARO's website on 11 June 2026, refs: [doc-otherworlders-2026-07-30-virginia-event]}
+  - id: cf-virginia-coast-older-report-count
+    record: evt-virginia-coast-navy-2025
+    field: period
+    description: How many of the 319 reports concerned events before the reporting period. It bears on how likely it is
+      that an undated case in the report is from the period itself.
+    status: resolved_by_primary
+    candidates:
+      - {value: 35 (the report), refs: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap]}
+      - {value: 25 (press accounts), refs: [doc-defensescoop-2026-07-21-virginia-event, doc-dailywire-2026-07-22-virginia-swarm]}
+open_questions:
+  - id: oq-virginia-coast-date
+    question: On what date did the observation happen, and is it inside the 2 June 2024 to 30 May 2025 period or older?
+    records: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap]
+  - id: oq-virginia-coast-sensors
+    question: What were the Navy assets, and what recorded the airborne objects and surface systems (eyes, radar, infrared,
+      other)?
+  - id: oq-virginia-coast-relation
+    question: Were the airborne objects and the two surface systems present at the same time, and did anyone report a
+      connection between them?
+  - id: oq-virginia-coast-count
+    question: Were about 100 objects seen at once, or counted over a longer period?
+  - id: oq-virginia-coast-outcome
+    question: Did AARO's investigation reach a finding? The next annual report or a case resolution would be the place to
+      look.
+claims_ledger:
+  - claim: U.S. Navy assets off Virginia reported about 100 airborne UAP and two likely uncrewed surface systems.
+    status_as_written: Stated in AARO's report as what the report to AARO described; under investigation.
+    independent_sources: One (AARO's report). All other accounts read here repeat it.
+    refs: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap]
+  - claim: The objects were a coordinated swarm operating together with the surface systems.
+    status_as_written: A reading in later coverage; the report's three sentences state no coordination or behaviour.
+    refs: [doc-uapdigest-2026-08-01-virginia-swarm, doc-otherworlders-2026-07-30-virginia-event]
+  - claim: The event was off Virginia Beach.
+    status_as_written: WAVY's headline and first paragraph; the report says off the coast of Virginia.
+    refs: [doc-wavy-2026-07-23-virginia-beach-sighting, doc-aaro-2026-07-20-fy2025-consolidated-report-uap]
+narrative_drift:
+  - topic: What was on the water
+    earliest: Two, likely uncrewed, surface systems (AARO, July 2026).
+    later: '"Watercraft" (DefenseScoop); uncrewed vessels (Daily Wire); two unmanned boats, with the "likely" dropped from the
+      headline (UAP Digest).'
+    refs: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap, doc-defensescoop-2026-07-21-virginia-event,
+      doc-dailywire-2026-07-22-virginia-swarm, doc-uapdigest-2026-08-01-virginia-swarm]
+  - topic: The airborne objects
+    earliest: The report described approximately 100 airborne UAP.
+    later: A swarm, in the air together, with organisation inferred from the number (Daily Wire headline; UAP Digest).
+    refs: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap, doc-dailywire-2026-07-22-virginia-swarm,
+      doc-uapdigest-2026-08-01-virginia-swarm]
+  - topic: Place
+    earliest: Off the coast of Virginia.
+    later: Off the Virginia Beach coast (WAVY); water off Naval Station Norfolk and the Virginia Beach ranges (UAP Digest).
+    refs: [doc-aaro-2026-07-20-fy2025-consolidated-report-uap, doc-wavy-2026-07-23-virginia-beach-sighting,
+      doc-uapdigest-2026-08-01-virginia-swarm]
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

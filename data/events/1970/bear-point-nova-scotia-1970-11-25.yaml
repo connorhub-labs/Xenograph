@@ -1,25 +1,130 @@
 id: evt-bear-point-nova-scotia-1970-11-25
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Bear Point, Nova Scotia, 25 November 1970
+title: Bear Point and Smithville, Nova Scotia, 25 November 1970
 category: uap
+region: Shelburne County, Nova Scotia, Canada
 period:
-  start:
-    as_written: 25 NOV 70
-    value: '1970-11-25'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-rcmp-1970-12-09-barrington-passage-bear-point
-description: 'Two brothers from Lower Shag Harbour reported five or six reddish-orange lights at Bear Point at about
-  9:50 p.m., and said their car''s tape player and engine stopped; the commander of CFS Barrington said one of his
-  men saw something similar (RCMP report 70-400-18, page 1 of 2). Not compiled yet: these details come only from
-  the records that mention it.'
+  start: '1970-11-25'
+  end: '1970-11-26'
+description: 'On the evening of 25 November 1970 two brothers from Lower Shag Harbour told an RCMP constable they had seen
+  five or six reddish-orange lights at Bear Point and that their car''s tape player and engine stopped. Next morning the
+  commanding officer of CFS Barrington told police one of his men had seen something similar. Page 1 of the police report
+  survives as a scan; a later investigator''s account adds a corporal''s party at Smithville and a much fuller version by the
+  driver.'
 referenced_by:
   - evt-shag-harbour-nova-scotia-1967-10-04
   - doc-rcmp-1970-12-09-barrington-passage-bear-point
-members: {}
+write_up: docs/events/bear-point-nova-scotia-1970-11-25.md
+members:
+  reports: [rpt-1970-11-25-bear-point-brothers, rpt-1970-11-25-smithville-corporal-party]
+  documents: [doc-rcmp-1970-12-09-barrington-passage-bear-point, doc-ledger-2006-12-11-nicap-smith-brothers,
+    doc-ledger-1998-maritime-ufo-files, doc-ledger-styles-2001-dark-object]
+  people: ['group:bear-point-1970-brothers', 'group:smithville-1970-corporal-party', 'person:ralph-keeping',
+    'person:calvin-rushton', 'person:don-ledger']
+  analyses: [ana-ledger-2006-bear-point-same-lights]
+timeline:
+  - when: 25 November 1970, about 9:40 p.m.
+    start: '1970-11-25T21:40-04:00'
+    what: By the later account, a corporal from CFS Barrington and two companions see four reddish-orange lights in a line
+      from Smithville.
+    records: [rpt-1970-11-25-smithville-corporal-party]
+    sources: [{ref: doc-ledger-2006-12-11-nicap-smith-brothers, strength: secondary_only}]
+  - when: 25 November 1970, about 9:50 p.m.
+    start: '1970-11-25T21:50-04:00'
+    what: Two brothers contact a constable on patrol at Barrington Passage and report lights at Bear Point; the constable
+      searches the place with them for about 30 minutes and finds nothing out of the ordinary.
+    records: [rpt-1970-11-25-bear-point-brothers]
+    sources: [{ref: doc-rcmp-1970-12-09-barrington-passage-bear-point, strength: verified_primary}]
+  - when: 26 November 1970
+    start: '1970-11-26'
+    what: The constable interviews the brothers separately, then visits the station and is given the names of witnesses there.
+    sources: [{ref: doc-rcmp-1970-12-09-barrington-passage-bear-point, strength: verified_primary}]
+  - when: 26 November 1970, about 9:15 a.m.
+    start: '1970-11-26T09:15-04:00'
+    what: The commanding officer of CFS Barrington phones the police, asks about reports the previous night and says one of
+      his men saw something similar.
+    sources: [{ref: doc-rcmp-1970-12-09-barrington-passage-bear-point, strength: verified_primary}]
+  - when: 9 December 1970
+    start: '1970-12-09'
+    what: Date of the Barrington Passage detachment report 70-400-18; the copy seen is filed in National Research Council
+      records.
+    sources: [{ref: doc-rcmp-1970-12-09-barrington-passage-bear-point, strength: verified_primary}]
+  - when: '1997'
+    start: '1997'
+    what: By the investigator's account, he interviews the retired constable and speaks with the retired commanding officer.
+    sources: [{ref: doc-ledger-2006-12-11-nicap-smith-brothers, strength: secondary_only}]
+  - when: 11 December 2006
+    start: '2006-12-11'
+    what: Don Ledger sends NICAP an account of the sighting with details not in the police report's first page.
+    sources: [{ref: doc-ledger-2006-12-11-nicap-smith-brothers, strength: verified_primary}]
+conflicts:
+  - id: cf-bear-point-1970-what-was-seen
+    record: rpt-1970-11-25-bear-point-brothers
+    field: features.shape
+    description: What the brothers reported seeing.
+    status: open
+    candidates:
+      - {value: Five or six separate lights in the sky 30 to 50 feet up, refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point]}
+      - {value: 'A long lighted thing lying across the road, its right end angled 60 to 80 feet up, with a dark mass behind
+          the lights', refs: [doc-ledger-2006-12-11-nicap-smith-brothers]}
+  - id: cf-bear-point-1970-how-lights-went
+    record: rpt-1970-11-25-bear-point-brothers
+    field: features.motion
+    description: How the sighting ended.
+    status: open
+    candidates:
+      - {value: The lights disappeared without moving, refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point]}
+      - {value: 'The right end seemed to lift, then it vanished', refs: [doc-ledger-2006-12-11-nicap-smith-brothers]}
+  - id: cf-bear-point-1970-duration
+    record: rpt-1970-11-25-bear-point-brothers
+    field: observed.duration
+    description: How long the sighting lasted.
+    status: open
+    candidates:
+      - {value: About 20 to 30 seconds, refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point]}
+      - {value: Twenty seconds, refs: [doc-ledger-2006-12-11-nicap-smith-brothers]}
+open_questions:
+  - id: oq-bear-point-1970-page-two
+    question: What does page 2 of RCMP report 70-400-18, and its attached statements and diagram, say?
+    records: [doc-rcmp-1970-12-09-barrington-passage-bear-point]
+  - id: oq-bear-point-1970-station
+    question: Did CFS Barrington log the corporal's report, and did its radar show anything that evening?
+  - id: oq-bear-point-1970-independence
+    question: Had the corporal's party heard of the brothers' report before giving theirs? The police call came the next
+      morning.
+  - id: oq-bear-point-1970-car
+    question: Was the car or its tape player examined?
+  - id: oq-bear-point-1970-identification
+    question: What lights, flares, planes or celestial bodies were present over Shelburne County at about 9:45 p.m. on
+      25 November 1970? No source read here tests any.
+claims_ledger:
+  - claim: The car's tape player and engine stopped during the sighting.
+    status_as_written: Stated by the two brothers to the constable; no examination of the car is recorded on page 1.
+    independent_sources: The brothers only.
+    refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point]
+  - claim: A member of CFS Barrington saw something similar the same evening.
+    status_as_written: Stated by the commanding officer by telephone as recorded by the constable; details of the sighting
+      come from a later account.
+    refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point, doc-ledger-2006-12-11-nicap-smith-brothers]
+  - claim: The two sightings were of the same thing.
+    status_as_written: The constable noted close similarity; a later investigator writes that they were the same.
+    refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point, doc-ledger-2006-12-11-nicap-smith-brothers]
+narrative_drift:
+  - topic: What was in front of the car
+    earliest: Five or six reddish-orange lights, each about 20 inches across, 30 to 50 feet up (police report, 1970).
+    later: A long object across the road with riding lights and a dark mass, on a collision course (Ledger, 2006).
+    refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point, doc-ledger-2006-12-11-nicap-smith-brothers]
+  - topic: How the car stopped
+    earliest: The tape player stopped and the car stopped on its own from about 45 m.p.h. (police report, 1970).
+    later: Tape deck and engine stopped at once and the car slowed as if into jelly; both restarted on their own afterwards
+      (Ledger, 2006).
+    refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point, doc-ledger-2006-12-11-nicap-smith-brothers]
+  - topic: The second sighting
+    earliest: One of the station's men had seen a UFO the previous evening, very similar (police report, 1970).
+    later: A named corporal and two companions saw four lights over Smithville at about 9:40 p.m. (Ledger, 2006).
+    refs: [doc-rcmp-1970-12-09-barrington-passage-bear-point, doc-ledger-2006-12-11-nicap-smith-brothers]
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
