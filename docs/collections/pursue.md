@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 510 located, 37 verified, 6 verified_ocr |
-| Events | 135 | 130 stubs, 5 compiled |
+| Documents | 553 | 508 located, 39 verified, 6 verified_ocr |
+| Events | 135 | 129 stubs, 6 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -94,7 +94,7 @@ Catalog count; by type: 22 PDF, 16 video, 3 image; largest agencies: Department 
 
 - Six videos of a 2021 Gulf of Oman encounter, the Navy's 1953 memo on the Montana and Tremonton films, and the 1963 Bahia reports (EarthSky). (`evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-bahia-brazil-1963-11`, `doc-earthsky-2026-08-11-release-5`)
 
-- **Records listed (files and documents about the release):** 41 (40 located, 1 verified)
+- **Records listed (files and documents about the release):** 41 (39 located, 2 verified)
 - **Events with files in this release (9):** `evt-colorado-springs-triangles-2023`, `evt-afghanistan-airborne-triangle-2002`, `evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-sweden-ghost-rockets-1946`, `evt-bahia-brazil-1963-11`, `evt-puerto-rico-1964-11-19`, `evt-caribbean-sea-1965-02-01`
 - **Coverage:** `doc-earthsky-2026-08-11-release-5`
 
@@ -105,8 +105,8 @@ Catalog count; by type: 59 PDF, 15 video, 1 audio; largest agencies: Department 
 - 37 AAWSAP research papers that the DIA had released under FOIA years before; the new copies restore some withheld details (ClearanceJobs, citing CBS). (`doc-clearancejobs-2026-09-22-release-6`)
 - EarthSky reported a 14 September waiver letting personnel under nondisclosure agreements talk to the PURSUE office. (`doc-earthsky-2026-09-20-release-6`)
 
-- **Records listed (files and documents about the release):** 75 (75 located)
-- **Events with files in this release (4):** `evt-tremonton-film-1952-07-02`, `evt-colorado-lle-2023-10`, `evt-colorado-lle-2024-01`, `evt-east-china-sea-2023`
+- **Records listed (files and documents about the release):** 75 (74 located, 1 verified)
+- **Events with files in this release (5):** `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-colorado-lle-2023-10`, `evt-colorado-lle-2024-01`, `evt-east-china-sea-2023`
 - **Coverage:** `doc-earthsky-2026-09-20-release-6`, `doc-clearancejobs-2026-09-22-release-6`
 - **Where sources disagree:** `cf-pursue-r06-count`
 
