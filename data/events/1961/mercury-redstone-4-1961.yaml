@@ -1,26 +1,138 @@
 id: evt-mercury-redstone-4-1961
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Mercury-Redstone 4, 1961
-category: uap
-period:
-  start:
-    as_written: 7/21/61
-    value: '1961'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d014
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: Mercury-Redstone 4 (Liberty Bell 7) recovery-time objects in the water, 1961
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d014
-members: {}
+description: During the 21 July 1961 recovery of Liberty Bell 7, radio calls mentioned something alongside the capsule
+  and an object on a line three quarters of a mile off, which were tied at the time to the canister or dye marker. A 2026
+  article presents the farther one as unidentified.
+period:
+  start: '1961-07-21'
+  end: '1961-07-21'
+region: Atlantic Ocean splashdown area
+category: uap
+write_up: docs/events/mercury-redstone-4-1961.md
+members:
+  reports:
+    - rpt-1961-07-21-mr-4-something-alongside-capsule
+    - rpt-1961-07-21-mr-4-object-on-a-line
+  documents:
+    - doc-nasa-1961-results-second-manned-suborbital-flight
+    - doc-pursue-nasa-uap-d014
+    - doc-everitt-2026-08-26-astronaut-ufo-sightings
+    - doc-condon-1968-scientific-study-ufos
+  people:
+    - person:virgil-grissom
+    - person:ladd-everitt
+  analyses:
+    - ana-nasa-1961-mr-4-dye-marker
+    - ana-dow-2026-mr-4-dye-pack
+    - ana-everitt-2026-mr-4-second-object
+timeline:
+  - when: 21 Jul 1961
+    start: '1961-07-21'
+    what: Grissom is launched on a suborbital flight and lands in the Atlantic.
+    sources:
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-nasa-1961-results-second-manned-suborbital-flight
+        strength: verified_primary
+  - when: 20 min elapsed
+    start: '1961-07-21'
+    what: Hunt Club 1 sees something, possibly the canister, beside the capsule.
+    records:
+      - rpt-1961-07-21-mr-4-something-alongside-capsule
+    sources:
+      - ref: doc-nasa-1961-results-second-manned-suborbital-flight
+        strength: verified_primary
+  - when: 24 min elapsed
+    start: '1961-07-21'
+    what: Card File 9 reports an object on a line three quarters of a mile off.
+    records:
+      - rpt-1961-07-21-mr-4-object-on-a-line
+    sources:
+      - ref: doc-nasa-1961-results-second-manned-suborbital-flight
+        strength: verified_primary
+  - when: About 26 min elapsed
+    start: '1961-07-21'
+    what: Transmissions end when the side hatch opens early; the capsule is later lost.
+    sources:
+      - ref: doc-nasa-1961-results-second-manned-suborbital-flight
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: PURSUE Release 02 publishes a recovery recording.
+    records:
+      - rpt-1961-07-21-mr-4-object-on-a-line
+    sources:
+      - ref: doc-pursue-nasa-uap-d014
+        strength: located
+  - when: 26 Aug 2026
+    start: '2026-08-26'
+    what: Everitt presents the farther object as never identified.
+    records:
+      - rpt-1961-07-21-mr-4-object-on-a-line
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: verified_primary
+conflicts:
+  - id: cf-mr4-object
+    record: rpt-1961-07-21-mr-4-object-on-a-line
+    field: identification
+    description: What the object on a line was.
+    status: open
+    candidates:
+      - value: suspected to be the dye marker that had not activated
+        refs:
+          - doc-nasa-1961-results-second-manned-suborbital-flight
+          - doc-pursue-nasa-uap-d014
+      - value: possibly something else, never positively identified
+        refs:
+          - doc-everitt-2026-08-26-astronaut-ufo-sightings
+    related_analyses:
+      - ana-nasa-1961-mr-4-dye-marker
+      - ana-everitt-2026-mr-4-second-object
+open_questions:
+  - id: oq-mr4-check
+    question: 'Did Hunt Club 3 check the object, and what did it find? Next places to look: recovery force and carrier
+      reports.'
+  - id: oq-mr4-audio
+    question: What does the released recording (D014) add to the printed transcript? Not heard here.
+  - id: oq-mr4-fraction
+    question: Is the distance in the original audio the same as the printed three quarters of a mile?
+  - id: oq-mr4-other
+    question: Is there any NICAP-era, press or skeptic treatment of these calls? None was found beyond the 2026 article.
+claims_ledger:
+  - claim: Radio calls mentioned something beside the capsule and an object on a line farther off.
+    status_as_written: In the 1961 transcript
+    independent_sources: one printed transcript
+    refs:
+      - doc-nasa-1961-results-second-manned-suborbital-flight
+  - claim: The farther object was never identified.
+    status_as_written: Stated by one 2026 author; no check result found either way
+    refs:
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - claim: It was the dye marker that had not activated.
+    status_as_written: Suspected at the time; not shown to be confirmed
+    refs:
+      - doc-nasa-1961-results-second-manned-suborbital-flight
+      - doc-pursue-nasa-uap-d014
+narrative_drift:
+  - topic: The farther object
+    earliest: '1961: an object on a line that NASA people suspected was the dye marker.'
+    later: '2026: an unidentified object that may have been something else.'
+    refs:
+      - doc-nasa-1961-results-second-manned-suborbital-flight
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - topic: The nearer one
+    earliest: '1961: something, possibly the canister.'
+    later: '2026: introduced as an unidentified object near the capsule, probably the canister.'
+    refs:
+      - doc-nasa-1961-results-second-manned-suborbital-flight
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
