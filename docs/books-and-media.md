@@ -30,11 +30,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Read in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|
-| [Books](#books) | 2 | 64 | 64 | 16 | 37 | 183 |
+| [Books](#books) | 2 | 64 | 64 | 17 | 37 | 184 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 1 | 11 | 0 | 6 | 18 |
 | [TV and radio](#tv-and-radio) | 1 | 8 | 18 | 4 | 27 | 58 |
 | [Online video and podcasts](#online-video-and-podcasts) | 4 | 29 | 6 | 1 | 1 | 41 |
-| **All** | 7 | 102 | 99 | 21 | 71 | **300** |
+| **All** | 7 | 102 | 99 | 22 | 71 | **301** |
 
 Not listed: 172 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -129,6 +129,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *MUFON 1989 International UFO Symposium Proceedings, pp. 13-30 (Coyne case)* (`doc-mufon-1989-symposium-coyne`) | Mutual UFO Network | 1989 | Not located | [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md) |  |
 | *The Circles Effect and its Mysteries* (`doc-meaden-1989-circles-effect`) | G. T. Meaden | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *Enquete sur les OVNI* (`doc-petit-1990-enquete-sur-les-ovnis`) | Jean-Pierre Petit | 1990 | Pointer only | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
+| *The UFO Cover-Up: What the Government Won't Say* (`doc-fawcett-greenwood-1990-ufo-cover-up`) | Lawrence Fawcett and Barry J. Greenwood | 1990 | Known second-hand | [Morocco, night of 18-19 September 1976 (reports to the Royal Gendarmerie)](events/morocco-1976-09-19.md) |  |
 | *UFOs: A History, Volume 6: April-July 1950* (`doc-gross-1990-ufos-history-vol6`) | Loren E. Gross | 1990 | Pages or parts checked | [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [O'Hare Field Air Police sighting, Park Ridge, Illinois, 29 June 1952 (retold in 2007 as a 1951 tower report)](events/ohare-1952.md); [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
 | *Alien Liaison: The Ultimate Secret (US edition: Alien Contact, 1993)* (`doc-good-1991-alien-liaison`) | Timothy Good | 1991 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Postface: implication de la Force aerienne (De Brouwer, in the first SOBEPS volume)* (`doc-debrouwer-1991-postface-vob1`) | Wilfried De Brouwer | 1991 | Pages or parts checked | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
