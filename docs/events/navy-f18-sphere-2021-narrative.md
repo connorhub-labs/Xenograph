@@ -1,6 +1,6 @@
 # The 2021 flyby video
 
-**Summary.** On 17 May 2022 the Deputy Director of Naval Intelligence, Scott Bray, played Congress a few seconds of video taken from the cockpit of a Navy F-18 in 2021, in which a small spherical object is briefly visible as the plane goes by (`rpt-2021-navy-training-range-flyby-sphere`). Bray said he had no explanation for it (`ana-bray-2022-sphere-unexplained`). Mick West and Robert Sheaffer proposed a balloon passed at speed (`ana-west-2022-flyby-out-of-focus-mylar`, `ana-sheaffer-2022-flyby-balloon`). AARO's imagery page later listed the clip as an unresolved case (`doc-aaro-2024-official-uap-imagery-page`). No pilot account, date, place or flight data has been released.
+**Summary.** On 17 May 2022 the Deputy Director of Naval Intelligence, Scott Bray, played Congress a few seconds of video taken from the cockpit of a Navy F-18 in 2021, in which a small spherical object is briefly visible as the plane goes by (`rpt-2021-navy-training-range-flyby-sphere`). Bray reported having no explanation for it (`ana-bray-2022-sphere-unexplained`). Mick West and Robert Sheaffer proposed a balloon passed at speed (`ana-west-2022-flyby-out-of-focus-mylar`, `ana-sheaffer-2022-flyby-balloon`). AARO's imagery page later listed the clip as an unresolved case (`doc-aaro-2024-official-uap-imagery-page`). No pilot account, date, place or flight data has been released.
 
 ## Shown as an example
 
