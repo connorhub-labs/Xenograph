@@ -8,7 +8,17 @@ statement: The claim, made by retired Army Lt. Col. Philip J. Corso in a 1997 bo
   giving rise to later technologies.
 kind: allegation
 first_appeared:
-  date: 1997-06
+  date:
+    status: conflicting
+    value: 1997-06
+    precision: month
+    candidates:
+      - value: 1997-06
+        origin: secondary
+        ref: doc-corso-birnes-1997-day-after-roswell
+      - value: 1997-07
+        origin: press
+        ref: doc-jacobson-1997-06-04-govexec-thurmond
   ref: doc-corso-birnes-1997-day-after-roswell
   medium: book
   note: Not read; content from secondary summaries.
@@ -30,6 +40,20 @@ versions:
     by: person:philip-corso
     ref: doc-corso-birnes-1997-day-after-roswell
     verification: unverified
+  - date: '1997-07-23'
+    by: person:philip-corso
+    summary: Corso discusses the account on Coast to Coast AM (date unconfirmed; not heard).
+    ref: doc-coasttocoast-1997-07-23-corso
+    verification: unverified
+  - date: '2000'
+    summary: A further manuscript, Dawn of a New Age, is made public by Corso's son (not read).
+    ref: doc-corso-dawn-of-a-new-age
+    verification: unverified
+proponents:
+  - ana-corso-1997-day-after-roswell
+critics:
+  - ana-klass-1998-01-sun-corso
+  - ana-sparks-1998-roswellmania
 relies_on:
   - doc-corso-birnes-1997-day-after-roswell
   - evt-roswell-1947
@@ -41,6 +65,7 @@ related_claims:
 topics:
   - top-roswell
   - top-crash-retrievals
+  - top-alien-technology
 status_notes:
   - who: Sen. Strom Thurmond (as reported by Government Executive)
     person: person:strom-thurmond
@@ -55,6 +80,31 @@ status_notes:
     ref: doc-pflock-2001-inconvenient-facts
     pages: '206'
     verification: secondary_only
+  - who: U.S. Army officer record (DA Form 66), as described by The Black Vault
+    date: '1998'
+    summary: A record of Corso's service from 1942 to 1963 has been released; the scan itself has not been read here.
+    ref: doc-blackvault-corso-da66
+    verification: secondary_only
+  - who: Kevin Randle, citing Eisenhower Library archivist Herbert Pankratz (as reported)
+    person: person:kevin-randle
+    date: 2014-01
+    summary: No documents were found for the National Security Council role Corso describes.
+    ref: doc-wikipedia-day-after-roswell
+    verification: secondary_only
+conflicts:
+  - id: cf-rwc-release-month
+    record: clm-roswell-reverse-engineering-corso
+    field: first_appeared.date
+    description: The month The Day After Roswell was released.
+    status: open
+    candidates:
+      - value: June 1997
+        refs:
+          - doc-corso-birnes-1997-day-after-roswell
+      - value: July 1997 (planned release as of 4 June)
+        refs:
+          - doc-jacobson-1997-06-04-govexec-thurmond
+    next_step: 'Lean: first printing dated June 1997. Next: a June 1997 news report of copies on sale.'
 open_questions:
   - id: oq-rwc-thurmond-foreword
     question: Was Thurmond's foreword dropped from later printings, or only regretted?
@@ -63,3 +113,4 @@ open_questions:
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-07'

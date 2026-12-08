@@ -12,7 +12,7 @@ This hub lists what the archive holds on Area 51 as UFO literature uses it, and 
 | People | 26 |  |
 | Collections | 0 |  |
 | Analyses | 15 |  |
-| Gaps (not in the archive yet) | 21 | 10 document, 3 event, 3 source_hunt, 2 topic, 1 claim, 1 analysis, 1 collection |
+| Gaps (not in the archive yet) | 20 | 10 document, 3 event, 3 source_hunt, 1 claim, 1 analysis, 1 collection, 1 topic |
 | Timeline entries | 42 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
