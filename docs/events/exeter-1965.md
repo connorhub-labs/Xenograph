@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The event covers the reports of the night of 2-3 September 1965 around Exeter, Kensington and Hampton: the woman motorist on the bypass (about 00:30-01:00 EDT), Norman Muscarello's sighting on Route 150 (about 02:00), the field sighting by Patrolman Eugene Bertrand, Muscarello and Patrolman David Hunt (about 02:30-03:00), Hunt's later sighting and the Hampton pay-phone call. It also holds a neighbour's report from the evening before (or after; `cf-exeter-couple-date`) and a Hampton couple's report of 5 September, which Raymond Fowler collected for NICAP.
 
-It follows the official handling from the Pease AFB report of 15 September 1965 to the Blue Book summary of 3 March 1966, the House Armed Services hearing of 5 April 1966 (`evt-hasc-ufo-hearing-1966-04-05`), the 1968 House symposium (`evt-house-ufo-symposium-1968-07-29`) and later proposals up to 2012. The same night, two deputies near Damon, Texas, reported a light (`evt-damon-texas-1965-09-03`, stub).
+It follows the official handling from the Pease AFB report of 15 September 1965 to the Blue Book summary of 3 March 1966, the House Armed Services hearing of 5 April 1966 (`evt-hasc-ufo-hearing-1966-04-05`), the 1968 House symposium (`evt-house-ufo-symposium-1968-07-29`) and later proposals up to 2012. The same night, two deputies near Damon, Texas, reported a light (`evt-damon-texas-1965-09-03`; [write-up](damon-1965.md)).
 
 All times are Eastern Daylight Time (UTC-04:00); the Air Force's Zulu times are converted.
 
