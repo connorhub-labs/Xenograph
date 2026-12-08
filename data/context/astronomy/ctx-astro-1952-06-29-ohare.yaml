@@ -1,0 +1,46 @@
+id: ctx-astro-1952-06-29-ohare
+record_type: context
+layer: astronomy
+about:
+  - evt-ohare-tower-sighting-1951
+  - bluebook-1952-06-29-ohare
+site:
+  name: O'Hare International Airport (flight line), Park Ridge, Illinois
+  lat: 41.98
+  lon: -87.9
+time_window:
+  start: 1952-06-29T17:45-05:00
+  end: 1952-06-29T18:30-05:00
+  timezone: CDST (UTC-5)
+fact: The Sun was in the west, 28.0 deg up at azimuth 277 at 17:45 CDST, 25.2 deg at 279 at 18:00, 22.5 deg at 282 at
+  18:15 and 19.8 deg at 284 at 18:30 (refracted altitudes). It set at about 20:30 CDST.
+rows:
+  - time_cdt: '17:45'
+    sun_alt: 28.0
+    sun_az: 277
+  - time_cdt: '18:00'
+    sun_alt: 25.2
+    sun_az: 279
+  - time_cdt: '18:15'
+    sun_alt: 22.5
+    sun_az: 282
+  - time_cdt: '18:30'
+    sun_alt: 19.8
+    sun_az: 284
+method: NOAA general solar position algorithm (Meeus-based) with NOAA's refraction approximation; accuracy about 0.1 deg
+  at these altitudes.
+inputs:
+  - Site 41.98 N 87.90 W (hand-set for the airfield)
+  - Times 17:45-18:30 CDST (UTC-5), from the Air Force file
+data_source:
+  - name: NOAA solar calculation equations (no external data)
+    license: public domain
+generated_by:
+  script: context/sky_ohare1952.py
+  script_status: in_repo
+  run_on: '2026-12-07'
+limitations: Says where the Sun was, not what the airmen saw. The teletype says the Sun was to the observers' right with
+  the object below it; Sparks gives the same solar figures for 18:30. The Moon was not computed.
+record_meta:
+  created: '2026-12-07'
+  created_by: xenograph (claude)
