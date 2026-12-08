@@ -1,27 +1,209 @@
 id: evt-langley-triangle-2012
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Triangular object over Langley Air Force Base, summer 2012
 category: uap
-period:
-  start:
-    as_written: During the summer of 2012 ... at approximately 0130
-    value: '2012'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-gpo-2025-chrg-119hhrg61718
-    note: Season from Borland's testimony (p. 12); UPI gave 2021 (cf-hearing-2025-borland-year).
-description: 'Former Air Force analyst Dylan Borland testified that about 01:30 one summer night he stood beneath a silent
-  triangle of about 100 feet near the base''s NASA hangar, which then climbed away in seconds; he said no one else saw it.
-  Not compiled yet: nothing beyond the records that mention it has been checked.'
 referenced_by:
   - evt-hearing-2025-09-09
   - doc-borland-2025-09-09-statement
   - doc-gpo-2025-chrg-119hhrg61718
   - evt-disclosure-forum-2026-06-25
-members: {}
+period:
+  start: '2012-06-01'
+  end: '2012-09-30'
+write_up: docs/events/langley-triangle-2012.md
+members:
+  reports:
+    - rpt-2012-summer-langley-afb-triangle
+  documents:
+    - doc-borland-2025-09-09-statement
+    - doc-gpo-2025-chrg-119hhrg61718
+    - doc-stripes-2025-09-10-lack-of-transparency
+    - doc-upi-2025-09-10-congress-probes
+    - doc-weaponized-2025-09-24-borland-part-1
+    - doc-disclosurefoundation-2026-06-25-livestream
+    - doc-americanalchemy-2026-08-05-borland
+  people:
+    - person:dylan-borland
+    - person:kirk-mcconnell
+  analyses:
+    - ana-borland-2025-langley-triangle-own-view
+    - ana-mcconnell-2026-black-triangles-probably-us
+    - ana-xenograph-2026-langley-triangle-record-check
+timeline:
+  - when: Summer 2012, about 01:30
+    start: '2012'
+    what: Borland, then stationed at Langley, reports a silent triangle that rose from near the NASA hangar and hovered
+      close by.
+    records:
+      - rpt-2012-summer-langley-afb-triangle
+    sources:
+      - ref: doc-borland-2025-09-09-statement
+        strength: verified_primary
+      - ref: doc-gpo-2025-chrg-119hhrg61718
+        strength: verified_primary
+  - when: Late Mar 2023
+    start: 2023-03
+    what: Borland meets AARO.
+    records:
+      - rpt-2012-summer-langley-afb-triangle
+    sources:
+      - ref: doc-borland-2025-09-09-statement
+        strength: verified_primary
+  - when: Aug 2023
+    start: 2023-08
+    what: Borland goes to the Intelligence Community inspector general.
+    records:
+      - rpt-2012-summer-langley-afb-triangle
+    sources:
+      - ref: doc-borland-2025-09-09-statement
+        strength: verified_primary
+  - when: 9 Sep 2025
+    start: '2025-09-09'
+    what: Borland testifies before a House Oversight task force; the first public account found.
+    records:
+      - ana-borland-2025-langley-triangle-own-view
+      - evt-hearing-2025-09-09
+    sources:
+      - ref: doc-gpo-2025-chrg-119hhrg61718
+        strength: verified_primary
+  - when: 10 Sep 2025
+    start: '2025-09-10'
+    what: Press reports the account; UPI gives the year as 2021.
+    sources:
+      - ref: doc-stripes-2025-09-10-lack-of-transparency
+        strength: verified_primary
+      - ref: doc-upi-2025-09-10-congress-probes
+        strength: verified_primary
+  - when: 24 Sep 2025
+    start: '2025-09-24'
+    what: WEAPONIZED posts an interview with Borland.
+    sources:
+      - ref: doc-weaponized-2025-09-24-borland-part-1
+        strength: located
+  - when: 25 Jun 2026
+    start: '2026-06-25'
+    what: McConnell cites the account at the Disclosure Forum.
+    records:
+      - ana-mcconnell-2026-black-triangles-probably-us
+      - evt-disclosure-forum-2026-06-25
+    sources:
+      - ref: doc-disclosurefoundation-2026-06-25-livestream
+        strength: located
+  - when: 5 Aug 2026
+    start: '2026-08-05'
+    what: A long American Alchemy interview adds detail.
+    records:
+      - rpt-2012-summer-langley-afb-triangle
+    sources:
+      - ref: doc-americanalchemy-2026-08-05-borland
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-langley12-year
+    record: evt-langley-triangle-2012
+    field: observed.start
+    description: The year of the sighting.
+    status: open
+    candidates:
+      - value: Summer 2012 (statement and testimony)
+        refs:
+          - doc-borland-2025-09-09-statement
+          - doc-gpo-2025-chrg-119hhrg61718
+      - value: Summer 2021 (UPI)
+        refs:
+          - doc-upi-2025-09-10-congress-probes
+    next_step: Borland's service dates (2010-2013) fit 2012 only. The hearing record holds the same conflict (cf-hearing-2025-borland-year).
+  - id: cf-langley12-size
+    record: rpt-2012-summer-langley-afb-triangle
+    field: features.size
+    description: The triangle's size.
+    status: open
+    candidates:
+      - value: About 100 ft (2025 statement and testimony)
+        refs:
+          - doc-borland-2025-09-09-statement
+          - doc-gpo-2025-chrg-119hhrg61718
+      - value: 100 to 150 ft (2026 interview)
+        refs:
+          - doc-americanalchemy-2026-08-05-borland
+    next_step: The memorandum Borland refers to.
+open_questions:
+  - id: oq-langley12-contemporary
+    question: 'Is there any record from 2012: a security-forces entry, a weather or balloon release log, telephone
+      data, or anyone Borland told then?'
+    records:
+      - rpt-2012-summer-langley-afb-triangle
+  - id: oq-langley12-aaro
+    question: What did AARO conclude about the account given to it in 2023? Borland's statement and press say it was
+      dismissed; no AARO finding was found.
+    records:
+      - ana-borland-2025-langley-triangle-own-view
+      - doc-stripes-2025-09-10-lack-of-transparency
+  - id: oq-langley12-balloons
+    question: Were balloons or other items tested from the NASA Langley hangar at night in summer 2012?
+    records:
+      - rpt-2012-summer-langley-afb-triangle
+  - id: oq-langley12-friend
+    question: Has the person on the telephone given any account?
+    records:
+      - doc-americanalchemy-2026-08-05-borland
+claims_ledger:
+  - claim: A silent equilateral triangle hovered close above Borland at Langley in summer 2012.
+    status_as_written: Sworn testimony of one witness
+    independent_sources: one
+    refs:
+      - doc-borland-2025-09-09-statement
+      - doc-gpo-2025-chrg-119hhrg61718
+  - claim: The triangle interfered with Borland's telephone.
+    status_as_written: Witness account; no device data published
+    independent_sources: one
+    refs:
+      - doc-borland-2025-09-09-statement
+      - doc-gpo-2025-chrg-119hhrg61718
+  - claim: AARO has the answer to what it was.
+    status_as_written: Borland's testimony; no AARO statement found
+    independent_sources: one
+    refs:
+      - doc-gpo-2025-chrg-119hhrg61718
+  - claim: Black triangles are probably American.
+    status_as_written: McConnell's own view, from a machine transcript
+    refs:
+      - doc-disclosurefoundation-2026-06-25-livestream
+narrative_drift:
+  - topic: Size
+    earliest: About 100 ft (statement, Sep 2025)
+    later: 100-150 ft (Aug 2026)
+    refs:
+      - doc-borland-2025-09-09-statement
+      - doc-americanalchemy-2026-08-05-borland
+  - topic: Approach
+    earliest: A triangle 'fly from near the NASA hangar' (written statement)
+    later: A white light that flies over and a triangle forms around it (oral answer the same day); 'decloaked' (Aug
+      2026)
+    refs:
+      - doc-borland-2025-09-09-statement
+      - doc-gpo-2025-chrg-119hhrg61718
+      - doc-americanalchemy-2026-08-05-borland
+  - topic: Climb
+    earliest: To airliner height 'in seconds' (Sep 2025)
+    later: At least 30,000 ft in 2-3 seconds (Aug 2026)
+    refs:
+      - doc-borland-2025-09-09-statement
+      - doc-americanalchemy-2026-08-05-borland
+  - topic: Telephone
+    earliest: Interfered with (statement)
+    later: Very hot and frozen (testimony); call ended and battery drained (2026)
+    refs:
+      - doc-borland-2025-09-09-statement
+      - doc-gpo-2025-chrg-119hhrg61718
+      - doc-americanalchemy-2026-08-05-borland
+  - topic: Year
+    earliest: 2012 (testimony)
+    later: 2021 (UPI, 10 Sep 2025)
+    refs:
+      - doc-gpo-2025-chrg-119hhrg61718
+      - doc-upi-2025-09-10-congress-probes
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
