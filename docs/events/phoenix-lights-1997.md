@@ -7,15 +7,15 @@ Reports say what was reported. The Air National Guard's flare statement, Luke AF
 <!-- xenograph:counts evt-phoenix-lights-1997 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 54 | 35 verified, 9 known_unlocated, 7 located, 3 verified_ocr |
-| People | 45 | 37 named (public role or publicly tied to the case), 7 groups, 1 pseudonymous individuals |
-| Analyses | 24 | 21 different authors |
+| Reports | 18 | 0 Project Blue Book, 18 from other documents |
+| Documents | 80 | 36 verified, 31 known_unlocated, 8 located, 3 verified_ocr, 2 sought |
+| People | 55 | 43 named (public role or publicly tied to the case), 8 groups, 4 pseudonymous individuals |
+| Analyses | 33 | 24 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 23 | 23 open |
-| Open questions | 12 |  |
-| Timeline entries | 43 |  |
+| Conflicts | 27 | 27 open |
+| Open questions | 14 |  |
+| Timeline entries | 63 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -49,6 +49,10 @@ Bullard's compilation (`doc-bullard-cufos-skeptical-successes`) also lists repor
 | `rpt-1997-03-13-marana-apache-crew-a10s` | not stated | Marana Guard Apache crew | a flight of A-10s following I-10 to Tucson | Tucson Weekly, July 1997 |
 | `rpt-1997-03-13-estrella-lights-2200` | about 21:50-22:10 | Krzyston, Rairden, King, Hamilton, Kitei and others | row of up to nine lights over the Estrellas, going out one by one | Ortega 1998; Motzer; Maccabee |
 | `rpt-1997-03-14-nuforc-luke-airman-call` | not stated | anonymous caller | claim of an F-15C interception | NUFORC 1999 |
+| `rpt-1997-03-13-scottsdale-retired-airline-pilot` | not stated | a retired airline pilot (unnamed) | orange V for about 20 minutes, silent, a mile or more across | Kitei 2010 |
+| `rpt-1997-03-13-gila-bend-aux-flares` | about 20:15 | a security officer at Gila Bend Auxiliary Field (unnamed) | about fifteen flares dropped at once | NUFORC report, via Kitei 2010 |
+| `rpt-1997-03-13-i10-tucson-physician` | about 20:20-20:25 | a Tucson physician on I-10 (unnamed) | about seven orange lights in a diamond pacing the car; stars between them | written account, via Kitei 2010 |
+| `rpt-1997-03-13-airline-crew-las-vegas-lights` | about 22:00 | a 737 crew over northern Arizona (unnamed) | six lights in an arc, apparently over Las Vegas | Kitei 2010 |
 
 Private witnesses are kept as unnamed groups. The people named are journalists, officials, investigators, and witnesses who have published or broadcast their own accounts. A family on I-10 whose children are mentioned in one source is not identified.
 
@@ -69,7 +73,11 @@ Private witnesses are kept as unnamed groups. The people named are journalists, 
 | `doc-cnn-2007-11-09-symington-commentary`, `doc-ap-2007-03-23-symington-ufo-claims`, `doc-abcnews-2007-03-30-symington` | saved web copies, full text |
 | Printy, Bullard (two), Skeptoid, Plait, Sheaffer (two), McGaha and Nickell, New Times 2014/2022/2024, Phoenix magazine, Wikipedia | saved web copies or PDFs (delegated reads; figures used rechecked on the saved text) |
 
-The Local copy read everything as text (HTML, PDF text layers or OCR). Afterwards the archive read the Arizona Republic of 18 March (B1-B2), 20 June (A1, A15, including the timeline graphic) and 25 July 1997 (A1-A2) on Newspapers.com page images and filed them as `verified`; the "UFO Mania" front page Ortega mentions is the 20 June front page. USA Today of 18 June is still unread. None of the videos, broadcasts or books was seen (`doc-kpnx-1997-06-flare-drop-footage`, `doc-discovery-1997-10-26-ufos-over-phoenix`, `doc-kitei-2004-phoenix-lights-book`, `doc-kitei-2005-phoenix-lights-film`, `doc-showtime-2021-ufo-phoenix-episode`, `doc-hamilton-2001-phoenix-lights-mystery`, `doc-kean-2010-ufos-generals-pilots`). NUFORC's own report index refused automated access (`doc-nuforc-1997-03-report-index`).
+The Local copy read everything as text (HTML, PDF text layers or OCR). Afterwards the archive read the Arizona Republic of 18 March (B1-B2), 20 June (A1, A15, including the timeline graphic) and 25 July 1997 (A1-A2) on Newspapers.com page images and filed them as `verified`; the "UFO Mania" front page Ortega mentions is the 20 June front page. USA Today of 18 June is still unread. None of the videos or broadcasts was seen (`doc-kpnx-1997-06-flare-drop-footage`, `doc-discovery-1997-10-26-ufos-over-phoenix`, `doc-kitei-2004-phoenix-lights-book`, `doc-kitei-2005-phoenix-lights-film`, `doc-showtime-2021-ufo-phoenix-episode`, `doc-hamilton-2001-phoenix-lights-mystery`, `doc-kean-2010-ufos-generals-pilots`). NUFORC's own report index refused automated access (`doc-nuforc-1997-03-report-index`).
+
+On 7 December 2026 Kitei's revised edition of 2010 (`doc-kitei-2010-phoenix-lights-revised`) was read in full as a library ebook; the 2004 first edition remains unread. Its account, its arguments and the leads it cites (most known only through her) are set out in [docs/sources/kitei-2010-phoenix-lights.md](../sources/kitei-2010-phoenix-lights.md).
+
+Source mix: official (Luke FOIA letter; spokesmen quoted in the press; a National Guard Bureau FOIA reply known second-hand) / press (Arizona Republic, AP, New Times, Tucson Weekly, USA Today unread) / UFO research and proponents (NUFORC, Hamilton, Motzer, Maccabee, Village Labs, Bullard, Kitei's book) / skeptics (Stanley, Ortega, Printy, Dunning, Plait, McGaha and Nickell, Sheaffer) / academic (Bullard 2023; Callahan 2023). The official side is thinnest: no FAA, Luke, Davis-Monthan or Maryland ANG flight record has been read.
 
 ### PURSUE and AARO
 
@@ -120,6 +128,15 @@ The timing of the A-10s does not line up across sources (`cf-phoenix-a10-schedul
 | `ana-sheaffer-2016-two-snowbird-incidents` | Robert Sheaffer | two Snowbird incidents (disagrees with Kitei and Davenport) |
 | `ana-kitei-2004-2017-not-flares` | Lynne Kitei | not flares; a re-enactment failed |
 | `ana-bullard-2023-witness-reliability-phoenix` | Thomas E. Bullard | what 128 accounts agree on |
+| `ana-byers-1997-05-25-no-flare-match` | Charles Byers | the videotaped lights match no flare he knows (via Kitei) |
+| `ana-bienz-1997-07-02-apache-pilot-origin` | Capt. Eileen Bienz | the 14 March flare report came from an Apache pilot speaking on his own (via Kitei) |
+| `ana-powell-1997-12-16-insufficient-information` | Richard Powell, Univ. of Arizona | not enough information to name a source (via Kitei) |
+| `ana-maccabee-1999-kitei-1995-photos-time-gap` | Bruce Maccabee | her 1995 frames an hour or more apart (via Kitei) |
+| `ana-molnar-kitei-images-self-luminous` | Rand Molnar | self-luminous; no flare match (via Kitei) |
+| `ana-kitei-2010-10pm-lights-not-flares` | Lynne Kitei | the 10 p.m. lights not the Maryland flares (disagrees with the Guard, Davis-Monthan, Cognitech) |
+| `ana-kitei-2010-formation-not-planes` | Lynne Kitei | the formation one enormous object (disagrees with Stanley and Ortega) |
+| `ana-kitei-2010-flares-as-cover` | Lynne Kitei | the flare story assembled late; drops as cover |
+| `ana-kitei-2010-spiritual-source` | Lynne Kitei | a spiritual outreach from a common Source |
 
 ## 6. Conflicts
 
@@ -147,6 +164,10 @@ The timing of the A-10s does not line up across sources (`cf-phoenix-a10-schedul
 | `cf-phoenix-formation-video` | several videos or only one |
 | `cf-phoenix-jones-first-interview` | 2007 or 2017 |
 | `cf-phoenix-witness-count` | hundreds to tens of thousands |
+| `cf-phoenix-january-1997-formation` | Kitei's large January 1997 formation: 22 or 23 January |
+| `cf-phoenix-discovery-airdate` | Discovery programme first aired 26 October or 2 November 1997 |
+| `cf-phoenix-reenactment-2000` | three units over two weeks, or three pilots on 8 March 2000 |
+| `cf-phoenix-city-calls` | fewer than five police contacts, or hundreds of 911 calls |
 
 ## 7. Notes for readers
 
