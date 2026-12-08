@@ -1,9 +1,10 @@
-# v0.90.0
+# v0.91.0
 
-1 build branch merged. No new worked events.
+2 build branches merged. No new worked events.
 
-- **`privsweep`.** Public wording cleanup: local file paths, machine names, account and phone mentions and workflow words in `data/`, `docs/`, `DESIGN.md` and one script under `context/` are reworded. 3551 data records and 107 files under `docs/` changed; no record files were added or deleted. 2723 location `identifier` values holding local paths were removed, and in 68 records the list of locations is shorter because duplicate local-copy entries were merged. No location URL was removed. `build/tidy.py` now reports such details in `data/` and `docs/`, and `validate/validate.py` counts each report as an error.
+- **`bb1955`.** Record files: 1030 added, 1 changed. Commits: Blue Book 1955: 527 light reports, 501 Air Force evaluation analyses; Blue Book write-up: 1955 section.
+- **`bb1956`.** Record files: 1413 added, 1 changed. Commits: Blue Book 1956: 791 light reports, 619 Air Force evaluation analyses; Blue Book write-up: 1956 section.
 
-Not done yet: bare folder labels such as "text in extracted text" remain in the location or reading notes of several hundred document records, and a few notes still name a source list or folder kept outside the repository. The new check does not report these. Earlier commits and tags keep the previous wording.
+Fold-in citation check (taken from the merged changes): `bb1955`: all 2 added or changed document records are cited by at least one other record under `data/`. `bb1956`: all 3 added or changed document records are cited by at least one other record under `data/`.
 
-No sources were added or re-read for this release.
+These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
