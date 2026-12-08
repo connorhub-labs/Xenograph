@@ -1,30 +1,111 @@
 id: evt-colorado-lle-2023-10
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Law-enforcement reports, Colorado, October 2023
 category: uap
-period:
-  start:
-    as_written: October 2023
-    value: 2023-10
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-lle-uap-d001
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''October, 2023'').'
-description: 'Transcripts and recordings of local law-enforcement reports from Colorado. Place: Colorado. Covered
-  by 6 files in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
-referenced_by:
-  - col-pursue
-  - doc-pursue-lle-uap-d001
-  - doc-pursue-lle-uap-d002
-  - doc-pursue-lle-uap-d003
-  - doc-pursue-lle-uap-pr001
-  - doc-pursue-lle-uap-pr002
-  - doc-pursue-lle-uap-pr003
-members: {}
+region: Colorado, United States (place within the state withheld)
+period: {start: '2023-10', end: '2023-10'}
+description: A Colorado law-enforcement officer recorded a light with a phone on at least one night in October 2023, saying it
+  was the second night running, and reported it to AARO. Three clips and three redacted transcripts were released in 2026 in
+  PURSUE Release 06 as unresolved. A January 2024 recording by an officer in the same release is a separate event (evt-colorado-lle-2024-01).
+referenced_by: [col-pursue, doc-pursue-lle-uap-d001, doc-pursue-lle-uap-d002, doc-pursue-lle-uap-d003, doc-pursue-lle-uap-pr001,
+  doc-pursue-lle-uap-pr002, doc-pursue-lle-uap-pr003]
+write_up: docs/events/colorado-lle-2023-10.md
+members:
+  reports: [rpt-2023-10-colorado-lle-previous-night, rpt-2023-10-colorado-lle-clip-1, rpt-2023-10-colorado-lle-clip-2, rpt-2023-10-colorado-lle-clip-3]
+  documents: [doc-pursue-lle-uap-d001, doc-pursue-lle-uap-d002, doc-pursue-lle-uap-d003, doc-pursue-lle-uap-pr001, doc-pursue-lle-uap-pr002,
+    doc-pursue-lle-uap-pr003, doc-katu-2026-09-18-pursue-new-ufo-videos, doc-denvergazette-2026-09-22-colorado-officer-uap,
+    doc-disclosurearchives-2026-09-20-colorado-officer, doc-theufotimes-2026-09-24-colorado-silent-uap, doc-uapglobe-2026-colorado-interstate-orbs]
+  people: ['witness:colorado-lle-2023-officer']
+  analyses: [ana-aaro-2026-colorado-lle-camera-caveat, ana-uapglobe-2026-colorado-low-star-reading, ana-ufotimes-2026-colorado-drone-not-excluded]
+timeline:
+  - when: October 2023, the night before the long recording
+    start: '2023-10'
+    what: By the officer's later narration, one of the things shone a red and blue beam into the patrol truck.
+    records: [rpt-2023-10-colorado-lle-previous-night]
+    sources: [{ref: doc-pursue-lle-uap-d002, strength: verified_primary}]
+  - when: October 2023
+    start: '2023-10'
+    what: Three phone recordings are made (1 min 19 s, 15 min, 27 s); their order in time is not stated.
+    records: [rpt-2023-10-colorado-lle-clip-1, rpt-2023-10-colorado-lle-clip-2, rpt-2023-10-colorado-lle-clip-3]
+    sources: [{ref: doc-pursue-lle-uap-d001, strength: verified_primary}, {ref: doc-pursue-lle-uap-d002, strength: verified_primary}, {ref: doc-pursue-lle-uap-d003, strength: verified_primary}]
+  - when: 18 September 2026
+    start: '2026-09-18'
+    what: PURSUE Release 06 publishes the videos; a release-day report speaks of two Colorado videos.
+    sources: [{ref: doc-katu-2026-09-18-pursue-new-ufo-videos, strength: verified_primary}]
+  - when: 20-24 September 2026
+    start: '2026-09-20'
+    what: Local press and UFO sites describe the files; some give a 300-foot, radar-check narration as part of the October material.
+    sources: [{ref: doc-disclosurearchives-2026-09-20-colorado-officer, strength: verified_primary}, {ref: doc-denvergazette-2026-09-22-colorado-officer-uap, strength: verified_primary}, {ref: doc-theufotimes-2026-09-24-colorado-silent-uap, strength: verified_primary}]
+  - when: by 2 October 2026
+    start: '2026-10-02'
+    what: Transcripts D002 to D004 are added to the release, by UAP Globe's comparison of the file list.
+    sources: [{ref: doc-uapglobe-2026-colorado-interstate-orbs, strength: secondary_only}]
+conflicts:
+- id: cf-colorado-lle-day
+  record: evt-colorado-lle-2023-10
+  field: period.start
+  description: Whether a day is known.
+  status: open
+  candidates:
+  - {value: 'October 2023 only (titles and transcripts)', refs: [doc-pursue-lle-uap-d001, doc-pursue-lle-uap-d002]}
+  - {value: '1 October 2023 (video pages'' date-taken field and a newspaper); the field may be a placeholder', refs: [doc-pursue-lle-uap-pr001, doc-denvergazette-2026-09-22-colorado-officer-uap]}
+- id: cf-colorado-lle-pr002-length
+  record: rpt-2023-10-colorado-lle-clip-2
+  field: observed.duration
+  description: The official video page for PR002 describes it as 1 minute 19 seconds in one sentence and as 15 minutes elsewhere.
+  status: open
+  candidates:
+  - {value: '15 minutes (transcript header, page''s length field and time marks)', refs: [doc-pursue-lle-uap-d002, doc-pursue-lle-uap-pr002]}
+  - {value: '1 minute 19 seconds (opening sentence of the DVIDS description as retrieved 8 December 2026)', refs: [doc-pursue-lle-uap-pr002]}
+- id: cf-colorado-lle-count
+  record: evt-colorado-lle-2023-10
+  field: members
+  description: How many videos belong to the October reports.
+  status: open
+  candidates:
+  - {value: 'Two', refs: [doc-katu-2026-09-18-pursue-new-ufo-videos]}
+  - {value: 'Three of October 2023, with a fourth from January 2024', refs: [doc-disclosurearchives-2026-09-20-colorado-officer, doc-uapglobe-2026-colorado-interstate-orbs]}
+  - {value: 'Four of October 2023', refs: [doc-denvergazette-2026-09-22-colorado-officer-uap, doc-theufotimes-2026-09-24-colorado-silent-uap]}
+- id: cf-colorado-lle-narration
+  record: evt-colorado-lle-2023-10
+  field: members
+  description: Whether the narration with a 300-foot estimate, a radar check and about 15 minutes stationary belongs to October
+    2023. The archived D001 holds only three short lines.
+  status: open
+  candidates:
+  - {value: 'Part of the October material', refs: [doc-denvergazette-2026-09-22-colorado-officer-uap, doc-theufotimes-2026-09-24-colorado-silent-uap]}
+  - {value: 'Narrates the January 2024 recording (D004)', refs: [doc-uapglobe-2026-colorado-interstate-orbs, doc-disclosurearchives-2026-09-20-colorado-officer]}
+  next_step: Compare dated copies of D001 and D004 from the release page.
+open_questions:
+- id: oq-colorado-lle-sky
+  question: What were the date, time, place and viewing direction? They are withheld, so no star, planet, satellite, plane or
+    drone check can be run.
+- id: oq-colorado-lle-second-speaker
+  question: Who is the second speaker in the first transcript, and did that person file any account?
+  records: [doc-pursue-lle-uap-d001]
+- id: oq-colorado-lle-videos
+  question: What do the three recordings show frame by frame? They were not viewed for this record.
+  records: [doc-pursue-lle-uap-pr001, doc-pursue-lle-uap-pr002, doc-pursue-lle-uap-pr003]
+claims_ledger:
+- claim: A law-enforcement officer in Colorado recorded a light with a phone in October 2023 and reported it to AARO.
+  status_as_written: Official release with transcripts and videos; identity and place withheld.
+  refs: [doc-pursue-lle-uap-d002, doc-pursue-lle-uap-pr002]
+- claim: One of the things shone a red and blue beam into the patrol truck the night before.
+  status_as_written: The officer's statement on one recording; no second account or recording of it released.
+  refs: [rpt-2023-10-colorado-lle-previous-night]
+- claim: The officer had seen such things vanish at what seemed supersonic speed.
+  status_as_written: Spoken on the recording about earlier occasions; not shown in anything described.
+  refs: [rpt-2023-10-colorado-lle-clip-2]
+- claim: A radar check showed no plane in the area.
+  status_as_written: Reported by outlets for October; others assign the words to January 2024 (cf-colorado-lle-narration).
+  refs: [doc-denvergazette-2026-09-22-colorado-officer-uap, doc-uapglobe-2026-colorado-interstate-orbs]
+narrative_drift:
+- topic: Which night the radar-check narration belongs to
+  earliest: '22 September 2026: given as the October sighting (Denver Gazette).'
+  later: '2 October 2026: assigned to a separate sighting of 2 January 2024 (UAP Globe, withdrawing its own earlier version).'
+  refs: [doc-denvergazette-2026-09-22-colorado-officer-uap, doc-uapglobe-2026-colorado-interstate-orbs]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
