@@ -1,28 +1,198 @@
 id: evt-south-asia-mq9-trail-2023
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Object with an apparent trail seen by an MQ-9 in South Asia, 2023 (video shown in the Senate)
-category: uap
-period:
-  start:
-    as_written: South Asia, 2023
-    value: '2023'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-aaro-2023-04-19-sasc-slides
-    note: Year from the AARO slide; place given only as South Asia.
-description: 'One MQ-9 filming another records an object with an apparent trail; Kirkpatrick said at the 19 April
-  2023 hearing that the trail was a sensor artifact and the object a commuter aircraft. Not compiled yet: nothing
-  beyond the records that mention it has been checked.'
+title: Object with an apparent trail filmed by an MQ-9 in South Asia, 15 January 2023
 referenced_by:
   - evt-hearing-2023-04-19
   - doc-sasc-2023-04-19-south-asia-clip-1
   - doc-sasc-2023-04-19-south-asia-clip-2
   - doc-aaro-2023-04-19-sasc-slides
   - doc-sasc-2023-04-19-aaro-hearing-transcript
-members: {}
+description: An MQ-9 infrared sensor filming another MQ-9 over South Asia on 15 January 2023 recorded a fast object with
+  what looked like a trail. AARO director Sean Kirkpatrick showed the video to a Senate subcommittee on 19 April 2023 and
+  said the trail was a sensor artifact and the object a commuter aircraft. AARO's written material calls it likely a commercial
+  aircraft, marked pending review in April 2023; a 2025 brief repeats it. The flight data behind the identification are
+  not published. No independent analysis disputing or testing it was found.
+period:
+  start: '2023-01-15'
+  end: '2023-01-15'
+region: South Asia (location undisclosed)
+category: uap
+write_up: docs/events/south-asia-mq9-trail-2023.md
+members:
+  reports:
+    - rpt-2023-01-15-south-asia-mq9-trail
+  documents:
+    - doc-sasc-2023-04-19-aaro-hearing-transcript
+    - doc-aaro-2023-04-19-sasc-slides
+    - doc-sasc-2023-04-19-south-asia-clip-1
+    - doc-sasc-2023-04-19-south-asia-clip-2
+    - doc-dodnews-2023-04-20-aaro-hearing
+    - doc-dvids-2023-04-19-south-asian-object-1
+    - doc-aaro-2024-official-uap-imagery-page
+    - doc-aaro-2025-mission-brief
+    - doc-aaro-2023-05-08-atmospheric-wakes-resolution
+    - doc-foxnews-2023-04-24-truly-anomalous-video
+    - doc-jpost-2023-04-kirkpatrick-orb-south-asia
+    - doc-uasvision-2023-04-25-dod-anomalous-phenomena
+    - doc-unidentifiedphenomena-2023-09-04-south-asia-object-1
+  people:
+    - person:sean-kirkpatrick
+  analyses:
+    - ana-kirkpatrick-2023-04-south-asia-aircraft
+    - ana-aaro-2023-south-asia-likely-airliner
+    - ana-compiler-2026-south-asia-wake-report-scope
+timeline:
+  - when: 15 Jan 2023
+    start: '2023-01-15'
+    what: The video is recorded (DVIDS date taken; an enthusiast site reads 1251Z from its label).
+    records:
+      - rpt-2023-01-15-south-asia-mq9-trail
+    sources:
+      - ref: doc-dvids-2023-04-19-south-asian-object-1
+        strength: verified_primary
+      - ref: doc-unidentifiedphenomena-2023-09-04-south-asia-object-1
+        strength: secondary_only
+  - when: 17 Apr 2023
+    start: '2023-04-17'
+    what: AARO's slide is cleared for open publication, marked pending peer review.
+    records:
+      - doc-aaro-2023-04-19-sasc-slides
+    sources:
+      - ref: doc-aaro-2023-04-19-sasc-slides
+        strength: verified_primary
+  - when: 19 Apr 2023
+    start: '2023-04-19'
+    what: Kirkpatrick shows the clip to the Senate subcommittee and says it can be resolved; DoD posts the video.
+    records:
+      - ana-kirkpatrick-2023-04-south-asia-aircraft
+    sources:
+      - ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+        strength: verified_primary
+      - ref: doc-dvids-2023-04-19-south-asian-object-1
+        strength: verified_primary
+  - when: 24-25 Apr 2023
+    start: '2023-04-24'
+    what: Press reports the case as resolved; reposted captions still say pending final review.
+    sources:
+      - ref: doc-foxnews-2023-04-24-truly-anomalous-video
+        strength: verified_primary
+      - ref: doc-uasvision-2023-04-25-dod-anomalous-phenomena
+        strength: verified_primary
+  - when: 8 May 2023
+    start: '2023-05-08'
+    what: AARO dates an "Atmospheric Wakes" case resolution covering three cases in other regions.
+    records:
+      - ana-compiler-2026-south-asia-wake-report-scope
+    sources:
+      - ref: doc-aaro-2023-05-08-atmospheric-wakes-resolution
+        strength: verified_primary
+  - when: '2025'
+    start: '2025'
+    what: The AARO mission brief repeats the compression-artifact and likely-airliner assessment.
+    records:
+      - ana-aaro-2023-south-asia-likely-airliner
+    sources:
+      - ref: doc-aaro-2025-mission-brief
+        strength: verified_primary
+conflicts:
+  - id: cf-sasia23-status
+    record: ana-aaro-2023-south-asia-likely-airliner
+    field: case status
+    description: How settled the identification was.
+    status: open
+    candidates:
+      - value: resolved (Kirkpatrick at the hearing; Fox News)
+        refs:
+          - doc-sasc-2023-04-19-aaro-hearing-transcript
+          - doc-foxnews-2023-04-24-truly-anomalous-video
+      - value: likely, pending peer or final review (slide, DVIDS, reposted DoD text)
+        refs:
+          - doc-aaro-2023-04-19-sasc-slides
+          - doc-dvids-2023-04-19-south-asian-object-1
+          - doc-uasvision-2023-04-25-dod-anomalous-phenomena
+    related_analyses:
+      - ana-kirkpatrick-2023-04-south-asia-aircraft
+      - ana-aaro-2023-south-asia-likely-airliner
+    next_step: '"Lean: pending on 19 April 2023; a later closure notice for this case was not found."'
+  - id: cf-sasia23-plane
+    record: rpt-2023-01-15-south-asia-mq9-trail
+    field: object
+    description: What kind of plane AARO named.
+    status: open
+    candidates:
+      - value: a commuter aircraft (Kirkpatrick, spoken)
+        refs:
+          - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - value: a commercial aircraft or airliner (AARO written material)
+        refs:
+          - doc-aaro-2023-04-19-sasc-slides
+          - doc-dvids-2023-04-19-south-asian-object-1
+          - doc-aaro-2025-mission-brief
+    next_step: '"Next: any flight identification."'
+open_questions:
+  - id: oq-sasia23-flight
+    question: Which flight was matched, from what data, and at what range and altitude?
+    records:
+      - ana-aaro-2023-south-asia-likely-airliner
+    next_sources:
+      - doc-aaro-2025-mission-brief
+  - id: oq-sasia23-wakes
+    question: Is the South Asia case covered by any published case resolution? The 8 May 2023 "Atmospheric Wakes" report
+      names other regions.
+    records:
+      - doc-aaro-2023-05-08-atmospheric-wakes-resolution
+    next_sources:
+      - doc-aaro-2024-official-uap-imagery-page
+  - id: oq-sasia23-independent
+    question: Has anyone outside AARO tested the compression-artifact reading on the released clips? None was found.
+    records:
+      - doc-sasc-2023-04-19-south-asia-clip-1
+      - doc-sasc-2023-04-19-south-asia-clip-2
+    next_sources:
+      - doc-sasc-2023-04-19-south-asia-clip-1
+      - doc-sasc-2023-04-19-south-asia-clip-2
+  - id: oq-sasia23-label
+    question: Do the clips carry the mission report number and time that one site reads from them? The video was not viewed
+      here.
+    records:
+      - doc-unidentifiedphenomena-2023-09-04-south-asia-object-1
+    next_sources:
+      - doc-sasc-2023-04-19-south-asia-clip-1
+claims_ledger:
+  - claim: The trail is a sensor or compression artifact.
+    status_as_written: AARO assessment, stated with no reservation at the hearing and in the 2025 brief; underlying analysis
+      not published.
+    refs:
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-aaro-2025-mission-brief
+  - claim: The object is a commercial aircraft.
+    status_as_written: 'AARO: likely; flight data not published.'
+    refs:
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-dvids-2023-04-19-south-asian-object-1
+      - doc-aaro-2025-mission-brief
+narrative_drift:
+  - topic: Certainty
+    earliest: likely, pending peer review (slide cleared 17 April 2023)
+    later: '"this one we can resolve" (hearing); resolved (Fox News); likely (2025 brief)'
+    refs:
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-foxnews-2023-04-24-truly-anomalous-video
+      - doc-aaro-2025-mission-brief
+  - topic: What the infrared shows
+    earliest: engine heat of a commuter aircraft (Kirkpatrick)
+    later: a heat signature left by a nearby plane (Jerusalem Post, citing CNN)
+    refs:
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-jpost-2023-04-kirkpatrick-orb-south-asia
+  - topic: Place
+    earliest: South Asia, undisclosed
+    later: Afghanistan or Pakistan suggested as most likely (an enthusiast site, by its own reasoning)
+    refs:
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-unidentifiedphenomena-2023-09-04-south-asia-object-1
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
