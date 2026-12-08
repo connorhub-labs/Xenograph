@@ -45,12 +45,15 @@ and 44 analyses. Each claim record holds its earliest appearance found so far, i
 
 ## The older stock: recovery stories before 1989
 
-Frank Scully's 1950 book told of discs and small bodies recovered near Aztec, New Mexico
-(`doc-scully-1950-behind-the-flying-saucers`, not read; event `evt-aztec-new-mexico-1948`). It is the earliest
-recovery story in the archive. From 1978 Leonard Stringfield, writing for MUFON, collected second-hand
+Single recovery stories in the archive go back further than the general claim: a crash story from Aurora, Texas, in 1897
+(held inside `evt-airship-wave-1896-1897`) and the Army's July 1947 announcement at Roswell that it had recovered a disc
+(`evt-roswell-1947`; see `top-roswell`). The earliest general form found so far, recovered disks and dead crews, is
+Frank Scully's Variety column of 12 October 1949 (`doc-variety-1949-10-12-scullys-scrapbook`;
+`clm-crash-retrieval-tradition`). Scully's 1950 book put one recovery near Aztec, New Mexico
+(`doc-scully-1950-behind-the-flying-saucers`, not read; event `evt-aztec-new-mexico-1948`). From 1978 Leonard Stringfield, writing for MUFON, collected second-hand
 "crash-retrieval" accounts in a series of status reports (`doc-stringfield-1978-status-report`, not located;
 `doc-stringfield-1978-08-muj-retrievals-pt2`; `doc-stringfield-1989-02-status-report-v`, read as OCR text). The
-laboratory side of the story begins earlier still: in 1957 Olavo Fontes, for APRO, reported on magnesium fragments
+laboratory side of the story also predates those reports: in 1957 Olavo Fontes, for APRO, reported on magnesium fragments
 said to come from an object that burst over the sea off Ubatuba, Brazil (`doc-fontes-1957-11-30-ubatuba-report`,
 `ana-fontes-1957-ubatuba-magnesium`; event `evt-ubatuba-bolide-1933-34`). The Condon study re-examined the magnesium in
 1968-69 (`ana-condon-1969-section-ii-magnesium`). Isotope work published in 2022 is `ana-powell-2022-ubatuba-isotopes`.
@@ -279,7 +282,7 @@ These are proceedings. What their speakers said is attributed to them and is not
 
 | Thread | Earliest found | Later | Where recorded |
 |---|---|---|---|
-| Recovered discs | Scully 1950: discs and bodies near Aztec, told second-hand | Stringfield's 1978-1991 crash-retrieval reports; Lear 1987 and Lazar 1989 put the study at Groom Lake | `evt-aztec-new-mexico-1948`, `clm-area-51-alien-technology` |
+| Recovered discs | Scully's column of 12 Oct 1949: a disk and bodies, told second-hand; the 1950 book adds Aztec | Stringfield's 1978-1991 crash-retrieval reports; Lear 1987 and Lazar 1989 put the study at Groom Lake | `evt-aztec-new-mexico-1948`, `clm-area-51-alien-technology` |
 | Roswell material | Roswell debris stories (see `top-roswell`) | Corso 1997: the material was passed to industry and fed later inventions | `clm-roswell-reverse-engineering-corso` |
 | Ben Rich line | A closing joke with a saucer slide from 1983 (Merlin) | A private statement of fact after a 1993 talk (Keller 2010; Harzan; Gaia 2019) | `narrative_drift` on `clm-ben-rich-et-technology-remark` |
 | Wilson-Davis notes | Anonymous online posting, 2019; Wilson calls them fiction | Entered into a House record 2022; Davis acknowledges writing them and Wilson accepts one meeting, 2024 (Cox) | `clm-wilson-davis-notes` |
