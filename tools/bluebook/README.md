@@ -45,6 +45,13 @@ Notes from 1954:
 - Faded lines the merge cannot align (but whose file numbers are legible and in order) were matched by hand in
   `merged.tsv`, as `read_only`.
 
+Notes from 1955:
+- The count between two Gross numbers breaks where braced entries or numbered not-case lines sit between them. Compare
+  it with the margin readings; where they differ, check the page image (in 1955 the margin was right) before generating.
+- Join braced groups in `merged.tsv` before generating. Check days that hold a `?` (the generator would take the first
+  digit).
+- NARA's copy repeats some frames (October and November 1955): drop the second frame from `nara_rows.tsv`.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape

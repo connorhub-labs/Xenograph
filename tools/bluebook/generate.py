@@ -233,7 +233,8 @@ def main():
         basis = r.get("file_no_basis") or ""
         BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
                       "counted": "File number counted from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).",
-                      "read_only": "File number as read in NARA's margin by a model; not cross-checked, may be off by one entry."}
+                      "streak": "File number read in NARA's margin except the second digit, hidden by a mark on the film and supplied from the range of numbers on that page; not otherwise cross-checked.",
+                      "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry."}
         file_ok = bool(re.fullmatch(r"\d{3,5}", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
