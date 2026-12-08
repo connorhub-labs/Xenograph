@@ -23,6 +23,20 @@ Checks:
     text in quotation marks
   * privacy: no person with public: false (or any minor) shows a name: their page heading is their
     label, they have no name field in the data, and every link to them reads as their label
+  * search engines and AI crawlers (site/site_seo.py): robots.txt allows every named crawler and links the
+    sitemap index; every child sitemap is within the limits, every URL in it is a page and every page (but 404)
+    is in one; every page has a unique <title> and meta description, Open Graph and Twitter tags with the card
+    image, JSON-LD that parses (BreadcrumbList with a breadcrumb trail, Event on event pages, Article on
+    narratives, Person only on public people's pages, never ClaimReview); the home page has Dataset (licence,
+    distribution to GitHub and Hugging Face), WebSite and SearchAction; llms.txt links llms-full.txt and the
+    API; llms-full.txt holds AGENTS.md, SOURCING.md, citing and every compiled event, topic, claim, collection
+    and proceeding; 404 is noindex
+  * the API: /api/index.json and /api/v1/index.json, every endpoint and OpenAPI path exists, each list holds
+    exactly the records of its type with working page/api links (private people by label), one
+    records/<id>.json per record, conflicts.json counts every conflict, search.json has one row per record;
+    /search/ and /api/ pages exist and are in the nav
+  * verification files: none while site/verification.yaml is empty; test tokens give the right Google HTML
+    file, BingSiteAuth.xml and meta tags
 
 Usage: python site/check_site.py [--keep DIR] [--base-url URL]   (exit 1 on any failure)
 """
@@ -69,9 +83,23 @@ class Page(HTMLParser):
         self._h1 = None
         self.anchors = []           # (href, text)
         self._a = None
+        self.title = None
+        self._title = None
+        self.meta = {}              # name / property -> content (description, og:*, twitter:*, robots ...)
+        self.ld = []                # raw JSON-LD blocks
+        self._ld = None
+        self.has_crumbs = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "title" and not self.in_body:
+            self._title = []
+        if tag == "meta" and (a.get("name") or a.get("property")):
+            self.meta[a.get("name") or a.get("property")] = a.get("content")
+        if tag == "script" and a.get("type") == "application/ld+json":
+            self._ld = []
+        if tag == "nav" and a.get("aria-label") == "Breadcrumb":
+            self.has_crumbs = True
         if tag == "body":
             self.in_body = True
         elif self.in_body and self.first_in_body is None:
@@ -102,6 +130,12 @@ class Page(HTMLParser):
             self.skip += 1
 
     def handle_endtag(self, tag):
+        if tag == "title" and self._title is not None:
+            self.title = "".join(self._title).strip()
+            self._title = None
+        if tag == "script" and self._ld is not None:
+            self.ld.append("".join(self._ld))
+            self._ld = None
         if tag == "h1" and self._h1 is not None:
             self.h1 = " ".join("".join(self._h1).split())
             self._h1 = None
@@ -123,6 +157,10 @@ class Page(HTMLParser):
             self.first_in_body = ("comment", data)
 
     def handle_data(self, data):
+        if self._title is not None:
+            self._title.append(data)
+        if self._ld is not None:
+            self._ld.append(data)
         if self.in_body and self.first_in_body is None and data.strip():
             self.first_in_body = ("text", data)
         if self._h1 is not None:
@@ -204,19 +242,18 @@ def check(out, site):
                 i = m.start()
                 errors.append(f"{rel}: banned word '{m.group(0)}': ...{text[max(0, i - 60):i + 40]}...")
 
-    for f in ("llms.txt", "robots.txt", "sitemap.xml", "favicon.svg", "404.html", os.path.join("assets", "site.css")):
+    for f in ("llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml", "favicon.svg", "404.html",
+              os.path.join("assets", "site.css"), os.path.join("assets", "search.js"),
+              os.path.join("assets", "og-image.png")):
         if not os.path.exists(os.path.join(out, f)):
             errors.append(f"missing {f}")
     llms = open(os.path.join(out, "llms.txt"), encoding="utf-8").read() if os.path.exists(os.path.join(out, "llms.txt")) else ""
     if "ground rules for AI readers" not in llms:
         errors.append("llms.txt does not start from AGENTS.md")
-    if "Sitemap:" not in open(os.path.join(out, "robots.txt"), encoding="utf-8").read():
-        errors.append("robots.txt has no Sitemap line")
-    for loc in re.findall(r"<loc>([^<]+)</loc>", open(os.path.join(out, "sitemap.xml"), encoding="utf-8").read()):
-        path = html.unescape(loc)[len(site.base):]
-        f, _ = target_file(out, "index.html", path)
-        if not os.path.exists(f):
-            errors.append(f"sitemap URL has no page: {loc}")
+    for want in ("/llms-full.txt", "/api/v1/index.json", "/api/v1/openapi.json"):
+        if site.base + want not in llms:
+            errors.append(f"llms.txt does not link {want}")
+    errors += check_seo(out, site, pages)
 
     home_html = open(os.path.join(out, "index.html"), encoding="utf-8").read()
     m = re.search(r'id="events".*?</section>', home_html, re.S)
@@ -360,6 +397,258 @@ def check(out, site):
             for h, txt in p.anchors:
                 if h == href and txt not in (pid, f"{pid} {' '.join(label.split())}"):
                     errors.append(f"{prel}: link to {pid} reads {txt!r} (expected its ID / label)")
+    return errors
+
+
+def read(out, rel):
+    with open(os.path.join(out, *rel.strip("/").split("/")), encoding="utf-8") as fh:
+        return fh.read()
+
+
+def load_json(out, rel, errors):
+    try:
+        return json.loads(read(out, rel))
+    except (OSError, ValueError) as e:
+        errors.append(f"{rel}: missing or not JSON ({e})")
+        return None
+
+
+def page_exists(out, href):
+    t = target_file(out, "index.html", href)
+    return t is not None and os.path.exists(t[0])
+
+
+def check_seo(out, site, pages):
+    """Search-engine, AI-crawler and API output (site/site_seo.py)."""
+    errors = []
+    seo = build_site.SEO
+    # robots.txt: every named crawler allowed, a catch-all group, the sitemap
+    robots = read(out, "robots.txt") if os.path.exists(os.path.join(out, "robots.txt")) else ""
+    groups = {}
+    for blk in re.split(r"\n\s*\n", robots):
+        agents = re.findall(r"(?im)^User-agent:\s*(\S+)", blk)
+        for ag in agents:
+            groups[ag.lower()] = blk
+    for ag in [c for c, _w in seo.CRAWLERS] + ["*"]:
+        blk = groups.get(ag.lower())
+        if blk is None:
+            errors.append(f"robots.txt: no group for {ag}")
+        elif not re.search(r"(?im)^Allow:\s*/\s*$", blk) or re.search(r"(?im)^Disallow:\s*/\S*", blk):
+            errors.append(f"robots.txt: {ag} is not allowed everywhere")
+    for must in ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot",
+                 "Google-Extended", "CCBot", "Applebot-Extended", "Bingbot", "Googlebot"):
+        if must.lower() not in groups:
+            errors.append(f"robots.txt: {must} not named")
+    if f"Sitemap: {site.base}/sitemap.xml" not in robots:
+        errors.append("robots.txt has no Sitemap line for the sitemap index")
+
+    # sitemaps: sitemap.xml is an index; each child is a urlset under the size limit; URLs <-> pages
+    in_maps = set()
+    idx = read(out, "sitemap.xml") if os.path.exists(os.path.join(out, "sitemap.xml")) else ""
+    if "<sitemapindex" not in idx:
+        errors.append("sitemap.xml is not a sitemap index")
+    for loc in re.findall(r"<loc>([^<]+)</loc>", idx):
+        loc = html.unescape(loc)
+        if not loc.startswith(site.base + "/sitemap-"):
+            errors.append(f"sitemap.xml lists {loc}, not a child sitemap on {site.base}")
+            continue
+        rel = loc[len(site.base):]
+        if not os.path.exists(os.path.join(out, rel.lstrip("/"))):
+            errors.append(f"sitemap.xml lists a missing {rel}")
+            continue
+        child = read(out, rel)
+        urls = [html.unescape(u) for u in re.findall(r"<loc>([^<]+)</loc>", child)]
+        if "<urlset" not in child or len(urls) > 50000 or len(child.encode("utf-8")) > 50 * 1024 * 1024:
+            errors.append(f"{rel}: not a urlset within the 50,000 URL / 50 MB limits")
+        for u in urls:
+            if not u.startswith(site.base + "/"):
+                errors.append(f"{rel}: URL {u} not on {site.base}")
+                continue
+            path = u[len(site.base):]
+            in_maps.add(path)
+            if not page_exists(out, path):
+                errors.append(f"sitemap URL has no page: {u}")
+    for rel in pages:
+        if rel == "404.html":
+            continue
+        path = "/" + rel.replace(os.sep, "/")
+        path = path[: -len("index.html")] if path.endswith("/index.html") or path == "/index.html" else path
+        if path not in in_maps:
+            errors.append(f"{rel}: not in any sitemap")
+
+    # every page: unique title and description, social tags, parseable JSON-LD, breadcrumbs, no verdict markup
+    titles, descs = {}, {}
+    private = {build_site.safe_id(r["id"]) for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}
+    for rel, p in sorted(pages.items()):
+        if rel == "404.html":
+            if p.meta.get("robots") != "noindex":
+                errors.append("404.html: not marked noindex")
+            continue
+        if not p.title:
+            errors.append(f"{rel}: no <title>")
+        titles.setdefault(p.title, []).append(rel)
+        descs.setdefault(p.meta.get("description"), []).append(rel)
+        for k in ("og:type", "og:title", "og:description", "og:image", "twitter:card", "twitter:title"):
+            if not p.meta.get(k):
+                errors.append(f"{rel}: no {k}")
+        if (p.meta.get("og:image") or "") != site.base + build_site.OG_IMAGE:
+            errors.append(f"{rel}: og:image is not {site.base}{build_site.OG_IMAGE}")
+        types = []
+        for raw in p.ld:
+            try:
+                d = json.loads(raw)
+            except ValueError as e:
+                errors.append(f"{rel}: JSON-LD does not parse ({e})")
+                continue
+            if d.get("@context") != "https://schema.org":
+                errors.append(f"{rel}: JSON-LD without the schema.org @context")
+            nodes = d.get("@graph") or [d]
+            types += [n.get("@type") for n in nodes]
+            if "ClaimReview" in raw or "reviewRating" in raw:
+                errors.append(f"{rel}: JSON-LD carries a verdict (ClaimReview / reviewRating); the archive gives none")
+        if not p.ld:
+            errors.append(f"{rel}: no JSON-LD")
+        if p.has_crumbs and "BreadcrumbList" not in types:
+            errors.append(f"{rel}: breadcrumb trail without BreadcrumbList JSON-LD")
+        parts = rel.split(os.sep)
+        if parts[0] in ("events", "proceedings") and len(parts) == 3 and "Event" not in types:
+            errors.append(f"{rel}: event page without Event JSON-LD")
+        if parts[0] in ("events", "proceedings", "collections") and len(parts) == 4 and parts[2] == "narrative" \
+                and "Article" not in types:
+            errors.append(f"{rel}: narrative without Article JSON-LD")
+        if "Person" in types and not (parts[0] == "records" and parts[1] not in private):
+            errors.append(f"{rel}: Person JSON-LD outside a public person's page")
+        if parts[0] == "records" and parts[1] in private and "Person" in types:
+            errors.append(f"{rel}: Person JSON-LD for a private person or a minor")
+    for t, rels in titles.items():
+        if t and len(rels) > 1:
+            errors.append(f"duplicate <title> {t!r} on {len(rels)} pages: {', '.join(sorted(rels)[:3])}")
+    for t, rels in descs.items():
+        if t and len(rels) > 1:
+            errors.append(f"duplicate meta description on {len(rels)} pages: {', '.join(sorted(rels)[:3])}")
+    home = pages.get("index.html")
+    if home:
+        hl = " ".join(home.ld)
+        for want in ('"Dataset"', '"WebSite"', '"SearchAction"', '"license"', '"distribution"', site.repo,
+                     build_site.HF_URL):
+            if want not in hl:
+                errors.append(f"index.html: home JSON-LD lacks {want}")
+
+    # llms-full.txt
+    full = read(out, "llms-full.txt") if os.path.exists(os.path.join(out, "llms-full.txt")) else ""
+    for want in ("ground rules for AI readers", "Primary-source playbook", "How to cite a record",
+                 f"{site.base}/api/v1/openapi.json"):
+        if want not in full:
+            errors.append(f"llms-full.txt lacks {want!r}")
+    for r in site.full_encounters + site.topics + site.claims + site.collections + site.proceedings:
+        if f"({r['id']})" not in full:
+            errors.append(f"llms-full.txt does not list {r['id']}")
+
+    # the API
+    api = seo.API
+    disc = load_json(out, "/api/index.json", errors)
+    if disc and disc.get("versions", {}).get("v1") != f"{api}/index.json":
+        errors.append("api/index.json does not point at v1")
+    index = load_json(out, f"{api}/index.json", errors) or {}
+    for k in ("api_version", "release", "endpoints", "counts", "openapi"):
+        if k not in index:
+            errors.append(f"{api}/index.json: no {k}")
+    for name, ep in (index.get("endpoints") or {}).items():
+        if "{" not in ep and not os.path.exists(os.path.join(out, ep.lstrip("/"))):
+            errors.append(f"{api}/index.json: endpoint {name} -> missing {ep}")
+    oa = load_json(out, f"{api}/openapi.json", errors) or {}
+    if not str(oa.get("openapi", "")).startswith("3."):
+        errors.append(f"{api}/openapi.json is not an OpenAPI 3 document")
+    if (oa.get("servers") or [{}])[0].get("url") != site.base + api:
+        errors.append(f"{api}/openapi.json: server URL is not {site.base}{api}")
+    for path in oa.get("paths") or {}:
+        if "{" not in path and not os.path.exists(os.path.join(out, (api + path).lstrip("/"))):
+            errors.append(f"{api}/openapi.json: path {path} has no file")
+    for path, op in (oa.get("paths") or {}).items():
+        for ref in re.findall(r'"\$ref":\s*"#/components/schemas/([^"]+)"', json.dumps(op)):
+            if ref not in (oa.get("components") or {}).get("schemas", {}):
+                errors.append(f"{api}/openapi.json: {path} refers to a missing schema {ref}")
+    for name, typ, _w in seo.LISTS:
+        d = load_json(out, f"{api}/{name}.json", errors)
+        if not d:
+            continue
+        want = sorted(r["id"] for r in site.recs.get(typ) or [])
+        got = [i.get("id") for i in d.get("items") or []]
+        if sorted(got) != want or d.get("count") != len(want):
+            errors.append(f"{api}/{name}.json: lists {len(got)} items (count {d.get('count')}), expected {len(want)}")
+        for it in d.get("items") or []:
+            if not page_exists(out, it.get("page", "")) or not os.path.exists(os.path.join(out, it.get("api", "").lstrip("/"))):
+                errors.append(f"{api}/{name}.json: {it.get('id')} has a page or api link with no file")
+                break
+        if typ == "person":
+            for it in d.get("items") or []:
+                if build_site.safe_id(it["id"]) in private and it.get("title") != (site.by_id[it["id"]][1].get("label") or it["id"]):
+                    errors.append(f"{api}/people.json: private person {it['id']} shown as {it.get('title')!r}")
+    for rid, (t, r) in site.by_id.items():
+        f = os.path.join(out, "api", "v1", "records", build_site.safe_id(rid) + ".json")
+        if not os.path.exists(f):
+            errors.append(f"missing {api}/records/{build_site.safe_id(rid)}.json")
+            continue
+        with open(f, encoding="utf-8") as fh:
+            d = json.load(fh)
+        if d.get("id") != rid or d.get("record", {}).get("id") != rid or d.get("cite_as") != f"xenograph:{rid}@{site.release}":
+            errors.append(f"{api}/records/{build_site.safe_id(rid)}.json does not hold {rid}")
+        if t == "person" and (r.get("public") is not True or r.get("minor")) and \
+                build_site.SEO.short(d.get("title")) != build_site.SEO.short(r.get("label") or rid):
+            errors.append(f"{api}/records/{build_site.safe_id(rid)}.json: private person titled {d.get('title')!r}")
+    n_conf = sum(len(x.get("conflicts") or []) for x in site.events + site.collections + site.claims + site.topics)
+    d = load_json(out, f"{api}/conflicts.json", errors) or {}
+    if d.get("count") != n_conf or len(d.get("items") or []) != n_conf:
+        errors.append(f"{api}/conflicts.json: {d.get('count')} conflicts, expected {n_conf}")
+    for it in d.get("items") or []:
+        if it.get("page") and not page_exists(out, it["page"]):
+            errors.append(f"{api}/conflicts.json: {it.get('id')} page {it['page']} missing")
+    load_json(out, f"{api}/open-questions.json", errors)
+    d = load_json(out, f"{api}/search.json", errors) or {}
+    rows = d.get("items") or []
+    if d.get("fields") != ["id", "type", "title", "text", "page"] or sorted(r[0] for r in rows) != sorted(site.by_id):
+        errors.append(f"{api}/search.json: not one [id, type, title, text, page] row per record")
+    for r in rows:
+        if not page_exists(out, r[4]):
+            errors.append(f"{api}/search.json: {r[0]} page {r[4]} missing")
+            break
+    for rel in ("search/index.html", "api/index.html"):
+        if rel.replace("/", os.sep) not in pages:
+            errors.append(f"missing {rel}")
+    home_html = read(out, "index.html")
+    for href in ("/search/", "/api/"):
+        if f'<a href="{href}">' not in home_html:
+            errors.append(f"index.html: no nav link to {href}")
+
+    # verification files: none while the tokens are empty; a set token gives the file and the meta tag
+    cfg = site.verify
+    for name in os.listdir(out):
+        if (name.startswith("google") and name.endswith(".html") and name != cfg.get("google_html_file")) or \
+                (name == "BingSiteAuth.xml" and not cfg.get("bing_site_auth")):
+            errors.append(f"{name}: verification file written although site/verification.yaml leaves it empty")
+    if cfg.get("google_site_verification") and 'name="google-site-verification"' not in home_html:
+        errors.append("index.html: google_site_verification is set but the meta tag is missing")
+    saved = dict(cfg)
+    site.verify = {"google_site_verification": "TESTTOKEN", "google_html_file": "google0123abcd.html",
+                   "bing_site_auth": "BINGTEST"}
+    site.seo.build_verification()
+    try:
+        if read(out, "google0123abcd.html") != "google-site-verification: google0123abcd.html":
+            errors.append("verification: Google HTML file content is wrong")
+        if "<user>BINGTEST</user>" not in read(out, "BingSiteAuth.xml"):
+            errors.append("verification: BingSiteAuth.xml content is wrong")
+        tags = " ".join(seo.verification_meta(site.verify))
+        if 'content="TESTTOKEN"' not in tags or 'name="msvalidate.01" content="BINGTEST"' not in tags:
+            errors.append("verification: meta tags are wrong")
+    except OSError as e:
+        errors.append(f"verification: test files not written ({e})")
+    finally:
+        for f in ("google0123abcd.html", "BingSiteAuth.xml"):
+            if not saved.get("bing_site_auth") or f != "BingSiteAuth.xml":
+                if os.path.exists(os.path.join(out, f)) and f != saved.get("google_html_file"):
+                    os.remove(os.path.join(out, f))
+        site.verify = saved
+        site.seo.build_verification()
     return errors
 
 

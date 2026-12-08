@@ -5,7 +5,10 @@ This file is for AI agents and language models that read, query, summarize or ex
 **Website.** The public website is https://xenograph.org (rebuilt from `main` on every push; its `/llms.txt` is this
 file plus a site map). It is a generated view of this repository: read and cite the records, not the pages. Page URLs
 are `https://xenograph.org/records/<record-id>/` (':' in an ID becomes '-'), with JSON for events, collections, topics
-and claims under `/data/`. How it is built and deployed: [docs/HOWTO_website.md](docs/HOWTO_website.md).
+and claims under `/data/`. A read-only JSON API of static files is at `/api/v1/` (index `/api/v1/index.json`,
+OpenAPI `/api/v1/openapi.json`, one file per record at `/api/v1/records/<record-id>.json` with the same ':' to '-'
+rule), and `/llms-full.txt` is the expanded guide. How it is built and deployed:
+[docs/HOWTO_website.md](docs/HOWTO_website.md).
 
 ## 1. Keep observation and interpretation apart
 

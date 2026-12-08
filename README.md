@@ -91,6 +91,15 @@ and online video and podcasts, each with its depth (how far the archive read it)
 it, and a link to its write-up page (`/media/sources/<slug>/`, from `docs/sources/`) when it has one. A document joins
 the list through its `medium` (terms in `schema/vocab/medium.yaml`; `kind: book` counts as a book).
 
+For search engines and AI systems (`site/site_seo.py`): `robots.txt` allows every crawler and names the main search
+and AI crawlers; `sitemap.xml` is a split sitemap index; every page has a unique title and description, canonical,
+Open Graph and Twitter tags and schema.org JSON-LD (Dataset, Event, Article, BreadcrumbList; Person only for public
+figures; no ClaimReview); `llms-full.txt` is the full plain-text guide. A **read-only JSON API** of static files lives
+under `/api/v1/` (lists of events, topics, claims, documents, people and the rest, one file per record, conflicts,
+open questions, a search index and an OpenAPI description; documented at `/api/`), and `/search/` searches it in the
+browser. Google and Bing verification codes go in `site/verification.yaml` (empty until set). Details, including the
+API's stability rules: [docs/HOWTO_website.md](docs/HOWTO_website.md).
+
 ```
 pip install -r site/requirements.txt
 python site/build_site.py        # writes build/site/ (gitignored); options: --out, --base-url, --repo-url, --release
@@ -98,7 +107,7 @@ python site/check_site.py        # builds into a temp folder; checks links, the 
 ```
 
 `--base-url` (default `https://xenograph.org`, or `$XENOGRAPH_BASE_URL`) only sets the absolute URLs: canonical links,
-Open Graph tags, JSON-LD, `sitemap.xml`, `robots.txt` and `llms.txt`. Links inside the site are root-relative, so the
+Open Graph tags, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt` and the OpenAPI server. Links inside the site are root-relative, so the
 same build also works served from another host (such as a private preview).
 
 Event categories (`category` on an event) are terms in `schema/vocab/category.yaml`; a category with no events shows
