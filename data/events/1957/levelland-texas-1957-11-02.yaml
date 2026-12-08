@@ -34,7 +34,9 @@ members:
     - rpt-1957-11-03-levelland-jones
     - rpt-1957-11-02-pettit-combines
     - rpt-1957-11-04-sundown-cogburn
+    - rpt-1957-11-02-levelland-marion-smith
   documents:
+    - doc-farmington-times-1957-11-06-observes-object
     - doc-ap-1957-11-07-air-force-study-3-of-46
     - doc-bb-casefile-1957-levelland
     - doc-gross-1957-ufos-history-nov-3-5
@@ -60,6 +62,7 @@ members:
     - person:joe-salaz
     - person:jose-alvarez-levelland
     - person:lee-roy-hargrove
+    - person:marion-smith-farmington
     - person:newell-wright
     - person:norman-p-barth
     - person:pedro-saucedo
@@ -226,6 +229,9 @@ conflicts:
       - value: 10 sightings in under three hours (NICAP 1964)
         refs:
           - doc-nicap-1964-the-ufo-evidence
+      - value: at least 15 persons got a good look and dozens saw flashes (Officer Fowler to the press, via Gross p. 2)
+        refs:
+          - doc-gross-1957-ufos-history-nov-3-5
       - value: ten cars or trucks stopped (McDonald 1968)
         refs:
           - doc-project1947-mcdonald-symposium-1968-remarks
@@ -251,6 +257,10 @@ conflicts:
       - value: all but one observer mentioned lightning and rain or mist (card)
         refs:
           - doc-bb-casefile-1957-levelland
+      - value: Clem recalled a very bright moon and only thin wispy cloud; a Sun-News staff member found the sky clear or nearly
+          clear (via Gross pp. 3, 5, from later sources)
+        refs:
+          - doc-gross-1957-ufos-history-nov-3-5
       - value: no lightning or thunderstorm, only a trace of rain (McDonald)
         refs:
           - doc-project1947-mcdonald-symposium-1968-remarks
@@ -296,6 +306,20 @@ conflicts:
           (NICAP)
         refs:
           - doc-nicap-1964-the-ufo-evidence
+  - id: cf-levelland-clem-time
+    record: rpt-1957-11-03-levelland-clem
+    field: observed.start
+    description: When Sheriff Clem saw the light.
+    status: open
+    candidates:
+      - value: about 01:30 (Air Force interview; NICAP)
+        refs:
+          - doc-pursue-dow-uap-d191
+          - doc-nicap-1964-the-ufo-evidence
+      - value: about 01:00 (Gross, citing Berliner)
+        refs:
+          - doc-gross-1957-ufos-history-nov-3-5
+    next_step: 'Next: the Levelland Daily Sun-News of 5 November and the police log.'
   - id: cf-levelland-mcdonald-year
     record: ana-mcdonald-1968-levelland
     field: points
@@ -310,6 +334,13 @@ conflicts:
           - doc-pursue-dow-uap-d191
     next_step: Resolved by the 1957 report; the 1967 date is a slip in the oral remarks.
 narrative_drift:
+  - topic: Sheriff Clem's sighting
+    earliest: a two-second streak of reddish light (his 1957 interview in the Air Force report)
+    later: a huge football shape with bright white lights passing right over the car (after his retirement, via Berliner and
+      Gross)
+    refs:
+      - doc-pursue-dow-uap-d191
+      - doc-gross-1957-ufos-history-nov-3-5
   - topic: Number of incidents
     earliest: about 15 callers (UP, 4 Nov 1957); six interviewed by the Air Force
     later: ten stalled cars and trucks (NICAP 1964; McDonald 1968)
@@ -370,4 +401,4 @@ claims_ledger:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-07'

@@ -7,13 +7,13 @@ Reports say what was reported. The Air Force verdict and the later objections to
 <!-- xenograph:counts evt-levelland-texas-1957-11-02 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 12 | 9 verified, 1 located, 1 verified_ocr, 1 known_unlocated |
-| People | 21 | 19 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
+| Reports | 14 | 0 Project Blue Book, 14 from other documents |
+| Documents | 13 | 10 verified, 2 verified_ocr, 1 known_unlocated |
+| People | 22 | 20 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 5 open, 1 resolved_by_primary |
+| Conflicts | 7 | 6 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
 | Timeline entries | 15 |  |
 
@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The event covers the reports of the night, from about 10:50 p.m. on 2 November to 1:30 a.m. on 3 November (Central time). It also covers the Air Force's follow-up of 4-8 November, which added a report from near Sundown on the evening of 4 November.
 
-The same week brought a national wave of reports. Two of those have stubs: the White Sands patrols (`evt-white-sands-1957-11-03`) and Kearney, Nebraska (`evt-kearney-nebraska-1957-11-05`).
+The same week brought a national wave of reports. Several have stubs: the White Sands patrols (`evt-white-sands-1957-11-03`), Kearney, Nebraska (`evt-kearney-nebraska-1957-11-05`), Amarillo (`evt-amarillo-texas-1957-11-02`), Plainview (`evt-plainview-texas-1957-11-03`), Scotia, Nebraska (`evt-scotia-nebraska-1957-11-03`) and Deming, N.M. (`evt-deming-new-mexico-1957-11-03`).
 
 ## 2. Reports
 
@@ -44,6 +44,7 @@ Times are CST. "AF report" is the 1006th AISS report AISS-UFOB-386-57 (`doc-purs
 | `rpt-1957-11-03-levelland-clem` | 01:30 | Sheriff Weir Clem | reddish streak across the road | AF report Part Three; NICAP |
 | `rpt-1957-11-03-levelland-jones` | after 01:00 | Fire Marshal Ray Jones | lights dimmed, motor nearly died | NICAP |
 | `rpt-1957-11-02-pettit-combines` | same night | two combine crews | engines failed as an object passed | NICAP |
+| `rpt-1957-11-02-levelland-marion-smith` | Saturday night | a Farmington, N.M., mechanic | 200-ft dirigible shape off the highway; his and about a dozen cars quit | Farmington Times, 6 Nov |
 | `rpt-1957-11-04-sundown-cogburn` | 4 Nov, 20:45 | J. B. Cogburn and wife | red light swinging under a balloon-like object | AF report Part Six |
 
 Levelland's police took calls from Saucedo "and about 14 others" (`group:levelland-1957-11-02-callers`, UP).
@@ -60,7 +61,8 @@ Levelland's police took calls from Saucedo "and about 14 others" (`group:levella
 | `doc-usaf-1957-11-15-release-1108-57`, the Air Force release itself | not seen |
 | `doc-project1947-mcdonald-symposium-1968-remarks`, James McDonald's 1968 remarks | read here |
 | `doc-upi-1957-11-05-patrols-report-white-sands` and `doc-ap-1957-11-07-air-force-study-3-of-46`, two contemporary Washington Post wire stories (context) | read here |
-| `doc-gross-1957-ufos-history-nov-3-5`, Gross's compilation for 3-5 November | located, not read |
+| `doc-gross-1957-ufos-history-nov-3-5`, Gross's compilation for 3-5 November | pp. 1-16 and 62-64 read in the OCR text (7 Dec 2026) |
+| `doc-farmington-times-1957-11-06-observes-object`, a New Mexico paper's interview | read in the clipping reproduced by Gross |
 | `doc-hssa-1968-07-29-symposium` and `doc-mcdonald-1969-12-27-science-in-default`, McDonald's symposium volume and 1969 paper (already in the archive) | cited for context; Levelland passages not reread here |
 
 ## 4. Analyses
@@ -75,10 +77,11 @@ Levelland's police took calls from Saucedo "and about 14 others" (`group:levella
 ## 5. Conflicts
 
 - `cf-levelland-count`: how many reports. The candidates are about 15 callers (UP), 10 sightings (NICAP), ten cars and trucks (McDonald), six interviewed and three located (Air Force), and more than 300 similar reports in six days (card).
-- `cf-levelland-weather`: whether there was a storm. The Weather Bureau check in the AF report gives drizzle or light rain and a 400-foot overcast, and the card says all but one observer mentioned lightning and rain or mist. McDonald said no storm and only a trace of rain.
+- `cf-levelland-weather`: whether there was a storm. The Weather Bureau check in the AF report gives drizzle or light rain and a 400-foot overcast, and the card says all but one observer mentioned lightning and rain or mist. McDonald said no storm and only a trace of rain. Gross adds later recollections of a clear or nearly clear sky with a bright moon.
 - `cf-levelland-time-zone`: the card gives 1100-0130 MST, while the AF report uses CST throughout.
 - `cf-levelland-saucedo-time`: 23:00 (AF report) or his call at 22:50 (NICAP). The call cannot come before the sighting, so one of the times is wrong.
 - `cf-levelland-clem`: a two-second reddish streak (his interview) or an oval like a red sunset lighting the road (NICAP).
+- `cf-levelland-clem-time`: about 01:30 (Air Force, NICAP) or about 01:00 (Gross, from Berliner).
 - `cf-levelland-mcdonald-year`: McDonald said 1967 in his remarks. Resolved by the 1957 report.
 
 ## 6. Timeline (CST)
@@ -87,7 +90,7 @@ See the record. The night runs from 22:50 (Saucedo's call) to 01:30 (Clem). The 
 
 ## 7. Claims ledger and drift
 
-Retellings fold the reports into ten stalled cars and one 200-foot egg. The 1957 records show about 15 calls, six witnesses interviewed by the Air Force (five for the night itself, plus Cogburn on 4 November) with different descriptions (a torpedo, an oval, streaks and flashes), and drizzle with a low overcast. See the record's `narrative_drift` and `claims_ledger`.
+Retellings fold the reports into ten stalled cars and one 200-foot egg. The 1957 records show about 15 calls, six witnesses interviewed by the Air Force (five for the night itself, plus Cogburn on 4 November) with different descriptions (a torpedo, an oval, streaks and flashes), and drizzle with a low overcast. Sheriff Clem's own account also changes, from a two-second streak in 1957 to a football shape with white lights after retirement. See the record's `narrative_drift` and `claims_ledger`.
 
 ## 8. Open questions
 
