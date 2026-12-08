@@ -28,6 +28,11 @@ members:
     - rpt-1986-05-19-vale-paraibano-photographs
   documents:
     - doc-comda-1986-06-02-relatorio-ocorrencias
+    - doc-basc-1986-05-28-jordao-relato
+    - doc-basc-1986-05-28-marinho-relato
+    - doc-cindacta-1986-05-summary-arx-0262
+    - doc-arx-0692-audio-cassette-2
+    - doc-an-2021-04-29-ovnis-no-arquivo-nacional
     - doc-govbr-2022-official-ufo-night
     - doc-correio-2022-01-bbc-noite-ovnis
     - doc-olhardigital-2026-05-19-noite-ovnis
@@ -80,7 +85,7 @@ timeline:
       - rpt-1986-05-19-sjc-tower-lights
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 19, 21:08
     start: 1986-05-19T21:08-03:00
     what: The Xingu PT-MBZ crew report large red lights and cannot get closer.
@@ -88,25 +93,27 @@ timeline:
       - rpt-1986-05-19-xingu-pt-mbz
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 19, 21:39
     start: 1986-05-19T21:39-03:00
     what: The Santa Cruz alert plane is called out after radar plots near São José dos Campos.
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 19, 22:11
     start: 1986-05-19T22:11-03:00
     what: The Anápolis alert is activated after echoes on the airfield radar.
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 19, 22:34
     start: 1986-05-19T22:34-03:00
     what: The first interceptor takes off from Santa Cruz.
     records:
       - rpt-1986-05-19-f5-santa-cruz-first
     sources:
+      - ref: doc-comda-1986-06-02-relatorio-ocorrencias
+        strength: verified_primary
       - ref: doc-correio-2022-01-bbc-noite-ovnis
         strength: secondary_only
   - when: May 19, 22:48
@@ -116,7 +123,7 @@ timeline:
       - rpt-1986-05-19-mirage-anapolis-first
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 19, 22:50
     start: 1986-05-19T22:50-03:00
     what: The second Santa Cruz fighter takes off.
@@ -124,19 +131,19 @@ timeline:
       - rpt-1986-05-19-f5-santa-cruz-second
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 19, 23:17 and 23:36
     start: 1986-05-19T23:17-03:00
     what: Two more Anápolis fighters take off; neither gets any visual or radar contact.
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 20, 00:30
     start: 1986-05-20T00:30-03:00
     what: The last fighter lands.
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: May 23
     start: 1986-05-23T16:30-03:00
     what: The Minister of Aeronautics holds a press conference with pilots and controllers and says there is no
@@ -151,7 +158,7 @@ timeline:
     what: The interim Air Defence commander signs the report to the Air Force's General Air Command.
     sources:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-        strength: verified_ocr_or_transcription
+        strength: verified_primary
   - when: Jun 19
     start: '1986-06-19'
     what: O Estado de S. Paulo prints Halász's solar-activity argument.
@@ -291,9 +298,21 @@ conflicts:
 open_questions:
   - id: oq-brnight-annexes
     question: What do the pilots' own reports, the controllers' logs and the Anápolis telex in the National Archive
-      say? They are listed by a researcher but were not read.
+      say? They are listed by a researcher. Two pilots' accounts of 28 May 1986 are in the fundo (ARX.0.0.254 and
+      255); Capt Jordão's has been read, the rest not yet.
+    records:
+      - doc-basc-1986-05-28-jordao-relato
+      - doc-basc-1986-05-28-marinho-relato
+      - doc-cindacta-1986-05-summary-arx-0262
+      - doc-cindacta-1986-05-27-parte-casos
+      - doc-cindacta-1986-05-29-ocorrencias-22-27-maio
   - id: oq-brnight-recordings
-    question: What do the released audio recordings contain, minute by minute, against the report's chronology?
+    question: What do the released audio recordings contain, minute by minute, against the report's chronology? The
+      Arquivo Nacional's 2021 article says eight audio files of pilot-tower dialogue are held and links one to cassette
+      ARX.0.0.692; which other cassettes hold the night is not established.
+    records:
+      - doc-arx-0692-audio-cassette-2
+      - doc-an-2021-04-29-ovnis-no-arquivo-nacional
   - id: oq-brnight-press-1986
     question: What did the Brazilian press of 20-26 May 1986 print, including the full press conference?
   - id: oq-brnight-photographs

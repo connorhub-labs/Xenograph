@@ -19,7 +19,7 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 42 | 20 verified, 14 verified_ocr, 7 located, 1 known_unlocated |
+| Documents | 45 | 20 verified, 17 verified_ocr, 7 located, 1 known_unlocated |
 | People | 41 | 35 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
 | Analyses | 19 | 17 different authors |
 | Links | 0 |  |
@@ -85,7 +85,7 @@ Military policeman Marco Eli Chereze (died 15 February 1996) is named, as the pr
   - Moment of Contact and the Globo series (streaming);
   - IstoÉ's later 'história oficial' piece (404 and archive rate limit);
   - the Michels interview (video);
-  - the FAB files in the Arquivo Nacional (login).
+  - the FAB files in the Arquivo Nacional: three press-cutting dossiers on the 1996 case were identified in the fundo's listing (`doc-istoe-1996-varginha-cutting-arx-0443`, `doc-estadodeminas-1996-07-varginha-cutting-arx-0451`, `doc-magazine-1996-varginha-dossie-arx-0462`); the files download without login.
 - **Known only from mention:** the Metrópoles interview of 12 June 2026 (`known_unlocated`).
 
 Local evidence copies are kept (not published); records hold pointers only.
