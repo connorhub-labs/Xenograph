@@ -1,31 +1,108 @@
 id: evt-gulf-of-oman-2021-09-08
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Gulf of Oman encounter, 8 September 2021
 category: uap
-period:
-  start:
-    as_written: 8 September 2021
-    value: '2021-09-08'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d101
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''9/8/21'').'
-description: 'An intelligence information report and several videos; coverage of release 5 describes an AC-130J
-  crew and about 25 sightings. Place: Gulf of Oman. Covered by 7 files in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
-referenced_by:
-  - col-pursue
-  - doc-pursue-dow-uap-d101
-  - doc-pursue-dow-uap-pr117
-  - doc-pursue-dow-uap-pr118
-  - doc-pursue-dow-uap-pr119
-  - doc-pursue-dow-uap-pr120
-  - doc-pursue-dow-uap-pr121
-  - doc-pursue-dow-uap-pr122
-members: {}
+region: Gulf of Oman
+period: {start: '2021-09-08', end: '2021-09-08'}
+description: Crew of a U.S. special operations AC-130 on night live-fire training reported two cold orbs over a flare
+  and then about 25 further instances on infrared. An intelligence information report and six cellphone recordings of a
+  sensor display were released in August 2026 under PURSUE, labelled unresolved.
+referenced_by: [col-pursue, doc-pursue-dow-uap-d101, doc-pursue-dow-uap-pr117, doc-pursue-dow-uap-pr118, doc-pursue-dow-uap-pr119,
+  doc-pursue-dow-uap-pr120, doc-pursue-dow-uap-pr121, doc-pursue-dow-uap-pr122]
+write_up: docs/events/gulf-of-oman-2021-09-08.md
+members:
+  reports: [rpt-2021-09-08-gulf-of-oman-pair-over-flare, rpt-2021-09-08-gulf-of-oman-later-instances]
+  documents: [doc-pursue-dow-uap-d101, doc-pursue-dow-uap-pr117, doc-pursue-dow-uap-pr118, doc-pursue-dow-uap-pr119,
+    doc-pursue-dow-uap-pr120, doc-pursue-dow-uap-pr121, doc-pursue-dow-uap-pr122, doc-cbs-2026-08-07-pursue-release-5,
+    doc-earthsky-2026-08-11-release-5, doc-loeb-2026-08-07-fifth-tranche-anomalies, doc-west-2026-10-skeptical-inquirer-ufo-circus,
+    doc-tremblay-2026-10-09-fifteen-second-paradox]
+  people: ['witness:oman-ac130-cso', 'group:oman-ac130-crew-2021']
+  analyses: [ana-afsoc-2022-gulf-of-oman-iir, ana-usg-2026-gulf-of-oman-unresolved, ana-loeb-2026-gulf-of-oman-swarm,
+    ana-west-2026-gulf-of-oman-balloons]
+timeline:
+  - when: 8 September 2021, in darkness
+    start: '2021-09-08'
+    what: Two cold orbs are reported over a flare and leave the sensor view as the cannon trigger is pulled.
+    records: [rpt-2021-09-08-gulf-of-oman-pair-over-flare]
+    sources: [{ref: doc-pursue-dow-uap-d101, strength: verified_primary}]
+  - when: 8 September 2021, rest of the sortie
+    start: '2021-09-08'
+    what: About 25 further instances are reported; the recorder is said to fail.
+    records: [rpt-2021-09-08-gulf-of-oman-later-instances]
+    sources: [{ref: doc-pursue-dow-uap-d101, strength: verified_primary}]
+  - when: 7 April 2022
+    start: '2022-04-07'
+    what: Date of acquisition of the information, at Cannon Air Force Base.
+    sources: [{ref: doc-pursue-dow-uap-d101, strength: verified_primary}]
+  - when: 27 April 2022
+    start: '2022-04-27'
+    what: Intelligence information report is published.
+    records: [ana-afsoc-2022-gulf-of-oman-iir]
+    sources: [{ref: doc-pursue-dow-uap-d101, strength: verified_primary}]
+  - when: 20 March 2026
+    start: '2026-03-20'
+    what: The report is declassified by the U.S. Central Command chief of staff.
+    sources: [{ref: doc-pursue-dow-uap-d101, strength: verified_primary}]
+  - when: 7 August 2026
+    start: '2026-08-07'
+    what: PURSUE Release 05 publishes the report and six clips; press coverage and Loeb's essay follow the same day.
+    sources: [{ref: doc-cbs-2026-08-07-pursue-release-5, strength: verified_primary}, {ref: doc-loeb-2026-08-07-fifth-tranche-anomalies, strength: verified_primary}]
+  - when: October 2026
+    start: 2026-10
+    what: West's balloon reading and Tremblay's essay on the decision to fire appear.
+    sources: [{ref: doc-west-2026-10-skeptical-inquirer-ufo-circus, strength: verified_primary}, {ref: doc-tremblay-2026-10-09-fifteen-second-paradox, strength: verified_primary}]
+conflicts:
+- id: cf-oman-2021-count-meaning
+  record: rpt-2021-09-08-gulf-of-oman-later-instances
+  field: features.object_count
+  description: Whether about 25 counts observations or separate objects.
+  status: open
+  candidates:
+  - {value: About 25 instances of observation, refs: [doc-pursue-dow-uap-d101]}
+  - {value: As many as 25 orbs, refs: [doc-loeb-2026-08-07-fifth-tranche-anomalies]}
+open_questions:
+- id: oq-oman-2021-range-speed
+  question: What range to the objects did the 250 to 1300 mph calculation assume, and where did it come from?
+  records: [doc-pursue-dow-uap-d101]
+- id: oq-oman-2021-clips-to-narrative
+  question: Which of the six clips, if any, shows the pair over the flare or the formations described? The descriptions do not say.
+  records: [doc-pursue-dow-uap-pr117, doc-pursue-dow-uap-pr121]
+- id: oq-oman-2021-departure-timing
+  question: The pair is said to leave before the cannon recoiled. What would they have been responding to at that instant?
+  records: [rpt-2021-09-08-gulf-of-oman-pair-over-flare]
+- id: oq-oman-2021-recorder
+  question: Why did the video recorder fail, and was any native sensor data kept?
+  records: [doc-pursue-dow-uap-d101]
+- id: oq-oman-2021-environment
+  question: What were the wind, sea state and other traffic (including balloons, drones and birds) at the place that night?
+claims_ledger:
+- claim: Two objects over the flare left in reaction to the cannon.
+  status_as_written: The crew's account in an unevaluated report; 'appeared to react'.
+  refs: [doc-pursue-dow-uap-d101]
+- claim: The objects moved at up to 1300 mph.
+  status_as_written: The sensor operator's calculation; no inputs released.
+  refs: [doc-pursue-dow-uap-d101]
+- claim: The objects cannot be told apart from balloons.
+  status_as_written: A skeptic writer's reading; no balloon source identified.
+  refs: [doc-west-2026-10-skeptical-inquirer-ufo-circus]
+- claim: The behaviour is what a coordinated drone swarm would show.
+  status_as_written: One scientist's candidate; no operator identified.
+  refs: [doc-loeb-2026-08-07-fifth-tranche-anomalies]
+narrative_drift:
+- topic: What the number 25 counts
+  earliest: '2022 report: about 25 instances of observation over the sortie.'
+  later: '7 August 2026 essay: as many as 25 orbs flying in formation.'
+  refs: [doc-pursue-dow-uap-d101, doc-loeb-2026-08-07-fifth-tranche-anomalies]
+- topic: Plane model
+  earliest: '2022 report: an AC-130.'
+  later: '2026 release descriptions and coverage: an AC-130J.'
+  refs: [doc-pursue-dow-uap-d101, doc-pursue-dow-uap-pr117, doc-cbs-2026-08-07-pursue-release-5]
+- topic: What survived the recorder failure
+  earliest: '2022 report: the video data became corrupted; coordinates came from the sensor feed''s position data.'
+  later: 'October 2026 essay: position and sensor data survived the corruption.'
+  refs: [doc-pursue-dow-uap-d101, doc-tremblay-2026-10-09-fifteen-second-paradox]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

@@ -1,28 +1,77 @@
 id: evt-nevada-nnss-drones-2023-10
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Drones over the Nevada National Security Site, October 2023
 category: uap
-period:
-  start:
-    as_written: in October 2023
-    value: 2023-10
-    precision: month
-    status: known
-    origin: press
-    ref: doc-taskandpurpose-2024-10-14-mystery-drones-langley
-description: 'Per the Wall Street Journal as quoted by Task & Purpose, the Energy Department''s site outside Las Vegas detected
-  four drones over three days in October 2023 and staff saw a fifth; who flew them was not known. Raised alongside the Langley
-  incursions of December 2023. Possibly related to evt-western-us-event-2023-10 (federal agents'' sightings near a sensitive
-  western site over two days, October 2023), not checked. Not compiled yet: nothing beyond the records that mention it has
-  been checked.'
-referenced_by:
-  - evt-langley-drones-2023-12
-  - doc-taskandpurpose-2024-10-14-mystery-drones-langley
-  - doc-hill-2024-10-16-pentagon-confirms-incursions
-  - doc-fox-2024-10-21-langley-protocol-experts
-members: {}
+region: Nevada National Security Site, Nevada
+period: {start: 2023-10, end: 2023-10}
+description: Five drone sightings over three days at the southern border of the Nevada National Security Site, four by a test
+  counter-drone system and one by an employee, as an NNSA official said in August 2024. Operators were not identified.
+referenced_by: [evt-langley-drones-2023-12, doc-taskandpurpose-2024-10-14-mystery-drones-langley, doc-hill-2024-10-16-pentagon-confirms-incursions,
+  doc-fox-2024-10-21-langley-protocol-experts]
+write_up: docs/events/nevada-nnss-drones-2023-10.md
+members:
+  reports: [rpt-2023-10-nevada-nnss-uas-sightings]
+  documents: [doc-nnsa-2024-08-28-hinderstein-cuas-remarks, doc-wsj-2024-10-12-mystery-drones-17-days, doc-taskandpurpose-2024-10-14-mystery-drones-langley,
+    doc-hill-2024-10-16-pentagon-confirms-incursions, doc-newsweek-2024-10-17-drone-incursions-map, doc-fox-2024-10-21-langley-protocol-experts,
+    doc-rj-2025-03-18-nuclear-drone-bill]
+  people: ['person:corey-hinderstein']
+  analyses: [ana-nnsa-2024-nevada-uas-highway-launch]
+timeline:
+  - when: three days in October 2023
+    start: 2023-10
+    what: Five drone sightings at the southern border of the site.
+    records: [rpt-2023-10-nevada-nnss-uas-sightings]
+    sources: [{ref: doc-nnsa-2024-08-28-hinderstein-cuas-remarks, strength: verified_primary}]
+  - when: 28 August 2024
+    start: '2024-08-28'
+    what: An NNSA official describes the sightings in conference remarks, the earliest public account found.
+    records: [ana-nnsa-2024-nevada-uas-highway-launch]
+    sources: [{ref: doc-nnsa-2024-08-28-hinderstein-cuas-remarks, strength: verified_primary}]
+  - when: 12-17 October 2024
+    start: '2024-10-12'
+    what: The Wall Street Journal raises the sightings beside the Langley drones; other outlets repeat it.
+    sources: [{ref: doc-taskandpurpose-2024-10-14-mystery-drones-langley, strength: secondary_only}, {ref: doc-newsweek-2024-10-17-drone-incursions-map, strength: secondary_only}]
+  - when: 18 March 2025
+    start: '2025-03-18'
+    what: A bill on drones near nuclear sites is introduced; a Nevada representative counts six incidents at the site, undated.
+    sources: [{ref: doc-rj-2025-03-18-nuclear-drone-bill, strength: verified_primary}]
+conflicts:
+- id: cf-nnss-2023-count
+  record: rpt-2023-10-nevada-nnss-uas-sightings
+  field: features.object_count
+  description: Whether five counts sightings or separate drones.
+  status: open
+  candidates:
+  - {value: Five sightings, refs: [doc-nnsa-2024-08-28-hinderstein-cuas-remarks]}
+  - {value: 'Five drones, four detected and a fifth seen by staff (Wall Street Journal as retold)', refs: [doc-taskandpurpose-2024-10-14-mystery-drones-langley]}
+open_questions:
+- id: oq-nnss-2023-records
+  question: What dates, times, altitudes, flight paths and sensor logs exist? No incident report has been released.
+  records: [rpt-2023-10-nevada-nnss-uas-sightings]
+- id: oq-nnss-2023-operator
+  question: Who flew them, and on what basis was a highway launch judged likely?
+  records: [ana-nnsa-2024-nevada-uas-highway-launch]
+- id: oq-nnss-2023-western-event
+  question: Is there any connection with the October 2023 western United States sightings? No source read links them, and that
+    event's site is withheld.
+  records: [evt-western-us-event-2023-10]
+- id: oq-nnss-2023-langley
+  question: Is there any connection with the December 2023 drones at Langley? None has been shown.
+  records: [evt-langley-drones-2023-12]
+claims_ledger:
+- claim: Drones flew at the site on three days in October 2023.
+  status_as_written: Official's remarks; no data released.
+  refs: [doc-nnsa-2024-08-28-hinderstein-cuas-remarks]
+- claim: They were launched from a nearby highway.
+  status_as_written: '"Appeared to have been", per the same remarks.'
+  refs: [doc-nnsa-2024-08-28-hinderstein-cuas-remarks]
+narrative_drift:
+- topic: Sightings or drones
+  earliest: 'August 2024 official remarks: five sightings, apparently launched from a nearby highway.'
+  later: 'October 2024 press: five drones, operators and purpose unknown; the highway detail is absent from the retellings read.'
+  refs: [doc-nnsa-2024-08-28-hinderstein-cuas-remarks, doc-taskandpurpose-2024-10-14-mystery-drones-langley, doc-newsweek-2024-10-17-drone-incursions-map]
 record_meta:
   created: '2026-12-07'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

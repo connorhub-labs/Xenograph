@@ -1,30 +1,136 @@
 id: evt-colorado-springs-2022-02
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Colorado Springs object, February 2022
 category: uap
-period:
-  start:
-    as_written: February 2022
-    value: 2022-02
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d001
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''February,
-      2022'').'
-description: 'FBI reports, a rendering and an intelligence community analysis of an object over Colorado Springs;
-  coverage says AARO gave a low-confidence explanation and left it unresolved. Place: Colorado Springs, Colorado.
-  Covered by 4 files in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE
-  catalog has been checked.'
-referenced_by:
-  - col-pursue
-  - doc-pursue-fbi-uap-d001
-  - doc-pursue-fbi-uap-d002
-  - doc-pursue-fbi-uap-d003
-  - doc-pursue-ica-uap-d001
-members: {}
+region: Cheyenne Mountain, Colorado Springs, Colorado
+period: {start: 2022-02, end: 2022-02}
+description: Five Army service members at Fort Carson reported a stationary white object over Cheyenne Mountain that vanished.
+  FBI interview records, a rendering and an intelligence community analysis offering possible backscattered sunlight at low
+  confidence were released in June 2026. One person had described the sighting publicly in 2025.
+referenced_by: [col-pursue, doc-pursue-fbi-uap-d001, doc-pursue-fbi-uap-d002, doc-pursue-fbi-uap-d003, doc-pursue-ica-uap-d001]
+write_up: docs/events/colorado-springs-2022-02.md
+members:
+  reports: [rpt-2022-02-15-cheyenne-mountain-ic-summary, rpt-2022-02-cheyenne-mountain-sketch-interview, rpt-2022-02-cheyenne-mountain-fbi-interview,
+    rpt-2022-02-15-cheyenne-mountain-best-account]
+  documents: [doc-pursue-fbi-uap-d001, doc-pursue-fbi-uap-d002, doc-pursue-fbi-uap-d003, doc-pursue-ica-uap-d001, doc-newsnation-2025-09-02-reality-check-best,
+    doc-ufonews-2025-09-03-best-cheyenne-mountain, doc-metabunk-2025-09-02-fort-carson-report, doc-kktv-2026-06-12-cheyenne-mountain-files,
+    doc-ap-2026-06-15-third-release-potato, doc-pursuetracker-2026-07-09-cheyenne-backscatter]
+  people: ['person:caison-best', 'witness:fort-carson-2022-fbi-interview-2025', 'witness:fort-carson-2022-sketch-interview-2024',
+    'group:fort-carson-2022-five']
+  analyses: [ana-ic-2026-cheyenne-mountain-backscatter, ana-best-2025-cheyenne-mountain-not-balloon, ana-west-2025-cheyenne-mountain-lenticular]
+timeline:
+  - when: 15 February 2022 (day as given by the analysis)
+    start: '2022-02-15'
+    what: Five service members see an object over Cheyenne Mountain; sources differ on the hour.
+    records: [rpt-2022-02-15-cheyenne-mountain-ic-summary]
+    sources: [{ref: doc-pursue-ica-uap-d001, strength: verified_primary}]
+  - when: early 2024
+    start: '2024'
+    what: By one interviewee's account, AARO makes contact; no interview follows.
+    sources: [{ref: doc-pursue-fbi-uap-d001, strength: verified_primary}]
+  - when: July 2024
+    start: 2024-07
+    what: FBI forensic sketch interview in New York.
+    records: [rpt-2022-02-cheyenne-mountain-sketch-interview]
+    sources: [{ref: doc-pursue-fbi-uap-d002, strength: verified_primary}]
+  - when: March 2025
+    start: 2025-03
+    what: FBI video interview with one of the five.
+    records: [rpt-2022-02-cheyenne-mountain-fbi-interview]
+    sources: [{ref: doc-pursue-fbi-uap-d001, strength: verified_primary}]
+  - when: 2 September 2025
+    start: '2025-09-02'
+    what: Best's interview is published; a skeptic forum thread opens the same day.
+    records: [rpt-2022-02-15-cheyenne-mountain-best-account]
+    sources: [{ref: doc-metabunk-2025-09-02-fort-carson-report, strength: verified_primary}, {ref: doc-ufonews-2025-09-03-best-cheyenne-mountain, strength: secondary_only}]
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: PURSUE Release 03 publishes the FBI records, the rendering and the analysis.
+    records: [ana-ic-2026-cheyenne-mountain-backscatter]
+    sources: [{ref: doc-kktv-2026-06-12-cheyenne-mountain-files, strength: verified_primary}, {ref: doc-ap-2026-06-15-third-release-potato, strength: verified_primary}]
+conflicts:
+- id: cf-cheyenne-2022-time
+  record: evt-colorado-springs-2022-02
+  field: period
+  description: Time of day.
+  status: open
+  candidates:
+  - {value: 0935 Mountain time, refs: [doc-pursue-ica-uap-d001]}
+  - {value: '10:50 (date-time group on slides shown in the 2025 interview, as copied to a forum)', refs: [doc-metabunk-2025-09-02-fort-carson-report]}
+  - {value: 11:25 a.m., refs: [doc-pursue-fbi-uap-d002]}
+  - {value: About 1 or 2 p.m., refs: [doc-pursue-fbi-uap-d001]}
+- id: cf-cheyenne-2022-duration
+  record: evt-colorado-springs-2022-02
+  field: observed.duration
+  description: How long it was watched.
+  status: open
+  candidates:
+  - {value: 30 to 180 seconds, refs: [doc-pursue-ica-uap-d001]}
+  - {value: About two minutes, refs: [doc-pursue-fbi-uap-d002]}
+  - {value: About three to five minutes, refs: [doc-pursue-fbi-uap-d001]}
+  - {value: At least 30 seconds, refs: [doc-ufonews-2025-09-03-best-cheyenne-mountain]}
+- id: cf-cheyenne-2022-sky
+  record: evt-colorado-springs-2022-02
+  field: description
+  description: Whether the sky was clear.
+  status: open
+  candidates:
+  - {value: 'Clear, no clouds (witness accounts)', refs: [doc-pursue-fbi-uap-d001, doc-pursue-fbi-uap-d002]}
+  - {value: Partly to mostly cloudy that morning (weather reports cited by the analysis), refs: [doc-pursue-ica-uap-d001]}
+- id: cf-cheyenne-2022-departure
+  record: evt-colorado-springs-2022-02
+  field: features.motion
+  description: Whether anyone was looking when it went.
+  status: open
+  candidates:
+  - {value: All looked away to decide who would fetch a phone and it was gone when they looked back, refs: [doc-pursue-fbi-uap-d001]}
+  - {value: It disappeared despite the witnesses keeping their eyes on it, refs: [doc-pursue-ica-uap-d001]}
+  - {value: It vanished in the time it took to turn a head, refs: [doc-pursue-fbi-uap-d002]}
+- id: cf-cheyenne-2022-balloon
+  record: evt-colorado-springs-2022-02
+  field: analyses
+  description: What official explanation was given.
+  status: open
+  candidates:
+  - {value: A tethered surveillance balloon (as Best reports AARO's answer), refs: [doc-ufonews-2025-09-03-best-cheyenne-mountain]}
+  - {value: 'Possibly backscattered sunlight; no balloons noted active', refs: [doc-pursue-ica-uap-d001]}
+open_questions:
+- id: oq-cheyenne-2022-army-report
+  question: One interviewee believed a report went to the Army. Does a 2022 record exist? Nothing contemporaneous has been released.
+  records: [doc-pursue-fbi-uap-d001]
+- id: oq-cheyenne-2022-other-observers
+  question: Did anyone else near Fort Carson or the mountain see or photograph anything that day?
+- id: oq-cheyenne-2022-drawings
+  question: Where are the five separate drawings, and how alike are they?
+  records: [doc-pursue-fbi-uap-d001]
+- id: oq-cheyenne-2022-cloud
+  question: What did satellite imagery and nearby cameras show over the mountain between 0935 and 2 p.m.?
+  records: [ana-ic-2026-cheyenne-mountain-backscatter, ana-west-2025-cheyenne-mountain-lenticular]
+claims_ledger:
+- claim: A structured, panelled object stood over the mountain and vanished.
+  status_as_written: Accounts recorded two to three years later; no photograph or sensor record.
+  refs: [doc-pursue-fbi-uap-d001, doc-pursue-fbi-uap-d002, doc-pursue-ica-uap-d001]
+- claim: The sight was possibly backscattered sunlight on cloud.
+  status_as_written: Low-confidence official assessment.
+  refs: [doc-pursue-ica-uap-d001]
+- claim: AARO explained it as a surveillance balloon.
+  status_as_written: Best's report of a reply; no AARO document found.
+  refs: [doc-ufonews-2025-09-03-best-cheyenne-mountain]
+narrative_drift:
+- topic: Size
+  earliest: 'March 2025 interview form: about a tenth of the saddle, or a pool cue at arm''s length.'
+  later: 'September 2025 interview summary: about 300 feet long. Undated analysis released 2026: the size of a large jet.'
+  refs: [doc-pursue-fbi-uap-d001, doc-ufonews-2025-09-03-best-cheyenne-mountain, doc-pursue-ica-uap-d001]
+- topic: Surface
+  earliest: 'July 2024: panels like fish scales shifting in slow waves, translucent and shimmering.'
+  later: 'March 2025: matte, with fixed intersecting ridges. September 2025: uniform pentagonal panels like mother of pearl.'
+  refs: [doc-pursue-fbi-uap-d002, doc-pursue-fbi-uap-d001, doc-ufonews-2025-09-03-best-cheyenne-mountain]
+- topic: Duration in press retellings
+  earliest: 'FBI sketch interview: about two minutes.'
+  later: 'KKTV, 12 June 2026: thirty seconds to two minutes.'
+  refs: [doc-pursue-fbi-uap-d002, doc-kktv-2026-06-12-cheyenne-mountain-files]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

@@ -1,27 +1,94 @@
 id: evt-uss-jackson-2023-02-15
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Four lights tracked from USS Jackson in warning area W-291, 15 February 2023
 category: uap
-period:
-  start:
-    as_written: 15 February 2023, about 19:15 PST
-    value: '2023-02-15'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-wiggins-2025-09-09-statement
-    note: Date, time and place from Wiggins's testimony (p. 8).
-description: 'Senior Chief Alexandro Wiggins testified that USS Jackson''s crew recorded a self-luminous object
-  rising near the sea surface and joining three others off southern California before all four left at once; USS
-  Jackson''s SAFIRE video was played at the hearing. Not compiled yet: nothing beyond the records that mention it
-  has been checked.'
-referenced_by:
-  - evt-hearing-2025-09-09
-  - doc-wiggins-2025-09-09-statement
-  - doc-gpo-2025-chrg-119hhrg61718
-members: {}
+region: Warning area W-291, off southern California
+period: {start: '2023-02-15', end: '2023-02-15'}
+description: Crew of USS Jackson recorded an infrared display of capsule-shaped lights off southern California. The footage
+  was published in April 2025, and Senior Chief Alexandro Wiggins testified in September 2025 that one object rose near the
+  sea, joined three others and that all four left at once.
+referenced_by: [evt-hearing-2025-09-09, doc-wiggins-2025-09-09-statement, doc-gpo-2025-chrg-119hhrg61718]
+write_up: docs/events/uss-jackson-2023-02-15.md
+members:
+  reports: [rpt-2023-02-15-uss-jackson-wiggins-testimony, rpt-2023-02-15-uss-jackson-operator-account]
+  documents: [doc-gpo-2025-chrg-119hhrg61718, doc-wiggins-2025-09-09-statement, doc-weaponized-2025-04-08-uss-jackson-tic-tac,
+    doc-metabunk-2025-04-08-uss-jackson-tic-tac, doc-ufochronicles-2025-04-30-tic-tac-witness, doc-abc-2025-09-09-never-before-seen]
+  people: ['person:alexandro-wiggins', 'witness:uss-jackson-cic-operator-2025']
+  analyses: [ana-corbell-2025-uss-jackson-unidentified, ana-metabunk-2025-uss-jackson-plane-candidates, ana-dod-2025-uss-jackson-no-aaro-record,
+    ana-wiggins-2025-uss-jackson-not-conventional]
+timeline:
+  - when: 15 February 2023, about 19:15 PST
+    start: '2023-02-15'
+    what: The observation and recording in warning area W-291.
+    records: [rpt-2023-02-15-uss-jackson-wiggins-testimony]
+    sources: [{ref: doc-gpo-2025-chrg-119hhrg61718, strength: verified_primary}]
+  - when: about 8 April 2025
+    start: '2025-04-08'
+    what: The footage and an unnamed operator's account are published; forum analysis begins the same day.
+    records: [rpt-2023-02-15-uss-jackson-operator-account, ana-corbell-2025-uss-jackson-unidentified]
+    sources: [{ref: doc-weaponized-2025-04-08-uss-jackson-tic-tac, strength: verified_primary}, {ref: doc-metabunk-2025-04-08-uss-jackson-tic-tac, strength: verified_primary}]
+  - when: 16 April 2025
+    start: '2025-04-16'
+    what: A Pentagon spokesperson replies that AARO has no record of the alleged incident.
+    records: [ana-dod-2025-uss-jackson-no-aaro-record]
+    sources: [{ref: doc-metabunk-2025-04-08-uss-jackson-tic-tac, strength: secondary_only}]
+  - when: late April 2025
+    start: '2025-04-30'
+    what: Wiggins is named as a witness in coverage of an interview with Corbell.
+    sources: [{ref: doc-ufochronicles-2025-04-30-tic-tac-witness, strength: verified_primary}]
+  - when: 9 September 2025
+    start: '2025-09-09'
+    what: Wiggins testifies to a House task force and the video is played; defense officials decline to authenticate it.
+    records: [evt-hearing-2025-09-09, ana-wiggins-2025-uss-jackson-not-conventional]
+    sources: [{ref: doc-gpo-2025-chrg-119hhrg61718, strength: verified_primary}, {ref: doc-abc-2025-09-09-never-before-seen, strength: verified_primary}]
+conflicts:
+- id: cf-jackson-2023-from-water
+  record: evt-uss-jackson-2023-02-15
+  field: description
+  description: Whether the object was seen to come out of the water.
+  status: open
+  candidates:
+  - {value: One was observed exiting the water, refs: [doc-weaponized-2025-04-08-uss-jackson-tic-tac]}
+  - {value: 'Believed to have come from the water, with no visual evidence of it (Wiggins, oral answer, p. 44)', refs: [doc-gpo-2025-chrg-119hhrg61718]}
+- id: cf-jackson-2023-range
+  record: rpt-2023-02-15-uss-jackson-wiggins-testimony
+  field: details
+  description: Estimated range.
+  status: open
+  candidates:
+  - {value: About seven to eight nautical miles (testimony), refs: [doc-gpo-2025-chrg-119hhrg61718]}
+  - {value: Six to ten nautical miles (operator interview as quoted on the forum), refs: [doc-metabunk-2025-04-08-uss-jackson-tic-tac]}
+open_questions:
+- id: oq-jackson-2023-native-data
+  question: Do the original SAFIRE recording, radar tracks and logs survive, and what do they show?
+  records: [doc-gpo-2025-chrg-119hhrg61718]
+- id: oq-jackson-2023-planes
+  question: Can the camera geometry be fixed well enough to test the planes in view against the clip?
+  records: [ana-metabunk-2025-uss-jackson-plane-candidates]
+- id: oq-jackson-2023-report
+  question: What became of the report made to the tactical action officer on watch? Wiggins knows of no further step.
+  records: [doc-gpo-2025-chrg-119hhrg61718]
+- id: oq-jackson-2023-operator
+  question: How many crew members saw or recorded the objects, and who is speaking in the April 2025 transcription?
+  records: [rpt-2023-02-15-uss-jackson-operator-account]
+claims_ledger:
+- claim: A self-lit object rose from near the sea and joined three others.
+  status_as_written: Wiggins's testimony; by Wiggins's account only one was seen by eye.
+  refs: [doc-gpo-2025-chrg-119hhrg61718]
+- claim: Radar and infrared both held the objects.
+  status_as_written: Testimony; the video is public, radar data is not.
+  refs: [doc-gpo-2025-chrg-119hhrg61718, doc-weaponized-2025-04-08-uss-jackson-tic-tac]
+- claim: The clip shows distant planes.
+  status_as_written: A forum hypothesis without a settled match.
+  refs: [doc-metabunk-2025-04-08-uss-jackson-tic-tac]
+narrative_drift:
+- topic: The water
+  earliest: 'April 2025 release: one object observed exiting the water, called transmedium.'
+  later: 'September 2025 testimony: opening statement says it emerged from the ocean; answering a question, Wiggins says it
+    is believed to have, without visual evidence.'
+  refs: [doc-weaponized-2025-04-08-uss-jackson-tic-tac, doc-gpo-2025-chrg-119hhrg61718]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
