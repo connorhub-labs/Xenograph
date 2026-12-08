@@ -1,23 +1,8 @@
 id: evt-middle-east-mq9-sphere-2022
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Apparently spherical object seen by an MQ-9 in the Middle East, 2022 (video shown in the Senate)
 category: uap
-period:
-  start:
-    as_written: Middle East, 2022
-    value: '2022'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-aaro-2023-04-19-sasc-slides
-    note: 'Year from the AARO slide. DVIDS 880273 and Bellingcat give 12 July 2022; Kirkpatrick said ''some years
-      ago'' (transcript p. 17): see cf-hearing-2023-04-middle-east-date.'
-description: 'An MQ-9''s electro-optical video of an apparently spherical object, shown by AARO director Sean Kirkpatrick
-  at the 19 April 2023 Senate hearing; AARO called it unresolved and kept it in an active archive. Bellingcat later
-  placed it northeast of Deir ez-Zor, Syria. Not compiled yet: nothing beyond the records that mention it has been
-  checked.'
 referenced_by:
   - evt-hearing-2023-04-19
   - doc-sasc-2023-04-19-middle-east-clip
@@ -26,7 +11,238 @@ referenced_by:
   - doc-bellingcat-2023-10-24-middle-east-balloon
   - evt-nasa-uap-report-2023-09-14
   - doc-nasa-2023-09-14-uap-ist-report
-members: {}
+period:
+  start: '2022-07-12'
+  end: '2022-07-12'
+write_up: docs/events/middle-east-mq9-sphere-2022.md
+members:
+  reports:
+    - rpt-2022-07-12-middle-east-mq9-sphere
+  documents:
+    - doc-sasc-2023-04-19-aaro-hearing-transcript
+    - doc-aaro-2023-04-19-sasc-slides
+    - doc-sasc-2023-04-19-middle-east-clip
+    - doc-aaro-2024-official-uap-imagery-page
+    - doc-vice-2023-04-19-metallic-orb
+    - doc-globalnews-2023-04-20-flying-orb
+    - doc-belgradenews-2023-04-21-orb-over-iraq
+    - doc-vice-2023-05-31-orbs-all-over-world
+    - doc-nasa-2023-09-14-uap-ist-report
+    - doc-nasa-2023-09-14-briefing-video
+    - doc-metabunk-2023-04-middle-east-sphere-thread
+    - doc-hotair-2023-04-24-skeptics-struggle-sphere
+    - doc-bellingcat-2023-10-24-middle-east-balloon
+    - doc-debrief-2023-10-26-mystery-solved-question
+  people:
+    - person:sean-kirkpatrick
+  analyses:
+    - ana-kirkpatrick-2023-04-middle-east-unresolved
+    - ana-kirkpatrick-2023-05-31-orb-typical-no-enigmatic
+    - ana-metabunk-2023-04-middle-east-balloon-parallax
+    - ana-shaw-2023-04-middle-east-doubts-balloon
+    - ana-bellingcat-2023-middle-east-balloon
+    - ana-debrief-2023-10-middle-east-balloon-plausible
+timeline:
+  - when: 12 Jul 2022 (date given by DVIDS)
+    start: '2022-07-12'
+    what: An MQ-9's electro-optical camera records an apparently spherical object over the Middle East.
+    records:
+      - rpt-2022-07-12-middle-east-mq9-sphere
+    sources:
+      - ref: doc-sasc-2023-04-19-middle-east-clip
+        strength: located
+      - ref: doc-aaro-2023-04-19-sasc-slides
+        strength: verified_primary
+  - when: 19 Apr 2023
+    start: '2023-04-19'
+    what: Kirkpatrick shows the clip to a Senate Armed Services subcommittee and says identifying the object from
+      it is virtually impossible; DoD publishes it on DVIDS.
+    records:
+      - ana-kirkpatrick-2023-04-middle-east-unresolved
+    sources:
+      - ref: doc-sasc-2023-04-19-aaro-hearing-transcript
+        strength: verified_primary
+      - ref: doc-sasc-2023-04-19-middle-east-clip
+        strength: located
+  - when: 22 Apr 2023
+    start: '2023-04-22'
+    what: A Metabunk thread discusses a balloon and parallax, and other readings.
+    records:
+      - ana-metabunk-2023-04-middle-east-balloon-parallax
+    sources:
+      - ref: doc-metabunk-2023-04-middle-east-sphere-thread
+        strength: verified_primary
+  - when: 24 Apr 2023
+    start: '2023-04-24'
+    what: A Hot Air column doubts a balloon.
+    records:
+      - ana-shaw-2023-04-middle-east-doubts-balloon
+    sources:
+      - ref: doc-hotair-2023-04-24-skeptics-struggle-sphere
+        strength: verified_primary
+  - when: 31 May 2023
+    start: '2023-05-31'
+    what: 'Kirkpatrick shows it again at NASA''s public meeting: a typical example, with no enigmatic capability shown.'
+    records:
+      - ana-kirkpatrick-2023-05-31-orb-typical-no-enigmatic
+    sources:
+      - ref: doc-vice-2023-05-31-orbs-all-over-world
+        strength: secondary_only
+  - when: 14 Sep 2023
+    start: '2023-09-14'
+    what: NASA's independent study report prints a still as an unidentified object for lack of data (p. 15).
+    records:
+      - evt-nasa-uap-report-2023-09-14
+    sources:
+      - ref: doc-nasa-2023-09-14-uap-ist-report
+        strength: verified_primary
+  - when: 24 Oct 2023
+    start: '2023-10-24'
+    what: Bellingcat geolocates the clip northeast of Deir ez-Zor and suggests a balloon.
+    records:
+      - ana-bellingcat-2023-middle-east-balloon
+    sources:
+      - ref: doc-bellingcat-2023-10-24-middle-east-balloon
+        strength: verified_primary
+  - when: 26 Oct 2023
+    start: '2023-10-26'
+    what: The Debrief calls the balloon reading plausible and cautions against generalizing it.
+    records:
+      - ana-debrief-2023-10-middle-east-balloon-plausible
+    sources:
+      - ref: doc-debrief-2023-10-26-mystery-solved-question
+        strength: verified_primary
+conflicts:
+  - id: cf-me-mq9-date
+    record: evt-middle-east-mq9-sphere-2022
+    field: observed.start
+    description: When the clip was filmed.
+    status: open
+    candidates:
+      - value: 12 July 2022 (DVIDS date field; Bellingcat)
+        refs:
+          - doc-sasc-2023-04-19-middle-east-clip
+          - doc-bellingcat-2023-10-24-middle-east-balloon
+      - value: 2022 (AARO slide)
+        refs:
+          - doc-aaro-2023-04-19-sasc-slides
+      - value: '''some years ago'' (Kirkpatrick, April 2023, p. 17)'
+        refs:
+          - doc-sasc-2023-04-19-aaro-hearing-transcript
+    next_step: A case file or the video's own metadata. The hearing record carries the same conflict (cf-hearing-2023-04-middle-east-date).
+  - id: cf-me-mq9-place
+    record: evt-middle-east-mq9-sphere-2022
+    field: location
+    description: Where the clip was filmed.
+    status: open
+    candidates:
+      - value: Middle East, no country (AARO)
+        refs:
+          - doc-aaro-2023-04-19-sasc-slides
+          - doc-aaro-2024-official-uap-imagery-page
+      - value: Northeast of Deir ez-Zor, Syria (Bellingcat)
+        refs:
+          - doc-bellingcat-2023-10-24-middle-east-balloon
+      - value: Over Mosul, Iraq (Belgrade News)
+        refs:
+          - doc-belgradenews-2023-04-21-orb-over-iraq
+    related_analyses:
+      - ana-bellingcat-2023-middle-east-balloon
+    next_step: Check Bellingcat's matched ground features independently. A 2016 'Mosul' sphere image is a separate
+      item that circulates beside this clip.
+  - id: cf-me-mq9-motion
+    record: evt-middle-east-mq9-sphere-2022
+    field: features.motion
+    description: Whether the object's apparent speed is its own.
+    status: open
+    candidates:
+      - value: Appears to move quickly (press descriptions)
+        refs:
+          - doc-globalnews-2023-04-20-flying-orb
+          - doc-hotair-2023-04-24-skeptics-struggle-sphere
+      - value: Apparent speed may be parallax; it may be drifting or still (Bellingcat; Metabunk members)
+        refs:
+          - doc-bellingcat-2023-10-24-middle-east-balloon
+          - doc-metabunk-2023-04-middle-east-sphere-thread
+      - value: Not parallax alone (one Metabunk member)
+        refs:
+          - doc-metabunk-2023-04-middle-east-sphere-thread
+    related_analyses:
+      - ana-bellingcat-2023-middle-east-balloon
+      - ana-metabunk-2023-04-middle-east-balloon-parallax
+    next_step: The drone's altitude, speed and heading, which are redacted.
+open_questions:
+  - id: oq-me-mq9-data
+    question: What were the drone's altitude, speed, heading and camera angle, and is there longer footage?
+    records:
+      - rpt-2022-07-12-middle-east-mq9-sphere
+      - doc-sasc-2023-04-19-middle-east-clip
+  - id: oq-me-mq9-aaro-status
+    question: Has AARO resolved or closed the case since 2023? No resolution report was found.
+    records:
+      - ana-kirkpatrick-2023-04-middle-east-unresolved
+      - doc-aaro-2024-official-uap-imagery-page
+  - id: oq-me-mq9-other-sightings
+    question: What are the other 'metallic orb' observations in the region that the AARO slide mentions, and who reported
+      this one?
+    records:
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-vice-2023-04-19-metallic-orb
+claims_ledger:
+  - claim: The object cannot be identified from the released video.
+    status_as_written: AARO position (April 2023)
+    refs:
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-aaro-2024-official-uap-imagery-page
+  - claim: The object showed no enigmatic technical capability.
+    status_as_written: AARO, April-May 2023
+    refs:
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-vice-2023-05-31-orbs-all-over-world
+  - claim: The object is no more than about 0.43 m across.
+    status_as_written: Bellingcat measurement, not independently checked here
+    refs:
+      - doc-bellingcat-2023-10-24-middle-east-balloon
+  - claim: The object is a balloon.
+    status_as_written: Offered as possible by Bellingcat and Metabunk members; not shown
+    refs:
+      - doc-bellingcat-2023-10-24-middle-east-balloon
+      - doc-metabunk-2023-04-middle-east-sphere-thread
+  - claim: The clip was filmed over Mosul, Iraq.
+    status_as_written: Press only (one outlet read)
+    refs:
+      - doc-belgradenews-2023-04-21-orb-over-iraq
+narrative_drift:
+  - topic: Date
+    earliest: '''Some years ago'' (testimony) beside ''2022'' (slide), 19 Apr 2023'
+    later: 12 July 2022 on DVIDS, then in press and in Bellingcat
+    refs:
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-sasc-2023-04-19-middle-east-clip
+      - doc-bellingcat-2023-10-24-middle-east-balloon
+  - topic: Place
+    earliest: '''Middle East'' (AARO, 19 Apr 2023)'
+    later: '''Over Mosul, Iraq'' (Belgrade News, 21 Apr 2023); northeast of Deir ez-Zor, Syria (Bellingcat, Oct 2023)'
+    refs:
+      - doc-aaro-2023-04-19-sasc-slides
+      - doc-belgradenews-2023-04-21-orb-over-iraq
+      - doc-bellingcat-2023-10-24-middle-east-balloon
+  - topic: Description
+    earliest: '''apparent spherical object'' (testimony, 19 Apr 2023)'
+    later: '''metallic orb'' in headlines the same day; ''flying orb'' that zips over houses (20 Apr)'
+    refs:
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-vice-2023-04-19-metallic-orb
+      - doc-globalnews-2023-04-20-flying-orb
+    note: The AARO slide itself uses 'metallic orb' for other observations in the region (as quoted by Vice).
+  - topic: What it shows
+    earliest: One unresolved case with little data (April 2023)
+    later: '''a typical example of the thing that we see most of'' (31 May 2023)'
+    refs:
+      - doc-sasc-2023-04-19-aaro-hearing-transcript
+      - doc-vice-2023-05-31-orbs-all-over-world
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
