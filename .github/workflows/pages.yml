@@ -1,0 +1,54 @@
+name: pages
+
+# Builds the public website (https://xenograph.org) from the records on main and deploys it to GitHub Pages.
+# Releases land on main, so every release republishes the site. See docs/HOWTO_website.md.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push waits rather than cancelling one already deploying.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  SITE_URL: https://xenograph.org
+  SITE_DOMAIN: xenograph.org
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r site/requirements.txt
+      - name: Build the site
+        run: python site/build_site.py --out build/site --base-url "$SITE_URL"
+      - name: Check the site
+        run: python site/check_site.py --base-url "$SITE_URL"
+      - name: Custom domain
+        run: echo "$SITE_DOMAIN" > build/site/CNAME
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

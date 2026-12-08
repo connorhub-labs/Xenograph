@@ -2,6 +2,11 @@
 
 This file is for AI agents and language models that read, query, summarize or extend Xenograph. It is also served as `llms.txt`.
 
+**Website.** The public website is https://xenograph.org (rebuilt from `main` on every push; its `/llms.txt` is this
+file plus a site map). It is a generated view of this repository: read and cite the records, not the pages. Page URLs
+are `https://xenograph.org/records/<record-id>/` (':' in an ID becomes '-'), with JSON for events, collections, topics
+and claims under `/data/`. How it is built and deployed: [docs/HOWTO_website.md](docs/HOWTO_website.md).
+
 ## 1. Keep observation and interpretation apart
 
 - A **report** (`data/reports/`) says what was reported. It holds no verdict, no credibility score and no "resolved" flag.
@@ -249,8 +254,8 @@ select medium, availability_status, depth, count(*) from documents where medium 
  group by 1, 2, 3 order by 1, 2;
 ```
 
-The Books and media list ([docs/books-and-media.md](docs/books-and-media.md), `/media/` and `/data/media.json` on the
-website) is the readable version: every book, film, broadcast, video and podcast with its depth, what cites it and its
+The Books and media list ([docs/books-and-media.md](docs/books-and-media.md), [/media/](https://xenograph.org/media/) and
+`/data/media.json` on the website) is the readable version: every book, film, broadcast, video and podcast with its depth, what cites it and its
 write-up in `docs/sources/` if it has one.
 
 Event and collection write-ups (`docs/events/`, `docs/collections/`) are readable summaries; the records win if the two

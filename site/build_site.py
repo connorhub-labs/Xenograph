@@ -13,7 +13,9 @@ Nothing is hard-coded per event or collection: new ones, records and categories 
 Usage:
   python site/build_site.py [--out DIR] [--base-url URL] [--repo-url URL] [--release TAG] [--data DIR]
 
-Defaults: --out build/site (gitignored), --base-url https://xenograph.org,
+Defaults: --out build/site (gitignored), --base-url $XENOGRAPH_BASE_URL or https://xenograph.org (the public
+site; only absolute URLs use it: canonical links, Open Graph tags, JSON-LD, sitemap.xml, robots.txt, llms.txt;
+every in-site link is root-relative, so a copy served elsewhere, such as the private preview, still works),
 --repo-url https://github.com/connorhub-labs/Xenograph, --release = contents of VERSION.
 Dependencies: Python 3.11+, pyyaml, markdown (pip install markdown). No JavaScript in the output.
 """
@@ -34,6 +36,7 @@ import yaml
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_BASE_URL = os.environ.get("XENOGRAPH_BASE_URL") or "https://xenograph.org"
 HF_URL = "https://huggingface.co/datasets/xenograph-org/xenograph"
 CC_BY = "https://creativecommons.org/licenses/by/4.0/"
 FONTS = ("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600"
@@ -469,6 +472,11 @@ class Site:
 <title>{E(full_title or (title + SEP + "The Xenograph"))}</title>
 <meta name="description" content="{E(first_sentence(desc, 300))}">
 <link rel="canonical" href="{E(url)}">
+<meta property="og:site_name" content="The Xenograph">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(first_sentence(desc, 300))}">
+<meta property="og:url" content="{E(url)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2142,7 +2150,8 @@ def read_version():
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=os.path.join(REPO, "build", "site"))
-    ap.add_argument("--base-url", default="https://xenograph.org")
+    ap.add_argument("--base-url", default=DEFAULT_BASE_URL,
+                    help="absolute URL the site is published at (default: $XENOGRAPH_BASE_URL or https://xenograph.org)")
     ap.add_argument("--repo-url", default="https://github.com/connorhub-labs/Xenograph")
     ap.add_argument("--release", default=None, help="release tag shown and used in citations (default: VERSION)")
     ap.add_argument("--data", default=os.path.join(REPO, "data"))

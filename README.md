@@ -2,6 +2,8 @@
 
 An open archive of UFO/UAP records, the links between them, and analyses of them. It is built so that people and AI systems can search and analyze the record without conclusions built into the data.
 
+Browse it at **[xenograph.org](https://xenograph.org)**, the public website built from this repository.
+
 - **Reports** record what was reported, with the source wording kept apart from normalized values.
 - **Analyses** hold interpretations (identification hypotheses, official evaluations, reassessments, data-quality notes). Each one is attributed, has a method, and ties every claim to evidence.
 - **Documents** are the case files, articles, letters and books the records cite. Each has an availability status (see [SOURCING.md](SOURCING.md)).
@@ -64,6 +66,9 @@ No checkout needed for reading: the same tables are on Hugging Face as Parquet p
 
 ## Website
 
+The public site is **https://xenograph.org**, served by GitHub Pages and rebuilt from `main` on every push
+(`.github/workflows/pages.yml`; build, deployment and DNS are in [docs/HOWTO_website.md](docs/HOWTO_website.md)).
+
 `site/build_site.py` turns the records into a static website (home, a page per category with its encounter events,
 a page per event and its narrative, a **Hearings & briefings** section listing proceedings with a page each, short
 placeholder pages for stubs and a stubs index (stubs are listed apart from compiled events everywhere), a **Popular** section at the top of the home page (edit `site/featured.yaml`), a **Collections** section with an index and a page per collection and its narrative, a page
@@ -87,10 +92,14 @@ it, and a link to its write-up page (`/media/sources/<slug>/`, from `docs/source
 the list through its `medium` (terms in `schema/vocab/medium.yaml`; `kind: book` counts as a book).
 
 ```
-pip install pyyaml markdown
+pip install -r site/requirements.txt
 python site/build_site.py        # writes build/site/ (gitignored); options: --out, --base-url, --repo-url, --release
 python site/check_site.py        # builds into a temp folder; checks links, the AI-agent box, wording and privacy
 ```
+
+`--base-url` (default `https://xenograph.org`, or `$XENOGRAPH_BASE_URL`) only sets the absolute URLs: canonical links,
+Open Graph tags, JSON-LD, `sitemap.xml`, `robots.txt` and `llms.txt`. Links inside the site are root-relative, so the
+same build also works served from another host (such as a private preview).
 
 Event categories (`category` on an event) are terms in `schema/vocab/category.yaml`; a category with no events shows
 as "Planned" on the home page.
