@@ -1,27 +1,212 @@
 id: evt-lydd-alitalia-near-miss-1991-04-21
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Alitalia airliner near miss over Kent (Lydd), 21 April 1991
 category: uap
+region: Over Kent near Lydd, England
 period:
-  start:
-    as_written: on the evening of 21 April 1991
-    value: '1991-04-21'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-tna-2008-10-highlights-guide
-    note: October 2008 highlights guide.
-description: 'An Italian MD-80 airliner carrying 57 passengers, bound for Heathrow, reported an unidentified ''missile''
-  passing it near Lydd, Kent; papers in DEFE 24/1953/1, opened October 2008. Not compiled yet: these details come
-  only from the records that mention it.'
+  start: '1991-04-21'
+  end: '1991-04-21'
 referenced_by:
   - col-tna-mod-ufo-files
   - doc-tna-2008-10-highlights-guide
   - doc-tna-defe-24-1953-1
   - doc-bbc-2008-10-20-airliner-near-miss-with-ufo
-members: {}
+members:
+  reports:
+    - rpt-1991-04-21-lydd-alitalia-md80
+  documents:
+    - doc-tna-defe-24-1953-1
+    - doc-caa-1991-04-21-occurrence-reports-91-01151
+    - doc-alitalia-1991-04-22-near-collision-report-form
+    - doc-mod-caa-1991-05-correspondence-alitalia-sighting
+    - doc-mato-1991-07-16-missile-type-object
+    - doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+    - doc-hansard-1991-05-14-alitalia-near-miss
+    - doc-magonia-1994-09-brookesmith-screen-memories
+    - doc-tna-2008-10-highlights-guide
+    - doc-bbc-2008-10-20-airliner-near-miss-with-ufo
+    - doc-kentonline-2008-10-20-airline-pilot-near-miss
+    - doc-skytg24-2008-10-21-difesa-inglese-archivi-ufo
+    - doc-telegraph-2008-10-21-italian-pilot-near-miss
+  people:
+    - person:achille-zaghetti
+    - group:alitalia-1991-04-21-copilot
+    - person:peter-brookesmith
+  analyses:
+    - ana-mod-1991-05-06-not-a-british-missile
+    - ana-independent-1991-05-06-target-missile-or-balloon
+    - ana-mato-1991-07-16-identity-not-confirmed
+    - ana-brookesmith-1994-alitalia-estimates
+timeline:
+  - when: 21 Apr, 19:58 UTC
+    start: 1991-04-21T19:58Z
+    what: The Alitalia crew report a missile-like object; the controller notes a primary target.
+    records:
+      - rpt-1991-04-21-lydd-alitalia-md80
+    sources:
+      - ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+        strength: verified_primary
+  - when: 22 Apr
+    start: '1991-04-22'
+    what: The supervisor's report and the captain's near-collision form are completed.
+    sources:
+      - ref: doc-alitalia-1991-04-22-near-collision-report-form
+        strength: verified_primary
+  - when: 5-6 May
+    start: '1991-05-06'
+    what: Press reports a CAA investigation; the MoD says nothing was fired.
+    records:
+      - ana-mod-1991-05-06-not-a-british-missile
+      - ana-independent-1991-05-06-target-missile-or-balloon
+    sources:
+      - ref: doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+        strength: verified_primary
+  - when: 10 May
+    start: '1991-05-10'
+    what: The CAA passes the investigation to Military Air Traffic Operations.
+    sources:
+      - ref: doc-mod-caa-1991-05-correspondence-alitalia-sighting
+        strength: verified_ocr_or_transcription
+  - when: 14 May
+    start: '1991-05-14'
+    what: A Commons written answer says it was almost certainly not a missile.
+    records:
+      - ana-mod-1991-05-06-not-a-british-missile
+    sources:
+      - ref: doc-hansard-1991-05-14-alitalia-near-miss
+        strength: verified_ocr_or_transcription
+  - when: 16 Jul
+    start: '1991-07-16'
+    what: MATO reports the identity not confirmed and proposes closure.
+    records:
+      - ana-mato-1991-07-16-identity-not-confirmed
+    sources:
+      - ref: doc-mato-1991-07-16-missile-type-object
+        strength: verified_primary
+  - when: 20 Oct 2008
+    start: '2008-10-20'
+    what: The National Archives releases the file; wide press coverage.
+    sources:
+      - ref: doc-bbc-2008-10-20-airliner-near-miss-with-ufo
+        strength: verified_primary
+conflicts:
+  - id: cf-lydd-time
+    record: rpt-1991-04-21-lydd-alitalia-md80
+    field: observed.start
+    description: Local time of the sighting.
+    status: open
+    candidates:
+      - value: 19:58-20:00 on the aviation forms, which use UTC
+        refs:
+          - doc-caa-1991-04-21-occurrence-reports-91-01151
+          - doc-alitalia-1991-04-22-near-collision-report-form
+      - value: 9 p.m. (British Summer Time)
+        refs:
+          - doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+      - value: around 8 or 9 p.m.
+        refs:
+          - doc-telegraph-2008-10-21-italian-pilot-near-miss
+  - id: cf-lydd-size
+    record: rpt-1991-04-21-lydd-alitalia-md80
+    field: features.size
+    description: Length of the object as given by the captain.
+    status: open
+    candidates:
+      - value: about 3 m
+        refs:
+          - doc-alitalia-1991-04-22-near-collision-report-form
+          - doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+      - value: about 5 m
+        refs:
+          - doc-caa-1991-04-21-occurrence-reports-91-01151
+  - id: cf-lydd-duration
+    record: rpt-1991-04-21-lydd-alitalia-md80
+    field: observed.duration
+    description: How long it was in view.
+    status: open
+    candidates:
+      - value: 3 to 4 seconds
+        refs:
+          - doc-alitalia-1991-04-22-near-collision-report-form
+      - value: about 5 seconds
+        refs:
+          - doc-caa-1991-04-21-occurrence-reports-91-01151
+  - id: cf-lydd-geometry
+    record: rpt-1991-04-21-lydd-alitalia-md80
+    field: features.altitude
+    description: Where it passed relative to the airliner.
+    status: open
+    candidates:
+      - value: about 1,000 ft higher
+        refs:
+          - doc-alitalia-1991-04-22-near-collision-report-form
+          - doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+      - value: about 300 m to the right
+        refs:
+          - doc-skytg24-2008-10-21-difesa-inglese-archivi-ufo
+          - doc-telegraph-2008-10-21-italian-pilot-near-miss
+open_questions:
+  - id: oq-lydd-radar
+    question: Was the primary radar target the object the crew saw? The captain was told of it 10 NM behind; no
+      source read settles the link.
+    records:
+      - doc-caa-1991-04-21-occurrence-reports-91-01151
+      - doc-mod-caa-1991-05-correspondence-alitalia-sighting
+  - id: oq-lydd-tv-child
+    question: Was the 14-year-old's reported low-flying missile on television connected? A CAA note says no attempt
+      had then been made to link it.
+    records:
+      - doc-mod-caa-1991-05-correspondence-alitalia-sighting
+  - id: oq-lydd-closure
+    question: Did the CAA publish a final conclusion after July 1991?
+    records:
+      - doc-mato-1991-07-16-missile-type-object
+  - id: oq-lydd-ufo-research
+    question: What did BUFORA's investigation, Timothy Good's account and Italian researchers record? None of these
+      was read directly.
+    records:
+      - doc-magonia-1994-09-brookesmith-screen-memories
+claims_ledger:
+  - claim: Both pilots saw a missile-like object pass above the airliner.
+    status_as_written: Captain's signed form the next day; co-pilot's sighting known through the captain
+    refs:
+      - doc-alitalia-1991-04-22-near-collision-report-form
+      - doc-caa-1991-04-21-occurrence-reports-91-01151
+  - claim: Radar tracked the object.
+    status_as_written: A primary target was noted; its identity with the object was not established in what was
+      read
+    refs:
+      - doc-caa-1991-04-21-occurrence-reports-91-01151
+      - doc-mod-caa-1991-05-correspondence-alitalia-sighting
+  - claim: It was a missile from the Lydd ranges.
+    status_as_written: Ruled out by the MoD (small-arms ranges)
+    refs:
+      - ana-mato-1991-07-16-identity-not-confirmed
+      - ana-mod-1991-05-06-not-a-british-missile
+narrative_drift:
+  - topic: passing geometry
+    earliest: '22 April 1991 form: opposite track, about 1,000 ft higher.'
+    later: '2008 interviews: about 300 m to the right.'
+    refs:
+      - doc-alitalia-1991-04-22-near-collision-report-form
+      - doc-skytg24-2008-10-21-difesa-inglese-archivi-ufo
+      - doc-telegraph-2008-10-21-italian-pilot-near-miss
+  - topic: shape
+    earliest: '1991: very like a missile, round, light brown.'
+    later: '2008: a sort of cigar, like a fighter''s fuel tank.'
+    refs:
+      - doc-alitalia-1991-04-22-near-collision-report-form
+      - doc-skytg24-2008-10-21-difesa-inglese-archivi-ufo
+      - doc-telegraph-2008-10-21-italian-pilot-near-miss
+  - topic: status
+    earliest: 'July 1991: identity not confirmed; to be treated like other UFO reports.'
+    later: '2008: described by David Clarke as the most impressive UFO incident the MoD investigated.'
+    refs:
+      - doc-mato-1991-07-16-missile-type-object
+      - doc-kentonline-2008-10-20-airline-pilot-near-miss
+write_up: docs/events/lydd-alitalia-1991.md
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

@@ -154,7 +154,7 @@ The CDR printout's cover sheet for the release counts the uncorrelated returns (
 
 On 5 March 1987 Steucke held a press conference and issued release 87-09 (`doc-faa-1987-03-05-news-release-87-09`, read on the image). It says the FAA was "unable to confirm the event". The release says a second radar target near the 747 was "not another aircraft" but "a split radar return" from the 747. The controllers had thought there might be another aircraft "because of the dual radar targets", but the United jet saw nothing else. The FAA, Steucke said, had pursued the case only as operator of the air traffic system. In a separate note he said it had not tried to work out what the crew saw from "stars, planets, magnetic fields, angle of view", and would not (`ana-faa-1987-03-05-split-return`).
 
-The same handout described other reports, which are recorded as stubs:
+The same handout described other reports, which have their own records:
 
 - the captain's report of 11 January 1987 on flight "#628". About 240 nm north of Nenana he asked the centre to record his description, in Japanese, of irregular pulsating lights and "a large black chunk" five miles ahead. At the FAA interview he said they were probably village lights changed by ice crystals in a temperature inversion, and the FAA agreed (`evt-jal628-alaska-1987-01-11`);
 - the Alaska Airlines 737 of 29 January (`evt-alaska-airlines-53-mcgrath-1987-01-29`);

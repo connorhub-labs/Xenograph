@@ -19,7 +19,7 @@ The site's banner, dated 22 March, announced that more than 350 cases were alrea
 - Jacques Patenet, the head of GEIPAN, called the opening a world first. The United States, he said, releases such information case by case, while CNES was making all of it available.
 - One person was working full time to put the rest online by the end of the year.
 - About a quarter of the files online were class D.
-- The 800 statements about the 5 November 1990 re-entry of a rocket fragment, which AFP calls proven, had been grouped into one file. That raised the unresolved share, earlier estimated at 14% (stub `evt-france-reentry-1990-11-05`).
+- The 800 statements about the 5 November 1990 re-entry of a rocket fragment, which AFP calls proven, had been grouped into one file. That raised the unresolved share, earlier estimated at 14% (`evt-france-reentry-1990-11-05`).
 
 AP gave different figures (`doc-ap-2007-03-24-french-space-agency-ufo-files`):
 

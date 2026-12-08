@@ -8,8 +8,8 @@ Being in the collection is not a finding about a file. Views on the files and on
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
-| Documents | 277 | 220 located, 51 verified, 5 verified_ocr, 1 secondary_only |
-| Events | 7 | 3 stubs, 4 compiled |
+| Documents | 277 | 221 located, 51 verified, 4 verified_ocr, 1 secondary_only |
+| Events | 7 | 1 stubs, 6 compiled |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |
@@ -71,7 +71,7 @@ Nineteen files (DEFE 24/1926-1957, not continuous), 1986-1992.
 - Abduction letters and a crop-circle sample sent to the MoD. (`doc-tna-2008-10-highlights-guide`)
 
 - **Records listed (files and documents about the release):** 21 (19 located, 2 verified)
-- **Events with files in this release (1):** `evt-lydd-alitalia-near-miss-1991-04-21`
+- **Events with files in this release (2):** `evt-lydd-alitalia-near-miss-1991-04-21`, `evt-belfast-airport-1989-12`
 - **Coverage:** `doc-bbc-2008-10-20-airliner-near-miss-with-ufo`
 
 ### R03: Release 3 (March 2009), 2009-03-21 (7 files in the publisher's count)
@@ -232,10 +232,10 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Case | File | Event |
 |---|---|---|
-| Rendlesham Forest, December 1980 | DEFE 24/1948/1 (R04) | `evt-rendlesham-forest-1980-12` |
-| Alitalia near miss over Lydd, Kent, 21 April 1991 | DEFE 24/1953/1 (R02) | `evt-lydd-alitalia-near-miss-1991-04-21` (stub) |
-| Lights over central England and RAF Cosford, 30-31 March 1993 | DEFE 24/2086/1 (R04) | `evt-cosford-1993-03-31` (stub) |
-| Report near Belfast Airport, December 1989 | DEFE 24/1938/1 (R03) | `evt-belfast-airport-1989-12` (stub) |
+| Rendlesham Forest, December 1980 | DEFE 24/1948/1 (R04) | `evt-rendlesham-forest-1980-12` (stub) |
+| Alitalia near miss over Lydd, Kent, 21 April 1991 | DEFE 24/1953/1 (R02) | `evt-lydd-alitalia-near-miss-1991-04-21` |
+| Lights over central England and RAF Cosford, 30-31 March 1993 | DEFE 24/2086/1 (R04) | `evt-cosford-1993-03-31` |
+| Report near Belfast Airport, December 1989 | DEFE 24/1938/1 (R03) | `evt-belfast-airport-1989-12` |
 | Crash of an RAF Lightning F6, 8 September 1970 | DEFE 24/1972/1 (R04) | `evt-lightning-f6-crash-1970-09-08` (stub) |
 | House of Lords debate, 18 January 1979 | DEFE 24/2032/1 (R07) | `evt-lords-ufo-debate-1979-01-18` (full) |
 

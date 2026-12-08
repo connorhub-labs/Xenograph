@@ -1,0 +1,112 @@
+id: rpt-1991-04-21-lydd-alitalia-md80
+record_type: report
+source: document
+source_ref:
+  document: doc-alitalia-1991-04-22-near-collision-report-form
+  also:
+  - ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+  - ref: doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+  - ref: doc-mato-1991-07-16-missile-type-object
+category: aerial
+observed:
+  start:
+    value: 1991-04-21T19:58Z
+    as_written: '1958'
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+    note: Aviation forms use UTC (about 20:58 British Summer Time). See cf-lydd-time.
+  duration:
+    status: conflicting
+    candidates:
+    - value: 3-4 seconds
+      as_written: about 3-4 seconds
+      origin: source_text
+      ref: doc-alitalia-1991-04-22-near-collision-report-form
+    - value: about 5 seconds
+      as_written: about 5 seconds
+      origin: source_text
+      ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+location:
+  as_written: between CLIFF and the Lydd VOR, Kent
+  verbatim: false
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+  note: The captain's form gives about 30 NM south of Biggin; the supervisor about 6 miles west of Lydd.
+witnesses:
+  count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-alitalia-1991-04-22-near-collision-report-form
+  kind:
+  - pilot
+  people:
+  - ref: person:achille-zaghetti
+    role: witness
+    origin: press
+    source: doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+  - ref: group:alitalia-1991-04-21-copilot
+    role: witness
+    origin: source_text
+    source: doc-alitalia-1991-04-22-near-collision-report-form
+features:
+  shape:
+  - term: elongated_cylinder
+    source_term: similar missile
+    detail: Missile-like; the form also says round shape; no exhaust flame.
+    origin: source_text
+    ref: doc-alitalia-1991-04-22-near-collision-report-form
+  motion:
+  - term: passing_over_observer_reported
+    detail: Crossed on an opposite track, above the airliner.
+    origin: source_text
+    ref: doc-alitalia-1991-04-22-near-collision-report-form
+  size:
+    status: conflicting
+    candidates:
+    - value: about 3 m
+      origin: source_text
+      ref: doc-alitalia-1991-04-22-near-collision-report-form
+    - value: about 5 m
+      origin: source_text
+      ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+  altitude:
+    value: about 1,000 ft above flight level 222
+    as_written: higher than us about 1000 ft
+    status: known
+    origin: source_text
+    ref: doc-alitalia-1991-04-22-near-collision-report-form
+sensors:
+- kind: radar
+  status: known
+  detail: London control noted a primary target in the reported position; the supervisor described it as behind
+    the airliner, tracking northeast; the captain was told 10 NM behind.
+  refs:
+  - ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+  - ref: doc-alitalia-1991-04-22-near-collision-report-form
+details:
+- text: The object was light brown, like a desert colour.
+  origin: source_text
+  ref: doc-alitalia-1991-04-22-near-collision-report-form
+  verification: verified
+- text: The captain shouted a warning to the co-pilot, who looked out and also saw it.
+  origin: source_text
+  ref: doc-alitalia-1991-04-22-near-collision-report-form
+  verification: verified
+- text: No separation was lost under air traffic rules as recorded, and no avoiding action was given.
+  origin: source_text
+  ref: doc-caa-1991-04-21-occurrence-reports-91-01151
+  verification: verified
+summary: The captain of an Alitalia MD80 descending through flight level 222 over Kent on 21 April 1991 reported
+  a light brown, missile-like object passing above in the opposite direction; the co-pilot also saw it, and London
+  control noted a primary radar target.
+privacy:
+  names_removed: true
+  note: The co-pilot is not named. The captain is publicly tied to the case.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
