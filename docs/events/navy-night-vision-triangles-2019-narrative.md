@@ -22,7 +22,7 @@ destroyers that month are in `evt-southern-california-navy-swarms-2019-07`.
 
 Bray introduced the example as progress in resolving a limited number of cases, using a video and an image taken years
 apart in different areas (`doc-hpsci-2022-05-17-uap-hearing-transcript`, p. 16). Of the first he said it showed what appeared to be triangles, some flashing,
-recorded several years ago off the U.S. coast, while the ship observed a number of small unmanned systems; the
+recorded several years ago off the U.S. coast, while the vessel observed a number of small unmanned systems; the
 triangles stayed unresolved for several years. Of the second he said that, several years later and off a different
 coast, personnel again in a swarm recorded an image through goggles and an SLR camera, and that this time other Navy
 assets also observed unmanned systems (`doc-hpsci-2022-05-17-uap-hearing-transcript`, pp. 16-17; `rpt-us-navy-second-night-vision-triangle-image`). He said two similar encounters supplied enough data
@@ -31,13 +31,13 @@ to draw the conclusion, and that this is not always so (`doc-hpsci-2022-05-17-ua
 Rep. Adam Schiff asked whether the working assessment was commercial drones appearing as triangles. Bray answered that
 it was some type of unmanned system and that the light source resolves into a triangle through the goggles onto the
 camera. Asked whether a drone had been flown to reproduce the effect, he said the task force was aware of studies that
-had done so (`doc-hpsci-2022-05-17-uap-hearing-transcript`, pp. 29-30). The testimony does not use the word "bokeh", names no ship or night, and does not say
+had done so (`doc-hpsci-2022-05-17-uap-hearing-transcript`, pp. 29-30). The testimony does not use the word "bokeh", names no vessel or night, and does not say
 who operated the systems.
 
 ## The Department's posting
 
 The clip appeared on DVIDS the same afternoon as "Navy 2019 West Coast", 53 seconds long. Its description says Bray
-shared a video from July 2019 capturing multiple objects, first identified as UAP, harassing Navy ships in exercises
+shared a video from July 2019 capturing multiple objects, first identified as UAP, harassing Navy vessels in exercises
 off Southern California ("Sothern" in the original), and that data from other sightings led to their being
 reclassified as unmanned aerial systems (`doc-dvids-2022-05-17-navy-2019-west-coast`). The same wording is in the archived page of 18 May 2022. The page's
 location field reads undisclosed. This is more specific than the spoken testimony. Only the page and its poster frame
