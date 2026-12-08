@@ -9,7 +9,7 @@ Being in the collection is not a finding about a case. GEIPAN's classes, and vie
 |---|---|---|
 | Releases | 26 | 1560 files in the publisher's counts |
 | Documents | 26 | 26 verified |
-| Events | 2 | 1 stubs, 1 compiled |
+| Events | 2 |  |
 | Analyses | 3 | 3 different authors |
 | People | 5 |  |
 | Conflicts | 6 | 6 open |
@@ -275,4 +275,4 @@ All six are open.
 ## 6. Events linked so far
 
 - `evt-trans-en-provence-1981-01`: the landing report Patenet singled out, now compiled (case page `doc-geipan-1981-01-00849-case-page`).
-- `evt-france-reentry-1990-11-05` (stub): about 800 statements grouped into one case.
+- `evt-france-reentry-1990-11-05`: about 800 statements grouped into one case.
