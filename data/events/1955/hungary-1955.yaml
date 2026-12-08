@@ -1,24 +1,192 @@
 id: evt-hungary-1955
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Hungary, 1955 (report)
+title: 'Hungary, 1955: a letter from Budapest about "flying saucers" (CIA report of 1956)'
 category: uap
-period:
-  start:
-    as_written: '1955'
-    value: '1955'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-cia-uap-018
-description: 'A report; the catalog says: "A 1955 report on a UFO sighting in Hungary." Place: Hungary. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+region: Budapest, Hungary
 referenced_by:
   - col-pursue
+  - doc-pursue-cia-uap-013
   - doc-pursue-cia-uap-018
-members: {}
+description: A CIA information report of 17 April 1956 passes on a letter from Budapest, received in November 1955, about
+  weeks of public excitement over fast "flying saucers", with a sketch of a line from Budapest to Moscow. It is the only
+  account found; no observation is described first-hand.
+period:
+  start: 1955-10
+  end: 1955-12
+write_up: docs/events/hungary-1955.md
+members:
+  reports:
+    - rpt-1955-11-budapest-niece-letter
+  documents:
+    - doc-pursue-cia-uap-013
+    - doc-pursue-cia-uap-018
+    - doc-cia-1954-11-02-hungarian-radio-saucers
+    - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+    - doc-ufomg-2016-08-19-budapest-letter
+    - doc-cseppek-2020-07-13-ufok-magyarorszagon
+    - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+    - doc-telex-2026-06-13-budapest-moszkva
+    - doc-dailynewshungary-2026-06-13-budapest-moscow
+    - doc-disclosureordeath-2026-cia-uap-013
+  people:
+    - anon:hungary-1955-letter-writer
+    - anon:hungary-1955-letter-recipient
+  analyses:
+    - ana-cia-1956-04-17-hungary-letter-unevaluated
+    - ana-uapfiles-2026-hungary-letter-press-rumour
+    - ana-oveges-peto-1954-saucer-stories-hungarian-radio
+timeline:
+  - when: 30 October 1954
+    start: '1954-10-30'
+    what: Hungarian Home Service broadcasts a discussion treating saucer stories as natural phenomena and political hysteria.
+    records:
+      - ana-oveges-peto-1954-saucer-stories-hungarian-radio
+    sources:
+      - ref: doc-cia-1954-11-02-hungarian-radio-saucers
+        strength: verified_primary
+  - when: Autumn 1955
+    start: 1955-10
+    what: The weeks of excitement the letter describes; no days are given.
+    records:
+      - rpt-1955-11-budapest-niece-letter
+    sources:
+      - ref: doc-pursue-cia-uap-018
+        strength: verified_primary
+  - when: November 1955
+    start: 1955-11
+    what: The recipient has the letter (date acquired and date of information on the CIA form).
+    records:
+      - rpt-1955-11-budapest-niece-letter
+    sources:
+      - ref: doc-pursue-cia-uap-018
+        strength: verified_primary
+  - when: 17 April 1956
+    start: '1956-04-17'
+    what: CIA distributes information report 00-B-93674, marked unevaluated.
+    records:
+      - ana-cia-1956-04-17-hungary-letter-unevaluated
+    sources:
+      - ref: doc-pursue-cia-uap-013
+        strength: verified_primary
+  - when: 19 August 2016
+    start: '2016-08-19'
+    what: A UFO news site reposts the CIA page as a Budapest string of sightings.
+    sources:
+      - ref: doc-ufomg-2016-08-19-budapest-letter
+        strength: verified_primary
+  - when: 13 February 2020
+    start: '2020-02-13'
+    what: A Hungarian site gives October 1955, a north-east to south-west course and 12,000 km/h, with no source.
+    sources:
+      - ref: doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+        strength: verified_primary
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: The Department of War releases two copies of the report, one with the translated letter (PURSUE release 3).
+    sources:
+      - ref: doc-pursue-cia-uap-018
+        strength: verified_primary
+  - when: 13 June 2026
+    start: '2026-06-13'
+    what: Hungarian news sites report the file.
+    sources:
+      - ref: doc-telex-2026-06-13-budapest-moszkva
+        strength: verified_primary
+conflicts:
+  - id: cf-hu55-translation
+    record: rpt-1955-11-budapest-niece-letter
+    field: details
+    description: The same CIA file carries two English renderings of the letter passage.
+    status: open
+    candidates:
+      - value: 'Report p. 1: so-called flying saucers glossed as rockets; the recipient has surely heard from the papers'
+        refs:
+          - doc-pursue-cia-uap-018
+      - value: 'Full translation p. 2: so-called saucers as heavenly phenomena; a redacted person has surely seen them or
+          read about them'
+        refs:
+          - doc-pursue-cia-uap-018
+    next_step: The Hungarian original (photostat said to be in the CIA Library) would settle the wording.
+  - id: cf-hu55-direction
+    record: rpt-1955-11-budapest-niece-letter
+    field: features.motion
+    description: The direction of travel.
+    status: open
+    candidates:
+      - value: 'sketch: a line from Budapest to Moscow, labelled a suspected course'
+        refs:
+          - doc-pursue-cia-uap-018
+      - value: from the direction of Moscow toward Budapest (2015 blog)
+        refs:
+          - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - value: north-east to south-west over Hungary (2020 site, no source)
+        refs:
+          - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+    next_step: Contemporary Hungarian press for October-December 1955.
+open_questions:
+  - id: oq-hu55-newspapers
+    question: Which newspapers had carried the story and the 12,000 km per hour figure, as the letter says?
+    records:
+      - rpt-1955-11-budapest-niece-letter
+    next_sources:
+      - doc-pursue-cia-uap-018
+  - id: oq-hu55-sketch
+    question: Who drew the sketch, and what do its circles stand for? The report says it came with the letter; the translation
+      page does not mention it.
+    records:
+      - rpt-1955-11-budapest-niece-letter
+    next_sources:
+      - doc-pursue-cia-uap-018
+  - id: oq-hu55-bluebook
+    question: Is the Blue Book index entry for Hungary, November 1955 (report bluebook-1955-11-hungary) connected? Its case
+      file has not been opened and it is not linked to this event.
+    records:
+      - rpt-1955-11-budapest-niece-letter
+    next_sources:
+      - doc-nara-t1206-roll-24
+claims_ledger:
+  - claim: Objects were seen over Hungary at 12,000 km per hour.
+    status_as_written: A second-hand statement in a private letter that gives no observer, instrument or date; passed on
+      as unevaluated.
+    refs:
+      - doc-pursue-cia-uap-018
+  - claim: The objects flew between Budapest and Moscow.
+    status_as_written: The sketch is labelled as a suspected course; no observation along the route is described.
+    refs:
+      - doc-pursue-cia-uap-018
+  - claim: Scientists were studying the objects.
+    status_as_written: Said in the letter; no scientific body, name or finding has been located.
+    refs:
+      - doc-pursue-cia-uap-018
+narrative_drift:
+  - topic: What the letter reports
+    earliest: Weeks of public excitement over so-called saucers (CIA report, 1956)
+    later: A string of sightings or a UFO wave (2016); several objects observed travelling between the capitals (2026)
+    refs:
+      - doc-pursue-cia-uap-018
+      - doc-ufomg-2016-08-19-budapest-letter
+      - doc-dailynewshungary-2026-06-13-budapest-moscow
+  - topic: The route
+    earliest: 'Sketch: suspected course, Budapest to Moscow'
+    later: From Moscow toward Budapest (2015); north-east to south-west (2020)
+    refs:
+      - doc-pursue-cia-uap-018
+      - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+  - topic: The month
+    earliest: Letter received November 1955
+    later: A formation in October 1955 (2020 site)
+    refs:
+      - doc-pursue-cia-uap-018
+      - doc-rejtelyek-szigete-2020-02-13-magyar-ufo-incidensek
+  - topic: Number of reports in the archive
+    earliest: One CIA report (1956), released with a more redacted copy long before
+    later: Two 2026 release files, catalogued as separate 1955 and 1956 items
+    refs:
+      - doc-pursue-cia-uap-013
+      - doc-pursue-cia-uap-018
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
