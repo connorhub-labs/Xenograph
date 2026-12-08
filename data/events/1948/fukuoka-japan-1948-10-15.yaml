@@ -1,24 +1,160 @@
 id: evt-fukuoka-japan-1948-10-15
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Fukuoka, Japan, 15 October 1948
+title: F-61 radar interceptions near Fukuoka, Japan, 15 October 1948
 category: uap
-period:
-  start:
-    as_written: October 15, 1948
-    value: '1948-10-15'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 69.
-description: 'Case 35 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 69). Not compiled yet:
-  these details come only from the records that mention it.'
-referenced_by:
-  - evt-house-ufo-symposium-1968-07-29
-  - doc-hssa-1968-07-29-symposium
-members: {}
+region: Sea north-west of Fukuoka, Kyushu, Japan
+period: {start: '1948-10-15', end: '1948-10-16', note: The interceptor searched until about 01:30.}
+description: The crew of a United States Air Force F-61 night fighter reported six attempts, within about ten minutes, to close
+  on a radar target or targets that each time drew away at high speed, and one sight of a short blunt-tailed silhouette against
+  moonlit cloud. Ground radar followed the interceptor only. Air Materiel Command recorded no apparent explanation; a Project
+  Grudge summary held that such remaining cases could be explained once psychological and physiological factors were counted.
+referenced_by: [evt-house-ufo-symposium-1968-07-29, doc-hssa-1968-07-29-symposium]
+write_up: docs/events/fukuoka-japan-1948-10-15.md
+members:
+  reports: [rpt-1948-10-15-fukuoka-f61-interceptions]
+  documents: [doc-bluebook-1948-10-15-fukuoka-case-file, doc-ruppelt-1956-report-on-ufos, doc-hssa-1968-07-29-symposium,
+    doc-hynek-1977-hynek-ufo-report, doc-patrickgross-fukuoka-1948-casebook, doc-nicap-1948-chronology-sighting-list]
+  people: [person:oliver-hemphill, person:barton-halter, person:j-allen-hynek, person:james-mcdonald, person:edward-ruppelt,
+    person:patrick-gross]
+  analyses: [ana-315airdiv-1949-fukuoka-radar-warning, ana-hynek-1949-grudge-incident-183, ana-amc-1949-grudge-incident-183,
+    ana-grudge-1949-psychological-factors-remainder, ana-aws-1949-incident-183-balloon-check, ana-mcdonald-1968-case-35-fukuoka]
+timeline:
+  - when: 15 October 1948, 23:05 local
+    start: '1948-10-15T23:05+09:00'
+    what: The F-61 crew makes the first radar contact and begins six interception attempts lasting about ten minutes.
+    records: [rpt-1948-10-15-fukuoka-f61-interceptions]
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: 16 October 1948, about 01:30
+    start: '1948-10-16T01:30+09:00'
+    what: The interceptor ends its search of the area without further contact.
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: 26 October 1948
+    start: '1948-10-26'
+    what: A Far East Air Forces message about the radar sighting, as cited in the later request.
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: 9 November 1948
+    start: '1948-11-09'
+    what: Air Materiel Command asks for further investigation, including whether the object was evading radar or passing through
+      null zones.
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: 28 January 1949
+    start: '1949-01-28'
+    what: Hemphill and Halter sign separate statements.
+    records: [rpt-1948-10-15-fukuoka-f61-interceptions]
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: 28 February to April 1949
+    start: '1949-02-28'
+    what: The 315th Air Division answers and the file is passed up through Fifth Air Force and Far East Air Forces.
+    records: [ana-315airdiv-1949-fukuoka-radar-warning]
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: '1949'
+    start: '1949-05-11'
+    what: The Air Weather Service sends balloon-check comments (covering letter dated 11 May); Hynek and Air Materiel Command comment
+      for Project Grudge.
+    records: [ana-aws-1949-incident-183-balloon-check, ana-hynek-1949-grudge-incident-183, ana-amc-1949-grudge-incident-183]
+    sources: [{ref: doc-bluebook-1948-10-15-fukuoka-case-file, strength: verified_primary}]
+  - when: '1956'
+    start: '1956'
+    what: Ruppelt's book gives a short account.
+    sources: [{ref: doc-ruppelt-1956-report-on-ufos, strength: verified_ocr_or_transcription}]
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents the case to the House committee.
+    records: [ana-mcdonald-1968-case-35-fukuoka]
+    sources: [{ref: doc-hssa-1968-07-29-symposium, strength: verified_ocr_or_transcription}]
+  - when: '1977'
+    start: '1977'
+    what: Hynek retells it in The Hynek UFO Report, with Halter's statement.
+    sources: [{ref: doc-patrickgross-fukuoka-1948-casebook, strength: secondary_only}]
+conflicts:
+  - id: cf-fuk-first-geometry
+    record: rpt-1948-10-15-fukuoka-f61-interceptions
+    field: features.motion
+    description: From which side the first interception was made.
+    status: open
+    candidates:
+      - {value: 'A head-on interception (Hemphill, 28 January 1949)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+      - {value: 'From the rear of the target (Halter; 315th Air Division)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+  - id: cf-fuk-first-range
+    record: rpt-1948-10-15-fukuoka-f61-interceptions
+    field: details
+    description: Range of the first radar pickup.
+    status: open
+    candidates:
+      - {value: '10 miles (Grudge narrative; McDonald, as quoted)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file, doc-patrickgross-fukuoka-1948-casebook]}
+      - {value: 'Five miles (Halter)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+  - id: cf-fuk-closest-approach
+    record: rpt-1948-10-15-fukuoka-f61-interceptions
+    field: details
+    description: How close the interceptor came before the target drew away.
+    status: open
+    candidates:
+      - {value: 'Within about 12,000 feet (Grudge narrative; 315th Air Division; Halter)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+      - {value: 'About 400 yards each time (McDonald, as quoted by Gross)', refs: [doc-patrickgross-fukuoka-1948-casebook]}
+  - id: cf-fuk-ground-radar
+    record: rpt-1948-10-15-fukuoka-f61-interceptions
+    field: details
+    description: How well ground radar held the interceptor while recording no target.
+    status: open
+    candidates:
+      - {value: 'Only periodically, as it flew in and out of permanent ground returns (narrative; McDonald)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file, doc-hssa-1968-07-29-symposium]}
+      - {value: 'In sight throughout the sighting (Air Materiel Command opinion)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+    related_analyses: [ana-amc-1949-grudge-incident-183, ana-mcdonald-1968-case-35-fukuoka]
+  - id: cf-fuk-object-count
+    record: rpt-1948-10-15-fukuoka-f61-interceptions
+    field: features.object_count
+    description: How many objects were involved.
+    status: open
+    candidates:
+      - {value: 'Possibly six', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+      - {value: 'More than two', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+      - {value: 'From two to six (Hynek 1977, as quoted)', refs: [doc-patrickgross-fukuoka-1948-casebook]}
+  - id: cf-fuk-case-number
+    record: evt-fukuoka-japan-1948-10-15
+    field: description
+    description: The number the case carries.
+    status: open
+    candidates:
+      - {value: 'Project Grudge incident 183 (the file; a project card marked 181 and a page on incident 181, a different report, are filmed with it)', refs: [doc-bluebook-1948-10-15-fukuoka-case-file]}
+      - {value: 'Blue Book unknown 218 (Gross; NICAP)', refs: [doc-patrickgross-fukuoka-1948-casebook, doc-nicap-1948-chronology-sighting-list]}
+open_questions:
+  - id: oq-fuk-radar-review
+    question: Did any radar specialist review the speeds and accelerations, as Hynek asked? None is in the file as filmed.
+    records: [ana-hynek-1949-grudge-incident-183]
+  - id: oq-fuk-other-aircraft
+    question: What flight and unit records survive for the 68th Fighter Squadron and the two radar sites for that night? The file says
+      schedules were checked with negative results.
+    next_sources: [doc-bluebook-1948-10-15-fukuoka-case-file]
+  - id: oq-fuk-japanese-press
+    question: Was anything reported in the Japanese or military press? None was found.
+claims_ledger:
+  - claim: The target reached about 1,200 mph.
+    status_as_written: The radar observer's estimate from seven miles in about twenty seconds, on three passes; a form gives 200 to 1,200.
+    refs: [doc-bluebook-1948-10-15-fukuoka-case-file]
+  - claim: The object was seen as well as tracked.
+    status_as_written: The pilot reported one silhouette (third target) and one fleeting glance (fourth); the radar observer saw only the scope.
+    refs: [doc-bluebook-1948-10-15-fukuoka-case-file]
+  - claim: Ground radar confirmed the object.
+    status_as_written: It did not; ground radar recorded the interceptor only.
+    refs: [doc-bluebook-1948-10-15-fukuoka-case-file]
+  - claim: The case is officially unidentified.
+    status_as_written: Air Materiel Command gave no apparent explanation; later compilers list it as a Blue Book unknown.
+    refs: [ana-amc-1949-grudge-incident-183, doc-patrickgross-fukuoka-1948-casebook]
+narrative_drift:
+  - topic: Shape and finish
+    earliest: '1949 file: short stubby body, rear cut off sharply, dull or dark finish (sketch).'
+    later: 'Ruppelt: like a rifle bullet; NICAP list: shaped like a dirigible with a flat bottom, translucent.'
+    refs: [doc-bluebook-1948-10-15-fukuoka-case-file, doc-ruppelt-1956-report-on-ufos, doc-nicap-1948-chronology-sighting-list]
+  - topic: Top speed
+    earliest: '1949: about 1,200 mph, an estimate.'
+    later: 'NICAP list: about 1,500 mph.'
+    refs: [doc-bluebook-1948-10-15-fukuoka-case-file, doc-nicap-1948-chronology-sighting-list]
+  - topic: Closest approach
+    earliest: '1949: within about 12,000 feet.'
+    later: 'McDonald as quoted by Gross: about 400 yards.'
+    refs: [doc-bluebook-1948-10-15-fukuoka-case-file, doc-patrickgross-fukuoka-1948-casebook]
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
