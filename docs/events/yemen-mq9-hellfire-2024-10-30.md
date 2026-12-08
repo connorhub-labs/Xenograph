@@ -46,9 +46,9 @@ Named in their public roles: Rep. Eric Burlison (`person:eric-burlison`), Rep. A
 ## 4. Documents and how they were read
 
 - **Read directly:** the govinfo HTML of the hearing transcript (Burlison's introduction, Knapp's comments, the replay and Luna's questions; page numbers from the existing record), the TMZ item, the Barbi abstract and HTML full text, and CENTCOM's October and November 2024 release listings.
-- **Read from saved text in a delegated pass, key facts rechecked here:** NBC, The War Zone, ABC, CBS, Fox, the New York Post (via AOL), Newsweek, Gizmodo (with the X caption), Futurism, IFLScience, Just the News, Complex, Interesting Engineering, SOFX, The National News Desk, Vice, Avi Loeb's Medium post, and both Metabunk threads (seven and two pages). Rechecked here: the dates, the X caption, the Pentagon replies, the "LRD LASE DES" text, West's range figures and the 70 x 25 cm size.
+- **Read from saved text in a research pass, key facts rechecked here:** NBC, The War Zone, ABC, CBS, Fox, the New York Post (via AOL), Newsweek, Gizmodo (with the X caption), Futurism, IFLScience, Just the News, Complex, Interesting Engineering, SOFX, The National News Desk, Vice, Avi Loeb's Medium post, and both Metabunk threads (seven and two pages). Rechecked here: the dates, the X caption, the Pentagon replies, the "LRD LASE DES" text, West's range figures and the 70 x 25 cm size.
 - **Not read this time:** the Washington Times article (blocked; the earlier record's reading stands), the USA Today original syndicated by AOL (404), the TMZ Live video segment, the Weaponized episode Knapp mentioned, and X itself.
-- **Not viewed:** the clip. A copy is held in the archive copy from the hearing job. Its description here comes from the transcript and from the press and forum descriptions.
+- **Not viewed:** the clip. A copy is held (not published). Its description here comes from the transcript and from the press and forum descriptions.
 
 ## 5. Analyses
 

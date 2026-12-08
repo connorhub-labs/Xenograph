@@ -42,7 +42,7 @@ Not read:
 - the books (Faded Giant, UFOs and Nukes);
 - James Carlson's paper;
 - the Wall Street Journal article of June 2025;
-- the Great Falls and Lewistown newspapers of March 1967 and August 1996 (leads in the research log).
+- the Great Falls and Lewistown newspapers of March 1967 and August 1996 (leads noted during compilation).
 
 ## 2. Reports
 
@@ -87,7 +87,7 @@ The Belt truck driver is named in the Blue Book file and in some later articles.
 ## 4. Documents and how they were read
 
 - **The 2001 release** (`doc-usaf-2001-06-14-malmstrom-foia-release`, 87 pages):
-  - A delegated pass read it page by page from extracted images.
+  - A delegated research pass read it page by page from extracted images.
   - Xenograph rechecked these pages on the image: the Q1 pages 32-34 and 38 (also through CUFON's 1995 copies), Q2 PDF p. 37 and Q4 p. 58.
   - Each quarterly volume has its own record: `doc-341smw-1967-q1-history`, `doc-341smw-1967-q2-history`, `doc-341smw-1967-q3-history`, `doc-341smw-1967-q4-history`, `doc-341smw-1968-q1-history`.
 - **Cited but not released:** the engineering report of 23 March 1967 (`doc-oeit-1967-03-23-echo-engineering-report`) and OOAMA's interim report of 2 June 1967 (`doc-ooama-1967-06-02-oone-01787-interim-report`). Both are `known_unlocated`.
@@ -101,7 +101,7 @@ The Belt truck driver is named in the Blue Book file and in some later articles.
 - **Blue Book Belt file:** pages 1-3 and 5 read; pages 4 and 6-8 not read.
 - **CUFON article:** read in its 1996 version (Internet Archive capture of February 1999) and its 2000 update (capture of October 2000; the 2003 and 2005 captures checked for the date).
 - **Hastings, NICAP, Hebert, Sheaffer, West, Skeptoid, CBS and PR Newswire:** read as web text.
-- **Metabunk thread:** read in a delegated pass.
+- **Metabunk thread:** read by an automated fetch tool.
 - **Wall Street Journal (2025) and Calgary Herald (2023):** paywalled; only quotations and opening lines read.
 
 ## 5. Analyses

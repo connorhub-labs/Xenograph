@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Before | The Army studied it under a 2019 cooperative agreement with To The Stars (CRADA 19-15). AARO contracted ORNL in 2022, and ORNL delivered a summary in April 2024. AARO's historical report of March 2024 had already called it terrestrial (`doc-aaro-2024-historical-record-vol1`, pp. 8-9, 32-33). |
 | After | The Army closed the agreement on 10 October 2024 (`doc-army-2024-10-10-crada-19-15-closeout`). The Wall Street Journal's 2025 account (`doc-wsj-2025-06-21-scrap-metal`) adds Lockheed Skunk Works testing. |
 
-Xenograph's the archive copy (not public) holds copies of both papers, the historical report, the Army close-out and about 45 press, forum and background pages, under `evidence/aaro-ornl-specimen-2024/`.
+Local evidence copies (not published) include copies of both papers, the historical report, the Army close-out and about 45 press, forum and background pages.
 
 ## 2. What the papers say (pages)
 

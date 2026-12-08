@@ -175,7 +175,7 @@ basis:
   - {kind: distance, detail: "~50–60 mi (computed once coordinates are set)"}
   - {kind: description_similarity, detail: "colored glowing lights near swampy ground"}
 method: manual
-author: xenograph-maintainer
+author: xenograph
 ```
 
 Deliberately **not** `possible_same_occurrence`: different nights, different places. (Superseded in the records by `lnk-se-michigan-march-1966-wave`, §8.)
@@ -386,7 +386,7 @@ What this does and doesn't settle:
 
 ### 7.3 Satellites (Echo 1 and Echo 2)
 
-Source: Space-Track.org historical orbit records (gp_history), fetched 5 Dec 2026; raw records kept in the archive copy only (Space-Track terms). Predictions with Skyfield's SGP4. Passes listed if the satellite rose above 10°.
+Source: Space-Track.org historical orbit records (gp_history), fetched 5 Dec 2026; raw records kept locally only (Space-Track terms). Predictions with Skyfield's SGP4. Passes listed if the satellite rose above 10°.
 
 **Data limitation:** Space-Track has **no records for either satellite between late February and mid-April 1966**. Every prediction below comes from a record about a month away, so each was run twice: forward from the last February record and backward from the first April record. Where the two agree, the pass is reasonably well constrained; where they disagree, it's unresolved.
 
@@ -564,12 +564,12 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Detroit News, 25 Mar 1966, p.1-A, "Radar Picks Up 'Something' as Sky Phantoms Return" | Newspapers.com image 1382624194 | **verified** (page image). Source of the radar story: Oakland County deputies say Selfridge officers told them they had "something on the radar" near Milford about midnight but wouldn't say if it was identified (`cf-independence-radar`). Washtenaw deputies and Hynek watched a light near Delhi 45 min after an 8:30 p.m. call on 24 Mar (probably the Scio Twp river report's night). |
 | The Blade (Toledo), 25 Mar 1966, p.3 | Newspapers.com image 1208902561 | **verified** (page image). Adrian College astronomer Robert Victor: Milan photo = Moon + Venus (`ana-victor-1966-milan-photo`); the department photographer says Fitzpatrick told him he used the Moon as a reference point; Chicago Daily News: Hynek, before the conference, convinced there was "a light of some sort" in the swamp; Lucas County, Ohio deputies' midnight sighting 24 Mar (airport radar saw nothing). |
 | The Monroe Evening News, 23 & 25 Mar 1966, p.1 | Newspapers.com images 1281309066, 1281309835 | **verified** (page images). Grand Beach family's 18 and 24 Mar sightings (`rpt-1966-03-18-monroe-photo`); AP: the Oakland sheriff's dispatcher quoted Selfridge as having the object on radar but unable to identify it. Flint Journal 21 Mar p.1 (image 1102744870) located, probably the UPI story; not read. |
-| Detroit News, 14 & 23 Mar; Lansing State Journal, 26 Mar | Newspapers.com images 1383565863, 1382621894, 208559546 | **verified** (read in a delegated pass). AP 14 Mar: ~3:30–5:30 a.m., Howell patrolman put them at 10,000 ft+; 23 Mar staff: Monroe-area photo (`rpt-1966-03-18-monroe-photo`), Van Horn "some type of vehicle", ~20 ft; LSJ all wire. |
+| Detroit News, 14 & 23 Mar; Lansing State Journal, 26 Mar | Newspapers.com images 1383565863, 1382621894, 208559546 | **verified** (delegated reading). AP 14 Mar: ~3:30–5:30 a.m., Howell patrolman put them at 10,000 ft+; 23 Mar staff: Monroe-area photo (`rpt-1966-03-18-monroe-photo`), Van Horn "some type of vehicle", ~20 ft; LSJ all wire. |
 | Ann Arbor News, 21 Apr 1966, "Area UFO Followed By Trouble" | AADL Old News (OCR) | **verified.** Harassment of the Mannors; shotguns; shape now "pyramid-shaped" with red, blue, white lights (drift, §13). |
 | Ann Arbor News, 17 Feb 1983, "Dexter Man's Passing Recalls UFO Sighting" (Treml) | AADL Old News (OCR) | **verified.** ~8:30 p.m.; brown "quilted" sphere-like object; Hunawill at Quigley-Brand; errors vs 1966: Hillsdale "70 miles", binoculars "more than an hour", press conference "March 26" (§13). |
 | Ann Arbor News, 31 Mar 1966, "Saucer Theories Swamping Sheriff's Office"; 17 Feb 1967, "Flying Objects Reported" | AADL Old News (OCR) | **verified.** Context only: theories mailed in (flares on balloons, kites, a fraternity "spaceport"); a separate Feb 1967 flap at EMU with lighted balloons, the setting of the candle-bag photo. |
 | The Michigan Daily, 22–30 Mar 1966 (6 items: Heffer 22 Mar; news briefs 23, 27, 30 Mar; Glebe 24 Mar; AP 26 Mar) | Bentley Historical Library, Michigan Daily Digital Archives (free, OCR) | **verified** (OCR). 22 Mar: students drove to the farm, one fiddled in the swamp; Harvey found no burnt or flattened grass and nothing on a Geiger counter; similar Dexter-area sightings "the previous Tuesday and Thursday" (15, 17 Mar); a report near the same spot over five years earlier; Hunawill: object ~1,000 ft above his car, joined by four others. 23 Mar: Vivian spoke with Harvey Monday night (21 Mar); AF said on 22 Mar it was calling in Hynek. 24 Mar: Prof. Bidelman's Peach Mountain radio-telescope reflection idea (`ana-bidelman-1966-radio-telescope`); Det. Capt. Rosenau's balloons-with-railroad-flares idea (`ana-rosenau-1966-balloon-flares`); Hynek HQ at Selfridge "yesterday" (23 Mar, vs UPI's 22 Mar). 26 Mar (AP): Hynek interviewed "almost a week"; study limited to the two mass sightings. 27 Mar: the Fuller Rd light of 25 Mar (Grenier). |
-| The Pontiac Press, 14 Mar – 31 May 1966 | Oakland University, OUR@Oakland (free issue PDFs; text kept in the archive copy) | **verified_ocr** (text layer). Nearly all wire; staff stories on Oakland County sightings 25, 28, 31 Mar (`rpt-1966-03-24-independence-twp`, `-26-`, `rpt-1966-03-30-avon-twp`). 25 Mar: first claim in the wave of a Selfridge radar track (Independence Twp, 24 Mar); same page dates the Milan photo 16 Mar and gives Mannor as 46 (47 elsewhere). 26 Mar AP: Van Horn says no flares were involved; Mrs. Mannor says Hynek is "all wrong". 16 May AP: 17 girls. |
+| The Pontiac Press, 14 Mar – 31 May 1966 | Oakland University, OUR@Oakland (free issue PDFs; text kept locally) | **verified_ocr** (text layer). Nearly all wire; staff stories on Oakland County sightings 25, 28, 31 Mar (`rpt-1966-03-24-independence-twp`, `-26-`, `rpt-1966-03-30-avon-twp`). 25 Mar: first claim in the wave of a Selfridge radar track (Independence Twp, 24 Mar); same page dates the Milan photo 16 Mar and gives Mannor as 46 (47 elsewhere). 26 Mar AP: Van Horn says no flares were involved; Mrs. Mannor says Hynek is "all wrong". 16 May AP: 17 girls. |
 | Ford press releases and letters, Mar–Oct 1966 | Ford Library, Box D9 | **verified.** 28 Mar release calls swamp gas "flippant" and requests hearings; cites UPI report of 40 witnesses incl. 12 police. |
 
 ### Located (exact copy known, not yet read in full)
@@ -631,7 +631,7 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
   - **Hillsdale, MI 1959** (covers Slayton Arboretum)
   - **Pinckney, MI 1965** (covers the area ~5 mi NW of Dexter village, where the Mannor farm was)
   - **Dexter, MI 1964**
-- **Prepared:** georeferenced crops are in the archive copy at a local archive copy
+- **Prepared:** georeferenced crops are kept locally (not published).
 - **Examined 5 Dec 2026 (map symbols read from the crops):**
   - **Hillsdale 1959, at the arboretum point (41.9354, -84.6278):** a small pond, wooded ground to the east, a dotted trail line, and **marsh symbols along a small stream** running north-east from the low ground just north of the point, below the college blocks on the higher ground. A wooded hollow with a marshy drainage: Van Horn's "park" and the AF's "swampy depression" can both describe it. The map does not settle whether the glow was marsh gas; it only shows wet ground was there.
   - **Pinckney 1965, Quigley & Brand Rds:** south and south-east of the corner, open fields, then a **band of mapped marsh along a creek running SW–NE with a branch**, then wooded patches. This matches the witness sketch in the case file (p.148, §14a): fence and corn field by the corner, woods, two creeks, then the spot. The "swamp" in the 1966 Dexter reports is real mapped marsh, about a quarter to half a mile from the corner (distance read off the crop; measure on the georeferenced sheet before quoting).
@@ -743,7 +743,7 @@ Independence counts, not repetition. "Independent" means a separate first-hand o
 
 ### 14a. Pictures examined (5 Dec 2026)
 
-Every page of the Blue Book case file (Project 10073, 172 pp, ufoscans.com mirror of the NARA microfilm) was looked at. Copies and page renders are kept in the archive copy under `a local archive copy` (`bluebook-10073.pdf`, `pages/`, contact sheets `sheet-all-1..4.jpg`). The file holds **no original photographs**; its pictures are drawings, sketch maps, plotting maps and press clippings.
+Every page of the Blue Book case file (Project 10073, 172 pp, ufoscans.com mirror of the NARA microfilm) was looked at. Copies and page renders are kept locally (not published) (`bluebook-10073.pdf`, `pages/`, contact sheets `sheet-all-1..4.jpg`). The file holds **no original photographs**; its pictures are drawings, sketch maps, plotting maps and press clippings.
 
 | Case-file page | What it is | Who made it | What can be read | Status |
 |---|---|---|---|---|
@@ -758,7 +758,7 @@ Every page of the Blue Book case file (Project 10073, 172 pp, ufoscans.com mirro
 
 ### 14b. Pictures found on the web (5 Dec 2026)
 
-Copies kept in the archive copy under `evidence/dexter1966/web/`.
+Local copies are kept (not published).
 
 | Item | Where | What it shows | Status |
 |---|---|---|---|

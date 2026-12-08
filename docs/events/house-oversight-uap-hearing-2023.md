@@ -148,7 +148,7 @@ The DoD Inspector General's UAP evaluation (`doc-dodig-2024-01-24-uap-evaluation
 
 ## 7. Source register
 
-Thirty-eight documents. Evidence copies (about 150 files, listed in `INDEX.tsv`: file, source URL, bytes, sha256, date retrieved) are in the archive copy at `a local archive copy`; the committee's YouTube video is in the archive copy under `a local archive copy`. Newspaper page images stay on A local copy (Newspapers.com) and are never committed.
+Thirty-eight documents. Evidence copies (about 150 files, listed in `INDEX.tsv`: file, source URL, bytes, sha256, date retrieved) are kept locally (not published), as is the committee's YouTube video. Newspaper pages were read via Newspapers.com; page images are never committed.
 
 | Document | Date | Availability |
 |---|---|---|

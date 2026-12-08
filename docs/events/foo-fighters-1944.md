@@ -78,7 +78,7 @@ The extracts give times without a zone. The 415th flew from Dijon, then Ochey; t
 
 **Located or known only (not read):** the New York Times page images of 14 December 1944 and 2 January 1945 (`doc-nyt-1945-01-02-balls-of-fire-stalk`), the Washington Star of 6 July 1947 (known from Keyhoe), Ottinger's 1952 letter, the G-2 Periodic Report No. 67 and Lindell's 1991 interviews. The books (Chester 2007, Rendall 2021, Stenhoff 1999, Vesco) and Vinacke's 1946 report are listed as pointers only.
 
-**Newspapers.com:** no pages were supplied for this event. The the archive copy's newspaper-page was empty when checked.
+**Newspapers.com:** no pages were supplied for this event. 
 
 **Not found:** no article on foo fighters by Greg Bishop turned up in the searches made. Ruppelt's book (Gutenberg text, searched) does not use the term "foo fighter".
 

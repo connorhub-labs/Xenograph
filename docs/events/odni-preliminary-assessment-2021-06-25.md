@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Before | The Navy's standardized reporting from March 2019, which the Air Force adopted in November 2020 (p. 4). The task force was established on 14 August 2020 (`doc-dod-2020-08-14-uaptf-establishment`). Classified briefings to members of Congress took place in mid-June 2021. |
 | After | AOIMSG was established on 23 November 2021 (`doc-dod-2021-11-23-hicks-memo-aoimsg`), and AARO in July 2022. |
 
-The archive copy holds copies of the report (identical to the intelligence.gov copy), both Hicks memos, the Kirby statement, the Senate report language and about 100 press and response pages, under `evidence/odni-2021-preliminary/`.
+Local copies are kept of the report (identical to the intelligence.gov copy), both Hicks memos, the Kirby statement, the Senate report language and about 100 press and response pages.
 
 ## 2. What the report says (pages)
 

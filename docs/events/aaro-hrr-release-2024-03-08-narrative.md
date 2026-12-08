@@ -43,7 +43,7 @@ The report is attributed to AARO in `ana-aaro-2024-hrr-vol1-findings`. In summar
 - **Programs.** A programs section runs from Project SAUCER to AARO. It gives Project Blue Book's count as 12,618 sightings, 1947-1969 (p. 18), and covers AAWSAP/AATIP, for which $22 million was appropriated in fiscal 2008 and 2010 at the direction of Senator Harry Reid (p. 22).
 - **Roswell.** The Roswell section restates the Air Force and GAO conclusions; it is recorded on the Roswell event as `ana-aaro-2024-roswell-review`.
 
-A delegated pass searched the report for names often raised in these debates (MJ-12, Holloman, Skinwalker Ranch, Bigelow, Grusch, Elizondo) and found none. That is the delegated pass's search, not a reading of every page here.
+A delegated research pass searched the report for names often raised in these debates (MJ-12, Holloman, Skinwalker Ranch, Bigelow, Grusch, Elizondo) and found none. That is a delegated search, not a reading of every page here.
 
 The report's own limit is part of the analysis: Volume I stops at 31 October 2023, so anything AARO heard later, including through its secure reporting form, was outside it.
 

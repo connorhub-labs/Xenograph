@@ -30,7 +30,3 @@ skeptic analysis found) / academic 0. Nothing from Soviet or Russian records was
 |---|---|---|
 | `ana-greenewald-2020-sary-shagan-threat-framing` | John Greenewald | part of a long-running concern at military sites |
 | `ana-pursueufotracker-2026-sary-shagan-candidates` | PURSUE UFO Tracker | a plume is a candidate, not established |
-
-## Evidence
-
-`a local archive copy`.

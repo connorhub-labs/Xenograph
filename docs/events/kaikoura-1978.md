@@ -62,7 +62,7 @@ The main primary is the NZDF file AIR 1080/6/897 Volume 1 (`doc-nzdf-2010-air-10
 | `doc-grant-1979-statement-argosy-flight`, Dennis Grant's statement | OCR text |
 | `doc-dcas-1979-minute-4-1979`, `doc-rnzaf-1979-03-22-cole-letter` (AIR 39/3/3 Vols 2 and 3) | OCR text |
 | Press, 27 Dec 1978, 3 and 4 Jan 1979, 4 Sep 1980 | Papers Past OCR text (Wayback copies); page images not seen |
-| Press, 23 Dec 1978 to 1 May 1979: 60 Papers Past items captured by the archive (see section 12) | Papers Past OCR text; page images not seen |
+| Press, 23 Dec 1978 to 1 May 1979: 60 Papers Past items captured in a browser (see section 12) | Papers Past OCR text; page images not seen |
 | `doc-odt-2010-12-22-air-force-report-explains`, `doc-nzherald-2010-12-22-files-shine-light`, `doc-abc-2010-12-22-nz-military-releases-ufo-files`, `doc-nzherald-2018-12-15-crew-remember-ufo`, `doc-rnz-2021-officials-couldnt-explain-kaikoura-lights` | saved pages, read here |
 | `doc-ireland-2000-ghost-squid-boats`, New Zealand Skeptic 57 | OCR made here of the scanned issue |
 | Newshub 2008 and 2017, the Leonard Lee article, 1964.co.nz, UFOCUS NZ, Wikipedia, Maccabee's 1980 Applied Optics reply | collector's notes only (`located`) |
@@ -119,7 +119,7 @@ The computed sea-level rise times agree with the DSIR's Table 1 (0331, 0316, 031
 
 ## 7. Conflicts
 
-REPORT.md (the collector's report in the archive copy) listed 19 candidate conflicts. Each was checked against the sources:
+REPORT.md (the collector's report) listed 19 candidate conflicts. Each was checked against the sources:
 
 | REPORT.md item | Outcome |
 |---|---|
@@ -175,7 +175,7 @@ New from the Papers Past fold-in:
 
 `doc-press-1979-02-28-venus-star-of-ufo-film` (title and index line only), `doc-rnzaf-1979-01-press-statement`, `doc-nzun-1979-01-dsir-un-briefing`, `doc-archivesnz-1979-ufo-affair-kaikoura`, `doc-wellington-atc-1978-12-31-tape`, `doc-fogarty-1978-12-31-tape`, `doc-crockett-1978-12-31-argosy-film`, `doc-tv1-1979-01-03-clarence-film`, `doc-bbc-1982-horizon-case-of-the-ufos`, `doc-maccabee-1979-applied-optics-photometric`, `doc-ireland-andrews-1979-applied-optics-comments`, `doc-maccabee-1980-applied-optics-reply`, `doc-startup-illingworth-1980-kaikoura-ufos`, `doc-fogarty-1982-lets-hope-theyre-friendly`, `doc-wood-1979-kaikoura-ufo-controversy`, `doc-newshub-2008-10-kaikoura-sighting-baffles`, `doc-newshub-2017-12-will-the-ufos-return`, `doc-nzherald-lee-lights-haunt-tv-producer`, `doc-1964-2024-05-04-kaikoura-ufos`, `doc-ufocusnz-2020-07-23-last-man-standing`, `doc-wikipedia-kaikoura-lights`, `doc-stuff-2017-cia-files-kaikoura`.
 
-Not used: Newspapers.com and the Press microfilm (excluded for this build); a phone browser; video and audio (the 31 December 1978 news report, the Horizon programme, the Argosy museum interviews).
+Not used: Newspapers.com and the Press microfilm (excluded for this compilation); video and audio (the 31 December 1978 news report, the Horizon programme, the Argosy museum interviews).
 
 ## 9. Timeline (NZDT)
 
@@ -205,7 +205,7 @@ The contemporary Press shows that some of the inflation started early. Startup's
 
 ## 12. The Papers Past fold-in (December 2026)
 
-The archive captured 60 Papers Past items from the Press (Christchurch), December 1978 to June 1979, from searches on "Kaikoura UFO", "U.F.O.", "Safe Air", "Fogarty", "Startup", "Argosy" and the like. All were read here in Papers Past's OCR text; no page images were seen. The Press's text is copyright, so the records hold summaries in our own words and short quotes, with Papers Past as the location.
+A later pass captured 60 Papers Past items from the Press (Christchurch), December 1978 to June 1979, from searches on "Kaikoura UFO", "U.F.O.", "Safe Air", "Fogarty", "Startup", "Argosy" and the like. All were read here in Papers Past's OCR text; no page images were seen. The Press's text is copyright, so the records hold summaries in our own words and short quotes, with Papers Past as the location.
 
 **What the Press printed first.** The Press of 23 December 1978 (`doc-press-1978-12-23-argosy-sightings-to-defence`), now read directly, is the first report of the 21 December sightings. Several claims appear there before any official record: Powell's "massive" white light with a red tinge; McNae's five strong targets "definitely above ground level"; the Blenheim Flight Service lights at 12.30 a.m.; Randle's call at 1.20 a.m.; Wellington's lights moving at about 2000 km/h and then hovering 30 minutes far offshore; and a fast radar return at 3.28 a.m. covering 24 km in 5 seconds. The RNZAF report later said the fast return had not been reported in the media. The Press of 2 January 1979 is the first with Startup's account of the light moving in front, above and below the plane, Grant's "about 70 km" of pacing, Causer's "scores" of targets and Christchurch radar's nil return. The Press of 3 and 4 January has the pilots' complaint that the TV edit was not as they saw it, and Startup's claim that Wellington radar was on the object as well.
 

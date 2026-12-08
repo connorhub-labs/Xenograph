@@ -26,7 +26,7 @@ The record covers the evening of 12 September 1952 and the reports that came out
 
 **Clock times.** None of the 1952 sources says whether its times are standard or daylight time. The Blue Book record card says 1930 EST, and the fireball data sheet in the same file says about 7:00 p.m. EST. The AP put the fireball over Baltimore at about 8 p.m. EDT, which is 7 p.m. EST. Values here are given as EST (UTC-5). At Flatwoods the Sun set at about 18:35 EST and civil twilight ended at 19:02. At 19:15 EST the Sun was 8.5 deg below the horizon, and no Moon was up all evening (`ctx-astro-1952-09-12-flatwoods`, from `context/sky_flatwoods1952.py`). Read as daylight time, 7:15 would have been before sunset. See `oq-flatwoods-clock-time`.
 
-**Privacy.** The boys were 10 to 14 and the guardsman 17, so all were minors in 1952. The 1952 press named every one of them; these records do not. In 1952 records they are "a boy, 14", "the guardsman" and so on (`group:flatwoods-1952-09-12-boys`, `anon:flatwoods-1952-09-12-guardsman`). Two of the boys later spoke publicly as adults: Fred May at the 2002 festival and in Feschino's interviews, and Neil Nunley in a recording Feschino released. They have records (`person:fred-may`, `person:neil-nunley`) only for what they said as adults. Kathleen May was an adult publicly tied to the case and is named. The guardsman is named in the research plan and in every 1952 story. No account from him as an adult was found, so he stays unnamed here (`anon:flatwoods-1952-09-12-guardsman`).
+**Privacy.** The boys were 10 to 14 and the guardsman 17, so all were minors in 1952. The 1952 press named every one of them; these records do not. In 1952 records they are "a boy, 14", "the guardsman" and so on (`group:flatwoods-1952-09-12-boys`, `anon:flatwoods-1952-09-12-guardsman`). Two of the boys later spoke publicly as adults: Fred May at the 2002 festival and in Feschino's interviews, and Neil Nunley in a recording Feschino released. They have records (`person:fred-may`, `person:neil-nunley`) only for what they said as adults. Kathleen May was an adult publicly tied to the case and is named. The guardsman is named in an earlier summary and in every 1952 story. No account from him as an adult was found, so he stays unnamed here (`anon:flatwoods-1952-09-12-guardsman`).
 
 ## 2. Reports
 
@@ -54,7 +54,7 @@ The record covers the evening of 12 September 1952 and the reports that came out
 
 ## 3. Documents and how they were read
 
-**Newspapers.com pages, read on the image** (downloaded by the archive; pointers only):
+**Newspapers.com pages, read on the image** (downloaded; pointers only):
 
 - `doc-salisburypost-1952-09-14-seven-report-seeing-monster`: the UP story of 13 Sept., Salisbury Sunday Post p. 2 ([image 1026813359](https://www.newspapers.com/image/1026813359/)). It also prints a quotation as "Mrs. Lemon said".
 - `doc-salisburypost-1952-09-14-sees-green-flying-saucer`: the Spencer, N.C., item on the same page.
@@ -130,6 +130,6 @@ These are not ranked. Each records what complicates its own hypothesis where a s
 ## 6. Notes for readers
 
 - **Blue Book.** The file as found holds a record card ("Was Meteorite"), a fireball data sheet annotated as a "typical meteorite (fireball) plot", and (per its compiler) clippings. An intelligence routing sheet of 3 Oct. 1952 about soil samples, filed with the Desvergers case, mentions Flatwoods. No investigation report was found. The case is not in Ruppelt's book.
-- **Deputy.** The research plan names a deputy, but no source read here names him (`oq-flatwoods-deputy`).
-- **Newspapers not yet read.** The Braxton Democrat and Braxton Central of September 1952, the Charleston Gazette and Daily Mail originals (read only as transcriptions), and the 227 wire-story hits of 14-20 Sept. noted in the archive's queue.
+- **Deputy.** An earlier outline names a deputy, but no source read here names him (`oq-flatwoods-deputy`).
+- **Newspapers not yet read.** The Braxton Democrat and Braxton Central of September 1952, the Charleston Gazette and Daily Mail originals (read only as transcriptions), and the 227 wire-story hits of 14-20 Sept. noted for a later search.
 - **Drawings.** The well-known drawing of the figure was made in New York for the 19 Sept. broadcast. It is not a witness sketch.

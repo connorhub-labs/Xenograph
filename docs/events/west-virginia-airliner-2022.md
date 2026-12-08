@@ -47,11 +47,11 @@ The LXJ359 pilot is unnamed in every source (`anon:wvairliner-2022-lxj359-pilot`
 - **Read on the page image:** the FAA FOIA release (`doc-faa-2022-05-09-foia-2022-06785-lxj359-mor`). Both MOR pages were rendered and read, because the text layer garbles the form. The MOR alert screenshot (`doc-faa-2022-04-22-zdc-mor-alert-lxj359`) was read on the image too. It came from an anonymous poster, and its summary matches the FAA's own MOR word for word.
 - **Read as clean text:** The Black Vault article (`doc-blackvault-2022-05-19-lxj359-kessel`, from the site's WordPress API), the Metabunk thread, the Michigan and Ohio Starlink stories, Spaceflight Now's launch report, Graves's Debrief article, Graves's written testimony (p. 4), the AIAA paper (both uploads) and the AirNav navaid page.
 - **Known only by quotation:** the Reddit post and its update (`doc-reddit-2022-04-23-faa-memo-ufo-sighting`, `secondary_only`). Reddit refused automated access and the Wayback Machine rate-limited the request.
-- **Located, not read:** the ATC recordings (`doc-faa-2022-lxj359-atc-audio`; YouTube uploads and a WAV, not downloaded under the job's no-audio rule).
+- **Located, not read:** the ATC recordings (`doc-faa-2022-lxj359-atc-audio`; YouTube uploads and a WAV, not downloaded audio being out of scope).
 - **Sought:** the final CEDAR MOR entry 150306662 (`doc-faa-2022-lxj359-cedar-mor-entry`).
 - **Checked, nothing found:** Graves did not raise the case in the oral hearing (the hearing's captions were searched). No NTSB record or later FAA statement turned up in web searches. No Newspapers.com pages were supplied for this event.
 
-Evidence copies are in `a local archive copy` (source list); records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

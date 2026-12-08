@@ -55,7 +55,7 @@ The record covers:
 
 ## 4. Documents and how they were read
 
-**Read on page images (Newspapers.com full pages downloaded by the archive; pointers only):**
+**Read on page images (Newspapers.com full pages downloaded; pointers only):**
 
 - Kentucky New Era (Hopkinsville), 22 Aug 1955, p. 1: `doc-kynewera-1955-08-22-twelve-little-men-probed` (staff story and house photograph).
 - Kentucky New Era, 23 Aug 1955, pp. 1 and 12: `doc-kynewera-1955-08-23-price-of-fame` (Joe Dorris, with Mrs. Lankford's account and photo), `doc-kynewera-1955-08-23-dim-view-space-story` (AP, astronomers; "green complexion"), `doc-kynewera-1955-08-23-inquiring-reporter` (street survey; "little green men").

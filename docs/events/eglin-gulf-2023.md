@@ -51,7 +51,7 @@ The pilot is unnamed in every source and is `anon:eglin-2023-01-26-pilot`. Named
 - **Known only by quotation:** von Rennenkampff's X post and Burchett's Project Unity interview (`secondary_only`).
 - **Not obtained:** the withheld video, the radar data, the pilot's initial report and the unredacted IIRs. No Newspapers.com pages were supplied for this event, and none were used beyond the existing PNJ and Tampa Bay Times records.
 
-Evidence copies are in `a local archive copy` (source list); records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

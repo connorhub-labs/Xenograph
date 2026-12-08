@@ -73,7 +73,7 @@ Related records, linked rather than repeated: `evt-wright-patterson-drones-2024-
 | `doc-jerseyjournal-2024-12-11-rules-for-flying-drones` | Newspapers.com page image (Jersey Journal, 11 Dec 2024, p. 4; the continuation page is missing) |
 | `doc-dailyrecord-2024-11-morris-drones`, `doc-app-2024-12-ocean-county-coast-guard`, `doc-starledger-2024-12-nj-drones` | newspaper leads, not read (known_unlocated / sought); the Daily Record of 15 Nov 2024, p. 6A, was checked and has no drone story |
 
-Eight Newspapers.com page images were read on the image: the 21 Nov Star-Ledger brief is the earliest print report read. Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLife, Flying, AVweb, The Hill, New Jersey Monitor, Inquirer and others) were read in full as saved text. Copyrighted pages are pointers only; local copies are in the archive copy. Video (TV interviews, Kim's and Hogan's videos, hearing video) was not reviewed (`oq-ecd-media-leads`).
+Eight Newspapers.com page images were read on the image: the 21 Nov Star-Ledger brief is the earliest print report read. Press articles (AP via WHYY, NBC, CBS, ABC, Fox News, NPR, The War Zone, DroneLife, Flying, AVweb, The Hill, New Jersey Monitor, Inquirer and others) were read in full as saved text. Copyrighted pages are pointers only; local copies are kept (not published). Video (TV interviews, Kim's and Hogan's videos, hearing video) was not reviewed (`oq-ecd-media-leads`).
 
 ## 4. Official statements in order
 

@@ -50,7 +50,7 @@ Brazel had been brought to the Roswell Daily Record late on the 8th by W. E. Whi
 
 The weather record shows thunder at Roswell on 1 July but none on 2-4 July (`ctx-wx-1947-06-07-roswell`); no 1947 source read so far mentions a storm in connection with the find.
 
-## Still open (phase 1)
+## Still open (first pass)
 
 - `oq-rw-release-text`: the original text of the 8 July release.
 - `oq-rw-wright-field`: whether any debris reached Wright Field.

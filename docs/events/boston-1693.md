@@ -56,7 +56,7 @@ Margaret Rule (`person:margaret-rule`) is a historical figure named in every sou
 - **Checked in part** (7 December 2026): Bancroft's sentence on Mather (1841 abridgment, p. 125); Silverman (1984) and Hansen (1969), their Margaret Rule passages only; the 1701 *Some Few Remarks* (preface signatures, pp. 35-38 and 50). Each document record lists the pages.
 - **Located, not read:** Mather's manuscript at the Massachusetts Historical Society (`doc-mather-1693-another-brand-manuscript`); Eire's *They Flew* (2023); Norton (2002), copyrighted and not read; the English Wikipedia article on Calef (fetch refused). **Known but not found:** the original signed testimonies (`doc-rule-1693-levitation-testimonies-originals`). **Sought:** Rosenthal's *Salem Story*.
 
-No Newspapers.com pages were supplied for this compilation and none were used; there were no newspapers in Boston in 1693. Evidence copies are in the archive copy under `boston1693/`; records hold pointers only.
+No Newspapers.com pages were supplied for this event and none were used; there were no newspapers in Boston in 1693. Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

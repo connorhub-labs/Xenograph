@@ -56,7 +56,7 @@ Kept as groups: the nine other deponents (`group:usovo-1982-deponents`), whom Hu
 - **Known through quotation** (`secondary_only`): Gershtein's book (`doc-gershtein-po-tu-storonu-nlo`), REN-TV's programme (`doc-rentv-2000-10-15-voennaya-taina`), Matveyev's forum post (`doc-voiska-2009-09-16-matveyev-forum`) and Prokopenko's piece (`doc-prokopenko-2011-11-30-prisheltsy`), all through Akulov.
 - **Not obtained:** the depositions themselves (`doc-mod-1982-10-usovo-depositions`, known_unlocated; Knapp says the House Task Force has copies); Knapp's 1994 MUFON paper (`doc-knapp-1994-mufon-what-russians-know`, known_unlocated); the 2026 Mystery Wire article on the files (`doc-klas-2026-russian-ufo-files-near-miss`, located, refused automated fetches).
 
-Evidence copies are in the job's the archive copy (`a local archive copy`); records hold pointers only. The page text of the Russian sources was read in Russian.
+Local evidence copies are kept (not published); records hold pointers only. The page text of the Russian sources was read in Russian.
 
 ## 5. Analyses
 

@@ -19,7 +19,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. What it is
 
-PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); every file is downloaded: the 338 PDFs (text-extracted) and 30 images in the archive copy, the 152 distinct video and audio files from DVIDS (153 catalog entries; two share one DVIDS file; about 18 GB) in the archive copy, each with size and SHA-256 in an index. The records point at both the site and the copies.
+PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); every file is downloaded: the 338 PDFs (text-extracted) and 30 images, the 152 distinct video and audio files from DVIDS (153 catalog entries; two share one DVIDS file; about 18 GB), each with size and SHA-256 in an index. The records point at both the site and the copies.
 
 ## 2. The releases (a continuing series)
 
@@ -138,7 +138,7 @@ Not published as of 2026-12-06, when the publisher was last checked. The collect
 
 - **Pace so far:** eight releases from 8 May to 20 November 2026, 14 to 42 days apart (median 28); 28 to 158 files each
 - **Next expected:** not announced (no date announced as of the last check; at the pace so far, mid-December 2026 to early January 2027 would fit, which is our arithmetic, not an announcement)
-- **How a new release is caught:** a check in the archive copy (pursue-watch.timer, Mondays and Thursdays) downloads the site's catalog (uap-data.csv) and, when a release date appears that is not recorded, keeps a dated copy of the catalog, puts a NEW RELEASE item at the top of the event queue and logs a hub timeline event; the release then gets its own entry here (id, date, count, refs, highlights, coverage), its files become documents, places and dates get stubs, and tidy adds its section to the write-up
+- **How a new release is caught:** a scheduled check (Mondays and Thursdays) downloads the site's catalog (uap-data.csv) and, when a release date appears that is not recorded, keeps a dated copy of the catalog, puts a NEW RELEASE item at the top of the event queue and logs a hub timeline event; the release then gets its own entry here (id, date, count, refs, highlights, coverage), its files become documents, places and dates get stubs, and tidy adds its section to the write-up
 - **Sources:** `doc-debrief-2026-05-08-pursue-launch`, `doc-pursue-catalog-2026`
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._

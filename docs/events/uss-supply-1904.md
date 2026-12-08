@@ -55,7 +55,7 @@ There is one report. Its main source is the Review page, Schofield's composite o
 - **Known, not located:** Schofield's original report to the Navy Department (`doc-schofield-1904-report-navy-department-meteors`).
 - **Checked, nothing more found:** Chronicling America for March-December 1904 on several word combinations; the California Digital Newspaper Collection and the AMS journal site refused scripted access. No Newspapers.com pages were used.
 
-Evidence copies are in `a local archive copy` (source list); records hold pointers only.
+Local evidence copies are kept (not published); records hold pointers only.
 
 ## 5. Analyses
 

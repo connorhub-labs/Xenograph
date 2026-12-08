@@ -100,7 +100,7 @@ Investigators and writers: `person:john-f-schuessler`, `person:alan-holt` (VISIT
 - Located: Schuessler's book `doc-schuessler-1998-cash-landrum-ufo-incident` (pointer; four excerpt pages viewed), the Sprinkle hypnosis papers `doc-sprinkle-1981-landrum-hypnosis-papers` (saved, unread), the Baytown Sun of 22 January 1984 (paywalled), Texas Monthly (`doc-texasmonthly-colloff-close-encounters`, HTTP 403).
 - Known only from others: the government's motion to dismiss and affidavits (`doc-sdtex-1985-us-motion-to-dismiss`), the National Enquirer of 11 August 1981 (`doc-enquirer-1981-08-11-cash-landrum`), the Weekly World News coverage (`doc-weeklyworldnews-1981-cash-landrum`).
 
-The five 1981 newspaper pages above were downloaded from Newspapers.com and read on the page images (records hold only pointers to them). The court file for H-84-348 was not found.
+The five 1981 newspaper pages above were obtained from Newspapers.com and read on the page images (records hold only pointers to them). The court file for H-84-348 was not found.
 
 ## 5. Analyses
 

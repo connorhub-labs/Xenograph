@@ -58,7 +58,7 @@ The Sun set at Godman at 16:39 CST. Venus, magnitude about -3.9, stood 31 deg ea
 
 **Read on page images:**
 
-- The Project Sign / Blue Book file for Incident 33 (`doc-bb-1948-01-07-godman-incident-33`, 75 scans from the archive.org copy of NARA microfilm T1206; the Black Vault PDF of the same film has no usable text layer). A delegated pass read every page on the image; the Blackwell statement (`doc-bb-1948-01-09-blackwell-statement`, scan n031) and the Flight Service report (`doc-amc-1948-01-07-report-of-unusual-incident`, scan n024) were checked here.
+- The Project Sign / Blue Book file for Incident 33 (`doc-bb-1948-01-07-godman-incident-33`, 75 scans from the archive.org copy of NARA microfilm T1206; the Black Vault PDF of the same film has no usable text layer). A delegated research pass read every page on the image; the Blackwell statement (`doc-bb-1948-01-09-blackwell-statement`, scan n031) and the Flight Service report (`doc-amc-1948-01-07-report-of-unusual-incident`, scan n024) were checked here.
 - The Clinton County / Lockbourne bundle filed as Incident 48 (`doc-bb-1948-01-07-wilmington-incident-48`, 46 scans), the cards for incidents 30 and 32, and file 136 (crash photographs), read in a delegated pass.
 - The accident report (`doc-aaf-1948-01-22-mantell-accident-report`) from 41 frames mirrored by NICAP from the Blue Book Archive; read in a delegated pass, with Form 14 pages 1, 2 and 4 checked here. Frames 762-766, 772, 778 and 781 are too faint to read.
 - An undated Air Force summary attributing the object to a Navy Skyhook (`doc-usaf-undated-mantell-skyhook-summary`, frame 782, read here).
