@@ -1,27 +1,269 @@
 id: evt-apollo-16-1972
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Apollo 16 crew observations, 1972
-category: uap
-period:
-  start:
-    as_written: '1972'
-    value: '1972'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d024
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 2 files in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d024
   - doc-pursue-nasa-uap-d025
-members: {}
+description: Apollo 16 (16 to 27 April 1972). The crew reported light flashes in a planned experiment; Mattingly mentioned
+  a flash below the lunar horizon and a small tumbling object in orbit. A few seconds of film from the way home show a domed
+  shape that NASA identified in 2004 as a floodlight on a boom, a reading one earlier journal paper and the requester did
+  not share. The 2026 release added recordings of a science debriefing.
+period:
+  start: '1972-04-16'
+  end: '1972-04-27'
+  note: Launch to splashdown.
+region: Cislunar space and lunar orbit
+category: uap
+write_up: docs/events/apollo-16-1972.md
+members:
+  reports:
+    - rpt-1972-04-18-apollo-16-light-flash-experiment
+    - rpt-1972-04-21-apollo-16-flash-below-horizon
+    - rpt-1972-04-21-apollo-16-small-tumbling-object
+    - rpt-1972-04-25-apollo-16-film-object
+  documents:
+    - doc-pursue-nasa-uap-d024
+    - doc-pursue-nasa-uap-d025
+    - doc-nasa-sp-4029-apollo-16-summary
+    - doc-afj-apollo-16-day6-part1-flash
+    - doc-afj-apollo-16-day6-part2-particles
+    - doc-nasa-2004-04-19-ufo-no-longer-unidentified
+    - doc-nasa-jsc-isag-2004-apollo-16-film-report
+    - doc-govexec-2004-08-15-dickey-space-case
+    - doc-nakamura-2003-jse-apollo-16-image
+    - doc-gross-2007-apollo-16-ufo-footage
+    - doc-uapglobe-apollo-16-film
+    - doc-skeptoid-218-astronauts-and-aliens
+    - doc-breezyscroll-2026-06-16-apollo-16-alien-base
+    - doc-caliberaz-2026-06-17-apollo-16-star-base
+  people:
+    - person:john-young
+    - person:ken-mattingly
+    - person:charles-duke
+    - person:gregory-byrne
+    - person:donald-ratsch
+    - person:hiroshi-nakamura-image-analyst
+    - person:james-oberg
+    - person:patrick-gross
+  analyses:
+    - ana-nasa-isag-2004-apollo-16-floodlight-boom
+    - ana-nakamura-2003-apollo-16-very-large-artifact
+    - ana-oberg-2003-apollo-16-lens-reflection
+    - ana-gross-2007-apollo-16-boom-accepted
+    - ana-ratsch-2004-apollo-16-not-satisfied
+    - ana-dunning-2010-apollo-16-floodlight
+    - ana-mattingly-1972-apollo-16-flash-uncertain
+    - ana-misra-2026-apollo-16-starbase-remark-context
+timeline:
+  - when: 16 Apr 1972, 17:54 UTC
+    start: 1972-04-16T17:54Z
+    what: Apollo 16 launches.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-16-summary
+        strength: verified_primary
+  - when: 18 Apr 1972
+    start: '1972-04-18'
+    what: Light-flash experiment on the way out.
+    records:
+      - rpt-1972-04-18-apollo-16-light-flash-experiment
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-16-summary
+        strength: verified_primary
+  - when: 21 Apr 1972
+    start: '1972-04-21'
+    what: Mattingly records a bright flash below the lunar horizon.
+    records:
+      - rpt-1972-04-21-apollo-16-flash-below-horizon
+    sources:
+      - ref: doc-afj-apollo-16-day6-part1-flash
+        strength: verified_primary
+  - when: 21-22 Apr 1972
+    start: '1972-04-21'
+    what: Mattingly tells the ground about small particles and one tumbling object flying along.
+    records:
+      - rpt-1972-04-21-apollo-16-small-tumbling-object
+    sources:
+      - ref: doc-afj-apollo-16-day6-part2-particles
+        strength: verified_primary
+  - when: 25 Apr 1972
+    start: '1972-04-25'
+    what: Film of the domed shape is taken after leaving the Moon (time as computed by Nakamura); later the transearth spacewalk.
+    records:
+      - rpt-1972-04-25-apollo-16-film-object
+    sources:
+      - ref: doc-nakamura-2003-jse-apollo-16-image
+        strength: verified_ocr_or_transcription
+      - ref: doc-nasa-sp-4029-apollo-16-summary
+        strength: verified_primary
+  - when: 27 Apr 1972
+    start: '1972-04-27'
+    what: Splashdown.
+    sources:
+      - ref: doc-nasa-sp-4029-apollo-16-summary
+        strength: verified_primary
+  - when: '2003'
+    start: '2003'
+    what: Nakamura publishes an analysis; in November a congressman forwards a constituent's request to NASA.
+    records:
+      - rpt-1972-04-25-apollo-16-film-object
+    sources:
+      - ref: doc-nakamura-2003-jse-apollo-16-image
+        strength: verified_ocr_or_transcription
+      - ref: doc-govexec-2004-08-15-dickey-space-case
+        strength: verified_primary
+  - when: 28 Feb 2004
+    start: '2004-02-28'
+    what: The image analysis group reports to NASA management.
+    records:
+      - rpt-1972-04-25-apollo-16-film-object
+    sources:
+      - ref: doc-govexec-2004-08-15-dickey-space-case
+        strength: verified_primary
+  - when: 19 Apr 2004
+    start: '2004-04-19'
+    what: NASA publishes its identification on the web.
+    records:
+      - rpt-1972-04-25-apollo-16-film-object
+    sources:
+      - ref: doc-nasa-2004-04-19-ufo-no-longer-unidentified
+        strength: verified_primary
+  - when: 12 Jun 2026
+    start: '2026-06-12'
+    what: PURSUE Release 03 posts two recordings of an Apollo 16 science debriefing.
+    sources:
+      - ref: doc-pursue-nasa-uap-d024
+        strength: located
+      - ref: doc-pursue-nasa-uap-d025
+        strength: located
+  - when: 16-17 Jun 2026
+    start: '2026-06-16'
+    what: An 'alien starbase' aside on one recording draws press attention.
+    sources:
+      - ref: doc-breezyscroll-2026-06-16-apollo-16-alien-base
+        strength: verified_primary
+      - ref: doc-caliberaz-2026-06-17-apollo-16-star-base
+        strength: verified_primary
+conflicts:
+  - id: cf-ap16-film-identity
+    record: rpt-1972-04-25-apollo-16-film-object
+    field: identification
+    description: What the domed shape on the film is.
+    status: open
+    candidates:
+      - value: the spacewalk floodlight and boom (NASA, 2004)
+        refs:
+          - doc-nasa-2004-04-19-ufo-no-longer-unidentified
+          - doc-govexec-2004-08-15-dickey-space-case
+      - value: a reflection of the camera lens in the window (Oberg, 2003, before NASA's study)
+        refs:
+          - doc-gross-2007-apollo-16-ufo-footage
+      - value: a very large artificial object near the Moon (Nakamura, 2003)
+        refs:
+          - doc-nakamura-2003-jse-apollo-16-image
+      - value: the crescent Earth (a photo technician's earlier opinion, as relayed)
+        refs:
+          - doc-gross-2007-apollo-16-ufo-footage
+    related_analyses:
+      - ana-nasa-isag-2004-apollo-16-floodlight-boom
+      - ana-nakamura-2003-apollo-16-very-large-artifact
+      - ana-oberg-2003-apollo-16-lens-reflection
+    next_step: Obtain the full 2004 report and the original film scan.
+  - id: cf-ap16-film-camera-operator
+    record: rpt-1972-04-25-apollo-16-film-object
+    field: witnesses
+    description: Who held the camera.
+    status: open
+    candidates:
+      - value: John Young, as Ratsch alleged
+        refs:
+          - doc-nakamura-2003-jse-apollo-16-image
+      - value: not known
+        refs:
+          - doc-govexec-2004-08-15-dickey-space-case
+      - value: Mattingly recalls holding it for most of the period, cameras passing among all three
+        refs:
+          - doc-gross-2007-apollo-16-ufo-footage
+    next_step: Check the onboard film log and voice recording.
+  - id: cf-ap16-flash-time
+    record: rpt-1972-04-21-apollo-16-flash-below-horizon
+    field: observed.start
+    description: When the flash below the horizon was seen.
+    status: open
+    candidates:
+      - value: transcript entry at 122:55
+        refs:
+          - doc-afj-apollo-16-day6-part1-flash
+      - value: '''at 123:07'' in the remark itself'
+        refs:
+          - doc-afj-apollo-16-day6-part1-flash
+    next_step: Compare with the original onboard recording and the timer synchronisation made earlier that day.
+open_questions:
+  - id: oq-ap16-d024-flash
+    question: Which flash does the 2026 description of the science debriefing refer to at 25:15? The audio was not heard.
+    records:
+      - doc-pursue-nasa-uap-d024
+      - rpt-1972-04-21-apollo-16-flash-below-horizon
+  - id: oq-ap16-isag-report
+    question: What does the full 2004 report say, including whether the floodlight boom was extended at the time the film
+      was shot?
+    records:
+      - doc-nasa-jsc-isag-2004-apollo-16-film-report
+      - rpt-1972-04-25-apollo-16-film-object
+  - id: oq-ap16-tumbling
+    question: Was the small tumbling object ever discussed again in flight or at debriefing?
+    records:
+      - rpt-1972-04-21-apollo-16-small-tumbling-object
+  - id: oq-ap16-film-time
+    question: Does the onboard film record confirm Nakamura's computed time on 25 April?
+    records:
+      - rpt-1972-04-25-apollo-16-film-object
+  - id: oq-ap16-press-1972
+    question: 'Did the April and May 1972 press report any of these? No contemporary article was read. Next places to look:
+      newspaper archives.'
+claims_ledger:
+  - claim: The film shows a flying saucer near the Moon.
+    status_as_written: Argued in a 2003 paper; NASA identified a boom-mounted floodlight in 2004
+    refs:
+      - doc-nakamura-2003-jse-apollo-16-image
+      - doc-nasa-2004-04-19-ufo-no-longer-unidentified
+  - claim: The astronauts saw the object.
+    status_as_written: Not reported; Oberg says all three told him they saw nothing
+    refs:
+      - doc-gross-2007-apollo-16-ufo-footage
+  - claim: A released recording refers to an alien base.
+    status_as_written: An offhand aside in a science discussion
+    refs:
+      - doc-pursue-nasa-uap-d025
+      - doc-breezyscroll-2026-06-16-apollo-16-alien-base
+  - claim: Mattingly saw an unexplained object in orbit.
+    status_as_written: Mattingly described a small tumbling object and gave no identification in the passage read
+    refs:
+      - doc-afj-apollo-16-day6-part2-particles
+narrative_drift:
+  - topic: The filmed shape
+    earliest: '1972: no remark in flight that was found'
+    later: 'By 2003: a saucer of 60 to 120 km (one paper); 2004: a floodlight on a boom (NASA)'
+    refs:
+      - doc-gross-2007-apollo-16-ufo-footage
+      - doc-nakamura-2003-jse-apollo-16-image
+      - doc-nasa-2004-04-19-ufo-no-longer-unidentified
+    note: Oberg's check of transcripts is relayed by Gross.
+  - topic: The starbase line
+    earliest: '1972: an aside while discussing data correlations'
+    later: 'June 2026: headlines about an alien base'
+    refs:
+      - doc-pursue-nasa-uap-d025
+      - doc-caliberaz-2026-06-17-apollo-16-star-base
+  - topic: Direction of flight when filmed
+    earliest: 'Ratsch''s allegation: while approaching the Moon'
+    later: 'Nakamura, Oberg and NASA: after leaving it'
+    refs:
+      - doc-nakamura-2003-jse-apollo-16-image
+      - doc-nasa-2004-04-19-ufo-no-longer-unidentified
+      - doc-gross-2007-apollo-16-ufo-footage
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

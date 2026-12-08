@@ -1,27 +1,207 @@
 id: evt-northeastern-orbs-2025
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Orb sighting, northeastern United States, 2025
-category: uap
-period:
-  start:
-    as_written: '2025'
-    value: '2025'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d009
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2026'').'
-description: 'An orb sighting the FBI recorded in FD-302 interviews (dated 2026) and a video, catalogued as 2025
-  and 2026. Place: northeastern United States. Covered by 3 files in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: Backyard orbs, northeastern United States, July 2025
 referenced_by:
   - col-pursue
   - doc-pursue-fbi-uap-d009
   - doc-pursue-fbi-uap-d010
   - doc-pursue-fbi-uap-pr004
-members: {}
+description: In July 2025 a resident arriving home, then their spouse, reported lights low behind trees that moved west
+  as a pair and appeared to merge; a 49-second phone video was released in 2026 with two FBI interview forms. The release
+  places it within 25 miles of three earlier videos from the same part of the northeastern United States.
+period:
+  start: 2025-07
+  end: '2025'
+  note: The sighting and a follow-up a few weeks later.
+region: Northeastern United States (place withheld)
+category: uap
+write_up: docs/events/northeastern-orbs-2025.md
+members:
+  reports:
+    - rpt-2025-07-northeastern-backyard-red-orbs
+    - rpt-2025-07-northeastern-driveway-two-balls-of-light
+    - rpt-2025-northeastern-white-orbs-weeks-later
+  documents:
+    - doc-pursue-fbi-uap-pr004
+    - doc-pursue-fbi-uap-d009
+    - doc-pursue-fbi-uap-d010
+    - doc-cbsnews-2026-06-12-third-ufo-release
+    - doc-kutv-2026-06-12-northeast-orb-files
+    - doc-visiontimes-2026-06-15-northeast-orb-hotspot
+    - doc-uapglobe-northeastern-orb-flap
+    - doc-metabunk-2026-06-12-northeastern-orb-cases
+    - doc-metabunk-2026-06-12-release-3
+  people:
+    - witness:northeastern-orbs-2025-resident
+    - witness:northeastern-orbs-2025-spouse
+  analyses:
+    - ana-fbi-2026-northeastern-backyard-reporter-assessment
+    - ana-west-2026-northeastern-backyard-sky-lanterns
+    - ana-uapglobe-2026-northeastern-backyard-unknown
+timeline:
+  - when: a few weeks later
+    start: '2025'
+    what: Several white orbs are reported crossing high over the house.
+    records:
+      - rpt-2025-northeastern-white-orbs-weeks-later
+    sources:
+      - ref: doc-pursue-fbi-uap-d009
+        strength: verified_ocr_or_transcription
+  - when: July 2025, about 2100 local time
+    start: 2025-07
+    what: Lights are seen behind a home and filmed.
+    records:
+      - rpt-2025-07-northeastern-backyard-red-orbs
+      - rpt-2025-07-northeastern-driveway-two-balls-of-light
+    sources:
+      - ref: doc-pursue-fbi-uap-pr004
+        strength: verified_primary
+      - ref: doc-pursue-fbi-uap-d009
+        strength: verified_ocr_or_transcription
+  - when: 2 September 2025
+    start: '2025-09-02'
+    what: Footage shown in a broadcast interview is discussed on a forum as sky lanterns.
+    sources:
+      - ref: doc-metabunk-2026-06-12-northeastern-orb-cases
+        strength: verified_primary
+  - when: February 2026
+    start: 2026-02
+    what: A witness is interviewed by videoconference.
+    sources:
+      - ref: doc-pursue-fbi-uap-pr004
+        strength: verified_primary
+      - ref: doc-pursue-fbi-uap-d009
+        strength: verified_ocr_or_transcription
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: PURSUE Release 03 publishes the video and two forms.
+    sources:
+      - ref: doc-pursue-fbi-uap-pr004
+        strength: verified_primary
+      - ref: doc-cbsnews-2026-06-12-third-ufo-release
+        strength: verified_primary
+  - when: 15 June 2026
+    start: '2026-06-15'
+    what: Press describes a northeastern orb hotspot.
+    sources:
+      - ref: doc-visiontimes-2026-06-15-northeast-orb-hotspot
+        strength: verified_primary
+conflicts:
+  - id: cf-ne25-color-size
+    record: rpt-2025-07-northeastern-backyard-red-orbs
+    field: features
+    description: What the two lights looked like.
+    status: open
+    candidates:
+      - value: two identical red spheres about one meter across with white centers
+        refs:
+          - doc-pursue-fbi-uap-d009
+          - doc-pursue-fbi-uap-pr004
+      - value: a yellow basketball-sized ball and a larger beach-ball-sized one
+        refs:
+          - doc-pursue-fbi-uap-d010
+    related_analyses:
+      - rpt-2025-07-northeastern-driveway-two-balls-of-light
+    next_step: Read the page images of both forms to see which witness gave which.
+  - id: cf-ne25-time
+    record: rpt-2025-07-northeastern-backyard-red-orbs
+    field: observed.start
+    description: When in the evening it began.
+    status: open
+    candidates:
+      - value: about 2100 local time
+        refs:
+          - doc-pursue-fbi-uap-pr004
+      - value: about 9:15 pm
+        refs:
+          - doc-pursue-fbi-uap-d009
+          - doc-pursue-fbi-uap-d010
+  - id: cf-ne25-1987-form
+    record: evt-northeastern-orbs-2025
+    field: members
+    description: Which interview form carries the 1987 recollection.
+    status: open
+    candidates:
+      - value: form D010
+        refs:
+          - doc-pursue-fbi-uap-d010
+      - value: the February 2026 form, which is D009, as summarised on a forum
+        refs:
+          - doc-metabunk-2026-06-12-northeastern-orb-cases
+    next_step: Check the official PDFs.
+  - id: cf-ne25-same-resident
+    record: evt-northeastern-orbs-2025
+    field: members
+    description: Whether this household is the source of the earlier northeastern videos.
+    status: open
+    candidates:
+      - value: one resident gave four videos, including that of 2025
+        refs:
+          - doc-kutv-2026-06-12-northeast-orb-files
+      - value: the release says only that the sighting was within 25 miles of the others
+        refs:
+          - doc-pursue-fbi-uap-pr004
+    related_analyses:
+      - evt-northeastern-orbs-2024-10
+open_questions:
+  - id: oq-ne25-video-content
+    question: What does the 49-second video show frame by frame? It was not viewed.
+    records:
+      - doc-pursue-fbi-uap-pr004
+  - id: oq-ne25-day-wind
+    question: On which evening did this happen, and what were the wind and any nearby lantern releases? The day and place
+      are withheld.
+    records:
+      - rpt-2025-07-northeastern-backyard-red-orbs
+  - id: oq-ne25-agent-photos
+    question: What do the photographs agents attached to one form show? They were not seen.
+    records:
+      - doc-pursue-fbi-uap-d010
+  - id: oq-ne25-security-camera
+    question: Did the home security camera mentioned in one form record anything of the lights?
+    records:
+      - doc-pursue-fbi-uap-d009
+claims_ledger:
+  - claim: A red sphere with a white plasma center hovered in the backyard.
+    status_as_written: Witness statement to the FBI; the released video starts later
+    refs:
+      - doc-pursue-fbi-uap-d009
+      - doc-pursue-fbi-uap-pr004
+  - claim: The government authenticated this video.
+    status_as_written: The statement of analysis and authentication appears with the 2024 pond video, not with this one
+    refs:
+      - doc-pursue-fbi-uap-pr004
+      - doc-uapglobe-northeastern-orb-flap
+  - claim: The orbs were sky lanterns.
+    status_as_written: A forum analyst's reading; not tested with date or wind
+    refs:
+      - doc-metabunk-2026-06-12-northeastern-orb-cases
+      - doc-metabunk-2026-06-12-release-3
+  - claim: Monitoring instruments corroborated the orbs.
+    status_as_written: Press statement about the wider site; no instrument data for this evening was released
+    refs:
+      - doc-visiontimes-2026-06-15-northeast-orb-hotspot
+narrative_drift:
+  - topic: The rating of the witnesses
+    earliest: 'Official wording for this video: "credible"'
+    later: 'Compilation page: "highly credible" for each reporter'
+    refs:
+      - doc-pursue-fbi-uap-pr004
+      - doc-uapglobe-northeastern-orb-flap
+  - topic: Corroboration
+    earliest: 'Release: two witnesses'' statements and a phone video'
+    later: '15 June 2026 press: a hotspot corroborated by multiple monitoring systems'
+    refs:
+      - doc-pursue-fbi-uap-pr004
+      - doc-visiontimes-2026-06-15-northeast-orb-hotspot
+  - topic: Where the lights were
+    earliest: 'Forms: first low behind trees in the backyard'
+    later: 'Press: two bright lights moving through the sky'
+    refs:
+      - doc-pursue-fbi-uap-d009
+      - doc-cbsnews-2026-06-12-third-ufo-release
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

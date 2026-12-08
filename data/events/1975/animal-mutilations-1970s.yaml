@@ -1,26 +1,322 @@
 id: evt-animal-mutilations-1970s
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Animal (cattle) mutilation reports in the western United States, 1970s (FBI file)
-category: other
-period:
-  start:
-    as_written: mainly 1974-78
-    value: '1974'
-    precision: year
-    status: known
-    origin: secondary
-    ref: doc-blackvault-cattle-mutilations-page
-    note: Range of the FBI's first release as given by The Black Vault.
-description: 'Reports of mutilated cattle in New Mexico and other western states in the 1970s, which the FBI looked
-  into; its Vault file is in three releases. Not compiled yet: nothing beyond the records that mention it has been
-  checked.'
 referenced_by:
   - col-fbi-vault-ufo
   - doc-fbi-vault-animal-mutilation-release-1
   - doc-blackvault-cattle-mutilations-page
-members: {}
+description: Through the 1970s ranchers and officers in western and plains states reported dead cattle and other animals
+  with parts missing. Senators asked the FBI to act; it declined for lack of jurisdiction until 1979, when it was directed
+  to look at fifteen deaths on Indian lands in New Mexico. A federally funded state inquiry led by Kenneth Rommel reported
+  predator and scavenger damage in 1980. Others have argued for human, government, cult or non-human involvement.
+period:
+  start: '1974'
+  end: '1980'
+  note: Span of the compiled records; reports of similar deaths continue later.
+region: Western and plains United States, with a focus on Colorado, New Mexico and Wyoming
+category: other
+write_up: docs/events/animal-mutilations-1970s.md
+members:
+  reports:
+    - rpt-1974-nebraska-oklahoma-cattle-reports
+    - rpt-1975-08-colorado-cattle-reports-haskell
+    - rpt-1976-12-15-dulce-valdez-ground-marks
+    - rpt-1978-new-mexico-indian-lands-dead-animals
+    - rpt-1975-uinta-county-wyoming-cattle
+  documents:
+    - doc-fbi-vault-animal-mutilation-release-1
+    - doc-fbi-vault-animal-mutilation-release-2
+    - doc-fbi-vault-animal-mutilation-release-3
+    - doc-blackvault-cattle-mutilations-page
+    - doc-rommel-1980-06-operation-animal-mutilation
+    - doc-painter-2021-aicrj-fbi-animal-mutilation-files
+    - doc-jstor-daily-2023-03-17-gershon-cow-mutilation
+    - doc-goleman-2011-wave-of-mutilation
+    - doc-history-2021-04-27-janos-cattle-mutilation
+    - doc-dailygrail-gorightly-1979-mutilation-conference
+    - doc-cowboystate-2024-10-26-killingbeck-mutilations
+    - doc-hpj-2022-10-28-vilhauer-mutilations
+    - doc-capitalpress-2021-09-09-nation-mutilations
+    - doc-skepdic-cattle-mutilation
+    - doc-deseret-1999-07-28-whiting-mutilations
+    - doc-howe-1980-a-strange-harvest
+    - doc-howe-1989-an-alien-harvest
+  people:
+    - person:kenneth-rommel
+    - person:gabe-valdez
+    - person:floyd-haskell
+    - person:carl-curtis-senator
+    - person:harrison-schmitt
+    - person:leonard-hysell
+    - person:linda-moulton-howe
+    - person:christopher-obrien-researcher
+    - person:david-perkins-mutilation-researcher
+  analyses:
+    - ana-usfws-wilson-1975-natural-feeding
+    - ana-rommel-1980-predators-and-scavengers
+    - ana-valdez-1979-government-operation
+    - ana-gibbs-1975-satanic-cult
+    - ana-howe-1989-nonhuman-involvement
+    - ana-hysell-2024-not-predators
+    - ana-obrien-2022-some-cases-unexplained
+    - ana-nation-2021-coyote-scavenging
+    - ana-carroll-skepdic-natural-causes
+    - ana-goleman-2011-ranch-crisis-context
+    - ana-painter-2021-jurisdiction-limit
+timeline:
+  - when: August-September 1974
+    start: 1974-08
+    what: A senator writes to the FBI about cattle cases from Oklahoma to Nebraska; the director answers that no federal
+      law within FBI reach appears violated.
+    records:
+      - rpt-1974-nebraska-oklahoma-cattle-reports
+    sources:
+      - ref: doc-painter-2021-aicrj-fbi-animal-mutilation-files
+        strength: verified_primary
+      - ref: doc-cowboystate-2024-10-26-killingbeck-mutilations
+        strength: verified_primary
+  - when: 29 August 1975
+    start: '1975-08-29'
+    what: Senator Haskell of Colorado asks the FBI to step in.
+    records:
+      - rpt-1975-08-colorado-cattle-reports-haskell
+    sources:
+      - ref: doc-fbi-vault-animal-mutilation-release-1
+        strength: verified_ocr_or_transcription
+      - ref: doc-painter-2021-aicrj-fbi-animal-mutilation-files
+        strength: verified_primary
+  - when: 12 September 1975
+    start: '1975-09-12'
+    what: The FBI director tells Haskell the Bureau lacks jurisdiction.
+    sources:
+      - ref: doc-painter-2021-aicrj-fbi-animal-mutilation-files
+        strength: verified_primary
+  - when: 15 December 1976
+    start: '1976-12-15'
+    what: Officer Valdez files a report on ground marks near a carcass.
+    records:
+      - rpt-1976-12-15-dulce-valdez-ground-marks
+    sources:
+      - ref: doc-painter-2021-aicrj-fbi-animal-mutilation-files
+        strength: verified_primary
+  - when: 21 December 1978
+    start: '1978-12-21'
+    what: Senator Schmitt asks the Attorney General to re-examine jurisdiction.
+    sources:
+      - ref: doc-fbi-vault-animal-mutilation-release-1
+        strength: verified_ocr_or_transcription
+      - ref: doc-painter-2021-aicrj-fbi-animal-mutilation-files
+        strength: verified_primary
+  - when: March 1979
+    start: 1979-03
+    what: The Justice Department authorises, and FBI headquarters orders, an inquiry into deaths on Indian lands.
+    records:
+      - rpt-1978-new-mexico-indian-lands-dead-animals
+    sources:
+      - ref: doc-fbi-vault-animal-mutilation-release-1
+        strength: verified_ocr_or_transcription
+  - when: 20 April 1979
+    start: '1979-04-20'
+    what: Conference on livestock mutilation in Albuquerque, about 180 attending.
+    sources:
+      - ref: doc-fbi-vault-animal-mutilation-release-1
+        strength: verified_ocr_or_transcription
+      - ref: doc-dailygrail-gorightly-1979-mutilation-conference
+        strength: verified_primary
+  - when: 28 May 1979
+    start: '1979-05-28'
+    what: Operation Animal Mutilation begins under Rommel.
+    sources:
+      - ref: doc-rommel-1980-06-operation-animal-mutilation
+        strength: verified_ocr_or_transcription
+  - when: '1980'
+    start: '1980'
+    what: Howe's documentary A Strange Harvest is broadcast in Denver.
+    sources:
+      - ref: doc-history-2021-04-27-janos-cattle-mutilation
+        strength: verified_primary
+      - ref: doc-howe-1980-a-strange-harvest
+        strength: located
+  - when: 15 January 1980
+    start: '1980-01-15'
+    what: Rommel tells the FBI no case so far appears other than common predators; a federal prosecutor sees no federal
+      interest without new reports.
+    sources:
+      - ref: doc-fbi-vault-animal-mutilation-release-1
+        strength: verified_ocr_or_transcription
+  - when: June 1980
+    start: 1980-06
+    what: Rommel's report is issued.
+    sources:
+      - ref: doc-rommel-1980-06-operation-animal-mutilation
+        strength: verified_ocr_or_transcription
+      - ref: doc-skepdic-cattle-mutilation
+        strength: verified_primary
+  - when: '1989'
+    start: '1989'
+    what: Howe publishes An Alien Harvest.
+    sources:
+      - ref: doc-history-2021-04-27-janos-cattle-mutilation
+        strength: verified_primary
+      - ref: doc-howe-1989-an-alien-harvest
+        strength: secondary_only
+conflicts:
+  - id: cf-mut-cause
+    record: evt-animal-mutilations-1970s
+    field: identification
+    description: What caused the condition of the carcasses.
+    status: open
+    candidates:
+      - value: predators and scavengers, mostly after natural death
+        refs:
+          - doc-rommel-1980-06-operation-animal-mutilation
+          - doc-capitalpress-2021-09-09-nation-mutilations
+      - value: a clandestine government operation
+        refs:
+          - doc-fbi-vault-animal-mutilation-release-1
+          - doc-cowboystate-2024-10-26-killingbeck-mutilations
+      - value: an organised cult
+        refs:
+          - doc-cowboystate-2024-10-26-killingbeck-mutilations
+      - value: non-human involvement
+        refs:
+          - doc-history-2021-04-27-janos-cattle-mutilation
+          - doc-skepdic-cattle-mutilation
+    related_analyses:
+      - ana-rommel-1980-predators-and-scavengers
+      - ana-valdez-1979-government-operation
+      - ana-gibbs-1975-satanic-cult
+      - ana-howe-1989-nonhuman-involvement
+    next_step: Compare the necropsy appendices with the cases others call unexplained.
+  - id: cf-mut-new-mexico-count
+    record: evt-animal-mutilations-1970s
+    field: count
+    description: How many cases New Mexico had by 1979.
+    status: open
+    candidates:
+      - value: about 60, in correspondence of early 1979
+        refs:
+          - doc-fbi-vault-animal-mutilation-release-1
+      - value: 90 reported up to May 1979, including six horses and a buffalo calf
+        refs:
+          - doc-rommel-1980-06-operation-animal-mutilation
+      - value: 90 cattle and 6 horses in three years, as claimed at the April 1979 conference
+        refs:
+          - doc-rommel-1980-06-operation-animal-mutilation
+    next_step: Read the Livestock Board reports Schmitt sent to the Justice Department.
+  - id: cf-mut-colorado-1975-count
+    record: rpt-1975-08-colorado-cattle-reports-haskell
+    field: count
+    description: How many cases Colorado had in 1975.
+    status: open
+    candidates:
+      - value: at least 130 by late August
+        refs:
+          - doc-fbi-vault-animal-mutilation-release-1
+      - value: nearly 200 from April to October
+        refs:
+          - doc-history-2021-04-27-janos-cattle-mutilation
+      - value: nearly 200 in two counties over 1975 to 1977
+        refs:
+          - doc-deseret-1999-07-28-whiting-mutilations
+    next_step: Find the Colorado Bureau of Investigation's own tally.
+  - id: cf-mut-january-1980-statement
+    record: evt-animal-mutilations-1970s
+    field: attribution
+    description: Whose finding the January 1980 'common predators' statement was.
+    status: open
+    candidates:
+      - value: a statement the FBI put out on closing its investigation
+        refs:
+          - doc-history-2021-04-27-janos-cattle-mutilation
+      - value: Rommel's advice to the FBI, recorded in a Bureau memorandum that says it holds no FBI conclusions
+        refs:
+          - doc-fbi-vault-animal-mutilation-release-1
+    next_step: Check the page images of the memorandum.
+  - id: cf-mut-rommel-unexplained
+    record: ana-rommel-1980-predators-and-scavengers
+    field: findings
+    description: Whether Rommel left cases unexplained.
+    status: open
+    candidates:
+      - value: predator or scavenger damage in all 25 reported mutilations examined
+        refs:
+          - doc-rommel-1980-06-operation-animal-mutilation
+      - value: a majority were predators, with certain cases not explained
+        refs:
+          - doc-hpj-2022-10-28-vilhauer-mutilations
+open_questions:
+  - id: oq-mut-cbi-1975
+    question: What did the Colorado Bureau of Investigation and its laboratory report in 1975? No document of theirs was
+      read.
+  - id: oq-mut-lab-findings
+    question: What did laboratories find in the cases where drugs or clean cuts were claimed, case by case? Chapters 3 and
+      4 and the appendices were not read in full.
+    records:
+      - doc-rommel-1980-06-operation-animal-mutilation
+  - id: oq-mut-releases-2-3
+    question: What do releases 2 and 3 of the FBI file add? Neither was read; the third is described as covering 2000 to
+      2005.
+    records:
+      - doc-fbi-vault-animal-mutilation-release-2
+      - doc-fbi-vault-animal-mutilation-release-3
+  - id: oq-mut-batf
+    question: What did the 1970s Treasury (ATF) agent's inquiry that a trade paper mentions find? No record of it was read.
+    records:
+      - doc-hpj-2022-10-28-vilhauer-mutilations
+  - id: oq-mut-press-1975
+    question: 'What did the 1975 Colorado and 1979 New Mexico newspapers print? None was read directly. Next places to look:
+      newspaper archives.'
+claims_ledger:
+  - claim: The cuts were made with surgical instruments.
+    status_as_written: Reported widely; Rommel found jagged cuts from predators and says microscopy is needed to show a
+      blade
+    refs:
+      - doc-fbi-vault-animal-mutilation-release-1
+      - doc-rommel-1980-06-operation-animal-mutilation
+  - claim: Carcasses were drained of blood.
+    status_as_written: Reported; Rommel says this is rarely supported by necropsy and attributes it to settling and scavengers
+    refs:
+      - doc-rommel-1980-06-operation-animal-mutilation
+  - claim: Scavengers avoided the carcasses.
+    status_as_written: Reported by officers; disputed by Rommel
+    refs:
+      - doc-cowboystate-2024-10-26-killingbeck-mutilations
+      - doc-rommel-1980-06-operation-animal-mutilation
+  - claim: The FBI investigated and closed the cause.
+    status_as_written: The Bureau's part was limited to Indian lands and it examined no fresh case
+    refs:
+      - doc-fbi-vault-animal-mutilation-release-1
+      - doc-painter-2021-aicrj-fbi-animal-mutilation-files
+  - claim: Unmarked helicopters were seen near sites.
+    status_as_written: Reported by ranchers and officers; no operator identified in the material read
+    refs:
+      - doc-cowboystate-2024-10-26-killingbeck-mutilations
+      - doc-history-2021-04-27-janos-cattle-mutilation
+narrative_drift:
+  - topic: Scale
+    earliest: '1975: at least 130 cases in Colorado'
+    later: 'By 1979 and later: estimates of thousands to 10,000 nationally'
+    refs:
+      - doc-fbi-vault-animal-mutilation-release-1
+      - doc-rommel-1980-06-operation-animal-mutilation
+      - doc-hpj-2022-10-28-vilhauer-mutilations
+    note: The later figures are estimates and no count behind them was found.
+  - topic: The FBI's part
+    earliest: '1980 memorandum: no cases reported on Indian lands since the order; matter closed'
+    later: 'Later accounts: the FBI investigated and concluded predators'
+    refs:
+      - doc-fbi-vault-animal-mutilation-release-1
+      - doc-history-2021-04-27-janos-cattle-mutilation
+  - topic: Explanations offered
+    earliest: '1974-75: cults'
+    later: '1979: government testing and helicopters; 1980s: non-human involvement'
+    refs:
+      - doc-painter-2021-aicrj-fbi-animal-mutilation-files
+      - doc-fbi-vault-animal-mutilation-release-1
+      - doc-history-2021-04-27-janos-cattle-mutilation
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
