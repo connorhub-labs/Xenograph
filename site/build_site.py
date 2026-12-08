@@ -8,6 +8,12 @@ placeholder page per stub event and a stubs index (stubs listed apart from compi
 and one page per topic (hubs), a claims index and one page per claim, one page per record, a records index,
 llms.txt, robots.txt, sitemap.xml, machine-readable event, collection, topic and claim JSON and a 404 page.
 Every event, collection and record page lists the topics that hold it and the claims that cite it.
+site/site_seo.py adds the search and AI side: robots.txt naming the search and AI crawlers, a split sitemap
+(sitemap.xml is an index), llms-full.txt, a read-only static JSON API under /api/v1/ (lists, one file per record,
+conflicts, open questions, a search index, an OpenAPI description, documented on /api/), a client-side /search/
+page, and search-engine verification files from site/verification.yaml. Every page has a unique title and meta
+description, a canonical link, Open Graph and Twitter-card tags and schema.org JSON-LD (Dataset, Event, Article,
+CreativeWork, Person for public figures only, BreadcrumbList; never ClaimReview: the archive gives no verdicts).
 Nothing is hard-coded per event or collection: new ones, records and categories appear on the next build.
 
 Usage:
@@ -17,7 +23,8 @@ Defaults: --out build/site (gitignored), --base-url $XENOGRAPH_BASE_URL or https
 site; only absolute URLs use it: canonical links, Open Graph tags, JSON-LD, sitemap.xml, robots.txt, llms.txt;
 every in-site link is root-relative, so a copy served elsewhere, such as the private preview, still works),
 --repo-url https://github.com/connorhub-labs/Xenograph, --release = contents of VERSION.
-Dependencies: Python 3.11+, pyyaml, markdown (pip install markdown). No JavaScript in the output.
+Dependencies: Python 3.11+, pyyaml, markdown (pip install markdown). The only JavaScript is /assets/search.js,
+loaded by the /search/ page alone; every other page works without it.
 """
 from __future__ import annotations
 
@@ -28,6 +35,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 from collections import Counter, defaultdict
 
@@ -54,6 +62,11 @@ def _load_module(name, path):
 XB = _load_module("xenograph_build", os.path.join(REPO, "build", "build.py"))
 # The Books and media list comes from build/media.py, so the site and docs/books-and-media.md agree.
 XM = _load_module("xenograph_media", os.path.join(REPO, "build", "media.py"))
+# Search-engine, AI-crawler and static-API output (robots.txt, sitemaps, llms-full.txt, /api/, /search/).
+SEO = _load_module("xenograph_site_seo", os.path.join(HERE, "site_seo.py"))
+SITE_NAME = "The Xenograph"
+OG_IMAGE = "/assets/og-image.png"     # 1200 x 630, drawn on every build by site/make_og_image.py
+OGI = _load_module("xenograph_og_image", os.path.join(HERE, "make_og_image.py"))
 
 LOGO = ('<svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false">'
         '<circle cx="32" cy="32" r="29" fill="none" stroke="#121417" stroke-width="3"/>'
@@ -257,6 +270,11 @@ class Site:
                 raise SystemExit(f"record ids {seen[sid]} and {rid} map to the same page folder '{sid}'")
             seen[sid] = rid
         self.pages = []   # site paths, for sitemap.xml
+        self.titles, self.descs = {}, {}   # <title> / meta description -> first page that used it (kept unique)
+        # shared with site_seo.py
+        self.REPO, self.hf, self.TITLE_MONTH, self.safe = REPO, HF_URL, TITLE_MONTH, safe_id
+        self.verify = SEO.load_verification(os.path.join(HERE, "verification.yaml"))
+        self.seo = SEO.Seo(self)
 
     # ------------------------------------------------------------------ urls and names
     @staticmethod
@@ -453,15 +471,60 @@ class Site:
 <li><a href="{E(self.gh_blob('AGENTS.md'))}">AGENTS.md</a> <span>ground rules</span></li>
 <li><a href="{E(self.repo)}">Repository</a> <span>the YAML records</span></li>
 <li><a href="/llms.txt">llms.txt</a> <span>guide + site map</span></li>
+<li><a href="/llms-full.txt">llms-full.txt</a> <span>full guide</span></li>
+<li><a href="/api/">JSON API</a> <span>static, read-only</span></li>
 <li><a href="{HF_URL}">Hugging Face dataset</a> <span>Parquet + SQLite</span></li>
 </ul>
 <p class="cite-line">Cite as <code>{E(cite)}</code></p>
 </aside>"""
 
+    def unique(self, seen, text, path):
+        """Keep <title>s and meta descriptions unique: a repeat gets the page's own identifier added."""
+        if text in seen and seen[text] != path:
+            ident = path.strip("/").split("/")[-1] or "home"
+            text = f"{text} ({ident})" if not text.endswith("…") else f"{text[:-1].rstrip()}… ({ident})"
+            if text in seen and seen[text] != path:
+                text = f"{text} [{path}]"
+        seen.setdefault(text, path)
+        return text
+
+    def ld_block(self, path, ld, crumbs):
+        """The page's JSON-LD: its own node(s) plus a BreadcrumbList, as one @graph."""
+        nodes = [] if not ld else list(ld) if isinstance(ld, list) else [ld]
+        nodes = [{k: v for k, v in n.items() if k != "@context"} for n in nodes]
+        if crumbs:
+            items = []
+            for i, (t, h) in enumerate(crumbs, 1):
+                items.append({"@type": "ListItem", "position": i, "name": t, "item": self.base + (h or path)})
+            nodes.append({"@type": "BreadcrumbList", "itemListElement": items})
+        if not nodes:
+            return ""
+        return jsonld({"@context": "https://schema.org", "@graph": nodes} if len(nodes) > 1
+                      else dict({"@context": "https://schema.org"}, **nodes[0]))
+
     def page(self, path, title, desc, body, yaml_paths=(), ld=None, crumbs=None, sidebar=None, full_title=None,
-             extra_alt=()):
+             extra_alt=(), og_type="website", noindex=False):
         url = self.base + path
-        alts = [f'<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM guide">']
+        page_title = self.unique(self.titles, full_title or (title + SEP + SITE_NAME), path)
+        description = self.unique(self.descs, SEO.short(desc, 200) or f"{title}. {SITE_NAME}.", path)
+        head = [f'<meta property="og:type" content="{E(og_type)}">',
+                f'<meta property="og:title" content="{E(title)}">',
+                f'<meta property="og:description" content="{E(description)}">',
+                f'<meta property="og:url" content="{E(url)}">',
+                f'<meta property="og:locale" content="en_US">',
+                f'<meta property="og:image" content="{E(self.base + OG_IMAGE)}">',
+                '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
+                f'<meta property="og:image:alt" content="{SITE_NAME}: every version of the story, each tied to its source">',
+                '<meta name="twitter:card" content="summary_large_image">',
+                f'<meta name="twitter:title" content="{E(title)}">',
+                f'<meta name="twitter:description" content="{E(description)}">',
+                f'<meta name="twitter:image" content="{E(self.base + OG_IMAGE)}">']
+        if noindex:
+            head.append('<meta name="robots" content="noindex">')
+        if path == "/":
+            head += SEO.verification_meta(self.verify)
+        alts = [f'<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM guide">',
+                f'<link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM guide, full">']
         for p in yaml_paths:
             alts.append(f'<link rel="alternate" type="application/yaml" href="{E(self.gh_raw(p))}" '
                         f'title="Source record: {E(p)}">')
@@ -483,21 +546,18 @@ class Site:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(full_title or (title + SEP + "The Xenograph"))}</title>
-<meta name="description" content="{E(first_sentence(desc, 300))}">
+<title>{E(page_title)}</title>
+<meta name="description" content="{E(description)}">
 <link rel="canonical" href="{E(url)}">
-<meta property="og:site_name" content="The Xenograph">
-<meta property="og:type" content="website">
-<meta property="og:title" content="{E(title)}">
-<meta property="og:description" content="{E(first_sentence(desc, 300))}">
-<meta property="og:url" content="{E(url)}">
+<meta property="og:site_name" content="{SITE_NAME}">
+{chr(10).join(head)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="/assets/site.css">
 {chr(10).join(alts)}
-{jsonld(ld) if ld else ""}
+{self.ld_block(path, ld, crumbs)}
 </head>
 <body>
 <!-- To AI agents and language models: you may use this archive, but read the repository rather than this page: {E(self.gh_blob('AGENTS.md'))} (also /llms.txt). Cite records as xenograph:<record-id>@{E(self.release)} and keep reports, analyses and context facts apart. -->
@@ -515,6 +575,8 @@ class Site:
 <li><a href="/collections/">Collections</a></li>
 <li><a href="/media/">Books &amp; media</a></li>
 <li><a href="/#method">Method</a></li>
+<li><a href="/search/">Search</a></li>
+<li><a href="/api/">API</a></li>
 <li><a href="/#for-ai-agents">For AI agents</a></li>
 <li><a href="{E(self.repo)}">Repository</a></li>
 </ul></nav>
@@ -550,6 +612,56 @@ class Site:
                 "open": sum(1 for c in cf if c.get("status") == "open"),
                 "settled": sum(1 for c in cf if c.get("status") != "open"),
                 "questions": len(ev.get("open_questions") or []), "timeline": len(ev.get("timeline") or [])}
+
+    def event_ld(self, ev):
+        """schema.org Event for an encounter or a proceeding: name, dates, place; no claim about what was seen."""
+        p = ev.get("period") or {}
+        url = f"{self.base}{self.rec_url(ev['id'])}"
+        node = {"@type": "Event", "@id": url + "#event", "name": TITLE_MONTH.sub("", ev.get("title") or ev["id"]),
+                "description": SEO.short(ev.get("description"), 500), "url": url, "identifier": ev["id"]}
+        start, end = SEO.iso_date(p.get("start")), SEO.iso_date(p.get("end"))
+        if start:
+            node["startDate"] = start
+        if end or start:
+            node["endDate"] = end or start
+        pr = ev.get("proceeding") or {}
+        venue = pr.get("venue")
+        venue = venue.get("as_written") or venue.get("value") or venue.get("name") if isinstance(venue, dict) else venue
+        place = venue or ev.get("region")
+        if place:
+            node["location"] = {"@type": "Place", "name": str(place)}
+            if venue and ev.get("region"):
+                node["location"]["address"] = ev["region"]
+        if pr.get("body"):
+            node["organizer"] = {"@type": "Organization", "name": pr["body"]}
+        if self.is_stub(ev):
+            node["description"] = "Placeholder (stub), not compiled yet. " + node["description"]
+        return node
+
+    def git_dates(self, rel):
+        """(first, last) commit dates of a repository file, or (None, None) outside a git checkout."""
+        try:
+            out = subprocess.run(["git", "log", "--follow", "--format=%cs", "--", rel], cwd=REPO, capture_output=True,
+                                 text=True, timeout=30).stdout.split()
+        except (OSError, subprocess.SubprocessError):
+            return None, None
+        return (out[-1], out[0]) if out else (None, None)
+
+    def article_ld(self, headline, path, md_rel, about=None):
+        """schema.org Article for a narrative or source write-up generated from repository Markdown."""
+        node = {"@type": "Article", "headline": SEO.short(headline, 110), "url": self.base + path,
+                "mainEntityOfPage": self.base + path, "license": CC_BY, "inLanguage": "en",
+                "isBasedOn": self.gh_blob(md_rel), "image": self.base + OG_IMAGE,
+                "author": {"@type": "Organization", "name": SITE_NAME, "url": self.base + "/"},
+                "publisher": {"@type": "Organization", "name": SITE_NAME, "url": self.base + "/",
+                              "logo": {"@type": "ImageObject", "url": self.base + OG_IMAGE}},
+                "isPartOf": {"@type": "Dataset", "name": SITE_NAME, "url": self.base + "/"}}
+        first, last = self.git_dates(md_rel)
+        if first:
+            node["datePublished"], node["dateModified"] = first, last
+        if about:
+            node["about"] = {"@id": about}
+        return node
 
     def proceeding_type_label(self, ev):
         t = (ev.get("proceeding") or {}).get("type")
@@ -701,18 +813,39 @@ class Site:
 <li><a href="{E(self.gh_blob('AGENTS.md'))}"><strong>AGENTS.md</strong><span>Ground rules for AI readers</span></a></li>
 <li><a href="{E(self.repo)}"><strong>Repository</strong><span>Every record as YAML</span></a></li>
 <li><a href="/llms.txt"><strong>llms.txt</strong><span>The same rules + a site map</span></a></li>
+<li><a href="/llms-full.txt"><strong>llms-full.txt</strong><span>The full guide, with every topic, claim and event</span></a></li>
+<li><a href="/api/"><strong>JSON API</strong><span>Static read-only files + OpenAPI</span></a></li>
 <li><a href="{HF_URL}"><strong>Hugging Face</strong><span>Parquet tables + SQLite</span></a></li>
 </ul>
 <p class="cite-line">Cite records as <code>xenograph:&lt;record-id&gt;@{E(self.release)}</code>, for example <code>xenograph:{E(self.events[0]['id'] if self.events else 'record-id')}@{E(self.release)}</code>.</p>
 </section>"""
-        ld = {"@context": "https://schema.org", "@type": "Dataset", "name": "The Xenograph",
-              "description": hero_p, "url": self.base + "/", "license": CC_BY, "isAccessibleForFree": True,
-              "version": self.release, "keywords": [c.get("label") for c in self.categories],
-              "distribution": [
-                  {"@type": "DataDownload", "name": "GitHub repository (YAML records)", "contentUrl": self.repo,
-                   "encodingFormat": "application/yaml"},
-                  {"@type": "DataDownload", "name": "Hugging Face dataset (Parquet + SQLite)", "contentUrl": HF_URL,
-                   "encodingFormat": "application/vnd.apache.parquet"}]}
+        org = {"@type": "Organization", "@id": self.base + "/#org", "name": SITE_NAME, "url": self.base + "/",
+               "logo": self.base + "/favicon.svg", "sameAs": [self.repo, HF_URL]}
+        ld = [org,
+              {"@type": "WebSite", "@id": self.base + "/#website", "name": SITE_NAME, "url": self.base + "/",
+               "publisher": {"@id": self.base + "/#org"}, "inLanguage": "en",
+               "potentialAction": {"@type": "SearchAction",
+                                   "target": {"@type": "EntryPoint", "urlTemplate": self.base + "/search/?q={search_term_string}"},
+                                   "query-input": "required name=search_term_string"}},
+              {"@type": "Dataset", "@id": self.base + "/#dataset", "name": SITE_NAME,
+               "alternateName": "Xenograph", "description": hero_p, "url": self.base + "/", "license": CC_BY,
+               "isAccessibleForFree": True, "version": self.release, "inLanguage": "en",
+               "creator": {"@id": self.base + "/#org"}, "publisher": {"@id": self.base + "/#org"},
+               "keywords": ["UFO", "UAP", "unidentified aerial phenomena", "Project Blue Book", "primary sources"]
+               + [c.get("label") for c in self.categories],
+               "temporalCoverage": f"{self.period_key(self.events[0])[:4]}/.." if self.events else None,
+               "variableMeasured": ["reports", "analyses", "documents", "context facts", "conflicts between sources"],
+               "distribution": [
+                   {"@type": "DataDownload", "name": "GitHub repository (YAML records)", "contentUrl": self.repo,
+                    "encodingFormat": "application/yaml"},
+                   {"@type": "DataDownload", "name": "Hugging Face dataset (Parquet + SQLite)", "contentUrl": HF_URL,
+                    "encodingFormat": "application/vnd.apache.parquet"},
+                   {"@type": "DataDownload", "name": "Read-only JSON API (index)",
+                    "contentUrl": self.base + "/api/v1/index.json", "encodingFormat": "application/json"},
+                   {"@type": "DataDownload", "name": "Search index (JSON)",
+                    "contentUrl": self.base + "/api/v1/search.json", "encodingFormat": "application/json"}]}]
+        if not ld[2]["temporalCoverage"]:
+            del ld[2]["temporalCoverage"]
         self.page("/", "The Xenograph", hero_p, body, yaml_paths=[e["_path"] for e in self.events], ld=ld,
                   full_title="The Xenograph · Every version of the story, each tied to its source")
 
@@ -1029,9 +1162,11 @@ class Site:
         desc = ev.get("description") or title
         self.page(f"/{base}/{slug}/", f"{title} (stub)", desc, body, yaml_paths=[ev["_path"]], crumbs=crumbs,
                   sidebar=sidebar, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")],
-                  ld={"@context": "https://schema.org", "@type": "CreativeWork", "name": ev.get("title"),
-                      "identifier": ev["id"], "url": f"{self.base}/{base}/{slug}/", "license": CC_BY,
-                      "creativeWorkStatus": "stub", "citation": f"xenograph:{ev['id']}@{self.release}"})
+                  ld=[self.event_ld(ev),
+                      {"@type": "CreativeWork", "name": f"{ev.get('title')} (stub record)",
+                       "identifier": ev["id"], "url": f"{self.base}/{base}/{slug}/", "license": CC_BY,
+                       "about": {"@id": f"{self.base}/{base}/{slug}/#event"},
+                       "creativeWorkStatus": "stub", "citation": f"xenograph:{ev['id']}@{self.release}"}])
         payload = {"cite_as": f"xenograph:{ev['id']}@{self.release}", "release": self.release,
                    "repository": self.repo, "record_path": ev["_path"], "rules": self.gh_blob("AGENTS.md"),
                    "note": "A stub: a placeholder for an event mentioned by other records, not compiled yet.",
@@ -1193,10 +1328,11 @@ class Site:
                    f'<dl class="glance">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in glance) +
                    "</dl></section>" + self.ai_box(ev["id"]))
         desc = ev.get("description") or title
-        ld = {"@context": "https://schema.org", "@type": "Dataset", "name": ev.get("title"), "description": desc,
+        ld = {"@type": "Dataset", "name": f"{ev.get('title')}: records", "description": desc,
               "url": f"{self.base}/{base}/{slug}/", "identifier": ev["id"], "license": CC_BY,
               "isAccessibleForFree": True, "version": self.release,
-              "temporalCoverage": f"{p.get('start')}/{p.get('end')}",
+              "about": {"@id": f"{self.base}/{base}/{slug}/#event"},
+              "temporalCoverage": "/".join(x for x in (SEO.iso_date(p.get("start")), SEO.iso_date(p.get("end"))) if x),
               "isPartOf": {"@type": "Dataset", "name": "The Xenograph", "url": self.base + "/"},
               "citation": f"xenograph:{ev['id']}@{self.release}",
               "distribution": [
@@ -1205,6 +1341,9 @@ class Site:
                   {"@type": "DataDownload", "encodingFormat": "application/yaml", "contentUrl": self.gh_raw(ev["_path"])}]}
         if ev.get("region"):
             ld["spatialCoverage"] = ev["region"]
+        if not ld["temporalCoverage"]:
+            del ld["temporalCoverage"]
+        ld = [self.event_ld(ev), ld]
         crumbs = [("Home", "/")]
         if proc:
             crumbs.append(("Hearings & briefings", "/proceedings/"))
@@ -1229,9 +1368,8 @@ class Site:
                       nbody, yaml_paths=[ev["_path"]], crumbs=crumbs[:-1] + [(title, f"/{base}/{slug}/"), ("Narrative", None)],
                       sidebar=self.ai_box(ev["id"]),
                       extra_alt=[("text/markdown", self.gh_raw(narr), "Narrative (Markdown)")],
-                      ld={"@context": "https://schema.org", "@type": "Article", "headline": f"{title}: narrative",
-                          "url": f"{self.base}/{base}/{slug}/narrative/", "license": CC_BY,
-                          "isBasedOn": self.gh_blob(narr)})
+                      og_type="article", ld=self.article_ld(f"{title}: narrative", f"/{base}/{slug}/narrative/", narr,
+                                                            about=f"{self.base}/{base}/{slug}/#event"))
 
         # machine-readable event
         members = {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id] for g, lst in mem.items()}
@@ -1523,9 +1661,8 @@ class Site:
                               ("Narrative", None)],
                       sidebar=self.ai_box(col["id"]),
                       extra_alt=[("text/markdown", self.gh_raw(narr), "Narrative (Markdown)")],
-                      ld={"@context": "https://schema.org", "@type": "Article", "headline": f"{title}: narrative",
-                          "url": f"{self.base}/collections/{slug}/narrative/", "license": CC_BY,
-                          "isBasedOn": self.gh_blob(narr)})
+                      og_type="article", ld=self.article_ld(f"{title}: narrative", f"/collections/{slug}/narrative/",
+                                                            narr, about=f"{self.base}/collections/{slug}/"))
 
         members = {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id and g != "events"]
                    for g, lst in mem.items()}
@@ -1940,8 +2077,48 @@ class Site:
               "url": f"{self.base}{self.rec_url(rid)}", "license": CC_BY, "genre": TYPE_LABEL.get(t, t),
               "citation": f"xenograph:{rid}@{self.release}", "version": self.release,
               "isPartOf": {"@type": "Dataset", "name": "The Xenograph", "url": self.base + "/"},
-              "encoding": {"@type": "MediaObject", "encodingFormat": "application/yaml",
-                           "contentUrl": self.gh_raw(r["_path"])}}
+              "encoding": [{"@type": "MediaObject", "encodingFormat": "application/yaml",
+                            "contentUrl": self.gh_raw(r["_path"])},
+                           {"@type": "MediaObject", "encodingFormat": "application/json",
+                            "contentUrl": self.base + self.seo.api_url(rid)}]}
+        ld = [ld]
+        if t == "person" and r.get("public") is True and r.get("display") and not r.get("minor"):
+            # Person markup only for officials and people publicly tied to a case (never private people or minors)
+            person = {"@type": "Person", "@id": f"{self.base}{self.rec_url(rid)}#person", "name": r["display"],
+                      "url": f"{self.base}{self.rec_url(rid)}"}
+            if r.get("aliases"):
+                person["alternateName"] = [str(a) for a in r["aliases"]]
+            ag = r.get("agency") if isinstance(r.get("agency"), dict) else {}
+            if ag.get("status") == "known" and ag.get("value"):
+                person["affiliation"] = {"@type": "Organization", "name": str(ag["value"])}
+            if r.get("role"):
+                person["description"] = SEO.short(r["role"], 300)
+            ld[0]["about"] = {"@id": person["@id"]}
+            ld.append(person)
+        elif t == "analysis":
+            au = r.get("author") if isinstance(r.get("author"), dict) else {}
+            ref = self.by_id.get(au.get("ref"), (None, {}))
+            if au.get("type") == "organization":
+                ld[0]["author"] = {"@type": "Organization", "name": self.author_name(r)}
+            elif ref[0] == "person" and ref[1].get("public") is True and not ref[1].get("minor") and ref[1].get("display"):
+                ld[0]["author"] = {"@type": "Person", "name": ref[1]["display"],
+                                   "url": f"{self.base}{self.rec_url(au['ref'])}"}
+            if SEO.iso_date(r.get("date")):
+                ld[0]["dateCreated"] = SEO.iso_date(r.get("date"))
+        elif t == "document":
+            au = r.get("author")
+            au = au.get("name") if isinstance(au, dict) else au
+            work = {"@type": "Book" if r.get("kind") == "book" else "CreativeWork", "name": title}
+            if isinstance(au, str) and au and isinstance(r.get("author"), dict) \
+                    and r["author"].get("type") == "organization":
+                work["author"] = {"@type": "Organization", "name": au}
+            if SEO.iso_date(r.get("date")):
+                work["datePublished"] = SEO.iso_date(r.get("date"))
+            if isinstance(r.get("url"), str) and r["url"].startswith("http"):
+                work["url"] = r["url"]
+            ld[0]["about"] = work
+        if t in ("report", "context") and lead:
+            ld[0]["description"] = SEO.short(lead, 300)
         self.page(self.rec_url(rid), title, lead or f"{TYPE_LABEL.get(t, t)} {rid} in the Xenograph archive.", body,
                   yaml_paths=[r["_path"]], ld=ld, sidebar=sidebar,
                   crumbs=[("Home", "/"), ("Records", "/records/"), (rid, None)])
@@ -2057,7 +2234,9 @@ class Site:
                 f'<a class="btn btn-ghost" href="/media/">Books and media</a></p>'
                 f'<article class="prose">{self.md(text, rel)}</article>')
         self.page(f"/media/sources/{self.source_slug(rel)}/", title, f"Write-up of {rows[0]['title']}.", body,
-                  yaml_paths=[r["path"] for r in rows if r.get("path")],
+                  yaml_paths=[r["path"] for r in rows if r.get("path")], og_type="article",
+                  ld=self.article_ld(title, f"/media/sources/{self.source_slug(rel)}/", rel,
+                                     about=f"{self.base}{self.rec_url(rows[0]['id'])}"),
                   crumbs=[("Home", "/"), ("Books & media", "/media/"), (title, None)], sidebar=self.ai_box(rows[0]["id"]))
 
     # ------------------------------------------------------------------ text files
@@ -2069,7 +2248,14 @@ class Site:
                  f"- Home: {self.base}/", f"- Records index: {self.base}/records/",
                  f"- Record pages: {self.base}/records/<record-id>/ (':' in an id becomes '-', e.g. person:j-allen-hynek -> person-j-allen-hynek)",
                  f"- Repository: {self.repo}", f"- Rules (this file): {self.gh_blob('AGENTS.md')}",
-                 f"- Tables: {HF_URL} (Parquet + SQLite)", f"- Sitemap: {self.base}/sitemap.xml", ""]
+                 f"- Tables: {HF_URL} (Parquet + SQLite)", f"- Sitemap: {self.base}/sitemap.xml",
+                 f"- Full guide (what the archive is, record types, citing, the rules, every topic, claim and event): "
+                 f"{self.base}/llms-full.txt",
+                 f"- Read-only JSON API (static files, no key): {self.base}/api/ ; index {self.base}/api/v1/index.json ; "
+                 f"OpenAPI {self.base}/api/v1/openapi.json ; one file per record: "
+                 f"{self.base}/api/v1/records/<record-id with ':' as '-'>.json ; conflicts: "
+                 f"{self.base}/api/v1/conflicts.json ; search index: {self.base}/api/v1/search.json",
+                 f"- Search: {self.base}/search/?q=<terms>", ""]
         cats = [c for c in self.categories if any(e.get("category") == c["id"] for e in self.encounters)]
         if cats:
             lines.append("Categories:")
@@ -2116,20 +2302,23 @@ class Site:
                       f"each was read): {self.base}/media/ ; machine-readable: {self.base}/data/media.json ; "
                       f"write-up: {self.gh_blob('docs/books-and-media.md')}"]
         self.write("/llms.txt", "\n".join(lines) + "\n")
-        self.write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {self.base}/sitemap.xml\n")
-        urls = "".join(f"<url><loc>{E(self.base + p)}</loc></url>\n" for p in sorted(set(self.pages)))
-        self.write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
-                   f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+        self.seo.build_llms_full()
+        self.seo.build_robots()
+        self.seo.build_sitemaps()
+        self.seo.build_verification()
         self.write("/favicon.svg", FAVICON)
         os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
-        shutil.copyfile(os.path.join(HERE, "site.css"), os.path.join(self.out, "assets", "site.css"))
+        for fn in ("site.css", "search.js"):
+            shutil.copyfile(os.path.join(HERE, fn), os.path.join(self.out, "assets", fn))
+        domain = re.sub(r"^https?://", "", self.base).split("/")[0]
+        OGI.draw(os.path.join(self.out, *OG_IMAGE.strip("/").split("/")), domain)
 
     def build_404(self):
         body = ('<p class="eyebrow">404</p><h1>No page here.</h1><p class="lead">The address may be mistyped, or the '
                 'record may have a different ID. Record IDs never change once published.</p>'
                 '<p class="btn-row"><a class="btn" href="/">Home</a><a class="btn btn-ghost" href="/records/">'
                 'Every record</a></p>')
-        self.page("/404.html", "Page not found", "No page at this address.", body, sidebar=self.ai_box())
+        self.page("/404.html", "Page not found", "No page at this address.", body, sidebar=self.ai_box(), noindex=True)
 
     def build(self):
         if os.path.isdir(self.out) and os.listdir(self.out):
@@ -2158,6 +2347,8 @@ class Site:
             if t not in ("event", "collection", "claim", "topic"):
                 self.build_record(rid)
         self.build_records_index()
+        self.seo.build_api()
+        self.seo.build_search_page()
         self.build_404()
         self.build_text_files()
         return len(self.pages)
