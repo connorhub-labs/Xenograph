@@ -1,0 +1,191 @@
+id: rpt-1987-01-11-alaska-jal628-crew
+record_type: report
+source: document
+source_ref:
+  document: doc-faa-1987-jal1628-incident-record-item-029
+  also:
+    - ref: doc-faa-1987-03-05-news-release-87-09
+      pages: PDF pp. 4-6
+      note: FAA public account, with the recorded Japanese statement.
+    - ref: doc-ap-1987-01-13-times-colonist-pilot-again
+      note: Press account quoting the FAA spokesman.
+    - ref: doc-upi-1987-01-12-jal-second-sighting
+      note: Press account; not read.
+category: aerial
+observed:
+  start:
+    value: 1987-01-11T07:29-09:00
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+    as_written: 1629 UTC
+    verbatim: false
+    precision: minute
+    note: 'Chronology: first report of lights (1629Z = 07:29 AKST). The chronology begins at 1624Z.'
+    attestations:
+      - value: 1987-01-11T07:30-09:00
+        as_written: approximately 7:30 am
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-faa-1987-03-05-news-release-87-09
+        verification: verified_ocr
+  end:
+    status: conflicting
+    note: When the lights were last seen (cf-jal628-end-time).
+    candidates:
+      - value: 1987-01-11T07:41-09:00
+        as_written: U-F-O is disappeared
+        origin: source_text
+        ref: doc-faa-1987-jal1628-incident-record-item-029
+        verification: verified_ocr
+        note: 1641Z, end of the first phase.
+      - value: 1987-01-11T07:51-09:00
+        as_written: '1651 UTC: no longer visible'
+        origin: source_text
+        ref: doc-faa-1987-jal1628-incident-record-item-029
+        verification: verified_ocr
+        note: Chronology, second phase.
+      - value: 1987-01-11T07:58-09:00
+        as_written: approximately 1658Z
+        origin: source_text
+        ref: doc-faa-1987-jal1628-incident-record-item-029
+        verification: verified_ocr
+        note: Area manager Patchett, relaying what the pilot said.
+location:
+  as_written: about 240 nm, then 151 nm, north of Nenana, at 37,000 ft
+  verbatim: false
+  lat: 66.633
+  lon: -147.033
+  precision: region
+  uncertainty_mi: 120
+  status: known
+  origin: source_text
+  ref: doc-faa-1987-jal1628-incident-record-item-029
+  note: Coordinate is the position the captain gave in the second phase (66 deg 38' N, 147 deg 02' W). The form places
+    the first lights over Arctic Village and the second 45 nm northwest and west of Fort Yukon.
+witnesses:
+  count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+    as_written: Captain, second-in-command, flight engineer
+    verbatim: false
+    note: 'Crew on the incident form. What each saw: the AP account says the co-pilot reported lights and the flight engineer
+      was uncertain.'
+  kind:
+    - pilot
+  people:
+    - ref: person:kenju-terauchi
+      role: witness
+      origin: source_text
+      source: doc-faa-1987-jal1628-incident-record-item-029
+      verification: verified_ocr
+    - ref: witness:jal628-1987-01-11-first-officer
+      role: witness
+      origin: source_text
+      source: doc-ap-1987-01-13-times-colonist-pilot-again
+      verification: verified_ocr
+    - ref: witness:jal628-1987-01-11-flight-engineer
+      role: other
+      origin: source_text
+      source: doc-faa-1987-jal1628-incident-record-item-029
+      verification: verified_ocr
+features:
+  light:
+    - behavior: pulsing
+      detail: Irregular pulsating lights, in the recorded statement.
+      origin: source_text
+      ref: doc-faa-1987-03-05-news-release-87-09
+      verification: verified_ocr
+  motion:
+    - term: disappearing_reappearing_reported
+      detail: Lights passed out of view under the nose, then were seen again to the left.
+      origin: source_text
+      ref: doc-faa-1987-jal1628-incident-record-item-029
+      verification: verified_ocr
+    - term: pacing_reported
+      detail: 'Second phase: lights 2,000 ft below keeping the same direction, described as like a formation flight.'
+      origin: source_text
+      ref: doc-faa-1987-jal1628-incident-record-item-029
+      verification: verified_ocr
+    - term: signal_response_reported
+      detail: The captain said he was signalling with his lights and the object seemed to respond.
+      origin: source_text
+      ref: doc-faa-1987-jal1628-incident-record-item-029
+      verification: verified_ocr
+  altitude:
+    value: about 2,000 ft below the 747, which was at 37,000 ft
+    status: known
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+    as_written: 2,000 ft below FL370
+    verbatim: false
+sensors:
+  - kind: radar
+    status: not_stated
+    detail: No source says the crew's own radar showed anything; for ground radar see rpt-1987-01-11-zan-anchorage-atc.
+details:
+  - text: '1630Z: the captain asked that a statement in Japanese be recorded. As translated it describes irregular pulsating
+      lights and a large black chunk ahead at five miles, and gives his impression of what it was.'
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+    attributed_to: person:kenju-terauchi
+  - text: 'Distance of the first lights as first called: two miles ahead and 2,000 ft below (1629Z); later one mile ahead,
+      same direction, heading about 180 (1634Z).'
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+  - text: '1636-1637Z: the captain asked for the nearest town (told Fort Yukon); sky clear, wind 252 at 46, temperature
+      -52.'
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+  - text: '1646Z: lights at 10 o''clock, five miles, same direction, 2,000 ft below and a little slower; later at 9 o''clock,
+      2-3 miles.'
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+  - text: Controller Ferguson wrote that the captain described navigation lights and signalled with his landing lights.
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+    attributed_to: person:gail-ferguson-faa
+  - text: '1652Z: asked whether the object was responding, the captain answered that he would say after landing.'
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+  - text: 'Crew interview: the lights ahead went under the nose about 240 nm north of Nenana; they came again about 151
+      nm north of Nenana at 10 o''clock and moved slowly to 9 and 8 o''clock before disappearing.'
+    origin: source_text
+    ref: doc-faa-1987-jal1628-incident-record-item-029
+    verification: verified_ocr
+  - text: 'Route of the leg: Iceland to Japan by way of Anchorage (FAA release); Paris-Anchorage and London-Anchorage
+      in other accounts (cf-jal628-route).'
+    origin: source_text
+    ref: doc-faa-1987-03-05-news-release-87-09
+    verification: verified_ocr
+  - text: 'AP account: seen once for about 20 minutes and again for about 10; the lights came from ahead, went beneath
+      the plane and reappeared behind.'
+    origin: press
+    ref: doc-ap-1987-01-13-times-colonist-pilot-again
+    verification: verified_ocr
+  - text: 'AP account: the FAA spokesman said the captain saw no similarity to the 17 November sighting.'
+    origin: press
+    ref: doc-ap-1987-01-13-times-colonist-pilot-again
+    verification: verified_ocr
+summary: The captain of Japan Air Lines flight 628, a Boeing 747 cargo flight at 37,000 ft over northern Alaska on the
+  morning of 11 January 1987, reported irregular pulsating lights and a large black mass ahead and below, and a few minutes
+  after they disappeared, lights below and to the left that he said kept pace with the plane. At a crew interview he said
+  he now believed they were village lights altered by atmospheric ice crystals.
+privacy:
+  names_removed: true
+  note: The captain is publicly tied to the case. The other two crew members, named on the FAA form, are recorded by pseudonymous
+    ID.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)

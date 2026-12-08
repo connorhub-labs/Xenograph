@@ -1,25 +1,18 @@
 id: evt-jal628-alaska-1987-01-11
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Japan Air Lines flight 628 (Capt. Terauchi), Alaska, 11 January 1987
+title: Japan Air Lines flight 628 (Capt. Terauchi) over northern Alaska, 11 January 1987
 category: uap
+description: On the morning of 11 January 1987 the captain of Japan Air Lines flight 628, a Boeing 747 cargo flight bound
+  for Anchorage, reported irregular pulsating lights below and ahead, and later lights below and to the left, over northern
+  Alaska. Anchorage Center identified no other radar target. The FAA file records that the captain afterwards believed
+  the lights were village lights altered by ice crystals; the FAA release of 5 March 1987 called ice crystals the most
+  likely cause. The same captain had reported the 17 November 1986 sighting.
 period:
-  start:
-    as_written: On January 11, 1987, at approximately 7:30 am (Sunday)
-    value: 1987-01-11T07:30-09:00
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-faa-1987-03-05-news-release-87-09
-    verification: verified_ocr
-description: 'Capt. Kenju Terauchi, flying JAL ''#628'' from Iceland to Japan via Anchorage at 37,000 ft, about
-  240 nm north of Nenana, asked Anchorage Center to record his description of irregular pulsating lights and ''a
-  large black chunk'' 5 miles ahead (in Japanese, with the release''s translation); the lights appeared again about
-  151 nm north of Nenana. At the FAA interview he said they were probably village lights (Arctic Village, Fort Yukon
-  area) changed by ice crystals in a temperature inversion, and the FAA agreed (FAA release, 5 March 1987). An AP
-  story of 12 January 1987 reports the sighting and speculation about village lights (not folded into records).
-  Not compiled yet: these details come only from the records that mention it.'
+  start: 1987-01-11T07:29-09:00
+  end: 1987-01-11T07:58-09:00
+  note: End is the latest time given for losing sight of the lights (cf-jal628-end-time).
+write_up: docs/events/jal628-1987.md
 referenced_by:
   - evt-jal1628-alaska-1986-11-17
   - doc-faa-1987-03-05-news-release-87-09
@@ -27,7 +20,504 @@ referenced_by:
   - doc-anchoragetimes-1987-01-12-jal-captain-2nd-sighting
   - doc-adn-1987-01-15-flight-to-remember
   - doc-juneauempire-1987-01-12-ufo-returns-pilot-sees-lights-again
-members: {}
+members:
+  reports:
+    - rpt-1987-01-11-alaska-jal628-crew
+    - rpt-1987-01-11-zan-anchorage-atc
+  documents:
+    - doc-faa-1987-jal1628-incident-record-item-029
+    - doc-faa-1987-03-05-news-release-87-09
+    - doc-upi-1987-01-12-jal-second-sighting
+    - doc-ap-1987-01-13-times-colonist-pilot-again
+    - doc-klass-1987-jal1628-summary-white-paper
+    - doc-klass-1987-skeptical-inquirer-jal1628
+    - doc-stacy-1987-12-air-space-pilots-ufos
+    - doc-japanese-press-1987-01-jal628
+    - doc-badufos-2014-07-jal1628
+    - doc-skeptoid-2020-11-10-episode-753
+    - doc-wikipedia-jal1628
+    - doc-anchoragetimes-1987-01-12-jal-captain-2nd-sighting
+    - doc-adn-1987-01-15-flight-to-remember
+    - doc-juneauempire-1987-01-12-ufo-returns-pilot-sees-lights-again
+  people:
+    - person:kenju-terauchi
+    - witness:jal628-1987-01-11-first-officer
+    - witness:jal628-1987-01-11-flight-engineer
+    - person:ricky-thompson-faa
+    - person:gail-ferguson-faa
+    - person:allan-j-patchett
+    - person:leoroy-j-stratman
+    - person:ronald-r-goodman
+    - person:michael-post-faa
+    - person:paul-steucke
+    - person:philip-klass
+  analyses:
+    - ana-rocc-1987-01-11-arctic-village-lights
+    - ana-terauchi-1987-01-11-village-lights-ice-crystals
+    - ana-faa-1987-03-05-jal628-village-lights
+    - ana-klass-1987-jal628-village-lights
+timeline:
+  - when: 1987 (after March)
+    start: '1987'
+    what: Klass's white paper and Summer article discuss the January reports.
+    records:
+      - ana-klass-1987-jal628-village-lights
+    sources:
+      - ref: doc-klass-1987-jal1628-summary-white-paper
+        strength: verified_ocr_or_transcription
+      - ref: doc-klass-1987-skeptical-inquirer-jal1628
+        strength: verified_ocr_or_transcription
+  - when: 2 Jan 1987
+    start: '1987-01-02'
+    what: FAA interviews Capt. Terauchi about the 17 November flight, a few days before the January report.
+    records:
+      - evt-jal1628-alaska-1986-11-17
+    sources:
+      - ref: doc-faa-1987-01-02-terauchi-interview
+        strength: verified_primary
+  - when: 11 Jan 1987, after landing
+    start: '1987-01-11'
+    what: Crew interview in Anchorage (time not stated); the captain says he now believes the lights were village lights
+      altered by ice crystals.
+    records:
+      - ana-terauchi-1987-01-11-village-lights-ice-crystals
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+      - ref: doc-faa-1987-03-05-news-release-87-09
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1629 UTC (07:29 AKST)
+    start: 1987-01-11T07:29-09:00
+    what: Flight 628 asks about traffic and reports lights two miles ahead and 2,000 ft below. A trainee controller could
+      not follow the first call and the instructor took over.
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1630 UTC
+    start: 1987-01-11T07:30-09:00
+    what: The captain asks for a statement in Japanese to be recorded.
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+      - ref: doc-faa-1987-03-05-news-release-87-09
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1631-1633 UTC
+    start: 1987-01-11T07:31-09:00
+    what: The centre says radar near the flight is out of service and that it will check with military radar.
+    records:
+      - rpt-1987-01-11-zan-anchorage-atc
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1638 UTC
+    start: 1987-01-11T07:38-09:00
+    what: The flight makes 45 degree turns; radar contact about 220 miles north of Fairbanks, with no other target identified.
+    records:
+      - rpt-1987-01-11-zan-anchorage-atc
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1639 UTC
+    start: 1987-01-11T07:39-09:00
+    what: The ROCC says the flight is over Arctic Village, probably saw its lights, and has no traffic near. The captain
+      does not appear to understand the relay (1640).
+    records:
+      - ana-rocc-1987-01-11-arctic-village-lights
+      - rpt-1987-01-11-zan-anchorage-atc
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1641 UTC
+    start: 1987-01-11T07:41-09:00
+    what: The captain reports the object has disappeared.
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, about 1645 UTC
+    start: 1987-01-11T07:45-09:00
+    what: The weather unit reports an inversion near 23,500 ft.
+    records:
+      - rpt-1987-01-11-zan-anchorage-atc
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1646-1652 UTC
+    start: 1987-01-11T07:46-09:00
+    what: 'Second phase: lights at 10 and then 9 o''clock, below, keeping pace; the captain says he is signalling and
+      will say after landing whether they respond.'
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, about 1658 UTC
+    start: 1987-01-11T07:58-09:00
+    what: Contact lost, as the area manager relays it from the pilot.
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, about 1700 UTC
+    start: 1987-01-11T08:00-09:00
+    what: An area manager sees weather clutter just ahead of flight 628.
+    records:
+      - rpt-1987-01-11-zan-anchorage-atc
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 11 Jan 1987, 1710-1718 UTC
+    start: 1987-01-11T08:10-09:00
+    what: Descent and frequency change south of Fairbanks; no further reports of lights.
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 12 Jan 1987
+    start: '1987-01-12'
+    what: UPI reports the second sighting.
+    records:
+      - doc-upi-1987-01-12-jal-second-sighting
+    sources:
+      - ref: doc-upi-1987-01-12-jal-second-sighting
+        strength: located
+  - when: 13 Jan 1987
+    start: '1987-01-13'
+    what: AP report in the Times-Colonist quotes the FAA spokesman.
+    records:
+      - doc-ap-1987-01-13-times-colonist-pilot-again
+    sources:
+      - ref: doc-ap-1987-01-13-times-colonist-pilot-again
+        strength: verified_ocr_or_transcription
+  - when: 26 Jan 1987
+    start: '1987-01-26'
+    what: The weather service meteorologist signs a statement on the inversion.
+    records:
+      - rpt-1987-01-11-zan-anchorage-atc
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 5 Feb 1987
+    start: '1987-02-05'
+    what: Date stamp on the chronology of radio exchanges.
+    records:
+      - doc-faa-1987-jal1628-incident-record-item-029
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 20 Feb 1987
+    start: '1987-02-20'
+    what: Date of the FAA incident form.
+    records:
+      - doc-faa-1987-jal1628-incident-record-item-029
+    sources:
+      - ref: doc-faa-1987-jal1628-incident-record-item-029
+        strength: verified_ocr_or_transcription
+  - when: 5 Mar 1987
+    start: '1987-03-05'
+    what: FAA release package includes the January report and its ice-crystal account; no further investigation.
+    records:
+      - ana-faa-1987-03-05-jal628-village-lights
+    sources:
+      - ref: doc-faa-1987-03-05-news-release-87-09
+        strength: verified_ocr_or_transcription
+  - when: Dec 1987/Jan 1988
+    start: 1987-12
+    what: Air & Space article gives the captain's later account as city lights.
+    records:
+      - doc-stacy-1987-12-air-space-pilots-ufos
+    sources:
+      - ref: doc-stacy-1987-12-air-space-pilots-ufos
+        strength: verified_ocr_or_transcription
+  - when: 18 Jul 2014
+    start: '2014-07-18'
+    what: Sheaffer retells the January flight as a repeat Paris-Anchorage run.
+    records:
+      - doc-badufos-2014-07-jal1628
+    sources:
+      - ref: doc-badufos-2014-07-jal1628
+        strength: secondary_only
+  - when: 10 Nov 2020
+    start: '2020-11-10'
+    what: Skeptoid mentions village lights about eight weeks after November, without a date.
+    records:
+      - doc-skeptoid-2020-11-10-episode-753
+    sources:
+      - ref: doc-skeptoid-2020-11-10-episode-753
+        strength: secondary_only
+conflicts:
+  - id: cf-jal628-route
+    record: rpt-1987-01-11-alaska-jal628-crew
+    field: details.route
+    description: Where the 11 January leg came from.
+    status: open
+    candidates:
+      - value: Iceland to Japan by way of Anchorage
+        refs:
+          - doc-faa-1987-03-05-news-release-87-09
+      - value: Paris to Anchorage
+        refs:
+          - doc-upi-1987-01-12-jal-second-sighting
+          - doc-klass-1987-skeptical-inquirer-jal1628
+          - doc-badufos-2014-07-jal1628
+      - value: London to Anchorage
+        refs:
+          - doc-ap-1987-01-13-times-colonist-pilot-again
+    next_step: 'Lean: none; no source read ties the three together. Next: flight plan or company record.'
+  - id: cf-jal628-first-distance
+    record: rpt-1987-01-11-alaska-jal628-crew
+    field: details.distance
+    description: Distance given for the first lights.
+    status: open
+    candidates:
+      - value: two miles ahead (1629Z)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+      - value: five miles ahead (recorded Japanese statement and controller statement)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+          - doc-faa-1987-03-05-news-release-87-09
+      - value: one mile ahead (1634Z)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+    next_step: 'Lean: may be successive moments, not rival accounts. Next: audio or full transcript.'
+  - id: cf-jal628-duration
+    record: rpt-1987-01-11-alaska-jal628-crew
+    field: observed.duration
+    description: How long the lights were in view.
+    status: open
+    candidates:
+      - value: about 20 minutes and then about 10 minutes
+        refs:
+          - doc-ap-1987-01-13-times-colonist-pilot-again
+      - value: 1629 to 1641Z, then 1646Z to no later than 1651-1658Z, by the radio record
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+    next_step: 'Lean: the timed radio record for the intervals it covers; the sighting may have begun before the first
+      call. Next: tape.'
+  - id: cf-jal628-end-time
+    record: rpt-1987-01-11-alaska-jal628-crew
+    field: observed.end
+    description: When the lights were last seen.
+    status: open
+    candidates:
+      - value: 1641Z, end of the first phase
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+      - value: not visible at 1651Z
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+      - value: about 1658Z, relayed by the area manager
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+    next_step: 'Lean: 1651Z is the later chronology entry; 1658Z is second-hand. Next: tape.'
+  - id: cf-jal628-signal-lights
+    record: rpt-1987-01-11-alaska-jal628-crew
+    field: details.signalling
+    description: Which lights the captain said he signalled with.
+    status: open
+    candidates:
+      - value: wing lights (chronology, 1651Z)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+      - value: landing lights (controller Ferguson's statement)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+    next_step: 'Lean: none. Next: tape.'
+  - id: cf-jal628-explanation-origin
+    record: evt-jal628-alaska-1987-01-11
+    field: explanation
+    description: Who first put forward lights on the ground.
+    status: open
+    candidates:
+      - value: the ROCC, during the flight
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+      - value: the captain at the interview, with the FAA agreeing
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+          - doc-faa-1987-03-05-news-release-87-09
+      - value: FAA officials, with the captain saying he could accept it
+        refs:
+          - doc-upi-1987-01-12-jal-second-sighting
+      - value: FAA officials and experienced pilots speculating
+        refs:
+          - doc-ap-1987-01-13-times-colonist-pilot-again
+      - value: agreed between the captain and the FAA
+        refs:
+          - doc-klass-1987-jal1628-summary-white-paper
+          - doc-klass-1987-skeptical-inquirer-jal1628
+    related_analyses:
+      - ana-rocc-1987-01-11-arctic-village-lights
+      - ana-terauchi-1987-01-11-village-lights-ice-crystals
+      - ana-faa-1987-03-05-jal628-village-lights
+      - ana-klass-1987-jal628-village-lights
+    next_step: 'Lean: the ROCC remark at 1639Z is the earliest recorded; whose view came first at the interview is not
+      settled by these. Next: interview notes.'
+  - id: cf-jal628-light-source
+    record: ana-terauchi-1987-01-11-village-lights-ice-crystals
+    field: points
+    description: Whether the captain put it down to village or city lights.
+    status: open
+    candidates:
+      - value: village lights
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+          - doc-faa-1987-03-05-news-release-87-09
+          - doc-klass-1987-jal1628-summary-white-paper
+      - value: city lights
+        refs:
+          - doc-stacy-1987-12-air-space-pilots-ufos
+    related_analyses:
+      - ana-terauchi-1987-01-11-village-lights-ice-crystals
+    next_step: 'Lean: the FAA file, written weeks after the flight, says village. Next: none needed beyond noting the
+      change.'
+  - id: cf-jal628-resemblance-to-november
+    record: evt-jal628-alaska-1987-01-11
+    field: comparison
+    description: Whether January resembled the 17 November report.
+    status: open
+    candidates:
+      - value: the captain saw no similarity, as the FAA spokesman relayed it
+        refs:
+          - doc-ap-1987-01-13-times-colonist-pilot-again
+      - value: the January description resembled November
+        refs:
+          - doc-klass-1987-jal1628-summary-white-paper
+    related_analyses:
+      - ana-klass-1987-jal628-village-lights
+    next_step: 'Lean: none; one is a relayed statement by the witness, the other an analyst comparison. Next: interview
+      notes.'
+  - id: cf-jal628-controller-name
+    record: rpt-1987-01-11-zan-anchorage-atc
+    field: witnesses.people
+    description: Given name of the controller who took over the first call.
+    status: open
+    candidates:
+      - value: Ricky Thompson (own statement)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+      - value: Randy Thompson (trainee's statement)
+        refs:
+          - doc-faa-1987-jal1628-incident-record-item-029
+    next_step: 'Lean: the controller''s own statement. Next: page images.'
+open_questions:
+  - id: oq-jal628-radar-box
+    question: What does the radar-coverage box on the incident form say?
+    records:
+      - doc-faa-1987-jal1628-incident-record-item-029
+    next_sources:
+      - doc-faa-1987-jal1628-incident-record-item-029
+  - id: oq-jal628-tape
+    question: Does a tape or full transcript of the 11 January radio exchanges survive? None was seen among the release
+      items.
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    next_sources:
+      - doc-faa-1987-jal1628-cassettes
+  - id: oq-jal628-interview
+    question: When was the crew interview, who attended, and what did the other two crew members say?
+    records:
+      - ana-terauchi-1987-01-11-village-lights-ice-crystals
+      - rpt-1987-01-11-alaska-jal628-crew
+    next_sources:
+      - doc-faa-1987-jal1628-incident-record-item-029
+  - id: oq-jal628-route
+    question: Which city did the leg start from?
+    records:
+      - rpt-1987-01-11-alaska-jal628-crew
+    next_sources:
+      - doc-upi-1987-01-12-jal-second-sighting
+  - id: oq-jal628-conquest
+    question: Where was the Conquest N441VP relative to the second set of lights? No source read analyses this.
+    records:
+      - rpt-1987-01-11-zan-anchorage-atc
+    next_sources:
+      - doc-faa-1987-jal1628-incident-record-item-029
+  - id: oq-jal628-second-phase
+    question: Do any of the ground-lights accounts address the second phase's reported pacing and response to signals?
+      None read does so.
+    records:
+      - ana-faa-1987-03-05-jal628-village-lights
+      - ana-klass-1987-jal628-village-lights
+      - ana-terauchi-1987-01-11-village-lights-ice-crystals
+    next_sources:
+      - doc-faa-1987-03-05-news-release-87-09
+      - doc-klass-1987-skeptical-inquirer-jal1628
+  - id: oq-jal628-earlier-sightings
+    question: What were the two sightings before November that Klass attributes to the captain?
+    records:
+      - ana-klass-1987-jal628-village-lights
+    next_sources:
+      - doc-klass-1987-skeptical-inquirer-jal1628
+  - id: oq-jal628-coverage
+    question: Is there Japanese press coverage, a later account by the captain, or any UFO-research treatment of January?
+      Maccabee, Gross and NOUFORS material checked says nothing about it.
+    next_sources:
+      - doc-japanese-press-1987-01-jal628
+      - doc-upi-1987-01-12-jal-second-sighting
+      - doc-faa-1987-jal1628-press-clippings
+      - doc-maccabee-1987-03-iur-fantastic-flight
+claims_ledger:
+  - claim: The crew reported lights ahead and below, and later below and to the left.
+    status_as_written: Recorded in the FAA radio chronology and incident form.
+    independent_sources: One FAA file; press accounts draw on the FAA.
+    refs:
+      - doc-faa-1987-jal1628-incident-record-item-029
+      - doc-faa-1987-03-05-news-release-87-09
+      - doc-ap-1987-01-13-times-colonist-pilot-again
+  - claim: No radar showed another object.
+    status_as_written: Controller statements and the FAA spokesman; radar near the flight was at one point out of service.
+    refs:
+      - doc-faa-1987-jal1628-incident-record-item-029
+      - doc-ap-1987-01-13-times-colonist-pilot-again
+  - claim: The lights were village lights seen through ice crystals.
+    status_as_written: An interpretation by the captain and the FAA; the FAA wording is 'most likely'.
+    refs:
+      - doc-faa-1987-jal1628-incident-record-item-029
+      - doc-faa-1987-03-05-news-release-87-09
+      - doc-klass-1987-jal1628-summary-white-paper
+  - claim: The captain had reported earlier sightings.
+    status_as_written: Stated by Klass and repeated by Stacy; the earlier ones were not traced here.
+    refs:
+      - doc-klass-1987-jal1628-summary-white-paper
+      - doc-klass-1987-skeptical-inquirer-jal1628
+      - doc-stacy-1987-12-air-space-pilots-ufos
+narrative_drift:
+  - topic: Source of the lights
+    earliest: Arctic Village lights (ROCC, 1639Z); village lights and ice crystals (FAA file and release)
+    later: '''city lights'' reflecting off ice crystals (Stacy, 1987/88)'
+    refs:
+      - doc-faa-1987-jal1628-incident-record-item-029
+      - doc-faa-1987-03-05-news-release-87-09
+      - doc-stacy-1987-12-air-space-pilots-ufos
+  - topic: Date
+    earliest: 11 January 1987 (FAA, press)
+    later: '''the following January'' (Stacy); about eight weeks after November, undated (Skeptoid, 2020)'
+    refs:
+      - doc-faa-1987-03-05-news-release-87-09
+      - doc-stacy-1987-12-air-space-pilots-ufos
+      - doc-skeptoid-2020-11-10-episode-753
+  - topic: Comparison with November
+    earliest: No similarity, the captain is quoted as saying (AP, 13 January)
+    later: The description resembled November (Klass white paper)
+    refs:
+      - doc-ap-1987-01-13-times-colonist-pilot-again
+      - doc-klass-1987-jal1628-summary-white-paper
+  - topic: Number of sightings
+    earliest: '''another sighting'' (FAA release)'
+    later: two further sightings on 11 January (Klass)
+    refs:
+      - doc-faa-1987-03-05-news-release-87-09
+      - doc-klass-1987-jal1628-summary-white-paper
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
