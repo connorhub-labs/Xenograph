@@ -460,6 +460,14 @@ class Seo:
 </ul>
 <pre>curl -s {E(s.base)}{API}/events.json
 curl -s {E(s.base)}{E(s.seo.api_url(ex_id))}</pre>
+</section>
+<section class="block" id="mcp" aria-labelledby="mcp-h"><h2 id="mcp-h">For AI assistants: MCP server</h2>
+<p>Claude and other assistants can query this API through a read-only <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server with six tools: <code>search</code>, <code>get_record</code>, <code>list_conflicts</code>, <code>get_timeline</code>, <code>get_drift</code> and <code>list_events</code>. Every result carries record IDs, <code>cite_as</code> strings and source refs, and the server tells the assistant the archive gives no verdicts.</p>
+<ul>
+<li><strong>Remote</strong> (Claude.ai custom connector and other hosted clients): <code>https://mcp.xenograph.org/mcp</code>, Streamable HTTP, no sign-in.</li>
+<li><strong>Local</strong> (Claude Desktop, Claude Code, other stdio clients): <code>uvx --from "git+{E(s.repo)}#subdirectory=tools/mcp" xenograph-mcp</code>.</li>
+</ul>
+<p>Setup, example questions and how it stays in sync: <a href="{E(s.gh_blob('docs/HOWTO_mcp.md'))}">HOWTO_mcp.md</a>.</p>
 </section>"""
         ld = {"@type": "Dataset", "name": "The Xenograph: read-only API", "description": lead, "url": f"{s.base}/api/",
               "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True, "version": s.release,
@@ -600,7 +608,10 @@ curl -s {E(s.base)}{E(s.seo.api_url(ex_id))}</pre>
              f"books and media: {b}/data/media.json",
              f"- Tables (Parquet + SQLite, one row per thing; best for questions across the archive): {s.hf}",
              f"- Repository (the YAML records, schemas, rules; the source of truth): {s.repo}",
-             f"- Search page: {b}/search/ ; sitemap: {b}/sitemap.xml", "",
+             f"- Search page: {b}/search/ ; sitemap: {b}/sitemap.xml",
+             f"- MCP server (read-only; tools search, get_record, list_conflicts, get_timeline, get_drift, list_events): "
+             f"remote https://mcp.xenograph.org/mcp (Streamable HTTP, no sign-in) or local stdio from tools/mcp in the "
+             f"repository; setup: {s.gh_blob('docs/HOWTO_mcp.md')}", "",
              "## 3. How to cite a record", "",
              f"Cite records, not web pages: xenograph:<record-id>@<release>, for example "
              f"xenograph:{(s.full_encounters[0]['id'] if s.full_encounters else 'record-id')}@{s.release}. Releases "

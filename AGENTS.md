@@ -10,6 +10,12 @@ OpenAPI `/api/v1/openapi.json`, one file per record at `/api/v1/records/<record-
 rule), and `/llms-full.txt` is the expanded guide. How it is built and deployed:
 [docs/HOWTO_website.md](docs/HOWTO_website.md).
 
+**MCP.** AI assistants can query the archive through MCP servers that read that API: remote at
+`https://mcp.xenograph.org/mcp` (Streamable HTTP, no sign-in), or local with
+`uvx --from "git+https://github.com/connorhub-labs/Xenograph#subdirectory=tools/mcp" xenograph-mcp`. Tools: `search`,
+`get_record`, `list_conflicts`, `get_timeline`, `get_drift`, `list_events`; each result carries IDs, `cite_as` and
+source refs. Setup: [docs/HOWTO_mcp.md](docs/HOWTO_mcp.md).
+
 ## 1. Keep observation and interpretation apart
 
 - A **report** (`data/reports/`) says what was reported. It holds no verdict, no credibility score and no "resolved" flag.

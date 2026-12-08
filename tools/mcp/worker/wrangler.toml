@@ -1,0 +1,30 @@
+# Xenograph remote MCP server (Cloudflare Worker, free plan). Deploy steps: docs/HOWTO_mcp.md, section "Deploy the
+# remote server". Read-only: it only fetches the public static JSON from xenograph.org.
+
+name = "xenograph-mcp"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true          # also reachable at https://xenograph-mcp.<your-subdomain>.workers.dev (handy for testing)
+
+# mcp.xenograph.org as a Worker Custom Domain. xenograph.org's DNS is on Cloudflare, so on deploy Cloudflare creates
+# the DNS record (type "Worker") and the certificate itself. Remove these lines to deploy to workers.dev only.
+routes = [
+  { pattern = "mcp.xenograph.org", custom_domain = true },
+]
+
+[vars]
+XENOGRAPH_BASE = "https://xenograph.org"   # where the static API lives (/api/v1/)
+CACHE_TTL = "300"                          # seconds to keep fetched JSON (edge cache and isolate memory)
+RATE_LIMIT_PER_MINUTE = "600"              # fallback limiter, used only if the binding below is missing
+
+# Per-IP rate limit (Workers Rate Limiting binding; free plan): 600 requests per 60 seconds per client IP. Generous on
+# purpose: Claude.ai custom connectors call from Anthropic's servers, so many users share a few IP addresses, and a
+# connector that hits 429 during initialize looks broken. One assistant turn makes a handful of calls.
+# namespace_id is any positive integer you choose, unique within your account.
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1207"
+simple = { limit = 600, period = 60 }
+
+[observability]
+enabled = true
