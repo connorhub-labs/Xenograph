@@ -28,15 +28,22 @@ members:
     - doc-ap-1975-11-08-arizona-daily-sun-walton
     - doc-ap-1975-11-12-5-of-6-pass-test
     - doc-ap-1975-11-13-sheriff-skeptical-of-story
+    - doc-ap-1975-11-15-ufo-story-doubted
     - doc-apro-1975-11-bulletin
     - doc-apro-1975-12-bulletin
     - doc-apro-1976-02-bulletin
     - doc-apro-1976-03-bulletin
     - doc-apro-1976-07-bulletin
     - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
+    - doc-azdailysun-1975-11-15-saucer-man-offered-stress-test
     - doc-azdps-1975-11-10-polygraph-charts
     - doc-azdps-1975-11-gilson-letter-to-gillespie
     - doc-azrepublic-1975-11-11-mom-believes
+    - doc-azrepublic-1975-11-12-many-in-area-doubt
+    - doc-azrepublic-1975-11-12-snowflake-ufo-rider
+    - doc-azrepublic-1975-11-13-passenger-striking-captors
+    - doc-azrepublic-1975-11-13-sheriff-fields-ufo-calls
+    - doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
     - doc-budinger-2017-04-04-ut095-walton-soil
     - doc-clark-2000-extraordinary-encounters
     - doc-fox-2008-moment-of-truth-walton
@@ -98,11 +105,15 @@ members:
     - person:raymond-jordan
     - person:robert-sheaffer
     - person:ryan-gordon
+    - person:sanford-flake
     - person:steve-pierce
     - person:travis-walton
+    - person:wesley-brown-jr
     - person:william-h-spaulding
   analyses:
     - ana-gilson-1975-walton-crew-polygraph
+    - ana-flake-1975-walton-engineered
+    - ana-gillespie-1975-walton-doubts
     - ana-mccarthy-1975-walton-polygraph
     - ana-apro-1975-walton-case
     - ana-pfeifer-1976-walton-polygraph
@@ -218,6 +229,14 @@ timeline:
     sources:
       - ref: doc-apro-1975-11-bulletin
         strength: verified_ocr_or_transcription
+  - when: 10 Nov 1975, press
+    start: '1975-11-10'
+    what: The Arizona Daily Sun carries AP's account of the coming tests; the sheriff says he is riding the fence.
+    records:
+      - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
+    sources:
+      - ref: doc-azdailysun-1975-11-10-lie-detector-tests-face-6
+        strength: verified_primary
   - when: 10 Nov 1975
     start: '1975-11-10'
     what: 'Cy Gilson (Arizona DPS) tests the six crewmen in Holbrook: five truthful, one inconclusive (Wikipedia
@@ -272,6 +291,19 @@ timeline:
         strength: verified_primary
       - ref: doc-ap-1975-11-12-5-of-6-pass-test
         strength: located
+  - when: 13 Nov 1975
+    start: '1975-11-13'
+    what: The Arizona Republic prints Walton's account as relayed from the sheriff's interview; the sheriff tells the paper
+      he doubts the part aboard the object.
+    records:
+      - doc-azrepublic-1975-11-13-passenger-striking-captors
+      - doc-azrepublic-1975-11-13-sheriff-fields-ufo-calls
+      - ana-gillespie-1975-walton-doubts
+    sources:
+      - ref: doc-azrepublic-1975-11-13-passenger-striking-captors
+        strength: verified_primary
+      - ref: doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
+        strength: verified_primary
   - when: 13-16 Nov 1975
     start: '1975-11-13'
     what: Jim Lorenzen and Dr. James Harder meet Walton in Phoenix; Harder uses hypnosis.
@@ -281,6 +313,18 @@ timeline:
     sources:
       - ref: doc-apro-1975-11-bulletin
         strength: verified_ocr_or_transcription
+  - when: 14 Nov 1975
+    start: '1975-11-14'
+    what: Walton does not appear for a scheduled lie-detector test at the Department of Public Safety in Phoenix; the
+      sheriff says no further attempt will be made. A Northern Arizona University professor offers a voice-stress test.
+    records:
+      - doc-ap-1975-11-15-ufo-story-doubted
+      - doc-azdailysun-1975-11-15-saucer-man-offered-stress-test
+    sources:
+      - ref: doc-ap-1975-11-15-ufo-story-doubted
+        strength: verified_primary
+      - ref: doc-azdailysun-1975-11-15-saucer-man-offered-stress-test
+        strength: verified_primary
   - when: 15 Nov 1975
     start: '1975-11-15'
     what: John J. McCarthy tests Walton for the National Enquirer; his report of 16 November judges deception (kept
@@ -486,16 +530,19 @@ conflicts:
     description: When Gilson tested the six crewmen.
     status: resolved_by_primary
     candidates:
-      - value: Monday 10 November 1975 (Gilson's letter; APRO Nov 1975; NICAP 1976)
+      - value: Monday 10 November 1975 (Gilson's letter; APRO Nov 1975; NICAP 1976; Arizona Daily Sun and Arizona Republic
+          of the time)
         refs:
+          - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
+          - doc-azrepublic-1975-11-11-mom-believes
           - doc-azdps-1975-11-gilson-letter-to-gillespie
           - doc-apro-1975-11-bulletin
           - doc-nicap-1976-06-walton-cover-up-revealed
       - value: 11 November 1975 (Wikipedia)
         refs:
           - doc-wikipedia-travis-walton-incident
-    next_step: Every 1975-76 source gives 10 November; the Wikipedia date looks like an error. Confirm with the
-      Arizona Daily Sun of 10-12 November.
+    next_step: Every 1975-76 source gives 10 November, and the papers of 10-11 November confirm it; the Wikipedia date
+      looks like an error.
   - id: cf-walton-crew-test-request
     record: ana-gilson-1975-walton-crew-polygraph
     field: method
@@ -548,12 +595,19 @@ conflicts:
           - doc-ap-1975-11-13-sheriff-skeptical-of-story
           - doc-apro-1975-12-bulletin
           - doc-apro-1976-03-bulletin
+      - value: chief deputy (Arizona Republic column, 13 November 1975)
+        refs:
+          - doc-azrepublic-1975-11-13-sheriff-fields-ufo-calls
+      - value: sheriff's deputy (AP in the Arizona Daily Sun, 10 November 1975)
+        refs:
+          - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
       - value: 'deputy sheriff (Klass 1983 as quoted in SUN #20; Klass 1988; Georgia Skeptic)'
         refs:
           - doc-sun-1993-03-newsletter-20
           - doc-klass-1988-ufo-abductions-a-dangerous-game
           - doc-georgia-skeptic-1993-kennedy-taking-of-travis-walton
-    next_step: 'The contemporary AP story says undersheriff. Next: county records for 1975.'
+    next_step: 'The contemporary sources differ (undersheriff, chief deputy, deputy). A story of 13 November also names
+      a "Chief Deputy Ken Nolan", perhaps the same man misnamed. Next: county records for 1975.'
   - id: cf-walton-object-size
     record: rpt-1975-11-05-turkey-springs-crew-sighting
     field: features.size
@@ -601,6 +655,12 @@ conflicts:
       - value: found early Tuesday [11 November] (AP, 13 Nov 1975)
         refs:
           - doc-ap-1975-11-13-sheriff-skeptical-of-story
+      - value: about midnight Monday 10 November for the call, found early Tuesday (Arizona Republic, 12 November)
+        refs:
+          - doc-azrepublic-1975-11-12-snowflake-ufo-rider
+      - value: reappeared at "midnight Tuesday" (Arizona Republic, 14 November)
+        refs:
+          - doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
       - value: near midnight on 10 November (Clark 2000)
         refs:
           - doc-clark-2000-extraordinary-encounters
@@ -611,7 +671,7 @@ conflicts:
           - doc-pnt-1993-03-03-wheres-walton
           - doc-kjzz-2025-07-03-walton-50-years
     next_step: 'Lean: 11 November in the 1975 sources (the AP story and APRO). The 12 November versions may count
-      the night differently. Next: Arizona papers of 11-12 November.'
+      the night differently. The 14 November wording "midnight Tuesday" could also be read as the following night.'
   - id: cf-walton-pfeifer-date
     record: ana-pfeifer-1976-walton-polygraph
     field: date
@@ -745,13 +805,21 @@ conflicts:
         refs:
           - doc-ap-1975-11-13-sheriff-skeptical-of-story
           - doc-pnt-1993-03-03-wheres-walton
+      - value: '"riding the fence" before the return (AP, 10 November); a self-described UFO skeptic who said nothing
+          had yet been found to discount the story (Arizona Republic, 11 November)'
+        refs:
+          - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
+          - doc-azrepublic-1975-11-11-mom-believes
+      - value: doubted the part about going into the saucer, after interviewing Walton (Arizona Republic, 14 November)
+        refs:
+          - doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
       - value: privately told friends he believed Walton (APRO Dec 1975)
         refs:
           - doc-apro-1975-12-bulletin
       - value: said after the crew tests he was convinced the UFO story was true (Clark 2000)
         refs:
           - doc-clark-2000-extraordinary-encounters
-    next_step: Gillespie's own statements in the November 1975 Arizona press.
+    next_step: 'Gillespie''s statements of 10-14 November are now read. Next: later interviews, 1975-76.'
   - id: cf-walton-thrown-distance
     record: rpt-1975-11-05-turkey-springs-crew-sighting
     field: details
@@ -797,6 +865,39 @@ conflicts:
       - value: a forest service man tested; two hardhats read four times background (APRO Feb 1976)
         refs:
           - doc-apro-1976-02-bulletin
+  - id: cf-walton-test-tally
+    record: ana-gilson-1975-walton-crew-polygraph
+    field: points
+    description: How many crewmen were counted as witnesses and how many passed.
+    status: resolved_by_primary
+    candidates:
+      - value: five of six passed, the sixth inconclusive (Gilson; Arizona Republic 12 and 14 November)
+        refs:
+          - doc-azdps-1975-11-gilson-letter-to-gillespie
+          - doc-azrepublic-1975-11-12-snowflake-ufo-rider
+          - doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
+      - value: four of "the five witnesses" passed, the fifth inconclusive (Arizona Daily Sun, 15 November)
+        refs:
+          - doc-azdailysun-1975-11-15-saucer-man-offered-stress-test
+    next_step: Resolved by Gilson's letter; the Daily Sun count is one man short.
+  - id: cf-walton-figures-clothing
+    record: rpt-1975-11-walton-account
+    field: details
+    description: What the first figures Walton described were wearing.
+    status: open
+    candidates:
+      - value: tight-fitting blue coveralls, no visible hair (as relayed from the sheriff, Arizona Republic, 13 November
+          1975)
+        refs:
+          - doc-azrepublic-1975-11-13-passenger-striking-captors
+      - value: brown coveralls (APRO, November 1975 issue)
+        refs:
+          - doc-apro-1975-11-bulletin
+      - value: orangish-tan (APRO correction, February 1976)
+        refs:
+          - doc-apro-1976-02-bulletin
+    next_step: 'The 13 November version is third-hand (Walton to the sheriff to a deputy to the paper). Next: the sheriff''s
+      file.'
   - id: cf-walton-age
     record: person:travis-walton
     field: role
@@ -841,9 +942,11 @@ narrative_drift:
       - doc-pnt-1993-03-03-wheres-walton
       - doc-kjzz-2025-07-03-walton-50-years
   - topic: The figures and the escape
-    earliest: about 5 ft tall, brown coveralls; he knocked an apparatus off his chest (1975)
+    earliest: tight blue coveralls and no visible hair, a swing at one of them (relayed in the Arizona Republic, 13
+      November 1975); about 5 ft tall, brown coveralls, an apparatus knocked off his chest (APRO 1975)
     later: orangish-tan clothing (Feb 1976); about 4 ft tall, he grabbed a pipe-like object from a shelf (1993)
     refs:
+      - doc-azrepublic-1975-11-13-passenger-striking-captors
       - doc-apro-1975-11-bulletin
       - doc-apro-1976-02-bulletin
       - doc-gilson-1993-02-04-letter-to-black
@@ -921,12 +1024,11 @@ open_questions:
     next_sources:
       - doc-nicap-1976-01-ufo-investigator-walton
   - id: oq-walton-1975-press
-    question: What did the Arizona press print on 6-15 November 1975 (Arizona Republic, Phoenix Gazette, Arizona
-      Daily Sun, White Mountain Independent, Holbrook Tribune-News)? These are Newspapers.com or microfilm leads.
+    question: What did the rest of the Arizona press print on 6-15 November 1975 (the Arizona Republic continuations on
+      pp. B-3 and B-8, the Phoenix Gazette, the Arizona Daily Sun of 12 November, the White Mountain Independent, the
+      Holbrook Tribune-News)? Stories of 10-15 November in the Republic and the Daily Sun are now read.
     next_sources:
       - doc-ap-1975-11-08-arizona-daily-sun-walton
-      - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
-      - doc-azrepublic-1975-11-11-mom-believes
       - doc-ap-1975-11-12-5-of-6-pass-test
       - doc-phoenix-gazette-1975-11-walton-stories
   - id: oq-walton-contract-file
@@ -994,6 +1096,15 @@ claims_ledger:
       - doc-nicap-1976-06-walton-cover-up-revealed
       - doc-apro-1976-07-bulletin
       - doc-pnt-2025-12-12-fire-in-the-sky-50-years
+  - claim: Before 5 November Walton and his family had talked about UFOs and about wanting a ride in one.
+    status_as_written: The sheriff said Walton had been interested in UFOs for years (AP, 10 November 1975); a Republic
+      story of 12 November reports such talk, with one unnamed woman's account of an earlier chase; a story of 14 November
+      says Walton and Duane described themselves as enthusiasts. Duane answered that the family was the subject of biased
+      talk.
+    refs:
+      - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
+      - doc-azrepublic-1975-11-12-many-in-area-doubt
+      - doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
   - claim: No physical evidence was found.
     status_as_written: No marks found in 1975; a radiation reading on two hardhats is reported by APRO only; a 2017
       soil report and tree-ring claims come 40 years later from proponents.
@@ -1013,4 +1124,4 @@ claims_ledger:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-07'

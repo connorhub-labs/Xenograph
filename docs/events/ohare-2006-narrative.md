@@ -117,6 +117,10 @@ In March 2024 Brian Dunning's Skeptoid podcast made two points. With a dozen wit
 
 None of the PURSUE files or AARO reports held in this archive mentions O'Hare.
 
+## Newspaper pages added 7 December 2026
+
+The printed Chicago Tribune pages were read. The 1 January 2007 column (`doc-tribune-2007-01-01-hilkevitch-in-the-sky`) is headed in print "What WAS that thing in the sky at O'Hare?". Its printed map also marks a commuter airline pilot in a holding area who said he did not see the object, and says two people in United management saw it. The continuation of the 8 January reader column (`doc-tribune-2007-01-08-hilkevitch-readers`) includes letters recalling other sightings (`evt-detroit-area-reader-sighting-2006`, `evt-chicago-south-side-two-lights-1954`, both stubs).
+
 ## 14. What changed between first report and retelling
 
 | Topic | Earliest | Later |

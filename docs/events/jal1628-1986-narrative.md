@@ -212,16 +212,27 @@ On 3 May 2001 Leslie Kean's Providence Journal article quoted Terauchi's descrip
 
 The November C-130 was TOTEM71. It had been diverted from Elmendorf to Eielson by fog that morning (facility log, 1130Z), and in the evening it was flying back south. Klass told the FAA that Callahan had told him about "the C130 (SAC Military flight) and Alaska Airlines sighting" of 29 January 1987 (`doc-faa-1987-jal1628-release-inquiry-file`). The FAA's own account of 29 January describes only the Alaska Airlines 737 and its radar target, with nothing seen outside and no C-130. Whether a C-130 had any part in the January report, or whether the two were run together, is open (`cf-jal1628-c130-conflation`).
 
+## Newspaper pages added 7 December 2026
+
+Four Anchorage newspaper stories of January 1987 were read.
+
+- 4 January, Scripps Howard in the Anchorage Daily News (`doc-adn-1987-01-04-ufo-sighting-still-a-mystery`): the radar replay showed only the airliner; the Alaskan Air Command put its own signal down to electronic clutter (`ana-aac-1987-01-electronic-clutter`); NORAD had nothing matching. The story already says a controller directed "evasive action".
+- 5 January, AP in the Anchorage Times (`doc-anchoragetimes-1987-01-05-second-look`): FAA spokesman Paul Steucke relays a darkened globe perhaps two aircraft carriers end to end, and says a blip on FAA screens was analysed as a "split image".
+- 15 January, Anchorage Daily News (`doc-adn-1987-01-15-flight-to-remember`): the captain's interview, with a walnut-shaped object; he held that the November lights were spaceships. The same story says controller Sam Rich noted that no controller took the return for a split image at the time.
+- 12 January, AP in the Anchorage Times (`doc-anchoragetimes-1987-01-12-jal-captain-2nd-sighting`): the separate sighting of 11 January (`evt-jal628-alaska-1987-01-11`).
+
+So "two aircraft carriers", the walnut shape and the phrase "evasive action" were all in print in January 1987, before the later retellings listed below.
+
 ## 11. What changed between first report and retelling
 
 | Topic | 1986-87 records | Later versions |
 |---|---|---|
-| Size | as big as a 747 or larger (17 Nov); each near object a DC-8 body; the large one twice a carrier (captain, Jan) | two aircraft carriers (Harper 1995, Skeptoid, Spooky Valley); four times a 747 (Callahan) |
-| Shape | lights only, two sets "joined" (17 Nov); first officer and engineer: lights, no shape | square objects with nozzles (captain, Jan); walnut or Saturn shape with a flange (Hall, Harper); a ball with lights (Callahan) |
+| Size | as big as a 747 or larger (17 Nov); each near object a DC-8 body; the large one twice a carrier (captain, Jan) | two carriers end to end (AP, 5 Jan 1987); two aircraft carriers (Harper 1995, Skeptoid, Spooky Valley); four times a 747 (Callahan) |
+| Shape | lights only, two sets "joined" (17 Nov); first officer and engineer: lights, no shape | square objects with nozzles (captain, Jan); a darkened globe (AP, 5 Jan) and a walnut shape (Anchorage Daily News, 15 Jan); walnut or Saturn shape with a flange (Hall, Harper); a ball with lights (Callahan) |
 | Radar | intermittent primaries; the ROCC's "flight size of two"; nothing in the recorded data; a split return (FAA) | "Both the FAA and Air Force confirmed" (Wikipedia); NORAD "tracked the contact" (Spooky Valley); never confirmed (Skeptoid) |
 | Crew agreement | the other two saw lights only | the co-pilot and engineer "confirmed the sighting" (Spooky Valley) |
 | Time | 0219-0253Z = 17:19-17:53 AST | 6:10-6:19 p.m. (Harper, Hall, Gross); about 11 p.m. (Callahan) |
-| The controller's words | "deviations approved as necessary for traffic" at the pilot's request | the FAA advised "evasive action" (Wikipedia, Harper) |
+| The controller's words | "deviations approved as necessary for traffic" at the pilot's request | a controller directed "evasive action" (Scripps Howard, 4 Jan 1987); the FAA advised it (Wikipedia, Harper) |
 | United 69 | saw only the 747 | trailed by the object until landing (Disclosure Project summary) |
 | The captain afterwards | "third time" (interview); "UFO repeater" (Klass) | not permitted to fly, then reinstated (Harper via Haines); "grounded for speaking out" (Kean 2001); grounded (The Debrief, Spooky Valley) |
 | Secrecy | an internal inquiry into an early release of the material | a CIA instruction at a briefing (Callahan 2000; Kean 2001) |

@@ -7,15 +7,15 @@ Reports say what was reported. The Blue Book verdict, the astronomers' trajector
 <!-- xenograph:counts evt-kecksburg-pennsylvania-1965-12-09 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 55 | 30 verified, 14 known_unlocated, 5 verified_ocr, 3 sought, 3 located |
-| People | 30 | 25 named (public role or publicly tied to the case), 4 groups, 1 pseudonymous individuals |
-| Analyses | 13 | 12 different authors |
+| Reports | 7 | 0 Project Blue Book, 7 from other documents |
+| Documents | 58 | 33 verified, 14 known_unlocated, 5 verified_ocr, 3 sought, 3 located |
+| People | 31 | 26 named (public role or publicly tied to the case), 4 groups, 1 pseudonymous individuals |
+| Analyses | 14 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 10 | 9 open, 1 resolved_by_primary |
+| Conflicts | 11 | 10 open, 1 resolved_by_primary |
 | Open questions | 6 |  |
-| Timeline entries | 31 |  |
+| Timeline entries | 32 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -47,8 +47,9 @@ Stubs for events mentioned along the way: `evt-westall-victoria-1966` (cited by 
 | `doc-skytel-1966-02-great-lakes-fireball` (Chamberlain, Wetherill) | read here on the reproduction in the Blue Book file |
 | `doc-jrasc-1967-08-fireball-of-december-9-1965` (Chamberlain and Krause) | sought; not read |
 | `doc-bct-1965-12-10-countians-see-mystery-fireball` (Beaver County Times p. A-4) | read here on the page image; p. A-1 not read |
-| `doc-eveningstandard-1965-12-10-meteorite-search-fails` (Uniontown Evening Standard p. 1, "Meteorite Search Fails") | read here on the Newspapers.com page image (main-chat download); the p. 5 continuation not read |
-| `doc-pittsburgh-press-1965-12-10-fireball` (Pittsburgh Press p. 6, continuation of "Meteor Called 'Fireball' Cause") | read here on the Newspapers.com page image; the page-one start not read |
+| `doc-eveningstandard-1965-12-10-meteorite-search-fails` (Uniontown Evening Standard, final edition p. 1 "Meteorite Search Fails", p. 5, and the late home edition) | read on Newspapers.com page images (6 and 7 December 2026) |
+| `doc-pittsburgh-press-1965-12-10-fireball` (Pittsburgh Press pp. 1 and 6) | read on Newspapers.com page images (6 and 7 December 2026) |
+| `doc-patriot-1965-12-10-ufo-police-seal-off-area`, `doc-dailyamerican-1965-12-10-fireball-over-lake-erie`, `doc-indianagazette-1965-12-10-sighted-across-nation` (p. 4 only) | read on Newspapers.com page images (7 December 2026) |
 | `doc-post-gazette-1965-12-10-fireball` (Post-Gazette p. 6, AP, "Brilliant Fireball Seen Over Pennsylvania") | read here on the Newspapers.com page image; the three-man team sent to Kecksburg and Erie that Young cites is not on this page |
 | Tribune-Review 10 Dec 1965 (`doc-tribune-review-1965-12-10-county-ufo-falls-near-kecksburg`, `doc-tribune-review-1965-12-10-city-searchers-fail`), editorial 11 Dec (`doc-tribune-review-1965-12-11-flying-saucers-again`), Erie Daily Times and New York Times of 10 Dec 1965 | known only from Kean 2005 and Young 1991; not seen |
 | `doc-si-1991-young-kecksburg-incident` (Young, Skeptical Inquirer) | read here (text of the PDF) |
@@ -85,7 +86,7 @@ Stubs for events mentioned along the way: `evt-westall-victoria-1966` (cited by 
 - `cf-kecksburg-time`: 2115Z / 4:15 p.m. in Blue Book's papers against 4:40-4:50 p.m. elsewhere; the duty log's digit is overwritten; the Uniontown Evening Standard gives about 5:15 p.m. for the Kecksburg residents.
 - `cf-kecksburg-trajectory`: north-west to south-east ending over western Lake Erie (S&T) against a dive with changes of direction (passenger), "too slow" (Saucer News) and a turning descent into the Kecksburg woods (later accounts).
 - `cf-kecksburg-where`: western Lake Erie (astronomers; a Painesville pilot in the Pittsburgh Press), Acme / 45-50 miles east of Pittsburgh (Blue Book), Kecksburg 30 miles south-east, woods off Route 982 (press), a wooded lot at Elyria, Ohio (AP), a swamp near Lapeer (deputy).
-- `cf-kecksburg-recovered`: nothing found (1965 sources, now including the Evening Standard and the Pittsburgh Press), with residents telling the Standard they saw something flash in the ground at three places, against an object removed on a flatbed (from 1989-90), fragments studied by NASA (2005), and a suitcase-sized object (2015).
+- `cf-kecksburg-recovered`: nothing found (1965 sources, now including the Evening Standard and the Pittsburgh Press), with residents telling the Standard they saw something flash in the ground at three different times, a Patriot wire story saying "the object was found", against an object removed on a flatbed (from 1989-90), fragments studied by NASA (2005), and a suitcase-sized object (2015).
 - `cf-kecksburg-cosmos-96`: no space debris that day (1965), over Canada at 3:18 a.m. (1991 as reported), impossible in the afternoon (Johnson 2003), appeared to be a Russian satellite (NASA 2005), not definitively settled (NSSDC).
 - `cf-kecksburg-tribune-editions`: the county edition's banner against the city edition's "nothing found".
 - `cf-kecksburg-searchers`: a three-man team and the State Police (Blue Book; the Air Force in the Press), four men of the 662nd with firemen and State Police over 15 square miles (Evening Standard), 75 acres and 150 onlookers (Press), 25 men, or hundreds.
@@ -103,7 +104,7 @@ The 1965 record holds a fireball, a report of a smoldering object, blue smoke, a
 
 ## 8. Open questions
 
-- `oq-kecksburg-local-press`: the Tribune-Review, the Pittsburgh Press page one, the Evening Standard's p. 5, other Post-Gazette pages, Erie and Beaver County front pages of 10-11 December 1965.
+- `oq-kecksburg-local-press`: the Tribune-Review, the Pittsburgh Press of 11 December, the Indiana Gazette page one, other Post-Gazette pages, Erie and Beaver County front pages of 10-11 December 1965.
 - `oq-kecksburg-jrasc`: the Chamberlain and Krause trajectory.
 - `oq-kecksburg-oakdale-report`: the Oakdale team's written report.
 - `oq-kecksburg-nasa-1997`: NASA's 1996-97 FOIA pages.

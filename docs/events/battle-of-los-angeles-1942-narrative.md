@@ -102,6 +102,12 @@ For the 20th anniversary in 1962 the Times quoted a military report on the 3:06 
 
 According to Skeptoid, the UFO version took shape in the late 1980s with a document circulated among the Majestic 12 papers: a "Marshall/Roosevelt memo" dated 5 March 1942 saying two unidentified planes had been recovered, one at sea and one in the San Bernardino Mountains, and that they were "not earthly" and probably of "interplanetary origin" (`doc-mj12-1942-03-05-marshall-roosevelt-memo`, not read here). Dunning treats the Majestic papers as forgeries and calls this the earliest UFO link he found (`ana-dunning-2009-smoke-and-nerves`); the 1947 Times editorial shows the event had been compared with flying saucers four decades earlier, as a case of nerves rather than a visit. The purported memo has no known archival source and should not be confused with Marshall's memo of 26 February. In 2011 the publicity for the film "Battle: Los Angeles" used the retouched photo and newspaper headlines that Harnisch showed to be invented or altered (`doc-harnisch-2011-02-21-battle-of-los-angeles`). LAist in 2017 noted that UFO researchers cite the radar target as an early UFO case (`doc-laist-2017-02-26-battle-of-la-75`), and Smithsonian in 2018 called a stray weather balloon the likeliest explanation for the radar return (`ana-boissoneault-2018-radar-weather-balloon`).
 
+## Newspaper pages added 7 December 2026
+
+The Times front page of 26 February (`doc-latimes-1942-02-26-army-says-alarm-real`) was read at full resolution. It accounts for all five deaths the paper laid to the blackout: three in traffic (a woman in a collision at Arcadia, a Long Beach police sergeant and a pedestrian) and two of heart attacks (a State Guardsman and an air raid warden). It gives the sergeant's and the guardsman's ages differently from AP (`cf-bla-dead-ages`), and reports two people wounded by shell fragments.
+
+A readers' column of 28 February (`doc-latimes-1942-02-28-questions-answered`) includes a letter from Halbert P. Gillette proposing that the "balloon" in the searchlight photograph was probably ball lightning (`ana-gillette-1942-02-28-ball-lightning`), and one from a Redondo Beach reader who said the sky over the South Bay was clear with nothing in sight.
+
 ## 15. What changed between first report and retelling
 
 | Topic | Earliest version (where) | Later versions (where) |

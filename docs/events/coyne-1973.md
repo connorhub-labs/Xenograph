@@ -8,7 +8,7 @@ Reports say what was reported. The fireball, aircraft and tanker interpretations
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 39 | 22 verified, 9 known_unlocated, 5 verified_ocr, 2 sought, 1 located |
+| Documents | 43 | 26 verified, 9 known_unlocated, 5 verified_ocr, 2 sought, 1 located |
 | People | 14 | 11 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 5 different authors |
 | Links | 0 |  |
@@ -51,6 +51,7 @@ The four crew are named, with agency U.S. Army Reserve, 316th Medical Detachment
 - **Transcriptions only (verified_ocr):** the UPI story in the Mansfield News Journal of 4 Nov 1973 (`doc-upi-1973-11-04-incident-named-after-pilot`) and the 2003 News Journal piece with Jezzi (`doc-newsjournal-2003-10-18-ufo-still-puzzles`), both from Patrick Gross's transcriptions.
 - **Read as web text (verified):** Zeidman's CUFOS summary, the Fund for UFO Research summary, HuffPost 2013, Parabunk 2018, Randle 2014, 2015 and 2018, Speiser's ParaNet report, Ohio Magazine 2023 and five later local or popular pieces used for drift.
 - **Read later (7 Dec 2026, page images):** `doc-iur-1988-11-coyne`, `doc-iur-1989-03-coyne`, `doc-klass-1998-09-01-sun-53`.
+- **Read on page images (7 December 2026):** the AP story of 22 Oct 1973 in the Columbus Dispatch, Akron Beacon Journal and Dayton Daily News, and a Dispatch item on central Ohio UFO calls.
 - **Known, not read:** Zeidman's 1979 monograph, Klass's books, the National Enquirer report of 29 Oct 1973 and the 1974 award, the Cincinnati Enquirer of 22 Oct 1973, the 1976 News Journal review, Clear Intent beyond p. 239 (the form there was seen on 7 December 2026), FSR 22(4), the MUFON 1989 proceedings, the FAA report and the Army Reserve headquarters statement. First local coverage (Mansfield News Journal, Plain Dealer, 19-20 Oct 1973) is `sought`.
 
 ## 5. Analyses
@@ -117,7 +118,7 @@ The event's `timeline` runs from the end of the flight physicals in Columbus (ab
 
 ## 10. Claims ledger and drift
 
-The claims ledger covers the "pulled up" climb, the ground witnesses, the compass, whether the Army investigated, and the National Enquirer prize. The drift rows trace ten topics from the 1973 form to the retellings: the climb ("as if dragging it"), the green light (absent in 1973; a beam later; an "anchor" in one unsourced site), the object's form (a red light, then a 60-ft cigar, then windows), Healey's light, the compass and radio, the flight itself (a refuelling stop that the 1973 sources do not mention), who the crew were, the ground witnesses, the controls and the date.
+The claims ledger covers the "pulled up" climb, the ground witnesses, the compass, whether the Army investigated, and the National Enquirer prize. The drift rows trace ten topics from the 1973 form to the retellings: the climb ("as if dragging it"), the green light (in AP's story of 22 October 1973, not in the form; a beam later; an "anchor" in one unsourced site), the object's form (a red light, then a 60-ft cigar, then windows), Healey's light, the compass and radio, the flight itself (a refuelling stop that the 1973 sources do not mention), who the crew were, the ground witnesses, the controls and the date.
 
 ## 11. What this example adds to the design
 

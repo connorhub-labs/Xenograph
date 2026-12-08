@@ -177,7 +177,7 @@ Kean's fullest statement of the case is "Forty Years of Secrecy" in the Internat
 - WHJB's news director John Murphy (`person:john-murphy-whjb`), who in Kean's account reached the scene before the authorities and made a radio documentary, "Object in the Woods" (`doc-whjb-1966-object-in-the-woods`, not heard). In it, she writes, he cited the Greater Pittsburgh Airport tower confirming an object in the sky at 13 minutes before 5, and described State Police Fire Marshal Carl Metz (`person:carl-metz`) going into the woods twice;
 - the elimination of Cosmos 96.
 
-Her analysis disagrees with Blue Book's and with Young's. The record notes, as complications, that the city edition and the State Police reported nothing found, and that no 1965 source read here mentions a recovery. A Metabunk discussion of 2019-20 found no independent source for later claims about Murphy beyond Kean's article (noted on `doc-whjb-1966-object-in-the-woods`).
+Her analysis disagrees with Blue Book's and with Young's. The record notes, as complications, that the city edition and the State Police reported nothing found, and that no 1965 source read here describes an object or its removal. A Metabunk discussion of 2019-20 found no independent source for later claims about Murphy beyond Kean's article (noted on `doc-whjb-1966-object-in-the-woods`).
 
 ## 8. Cosmos 96: what NASA said, 2003-2011
 
@@ -212,6 +212,16 @@ For the 50th anniversary the Pittsburgh Post-Gazette (`doc-post-gazette-2015-12-
 The same feature retold the landing in the form it had taken by then: 4:47 p.m., a 10-to-12-foot metal acorn partly buried, with hieroglyph-like markings on a band near the bottom, soldiers on the scene within an hour and the object gone on an Army flatbed by 8 p.m. A former Post-Gazette reporter who was sent to the scene recalled an object taken away that was the size of two suitcases. Gordon kept both of his possibilities open.
 
 Brian Dunning's Skeptoid episode of 25 June 2019 (`doc-skeptoid-2019-06-25-kecksburg`; `ana-dunning-2019-skeptoid-kecksburg`) agrees with Young and disagrees with Kean: a natural bolide studied by astronomers; the impact sites explained, in Wetherill's words, by misjudged distance; the truck-and-acorn account traced to one person who had been a child and first told it on television in 1990. The record notes two points where Skeptoid differs from the Blue Book file: it places the searching radar station "a few hours west in Ohio", while the file names the Oakdale site in Pennsylvania, and it says the Air Force had been warned Cosmos 96 would de-orbit, which nothing in the file shows.
+
+## Newspaper pages added 7 December 2026
+
+Seven more page images of 10 December 1965 were read.
+
+- The Pittsburgh Press page one (`doc-pittsburgh-press-1965-12-10-fireball`) gives Allegheny Observatory director Nicholas Wagman's view that it may have been a Geminid meteor, though he said bright ones are generally sporadic (`ana-wagman-1965-geminid-meteor`), and says officials "resumed a search today" at Kecksburg (`cf-kecksburg-search-resumed`).
+- The Uniontown Evening Standard's p. 5 continuation and late home edition (`doc-eveningstandard-1965-12-10-meteorite-search-fails`) show that residents reported ground flashes at three different times, 9:30 and 11 p.m. and 1:30 a.m. (`rpt-1965-12-09-kecksburg-ground-flashes`). An earlier reading here had "three places".
+- A wire story in the Harrisburg Patriot (`doc-patriot-1965-12-10-ufo-police-seal-off-area`), written while the search was on, says Army officials and State Police sealed off the woods with an unidentified flying object in them and that "the object was found". It describes no object and no removal.
+- AP's Cleveland story in the Somerset Daily American (`doc-dailyamerican-1965-12-10-fireball-over-lake-erie`) has the small fire in woods near Kecksburg, with no word on any link to the flash.
+- The Indiana Evening Gazette (`doc-indianagazette-1965-12-10-sighted-across-nation`) has a fireman's blue flashes close to the ground and the search called off after Geiger counter checks found nothing. It also reports separate sightings in California and Idaho (`evt-western-us-fireball-reports-1965-12-09`, a stub).
 
 ## 11. What changed between first report and retelling
 

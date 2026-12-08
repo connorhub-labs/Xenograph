@@ -29,7 +29,11 @@ members:
     - rpt-1986-11-18-ua69-look
     - rpt-1986-11-18-totem71-look
   documents:
+    - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
+    - doc-adn-1987-01-15-flight-to-remember
     - doc-adn-1987-01-30-klass-jupiter
+    - doc-anchoragetimes-1987-01-05-second-look
+    - doc-anchoragetimes-1987-01-12-jal-captain-2nd-sighting
     - doc-badufos-2014-07-jal1628
     - doc-cometa-1999-ufos-and-defense
     - doc-csicop-1987-01-jal1628-release
@@ -131,6 +135,7 @@ members:
     - person:yoshio-tsukuda
   analyses:
     - ana-faa-zan-1986-12-18-radar-does-not-confirm
+    - ana-aac-1987-01-electronic-clutter
     - ana-simantel-1987-02-25-uncorrelated-returns
     - ana-faa-1987-03-05-split-return
     - ana-terauchi-1987-01-spaceships
@@ -450,6 +455,19 @@ timeline:
         strength: verified_primary
       - ref: doc-faa-1987-01-02-terauchi-written-statement
         strength: verified_primary
+  - when: 4-5 Jan 1987
+    start: '1987-01-04'
+    what: Anchorage papers report the inquiry; the Alaskan Air Command puts its return down to clutter; the FAA says it
+      has re-interviewed the captain and will send the tapes to Washington.
+    records:
+      - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
+      - doc-anchoragetimes-1987-01-05-second-look
+      - ana-aac-1987-01-electronic-clutter
+    sources:
+      - ref: doc-adn-1987-01-04-ufo-sighting-still-a-mystery
+        strength: verified_primary
+      - ref: doc-anchoragetimes-1987-01-05-second-look
+        strength: verified_primary
   - when: 5 Jan 1987
     start: '1987-01-05'
     what: FAA interviews the first officer.
@@ -483,10 +501,13 @@ timeline:
         strength: verified_primary
   - when: 15 Jan 1987
     start: '1987-01-15'
-    what: FAA interviews the flight engineer.
+    what: FAA interviews the flight engineer; the Anchorage Daily News prints a long interview with the captain.
     records:
       - doc-faa-1987-01-15-flight-engineer-interview
+      - doc-adn-1987-01-15-flight-to-remember
     sources:
+      - ref: doc-adn-1987-01-15-flight-to-remember
+        strength: verified_primary
       - ref: doc-faa-1987-01-15-flight-engineer-interview
         strength: verified_primary
   - when: late Jan 1987
@@ -736,6 +757,9 @@ conflicts:
       - value: about 17:11 (Maccabee)
         refs:
           - doc-maccabee-1987-03-iur-fantastic-flight
+      - value: 6:19 p.m. for the first call (Scripps Howard in the Anchorage Daily News, 4 January 1987)
+        refs:
+          - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
       - value: 6:10-6:15 p.m. (Harper, Hall, Gross)
         refs:
           - doc-harper-1995-04-03-alaska-mothership-revisited
@@ -783,6 +807,9 @@ conflicts:
       - value: the large one twice an aircraft carrier (interview)
         refs:
           - doc-faa-1987-01-02-terauchi-interview
+      - value: a globe perhaps two aircraft carriers end to end (Steucke relaying the captain, AP, 5 January 1987)
+        refs:
+          - doc-anchoragetimes-1987-01-05-second-look
       - value: two aircraft carriers (Harper 1995 and later)
         refs:
           - doc-harper-1995-04-03-alaska-mothership-revisited
@@ -806,6 +833,11 @@ conflicts:
       - value: two square objects with nozzles; a large dark silhouette (captain)
         refs:
           - doc-faa-1987-01-02-terauchi-written-statement
+      - value: a huge darkened globe (AP, 5 January 1987); a huge walnut-shaped object ringed by a band of light (captain,
+          Anchorage Daily News, 15 January 1987)
+        refs:
+          - doc-anchoragetimes-1987-01-05-second-look
+          - doc-adn-1987-01-15-flight-to-remember
       - value: walnut- or Saturn-shaped with a central flange (Hall; Harper; Skeptoid)
         refs:
           - doc-hall-ufo-evidence-vol2-jal1628
@@ -879,8 +911,13 @@ conflicts:
           - doc-faa-1987-01-09-zan-personnel-statements
           - doc-faa-1987-02-25-simantel-uncorrelated-targets
           - doc-faa-1987-03-05-news-release-87-09
+      - value: 'the Alaskan Air Command: its signal too brief to confirm, now put down to electronic clutter; NORAD:
+          nothing matching (4 January 1987 press)'
+        refs:
+          - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
     related_analyses:
       - ana-faa-zan-1986-12-18-radar-does-not-confirm
+      - ana-aac-1987-01-electronic-clutter
       - ana-simantel-1987-02-25-uncorrelated-returns
       - ana-faa-1987-03-05-split-return
       - ana-harper-1995-split-return-critique
@@ -963,6 +1000,21 @@ conflicts:
           - doc-faa-1987-01-09-zan-transcription
     next_step: 'Read on the image: the form does say 69.00N 141.00W (the Arctic coast at the border, about 120 nm
       north of POTAT) and 180 nm due north of Fort Yukon, neither on the route. Source of the figures unknown.'
+  - id: cf-jal1628-united-pass
+    record: rpt-1986-11-18-ua69-look
+    field: details
+    description: What happened to the light as United 69 came to look.
+    status: open
+    candidates:
+      - value: United 69 had the 747 in sight against a light sky and saw no other traffic (transcript)
+        refs:
+          - doc-faa-1987-01-09-zan-transcription
+      - value: just before the two planes passed, the white light disappeared (captain's account, Anchorage Daily News,
+          15 January 1987)
+        refs:
+          - doc-adn-1987-01-15-flight-to-remember
+    next_step: The two are not exclusive; the transcript's times of the pilot's last sighting and United's look could be
+      set side by side.
   - id: cf-jal1628-engineer-name
     record: person:yoshio-tsukuda
     field: display
@@ -1131,8 +1183,10 @@ claims_ledger:
       - doc-faa-1986-11-17-mickle-derry-crew-interview-notes
   - claim: The FAA told the pilot to take "evasive action".
     status_as_written: The pilot asked to deviate from the object and the controller approved 'deviations as necessary
-      for traffic'; the words "evasive action" are not in the transcript.
+      for traffic'; the words "evasive action" are not in the transcript. They are in print by 4 January 1987 (Scripps
+      Howard in the Anchorage Daily News).
     refs:
+      - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
       - doc-faa-1987-01-09-zan-transcription
       - doc-wikipedia-jal1628
       - doc-harper-1995-04-03-alaska-mothership-revisited
@@ -1157,9 +1211,12 @@ claims_ledger:
 narrative_drift:
   - topic: Size
     earliest: as big as a 747 or larger (17 Nov 1986)
-    later: twice an aircraft carrier (captain, Jan 1987); two aircraft carriers (Harper 1995, Skeptoid 2020, Spooky
+    later: twice an aircraft carrier (captain to UPI, late December 1986, and to the FAA, January 1987); two carriers
+      end to end (AP, 5 January 1987); two aircraft carriers (Harper 1995, Skeptoid 2020, Spooky
       Valley 2026); four times a 747 (Callahan 2000)
     refs:
+      - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
+      - doc-anchoragetimes-1987-01-05-second-look
       - doc-faa-1986-11-17-mickle-derry-crew-interview-notes
       - doc-faa-1987-01-02-terauchi-interview
       - doc-harper-1995-04-03-alaska-mothership-revisited
@@ -1168,11 +1225,14 @@ narrative_drift:
       - doc-disclosure-2001-04-briefing-callahan
   - topic: Shape
     earliest: lights only; two sets of lights 'joined' (17 Nov)
-    later: square objects with nozzles (Jan 1987); walnut or Saturn shape with a flange (Hall, Harper); a ball with
+    later: square objects with nozzles (Jan 1987); a darkened globe (AP, 5 Jan 1987); walnut-shaped (Anchorage Daily
+      News, 15 Jan 1987); walnut or Saturn shape with a flange (Hall, Harper); a ball with
       lights (Callahan)
     refs:
       - doc-faa-1986-11-17-mickle-derry-crew-interview-notes
       - doc-faa-1987-01-02-terauchi-written-statement
+      - doc-anchoragetimes-1987-01-05-second-look
+      - doc-adn-1987-01-15-flight-to-remember
       - doc-hall-ufo-evidence-vol2-jal1628
       - doc-harper-1995-04-03-alaska-mothership-revisited
       - doc-disclosure-2001-04-briefing-callahan
@@ -1203,8 +1263,10 @@ narrative_drift:
       - doc-disclosure-2001-04-briefing-callahan
   - topic: Controller's request
     earliest: the pilot asked to deviate; 'deviations approved as necessary for traffic'
-    later: the FAA advised "evasive action" (Wikipedia; Harper)
+    later: a controller "directed" the pilot to take "evasive action" (Scripps Howard, 4 January 1987); the FAA advised
+      "evasive action" (Wikipedia; Harper)
     refs:
+      - doc-adn-1987-01-04-ufo-sighting-still-a-mystery
       - doc-faa-1987-01-09-zan-transcription
       - doc-wikipedia-jal1628
       - doc-harper-1995-04-03-alaska-mothership-revisited

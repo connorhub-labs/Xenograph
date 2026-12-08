@@ -82,6 +82,8 @@ members:
     - doc-shelburne-coast-guard-1967-10-shag-harbour
     - doc-skeptoid-2017-04-04-shag-harbour-ufo
     - doc-styles-simms-2013-impact-to-contact
+    - doc-torontostar-1967-10-12-flying-saucers-puzzle-village
+    - doc-victoria-daily-times-1967-10-07-saw-saucer-same-sank
     - doc-wikipedia-2026-12-shag-harbour-ufo-incident
     - doc-yarmouth-vanguard-1967-10-shag-harbour
   people:
@@ -238,15 +240,19 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: 7 Oct
     start: '1967-10-07'
-    what: Herald front page quotes S/L Bain ('something concrete'); three more divers join. RCMP Lunenburg takes
-      Capt. Mersey's statement.
+    what: Herald front page quotes S/L Bain ('something concrete'); three more divers join. Canadian Press carries the
+      search to British Columbia front pages. RCMP Lunenburg takes Capt. Mersey's statement.
     records:
+      - doc-nanaimo-daily-free-press-1967-10-07-front-page
+      - doc-victoria-daily-times-1967-10-07-saw-saucer-same-sank
       - doc-chronicle-herald-1967-10-07-something-concrete
       - doc-rcmp-1967-10-07-lunenburg-mersey-statement
     sources:
       - ref: doc-chronicle-herald-1967-10-07-something-concrete
         strength: verified_ocr_or_transcription
       - ref: doc-rcmp-1967-10-07-lunenburg-mersey-statement
+        strength: verified_primary
+      - ref: doc-nanaimo-daily-free-press-1967-10-07-front-page
         strength: verified_primary
   - when: 8 Oct
     start: '1967-10-08'
@@ -286,6 +292,8 @@ timeline:
         strength: verified_primary
       - ref: doc-chronicle-herald-1967-10-12-2nd-ufo-reported
         strength: verified_ocr_or_transcription
+      - ref: doc-torontostar-1967-10-12-flying-saucers-puzzle-village
+        strength: verified_primary
   - when: 12-18 Oct
     start: '1967-10-12'
     what: 'Herald coverage: second sighting, a secret test machine idea and DND''s denial, editorial, a reader''s
@@ -533,6 +541,12 @@ conflicts:
       - value: patches 30-40 yd wide (Condon)
         refs:
           - doc-condon-1968-scientific-study-ufos
+      - value: a wide patch of yellow foam, gone when divers arrived (CP, 7 Oct); a thick yellow foam the boats went
+          through (Toronto Star, 12 Oct)
+        refs:
+          - doc-nanaimo-daily-free-press-1967-10-07-front-page
+          - doc-victoria-daily-times-1967-10-07-saw-saucer-same-sank
+          - doc-torontostar-1967-10-12-flying-saucers-puzzle-village
       - value: at least 80 ft wide, yellowish; large patch of bubbling water and foam (Herald)
         refs:
           - doc-chronicle-herald-1967-10-07-something-concrete
@@ -566,6 +580,9 @@ conflicts:
       - value: sent after fishermen found nothing on Thursday (CP 1967)
         refs:
           - doc-cp-1967-10-09-search-for-object-called-off
+      - value: sent Friday; four searched noon to sunset that day (CP, 7 Oct)
+        refs:
+          - doc-nanaimo-daily-free-press-1967-10-07-front-page
   - id: cf-shag-dive-team
     record: evt-shag-harbour-nova-scotia-1967-10-04
     field: timeline
@@ -668,6 +685,11 @@ conflicts:
       - value: lifeboat 101 and eight fishing vessels within an hour (Herald)
         refs:
           - doc-chronicle-herald-1967-10-07-something-concrete
+      - value: boats led by a Coast Guard lifesaving vessel within an hour (Toronto Star, 12 Oct); fishermen searched on
+          Thursday (CP, 7 Oct)
+        refs:
+          - doc-torontostar-1967-10-12-flying-saucers-puzzle-village
+          - doc-nanaimo-daily-free-press-1967-10-07-front-page
       - value: two fishing boats first; cutter 101 at 00:30 (later accounts)
         refs:
           - doc-cp-2017-09-21-best-documented-ufo-sighting
@@ -745,9 +767,10 @@ conflicts:
       - value: 8:30 p.m. (RCMP telex)
         refs:
           - doc-rcmp-1967-10-barrington-passage-telex-solomons-island
-      - value: about 10 p.m. (Herald 12 Oct)
+      - value: about 10 p.m. (Herald 12 Oct; Toronto Star 12 Oct)
         refs:
           - doc-chronicle-herald-1967-10-12-2nd-ufo-reported
+          - doc-torontostar-1967-10-12-flying-saucers-puzzle-village
   - id: cf-shag-rcmp-files
     record: ana-hayes-2019-shag-harbour
     field: points
@@ -946,7 +969,6 @@ open_questions:
     next_sources:
       - doc-chronicle-herald-1967-10-06-strange-lights-halifax-harbour
       - doc-mail-star-1967-10-shag-harbour-coverage
-      - doc-nanaimo-daily-free-press-1967-10-07-front-page
   - id: oq-shag-weeklies
     question: What did the Yarmouth Vanguard and the Shelburne Coast Guard print, including the claims that debris
       was brought up?

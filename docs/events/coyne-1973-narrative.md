@@ -108,12 +108,20 @@ Zeidman interviewed the crew, including Jezzi on 12 February 1977 (quoted by Par
 
 Jezzi, interviewed for the 30th anniversary, remained unsure what he saw; his first thought, he said, was of the Russians (`doc-newsjournal-2003-10-18-ufo-still-puzzles`). HuffPost marked the 40th anniversary with Coyne's 1975 interview and a comment from Richard Haines of NARCAP, who rated the case highly (`doc-huffpost-2013-10-18-army-helicopter-ufo-scare`). Local and popular pieces since 2012 retell the story with new details: CityBeat (2012) has Coyne gripping a "throttle stick" and quotes William E. Jones that Coyne was later promoted to major; Richland County History (2019) dates a caption 18 October 1974 and calls the crew "four enlisted men"; Richland Source (2020) has the helicopter climbing "as if the object was dragging it upwards" for about ten seconds, and (2022) says the crew was "stopping in Mansfield to refuel"; a 2021 podcast post gives Yanacsek "two rows of windows"; Ohio Magazine (2023) says the object was "seemingly dragging it higher", that the helicopter was "flying north over Charles Mill Lake", and calls Coyne a police officer (`cf-coyne-coyne-occupation`); an unsourced site has the beam acting as an anchor and a motorist's car losing power.
 
+## Newspaper pages added 7 December 2026
+
+An AP story datelined Cleveland, printed on Monday 22 October 1973, is now the earliest press account read. The Columbus Dispatch printing is the longest (`doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew`); the Akron Beacon Journal and Dayton Daily News printings are shorter (`doc-akron-beaconjournal-1973-10-22-four-still-puzzled`, `doc-dayton-dailynews-1973-10-22-ufo-buzzed-by-copter`). They are one account, not three.
+
+It comes a month before the Army form and already has a cigar-shaped object, a red light on its leading edge, a green light from the rear filling the cabin with a green glow, a stop about 500 feet overhead, an altimeter reading of 3,800 feet, a bounce, and a departure to the northeast. It gives the speed as more than 600 miles per hour (the form says knots). Copilot Jezzi, as AP has it, did not see the approach but saw the object pass slightly above the helicopter and leave to the northeast (`cf-coyne-jezzi-account`, `cf-coyne-departure`). Where the table below says a detail first appears in UPI's story of 4 November or later, read it with this: the green light, the cigar shape, the 3,800 feet and the bounce were in print on 22 October.
+
+A second item on the Columbus page reports a flurry of UFO calls in central Ohio that weekend (`doc-columbus-dispatch-1973-10-22-ufo-sighters-change-reporting`; `evt-central-ohio-reports-1973-10`, a stub).
+
 ## 13. What changed between the first reports and the retellings
 
 | Topic | Earliest (1973) | Later |
 |---|---|---|
-| The climb | 3,500 ft at 1,000 fpm with the collective down (form) | "a couple of seconds" with no power (UPI 1973); 3,800 ft and a bump (1975, UN 1978); nearly 3,800 (Zeidman); "dragging it upwards" (2020-2023) |
-| The green light | not in the form | a swivelling green light at the rear (UPI 1973); a green pyramid-shaped beam (UN 1978, Zeidman); "UFO beams green light onto helicopter" (FUFOR); an anchor-like beam (unsourced site) |
+| The climb | 3,800 ft on the altimeter (AP, 22 Oct); 3,500 ft at 1,000 fpm with the collective down (form) | "a couple of seconds" with no power (UPI 1973); 3,800 ft and a bump (1975, UN 1978); nearly 3,800 (Zeidman); "dragging it upwards" (2020-2023) |
+| The green light | a green glow filling the cabin (AP, 22 Oct 1973); not in the form of 23 Nov | a swivelling green light at the rear (UPI 1973); a green pyramid-shaped beam (UN 1978, Zeidman); "UFO beams green light onto helicopter" (FUFOR); an anchor-like beam (unsourced site) |
 | The object | a red light, an "object" that hesitated (form) | a 60-ft gray cigar with a dome (UPI 1973); "a suggestion of windows" (Zeidman); two rows of windows (2021) |
 | Healey's light | not in the form | mentioned over the intercom (UN 1978); not mentioned at the time (Zeidman) |
 | Radio and compass | tower acknowledged, no answer to the question; no compass (form) | UHF and VHF dead; compass spinning and later replaced (UN 1978, Zeidman, Jezzi) |
@@ -127,7 +135,7 @@ The event record's `narrative_drift` holds these rows with their sources.
 
 ## 14. Still open
 
-- The first local press of 19-20 October 1973, the Cincinnati Enquirer of 22 October and Gerry Brown's National Enquirer report of 29 October, which would be the earliest interview texts (`oq-coyne-first-press`, `oq-coyne-enquirer`).
+- Any local press of 19-21 October 1973, the Cincinnati Enquirer of 22 October and Gerry Brown's National Enquirer report of 29 October, which would be the earliest interview texts (`oq-coyne-first-press`, `oq-coyne-enquirer`).
 - Zeidman's 1979 monograph and the CUFOS file: the full interview transcripts, her second-by-second timeline, the crew sketches and when the ground witnesses were first interviewed (`oq-coyne-zeidman-file`, `oq-coyne-ground-witnesses`).
 - The FAA report, the Army Reserve headquarters statement, any Mansfield tower tapes and Cleveland radar records (`oq-coyne-official-records`).
 - Whether any tanker or other military aircraft flew near Mansfield at 23:00 that night (`oq-coyne-other-aircraft`), and whether any bright meteor was reported over Ohio that evening (`oq-coyne-fireball-reports`).

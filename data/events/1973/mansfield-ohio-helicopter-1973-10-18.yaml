@@ -29,8 +29,12 @@ members:
     - rpt-1973-10-18-mansfield-householder-green-light
     - rpt-1973-10-18-galion-white-light
   documents:
+    - doc-akron-beaconjournal-1973-10-22-four-still-puzzled
     - doc-cincinnati-enquirer-1973-10-22-coyne
     - doc-citybeat-2012-01-31-1973-ufo-hysteria
+    - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+    - doc-columbus-dispatch-1973-10-22-ufo-sighters-change-reporting
+    - doc-dayton-dailynews-1973-10-22-ufo-buzzed-by-copter
     - doc-faa-1973-coyne-near-midair-report
     - doc-fawcett-greenwood-1984-clear-intent
     - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
@@ -197,10 +201,17 @@ timeline:
         strength: secondary_only
   - when: 22 Oct
     start: '1973-10-22'
-    what: Cincinnati Enquirer coverage (reference only).
+    what: An AP story from Cleveland (Columbus Dispatch, Akron Beacon Journal, Dayton Daily News) gives the crew's account,
+      with a cigar shape, a green glow in the cabin and a climb to 3,800 ft; Cincinnati Enquirer coverage is known by
+      reference only.
     records:
+      - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+      - doc-akron-beaconjournal-1973-10-22-four-still-puzzled
+      - doc-dayton-dailynews-1973-10-22-ufo-buzzed-by-copter
       - doc-cincinnati-enquirer-1973-10-22-coyne
     sources:
+      - ref: doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+        strength: verified_primary
       - ref: doc-cincinnati-enquirer-1973-10-22-coyne
         strength: located
         text: Known from a reference list; not read.
@@ -416,6 +427,10 @@ conflicts:
       - value: altimeter 3,500 ft, 1,000 fpm climb, collective full down; no peak or bump (form)
         refs:
           - doc-usarffac-1973-11-23-near-midair-collision-report
+      - value: dropped to 2,000 ft, then 3,800 ft on the altimeter (AP, 22 October 1973)
+        refs:
+          - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+          - doc-dayton-dailynews-1973-10-22-ufo-buzzed-by-copter
       - value: 1,700 to 3,500 ft in a couple of seconds, no power, controls set for a 20-degree dive (UPI 1973)
         refs:
           - doc-upi-1973-11-04-incident-named-after-pilot
@@ -443,6 +458,9 @@ conflicts:
       - value: power descent from 2,500 to 1,700 ft (form)
         refs:
           - doc-usarffac-1973-11-23-near-midair-collision-report
+      - value: a shallow dive, to 2,000 ft (AP, 22 October 1973)
+        refs:
+          - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
       - value: a 20-degree dive (UPI)
         refs:
           - doc-upi-1973-11-04-incident-named-after-pilot
@@ -519,6 +537,10 @@ conflicts:
       - value: west between the city and the airport, then north-west (UN 1978)
         refs:
           - doc-un-a-spc-33-pv-35-1978-11-27
+      - value: off to the northeast (AP, 22 October 1973, Coyne and Jezzi)
+        refs:
+          - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+          - doc-akron-beaconjournal-1973-10-22-four-still-puzzled
       - value: over the top of the helicopter to the left horizon (Jezzi 2003)
         refs:
           - doc-newsjournal-2003-10-18-ufo-still-puzzles
@@ -541,6 +563,11 @@ conflicts:
           - doc-usarffac-1973-11-23-near-midair-collision-report
           - doc-upi-1973-11-04-incident-named-after-pilot
           - doc-un-a-spc-33-pv-35-1978-11-27
+      - value: more than 600 miles per hour, not knots (crew members, AP, 22 October 1973)
+        refs:
+          - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+          - doc-akron-beaconjournal-1973-10-22-four-still-puzzled
+          - doc-dayton-dailynews-1973-10-22-ufo-buzzed-by-copter
       - value: over 250 knots but not 600 (Jezzi, per Zeidman)
         refs:
           - doc-zeidman-cufos-coyne-helicopter-summary
@@ -624,6 +651,11 @@ conflicts:
       - value: signed the form describing a converging object that hesitated over the helicopter
         refs:
           - doc-usarffac-1973-11-23-near-midair-collision-report
+      - value: did not see the approach; saw it pass slightly above and leave northeast, level and very fast (AP, 22
+          October 1973)
+        refs:
+          - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
+          - doc-akron-beaconjournal-1973-10-22-four-still-puzzled
       - value: only a bright white light through the upper panels; slower than 600 knots (Zeidman)
         refs:
           - doc-zeidman-cufos-coyne-helicopter-summary
@@ -670,8 +702,9 @@ conflicts:
     next_step: 'Lean: 19 October (the encounter was late on the 18th). Next: the FAA report itself.'
 open_questions:
   - id: oq-coyne-first-press
-    question: What did the Mansfield News Journal, Plain Dealer, Akron Beacon Journal and Columbus Dispatch print
-      on 19-20 October 1973, and the Cincinnati Enquirer on 22 October?
+    question: Did the Mansfield News Journal, Plain Dealer, Akron Beacon Journal or Columbus Dispatch print anything
+      on 19-21 October 1973, and what did the Cincinnati Enquirer print on 22 October? (The AP story of 22 October
+      is now read in three papers.)
     next_sources:
       - doc-mnj-1973-10-19-sought
       - doc-plaindealer-1973-10-coyne-sought
@@ -770,10 +803,12 @@ claims_ledger:
 narrative_drift:
   - topic: The climb
     earliest: Altimeter 3,500 ft and 1,000 fpm with the collective down (form, 1973)
-    later: 1,700 to 3,500 ft in a couple of seconds with no power (UPI 1973); 3,800 peak and a bump (UN 1978; Coyne 1975 via HuffPost), nearly 3,800 (Zeidman);
+    later: a 3,800 ft altimeter reading and a bounce already in the AP story of 22 October 1973; 1,700 to 3,500 ft in
+      a couple of seconds with no power (UPI, 4 November 1973); 3,800 peak and a bump (UN 1978; Coyne 1975 via HuffPost), nearly 3,800 (Zeidman);
       'as if the object was dragging it' for ten seconds (Richland Source 2020, podcastufo, Ohio Magazine)
     refs:
       - doc-usarffac-1973-11-23-near-midair-collision-report
+      - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
       - doc-upi-1973-11-04-incident-named-after-pilot
       - doc-un-a-spc-33-pv-35-1978-11-27
       - doc-zeidman-cufos-coyne-helicopter-summary
@@ -781,11 +816,13 @@ narrative_drift:
       - doc-podcastufo-2021-coyne-helicopter-crew
       - doc-ohiomagazine-2023-coyne-best-documented-ufo
   - topic: The green light
-    earliest: Not in the form (1973)
-    later: A green light at the rear that swivelled into the cabin (UPI 1973); a green pyramid-shaped beam (UN 1978,
+    earliest: In the AP story of 22 October 1973; not in the form of 23 November 1973
+    later: A green light from the rear filling the cabin with a green glow (AP, 22 October 1973, a month before the
+      form); a green light at the rear that swivelled into the cabin (UPI 1973); a green pyramid-shaped beam (UN 1978,
       Zeidman); 'UFO beams green light onto helicopter' (FUFOR); the beam hit the ground like an anchor (Stronghold
       Nation)
     refs:
+      - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-upi-1973-11-04-incident-named-after-pilot
       - doc-un-a-spc-33-pv-35-1978-11-27
@@ -794,10 +831,12 @@ narrative_drift:
       - doc-iur-1988-11-coyne
       - doc-strongholdnation-coyne-incident
   - topic: The object's form
-    earliest: A red light and an 'object' (form)
-    later: A 60-ft gray hull, cigar, centre dome (UPI 1973); a suggestion of windows (Zeidman); two rows of windows
+    earliest: A cigar-shaped object with red and green lights (AP, 22 October 1973); the form a month later gives only
+      a red light and an 'object'
+    later: A 60-ft gray hull, cigar, centre dome (UPI, 4 November 1973); a suggestion of windows (Zeidman); two rows of windows
       (podcastufo)
     refs:
+      - doc-columbus-dispatch-1973-10-22-ufo-puzzles-copter-crew
       - doc-usarffac-1973-11-23-near-midair-collision-report
       - doc-upi-1973-11-04-incident-named-after-pilot
       - doc-zeidman-cufos-coyne-helicopter-summary
@@ -862,4 +901,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-07'
