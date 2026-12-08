@@ -15,7 +15,7 @@ The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 32 | 12 verified, 8 verified_ocr, 6 secondary_only, 3 sought, 2 located, 1 known_unlocated |
+| Documents | 32 | 12 verified, 10 verified_ocr, 4 secondary_only, 3 sought, 2 located, 1 known_unlocated |
 | People | 24 | 21 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 15 | 13 different authors |
 | Links | 0 |  |
@@ -54,7 +54,7 @@ Named: officials and aircrew in their role, as the sources name them: CAA contro
 - **Read on the image:** CAA Technical Development Report No. 180 (`doc-caa-1953-05-tdr-180-unidentified-targets`: summary, Table I, conclusions); Ritchey's INS column (`doc-palladium-item-1952-07-29-ritchey-radar-spotted-12`); the AP story in the Boston Evening Globe of 28 July (`doc-boston-globe-1952-07-28-jets-hunt-saucers`, partly blurred); McDonald's Case 38 in the printed 1968 symposium (`doc-hssa-1968-07-29-symposium`, p. 71).
 - **Read from OCR text** (`verified_ocr`): the Evening Star of 20 and 22 July (Library of Congress text; page images not opened); the press-conference minutes and the 30 July Star, already in the archive.
 - **Read from web texts:** Ruppelt's chapter 12; the Condon Report's Section III ch. 5 (Thayer) and Appendix L (Crow); McDonald 1969; NICAP; the 2001 Washington City Paper and 2002 Washington Post retrospectives.
-- **Secondary only:** Loren Gross's two 1952 volumes, which quote Blue Book items (a CAA Washington Center report, Andrews statements, a Tenth Air Force interview with Pierman) not seen here; Keyhoe's True article of December 1952 (through Gross).
+- **Compiler, read in part (OCR text):** Loren Gross's two 1952 volumes (pp. 69-84 and 21-31), which quote Blue Book items (a CAA Washington Center report, Andrews statements, a Tenth Air Force interview with Pierman) not seen here; Keyhoe's True article of December 1952 (through Gross).
 - **Located, not read:** the Blue Book case file 'Washington DC Area' (NARA), a 26 July Blue Book trip memo and Status Report 8's appendix (DocsTeach descriptions only).
 - **Sought:** Barnes's own article (New York World-Telegram, 29 July) and the Washington Post of 21-22 and 27-28 July.
 
@@ -67,7 +67,7 @@ The collector's report on the archive host (`a local archive copy`) leaned on Gr
 | `ana-james-1952-inversion-radar` | Roy James (ATIC), 1952 | Inversions can make ground targets appear as moving blips; not enough information to say | |
 | `ana-samford-1952-press-conference` | John Samford, 1952 | No menace; "Saturday" returns (night not specified) probably inversion reflections | |
 | `ana-ritchey-1952-no-conventional-match` | James Ritchey (CAA), 1952 | Not storms, balloons, wind or birds; no explanation | |
-| `ana-holcomb-1952-targets-not-inversion` | Lt. Holcomb (Navy), 1952 | At least seven solid targets; the slight inversion not the cause (via Gross; secondary only) | |
+| `ana-holcomb-1952-targets-not-inversion` | Lt. Holcomb (Navy), 1952 | At least seven solid targets; the slight inversion not the cause (via Gross, pp. 28-29) | |
 | `ana-fournet-1952-radar-room-solid-targets` | Dewey Fournet, 1952 | Radar room convinced: very probably solid metallic objects (via Ruppelt) | |
 | `ana-andrews-officer-1952-light-was-a-star` | Andrews radar-centre captain, 1952 | The colour-changing light was a star | |
 | `ana-caa-1953-tdr180-inversion-reflections` | CAA (Borden, Vickers), 1953 | Ground returns reflected by moving patches near inversions | |
@@ -127,7 +127,7 @@ No computed context records yet. Crow's Appendix L (an analysis here) gives the 
 
 ### Quoted elsewhere (secondary_only)
 
-`doc-gross-1952-ufos-history-june-july-20`, `doc-gross-1952-ufos-history-july-21-31`, `doc-caa-1952-07-20-washington-center-unidentified-targets`, `doc-usaf-1952-07-22-andrews-statements`, `doc-usaf-1952-07-31-tenth-af-pierman-report`, `doc-keyhoe-1952-12-true-what-radar-tells-us`.
+`doc-caa-1952-07-20-washington-center-unidentified-targets`, `doc-usaf-1952-07-22-andrews-statements`, `doc-usaf-1952-07-31-tenth-af-pierman-report`, `doc-keyhoe-1952-12-true-what-radar-tells-us`.
 
 ### Located, known or sought, not read
 

@@ -117,3 +117,8 @@ The weather is the sharpest disagreement (`cf-levelland-weather`). The records t
 - `oq-levelland-weather-records`: the hourly weather observations.
 - `oq-levelland-unread-file`: the unread Blue Book pages.
 - `oq-levelland-first-hand`: first-hand statements for the NICAP-only accounts.
+
+## Added from Gross's 3-5 November volume (read 7 December 2026)
+
+Loren Gross's compilation (`doc-gross-1957-ufos-history-nov-3-5`, printed pp. 1-16, OCR text) adds several things to the account above. A mechanic from Farmington, N.M., told his paper that his car and about a dozen others stopped near an object off the highway nine miles north of Levelland (`rpt-1957-11-02-levelland-marion-smith`, `doc-farmington-times-1957-11-06-observes-object`). Officer Fowler is quoted as saying that at least 15 people got a good look and dozens saw flashes. Gross puts Sheriff Clem's sighting at about 1:00 a.m. rather than 1:30 (`cf-levelland-clem-time`), with a deputy, and quotes a much later account from Clem of a football shape with white lights passing over the car, unlike the brief reddish streak of the 1957 interview. For James Long he gives a spot about 5 miles west of town and adds that Long said he lost consciousness for a moment. Newell Wright is quoted in 1982 as saying he never believed it came from outer space. On the weather, Clem recalled a bright moon and thin cloud, and a newspaper staff member a clear or nearly clear sky; both come through later sources and stand beside the 1957 weather records (`cf-levelland-weather`). A Reese AFB provost marshal visited the same night, and a civilian-dressed Air Force investigator, who did not give his name, on 5 November.
+

@@ -12,7 +12,7 @@ Reports say what was reported. The Air Force readings (known aircraft, mirage, n
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 10 | 0 Project Blue Book, 10 from other documents |
-| Documents | 66 | 45 verified, 11 verified_ocr, 8 located, 1 sought, 1 known_unlocated |
+| Documents | 67 | 45 verified, 12 verified_ocr, 8 located, 1 sought, 1 known_unlocated |
 | People | 32 | 24 named (public role or publicly tied to the case), 1 groups, 7 pseudonymous individuals |
 | Analyses | 20 | 19 different authors |
 | Links | 0 |  |
@@ -76,7 +76,8 @@ Named because publicly tied to the case or acting in an official role: Arnold; A
 | `doc-fbi-1947-08-27-butte-memo-arnold-tacoma` | located; mapped in a delegated pass |
 | `doc-menzel-boyd-1963-world-of-flying-saucers`, `doc-ruppelt-1956-report-on-ufos`, `doc-cia-1966-quintanilla-investigation-of-ufos`, `doc-shough-2010-singular-adventure`, `doc-maccabee-2002-ultimate-arnold`, `doc-sheaffer-2016-arnold-and-pelicans` | read from the saved texts (passages by the compiler, the rest by helpers) |
 | `doc-fate-1948-arnold-i-did-see`, `doc-arnold-1950-flying-saucer-as-i-saw-it`, `doc-arnold-1977-chicago-ufo-congress-talk`, `doc-pratt-1978-conversations-kenneth-arnold`, `doc-gross-arnold-kwrc-page` | the passages used were read in Patrick Gross's transcriptions and images |
-| `doc-arnold-palmer-1952-coming-of-the-saucers`, `doc-menzel-1953-flying-saucers`, `doc-gross-1988-ufos-history-1947` | not read: known from the writers who cite them (located, known_unlocated or sought) |
+| `doc-gross-1988-ufos-history-1947` | pp. 6-8 and notes read in the OCR text (7 Dec 2026) |
+| `doc-arnold-palmer-1952-coming-of-the-saucers`, `doc-menzel-1953-flying-saucers`, `doc-eo-1947-07-05-skiff-end-of-the-week` | not read: known from the writers who cite them (located, known_unlocated or sought) |
 | `doc-klass-1997-07-sun-46`, `doc-klass-2003-sun74` | read on the page images, 7 Dec 2026 |
 | `doc-easton-2000-04-07-voyager-10-pelicans` | read as posted to UFO UpDates, 7 Dec 2026 |
 | FBI Vault parts 2-5 (`doc-fbi-vault-ufo-part-02` to `doc-fbi-vault-ufo-part-05`) | only the pages listed in the records were read |

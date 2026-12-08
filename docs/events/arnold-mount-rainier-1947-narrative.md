@@ -204,7 +204,7 @@ The same idea then appears in official and later writing:
 
 Asked in 1988, Bequette did not remember whether Arnold had used the word for the shape of the objects. He said he was inclined to credit Arnold's version, which Lagrange's bracket gives as the skipped-saucer motion, and that he was sure he had not coined "flying saucers" (`doc-lagrange-1998-iur-bequette-interview`). Shough reads the record the same way and adds that Bequette later told another writer that "saucer" described Arnold's account of the shape (`ana-shough-2010-arnold`, from `doc-shough-2010-singular-adventure`).
 
-Shough also cites Loren Gross's 1988 statement that Arnold told Skiff the objects moved like a flat rock bounced across water; Gross's source is not known here (`doc-gross-1988-ufos-history-1947`, known_unlocated; `oq-arnold-skiff-gross`).
+Shough also cites Loren Gross's 1988 statement that Arnold told Skiff the objects moved like a flat rock bounced across water. Gross's book, read here (p. 7, OCR text and page image), has Arnold saying this at the paper, with Bequette then spelling out "flying saucers" with that motion in mind, and footnotes the passage to Skiff's "End of the Week" column of 5 July 1947 (`doc-gross-1988-ufos-history-1947`; `doc-eo-1947-07-05-skiff-end-of-the-week`, not seen; `oq-arnold-skiff-gross`). Gross's account of who chose the words differs from Bequette's 1988 memory above.
 
 ### The headlines
 
@@ -419,7 +419,7 @@ The stub of this event carried the date as a conflict. A compiled event needs an
 - Whether the KWRC audio matches the transcription word for word and gives its own date (`oq-arnold-kwrc-audio`; who and when, `cf-kwrc-date`).
 - Which time zone Arnold's panel clock was on (`oq-arnold-clock`), and the weather records for the hour (`oq-arnold-sky-weather`).
 - What the 1952 book says about the first flash, the turn and the different object, and what is on its p. 162 (`oq-arnold-book`).
-- The source of Gross's "flat rock" statement about Skiff (`oq-arnold-skiff-gross`).
+- Whether Skiff's column of 5 July 1947, which Gross footnotes, has the "flat rock" comparison (`oq-arnold-skiff-gross`).
 - How the Air Intelligence report of December 1948 treats the case, and whether the mirage verdict began there (`oq-arnold-air-intelligence-203`).
 - Which other reports of 24 June can be found in 1947 print, and who the Ukiah man was (`oq-arnold-other-same-day`); whether the Joliet report is recorded elsewhere (`oq-arnold-joliet-time`).
 - Where the prospector's report sits in the Air Force files (`cf-prospector-incident-number`).

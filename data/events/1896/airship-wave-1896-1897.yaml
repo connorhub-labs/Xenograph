@@ -46,6 +46,8 @@ members:
     - doc-buckle-1973-fsr-aurora-spaceman
     - doc-buffaloenterprise-1943-hudson-airship-story
     - doc-bullard-1982-airship-file
+    - doc-kctimes-1897-04-27-air-ship-steals-calf
+    - doc-atchisoncountymail-1897-05-07-airship-in-kansas
     - doc-capitaljournal-1896-11-23-flying-machine
     - doc-chicagotribune-1897-04-12-mccann-photograph
     - doc-clark-1977-fate-hamilton
@@ -162,6 +164,7 @@ members:
     - person:walter-s-hughes
   analyses:
     - ana-affidavit-1897-04-hamilton-truthful
+    - ana-hamilton-1897-05-lied-about-it
     - ana-bartholomew-1990-airship-hysteria
     - ana-buckle-1973-convincing-evidence
     - ana-chicagotribune-1897-04-aerial-pirate
@@ -312,7 +315,7 @@ timeline:
       - ref: doc-omahabee-1897-02-06-inavale
         strength: verified_ocr_or_transcription
       - ref: doc-omahabee-1897-02-02-hastings
-        strength: located
+        strength: verified_ocr_or_transcription
   - when: late Mar 1897
     start: '1897-03-27'
     what: 'Belleville, Kansas: a headlight seen over several nights.'
@@ -380,16 +383,6 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-coppercountry-1897-04-14-claims-it-is-a-star
         strength: verified_ocr_or_transcription
-  - when: 12 Apr 1897, about 10:30 p.m. (Topeka dispatch; or 19 Apr)
-    start: 1897-04-12T22:30-06:00
-    what: 'Le Roy / Yates Center, Kansas: Alexander Hamilton''s story of a lighted airship lifting a heifer by a red cable.'
-    records:
-      - rpt-1897-04-19-le-roy-hamilton-calf
-    sources:
-      - ref: doc-paducahsun-1897-04-29-air-ship-steals
-        strength: verified_ocr_or_transcription
-      - ref: doc-farmersadvocate-1897-04-23-hamilton-statement
-        strength: secondary_only
   - when: 13-17 Apr 1897
     start: '1897-04-13'
     what: 'Texas: 38 reports in 23 counties (Kingston); Dallas (16 Apr, 8 p.m.), Farmersville''s marshal sees two men (16
@@ -426,6 +419,16 @@ timeline:
         strength: verified_primary
       - ref: doc-skeptoid-2011-01-18-alien-buried-in-texas
         strength: verified_primary
+  - when: 19 Apr 1897, about 10:30 p.m. (Topeka dispatch; 12 Apr in a 2022 account)
+    start: 1897-04-19T22:30-06:00
+    what: 'Le Roy / Yates Center, Kansas: Alexander Hamilton''s story of a lighted airship lifting a heifer by a red cable.'
+    records:
+      - rpt-1897-04-19-le-roy-hamilton-calf
+    sources:
+      - ref: doc-paducahsun-1897-04-29-air-ship-steals
+        strength: verified_ocr_or_transcription
+      - ref: doc-farmersadvocate-1897-04-23-hamilton-statement
+        strength: secondary_only
   - when: 19 Apr 1897, 11 p.m.
     start: 1897-04-19T23:00-06:00
     what: 'Beaumont: a brewery agent and his son meet four men by a landed winged object who ask for water.'
@@ -434,17 +437,27 @@ timeline:
     sources:
       - ref: doc-houstonpost-1897-04-21-beaumont-landing
         strength: verified_ocr_or_transcription
-  - when: 20-30 Apr 1897
-    start: '1897-04-20'
-    what: Hamilton's statement and affidavit (sworn 21 Apr) wired from Topeka; reprinted in Kentucky on 29 Apr; the Chicago
-      Tribune mocks it as an excuse for a stolen heifer.
+  - when: 21-30 Apr 1897
+    start: '1897-04-21'
+    what: Hamilton's affidavit sworn (21 Apr); statement wired from Topeka on 26 Apr, printed in Kansas City (27) and Kentucky
+      (29); the Chicago Tribune mocks it as an excuse for a stolen heifer.
     records:
       - ana-affidavit-1897-04-hamilton-truthful
       - ana-chicagotribune-1897-04-aerial-pirate
     sources:
       - ref: doc-paducahsun-1897-04-29-air-ship-steals
         strength: verified_ocr_or_transcription
+      - ref: doc-kctimes-1897-04-27-air-ship-steals-calf
+        strength: verified_ocr_or_transcription
       - ref: doc-kcjournal-1897-04-30-aerial-pirate
+        strength: verified_ocr_or_transcription
+  - when: 7 May 1897
+    start: '1897-05-07'
+    what: A Missouri weekly prints a reply signed A. Hamilton, dated 3 May, saying 'I lied about it' in a joking vein.
+    records:
+      - ana-hamilton-1897-05-lied-about-it
+    sources:
+      - ref: doc-atchisoncountymail-1897-05-07-airship-in-kansas
         strength: verified_ocr_or_transcription
   - when: '1943'
     start: '1943'
@@ -725,9 +738,11 @@ conflicts:
     description: Night and place of Hamilton's story.
     status: open
     candidates:
-      - value: 'Monday 12 April, about 10:30 p.m.: ''a week ago tonight'' in a Topeka dispatch of 20 April (Paducah, 29 Apr)'
+      - value: 'Monday 19 April, about 10:30 p.m.: ''a week ago tonight'' in a Topeka dispatch of 26 April (Paducah page
+          image; Kansas City Times of 27 April, copied by Bullard)'
         refs:
           - doc-paducahsun-1897-04-29-air-ship-steals
+          - doc-kctimes-1897-04-27-air-ship-steals-calf
       - value: 12 April, Vernon, Kansas (KANSAS! Magazine, 2022)
         refs:
           - doc-kansasmag-2022-06-16-airship-alert
@@ -736,8 +751,9 @@ conflicts:
           - doc-colavito-2015-05-cow-abduction
           - doc-wikipedia-mystery-airship
           - doc-historynet-2016-03-31-great-airship-mystery
-    next_step: '"Lean: 12-13 April, from the 1897 dispatch dated 20 April; 19 April cannot be ''a week ago'' from 20 April.
-      Next: the Yates Center Farmer''s Advocate of 16 and 23 April 1897 (KSHS microfilm)."'
+    next_step: '"Lean: 19 April, from the 26 April dateline (an earlier reading of 20 April was an OCR error). The dispatch''s
+      Saturday and the 21 April affidavit do not fit together cleanly. Next: the Yates Center Farmer''s Advocate of 16 and
+      23 April 1897 (KSHS microfilm)."'
   - id: cf-airship-leroy-text
     record: rpt-1897-04-19-le-roy-hamilton-calf
     field: details
@@ -753,6 +769,13 @@ conflicts:
         refs:
           - doc-colavito-2015-05-cow-abduction
           - doc-historynet-2016-03-31-great-airship-mystery
+      - value: Three-year-old heifer; two men, a woman and three children; hide 3-4 miles west of Le Roy (Kansas City Times 27
+          April, copied by Bullard)
+        refs:
+          - doc-kctimes-1897-04-27-air-ship-steals-calf
+      - value: Two men, a woman and two children (the Atchison County Mail's summary of the Times story, 7 May)
+        refs:
+          - doc-atchisoncountymail-1897-05-07-airship-in-kansas
       - value: Three-year-old heifer; hide 13 miles north and 4 west (KANSAS! Magazine)
         refs:
           - doc-kansasmag-2022-06-16-airship-alert
@@ -765,6 +788,9 @@ conflicts:
       - value: About eleven names, from the state oil inspector to the postmaster, sworn 21 April (Paducah 1897)
         refs:
           - doc-paducahsun-1897-04-29-air-ship-steals
+      - value: Twelve names, including a physician not in the Paducah copy (Kansas City Times, copied by Bullard)
+        refs:
+          - doc-kctimes-1897-04-27-air-ship-steals-calf
       - value: Twelve (Colavito)
         refs:
           - doc-colavito-2015-05-cow-abduction
@@ -942,14 +968,18 @@ conflicts:
     description: When the 1897 phase began.
     status: open
     candidates:
-      - value: 22 January 1897 (Bullard, via Bartholomew)
+      - value: 22 January 1897 (Bullard, via Bartholomew); Bullard's file prints a Sacramento Bee item of that date from Lodi,
+          California (p. 72)
         refs:
           - doc-bartholomew-1990-si-airship-hysteria
+          - doc-bullard-1982-airship-file
       - value: 1 February, Hastings (Omaha Bee 2 Feb, via Wikipedia)
         refs:
           - doc-wikipedia-mystery-airship
           - doc-omahabee-1897-02-06-inavale
-    next_step: 'Lean: none. Bartholomew''s text also misprints the year once as 1896. Next: Bullard''s Airship File.'
+          - doc-omahabee-1897-02-02-hastings
+    next_step: 'Lean: none; the two dates may mark different things (a California item and the first Nebraska one). The Hastings
+      item says the light was first noticed the previous autumn. Bartholomew''s text also misprints the year once as 1896.'
 open_questions:
   - id: oq-airship-sacramento-papers
     question: What did the Sacramento Bee and Record-Union of 18-24 Nov 1896 actually print (times, witnesses' names, the
@@ -971,12 +1001,19 @@ open_questions:
       - doc-nytribune-1896-11-29-airship-topics
   - id: oq-airship-leroy-advocate
     question: What exactly did the Yates Center Farmer's Advocate print, and on which date (16 or 23 April 1897)? Which night
-      did Hamilton give?
+      did Hamilton give? Is the dispatch's 'Saturday' 17 or 24 April?
     records:
       - rpt-1897-04-19-le-roy-hamilton-calf
     next_sources:
       - doc-farmersadvocate-1897-04-23-hamilton-statement
       - doc-buffaloenterprise-1943-hudson-airship-story
+  - id: oq-airship-leroy-letter
+    question: Does the 7 May 1897 Atchison County Mail page carry the reply signed A. Hamilton as Bullard copied it, and did
+      Hamilton ever confirm or deny writing it?
+    records:
+      - ana-hamilton-1897-05-lied-about-it
+    next_sources:
+      - doc-atchisoncountymail-1897-05-07-airship-in-kansas
   - id: oq-airship-aurora-page
     question: What else was on p. 5 of the Dallas Morning News of 19 April 1897 (Skeptoid says sixteen town items)? Did any
       other 1897 paper mention Aurora?
@@ -1043,10 +1080,12 @@ claims_ledger:
       - doc-dmn-1897-04-19-windmill-demolishes-it
       - doc-wikipedia-aurora-ufo-incident
   - claim: An airship took Alexander Hamilton's heifer.
-    status_as_written: Hamilton's statement with a character affidavit (April 1897); the editor in 1943 and a neighbour in
-      1976 said it was made up; Clark (1977).
+    status_as_written: 'Hamilton''s statement with a character affidavit (April 1897); a reply signed A. Hamilton, printed 7
+      May 1897, says ''I lied about it'', jokingly; the editor in 1943 and a neighbour in 1976 said it was made up; Clark
+      (1977).'
     refs:
       - doc-paducahsun-1897-04-29-air-ship-steals
+      - doc-atchisoncountymail-1897-05-07-airship-in-kansas
       - doc-colavito-2015-05-cow-abduction
       - doc-kansasmag-2022-06-16-airship-alert
   - claim: Walter McCann photographed the airship over Chicago.
@@ -1103,14 +1142,22 @@ narrative_drift:
       - doc-watson-1992-07-magonia-down-to-earth
       - doc-observer-2003-04-03-stowers-aurora
   - topic: Hamilton's night
-    earliest: '''A week ago tonight'' in a Topeka dispatch of 20 April (12-13 April)'
+    earliest: '''A week ago tonight'' in a Topeka dispatch of 26 April 1897 (19 April)'
     later: 19 April (Wikipedia and most modern accounts); 12 April at Vernon (KANSAS! 2022)
     refs:
       - doc-paducahsun-1897-04-29-air-ship-steals
+      - doc-kctimes-1897-04-27-air-ship-steals-calf
       - doc-wikipedia-mystery-airship
       - doc-kansasmag-2022-06-16-airship-alert
+  - topic: Hamilton's story said to be made up
+    earliest: 'Reply signed A. Hamilton, dated 3 May and printed 7 May 1897: ''I lied about it'' (earliest found here)'
+    later: Hudson's recollection (1943), Shaw's (1976) and Clark (1977)
+    refs:
+      - doc-atchisoncountymail-1897-05-07-airship-in-kansas
+      - doc-colavito-2015-05-cow-abduction
+      - doc-kansasmag-2022-06-16-airship-alert
   - topic: Hamilton's occupants
-    earliest: Six strange beings, two men, a woman and three children (1897 reprint)
+    earliest: Six strange beings, two men, a woman and three children (1897 reprints)
     later: '''Six of the strangest beings'' only (Colavito, HistoryNet transcriptions); later cattle-mutilation framing (Wikipedia)'
     refs:
       - doc-paducahsun-1897-04-29-air-ship-steals

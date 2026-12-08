@@ -8,7 +8,7 @@ Reports say what was reported. The Venus, balloon and Skyhook explanations, the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 17 | 0 Project Blue Book, 17 from other documents |
-| Documents | 47 | 23 verified, 11 verified_ocr, 9 known_unlocated, 3 sought, 1 located |
+| Documents | 47 | 24 verified, 10 verified_ocr, 9 known_unlocated, 3 sought, 1 located |
 | People | 57 | 43 named (public role or publicly tied to the case), 10 groups, 4 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
