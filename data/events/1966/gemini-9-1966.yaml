@@ -1,26 +1,158 @@
 id: evt-gemini-9-1966
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gemini 9 crew observations, 1966
-category: uap
-period:
-  start:
-    as_written: June 3-6, 1966
-    value: '1966'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d022
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: Gemini 9 'flashing lights' and 'sparkles', 1966
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d022
-members: {}
+description: The 2026 PURSUE release says a Gemini 9 debriefing file holds the crew's accounts of 'flashing lights' and
+  'sparkles'. The pages it names have not been read here; the typed pages read are memoranda on the flight's experiments.
+period:
+  start: '1966-06-03'
+  end: '1966-06-06'
+  note: The flight.
+region: Low Earth orbit
+category: uap
+write_up: docs/events/gemini-9-1966.md
+members:
+  reports:
+    - rpt-1966-06-gemini-9-flashing-lights-sparkles
+  documents:
+    - doc-pursue-nasa-uap-d022
+    - doc-nasa-gemini-ix-angry-alligator
+    - doc-uapfiles-russell-2026-nasa-uap-d022
+    - doc-pursueufotracker-2026-nasa-uap-d022
+    - doc-condon-1968-scientific-study-ufos
+  people:
+    - person:thomas-stafford
+    - person:eugene-cernan
+    - person:jocelyn-gill
+    - person:david-russell-uap-files
+  analyses:
+    - ana-dow-2026-gemini-9-catalog-description
+    - ana-russell-2026-gemini-9-no-unidentified-content
+timeline:
+  - when: 1 Jun 1966
+    start: '1966-06-01'
+    what: The substitute docking target reaches orbit; the crew launch is scrubbed.
+    sources:
+      - ref: doc-nasa-gemini-ix-angry-alligator
+        strength: verified_primary
+  - when: 3 Jun 1966
+    start: '1966-06-03'
+    what: Stafford and Cernan are launched; on the third orbit they see the target as a bright point of light, then close
+      with it.
+    sources:
+      - ref: doc-nasa-gemini-ix-angry-alligator
+        strength: verified_primary
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_ocr_or_transcription
+  - when: 16 Jun 1966
+    start: '1966-06-16'
+    what: Experiments debriefing at the Manned Capsule Center.
+    sources:
+      - ref: doc-pursue-nasa-uap-d022
+        strength: verified_ocr_or_transcription
+  - when: 17 Jun 1966
+    start: '1966-06-17'
+    what: The crew hold a post-flight press conference.
+    sources:
+      - ref: doc-nasa-gemini-ix-angry-alligator
+        strength: verified_primary
+  - when: 21 Jun and 6 Jul 1966
+    start: '1966-06-21'
+    what: Gill writes two memoranda reporting the experiment results.
+    sources:
+      - ref: doc-pursue-nasa-uap-d022
+        strength: verified_ocr_or_transcription
+  - when: 12 Jun 2026
+    start: '2026-06-12'
+    what: PURSUE Release 03 publishes the file and its catalog description.
+    records:
+      - rpt-1966-06-gemini-9-flashing-lights-sparkles
+    sources:
+      - ref: doc-pursue-nasa-uap-d022
+        strength: located
+      - ref: doc-pursueufotracker-2026-nasa-uap-d022
+        strength: verified_primary
+conflicts:
+  - id: cf-gem9-file-nature
+    record: evt-gemini-9-1966
+    field: document description
+    description: What the released file is.
+    status: open
+    candidates:
+      - value: a transcript of a debriefing of the two astronauts
+        refs:
+          - doc-pursueufotracker-2026-nasa-uap-d022
+      - value: a memorandum on the experiments debriefing with routing slips and status pages
+        refs:
+          - doc-uapfiles-russell-2026-nasa-uap-d022
+          - doc-pursue-nasa-uap-d022
+    related_analyses:
+      - ana-dow-2026-gemini-9-catalog-description
+      - ana-russell-2026-gemini-9-no-unidentified-content
+    next_step: Read every page image of the file.
+  - id: cf-gem9-content
+    record: rpt-1966-06-gemini-9-flashing-lights-sparkles
+    field: content
+    description: Whether the file holds an unidentified observation.
+    status: open
+    candidates:
+      - value: accounts of flashing lights and sparkles on pages 2-5
+        refs:
+          - doc-pursueufotracker-2026-nasa-uap-d022
+      - value: no unidentified content to speak of
+        refs:
+          - doc-uapfiles-russell-2026-nasa-uap-d022
+    related_analyses:
+      - ana-dow-2026-gemini-9-catalog-description
+      - ana-russell-2026-gemini-9-no-unidentified-content
+  - id: cf-gem9-nine
+    record: evt-gemini-9-1966
+    field: experiment result
+    description: What the count of nine on the micrometeorite collector refers to.
+    status: open
+    candidates:
+      - value: 9 impacts recorded on the analysed portion (memo of 6 July)
+        refs:
+          - doc-pursue-nasa-uap-d022
+      - value: '''9 important ones'' recorded on the films (memo of 21 June)'
+        refs:
+          - doc-pursue-nasa-uap-d022
+    next_step: Check the S-12 experiment reports.
+open_questions:
+  - id: oq-gem9-pages
+    question: 'What do pages 2-9 and the other untexted pages say? Next step: read the page images.'
+  - id: oq-gem9-lights
+    question: 'What were the ''flashing lights'' and ''sparkles'', and did the crew name a source? Next places to look:
+      the Gemini IX-A technical debriefing and air-to-ground transcript.'
+  - id: oq-gem9-press
+    question: Did the press of June 1966, including the 17 June conference, mention such lights?
+  - id: oq-gem9-literature
+    question: Is there any UFO-research or skeptic treatment of this flight's lights? None was found.
+claims_ledger:
+  - claim: The crew described flashing lights and sparkles.
+    status_as_written: Catalog description only; not read in the file
+    independent_sources: one catalog entry
+    refs:
+      - doc-pursueufotracker-2026-nasa-uap-d022
+  - claim: The file holds no unidentified content to speak of.
+    status_as_written: Stated by one archive maintainer
+    refs:
+      - doc-uapfiles-russell-2026-nasa-uap-d022
+  - claim: The micrometeorite collector recorded nine items.
+    status_as_written: In two memoranda with different wording
+    refs:
+      - doc-pursue-nasa-uap-d022
+narrative_drift:
+  - topic: Subject of the file
+    earliest: '1966: memoranda report experiment results from the debriefing.'
+    later: '2026: the catalog presents it as the astronauts'' accounts of lights and sparkles.'
+    refs:
+      - doc-pursue-nasa-uap-d022
+      - doc-pursueufotracker-2026-nasa-uap-d022
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

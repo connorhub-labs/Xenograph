@@ -1,26 +1,196 @@
 id: evt-mercury-atlas-8-1962
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Mercury-Atlas 8, 1962
-category: uap
-period:
-  start:
-    as_written: 10/3/62
-    value: '1962'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d012
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+title: Mercury-Atlas 8 (Sigma 7) particles, light and glow reports, 1962
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d012
-members: {}
+description: On 3 October 1962 Walter Schirra reported drifting white particles, a burst of light in the window at sunset,
+  a glowing layer on the night side and blob-like lightning. The 2026 PURSUE release published an audio excerpt.
+period:
+  start: '1962-10-03'
+  end: '1962-10-03'
+region: Low Earth orbit
+category: uap
+write_up: docs/events/mercury-atlas-8-1962.md
+members:
+  reports:
+    - rpt-1962-10-03-ma-8-fireflies-first-orbit
+    - rpt-1962-10-03-ma-8-white-objects-and-burst-of-light
+    - rpt-1962-10-03-ma-8-glowing-layer
+    - rpt-1962-10-03-ma-8-lightning-blobs
+  documents:
+    - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+    - doc-pursue-nasa-uap-d012
+    - doc-condon-1968-scientific-study-ufos
+    - doc-oberg-1978-astronaut-ufo-sightings
+    - doc-everitt-2026-08-26-astronaut-ufo-sightings
+    - doc-hynek-vallee-1975-edge-of-reality
+  people:
+    - person:walter-schirra
+    - person:franklin-roach
+    - person:james-oberg
+    - person:ladd-everitt
+    - person:john-glenn-astronaut
+  analyses:
+    - ana-schirra-1962-ma-8-particles-and-lighting
+    - ana-roach-1968-ma-8-tropical-airglow
+    - ana-oberg-1978-ma-8-lightning-lit-clouds
+    - ana-everitt-2026-ma-8-flash-unexplained
+    - ana-dow-2026-ma-8-catalog-description
+timeline:
+  - when: 3 Oct 1962, about 0:41-0:47 elapsed
+    start: '1962-10-03'
+    what: Schirra reports fireflies and white objects.
+    records:
+      - rpt-1962-10-03-ma-8-fireflies-first-orbit
+    sources:
+      - ref: doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+        strength: verified_ocr_or_transcription
+  - when: 3 Oct 1962, about 1:00 elapsed
+    start: '1962-10-03'
+    what: Blob-like lightning over Australia.
+    records:
+      - rpt-1962-10-03-ma-8-lightning-blobs
+    sources:
+      - ref: doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+        strength: verified_ocr_or_transcription
+  - when: 3 Oct 1962, about 5:15 elapsed
+    start: '1962-10-03'
+    what: White objects drift off; a burst of light in the window.
+    records:
+      - rpt-1962-10-03-ma-8-white-objects-and-burst-of-light
+    sources:
+      - ref: doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+        strength: verified_ocr_or_transcription
+      - ref: doc-pursue-nasa-uap-d012
+        strength: located
+  - when: 3 Oct 1962, fourth pass
+    start: '1962-10-03'
+    what: A glowing layer seen on the night side.
+    records:
+      - rpt-1962-10-03-ma-8-glowing-layer
+    sources:
+      - ref: doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+        strength: verified_ocr_or_transcription
+  - when: '1968'
+    start: '1968-10-31'
+    what: The Colorado study reads the layer as probable tropical airglow.
+    records:
+      - rpt-1962-10-03-ma-8-glowing-layer
+    sources:
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_ocr_or_transcription
+  - when: '1978'
+    start: '1978'
+    what: Oberg answers a list entry about glowing masses.
+    records:
+      - rpt-1962-10-03-ma-8-lightning-blobs
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: PURSUE Release 02 publishes an audio excerpt.
+    records:
+      - rpt-1962-10-03-ma-8-white-objects-and-burst-of-light
+    sources:
+      - ref: doc-pursue-nasa-uap-d012
+        strength: located
+  - when: 26 Aug 2026
+    start: '2026-08-26'
+    what: Everitt presents the flash as unexplained.
+    records:
+      - rpt-1962-10-03-ma-8-white-objects-and-burst-of-light
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: verified_primary
+conflicts:
+  - id: cf-ma8-glowing-masses
+    record: rpt-1962-10-03-ma-8-lightning-blobs
+    field: identification
+    description: What a list entry about 'large glowing masses' refers to.
+    status: open
+    candidates:
+      - value: large glowing masses, listed as an astronaut sighting
+        refs:
+          - doc-hynek-vallee-1975-edge-of-reality
+      - value: lightning-lit cloud masses far below
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+    related_analyses:
+      - ana-oberg-1978-ma-8-lightning-lit-clouds
+  - id: cf-ma8-year
+    record: evt-mercury-atlas-8-1962
+    field: date
+    description: The year of the flight in a published list.
+    status: resolved_by_primary
+    candidates:
+      - value: 1963 (list entry as reprinted)
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+      - value: '1962'
+        refs:
+          - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+  - id: cf-ma8-flash
+    record: rpt-1962-10-03-ma-8-white-objects-and-burst-of-light
+    field: identification
+    description: What the burst of light at sunset was.
+    status: open
+    candidates:
+      - value: unidentified; Schirra said he did not know
+        refs:
+          - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+          - doc-everitt-2026-08-26-astronaut-ufo-sightings
+      - value: possibly tied to the sunset, as Schirra speculated
+        refs:
+          - doc-pursue-nasa-uap-d012
+    related_analyses:
+      - ana-everitt-2026-ma-8-flash-unexplained
+      - ana-dow-2026-ma-8-catalog-description
+open_questions:
+  - id: oq-ma8-audio
+    question: Does the released audio match the printed transcript? It was not heard here.
+  - id: oq-ma8-debriefing
+    question: 'Did any debriefing ask about the burst of light or the later flash? Next places to look: the MA-8 pilot
+      debriefing and the unread pages of SP-12.'
+  - id: oq-ma8-press
+    question: Did newspapers report the particles or the light? A Victoria paper of 4 October 1962 was searched in rough
+      text with no mention found.
+  - id: oq-ma8-list
+    question: Which sources did the 1970s list use for the 'glowing masses' entry?
+claims_ledger:
+  - claim: Schirra saw drifting white particles that could be produced by rapping the capsule.
+    status_as_written: In the 1962 transcript and pilot's report
+    independent_sources: one observer
+    refs:
+      - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+  - claim: A burst of light in the window was not identified.
+    status_as_written: Schirra's words at the time
+    independent_sources: one observer
+    refs:
+      - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+      - doc-pursue-nasa-uap-d012
+  - claim: Schirra reported large glowing masses over the Indian Ocean.
+    status_as_written: List entry; Oberg reads it as lightning
+    refs:
+      - doc-hynek-vallee-1975-edge-of-reality
+      - doc-oberg-1978-astronaut-ufo-sightings
+narrative_drift:
+  - topic: Lightning
+    earliest: '1962: lightning that looked like a big blob.'
+    later: '1970s: ''large glowing masses over the Indian Ocean'' in a UFO list, dated 1963.'
+    refs:
+      - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-hynek-vallee-1975-edge-of-reality
+  - topic: Burst of light
+    earliest: '1962: not known, with a remark about sunset.'
+    later: '2026: presented as an unexplained flash that officials did not follow up.'
+    refs:
+      - doc-nasa-1962-sp-12-results-third-manned-orbital-flight
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

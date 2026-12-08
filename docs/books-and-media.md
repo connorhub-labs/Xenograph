@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 86 | 58 | 15 | 47 | 209 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 1 | 6 | 21 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 23 | 4 | 28 | 65 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 8 | 1 | 1 | 46 |
-| **All** | 2 | 6 | 128 | 102 | 21 | 82 | **341** |
+| [Books](#books) | 1 | 2 | 86 | 58 | 14 | 47 | 208 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 13 | 0 | 6 | 20 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 8 | 23 | 4 | 28 | 64 |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 30 | 7 | 1 | 1 | 43 |
+| **All** | 2 | 6 | 125 | 101 | 19 | 82 | **335** |
 
 Not listed: 172 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -85,7 +85,7 @@ Not listed: 172 footage and recording documents (medium `recording`: sensor vide
 | *Beyond Earth: Man's Contact with UFOs* (`doc-blum-1974-beyond-earth`) | Ralph Blum, with Judy Blum | 1974 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Philip J. Klass, UFOs Explained (Random House, 1974)* (`doc-klass-1974-ufos-explained`) | Philip Klass | 1974 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Great Falls, Montana film (Mariana)](events/montana-film-1950.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
 | *Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study, chapter 3: The Condon Study* (`doc-mccarthy-dissertation-ch3-condon-study`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | 1975 | Chapter read in full (not the whole dissertation) | [Condon Report and National Academy of Sciences review made public](events/condon-report-release-1969-01.md); [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md) |  |
-| *The Edge of Reality* (`doc-hynek-vallee-1975-edge-of-reality`) | J. Allen Hynek and Jacques Vallee | 1975 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
+| *The Edge of Reality* (`doc-hynek-vallee-1975-edge-of-reality`) | J. Allen Hynek and Jacques Vallee | 1975 | Known second-hand | [Gemini 7 'bogey' and particle reports, 1965](events/gemini-7-1965.md); [Mercury-Atlas 8 (Sigma 7) particles, light and glow reports, 1962](events/mercury-atlas-8-1962.md) |  |
 | *The UFO Controversy in America* (`doc-jacobs-1975-ufo-controversy-in-america`) | David M. Jacobs | 1975 | Pointer only | [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); The 1953 Robertson panel set the government's policy of playing down UFOs (`clm-robertson-panel-set-ufo-policy`) |  |
 | *The Unidentified: Notes Toward Solving the UFO Mystery* (`doc-clark-coleman-1975-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs, An Air Force Dilemma* (`doc-quintanilla-1975-air-force-dilemma`) | Hector Quintanilla, Jr. | 1975 | Pages or parts checked | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
