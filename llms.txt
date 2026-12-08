@@ -2,6 +2,10 @@
 
 This file is for AI agents and language models that read, query, summarize or extend Xenograph. It is also served as `llms.txt`.
 
+**MCP.** AI assistants can query the archive through read-only MCP servers: remote at `https://mcp.xenograph.org/mcp`
+(Streamable HTTP, no sign-in), or local from `tools/mcp` (`xenograph-mcp`). Tools: `search`, `get_record`,
+`list_conflicts`, `get_timeline`, `get_drift`, `list_events`. Setup: [docs/HOWTO_mcp.md](docs/HOWTO_mcp.md).
+
 ## 1. Keep observation and interpretation apart
 
 - A **report** (`data/reports/`) says what was reported. It holds no verdict, no credibility score and no "resolved" flag.

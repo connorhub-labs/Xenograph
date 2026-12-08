@@ -2253,7 +2253,10 @@ class Site:
                  f"OpenAPI {self.base}/api/v1/openapi.json ; one file per record: "
                  f"{self.base}/api/v1/records/<record-id with ':' as '-'>.json ; conflicts: "
                  f"{self.base}/api/v1/conflicts.json ; search index: {self.base}/api/v1/search.json",
-                 f"- Search: {self.base}/search/?q=<terms>", ""]
+                 f"- Search: {self.base}/search/?q=<terms>",
+                 f"- MCP server for AI assistants (tools: search, get_record, list_conflicts, get_timeline, get_drift, "
+                 f"list_events): remote https://mcp.xenograph.org/mcp (Streamable HTTP) or local stdio "
+                 f"(tools/mcp in the repository); setup: {self.gh_blob('docs/HOWTO_mcp.md')}", ""]
         cats = [c for c in self.categories if any(e.get("category") == c["id"] for e in self.encounters)]
         if cats:
             lines.append("Categories:")

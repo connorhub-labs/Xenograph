@@ -100,6 +100,11 @@ open questions, a search index and an OpenAPI description; documented at `/api/`
 browser. Google and Bing verification codes go in `site/verification.yaml` (empty until set). Details, including the
 API's stability rules: [docs/HOWTO_website.md](docs/HOWTO_website.md).
 
+**MCP servers for AI assistants** (`tools/mcp/`) read that API: a local stdio server (`xenograph-mcp`, Python, no
+dependencies) and a remote Streamable HTTP server for Claude.ai connectors (a Cloudflare Worker, at
+`https://mcp.xenograph.org/mcp`). Tools: `search`, `get_record`, `list_conflicts`, `get_timeline`, `get_drift`,
+`list_events`. Setup and deploy: [docs/HOWTO_mcp.md](docs/HOWTO_mcp.md).
+
 ```
 pip install -r site/requirements.txt
 python site/build_site.py        # writes build/site/ (gitignored); options: --out, --base-url, --repo-url, --release
