@@ -1,29 +1,105 @@
 id: evt-newport-news-yard-drone-2024-01
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Drone flown over the Newport News naval yard by a visiting student (Fengyun Shi case), January 2024
 category: other
-period:
-  start:
-    as_written: Jan. 6
-    value: '2024-01-06'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-hill-2024-10-16-pentagon-confirms-incursions
-    note: A reporter at the Pentagon briefing of 15 Oct 2024 spoke of a drone that went down on January 5 (doc-dod-2024-10-15-singh-press-briefing);
-      see cf-langley-shi-date in evt-langley-drones-2023-12.
-description: 'Per the WSJ as summarized by The Hill: a Chinese national studying in Minnesota, Fengyun Shi, lost his drone
-  in a tree outside the Huntington Ingalls yard about 11 miles from Langley (10 miles per Fox News), photographed Navy vessels,
-  and was arrested on 18 Jan 2024 before a flight to China; investigators found no link to the Chinese government and he received
-  a six-month sentence. Not shown to be connected to the Langley drones. Not compiled yet: court records not read.'
-referenced_by:
-  - evt-langley-drones-2023-12
-  - doc-hill-2024-10-16-pentagon-confirms-incursions
-  - doc-flyingmag-2024-10-14-mystery-drone-sensitive-sites
-  - doc-fox-2024-10-21-langley-protocol-experts
-members: {}
+region: Newport News and Norfolk, Virginia
+period: {start: '2024-01-05', end: '2024-01-06'}
+description: A graduate student from Minnesota flew a small commercial drone over naval yards in Norfolk and Newport News and
+  lost it in a resident's tree. He pleaded guilty to two misdemeanor counts of unlawful photographing from the air and
+  was sentenced to six months. No link to the Langley drones has been shown.
+referenced_by: [evt-langley-drones-2023-12, doc-hill-2024-10-16-pentagon-confirms-incursions, doc-flyingmag-2024-10-14-mystery-drone-sensitive-sites,
+  doc-fox-2024-10-21-langley-protocol-experts]
+write_up: docs/events/newport-news-yard-drone-2024-01.md
+members:
+  reports: [rpt-2024-01-06-newport-news-drone-in-tree]
+  documents: [doc-edva-2024-01-18-shi-complaint-affidavit, doc-edva-2024-07-08-shi-statement-of-facts, doc-courtlistener-2024-shi-docket,
+    doc-ice-2025-05-14-shi-removal, doc-doj-2025-07-22-hardee-torphy-drone-statement, doc-dissenter-2024-06-03-shi-charges,
+    doc-dissenter-2024-07-15-shi-plea, doc-wavy-2024-07-24-shi-plea, doc-startribune-2024-10-15-shi-sentence, doc-washtimes-2024-10-16-langley-drone-swarm,
+    doc-hill-2024-10-16-pentagon-confirms-incursions, doc-flyingmag-2024-10-14-mystery-drone-sensitive-sites, doc-fox-2024-10-21-langley-protocol-experts]
+  people: ['person:fengyun-shi', 'witness:newport-news-drone-resident-2024']
+  analyses: [ana-usdoj-2024-newport-news-shi-facts, ana-cheng-2024-newport-news-accidental, ana-dissenter-2024-newport-news-prosecution]
+timeline:
+  - when: late on 5 January 2024
+    start: '2024-01-05'
+    what: First flight, over two naval yards in Norfolk.
+    sources: [{ref: doc-edva-2024-07-08-shi-statement-of-facts, strength: verified_primary}]
+  - when: 6 January 2024, morning
+    start: '2024-01-06'
+    what: Flight over the Newport News yard; the drone lodges in a tree; a resident calls police.
+    records: [rpt-2024-01-06-newport-news-drone-in-tree]
+    sources: [{ref: doc-edva-2024-01-18-shi-complaint-affidavit, strength: verified_primary}]
+  - when: 7-8 January 2024
+    start: '2024-01-07'
+    what: The drone falls from the tree and is handed to naval investigators.
+    sources: [{ref: doc-edva-2024-07-08-shi-statement-of-facts, strength: verified_primary}]
+  - when: 18 January 2024
+    start: '2024-01-18'
+    what: Complaint filed; Shi is arrested in California before a flight to China.
+    sources: [{ref: doc-edva-2024-01-18-shi-complaint-affidavit, strength: verified_primary}, {ref: doc-courtlistener-2024-shi-docket, strength: verified_primary}]
+  - when: 1 February 2024
+    start: '2024-02-01'
+    what: A misdemeanor information replaces the complaint.
+    sources: [{ref: doc-courtlistener-2024-shi-docket, strength: verified_primary}]
+  - when: 8 July 2024
+    start: '2024-07-08'
+    what: Guilty plea to two counts; statement of facts entered.
+    records: [ana-usdoj-2024-newport-news-shi-facts]
+    sources: [{ref: doc-courtlistener-2024-shi-docket, strength: verified_primary}]
+  - when: 2 October 2024
+    start: '2024-10-02'
+    what: Sentence of six months on each count, concurrent, and one year of supervised release.
+    sources: [{ref: doc-courtlistener-2024-shi-docket, strength: verified_primary}]
+  - when: 7 May 2025
+    start: '2025-05-07'
+    what: Removed to China.
+    sources: [{ref: doc-ice-2025-05-14-shi-removal, strength: verified_primary}]
+conflicts:
+- id: cf-nnshi-where-photographed
+  record: evt-newport-news-yard-drone-2024-01
+  field: description
+  description: What kind of places were photographed.
+  status: open
+  candidates:
+  - {value: Naval yards of defense contractors in Norfolk and Newport News, refs: [doc-edva-2024-07-08-shi-statement-of-facts]}
+  - {value: Naval bases in the Norfolk area, refs: [doc-ice-2025-05-14-shi-removal]}
+- id: cf-nnshi-arrest-boarding
+  record: evt-newport-news-yard-drone-2024-01
+  field: timeline
+  description: Whether the arrest came before or after boarding.
+  status: open
+  candidates:
+  - {value: Before boarding a one-way flight to China, refs: [doc-edva-2024-07-08-shi-statement-of-facts]}
+  - {value: After boarding a one-way flight (citing media reports), refs: [doc-washtimes-2024-10-16-langley-drone-swarm]}
+open_questions:
+- id: oq-nnshi-purpose
+  question: Why were the pictures taken? The stipulated facts give no motive; the defence called the incident accidental.
+  records: [ana-usdoj-2024-newport-news-shi-facts, ana-cheng-2024-newport-news-accidental]
+- id: oq-nnshi-langley
+  question: Is there any link to the December 2023 drones at Langley? None has been shown. By the stipulated facts the drone
+    was bought on 3 January 2024; whether the operator had any other part is not addressed.
+  records: [evt-langley-drones-2023-12]
+- id: oq-nnshi-filings
+  question: What do the sentencing filings and exhibits of 1-2 October 2024 say? They were not read.
+  records: [doc-courtlistener-2024-shi-docket]
+claims_ledger:
+- claim: Shi flew the drone over naval yards and photographed naval vessels.
+  status_as_written: Stipulated with a guilty plea.
+  refs: [doc-edva-2024-07-08-shi-statement-of-facts]
+- claim: This was espionage.
+  status_as_written: The Justice Department cites it as drone espionage under the Espionage Act; no action for a government
+    is alleged in the stipulated facts, and a press-freedom site says none was explicitly alleged.
+  refs: [doc-doj-2025-07-22-hardee-torphy-drone-statement, doc-dissenter-2024-07-15-shi-plea]
+narrative_drift:
+- topic: The date
+  earliest: 'Court filings of January and July 2024: flights on 5 and 6 January, drone stuck on 6 January.'
+  later: '15 October 2024: a reporter at a Pentagon briefing spoke of a drone that went down on 5 January (see cf-langley-shi-date).'
+  refs: [doc-edva-2024-07-08-shi-statement-of-facts]
+- topic: Who received the drone
+  earliest: 'Affidavit: kept by the resident and handed to naval investigators on 8 January.'
+  later: 'October 2024 press: turned over to police the next day.'
+  refs: [doc-edva-2024-01-18-shi-complaint-affidavit, doc-washtimes-2024-10-16-langley-drone-swarm]
 record_meta:
   created: '2026-12-07'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
