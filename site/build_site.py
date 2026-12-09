@@ -919,7 +919,7 @@ class Site:
                   "every primary and secondary source that can be found. Reports, interpretations and disagreements are "
                   "kept apart, each one attributed and tied to its source, and the archive takes no side.")
         body = f"""<section class="hero">
-<p class="eyebrow">Open archive · release {E(self.release)}</p>
+<p class="eyebrow">The world's most thoroughly sourced open UFO archive · release {E(self.release)}</p>
 <h1>Every version of the story, each tied to its source.</h1>
 <p class="lead">{E(hero_p)}</p>
 {self.search_form("search-hero", ident="home-q")}
