@@ -1,0 +1,80 @@
+id: rpt-1986-05-19-anapolis-radar-plots
+record_type: report
+source: document
+source_ref:
+  document: doc-baan-1986-05-acionamento-alerta
+  pages: pp. 2-4
+  also:
+    - ref: doc-cindacta-1986-05-summary-arx-0262
+    - ref: doc-fab-1986-arx-0263
+    - ref: doc-comda-1986-06-02-relatorio-ocorrencias
+category: aerial
+observed:
+  start:
+    as_written: 01:10Z, APP AN reports primary plots on its radar
+    value: 1986-05-19T22:10-03:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-cindacta-1986-05-summary-arx-0262
+    note: Local time computed as UTC-3. The same report also says the approach radar operator's information led to the
+      Anápolis alert at 01:01Z; the base papers have the alert passed on at about 01:20Z.
+  end:
+    as_written: last Anápolis fighter lands 0330Z
+    value: 1986-05-20T00:30-03:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-fab-1986-arx-0263
+location:
+  as_written: Anápolis terminal area, mostly west of the base toward Goiânia
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-baan-1986-05-acionamento-alerta
+witnesses:
+  count:
+    status: not_stated
+    origin: source_text
+  kind:
+    - military
+  people:
+    - ref: person:rodolfo-da-silva-souza
+      role: witness
+    - ref: person:julio-cezar-rozemberg
+      role: witness
+features:
+  motion:
+    - term: erratic
+      origin: source_text
+      ref: doc-baan-1986-05-acionamento-alerta
+      detail: no defined pattern; plots disappeared and reappeared 20-30 miles from the last position
+sensors:
+  - kind: radar
+    status: known
+    detail: 'The approach radar showed a slow echo on radial 270, heading 270; then a target 8 miles out on radial 240,
+      heading 270, whose plot merged with the first fighter''s and kept its heading; later plots on radials 180 (8 miles),
+      240 (6 miles) and 360 (4 miles), always moving west, and further plots at 6-18 miles on other radials in the first
+      pilot''s debrief. Estimated speed up to 200 knots. The Gama area radars showed some plots that never formed tracks.
+      The second and third fighters were vectored onto these targets several times, once to within a mile by ground radar,
+      with no onboard radar or visual contact.'
+    refs:
+      - ref: doc-baan-1986-05-acionamento-alerta
+      - ref: doc-cindacta-1986-05-summary-arx-0262
+      - ref: doc-fab-1986-arx-0263
+details:
+  - text: After landing the second pilot asked the ramp mechanics whether they had seen or heard anything other than his
+      own fighter over the base; they had not.
+    origin: source_text
+    ref: doc-baan-1986-05-acionamento-alerta
+  - text: The second fighter's interception form rates ground detection "ruim" (bad) and notes several targets near the base.
+    origin: source_text
+    ref: doc-fab-1986-arx-0263
+summary: Radar at Anápolis approach control showed slow-moving plots west of the base from about 22:10 local, which led to the
+  alert. The second and third Mirage pilots were steered onto them repeatedly between 23:17 and 00:30 and found nothing by
+  radar or by eye; the plots kept appearing, vanishing and reappearing, mostly moving west.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
