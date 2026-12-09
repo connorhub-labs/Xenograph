@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 93 | 58 | 20 | 56 | 230 |
+| [Books](#books) | 1 | 2 | 93 | 58 | 21 | 56 | 231 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 56 | 95 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 10 | 1 | 1 | 48 |
-| **All** | 2 | 6 | 135 | 107 | 26 | 120 | **396** |
+| **All** | 2 | 6 | 135 | 107 | 27 | 120 | **397** |
 
 Not listed: 175 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -85,6 +85,7 @@ Not listed: 175 footage and recording documents (medium `recording`: sensor vide
 | *The UFO Experience: A Scientific Inquiry* (`doc-hynek-1972-ufo-experience`) | J. Allen Hynek | 1972 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Dexter-Hillsdale, Michigan](events/dexter-hillsdale-1966.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md) |  |
 | *Beyond Earth: Man's Contact with UFOs* (`doc-blum-1974-beyond-earth`) | Ralph Blum, with Judy Blum | 1974 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Philip J. Klass, UFOs Explained (Random House, 1974)* (`doc-klass-1974-ufos-explained`) | Philip Klass | 1974 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Great Falls, Montana film (Mariana)](events/montana-film-1950.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
+| *UFOs, Past, Present and Future* (`doc-emenegger-1974-ufos-past-present-future`) | Robert Emenegger | 1974 | Known second-hand | [Skylab crew observations, 1973](events/skylab-1973.md) |  |
 | *OVNI, dimension autre* (`doc-lob-gigi-1975-ovni-dimension-autre`) | Jacques Lob and Robert Gigi | 1975 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |
 | *Physical Traces Associated with UFO Sightings: A Preliminary Catalogue* (`doc-phillips-1975-physical-traces-catalogue`) | Ted Phillips | 1975 | Not located | [South Johnstone, Queensland: sugar-mill locomotive crew and a bright light, 5 November 1971](events/south-johnstone-1971-11-05.md) |  |
 | *Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study, chapter 3: The Condon Study* (`doc-mccarthy-dissertation-ch3-condon-study`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | 1975 | Chapter read in full (not the whole dissertation) | [Condon Report and National Academy of Sciences review made public](events/condon-report-release-1969-01.md); [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md) |  |
