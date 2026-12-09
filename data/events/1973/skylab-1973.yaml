@@ -1,26 +1,454 @@
 id: evt-skylab-1973
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Skylab crew observations, 1973
-category: uap
-period:
-  start:
-    as_written: '1973'
-    value: '1973'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-nasa-uap-d007
-    note: Year from the catalog incident dates of the mission's files; those dates are partly debriefing or recovery
-      dates, so no day is given.
-description: 'NASA mission records (transcripts, debriefings, audio or images) in which the crew describe or show
-  unidentified objects or lights. Place: spaceflight. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
 referenced_by:
   - col-pursue
   - doc-pursue-nasa-uap-d007
-members: {}
+description: 'Skylab was the US orbiting laboratory visited by three crews between May 1973 and February 1974. Three passages
+  from their technical debriefings form this record: in the third mission (Skylab 3) the crew watched a bright reddish point
+  of light for about 10 minutes on 20 September 1973 and took four photographs, which UFO researchers and a skeptic have read
+  in opposite ways; in the first mission (Skylab 2) the crew described flashes of light seen mostly with eyes closed; and
+  in the third crew (Skylab 4) the commander described lights flashing outside the station that the crew took for other pieces
+  of Skylab or satellites.'
+period:
+  start: '1973-06-30'
+  end: '1974-02-22'
+  note: From the first dated document (the Skylab 2 debriefing) to the last (the Skylab 4 debriefing). Only the Skylab 3 sighting
+    has a day (20 September 1973); the other observations are undated in the sources read.
+region: Earth orbit
+category: uap
+write_up: docs/events/skylab-1973.md
+members:
+  reports:
+    - rpt-1973-06-skylab-2-light-flashes
+    - rpt-1973-09-20-skylab-3-red-object
+    - rpt-1974-02-skylab-4-flashing-lights-outside
+  documents:
+    - doc-pursue-nasa-uap-d007
+    - doc-nicap-730920-skylab-iii-case-directory
+    - doc-maccabee-sparks-skylab-3-photo-analysis
+    - doc-oberg-2011-12-21-skylab-3-ufo-photographs
+    - doc-ufocasebook-1973-skylab
+    - doc-cenap-2016-09-17-skylab-3-ufo-foto
+    - doc-noufors-garriott-biography
+    - doc-zarley-2019-10-30-renowned-ufo-incidents-part-9
+    - doc-nasa-1973-09-20-skylab-3-ground-link-red-satellite
+    - doc-oberg-1977-skylab-3-ground-link-compilation
+    - doc-nasa-1973-11-tm-x-69780-skylab-photographic-index
+    - doc-bean-1973-09-20-skylab-3-flight-diary
+    - doc-emenegger-1974-ufos-past-present-future
+    - doc-ap-1973-skylab-3-red-object-mention
+  people:
+    - person:owen-garriott
+    - person:jack-lousma
+    - person:alan-bean
+    - person:joseph-kerwin
+    - person:paul-weitz
+    - person:charles-conrad
+    - person:gerald-carr
+    - person:bruce-maccabee
+    - person:brad-sparks
+    - person:james-oberg
+  analyses:
+    - ana-garriott-1973-skylab-3-satellite-similar-orbit
+    - ana-nasa-1973-skylab-3-photo-index-satellite-unmanned
+    - ana-maccabee-sparks-skylab-3-not-manmade-satellite
+    - ana-oberg-2011-skylab-3-nearby-debris
+    - ana-cenap-2016-skylab-3-debris-camera-shake
+    - ana-weitz-1973-skylab-2-flashes-cosmic-particles
+    - ana-kerwin-1973-skylab-2-flashes-south-atlantic-anomaly
+    - ana-carr-1974-skylab-4-other-skylab-pieces
+timeline:
+  - when: 1973 (Skylab 2 mission)
+    start: 1973-06
+    what: The Skylab 2 crew see flashes of light, mostly with eyes closed in their bunks; dates not given.
+    records:
+      - rpt-1973-06-skylab-2-light-flashes
+    sources:
+      - ref: doc-pursue-nasa-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: 30 Jun 1973
+    start: '1973-06-30'
+    what: 'Skylab 2 technical crew debriefing: Kerwin, Conrad and Weitz discuss the flashes.'
+    records:
+      - rpt-1973-06-skylab-2-light-flashes
+      - ana-weitz-1973-skylab-2-flashes-cosmic-particles
+      - ana-kerwin-1973-skylab-2-flashes-south-atlantic-anomaly
+    sources:
+      - ref: doc-pursue-nasa-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: 20 Sep 1973, about 1635-1645 GMT
+    start: 1973-09-20T16:35Z
+    what: 'Skylab 3 crew watch a bright reddish light out of the wardroom window for about 10 minutes (Bean''s diary: 20 or
+      more); Garriott takes four photographs; the station enters Earth''s shadow at 1645-1646 GMT and the light goes out a
+      few seconds later. Time computed by Maccabee and Sparks from tracking data.'
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+    sources:
+      - ref: doc-maccabee-sparks-skylab-3-photo-analysis
+        strength: computed
+      - ref: doc-pursue-nasa-uap-d007
+        strength: verified_ocr_or_transcription
+      - ref: doc-bean-1973-09-20-skylab-3-flight-diary
+        strength: secondary_only
+  - when: 20 Sep 1973, about 4.5 hours later
+    start: 1973-09-20T21:00Z
+    what: 'First recorded mention, in a ground-link exchange: Lousma and Bean tell the capsule communicator about a red satellite;
+      he had not heard of it. Time approximate (4.5 hours after the sighting, as quoted).'
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+    sources:
+      - ref: doc-nasa-1973-09-20-skylab-3-ground-link-red-satellite
+        strength: secondary_only
+      - ref: doc-maccabee-sparks-skylab-3-photo-analysis
+        strength: secondary_only
+      - ref: doc-ufocasebook-1973-skylab
+        strength: secondary_only
+  - when: Oct 1973
+    start: 1973-10
+    what: Sparks interviews Garriott soon after the mission; Garriott says he counted 5 to 6 seconds between the station's
+      sunset and the light's going out.
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+    sources:
+      - ref: doc-maccabee-sparks-skylab-3-photo-analysis
+        strength: secondary_only
+  - when: 4 Oct 1973
+    start: '1973-10-04'
+    what: 'Skylab 3 technical crew debriefing: Garriott describes the object twice; Bean and Lousma add remarks; Garriott
+      asks for an identification.'
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+      - ana-garriott-1973-skylab-3-satellite-similar-orbit
+    sources:
+      - ref: doc-pursue-nasa-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: Nov 1973
+    start: 1973-11
+    what: NASA photographic index issued; frames SL3-118-2138 to 2141 are listed as "Satellite, unmanned" in one place and
+      "blank" in another (as quoted).
+    records:
+      - ana-nasa-1973-skylab-3-photo-index-satellite-unmanned
+    sources:
+      - ref: doc-nasa-1973-11-tm-x-69780-skylab-photographic-index
+        strength: secondary_only
+      - ref: doc-maccabee-sparks-skylab-3-photo-analysis
+        strength: secondary_only
+  - when: '1974'
+    start: '1974'
+    what: Emenegger's book mentions the sighting (per Maccabee and Sparks); an Associated Press item mentioned it earlier
+      (not located).
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+    sources:
+      - ref: doc-emenegger-1974-ufos-past-present-future
+        strength: secondary_only
+      - ref: doc-ap-1973-skylab-3-red-object-mention
+        strength: located
+  - when: 22 Feb 1974
+    start: '1974-02-22'
+    what: 'Skylab 4 technical crew debriefing: Carr describes lights flashing outside the station.'
+    records:
+      - rpt-1974-02-skylab-4-flashing-lights-outside
+      - ana-carr-1974-skylab-4-other-skylab-pieces
+    sources:
+      - ref: doc-pursue-nasa-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: '1977'
+    start: '1977'
+    what: Oberg compiles a record of the Skylab 3 ground-link exchange; Maccabee first obtains copies of the photographs (per
+      Maccabee and Sparks).
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+    sources:
+      - ref: doc-oberg-1977-skylab-3-ground-link-compilation
+        strength: secondary_only
+      - ref: doc-maccabee-sparks-skylab-3-photo-analysis
+        strength: secondary_only
+  - when: 21 Dec 2011
+    start: '2011-12-21'
+    what: Oberg's skeptic essay is reprinted, answering Maccabee and Sparks.
+    records:
+      - ana-oberg-2011-skylab-3-nearby-debris
+    sources:
+      - ref: doc-oberg-2011-12-21-skylab-3-ufo-photographs
+        strength: verified_ocr_or_transcription
+  - when: 17 Sep 2016
+    start: '2016-09-17'
+    what: CENAP blog post on the Skylab 3 photograph.
+    records:
+      - ana-cenap-2016-skylab-3-debris-camera-shake
+    sources:
+      - ref: doc-cenap-2016-09-17-skylab-3-ufo-foto
+        strength: verified_ocr_or_transcription
+  - when: 30 Oct 2019
+    start: '2019-10-30'
+    what: A blog retelling describes a red object that kept pace with Skylab 3 and was never identified.
+    sources:
+      - ref: doc-zarley-2019-10-30-renowned-ufo-incidents-part-9
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 posts the debriefing excerpts as NASA-UAP-D007.
+    sources:
+      - ref: doc-pursue-nasa-uap-d007
+        strength: located
+conflicts:
+  - id: cf-skylab3-duration
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: observed.duration
+    description: How long the object was watched.
+    status: open
+    candidates:
+      - value: about 10 minutes (5 or 10 on first mention), Garriott, 4 Oct 1973
+        refs:
+          - doc-pursue-nasa-uap-d007
+      - value: 20 minutes or more, Bean's diary of 20 Sep 1973 (as quoted)
+        refs:
+          - doc-bean-1973-09-20-skylab-3-flight-diary
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+      - value: 10 mins, NICAP directory
+        refs:
+          - doc-nicap-730920-skylab-iii-case-directory
+    next_step: Find the diary page and the 20 September transcripts.
+  - id: cf-skylab3-sunset-order
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: features.motion
+    description: Whether the object led or followed the station into Earth's shadow.
+    status: open
+    candidates:
+      - value: It "led us into sunset" (Lousma, ground link about 4.5 h later, as quoted)
+        refs:
+          - doc-nasa-1973-09-20-skylab-3-ground-link-red-satellite
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+      - value: It followed the station into darkness 5 to 10 seconds later (Garriott, debriefing)
+        refs:
+          - doc-pursue-nasa-uap-d007
+      - value: It trailed the station (CENAP)
+        refs:
+          - doc-cenap-2016-09-17-skylab-3-ufo-foto
+    related_analyses:
+      - ana-garriott-1973-skylab-3-satellite-similar-orbit
+      - ana-cenap-2016-skylab-3-debris-camera-shake
+    next_step: Hear the ground-link recording.
+  - id: cf-skylab3-distance-size
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: features.size
+    description: How far away the object was and how large.
+    status: open
+    candidates:
+      - value: No more than 30 to 50 nautical miles (crew inference from the shadow delay); no size given
+        refs:
+          - doc-pursue-nasa-uap-d007
+      - value: 25-30 miles and an estimated diameter of 800 ft (NICAP directory)
+        refs:
+          - doc-nicap-730920-skylab-iii-case-directory
+      - value: Same 800 ft figure repeated (NOUFORS)
+        refs:
+          - doc-noufors-garriott-biography
+      - value: At least about 110 m (336 ft) projected, at 38 km; about double at 76 km (Maccabee and Sparks, their own page)
+        refs:
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+      - value: Small debris near the station, no figure (Oberg)
+        refs:
+          - doc-oberg-2011-12-21-skylab-3-ufo-photographs
+    related_analyses:
+      - ana-garriott-1973-skylab-3-satellite-similar-orbit
+      - ana-maccabee-sparks-skylab-3-not-manmade-satellite
+      - ana-oberg-2011-skylab-3-nearby-debris
+    next_step: Find where the 800 ft figure comes from; it is not derived on the Maccabee and Sparks page that was read.
+  - id: cf-skylab3-frames
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: photographs
+    description: Frame numbers of the four photographs.
+    status: open
+    candidates:
+      - value: SL3-118-2137 through 2140 (NICAP directory)
+        refs:
+          - doc-nicap-730920-skylab-iii-case-directory
+      - value: SL3-118-2138, 2139, 2140 and 2141 (Maccabee and Sparks)
+        refs:
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+      - value: Frame 2140 shown as the example (UFO Casebook)
+        refs:
+          - doc-ufocasebook-1973-skylab
+    next_step: Check NASA's film index for magazine CX-35.
+  - id: cf-skylab3-index
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: photo index entry
+    description: What the 1973 photographic index says about the frames and on which page.
+    status: open
+    candidates:
+      - value: '"Satellite, unmanned" on page 41 and "blank" on page 245 (Maccabee and Sparks)'
+        refs:
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+          - doc-nasa-1973-11-tm-x-69780-skylab-photographic-index
+      - value: '"Satellite - unmanned" on page 49 (UFO Casebook)'
+        refs:
+          - doc-ufocasebook-1973-skylab
+          - doc-nasa-1973-11-tm-x-69780-skylab-photographic-index
+    related_analyses:
+      - ana-nasa-1973-skylab-3-photo-index-satellite-unmanned
+    next_step: Read the index.
+  - id: cf-skylab3-fourth-image
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: what the fourth image shows
+    description: Whether the fourth frame's multi-spot red image reflects the object or the camera.
+    status: open
+    candidates:
+      - value: Structure of the object; not camera shake, aberration or a film flaw (Maccabee and Sparks)
+        refs:
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+      - value: A camera or processing artifact (Oberg)
+        refs:
+          - doc-oberg-2011-12-21-skylab-3-ufo-photographs
+      - value: Camera shake (CENAP)
+        refs:
+          - doc-cenap-2016-09-17-skylab-3-ufo-foto
+    related_analyses:
+      - ana-maccabee-sparks-skylab-3-not-manmade-satellite
+      - ana-oberg-2011-skylab-3-nearby-debris
+      - ana-cenap-2016-skylab-3-debris-camera-shake
+    next_step: Examine the original frames.
+  - id: cf-skylab3-identity
+    record: rpt-1973-09-20-skylab-3-red-object
+    field: identification
+    description: What the object was.
+    status: open
+    candidates:
+      - value: A satellite in a similar orbit; never identified for the crew (Garriott)
+        refs:
+          - doc-pursue-nasa-uap-d007
+      - value: '"Satellite, unmanned" (NASA photographic index, as quoted)'
+        refs:
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+          - doc-ufocasebook-1973-skylab
+      - value: Not a man-made satellite; anomalous (Maccabee and Sparks; NICAP; NOUFORS)
+        refs:
+          - doc-maccabee-sparks-skylab-3-photo-analysis
+          - doc-nicap-730920-skylab-iii-case-directory
+          - doc-noufors-garriott-biography
+      - value: Debris from the station, possibly jettisoned spacewalk tools, passing into its shadow (Oberg)
+        refs:
+          - doc-oberg-2011-12-21-skylab-3-ufo-photographs
+      - value: Debris in a similar orbit (CENAP)
+        refs:
+          - doc-cenap-2016-09-17-skylab-3-ufo-foto
+    related_analyses:
+      - ana-garriott-1973-skylab-3-satellite-similar-orbit
+      - ana-nasa-1973-skylab-3-photo-index-satellite-unmanned
+      - ana-maccabee-sparks-skylab-3-not-manmade-satellite
+      - ana-oberg-2011-skylab-3-nearby-debris
+      - ana-cenap-2016-skylab-3-debris-camera-shake
+    next_step: Read the mission transcripts and NORAD tracking for the day.
+open_questions:
+  - id: oq-skylab3-ground-link
+    question: What does the original ground-link transcript or recording of 20 September 1973 say? The text was read only
+      as quoted.
+    records:
+      - doc-nasa-1973-09-20-skylab-3-ground-link-red-satellite
+      - doc-oberg-1977-skylab-3-ground-link-compilation
+  - id: oq-skylab3-photo-index
+    question: What does the 1973 photographic index (TM X-69780) say about the four frames, and on which pages?
+    records:
+      - doc-nasa-1973-11-tm-x-69780-skylab-photographic-index
+  - id: oq-skylab3-frames
+    question: Can the original frames be examined, with their exposure data and the lens used? The authors assume a 300 mm
+      lens and 1/250 s.
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+  - id: oq-skylab3-press-1973
+    question: What did the press print in late September and October 1973? The Associated Press item Sparks mentions was not
+      found; no other contemporary article was read.
+    records:
+      - doc-ap-1973-skylab-3-red-object-mention
+  - id: oq-skylab3-ufo-periodicals
+    question: What did FSR, the APRO Bulletin, the MUFON Journal or NICAP's UFO Investigator say in 1973-74? None was read.
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+  - id: oq-skylab3-tracking
+    question: Did NORAD or NASA record any object near the station on 20 September 1973? Maccabee and Sparks say none was
+      reported; no tracking record was seen.
+    records:
+      - rpt-1973-09-20-skylab-3-red-object
+  - id: oq-skylab3-eva-tools
+    question: Were tools or other items thrown away in the hours before? Oberg relays Sparks's idea; the spacewalk logs were
+      not checked.
+    records:
+      - ana-oberg-2011-skylab-3-nearby-debris
+  - id: oq-skylab4-dates
+    question: When were the Skylab 4 flashing lights seen, and what do the dump tapes say?
+    records:
+      - rpt-1974-02-skylab-4-flashing-lights-outside
+  - id: oq-skylab-skeptic-1970s
+    question: Was there a skeptic or official comment in 1973-77? Oberg's 1977 compilation is known only through quotation.
+    records:
+      - doc-oberg-1977-skylab-3-ground-link-compilation
+claims_ledger:
+  - claim: NASA never explained the Skylab 3 object.
+    status_as_written: Garriott asked in October 1973 for an identification; later pages repeat that none was given
+    refs:
+      - doc-pursue-nasa-uap-d007
+      - doc-ufocasebook-1973-skylab
+      - doc-zarley-2019-10-30-renowned-ufo-incidents-part-9
+  - claim: No man-made satellite could explain it.
+    status_as_written: Argued by Maccabee and Sparks; Oberg disagrees
+    refs:
+      - doc-maccabee-sparks-skylab-3-photo-analysis
+      - doc-nicap-730920-skylab-iii-case-directory
+      - doc-oberg-2011-12-21-skylab-3-ufo-photographs
+  - claim: The object was about 800 ft across.
+    status_as_written: Appears on the NICAP directory and NOUFORS; the analysis page read gives about 110 m or more
+    refs:
+      - doc-nicap-730920-skylab-iii-case-directory
+      - doc-noufors-garriott-biography
+      - doc-maccabee-sparks-skylab-3-photo-analysis
+  - claim: NASA listed the photographs as a satellite or unidentified object.
+    status_as_written: UFO Casebook; Maccabee and Sparks say "Satellite, unmanned" and "blank"
+    refs:
+      - doc-ufocasebook-1973-skylab
+      - doc-maccabee-sparks-skylab-3-photo-analysis
+  - claim: The Skylab 4 or Skylab 2 reports show unidentified objects.
+    status_as_written: The crews said flashes and lights, and gave their own readings (particles, other pieces of Skylab)
+    refs:
+      - doc-pursue-nasa-uap-d007
+narrative_drift:
+  - topic: What the crew called it
+    earliest: '1973: a bright reddish "satellite" in a similar orbit (debriefing)'
+    later: 'NICAP: "truly anomalous"; later pages: "space UFO", "red object", "unexplained"'
+    refs:
+      - doc-pursue-nasa-uap-d007
+      - doc-nicap-730920-skylab-iii-case-directory
+      - doc-ufocasebook-1973-skylab
+      - doc-zarley-2019-10-30-renowned-ufo-incidents-part-9
+  - topic: Distance and size
+    earliest: '1973: not more than 30 to 50 nautical miles; no size'
+    later: 'NICAP: 25-30 miles and about 800 ft; Maccabee and Sparks: about 110 m or more at 38 km'
+    refs:
+      - doc-pursue-nasa-uap-d007
+      - doc-nicap-730920-skylab-iii-case-directory
+      - doc-maccabee-sparks-skylab-3-photo-analysis
+  - topic: Duration
+    earliest: '20 Sep 1973 diary: 20 minutes or more (as quoted)'
+    later: '4 Oct 1973 debriefing: about 10 minutes; NICAP: 10 mins'
+    refs:
+      - doc-bean-1973-09-20-skylab-3-flight-diary
+      - doc-pursue-nasa-uap-d007
+      - doc-nicap-730920-skylab-iii-case-directory
+  - topic: Led or followed
+    earliest: '20 Sep 1973 ground link: "led us into sunset" (as quoted)'
+    later: '4 Oct 1973: followed us into darkness'
+    refs:
+      - doc-nasa-1973-09-20-skylab-3-ground-link-red-satellite
+      - doc-pursue-nasa-uap-d007
+  - topic: Kept pace with the station
+    earliest: '1973: held nearly the same position in the window for about 10 minutes'
+    later: '2019 blog: a red object that kept pace with Skylab 3'
+    refs:
+      - doc-pursue-nasa-uap-d007
+      - doc-zarley-2019-10-30-renowned-ufo-incidents-part-9
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

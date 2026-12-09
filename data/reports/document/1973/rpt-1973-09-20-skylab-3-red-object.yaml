@@ -1,0 +1,155 @@
+id: rpt-1973-09-20-skylab-3-red-object
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-nasa-uap-d007
+category: aerial
+observed:
+  start:
+    as_written: about 1635 to 1645 GMT, September 20, 1973
+    value: 1973-09-20T16:35Z
+    precision: approx_quarter_hour
+    status: known
+    origin: computed
+    ref: doc-maccabee-sparks-skylab-3-photo-analysis
+    verification: verified
+    note: 'Computed by the authors from tracking data: the station entered Earth''s shadow at 1645 to 1646 GMT and the object
+      was watched for about 10 minutes before. The crew''s own account gives no date ("about a week or 10 days before recovery");
+      the NICAP directory gives 20 September.'
+    attestations:
+    - as_written: September 20, 1973
+      origin: secondary
+      ref: doc-nicap-730920-skylab-iii-case-directory
+      verification: verified
+    - as_written: day 263 of 1973 at 16:45 Zulu Time
+      origin: secondary
+      ref: doc-ufocasebook-1973-skylab
+      verification: verified
+      note: Given as the time of the photographs.
+  duration:
+    status: conflicting
+    candidates:
+    - value: PT10M
+      as_written: about 10 minutes
+      precision: approx
+      origin: source_text
+      ref: doc-pursue-nasa-uap-d007
+      pages: 20-1, 20-2
+      verification: verified_ocr
+      note: Garriott at the 4 October 1973 debriefing; on page 7-4 he said "5 or 10 minutes".
+    - value: PT20M
+      as_written: for 20 minutes or more
+      precision: lower_bound
+      origin: secondary
+      ref: doc-bean-1973-09-20-skylab-3-flight-diary
+      verification: secondary_only
+      note: Alan Bean's diary entry of the same day, as quoted by Maccabee and Sparks.
+location:
+  as_written: In orbit, over the southwestern Indian Ocean, revolution 1863
+  verbatim: false
+  precision: region
+  status: known
+  origin: secondary
+  ref: doc-nicap-730920-skylab-iii-case-directory
+  note: Maccabee and Sparks put the station over the Madagascar Channel at 1645 to 1646 GMT, from NORAD tracking data.
+witnesses:
+  count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-4, 20-1
+  kind:
+  - official
+  people:
+  - ref: person:jack-lousma
+    role: witness
+    origin: source_text
+    source: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+  - ref: person:owen-garriott
+    role: photographer
+    origin: secondary
+    source: doc-maccabee-sparks-skylab-3-photo-analysis
+    verification: verified
+  - ref: person:alan-bean
+    role: witness
+    origin: source_text
+    source: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+features:
+  shape:
+  - term: point_light
+    detail: Lousma said it never took the shape of an object; the fourth photograph shows a multi-spot red image (see the
+      conflicts).
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-5
+  light:
+  - color: red
+    detail: bright, reddish even well above the horizon; reddened further toward sunset
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-4, 20-1
+  - behavior: pulsing
+    detail: brightness varied with a period of about 10 seconds; read by the crew as rotation
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-4, 20-2
+  motion:
+  - term: pacing_reported
+    as_written: held its position nearly the same, in the wardroom window
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-4
+    detail: drifted 10 to 20 degrees over about 10 minutes
+  - term: disappearing_reappearing_reported
+    detail: went out of sight 5 to 10 seconds after the station entered Earth's shadow; not seen again
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-4, 7-5, 20-1
+  size:
+    status: not_stated
+    note: The crew gave no size. Later estimates are in the event conflicts.
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-nasa-uap-d007
+    verification: verified_ocr
+    pages: 7-4
+    note: Maccabee and Sparks mention two further faint red dots on one frame that they suggest may be more objects.
+summary: Near the end of the Skylab 3 mission the crew watched a bright, reddish point of light out of the wardroom window
+  for about 10 minutes (the commander's diary says 20 or more) until the station entered Earth's shadow. Its brightness rose
+  and fell about every 10 seconds, it stayed in roughly the same part of the window, and it went out a few seconds after the
+  station did. The crew called it a satellite in a similar orbit, took four colour photographs, and said NASA never identified
+  it for them.
+details:
+- text: Lousma first noticed it; it was brighter than Jupiter or any other planet.
+  origin: source_text
+  ref: doc-pursue-nasa-uap-d007
+- text: Garriott took four 35 mm frames; the first three show a red dot and the fourth a more complex red image.
+  origin: secondary
+  ref: doc-maccabee-sparks-skylab-3-photo-analysis
+- text: The on-board recorder was off and the crew was out of ground contact, so the first recorded mention is a ground-link
+    exchange about 4.5 hours later.
+  origin: secondary
+  ref: doc-maccabee-sparks-skylab-3-photo-analysis
+- text: Maccabee and Sparks note that Garriott said afterwards the object followed the station into darkness, whereas Lousma
+    on the ground link said it "led us into sunset".
+  origin: secondary
+  ref: doc-maccabee-sparks-skylab-3-photo-analysis
+- text: The crew tried "monitors and everything" on it and could make it nothing but a bright light (Bean).
+  origin: source_text
+  ref: doc-pursue-nasa-uap-d007
+privacy:
+  names_removed: false
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
