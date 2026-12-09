@@ -1,27 +1,219 @@
 id: evt-caus-v-nsa-foia-1980
 record_type: event
 event_kind: proceeding
-record_status: stub
+record_status: in_progress
 title: Citizens Against UFO Secrecy FOIA lawsuit against the NSA, 1980
+description: 'Freedom of Information Act suit (civil action 80-1562, U.S. District Court for the District of Columbia) by Citizens Against UFO Secrecy, with attorney Peter Gersten, for all National Security Agency records on UFOs. The NSA said it had located 239 documents, referred 79 to the agencies that originated them, released a few in whole or part, and withheld the rest, almost all communications intelligence reports from intercepted foreign communications, under FOIA exemptions 1 and 3. It filed a public affidavit (Eugene Yeates, 30 September 1980) and a Top Secret in camera supplement (9 October 1980). On 18 November 1980 the court granted the NSA summary judgment and dismissed the case without examining the documents. The redacted in camera affidavit was released in 2005; a 1996 NSA release answered part of what the suit sought.'
 period:
-  start:
-    as_written: '1980'
-    value: '1980'
-    precision: year
-    status: known
-    origin: secondary
-    ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+  start: '1980'
   end: '1980-11-18'
-description: 'Freedom of Information Act suit (C.A. No. 80-1562, D.D.C.) by Citizens Against UFO Secrecy for NSA records
-  on UFOs. The NSA withheld the records it had located, explained in an affidavit by Eugene F. Yeates of 30 September 1980,
-  and the district court granted it summary judgment on 18 November 1980. Not compiled yet: these details come only from
-  the records that mention it.'
+proceeding:
+  type: court_proceeding
+  body: U.S. District Court for the District of Columbia (civil action 80-1562)
+  venue: Washington, D.C.
+  date: '1980-11-18'
+  duration: 1980 (filing date not found) to 18 November 1980
+  format: written
+  participants:
+    - ref: person:peter-gersten
+      role: other
+      affiliation: Attorney for the plaintiff, Citizens Against UFO Secrecy
+    - ref: person:eugene-yeates
+      role: witness
+      affiliation: Chief, Office of Policy, NSA; affiant for the defendant
+    - ref: person:judge-gesell
+      role: member
+      affiliation: District judge who signed the memorandum and order
+    - ref: person:roy-r-banner
+      role: other
+      affiliation: Chief, Policy Staff, NSA; signed the 1979 denial letters described in the affidavit
+  transcript: doc-caus-v-nsa-1980-11-18-memorandum-order
+  statements:
+    - by: person:eugene-yeates
+      summary: Swore that the records withheld are communications intelligence reports from intercepted foreign communications whose release in whole or part would reveal sources and methods; that four CIA referrals and a general request of 16 February 1979 produced the located records; that three other records were released in part or found non-responsive; and that a classified supplement would give more for the court alone (public affidavit, paragraphs 3-21).
+      ref: doc-nsa-1980-09-30-yeates-affidavit
+    - by: person:eugene-yeates
+      summary: Stated in the classified supplement that 239 documents were located, 79 referred to other agencies, 156 were COMINT reports from 1950 to 1979, and gave reasons for the two deletions in released items (opening paragraphs).
+      ref: doc-nsa-1980-10-09-yeates-in-camera-affidavit
+    - by: person:judge-gesell
+      summary: Found the claimed exemptions properly and conscientiously applied, held that the public interest in disclosure was outweighed by the sensitive nature of the material, held in camera review of the documents unnecessary, granted summary judgment and dismissed the case.
+      ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+  topics_cited:
+    - text: Ground Saucer Watch v. CIA, from which the CIA referred four NSA documents to the NSA between November 1978 and July 1979
+      by: person:eugene-yeates
+      ref: doc-nsa-1980-09-30-yeates-affidavit
+    - text: A UFO symposium attended by an NSA assignee, whose personal account was found not responsive
+      by: person:eugene-yeates
+      ref: doc-nsa-1980-09-30-yeates-affidavit
+related_events:
+  - evt-gsw-v-cia-foia-1977
+  - evt-caus-v-dia-foia-1980
+  - evt-caus-v-faa-foia-1980
+  - evt-nsa-ufo-release-1996-03
+  - evt-nsa-in-camera-affidavit-release-2005-11
 referenced_by:
   - doc-caus-v-nsa-1980-11-18-memorandum-order
   - doc-nsa-1980-09-30-yeates-affidavit
-members: {}
+write_up: docs/events/caus-v-nsa-foia-1980.md
+members:
+  documents:
+    - doc-caus-v-nsa-1980-11-18-memorandum-order
+    - doc-nsa-1980-09-30-yeates-affidavit
+    - doc-nsa-1980-10-09-yeates-in-camera-affidavit
+    - doc-doj-oip-1980-annual-report-foia-cases-received
+    - doc-cia-1980-suit-seeks-to-lift-secrecy-veil
+    - doc-justcause-1986-12-n10-nsa-affidavit-effort
+    - doc-justcause-1996-03-n47-new-nsa-release
+    - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+  people:
+    - person:peter-gersten
+    - person:eugene-yeates
+    - person:judge-gesell
+    - person:roy-r-banner
+    - person:steven-aftergood
+    - person:michael-ravnitzky
+    - person:richard-giordano
+  analyses:
+    - ana-nsa-1980-09-30-yeates-comint-reports-exempt
+    - ana-gesell-1980-11-18-exemptions-properly-applied
+    - ana-caus-1986-12-nsa-affidavit-evidence-of-cover-up
+    - ana-aftergood-2005-11-something-to-hide-not-extraterrestrials
+    - ana-caus-1996-03-nsa-release-partly-meets-suit-goals
+timeline:
+  - when: 22 December 1978
+    start: '1978-12-22'
+    what: Peter Gersten asks the NSA for the eighteen documents the CIA had referred; the NSA refuses on 9 January 1979 (classified in full, exempt under 1 and 3), and an appeal filed on 29 January is denied on 2 March 1979.
+    sources:
+      - ref: doc-nsa-1980-09-30-yeates-affidavit
+        strength: verified_ocr_or_transcription
+  - when: 16 February 1979
+    start: '1979-02-16'
+    what: A general request for all NSA records on UFOs and UFO phenomena; 79 documents found in NSA files are referred to other agencies, and a fourth CIA referral follows on 27 July 1979.
+    sources:
+      - ref: doc-nsa-1980-09-30-yeates-affidavit
+        strength: verified_ocr_or_transcription
+  - when: 19 December 1979
+    start: '1979-12-19'
+    what: The NSA again refuses the last CIA-referred record; the general request is refused too, and on 24 March 1980 the appeals authority affirms the denial.
+    sources:
+      - ref: doc-nsa-1980-09-30-yeates-affidavit
+        strength: verified_ocr_or_transcription
+  - when: 1980 (the complaint, civil action 80-1562)
+    start: '1980'
+    what: Citizens Against UFO Secrecy sues the NSA; two companion suits against the DIA (80-1563) and the FAA (80-1564) appear in the same list of cases received in 1980.
+    sources:
+      - ref: doc-doj-oip-1980-annual-report-foia-cases-received
+        strength: verified_primary
+  - when: 15 September 1980
+    start: '1980-09-15'
+    what: A portion of one responsive document is declassified and released to the plaintiff's counsel.
+    sources:
+      - ref: doc-nsa-1980-09-30-yeates-affidavit
+        strength: verified_ocr_or_transcription
+  - when: 30 September 1980
+    start: '1980-09-30'
+    what: Yeates swears the public affidavit explaining the withholding.
+    records:
+      - ana-nsa-1980-09-30-yeates-comint-reports-exempt
+    sources:
+      - ref: doc-nsa-1980-09-30-yeates-affidavit
+        strength: verified_ocr_or_transcription
+  - when: 9 October 1980
+    start: '1980-10-09'
+    what: Yeates's Top Secret in camera affidavit, 21 pages as later described, is submitted for the judge alone (date as printed in a 2005 press account).
+    sources:
+      - ref: doc-nsa-1980-10-09-yeates-in-camera-affidavit
+        strength: verified_ocr_or_transcription
+      - ref: doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+        strength: secondary_only
+  - when: 18 November 1980
+    start: '1980-11-18'
+    what: The court grants the NSA summary judgment and dismisses the case.
+    records:
+      - ana-gesell-1980-11-18-exemptions-properly-applied
+    sources:
+      - ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+        strength: verified_primary
+  - when: December 1986
+    start: '1986-12'
+    what: The CAUS newsletter says its members who pursued the NSA affidavit found compelling evidence of a cover-up in once Top Secret papers.
+    records:
+      - ana-caus-1986-12-nsa-affidavit-evidence-of-cover-up
+    sources:
+      - ref: doc-justcause-1986-12-n10-nsa-affidavit-effort
+        strength: verified_ocr_or_transcription
+  - when: March 1996
+    start: '1996-03'
+    what: The CAUS newsletter reports a 240-page NSA release to a researcher, answering part of what the suit sought.
+    records:
+      - ana-caus-1996-03-nsa-release-partly-meets-suit-goals
+    sources:
+      - ref: doc-justcause-1996-03-n47-new-nsa-release
+        strength: verified_ocr_or_transcription
+  - when: 3 November 2005
+    start: '2005-11-03'
+    what: The NSA releases the in camera affidavit in redacted form to a researcher; a press account on 16 November quotes an analyst.
+    records:
+      - ana-aftergood-2005-11-something-to-hide-not-extraterrestrials
+    sources:
+      - ref: doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+        strength: secondary_only
+conflicts:
+  - id: cf-caus-nsa-document-count
+    record: evt-caus-v-nsa-foia-1980
+    field: related counts
+    status: open
+    description: How many NSA-originated documents were withheld.
+    candidates:
+      - value: 160 NSA-originated documents (the 1996 newsletter, from the in camera affidavit)
+        refs:
+          - doc-justcause-1996-03-n47-new-nsa-release
+      - value: 156 communications intelligence reports, besides a few other records released or found non-responsive (the in camera affidavit as read)
+        refs:
+          - doc-nsa-1980-10-09-yeates-in-camera-affidavit
+    next_step: Read the whole in camera affidavit for how the 239 are grouped.
+open_questions:
+  - id: oq-caus-nsa-complaint
+    question: When was the complaint filed and what did it ask for? The complaint and the plaintiff's opposition to summary judgment were not read; only the Justice Department's list shows the case was received in 1980.
+  - id: oq-caus-nsa-appeal
+    question: Did CAUS appeal the dismissal? No source read says so.
+  - id: oq-caus-nsa-judge
+    question: What is the judge's full name? The order is signed illegibly; the name comes from secondary summaries.
+  - id: oq-caus-nsa-content
+    question: What do the 156 withheld communications intelligence reports say about UFOs? The in camera affidavit was read only in part, and the 1996 release has not been examined here.
+  - id: oq-caus-nsa-companions
+    question: How did the companion suits against the DIA and the FAA end? Only their case numbers are known.
+  - id: oq-caus-nsa-skeptic
+    question: Did skeptic writers of the period (Klass and others) comment on the suit? None was found.
+claims_ledger:
+  - claim: The NSA withheld UFO records only because they are communications intelligence whose release would reveal sources and methods.
+    status_as_written: The NSA's own sworn account, accepted by the court without examining the documents; the in camera affidavit became partly public in 2005.
+    refs:
+      - doc-nsa-1980-09-30-yeates-affidavit
+      - doc-caus-v-nsa-1980-11-18-memorandum-order
+  - claim: The NSA affidavit and related papers are evidence of a cover-up.
+    status_as_written: The CAUS newsletter's view, December 1986, with no argument given in the passage read.
+    refs:
+      - doc-justcause-1986-12-n10-nsa-affidavit-effort
+  - claim: What the government hides in the affidavit has nothing to do with extraterrestrials.
+    status_as_written: An analyst's comment to a reporter in 2005.
+    refs:
+      - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+narrative_drift:
+  - topic: What the case was about
+    earliest: '1980 order: a request for all NSA documents on UFOs and UFO phenomena, with the bulk of withheld material communications intelligence reports'
+    later: '1986 CAUS newsletter: the NSA affidavit as evidence of a cover-up; 2005: something to hide, but not about extraterrestrials'
+    refs:
+      - doc-caus-v-nsa-1980-11-18-memorandum-order
+      - doc-justcause-1986-12-n10-nsa-affidavit-effort
+      - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+  - topic: Number of withheld documents
+    earliest: '1980 affidavit: 239 located, 79 referred, 156 COMINT reports'
+    later: '1996 newsletter: 160 NSA-originated documents withheld'
+    refs:
+      - doc-nsa-1980-10-09-yeates-in-camera-affidavit
+      - doc-justcause-1996-03-n47-new-nsa-release
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
-proceeding:
-  type: court_proceeding
+  updated: '2026-12-08'

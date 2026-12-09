@@ -1,24 +1,152 @@
 id: evt-boylan-groom-range-1992
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Three bright orbs over the Groom range, Groom Lake Road, Nevada, 9 April 1992
 category: uap
+region: Groom Lake Road, Lincoln County, Nevada
+description: Richard Boylan, a psychologist and MUFON consultant, wrote that on the night of 9 April 1992 he watched, with binoculars from the dirt road toward Groom Lake, three bright lights rise one after another over the Groom range (about 9:15, 9:40 and 10:20 p.m.), hover, and move off. The only account is his own, in the August 1992 MUFON UFO Journal; he reads the lights as human-built saucers under test, a reading that an Area 51 site author and the journal's own framing do not endorse.
 period:
-  start:
-    as_written: My first stop, on April 9, was Tonopah
-    value: '1992-04-09'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-boylan-1992-08-mufon-secret-saucer-sites
-description: 'Richard Boylan reported watching from Groom Lake Road, from about 9:15 to 10:20 p.m., three intensely bright
-  orbs (gold, blue-white, yellow-orange) rise over the Groom range, hover and move, one jumping rapidly between positions,
-  before drifting south out of sight (MUFON UFO Journal, August 1992). Not compiled yet: these details come only from the
-  record that mentions it.'
+  start: '1992-04-09'
+  end: '1992-04-09'
 referenced_by:
   - doc-boylan-1992-08-mufon-secret-saucer-sites
-members: {}
+write_up: docs/events/boylan-groom-range-1992.md
+members:
+  reports:
+    - rpt-1992-04-09-groom-range-orbs
+  documents:
+    - doc-boylan-1992-08-mufon-secret-saucer-sites
+    - doc-otherhand-undated-northrop-rcs-anomalous-sightings
+  people:
+    - person:richard-boylan
+  analyses:
+    - ana-boylan-1992-secret-saucer-sites
+    - ana-otherhand-undated-boylan-observations-accurate-interpretations-disagree
+timeline:
+  - when: 9 April 1992, daytime
+    start: 1992-04-09
+    what: Boylan reaches Tonopah, drives to Rachel and takes the dirt road toward Groom Lake; about 10 miles in, he says a tyre was punctured and two armed men in an unmarked truck told him he could not go on.
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: 9 April 1992, about 9:00 p.m.
+    start: 1992-04-09T21:00
+    what: He sets up a binocular watch about half a mile short of where the truck had been parked, facing west over the Groom range.
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: 9 April 1992, about 9:15 p.m.
+    start: 1992-04-09T21:15
+    what: A gold light rises over the range, hovers and glides sideways for about four minutes, then descends behind the ridge.
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: 9 April 1992, about 9:40 p.m.
+    start: 1992-04-09T21:40
+    what: A white light with blue tones rises to about 1,500 ft, drifts south then north, blinks, and jumps about 500 ft between positions in about two-thirds of a second for several minutes; it then tracks south-southwest and is followed about 15 minutes.
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: 9 April 1992, about 10:20 p.m.
+    start: 1992-04-09T22:20
+    what: A yellow-orange light rises, blinks at about 1,500 ft in a repeating sharp-then-smeared pattern and moves downrange at perhaps 90 mph; Boylan follows it about 15 miles.
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: 11-12 April 1992
+    start: 1992-04-11
+    what: Boylan visits Los Alamos and Sandia laboratories, then heads west to California.
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: 16 April 1992, 3-5 a.m.
+    start: 1992-04-16T03:00
+    what: Boylan says he watched four short flights of bright yellow-orange lights from the Northrop facility at Tejon Ranch (a separate watch, held as its own stub).
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+      - ref: doc-otherhand-undated-northrop-rcs-anomalous-sightings
+        strength: secondary_only
+  - when: August 1992
+    start: 1992-08
+    what: The account appears in MUFON UFO Journal no. 292, pp. 14-15, with an editorial standfirst and author note that do not endorse the trip.
+    records:
+      - ana-boylan-1992-secret-saucer-sites
+    sources:
+      - ref: doc-boylan-1992-08-mufon-secret-saucer-sites
+        strength: verified_primary
+  - when: undated (web page, after 1992)
+    start: '1992-09'
+    what: A site author on Area 51 and the Mojave calls Boylan's places accurate and disagrees with most of his interpretations.
+    records:
+      - ana-otherhand-undated-boylan-observations-accurate-interpretations-disagree
+    sources:
+      - ref: doc-otherhand-undated-northrop-rcs-anomalous-sightings
+        strength: verified_primary
+conflicts:
+  - id: cf-boylan-tejon-date
+    record: evt-boylan-tejon-ranch-1992-04
+    field: period.start
+    status: open
+    description: Which morning Boylan's Tejon Ranch watch took place (a separate stub; noted here because the same article covers both).
+    candidates:
+      - value: 16 April 1992, between 3 and 5 a.m. (Boylan's article)
+        refs:
+          - doc-boylan-1992-08-mufon-secret-saucer-sites
+      - value: early morning of 15 April 1992 (later web page, not read against the article's source)
+        refs:
+          - doc-otherhand-undated-northrop-rcs-anomalous-sightings
+    next_step: Find the longer Boylan account the web page seems to draw on (it adds 'four orbs about 50 feet').
+open_questions:
+  - id: oq-boylan-groom-corroboration
+    question: Did anyone else report lights over the Groom range on the night of 9 April 1992 (Rachel residents, other watchers, NUFORC, the Little A'Le'Inn)?
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+  - id: oq-boylan-groom-sky
+    question: What was in the sky toward the west that night (the Moon's position and phase, bright planets, plane traffic from Nellis ranges)? None of it has been computed or checked.
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+  - id: oq-boylan-groom-longer-account
+    question: Did Boylan write a longer or later version (the Tejon page gives details not in the article)? A web version of the Groom night with different details would be a drift entry.
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+  - id: oq-boylan-groom-official
+    question: Is there any official or press record of the armed pair, the tyre or the night's activity on the Groom Lake road, 9 April 1992?
+    records:
+      - rpt-1992-04-09-groom-range-orbs
+claims_ledger:
+  - claim: Three bright lights rose over the Groom range on 9 April 1992 and one made jumps of about 500 ft in two-thirds of a second.
+    status_as_written: Boylan's own account, one observer with binoculars; figures are his estimates, with no ranging.
+    refs:
+      - doc-boylan-1992-08-mufon-secret-saucer-sites
+  - claim: The lights were human-built saucers, matching Lazar's descriptions and a telephoto picture shown at the Little A'Le'Inn.
+    status_as_written: Boylan's interpretation; the picture and the Lazar comparison are cited by him, not checked here.
+    refs:
+      - doc-boylan-1992-08-mufon-secret-saucer-sites
+  - claim: Boylan's places and facilities are described accurately, though his interpretations are disputed.
+    status_as_written: A site author's view, from their own visits; not checked against maps here.
+    refs:
+      - doc-otherhand-undated-northrop-rcs-anomalous-sightings
+narrative_drift:
+  - topic: Number and timing
+    earliest: '1992: three lights at about 9:15, 9:40 and 10:20 p.m., one at a time'
+    later: 'This archive''s own stub text had read ''9:15 to 10:20 p.m.'' as one continuous watch; the article gives three separate risings.'
+    refs:
+      - doc-boylan-1992-08-mufon-secret-saucer-sites
+  - topic: Tejon watch (separate event)
+    earliest: '1992 article: 3-5 a.m. on 16 April, four short flights, seven miles away'
+    later: 'Undated web page: early morning of 15 April, four orbs about 50 feet across'
+    refs:
+      - doc-boylan-1992-08-mufon-secret-saucer-sites
+      - doc-otherhand-undated-northrop-rcs-anomalous-sightings
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
