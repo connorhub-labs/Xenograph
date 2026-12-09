@@ -1,24 +1,76 @@
 id: evt-strait-of-gibraltar-1976-09-19
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Strait of Gibraltar light seen by fishermen near Malaga, Sunday 19 September 1976
 category: uap
+region: Strait of Gibraltar (fishermen of the Malaga region, Spain)
+description: Several fishermen of the Malaga region told the Spanish paper SUR that on Sunday an intense light, like a
+  fixed headlight, stood over the Strait of Gibraltar; a cloud covered it for a moment, then three or four gleams detached
+  from its core and all vanished on the horizon. The only account found is one paragraph in Le Midi Libre of 22 September
+  1976, printed under the Tehran story of the same weekend. The SUR original, any time, position or official record, and
+  any investigation were not found.
 period:
-  start:
-    as_written: on Sunday
-    value: '1976-09-19'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-midilibre-1976-09-22-ovni-contre-phantom
-description: 'Fishermen in the Malaga area told the Spanish paper SUR of an intense light over the Strait of Gibraltar
-  from which three or four gleams detached, as reported by Le Midi Libre on 22 Sep 1976 alongside the Tehran story.
-  Not compiled yet: these details come only from the records that mention it.'
+  start: '1976-09-19'
+  end: '1976-09-19'
+write_up: docs/events/strait-of-gibraltar-1976-09-19.md
 referenced_by:
   - evt-tehran-iran-1976-09
   - doc-midilibre-1976-09-22-ovni-contre-phantom
-members: {}
+members:
+  reports:
+    - rpt-1976-09-19-strait-of-gibraltar-fishermen
+  documents:
+    - doc-midilibre-1976-09-22-ovni-contre-phantom
+    - doc-sur-1976-09-fishermen-strait-light
+  analyses:
+    - ana-midilibre-1976-09-22-weekend-sightings-grouped
+timeline:
+  - when: September 1976 (date unknown)
+    start: 1976-09
+    what: The fishermen tell SUR of Malaga; the item has not been located.
+    sources:
+      - ref: doc-sur-1976-09-fishermen-strait-light
+        strength: located
+  - when: Sunday 19 September 1976
+    start: '1976-09-19'
+    what: Several fishermen of the Malaga region see a light over the Strait of Gibraltar from which three or four gleams detach.
+    records:
+      - rpt-1976-09-19-strait-of-gibraltar-fishermen
+    sources:
+      - ref: doc-midilibre-1976-09-22-ovni-contre-phantom
+        strength: verified_ocr_or_transcription
+  - when: 22 September 1976
+    start: '1976-09-22'
+    what: Le Midi Libre prints the Strait item under its Tehran story, as one more testimony of the weekend.
+    records:
+      - ana-midilibre-1976-09-22-weekend-sightings-grouped
+    sources:
+      - ref: doc-midilibre-1976-09-22-ovni-contre-phantom
+        strength: verified_ocr_or_transcription
+conflicts: []
+open_questions:
+  - id: oq-strait-sur
+    question: What did SUR print, on what date, and with what wording, time and position?
+    records:
+      - rpt-1976-09-19-strait-of-gibraltar-fishermen
+      - doc-sur-1976-09-fishermen-strait-light
+  - id: oq-strait-time
+    question: At what hour was the light seen? The article gives only Sunday; the Morocco record for the night of 18-19 September
+      (evt-morocco-1976-09-19) holds an analyst's computed re-entry whose end is near the Strait, and the Tehran lights
+      were reported in the night of Saturday to Sunday, so the hour matters to any comparison, and none is made here.
+    records:
+      - rpt-1976-09-19-strait-of-gibraltar-fishermen
+  - id: oq-strait-other
+    question: Did other Spanish or Moroccan papers or Spanish UFO researchers record it, and did any official body?
+    records:
+      - rpt-1976-09-19-strait-of-gibraltar-fishermen
+claims_ledger:
+  - claim: Several fishermen saw a light like a fixed headlight over the Strait of Gibraltar on Sunday, from which three or four gleams detached.
+    status_as_written: Second-hand, one press paragraph relaying a Spanish paper; no name, time or position
+    refs:
+      - doc-midilibre-1976-09-22-ovni-contre-phantom
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
