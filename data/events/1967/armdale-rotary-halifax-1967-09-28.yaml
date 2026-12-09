@@ -1,26 +1,102 @@
 id: evt-armdale-rotary-halifax-1967-09-28
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Armdale Rotary, Halifax, late September 1967
 category: uap
+region: Armdale Rotary, Halifax, Nova Scotia, Canada
+description: The Chronicle-Herald of 7 October 1967 lists a sighting over the Armdale Rotary in Halifax on the Thursday about
+  a week earlier (probably 28 September) as one of three in Nova Scotia in 10 days, with the Shag Harbour report of 4 October
+  and a Dartmouth report the same night. That one sentence is all that is known; no description, witness or other source has
+  been found.
 period:
-  start:
-    as_written: over the Armdale Rotary a week [ago] Thursday
-    value: '1967-09-28'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-chronicle-herald-1967-10-07-something-concrete
-    note: A week before Thursday 5 October would be Thursday 28 September; the transcription's bracketed word makes
-      the date uncertain.
-description: 'The Chronicle-Herald of 7 October 1967 lists a sighting over the Armdale Rotary in Halifax about a
-  week earlier as one of three in Nova Scotia in ten days. No details given. Not compiled yet: these details come
-  only from the records that mention it.'
+  start: '1967-09-28'
+  end: '1967-09-28'
+  note: Date inferred from 'a week [ago] Thursday' in an article of 7 October; uncertain by a week.
+write_up: docs/events/armdale-rotary-halifax-1967.md
 referenced_by:
   - evt-shag-harbour-nova-scotia-1967-10-04
   - doc-chronicle-herald-1967-10-07-something-concrete
-members: {}
+members:
+  reports:
+    - rpt-1967-09-28-armdale-rotary-halifax
+  documents:
+    - doc-chronicle-herald-1967-10-07-something-concrete
+    - doc-chronicle-herald-1967-10-06-strange-lights-halifax-harbour
+    - doc-halifax-press-1967-09-29-armdale-rotary-sighting
+    - doc-lac-ufo-collection-nova-scotia-1967
+    - doc-ledger-nova-scotia-ufo-regional-catalogues
+timeline:
+  - when: Thursday, about 28 September 1967
+    start: '1967-09-28'
+    what: A UFO is reported over the Armdale Rotary in Halifax (as the paper words it).
+    records:
+      - rpt-1967-09-28-armdale-rotary-halifax
+    sources:
+      - ref: doc-chronicle-herald-1967-10-07-something-concrete
+        strength: verified_ocr_or_transcription
+  - when: 4 October 1967
+    start: '1967-10-04'
+    what: The Shag Harbour report and a Dartmouth report follow on the same Wednesday.
+    sources:
+      - ref: doc-chronicle-herald-1967-10-07-something-concrete
+        strength: verified_ocr_or_transcription
+  - when: 7 October 1967
+    start: '1967-10-07'
+    what: The Chronicle-Herald lists the three sightings in 10 days.
+    sources:
+      - ref: doc-chronicle-herald-1967-10-07-something-concrete
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-armdale-date
+    record: rpt-1967-09-28-armdale-rotary-halifax
+    field: observed.start
+    status: open
+    description: Which Thursday the paper means.
+    candidates:
+      - value: Thursday 28 September 1967 (a week before Thursday 5 October)
+        refs:
+          - doc-chronicle-herald-1967-10-07-something-concrete
+      - value: Another Thursday (the bracketed word 'ago' is the transcriber's; the original wording is not seen)
+        refs:
+          - doc-chronicle-herald-1967-10-07-something-concrete
+    next_step: Read the page image of the article.
+open_questions:
+  - id: oq-armdale-clip
+    question: What does the original wording of the sentence say, and is the Armdale report described anywhere else in that
+      issue?
+    records:
+      - rpt-1967-09-28-armdale-rotary-halifax
+    next_sources:
+      - doc-chronicle-herald-1967-10-07-something-concrete
+  - id: oq-armdale-first
+    question: Was it reported in the Halifax press or to the police, RCAF or radio stations when it happened (28-29 September)?
+    records:
+      - rpt-1967-09-28-armdale-rotary-halifax
+    next_sources:
+      - doc-halifax-press-1967-09-29-armdale-rotary-sighting
+  - id: oq-armdale-federal
+    question: Do federal records (DND, RCMP, Transport) list a Halifax report of late September 1967?
+    records:
+      - rpt-1967-09-28-armdale-rotary-halifax
+    next_sources:
+      - doc-lac-ufo-collection-nova-scotia-1967
+  - id: oq-armdale-related
+    question: Is it related to the Halifax-Dartmouth reports of 4 October, or to anything astronomical or aviation-related
+      over Halifax that Thursday?
+    records:
+      - rpt-1967-09-28-armdale-rotary-halifax
+claims_ledger:
+  - claim: A UFO was seen over the Armdale Rotary about a week before 5 October 1967.
+    status_as_written: One sentence in a newspaper (transcription); nothing else found.
+    refs:
+      - doc-chronicle-herald-1967-10-07-something-concrete
+narrative_drift:
+  - topic: Place and date
+    earliest: '7 Oct 1967: over the Armdale Rotary on a Thursday about a week earlier'
+    later: Later Shag Harbour writing mentions only a few related reports; the event's own stub title used 28 September
+    refs:
+      - doc-chronicle-herald-1967-10-07-something-concrete
 record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+  created: '2026-12-09'
+  created_by: xenograph (claude, Sonnet 5.5)
