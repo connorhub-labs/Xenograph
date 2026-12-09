@@ -1,25 +1,132 @@
 id: evt-germany-1953-08-10
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Germany, 10 August 1953 (air intelligence report)
+record_status: in_progress
+title: 'Berlin air corridor, 10-11 August 1953: airline pilots report red rockets and a red light near Genthin (Tempelhof log extract)'
 category: uap
-period:
-  start:
-    as_written: 8/10/53
-    value: '1953-08-10'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d159
-description: 'An air intelligence report; the catalog says: "This AIIR records a series of entries extracted from
-  Tempelhof Airport air traffic control logs dated 10–11 August 1953 concerning aerial reports in the Soviet-occupied
-  zone of Germany." Place: Germany. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled
-  yet: nothing beyond the PURSUE catalog has been checked.'
+region: Center Corridor, Soviet zone of Germany, west of Genthin
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d159
-members: {}
+description: An air intelligence report from Tempelhof extracts four log entries of 10-11 August 1953. A British European
+  Airways pilot reported red rockets fired about a mile ahead; another reported a stationary red light west of Genthin,
+  which the British Air Safety Center said the Soviets could not account for; a Pan American pilot saw nothing but told
+  of ground-to-air firing there on 7 August. Only the one report is known.
+period:
+  start: '1953-08-10'
+  end: '1953-08-11'
+write_up: docs/events/germany-1953-08-10.md
+members:
+  reports:
+    - rpt-1953-08-10-germany-red-rockets
+    - rpt-1953-08-10-genthin-red-light
+    - rpt-1953-08-07-genthin-ground-to-air-firing
+  documents:
+    - doc-pursue-dow-uap-d159
+    - doc-canadadeclassified-2024-soviet-air-attacks-germany
+  people:
+    - person:fred-l-allen
+    - group:germany-1953-08-10-air-crews
+  analyses:
+    - ana-berlin-air-safety-center-1953-soviets-could-not-account
+timeline:
+  - when: Friday 7 August 1953, night
+    start: 1953-08-07T22:00
+    what: A Pan American pilot later says he saw firing from the ground toward the air in the area west of Genthin, which stopped as his aircraft approached (time of night not given; the timeline time is a placeholder).
+    records:
+      - rpt-1953-08-07-genthin-ground-to-air-firing
+    sources:
+      - ref: doc-pursue-dow-uap-d159
+        strength: verified_primary
+  - when: 10 August 1953, 1936Z
+    start: 1953-08-10T19:36Z
+    what: A British European Airways DC-3 pilot inbound to Tempelhof by the Center Corridor reports what appear to be red rockets fired about a mile ahead.
+    records:
+      - rpt-1953-08-10-germany-red-rockets
+    sources:
+      - ref: doc-pursue-dow-uap-d159
+        strength: verified_primary
+  - when: 10 August 1953, 2245Z
+    start: 1953-08-10T22:45Z
+    what: Bad Eilsen air traffic control tells Tempelhof that a second BEA DC-3 pilot has reported a stationary red light 20 nautical miles west of Genthin at about 5,000 feet.
+    records:
+      - rpt-1953-08-10-genthin-red-light
+    sources:
+      - ref: doc-pursue-dow-uap-d159
+        strength: verified_primary
+  - when: 10 August 1953, 2315Z
+    start: 1953-08-10T23:15Z
+    what: The British Berlin Air Safety Center reports that the Soviets checked on the red light and could not account for it.
+    records:
+      - ana-berlin-air-safety-center-1953-soviets-could-not-account
+    sources:
+      - ref: doc-pursue-dow-uap-d159
+        strength: verified_primary
+  - when: 11 August 1953
+    start: '1953-08-11'
+    what: The 7350th Base Complement Squadron's air intelligence officer issues report 260-53 extracting the log entries; evaluation "None".
+    sources:
+      - ref: doc-pursue-dow-uap-d159
+        strength: verified_primary
+  - when: 11 August 1953, 0235Z
+    start: 1953-08-11T02:35Z
+    what: A Pan American pilot en route to Hannover reports no light over the same point, and tells of the 7 August firing.
+    records:
+      - rpt-1953-08-07-genthin-ground-to-air-firing
+    sources:
+      - ref: doc-pursue-dow-uap-d159
+        strength: verified_primary
+conflicts:
+  - id: cf-germany-1953-flights
+    record: rpt-1953-08-10-germany-red-rockets
+    field: location
+    status: open
+    description: The catalog summary gives only the 1936Z entry, the rockets, and the log gives no position for it; the 2245Z light is placed west of Genthin by a different aircraft. Whether the two entries describe one event or two is not stated in the report.
+    candidates:
+      - value: One occurrence seen from two aircraft (a reading the report does not make)
+        refs:
+          - doc-pursue-dow-uap-d159
+      - value: Two separate reports on the same evening (the registrations differ)
+        refs:
+          - doc-pursue-dow-uap-d159
+    next_step: Look for the original Tempelhof and Berlin Air Safety Center logs for 10 August 1953.
+open_questions:
+  - id: oq-germany-1953-logs
+    question: Do the Tempelhof air traffic control logs or the British Berlin Air Safety Center records for 10-11 August 1953 survive, and do they give the position of the first report?
+    records:
+      - rpt-1953-08-10-germany-red-rockets
+  - id: oq-germany-1953-firing
+    question: What was being fired on 7 August, and by whom? The report says the pilot could not tell and the office could not reach him again.
+    records:
+      - rpt-1953-08-07-genthin-ground-to-air-firing
+  - id: oq-germany-1953-soviet
+    question: Is there any Soviet or East German record of the check the Safety Center says was made?
+    records:
+      - rpt-1953-08-10-genthin-red-light
+  - id: oq-germany-1953-press
+    question: Did Berlin or West German newspapers report any of this in August 1953?
+    records:
+      - rpt-1953-08-10-germany-red-rockets
+claims_ledger:
+  - claim: A BEA pilot saw red rockets fired about a mile ahead of his DC-3.
+    status_as_written: A log entry at second hand; the entry gives no detail and no follow-up.
+    refs:
+      - doc-pursue-dow-uap-d159
+  - claim: The Soviets checked on the red light west of Genthin and could not account for it.
+    status_as_written: Relayed by the British Berlin Air Safety Center; no Soviet statement is known.
+    refs:
+      - doc-pursue-dow-uap-d159
+  - claim: Ground-to-air firing occurred in the same area on 7 August.
+    status_as_written: One pilot's statement; the pilot could not identify what was fired.
+    refs:
+      - doc-pursue-dow-uap-d159
+narrative_drift:
+  - topic: What the report holds
+    earliest: 'AIIR 260-53, 11 Aug 1953: four log entries, including a stationary light, the Soviet check and the 7 August firing'
+    later: 'PURSUE catalog, 2026: summary of the first entry only (red rockets one mile ahead)'
+    refs:
+      - doc-pursue-dow-uap-d159
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
