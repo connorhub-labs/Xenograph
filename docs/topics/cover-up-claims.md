@@ -8,7 +8,7 @@ any government hid anything.
 <!-- xenograph:counts top-cover-up-claims -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 35 | 3 encounters, 32 proceedings, 2 stubs |
+| Events | 35 | 3 encounters, 32 proceedings |
 | Claims | 7 | 6 allegation, 1 identification |
 | Documents | 53 | 32 verified, 10 verified_ocr, 7 located, 4 known_unlocated |
 | People | 56 |  |

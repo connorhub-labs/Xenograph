@@ -31,13 +31,13 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 93 | 58 | 28 | 58 | 240 |
+| [Books](#books) | 1 | 2 | 96 | 59 | 28 | 58 | 244 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 56 | 95 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 10 | 1 | 1 | 48 |
-| **All** | 2 | 6 | 135 | 107 | 34 | 122 | **406** |
+| **All** | 2 | 6 | 138 | 108 | 34 | 122 | **410** |
 
-Not listed: 189 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
+Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
 ## Books
 
