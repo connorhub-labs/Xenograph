@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 27 | 23 located, 3 verified_ocr, 1 secondary_only |
-| Events | 33 | 23 stubs, 10 compiled |
-| Analyses | 4238 | 1 different authors |
-| Reports | 4896 |  |
+| Documents | 30 | 26 located, 3 verified_ocr, 1 secondary_only |
+| Events | 34 | 23 stubs, 11 compiled |
+| Analyses | 4855 | 1 different authors |
+| Reports | 5616 |  |
 | Conflicts | 0 |  |
-| Open questions | 4 |  |
+| Open questions | 5 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -40,6 +40,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-22` ... `-24` | The microfilm rolls holding the 1955 case files (roll 22 also holds late 1954, roll 24 early 1956) | Pointers only |
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
+| `doc-nara-t1206-roll-31` ... `-34` | The microfilm rolls holding the 1958 case files (roll 31 also holds late 1957, roll 34 early 1959) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -247,3 +248,45 @@ Entries without an event that stand out: the 14 unidentified above; radar and vi
 as Montauk and Benson (20 September), Mildenhall, England (19 October) and Parkersburg, West Virginia (11 December); a
 single entry for 21 reports across the United States on 6 November, evaluated "Astro (AURORA)". The November entries
 have not been reviewed case by case.
+
+## 1958
+
+- **Entries.** The listing has 720 entries under its 1958 headings (PDF pp. 179-199): 617 case entries and 103
+  "additional reported sightings (not cases)". In all, 720 light reports and 617 evaluation analyses (the not-case
+  entries carry no evaluation). The scan has one page for each of May, June, November and December; August and
+  September have two or three. The December page is the last of the 1947-1958 listing.
+- **Coverage.** The Air Force's yearly count for 1958 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 627 reports and 10
+  unidentified. The 617 case entries are about 98% of 627 (720 entries with the not-case ones, about 115%).
+- **Evaluations as written** (case entries): astronomical 224, insufficient data 111, aircraft 102, "Other (...)" 86,
+  balloon 55, satellite 18 (13 name Sputnik III), unidentified 11, two or more evaluations 8, other wording 2
+  (`Anode`, `Magnetometer`).
+- **Unidentified.** 11 entries are typed "unidentified" in the clean scan; the fact sheet gives 10. One of the 11, Panama
+  Canal Zone, 9-11 March, is amended in NARA's copy: "Insufficient Data" is entered as the first evaluation, a second
+  line is struck through, and some handwriting is not legible. Without it the count is 10
+  (`oq-bb-1958-unidentified-lists`). Ten of the 11 are on the Gross list of cases left unexplained: Healdsburg,
+  California (14 March), Lynchburg, Virginia (14 April), Bohol Island, Philippines (9 May), Pueblo, Colorado (14 June), Fort
+  Bragg, North Carolina (20 June), Warren, Michigan (17 August), Wheelus AFB, Tripoli (1 September), Stroudsburg,
+  Pennsylvania (2 October), Lock Raven Dam, Maryland (27 October) and Minot, North Dakota (3 November). The Gross list's
+  eleventh 1958 line, Corsica, Pennsylvania ("Mar 26 or 27", file 6317), has a file number that falls in 1959 and is not in
+  the 1958 listing.
+- **File numbers.** 605 case reports carry a Blue Book file number, from 5588 to 6219, on rolls 31-34
+  (`doc-nara-t1206-roll-31` to `-34`): 84 were read in NARA's margin and agree with a count between two numbered cases
+  on the Gross list, 3 rest on that count alone, 518 on the margin reading alone (these may be off by one entry). 33
+  January numbers (5588-5620) are legible only on an enlarged crop; the margin writes the December entry for the East
+  Coast of the U.S., 13-14 December, as 6219 between 6204 and 6205, and Lock Raven Dam as 6148 after 6137. Twelve case
+  entries have none (a mark on the film, a faded margin or a hidden digit). Not-case lists carry one number for a whole group, which is
+  not copied to the records.
+- **Days.** The clean scan gives a day for 597 of the 617 case entries; for three more (and for Alsea, Oregon, 10 March, whose first digit is lost) it is taken from NARA's copy. Date cells that hold a
+  month word, a season, or a mark that is not a number ("DR13", "?0") leave the entry dated to its month.
+- **Not added.** NARA's copy has handwritten additions to the not-case lists (and struck typed lines) that are not in the
+  clean scan; they have no light record.
+- **Privacy.** Names in the observer column were not transcribed; 384 records say "a named private observer".
+
+Entries that match existing events, with the evaluation in the listing: Trinidad Island, 16 January, observer column
+"(PHOTOS)", "Other (HOAX)", file 5634 (`evt-trindade-island-1958-01-16`; the event has its own record-card document
+and the Air Force's wording is the listing's, not a finding here).
+
+Entries without an event that stand out: the ten unidentified above, several with radar or air-visual lines; Sheffield Lake,
+Ohio, 21 September, evaluated "Other (LIGHT REFLECTION)"; the Panama Canal Zone entry; Wheelus AFB, Tripoli (1
+September, unidentified); 17 Uruguay entries from an observer group (CIOVI); and a run of
+Sputnik III entries from July to October.
