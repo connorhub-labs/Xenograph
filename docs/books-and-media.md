@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 90 | 58 | 20 | 56 | 227 |
+| [Books](#books) | 1 | 2 | 93 | 58 | 20 | 56 | 230 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 56 | 95 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 10 | 1 | 1 | 48 |
-| **All** | 2 | 6 | 132 | 107 | 26 | 120 | **393** |
+| **All** | 2 | 6 | 135 | 107 | 26 | 120 | **396** |
 
 Not listed: 175 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -267,8 +267,11 @@ Not listed: 175 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A History, 1952: July 21st - July 31st* (`doc-gross-1952-ufos-history-july-21-31`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Air Force press conference on the Washington sightings (Gen. Samford), 29 July 1952](events/samford-press-conference-1952-07-29.md); [Washington, D.C. radar-visual sightings, 19-20 and 26-27 July 1952](events/washington-1952.md) |  |
 | *UFOs: A History, 1952: June - July 20th* (`doc-gross-1952-ufos-history-june-july-20`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [O'Hare Field Air Police sighting, Park Ridge, Illinois, 29 June 1952 (retold in 2007 as a 1951 tower report)](events/ohare-1952.md); [Washington, D.C. radar-visual sightings, 19-20 and 26-27 July 1952](events/washington-1952.md) |  |
 | *UFOs: A History, 1954 November-December, supplemental notes* (`doc-gross-ufos-history-1954-nov-dec-supplement`) | Loren E. Gross | n.d. | Pages or parts checked | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md); Catete Palace light, Rio de Janeiro, 18 December 1954 (`evt-catete-palace-rio-1954-12-18`); Gravatai air base sighting, Porto Alegre, 24 October 1954 (`evt-gravatai-air-base-1954-10-24`) |  |
-| *UFOs: A History, 1955 (September-December)* (`doc-gross-1955-ufos-history-sep-dec`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Air Force releases Project Blue Book Special Report No. 14, 25 October 1955](events/usaf-special-report-14-release-1955-10-25.md) |  |
+| *UFOs: A History, 1955 (September-December)* (`doc-gross-1955-ufos-history-sep-dec`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Senator Russell's party sighting near Baku, 4 October 1955](events/russell-baku-1955.md); [Air Force releases Project Blue Book Special Report No. 14, 25 October 1955](events/usaf-special-report-14-release-1955-10-25.md) |  |
+| *UFOs: A History, 1956 (January-April)* (`doc-gross-1956-ufos-history-jan-apr-russell`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Senator Russell's party sighting near Baku, 4 October 1955](events/russell-baku-1955.md) |  |
+| *UFOs: A History, 1956 (May-July)* (`doc-gross-1956-ufos-history-may-july-hungary`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Hungary, May-June 1956: a formation said to be seen on radar, and countrywide saucer reports (CIA report of 1957)](events/hungary-1956-radar.md) |  |
 | *UFOs: A History. 1946: The Ghost Rockets* (`doc-gross-ufos-history-1946-ghost-rockets`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
+| *Zabludivshiesya vo vremeni (Lost in Time)* (`doc-gershtein-zabludivshiesya-vo-vremeni`) | Mikhail Gershtein | n.d. | Pages or parts checked | [Ogre (Ogra), Latvia, 26 July 1965: observers of noctilucent clouds report a group of spheres](events/ogre-1965.md) |  |
 | *По ту сторону НЛО (On the Other Side of the UFO)* (`doc-gershtein-po-tu-storonu-nlo`) | Mikhail B. Gershtein | n.d. | Known second-hand | [Missile division near Byelokoroviche and Usovo, Ukraine, 4 October 1982 (reported lights and command-post board)](events/ukraine-icbm-base-1982.md) |  |
 
 ## Films and documentaries
