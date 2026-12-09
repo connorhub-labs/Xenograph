@@ -41,8 +41,20 @@ throwing a disc. The speaker gives calculated distances and heights for each fra
 490 metres for the first), says the apparent propeller in frame one is an effect of light and shadow, and concludes the
 photographs are true. He also says dozens of people saw the object, and that a US military attaché examined the
 negatives and had no doubt about them. No US document supporting that remark was found, and the May 1952 Blue Book text
-says the negatives were not available to the Americans. The Air Force file itself, said to be in the Arquivo Nacional,
-was not read (`doc-arquivonacional-fab-barra-da-tijuca-dossier`; `ana-fab-1952-barra-da-tijuca`).
+says the negatives were not available to the Americans. The Air Force's own dossier is in the Arquivo Nacional as
+ARX.0.0.1 and 2, and both were read on the page images. ARX.0.0.1 is five pages of mounted prints (photographs 1 to 5,
+enlargements of 1 and 3, and a palm-tree print that a caption says Col. Adil's team made the next day), with later
+handwritten captions in which an unnamed writer reads small dots and streaks near the object as "sondas" (probes)
+moving at great speed, compares them with a 1957 television film and the Trindade Island case, and notes that they are
+absent from the next-day print. ARX.0.0.2 is eleven pages of drawings with no text: a Sun-position diagram comparing
+7 and 24 May, a plan of the observer, trees, hill and disc, a reconstruction of a thin dome-topped disc, and for
+each photograph a height, distance and sight-line angle (490 m and 1,500 m for the first, 930 m and 2,000 m for the
+second, 940 m and 1,200 m, 720 m and 1,100 m, and 580 m and 3,000 m for the fifth, with the Sun at 27 degrees 30
+minutes). These are the figures the 1959 speaker quoted, so the drawings fit that account of the study. Neither
+dossier names an author, unit, year, method, camera data or conclusion, and neither mentions the wooden disc or the
+negatives (`doc-fab-1952-barra-da-tijuca-photographs`, `doc-fab-1952-barra-da-tijuca-technical-study`;
+`ana-fab-1952-barra-da-tijuca`). The copy a 2022 column links
+(`doc-arquivonacional-fab-barra-da-tijuca-dossier`) was not opened.
 
 ## The lighting argument
 
@@ -83,7 +95,8 @@ Air Force, when consulted, agreed (`doc-agencialume-2022-08-06-discos-barra-da-t
 ## Still open
 
 - Where the negatives are.
-- What the Brazilian Air Force file concludes.
+- Who made the Air Force drawings, when, and by what method; the archived dossier states no conclusion and does not
+  say why 24 May is compared with 7 May.
 - The text of the 17 May 1952 publication.
 - Whether the palm tree explanations were ever tested on the ground.
 record_meta: {created: '2026-12-08', created_by: xenograph (claude)}

@@ -10,7 +10,7 @@ Event record: `evt-barra-da-tijuca-1952-05-07`. Full account: [narrative](barra-
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 20 | 9 verified, 3 verified_ocr, 3 secondary_only, 3 located, 2 known_unlocated |
+| Documents | 20 | 11 verified, 3 verified_ocr, 3 secondary_only, 2 known_unlocated, 1 located |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
@@ -34,11 +34,11 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Condon Case 48 (Hartmann), 1968 | inconsistency supported | web text |
 | Covo and Lucherini, 2002 | double exposure of a model | summaries |
 
-**Source mix:** official US report read; Brazilian Air Force file located, not read / press magazine text of 1959 in
+**Source mix:** official US report read; Brazilian Air Force dossier ARX.0.0.1-2 read on the images (prints and drawings only, no text) / press magazine text of 1959 in
 part, 1952 issue not seen / UFO-research and proponent APRO and NICAP (mostly second-hand) / skeptic Menzel and Boyd,
 Covo, Mori, a science magazine review / academic the Condon study.
 
 ## Still open
 
-The negatives, the Brazilian Air Force file, the 1952 printing and whether anyone else saw the object.
+The negatives, the author and method of the Air Force drawings, the 1952 printing and whether anyone else saw the object.
 record_meta: {created: '2026-12-08', created_by: xenograph (claude)}

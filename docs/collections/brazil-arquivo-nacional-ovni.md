@@ -8,13 +8,13 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 128 | 95 verified, 24 located, 9 verified_ocr |
-| Events | 10 | 5 stubs, 5 compiled |
+| Documents | 137 | 111 verified, 21 located, 5 verified_ocr |
+| Events | 15 | 10 stubs, 5 compiled |
 | Analyses | 7 | 6 different authors |
 | People | 10 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
-| Timeline entries | 15 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -23,7 +23,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The fundo holds what the Air Force produced or collected on UFO reports from 1952 to 2016: accounts, questionnaires, letters, photographs, drawings, press cuttings, digitized audio cassettes and video (`doc-an-2018-09-13-conheca-fundo-ovni`). The archive's online catalogue, SIAN, numbers the dossiers flat as ARX.0.0.1 onward. Some numbers carry letter suffixes.
 
-Searching SIAN needed a signed-in session in December 2026. The digitized files on the archive's file server (imagem.sian.an.gov.br) download without login. Every file URL tried for this record (31 dossiers) answered without a login. No reproduction conditions are stated on the records read, so this archive keeps pointers only.
+Searching SIAN needed a signed-in session in December 2026. The digitized files on the archive's file server (imagem.sian.an.gov.br) download without login. Every file URL tried for this record (72 dossiers of the fundo and five files from two other fundos) answered without a login. No reproduction conditions are stated on the records read, so this archive keeps pointers only.
 
 | Measure | Value | Source |
 |---|---|---|
@@ -41,24 +41,24 @@ The fundo description names many sources, including the 4th and 5th Air Zones, t
 
 The grouping is ours, from the listing's titles and dates. Counts per range are approximate because of letter suffixes.
 
-| Codes (ARX.0.0.) | Dates | Content | Dossiers |
-|---|---|---|---|
-| 1-2 | 1952 | Barra da Tijuca photographs, technical study and trajectory drawings | 2 |
-| 3-11 | 1954-68 | Early accounts (Varig crew, Araras, São Sebastião, Diamantina, São Paulo interior) | 9 |
-| 12-59 | 1968-69 | SIOANI (all read on the image): a translated 1968 letter from an English observatory asking about Brazil's UFO policy (12); case sheets of 1968-69, usually two pages each, for about 45 of the system's first 70 cases, plus an 8-page Ibiúna file with a police statement (40) (13-57); the first and second bulletins, March and August 1969 (58, 59). See `top-sioani` | 48 |
-| 60-127 | 1969 | Press cuttings | about 75 |
-| 128-182 | 1970-78 | Police, Army and Air Force reports; civilian groups; 1975 symposium | about 55 |
-| 183-197 | 1977-79 | CINDACTA I case list (183), I COMAR register for Pará (184), Brasília and Gama detachment reports, covering letter and index (197) | about 15 |
-| 198-244 | 1979-85 | Air crew, radar and base reports (Anápolis and others) | about 47 |
-| 245-263 | 1985-86 | The night of 19 May 1986: the Air Defence Command report (249), the operations centre's chronology, working papers and log transcripts (253, 262, 263), the Anápolis base reports (256), two pilots' accounts (254, 255), the 29 May letter sending eight tapes (252), press cuttings (257, 258) and a UFO society's 1986 bulletin (259); other 1985-86 cases: Belo Horizonte T-25 of Nov 1985 (250), May-June call-ins and log entries (246, 252, 253, 260), Paraná (245), August and September monthly-report annexes (247, 248), Uberaba (251), vessels at sea (261). All 19 dossiers, 227 pages, read in full | 19 |
-| 264-280 | 1987-89 | Orders on keeping UFO records (267, 268), directive 04/89 (279), a UFO magazine's document anthology (280) | about 17 |
-| 281-638 | 1990-2003 | Standard sighting questionnaires, letters from researchers, cuttings | about 360 |
-| 639-675 | 2004-10 | "Tráfego hotel" occurrence forms | about 37 |
-| 676-690 | 2011 | Questionnaires | about 15 |
-| 691-708 | dated by content | 16 audio cassettes (691-706: 24 MP3 files at 128 kbit/s, about 12.7 hours by file size; none heard), 2 VHS (707-708 have no MP3; not checked) | 18 |
-| 709-741 | 1954-2005 | Statistical summaries (709, 710, 719, 720), questionnaires | about 33 |
-| 742-743 | | Radar-screen photograph, video of flashes | 2 |
-| 744-932 | later accessions, undated in the listing | One-form occurrence sheets | about 189 |
+| Codes (ARX.0.0.) | Dates | Content | Dossiers | Read so far |
+|---|---|---|---|---|
+| 1-2 | 1952 | Barra da Tijuca photographs, technical study and trajectory drawings | 2 | both read in full on the images: captioned prints (1), drawings with heights and distances, no text (2) |
+| 3-11 | 1954-68 | Early accounts (Varig crew, Araras, São Sebastião, Diamantina, São Paulo interior) | 9 | 6 only (text layer) |
+| 12-59 | 1968-69 | SIOANI (all read on the image): a translated 1968 letter from an English observatory asking about Brazil's UFO policy (12); case sheets of 1968-69, usually two pages each, for about 45 of the system's first 70 cases, plus an 8-page Ibiúna file with a police statement (40) (13-57); the first and second bulletins, March and August 1969 (58, 59). See `top-sioani` | 48 | all on the images (table below) |
+| 60-127 | 1969 | Press cuttings | about 75 | 60 only |
+| 128-182 | 1970-78 | Police, Army and Air Force reports; civilian groups; 1975 symposium | about 55 | 131 in full (1971 informant report on Varginha) |
+| 183-197 | 1977-79 | CINDACTA I case list (183), I COMAR register for Pará (184), Brasília and Gama detachment reports, covering letter and index (197) | about 15 | 183, 184 and 197 read |
+| 198-244 | 1979-85 | Air crew, radar and base reports (Anápolis and others) | about 47 | all 47 opened and summarized; 201, 205, 216, 218, 222, 224, 237, 239 and 241 read on the images |
+| 245-263 | 1985-86 | The night of 19 May 1986: the Air Defence Command report (249), the operations centre's chronology, working papers and log transcripts (253, 262, 263), the Anápolis base reports (256), two pilots' accounts (254, 255), the 29 May letter sending eight tapes (252), press cuttings (257, 258) and a UFO society's 1986 bulletin (259); other 1985-86 cases: Belo Horizonte T-25 of Nov 1985 (250), May-June call-ins and log entries (246, 252, 253, 260), Paraná (245), August and September monthly-report annexes (247, 248), Uberaba (251), vessels at sea (261). All 19 dossiers, 227 pages, read in full | 19 | all 19 dossiers |
+| 264-280 | 1987-89 | Orders on keeping UFO records (267, 268), directive 04/89 (279), a UFO magazine's document anthology (280) | about 17 | 267, 268, 279 in full on the images; 280 not read |
+| 281-638 | 1990-2003 | Standard sighting questionnaires, letters from researchers, cuttings | about 360 | 443, 451, 462 in full (Varginha cuttings); 502, 514 text layer |
+| 639-675 | 2004-10 | "Tráfego hotel" occurrence forms | about 37 | 674 text layer |
+| 676-690 | 2011 | Questionnaires | about 15 | none |
+| 691-708 | dated by content | 16 audio cassettes (691-706: 24 MP3 files at 128 kbit/s, about 12.7 hours by file size; none heard), 2 VHS (707-708 have no MP3; not checked) | 18 | none heard |
+| 709-741 | 1954-2005 | Statistical summaries (709, 710, 719, 720), questionnaires | about 33 | none |
+| 742-743 | | Radar-screen photograph, video of flashes | 2 | none |
+| 744-932 | later accessions, undated in the listing | One-form occurrence sheets | about 189 | none |
 
 ## 3. Transfers
 
@@ -84,7 +84,7 @@ Nine folders of copies, 213 pages, sent by the Ministry of Defence to COREG (CBU
 - The two bulletins of SIOANI, the IV Air Zone's investigation system of 1969 (March and August), and case sheets for about 45 of its first 70 cases (ARX.0.0.13-57), one of them with a police statement. (`doc-fab-1969-sioani-boletim-1`, `doc-fab-1969-sioani-boletim-arx-0059`, `doc-sioani-1969-ibiuna-ci-038`, `doc-schramm-2016-fab-objetos-aereos`)
 - CBU called the transfer under 1% of what its Dossiê UFO Brasil asked for, and copies rather than originals. (`doc-revistaufo-2008-documentos-disponiveis-coreg`, `ana-ramalho-2008-first-transfer-incomplete`)
 
-- **Records listed (files and documents about the release):** 7 (3 verified, 2 located, 2 verified_ocr)
+- **Records listed (files and documents about the release):** 7 (5 verified, 2 verified_ocr)
 - **Events with files in this release (5):** `evt-barra-da-tijuca-1952-05-07`, `evt-lins-sioani-1968-1969`, `evt-bauru-watchman-1968-10-01`, `evt-pirassununga-1969-02-06`, `evt-ibiuna-sioani-1969`
 - **Coverage:** `doc-revistaufo-2008-documentos-disponiveis-coreg`
 
@@ -147,7 +147,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | SIAN code | What | Date | Read | Record |
 |---|---|---|---|---|
-| ARX.0.0.1, 2 | Barra da Tijuca photographs; technical study | 1952 | not read | `doc-fab-1952-barra-da-tijuca-photographs`, `doc-fab-1952-barra-da-tijuca-technical-study` |
+| ARX.0.0.1, 2 | Barra da Tijuca prints with later captions; reconstruction drawings with heights and distances, no text | 1952 | all pages on image | `doc-fab-1952-barra-da-tijuca-photographs`, `doc-fab-1952-barra-da-tijuca-technical-study` |
 | ARX.0.0.6 | Note on João de Freitas Guimarães's 1957 television account | undated | text layer | `doc-fab-1957-freitas-guimaraes-case` |
 | ARX.0.0.12 | Newchapel Observatory letter to the Brazilian Embassy in London (translation) | Oct 1968 | all 5 pages on image | `doc-newchapel-1968-10-letter-brazil-embassy` |
 | ARX.0.0.13-57 | SIOANI case sheets, CI-001 to CI-070 (about 45 cases); one record each (`doc-sioani-...`) | Jul 1968-Jul 1969 | all on image | see `top-sioani` |
@@ -156,7 +156,12 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | ARX.0.0.183 | CINDACTA I case list, May 1977-Aug 1978 | 1978 | not read | `doc-fab-1978-cindacta-i-casos` |
 | ARX.0.0.184 | I COMAR register of observations, Nºs 001 to 130 (160 pages) | 2 Sep 1977-28 Nov 1978 | cover on image, part 1 in text | `doc-fab-1979-registros-observacoes-ovni` |
 | ARX.0.0.197 | Covering letter sending the register to the Air Staff (130 records, 159 sheets) and an index of 1969-76 papers | 14 Feb 1979 | p. 1 on image | `doc-icomar-1979-02-14-remessa-registros` |
-| ARX.0.0.201 | Tug Caiobá and Seahorse incident report | 1980 | not read | `doc-fab-1980-caioba-seahorse` |
+| ARX.0.0.131 | Informant's report on an object over Varginha (not the 1996 case) | about Mar 1971 | on image | `doc-fab-1971-informe-018-comzae-2-varginha` |
+| ARX.0.0.201 | Rocket-launch centre inquiry into lights seen from the tug Caiobá Seahorse and the launch Teche Seahorse, 27 Jul 1980 | 1980 | all 43 pages on image | `doc-fab-1980-caioba-seahorse` |
+| ARX.0.0.205 | Air-defence centre report on lights and radar plots near Goiânia and Anápolis, 19 Feb 1980 | 17 Mar-24 Apr 1980 | most pages on image | `doc-cindacta-1980-04-24-luzes-goiania` |
+| ARX.0.0.216, 218, 222, 224 | Briefing sheets, operations-centre log and the VI COMAR report on radar plots and lights at Anápolis | Apr-Jul 1982 | image, 224 in part | `doc-fab-1982-arx-0216-anapolis-ficha`, `doc-copm-1982-arx-0218-ocorrencias`, `doc-fab-1982-arx-0222-anapolis-28-29-abril`, `doc-vicomar-1982-07-12-ovnis-anapolis` |
+| ARX.0.0.237, 239 | Operations timeline and 27-page tape transcript of radar plots over São Paulo, 1 Nov 1984 | 1984 | image | `doc-copm-1984-arx-0237-resumo-sao-paulo`, `doc-cindacta-1984-11-01-gravacao-029` |
+| ARX.0.0.241 | Tower and four plane crews report an object at Foz do Iguaçu, 22 Aug 1985 | 1985 | all 4 pages on image | `doc-cindacta-1985-08-22-parte-foz-do-iguacu` |
 | ARX.0.0.245 | CINDACTA II note on a Paraná sighting | 5 Jun 1986 | on image | `doc-cindacta2-1986-06-05-informe-005` |
 | ARX.0.0.246 | CINDACTA I letter forwarding May-June 1986 accounts (not the 19 May night) | 14 Jul 1986 | 19 pages, 17 on image | `doc-cindacta-1986-07-14-relatos-maio-junho` |
 | ARX.0.0.247 | Monthly-report annexes, August 1986 (not the May night) | Aug-Sep 1986 | 17 pages, 12 on image | `doc-fab-1986-08-transcricoes-ocorrencias` |
@@ -172,9 +177,9 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | ARX.0.0.260 | Log transcript of an undated Mach 1.2 pursuit, and a local-time list of 19-20 May | 24 Jun 1986 | 2 pages on image | `doc-cindacta-1986-06-24-ocorrencia` |
 | ARX.0.0.261 | Telex: two merchant vessels report an object at sea | Aug-Sep 1986 | 2 pages on image | `doc-emaer-1986-08-telex-navios` |
 | ARX.0.0.263 | Operations centre working papers on 19-20 May (handwritten chronology, interception forms, telexes, debriefs, press-conference list) | May 1986 | 34 pages on image | `doc-fab-1986-arx-0263` |
-| ARX.0.0.267, 268 | Aviso S-001/MIN on UFO records and its forwarding; the Air Staff bulletin that published it | Feb-Mar 1989 | p. 1-2 on image | `doc-comgar-1989-03-15-registro-ovni`, `doc-emaer-1989-03-29-boletim-externo-secreto-001` |
-| ARX.0.0.279 | Directive 04/89 for air-traffic units | 1989 | text layer | `doc-depv-1989-diretriz-especifica-04-89` |
-| ARX.0.0.443, 451, 462 | Press cuttings on Varginha 1996 | 1996 | headings in text | see `doc-arquivonacional-fab-ovni-varginha-files` |
+| ARX.0.0.267, 268 | Aviso S-001/MIN on UFO records and its forwarding; the Air Staff bulletin that published it | Feb-Mar 1989 | all pages on image | `doc-comgar-1989-03-15-registro-ovni`, `doc-emaer-1989-03-29-boletim-externo-secreto-001` |
+| ARX.0.0.279 | Directive 04/89 for air-traffic units | 31 Aug (reading uncertain) 1989 | all 5 pages on image | `doc-depv-1989-diretriz-especifica-04-89` |
+| ARX.0.0.443, 451, 462 | Press cuttings on Varginha 1996 (IstoÉ 22 May, Estado de Minas 15 Jul, Planeta Sep); no Air Force annotation | 1996 | all pages on image | see `doc-arquivonacional-fab-ovni-varginha-files` |
 | ARX.0.0.502, 514 | A researcher's letters asking for the Prato photographs and films; no reply in the files | 1997-98 | text layer | `doc-letter-1997-11-comdabra-prato-arx-0502`, `doc-letter-1998-03-23-comdabra-prato-arx-0514` |
 | ARX.0.0.674 | A "tráfego hotel" form (GOL 1131) | 13 Nov 2010 | text layer | `doc-comdabra-2010-11-13-trafego-hotel-gol-1131` |
 | ARX.0.0.691-706 | Audio cassettes 1-16 (lengths by file size: 691 63 min, 692 63, 693 64, 694 48, 695 63, 696 54, 697 26, 698 63, 699 55, 700 21, 701 5, 702 13, 703 122, 704 16, 705 14, 706 72) | | not heard | `doc-arx-0691-audio-cassette-1` to `doc-arx-0706-audio-cassette-16` |
@@ -188,7 +193,8 @@ Related, in another fundo of the same archive: the intelligence service's (SNI) 
 - SIOANI cases (stubs, from ARX.0.0.13-59; the hub is `top-sioani`): `evt-lins-sioani-1968-1969`, `evt-serra-negra-1968-10-12`, `evt-bauru-watchman-1968-10-01`, `evt-pirassununga-1969-02-06`, `evt-ibiuna-sioani-1969`.
 - `evt-operacao-prato-1977` and `evt-colares-1977`: the I COMAR register and its covering letter, the 1997-98 letters, and the SNI report in fundo V8.
 - `evt-brazil-official-ufo-night-1986`: the Air Defence Command report, the operations centre's chronology and working papers, the Anápolis reports, the pilots' accounts, the 1986 press cuttings and UFO society bulletin kept with them, and the cassettes (which of them hold the night is not established).
-- `evt-varginha-1996`: three press-cutting dossiers. EBC counted seven Varginha items.
+- `evt-varginha-1996`: three press-cutting dossiers, read on the images, and a 1971 informant's report on another object over the town. EBC counted seven Varginha items.
+- Event stubs from ARX.0.0.198-244: `evt-goiania-anapolis-lights-1980-02-19`, `evt-caioba-seahorse-lights-1980-07-27` (ARX.0.0.201), `evt-anapolis-radar-lights-1982-04-28` (ARX.0.0.216, 218, 222, 224), `evt-sao-paulo-radar-plots-1984-11-01` (ARX.0.0.237, 239) and `evt-foz-do-iguacu-object-1985-08-22` (ARX.0.0.241).
 
 ## 6. Interpretations
 
@@ -210,4 +216,4 @@ Each is attributed; none is ranked.
 
 ## 8. Open questions
 
-See `open_questions` in the record: when the later accessions arrived; which cassettes hold 19 May 1986; the other four Varginha items; how much Prato material is deposited, here or in the SNI fundo; page totals after ARX.0.0.432; copies or originals; other fundos (V8, VAZ and others).
+See `open_questions` in the record: when the later accessions arrived; which cassettes hold 19 May 1986; which three of EBC's seven Varginha items are unidentified; how much Prato material is deposited, here or in the SNI fundo; page totals after ARX.0.0.432; copies or originals; other fundos (V8, VAZ and others).
