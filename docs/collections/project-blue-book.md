@@ -18,7 +18,7 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 27 | 23 located, 3 verified_ocr, 1 secondary_only |
-| Events | 33 | 23 stubs, 10 compiled |
+| Events | 33 | 22 stubs, 11 compiled |
 | Analyses | 4238 | 1 different authors |
 | Reports | 4896 |  |
 | Conflicts | 0 |  |
