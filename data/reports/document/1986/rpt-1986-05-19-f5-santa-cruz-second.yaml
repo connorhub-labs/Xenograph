@@ -5,6 +5,9 @@ source_ref:
   document: doc-comda-1986-06-02-relatorio-ocorrencias
   pages: pp. 6-7
   also:
+    - ref: doc-basc-1986-05-28-jordao-relato
+    - ref: doc-fab-1986-arx-0263
+    - ref: doc-cindacta-1986-05-summary-arx-0262
     - ref: doc-correio-2022-01-bbc-noite-ovnis
     - ref: doc-gross-2001-brazil-1986-jets
 category: aerial
@@ -17,18 +20,23 @@ observed:
     origin: source_text
     ref: doc-comda-1986-06-02-relatorio-ocorrencias
     note: Time of take-off; local time computed as UTC-3.
+    attestations:
+      - ref: doc-fab-1986-arx-0263
+        origin: source_text
+      - ref: doc-cindacta-1986-05-summary-arx-0262
+        origin: source_text
 location:
-  as_written: south of São José dos Campos
+  as_written: south of São José dos Campos, toward the sea
   precision: locality
   status: known
   origin: source_text
-  ref: doc-comda-1986-06-02-relatorio-ocorrencias
+  ref: doc-fab-1986-arx-0263
 witnesses:
   count:
     value: 1
     status: known
-    origin: secondary
-    ref: doc-comda-1986-06-02-relatorio-ocorrencias
+    origin: source_text
+    ref: doc-basc-1986-05-28-jordao-relato
   kind:
     - military
     - pilot
@@ -39,18 +47,31 @@ features:
   light:
     - color: red
       origin: source_text
-      ref: doc-comda-1986-06-02-relatorio-ocorrencias
+      ref: doc-fab-1986-arx-0263
+      detail: one strong red light that did not come nearer and vanished after a few minutes
 sensors:
   - kind: radar
     status: known
-    detail: Thirteen ground-radar plots behind the interceptor for a moment.
+    detail: The light matched the ground controller's radar information; ground radar then showed thirteen plots behind the
+      plane. No onboard radar contact.
     refs:
       - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-summary: The second Santa Cruz pilot saw a red light where ground radar placed a contact; the light went out as
-  the radar contact was lost. Ground radar then showed thirteen plots behind the plane; on turning he had no visual
-  or onboard radar contact.
+      - ref: doc-cindacta-1986-05-summary-arx-0262
+details:
+  - text: In his own account of 28 May the pilot adds that the night was clear with a full moon, that contacts were called
+      head-on at 20 miles and then behind him, and that the red light was out to sea from São José dos Campos.
+    origin: source_text
+    ref: doc-basc-1986-05-28-jordao-relato
+  - text: His signed telex of 20 May says the light did not approach as he closed and disappeared after some minutes of
+      observation.
+    origin: source_text
+    ref: doc-fab-1986-arx-0263
+summary: The second Santa Cruz pilot saw a strong red light south of São José dos Campos where ground radar placed a contact;
+  it did not come nearer and vanished after a few minutes. Ground radar then showed thirteen plots behind the plane; on turning
+  he had no visual or onboard radar contact.
 privacy:
   names_removed: true
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

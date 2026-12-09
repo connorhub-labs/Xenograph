@@ -5,29 +5,39 @@ source_ref:
   document: doc-comda-1986-06-02-relatorio-ocorrencias
   pages: p. 5
   also:
+    - ref: doc-basc-1986-05-28-marinho-relato
+    - ref: doc-fab-1986-arx-0263
+    - ref: doc-cindacta-1986-05-summary-arx-0262
     - ref: doc-correio-2022-01-bbc-noite-ovnis
     - ref: doc-gross-2001-brazil-1986-jets
 category: aerial
 observed:
   start:
-    as_written: first take-off from Santa Cruz, 22:34 local (press)
+    as_written: 0134Z take-off (JB 17)
     value: 1986-05-19T22:34-03:00
     precision: minute
     status: known
-    origin: press
-    ref: doc-correio-2022-01-bbc-noite-ovnis
+    origin: source_text
+    ref: doc-fab-1986-arx-0263
+    note: Take-off time from the fighter table (p. 3) and the chief controller's report; local time computed as UTC-3. The
+      time of the visual and radar contact was not logged, because the voice recorder kept no time marks.
+    attestations:
+      - ref: doc-cindacta-1986-05-summary-arx-0262
+        origin: source_text
+      - ref: doc-comda-1986-06-02-relatorio-ocorrencias
+        origin: source_text
 location:
-  as_written: from near São José dos Campos out over the Atlantic
-  precision: locality
+  as_written: from near São José dos Campos south-west over the Atlantic, about 200 miles out
+  precision: region
   status: known
   origin: source_text
-  ref: doc-comda-1986-06-02-relatorio-ocorrencias
+  ref: doc-basc-1986-05-28-marinho-relato
 witnesses:
   count:
     value: 1
     status: known
-    origin: secondary
-    ref: doc-comda-1986-06-02-relatorio-ocorrencias
+    origin: source_text
+    ref: doc-basc-1986-05-28-marinho-relato
   kind:
     - military
     - pilot
@@ -39,28 +49,44 @@ features:
     - color: white
       behavior: color_change
       origin: source_text
-      ref: doc-comda-1986-06-02-relatorio-ocorrencias
+      ref: doc-basc-1986-05-28-marinho-relato
+      detail: three colours pulsing, green, red and white, white predominant
     - color: red
       origin: source_text
-      ref: doc-comda-1986-06-02-relatorio-ocorrencias
+      ref: doc-basc-1986-05-28-marinho-relato
     - color: green
       origin: source_text
-      ref: doc-comda-1986-06-02-relatorio-ocorrencias
+      ref: doc-basc-1986-05-28-marinho-relato
   motion:
     - term: ascending
       origin: source_text
-      ref: doc-comda-1986-06-02-relatorio-ocorrencias
+      ref: doc-basc-1986-05-28-marinho-relato
+      detail: from low at one to two o'clock at flight level 170 to high ahead by flight level 330
 sensors:
   - kind: radar
     status: known
-    detail: Onboard radar contact at 10-12 miles, which the report says confirmed the visual contact.
+    detail: One onboard radar contact at twelve o'clock at 10-12 nautical miles, matching the visual sighting; when told to
+      search again the object was beyond the 20-mile range. Ground radar at Couto first gave the target 106 miles out on
+      bearing 087, heading 060 at 150 knots (interception form). The pilot also reports an ADF needle deflection and DME
+      readings of 35-36 miles far beyond the beacon's range.
     refs:
-      - ref: doc-comda-1986-06-02-relatorio-ocorrencias
-summary: The first interceptor's pilot reported a white light below him that climbed above his level, changed briefly
-  to red and green, and held an onboard radar contact 10 to 12 miles off; he followed it toward the sea and broke
-  off low on fuel.
+      - ref: doc-basc-1986-05-28-marinho-relato
+      - ref: doc-fab-1986-arx-0263
+details:
+  - text: The interception form gives the reason for failure as the target's "performance múltipla" and lists several targets
+      near São José dos Campos; it records flight level 200.
+    origin: source_text
+    ref: doc-fab-1986-arx-0263
+  - text: The pilot says he looked away for a moment to avoid any night-vision illusion before seeing the three colours.
+    origin: source_text
+    ref: doc-basc-1986-05-28-marinho-relato
+summary: The first interceptor's pilot saw a light low on his right that rose to stay above and ahead of him as he climbed
+  to flight level 330; looking again he saw it pulse green, red and white. His onboard radar held one contact 10 to 12 miles
+  ahead, matching the light, which then drew away beyond radar range. Far out to sea his ADF and DME gave readings he could
+  not account for; he turned back low on fuel.
 privacy:
   names_removed: true
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

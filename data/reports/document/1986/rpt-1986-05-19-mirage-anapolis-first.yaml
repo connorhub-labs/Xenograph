@@ -5,6 +5,9 @@ source_ref:
   document: doc-comda-1986-06-02-relatorio-ocorrencias
   pages: p. 6
   also:
+    - ref: doc-baan-1986-05-acionamento-alerta
+    - ref: doc-fab-1986-arx-0263
+    - ref: doc-cindacta-1986-05-summary-arx-0262
     - ref: doc-correio-2022-01-bbc-noite-ovnis
 category: aerial
 observed:
@@ -15,19 +18,24 @@ observed:
     status: known
     origin: source_text
     ref: doc-comda-1986-06-02-relatorio-ocorrencias
-    note: Time of take-off; local time computed as UTC-3.
+    note: Time of take-off; local time computed as UTC-3. The pilot's own report gives about 22:45 local.
+    attestations:
+      - ref: doc-fab-1986-arx-0263
+        origin: source_text
+      - ref: doc-baan-1986-05-acionamento-alerta
+        origin: source_text
 location:
-  as_written: Anápolis area, Goiás
-  precision: locality
+  as_written: west of Anápolis, between Goiânia and Anápolis (radials 270-300), Goiás
+  precision: region
   status: known
   origin: source_text
-  ref: doc-comda-1986-06-02-relatorio-ocorrencias
+  ref: doc-fab-1986-arx-0263
 witnesses:
   count:
     value: 1
     status: known
-    origin: secondary
-    ref: doc-comda-1986-06-02-relatorio-ocorrencias
+    origin: source_text
+    ref: doc-baan-1986-05-acionamento-alerta
   kind:
     - military
     - pilot
@@ -38,26 +46,33 @@ features:
   motion:
     - term: erratic
       origin: source_text
-      ref: doc-comda-1986-06-02-relatorio-ocorrencias
-      detail: zig-zag and tight right turn on radar
+      ref: doc-baan-1986-05-acionamento-alerta
+      detail: zigzag on radar, range sometimes steady, sometimes closing or opening
     - term: course_change_reported
       origin: source_text
       ref: doc-comda-1986-06-02-relatorio-ocorrencias
 sensors:
   - kind: radar
     status: known
-    detail: Five radar acquisitions; closest about 2 miles. The area defence radar did not show the echoes; the
-      airfield radar did.
+    detail: First onboard contact at 13 nautical miles; pursued at Mach 0.9 and then 1.05, when at 6 miles the range opened
+      quickly and the lock was lost. Five locks in all between flight levels 090 and 140, closest 2 miles, with no visual
+      contact. The Anápolis approach radar gave the target positions; the Gama area radars showed only plots.
     refs:
-      - ref: doc-comda-1986-06-02-relatorio-ocorrencias
+      - ref: doc-baan-1986-05-acionamento-alerta
+      - ref: doc-fab-1986-arx-0263
+      - ref: doc-cindacta-1986-05-summary-arx-0262
 details:
+  - text: In his debrief the pilot says the target accelerated whenever he accelerated toward it.
+    origin: source_text
+    ref: doc-fab-1986-arx-0263
   - text: In a 1993 television interview, as quoted in 2022, the pilot put the contact's speed at Mach 15.
     origin: secondary
     ref: doc-correio-2022-01-bbc-noite-ovnis
-summary: The first Anápolis interceptor made five approaches with onboard radar contact and no visual contact; the
-  contact zig-zagged or turned sharply, drew away even from the supersonic fighter, and was lost.
+summary: The first Anápolis interceptor had five onboard radar locks and no visual contact; the contact zigzagged, and when
+  the fighter went supersonic and was 6 miles away the range opened fast and the lock was lost. Closest approach was 2 miles.
 privacy:
   names_removed: true
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

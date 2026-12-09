@@ -8,7 +8,7 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 47 | 19 verified, 14 located, 14 verified_ocr |
+| Documents | 82 | 47 verified, 25 located, 10 verified_ocr |
 | Events | 5 |  |
 | Analyses | 6 | 5 different authors |
 | People | 8 |  |
@@ -50,12 +50,12 @@ The grouping is ours, from the listing's titles and dates. Counts per range are 
 | 128-182 | 1970-78 | Police, Army and Air Force reports; civilian groups; 1975 symposium | about 55 |
 | 183-197 | 1977-79 | CINDACTA I case list (183), I COMAR register for Pará (184), Brasília and Gama detachment reports, covering letter and index (197) | about 15 |
 | 198-244 | 1979-85 | Air crew, radar and base reports (Anápolis and others) | about 47 |
-| 245-263 | 1986 | The night of 19 May 1986 and other 1986 cases | about 19 |
+| 245-263 | 1985-86 | The night of 19 May 1986: the Air Defence Command report (249), the operations centre's chronology, working papers and log transcripts (253, 262, 263), the Anápolis base reports (256), two pilots' accounts (254, 255), the 29 May letter sending eight tapes (252), press cuttings (257, 258) and a UFO society's 1986 bulletin (259); other 1985-86 cases: Belo Horizonte T-25 of Nov 1985 (250), May-June call-ins and log entries (246, 252, 253, 260), Paraná (245), August and September monthly-report annexes (247, 248), Uberaba (251), vessels at sea (261). All 19 dossiers, 227 pages, read in full | 19 |
 | 264-280 | 1987-89 | Orders on keeping UFO records (267, 268), directive 04/89 (279), a UFO magazine's document anthology (280) | about 17 |
 | 281-638 | 1990-2003 | Standard sighting questionnaires, letters from researchers, cuttings | about 360 |
 | 639-675 | 2004-10 | "Tráfego hotel" occurrence forms | about 37 |
 | 676-690 | 2011 | Questionnaires | about 15 |
-| 691-708 | dated by content | 16 audio cassettes (1969-79 accounts and air-traffic recordings), 2 VHS | 18 |
+| 691-708 | dated by content | 16 audio cassettes (691-706: 24 MP3 files at 128 kbit/s, about 12.7 hours by file size; none heard), 2 VHS (707-708 have no MP3; not checked) | 18 |
 | 709-741 | 1954-2005 | Statistical summaries (709, 710, 719, 720), questionnaires | about 33 |
 | 742-743 | | Radar-screen photograph, video of flashes | 2 |
 | 744-932 | later accessions, undated in the listing | One-form occurrence sheets | about 189 |
@@ -127,7 +127,7 @@ Ten folders of the Air Force's 1990-1999 records from the Air Force documentatio
 
 Dossiers not covered by the 2008-2010 accounts: "tráfego hotel" forms of 2004-2010, questionnaires of 2011, 16 digitized audio cassettes and two VHS tapes, statistical summaries, and one-form occurrence sheets numbered after ARX.0.0.743 that carry no dates in the listing. The archive counted 743 records in 2018, 758 digitized documents in 2021 and the listing 942 dossiers in 2026. When each group arrived is not established in the sources read; a secondary source says the 1986 audio became available in 2015.
 
-- **Records listed (files and documents about the release):** 8 (4 located, 3 verified, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 22 (18 located, 3 verified, 1 verified_ocr)
 - **Events with files in this release (1):** `evt-brazil-official-ufo-night-1986`
 - **Coverage:** `doc-cmri-2015-11-25-decisao-0349`
 
@@ -154,16 +154,27 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | ARX.0.0.184 | I COMAR register of observations, Nºs 001 to 130 (160 pages) | 2 Sep 1977-28 Nov 1978 | cover on image, part 1 in text | `doc-fab-1979-registros-observacoes-ovni` |
 | ARX.0.0.197 | Covering letter sending the register to the Air Staff (130 records, 159 sheets) and an index of 1969-76 papers | 14 Feb 1979 | p. 1 on image | `doc-icomar-1979-02-14-remessa-registros` |
 | ARX.0.0.201 | Tug Caiobá and Seahorse incident report | 1980 | not read | `doc-fab-1980-caioba-seahorse` |
+| ARX.0.0.245 | CINDACTA II note on a Paraná sighting | 5 Jun 1986 | on image | `doc-cindacta2-1986-06-05-informe-005` |
+| ARX.0.0.246 | CINDACTA I letter forwarding May-June 1986 accounts (not the 19 May night) | 14 Jul 1986 | 19 pages, 17 on image | `doc-cindacta-1986-07-14-relatos-maio-junho` |
+| ARX.0.0.247 | Monthly-report annexes, August 1986 (not the May night) | Aug-Sep 1986 | 17 pages, 12 on image | `doc-fab-1986-08-transcricoes-ocorrencias` |
+| ARX.0.0.248 | General Air Command despacho with the September 1986 annex | 21 Nov 1986 | 9 pages on image | `doc-comgar-1986-11-21-despacho-022` |
 | ARX.0.0.249 | Air Defence Command report on 19 May 1986 | 2 Jun 1986 | all 8 pages on image | `doc-comda-1986-06-02-relatorio-ocorrencias` |
-| ARX.0.0.254, 255 | Two fighter pilots' own accounts | 28 May 1986 | 255 on image | `doc-basc-1986-05-28-marinho-relato`, `doc-basc-1986-05-28-jordao-relato` |
-| ARX.0.0.252, 253, 260, 262, 263 | CINDACTA I notes, log transcripts and summaries of May-June 1986 | 1986 | headings in text | see the record |
-| ARX.0.0.247 | Occurrence transcripts, August 1986 (not the May night) | 1986 | not read | `doc-fab-1986-08-transcricoes-ocorrencias` |
+| ARX.0.0.250, 251 | III Regional Air Command files: Belo Horizonte T-25 (Nov 1985), Uberaba (Aug 1986) | Apr, Oct 1986 | 13 and 3 pages on image | `doc-icomar3-1986-04-despacho-t25-belo-horizonte`, `doc-icomar3-1986-10-despacho-uberaba` |
+| ARX.0.0.252 | CINDACTA I letter sending reports and eight recorded tapes to the Air Defence Command, with 23-26 May call-ins | 29 May 1986 | 11 pages | `doc-cindacta-1986-05-27-parte-casos` |
+| ARX.0.0.253, 262 | Chief controller's chronology of 19-20 May, and log transcripts of April-May 1986 | 27-29 May 1986 | 12 and 4 pages on image | `doc-cindacta-1986-05-29-ocorrencias-22-27-maio`, `doc-cindacta-1986-05-summary-arx-0262` |
+| ARX.0.0.254, 255 | Two Santa Cruz fighter pilots' own accounts | 28 May 1986 | both on image | `doc-basc-1986-05-28-marinho-relato`, `doc-basc-1986-05-28-jordao-relato` |
+| ARX.0.0.256 | Anápolis base letter with the radar operator's and three Mirage pilots' reports | May 1986 | 5 pages on image | `doc-baan-1986-05-acionamento-alerta` |
+| ARX.0.0.257, 258 | Press cuttings, 22 May to 3 Aug 1986 | 1986 | 27 pages on image | twelve article records, e.g. `doc-correio-1986-05-24-pilotos-confirmam`, `doc-estadosp-1986-06-19-halasz` |
+| ARX.0.0.259 | Bulletin 168/173 of the Sociedade Brasileira de Estudos sobre Discos Voadores, 1986 | 1986 | 57 pages | `doc-sbedv-1986-boletim-168-173` |
+| ARX.0.0.260 | Log transcript of an undated Mach 1.2 pursuit, and a local-time list of 19-20 May | 24 Jun 1986 | 2 pages on image | `doc-cindacta-1986-06-24-ocorrencia` |
+| ARX.0.0.261 | Telex: two merchant vessels report an object at sea | Aug-Sep 1986 | 2 pages on image | `doc-emaer-1986-08-telex-navios` |
+| ARX.0.0.263 | Operations centre working papers on 19-20 May (handwritten chronology, interception forms, telexes, debriefs, press-conference list) | May 1986 | 34 pages on image | `doc-fab-1986-arx-0263` |
 | ARX.0.0.267, 268 | Aviso S-001/MIN on UFO records and its forwarding; the Air Staff bulletin that published it | Feb-Mar 1989 | p. 1-2 on image | `doc-comgar-1989-03-15-registro-ovni`, `doc-emaer-1989-03-29-boletim-externo-secreto-001` |
 | ARX.0.0.279 | Directive 04/89 for air-traffic units | 1989 | text layer | `doc-depv-1989-diretriz-especifica-04-89` |
 | ARX.0.0.443, 451, 462 | Press cuttings on Varginha 1996 | 1996 | headings in text | see `doc-arquivonacional-fab-ovni-varginha-files` |
 | ARX.0.0.502, 514 | A researcher's letters asking for the Prato photographs and films; no reply in the files | 1997-98 | text layer | `doc-letter-1997-11-comdabra-prato-arx-0502`, `doc-letter-1998-03-23-comdabra-prato-arx-0514` |
 | ARX.0.0.674 | A "tráfego hotel" form (GOL 1131) | 13 Nov 2010 | text layer | `doc-comdabra-2010-11-13-trafego-hotel-gol-1131` |
-| ARX.0.0.691, 692 | Audio cassettes 1 and 2 | | not heard | `doc-arx-0691-audio-cassette-1`, `doc-arx-0692-audio-cassette-2` |
+| ARX.0.0.691-706 | Audio cassettes 1-16 (lengths by file size: 691 63 min, 692 63, 693 64, 694 48, 695 63, 696 54, 697 26, 698 63, 699 55, 700 21, 701 5, 702 13, 703 122, 704 16, 705 14, 706 72) | | not heard | `doc-arx-0691-audio-cassette-1` to `doc-arx-0706-audio-cassette-16` |
 | ARX.0.0.709, 710 | Statistical summaries | | not read | `doc-fab-statistics-arx-0709`, `doc-fab-statistics-arx-0710` |
 
 Related, in another fundo of the same archive: the intelligence service's (SNI) Belém report on the 1977 Pará investigation, Informação 1802/320/ABE/77 of 29 November 1977, filed as ACE 3252/83, fundo V8 (`doc-sni-1977-ovni-informe-belem`).
@@ -172,7 +183,7 @@ Related, in another fundo of the same archive: the intelligence service's (SNI) 
 
 - `evt-barra-da-tijuca-1952-05-07`: ARX.0.0.1-2.
 - `evt-operacao-prato-1977` and `evt-colares-1977`: the I COMAR register and its covering letter, the 1997-98 letters, and the SNI report in fundo V8.
-- `evt-brazil-official-ufo-night-1986`: the Air Defence Command report, the pilots' accounts and CINDACTA papers, and the cassettes.
+- `evt-brazil-official-ufo-night-1986`: the Air Defence Command report, the operations centre's chronology and working papers, the Anápolis reports, the pilots' accounts, the 1986 press cuttings and UFO society bulletin kept with them, and the cassettes (which of them hold the night is not established).
 - `evt-varginha-1996`: three press-cutting dossiers. EBC counted seven Varginha items.
 
 ## 6. Interpretations
