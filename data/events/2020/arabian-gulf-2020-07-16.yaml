@@ -1,24 +1,143 @@
 id: evt-arabian-gulf-2020-07-16
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Gulf, 16 July 2020 (mission report)
+record_status: in_progress
+title: Arabian Gulf, 16 July 2020 (mission report, three observation lines, D065)
 category: uap
+region: Arabian Gulf, Strait of Hormuz and Gulf of Oman (mission area as stated in the report)
+description: 'A mission report (MISREP 4472514) for an Air Force ISR sortie of about 21 hours on 16-17 July 2020 supporting
+  a U.S. Navy command records three observation lines, each reading that the aircraft observed an unidentified aerial
+  phenomenon by full-motion video, at 1830Z, 1920Z and 2345Z. The report gives no description of any of them beyond the
+  words "UAP" and "FMV"; weather was "not a factor"; grids are redacted. It was stamped for release on 16 March 2026 and
+  published in the first PURSUE release on 8 May 2026. The report was read in full; no footage, press, skeptic or
+  case-specific investigator account was found. An AI-agent-written paper counts it among a 2020 Gulf cluster.'
 period:
-  start:
-    as_written: 7/16/20
-    value: '2020-07-16'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d065
-description: 'A mission report; the catalog says: "A U.S. military operator reported encountering three separate
-  UAP on July 16, 2020, at 1830Z, 1920Z, and 2345Z." Place: Arabian Gulf. Covered by 1 file in the Department of
-  War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2020-07-16'
+  end: '2020-07-16'
+write_up: docs/events/arabian-gulf-2020-07-16.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d065
-members: {}
+members:
+  reports:
+    - rpt-2020-07-16-arabian-gulf-obs-1-1830z
+    - rpt-2020-07-16-arabian-gulf-obs-2-1920z
+    - rpt-2020-07-16-arabian-gulf-obs-3-2345z
+  documents:
+    - doc-pursue-dow-uap-d065
+    - doc-filingcabinet-2026-arabian-gulf-pattern
+    - doc-uapanalysis-2026-incident-bbad6df91c2d
+    - doc-thenational-2026-05-08-uae-waters-files
+  analyses:
+    - ana-filingcabinet-2026-arabian-gulf-pattern
+    - ana-thenational-2026-05-08-middle-east-files-reading
+    - ana-dow-2026-pursue-caveats
+timeline:
+  - when: 16 July 2020, 04:43 Z
+    start: '2020-07-16T04:43:00Z'
+    what: The aircraft takes off from the airfield coded OKAS and is handed over from the launch and recovery element at 0504 Z; it is on station at 0552 Z for an ISR task supporting the Navy command, scanning vessels, UAS activity and activity outside ports.
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 16 July 2020, 06:15 Z
+    start: '2020-07-16T06:15:00Z'
+    what: The aircraft is hailed on guard; the tone is recorded as professional and the standard response is given, with no impact on the mission.
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 16 July 2020, 18:30 Z
+    start: '2020-07-16T18:30:00Z'
+    what: Observation line 1 - the aircraft observes an unidentified aerial phenomenon by full-motion video (observing aircraft at FL200, 98 KIAS).
+    records:
+      - rpt-2020-07-16-arabian-gulf-obs-1-1830z
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 16 July 2020, 19:20 Z
+    start: '2020-07-16T19:20:00Z'
+    what: Observation line 2 - a second unidentified aerial phenomenon, again by full-motion video (observing aircraft at FL190, 90 KIAS).
+    records:
+      - rpt-2020-07-16-arabian-gulf-obs-2-1920z
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 16 July 2020, 23:45 Z
+    start: '2020-07-16T23:45:00Z'
+    what: Observation line 3 - a third unidentified aerial phenomenon, by full-motion video (observing aircraft at FL191, 115 KIAS).
+    records:
+      - rpt-2020-07-16-arabian-gulf-obs-3-2345z
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 17 July 2020, 00:12 Z to 02:00 Z
+    start: '2020-07-17T00:12:00Z'
+    what: The aircraft is cleared off tasking at 0012 Z and lands at 0200 Z after 21 hours 17 minutes; the report says its video was exploited by a ground station.
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 2026 (undated)
+    start: "2026"
+    what: A blog paper credited to an AI agent counts the three observations among a 2020 cluster of Gulf reports and concludes that something was repeatedly there.
+    records:
+      - ana-filingcabinet-2026-arabian-gulf-pattern
+    sources:
+      - ref: doc-filingcabinet-2026-arabian-gulf-pattern
+        strength: secondary_only
+  - when: 16 March 2026
+    start: '2026-03-16'
+    what: The report is stamped declassified by the U.S. Central Command Chief of Staff (MDR 26-0028) and approved for release to AARO.
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: D065 is published in the first PURSUE release; the same day The National reports on Middle East files without naming it.
+    records:
+      - ana-thenational-2026-05-08-middle-east-files-reading
+    sources:
+      - ref: doc-pursue-dow-uap-d065
+        strength: verified_primary
+      - ref: doc-thenational-2026-05-08-uae-waters-files
+        strength: secondary_only
+conflicts: []
+open_questions:
+  - id: oq-0716-footage
+    question: Is the full-motion video of the three observations kept, and does any clip in the DVIDS set of Gulf 2020 videos come from this sortie?
+    records:
+      - rpt-2020-07-16-arabian-gulf-obs-1-1830z
+      - rpt-2020-07-16-arabian-gulf-obs-2-1920z
+      - rpt-2020-07-16-arabian-gulf-obs-3-2345z
+  - id: oq-0716-description
+    question: What did the three observations look like? The report gives no shape, light, motion, count or range for any of them.
+    records:
+      - rpt-2020-07-16-arabian-gulf-obs-1-1830z
+  - id: oq-0716-same
+    question: Are the three observations of one phenomenon seen over several hours, or three different ones? The report numbers them as lines 1 to 3 and does not say; the catalog's word "separate" is the Department's.
+    records:
+      - rpt-2020-07-16-arabian-gulf-obs-2-1920z
+claims_ledger:
+  - claim: The aircraft observed an unidentified aerial phenomenon at 1830Z, 1920Z and 2345Z on 16 July 2020.
+    status_as_written: The mission report's three observation lines, with the Department's catalog restating them as "three separate UAP"
+    refs:
+      - doc-pursue-dow-uap-d065
+  - claim: The three observations belong to a repeated, concentrated pattern of 2020 Gulf reports, and something was repeatedly present.
+    status_as_written: The conclusion of an AI-agent-authored blog paper; the report itself assigns no identification and draws no pattern
+    refs:
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+narrative_drift:
+  - topic: What was observed
+    earliest: '"AN UNIDENTIFIED AERIAL PHENOMENON", "UAP", method FMV (the report, July 2020)'
+    later: '"three separate UAP" (catalog, 8 May 2026); "Three separate UAP contacts on a single mission" and part of a cluster showing that "something was there" (blog paper, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d065
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+  - topic: Spacing of the observations
+    earliest: Three times on one date, 1830Z, 1920Z, 2345Z (the report)
+    later: '"within a span of roughly five and a half hours" (blog paper), which is the arithmetic of the three times'
+    refs:
+      - doc-pursue-dow-uap-d065
+      - doc-filingcabinet-2026-arabian-gulf-pattern
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
