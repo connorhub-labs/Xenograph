@@ -6,7 +6,7 @@ This hub lists what the archive holds on Area 51 as UFO literature uses it, and 
 <!-- xenograph:counts top-area-51 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 11 | 3 encounters, 8 proceedings, 1 stubs |
+| Events | 11 | 3 encounters, 8 proceedings |
 | Claims | 6 | 2 testimony_claim, 2 allegation, 1 identification, 1 theory |
 | Documents | 70 | 50 verified, 14 located, 4 known_unlocated, 1 verified_ocr, 1 secondary_only |
 | People | 26 |  |
