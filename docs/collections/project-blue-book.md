@@ -188,6 +188,37 @@ Entries that stand out: Knoxville, 12-16 October (a radar entry and four visual 
 Colorado, 20 September (unidentified); Roswell, New Mexico, 17 September (aircraft); the 1-3 March Knoxville radar entry
 with ground returns and aircraft.
 
+## 1951
+
+- **Entries.** The listing has 170 entries under its 1951 headings (PDF pp. 30-34), three of them marked "(INFO ONLY)".
+  There is no "not cases" list for the year. In all, 170 light reports and 168 evaluation analyses (two entries have no
+  evaluation in the listing). NARA's copy has a few handwritten lines that are not in the typed listing (for
+  example Los Alamos, 12 January; Rodeo, 19 February; Pine Bluff, March; Earnest Harmon AFB, December); the Black Vault
+  scan has three different handwritten lines at the foot of December. None of these is added.
+- **Coverage.** The Air Force's yearly count for 1951 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 169 reports and 22
+  unidentified. The 170 entries (167 not marked INFO ONLY) match that count to within one. The file numbers run from
+  861 to 1030.
+- **Evaluations as written:** insufficient data 36, astronomical 35, "Other (...)" 29, balloon 22, aircraft and other
+  wording 23, unidentified 21, two numbered evaluations 2 (one of them "1. UNIDENTIFIED | 2. Balloon"), none 2.
+- **Unidentified.** 22 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
+  sheet gives. 18 of the 21 cases on the Gross list for 1951 are matched by file number; Gross dates Andrews AFB (18
+  November) and Mankato (24 November) in December and gives 925 for Niagara Falls where NARA's margin reads 928; those
+  entries sit under the November heading in both copies.
+- **File numbers.** 166 reports carry a Blue Book file number and roll pointer (rolls 8 and 9). 57 were read in NARA's
+  margin and agree with a count between two numbered Gross cases; 109 rest on the margin reading alone and may be off
+  by one entry. Four entries (three INFO ONLY lines and Lubbock, 25 August, whose number is overwritten) have none.
+  The clean scan and NARA's copy disagree on a few days (Sioux City, Marion, Goose AFB and others); NARA's reading is
+  used where the scan has none.
+- **Privacy.** The observer column names private people in about 80 entries; the names were never transcribed.
+
+The 1953 official row (509 reports, 42 unidentified; the 488 entries not marked INFO are about 96%) is read from the
+saved fact sheet and is no longer a gap.
+
+Entries that stand out (none has an event or stub yet): Fort Monmouth, New Jersey, 10-11 September (a radar entry with
+two numbered evaluations, balloon and anomalous propagation); Niagara Falls, 31 May, and Albuquerque, 25 August
+(folder entry), both "unidentified"; the "Project Twinkle" entries at Los Alamos, Albuquerque, Holloman and Corona
+(cards missing); and the 26 February pair at Durban and Ladd AFB, both "unidentified".
+
 ## 1952
 
 1952 was the pilot year and the busiest year Blue Book had.
