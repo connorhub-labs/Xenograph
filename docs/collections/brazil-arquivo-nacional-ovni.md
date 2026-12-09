@@ -8,9 +8,10 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 82 | 47 verified, 25 located, 10 verified_ocr |
+| Documents | 164 | 131 verified_ocr, 19 verified, 14 located |
 | Events | 5 |  |
-| Analyses | 6 | 5 different authors |
+| Analyses | 24 | 20 different authors |
+| Reports | 126 |  |
 | People | 8 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
@@ -178,6 +179,18 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | ARX.0.0.709, 710 | Statistical summaries | | not read | `doc-fab-statistics-arx-0709`, `doc-fab-statistics-arx-0710` |
 
 Related, in another fundo of the same archive: the intelligence service's (SNI) Belém report on the 1977 Pará investigation, Informação 1802/320/ABE/77 of 29 November 1977, filed as ACE 3252/83, fundo V8 (`doc-sni-1977-ovni-informe-belem`).
+
+### 4a. Dossiers read: ARX.0.0.60 to 177 (1969-1978)
+
+These 118 dossiers (304 PDF pages) were read through their OCR text layers, with unclear pages checked on the page image. One light report was made for each distinct occurrence in a Brazilian place (126 reports, source `brazil`), and 21 analyses record assessments quoted in the dossiers. Names of witnesses, officials and reporters are left out. Method and fields: `tools/brazil/README.md`.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 60-127 | One-page press cuttings from Rio de Janeiro and São Paulo papers, mostly April-June 1969, with some letters and notices that report no sighting. The same occurrence recurs across dossiers (Pavuna, Serra Dourada photographs, Lavras, Saramenha, Três Rios, Teresina). Dates are often the printing date; event dates were inferred from "ontem" and similar. |
+| 128-156 | Reports of 1970-74 forwarded through the Air Zones and the Air Staff's intelligence sections (CONFIDENCIAL or RESERVADO stamps on several): Vicente Dutra (RS) explosion, Recife and Olinda, a Campinas-area night with an Air Force patrol and an airline crew, Votorantim, Belo Horizonte, a Pelotas compilation; a size-estimation manual page (0135) and a 42-page symposium and press compilation (0155). |
+| 157-177 | 1958-78 papers: Trindade Island photographs and Navy statements (0161), Capão do Leão group report (0159), Vitória (0170), Brasília ACC and Recife tower entries (0176, 0177), and reprinted foreign cases (US missile-field logs, Valentich 1978, others) that have no report here because they are not Brazilian occurrences. |
+
+Where the dossiers quote an assessment (a police list of possibilities, a Navy remark on the photographs, a ministry source, an Army intelligence informe that excluded an aircraft, a press presumption), it is an attributed analysis next to the report and not a finding about it. Radar appears in the Brasília air-traffic control entry of December 1978 (0176), where radar was used and the dossier records no effective contact. Source mix of this range: official (police, Air Zone and intelligence forwarding papers), press (cuttings), UFO-research (the 1975 symposium compilation, a size-estimation manual); skeptic: none in these dossiers.
 
 ## 5. Cases linked so far
 
