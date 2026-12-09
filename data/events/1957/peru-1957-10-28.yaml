@@ -1,24 +1,118 @@
 id: evt-peru-1957-10-28
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Peru, 28 October 1957 (air intelligence report)
+title: 'Peru, 28 October to 12 November 1957: an aqua sphere at Andahuaylas and a balloon-like object near Cajamarca (air
+  attache report)'
 category: uap
 period:
-  start:
-    as_written: 10/28/57
-    value: '1957-10-28'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d200
-description: 'An air intelligence report; the catalog says: "This AIIR documents two reported observations of unidentified
-  flying objects (UFOs) in Peru." Place: Peru. Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 1957-10-28T18:05-05:00
+  end: '1957-11-12'
+description: 'The Air Attache''s office in Lima reported two separate sightings in one form: an aqua-coloured spherical object
+  seen falling near Andahuaylas at about 6:05 p.m. on 28 October 1957, and a balloon-like object seen from a hacienda near
+  Cajamarca on 11 and 12 November. Released as IR-350-57 in the Department of War''s 2026 PURSUE release. The weather observer''s
+  tracking of the Cajamarca object is compiled separately.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d200
-members: {}
+members:
+  reports:
+    - rpt-1957-10-28-andahuaylas-aqua-sphere
+    - rpt-1957-11-12-sunchubamba-balloon-like-object
+  documents:
+    - doc-pursue-dow-uap-d200
+    - doc-gross-1957-oct-nov-supplemental-notes-2
+  people:
+    - person:harry-w-deffebach
+    - person:vergil-n-nestor
+    - witness:peru-1957-andahuaylas-inspector
+    - witness:peru-1957-us-mining-employee
+    - group:peru-1957-sunchubamba-others
+  analyses:
+    - ana-oaira-lima-1957-11-14-sputnik-rash-of-sightings
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
+region: Andahuaylas and Cajamarca areas, Peru
+write_up: docs/events/peru-1957-10-28.md
+timeline:
+  - when: 28 Oct 1957, about 6:05 p.m.
+    start: 1957-10-28T18:05-05:00
+    what: A luminous aqua sphere is seen to fall near Andahuaylas.
+    records:
+      - rpt-1957-10-28-andahuaylas-aqua-sphere
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+  - when: 29 Oct 1957
+    start: '1957-10-29'
+    what: The Inspector of Indian Affairs telegraphs the Minister of Work and Indian Affairs in Lima; the search has found
+      nothing.
+    records:
+      - rpt-1957-10-28-andahuaylas-aqua-sphere
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+  - when: 30 Oct 1957 (distribution record date stamp, as read)
+    start: '1957-10-30'
+    what: A distribution-record date stamp reads 30 Oct 1957, earlier than the report; likely a misread or later-added stamp.
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+  - when: 11-12 Nov 1957
+    start: '1957-11-11'
+    what: A guest at a hacienda at Sunchubamba sees a hazy balloon-like object.
+    records:
+      - rpt-1957-11-12-sunchubamba-balloon-like-object
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+  - when: 14 Nov 1957
+    start: '1957-11-14'
+    what: Capt Deffebach writes IR-350-57; the comment notes a rash of sightings since the Sputniks.
+    records:
+      - ana-oaira-lima-1957-11-14-sputnik-rash-of-sightings
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: Released in PURSUE release 8.
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+conflicts: []
+open_questions:
+  - id: oq-peru-andahuaylas
+    question: Was anything found at Talavera? The only record is the telegram and a later UFOScans classification (not read)
+      of probable meteor.
+    records:
+      - rpt-1957-10-28-andahuaylas-aqua-sphere
+  - id: oq-peru-same-object
+    question: Is the object at Sunchubamba the one the weather observer tracked on 26-29 October and 7-8 November (IR-364-57,
+      evt-peru-1957-11-08)? Both documents mention Sunchubamba, the same hacienda owner and weather station; the files do
+      not state that they are the same.
+    records:
+      - rpt-1957-11-12-sunchubamba-balloon-like-object
+  - id: oq-peru-press
+    question: Did Lima or provincial papers report either sighting in 1957? Not located; needs a Peruvian newspaper archive.
+    records:
+      - rpt-1957-10-28-andahuaylas-aqua-sphere
+claims_ledger:
+  - claim: A luminous aqua sphere fell near Andahuaylas on 28 October 1957.
+    status_as_written: A quoted official telegram relayed in an attache's report; no object found.
+    refs:
+      - doc-pursue-dow-uap-d200
+  - claim: A balloon-like object, very bright at night, was visible near Cajamarca for about two weeks.
+    status_as_written: Second-hand, from a US citizen guest at a hacienda; the tracking said to have been done by a weather-station
+      operator is not given in this file.
+    refs:
+      - doc-pursue-dow-uap-d200
+narrative_drift:
+  - topic: Scope
+    earliest: '1957 form: two different sightings, a falling sphere and a balloon-like object'
+    later: '2026 catalog: ''two reported observations'' in Peru; third-party English coverage of the release names only a
+      green sphere'
+    refs:
+      - doc-pursue-dow-uap-d200
+      - col-pursue
