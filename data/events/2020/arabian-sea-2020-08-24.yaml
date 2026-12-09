@@ -1,24 +1,106 @@
 id: evt-arabian-sea-2020-08-24
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Sea, 24 August 2020 (range fouler report)
+record_status: in_progress
+title: Arabian Sea, 24 August 2020 (range fouler form, three small air contacts, D056)
 category: uap
+region: North Arabian Sea
+description: 'A one-page Range Fouler Debrief Form dated 24 August 2020 at 00:04:30 Z, at night, from a pilot on a routine
+  operation in the North Arabian Sea, says one possible unidentified small air contact was tracked until it went behind
+  a cloud, and when contact was regained two more were seen due east of it; all three appeared to keep their relative
+  course, speed and altitude on a westerly heading. There was no electronic-support, radar or IFF track, distance and
+  speed were unknown, and no interaction took place. The Department''s catalog adds that the reporter described the
+  contacts as having "wings/airframe" structure; that could not be checked on the form as read. The form was stamped
+  for release on 27 March 2026 and published in the first PURSUE release on 8 May 2026. No press, skeptic or
+  case-specific investigator account was found.'
 period:
-  start:
-    as_written: 8/24/20
-    value: '2020-08-24'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d056
-description: 'A range fouler report; the catalog says: "These reports contain a narrative description of the observer’s
-  experiences." Place: Arabian Sea. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled
-  yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2020-08-24'
+  end: '2020-08-24'
+write_up: docs/events/arabian-sea-2020-08-24.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d056
-members: {}
+members:
+  reports:
+    - rpt-2020-08-24-arabian-sea-three-small-air-contacts
+  documents:
+    - doc-pursue-dow-uap-d056
+    - doc-uapatlas-2026-d56-file-page
+    - doc-filingcabinet-2026-arabian-gulf-pattern
+    - doc-thenational-2026-05-08-uae-waters-files
+  analyses:
+    - ana-filingcabinet-2026-arabian-gulf-pattern
+    - ana-thenational-2026-05-08-middle-east-files-reading
+    - ana-dow-2026-pursue-caveats
+timeline:
+  - when: 24 August 2020, 00:04:30 Z
+    start: '2020-08-24T00:04:30Z'
+    what: Time of detection on the form (night). A pilot on a routine operation in the North Arabian Sea sees one possible unidentified small air contact, tracks it until it goes behind a cloud, and on regaining contact sees two more due east of it.
+    records:
+      - rpt-2020-08-24-arabian-sea-three-small-air-contacts
+    sources:
+      - ref: doc-pursue-dow-uap-d056
+        strength: verified_ocr_or_transcription
+  - when: 27 March 2026
+    start: '2026-03-27'
+    what: The form carries a USCENTCOM release stamp (MDR 26-0038 to 26-0046) with the Chief of Staff's declassification line and "Approved for Release to AARO".
+    sources:
+      - ref: doc-pursue-dow-uap-d056
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: D056 is published in the first PURSUE release, with a catalog description that mentions "wings/airframe" structure; an independent catalogue page repeats that description. The same day The National reports on Middle East files without naming it.
+    records:
+      - ana-thenational-2026-05-08-middle-east-files-reading
+    sources:
+      - ref: doc-pursue-dow-uap-d056
+        strength: verified_primary
+      - ref: doc-uapatlas-2026-d56-file-page
+        strength: secondary_only
+      - ref: doc-thenational-2026-05-08-uae-waters-files
+        strength: secondary_only
+conflicts: []
+open_questions:
+  - id: oq-0824-airframe
+    question: Does the form's wings/airframe box carry a mark? The Department's catalog says the reporter described a "wings/airframe" structure, but the check boxes are not legible in the text layer and the narrative says distance was unknown.
+    records:
+      - rpt-2020-08-24-arabian-sea-three-small-air-contacts
+  - id: oq-0824-observation-mode
+    question: Were the contacts seen by eye or on a sensor? The narrative gives negative electronic support, radar and IFF tracks but does not say how they were seen.
+    records:
+      - rpt-2020-08-24-arabian-sea-three-small-air-contacts
+  - id: oq-0824-position
+    question: Where were they? The latitude and longitude fields are partly redacted and garbled; only the North Arabian Sea is stated.
+    records:
+      - rpt-2020-08-24-arabian-sea-three-small-air-contacts
+claims_ledger:
+  - claim: Three possible unidentified small air contacts were seen over the North Arabian Sea, holding their relative course, speed and altitude.
+    status_as_written: The pilot's account on the form; the catalog restates it without the word "possible"
+    refs:
+      - doc-pursue-dow-uap-d056
+  - claim: The contacts had "wings/airframe" structure.
+    status_as_written: The Department's catalog, repeated by an independent catalogue page; not read on the form
+    refs:
+      - doc-pursue-dow-uap-d056
+      - doc-uapatlas-2026-d56-file-page
+  - claim: The form belongs to a repeated, concentrated 2020 Gulf cluster in which something was present.
+    status_as_written: An AI-agent-authored blog paper lists the form in its cluster; the form itself draws none
+    refs:
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+narrative_drift:
+  - topic: Strength of identification
+    earliest: '"3x possible unidentified small air contacts", "Negative ES, radar track, and IFF track" (the form, August 2020)'
+    later: 'three "unidentified small air contacts" (catalog, 8 May 2026); "unidentified small air contacts" (independent catalogue, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d056
+      - doc-uapatlas-2026-d56-file-page
+  - topic: Structure of the contacts
+    earliest: 'Narrative on the form: distance and speed unknown, "precise course ... unknown, but appeared to be on a westerly heading"'
+    later: 'Catalog: the reporter described "wings/airframe" structure and a westerly heading; the independent catalogue repeats this'
+    refs:
+      - doc-pursue-dow-uap-d056
+      - doc-uapatlas-2026-d56-file-page
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
