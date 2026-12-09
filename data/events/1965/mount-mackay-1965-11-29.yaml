@@ -1,23 +1,122 @@
 id: evt-mount-mackay-1965-11-29
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Mount Mackay, Tully, Queensland: night-time landing reported, 29 November 1965'
 category: uap
 period:
-  start:
-    as_written: night time landing ... on November 29th
-    value: '1965-11-29'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-chalker-1997-tully-saucer-nest
-description: 'Chalker (1997) mentions an apparent night-time landing on the slopes of Mount Mackay near Tully on 29 November
-  1965, among many 1965 sightings in the district. Not compiled yet: these details come only from the records that mention
-  it.'
+  start: '1965-11-29'
+  end: '1997'
+  note: From the night itself to Chalker's essay (c. 1997); the 1966 UFOIC table lies between.
+region: Mount Mackay, east of Tully, north Queensland, Australia
+write_up: docs/events/mount-mackay-1965-11-29.md
+description: UFOIC's table of 1965 Australian sightings (published November 1966) lists three Tully-area women who on 29 November
+  1965 watched two brilliant orange round lights over the slopes of Mount Mackay from about half a mile, one with a central
+  glow that gave off four to six flickering lights. Chalker (c. 1997), among 'a proliferation of sightings through 1965',
+  calls the night an apparent night-time landing on the slopes. The earlier entry does not say anything landed, and Chalker
+  gives no source. Nothing was found in the Department of Air's 1965 list, the press or any witness's own words, so this is
+  a short record of one table entry and one later clause.
 referenced_by:
   - doc-chalker-1997-tully-saucer-nest
-members: {}
+members:
+  reports:
+    - rpt-1965-11-29-mount-mackay-orange-lights
+  documents:
+    - doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+    - doc-chalker-1997-tully-saucer-nest
+    - doc-chalker-2017-07-tully-nest-revisited
+    - doc-naa-a703-580-1-1-pt5
+  people:
+    - group:mount-mackay-1965-11-29-watchers
+    - person:bill-chalker
+  analyses:
+    - ana-chalker-1997-mackay-apparent-landing
+timeline:
+  - when: Mon 29 Nov 1965, night
+    start: '1965-11-29'
+    what: Three women watch two brilliant orange round lights over the slopes of Mount Mackay, about half a mile away, one
+      with a central glow emitting four to six flickering lights (as listed by UFOIC in 1966; Chalker says 'night time').
+    records:
+      - rpt-1965-11-29-mount-mackay-orange-lights
+    sources:
+      - ref: doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+        strength: verified_ocr_or_transcription
+      - ref: doc-chalker-1997-tully-saucer-nest
+        strength: secondary_only
+  - when: Nov 1966
+    start: 1966-11
+    what: UFOIC's Australian Flying Saucer Review No. 9 prints the one-line entry (no. 55 of 60), beside two other Tully entries
+      of 23 October and 14 November 1965 with overlapping witnesses.
+    records:
+      - rpt-1965-11-29-mount-mackay-orange-lights
+    sources:
+      - ref: doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+        strength: verified_ocr_or_transcription
+  - when: c. 1997
+    start: '1997'
+    what: Chalker's Tully essay mentions 'an apparent night time landing on the slopes of Mount Mackay on November 29th' among
+      the 1965 sightings, and names a local witness as a prolific source.
+    records:
+      - rpt-1965-11-29-mount-mackay-orange-lights
+      - ana-chalker-1997-mackay-apparent-landing
+    sources:
+      - ref: doc-chalker-1997-tully-saucer-nest
+        strength: verified_primary
+conflicts:
+  - id: cf-mackay65-landing
+    record: rpt-1965-11-29-mount-mackay-orange-lights
+    field: details
+    status: open
+    description: Whether anything landed.
+    candidates:
+      - value: Two orange lights watched over the slopes from about half a mile; no landing is mentioned (UFOIC 1966)
+        refs:
+          - doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+      - value: An apparent night-time landing on the slopes (Chalker c. 1997)
+        refs:
+          - doc-chalker-1997-tully-saucer-nest
+    next_step: 'Lean: no landing in the earliest account read; Chalker''s clause may compress a fuller source. Next: the Queensland
+      Flying Saucer Research Bureau papers and the Tully witness''s own account.'
+open_questions:
+  - id: oq-mackay65-original
+    question: Where did UFOIC and Chalker get the item (the witnesses, the Queensland Flying Saucer Research Bureau, a Tully
+      paper)? Is one of the table's three witnesses the local witness Chalker names?
+    records:
+      - rpt-1965-11-29-mount-mackay-orange-lights
+    next_sources:
+      - doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+      - doc-chalker-1997-tully-saucer-nest
+  - id: oq-mackay65-press
+    question: Did the Townsville Daily Bulletin, Cairns Post or Innisfail Advocate print a report in late 1965?
+    records:
+      - rpt-1965-11-29-mount-mackay-orange-lights
+    next_sources: []
+  - id: oq-mackay65-official
+    question: Was it reported to the RAAF or the Department of Air? The department's 1965 summary list (OCR text searched,
+      not every page image) has no Tully or Mount Mackay entry; the Townsville file was not searched beyond the Machans Beach
+      pages.
+    records:
+      - rpt-1965-11-29-mount-mackay-orange-lights
+    next_sources:
+      - doc-naa-a703-580-1-1-pt5
+claims_ledger:
+  - claim: Two orange lights were watched over Mount Mackay on 29 November 1965.
+    status_as_written: UFOIC's 1966 table (three witnesses by initial); no first-hand wording found.
+    refs:
+      - doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+  - claim: There was an apparent landing on the slopes.
+    status_as_written: Chalker c. 1997, no source; not in the UFOIC entry.
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+narrative_drift:
+  - topic: What happened
+    earliest: Two brilliant orange round lights watched over the hill-slopes, one with flickering lights from a central glow
+      (UFOIC, Nov 1966)
+    later: An 'apparent night time landing on the slopes' (Chalker, c. 1997)
+    refs:
+      - doc-ufoic-1966-11-afsr-no9-australian-scene-1965
+      - doc-chalker-1997-tully-saucer-nest
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
