@@ -39,6 +39,7 @@ releases:
       - doc-fab-1957-freitas-guimaraes-case
       - doc-fab-1969-sioani-boletim-1
       - doc-fab-1969-sioani-boletim-arx-0059
+      - doc-sioani-1969-ibiuna-ci-038
       - doc-anoticia-1969-policiais-pavuna-discos
     highlights:
       - text: The oldest papers in the fundo, the 1952 Barra da Tijuca photographs and the Air Force's study of them.
@@ -46,9 +47,12 @@ releases:
           - doc-fab-1952-barra-da-tijuca-photographs
           - doc-fab-1952-barra-da-tijuca-technical-study
           - doc-an-2021-04-29-ovnis-no-arquivo-nacional
-      - text: The bulletins of SIOANI, the IV Air Zone's investigation system of 1969.
+      - text: The two bulletins of SIOANI, the IV Air Zone's investigation system of 1969 (March and August), and case
+          sheets for about 45 of its first 70 cases (ARX.0.0.13-57), one of them with a police statement.
         refs:
           - doc-fab-1969-sioani-boletim-1
+          - doc-fab-1969-sioani-boletim-arx-0059
+          - doc-sioani-1969-ibiuna-ci-038
           - doc-schramm-2016-fab-objetos-aereos
       - text: CBU called the transfer under 1% of what its Dossiê UFO Brasil asked for, and copies rather than originals.
         refs:
@@ -154,6 +158,52 @@ members:
     - doc-fab-1957-freitas-guimaraes-case
     - doc-fab-1969-sioani-boletim-1
     - doc-fab-1969-sioani-boletim-arx-0059
+    - doc-newchapel-1968-10-letter-brazil-embassy
+    - doc-sioani-1968-lins-ci-021
+    - doc-sioani-1968-10-02-lins-ci-009
+    - doc-sioani-1968-10-07-lins-ci-010
+    - doc-sioani-1968-08-28-lins-ci-005
+    - doc-sioani-1968-bauru-ci-003
+    - doc-sioani-1968-10-01-bauru-watchman
+    - doc-sioani-1968-08-25-lins-ci-006
+    - doc-sioani-1968-08-27-bauru-ci-007
+    - doc-sioani-1968-07-01-botucatu-ci-008
+    - doc-sioani-1968-10-12-lins-ci-011
+    - doc-sioani-1968-10-03-lins-ci-012
+    - doc-sioani-1968-10-06-lins-ci-013
+    - doc-sioani-1968-08-marilia-ci-023
+    - doc-sioani-1968-getulina-ci-020
+    - doc-sioani-1968-lins-ci-019
+    - doc-sioani-1968-jales-ci-024
+    - doc-sioani-1968-10-12-serra-negra-ci-036
+    - doc-sioani-1969-03-14-lins-ci-032
+    - doc-sioani-1969-lins-bauru-americana-ci-064-067
+    - doc-sioani-1969-03-16-lins-ci-031
+    - doc-sioani-1969-02-06-pirassununga-ci-023
+    - doc-sioani-1969-02-pirassununga-ci-037
+    - doc-sioani-1969-02-04-lins-ci-025
+    - doc-sioani-1969-07-02-tiete-ci-022
+    - doc-sioani-1969-01-26-lins-ci-026
+    - doc-sioani-1968-12-24-belo-horizonte-ci-030
+    - doc-sioani-1969-03-13-presidente-prudente-ci-033
+    - doc-sioani-1969-ibiuna-ci-038
+    - doc-sioani-1969-04-24-presidente-prudente-ci-039
+    - doc-sioani-1969-02-18-passa-tempo-ci-041
+    - doc-sioani-1969-05-13-botucatu-pilot-ci-042
+    - doc-sioani-1969-05-31-santa-cruz-ci-044
+    - doc-sioani-1969-06-06-niteroi-ci-045
+    - doc-sioani-1969-03-04-niteroi-ci-046
+    - doc-sioani-1969-02-19-nova-friburgo-ci-047
+    - doc-sioani-1969-05-rio-detectives-ci-048
+    - doc-sioani-1969-06-07-ibiuna-ci-050
+    - doc-sioani-1969-05-14-franco-da-rocha-ci-052
+    - doc-sioani-1969-franco-da-rocha-ci-053
+    - doc-sioani-1969-06-26-ibiuna-ci-054
+    - doc-sioani-1969-03-24-jau-ci-055
+    - doc-sioani-1969-06-13-olimpia-ci-057
+    - doc-sioani-1969-06-28-tiete-ci-058
+    - doc-sioani-1969-itu-ci-059
+    - doc-sioani-1969-02-19-belo-horizonte-ci-061
     - doc-anoticia-1969-policiais-pavuna-discos
     - doc-fab-1978-cindacta-i-casos
     - doc-fab-1979-registros-observacoes-ovni
@@ -197,6 +247,11 @@ members:
     - doc-sni-1977-ovni-informe-belem
   events:
     - evt-barra-da-tijuca-1952-05-07
+    - evt-lins-sioani-1968-1969
+    - evt-serra-negra-1968-10-12
+    - evt-bauru-watchman-1968-10-01
+    - evt-pirassununga-1969-02-06
+    - evt-ibiuna-sioani-1969
     - evt-operacao-prato-1977
     - evt-colares-1977
     - evt-brazil-official-ufo-night-1986
@@ -208,7 +263,10 @@ members:
     - ana-boaventura-2015-documents-missing
     - ana-almeida-2015-partial-releases
     - ana-santos-2021-fundo-incomplete-but-rich
+    - ana-sioani-1969-boletim2-final-considerations
   people:
+    - person:jose-vaz-da-silva
+    - person:gilberto-zani-de-melo
     - person:protasio-lopes-de-oliveira
     - person:jose-pessoa-cavalcanti-de-albuquerque
     - person:marcio-brisolla-jordao
@@ -405,20 +463,22 @@ conflicts:
   - id: cf-brazil-an-sioani-codes
     record: col-brazil-arquivo-nacional-ovni
     field: SIAN codes of the two SIOANI bulletins
-    description: A 2016 dissertation and the 2026 listing put the bulletins under different codes; the dossiers may
-      have been renumbered.
+    description: A 2016 dissertation and the 2026 listing put the bulletins under different codes. Reading both files
+      shows ARX.0.0.58 is the March 1969 first bulletin and ARX.0.0.59 the August 1969 second bulletin (44 pages, the
+      length the dissertation gives), so the contents match and only the numbers differ by one; whether the archive
+      renumbered or the dissertation miscopied is not established.
     status: open
     candidates:
       - value: First bulletin ARX.0.0.59, second ARX.0.0.60 (2016)
         refs:
           - doc-schramm-2016-fab-objetos-aereos
-      - value: First bulletin ARX.0.0.58; ARX.0.0.59 a bulletin dossier; ARX.0.0.60 a 1969 press cutting (2026)
+      - value: First bulletin ARX.0.0.58, second ARX.0.0.59; ARX.0.0.60 a 1969 press cutting (2026)
         refs:
           - doc-fab-1969-sioani-boletim-1
           - doc-fab-1969-sioani-boletim-arx-0059
           - doc-anoticia-1969-policiais-pavuna-discos
           - doc-arquivonacional-sian-arx-listing
-    next_step: Read ARX.0.0.59 to see whether it is the August 1969 second bulletin; treat codes cited before about
+    next_step: Check the dissertation's other ARX codes against the current listing; treat codes cited before about
       2020 with care.
   - id: cf-brazil-an-completeness
     record: col-brazil-arquivo-nacional-ovni
