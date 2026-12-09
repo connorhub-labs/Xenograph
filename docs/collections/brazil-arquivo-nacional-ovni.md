@@ -8,10 +8,10 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 82 | 47 verified, 25 located, 10 verified_ocr |
-| Events | 5 |  |
-| Analyses | 6 | 5 different authors |
-| People | 8 |  |
+| Documents | 128 | 95 verified, 24 located, 9 verified_ocr |
+| Events | 10 | 5 stubs, 5 compiled |
+| Analyses | 7 | 6 different authors |
+| People | 10 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
 | Timeline entries | 15 |  |
@@ -45,7 +45,7 @@ The grouping is ours, from the listing's titles and dates. Counts per range are 
 |---|---|---|---|
 | 1-2 | 1952 | Barra da Tijuca photographs, technical study and trajectory drawings | 2 |
 | 3-11 | 1954-68 | Early accounts (Varig crew, Araras, São Sebastião, Diamantina, São Paulo interior) | 9 |
-| 12-59 | 1968-69 | SIOANI: investigators' manual (12), witness files (13-57), bulletins (58, 59) | about 50 |
+| 12-59 | 1968-69 | SIOANI (all read on the image): a translated 1968 letter from an English observatory asking about Brazil's UFO policy (12); case sheets of 1968-69, usually two pages each, for about 45 of the system's first 70 cases, plus an 8-page Ibiúna file with a police statement (40) (13-57); the first and second bulletins, March and August 1969 (58, 59). See `top-sioani` | 48 |
 | 60-127 | 1969 | Press cuttings | about 75 |
 | 128-182 | 1970-78 | Police, Army and Air Force reports; civilian groups; 1975 symposium | about 55 |
 | 183-197 | 1977-79 | CINDACTA I case list (183), I COMAR register for Pará (184), Brasília and Gama detachment reports, covering letter and index (197) | about 15 |
@@ -81,11 +81,11 @@ Since Portaria 551/GC3 (9 August 2010), the Air Defence Command catalogues repor
 Nine folders of copies, 213 pages, sent by the Ministry of Defence to COREG (CBU's count): Barra da Tijuca 1952; a Varig captain's account and summary of 1954; Araras 1955; São Sebastião 1956; Duas Pontes (Diamantina) 1962; São Paulo accounts of 1968; accounts from São Paulo, Minas Gerais and Rio of 1969; the SIOANI bulletins; cuttings of April-June 1969. The ARX dossiers listed here match those folders by subject and date; that match is ours, not the archive's.
 
 - The oldest papers in the fundo, the 1952 Barra da Tijuca photographs and the Air Force's study of them. (`doc-fab-1952-barra-da-tijuca-photographs`, `doc-fab-1952-barra-da-tijuca-technical-study`, `doc-an-2021-04-29-ovnis-no-arquivo-nacional`)
-- The bulletins of SIOANI, the IV Air Zone's investigation system of 1969. (`doc-fab-1969-sioani-boletim-1`, `doc-schramm-2016-fab-objetos-aereos`)
+- The two bulletins of SIOANI, the IV Air Zone's investigation system of 1969 (March and August), and case sheets for about 45 of its first 70 cases (ARX.0.0.13-57), one of them with a police statement. (`doc-fab-1969-sioani-boletim-1`, `doc-fab-1969-sioani-boletim-arx-0059`, `doc-sioani-1969-ibiuna-ci-038`, `doc-schramm-2016-fab-objetos-aereos`)
 - CBU called the transfer under 1% of what its Dossiê UFO Brasil asked for, and copies rather than originals. (`doc-revistaufo-2008-documentos-disponiveis-coreg`, `ana-ramalho-2008-first-transfer-incomplete`)
 
-- **Records listed (files and documents about the release):** 6 (3 located, 3 verified_ocr)
-- **Events with files in this release (1):** `evt-barra-da-tijuca-1952-05-07`
+- **Records listed (files and documents about the release):** 7 (3 verified, 2 located, 2 verified_ocr)
+- **Events with files in this release (5):** `evt-barra-da-tijuca-1952-05-07`, `evt-lins-sioani-1968-1969`, `evt-bauru-watchman-1968-10-01`, `evt-pirassununga-1969-02-06`, `evt-ibiuna-sioani-1969`
 - **Coverage:** `doc-revistaufo-2008-documentos-disponiveis-coreg`
 
 ### T2008-12: Second transfer (December 2008), 2008-12
@@ -149,7 +149,10 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|---|---|
 | ARX.0.0.1, 2 | Barra da Tijuca photographs; technical study | 1952 | not read | `doc-fab-1952-barra-da-tijuca-photographs`, `doc-fab-1952-barra-da-tijuca-technical-study` |
 | ARX.0.0.6 | Note on João de Freitas Guimarães's 1957 television account | undated | text layer | `doc-fab-1957-freitas-guimaraes-case` |
-| ARX.0.0.58, 59 | SIOANI bulletins | 1969 | 58 in part | `doc-fab-1969-sioani-boletim-1`, `doc-fab-1969-sioani-boletim-arx-0059` |
+| ARX.0.0.12 | Newchapel Observatory letter to the Brazilian Embassy in London (translation) | Oct 1968 | all 5 pages on image | `doc-newchapel-1968-10-letter-brazil-embassy` |
+| ARX.0.0.13-57 | SIOANI case sheets, CI-001 to CI-070 (about 45 cases); one record each (`doc-sioani-...`) | Jul 1968-Jul 1969 | all on image | see `top-sioani` |
+| ARX.0.0.40 | SIOANI Ibiúna file: case sheet, cutting, nucleus letter, police letter and statement | Mar-May 1969 | all 8 pages on image | `doc-sioani-1969-ibiuna-ci-038` |
+| ARX.0.0.58, 59 | SIOANI first and second bulletins (20 and 44 pages) | Mar and Aug 1969 | all pages on image | `doc-fab-1969-sioani-boletim-1`, `doc-fab-1969-sioani-boletim-arx-0059` |
 | ARX.0.0.183 | CINDACTA I case list, May 1977-Aug 1978 | 1978 | not read | `doc-fab-1978-cindacta-i-casos` |
 | ARX.0.0.184 | I COMAR register of observations, Nºs 001 to 130 (160 pages) | 2 Sep 1977-28 Nov 1978 | cover on image, part 1 in text | `doc-fab-1979-registros-observacoes-ovni` |
 | ARX.0.0.197 | Covering letter sending the register to the Air Staff (130 records, 159 sheets) and an index of 1969-76 papers | 14 Feb 1979 | p. 1 on image | `doc-icomar-1979-02-14-remessa-registros` |
@@ -182,6 +185,7 @@ Related, in another fundo of the same archive: the intelligence service's (SNI) 
 ## 5. Cases linked so far
 
 - `evt-barra-da-tijuca-1952-05-07`: ARX.0.0.1-2.
+- SIOANI cases (stubs, from ARX.0.0.13-59; the hub is `top-sioani`): `evt-lins-sioani-1968-1969`, `evt-serra-negra-1968-10-12`, `evt-bauru-watchman-1968-10-01`, `evt-pirassununga-1969-02-06`, `evt-ibiuna-sioani-1969`.
 - `evt-operacao-prato-1977` and `evt-colares-1977`: the I COMAR register and its covering letter, the 1997-98 letters, and the SNI report in fundo V8.
 - `evt-brazil-official-ufo-night-1986`: the Air Defence Command report, the operations centre's chronology and working papers, the Anápolis reports, the pilots' accounts, the 1986 press cuttings and UFO society bulletin kept with them, and the cassettes (which of them hold the night is not established).
 - `evt-varginha-1996`: three press-cutting dossiers. EBC counted seven Varginha items.
@@ -195,12 +199,13 @@ Each is attributed; none is ranked.
 - The CBU called the first transfer a small set of copies (`ana-ramalho-2008-first-transfer-incomplete`). In 2010 it described releases by decade but said the Prato film and photographs were still held back (`ana-ramalho-2010-releases-by-decade`).
 - An anthropologist found that each partial release fed the demand for the next. He found no Prato film in the archive in 2012 (`ana-almeida-2015-partial-releases`).
 - The archive's own historian called the fundo visibly incomplete and scattered, but rich (`ana-santos-2021-fundo-incomplete-but-rich`).
+- SIOANI's own second bulletin (1969) says some cases were accepted, others looked like inventions or illness, and nothing was discarded (`ana-sioani-1969-boletim2-final-considerations`).
 
 ## 7. Conflicts
 
 - `cf-brazil-an-dossie-date`: the Dossiê UFO Brasil was filed on 26 April or 26 December 2007.
 - `cf-brazil-an-pages-2010`: the 2010 page totals given are over 4,000, about 3,000 and 630.
-- `cf-brazil-an-sioani-codes`: the bulletins are ARX.0.0.59-60 in a 2016 thesis and 58-59 in the 2026 listing, where 60 is a press cutting.
+- `cf-brazil-an-sioani-codes`: the bulletins are ARX.0.0.59-60 in a 2016 thesis and 58-59 in the 2026 listing, where 60 is a press cutting. Both files have now been read: 58 is the March bulletin and 59 the August one, so only the numbering differs.
 - `cf-brazil-an-completeness`: the Air Force says the transfer is complete; others name papers that are not there.
 
 ## 8. Open questions

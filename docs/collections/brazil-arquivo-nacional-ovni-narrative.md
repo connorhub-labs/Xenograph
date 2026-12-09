@@ -86,7 +86,7 @@ The CBU leader Almeida quotes said the Air Force gave 130 pages and 126 photogra
 
 **Completeness.** The Air Force's 2015 statement and its critics are set side by side in `cf-brazil-an-completeness`. Nothing here decides between them.
 
-The fundo's numbering is also not fixed. Schramm cited the two SIOANI bulletins as ARX.0.0.59 and 60 in 2016. In the 2026 listing the first bulletin is ARX.0.0.58 and ARX.0.0.60 is a 1969 press cutting (`cf-brazil-an-sioani-codes`). Codes cited before about 2020 should be checked against the current listing.
+The fundo's numbering is also not fixed. Schramm cited the two SIOANI bulletins as ARX.0.0.59 and 60 in 2016. In the 2026 listing the first bulletin is ARX.0.0.58, the second is ARX.0.0.59 (both read in full) and ARX.0.0.60 is a 1969 press cutting (`cf-brazil-an-sioani-codes`). Codes cited before about 2020 should be checked against the current listing.
 
 ## 6. What changed between first report and retelling
 
