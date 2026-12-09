@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 27 | 23 located, 3 verified_ocr, 1 secondary_only |
+| Documents | 31 | 27 located, 3 verified_ocr, 1 secondary_only |
 | Events | 33 | 23 stubs, 10 compiled |
-| Analyses | 4238 | 1 different authors |
-| Reports | 4896 |  |
+| Analyses | 4513 | 1 different authors |
+| Reports | 5248 |  |
 | Conflicts | 0 |  |
 | Open questions | 4 |  |
 | Timeline entries | 0 |  |
@@ -46,6 +46,45 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 Source mix for this collection so far: official (the listing, NARA's index, the fact sheet) and one secondary
 compilation (Gross). The UFO-research side (NICAP, APRO, CUFOS catalogues, Brad Sparks's catalogue of Blue Book
 unknowns) and the skeptic literature are not yet linked case by case; they come in when a case is promoted to an event.
+
+## 1949
+
+- **Entries.** The listing has 346 case entries for 1949 (PDF pp. 10-23, January to December) and, besides them, 5
+  "additional reported sightings (not cases)": the two January lines (a fireball schedule and a newspaper clipping, one
+  file number between them in NARA's copy) and three in June. NARA's copy also has two handwritten not-case lines that
+  the clean scan lacks (Las Cruces, 20 August, and Hollywood, November, marked "INFO"); they are added from that copy
+  alone. In all, 352 light reports and 275 evaluation analyses. The 71 case entries with no evaluation are mostly those
+  marked "no cards" (58) or "case missing" (6).
+- **Coverage.** The Air Force's yearly count for 1949 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 186 reports and 22
+  unidentified. The listing has more case entries than that count (346, or 186% of it), so for this year the count and
+  the listing do not measure the same thing; the difference is not explained here (`oq-bb-listing-vs-official-count`
+  covers the same question for 1952). The file numbers run from 272 to 618 on rolls 4-7.
+- **Evaluations as written** (case entries): astronomical 86, aircraft 65, "Other (...)" 49, balloon 31, insufficient
+  data 20, unidentified 13, two numbered evaluations 10, "probable" other 1, none 71.
+- **Unidentified.** 13 entries are evaluated "unidentified", nine fewer than the fact sheet's 22. Eleven are on the Gross
+  list of cases left unexplained; the other two (Dillon, Montana, 3 April, marked "case missing", and Merced,
+  California, 4 April) are not. The Gross list has 11 entries for the year, so it is no check on the other nine of the
+  22.
+- **File numbers.** 343 reports carry a Blue Book file number. 74 were read in NARA's margin and agree with a count
+  between two numbered cases on the Gross list, 18 rest on that count alone, and 251 on the margin reading alone (they
+  may be off by one entry). On NARA's page for 20-30 April the margin is cut off at the page edge and only the first two
+  digits show, so those 16 numbers (352-367) are counted from the neighbouring pages and two Gross numbers. The
+  unnumbered NARA lines are left without one.
+- **Days.** NARA's copy has no date column on its September page and several days in June are blotted, so only the clean
+  scan gives them; three smudged days in the scan are taken from NARA's copy and the records say so.
+- **Privacy.** Names in the observer column were not transcribed; 247 records say "a named private observer".
+
+Entries that match existing stubs, with the evaluation in the listing: Arroyo (typed "Arrey"), New Mexico, 24 April,
+unidentified (`evt-arrey-new-mexico-1949-04-24`); Catalina Island, 28 April, insufficient data
+(`evt-catalina-island-1949-04-28`); Glendale, California, 17 June, aircraft (`evt-california-1949-06-17`, matched by date
+and state only); Las Cruces, 20 August, a not-case line with no evaluation (`evt-las-cruces-new-mexico-1949-08-20`). The
+Longview, Washington stub is dated 8 July; the listing has Longview on 3 July (balloon), so the two are not linked.
+
+Entries without an event that stand out: unidentified entries at Killeen Base, Camp Hood, Texas
+(17-18 March) and Fort Bliss (5 May); two unidentified entries at Tucson on 28 April and 9 May; Southern Oregon,
+27 May, and Mount Hood, Oregon, 30 July, unidentified; Mountain Home, Idaho, 24 July, unidentified; Moses Lake AFB, 21
+May, with radar and visual lines both "aircraft"; Delta, California, 4 April, a physical specimen evaluated as a
+ballast ring from a balloon; and Lebec, California, 5 September, with photographs and two numbered evaluations.
 
 ## 1952
 
