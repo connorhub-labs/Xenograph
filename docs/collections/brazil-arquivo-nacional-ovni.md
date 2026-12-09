@@ -8,9 +8,10 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 128 | 95 verified, 24 located, 9 verified_ocr |
+| Documents | 368 | 249 verified_ocr, 95 verified, 24 located |
 | Events | 10 | 5 stubs, 5 compiled |
-| Analyses | 7 | 6 different authors |
+| Analyses | 48 | 37 different authors |
+| Reports | 318 |  |
 | People | 10 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
@@ -181,6 +182,50 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | ARX.0.0.709, 710 | Statistical summaries | | not read | `doc-fab-statistics-arx-0709`, `doc-fab-statistics-arx-0710` |
 
 Related, in another fundo of the same archive: the intelligence service's (SNI) Belém report on the 1977 Pará investigation, Informação 1802/320/ABE/77 of 29 November 1977, filed as ACE 3252/83, fundo V8 (`doc-sni-1977-ovni-informe-belem`).
+
+### 4a. Dossiers read: ARX.0.0.60 to 177 (1969-1978)
+
+These 118 dossiers (304 PDF pages) were read through their OCR text layers, with unclear pages checked on the page image. One light report was made for each distinct occurrence in a Brazilian place (126 reports, source `brazil`), and 21 analyses record assessments quoted in the dossiers. Names of witnesses, officials and reporters are left out. Method and fields: `tools/brazil/README.md`.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 60-127 | One-page press cuttings from Rio de Janeiro and São Paulo papers, mostly April-June 1969, with some letters and notices that report no sighting. The same occurrence recurs across dossiers (Pavuna, Serra Dourada photographs, Lavras, Saramenha, Três Rios, Teresina). Dates are often the printing date; event dates were inferred from "ontem" and similar. |
+| 128-156 | Reports of 1970-74 forwarded through the Air Zones and the Air Staff's intelligence sections (CONFIDENCIAL or RESERVADO stamps on several): Vicente Dutra (RS) explosion, Recife and Olinda, a Campinas-area night with an Air Force patrol and an airline crew, Votorantim, Belo Horizonte, a Pelotas compilation; a size-estimation manual page (0135) and a 42-page symposium and press compilation (0155). |
+| 157-177 | 1958-78 papers: Trindade Island photographs and Navy statements (0161), Capão do Leão group report (0159), Vitória (0170), Brasília ACC and Recife tower entries (0176, 0177), and reprinted foreign cases (US missile-field logs, Valentich 1978, others) that have no report here because they are not Brazilian occurrences. |
+
+Where the dossiers quote an assessment (a police list of possibilities, a Navy remark on the photographs, a ministry source, an Army intelligence informe that excluded an aircraft, a press presumption), it is an attributed analysis next to the report and not a finding about it. Radar appears in the Brasília air-traffic control entry of December 1978 (0176), where radar was used and the dossier records no effective contact. Source mix of this range: official (police, Air Zone and intelligence forwarding papers), press (cuttings), UFO-research (the 1975 symposium compilation, a size-estimation manual); skeptic: none in these dossiers.
+
+### 4b. Dossiers read: ARX.0.0.178-182, 185-195, 197 and 264-280 (1974-1989)
+
+These 34 dossiers (306 PDF pages) were read through their OCR text layers, with unclear and handwritten pages checked on the page image. Dossiers 183 and 184 (the Pará register) and 196 (no scan on the file server, HTTP 404) are not in this range; 245-263 were read as part of the 1986 night. Same method and privacy rules as 4a: one light report per distinct occurrence in Brazil, names left out. Records: 96 reports, 15 analyses (attributed quotations from the dossiers), 34 documents.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 178, 191, 195 | Rio Grande do Norte press cuttings of December 1978 and 1979 (Acari, Macaíba, a rural area near the launch centre), with a regional command's covering letters; a ground-damage story near Anápolis (July 1979) and a "disco voador" cutting from the São José do Rio Preto area are kept as press items. The same Acari and Macaíba stories sit in two dossiers; one report each. |
+| 179, 180 | A 41-page photography manual by a civilian research group (179) and an exchange of 1978-79 between the air attaché in Washington and a US encyclopedia author, with the Air Force's typed questionnaire answers and a list of civilian research groups (180). No sightings; the answers say reports rose after July 1978. |
+| 181, 182 | A V COMAR letter with an amateur-radio log extract and a Porto Alegre cutting (a car followed on 15 Oct 1978); an IV COMAR investigation report on two stacked disc-like parts seen by a boy and a police sergeant, with the date in conflict inside the dossier (3 July 1978 in the report, 16-17 September in the interview and drawing). |
+| 185-190 | Papers on the Gama (DF) night of 20 June 1978 (guard statements, the Sixth COMAR report of 17 Oct 1978, CINDACTA covering letter), an airline crew's light on 6 Dec 1978, another crew's light on 8 Sep 1978, a Paracatu-area light on 23 Aug 1978 and the Broa reservoir (SP) case of Oct 1978. |
+| 192-194 | Two magazine analyses of the Wellington-Blenheim (New Zealand) film of 31 Dec 1978: foreign, so no report; and a 1979 letter on an object seen over Brasília. |
+| 197 | The covering letter of 14 Feb 1979 sending the I COMAR register (130 records, 159 sheets) and an index of 1969-76 papers. Not a sighting. |
+| 264-279 | 1987-89 questionnaires and reports on the standard form: Nova Viçosa, Guarulhos (with the observer's remark about radar), two pilots' lights on 3 Oct 1988, Brasília and Salvador (March-April 1989), a Campinas-area pilot's round light (30 May 1989), a Uruguayan radar query (foreign), and a reprinted summary of the 1977 Pará cases (271). 267, 268 and 279 are the 1989 Minister's Aviso, its forwarding and the air-traffic directive already listed above. |
+| 280 | The UFO-magazine anthology of Air Force documents: the 1969 SIOANI doctrine (pp. 4-17), bulletin presentations and 69 case summaries from the 1968-69 bulletins (pp. 24-53, mostly São Paulo interior), and 1984 replies about the unit's history. The cases overlap the witness files read under 12-59. |
+
+Assessments quoted in these dossiers (a regional command's remark that it made no investigation, a civilian group's size estimates, a police doubt that appears in a cutting) are attributed analyses beside the reports. Radar appears in the Guarulhos form (1987), in the 1989 Campinas-area letter (unknown radar targets) and in the Gama papers (Air Defence radars registered nothing, in partly legible text). Source mix of this range: official (regional command and CINDACTA papers, standard forms), press (Natal and Porto Alegre cuttings), UFO-research (the 179 manual, the 193 magazine analysis, the 280 anthology); skeptic: none in these dossiers.
+
+### 4c. Dossiers read: ARX.0.0.281-369 (1990-1994)
+
+These 89 dossiers (301 PDF pages) are the first stretch of the standard-questionnaire period. The OCR layer drops most handwriting, so every filled-in form was read on the page image; the 46-page study of the Papuda night (333) was read from the OCR text only. Same privacy rules as 4a: one light report per distinct occurrence in Brazil (96 reports, source `brazil`), names, addresses and telephone numbers left out. Eight analyses record assessments quoted in the dossiers. Most dossiers are two pages: the Air Force's "Anexo III" OVNI questionnaire (form NPA/57/SCO), often with a reception stamp and a covering line from the unit that took the call. Many forms are partly blank, and a date, place or time is often missing; where a date was taken from the reception stamp the report says so.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 281, 290, 293, 295, 296, 328, 337 | Letters, no sighting: an airline's reply of 14 Feb 1990 to the Air Force's request for crew reports (281); correspondence with a São Paulo researcher who wanted official information and an exchange of case files (290, 293, 295, 296, 328); the General Air Command's January 1993 reply to a university study group (337, with an index of five reporters). |
+| 282-289, 291-292, 294, 297-303 | 1990 forms and letters from civilians and airline crews: an airline pilot's silver object keeping pace on the Pará de Minas-Brasília route (282), Brasília lights (283, 284, 299, 303), Curitiba (285, 297), Vilhena in Rondônia (286), a Rio approach controller's radar plot with a technical-fault remark (289), a photograph from a São Paulo window with a preliminary Air Force opinion (300). |
+| 304-321 | The Brasília cluster of April 1991: the Papuda prison area on the night of 11 April (press account 304; military police form 305, 312), Gama approach radar contacts of 17-18 April (306, 308), a fighter pilots' log entry (308-2), several lights seen in the sky the same week (307, 309, 311), a São Roque radar form with a video (314), and the Air Force's weather-balloon reply of 3 June 1991 to the 11 April forms (312). 313, 318 and 320 are the balloon correspondence. |
+| 322 | A 37-page UFO magazine (1991) that reprints a 1977 report on the Pará cases. Listed as one document only: the dated Pará entries belong with the Operação Prato records and were not made into separate reports here. |
+| 323-332, 334-369 | 1992-94 questionnaires, mostly from Curitiba, Brasília, São Paulo and Rio de Janeiro: lights, spheres and discs seen by civilians, a few by pilots and air-force men; two questionnaires by one observer that disagree on shape and duration (359); a Pompeu (MG) night; a Curitiba sighting with a photograph (356); a set of four 1984 Brasília-area forms filed together (354). |
+| 333 | A 46-page university study group's report on the 11 April 1991 Papuda night, with police, prison-staff and radar accounts and the Air Force's weather-balloon answer, plus five earlier lights reported by prison staff (1985, 1988, 1990, 1991). |
+
+Assessments quoted here are attributed analyses beside the reports: the Air Force's preliminary remark that the São Paulo photograph appeared to show a condensation trail (300), its reply that a weather balloon was launched at the stated time and place (312, 333), a Rio control remark about radar plots caused by technical problems (289) and a NuCOMDABRA reply with no assessment (297). Radar appears in 289, 306, 308, 312 (log), 314 and 333. Source mix of this range: official (the Air Force's own forms, radar logs and replies), UFO-research (a university study group's report and two magazine items), press (a Brasília newspaper account in 304); skeptic: none apart from the Air Force's balloon reply; the Papuda night is thin on witnesses' own accounts beyond the police and prison staff.
 
 ## 5. Cases linked so far
 
