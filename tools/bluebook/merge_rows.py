@@ -154,7 +154,7 @@ def main():
             a["file_no_final"], a["file_no_basis"] = c, "counted_and_read"
         elif c:
             a["file_no_final"], a["file_no_basis"] = c, "counted"
-        elif a.get("file_no") and re.fullmatch(r"\d{3,5}", a["file_no"]):
+        elif a.get("file_no") and re.fullmatch(r"\d{1,5}", a["file_no"]):
             a["file_no_final"], a["file_no_basis"] = a["file_no"], "read_only"
     report.append(f"Gross anchors: {len(anchors)}; consistent anchor pairs: {consistent} of {max(len(anchors) - 1, 0)}; "
                   f"counted numbers: {sum(1 for a in case_rows if a.get('file_no_counted'))}; "

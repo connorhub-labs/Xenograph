@@ -11,7 +11,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 rows = [{k: (v or "") for k, v in r.items() if k} for r in csv.DictReader(
     open(sys.argv[1], encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\")]
-ok = [r for r in rows if re.fullmatch(r"\d{3,5}", r["file_no"])]
+ok = [r for r in rows if re.fullmatch(r"\d{1,5}", r["file_no"])]
 print("rows", len(rows), "case rows", sum(r["section"] == "case" for r in rows))
 print("confirmed file_no", len(ok), "(case rows:", sum(r["section"] == "case" for r in ok), ") unconfirmed",
       sum(1 for r in rows if r.get("file_no_unconfirmed")), "not aligned", sum(1 for r in rows if r.get("align")))
