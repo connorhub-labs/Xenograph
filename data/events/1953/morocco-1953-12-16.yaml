@@ -1,25 +1,98 @@
 id: evt-morocco-1953-12-16
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Morocco, 16 December 1953 (air intelligence report)
+record_status: in_progress
+title: 'Northern French Morocco and the Mediterranean, 16 December 1953: radar returns changing between V, W and M shapes'
 category: uap
-period:
-  start:
-    as_written: 12/16/53
-    value: '1953-12-16'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d160
-description: 'An air intelligence report; the catalog says: "This AIIR records a December 16, 1953, incident in
-  northern French Morocco and the Mediterranean Sea area in which personnel of Detachment 2, 737th AC&W Squadron
-  reported an unidentified radar return." Place: Morocco. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+region: Northern French Morocco and the Mediterranean Sea
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d160
-members: {}
+description: A TPS-1D radar of Detachment 2, 737th Aircraft Control and Warning Squadron showed, at 1754Z on 16 December
+  1953, a line of one to twelve returns 20 to 40 miles out that changed between V, W and M shapes and faded after several
+  minutes. Nothing was seen by eye. The 316th Air Division's electronics personnel suggested anomalous propagation, sea-borne
+  jamming or geese or storks; the radar maintenance staff at the site offered no cause.
+period:
+  start: '1953-12-16'
+  end: '1953-12-16'
+write_up: docs/events/morocco-1953-12-16.md
+members:
+  reports:
+    - rpt-1953-12-16-morocco-radar-return
+  documents:
+    - doc-pursue-dow-uap-d160
+  people:
+    - person:edward-o-wittmer
+    - person:frank-h-rhoads
+    - group:morocco-1953-12-16-radar-crew
+  analyses:
+    - ana-316th-air-division-1953-morocco-radar-causes
+    - ana-737th-detachment-2-1953-morocco-no-cause
+timeline:
+  - when: 16 December 1953, 1754Z, night
+    start: 1953-12-16T17:54Z
+    what: The detachment's radar shows a line of returns changing shape; the primary report goes by teletype as TWX 12-177.
+    records:
+      - rpt-1953-12-16-morocco-radar-return
+    sources:
+      - ref: doc-pursue-dow-uap-d160
+        strength: verified_primary
+  - when: 23 December 1953
+    start: '1953-12-23'
+    what: The 316th Air Division (Defense) issues Air Intelligence Information Report DI-1-53, evaluation A-1, with an information copy to the Air Technical Intelligence Center.
+    records:
+      - ana-316th-air-division-1953-morocco-radar-causes
+      - ana-737th-detachment-2-1953-morocco-no-cause
+    sources:
+      - ref: doc-pursue-dow-uap-d160
+        strength: verified_primary
+conflicts:
+  - id: cf-morocco-1953-cause
+    record: rpt-1953-12-16-morocco-radar-return
+    field: assessment
+    status: open
+    description: The radar maintenance staff at the site offered no cause; the division's electronics personnel listed three possible causes and the report calls one of them the cause without saying which.
+    candidates:
+      - value: No possible cause offered (maintenance personnel at the site)
+        refs:
+          - doc-pursue-dow-uap-d160
+      - value: Anomalous propagation, sea-borne radar jamming or geese or storks (division electronics personnel)
+        refs:
+          - doc-pursue-dow-uap-d160
+    next_step: Find the primary teletype TWX 12-177 and any Blue Book entry.
+open_questions:
+  - id: oq-morocco-1953-site
+    question: Where was Detachment 2 of the 737th, and what do the grid references MJNF 4105 and MJPF 1535 decode to?
+    records:
+      - rpt-1953-12-16-morocco-radar-return
+  - id: oq-morocco-1953-vessel
+    question: Were vessels in the Mediterranean, or migrating birds, recorded in the area at 1754Z, as the division's three suggestions imply?
+    records:
+      - rpt-1953-12-16-morocco-radar-return
+  - id: oq-morocco-1953-bb
+    question: Does Project Blue Book hold a file or an evaluation for this report? It does not appear among the Blue Book unknowns in the catalogue read.
+    records:
+      - rpt-1953-12-16-morocco-radar-return
+  - id: oq-morocco-1953-units
+    question: What was the relation between the 737th, its detachment and the 316th Air Division, and where do the squadron histories place the detachment in December 1953?
+    records:
+      - rpt-1953-12-16-morocco-radar-return
+claims_ledger:
+  - claim: Radar showed objects that varied between V, W and M shapes and faded after several minutes.
+    status_as_written: A division intelligence report on a teletype from the detachment; not seen by eye; the height finder was out.
+    refs:
+      - doc-pursue-dow-uap-d160
+  - claim: The return may have been anomalous propagation, sea-borne jamming or geese or storks.
+    status_as_written: The opinion of several qualified electronics personnel at the division, not of the site's staff.
+    refs:
+      - doc-pursue-dow-uap-d160
+narrative_drift:
+  - topic: What the report holds
+    earliest: 'DI-1-53, 23 Dec 1953: a full format report with the shapes, azimuth, count, weather and the three suggested causes'
+    later: 'PURSUE catalog, 2026: an unidentified radar return varying between V, W and M that faded after several minutes'
+    refs:
+      - doc-pursue-dow-uap-d160
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
