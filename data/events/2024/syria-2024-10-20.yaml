@@ -1,29 +1,157 @@
 id: evt-syria-2024-10-20
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Syria, 20 October 2024 (mission report)
+record_status: in_progress
+title: Syria, 20 October 2024 (mission report and three short clips of a light and glare)
 category: uap
+region: Syria (grid redacted)
+description: An Air Force ISR crew flying an orbit at about 20,000 ft over Syria reported, between 15:59 and 16:44 Z, a
+  misshapen and uneven ball of white light and several glares crossing its full-motion video feed, with a halo effect at
+  the top of the feed. The crew called it benign and not a lasing event. A mission report (D32) and three clips of 5, 6
+  and 5 seconds (PR31, PR32, PR33) were released in 2026. The clips carry a different date from the report. Official
+  files read; no case-specific outside analysis found.
 period:
-  start:
-    as_written: 10/20/24
-    value: '2024-10-20'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d032
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing a “misshapen and
-  uneven ball of white light,” describing multiple “glares or light” emanating from an “unknown origin.” The reporter
-  described the UAP as a “light/glare halo effect” at the top of the Full-Motion Video (FMV) feed." Place: Syria.
-  Covered by 4 files in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE
-  catalog has been checked.'
+  start: 2024-10-20T15:59Z
+  end: 2024-10-20T16:44Z
+write_up: docs/events/syria-2024-10-20.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d032
   - doc-pursue-dow-uap-pr031
   - doc-pursue-dow-uap-pr032
   - doc-pursue-dow-uap-pr033
-members: {}
+members:
+  reports:
+    - rpt-2024-10-20-syria-fmv-light-glare
+  documents:
+    - doc-pursue-dow-uap-d032
+    - doc-pursue-dow-uap-pr031
+    - doc-pursue-dow-uap-pr032
+    - doc-pursue-dow-uap-pr033
+    - doc-lasvegassun-2026-05-08-ap-bright-lights-hot-orbs
+    - doc-sarkar-2026-05-12-pursue-files-zenodo
+    - doc-debrief-2026-08-20-limits-pursue-videos
+    - doc-haqqmisra-2026-08-limits-velocity-pursue-videos
+    - doc-spookyvalley-2026-syria-2024-pr32
+  analyses:
+    - ana-syria-2024-10-20-aircrew-benign-not-lasing
+    - ana-sarkar-2026-pursue-files-syria-2024-fast
+    - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+timeline:
+  - when: 20 October 2024, 15:59-16:44 Z
+    start: 2024-10-20T15:59Z
+    what: The crew sees light and glare cross the video feed at 15:59, 16:02 and 16:44 Z, and a halo effect at the top of the feed at 16:09 and 16:20 Z.
+    records:
+      - rpt-2024-10-20-syria-fmv-light-glare
+      - ana-syria-2024-10-20-aircrew-benign-not-lasing
+    sources:
+      - ref: doc-pursue-dow-uap-d032
+        strength: verified_ocr_or_transcription
+  - when: 24 October 2025
+    start: '2025-10-24'
+    what: A CENTCOM chief of staff declassifies the mission report (page stamps 28 October 2025).
+    sources:
+      - ref: doc-pursue-dow-uap-d032
+        strength: verified_ocr_or_transcription
+  - when: 7 May 2026
+    start: '2026-05-07'
+    what: The three clips are posted on DVIDS with a date taken of 1 October 2024.
+    records:
+      - rpt-2024-10-20-syria-fmv-light-glare
+    sources:
+      - ref: doc-pursue-dow-uap-pr031
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr032
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr033
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The mission report is published in the first PURSUE release; the AP reports the release, including its Syria videos in general, and a former AARO director says it holds nothing unexpected.
+    sources:
+      - ref: doc-lasvegassun-2026-05-08-ap-bright-lights-hot-orbs
+        strength: verified_primary
+  - when: 12 May 2026
+    start: '2026-05-12'
+    what: A Zenodo report says 2024 Syria data show objects above Mach 15.
+    records:
+      - ana-sarkar-2026-pursue-files-syria-2024-fast
+    sources:
+      - ref: doc-sarkar-2026-05-12-pursue-files-zenodo
+        strength: verified_primary
+  - when: 20 August 2026
+    start: '2026-08-20'
+    what: Two UAP Science Advisory Council members report that the PURSUE videos cannot fix or exclude anomalous speeds without range data.
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+    sources:
+      - ref: doc-debrief-2026-08-20-limits-pursue-videos
+        strength: verified_primary
+conflicts:
+  - id: cf-syria2024-date
+    record: rpt-2024-10-20-syria-fmv-light-glare
+    field: observed.start
+    description: Which day the clips and report belong to.
+    status: open
+    candidates:
+      - value: 20 October 2024, 15:59 Z (mission report; catalogue 10/20/24)
+        refs:
+          - doc-pursue-dow-uap-d032
+      - value: 1 October 2024 (DVIDS date taken on all three clips)
+        refs:
+          - doc-pursue-dow-uap-pr031
+          - doc-pursue-dow-uap-pr032
+          - doc-pursue-dow-uap-pr033
+    next_step: A case file or the clips' metadata; the DVIDS file numbers carry the code 241002, which is not read here as a date.
+open_questions:
+  - id: oq-syria2024-date
+    question: Do the clips come from the 20 October block of the mission report, or from a day near 1 October as DVIDS says?
+    records:
+      - rpt-2024-10-20-syria-fmv-light-glare
+  - id: oq-syria2024-cause
+    question: Has AARO resolved this report? The release lists it as unresolved; no resolution report was found.
+    records:
+      - ana-syria-2024-10-20-aircrew-benign-not-lasing
+  - id: oq-syria2024-footage
+    question: What do the clips show when viewed, and is more footage held?
+    records:
+      - rpt-2024-10-20-syria-fmv-light-glare
+claims_ledger:
+  - claim: The crew saw a misshapen and uneven ball of white light, with glares and a halo effect in the camera feed.
+    status_as_written: Official mission report, declassified 2025
+    refs:
+      - doc-pursue-dow-uap-d032
+  - claim: The light was benign and not a lasing event.
+    status_as_written: The crew's own assessment on the report
+    refs:
+      - doc-pursue-dow-uap-d032
+  - claim: 2024 Syria data show objects moving above Mach 15 without sonic booms.
+    status_as_written: A 2026 self-published report; no file cited, and the report read leaves the velocity field empty
+    refs:
+      - doc-sarkar-2026-05-12-pursue-files-zenodo
+      - doc-pursue-dow-uap-d032
+narrative_drift:
+  - topic: What the light was called
+    earliest: 'Multiple glares or light of unknown origin; a misshapen and uneven ball of white light (mission report, Oct 2024)'
+    later: 'Unresolved UAP report with three clips of colored areas at the top of the frame (DVIDS, May 2026); a catalogue page
+      keeps only the six-second clip'
+    refs:
+      - doc-pursue-dow-uap-d032
+      - doc-pursue-dow-uap-pr032
+      - doc-spookyvalley-2026-syria-2024-pr32
+  - topic: Speed
+    earliest: 'No speed entered (mission report)'
+    later: 'Above Mach 15 for 2024 Syria data (Zenodo report, May 2026)'
+    refs:
+      - doc-pursue-dow-uap-d032
+      - doc-sarkar-2026-05-12-pursue-files-zenodo
+  - topic: Date
+    earliest: 20 October 2024 (mission report)
+    later: 1 October 2024 on DVIDS (May 2026)
+    refs:
+      - doc-pursue-dow-uap-d032
+      - doc-pursue-dow-uap-pr031
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
