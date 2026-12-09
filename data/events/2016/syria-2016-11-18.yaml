@@ -1,25 +1,139 @@
 id: evt-syria-2016-11-18
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Syria, 18 November 2016 (mission report)
+record_status: in_progress
+title: Syria, 18 November 2016 (P-8A sees a low-flying object near Latakia; mission report)
 category: uap
+region: Eastern Mediterranean, about 55 nm northwest of Latakia, Syria
+description: The crew of a U.S. P-8A monitoring "KCTG" activity in the eastern Mediterranean saw on its EO/IR sensor an
+  object about 55 nm northwest of Latakia, traveling about 500 knots southeast at low level for about two minutes.
+  The one-slide briefing calls it a possible missile launch of unknown origin; the 2026 catalogue lists it as an
+  unresolved UAP report. One official document, no video seen, no outside analysis found.
 period:
-  start:
-    as_written: 11/18/16
-    value: '2016-11-18'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d055
-description: 'A mission report; the catalog says: "A U.S. military pilot flying a P-8A aircraft reported observing
-  an object via the aircraft’s EO/IR sensor, which they characterized as appearing to be in “sea skim mode,” traveling
-  at approximately 500 knots (575 mph) on a southeasterly heading." Place: Syria. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2016-11-18T13:10Z
+  end: 2016-11-18T13:12Z
+write_up: docs/events/syria-2016-11-18.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d055
-members: {}
+members:
+  reports:
+    - rpt-2016-11-18-syria-p8a-low-flying-object
+  documents:
+    - doc-pursue-dow-uap-d055
+    - doc-usni-2016-11-08-russian-carrier-group-syria-strikes
+    - doc-moscowtimes-2016-11-16-cruise-missiles-syria
+    - doc-realclear-2016-11-21-kuznetsov-deployment
+    - doc-spookyvalley-2026-syria-2016-d55
+  analyses:
+    - ana-ctg671-2016-11-18-standard-kctg-activity
+    - ana-xenograph-2026-syria-2016-press-context
+timeline:
+  - when: 8 November 2016
+    start: '2016-11-08'
+    what: A U.S. official tells a trade outlet that Russia's carrier group, south of Cyprus, could launch strikes on Syria
+      that week, and that a frigate with Kalibr missiles is on its way.
+    records:
+      - ana-xenograph-2026-syria-2016-press-context
+    sources:
+      - ref: doc-usni-2016-11-08-russian-carrier-group-syria-strikes
+        strength: verified_primary
+  - when: 15-16 November 2016
+    start: '2016-11-15'
+    what: Russia's Defense Ministry announces missile launches from a frigate and carrier-aircraft strikes in Syria.
+    records:
+      - ana-xenograph-2026-syria-2016-press-context
+    sources:
+      - ref: doc-moscowtimes-2016-11-16-cruise-missiles-syria
+        strength: verified_primary
+      - ref: doc-realclear-2016-11-21-kuznetsov-deployment
+        strength: verified_primary
+  - when: 18 November 2016, 13:10-13:12 Z
+    start: 2016-11-18T13:10Z
+    what: The P-8A sees the object on EO/IR and loses it about two minutes later; it is seen passing between two vessels.
+    records:
+      - rpt-2016-11-18-syria-p8a-low-flying-object
+    sources:
+      - ref: doc-pursue-dow-uap-d055
+        strength: verified_ocr_or_transcription
+  - when: 21 November 2016
+    start: '2016-11-21'
+    what: An analyst's article on the carrier's deployment (no mention of the observation).
+    sources:
+      - ref: doc-realclear-2016-11-21-kuznetsov-deployment
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The briefing slide is released as D55 in the Department of War's first PURSUE release, after approval for release
+      to AARO on 27 March 2026 (footer).
+    records:
+      - ana-ctg671-2016-11-18-standard-kctg-activity
+    sources:
+      - ref: doc-pursue-dow-uap-d055
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-syria2016-what
+    record: rpt-2016-11-18-syria-p8a-low-flying-object
+    field: features
+    status: open
+    description: How the object is named.
+    candidates:
+      - value: A possible missile in sea skim mode of unknown origin (the slide's timeline)
+        refs:
+          - doc-pursue-dow-uap-d055
+      - value: An unidentified low-flying object (the slide's heading and the 2026 catalogue)
+        refs:
+          - doc-pursue-dow-uap-d055
+      - value: An unresolved UAP report (third-party catalogue)
+        refs:
+          - doc-spookyvalley-2026-syria-2016-d55
+    next_step: The linked video and the Navy's own report, if any, are not public.
+open_questions:
+  - id: oq-syria2016-video
+    question: What does the linked EO/IR video show, and has it been released?
+    records:
+      - rpt-2016-11-18-syria-p8a-low-flying-object
+  - id: oq-syria2016-kctg
+    question: What does the abbreviation KCTG stand for in the slide, and which vessels are named near the flight path
+      (partly redacted or garbled)?
+    records:
+      - rpt-2016-11-18-syria-p8a-low-flying-object
+  - id: oq-syria2016-launch
+    question: Is there a Russian or other statement of a launch on 18 November 2016? None was found; the ministry items
+      read are about 15-16 November.
+    records:
+      - ana-xenograph-2026-syria-2016-press-context
+  - id: oq-syria2016-aaro
+    question: Has AARO issued a case resolution for this report?
+    records:
+      - rpt-2016-11-18-syria-p8a-low-flying-object
+claims_ledger:
+  - claim: A P-8A saw an object about 55 nm northwest of Latakia moving about 500 knots southeast for about two minutes.
+    status_as_written: Official briefing slide, declassified 2026; the crew's own description, not measured here
+    refs:
+      - doc-pursue-dow-uap-d055
+  - claim: The activity was standard and consistent with the assessed activity of the KCTG.
+    status_as_written: CTG 67/1 comment on the slide
+    refs:
+      - doc-pursue-dow-uap-d055
+  - claim: The object was a missile.
+    status_as_written: The slide says "possible missile"; no source read says it was one
+    refs:
+      - doc-pursue-dow-uap-d055
+narrative_drift:
+  - topic: Name of the object
+    earliest: '"Possible missile" in sea skim mode, from an unknown origin (slide, 18 Nov 2016)'
+    later: 'An object "in sea skim mode" in a UAP catalogue (May 2026); "unresolved" with conventional candidates (third-party site)'
+    refs:
+      - doc-pursue-dow-uap-d055
+      - doc-spookyvalley-2026-syria-2016-d55
+  - topic: Place
+    earliest: 55 nm northwest of Latakia, lost about 40 nm northwest (slide)
+    later: Syria (catalogue); near Latakia (third-party site)
+    refs:
+      - doc-pursue-dow-uap-d055
+      - doc-spookyvalley-2026-syria-2016-d55
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
