@@ -158,7 +158,16 @@ members:
     - doc-fab-1978-cindacta-i-casos
     - doc-fab-1979-registros-observacoes-ovni
     - doc-icomar-1979-02-14-remessa-registros
+    - doc-fab-1971-informe-018-comzae-2-varginha
+    - doc-cindacta-1980-04-24-luzes-goiania
     - doc-fab-1980-caioba-seahorse
+    - doc-fab-1982-arx-0216-anapolis-ficha
+    - doc-copm-1982-arx-0218-ocorrencias
+    - doc-fab-1982-arx-0222-anapolis-28-29-abril
+    - doc-vicomar-1982-07-12-ovnis-anapolis
+    - doc-cindacta-1984-11-01-gravacao-029
+    - doc-copm-1984-arx-0237-resumo-sao-paulo
+    - doc-cindacta-1985-08-22-parte-foz-do-iguacu
     - doc-fab-1986-08-transcricoes-ocorrencias
     - doc-comda-1986-06-02-relatorio-ocorrencias
     - doc-cindacta-1986-05-27-parte-casos
@@ -201,6 +210,11 @@ members:
     - evt-colares-1977
     - evt-brazil-official-ufo-night-1986
     - evt-varginha-1996
+    - evt-goiania-anapolis-lights-1980-02-19
+    - evt-caioba-seahorse-lights-1980-07-27
+    - evt-anapolis-radar-lights-1982-04-28
+    - evt-sao-paulo-radar-plots-1984-11-01
+    - evt-foz-do-iguacu-object-1985-08-22
   analyses:
     - ana-ramalho-2008-first-transfer-incomplete
     - ana-ramalho-2010-releases-by-decade
@@ -241,6 +255,11 @@ stats:
     files: 498
     size_gb_without_duplicates: 1.24
     restricted_access_note: 6
+  arx_198_244_read: 47
+  arx_198_244_note: All 47 dossiers ARX.0.0.198-244 (1979-1985, one PDF each, about 440 pages) were opened and
+    summarized; the strongest air-crew and radar cases were read on the page images and became event stubs (see the
+    events listed in members). Most of the rest are letters, foreign press items, civilian magazines and single-form
+    reports.
   files_placed_2010_per_ebc: 734
   pages_by_september_2010_per_revista_ufo: '4,000+'
   note: 2026 counts from the SIAN listing read on 8 Dec 2026 (record details for the first 437 dossiers only); 2018 and
@@ -266,6 +285,16 @@ timeline:
     sources:
       - ref: doc-icomar-1979-02-14-remessa-registros
         strength: verified_primary
+  - when: Feb 19, 1980
+    start: '1980-02-19'
+    what: The Brasília air-defence centre's report of 17 March 1980 on lights and radar plots near Goiânia and Anápolis
+      is sent to the Air Staff on 24 April; the fundo keeps several such operations-centre reports of 1980-1985 (Anápolis
+      1982, São Paulo 1984, Foz do Iguaçu 1985).
+    records:
+      - doc-cindacta-1980-04-24-luzes-goiania
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
   - when: Jun 2, 1986
     start: '1986-06-02'
     what: The Air Defence Command sends its report on the night of 19 May 1986 to the General Air Command, citing the
@@ -277,15 +306,23 @@ timeline:
         strength: verified_primary
   - when: Feb 28 and Mar 15, 1989
     start: '1989-02-28'
-    what: The Minister's Aviso S-001/MIN makes the Air Defence Command nucleus responsible for UFO matters; the General
-      Air Command forwards it on 15 March, and the Air Staff publishes it on 29 March.
+    what: 'The Minister''s Aviso S-001/MIN of 28 February (received by the General Air Command on 1 March) says public
+      UFO reports are growing, orders that the Air Defence Command nucleus take over the subject on the 1978 terms, that
+      the Air Staff hand it its files, that all commands may deal with it directly and it with national and foreign
+      bodies, and that personnel keep secrecy and avoid preconceived ideas. The General Air Command forwards it on 15
+      March and the Air Staff republishes it on 29 March. A separate directive of the Electronics and Flight Protection
+      Directorate, handwritten 31 August (reading uncertain) 1989, sets the steps air-traffic units take on a UFO report
+      and a 24-question form; it does not mention the Aviso.'
     records:
       - doc-comgar-1989-03-15-registro-ovni
       - doc-emaer-1989-03-29-boletim-externo-secreto-001
+      - doc-depv-1989-diretriz-especifica-04-89
     sources:
       - ref: doc-comgar-1989-03-15-registro-ovni
         strength: verified_primary
       - ref: doc-emaer-1989-03-29-boletim-externo-secreto-001
+        strength: verified_primary
+      - ref: doc-depv-1989-diretriz-especifica-04-89
         strength: verified_primary
   - when: '2004'
     start: '2004'
@@ -455,8 +492,11 @@ open_questions:
       - doc-arx-0692-audio-cassette-2
       - doc-an-2021-04-29-ovnis-no-arquivo-nacional
   - id: oq-brazil-an-varginha-items
-    question: Which are the seven Varginha items EBC counted? The titles show three about 1996, all press cuttings.
+    question: Which are the seven Varginha items EBC counted? The titles show three about 1996, all press cuttings
+      with no Air Force or Army annotation (read on the images), and a fourth, ARX.0.0.131, is an informant's report
+      of about March 1971 on another object over the town. The other three are not identified.
     records:
+      - doc-fab-1971-informe-018-comzae-2-varginha
       - doc-arquivonacional-fab-ovni-varginha-files
       - doc-ebc-2016-01-19-varginha-20-anos
   - id: oq-brazil-an-prato-material
