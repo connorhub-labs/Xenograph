@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 422 located, 94 verified, 37 verified_ocr |
-| Events | 134 | 86 stubs, 48 compiled |
+| Documents | 553 | 421 located, 94 verified, 38 verified_ocr |
+| Events | 134 | 85 stubs, 49 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -74,8 +74,8 @@ Catalog count; by type: 53 PDF, 10 image, 6 video, 3 audio; largest agencies: FB
 - The 2022 Colorado Springs object, a 2008 Harare report, the 1952-53 CIA scientific advisory panel (Robertson panel) and the October 2023 western U.S. event with FBI renderings. (`evt-colorado-springs-2022-02`, `evt-western-us-event-2023-10`, `doc-pursue-cia-uap-002`, `evt-robertson-panel-1953-01`)
 - Forum readers said the renderings are illustrations and two catalogued videos are recreations; Quartz reported 1.7 billion site visits. (`doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`)
 
-- **Records listed (files and documents about the release):** 72 (38 located, 17 verified_ocr, 17 verified)
-- **Events with files in this release (19):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
+- **Records listed (files and documents about the release):** 72 (37 located, 18 verified_ocr, 17 verified)
+- **Events with files in this release (20):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-mercury-atlas-7-1962`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
 - **Coverage:** `doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`, `doc-debrief-2026-06-14-what-learned`
 
 ### R04, 2026-07-10 (40 files in the publisher's count)
