@@ -1,24 +1,218 @@
 id: evt-sweden-1953-12-17
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Sweden, 17 December 1953 (air intelligence report)
+record_status: in_progress
+title: 'Hassleholm, Skane, Sweden, 17 December 1953: Transair DC-3 crew report a metallic object passing below (air attache report)'
 category: uap
-period:
-  start:
-    as_written: 12/17/53
-    value: '1953-12-17'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d163
-description: 'An air intelligence report; the catalog says: "This AIIR records a December 17, 1953, incident near
-  Hässleholm, Sweden, translated from a local media report." Place: Sweden. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+region: Hassleholm, Skane, Sweden
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d163
-members: {}
+description: The captain and flight mechanic of a Transair DC-3 flying above cloud from Malmo to Stockholm reported a
+  metallic, nearly round object passing them on an opposite course near Hassleholm for a few seconds. The Defense Staff
+  knew of no Swedish plane in the area. Stockholm press carried a daylight-meteor suggestion, a staff statement that a
+  balloon was not excluded, and, on 19-20 December, a Malmo perfume firm's statement that it had released about 300 small
+  advertising balloons that noon.
+period:
+  start: '1953-12-17'
+  end: '1953-12-17'
+write_up: docs/events/sweden-1953-12-17.md
+members:
+  reports:
+    - rpt-1953-12-17-hassleholm-transair
+  documents:
+    - doc-pursue-dow-uap-d163
+    - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+    - doc-varmatin-1953-12-19-swedish-pilot-saucer
+    - doc-sparks-2026-bluebook-unknowns-catalog
+  people:
+    - person:ulf-christiernsson
+    - person:olle-johansson
+    - person:bengt-nordenskiold
+    - person:bertil-lindblad
+    - anon:sweden-1953-12-17-balloon-firm-director
+  analyses:
+    - ana-christiernsson-1953-hassleholm-not-jet-not-meteor
+    - ana-lindblad-1953-hassleholm-daylight-meteor
+    - ana-defense-staff-1953-hassleholm-balloon-not-excluded
+    - ana-dagens-nyheter-1953-hassleholm-perfume-balloons
+    - ana-sparks-2026-hassleholm-balloon-query
+    - ana-air-board-source-1954-doubts-account
+timeline:
+  - when: 17 December 1953, noon to 1 p.m.
+    start: 1953-12-17T12:00
+    what: According to the perfume firm's director, about 300 advertising balloons are released at a hill south of Hassleholm (statement of 19 December).
+    records:
+      - ana-dagens-nyheter-1953-hassleholm-perfume-balloons
+    sources:
+      - ref: doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+        strength: verified_ocr_or_transcription
+  - when: 17 December 1953, about 2:37 p.m. (one text says 2:57)
+    start: 1953-12-17T14:37
+    what: The DC-3 crew see the object over Hassleholm and report at once to the Air Force wing at Ljungbyhed and to the civil air security service at Bulltofta.
+    records:
+      - rpt-1953-12-17-hassleholm-transair
+    sources:
+      - ref: doc-pursue-dow-uap-d163
+        strength: verified_ocr_or_transcription
+      - ref: doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+        strength: verified_ocr_or_transcription
+  - when: 17-18 December 1953
+    start: '1953-12-18'
+    what: The Defense Staff issues a communique that no Swedish plane is known in the area; the Air Force chief says radar records are being checked.
+    records:
+      - ana-defense-staff-1953-hassleholm-balloon-not-excluded
+    sources:
+      - ref: doc-pursue-dow-uap-d163
+        strength: verified_ocr_or_transcription
+  - when: 18 December 1953
+    start: '1953-12-18T12:00'
+    what: Dagens Nyheter prints the crew's accounts, a Lund astronomer's daylight-meteor suggestion and the Defense Staff's remarks.
+    records:
+      - ana-christiernsson-1953-hassleholm-not-jet-not-meteor
+      - ana-lindblad-1953-hassleholm-daylight-meteor
+    sources:
+      - ref: doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+        strength: verified_ocr_or_transcription
+  - when: 19 December 1953
+    start: '1953-12-19'
+    what: A French newspaper prints a wire account with different details; on the evening, the perfume firm's director telephones the paper.
+    sources:
+      - ref: doc-varmatin-1953-12-19-swedish-pilot-saucer
+        strength: secondary_only
+      - ref: doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+        strength: verified_ocr_or_transcription
+  - when: 20 December 1953
+    start: '1953-12-20'
+    what: Dagens Nyheter reports that the object was probably an advertising balloon and that the balloon theory seems strengthened; calculations are still to be made.
+    records:
+      - ana-dagens-nyheter-1953-hassleholm-perfume-balloons
+    sources:
+      - ref: doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+        strength: verified_ocr_or_transcription
+  - when: 13 January 1954
+    start: '1954-01-13'
+    what: The U.S. air attache's office in Stockholm sends report IR-12-54 with a translation of the interview, the communique and a note that a source in the Air Board personally doubts the story.
+    records:
+      - ana-air-board-source-1954-doubts-account
+    sources:
+      - ref: doc-pursue-dow-uap-d163
+        strength: verified_ocr_or_transcription
+  - when: February 2026
+    start: '2026-02-03'
+    what: A catalogue of Blue Book unknowns lists the case, with the query "Balloon?" beside it.
+    records:
+      - ana-sparks-2026-hassleholm-balloon-query
+    sources:
+      - ref: doc-sparks-2026-bluebook-unknowns-catalog
+        strength: verified_primary
+conflicts:
+  - id: cf-sweden-1953-time
+    record: rpt-1953-12-17-hassleholm-transair
+    field: observed.start
+    status: open
+    description: The attache report gives 1437 hours, the CIA rendering of the communique 1457, and the French item says "nightfall" over Helsingborg.
+    candidates:
+      - value: 1437 hours (attache report, translation of the interview)
+        refs:
+          - doc-pursue-dow-uap-d163
+      - value: 1457 hours (CIA rendering of the communique; OCR noisy)
+        refs:
+          - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - value: at nightfall over Helsingborg (Var-Matin, 19 December)
+        refs:
+          - doc-varmatin-1953-12-19-swedish-pilot-saucer
+  - id: cf-sweden-1953-altitude
+    record: rpt-1953-12-17-hassleholm-transair
+    field: features.altitude
+    status: open
+    description: The object's height is given three ways.
+    candidates:
+      - value: about 600 metres below the DC-3 at 2,150 metres
+        refs:
+          - doc-pursue-dow-uap-d163
+      - value: between 1,500 and 1,600 metres, just above cloud
+        refs:
+          - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - value: about 1,250 metres, with the aircraft at 2,000
+        refs:
+          - doc-varmatin-1953-12-19-swedish-pilot-saucer
+  - id: cf-sweden-1953-duration
+    record: rpt-1953-12-17-hassleholm-transair
+    field: observed.duration
+    status: open
+    description: The time in sight differs among the statements.
+    candidates:
+      - value: 4 to 5 seconds (captain, in interview)
+        refs:
+          - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - value: about 10 seconds (flight mechanic)
+        refs:
+          - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - value: 6 to 7 seconds (Defense Staff communique)
+        refs:
+          - doc-pursue-dow-uap-d163
+      - value: at least 7 seconds (Var-Matin)
+        refs:
+          - doc-varmatin-1953-12-19-swedish-pilot-saucer
+open_questions:
+  - id: oq-sweden-1953-radar
+    question: Did the Swedish radar records the Air Force chief said were being checked show anything, and what was concluded?
+    records:
+      - rpt-1953-12-17-hassleholm-transair
+  - id: oq-sweden-1953-balloons
+    question: Was the balloon calculation the paper said was still to be made ever done, and could 15-30 cm balloons produce the reported size, shine and speed from 2,150 metres?
+    records:
+      - rpt-1953-12-17-hassleholm-transair
+  - id: oq-sweden-1953-swedish-press
+    question: What do the original Swedish articles of 18-20 December 1953 say (the CIA text is a translation)? Do Svenska Dagbladet and local Skane papers add detail?
+    records:
+      - rpt-1953-12-17-hassleholm-transair
+  - id: oq-sweden-1953-us-press
+    question: What did the U.S. wire stories of 18 December 1953 (the Buffalo News and the Long Beach Press-Telegram are cited by others) say about the balloon remark?
+    records:
+      - rpt-1953-12-17-hassleholm-transair
+  - id: oq-sweden-1953-bb
+    question: What does the Blue Book file say, and why is the case among the unknowns with a query for a balloon?
+    records:
+      - rpt-1953-12-17-hassleholm-transair
+claims_ledger:
+  - claim: A metallic, nearly round object about 10 metres across crossed the DC-3's path at about the speed of sound.
+    status_as_written: The crew's estimates; no distance, radar or third party; both crew ruled out a meteor.
+    refs:
+      - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+  - claim: No Swedish plane was in the area.
+    status_as_written: Defense Staff communique, "within the knowledge" of the staff.
+    refs:
+      - doc-pursue-dow-uap-d163
+  - claim: It was probably a perfume firm's advertising balloon.
+    status_as_written: The paper's wording of 20 December, resting on the director's statement and returned cards; calculations pending.
+    refs:
+      - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+  - claim: It was a daylight meteor.
+    status_as_written: One astronomer's suggestion on 18 December, offered as most likely among the experts.
+    refs:
+      - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+narrative_drift:
+  - topic: Time and place
+    earliest: '18 Dec 1953 (Dagens Nyheter, in translation): early afternoon, above cloud near Hassleholm, sun shining'
+    later: '19 Dec 1953 (Var-Matin): at nightfall over Helsingborg'
+    refs:
+      - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - doc-varmatin-1953-12-19-swedish-pilot-saucer
+  - topic: Altitude of the object
+    earliest: '18 Dec 1953: between 1,500 and 1,600 metres (about 600 below the aircraft in the attache version)'
+    later: '19 Dec 1953 (Var-Matin): about 1,250 metres'
+    refs:
+      - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - doc-varmatin-1953-12-19-swedish-pilot-saucer
+  - topic: Explanation
+    earliest: '18 Dec 1953: daylight meteor, or a balloon or foreign aircraft not excluded'
+    later: '20 Dec 1953: probably a perfume firm''s advertising balloon; 2026 catalogue: "Balloon?"'
+    refs:
+      - doc-cia-1953-12-18-dagens-nyheter-skaane-airmen
+      - doc-sparks-2026-bluebook-unknowns-catalog
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
