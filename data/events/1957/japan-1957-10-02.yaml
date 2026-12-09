@@ -1,24 +1,94 @@
 id: evt-japan-1957-10-02
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Japan, 2 October 1957 (air intelligence report)
+title: 'Tokyo Shimbun, 2 October 1957: a Soviet professor''s statement on a flying disk, translated in an air intelligence
+  report'
 category: uap
 period:
-  start:
-    as_written: 10/2/57
-    value: '1957-10-02'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d198
-description: 'An air intelligence report; the catalog says: "This AIIR documents and translates excerpts from an
-  October 2, 1957, article from the Japanese newspaper Tokyo Shimbun." Place: Japan. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1957-10-02'
+  end: '1957-10-17'
+description: 'A US Air Force squadron in Tokyo translated an item from the 2 October 1957 Tokyo Shimbun saying a Soviet science
+  magazine had printed a professor''s statement that the USSR was manufacturing a disc-shaped flying machine. No observation
+  is described: this is a published statement, not a sighting. Released in the Department of War''s 2026 PURSUE release.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d198
-members: {}
+members:
+  documents:
+    - doc-pursue-dow-uap-d198
+    - doc-tokyo-shimbun-1957-10-02-flying-disk-ussr
+    - doc-znanie-sila-1957-soviet-flying-disk-statement
+    - doc-gross-1957-oct-nov-supplemental-notes-2
+  people:
+    - person:anthony-m-pereira
+  analyses:
+    - ana-6004th-aiss-1957-10-17-first-information-on-soviet-disk
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
+region: Tokyo, Japan (article); USSR (subject)
+write_up: docs/events/japan-1957-10-02.md
+timeline:
+  - when: 1957, issue not identified
+    start: '1957'
+    what: Znanie-Sila is said to have printed the Soviet professor's statement.
+    sources:
+      - ref: doc-pursue-dow-uap-d198
+        strength: verified_ocr_or_transcription
+  - when: 2 Oct 1957
+    start: '1957-10-02'
+    what: The Tokyo Shimbun runs the item; the 6004th AISS collects it the same day.
+    sources:
+      - ref: doc-pursue-dow-uap-d198
+        strength: verified_ocr_or_transcription
+  - when: 17 Oct 1957
+    start: '1957-10-17'
+    what: Capt Pereira signs the translation report with comments.
+    records:
+      - ana-6004th-aiss-1957-10-17-first-information-on-soviet-disk
+    sources:
+      - ref: doc-pursue-dow-uap-d198
+        strength: verified_ocr_or_transcription
+  - when: Nov-Dec 1957
+    start: 1957-11
+    what: The distribution control record carries Nov and Dec 1957 stamps (the report's circulation).
+    sources:
+      - ref: doc-pursue-dow-uap-d198
+        strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: Released in PURSUE release 8.
+    sources:
+      - ref: doc-pursue-dow-uap-d198
+        strength: verified_ocr_or_transcription
+conflicts: []
+open_questions:
+  - id: oq-japan-article
+    question: What does the Tokyo Shimbun item actually say? Only the squadron's translation was read; a Japanese newspaper
+      database would show the original and its length.
+    records:
+      - doc-tokyo-shimbun-1957-10-02-flying-disk-ussr
+  - id: oq-japan-magazine
+    question: Which issue of Znanie-Sila carried the professor's statement, and what did it say? The surname is given only
+      phonetically in the translation.
+    records:
+      - doc-znanie-sila-1957-soviet-flying-disk-statement
+  - id: oq-japan-context
+    question: How did the Soviet and Japanese press connect disc-shaped machines to the launch of Sputnik I on 4 October 1957,
+      two days after the item?
+    records:
+      - doc-tokyo-shimbun-1957-10-02-flying-disk-ussr
+claims_ledger:
+  - claim: The USSR is making a disc-shaped flying machine that rises and descends vertically.
+    status_as_written: A statement attributed to a Soviet professor in a Soviet magazine, relayed by a Japanese newspaper,
+      translated by a US squadron; no original text read, and the squadron states no view of its accuracy.
+    refs:
+      - doc-pursue-dow-uap-d198
+narrative_drift:
+  - topic: Subject
+    earliest: '2 Oct 1957 translation: a statement on a Soviet disc-shaped machine'
+    later: '2026 catalog: an article translated; no sighting is described'
+    refs:
+      - doc-pursue-dow-uap-d198
+      - col-pursue
