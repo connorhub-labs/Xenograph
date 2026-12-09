@@ -1,27 +1,201 @@
 id: evt-machans-beach-1966-01-13
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Machans Beach, Cairns, Queensland: object reported on the night of 13 January 1966'
 category: uap
 period:
-  start:
-    as_written: on the night of 13th January 1966
-    value: '1966-01-13'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-naa-j63-5-40-air-pt1
-    pages: '188'
-description: 'A Babinda man on holiday, a committee member of the Queensland Flying Saucer Research Bureau, reported an
-  object near Machans Beach, north of Cairns, on the night of 13 January 1966; RAAF Base Townsville found no service or
-  civil flights in the area and sent a proforma through Babinda police; his letter of 21 January speculates about it (NAA
-  J63, 5/40/AIR Part 1). Not compiled yet: these details come only from the records that mention it.'
+  start: '1966-01-13'
+  end: '1966-02-07'
+  note: From the night of the observation to HQ Operational Command's letter of 7 Feb 1966, the last paper read.
+region: Machans Beach, north of Cairns, Queensland, Australia
+write_up: docs/events/machans-beach-1966-01-13.md
+description: A Babinda man camping at Machans Beach wrote to the RAAF at Townsville that between about 7.48 and 8.05 pm on
+  13 January 1966 he watched a high object, which he estimated at 25,000 to 30,000 ft, move in from the east or seaward, hover
+  almost still for about a quarter of an hour, then leave to the south. He took it for a plane that did not come into Cairns.
+  RAAF Townsville asked Cairns air traffic control and Telecom, found no known plane in the area, and sent a proforma through
+  Babinda police; his second letter (21 January) calls it a 'spotter' and speculates about a helicopter type and a link to
+  the Tully reed circles. HQ Operational Command noted on 7 February that he was a committee member of the Queensland Flying
+  Saucer Research Bureau. The file shows no outcome; no press or UFO-group account was found.
 referenced_by:
   - doc-naa-j63-5-40-air-pt1
   - doc-raaf-1966-01-24-wallace-minute-cairns-tully
   - doc-raaf-1966-02-07-hqopcom-wright-tully
-members: {}
+members:
+  reports:
+    - rpt-1966-01-13-machans-beach-object
+  documents:
+    - doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+    - doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+    - doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+    - doc-raaf-1966-01-17-21-wallace-letters-machans-beach
+    - doc-naa-j63-5-40-air-pt1
+    - doc-raaf-1966-01-24-wallace-minute-cairns-tully
+    - doc-raaf-1966-02-07-hqopcom-wright-tully
+  people:
+    - witness:machans-beach-1966-babinda-holidaymaker
+    - person:w-h-wallace
+    - person:d-d-hurditch
+  analyses:
+    - ana-raaf-townsville-1966-machans-no-known-plane
+    - ana-babinda-man-1966-spotter-helicopter
+timeline:
+  - when: 6-7 Jan 1966, evening
+    start: '1966-01-06'
+    what: The witness later says he watched at the same time on these nights and saw planes on a regular course into Cairns,
+      which he set aside.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    sources:
+      - ref: doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+        strength: verified_primary
+  - when: Thu 13 Jan 1966, about 7.48 to 8.05 pm
+    start: 1966-01-13T19:48+10:00
+    what: He sees the high object come in from the east or seaward, hover almost still, then leave south; he writes to the
+      RAAF the same day.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    sources:
+      - ref: doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+        strength: verified_primary
+  - when: 13-14 Jan 1966
+    start: '1966-01-14'
+    what: He watches the next two nights; on the 14th cloud cuts off his view; nothing definite (second letter).
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    sources:
+      - ref: doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+        strength: verified_primary
+  - when: Mon 17 Jan 1966
+    start: '1966-01-17'
+    what: His letter is stamped received at Townsville; Flt Lt Wallace acknowledges it and says the matter is being investigated;
+      Townsville signals Cairns air traffic control and Telecom.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    sources:
+      - ref: doc-raaf-1966-01-17-21-wallace-letters-machans-beach
+        strength: verified_primary
+      - ref: doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+        strength: verified_primary
+      - ref: doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+        strength: verified_primary
+  - when: 18-19 Jan 1966
+    start: '1966-01-18'
+    what: Cairns air traffic control (18 Jan) knows of no plane in the area from 19.48 to 20.05; the Telecom unit (19 Jan)
+      has no knowledge; Wallace's minute of 19 Jan finds no service or civil plane and suggests a proforma through the police.
+    records:
+      - ana-raaf-townsville-1966-machans-no-known-plane
+    sources:
+      - ref: doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+        strength: verified_primary
+  - when: Fri 21 Jan 1966
+    start: '1966-01-21'
+    what: Wallace asks the Babinda police to have the witness complete a proforma; the witness writes a second letter the
+      same day.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+      - ana-babinda-man-1966-spotter-helicopter
+    sources:
+      - ref: doc-raaf-1966-01-17-21-wallace-letters-machans-beach
+        strength: verified_primary
+      - ref: doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+        strength: verified_primary
+  - when: Mon 24 Jan 1966
+    start: '1966-01-24'
+    what: The second letter reaches Townsville; Wallace's minute 'UFO reports - Cairns and Tully area' lists the Machans Beach
+      report as the first of two reports and records that no service or civil plane was operating in either area.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    sources:
+      - ref: doc-raaf-1966-01-24-wallace-minute-cairns-tully
+        strength: verified_primary
+  - when: Mon 7 Feb 1966
+    start: '1966-02-07'
+    what: HQ Operational Command, forwarding Townsville's report to the Department of Air, notes that the Machans Beach correspondent
+      is a committee member of the Queensland Flying Saucer Research Bureau.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    sources:
+      - ref: doc-raaf-1966-02-07-hqopcom-wright-tully
+        strength: verified_primary
+conflicts:
+  - id: cf-machans66-time
+    record: rpt-1966-01-13-machans-beach-object
+    field: observed.start
+    status: open
+    description: The time the RAAF attached to the report.
+    candidates:
+      - value: About 7.48 to 8.05 pm local (the witness's letter; the air-traffic check window 130948Z-131005Z)
+        refs:
+          - doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+          - doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+      - value: '''received from Machans Beach CS area at 131000Z Jan'', that is 8.00 pm local (Townsville message form, 17
+          Jan)'
+        refs:
+          - doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+    next_step: 'Lean: the two read as one window; 131000Z falls inside the witness''s 7.48-8.05 pm. The form''s wording may
+      refer to the time of the sighting.'
+open_questions:
+  - id: oq-machans66-proforma
+    question: Did the witness complete the proforma, and where is it? The pages read (J63 PDF pp. 184-196) hold no completed
+      form.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    next_sources:
+      - doc-naa-j63-5-40-air-pt1
+  - id: oq-machans66-sketch
+    question: Where is the sketch map the witness says he drew of the object's movement?
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    next_sources:
+      - doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+  - id: oq-machans66-press
+    question: Did the Cairns Post or the Babinda local paper print anything? The witness enclosed cuttings from a local paper
+      with his second letter (per Wallace's minute); they were not on the pages read.
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    next_sources:
+      - doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+      - doc-raaf-1966-01-24-wallace-minute-cairns-tully
+  - id: oq-machans66-qfsrb
+    question: Did the Queensland Flying Saucer Research Bureau record the report (its newsletter began in 1966)?
+    records:
+      - rpt-1966-01-13-machans-beach-object
+    next_sources:
+      - doc-raaf-1966-02-07-hqopcom-wright-tully
+claims_ledger:
+  - claim: A high object hovered almost still off Cairns for about a quarter of an hour on the evening of 13 January 1966.
+    status_as_written: The witness's own letters; he is the only person said to have seen it.
+    refs:
+      - doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+      - doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+  - claim: No service or civil plane was in the area at the time.
+    status_as_written: Cairns air traffic control and the RAAF's Viscount timings; the Cairns Telecom station was closed in
+      the hours reported.
+    refs:
+      - doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+      - doc-raaf-1966-01-24-wallace-minute-cairns-tully
+  - claim: It was a 'spotter', most likely a helicopter type.
+    status_as_written: The witness's supposition in his second letter, not an observation by his own account.
+    refs:
+      - doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+narrative_drift:
+  - topic: What the object was said to be
+    earliest: Something the witness can 'positively identify' as a plane that did not come into Cairns (13 Jan)
+    later: A 'spotter', most likely a helicopter type, with ground assistance (21 Jan); 'UFO' in the RAAF's own headings and
+      minute (17-24 Jan)
+    refs:
+      - doc-babinda-man-1966-01-13-letter-to-raaf-townsville
+      - doc-babinda-man-1966-01-21-second-letter-to-raaf-townsville
+      - doc-raaf-1966-01-19-machans-signals-and-wallace-minute
+      - doc-raaf-1966-01-24-wallace-minute-cairns-tully
+  - topic: Who the reporter was
+    earliest: A Babinda man holidaying at Machans Beach (RAAF minutes, 17-24 Jan)
+    later: A committee member of the Queensland Flying Saucer Research Bureau (HQ Operational Command, 7 Feb)
+    refs:
+      - doc-raaf-1966-01-24-wallace-minute-cairns-tully
+      - doc-raaf-1966-02-07-hqopcom-wright-tully
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
