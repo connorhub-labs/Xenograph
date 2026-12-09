@@ -1,27 +1,212 @@
 id: evt-caribbean-sea-1965-02-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Caribbean Sea, 1 February 1965 (flying object report)
+record_status: in_progress
+title: 'Near Puerto Rico, 19 November 1964: Navy pilot and destroyer radar report a fast object (CIA memoranda of February
+  1965)'
 category: uap
+region: Atlantic Fleet Weapons Range, near Puerto Rico, Caribbean Sea
+description: 'CIA-UAP-D022 (PURSUE release 05) holds CIA memoranda of 1 and 11 February 1965 about an object reported near
+  Puerto Rico on 18-24 November 1964, chiefly the night of 19 November: a Navy fighter pilot described a delta-shaped object
+  about the size of a jet fighter and estimated more than Mach 3, and the destroyer USS Gyatt''s radar tracked an object for
+  about 21 minutes at about 3,800 knots. A base commander had called it a YF-12A; the CIA disputed that. The catalog''s date
+  of 1 February 1965 is the date of the first memo, not of the sighting. The companion file D023 (briefing notes) was a separate
+  stub, merged here. Read through third-party text extractions of the PDFs, which are partly garbled.'
 period:
-  start:
-    as_written: 2/1/65
-    value: '1965-02-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-cia-uap-d022
-description: 'A flying object report; the catalog says: "This file contains Central Intelligence Agency (CIA) memoranda
-  exchanged between the Assistant Director for Special Activities (AD/SA) and the Assistant Director for Scientific
-  Intelligence (AD/SI) regarding an incident allegedly involving unidentified aircraft in the vicinity of Puerto
-  Rico." Place: Caribbean Sea (catalog place; the title says Unidentified Flying Object Reported near Puerto Rico).
-  Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE
-  catalog has been checked.'
+  start: '1964-11-18'
+  end: '1964-11-24'
+  note: The sighting reports run 18-24 November 1964, mainly the nights of 19 and 24 November. The ID keeps the PURSUE catalog
+    date (1 February 1965), which is the date of the first CIA memo.
+write_up: docs/events/caribbean-sea-1964-puerto-rico.md
 referenced_by:
   - col-pursue
   - doc-pursue-cia-uap-d022
-members: {}
+  - doc-pursue-cia-uap-d023
+members:
+  reports:
+    - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+    - rpt-1964-11-24-atlantic-fleet-weapons-range-radar-target
+  documents:
+    - doc-pursue-cia-uap-d022
+    - doc-pursue-cia-uap-d023
+    - doc-uapledger-2026-cia-uap-d022-text
+    - doc-uapledger-2026-cia-uap-d023-text
+    - doc-pursueufotracker-2026-cia-uap-d022
+    - doc-ufofileswatch-2026-cia-uap-d022
+    - doc-navy-1964-12-01-caribseafron-cinclantflt-cable
+    - doc-navy-1964-11-gyatt-radar-film
+    - doc-sanjuan-press-1964-11-puerto-rico-object
+  people:
+    - person:jack-c-ledford
+    - person:donald-chamberlain-cia
+    - person:walter-elder
+    - witness:puerto-rico-1964-usn-fighter-pilot
+    - group:puerto-rico-1964-uss-gyatt-radar-crew
+  analyses:
+    - ana-ramey-1964-12-yf-12a
+    - ana-cia-asa-1965-02-01-not-yf12a
+    - ana-cia-asi-1965-02-delta-wing-higher-performance
+timeline:
+  - when: 18-24 November 1964
+    start: '1964-11-18'
+    what: A period in which, per the CIA, similar information about an object near Puerto Rico reached its offices; apparently
+      valid radar observations of unidentified objects on several days.
+    sources:
+      - ref: doc-uapledger-2026-cia-uap-d022-text
+        strength: verified_ocr_or_transcription
+  - when: 19 November 1964 (night)
+    start: '1964-11-19'
+    what: A Navy fighter pilot sees a delta-shaped object and estimates more than Mach 3; USS Gyatt's radar follows an object
+      for about 21 minutes and scope film is taken.
+    records:
+      - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+    sources:
+      - ref: doc-uapledger-2026-cia-uap-d023-text
+        strength: verified_ocr_or_transcription
+      - ref: doc-uapledger-2026-cia-uap-d022-text
+        strength: verified_ocr_or_transcription
+  - when: 24 November 1964
+    start: '1964-11-24'
+    what: The weapons-range radar holds a high-speed, high-altitude target that pulls away from a Crusader at about Mach 0.99.
+    records:
+      - rpt-1964-11-24-atlantic-fleet-weapons-range-radar-target
+    sources:
+      - ref: doc-uapledger-2026-cia-uap-d023-text
+        strength: verified_ocr_or_transcription
+  - when: 1 December 1964
+    start: '1964-12-01'
+    what: A Caribbean Sea Frontier cable tells CINCLANTFLT the object was identified by the commander at Ramey as a YF-12A
+      (known only from the CIA memo).
+    records:
+      - ana-ramey-1964-12-yf-12a
+    sources:
+      - ref: doc-uapledger-2026-cia-uap-d022-text
+        strength: secondary_only
+      - ref: doc-navy-1964-12-01-caribseafron-cinclantflt-cable
+        strength: secondary_only
+  - when: 1 February 1965
+    start: '1965-02-01'
+    what: 'The CIA''s Assistant Director (Special Activities) writes to the Assistant Director for Scientific Intelligence:
+      the Navy has supplied traffic and original radar film; the object was not a YF-12A; evaluation requested.'
+    records:
+      - ana-cia-asa-1965-02-01-not-yf12a
+    sources:
+      - ref: doc-uapledger-2026-cia-uap-d022-text
+        strength: verified_ocr_or_transcription
+  - when: 11 February 1965
+    start: '1965-02-11'
+    what: 'The Scientific Intelligence side replies: probably a delta-wing type of higher performance; conceivably foreign
+      interest in the missile range (read in part).'
+    records:
+      - ana-cia-asi-1965-02-delta-wing-higher-performance
+    sources:
+      - ref: doc-uapledger-2026-cia-uap-d022-text
+        strength: verified_ocr_or_transcription
+  - when: 7 August 2026
+    start: '2026-08-07'
+    what: The two files are released by the Department of War in PURSUE release 05, with the catalog date 1 February 1965.
+    sources:
+      - ref: doc-pursue-cia-uap-d022
+        strength: verified_ocr_or_transcription
+      - ref: doc-pursue-cia-uap-d023
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-caribbean-sea-date
+    record: rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+    field: observed.start
+    status: open
+    description: The date of the sighting.
+    candidates:
+      - value: 1 February 1965 (PURSUE catalog 'incident date'; web summaries)
+        refs:
+          - doc-pursue-cia-uap-d022
+          - doc-ufofileswatch-2026-cia-uap-d022
+      - value: 18-24 November 1964, chiefly 19 November (the memoranda's text)
+        refs:
+          - doc-uapledger-2026-cia-uap-d022-text
+          - doc-uapledger-2026-cia-uap-d023-text
+    next_step: Treat the catalog date as the date of the first memo; check against the PDF page images.
+  - id: cf-caribbean-sea-identity
+    record: rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+    field: details
+    status: open
+    description: Whether the object was a US experimental plane.
+    candidates:
+      - value: Identified as a YF-12A by the commanding officer at Ramey (cable of 1 December 1964, as the CIA memo reports)
+        refs:
+          - doc-uapledger-2026-cia-uap-d022-text
+      - value: Not a YF-12A or similar Lockheed plane (CIA, 1 February 1965)
+        refs:
+          - doc-uapledger-2026-cia-uap-d022-text
+open_questions:
+  - id: oq-caribbean-sea-pdf
+    question: 'What do the page images of CIA-UAP-D022 (especially the garbled pages 3-4) and D023 show: exact dates of the
+      memos, the speed and track figures, the number of days with radar contacts and any redactions?'
+    records:
+      - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+      - rpt-1964-11-24-atlantic-fleet-weapons-range-radar-target
+    next_sources:
+      - doc-pursue-cia-uap-d022
+      - doc-pursue-cia-uap-d023
+  - id: oq-caribbean-sea-film
+    question: Did the Office of Scientific Intelligence or another office evaluate the radar film, and does the evaluation,
+      the film or the Navy message traffic survive?
+    records:
+      - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+    next_sources:
+      - doc-navy-1964-11-gyatt-radar-film
+      - doc-navy-1964-12-01-caribseafron-cinclantflt-cable
+  - id: oq-caribbean-sea-pilot
+    question: Who was the pilot and from what unit, and is there a Navy or Air Force report, flight log or air-defence record
+      for the nights of 19 and 24 November 1964?
+    records:
+      - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+      - rpt-1964-11-24-atlantic-fleet-weapons-range-radar-target
+  - id: oq-caribbean-sea-press
+    question: Did Puerto Rican or US press report anything at the time?
+    records:
+      - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+    next_sources:
+      - doc-sanjuan-press-1964-11-puerto-rico-object
+  - id: oq-caribbean-sea-ident
+    question: Which radar type and scale were used, and could an instrument or processing effect, a missile test or a known
+      aircraft account for a 3,800-knot track?
+    records:
+      - rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar
+claims_ledger:
+  - claim: A Navy pilot saw a delta-shaped object, jet-fighter sized, faster than Mach 3.
+    status_as_written: As the CIA memoranda report it; the pilot's own report has not been seen.
+    refs:
+      - doc-uapledger-2026-cia-uap-d022-text
+      - doc-uapledger-2026-cia-uap-d023-text
+  - claim: USS Gyatt's radar tracked an object for about 21 minutes at about 3,800 knots.
+    status_as_written: From the briefing notes and catalog description; the figures are partly garbled in the text extraction.
+    refs:
+      - doc-pursue-cia-uap-d023
+      - doc-uapledger-2026-cia-uap-d023-text
+  - claim: The object was a YF-12A.
+    status_as_written: A commander's identification, as cited; the CIA says the Navy was persuaded otherwise.
+    refs:
+      - doc-uapledger-2026-cia-uap-d022-text
+  - claim: It was conceivably tied to foreign intelligence gathering during missile tests.
+    status_as_written: Scientific Intelligence office's suggestion, read in part; the same pages note no evidence of Cuban-based
+      MiG-21 reconnaissance.
+    refs:
+      - doc-uapledger-2026-cia-uap-d022-text
+      - doc-pursueufotracker-2026-cia-uap-d022
+narrative_drift:
+  - topic: Date
+    earliest: 'Memoranda: incident of 18-24 November 1964 (memo dated 1 Feb 1965)'
+    later: 'PURSUE catalog and web summaries: incident date 1 February 1965'
+    refs:
+      - doc-uapledger-2026-cia-uap-d022-text
+      - doc-ufofileswatch-2026-cia-uap-d022
+  - topic: Place
+    earliest: 'Memoranda: vicinity of Puerto Rico; Atlantic Fleet Weapons Range'
+    later: 'Catalog place: Caribbean Sea'
+    refs:
+      - doc-uapledger-2026-cia-uap-d022-text
+      - doc-pursue-cia-uap-d022
 record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+  created: '2026-12-09'
+  created_by: xenograph (claude, Sonnet 5.5)
