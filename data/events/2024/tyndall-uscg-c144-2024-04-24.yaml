@@ -1,26 +1,118 @@
 id: evt-tyndall-uscg-c144-2024-04-24
 record_type: event
 event_kind: encounter
-record_status: stub
-title: USCG C-144 near Tyndall AFB, 24 April 2024
+record_status: in_progress
+title: Two infrared clips titled for a Coast Guard "C-144" and Tyndall, dated 24 April 2024
 category: uap
+region: Southeastern United States (place not given beyond the uploader's title)
+description: Two infrared video clips (38 and 48 seconds) released in May 2026 as PURSUE Release 02 files PR065 and PR066, each showing an area of contrast that a sensor keeps in view or that enters the frame. The only wording about them is the uploader's title, which names a Coast Guard "C-144" and Tyndall, and AARO's working assessment that they likely come from an infrared sensor on a Coast Guard platform in the Southeastern US in 2024. Nothing about what the area of contrast was has been found. The archive stub's "near Tyndall AFB, Florida" came from the title; no source puts the platform or the object there.
 period:
-  start:
-    as_written: 24 April 2024
-    value: '2024-04-24'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr065
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2024'').'
-description: 'Two infrared videos titled for a Coast Guard C-144 crew and a ''Tic Tac''-like hot object. Place:
-  near Tyndall AFB, Florida. Covered by 2 files in the Department of War''s 2026 PURSUE release. Not compiled yet:
-  nothing beyond the PURSUE catalog has been checked.'
+  start: '2024-04-24'
+  end: '2024-04-24'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr065
   - doc-pursue-dow-uap-pr066
-members: {}
+write_up: docs/events/tyndall-uscg-c144-2024-04-24.md
+members:
+  reports:
+    - rpt-2024-04-24-tyndall-uscg-clip-1
+    - rpt-2024-04-24-tyndall-uscg-clip-2
+  documents:
+    - doc-pursue-dow-uap-pr065
+    - doc-pursue-dow-uap-pr066
+    - doc-spookyvalley-2026-uscg-c144-tyndall-uap-1-case-page
+  analyses:
+    - ana-aaro-2026-05-22-pr065-pr066-ir-sensor-coast-guard-platform
+timeline:
+  - when: 24 April 2024
+    start: '2024-04-24'
+    what: The date in the uploader's title and the publisher's 'Date Taken' for both clips; no time of day and no place of filming is given.
+    records:
+      - rpt-2024-04-24-tyndall-uscg-clip-1
+      - rpt-2024-04-24-tyndall-uscg-clip-2
+    sources:
+      - ref: doc-pursue-dow-uap-pr066
+        strength: verified_primary
+  - when: June 2024
+    start: 2024-06
+    what: A user uploads the video to a classified network, per AARO's description.
+    sources:
+      - ref: doc-pursue-dow-uap-pr066
+        strength: verified_primary
+  - when: 6 March 2026
+    start: '2026-03-06'
+    what: Eight House members request access to 51 records; AARO finds a collection on a classified network, many of them without a substantiated chain of custody.
+    sources:
+      - ref: doc-pursue-dow-uap-pr066
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: Both clips are posted on DVIDS as part of PURSUE Release 02, with AARO's infrared-sensor assessment and the caveat that the description is not a judgment about the event.
+    records:
+      - ana-aaro-2026-05-22-pr065-pr066-ir-sensor-coast-guard-platform
+    sources:
+      - ref: doc-pursue-dow-uap-pr066
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr065
+        strength: verified_primary
+      - ref: doc-spookyvalley-2026-uscg-c144-tyndall-uap-1-case-page
+        strength: secondary_only
+conflicts:
+  - id: cf-tyndall-place
+    record: rpt-2024-04-24-tyndall-uscg-clip-1
+    field: location
+    status: open
+    description: Where the footage was recorded.
+    candidates:
+      - value: near Tyndall (implied by the uploader's title; no coordinates or range given)
+        refs:
+          - doc-pursue-dow-uap-pr066
+      - value: a Coast Guard platform operating in the Southeastern United States (AARO's assessment)
+        refs:
+          - doc-pursue-dow-uap-pr066
+    next_step: Look for any flight log, mission record or Coast Guard statement; none has been found.
+open_questions:
+  - id: oq-tyndall-what
+    question: What is the area of contrast, and was it observed visually by the crew? No source says; the clips were not viewed for this record.
+    records:
+      - rpt-2024-04-24-tyndall-uscg-clip-1
+      - rpt-2024-04-24-tyndall-uscg-clip-2
+  - id: oq-tyndall-platform
+    question: Which plane or vessel carried the sensor (the title says C-144; AARO says only 'platform'), and from where?
+    records:
+      - rpt-2024-04-24-tyndall-uscg-clip-1
+  - id: oq-tyndall-press
+    question: Did the Coast Guard, the Air Force at Tyndall or any outlet comment on the clips? No statement or article about these two files was found.
+    records:
+      - rpt-2024-04-24-tyndall-uscg-clip-2
+  - id: oq-tyndall-skeptic
+    question: Has anyone published an analysis of the footage (sensor, polarity, field of view)? None was found for these two files.
+    records:
+      - rpt-2024-04-24-tyndall-uscg-clip-1
+claims_ledger:
+  - claim: The footage is likely infrared video from a U.S. Coast Guard platform in the Southeastern US in 2024.
+    status_as_written: AARO's working assessment printed on the release page, with no method stated.
+    refs:
+      - doc-pursue-dow-uap-pr066
+  - claim: The clips show a 'Tic Tac'-like hot object near Tyndall.
+    status_as_written: Only the uploader's title says so; the catalog description speaks of an area of contrast.
+    refs:
+      - doc-pursue-dow-uap-pr066
+      - doc-pursue-dow-uap-pr065
+narrative_drift:
+  - topic: Place
+    earliest: 'Release page, 22 May 2026: Southeastern United States'
+    later: 'Archive stub, Dec 2026: near Tyndall AFB, Florida (taken from the uploader''s title; corrected here)'
+    refs:
+      - doc-pursue-dow-uap-pr066
+  - topic: Subject
+    earliest: 'Release page: an area of contrast'
+    later: 'Uploader title and a third-party mirror: a ''Tic Tac'' that is ''IR hot'''
+    refs:
+      - doc-pursue-dow-uap-pr066
+      - doc-spookyvalley-2026-uscg-c144-tyndall-uap-1-case-page
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
