@@ -1,24 +1,170 @@
 id: evt-peru-1957-11-08
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Peru, 8 November 1957 (air intelligence report)
+title: 'Cajamarca, Peru, 26 October to 8 November 1957: a weather observer''s theodolite readings of a gleaming object'
 category: uap
 period:
-  start:
-    as_written: 11/8/57
-    value: '1957-11-08'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d202
-description: 'An air intelligence report; the catalog says: "This AIIR documents reported observations of an unidentified
-  flying object (UFO) near Cajamarca, Peru." Place: Peru. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 1957-10-26T12:00-05:00
+  end: '1957-11-08'
+description: A weather observer at an observatory on the continental divide south of Cajamarca, Peru, reported a white, steel-gleaming
+  object on 26 October 1957 and followed it with a recording theodolite on 28 and 29 October and 7 and 8 November. The Air
+  Attache's office in Lima sent his report as IR-364-57 on 29 November 1957; released in the Department of War's 2026 PURSUE
+  release. A third-party site shows a longer copy with a Venus assessment.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d202
-members: {}
+members:
+  reports:
+    - rpt-1957-10-26-cajamarca-white-steel-object
+    - rpt-1957-10-28-cajamarca-theodolite-readings
+    - rpt-1957-11-08-cajamarca-theodolite-tracks
+  documents:
+    - doc-pursue-dow-uap-d202
+    - doc-ufoscans-1957-10-26-cajamarca-venus
+    - doc-gross-1957-oct-nov-supplemental-notes-2
+  people:
+    - person:john-f-withrow
+    - witness:peru-1957-weather-observer
+    - group:peru-1957-hacienda-party
+    - person:vergil-n-nestor
+  analyses:
+    - ana-ufoscans-1958-cajamarca-venus-memo
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
+region: Cajamarca area, Peru
+write_up: docs/events/peru-1957-11-08.md
+timeline:
+  - when: 26 Oct 1957, noon
+    start: 1957-10-26T12:00-05:00
+    what: The observer is shown a gleaming object at Sunchubamba lake; seen for over 15 minutes.
+    records:
+      - rpt-1957-10-26-cajamarca-white-steel-object
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+  - when: 28 Oct 1957, 1239 Lima time
+    start: 1957-10-28T12:39-05:00
+    what: 'Theodolite reading: azimuth 116, elevation 44; the Moon is measured at the same time.'
+    records:
+      - rpt-1957-10-28-cajamarca-theodolite-readings
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+  - when: 29 Oct 1957, 1251 and 1339 Lima time
+    start: 1957-10-29T12:51-05:00
+    what: Two more readings, the second showing slow movement.
+    records:
+      - rpt-1957-10-28-cajamarca-theodolite-readings
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+  - when: 7 Nov 1957, 1243-1447 Lima time
+    start: 1957-11-07T12:43-05:00
+    what: A 124-minute theodolite track after a call from the hacienda.
+    records:
+      - rpt-1957-11-08-cajamarca-theodolite-tracks
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+  - when: 8 Nov 1957
+    start: '1957-11-08'
+    what: The observer writes his report and records the object again (94 minutes).
+    records:
+      - rpt-1957-11-08-cajamarca-theodolite-tracks
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+  - when: 14 Nov 1957
+    start: '1957-11-14'
+    what: A separate attache report (IR-350-57) mentions an object at Sunchubamba watched for two weeks by a weather-station
+      operator (see the 28 October Peru event).
+    sources:
+      - ref: doc-pursue-dow-uap-d200
+        strength: verified_ocr_or_transcription
+  - when: 29 Nov 1957
+    start: '1957-11-29'
+    what: Lt Col Nestor sends IR-364-57, naming the US Naval Attache as source and evaluation C-3.
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+  - when: 1 Apr 1958
+    start: '1958-04-01'
+    what: A memorandum for the case file is said by a third-party site to be in a longer copy; not read.
+    records:
+      - ana-ufoscans-1958-cajamarca-venus-memo
+    sources:
+      - ref: doc-ufoscans-1957-10-26-cajamarca-venus
+        strength: secondary_only
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: The file is released in PURSUE release 8.
+    sources:
+      - ref: doc-pursue-dow-uap-d202
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-cajamarca-gmt-offset
+    record: rpt-1957-10-28-cajamarca-theodolite-readings
+    field: observed.start
+    status: open
+    description: The 28 October reading is given as 1239 Lima time equal to 1839 GMT, but Lima was five hours behind GMT (as
+      the 29 October and 7 November readings are written).
+    candidates:
+      - value: 1239 Lima time
+        refs:
+          - doc-pursue-dow-uap-d202
+      - value: 1839 GMT (so 1339 Lima)
+        refs:
+          - doc-pursue-dow-uap-d202
+  - id: cf-cajamarca-dates
+    record: rpt-1957-11-08-cajamarca-theodolite-tracks
+    field: observed.start
+    status: open
+    description: The AIIR cover summary lists observations on 26, 28, 29 October and 8 November; the extract also records
+      a 7 November track.
+    candidates:
+      - value: 26, 28, 29 October and 8 November (cover summary)
+        refs:
+          - doc-pursue-dow-uap-d202
+      - value: also 7 November (extract tables)
+        refs:
+          - doc-pursue-dow-uap-d202
+open_questions:
+  - id: oq-cajamarca-same-object
+    question: Is this the object described in the 14 November attache report (evt-peru-1957-10-28), seen at Sunchubamba? The
+      files share place names but do not say.
+    records:
+      - rpt-1957-11-08-cajamarca-theodolite-tracks
+  - id: oq-cajamarca-venus
+    question: Does the 1958 memorandum and its plotting exist in the original, who wrote it, and how was the 28 October hour
+      offset treated? Only a third-party summary of a longer copy was read.
+    records:
+      - ana-ufoscans-1958-cajamarca-venus-memo
+  - id: oq-cajamarca-observatory
+    question: Does the meteorological company's own log, or Peruvian press, record the observations? Not located.
+    records:
+      - rpt-1957-10-28-cajamarca-theodolite-readings
+claims_ledger:
+  - claim: An object was followed with a theodolite for 124 and 94 minutes on 7 and 8 November.
+    status_as_written: From the observer's own report as extracted by the attache; no independent record of the plots seen.
+    refs:
+      - doc-pursue-dow-uap-d202
+  - claim: The positions match Venus.
+    status_as_written: A third-party summary of a longer file copy; the memorandum was not read.
+    refs:
+      - doc-ufoscans-1957-10-26-cajamarca-venus
+narrative_drift:
+  - topic: Identification
+    earliest: 'Nov 1957 form: an unidentified flying object, evaluation C-3'
+    later: 'Third-party page, 2026: an assessment that the positions match Venus (from an April 1958 memorandum in a longer
+      copy)'
+    refs:
+      - doc-pursue-dow-uap-d202
+      - doc-ufoscans-1957-10-26-cajamarca-venus
+  - topic: Dates
+    earliest: '1957 form cover: 26, 28, 29 Oct and 8 Nov'
+    later: '2026 catalog: ''observations ... near Cajamarca''; third-party page adds 7-8 Nov'
+    refs:
+      - doc-pursue-dow-uap-d202
+      - col-pursue
