@@ -1,23 +1,81 @@
 id: evt-euramo-1959-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Euramo, Queensland: tractor driver reports a large bright conical object, September 1959'
 category: uap
+region: Euramo, near Tully, north Queensland, Australia
+description: A man driving a tractor near Euramo in September 1959 is reported to have seen a brilliant conical object about
+  30 ft long hovering over sugar cane about 100 ft away, with a nearby house lit red and orange. The account is known only
+  from two retellings by one UFO researcher (1997 and 2017), neither naming a source; no 1959 document has been found.
 period:
-  start:
-    as_written: In September, 1959
-    value: 1959-09
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-chalker-1997-tully-saucer-nest
-description: 'Chalker (1997) says a man driving a tractor near Euramo in September 1959 saw a brilliant conical object about
-  30 ft long hovering over the cane about 100 ft away, lighting a house red and orange. Not compiled yet: these details
-  come only from the records that mention it.'
+  start: '1959-09'
+  end: '1959-09'
+  note: Month only; no day is given.
+write_up: docs/events/euramo-1959-09.md
 referenced_by:
   - doc-chalker-1997-tully-saucer-nest
-members: {}
+members:
+  reports:
+    - rpt-1959-09-euramo-tractor-driver
+  documents:
+    - doc-chalker-1997-tully-saucer-nest
+    - doc-chalker-2017-07-tully-nest-revisited
+    - doc-qldpress-1959-09-euramo-tractor-report
+  people:
+    - witness:euramo-1959-tractor-driver
+    - person:bill-chalker
+timeline:
+  - when: September 1959
+    start: 1959-09
+    what: A man driving a tractor near Euramo reports a brilliant conical object hovering over sugar cane (as retold in 1997).
+    records:
+      - rpt-1959-09-euramo-tractor-driver
+    sources:
+      - ref: doc-chalker-1997-tully-saucer-nest
+        strength: secondary_only
+  - when: '1997'
+    start: '1997'
+    what: Chalker's essay on the 1966 Tully 'nest' gives the 1959 report as one of the earlier reports from near Euramo.
+    sources:
+      - ref: doc-chalker-1997-tully-saucer-nest
+        strength: verified_primary
+  - when: July 2017
+    start: 2017-07
+    what: Chalker's blog post repeats the same wording.
+    sources:
+      - ref: doc-chalker-2017-07-tully-nest-revisited
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-euramo-1959-source
+    question: Where was the 1959 report first printed or recorded (a Queensland newspaper, a UFO-group file, a letter to the author)?
+    records:
+      - rpt-1959-09-euramo-tractor-driver
+    next_sources:
+      - doc-qldpress-1959-09-euramo-tractor-report
+  - id: oq-euramo-1959-day
+    question: On what day and at what hour was it seen, and was anyone else present, or any report made to police or a UFO group at the time?
+    records:
+      - rpt-1959-09-euramo-tractor-driver
+  - id: oq-euramo-1959-relation-1966
+    question: Is the 1959 report an independent earlier event, or does it relate to the January 1966 tractor report near the same lagoon? Both retellings come from the same author and no source for 1959 is given.
+    records:
+      - rpt-1959-09-euramo-tractor-driver
+claims_ledger:
+  - claim: A tractor driver near Euramo saw a conical object about 30 ft long over sugar cane in September 1959.
+    status_as_written: Secondary only; one author, no source cited, no 1959 document found.
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+      - doc-chalker-2017-07-tully-nest-revisited
+narrative_drift:
+  - topic: Wording
+    earliest: '1997: a man driving a tractor; brilliant, large, conical, about 30 ft, about 100 ft away; a house lit red and orange'
+    later: '2017: the same sentences, unchanged'
+    refs:
+      - doc-chalker-1997-tully-saucer-nest
+      - doc-chalker-2017-07-tully-nest-revisited
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
