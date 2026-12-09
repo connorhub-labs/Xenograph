@@ -1,25 +1,216 @@
 id: evt-haneda-japan-1952-08-05
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Haneda Air Force Base, Japan, 5 August 1952
+title: Haneda Air Force Base light and radar contacts, 5-6 August 1952
 category: uap
-period:
-  start:
-    as_written: 5 August 1952
-    value: '1952-08-05'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-cia-1953-02-16-durant-report-robertson-panel
-    note: Durant report, Part II (p. 6).
-description: 'One of the case histories the Robertson panel discussed in detail in January 1953 (Durant report p.
-  6). Not compiled yet: these details come only from the records that mention it.'
+region: Tokyo Bay, Japan
+period: {start: '1952-08-05', end: '1952-08-06', note: Local time (JST). The light was first noticed about 23:30 and the F-94 contact was about 00:16.}
+description: Control-tower operators at Haneda Air Force Base reported a very bright light to the north-east for about 50 minutes;
+  Shiroi ground radar reported returns over the north of Tokyo Bay, and the radar observer of a scrambled F-94 reported a brief
+  contact. Nobody at the radar site or in the F-94 saw a light. Project Blue Book carried the case as unknown, the Condon Report
+  proposed the star Capella and anomalous radar propagation, and James McDonald disputed that. The Robertson panel discussed it in
+  January 1953.
 referenced_by:
   - evt-robertson-panel-1953-01
   - doc-cia-1953-02-16-durant-report-robertson-panel
-members: {}
+write_up: docs/events/haneda-japan-1952-08-05.md
+members:
+  reports: [rpt-1952-08-05-haneda-tower-light, rpt-1952-08-05-tachikawa-tower-light, rpt-1952-08-05-shiroi-gci-returns,
+    rpt-1952-08-06-haneda-f94-radar-contact, bluebook-1952-08-05-haneda-afb-japan]
+  documents: [doc-feaf-1952-haneda-ir-35-52-file, doc-usaf-bb-case-listing-1947-1958, doc-cia-1953-02-16-durant-report-robertson-panel,
+    doc-ruppelt-1956-report-on-ufos, doc-nicap-1964-the-ufo-evidence, doc-condon-1968-scientific-study-ufos,
+    doc-mcdonald-1969-12-27-science-in-default, doc-patrickgross-haneda-1952-casebook]
+  people: [group:haneda-1952-tower-operators, group:haneda-1952-shiroi-radar-controllers, group:haneda-1952-f94-crew,
+    person:charles-malven, person:charles-banfill, person:r-l-james-usaf-captain, person:edward-ruppelt, person:gordon-thayer,
+    person:james-mcdonald, person:patrick-gross]
+  analyses: [ana-feaf-1952-haneda-ir-35-52-comments, ana-james-1952-09-15-haneda-radar-comment, ana-bluebook-1952-haneda-status-report-summary,
+    ana-bluebook-1952-08-05-haneda-afb-japan-af-evaluation, ana-ruppelt-1956-haneda, ana-thayer-1968-haneda-capella-propagation,
+    ana-mcdonald-1969-haneda, ana-gross-haneda-casebook]
+timeline:
+  - when: 5 August 1952, 23:30
+    start: '1952-08-05T23:30+09:00'
+    what: Two operators crossing the ramp notice the light and join the two on duty in the tower; Shiroi radar is asked to look.
+    records: [rpt-1952-08-05-haneda-tower-light, rpt-1952-08-05-shiroi-gci-returns]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: about 23:45
+    start: '1952-08-05T23:45+09:00'
+    what: A second controller takes over at Shiroi and reports radar contact.
+    records: [rpt-1952-08-05-shiroi-gci-returns]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: about 23:50
+    start: '1952-08-05T23:50+09:00'
+    what: Tachikawa tower calls Haneda about a brilliant white light over Tokyo Bay.
+    records: [rpt-1952-08-05-tachikawa-tower-light]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: '23:55'
+    start: '1952-08-05T23:55+09:00'
+    what: An F-94 scramble is ordered from Johnson Air Base.
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: about 00:00
+    start: '1952-08-06T00:00+09:00'
+    what: A lighted weather balloon released near the tower gives a comparison of size and brightness.
+    records: [rpt-1952-08-05-haneda-tower-light]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: '00:03'
+    start: '1952-08-06T00:03+09:00'
+    what: The F-94 is airborne.
+    records: [rpt-1952-08-06-haneda-f94-radar-contact]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: '00:12'
+    start: '1952-08-06T00:12+09:00'
+    what: The ground radar return shows as three.
+    records: [rpt-1952-08-05-shiroi-gci-returns]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: 00:16 to about 00:18
+    start: '1952-08-06T00:16+09:00'
+    what: Airborne radar contact for about 90 seconds; the target and the F-94 pass into the ground radar's clutter.
+    records: [rpt-1952-08-06-haneda-f94-radar-contact, rpt-1952-08-05-shiroi-gci-returns]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: '00:33'
+    start: '1952-08-06T00:33+09:00'
+    what: The F-94 is released from the scramble; it lands at 01:20.
+    records: [rpt-1952-08-06-haneda-f94-radar-contact]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: 12 August 1952
+    start: '1952-08-12'
+    what: Far East Air Forces sends IR-35-52.
+    records: [ana-feaf-1952-haneda-ir-35-52-comments]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: 15 September 1952
+    start: '1952-09-15'
+    what: A radar comment finds no plausible explanation and notes the missing temperature and moisture profile.
+    records: [ana-james-1952-09-15-haneda-radar-comment]
+    sources: [{ref: doc-feaf-1952-haneda-ir-35-52-file, strength: verified_primary}]
+  - when: January 1953
+    start: '1953-01'
+    what: The Robertson panel discusses the case among those it took in detail. The Durant report gives no case-specific conclusion in the passage read.
+    sources: [{ref: doc-cia-1953-02-16-durant-report-robertson-panel, strength: verified_ocr_or_transcription}]
+  - when: '1956'
+    start: '1956'
+    what: Ruppelt's book tells the story.
+    records: [ana-ruppelt-1956-haneda]
+    sources: [{ref: doc-patrickgross-haneda-1952-casebook, strength: verified_ocr_or_transcription}]
+  - when: '1964'
+    start: '1964'
+    what: NICAP's The UFO Evidence gives a short account with a radar lock-on and over 30 minutes of contact.
+    sources: [{ref: doc-nicap-1964-the-ufo-evidence, strength: verified_ocr_or_transcription}]
+  - when: '1968'
+    start: '1968'
+    what: The Condon Report proposes Capella and anomalous propagation.
+    records: [ana-thayer-1968-haneda-capella-propagation]
+    sources: [{ref: doc-patrickgross-haneda-1952-casebook, strength: verified_ocr_or_transcription}]
+  - when: 27 December 1969
+    start: '1969-12-27'
+    what: McDonald disputes the Condon account at an AAAS symposium.
+    records: [ana-mcdonald-1969-haneda]
+    sources: [{ref: doc-patrickgross-haneda-1952-casebook, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-haneda-contact-side
+    record: rpt-1952-08-06-haneda-f94-radar-contact
+    field: details
+    description: On which side of the F-94 the airborne contact appeared.
+    status: open
+    candidates:
+      - {value: '10 degrees to port (pilot and radar observer statements)', refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: '10 degrees to the right (status-report summary; Ruppelt)', refs: [doc-feaf-1952-haneda-ir-35-52-file, doc-patrickgross-haneda-1952-casebook]}
+  - id: cf-haneda-lock-on
+    record: rpt-1952-08-06-haneda-f94-radar-contact
+    field: sensors
+    description: Whether the airborne radar locked on.
+    status: open
+    candidates:
+      - {value: No lock-on could be made (radar observer), refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: A lock-on held for ninety seconds (Ruppelt; NICAP reports a lock-on), refs: [doc-patrickgross-haneda-1952-casebook, doc-nicap-1964-the-ufo-evidence]}
+    related_analyses: [ana-ruppelt-1956-haneda]
+  - id: cf-haneda-split-order
+    record: rpt-1952-08-05-shiroi-gci-returns
+    field: features.motion
+    description: When the return showed as three.
+    status: open
+    candidates:
+      - {value: 'At 00:12, before the airborne contact', refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: 'After the F-94 had left, as the targets departed north-east', refs: [doc-patrickgross-haneda-1952-casebook]}
+  - id: cf-haneda-intercept-times
+    record: rpt-1952-08-06-haneda-f94-radar-contact
+    field: observed.start
+    description: Times of the interception.
+    status: open
+    candidates:
+      - {value: 'Contact at 00:15 to 00:16 (aircrew)', refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: 'Reacquired 00:17, contact 00:25, lost 00:28 (second controller; the report preparer believed this a typing error)', refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+    related_analyses: [ana-thayer-1968-haneda-capella-propagation, ana-mcdonald-1969-haneda]
+  - id: cf-haneda-c54
+    record: rpt-1952-08-05-haneda-tower-light
+    field: details
+    description: What the C-54 pilot reported.
+    status: open
+    candidates:
+      - {value: What looked like a brilliant star, refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: Nothing unusual, refs: [doc-patrickgross-haneda-1952-casebook]}
+  - id: cf-haneda-altitude
+    record: rpt-1952-08-05-haneda-tower-light
+    field: features.altitude
+    description: Estimated height of the light.
+    status: open
+    candidates:
+      - {value: 'About 1,000 to 1,500 feet (first controller, relaying the tower call)', refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: 'About 5,000 feet (tower airman; pilot''s account of what was reported)', refs: [doc-feaf-1952-haneda-ir-35-52-file]}
+      - {value: '1,500 to 2,000 feet (McDonald, citing another part of the file)', refs: [doc-patrickgross-haneda-1952-casebook]}
+  - id: cf-haneda-same-object
+    record: evt-haneda-japan-1952-08-05
+    field: members.reports
+    description: Whether the light and the radar returns were one thing.
+    status: open
+    candidates:
+      - {value: 'Same object (status-report summary; Ruppelt)', refs: [doc-feaf-1952-haneda-ir-35-52-file, doc-patrickgross-haneda-1952-casebook]}
+      - {value: 'Not the same, or probably not (Thayer; McDonald)', refs: [doc-patrickgross-haneda-1952-casebook]}
+    related_analyses: [ana-bluebook-1952-haneda-status-report-summary, ana-thayer-1968-haneda-capella-propagation, ana-mcdonald-1969-haneda]
+open_questions:
+  - id: oq-haneda-rest-of-file
+    question: What is on the rest of the case file (McDonald counted 25 pages; 15 were read), including the radar maps?
+    records: [doc-feaf-1952-haneda-ir-35-52-file]
+    next_sources: [doc-nara-t1206-roll-13]
+  - id: oq-haneda-blue-book-1841
+    question: Is the Blue Book entry of 6 August 1952 at Tokyo (file 1841) a separate case or a second filing of this one?
+    records: [bluebook-1952-08-06-tokyo, bluebook-1952-08-05-haneda-afb-japan]
+    next_sources: [doc-nara-t1206-roll-14]
+  - id: oq-haneda-upper-air
+    question: What temperature and moisture profile did soundings near Tokyo record that night?
+    records: [ana-james-1952-09-15-haneda-radar-comment, ana-thayer-1968-haneda-capella-propagation]
+  - id: oq-haneda-tachikawa
+    question: Did anyone at Tachikawa give a statement, with a bearing and description?
+    records: [rpt-1952-08-05-tachikawa-tower-light]
+    next_sources: [doc-nara-t1206-roll-13]
+claims_ledger:
+  - claim: Four tower operators watched a very bright light for 50 minutes to an hour
+    status_as_written: In the 1952 report and one signed statement.
+    refs: [doc-feaf-1952-haneda-ir-35-52-file]
+  - claim: Ground radar and airborne radar saw the same moving target
+    status_as_written: Argued by McDonald from the vector and contact figures; disputed by Thayer.
+    refs: [doc-patrickgross-haneda-1952-casebook]
+  - claim: The light and the radar target were one object
+    status_as_written: Stated in the 1952 summary and by Ruppelt; Thayer and McDonald disagree.
+    refs: [doc-feaf-1952-haneda-ir-35-52-file, doc-patrickgross-haneda-1952-casebook]
+  - claim: The F-94 locked on to the object
+    status_as_written: In Ruppelt and NICAP; the radar observer's statement says no lock-on.
+    refs: [doc-patrickgross-haneda-1952-casebook, doc-nicap-1964-the-ufo-evidence, doc-feaf-1952-haneda-ir-35-52-file]
+  - claim: The visual source was Capella and the radar returns anomalous propagation
+    status_as_written: Condon Report's probable explanation; rejected by McDonald and Gross.
+    refs: [doc-patrickgross-haneda-1952-casebook]
+narrative_drift:
+  - topic: Airborne radar contact
+    earliest: 'Contact at 10 degrees port for about 90 seconds; no lock-on (1952).'
+    later: A lock-on held ninety seconds (Ruppelt, 1956); lock-on repeated by NICAP (1964).
+    refs: [doc-feaf-1952-haneda-ir-35-52-file, doc-patrickgross-haneda-1952-casebook, doc-nicap-1964-the-ufo-evidence]
+  - topic: The three-way split
+    earliest: At 00:12, before the F-94 contact (1952).
+    later: After the F-94 left, with the three leaving north-east (Ruppelt, 1956); a racing departure at 300 knots while dividing (NICAP, 1964).
+    refs: [doc-feaf-1952-haneda-ir-35-52-file, doc-patrickgross-haneda-1952-casebook, doc-nicap-1964-the-ufo-evidence]
+  - topic: Light and radar agreement
+    earliest: Radar directed by the tower; no light seen from the radar site or F-94 (1952).
+    later: Witnesses saw the object exactly where radar showed it (NICAP, 1964); not a concurrent radar-visual case (McDonald, 1969).
+    refs: [doc-feaf-1952-haneda-ir-35-52-file, doc-nicap-1964-the-ufo-evidence, doc-patrickgross-haneda-1952-casebook]
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-08'
