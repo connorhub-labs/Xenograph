@@ -1,25 +1,159 @@
 id: evt-iran-formation-2022-08-26
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Four objects in formation off Iran, 26 August 2022
+record_status: in_progress
+title: Four objects in formation off Iran, 26 August 2022 (infrared clip, PR050)
 category: uap
+region: Over water, Iran (U.S. Central Command area of responsibility)
+description: An infrared clip dated 26 August 2022 and titled by an uploader "4 UAP Formation Iran 26 Aug 2022 over water"
+  shows four areas of contrast crossing the sensor field, with a fifth entering from the top left. AARO assesses it is
+  likely from an infrared sensor on a U.S. platform in the Central Command area, and says many materials in the set lack
+  a substantiated chain of custody; a user uploaded it to a classified network in June 2024. It was released on 22 May
+  2026. Its length is given as 20, 9 and 17 seconds in different places. One official page read, no case-specific
+  analysis found.
 period:
-  start:
-    as_written: 26 August 2022
-    value: '2022-08-26'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr050
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2022'').'
-description: 'A video titled ''4 UAP Formation Iran 26 Aug 2022 over water''. Place: over water off Iran. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2022-08-26'
+  end: '2022-08-26'
+write_up: docs/events/iran-formation-2022-08-26.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr050
-members: {}
+members:
+  reports:
+    - rpt-2022-08-26-iran-four-areas-of-contrast
+  documents:
+    - doc-pursue-dow-uap-pr050
+    - doc-uapwatch-2026-iran-formation-qa
+    - doc-debrief-2026-08-20-limits-pursue-videos
+    - doc-haqqmisra-2026-08-limits-velocity-pursue-videos
+  analyses:
+    - ana-aaro-2026-pr050-provenance-assessment
+    - ana-uapwatch-2026-pr050-box-formation
+    - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+timeline:
+  - when: 26 August 2022
+    start: '2022-08-26'
+    what: The date given for the footage (DVIDS date taken; the uploader's title carries the same date).
+    records:
+      - rpt-2022-08-26-iran-four-areas-of-contrast
+    sources:
+      - ref: doc-pursue-dow-uap-pr050
+        strength: verified_primary
+  - when: June 2024
+    start: 2024-06
+    what: A user uploads the video to a classified network, per the Department's page.
+    sources:
+      - ref: doc-pursue-dow-uap-pr050
+        strength: verified_primary
+  - when: 6 March 2026
+    start: '2026-03-06'
+    what: Eight members of the House ask for access to 51 potentially UAP-related records; AARO finds responsive material on a classified network.
+    sources:
+      - ref: doc-pursue-dow-uap-pr050
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: The clip is posted on DVIDS as PR050 in the second PURSUE release, with AARO's provenance assessment.
+    records:
+      - ana-aaro-2026-pr050-provenance-assessment
+    sources:
+      - ref: doc-pursue-dow-uap-pr050
+        strength: verified_primary
+  - when: 20 August 2026
+    start: '2026-08-20'
+    what: Two UAP Science Advisory Council members report that the PURSUE videos cannot fix or exclude anomalous speeds without range data.
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+    sources:
+      - ref: doc-debrief-2026-08-20-limits-pursue-videos
+        strength: verified_primary
+conflicts:
+  - id: cf-iran-duration
+    record: rpt-2022-08-26-iran-four-areas-of-contrast
+    field: observed.duration
+    description: How long the clip is.
+    status: open
+    candidates:
+      - value: 20 seconds (description text, DVIDS)
+        refs:
+          - doc-pursue-dow-uap-pr050
+      - value: 9 seconds (length metadata, DVIDS)
+        refs:
+          - doc-pursue-dow-uap-pr050
+      - value: 17 seconds (third-party page)
+        refs:
+          - doc-uapwatch-2026-iran-formation-qa
+    next_step: View the clip; the description times run to 6 seconds.
+  - id: cf-iran-upload
+    record: rpt-2022-08-26-iran-four-areas-of-contrast
+    field: details
+    description: When the video was uploaded to a classified network.
+    status: open
+    candidates:
+      - value: June 2024 (the Department's page)
+        refs:
+          - doc-pursue-dow-uap-pr050
+      - value: August 2022, the month of the event (third-party page)
+        refs:
+          - doc-uapwatch-2026-iran-formation-qa
+    next_step: Prefer the Department's page; the third-party text is unsourced.
+  - id: cf-iran-description
+    record: rpt-2022-08-26-iran-four-areas-of-contrast
+    field: features
+    description: What the clip is said to show.
+    status: open
+    candidates:
+      - value: Four areas of contrast crossing the sensor field from lower left to bottom center, a fifth from top left (the Department's page)
+        refs:
+          - doc-pursue-dow-uap-pr050
+      - value: Four objects in a loose box that hold spacing, with "no detectable propulsion signature", over Iranian airspace (third-party page)
+        refs:
+          - doc-uapwatch-2026-iran-formation-qa
+    related_analyses:
+      - ana-uapwatch-2026-pr050-box-formation
+    next_step: View the clip.
+open_questions:
+  - id: oq-iran-footage
+    question: What does the clip show when viewed, and is the date of 26 August 2022 from the file or from the uploader's title?
+    records:
+      - rpt-2022-08-26-iran-four-areas-of-contrast
+  - id: oq-iran-chain
+    question: Who uploaded the video, what platform and sensor made it, and is any original recording held?
+    records:
+      - ana-aaro-2026-pr050-provenance-assessment
+  - id: oq-iran-range
+    question: Is range, field of view or platform motion available anywhere (the on-screen data appear to be redacted)?
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+claims_ledger:
+  - claim: The video is likely from an infrared sensor on a U.S. platform in the Central Command area in 2022.
+    status_as_written: AARO assessment, with the caution that chain of custody is unsubstantiated
+    refs:
+      - doc-pursue-dow-uap-pr050
+  - claim: The four objects held a box formation with steady spacing and showed "no detectable propulsion signature".
+    status_as_written: A third-party page; not found in the Department's text
+    refs:
+      - doc-uapwatch-2026-iran-formation-qa
+narrative_drift:
+  - topic: Length of the clip
+    earliest: 20 s in the description and 9 s in the metadata (DVIDS, 22 May 2026)
+    later: 17 s (third-party page, 2026)
+    refs:
+      - doc-pursue-dow-uap-pr050
+      - doc-uapwatch-2026-iran-formation-qa
+  - topic: Description
+    earliest: Four areas of contrast crossing the field (DVIDS, May 2026)
+    later: A loose box of four objects with steady spacing and "no detectable propulsion signature" (third-party page)
+    refs:
+      - doc-pursue-dow-uap-pr050
+      - doc-uapwatch-2026-iran-formation-qa
+  - topic: Upload date
+    earliest: June 2024 (DVIDS)
+    later: August 2022 (third-party page)
+    refs:
+      - doc-pursue-dow-uap-pr050
+      - doc-uapwatch-2026-iran-formation-qa
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'

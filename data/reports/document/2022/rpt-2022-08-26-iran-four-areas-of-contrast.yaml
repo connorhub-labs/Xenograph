@@ -1,0 +1,103 @@
+id: rpt-2022-08-26-iran-four-areas-of-contrast
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-pr050
+  note: An infrared clip with a Department of War description; no operator's account is released.
+category: aerial
+observed:
+  start:
+    value: '2022-08-26'
+    as_written: 08.26.2022
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr050
+    verification: verified
+    precision: day
+    note: DVIDS date taken, which matches the date in the uploader's title; no time of day is given.
+  duration:
+    status: conflicting
+    candidates:
+      - value: 20
+        as_written: 'Video Duration: 00:00:20'
+        origin: source_text
+        ref: doc-pursue-dow-uap-pr050
+        verification: verified
+        precision: exact
+        note: Description text on the DVIDS page.
+      - value: 9
+        as_written: 'Length: 00:00:09'
+        origin: source_text
+        ref: doc-pursue-dow-uap-pr050
+        verification: verified
+        precision: exact
+        note: Metadata field on the same page.
+      - value: 17
+        as_written: 17-second
+        origin: secondary
+        ref: doc-uapwatch-2026-iran-formation-qa
+        verification: verified
+        precision: exact
+        note: A third-party page.
+    note: cf-iran-duration.
+location:
+  as_written: Iran over water (uploader's title); within the U.S. Central Command area of responsibility (AARO)
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-pr050
+  note: DVIDS location code IR. A third-party page says "over Iranian airspace"; the Department's text does not.
+witnesses:
+  count:
+    status: not_stated
+    note: The sensor operator is not described; the footage was uploaded by a user to a classified network.
+  kind:
+    - military
+features:
+  object_count:
+    value: 4
+    as_written: Four areas of contrast
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr050
+    verification: verified
+    note: A further area of contrast enters from the top left at 5-6 s.
+  motion:
+    - term: formation
+      as_written: 4 UAP Formation
+      detail: Wording of the uploader's title
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr050
+      verification: verified
+    - term: transit
+      as_written: transit the sensor field-of-view, entering from the lower third of the left side of the screen and exiting near the center of the bottom of the frame
+      detail: At 1-4 s of the clip
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr050
+      verification: verified
+sensors:
+  - kind: video
+    status: known
+    value: Infrared sensor aboard a U.S. military platform, as assessed by AARO ("likely derived from")
+    refs:
+      - ref: doc-pursue-dow-uap-pr050
+    note: Platform, range and speed are not given. The footage was not viewed.
+details:
+  - text: The page says many of the materials AARO found on a classified network lack a substantiated chain of custody.
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr050
+    verification: verified
+  - text: The uploader-defined title carries a call sign placeholder in brackets; the page says a user uploaded the video to a classified network in June 2024.
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr050
+    verification: verified
+summary: An infrared clip, dated by the DVIDS page 26 August 2022 and titled by an uploader "4 UAP Formation Iran 26 Aug 2022
+  over water", shows four areas of contrast crossing the sensor field from the lower left to the bottom center, with a
+  fifth entering from the top left. AARO says it is likely from an infrared sensor on a U.S. platform in the Central
+  Command area; the clip's length is given as both 20 and 9 seconds.
+privacy:
+  names_removed: true
+  note: No operator is named; the call sign in the title is redacted in the source.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
