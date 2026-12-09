@@ -172,7 +172,10 @@ def q(s):
 
 
 def main():
+    global LISTING
     merged, year, root = sys.argv[1], sys.argv[2], sys.argv[3]
+    if int(year) >= 1959:  # the clean scan is split by period: 1947-1958, 1959-1965, 1966-1969
+        LISTING = "doc-usaf-bb-case-listing-1959-1965" if int(year) <= 1965 else "doc-usaf-bb-case-listing-1966-1969"
     extractor = "claude-haiku-5-5@2026-12-08"
     if "--extractor" in sys.argv:
         extractor = sys.argv[sys.argv.index("--extractor") + 1]
