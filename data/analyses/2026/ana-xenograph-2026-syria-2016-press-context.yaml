@@ -1,0 +1,45 @@
+id: ana-xenograph-2026-syria-2016-press-context
+record_type: analysis
+kind: compiler_interpretation
+title: 'Compiler, 2026: what the November 2016 press shows about naval activity near the observation'
+about:
+  - evt-syria-2016-11-18
+author:
+  type: model
+  name: Claude
+  version: xenograph compile, December 2026
+date: '2026-12-08'
+method: Comparison of the briefing slide with three press items from 8 to 21 November 2016.
+evidence_docs:
+  - doc-pursue-dow-uap-d055
+  - doc-usni-2016-11-08-russian-carrier-group-syria-strikes
+  - doc-moscowtimes-2016-11-16-cruise-missiles-syria
+  - doc-realclear-2016-11-21-kuznetsov-deployment
+points:
+  - claim: A Russian carrier group was operating in the eastern Mediterranean south of Cyprus in the week of 8 November 2016.
+    evidence:
+      - ref: doc-usni-2016-11-08-russian-carrier-group-syria-strikes
+        verification: verified
+    bearing: supports
+  - claim: The Russian Defense Ministry said on 15-16 November that Kalibr and Oniks missiles were launched from the frigate
+      Admiral Grigorovich at targets in Syria, and the carrier's aircraft took part in strikes on 15 November.
+    evidence:
+      - ref: doc-moscowtimes-2016-11-16-cruise-missiles-syria
+        verification: verified
+      - ref: doc-realclear-2016-11-21-kuznetsov-deployment
+        verification: verified
+    bearing: supports
+  - claim: None of these items mentions the P-8A observation of 18 November, gives launch times or positions, or says
+      whether a launch took place on that day, so the press cannot be used to match or exclude the object.
+    evidence:
+      - ref: doc-moscowtimes-2016-11-16-cruise-missiles-syria
+        verification: verified
+      - ref: doc-usni-2016-11-08-russian-carrier-group-syria-strikes
+        verification: verified
+    bearing: complicates
+limitations: Context only. The briefing slide's own wording ("possible missile") is the observer's characterization.
+extractor: claude-sonnet-5-5
+verification: verified
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
