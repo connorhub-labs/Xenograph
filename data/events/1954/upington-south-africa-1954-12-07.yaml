@@ -1,24 +1,157 @@
 id: evt-upington-south-africa-1954-12-07
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Upington, Cape Province, South Africa, 7 December 1954
+title: Weather officer's theodolite sighting, Upington, Cape Province, South Africa, 7 December 1954
 category: uap
+description: 'On 7 December 1954 the officer in charge of the Upington Meteorological Station, having released a balloon
+  for upper-wind measurement, picked up a white half-circular object with his theodolite and followed it for several minutes.
+  Two records exist: an ATIC record card (Cape Province, 7 minutes, W to E then N, ''UNIDENTIFIED'', no case on file) and
+  McDonald''s 1968 summary of a January 1955 press account (E to W, about four minutes, then accelerating away). The sources
+  are thin and differ on direction and duration.'
 period:
-  start:
-    as_written: December 7, 1954
-    value: '1954-12-07'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 63.
-description: 'Case 28 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 63). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1954-12-07'
+  end: '1968-07-29'
+region: Upington, Northern Cape (then Cape Province), South Africa
+write_up: docs/events/upington-1954.md
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1954-12-07-upington-theodolite
+  documents:
+    - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+    - doc-natal-mercury-1955-01-28-upington-meteorological-officer
+    - doc-hssa-1968-07-29-symposium
+  people:
+    - person:r-h-kleyweg
+    - person:james-mcdonald
+  analyses:
+    - ana-atic-1955-upington-card
+    - ana-mcdonald-1968-upington-case-28
+timeline:
+  - when: Dec 7, 1954
+    start: '1954-12-07'
+    what: Sighting while a balloon was being tracked; the card gives GMT group 07/11?5Z (a digit is unreadable).
+    records:
+      - rpt-1954-12-07-upington-theodolite
+    sources:
+      - ref: doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+        strength: verified_primary
+  - when: Jan 28, 1955
+    start: '1955-01-28'
+    what: Natal Mercury account quoting the officer, as McDonald cites it (not seen).
+    sources:
+      - ref: doc-natal-mercury-1955-01-28-upington-meteorological-officer
+        strength: secondary_only
+  - when: Feb 1, 1955
+    start: '1955-02-01'
+    what: ATIC report 211023A (IR-42-55), from which the record card was extracted.
+    records:
+      - ana-atic-1955-upington-card
+    sources:
+      - ref: doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+        strength: verified_primary
+  - when: Jul 29, 1968
+    start: '1968-07-29'
+    what: McDonald presents it as Case 28 to the House symposium.
+    records:
+      - ana-mcdonald-1968-upington-case-28
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+conflicts:
+  - id: cf-upington54-course
+    record: rpt-1954-12-07-upington-theodolite
+    field: features.motion
+    description: Direction of travel.
+    status: open
+    candidates:
+      - value: slowly west to east, then turned north (ATIC card)
+        refs:
+          - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - value: east of the sun moving slowly to the west, then accelerating (McDonald, from the press)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-upington54-duration
+    record: rpt-1954-12-07-upington-theodolite
+    field: duration
+    description: How long it was followed.
+    status: open
+    candidates:
+      - value: 7 minutes (ATIC card)
+        refs:
+          - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - value: about 3 minutes easily, then about 1 more minute before it was lost (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-upington54-place
+    record: rpt-1954-12-07-upington-theodolite
+    field: location
+    description: Where the sighting was made.
+    status: resolved_by_primary
+    candidates:
+      - value: Cape Province (ATIC card, no town)
+        refs:
+          - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - value: Upington Meteorological Station (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+open_questions:
+  - id: oq-upington54-press
+    question: 'What exactly did the Natal Mercury of 28 January 1955 say, and who else carried it? Next to check: South
+      African newspaper archives.'
+    records:
+      - doc-natal-mercury-1955-01-28-upington-meteorological-officer
+  - id: oq-upington54-atic
+    question: What do ATIC 211023A / IR-42-55 say? The card was extracted from it; the report may explain the 7-minute and
+      W-to-E entries.
+    records:
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+  - id: oq-upington54-time
+    question: At what time was the object seen? The card's GMT group has an unreadable digit; no local time is given in
+      the sources read.
+    records:
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+  - id: oq-upington54-station
+    question: Do South African weather-service records of the station's pilot-balloon run for 7 December 1954 survive?
+    records:
+      - person:r-h-kleyweg
+claims_ledger:
+  - claim: A weather officer tracked a white dome-topped object with a theodolite on 7 December 1954.
+    status_as_written: Recorded on an ATIC card ('Civ -- Wea Officer'); McDonald names the observer and station.
+    refs:
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - doc-hssa-1968-07-29-symposium
+  - claim: The object accelerated away.
+    status_as_written: McDonald, citing a January 1955 press account; not on the card.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: It was not a balloon.
+    status_as_written: The officer is quoted by McDonald as saying so; the card marks no balloon box.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+narrative_drift:
+  - topic: Direction
+    earliest: 'Press, January 1955 (as McDonald gives it): east of the sun, moving slowly west.'
+    later: 'ATIC card (report of 1 February 1955): moved slowly W to E, then turned N.'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+  - topic: Duration
+    earliest: 'ATIC card: 7 minutes.'
+    later: 'McDonald 1968: about three minutes followed easily, then about one more.'
+    refs:
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - doc-hssa-1968-07-29-symposium
+  - topic: Place
+    earliest: 'ATIC card: Cape Province.'
+    later: 'McDonald 1968: Upington (the station''s town).'
+    refs:
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - doc-hssa-1968-07-29-symposium
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

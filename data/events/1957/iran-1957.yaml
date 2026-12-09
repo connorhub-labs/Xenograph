@@ -1,25 +1,138 @@
 id: evt-iran-1957
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Iran, 1957 (air intelligence report)
+title: Lights over Iranian Azerbaijan, May-October 1957 (air intelligence report IR-275-57)
 category: uap
+description: 'A USAF air attache report of 21 November 1957 passes on the Tabriz consulate''s summary of lights seen over
+  Iranian Azerbaijan in the previous six months: a newspaper-reported comet over Rezaieh on 21 May, a large silent red light
+  seen from Tabriz by Americans on 13 July and two other evenings, and a bright white object seen on 14 October that the
+  Tehran press suggested might be Sputnik I. The report gives no evaluation. It is the only source found.'
 period:
-  start:
-    as_written: 5/10/05
-    value: '1957'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d201
-    note: The catalog's incident date '5/10/05' disagrees with the title's year; the title year is used.
-description: 'An air intelligence report; the catalog says: "This AIIR documents several sightings of unidentified
-  flying objects (UFOs) over Iranian Azerbaijan between May and October 1957." Place: Iran. Covered by 1 file in
-  the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1957-05-21'
+  end: '1957-11-21'
+region: Tabriz and Rezaieh (Urmia), Iranian Azerbaijan
+write_up: docs/events/iran-1957.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d201
-members: {}
+members:
+  reports:
+    - rpt-1957-05-21-rezaieh-comet-press
+    - rpt-1957-07-13-tabriz-red-light
+    - rpt-1957-10-14-tabriz-bright-white-object
+  documents:
+    - doc-pursue-dow-uap-d201
+    - doc-ettelaat-1957-05-21-comet-over-rezaieh
+    - doc-ettelaat-1957-10-15-tabriz-object-sputnik
+  people:
+    - person:leo-m-braun
+    - group:tabriz-1957-american-observers
+    - group:tabriz-1957-residents
+  analyses:
+    - ana-usaf-1957-iran-azerbaijan-no-evaluation
+    - ana-ettelaat-1957-05-21-comet
+    - ana-ettelaat-1957-10-15-sputnik
+timeline:
+  - when: May 21, 1957
+    start: '1957-05-21'
+    what: Ettela'at reports a comet over Rezaieh.
+    records:
+      - rpt-1957-05-21-rezaieh-comet-press
+      - ana-ettelaat-1957-05-21-comet
+    sources:
+      - ref: doc-pursue-dow-uap-d201
+        strength: verified_primary
+      - ref: doc-ettelaat-1957-05-21-comet-over-rezaieh
+        strength: secondary_only
+  - when: Jul 13, 1957 and two more evenings
+    start: '1957-07-13'
+    what: Large red light moves east to west over Tabriz after sunset.
+    records:
+      - rpt-1957-07-13-tabriz-red-light
+    sources:
+      - ref: doc-pursue-dow-uap-d201
+        strength: verified_primary
+  - when: Oct 14, 1957, 14:30
+    start: 1957-10-14T14:30
+    what: Bright white object crosses south of the city, east to west.
+    records:
+      - rpt-1957-10-14-tabriz-bright-white-object
+    sources:
+      - ref: doc-pursue-dow-uap-d201
+        strength: verified_primary
+  - when: Oct 15, 1957
+    start: '1957-10-15'
+    what: Ettela'at reports it and speculates about Sputnik I.
+    records:
+      - ana-ettelaat-1957-10-15-sputnik
+    sources:
+      - ref: doc-pursue-dow-uap-d201
+        strength: verified_primary
+      - ref: doc-ettelaat-1957-10-15-tabriz-object-sputnik
+        strength: secondary_only
+  - when: Nov 18, 1957
+    start: '1957-11-18'
+    what: The consul at Tabriz sends the summary to the embassy in Tehran.
+    sources:
+      - ref: doc-pursue-dow-uap-d201
+        strength: verified_primary
+  - when: Nov 21, 1957
+    start: '1957-11-21'
+    what: Air attache office issues IR-275-57, evaluation 'Unknown'.
+    records:
+      - ana-usaf-1957-iran-azerbaijan-no-evaluation
+    sources:
+      - ref: doc-pursue-dow-uap-d201
+        strength: verified_primary
+conflicts:
+  - id: cf-iran57-date
+    record: rpt-1957-07-13-tabriz-red-light
+    field: observed.start
+    description: The PURSUE catalog's incident date for this file.
+    status: resolved_by_primary
+    candidates:
+      - value: 5/10/05 (catalog incident-date column)
+        refs:
+          - doc-pursue-dow-uap-d201
+      - value: 21 May to 14 October 1957 (the report itself)
+        refs:
+          - doc-pursue-dow-uap-d201
+open_questions:
+  - id: oq-iran57-press
+    question: 'What did Ettela''at print on 21 May and 15 October 1957? Next to check: Iranian press archives (Persian).'
+    records:
+      - doc-ettelaat-1957-05-21-comet-over-rezaieh
+      - doc-ettelaat-1957-10-15-tabriz-object-sputnik
+  - id: oq-iran57-time
+    question: At what time did the July sightings end? A blot hides a digit in '22?0'; no other copy of the report was found.
+    records:
+      - doc-pursue-dow-uap-d201
+  - id: oq-iran57-earlier
+    question: The footnote references IR-245-57, IR-254-57 and IR-149-57; do they concern the same sightings? IR-245-57
+      is the Tehran vapor-trail report of 23 October (a separate record).
+    records:
+      - doc-pursue-dow-uap-d201
+  - id: oq-iran57-sputnik
+    question: Do tracking data for Sputnik I and its rocket body exist for Tabriz on 14 October 1957 to compare with the
+      object's reported path? Not checked here.
+    records:
+      - rpt-1957-10-14-tabriz-bright-white-object
+claims_ledger:
+  - claim: Americans in Tabriz saw a large red light move east to west over the city on 13 July 1957 and twice more within
+      days.
+    status_as_written: Consulate summary; observers unnamed.
+    refs:
+      - doc-pursue-dow-uap-d201
+  - claim: A bright white object crossed south of Tabriz at 14:30 on 14 October 1957.
+    status_as_written: Consulate summary, adding that numerous residents saw it; the Tehran paper suggested Sputnik I.
+    refs:
+      - doc-pursue-dow-uap-d201
+  - claim: A comet was seen over Rezaieh on 21 May 1957.
+    status_as_written: A newspaper item quoted by the consulate.
+    refs:
+      - doc-pursue-dow-uap-d201
+narrative_drift: []
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)

@@ -1,0 +1,93 @@
+id: rpt-1956-08-14-lakenheath-venom-intercept
+record_type: report
+source: document
+source_ref:
+  document: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+  note: Item 9 of BOI-485; Perkins's letter and the Blue Book discrepancies via Thayer.
+category: aerial
+observed:
+  start:
+    as_written: not stated in BOI-485; about 30-45 minutes after the first target was seen (Perkins)
+    status: conflicting
+    origin: secondary
+    candidates:
+      - as_written: 23:40 to 23:55Z
+        value: 1956-08-13T23:40+00:00
+        precision: minute
+        origin: secondary
+        ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+        verification: verified
+        note: Thayer's reading of Perkins's 'about 30-45 min'.
+      - as_written: scrambled at 02:00 (first crew) and 02:40 (second crew) on 14 August
+        value: 1956-08-14T02:00+00:00
+        precision: minute
+        origin: secondary
+        ref: doc-wikipedia-lakenheath-bentwaters-incident
+        verification: secondary_only
+        note: From the Collaboration's later interviews as summarized in Wikipedia; the original interviews were not read.
+location:
+  as_written: RAF Lakenheath, Suffolk (RATCC CPS-5; GCA CPN-4)
+  lat: 52.41
+  lon: 0.56
+  precision: site
+  status: known
+  origin: source_text
+  ref: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+  note: BOI-485 gives 5224N 033E; coordinates here are the airfield's, approximate.
+witnesses:
+  count:
+    as_written: two Venom crews (BOI-485)
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+    verification: verified_ocr
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: group:lakenheath-1956-radar-controllers-and-observers
+      role: witness
+      origin: source_text
+      source: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+      verification: verified_ocr
+      note: Controllers who watched the chase; the pilots are not named in the documents read.
+features:
+  light:
+    - color: white
+      detail: A bright white light seen by the first pilot.
+      origin: source_text
+      ref: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+      verification: verified_ocr
+  motion:
+    - term: pacing_reported
+      detail: 'RATCC: after the Venom passed it, the target got behind it and stayed behind through the pilot''s maneuvers
+        (about ten minutes per Perkins).'
+      origin: source_text
+      ref: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+      verification: verified_ocr
+    - term: stationary
+      detail: Target stationary when the Venom was vectored to it (Perkins).
+      origin: secondary
+      ref: doc-perkins-1968-02-letter-to-condon-project
+      verification: secondary_only
+sensors:
+  - kind: radar
+    status: known
+    detail: Venom A-1 airborne intercept radar contact and lock-on, with Lakenheath RATCC and GCA tracking both echoes.
+    refs:
+      - ref: doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+        verification: verified_ocr
+summary: One RAF Venom was scrambled and vectored by Lakenheath RATCC toward a target 6 miles east. The pilot said he had
+  a bright white light in sight, reported loss of target and light at 13 miles, was vectored to a target 10 miles east,
+  said it was on radar and he was 'locking on', then lost it. RATCC reported that as the Venom passed the target on radar,
+  the target began a tail chase; the pilot could not shake it and asked for help; he called it the 'clearest target I have
+  ever seen on radar'. He returned low on fuel; a second Venom sent after other targets returned with a malfunction. Perkins'
+  later account puts the target 16 miles SW at 15,000-20,000 feet, the chase at about ten minutes, the pilot sounding 'pretty
+  scared', and the target following a short way before stopping. BOI-485 and Perkins differ on where the Venom came from
+  and on where the target was.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)

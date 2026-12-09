@@ -1,0 +1,98 @@
+id: rpt-1956-08-13-bentwaters-gca-three-tracks
+record_type: report
+source: document
+source_ref:
+  document: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+  note: IR-1-56 as summarized by Thayer (1971) and quoted by McDonald (1969).
+category: aerial
+observed:
+  start:
+    as_written: 21:30Z (IR-1-56)
+    status: conflicting
+    origin: secondary
+    candidates:
+      - as_written: 21:30Z
+        value: 1956-08-13T21:30+00:00
+        precision: minute
+        origin: secondary
+        ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+        verification: verified
+        note: IR-1-56 as summarized by Thayer and McDonald.
+      - as_written: probably 21:00Z
+        value: 1956-08-13T21:00+00:00
+        precision: minute
+        origin: computed
+        ref: doc-shough-2002-bentwaters-2255-visual-opinion
+        verification: verified
+        note: Shough's inference from the tower sergeant's awareness of the tracking at 21:20Z.
+location:
+  as_written: RAF Bentwaters, Suffolk (GCA radar; AN/MPN-11A)
+  lat: 52.13
+  lon: 1.43
+  precision: site
+  status: known
+  origin: secondary
+  ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+  note: Coordinates are the airfield's, approximate.
+witnesses:
+  count:
+    as_written: not stated
+    status: not_stated
+    origin: source_text
+    ref: doc-usaf-1956-08-31-ir-1-56-bentwaters
+  kind:
+    - military
+  people:
+    - ref: group:bentwaters-1956-gca-operators
+      role: witness
+      origin: secondary
+      source: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+      verification: verified
+features:
+  motion:
+    - term: fast_steady
+      detail: Single targets crossing the scope at estimated 4,000 mph or more; computed speeds from the reported times
+        range from about 4,800 to 12,000 mph.
+      origin: secondary
+      ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+      verification: verified
+    - term: formation
+      detail: Group of 12-15 led by three in a triangle, loosely scattered behind.
+      origin: secondary
+      ref: doc-mcdonald-1969-12-27-science-in-default
+      verification: verified
+    - term: merging
+      detail: The group merged into one large echo about 40 miles NE.
+      origin: secondary
+      ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+      verification: verified
+    - term: stationary
+      detail: The merged echo stood still 10-15 minutes, then 3-5 minutes after a short move.
+      origin: secondary
+      ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+      verification: verified
+  object_count:
+    as_written: three single tracks and a group of 12-15
+    status: known
+    origin: secondary
+    ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+    verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: Bentwaters GCA AN/MPN-11A; operators' checks for radar malfunction found nothing wrong; no confirming radar
+      at Lakenheath was reported for these tracks.
+    refs:
+      - ref: doc-thayer-1971-lakenheath-aiaa-nicap-reprint
+        verification: verified
+summary: 'Bentwaters GCA operators reported, before the 22:55Z alert: (1) at about 21:30Z a target 25-30 miles ESE crossing
+  the scope on a steady heading of 295 degrees at an estimated 4,000 mph, fading before it left the screen; (2) a few minutes
+  later a loose group of 12-15 targets 8 miles SW moving NE at 80-125 mph, led by three in a triangle, which merged near
+  40 miles NE into one echo ''several times larger than a B-36 return'', stood still 10-15 minutes, moved on, stopped again
+  and left the scope about 21:55Z; (3) at 22:00Z a fast east-to-west target about 30 miles east, estimated above 4,000 mph.
+  A T-33 sent to search saw nothing. The two documents differ on speeds and the times in IR-1-56 are uncertain.'
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)

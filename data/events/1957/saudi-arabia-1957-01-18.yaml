@@ -1,26 +1,96 @@
 id: evt-saudi-arabia-1957-01-18
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Saudi Arabia, 18 January 1957 (air intelligence report)
+title: B-52 gunnery-scope return over Saudi Arabia, 18 January 1957 (Operation Power Flite)
 category: uap
+description: On 18 January 1957, during the 93rd Bomb Wing's round-the-world Power Flite mission, the crew of a B-52 reported
+  an unidentified return on its tail gunnery scope for about five to seven minutes at night, near 27 N 47 E at 39,000 feet.
+  The only source found is the two-page Air Intelligence Information Report released in the 2026 PURSUE release; no press,
+  research or skeptic account was found.
 period:
-  start:
-    as_written: 1/18/57
-    value: '1957-01-18'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d155
-description: 'An air intelligence report; the catalog says: "This AIIR records a January 18, 1957, incident over
-  Saudi Arabia in which the crew of a U.S. Air Force B-52 aircraft reported detecting an unidentified return on
-  the aircraft’s gunnery scope for approximately five to seven minutes." Place: Saudi Arabia. Covered by 1 file
-  in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been
-  checked.'
+  start: '1957-01-18'
+  end: '1957-01-19'
+region: Saudi Arabia (near 27 N 47 E)
+write_up: docs/events/saudi-arabia-1957.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d155
-members: {}
+members:
+  reports:
+    - rpt-1957-01-18-b52-394-gunnery-scope-return
+  documents:
+    - doc-pursue-dow-uap-d155
+    - doc-wikipedia-operation-power-flite
+  people:
+    - group:b52-394-crew-1957
+  analyses:
+    - ana-usaf-1957-saudi-b52-report
+timeline:
+  - when: Jan 16, 1957
+    start: '1957-01-16'
+    what: Five B-52Bs of the 93rd Bomb Wing leave Castle AFB at about 13:00 local time on the round-the-world mission (per
+      Wikipedia).
+    sources:
+      - ref: doc-wikipedia-operation-power-flite
+        strength: secondary_only
+  - when: Jan 18, 1957, night
+    start: '1957-01-18'
+    what: Crew of B-52 394 sees the return on the A-3A gunnery scope just before a tanker rendezvous; the report places
+      it near 27 N 47 E.
+    records:
+      - rpt-1957-01-18-b52-394-gunnery-scope-return
+    sources:
+      - ref: doc-pursue-dow-uap-d155
+        strength: verified_primary
+  - when: Jan 18, 1957
+    start: '1957-01-18'
+    what: Three B-52s land at March AFB, California, ending the mission (per Wikipedia).
+    sources:
+      - ref: doc-wikipedia-operation-power-flite
+        strength: secondary_only
+  - when: Jan 19, 1957
+    start: '1957-01-19'
+    what: AIIR IR-1-57 dated at March AFB, distribution to 15th Air Force, SAC, the 93d Bomb Wing and USAF.
+    records:
+      - ana-usaf-1957-saudi-b52-report
+    sources:
+      - ref: doc-pursue-dow-uap-d155
+        strength: verified_primary
+  - when: Nov 2026
+    start: '2026-10-23'
+    what: Report published in the Department of War's PURSUE release 07 (NARA stamp 'declassified').
+    sources:
+      - ref: doc-pursue-dow-uap-d155
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-saudi57-date
+    question: 'The report gives 18 January as the date of information, while Wikipedia has the flight leaving California
+      on 16 January and refuelling over Saudi Arabia partway through; is the date the local date at the time of the sighting
+      or the mission''s end date? Next to check: Air Force or wing histories of Power Flite.'
+    records:
+      - doc-pursue-dow-uap-d155
+      - doc-wikipedia-operation-power-flite
+  - id: oq-saudi57-other-crews
+    question: 'Did the second or third B-52, or the tankers, report anything? Next to check: 93rd Bomb Wing records for
+      January 1957.'
+    records:
+      - doc-pursue-dow-uap-d155
+  - id: oq-saudi57-evaluation
+    question: Was there any later evaluation, Blue Book card or press story? None was found.
+    records:
+      - doc-pursue-dow-uap-d155
+claims_ledger:
+  - claim: The crew of B-52 394 saw an unidentified return on its gunnery scope for five to seven minutes.
+    status_as_written: Stated in the AIIR as the crew's report; no second observer or recording.
+    refs:
+      - doc-pursue-dow-uap-d155
+  - claim: The return left toward the Baghdad flight information region.
+    status_as_written: The report says it seemed to, and that the B-52's own turn may account for the disappearance.
+    refs:
+      - doc-pursue-dow-uap-d155
+narrative_drift: []
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
