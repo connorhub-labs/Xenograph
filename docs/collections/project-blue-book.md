@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 30 | 26 located, 3 verified_ocr, 1 secondary_only |
+| Documents | 32 | 28 located, 3 verified_ocr, 1 secondary_only |
 | Events | 34 | 23 stubs, 11 compiled |
-| Analyses | 4855 | 1 different authors |
-| Reports | 5616 |  |
+| Analyses | 5067 | 1 different authors |
+| Reports | 5869 |  |
 | Conflicts | 0 |  |
 | Open questions | 5 |  |
 | Timeline entries | 0 |  |
@@ -34,6 +34,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|
 | `doc-usaf-bb-case-listing-1947-1958` | The Air Force's typed case listing (date, location, observer, evaluation), clean scan from The Black Vault's "From the Desks of Project Blue Book" papers | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-1976-t1206-roll-1-index` | NARA's 1976 roll 1 index: the roll table and a copy of the same listing with observer names blacked out and file numbers written in the margin | Page images; the margin numbers transcribed by a model and checked as below |
+| `doc-nara-t1206-roll-07`, `-08` | The microfilm rolls holding the 1950 case files (files 619-858) | Pointers only |
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
 | `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
@@ -47,6 +48,36 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 Source mix for this collection so far: official (the listing, NARA's index, the fact sheet) and one secondary
 compilation (Gross). The UFO-research side (NICAP, APRO, CUFOS catalogues, Brad Sparks's catalogue of Blue Book
 unknowns) and the skeptic literature are not yet linked case by case; they come in when a case is promoted to an event.
+
+## 1950
+
+- **Entries.** The listing has 241 case entries under its 1950 headings (PDF pp. 24-29): 26 marked "(Info)" (newspaper
+  clippings, bulletin items, nearly all without an evaluation) and 215 others. It also has 11 "additional reported
+  sightings (not cases)" for March. NARA's copy adds one handwritten line (Birmingham, 17 March, file 699) that is not in
+  the Black Vault scan. In all, 253 light reports and 212 evaluation analyses. Entries printed under one brace
+  (Knoxville radar and visual entries of 12-16 October, three observers at Wright-Patterson AFB on 8 March, two at Pope AFB on
+  15 October) are one record each with numbered evaluations.
+- **Coverage.** The Air Force's yearly count for 1950 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 210 reports and 27
+  unidentified. The 215 entries not marked Info are about 102% of 210. File numbers read for the year run from 619 to
+  858, and 226 reports carry one: 87 were read in NARA's margin and agree with a count between two numbered cases on the
+  Gross list, 137 rest on the margin reading alone and may be off by one entry, 2 rest on the count alone.
+- **Evaluations as written** (the 215 entries not marked Info): astronomical 63, aircraft 41, "Other (...)" 29,
+  includes unidentified 27, insufficient data 26, balloon (or birds) 23, other wording 3, none 3.
+- **Unidentified.** 27 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
+  sheet gives; All 26 cases on the Gross list are matched (24 by file number; Bermuda, 24 August, and Knoxville, 12-16 October, by hand).
+  One entry is typed "UNIDENTIFIE D" in the listing.
+- **Days.** 23 entries print no day; one handwritten line has its day (6 January) read from the clean scan. Where
+  NARA's copy and the scan differ on a day, the scan is used.
+- **Privacy.** Names in the observer column were not transcribed; 192 records say "a named private observer".
+
+Entries that match existing events: Great Falls, 15 August, "A/C" in the listing with a "folder" note, handwritten in
+NARA's copy as held in a separate folder (`evt-montana-film-1950`); McMinnville, 11 May, an "Info" entry
+(`evt-mcminnville-oregon-1950-05-11`). Existing 1950 events with no matching listing entry by date and place:
+Farmington (17 March), Flagstaff (20 May), Goshen (27 April), El Indio (6 December).
+
+Entries that stand out: Knoxville, 12-16 October (a radar entry and four visual entries, one unidentified); Kit Carson,
+Colorado, 20 September (unidentified); Roswell, New Mexico, 17 September (aircraft); the 1-3 March Knoxville radar entry
+with ground returns and aircraft.
 
 ## 1952
 
