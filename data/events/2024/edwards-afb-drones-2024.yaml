@@ -1,25 +1,204 @@
 id: evt-edwards-afb-drones-2024
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Drone swarms near Edwards Air Force Base, California, 2024
+record_status: in_progress
+title: Drone swarms near Edwards Air Force Base and over Plant 42, California, 2024
 category: uap
+region: Antelope Valley (Edwards AFB, Palmdale and Air Force Plant 42), California
+description: In October 2024 the Wall Street Journal, as summarized by The Hill, reported that officials had seen unidentified drone swarms near Edwards AFB in recent months. The best-documented activity in the same area is at Air Force Plant 42, Palmdale (an Edwards-run site), where a 412th Test Wing spokesperson confirmed multiple drone activities in August 2024 and a news outlet later reported seven nights of Air Force security reports, 2-9 August. Whether the Journal's sentence refers to Plant 42 is not stated in any source read. No official identification of the drones or their operators has been found.
 period:
-  start:
-    as_written: in recent months (said in October 2024)
-    value: '2024'
-    precision: year
-    status: known
-    origin: computed
-    ref: doc-hill-2024-10-16-pentagon-confirms-incursions
-    note: Year computed from 'recent months' in an October 2024 report.
-description: 'U.S. officials confirmed to the Wall Street Journal (as summarized by The Hill, Oct 2024) that unidentified
-  drone swarms had been seen near Edwards AFB in recent months. Not compiled yet: nothing beyond the records that mention
-  it has been checked.'
+  start: '2024-08-02'
+  end: '2024-10-16'
 referenced_by:
   - evt-langley-drones-2023-12
   - doc-hill-2024-10-16-pentagon-confirms-incursions
-members: {}
+write_up: docs/events/edwards-afb-drones-2024.md
+members:
+  reports:
+    - rpt-2024-08-02-plant-42-drone-incursions
+    - rpt-2024-08-17-palmdale-public-light-reports
+  documents:
+    - doc-hill-2024-10-16-pentagon-confirms-incursions
+    - doc-wsj-2024-10-12-mystery-drones-17-days
+    - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+    - doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+    - doc-heberlein-2025-01-04-mysterious-overflights
+    - doc-metabunk-2024-08-18-palmdale-sky-thread
+    - doc-fox-2024-10-21-langley-protocol-experts
+    - doc-house-2025-04-29-hearing-drone-incursions-chrg-119hhrg60196
+  people:
+    - person:mary-kozaitis
+    - group:plant-42-2024-08-security-forces
+    - person:marik-von-rennenkampff
+  analyses:
+    - ana-412tw-2024-08-19-multiple-uas-faa-notified
+    - ana-usaf-2024-08-plant-42-reports-surveillance-above-hobbyist
+    - ana-rennenkampff-2025-02-12-plant-42-espionage-or-red-team
+    - ana-metabunk-2024-08-18-palmdale-videos-drone-show-and-thin-reports
+timeline:
+  - when: 2-9 August 2024
+    start: 2024-08-02T22:17
+    what: Base security personnel at Plant 42 and Palmdale Regional Airport log seven nights of drones with blinking lights, per Air Force reports summarized in February 2025; patrols give chase off the base and find no operator.
+    records:
+      - rpt-2024-08-02-plant-42-drone-incursions
+      - ana-usaf-2024-08-plant-42-reports-surveillance-above-hobbyist
+    sources:
+      - ref: doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+        strength: secondary_only
+  - when: 14 August 2024
+    start: '2024-08-14'
+    what: A temporary flight restriction begins around Palmdale Regional Airport (two nautical miles, up to 1,000 ft), scheduled to 15 September.
+    sources:
+      - ref: doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+        strength: secondary_only
+  - when: 17 August 2024
+    start: '2024-08-17'
+    what: Social-media posts and news items describe lights over Palmdale; local sheriff's stations and the test wing have no matching records.
+    records:
+      - rpt-2024-08-17-palmdale-public-light-reports
+    sources:
+      - ref: doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+        strength: secondary_only
+  - when: 18 August 2024
+    start: '2024-08-18'
+    what: A forum thread questions the videos, tracing one to a drone show in Hawaii.
+    records:
+      - ana-metabunk-2024-08-18-palmdale-videos-drone-show-and-thin-reports
+    sources:
+      - ref: doc-metabunk-2024-08-18-palmdale-sky-thread
+        strength: verified_primary
+  - when: 19 August 2024
+    start: '2024-08-19'
+    what: The War Zone reports that the 412th Test Wing confirms multiple drone activities over Plant 42 of varying size, with the FAA notified.
+    records:
+      - ana-412tw-2024-08-19-multiple-uas-faa-notified
+    sources:
+      - ref: doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+        strength: secondary_only
+  - when: 12 October 2024
+    start: '2024-10-12'
+    what: The Wall Street Journal publishes its Langley article; the Edwards sentence is known only through later summaries (the article was not read).
+    sources:
+      - ref: doc-wsj-2024-10-12-mystery-drones-17-days
+        strength: located
+  - when: 16 October 2024
+    start: '2024-10-16'
+    what: The Hill says U.S. officials told the Journal that unidentified drone swarms had been seen in recent months near Edwards AFB, north of Los Angeles; no named official or statement is attached.
+    sources:
+      - ref: doc-hill-2024-10-16-pentagon-confirms-incursions
+        strength: secondary_only
+  - when: 21 October 2024
+    start: '2024-10-21'
+    what: Fox News notes the Nevada and Plant 42 incursions among others.
+    sources:
+      - ref: doc-fox-2024-10-21-langley-protocol-experts
+        strength: secondary_only
+  - when: 4 January 2025
+    start: '2025-01-04'
+    what: A blog compilation lists Plant 42 in August 2024 as a swarm, describing the plant as operated as a component of Edwards AFB.
+    sources:
+      - ref: doc-heberlein-2025-01-04-mysterious-overflights
+        strength: secondary_only
+  - when: 12 February 2025
+    start: '2025-02-12'
+    what: Liberation Times publishes its summary of seven nights of Air Force reports, with a commentator's reading.
+    records:
+      - ana-rennenkampff-2025-02-12-plant-42-espionage-or-red-team
+    sources:
+      - ref: doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+        strength: secondary_only
+  - when: 29 April 2025
+    start: '2025-04-29'
+    what: A House subcommittee hearing on drone incursions refers to Plant 42 among cases discussed.
+    sources:
+      - ref: doc-house-2025-04-29-hearing-drone-incursions-chrg-119hhrg60196
+        strength: verified_primary
+conflicts:
+  - id: cf-edwards-place
+    record: rpt-2024-08-02-plant-42-drone-incursions
+    field: location
+    status: open
+    description: Where the swarms were. The Journal's sentence, as The Hill gives it, says near Edwards AFB; every detailed source is about Plant 42 in Palmdale, tens of miles from the main base.
+    candidates:
+      - value: near Edwards AFB (U.S. officials, via the Journal, via The Hill)
+        refs:
+          - doc-hill-2024-10-16-pentagon-confirms-incursions
+      - value: Air Force Plant 42 and Palmdale Regional Airport (the test wing's statement and the base security reports)
+        refs:
+          - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+          - doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+    next_step: Read the Journal article itself (a library or archive copy) to see what it says about Edwards.
+  - id: cf-edwards-hobbyist
+    record: rpt-2024-08-02-plant-42-drone-incursions
+    field: features.shape
+    status: open
+    description: What the objects were. The test wing speaks of drones of varying size; the Air Force reports as summarized say rotary-wing drones with cameras, assessed above hobbyist level; a forum thread on the separate public reports points to a drone show elsewhere.
+    candidates:
+      - value: drones of varying size and configuration (412th Test Wing spokesperson)
+        refs:
+          - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+      - value: rotary-wing drones with cameras and capabilities above hobbyist levels (Air Force reports, as summarized)
+        refs:
+          - doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+open_questions:
+  - id: oq-edwards-wsj
+    question: What exactly does the Journal article say about Edwards, and who gave it? Only a one-sentence summary has been read.
+    records:
+      - rpt-2024-08-02-plant-42-drone-incursions
+  - id: oq-edwards-reports
+    question: Are the Air Force security reports available in full from an official source (a FOIA reading room or the Air Force)? Only a news outlet's summary was read.
+    records:
+      - rpt-2024-08-02-plant-42-drone-incursions
+  - id: oq-edwards-operator
+    question: Who flew the drones, and were any of them part of an authorized test or exercise? No source answers.
+    records:
+      - rpt-2024-08-02-plant-42-drone-incursions
+  - id: oq-edwards-sister
+    question: Is the separate stub for Plant 42 (`evt-plant-42-drones-2024`) the same episode as this one? It is treated here as the same activity, with the stub left in place for the records that cite it.
+    records:
+      - rpt-2024-08-02-plant-42-drone-incursions
+  - id: oq-edwards-faa
+    question: What do the FAA flight restriction (14 Aug to 15 Sep 2024) and NOTAM records show? The restriction is known only from press.
+    records:
+      - rpt-2024-08-02-plant-42-drone-incursions
+claims_ledger:
+  - claim: Unidentified drone swarms were seen near Edwards AFB in recent months (as of October 2024).
+    status_as_written: Attributed to unnamed U.S. officials via the Journal, in a one-sentence summary by The Hill; the Journal article was not read.
+    refs:
+      - doc-hill-2024-10-16-pentagon-confirms-incursions
+  - claim: Multiple drone activities of varying size occurred over Plant 42 and the FAA was notified.
+    status_as_written: A named test-wing spokesperson, as reported by The War Zone on 19 August 2024.
+    refs:
+      - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+  - claim: Seven nights of incursions, 2-9 August 2024, showed capabilities above hobbyist levels and potential surveillance or espionage.
+    status_as_written: Air Force reports as summarized by a UFO-news outlet in February 2025; the reports were not read.
+    refs:
+      - doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+  - claim: The weekend's public reports of lights over Palmdale were of drones or a light show elsewhere.
+    status_as_written: Forum members' view of the videos in circulation; not an official finding.
+    refs:
+      - doc-metabunk-2024-08-18-palmdale-sky-thread
+narrative_drift:
+  - topic: Place
+    earliest: 'August 2024 (TWZ): Plant 42, Palmdale, an Edwards site'
+    later: 'October 2024 (The Hill, citing the Journal): near Edwards AFB'
+    refs:
+      - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+      - doc-hill-2024-10-16-pentagon-confirms-incursions
+  - topic: Character of the activity
+    earliest: 'August 2024: drones of varying size and configuration; a "UFO scare" from public posts'
+    later: 'February 2025: seven nights of rotary-wing drones with cameras, assessed above hobbyist level, potential espionage'
+    refs:
+      - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+      - doc-liberationtimes-2025-02-12-plant-42-drone-breaches
+  - topic: Number
+    earliest: 'August 2024: multiple drone activities, no count'
+    later: 'October 2024: swarms; February 2025: two to five drones a night over seven nights'
+    refs:
+      - doc-twz-2024-08-19-palmdale-ufo-scare-plant-42
+      - doc-hill-2024-10-16-pentagon-confirms-incursions
+      - doc-liberationtimes-2025-02-12-plant-42-drone-breaches
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
