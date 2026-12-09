@@ -1,24 +1,119 @@
 id: evt-arabian-gulf-2020-08-08
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Gulf, 8 August 2020 (mission report)
+record_status: in_progress
+title: Arabian Gulf, 8 August 2020 (mission report, one UAP observation line, D060)
 category: uap
+region: Arabian Gulf, Strait of Hormuz and Gulf of Oman (mission area as stated in the report)
+description: 'A mission report (MISREP 4592219) for an Air Force ISR sortie of about 21 hours on 8-9 August 2020 records
+  one observation line at 0726Z: the aircraft observed one UAP by full-motion video, with the activity described as
+  "transitting" and no further description. The observation line gives weather as "not a factor", while the ISR weather
+  field of the same report says dense cloud intermittently affected full-motion video collection. The report was stamped
+  for release in March 2026 and published in the first PURSUE release on 8 May 2026. It was read in full; no footage,
+  press, skeptic or case-specific investigator account was found.'
 period:
-  start:
-    as_written: 8/8/20
-    value: '2020-08-08'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d060
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP." Place:
-  Arabian Gulf. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond
-  the PURSUE catalog has been checked.'
+  start: '2020-08-08'
+  end: '2020-08-08'
+write_up: docs/events/arabian-gulf-2020-08-08.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d060
-members: {}
+members:
+  reports:
+    - rpt-2020-08-08-arabian-gulf-uap-0726z
+  documents:
+    - doc-pursue-dow-uap-d060
+    - doc-filingcabinet-2026-arabian-gulf-pattern
+    - doc-uapanalysis-2026-incident-bbad6df91c2d
+    - doc-thenational-2026-05-08-uae-waters-files
+  analyses:
+    - ana-filingcabinet-2026-arabian-gulf-pattern
+    - ana-thenational-2026-05-08-middle-east-files-reading
+    - ana-dow-2026-pursue-caveats
+timeline:
+  - when: 8 August 2020, 03:37 Z
+    start: '2020-08-08T03:37:00Z'
+    what: The aircraft takes off from the airfield coded OKAS; handover from the launch and recovery element at 0359 Z; on station at 0513 Z for an ISR task supporting a Navy command.
+    sources:
+      - ref: doc-pursue-dow-uap-d060
+        strength: verified_ocr_or_transcription
+  - when: 8 August 2020, 07:26 Z
+    start: '2020-08-08T07:26:00Z'
+    what: Observation line 1 - the aircraft observes one UAP by full-motion video; the narrative calls it "noteworthy activity" and the activity description reads "transitting"; no impact on the mission.
+    records:
+      - rpt-2020-08-08-arabian-gulf-uap-0726z
+    sources:
+      - ref: doc-pursue-dow-uap-d060
+        strength: verified_ocr_or_transcription
+  - when: 8 August 2020, 12:50 Z
+    start: '2020-08-08T12:50:00Z'
+    what: The aircraft is hailed on guard frequency by Iranian air defense; the tone is professional and the standard response is given, with no impact on the mission.
+    sources:
+      - ref: doc-pursue-dow-uap-d060
+        strength: verified_ocr_or_transcription
+  - when: 8-9 August 2020, 22:56 Z to 00:45 Z
+    start: '2020-08-08T22:56:00Z'
+    what: The aircraft is cleared off tasking at 2256 Z, handed back at 0017 Z and lands at 0045 Z on 9 August after 21 hours 8 minutes.
+    sources:
+      - ref: doc-pursue-dow-uap-d060
+        strength: verified_ocr_or_transcription
+  - when: 20 March 2026
+    start: '2026-03-20'
+    what: The report's header gives a declassification date of 20 March 2026 by the U.S. Central Command Chief of Staff; the release stamp (MDR 26-0038 to 26-0046) is dated 27 March 2026.
+    sources:
+      - ref: doc-pursue-dow-uap-d060
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: D060 is published in the first PURSUE release; the same day The National reports on Middle East files without naming it.
+    records:
+      - ana-thenational-2026-05-08-middle-east-files-reading
+    sources:
+      - ref: doc-pursue-dow-uap-d060
+        strength: verified_primary
+      - ref: doc-thenational-2026-05-08-uae-waters-files
+        strength: secondary_only
+conflicts:
+  - id: cf-0808-weather
+    record: rpt-2020-08-08-arabian-gulf-uap-0726z
+    field: details
+    description: Whether weather affected observation.
+    status: open
+    candidates:
+      - value: '"WEATHER WAS NOT A FACTOR" (the observation line)'
+        refs:
+          - doc-pursue-dow-uap-d060
+      - value: '"DENSE CLOUD COVERAGE INTERMITTANTLY IMPACTED FMV COLLECTION" (the ISR weather field of the same report, for the whole sortie)'
+        refs:
+          - doc-pursue-dow-uap-d060
+    next_step: The two fields may cover different scopes (the observation versus the sortie); the report does not say.
+open_questions:
+  - id: oq-0808-footage
+    question: Is the full-motion video of the observation kept, and was it released as a DVIDS clip?
+    records:
+      - rpt-2020-08-08-arabian-gulf-uap-0726z
+  - id: oq-0808-description
+    question: What was seen? The report gives only "1X UAP" and "TRANSITTING", with no shape, light, speed or range, and the aircraft's own heading, altitude and airspeed are blank.
+    records:
+      - rpt-2020-08-08-arabian-gulf-uap-0726z
+claims_ledger:
+  - claim: The aircraft observed one UAP at 0726Z on 8 August 2020, transiting, by full-motion video.
+    status_as_written: The mission report's single observation line; the Department's catalog restates it as one UAP
+    refs:
+      - doc-pursue-dow-uap-d060
+  - claim: The observation is one of a repeated 2020 Gulf pattern in which something was present.
+    status_as_written: A blog paper by an AI agent counts it among the pattern; the report itself draws none
+    refs:
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+narrative_drift:
+  - topic: What was observed
+    earliest: '"OBSERVED NOTEWORTHY ACTIVITY", then "1X UAP", activity "TRANSITTING" (the report, August 2020)'
+    later: 'one UAP (catalog, 8 May 2026); "observed 1X UAP ... No impact to mission" (blog paper, 2026); a probable UAP on full-motion video (independent database, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d060
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+      - doc-uapanalysis-2026-incident-bbad6df91c2d
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'

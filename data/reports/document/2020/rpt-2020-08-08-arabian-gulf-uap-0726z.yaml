@@ -1,0 +1,69 @@
+id: rpt-2020-08-08-arabian-gulf-uap-0726z
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d060
+  note: One observation line of a mission report (MISREP 4592219); the only description is "1X UAP" and the activity word "TRANSITTING".
+category: aerial
+observed:
+  start:
+    value: '2020-08-08T07:26:00Z'
+    as_written: Observation DTG 080726:00ZAUG20 (AT 0726Z in the text)
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d060
+    verification: verified_ocr
+    precision: minute
+location:
+  as_written: In the vicinity of a redacted grid, Arabian Gulf area
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-d060
+  note: The aircraft and observed-activity grids are redacted or garbled; no position is transcribed.
+witnesses:
+  count:
+    status: not_stated
+    note: The report does not say who saw it; the method of observation is FMV (full-motion video).
+  kind:
+    - military
+features:
+  object_count:
+    value: 1
+    as_written: OBSERVED 1X UAP
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d060
+    verification: verified_ocr
+  motion:
+    - term: transit
+      as_written: 'Observed Activity Description: TRANSITTING'
+      detail: The field may describe the object or the activity observed; the gentext says only "UAP".
+      origin: source_text
+      ref: doc-pursue-dow-uap-d060
+      verification: verified_ocr
+sensors:
+  - kind: video
+    status: known
+    value: Full-motion video (method of observation) from an Air Force ISR aircraft using a targeting pod (ANDAS4 as read) as primary sensor
+    refs:
+      - ref: doc-pursue-dow-uap-d060
+    detail: Aircraft heading, altitude, airspeed, range, clock position and bearing to the object are blank in this observation line.
+    note: The footage, if kept, is not released with this report.
+details:
+  - text: The observation line says "NO IMPACT TO MISSION" and gives weather as "WEATHER WAS NOT A FACTOR", while the ISR weather field of the same report says dense cloud coverage intermittently impacted FMV collection (cf-0808-weather).
+    origin: source_text
+    ref: doc-pursue-dow-uap-d060
+    verification: verified_ocr
+  - text: The mission narrative describes the event as "noteworthy activity" and points to observation line 1.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d060
+    verification: verified_ocr
+summary: One observation line in a mission report of an Air Force ISR sortie on 8 August 2020, at 0726 Z. The aircraft
+  observed one UAP by full-motion video; the activity is given as "transitting"; nothing else about its appearance is written.
+privacy:
+  names_removed: true
+  note: Callsign, tail number, unit contacts and names are redacted or omitted.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude)
