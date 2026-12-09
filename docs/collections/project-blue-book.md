@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 27 | 23 located, 3 verified_ocr, 1 secondary_only |
+| Documents | 29 | 25 located, 3 verified_ocr, 1 secondary_only |
 | Events | 33 | 23 stubs, 10 compiled |
-| Analyses | 4238 | 1 different authors |
-| Reports | 4896 |  |
+| Analyses | 4393 | 1 different authors |
+| Reports | 5068 |  |
 | Conflicts | 0 |  |
 | Open questions | 4 |  |
 | Timeline entries | 0 |  |

@@ -166,7 +166,7 @@ def main():
     for n in n_rows:
         if n.get("page") in nara_only_pages and re.fullmatch(r"\d{3,5}", n.get("file_no") or "")                 and not (n.get("location") or "").lower().startswith("weather"):
             m = heading_month(n.get("heading")) or 7
-            a_rows.append({"page": "", "section": "case", "year": "1952", "month": str(m), "day": n.get("day", ""),
+            a_rows.append({"page": "", "section": "case", "year": a_rows[0]["year"] if a_rows else "1952", "month": str(m), "day": n.get("day", ""),
                            "location": n.get("location", ""), "observer": "", "evaluation": "", "remark": "",
                            "_i": len(a_rows), "reading": "nara_only", "nara_page": n["page"], "file_no": n["file_no"],
                            "file_no_final": n["file_no"], "file_no_basis": "read_only"})
