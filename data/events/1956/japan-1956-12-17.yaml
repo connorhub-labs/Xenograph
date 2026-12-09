@@ -1,26 +1,208 @@
 id: evt-japan-1956-12-17
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Japan, 17 December 1956 (air intelligence report)
+title: F-86D radar and visual contact near Ube, Japan, 17 December 1956
 category: uap
+description: On 17 December 1956 an F-86D pilot of a fighter-interceptor squadron at Itazuke, practising ground-controlled
+  intercepts near Ube, picked up a second radar target at 20 nautical miles, closed to about 5 nautical miles with radar
+  lock through interference pulses, saw a gold-tan half-sphere, and watched it move away at an estimated 1,500-1,800 knots.
+  A Far East Air Force intelligence report of 20 February 1957 records it; NICAP published a retelling in August-September
+  1957 and later proponent chronologies cover it. No skeptic account was found.
 period:
-  start:
-    as_written: 12/17/56
-    value: '1956-12-17'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d205
-description: 'An air intelligence report; the catalog says: "This AIIR records a December 17, 1956, incident in
-  the vicinity of Ube, Japan, in which two U.S. Air Force F-86D pilots were conducting practice intercepts under
-  ground-controlled radar direction when one pilot reported detecting a second radar target, separate from the other
-  F-86D, at a range of 20 nautical miles." Place: Japan. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1956-12-17'
+  end: '2026-11-20'
+region: Ube area, Yamaguchi, Japan (flights from Itazuke, Fukuoka)
+write_up: docs/events/japan-1956.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d205
-members: {}
+members:
+  reports:
+    - rpt-1956-12-17-ube-f86d-radar-visual
+  documents:
+    - doc-pursue-dow-uap-d205
+    - doc-nicap-1957-08-ufo-investigator-jet-chase-far-east
+    - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
+    - doc-auckland-star-1957-10-04-jet-planes-chased-big-flying-object
+    - doc-keyhoe-1960-flying-saucers-top-secret
+    - doc-hall-1993-05-iur-radar-visual-ufos
+    - doc-gross-1994-fifth-horseman-1956-nov-dec
+    - doc-sparks-blue-book-unknowns-catalogue-case-1216
+  people:
+    - group:itazuke-1956-f86d-pilots
+    - person:harry-j-kieling
+    - person:donald-keyhoe
+    - person:richard-hall
+    - person:loren-gross
+    - person:brad-sparks
+  analyses:
+    - ana-feaf-1957-ube-f86d-report
+    - ana-nicap-1957-jet-chase-far-east
+    - ana-pursue-2026-ube-catalog-description
+timeline:
+  - when: Dec 17, 1956, about 15:20 local
+    start: 1956-12-17T15:20
+    what: Radar contact and visual sighting during practice intercepts.
+    records:
+      - rpt-1956-12-17-ube-f86d-radar-visual
+    sources:
+      - ref: doc-pursue-dow-uap-d205
+        strength: verified_ocr_or_transcription
+  - when: Dec 20, 1956
+    start: '1956-12-20'
+    what: 'Date of information: the pilots are debriefed.'
+    sources:
+      - ref: doc-pursue-dow-uap-d205
+        strength: verified_ocr_or_transcription
+  - when: Feb 20, 1957
+    start: '1957-02-20'
+    what: FEAF air technical intelligence liaison office issues report IR-12-57.
+    records:
+      - ana-feaf-1957-ube-f86d-report
+    sources:
+      - ref: doc-pursue-dow-uap-d205
+        strength: verified_ocr_or_transcription
+  - when: Aug-Sep 1957
+    start: 1957-08
+    what: NICAP's UFO Investigator prints details released to it.
+    records:
+      - ana-nicap-1957-jet-chase-far-east
+    sources:
+      - ref: doc-nicap-1957-08-ufo-investigator-jet-chase-far-east
+        strength: verified_ocr_or_transcription
+  - when: Oct 4, 1957
+    start: '1957-10-04'
+    what: Auckland Star runs 'Jet Planes Chased Big Flying Object' (per the forum post).
+    sources:
+      - ref: doc-auckland-star-1957-10-04-jet-planes-chased-big-flying-object
+        strength: secondary_only
+  - when: '1960'
+    start: '1960'
+    what: 'Keyhoe discusses the case in Flying Saucers: Top Secret (per the forum post).'
+    sources:
+      - ref: doc-keyhoe-1960-flying-saucers-top-secret
+        strength: secondary_only
+  - when: Nov 20, 2026
+    start: '2026-11-20'
+    what: Report published in the Department of War's PURSUE release 08.
+    records:
+      - ana-pursue-2026-ube-catalog-description
+    sources:
+      - ref: doc-pursue-dow-uap-d205
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-japan56-place
+    record: rpt-1956-12-17-ube-f86d-radar-visual
+    field: location
+    description: Place given for the encounter.
+    status: resolved_by_primary
+    candidates:
+      - value: vicinity of Ube, Japan, about 50 nautical miles from the GCI site; pilots from Itazuke (AIIR)
+        refs:
+          - doc-pursue-dow-uap-d205
+      - value: near Itazuke Air Base, Fukuoka (forum post and its Eberhart summary)
+        refs:
+          - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
+  - id: cf-japan56-time
+    record: rpt-1956-12-17-ube-f86d-radar-visual
+    field: observed.start
+    description: Time of day.
+    status: open
+    candidates:
+      - value: approximately 1520 local (AIIR)
+        refs:
+          - doc-pursue-dow-uap-d205
+      - value: 4:20 p.m. (forum post)
+        refs:
+          - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
+  - id: cf-japan56-units
+    record: rpt-1956-12-17-ube-f86d-radar-visual
+    field: ranges and speed
+    description: Ranges and speeds are in nautical miles and knots in the report and in statute miles and mph in the forum
+      summary; the numbers are consistent once converted (5 nm is about 5.7 statute miles, 1,500-1,800 knots about 1,700-2,100
+      mph), but the forum's 9.2 and 13.8 miles do not appear in the pages read.
+    status: open
+    candidates:
+      - value: 20 nautical miles first seen; about 5 nautical miles closest; 1,500-1,800 knots (AIIR)
+        refs:
+          - doc-pursue-dow-uap-d205
+      - value: 9.2 to 5.7 miles; lost at 13.8 miles; 1,700-2,000 mph (forum/Eberhart)
+        refs:
+          - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
+  - id: cf-japan56-size
+    record: rpt-1956-12-17-ube-f86d-radar-visual
+    field: size
+    description: Size of the object.
+    status: open
+    candidates:
+      - value: apparent size of a pencil eraser on the windscreen; radar blip like a B-29 (AIIR)
+        refs:
+          - doc-pursue-dow-uap-d205
+      - value: later calculations 200 to 350 feet in diameter (UFO Investigator)
+        refs:
+          - doc-nicap-1957-08-ufo-investigator-jet-chase-far-east
+open_questions:
+  - id: oq-japan56-pages
+    question: 'What do the garbled passages of pages 2-4 and the sketch map of IR-12-57 say? Next to check: the page images
+      of the PURSUE file or the Blue Book copy on the NICAP and forum sites.'
+    records:
+      - doc-pursue-dow-uap-d205
+  - id: oq-japan56-print
+    question: 'What do the Auckland Star, Keyhoe, Hall and Gross texts add, and where does 200-350 feet come from? Next
+      to check: Papers Past, the books and IUR.'
+    records:
+      - doc-auckland-star-1957-10-04-jet-planes-chased-big-flying-object
+      - doc-keyhoe-1960-flying-saucers-top-secret
+      - doc-hall-1993-05-iur-radar-visual-ufos
+      - doc-gross-1994-fifth-horseman-1956-nov-dec
+      - doc-nicap-1957-08-ufo-investigator-jet-chase-far-east
+  - id: oq-japan56-bluebook
+    question: What does the Blue Book record card (Case 1216 in Sparks' catalogue) say about the evaluation? Not read.
+    records:
+      - doc-sparks-blue-book-unknowns-catalogue-case-1216
+  - id: oq-japan56-ecm
+    question: Were any radar-jamming exercises or equipment known to be active in the area on that afternoon? The report
+      itself says possible ECM interference.
+    records:
+      - ana-feaf-1957-ube-f86d-report
+claims_ledger:
+  - claim: An F-86D pilot had a radar contact at 20 nautical miles that the ground controller did not have.
+    status_as_written: Debriefing report of the FEAF liaison office.
+    refs:
+      - doc-pursue-dow-uap-d205
+  - claim: He saw an object like the upper half of a sphere, gold and tan, and closed to about 5 nautical miles.
+    status_as_written: Debriefing report; the wingman's radar did not show the object.
+    refs:
+      - doc-pursue-dow-uap-d205
+  - claim: The object was 200 to 350 feet across.
+    status_as_written: NICAP, 1957, from 'later calculations' not shown.
+    refs:
+      - doc-nicap-1957-08-ufo-investigator-jet-chase-far-east
+  - claim: Interference on the radar was ECM-like.
+    status_as_written: 'Report: ''possible ECM interference''; forum summary says both pilots reported it.'
+    refs:
+      - doc-pursue-dow-uap-d205
+      - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
+narrative_drift:
+  - topic: Place
+    earliest: 'AIIR, February 1957: the vicinity of Ube.'
+    later: 'Forum and Eberhart summary, 2025: near Itazuke / Fukuoka.'
+    refs:
+      - doc-pursue-dow-uap-d205
+      - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
+  - topic: Size
+    earliest: 'AIIR: apparent size of a pencil eraser at the windscreen; blip like a B-29.'
+    later: 'UFO Investigator, 1957: at least B-29 size, 200 to 350 feet in diameter.'
+    refs:
+      - doc-pursue-dow-uap-d205
+      - doc-nicap-1957-08-ufo-investigator-jet-chase-far-east
+  - topic: Units and times
+    earliest: 'AIIR: nautical miles and knots, 1520 local.'
+    later: 'Forum summary: statute miles, mph, 4:20 p.m.'
+    refs:
+      - doc-pursue-dow-uap-d205
+      - doc-uapdiscovery-2025-12-17-fukuoka-radar-visual-f86
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-08'
   created_by: xenograph (claude)
