@@ -1,0 +1,82 @@
+id: rpt-2019-gulf-of-america-flickering-contrast
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-pr115
+  note: An infrared clip submitted by the Air Force to AARO; no operator's account is released.
+category: aerial
+observed:
+  start:
+    value: '2019'
+    as_written: 01.01.2019
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr115
+    verification: verified
+    precision: year
+    note: DVIDS date taken is 1 January 2019, which looks like a placeholder; the description says only "in 2019". No time of day.
+  duration:
+    value: 8
+    as_written: 8 seconds of video footage
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr115
+    verification: verified
+    unit: s
+    precision: exact
+    note: Length of the clip, not of the observation; the last two seconds have no content.
+location:
+  as_written: Gulf of America
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-pr115
+witnesses:
+  count:
+    status: not_stated
+    note: The sensor operator is not described.
+  kind:
+    - military
+features:
+  object_count:
+    value: 1
+    as_written: An area of contrast
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr115
+    verification: verified
+  motion:
+    - term: transit
+      as_written: The sensor zooms and pans to track the area of contrast, which visually flickers in the display
+      detail: 00:03-00:06 of the clip; at 00:01-00:02 the area is near the center, partly behind heads-up display elements
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr115
+      verification: verified
+  light:
+    - behavior: flashing
+      as_written: visually flickers in the display
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr115
+      verification: verified
+sensors:
+  - kind: video
+    status: known
+    value: Infrared sensor aboard a U.S. military platform, 8 s
+    refs:
+      - ref: doc-pursue-dow-uap-pr115
+    note: Range, speed and platform are not given. The footage was not viewed.
+details:
+  - text: The Air Force submitted the report to AARO; the page carries an AARO comment on automatic gain control.
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr115
+    verification: verified
+summary: An 8-second infrared clip from a U.S. military platform in 2019, submitted by the Air Force, shows an area of
+  contrast near the center of the sensor view, partly behind heads-up display elements, that the sensor zooms and pans to
+  track while it flickers. AARO's comment says a source near the temperature of its surroundings can blend in or flicker
+  because of auto-gain contrast adjustment.
+privacy:
+  names_removed: true
+  note: No operator is named.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)

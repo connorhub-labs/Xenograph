@@ -1,26 +1,111 @@
 id: evt-gulf-of-america-2019
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gulf of America, 2019 (unresolved UAP report)
+record_status: in_progress
+title: Gulf of America, 2019 (unresolved UAP report, infrared clip PR115)
 category: uap
+region: Gulf of America
+description: An 8-second infrared clip from a U.S. military platform in 2019, submitted by the Air Force to AARO, shows an area
+  of contrast near the center of the sensor view, partly behind heads-up display elements, that the sensor zooms and
+  pans to track while it flickers. AARO's comment on the page says a source near the temperature of its surroundings can
+  blend in or flicker because of auto-gain contrast adjustment. Released on 10 July 2026 in the fourth PURSUE release;
+  the day and month on the page (1 January) look like a placeholder. One official page read; no case-specific
+  outside analysis found.
 period:
-  start:
-    as_written: '2019'
-    value: '2019'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr115
-description: 'An unresolved UAP report; the catalog says: "The United States Air Force submitted a report of an
-  unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of 8 seconds of
-  video footage from an infrared sensor aboard a U.S. military platform in 2019." Place: Gulf of America. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2019'
+  end: '2019'
+write_up: docs/events/gulf-of-america-2019.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr115
-members: {}
+members:
+  reports:
+    - rpt-2019-gulf-of-america-flickering-contrast
+  documents:
+    - doc-pursue-dow-uap-pr115
+    - doc-debrief-2026-07-10-fourth-pursue-release
+    - doc-debrief-2026-08-20-limits-pursue-videos
+    - doc-haqqmisra-2026-08-limits-velocity-pursue-videos
+    - doc-nse-2026-12-06-revised-uap-study-bird-wingbeats
+  analyses:
+    - ana-aaro-2026-pr115-auto-gain-flicker
+    - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+timeline:
+  - when: 2019 (date taken shown as 1 January 2019)
+    start: '2019-01-01'
+    what: The Air Force records the infrared clip; only the year is described, and the date shown looks like a placeholder.
+    records:
+      - rpt-2019-gulf-of-america-flickering-contrast
+    sources:
+      - ref: doc-pursue-dow-uap-pr115
+        strength: verified_primary
+  - when: 10 July 2026
+    start: '2026-07-10'
+    what: The clip is posted on DVIDS as PR115 in the fourth PURSUE release, with AARO's comment on auto-gain control.
+    records:
+      - ana-aaro-2026-pr115-auto-gain-flicker
+    sources:
+      - ref: doc-pursue-dow-uap-pr115
+        strength: verified_primary
+      - ref: doc-debrief-2026-07-10-fourth-pursue-release
+        strength: verified_primary
+  - when: 20 August 2026
+    start: '2026-08-20'
+    what: Two UAP Science Advisory Council members report that the PURSUE videos cannot fix or exclude anomalous speeds without range data.
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+    sources:
+      - ref: doc-debrief-2026-08-20-limits-pursue-videos
+        strength: verified_primary
+  - when: 6 December 2026
+    start: '2026-12-06'
+    what: A press item reports a revised preprint attributing flicker in other infrared footage to bird wingbeats (a different video).
+    sources:
+      - ref: doc-nse-2026-12-06-revised-uap-study-bird-wingbeats
+        strength: verified_primary
+conflicts:
+  - id: cf-gulf2019-date
+    record: rpt-2019-gulf-of-america-flickering-contrast
+    field: observed.start
+    description: How precise the date is.
+    status: open
+    candidates:
+      - value: 1 January 2019 (DVIDS date taken)
+        refs:
+          - doc-pursue-dow-uap-pr115
+      - value: Only "in 2019" (the description text)
+        refs:
+          - doc-pursue-dow-uap-pr115
+    next_step: Treat the day and month as unknown; look for a case file.
+open_questions:
+  - id: oq-gulf2019-footage
+    question: What does the clip show when viewed, and what is the platform, range and field of view?
+    records:
+      - rpt-2019-gulf-of-america-flickering-contrast
+  - id: oq-gulf2019-resolution
+    question: Has AARO issued a resolution report for PR115? None was found.
+    records:
+      - ana-aaro-2026-pr115-auto-gain-flicker
+  - id: oq-gulf2019-flicker
+    question: Is the flicker a sensor effect, a property of the source, or something else? No measurement of it was found.
+    records:
+      - ana-aaro-2026-pr115-auto-gain-flicker
+claims_ledger:
+  - claim: An area of contrast flickers in the infrared display and is tracked by the sensor.
+    status_as_written: Official description of the clip
+    refs:
+      - doc-pursue-dow-uap-pr115
+  - claim: A source near ambient temperature can blend in or flicker under auto-gain adjustment.
+    status_as_written: AARO comment on the page; general, not tied to a finding about the source
+    refs:
+      - doc-pursue-dow-uap-pr115
+narrative_drift:
+  - topic: Date
+    earliest: '"In 2019" in the description; 1 January 2019 as the date taken (DVIDS, 10 Jul 2026)'
+    later: Gulf of America, 2019 in the catalogue
+    refs:
+      - doc-pursue-dow-uap-pr115
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
