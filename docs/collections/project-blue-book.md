@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 27 | 23 located, 3 verified_ocr, 1 secondary_only |
-| Events | 33 | 23 stubs, 10 compiled |
-| Analyses | 4238 | 1 different authors |
-| Reports | 4896 |  |
+| Documents | 29 | 25 located, 3 verified_ocr, 1 secondary_only |
+| Events | 37 | 26 stubs, 11 compiled |
+| Analyses | 4336 | 1 different authors |
+| Reports | 5000 |  |
 | Conflicts | 0 |  |
-| Open questions | 4 |  |
+| Open questions | 5 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -46,6 +46,42 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 Source mix for this collection so far: official (the listing, NARA's index, the fact sheet) and one secondary
 compilation (Gross). The UFO-research side (NICAP, APRO, CUFOS catalogues, Brad Sparks's catalogue of Blue Book
 unknowns) and the skeptic literature are not yet linked case by case; they come in when a case is promoted to an event.
+
+## 1947
+
+- **Entries.** The listing has 104 case entries for 1947 (PDF pp. 2-4: June, July, and August to December on one
+  page); it has no "not cases" list for the year. Three are information-only (the "Madeline Merchant File (INFO)" line,
+  Condon, Oregon, typed "Info Only", and Oakland, California, with a handwritten "(INFO ONLY)" and no typed
+  evaluation). 104 light reports and 98 evaluation analyses; six entries carry no evaluation (three Newfoundland
+  folder entries, Morristown, Oakland and the "File" line).
+- **Coverage.** The Air Force's yearly count for 1947 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 122 reports and 12
+  unidentified. The 104 case entries are about 85% of 122 (101 without the three information-only entries, about 83%).
+  NARA's copy numbers the entries 1 to 107 with the note "no file 24", so the gap to 122 is not a gap in the file
+  numbers; it is open (`oq-bb-listing-vs-official-count` asks the same of 1952).
+- **Evaluations as written:** "Other (...)" 25, astronomical 22, insufficient data 20, balloon 13, unidentified 9,
+  aircraft 6, birds 2, "Info Only" 1, none 6. The 9 unidentified are fewer than the 12 of the fact sheet; all 9 are on
+  the Gross list of cases left unexplained, which has 9 for 1947 (`oq-bb-1947-unidentified-lists`).
+- **File numbers.** 95 light reports carry a Blue Book file number and a roll pointer (rolls 1 and 2). 35 were read in
+  NARA's margin and agree with a count of case entries between two numbered cases on the Gross list; 60 rest on the
+  margin reading alone and may be off by one entry (one of them, Montgomery, Alabama, with a day that differs, below). The
+  margin of the June entries is partly hidden by the film edge, so eight June entries carry no file number. The
+  margin also shows an entry with no separate number (the second of the Nova Scotia and Newfoundland lines).
+- **Where NARA's copy differs.** The typed June line for Montgomery, Alabama, reads day 20; NARA's copy has a handwritten
+  28 and an arrow moving the line to after Illinois, where file 15 sits. The record keeps the typed day. Handwritten
+  additions with no typed counterpart (St. Louis, Missouri, 11 August, file 78, "None"; an entry in early December
+  that cannot be read, file 103; Nairobi, East Africa, file 70) are not added as light records. The August
+  evaluation for Weaver, South Dakota is typed "UNIDENTIFIED", struck through, with "Birds" written beside it; the
+  record gives "Birds".
+- **Privacy.** Names in the observer column were not transcribed; 75 records say "a named private observer".
+
+Entries that match existing events: Mt. Ranier, Washington, 24 June (Kenneth Arnold), evaluated "Other (MIRAGE)"
+(`evt-arnold-mount-rainier-1947-06`); Maury Island, Washington, "Late June", "Other (HOAX)"
+(`evt-maury-island-1947-06-21`); Hungary, June, case missing, insufficient data (`evt-hungary-silver-balls-1947-06`);
+Portland, Oregon, 4 July, three entries "Insufficient Data" and one area entry "Other (Chaff)"
+(`evt-portland-oregon-1947-07-04`). The unidentified entries are Portland, Oregon (24 June), South Brookville, Maine
+(3 July), Emmett, Idaho (4 July), Fairfield-Suisun AFB (6 July), Muroc AFB (8 July), Hamilton Field (29 July),
+Oswego, Oregon (3 September), Dodgeville, Wisconsin (October) and Phoenix (14 October). There is no entry for
+Roswell in the listing.
 
 ## 1952
 
