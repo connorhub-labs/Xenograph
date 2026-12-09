@@ -1,24 +1,76 @@
 id: evt-ohare-united-employees-2001
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'O''Hare 2001: low object reported by four United employees'
 category: uap
 period:
-  start:
-    as_written: '2001'
-    value: '2001'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-maranto-2007-02-mufon-journal-incident-at-ohare
+  start: '2001'
+  end: '2001'
+  note: Year only; the source (MUFON UFO Journal, February 2007, p. 5) gives no month or day.
 region: Chicago, Illinois, USA
-description: 'Four United employees on a lunch break about 2:30 a.m. reported a large silent object with yellow-lit slots
-  floating low near them before it rose into mist; reported to CUFOS (Sam Maranto, MUFON UFO Journal, February 2007, p.
-  5). Not compiled yet: these details come only from the records that mention it.'
+description: 'A sighting reported to the Center for UFO Studies and investigated by Sam Maranto, then MUFON''s Illinois
+  state director: four United Airlines employees on a lunch break at O''Hare at about 2:30 a.m. in 2001 reported a silent,
+  very large object floating low in front of them, with bright yellow light from slots along its underside, which then banked
+  up into the mist. The month and day are not stated, and the only source is one paragraph in the February 2007 MUFON UFO
+  Journal, written while the better-known 7 November 2006 O''Hare report (`evt-ohare-chicago-2006-11-07`) was in the news.
+  It is a different event from the 2006 one. No follow-up, official file or press report was found.'
 referenced_by:
   - doc-maranto-2007-02-mufon-journal-incident-at-ohare
-members: {}
+write_up: docs/events/ohare-united-employees-2001.md
+members:
+  reports:
+    - rpt-2001-ohare-united-employees-lunch-break
+  documents:
+    - doc-maranto-2007-02-mufon-journal-incident-at-ohare
+  people:
+    - group:ohare-2001-united-employees
+    - person:sam-maranto
+timeline:
+  - when: 2001, about 2:30 a.m.
+    start: '2001'
+    what: Four United employees on a lunch break see a large, silent object floating low near them; the main witness watches
+      it for about 28 seconds; it banks up over a runway into mist and leaves quickly.
+    records:
+      - rpt-2001-ohare-united-employees-lunch-break
+    sources:
+      - ref: doc-maranto-2007-02-mufon-journal-incident-at-ohare
+        strength: verified_primary
+  - when: Feb 2007
+    start: 2007-02
+    what: Maranto's article gives the 2001 case as historical background to the November 2006 report, saying the main witness
+      was looking for the others and promising a follow-up.
+    sources:
+      - ref: doc-maranto-2007-02-mufon-journal-incident-at-ohare
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-ohare2001-followup
+    question: 'Did Maranto publish the promised follow-up, and did the other three employees give accounts? Next: later
+      MUFON UFO Journal issues (2007 issues March-July checked, nothing found), Illinois MUFON files.'
+    next_sources:
+      - doc-maranto-2007-02-mufon-journal-incident-at-ohare
+  - id: oq-ohare2001-cufos
+    question: 'Does the Center for UFO Studies hold the original report, the witness drawing or dates? Next: CUFOS archive.'
+  - id: oq-ohare2001-date
+    question: 'What were the month and day? The source gives only the year and a time of about 2:30 a.m. Next: CUFOS or
+      NUFORC records for 2001 at O''Hare.'
+  - id: oq-ohare2001-analysis
+    question: Has anyone proposed an identification for the 2001 report? None was found; the airport's ground lighting,
+      mist and low cloud are context a reviewer would check.
+claims_ledger:
+  - claim: The object was about 50 feet away, 75 feet up and over 100 feet long.
+    status_as_written: The main witness, as quoted by Maranto; one witness
+    independent_sources: none
+    refs:
+      - doc-maranto-2007-02-mufon-journal-incident-at-ohare
+  - claim: Four employees saw it.
+    status_as_written: Maranto, as passed on by CUFOS; the other three had not been located
+    independent_sources: none
+    refs:
+      - doc-maranto-2007-02-mufon-journal-incident-at-ohare
+narrative_drift: []
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-08'
