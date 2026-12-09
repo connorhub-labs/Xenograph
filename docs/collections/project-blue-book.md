@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 32 | 28 located, 3 verified_ocr, 1 secondary_only |
+| Documents | 36 | 31 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 23 stubs, 15 compiled |
-| Analyses | 4953 | 1 different authors |
-| Reports | 5720 |  |
+| Analyses | 5344 | 1 different authors |
+| Reports | 6169 |  |
 | Conflicts | 0 |  |
 | Open questions | 6 |  |
 | Timeline entries | 0 |  |
@@ -326,3 +326,42 @@ Entries without an event that stand out: the ten unidentified above, several wit
 Ohio, 21 September, evaluated "Other (LIGHT REFLECTION)"; the Panama Canal Zone entry; Wheelus AFB, Tripoli (1
 September, unidentified); 17 Uruguay entries from an observer group (CIOVI); and a run of
 Sputnik III entries from July to October.
+
+## 1959
+
+- **Entries.** The listing has 449 entries under its 1959 headings (PDF pp. 2-14 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 390 case entries and 59 "additional reported sightings (not cases)". In all, 449
+  light reports and 391 evaluation analyses (the not-case entries carry no evaluation; one extra analysis covers an entry
+  with two evaluation lines). Three entries run over two typed lines (Brookville and Indianapolis, 8 January; Eagle
+  Springs and Plymouth, North Carolina, 10 January; Loring AFB, 22-23 October) and are one record each; NARA's copy
+  gives two further lines under Loring, Maine, no file number of their own ("SEE LORING").
+- **Coverage.** The Air Force's yearly count for 1959 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 390 reports and 12
+  unidentified. The listing has 390 case entries, the same number (100%); 449 with the not-case ones.
+- **Evaluations as written** (case entries): astronomical 141, "Other (...)" 72, insufficient data 67, aircraft 63,
+  balloon 32, unidentified 12, two or more evaluations 2, other wording 1.
+- **Unidentified.** 12 entries are typed "unidentified", the same number as the fact sheet: Corsica, Pennsylvania (26 or 27
+  March), Edmonton, Alberta (18 June), Patuxent River, Maryland (30 June), Irondequoit, New York (25 July; the
+  evaluation is blacked out in NARA's copy), Goose AFB, Labrador (10 August), Gills Rock, Wisconsin and Bunker Hill AFB,
+  Indiana (both 13 September), Telephone Ridge, Oregon (October, no day printed), the Philippines (4 October), Lincoln,
+  Nebraska (6 October), Plainville, Kansas (19 October) and south of Crystal Springs, Mississippi (18 November). All 12
+  are on the Gross list of cases left unexplained (file numbers 6317 to 6600); the Gross list's Corsica line, which the
+  1958 section notes, belongs here.
+- **File numbers.** 369 case and not-case reports carry a Blue Book file number, from 6221 to 6617, on rolls 35-37
+  (`doc-nara-t1206-roll-35` to `-37`): 61 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, 1 rests on that count alone, 307 on the margin reading alone (these may be off by one entry). Twenty-one
+  entries have none: in February the numbers overwrite the typed dates and several last digits are blotted, and the
+  Coburn, Virginia entry is written "6287a&b" ("separate folder"), which is not copied as a number. Not-case lists carry
+  one number for a whole group, which is not copied to the records.
+- **Days.** The clean scan gives a day for all but the entries whose date cell holds a month word or two months
+  ("Jun/Jul", "Oct"); 28 reports are dated to their month. Where the two readings of a day differ (11 entries), the clean
+  scan was checked on the image: for Meridian, Mississippi it reads 16 June, NARA's margin copy 15.
+- **Privacy.** Names in the observer column were not transcribed; 251 records say "a named private observer".
+
+Entries that match existing events: New Guinea, June or July, astronomical ("Astro (BODIES)"), file 6411, is the listing
+line for the Boianai sighting (`evt-boianai-new-guinea-1959-06-26`, the light record is not yet linked to the event).
+
+Entries without an event that stand out: the twelve unidentified above; the two Coburn,
+Virginia entries (February, "Other (MISINTERPRETATION)", and August, "Other (HOAX)", each marked as a separate folder in
+NARA's copy); Elko, Nevada, 12 October (photo and visual lines, evaluated "Other (HOAX)" and "Psychological Causes");
+Frick Park, Pittsburgh, 15 September (a physical specimen noted, "Other (HOAX)"); and a Toledo, Ohio entry of mid-
+September evaluated "Other (FILM FLAW)".

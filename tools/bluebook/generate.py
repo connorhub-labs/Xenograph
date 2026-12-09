@@ -90,7 +90,7 @@ def looks_like_name(obs):
         return False
     if re.search(MILITARY_WORDS + "|" + PILOT_WORDS + "|" + LAW_WORDS + "|" + OFFICIAL_WORDS + "|" + CIVILIAN_WORDS
                  + r"|\b(multiple|multi|various|several|unknown|newspaper|press|digest|magazine|letter|report|"
-                 r"radar|photo|ltr|letter|bulletin|message|newsclipping|clipping|ground|air|stated|reported|scientist|meteor|inc|co|corp|company|laboratory|lab|rsch|research|university|observatory|club|"
+                 r"merint|cirvis|radar|photo|ltr|letter|bulletin|message|newsclipping|clipping|ground|air|stated|reported|scientist|meteor|inc|co|corp|company|laboratory|lab|rsch|research|university|observatory|club|"
                  r"station|tower|crew|personnel|staff|family|students|employees|wire|news|times|journal|"
                  r"fsia|wx|official|visual|boys|eskimo|witnesses|miners|residents|observers|ship|boac|"
                  r"photos|pilots|medical|doctor)\b",
@@ -172,7 +172,10 @@ def q(s):
 
 
 def main():
+    global LISTING
     merged, year, root = sys.argv[1], sys.argv[2], sys.argv[3]
+    if int(year) >= 1959:
+        LISTING = "doc-usaf-bb-case-listing-1959-1965"
     extractor = "claude-haiku-5-5@2026-12-08"
     if "--extractor" in sys.argv:
         extractor = sys.argv[sys.argv.index("--extractor") + 1]
