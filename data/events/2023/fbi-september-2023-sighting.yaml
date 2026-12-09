@@ -1,29 +1,204 @@
 id: evt-fbi-september-2023-sighting
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Ellipsoid object reported to the FBI, September 2023
 category: uap
+region: A U.S. test site (place and agency redacted)
+description: Three people on a LiDAR-testing trip to a U.S. test site told FBI agents in September 2023 what they saw one morning, with the day redacted. Two (a range official and a contractor) described a silent, bronze or gray, elongated object with an extremely bright white light at its east end, almost hovering and moving slowly east to west for five to ten seconds before it vanished; a third described a bright white light over the horizon at about 9 am. The FBI Laboratory made a composite of a bronze ellipsoid beside a burst of light. All four files were released in May 2026 in the first PURSUE release. No photograph, video or instrument record is mentioned, and the place is blacked out.
 period:
-  start:
-    as_written: September 2023
-    value: 2023-09
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-september-2023-sighting-composite-sketch
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''9/1/23'').'
-description: 'Eyewitness reports, collected by the FBI, of a bronze ellipsoid object appearing out of a bright light
-  and vanishing; the files include an FBI Laboratory composite sketch. Place: United States (place withheld). Covered
-  by 4 files in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2023-09'
+  end: '2023-09'
 referenced_by:
   - col-pursue
   - doc-pursue-fbi-september-2023-sighting-composite-sketch
   - doc-pursue-fbi-september-2023-sighting-serial-003
   - doc-pursue-fbi-september-2023-sighting-serial-004
   - doc-pursue-fbi-september-2023-sighting-serial-005
-members: {}
+write_up: docs/events/fbi-september-2023-sighting.md
+members:
+  reports:
+    - rpt-2023-09-fbi-bronze-object-at-gate
+    - rpt-2023-09-fbi-bright-light-over-horizon
+  documents:
+    - doc-pursue-fbi-september-2023-sighting-composite-sketch
+    - doc-pursue-fbi-september-2023-sighting-serial-003
+    - doc-pursue-fbi-september-2023-sighting-serial-004
+    - doc-pursue-fbi-september-2023-sighting-serial-005
+    - doc-abc-2026-05-08-pentagon-ufo-files
+    - doc-cbs-2026-05-08-pentagon-begins-release
+    - doc-ibtimesuk-2026-05-08-fbi-bronze-metallic-object
+    - doc-declassifiedtoday-2026-05-fbi-lab-composite-sketch
+    - doc-ufotransparency-2026-05-dow-may-takeaways
+    - doc-unidentifiedphenomena-2026-pursue-release-1
+  people:
+    - witness:fbi-2023-09-range-official
+    - witness:fbi-2023-09-contractor-drone-pilot
+    - witness:fbi-2023-09-contractor-horizon-light
+  analyses:
+    - ana-fbi-2023-09-lab-composite-ellipsoid
+    - ana-fbi-2023-09-witness-not-plane-or-drone
+    - ana-fbi-2023-09-witness-possible-meteor
+    - ana-declassifiedtoday-2026-05-composite-signals-corroboration
+timeline:
+  - when: September 2023, about 7:00-7:30 am (day redacted)
+    start: 2023-09
+    what: A range official and contractors get their daily brief at 7:02, set out in three cars for a LiDAR test site, and pass a gate; the official, then another contractor, see a silent elongated object with an extremely bright light at its east end for five to ten seconds.
+    records:
+      - rpt-2023-09-fbi-bronze-object-at-gate
+    sources:
+      - ref: doc-pursue-fbi-september-2023-sighting-serial-003
+        strength: verified_primary
+      - ref: doc-pursue-fbi-september-2023-sighting-serial-004
+        strength: verified_primary
+  - when: September 2023, about 9:00 am (day redacted)
+    start: 2023-09
+    what: A contractor driving east to a test site sees a bright white light over the horizon, stationary, then moving right and vanishing in about ten seconds.
+    records:
+      - rpt-2023-09-fbi-bright-light-over-horizon
+    sources:
+      - ref: doc-pursue-fbi-september-2023-sighting-serial-005
+        strength: verified_primary
+  - when: September 2023 (after the sighting; day redacted)
+    start: 2023-09
+    what: FBI agents interview the three people, two by video call; the forms are entered in October 2023.
+    records:
+      - ana-fbi-2023-09-witness-not-plane-or-drone
+      - ana-fbi-2023-09-witness-possible-meteor
+    sources:
+      - ref: doc-pursue-fbi-september-2023-sighting-serial-003
+        strength: verified_primary
+  - when: undated (the file name carries 2024-04-30)
+    start: '2024-04-30'
+    what: The FBI Laboratory composite is made, a graphic overlay on a site photograph; its date is not stated and the file name's date is unverified.
+    records:
+      - ana-fbi-2023-09-lab-composite-ellipsoid
+    sources:
+      - ref: doc-pursue-fbi-september-2023-sighting-composite-sketch
+        strength: verified_primary
+  - when: May 2026 (later that month)
+    start: 2026-05
+    what: UFO-research and web outlets describe the case, one dating it 1 September 2023 and calling the interviews sworn.
+    records:
+      - ana-declassifiedtoday-2026-05-composite-signals-corroboration
+    sources:
+      - ref: doc-declassifiedtoday-2026-05-fbi-lab-composite-sketch
+        strength: secondary_only
+      - ref: doc-ufotransparency-2026-05-dow-may-takeaways
+        strength: secondary_only
+      - ref: doc-unidentifiedphenomena-2026-pursue-release-1
+        strength: secondary_only
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The four files are published in the first PURSUE release; ABC, CBS and IBTimes UK carry the sketch and its catalog caption.
+    sources:
+      - ref: doc-abc-2026-05-08-pentagon-ufo-files
+        strength: secondary_only
+      - ref: doc-cbs-2026-05-08-pentagon-begins-release
+        strength: secondary_only
+      - ref: doc-ibtimesuk-2026-05-08-fbi-bronze-metallic-object
+        strength: secondary_only
+conflicts:
+  - id: cf-fbi-2023-size
+    record: rpt-2023-09-fbi-bronze-object-at-gate
+    field: features.size
+    status: open
+    description: How long the object was.
+    candidates:
+      - value: two or three Black Hawks nose to tail (serial 003)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-serial-003
+      - value: one to two Black Hawks; smaller than a 737 (serial 004)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-serial-004
+      - value: 130-195 ft (release catalog, on the composite)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-composite-sketch
+    next_step: Nothing more to check without the unredacted forms.
+  - id: cf-fbi-2023-height
+    record: rpt-2023-09-fbi-bronze-object-at-gate
+    field: features.altitude
+    status: open
+    description: How high the object was.
+    candidates:
+      - value: 500 to 3,000 ft above the tree line (serial 003)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-serial-003
+      - value: about 5,000 ft above the ground (serial 004)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-serial-004
+  - id: cf-fbi-2023-colour
+    record: rpt-2023-09-fbi-bronze-object-at-gate
+    field: features.shape
+    status: open
+    description: The colour and outline of the object.
+    candidates:
+      - value: metallic bronze, cigar-shaped (serial 003)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-serial-003
+      - value: metallic gray, linear, no wings or exhaust (serial 004)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-serial-004
+      - value: bronze ellipsoid (the composite, as the catalog calls it)
+        refs:
+          - doc-pursue-fbi-september-2023-sighting-composite-sketch
+open_questions:
+  - id: oq-fbi-2023-place
+    question: Where was the test site, which agency ran it, and who the contractors were? All are redacted; the sketch shows a green field, a paved edge and a line of trees.
+    records:
+      - rpt-2023-09-fbi-bronze-object-at-gate
+  - id: oq-fbi-2023-day
+    question: On which day was the sighting? The forms redact the day; the release catalog gives 9/1/23 without a source, and a web article treats that as the day.
+    records:
+      - rpt-2023-09-fbi-bronze-object-at-gate
+  - id: oq-fbi-2023-same
+    question: Is the 9:00 am horizon light the same event as the object at the gate at about 7:30 am? The forms do not say, and the catalog groups them.
+    records:
+      - rpt-2023-09-fbi-bright-light-over-horizon
+  - id: oq-fbi-2023-why
+    question: Why did the FBI interview the witnesses and make a composite, and was any other agency's data (a range log, weather, air traffic) consulted? The forms hold no conclusions.
+    records:
+      - rpt-2023-09-fbi-bronze-object-at-gate
+  - id: oq-fbi-2023-skeptic
+    question: Has anyone published an analysis of the case (sun position, the LiDAR equipment, drones, meteors)? None was found.
+    records:
+      - rpt-2023-09-fbi-bronze-object-at-gate
+claims_ledger:
+  - claim: An ellipsoid bronze metallic object materialized out of a bright light, 130-195 ft long, and vanished instantaneously.
+    status_as_written: The release catalog's caption on the composite, from corroborating eyewitness reports; the interviews give a bright light at one end, not a materialization, and lengths in helicopters.
+    refs:
+      - doc-pursue-fbi-september-2023-sighting-composite-sketch
+  - claim: Several witnesses corroborate one another.
+    status_as_written: Two interviews describe a similar object at about 7:30 am with differences in colour, size and height; a third describes a different light at about 9 am.
+    refs:
+      - doc-pursue-fbi-september-2023-sighting-serial-003
+      - doc-pursue-fbi-september-2023-sighting-serial-004
+      - doc-pursue-fbi-september-2023-sighting-serial-005
+  - claim: The event happened on 1 September 2023.
+    status_as_written: The release catalog's incident date and a web article; the interview forms redact the day.
+    refs:
+      - doc-pursue-fbi-september-2023-sighting-composite-sketch
+      - doc-declassifiedtoday-2026-05-fbi-lab-composite-sketch
+narrative_drift:
+  - topic: Appearance
+    earliest: 'Interviews, Sept-Oct 2023: a silent elongated object with a very bright light at its east end, seen five to ten seconds'
+    later: 'Release caption, May 2026: an ellipsoid bronze metallic object materializing out of a bright light and disappearing instantaneously'
+    refs:
+      - doc-pursue-fbi-september-2023-sighting-serial-003
+      - doc-pursue-fbi-september-2023-sighting-composite-sketch
+  - topic: Date
+    earliest: 'Interview forms: September 2023, day redacted'
+    later: 'Catalog and a web article: 1 September 2023'
+    refs:
+      - doc-pursue-fbi-september-2023-sighting-serial-003
+      - doc-declassifiedtoday-2026-05-fbi-lab-composite-sketch
+  - topic: Status of the interviews
+    earliest: 'Interview forms: agents'' summaries of unsworn interviews, two by video call'
+    later: 'Web article, 2026: sworn statements'
+    refs:
+      - doc-pursue-fbi-september-2023-sighting-serial-004
+      - doc-declassifiedtoday-2026-05-fbi-lab-composite-sketch
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-08'
