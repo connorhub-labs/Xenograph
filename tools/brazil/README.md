@@ -16,3 +16,6 @@ Rules: AGENTS.md. Source datasheet: `data/sources/brazil.yaml`.
 
 Done so far: ARX.0.0.60-177, 178-182, 185-195, 197, 264-280 (183-184 are the Pará register, 196 has no scan, 245-263 are the 1986 night).
 When one dossier holds several rows, give the extra rows a suffix on the code (`0280-2`) so report IDs stay unique.
+
+`generate_images.py <rows_dir>` takes the same 17 columns for rows read from the page images (`_pages.tsv` in the same
+folder); its records are marked `verified`.

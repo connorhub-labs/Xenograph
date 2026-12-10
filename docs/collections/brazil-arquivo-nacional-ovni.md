@@ -232,6 +232,24 @@ These 89 dossiers (301 PDF pages) are the first stretch of the standard-question
 
 Assessments quoted here are attributed analyses beside the reports: the Air Force's preliminary remark that the São Paulo photograph appeared to show a condensation trail (300), its reply that a weather balloon was launched at the stated time and place (312, 333), a Rio control remark about radar plots caused by technical problems (289) and a NuCOMDABRA reply with no assessment (297). Radar appears in 289, 306, 308, 312 (log), 314 and 333. Source mix of this range: official (the Air Force's own forms, radar logs and replies), UFO-research (a university study group's report and two magazine items), press (a Brasília newspaper account in 304); skeptic: none apart from the Air Force's balloon reply; the Papuda night is thin on witnesses' own accounts beyond the police and prison staff.
 
+### 4d. Dossiers read: ARX.0.0.370-482 (1994-1997, with older matter)
+
+113 dossiers, 300 pages, read on the page images. 142 light reports (observers: 112 civilian, 19 pilots, 7 military, 2 police, 2 not stated; 62 of them give no usable sighting date). Handwriting is often hard to make out, so single values should be checked against the scan before they are relied on.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 370-391 | 1994 to early 1995: a Recife radar plot with later airline-crew lights (370), airline crews between Santarém and Manaus (377) and near Fortaleza on 23 September 1994 (378), forms mostly from Brasília, and letters from researchers. |
+| 392-400 | 1995: press cuttings on the January lights at Assis (SP) (392), a UFO group bulletin with accounts from several states (398), a press cutting on a Bariloche (Argentina) airport incident (399) and a magazine feature (400). |
+| 401-424 | Late 1995 and March 1996: many forms from Rio Grande do Sul, several received on the evening of 20 March 1996. |
+| 425-446 | March-May 1996: forms from the south, Brasília and elsewhere; an approach-control radar video of three targets (444); ISTOÉ on Varginha (443). |
+| 447-460 | A group bulletin with a Varginha chronology and other accounts (447), a press chronology (451), forms of June-September 1996, and letters. |
+| 461-467 | September-November 1996: Recife operations-centre letters forwarding forms from Pernambuco and Alagoas (461, 464), a Planeta feature on Varginha (462), a university study group's report on April 1991 at Papuda (465), an Isto É feature on Rio Grande do Sul, with a pilot's account of 5 October 1996 (466). |
+| 468-482 | A feature on May 1986 (468), UFO-group bulletins, a leaflet and a letter (472-474), a newspaper cutting on a film of a plane crash at Santos (476) and forms of early 1997. |
+
+No report was made for retellings of cases recorded elsewhere (Varginha, the May 1986 night, Vilas Boas, Ubatuba, Papuda 1991), for sightings outside Brazil, for second copies of a form or for entries with nothing legible; their dossiers still have document records.
+
+Assessments quoted in the dossiers are attributed analyses beside the reports: a hill at the plotted position (370), a radiosonde balloon launched after the observation began (386), a handwritten 'meteoro' of uncertain reading (421), tower and approach control reporting nothing abnormal (390), the Recife operations centre finding no radar track to correlate (457, 461, 464), a telephoned balloon remark about April 1991 (465) and an air base commander's view that a filmed light was a plane (466). Radar is mentioned in 370, 444 and 468. Source mix of this range: official (forms, radar and service logs, letters), UFO-research (group bulletins, letters and a university study group), press (cuttings and magazine features); skeptic: none apart from the official remarks.
+
 ## 5. Cases linked so far
 
 - `evt-barra-da-tijuca-1952-05-07`: ARX.0.0.1-2.
