@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 398 located, 106 verified, 49 verified_ocr |
-| Events | 133 | 67 stubs, 66 compiled |
+| Documents | 553 | 397 located, 107 verified, 49 verified_ocr |
+| Events | 133 | 66 stubs, 67 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -62,7 +62,7 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
-- **Records listed (files and documents about the release):** 64 (60 located, 3 verified, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 64 (59 located, 4 verified, 1 verified_ocr)
 - **Events with files in this release (18):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-pantex-2015-09-01`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`

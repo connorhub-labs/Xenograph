@@ -1,25 +1,96 @@
 id: evt-east-china-sea-2021-06-09
 record_type: event
 event_kind: encounter
-record_status: stub
-title: East China Sea observation, 9 June 2021
+title: Infrared clip of an object over the East China Sea, titled 9 June 2021
 category: uap
 period:
-  start:
-    as_written: 9 June 2021
-    value: '2021-06-09'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr075
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2021'').'
-description: 'A video titled for a 9 June 2021 observation in the East China Sea. Place: East China Sea. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2021-06-09'
+  end: '2021-06-09'
+description: A 23-second video released in May 2026 tracks an area of contrast until the sensor loses it. Its uploader titled
+  it as an observation of 9 June 2021 in the East China Sea; AARO says it is likely from an infrared sensor on a U.S. military
+  platform there in 2021. No mission report, witness account or identification hypothesis was found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr075
-members: {}
+members:
+  reports:
+    - rpt-2021-06-09-east-china-sea-uap
+  documents:
+    - doc-pursue-dow-uap-pr075
+    - doc-pursue-catalog-2026
+    - doc-haqqmisra-2026-kinematic-limits
+  analyses:
+    - ana-aaro-2026-ecs-pr075-provenance
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: East China Sea
+write_up: docs/events/east-china-sea-2021-06-09.md
+timeline:
+  - when: June 2021
+    start: 2021-06
+    what: A user uploads the video to a classified network.
+    records:
+      - doc-pursue-dow-uap-pr075
+    sources:
+      - ref: doc-pursue-dow-uap-pr075
+        strength: verified_primary
+  - when: 9 June 2021
+    start: '2021-06-09'
+    what: Date in the uploader's title of the observation.
+    records:
+      - rpt-2021-06-09-east-china-sea-uap
+    sources:
+      - ref: doc-pursue-dow-uap-pr075
+        strength: verified_primary
+  - when: 6 March 2026
+    start: '2026-03-06'
+    what: Eight members of the House request 51 records said to be held by the Department of War and the intelligence community.
+    records:
+      - doc-pursue-dow-uap-pr075
+    sources:
+      - ref: doc-pursue-dow-uap-pr075
+        strength: verified_primary
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: PURSUE Release 02 publishes the clip with AARO's description.
+    records:
+      - ana-aaro-2026-ecs-pr075-provenance
+    sources:
+      - ref: doc-pursue-dow-uap-pr075
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-ecs0609-mark
+    question: 'What is the area of contrast: the small mark above the streak in the preview frame, or something else?'
+    records:
+      - doc-pursue-dow-uap-pr075
+    next_sources:
+      - doc-pursue-dow-uap-pr075
+  - id: oq-ecs0609-report
+    question: Is there a mission report or other written account of this observation? None is paired with the clip.
+    records:
+      - doc-pursue-dow-uap-pr075
+    next_sources:
+      - doc-pursue-catalog-2026
+  - id: oq-ecs0609-date
+    question: Does anything besides the uploader's title fix the date?
+    records:
+      - doc-pursue-dow-uap-pr075
+    next_sources:
+      - doc-pursue-dow-uap-pr075
+claims_ledger:
+  - claim: The clip was recorded on 9 June 2021 over the East China Sea.
+    status_as_written: From the uploader's title and AARO's "likely" assessment; chain of custody not established.
+    refs:
+      - doc-pursue-dow-uap-pr075
+  - claim: The clip shows an unidentified object.
+    status_as_written: Released among UAP records; no identification offered.
+    refs:
+      - doc-pursue-dow-uap-pr075
+narrative_drift:
+  - topic: Date and place
+    earliest: uploader's title (June 2021)
+    later: '"likely" a U.S. sensor over the East China Sea in 2021 (AARO, 2026)'
+    refs:
+      - doc-pursue-dow-uap-pr075
