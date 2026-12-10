@@ -1,26 +1,62 @@
 id: evt-east-china-sea-2023
 record_type: event
 event_kind: encounter
-record_status: stub
-title: East China Sea, 2023 (unresolved UAP report)
+record_status: in_progress
+title: East China Sea, 2023 (59-second infrared clip, unresolved)
 category: uap
+region: East China Sea
+description: "A 59-second infrared clip from 2023 released with no reporter account: the sensor tracks an area of\
+  \ contrast over the East China Sea and zooms in near the end. The release lists it as unresolved."
 period:
-  start:
-    as_written: '2023'
-    value: '2023'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr148
-description: 'An unresolved UAP report; the catalog says: "The United States Indo-Pacific Command submitted a report
-  of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of 59 seconds
-  of video footage from an infrared sensor aboard a U.S. military platform in 2023." Place: East China Sea. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2023'
+  end: '2023'
+write_up: docs/events/east-china-sea-2023.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr148
-members: {}
+members:
+  reports:
+    - rpt-2023-east-china-sea-infrared-area
+  documents:
+    - doc-pursue-dow-uap-pr148
+    - doc-pursue-catalog-2026
+  analyses:
+    - ana-dow-2026-east-china-sea-2023-unresolved
+timeline:
+  - when: '2023'
+    start: '2023'
+    what: The clip is recorded (year only).
+    records:
+      - rpt-2023-east-china-sea-infrared-area
+    sources:
+      - ref: doc-pursue-dow-uap-pr148
+        strength: verified_primary
+  - when: 18 September 2026
+    start: '2026-09-18'
+    what: PURSUE Release 06 publishes the clip.
+    records:
+      - ana-dow-2026-east-china-sea-2023-unresolved
+    sources:
+      - ref: doc-pursue-dow-uap-pr148
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-ecs2023-report
+    question: Is there a mission report for the clip, with a date, time and observer account? None is released.
+    records:
+      - rpt-2023-east-china-sea-infrared-area
+  - id: oq-ecs2023-identity
+    question: What is the area of contrast? No range, speed or size is published and the footage was not viewed
+      here.
+    records:
+      - rpt-2023-east-china-sea-infrared-area
+claims_ledger:
+  - claim: An unidentified anomalous phenomenon was recorded for 59 seconds by an infrared sensor over the East
+      China Sea in 2023.
+    status_as_written: Official clip description
+    refs:
+      - doc-pursue-dow-uap-pr148
+narrative_drift: []
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
