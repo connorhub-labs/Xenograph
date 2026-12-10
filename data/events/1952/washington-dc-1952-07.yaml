@@ -112,6 +112,7 @@ members:
     - ana-samford-1952-press-conference
     - ana-james-1952-inversion-radar
     - ana-ruppelt-1956-press-conference-account
+    - ana-keyhoe-1952-12-inversion-not-the-answer
 timeline:
   - when: 10-16 Jul 1952
     start: '1952-07-10'
@@ -440,10 +441,11 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: Dec 1952
     start: 1952-12
-    what: Keyhoe's True article quotes Barnes and the tower's 7,100 mph figure (known through Gross).
+    what: Keyhoe's True article quotes Barnes and the tower operators and argues that temperature inversion does not account
+      for the targets.
     sources:
       - ref: doc-keyhoe-1952-12-true-what-radar-tells-us
-        strength: secondary_only
+        strength: verified_ocr_or_transcription
   - when: 16 Jan 1953
     start: '1953-01-16'
     what: Fournet briefs the CIA's scientific panel; Washington, 19 July 1952 is among the cases reviewed.
@@ -817,6 +819,19 @@ conflicts:
     related_analyses:
       - ana-ruppelt-1956-washington-still-unknowns
     next_step: 'Next: the Blue Book case index and cards.'
+  - id: cf-wdc52-tower-speed
+    record: rpt-1952-07-19-washington-artc-radar
+    field: details
+    description: The speed Zacko and Cocklin are said to have computed from the tower scope, as Keyhoe printed it.
+    status: open
+    candidates:
+      - value: about 7,100 mph (Gross, quoting True)
+        refs:
+          - doc-gross-1952-ufos-history-june-july-20
+      - value: 7,200 mph, two miles a second (web transcriptions of True)
+        refs:
+          - doc-keyhoe-1952-12-true-what-radar-tells-us
+    next_step: 'Next: the December 1952 magazine pages.'
 open_questions:
   - id: oq-wdc52-bluebook-file
     question: What do the Blue Book Washington folder and case cards for 19-20 and 26-27 July say (CAA Washington Center
@@ -913,8 +928,10 @@ claims_ledger:
       - doc-hssa-1968-07-29-symposium
       - doc-condon-1968-scientific-study-ufos
   - claim: A target was clocked at about 7,000 mph.
-    status_as_written: Ruppelt (from the briefing) and Keyhoe/Gross (7,100 mph by two tower men); not in the CAA table.
+    status_as_written: Ruppelt (from the briefing) and Keyhoe (two tower men; 7,100 mph as Gross quotes it, 7,200 in web
+      copies of True); not in the CAA table.
     refs:
+      - doc-keyhoe-1952-12-true-what-radar-tells-us
       - doc-ruppelt-1956-report-on-ufos
       - doc-gross-1952-ufos-history-june-july-20
   - claim: The Air Force explained the sightings as temperature inversions.
