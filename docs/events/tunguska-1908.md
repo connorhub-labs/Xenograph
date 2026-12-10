@@ -10,7 +10,7 @@ On the morning of 30 June 1908 people across central Siberia reported a fiery bo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 19 | 11 verified, 6 secondary_only, 2 known_unlocated |
+| Documents | 22 | 14 verified, 6 secondary_only, 2 known_unlocated |
 | People | 15 | 13 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 10 | 10 different authors |
 | Links | 0 |  |
@@ -41,3 +41,12 @@ All 1908 wording is read **in translation** (Andrei Ol'khovatov's preprints), so
 - **UFO-research and proponent:** thin. Kazantsev, Zigel, Zolotov, Baxter and Atkins and Lavbin are known only through others; Lavbin's statements are quoted in the press. No Flying Saucer Review or UFO-group article was found.
 - **Skeptic:** Oberg, Peiser, Plait, Jaroff, Atkinson.
 - **Academic:** Chyba et al. 1993 (abstract), Ol'khovatov preprints (not journal-reviewed as far as checked). Krinov, Vasil'ev and Bruno's 2022 book were not read.
+
+## Newspaper pages added, December 2026
+
+Three pages from 1929-30 were read on the image (Newspapers.com), all retrospective popular accounts after Kulik's
+expeditions: an American Weekly feature in the Seattle Post-Intelligencer (`doc-seattlepi-1929-02-10-american-weekly-siberia-meteorite`),
+Talman in The Sphere (`doc-sphere-1929-05-11-talman-will-jove-destroy-us`) and a Winnipeg Evening Tribune magazine
+page (`doc-winnipegtribune-1930-09-06-air-cushion-meteors`). The first dates the fall to 30 July and the last to the
+evening of 30 June; neither matches the morning of 30 June in the 1908 accounts. The 1908 press was not searched on
+these sites.

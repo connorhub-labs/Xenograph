@@ -9,15 +9,15 @@ A wave of reports of dead livestock with parts missing, what officials did about
 <!-- xenograph:counts evt-animal-mutilations-1970s -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 17 | 10 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
+| Reports | 6 | 0 Project Blue Book, 6 from other documents |
+| Documents | 21 | 14 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -33,3 +33,13 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Where the weight sits
 
 The best documented thread is the paper trail: senators' letters, the FBI's jurisdiction answers, the 1979 order and Rommel's inquiry. Individual carcass cases are mostly known through summaries.
+
+## Newspaper pages added, December 2026
+
+Read on page images (Newspapers.com): the Colorado Springs Gazette Telegraph of 13 June 1975
+(`doc-gazettetelegraph-1975-06-13-aldridge-satans-phantom-killers`), two items in the Grand Junction Daily Sentinel of
+2 September 1975 (`doc-dailysentinel-1975-09-02-heifer-mutilated-near-mesa`,
+`doc-dailysentinel-1975-09-02-copter-expenses`) and the Pueblo Chieftain of 2 October 1975
+(`doc-pueblochieftain-1975-10-02-gregory-mutilations-copters`). The Mesa heifer is `rpt-1975-08-31-mesa-heifer`.
+Official views in these pages differ: a state investigator reported predator kills where a cause was fixed; an
+undersheriff and a district attorney's investigator held that people with helicopters were involved.

@@ -10,7 +10,7 @@ In September 2002 a University of New Mexico team, funded by the SCI FI Channel,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 24 | 12 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
+| Documents | 25 | 13 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 7 different authors |
 | Links | 0 |  |
@@ -52,3 +52,9 @@ Duration of the field work, the number of items, the nature of the trench featur
 ## Not read
 
 The final report, *The Roswell Dig Diaries*, the 2002 documentary, the 26 November 2002 audio interview, the Albuquerque Journal stories and the IUR article. A correction: the file `doc-doleman-2003-03-roswell-dig` had been listed as Doleman's own summary; it is a skeptics' group's account of Doleman's talk, followed by an article by Dave Thomas.
+
+## Newspaper pages added, December 2026
+
+Read on page images (Newspapers.com): a television preview of the Sci Fi Channel special in the Daytona Beach
+News-Journal of 17 November 2002 (`doc-daytonabeachnewsjournal-2002-11-17-ohare-scifi-roswell`). A Santa Fe New Mexican
+page of 5 July 2003 was checked; its dig story is about excavation behind the Palace of the Governors, not this event.

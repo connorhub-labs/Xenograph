@@ -8,14 +8,14 @@ Reports say what was reported. The Project Grudge status reports, the photo labo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 37 | 15 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
+| Documents | 41 | 19 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
 | People | 30 | 22 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 23 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 25 | 25 open |
 | Open questions | 12 |  |
-| Timeline entries | 44 |  |
+| Timeline entries | 45 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -114,3 +114,12 @@ The 25 open conflicts are in the event record. The main ones:
 - The Lubbock papers (Avalanche-Journal 26 and 28 Aug, Morning Avalanche 1 and 6 Sept 1951) do not appear to be on Newspapers.com and stay `known_unlocated`; the AP wire versions of 25 and 31 August have been read in other papers.
 - J. Russell Heitman is named because the AP named him with his college post; nothing more is known of his sighting (`oq-lubbock-heitman`).
 - The Condon Report, Hynek's later books and Klass's books were not checked for Lubbock (`oq-lubbock-condon-klass-hynek`).
+
+## Newspaper pages added, December 2026
+
+Read on page images (Newspapers.com): the Associated Press story as run by the Corpus Christi Caller and the Abilene
+Reporter-News on 27 August (`doc-corpuschristi-1951-08-27-ap-aerial-beads`,
+`doc-abilene-1951-08-27-ap-flying-beads`), a longer AP account of Hart's photographs in the San Antonio Express of
+1 September (`doc-sanantonio-1951-09-01-hart-proof`) and an AP round-up in the Odessa American of 2 September
+(`doc-odessa-1951-09-02-ap-still-wondering`). The two September items name Thursday night (30 August) for the
+photographs. A Midland Reporter-Telegram page of 14 October was checked and no item about the lights was found.

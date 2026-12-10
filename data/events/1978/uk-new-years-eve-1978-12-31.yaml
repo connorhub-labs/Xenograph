@@ -17,14 +17,16 @@ referenced_by:
 write_up: docs/events/uk-new-years-eve-1978-12-31.md
 members:
   reports: [rpt-1978-12-31-tayvallich-argyll, rpt-1978-12-31-cromer-coastguards, rpt-1978-12-31-boyle-sligo, rpt-1978-12-31-runcorn-boy]
-  documents: [doc-hansard-1979-01-18-hl-unidentified-flying-objects, doc-randles-1985-iur-case-against-ifo,
+  documents: [doc-journal-1979-01-02-gooch-most-likely-meteorite, doc-dailypost-1979-01-03-nz-ufo-hunt-mod-rocket,
+    doc-hansard-1979-01-18-hl-unidentified-flying-objects, doc-randles-1985-iur-case-against-ifo,
     doc-clarke-2014-magonia-ufos-national-archives, doc-forteanireland-2019-sligo-saucer-story,
     doc-northnorfolknews-weird-norfolk-cromer-ufo, doc-edp-1979-01-02-cromer-ufo, doc-sligo-champion-1979-01-05-ufo,
     doc-belfast-telegraph-1979-01-26-new-years-eve, doc-tna-defe-24-1212]
   people: ['person:lord-gainford', 'person:lord-strabolgi', 'person:jenny-randles', 'person:david-clarke',
     'group:tayvallich-1978-party', 'group:cromer-1978-coastguards', 'group:boyle-sligo-1978-witnesses', 'witness:runcorn-1978-boy']
   analyses: [ana-strabolgi-1979-government-reply, ana-fylingdales-1978-nye-cosmos-1068, ana-armagh-1978-nye-cosmos-1068,
-    ana-coastguard-1979-cromer-unidentified, ana-randles-1985-nye-witness-study, ana-forteanireland-2019-sligo-timing]
+    ana-coastguard-1979-cromer-unidentified, ana-gooch-1979-01-02-nye-meteorite,
+    ana-mod-1979-01-02-nye-russian-rocket, ana-randles-1985-nye-witness-study, ana-forteanireland-2019-sligo-timing]
 timeline:
   - when: 26 December 1978
     start: '1978-12-26'
@@ -55,8 +57,21 @@ timeline:
     sources: [{ref: doc-forteanireland-2019-sligo-saucer-story, strength: secondary_only}]
   - when: 2 January 1979
     start: '1979-01-02'
+    what: >-
+      The Newcastle Journal's astronomy correspondent puts the North-East lights down as most likely a meteorite; the Ministry
+      of Defence says (as reported on 3 January) a Russian launch rocket breaking up.
+    records:
+    - doc-journal-1979-01-02-gooch-most-likely-meteorite
+    - doc-dailypost-1979-01-03-nz-ufo-hunt-mod-rocket
+    sources:
+    - ref: doc-journal-1979-01-02-gooch-most-likely-meteorite
+      strength: verified_primary
+    - ref: doc-dailypost-1979-01-03-nz-ufo-hunt-mod-rocket
+      strength: verified_primary
+  - when: 2 January 1979
+    start: '1979-01-02'
     what: The Eastern Daily Press leads its front page with the Cromer report; other papers carry sightings.
-    sources: [{ref: doc-edp-1979-01-02-cromer-ufo, strength: secondary_only}]
+    sources: [{ref: doc-edp-1979-01-02-cromer-ufo, strength: verified_primary}]
   - when: 18 January 1979
     start: '1979-01-18'
     what: In the House of Lords, Lord Gainford describes the sighting and Lord Strabolgi says it was probably the re-entry

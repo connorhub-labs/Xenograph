@@ -15,14 +15,14 @@ Britain's best-known UFO case: over two nights after Christmas 1980, US Air Forc
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 92 | 64 verified, 23 verified_ocr, 4 secondary_only, 1 located |
+| Documents | 94 | 66 verified, 23 verified_ocr, 4 secondary_only, 1 located |
 | People | 30 | 29 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 16 | 14 open, 2 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 68 |  |
+| Timeline entries | 70 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -167,3 +167,12 @@ The ledger (eight claims) separates what the 1980-81 documents say from later ad
 - Sensor readings (radiation) held as a conflicting value object with the tape, the memo, an MoD desk note and later statements as candidates.
 - A witness's later account (`ana-penniston-1996-touched-landed-object`) and a commander's revision of his own memo (`ana-halt-2010-affidavit-extraterrestrial`, stance `revises`) recorded as analyses beside the statements from the time, not merged into the reports.
 - New shape terms `triangle` and `box`.
+
+## Newspaper pages added, December 2026
+
+Read on page images (Newspapers.com): the Guardian page of 5 January 1985 carrying Ridpath's article and Halt's memo
+(already on file), the Manchester Evening News of 12 October 1983
+(`doc-manchestereveningnews-1983-10-12-space-craft-landing-inquiry`) and a Reuters story in the Globe and Mail of
+8 November 1984 (`doc-globeandmail-1984-11-08-reuters-book-ufo-coverup`). The Reuters story dates the tape of Halt's
+party to 30 December, which differs from the dates in the memo and elsewhere on file. East Anglian papers were not
+among the pages.

@@ -15,14 +15,14 @@ On an evening in 1969, while waiting outside for a Lions Club meeting in Leary, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 34 | 13 verified, 7 located, 5 secondary_only, 5 verified_ocr, 4 known_unlocated |
+| Documents | 37 | 17 verified, 7 located, 5 secondary_only, 4 known_unlocated, 4 verified_ocr |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 12 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 9 | 8 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 26 |  |
+| Timeline entries | 27 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -159,3 +159,12 @@ The timeline in the event file runs from sunset at Leary on 6 January 1969 to th
 ## 12. What this adds
 
 A sighting by a later President, documented in his own hand, with a date that only an outside record fixes, and two identification hypotheses whose authors both revised themselves. The new stub `evt-southeast-lights-1969-01-06` holds the same-night South Carolina reports for a later compilation.
+
+## Newspaper pages added, December 2026
+
+Read on page images (Newspapers.com): the Atlanta Constitution page of 14 September 1973 already on file, and two
+Associated Press stories in the Honolulu Star-Bulletin, of 11 May 1976 (`doc-starbulletin-1976-05-11-ap-carter-saw-ufo`,
+a spokesman confirming the account; Jody Powell's recollection) and 30 April 1977
+(`doc-starbulletin-1977-04-30-ap-carter-saucer-cited`, Hayden Hewes on the handwritten form). The 1977 story gives the
+same October 1969 date and ten members as the form. A Macon Telegraph page of 21 November 1975 reports a separate wave
+of lights across south Georgia, including Calhoun County; see the stub `evt-south-georgia-lights-1975-11-20`.
