@@ -10,7 +10,7 @@ any government hid anything.
 |---|---|---|
 | Events | 35 | 3 encounters, 32 proceedings |
 | Claims | 7 | 6 allegation, 1 identification |
-| Documents | 53 | 32 verified, 10 verified_ocr, 7 located, 4 known_unlocated |
+| Documents | 53 | 33 verified, 11 verified_ocr, 6 located, 3 known_unlocated |
 | People | 56 |  |
 | Collections | 4 |  |
 | Analyses | 42 |  |
@@ -46,8 +46,10 @@ misleading Air Force statements. The older recovered-technology story is linked 
 
 ## 1950-1955: the claim takes shape
 
-Donald Keyhoe's *True* article of January 1950 is the earliest telling found. The archive knows it only through a
-secondary source (`doc-keyhoe-1950-01-true-flying-saucers-are-real`, known_unlocated). His book of the same year has
+Donald Keyhoe's *True* article of January 1950 is the earliest telling found
+(`doc-keyhoe-1950-01-true-flying-saucers-are-real`, read in a re-typed copy). It says access to the Air Force project's
+files was refused and, through unnamed sources, suggests the government is holding back an interplanetary answer. His
+book of the same year has
 been read (`doc-keyhoe-1950-flying-saucers-are-real`). In it he argues that official explanations of the Mantell case
 and others do not fit the reports (`ana-keyhoe-1950-not-venus-not-balloon`). In 1953 he describes the Air Force
 dismissing cases in public while checking them in private (`ana-keyhoe-1953-hands-off`). His 1955 book, *The Flying

@@ -20,7 +20,7 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 45 | 26 verified, 9 located, 8 verified_ocr, 2 known_unlocated |
+| Documents | 45 | 27 verified, 9 located, 8 verified_ocr, 1 known_unlocated |
 | People | 22 | 18 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
 | Analyses | 15 | 14 different authors |
 | Links | 0 |  |
@@ -61,7 +61,7 @@ Officials in their roles: Constable G. A. Solotki of the Falcon Beach Highway Pa
 - **The NRC file (RG 77, vol. 311)**, from a 300-page scan with an OCR layer, searched for the case. Read on the image: the DND initial report (`doc-dnd-1967-05-falcon-lake-initial-report-annex-f`), the CFHQ letter's Falcon Lake page (`doc-cfhq-1967-12-19-letter-university-of-toronto`), the 1968 metal telex (`doc-cantraincom-1968-05-22-telex-michalak-metal`) and the Commons page header (`doc-commons-1969-02-06-motion-for-papers-michalak`). Read through the OCR: Traill's analysis (`doc-nrc-1968-06-13-traill-memo-metal-specimens`), Millman's letter (`doc-nrc-1969-02-04-millman-letter-radioactivity`), Bissky's letter (`doc-cantraincom-1968-01-bissky-letter-free-press-booklet`) and the drawing correspondence (`doc-nrc-1969-12-24-millman-memo-original-drawing`). The file as a whole is `doc-nrc-1967-rg77-vol311-michalak-file`.
 - **Clipping images on a third-party site**: the Tribune of 22 May 1967 (`doc-winnipeg-tribune-1967-05-22-i-was-burned-by-ufo`, low resolution) and the 17 January 1968 "Burns Back" story (`doc-winnipeg-free-press-1968-01-17-burns-back`, paper **conflicting**).
 - **Web text**: Condon Case 22 from the NCAS edition (existing `doc-condon-1968-scientific-study-ufos`, now noting pp. 484-493), the NICAP bulletin (OCR, `doc-nicap-1967-ufo-investigator-may-june`), Rutkowski's 1980 essay (1993 reprint, `doc-rutkowski-1980-falcon-lake-incident`), CBC 2017, the two LAC podcast transcripts of 2019, The Iron Skeptic, Vice 2019, the Toronto Star 2018, Wikipedia and the Canadian Encyclopedia (existing `doc-hayes-2020-canadian-encyclopedia-ufos-in-canada`, extended).
-- **Not read** (pointers): Michalak's 1967 booklet, the 2017 book, Craig's 1995 memoir, the Mayo Clinic reports, Alexander's 2019 review, and seven newspaper leads for the Newspapers.com queue (Vancouver Sun 23 May 1967, Edmonton Journal 24 May, Ottawa Journal 30 June and 28 October, Victoria Colonist 7 November 1967, an Ottawa CP clipping of 15 November 1968, Montreal Star 27 March 1969).
+- **Not read** (pointers): Michalak's 1967 booklet, the 2017 book, Craig's 1995 memoir, the Mayo Clinic reports, and seven newspaper leads for the Newspapers.com queue (Vancouver Sun 23 May 1967, Edmonton Journal 24 May, Ottawa Journal 30 June and 28 October, Victoria Colonist 7 November 1967, an Ottawa CP clipping of 15 November 1968, Montreal Star 27 March 1969).
 
 Local evidence copies are kept (not published); records hold pointers only.
 
@@ -82,7 +82,7 @@ Local evidence copies are kept (not published); records hold pointers only.
 | `ana-rutkowski-2017-best-documented` | Rutkowski, 2017-2019 | Best-documented Canadian case; unexplained, not shown to be from elsewhere | revises his 1980 view; disagrees with Craig |
 | `ana-stan-michalak-2017-father-could-not-invent` | Stan Michalak, 2017-2019 | His father could not have staged it | disagrees with Bissky and Craig |
 | `ana-campagna-2019-terrestrial-if-real` | Campagna, 2019 | If something was seen it was terrestrial; nobody knows | partly agrees with Bissky |
-| `ana-alexander-2019-allergic-reaction` | Alexander, 2019, via Wikipedia | Lesions an allergic reaction; inconsistencies (secondary only) | partly agrees with Stan Michalak |
+| `ana-alexander-2019-allergic-reaction` | Alexander, 2019 (read) | A serious encounter occurred; effects not clearly understood; inconsistencies | partly agrees with Stan Michalak |
 | `ana-sakulich-ironskeptic-no-aliens-required` | Sakulich, undated | Drinking, a staged story, motives | disagrees with Rutkowski 1980; agrees with Bissky |
 
 Every analysis lists what complicates it. None is ranked.

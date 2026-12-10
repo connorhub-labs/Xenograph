@@ -6,7 +6,7 @@ This record is a proceeding (`evt-grenada-un-1978`, type `parliamentary_debate`)
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 16 | 7 verified_ocr, 5 verified, 4 located |
+| Documents | 16 | 7 verified_ocr, 6 verified, 3 located |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |

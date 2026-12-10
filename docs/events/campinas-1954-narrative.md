@@ -74,8 +74,10 @@ Frank Edwards (1966) wrote that many people saw three discs, one oscillating and
 metal was gathered from the area (`doc-edwards-1966-flying-saucers-serious-business`). Jacques Vallee used that telling
 in his survey of cases with material (`doc-vallee-1998-physical-analyses-ten-cases`; `ana-vallee-1998-campinas`), adding
 a wide fall over roofs and streets, an unnamed government laboratory, and a private chemist reporting about a tenth of
-other substances. Charles Maney wrote on the case in Flying Saucer Review in 1962 (`doc-maney-1962-fsr-campinas-sighting`,
-not seen; summarised by `doc-project1947-kbcat-fragment-analyses`). A Brazilian UFO writer in 2010 gave 18:15 on
+other substances. Charles Maney wrote on the case in Flying Saucer Review in 1962 (`doc-maney-1962-fsr-campinas-sighting`;
+`ana-maney-1962-campinas-solder`). He revised his earlier reading, judged the samples that had reached the United States to be
+lead-tin solder, said nothing showed they were the material reported to have fallen, and said the Brazilian Air Force,
+which took the original portion, released no result. A Brazilian UFO writer in 2010 gave 18:15 on
 13 December, an electricity station as the spot over which the metal fell, and further tests in Germany and Austria said
 to agree (`doc-vieira-2010-chuva-de-prata-campinas`). A local news site retold the story in 2026
 (`doc-acidadeon-2026-01-09-campinas-ovnis`).

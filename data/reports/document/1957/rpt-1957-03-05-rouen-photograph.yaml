@@ -4,15 +4,15 @@ source: document
 source_ref:
   document: doc-fsr-1957-05-rouen-photo-caption
   pages: '2'
-  also: [{ref: doc-rafflyingreview-1957-07-norris-something-in-the-sky, pages: '15'}]
-  note: Known from transcriptions of the two captions.
+  also: [{ref: doc-rafflyingreview-1957-07-norris-something-in-the-sky, pages: '15', verification: verified_ocr}]
+  note: The two captions were read in search-inside text; the articles around them were not.
 category: aerial
 observed:
   start:
     status: conflicting
     candidates:
-      - {value: '1957-03-05T08:13', as_written: at 08.13 hours on March 5, origin: secondary, ref: doc-fsr-1957-05-rouen-photo-caption, verification: secondary_only, note: 'The caption gives no year; 1957 is read from the issue date and the RAF magazine.'}
-      - {value: 1957-03, as_written: 'in March, this year', origin: secondary, ref: doc-rafflyingreview-1957-07-norris-something-in-the-sky, verification: secondary_only}
+      - {value: '1957-03-05T08:13', as_written: at 08.13 hours on March 5, origin: source_text, ref: doc-fsr-1957-05-rouen-photo-caption, pages: '2', verification: verified_ocr, note: 'The caption gives no year; 1957 is read from the issue date and the RAF magazine.'}
+      - {value: 1957-03, as_written: 'in March, this year', origin: source_text, ref: doc-rafflyingreview-1957-07-norris-something-in-the-sky, pages: '15', verification: verified_ocr}
       - {value: 1954-03, as_written: March 1954, origin: secondary, ref: doc-nicap-1964-the-ufo-evidence, verification: verified}
 location:
   as_written: over Rouen, France
@@ -21,7 +21,7 @@ location:
   origin: secondary
   ref: doc-fsr-1957-05-rouen-photo-caption
 witnesses:
-  count: {status: not_stated, origin: secondary, ref: doc-fsr-1957-05-rouen-photo-caption}
+  count: {status: not_stated, origin: source_text, ref: doc-fsr-1957-05-rouen-photo-caption, pages: '2', verification: verified_ocr}
   kind: [not_stated]
   people:
     - {ref: witness:rouen-1957-photographer, role: photographer, origin: secondary}

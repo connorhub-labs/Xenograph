@@ -6,9 +6,9 @@
 
 The earliest source anyone has named is an item in the *Bolton Observer* of April 1957 (`doc-boltonobserver-1957-04-rouen-photo`). It is listed in a 1975 photograph catalogue by J. Bernard Delair and colleagues, and neither V-J Ballester-Olmos nor Patrick Gross knows of anyone who has seen it (`doc-nicap-2004-11-rouen-photo-directory`, `doc-patrickgross-rouen-1954-03-case-page`). Whether it exists as described is open (`oq-rouen-first-print`).
 
-The earliest print whose wording is reported is *Flying Saucer Review*, May-June 1957, page 2 (`doc-fsr-1957-05-rouen-photo-caption`). There, according to Ballester-Olmos, the picture only illustrates an article about an RAF radar contact. The caption places an object over Rouen at 08.13 hours on 5 March. It gives no year.
+The earliest print whose wording has been read is *Flying Saucer Review*, May-June 1957, page 2 (`doc-fsr-1957-05-rouen-photo-caption`). There the picture stands beside a report of an RAF radar contact, and according to Ballester-Olmos it only illustrates it. The caption places an object over Rouen at 08.13 hours on 5 March. It gives no year.
 
-In July 1957 the *Royal Air Force Flying Review* printed it with an article by Geoffrey Norris titled "Something in the Sky" (`doc-rafflyingreview-1957-07-norris-something-in-the-sky`). The caption as transcribed dates the picture to March "this year" and adds that it is one of the few that seem authentic. Jan Aldrich cautioned in 2004 that the magazine also ran lighter items on UFOs and that its standing should not be transferred to the picture (`doc-nicap-2004-11-rouen-photo-directory`).
+In July 1957 the *Royal Air Force Flying Review* printed it with an article by Geoffrey Norris titled "Something in the Sky" (`doc-rafflyingreview-1957-07-norris-something-in-the-sky`). The caption dates the picture to March "this year" and adds that it is one of the few that seem authentic. Jan Aldrich cautioned in 2004 that the magazine also ran lighter items on UFOs and that its standing should not be transferred to the picture (`doc-nicap-2004-11-rouen-photo-directory`).
 
 Those captions are all the contemporary description there is (`rpt-1957-03-05-rouen-photograph`). They do not say who held the camera, from where, with what film, or what happened.
 

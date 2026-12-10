@@ -8,7 +8,7 @@ On the evening of Friday 19 October 1973 a young couple riding up the Malmont, a
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 15 | 10 verified, 3 known_unlocated, 2 verified_ocr |
+| Documents | 15 | 10 verified, 3 verified_ocr, 2 known_unlocated |
 | People | 11 | 6 named (public role or publicly tied to the case), 2 groups, 3 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
@@ -48,7 +48,7 @@ All participants are private and pseudonymous, although the 1974 article, the 19
 - **Text layer only:** Webb 1976 (`doc-webb-1976-year-of-the-humanoids`).
 - **Web text:** `doc-nicap-1973-chronology-full-report`, `doc-rr0-1973-10-chronology`, `doc-munsch-geipan-investigation-mutation`, `doc-ufoscepticisme-2010-forum-rencontres`, `doc-dracenie-dracenie-terre-asile`, `doc-chroniques-stellaires-2026-09-draguignan`.
 - **Third-party transcription:** `doc-varmatin-1973-11-29-figanieres`.
-- **Known, not read:** Figuet and Ruchon 1979 (`doc-figuet-ruchon-1979-premier-dossier-rencontres`), Lob and Gigi 1975 (`doc-lob-gigi-1975-ovni-dimension-autre`), Flying Saucer Review vol. 20 no. 4 (`doc-fsr-1975-v20n4-chasseigne-draguignan`).
+- **Known, not read:** Figuet and Ruchon 1979 (`doc-figuet-ruchon-1979-premier-dossier-rencontres`), Lob and Gigi 1975 (`doc-lob-gigi-1975-ovni-dimension-autre`).
 
 An earlier pass gave the p. 26 chronology of LDLN 132 as p. 23; this is corrected.
 

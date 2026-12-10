@@ -126,7 +126,7 @@ This is the first recorded identification (`ana-amc-1950-12-19-f94-sun-reflectio
 
 ## 4. 1951-1952: a lawsuit, a card and an "Unknown"
 
-**The lawsuit.** Mariana had become a public figure in the saucer debate. In January 1951 Cosmopolitan ran an article by Bob Considine on flying-saucer reports. Per Greenwood, it put Mariana's objects down to the two jets, and Mariana sued in May 1951. Film Threat (2013) says the suit was later dropped. The article itself was not read (`doc-considine-1951-01-cosmopolitan-saucer-article`).
+**The lawsuit.** Mariana had become a public figure in the saucer debate. In January 1951 Cosmopolitan ran an article by Bob Considine on flying-saucer reports. It said the Air Force put the bright disks on the film down to sun reflections from the ball park's water tower, and what Mariana saw to two F-84s that landed at 11:33 (`ana-considine-1951-great-falls-and-newton`). Greenwood mentions only the jets. Mariana sued in May 1951 per Greenwood. Film Threat (2013) says the suit was later dropped. The article was read in a re-typed copy (`doc-considine-1951-01-cosmopolitan-saucer-article`).
 
 The January 1953 wing report adds detail on Mariana's side. A broadcaster had denounced everyone who claimed to have seen flying objects, naming Mariana. He had lost the sponsors of his sportscasts on nine of fourteen radio stations for nine months, and was in the final stages of a lawsuit (`doc-atw-1953-01-09-mariana-interrogation`, p. 2).
 
@@ -320,5 +320,5 @@ He set this against the other counts: about 15 ft sent in 1950, 8 ft in a Tribun
 - **Hynek** (`oq-mtfilm-hynek`): did he comment on the Douglas report in 1956?
 - **Klass** (`oq-mtfilm-klass`): what exactly did he write, and where?
 - **The 2008 article** (`oq-mtfilm-2008`): what does it say, and does the secretary speak in it?
-- **The lawsuit** (`oq-mtfilm-suit`): what did Cosmopolitan publish, and how did Mariana's suit end?
+- **The lawsuit** (`oq-mtfilm-suit`): how did Mariana's suit end?
 - **Other witnesses** (`oq-mtfilm-other-witnesses`): who were the others mentioned by hearsay in 1953?

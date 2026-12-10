@@ -35,7 +35,7 @@ Pinotti asked Antonio Garavaglia in January 2000 whether the ink of one enclosed
 
 **Critics of the file set.** Giuseppe Stilo of CISU argued in 2003 that the source cannot be identified or checked and that CISU was not allowed to examine the papers (`ana-stilo-2003-fascisti-su-marte`). Massimiliano Grandi, with a former state archives superintendent, found no protocol numbers or stamps and said no forgery had been demonstrated "for the time being" (`ana-grandi-2004-archivist`). Both address the files as a whole.
 
-**Meteor trains.** In June 2026 a Metabunk member doubted the documents and added that, if the memo were real, persistent meteor trains observed in Italy that August might account for it, since such sights are often drawn as cigar shapes with windows (`ana-metabunk-2026-mestre-meteor-trains`). The journal note cited was not read. The letter's account of an hour-long morning episode with fighters sent up does not sit easily with this.
+**Meteor trains.** In June 2026 a Metabunk member doubted the documents and added that, if the memo were real, persistent meteor trains observed in Italy that August might account for it, since such sights are often drawn as cigar shapes with windows (`ana-metabunk-2026-mestre-meteor-trains`). The journal note cited was not read. The letter's account of an hour-long morning episode with fighters sent up does not sit easily with this. The note itself, by Peter Millman (`doc-millman-1936-meteor-trains-italy`), records three long-lasting trains seen from Bologna at night, on 28 July and twice on 14 August, and none for the morning of 17 August.
 
 **Keeping the stories apart.** UFO Feed noted in 2026 that the Mestre sketch belongs to this sighting, not to the 1933 story, and that its ink result cannot authenticate the 1933 telegram forms (`ana-ufofeed-2026-mestre-sketch-separate`).
 
@@ -54,4 +54,4 @@ Pinotti asked Antonio Garavaglia in January 2000 whether the ink of one enclosed
 - Any 1936 record outside the mailed papers (`oq-mv36-contemporary`).
 - The original sheets and a wider examination (`oq-mv36-originals`).
 - Who "Andrea" and the named people were (`oq-mv36-people`).
-- The meteor-train note (`oq-mv36-meteors`) and the 1931 inquiry the letter mentions (`oq-mv36-1931`).
+- The 1931 inquiry the letter mentions (`oq-mv36-1931`).

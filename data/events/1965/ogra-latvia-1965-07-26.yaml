@@ -50,12 +50,12 @@ timeline:
         strength: located
   - when: February 1968
     start: 1968-02
-    what: Zigel's article in Soviet Life cites the account (known through McDonald).
+    what: Zigel's article in Soviet Life gives the account, with a lens-shaped disc, its size and height.
     records:
       - ana-zigel-1968-ogre-not-atmospheric-optics
     sources:
-      - ref: doc-hssa-1968-07-29-symposium
-        strength: secondary_only
+      - ref: doc-zigel-1968-02-soviet-life-ufos
+        strength: verified_primary
   - when: 29 July 1968
     start: '1968-07-29'
     what: McDonald presents it as Case 23 to the House symposium.
@@ -82,17 +82,17 @@ conflicts:
   - id: cf-ogre-form
     record: rpt-1965-07-26-ogre-observers
     field: features.shape
-    status: open
-    description: Whether there was a disc.
+    status: resolved_by_primary
+    description: Whether there was a disc. McDonald's summary of Zigel names none; Zigel's article describes one.
     candidates:
-      - value: a central sphere and three outer spheres; no disc mentioned (McDonald, from Zigel)
+      - value: a central sphere and three outer spheres; no disc mentioned (McDonald, summarising Zigel)
         refs:
           - doc-hssa-1968-07-29-symposium
-      - value: a lens-shaped disc about 100 m across with a central sphere and three outer spheres (quoted account)
+      - value: a lens-shaped disc about 325 feet (100 m) across with a central sphere and three outer spheres (Zigel; later quotation)
         refs:
+          - doc-zigel-1968-02-soviet-life-ufos
           - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
           - doc-gershtein-zabludivshiesya-vo-vremeni
-    next_step: Read Zigel's article and find where the first-person account first appeared.
   - id: cf-ogre-place
     record: rpt-1965-07-26-ogre-observers
     field: location
@@ -108,12 +108,11 @@ conflicts:
           - doc-mysterioustimes-2024-07-01-july-ufo-history
 open_questions:
   - id: oq-ogre-first-print
-    question: Where did the first-person account first appear, and was it written in 1965, 1967 or later?
+    question: Where did the first-person wording quoted later first appear? Zigel's 1968 article gives the same details in the third person.
     records:
       - rpt-1965-07-26-ogre-observers
     next_sources:
       - doc-gershtein-zabludivshiesya-vo-vremeni
-      - doc-zigel-1968-02-soviet-life-ufos
   - id: oq-ogre-log
     question: Does the Latvian radio astrophysical observatory keep an observing log or note for 26 July 1965, with photographs
       of the noctilucent clouds?
@@ -130,38 +129,32 @@ open_questions:
       - rpt-1965-07-26-ogre-observers
 claims_ledger:
   - claim: Observers at Ogre saw a group of four bodies on 26 July 1965.
-    status_as_written: 'Second-hand: McDonald from Zigel; later quotations without a stated source.'
+    status_as_written: 'Published by Zigel in 1968 (not a witness statement as such); McDonald summarised it; later quotations.'
     refs:
       - doc-hssa-1968-07-29-symposium
       - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
   - claim: The object was about 100 m across and about 100 km up.
-    status_as_written: Only in the later quoted account; no method of ranging given.
+    status_as_written: Zigel, 1968 (325 feet, 60 miles), and later quotations; no method of ranging given.
     refs:
+      - doc-zigel-1968-02-soviet-life-ufos
       - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
-      - doc-gershtein-zabludivshiesya-vo-vremeni
   - claim: Mirage and telescope distortion do not account for it.
     status_as_written: McDonald, 1968, who had no first-hand information.
     refs:
       - doc-hssa-1968-07-29-symposium
 narrative_drift:
   - topic: Form
-    earliest: '1968: a central sphere with three spheres around it'
-    later: A lens-shaped disc about 100 m across carrying the central sphere (2003 quotation)
+    earliest: '1968: a lens-shaped disc with a central sphere and three spheres around it (Zigel)'
+    later: McDonald's 1968 summary and a 2024 chronology give the spheres without the disc
     refs:
+      - doc-zigel-1968-02-soviet-life-ufos
       - doc-hssa-1968-07-29-symposium
-      - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
   - topic: Place
     earliest: '1968: Ogra'
     later: '2024 chronology: Baldone observatory'
     refs:
       - doc-hssa-1968-07-29-symposium
       - doc-mysterioustimes-2024-07-01-july-ufo-history
-  - topic: Distance
-    earliest: '1968: no size or height given by McDonald'
-    later: About 100 m across at about 100 km (quoted account)
-    refs:
-      - doc-hssa-1968-07-29-symposium
-      - doc-toz-2003-02-28-radary-letayushchuyu-tarelku
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

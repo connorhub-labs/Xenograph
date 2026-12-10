@@ -16,7 +16,7 @@ On 14 September 1957 the society columnist Ibrahim Sued printed in *O Globo* (Ri
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 41 | 21 verified, 14 verified_ocr, 4 secondary_only, 2 located |
+| Documents | 41 | 22 verified, 14 verified_ocr, 3 secondary_only, 2 located |
 | People | 32 | 31 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 16 different authors |
 | Links | 0 |  |
@@ -52,7 +52,7 @@ The letter-writer and his friends are not named because no source names them.
 
 The key primary documents were read on page images: the Brazilian laboratory bulletin of 24 September 1957 (`doc-dnpm-1957-09-24-boletim-15001`), Busk's Dow letter of 15 December 1961 (`doc-dow-1961-12-15-busk-letter`), page 1 of Craig's letter of 5 March 1968 (`doc-craig-1968-03-05-letter-lorenzens`), the magnesium-26 page of the IRS laboratory report of 27 February 1968 (`doc-nolat-1968-02-27-ubatuba-naa`), the first and last pages of the Dow microprobe report of May 1968 (`doc-colorado-1968-05-ubatuba-microprobe`), the first page of the 1958 national laboratory report (`doc-natlab-1958-09-magnesium-sample-report`) and pp. 3 and 5 of Bourron's 1978 article. These copies come from NICAP's Ubatuba PDFs (some stamped by the American Philosophical Society Library, which holds Condon's papers). The other pages of those PDFs were read in a delegated pass and not all rechecked; each document's `availability.notes` says which.
 
-The column itself was read in Peter Sturrock's Portuguese transcription (2001, Appendix 1). The clipping on the NICAP scan has no masthead or date. Fontes's report was read in full from a web transcription of the 1966 printing, and in part on the 1957 typescript. The APRO Bulletins (1957-70) were read in the Internet Archive's OCR text. The 1957-59 issues were searched and do not mention the case; the first APRO story is March 1960. Sturrock 2001 was read in full; Powell et al. 2022 from a full-text extraction. Read only through others' quotations: Sturrock's 1984 abstract (Kaufmann's statements), OMNI 1979 (Ogilvie), Sparks 2019 and Sued's 1985 column. Not read at all: Kaufmann and Sturrock 2004 (repository blocked), Lorenzen 1962, and pp. 11 onward of Walker and Johnson 1992.
+The column itself was read in Peter Sturrock's Portuguese transcription (2001, Appendix 1). The clipping on the NICAP scan has no masthead or date. Fontes's report was read in full from a web transcription of the 1966 printing, and in part on the 1957 typescript. The APRO Bulletins (1957-70) were read in the Internet Archive's OCR text. The 1957-59 issues were searched and do not mention the case; the first APRO story is March 1960. Sturrock 2001 was read in full; Powell et al. 2022 from a full-text extraction. Read only through others' quotations: Sturrock's 1984 abstract (Kaufmann's statements), Sparks 2019 and Sued's 1985 column. Not read at all: Kaufmann and Sturrock 2004 (repository blocked), Lorenzen 1962, and pp. 11 onward of Walker and Johnson 1992.
 
 ## 5. Analyses
 

@@ -8,7 +8,7 @@ Reports say what was reported. The Venus, balloon and Skyhook explanations, the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 17 | 0 Project Blue Book, 17 from other documents |
-| Documents | 47 | 24 verified, 10 verified_ocr, 9 known_unlocated, 3 sought, 1 located |
+| Documents | 47 | 25 verified, 11 verified_ocr, 8 known_unlocated, 3 sought |
 | People | 57 | 43 named (public role or publicly tied to the case), 10 groups, 4 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
@@ -69,9 +69,11 @@ The Sun set at Godman at 16:39 CST. Venus, magnitude about -3.9, stood 31 deg ea
 
 **Read as text (transcriptions, OCR or reprints):** the other 1948 press items (`doc-lexherald-1948-01-09-new-flying-saucers`, `doc-newsjournal-1948-01-08-strange-phenomena`, `doc-tennessean-1948-01-08-comet-over-city-balloon`, `doc-leafchronicle-1948-01-08-anybodys-guess`, `doc-intelligencer-1948-01-07-weather-balloon`, `doc-dixontelegraph-1951-02-13-liddel-skyhook`); Ruppelt's book (`doc-ruppelt-1956-report-on-ufos`, Gutenberg text); Keyhoe's chapters II and V (`doc-keyhoe-1950-flying-saucers-are-real`); Clark's encyclopedia entry (`doc-clark-1998-ufo-encyclopedia-mantell`); Randle's analysis (`doc-randle-mantell-analysis`); Ridge's re-investigation with Sparks's analysis (`doc-ridge-2010-mantell-anatomy`, archive.org OCR); Wikipedia as a lead (`doc-wikipedia-mantell`).
 
+**Read later (9 Dec 2026):** Popular Science, May 1948 (`doc-popsci-1948-05-secret-balloons`, page images) and Keyhoe's True article of January 1950 (`doc-keyhoe-1950-01-true-flying-saucers-are-real`, re-typed copy).
+
 **Read later (7 Dec 2026, page images):** the Just Cause articles (`doc-justcause-1994-mantell-smoking-gun`, no. 39 pp. 9-10 and no. 40 pp. 8-12).
 
-**Not read (pointers):** Shalett's Saturday Evening Post article (`doc-shalett-1949-04-30-sep-what-you-can-believe`), AMC's April 1949 digest (`doc-amc-1949-04-27-project-saucer-digest`), Keyhoe's True article (`doc-keyhoe-1950-01-true-flying-saucers-are-real`), Popular Science, May 1948 (`doc-popsci-1948-05-secret-balloons`), the Kentucky ANG history (`doc-kyang-1977-mustangs-to-phantoms`), Ruppelt's manuscript (`doc-ruppelt-manuscript-ch3`, downloaded, one sentence checked), and newspaper leads: `doc-cj-1948-01-08-mantell-destroyed`, `doc-louisvilletimes-1948-01-07-godman-saucer`, `doc-franklinfavorite-1948-01-08-crash`, `doc-kynewera-1948-01-07-hopkinsville-balloon`, `doc-messenger-1948-01-08-madisonville`, `doc-nyt-1948-01-08-ap-flier-killed`, `doc-columbusdispatch-1948-01-08-lockbourne`, `doc-airforcetimes-1948-01-hix-saucer`.
+**Not read (pointers):** Shalett's Saturday Evening Post article (`doc-shalett-1949-04-30-sep-what-you-can-believe`), AMC's April 1949 digest (`doc-amc-1949-04-27-project-saucer-digest`), the Kentucky ANG history (`doc-kyang-1977-mustangs-to-phantoms`), Ruppelt's manuscript (`doc-ruppelt-manuscript-ch3`, downloaded, one sentence checked), and newspaper leads: `doc-cj-1948-01-08-mantell-destroyed`, `doc-louisvilletimes-1948-01-07-godman-saucer`, `doc-franklinfavorite-1948-01-08-crash`, `doc-kynewera-1948-01-07-hopkinsville-balloon`, `doc-messenger-1948-01-08-madisonville`, `doc-nyt-1948-01-08-ap-flier-killed`, `doc-columbusdispatch-1948-01-08-lockbourne`, `doc-airforcetimes-1948-01-hix-saucer`.
 
 ## 4. The radio messages
 

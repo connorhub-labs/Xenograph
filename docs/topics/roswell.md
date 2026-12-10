@@ -11,7 +11,7 @@ have their own write-up, [af1994-gao1995-roswell-reports.md](../events/af1994-ga
 |---|---|---|
 | Events | 10 | 5 encounters, 5 proceedings, 2 stubs |
 | Claims | 11 | 3 testimony_claim, 3 identification, 2 allegation, 2 other, 1 theory |
-| Documents | 96 | 41 verified, 21 located, 13 secondary_only, 12 known_unlocated, 9 verified_ocr |
+| Documents | 96 | 42 verified, 18 located, 13 secondary_only, 12 verified_ocr, 11 known_unlocated |
 | People | 59 |  |
 | Collections | 2 |  |
 | Analyses | 41 |  |
@@ -135,7 +135,9 @@ Research also read the ranch debris as Mogul, while keeping a separate crash
 Robert Todd or the Air Force, is open (`oq-rwc-mogul-first`). IUR printed both sides in 1994-1995: Pflock and Randle in
 19:6, the Moore-Todd-Randle exchange and Robert Galganski's quantitative critique in 20:2
 (`doc-pflock-1994-11-iur-air-force-and-us`, `doc-randle-1994-11-iur-mogul-flights`, `doc-iur-1995-mogul-exchange`,
-`doc-galganski-1995-iur-mogul-quantitative`). All of them are located but not read.
+`doc-galganski-1995-iur-mogul-quantitative`). The 20:2 exchange and Galganski have been read: Moore there names an early
+June neoprene cluster flight (`ana-moore-1995-neoprene-cluster`), Galganski finds one train too little material (`ana-galganski-1995-debris-quantity`), and
+Rodeghier and Randle reply (`ana-rodeghier-randle-1995-reply-moore`). The two 19:6 articles have not been read.
 
 **The dummies.** On `clm-roswell-dummies-and-accidents`, Friedman (`ana-friedman-1997-dummies-too-late`) and Pflock
 (`ana-pflock-1997-dummies-stretch`) argued that drops beginning in the 1950s could not account for 1947 memories. Bernard
@@ -205,7 +207,7 @@ attributed:
   (`doc-colavito-2015-05-11-roswell-slides`).
 - **The 2002 dig.** In autumn 2002 the University of New Mexico's Office of Contract Archeology dug at the debris field
   for the Sci Fi Channel, with Carey and Schmitt as advisers. This is a stub event (`evt-roswell-dig-2002`). Neither
-  William Doleman's summary (`doc-doleman-2003-03-roswell-dig`) nor Durant's IUR report
+  William Doleman's summary (`doc-doleman-2003-03-roswell-dig`) nor Durant's 2004 IUR review of the book on the dig
   (`doc-durant-2002-iur-digging-up-roswell`) has been read, so the archive says nothing about what was found.
 
 ## Terrestrial secret-project versions, and Corso
@@ -218,7 +220,7 @@ attributed:
 
 Dwayne Day criticized Jacobsen's sourcing in *The Space Review* (`doc-day-2011-05-31-space-review-roswell`,
 `ana-day-2011-jacobsen-roswell`), as did Robert Norris and Jeffrey Richelson (`doc-norris-richelson-2011-hnn-jacobsen`,
-a status note). The IUR index lists an article by Durant on Redfern's book and Redfern's reply
+a status note). IUR printed Durant's review of Redfern's and Greg Bishop's books and Redfern's reply with Durant's answer
 (`doc-durant-iur-doty-body-snatchers`, `doc-redfern-iur-body-snatchers-exchange`). Neither has been read
 (`oq-rwc-redfern-response`). Neither version has a proponent analysis yet, because neither book has been read.
 

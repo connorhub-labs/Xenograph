@@ -57,7 +57,7 @@ James Oberg's 1982 chapter surveys what had grown up around the flight (`doc-obe
 
 - Hynek, in *The Edge of Reality*, mentions a report that an object chased the flight and says some Apollo 11 movie frames were most interesting and had no NASA explanation (`ana-hynek-1975-apollo-11-film-frames`). Oberg says Hynek saw the material at Houston in 1976 and later rejected the stories.
 - A radio "transcript" of large objects on a crater rim circulated from September 1969. Oberg argues its wording does not occur in real air-to-ground traffic; he also quotes a Pravda science writer who said the words are not in the transcripts.
-- An APRO Bulletin item of February 1976 passed on an unnamed informant's account of objects in lunar orbit and of comments cut off from newsmen (`doc-apro-bulletin-1976-02-apollo-11-informant`).
+- An APRO Bulletin item of February 1976 passed on an unnamed informant's account of three disc-shaped shadows pacing the astronauts across the Moon's surface, with the public channel cut (`doc-apro-bulletin-1976-02-apollo-11-informant`).
 - A Japanese UFO group published "snowman" pictures in 1974. Oberg says the flight film they came from shows moving window reflections and that the stills were retouched and cropped.
 - A National Enquirer interview attributed to Walter Cronkite was, Oberg says, not his.
 - Collins's remark about one small white object on a crater wall, made while he was trying to spot the lunar module, became several objects in a newsletter retelling.

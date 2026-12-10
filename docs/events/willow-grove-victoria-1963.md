@@ -10,12 +10,12 @@ At about 7 a.m. on 15 February 1963 a farmer milking at Willow Grove, near Moe i
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 14 | 6 verified, 4 secondary_only, 4 known_unlocated |
+| Documents | 14 | 6 verified, 4 secondary_only, 3 known_unlocated, 1 verified_ocr |
 | People | 10 | 8 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
 | Timeline entries | 14 |  |
 
@@ -36,7 +36,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-basterfield-2016-09-15-moe-mcdonald-audio` | the 1967 tape | text in full; tape not heard |
 | `doc-chalker-1997-tully-saucer-nest` | essay with a Willow Grove section | text in full |
 | `doc-noufors-willow-grove-close-encounter` | web account | summary only |
-| `doc-moeadvocate-1963-02-20-willow-grove`, `doc-age-1963-04-23-moe-sighting`, `doc-apro-1963-07-bulletin-moe` | contemporary press and APRO | not found |
+| `doc-moeadvocate-1963-02-20-willow-grove`, `doc-age-1963-04-23-moe-sighting` | contemporary press | not found |
+| `doc-apro-1963-07-bulletin-moe` | APRO Bulletin item (dates it 16 February) | read in full |
 
 ## Analyses
 

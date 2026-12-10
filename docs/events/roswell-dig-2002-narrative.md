@@ -71,5 +71,5 @@ The Maxwell Museum wrote in 2020 that it curates the objects: plastic, rubber an
 
 - The full final report and its trench, soil and artifact sections (`oq-roswelldig-report`, `oq-roswelldig-soil`).
 - Whether any item has had forensic analysis since 2011 (`oq-roswelldig-items`).
-- Durant's IUR article (`oq-roswelldig-iur`).
+- Durant's 2004 IUR review of the book on the dig, seen only in its opening (`oq-roswelldig-iur`).
 - The extent of criticism of the university and its response (`oq-roswelldig-critics`).

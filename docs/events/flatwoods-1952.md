@@ -8,7 +8,7 @@ Reports say what was reported. Each of these is an attributed analysis, not a fa
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 19 | 0 Project Blue Book, 19 from other documents |
-| Documents | 53 | 21 verified, 21 verified_ocr, 7 known_unlocated, 4 located |
+| Documents | 53 | 22 verified, 21 verified_ocr, 7 known_unlocated, 3 located |
 | People | 37 | 20 named (public role or publicly tied to the case), 10 groups, 7 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
@@ -68,7 +68,7 @@ The record covers the evening of 12 September 1952 and the reports that came out
 
 **Read in full as clean text or PDF:** Nickell (`doc-nickell-2000-si-flatwoods`), Friedman (`doc-friedman-2002-flatwoods-event`), Frizzell and Adams (`doc-frizzell-2002-flatwoods-festival`), Cryptomundo (`doc-cryptomundo-2014-02-25-feschino-testimony`), Skeptoid (`doc-haupt-2014-skeptoid-434`), History.com (`doc-wenzl-2018-history-flatwoods`), the tourism page and the PBS transcript. Wikipedia (`doc-wikipedia-flatwoods-monster`) is a lead only. It gives "July 12" twice for the date.
 
-**Not read (pointers):** Barker 1956 (`doc-barker-1956-they-knew-too-much`), Sanderson's 1952 report and his 1967 book (`doc-sanderson-1952-flatwoods-report`, `doc-sanderson-1967-uninvited-visitors`), Feschino's books (`doc-feschino-2004-braxton-county-monster`, `doc-feschino-2007-shoot-them-down`), Clark (`doc-clark-1998-ufo-encyclopedia-flatwoods`) and Goldenseal (`doc-griffin-2002-goldenseal-legend`). Also the Braxton Democrat and Braxton Central (`doc-braxtondemocrat-1952-09-flatwoods-report`, `doc-braxtoncentral-1952-09-flatwoods-report`), Byrne's 1966 retrospective (`doc-gazettemail-1966-03-06-byrne-phantom-of-flatwoods`), the "We, the People" broadcast (`doc-nbc-1952-09-19-we-the-people`) and the Nebel-Sanderson tape (`doc-nebel-sanderson-flatwoods-tape`).
+**Not read (pointers):** Barker 1956 (`doc-barker-1956-they-knew-too-much`), Sanderson's 1952 report and his 1967 book (`doc-sanderson-1952-flatwoods-report`, `doc-sanderson-1967-uninvited-visitors`), Feschino's books (`doc-feschino-2004-braxton-county-monster`, `doc-feschino-2007-shoot-them-down`), Clark (`doc-clark-1998-ufo-encyclopedia-flatwoods`) and the rest of the Goldenseal article (`doc-griffin-2002-goldenseal-legend`; only its opening was read). Also the Braxton Democrat and Braxton Central (`doc-braxtondemocrat-1952-09-flatwoods-report`, `doc-braxtoncentral-1952-09-flatwoods-report`), Byrne's 1966 retrospective (`doc-gazettemail-1966-03-06-byrne-phantom-of-flatwoods`), the "We, the People" broadcast (`doc-nbc-1952-09-19-we-the-people`) and the Nebel-Sanderson tape (`doc-nebel-sanderson-flatwoods-tape`).
 
 ## 4. Analyses
 
