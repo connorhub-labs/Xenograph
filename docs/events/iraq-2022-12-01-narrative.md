@@ -12,7 +12,7 @@ The form's own times differ slightly between sections. The narrative has the pla
 
 The narrative says that at 16:20 Z the mission observed a possible UAP. The UAP section adds the description: one possible UAP or UAV flying west to east in the vicinity of a grid reference in square 38S MB, which was partly withheld. The crew did not follow it, continued the tasked mission and observed no further events (`rpt-2022-12-01-iraq-possible-uap`).
 
-The structured fields are mostly empty. One UAP was sighted. The friendly aircraft was at flight level 180, about 18,000 ft. No UAP signatures or radio emissions are recorded. Under effects on persons the form says none were reported. Altitude, depth, velocity and trajectory of the object are blank. The report does not say what colour or shape the object was, how large it appeared, how long it was watched or how far away it was.
+The structured fields are mostly empty. One UAP was sighted. The reporting plane was at flight level 180, about 18,000 ft. No UAP signatures or radio emissions are recorded. Under effects on persons the form says none were reported. Altitude, depth, velocity and trajectory of the object are blank. The report does not say what colour or shape the object was, how large it appeared, how long it was watched or how far away it was.
 
 ## The clip
 
