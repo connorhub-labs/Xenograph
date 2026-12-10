@@ -143,7 +143,7 @@ def main():
         if "inferred" in r["obs_date"].lower() or "printing" in r["notes"].lower() or "printed" in r["obs_date"].lower():
             start["note"] = "Date inferred or taken from the printing date; see the as_written text."
         rid_date = val or "undated"
-        place = r["place"].strip()
+        place = r["place"].strip().replace("not_stated", "not stated")
         rid = "brazil-%s-%s-arx-%s" % (rid_date, slug(place, 30), r["code"].lower())
         y = rid_date[:4] if val else "undated"
         kind = WKIND.get(r["observer_type"].strip())
@@ -154,7 +154,7 @@ def main():
             "category": "not_stated",
             "observed": {"start": start},
             "location": {"as_written": ("%s, %s" % (place, st)) if st else place,
-                         "status": "unknown" if place.lower().startswith(("not stated", "unknown")) else "known",
+                         "status": "unknown" if place.lower().startswith(("not stated", "not_stated", "unknown", "illegible")) else "known",
                          "precision": "city",
                          "origin": "extracted", "ref": did,
                          "note": "Read from the dossier by %s (PDF p. %s)." % (extractor, r["pages"])},

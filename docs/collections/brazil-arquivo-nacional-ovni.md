@@ -232,6 +232,59 @@ These 89 dossiers (301 PDF pages) are the first stretch of the standard-question
 
 Assessments quoted here are attributed analyses beside the reports: the Air Force's preliminary remark that the São Paulo photograph appeared to show a condensation trail (300), its reply that a weather balloon was launched at the stated time and place (312, 333), a Rio control remark about radar plots caused by technical problems (289) and a NuCOMDABRA reply with no assessment (297). Radar appears in 289, 306, 308, 312 (log), 314 and 333. Source mix of this range: official (the Air Force's own forms, radar logs and replies), UFO-research (a university study group's report and two magazine items), press (a Brasília newspaper account in 304); skeptic: none apart from the Air Force's balloon reply; the Papuda night is thin on witnesses' own accounts beyond the police and prison staff.
 
+### 4d. Dossiers read: ARX.0.0.370-482 (1994-1997, with older matter)
+
+113 dossiers, 300 pages, read on the page images. 142 light reports (observers: 112 civilian, 19 pilots, 7 military, 2 police, 2 not stated; 62 of them give no usable sighting date). Handwriting is often hard to make out, so single values should be checked against the scan before they are relied on.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 370-391 | 1994 to early 1995: a Recife radar plot with later airline-crew lights (370), airline crews between Santarém and Manaus (377) and near Fortaleza on 23 September 1994 (378), forms mostly from Brasília, and letters from researchers. |
+| 392-400 | 1995: press cuttings on the January lights at Assis (SP) (392), a UFO group bulletin with accounts from several states (398), a press cutting on a Bariloche (Argentina) airport incident (399) and a magazine feature (400). |
+| 401-424 | Late 1995 and March 1996: many forms from Rio Grande do Sul, several received on the evening of 20 March 1996. |
+| 425-446 | March-May 1996: forms from the south, Brasília and elsewhere; an approach-control radar video of three targets (444); ISTOÉ on Varginha (443). |
+| 447-460 | A group bulletin with a Varginha chronology and other accounts (447), a press chronology (451), forms of June-September 1996, and letters. |
+| 461-467 | September-November 1996: Recife operations-centre letters forwarding forms from Pernambuco and Alagoas (461, 464), a Planeta feature on Varginha (462), a university study group's report on April 1991 at Papuda (465), an Isto É feature on Rio Grande do Sul, with a pilot's account of 5 October 1996 (466). |
+| 468-482 | A feature on May 1986 (468), UFO-group bulletins, a leaflet and a letter (472-474), a newspaper cutting on a film of a plane crash at Santos (476) and forms of early 1997. |
+
+No report was made for retellings of cases recorded elsewhere (Varginha, the May 1986 night, Vilas Boas, Ubatuba, Papuda 1991), for sightings outside Brazil, for second copies of a form or for entries with nothing legible; their dossiers still have document records.
+
+Assessments quoted in the dossiers are attributed analyses beside the reports: a hill at the plotted position (370), a radiosonde balloon launched after the observation began (386), a handwritten 'meteoro' of uncertain reading (421), tower and approach control reporting nothing abnormal (390), the Recife operations centre finding no radar track to correlate (457, 461, 464), a telephoned balloon remark about April 1991 (465) and an air base commander's view that a filmed light was a plane (466). Radar is mentioned in 370, 444 and 468. Source mix of this range: official (forms, radar and service logs, letters), UFO-research (group bulletins, letters and a university study group), press (cuttings and magazine features); skeptic: none apart from the official remarks.
+
+### 4e. Dossiers read: ARX.0.0.483-618 (1997-2001, with older matter)
+
+136 dossiers, 301 pages, read on the page images. 144 light reports (source `brazil`), 3 analyses, 136 documents. Most are two-page Air Force forms: the "Anexo III" OVNI questionnaire in 1997 and, from late 1997, the Air Defence Command's occurrence form ("tráfego hotel"). Handwriting is often hard to make out, so single values (compass directions, times and place names in particular) should be checked against the scan before they are relied on. Some forms carry a 2010 declassification stamp.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 483-489 | Forms of April and May 1997, including a pilot's report of three lights near Corumbá (484). |
+| 490-495 | A 1997 press report on São Paulo police files about 1973-74 claims (490), a university group's study of the April 1991 Papuda night (491), a UFO-group bulletin (492), a Veja feature on May 1986 and later airline-crew accounts (493), a crew's light on a commercial flight (494), and a confidential Air Force intelligence note forwarding two reports by personnel at the Cachimbo test range (July 1997) and a fax from near Ilhéus (495). |
+| 496-505 | Forms and letters of late 1997: requests to see the Pará films (502), a 1997 world UFO forum's letter to the Minister of Aeronautics asking for the files (504), and a researcher's e-mails with an account from Salvador (499). |
+| 506-523 | Occurrence forms of late 1997 and the first half of 1998, mostly from Paraná and the Federal District; a pilot's report on a flight from Uberaba to Rio de Janeiro that a passenger filmed (523). |
+| 524 | A June 1998 dispatch from the Air Defence Command on an outside group's proposal for joint UFO research, weighing the cost and the personnel it would need. No sighting. |
+| 525-546 | Occurrence forms of mid-1998 to April 1999, some barely legible. |
+| 547-566 | Forms of May to December 1999, with airline-crew accounts (554, 558, 559). |
+| 567-589 | Forms of December 1999 to November 2000, including a dermatologist's report of a large object near Matinhos (PR) (579). |
+| 590-611 | Forms of December 2000 to May 2001; a report by Air Force officers at Anápolis on 23 March 2001, with radar contact and an alert plane sent up (603). |
+| 612-618 | A research group's report on sightings around Pelotas and Piratini (612) and forms of mid to late 2001, including one with airline-crew sightings near São Luís (613). |
+
+Official wording on the forms themselves is rare. Two cases have an attributed analysis from it: a handwritten note on the Porecatu form of 20 November 2000 saying a UNESP weather balloon was confirmed (588), where the same form records a primary radar plot; and a receiving sergeant's remark on the observer's state (579). A third analysis is a press-quoted preliminary opinion that a photographed object appeared to be a condensation trail (490). The 1991 Papuda accounts (491) and the May 1986 retelling (493) have no new report because the occurrences are already recorded. Radar is mentioned in 495, 568 (airport staff reported no radar sighting), 588 and 603. Source mix of this range: official (forms, a dispatch, the Anápolis report, the Cachimbo letters), UFO-research (group bulletins, a study group's report, letters), press (cuttings); skeptic: none apart from the official remarks.
+
+### 4f. Dossiers read: ARX.0.0.619-690 and 709 (2002-2012, with a 2000 summary)
+
+73 dossiers, 302 pages. The 72 dossiers 619-690 (146 pages) were read on the page images; 709 (156 pages) was read only in part, from its text layer. 68 light reports (observers: 37 civilian, 21 pilots, 5 military, 5 not stated), 73 documents. Nearly all are the Air Defence Command's "tráfego hotel" occurrence form, handwritten in the earlier years and often typed from about 2010. Handwriting in several 2002-2008 forms is largely illegible, so single values should be checked against the scan before they are relied on.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 619-637 | Forms of January 2002 to August 2003, many from Paraná and Rio Grande do Sul, one with four photographs mentioned (619); 634 relays other people's calls and records no sighting by the caller. |
+| 638 | A control centre's transcript of an airline crew's light near Curitiba on 7 August 2003; the controllers reported no radar target at that position. |
+| 639-653 | Forms of 2004-2006, including four observers and a radar object noted at Anápolis on 1 March 2004 (639) and a radar track (644). 645-647 are papers of 2004: the Air Defence Command's reply to a congressional request, with a summary of 19 May 1986; a fax on a file search; and a research group's request for access. |
+| 654-668 | Forms of late 2006 to April 2009, including airline crews and a Manaus tour guide who reported twice (661, 663). |
+| 669-676 | Forms of mid-2009 to March 2011: an F5M fighter pilot's radar contact near Anápolis (670), a dark V-shaped object seen by Manaus tower staff (675) and a white object over Londrina with 20 observers listed and filming (676). |
+| 677-690 | Forms of June 2011 to December 2012, mostly short; two note the plane's collision-warning display (677, 681), 681 with duplicate tracks on area radar. |
+| 709 | A COMDABRA statistical summary of 27 March 2000 covering 614 occurrences from 1954 to 1999. It says the cases had no scientific research and cannot be considered confirmed. Its entries are not repeated as reports. |
+
+No dossier in this range carries an official assessment of an individual sighting, so there are no new analyses. Radar is mentioned in 639, 644, 670, 677 and 681. Source mix of this range: official (forms, a transcript, a command reply, a statistical summary), UFO-research (one access request); press and skeptic: none.
+
 ### Dossiers read: ARX.0.0.710-741 and 744-888 (2012-2023)
 
 These 176 dossiers (ARX.0.0.712, 742 and 743 returned HTTP 404 from the file server) are mostly one- or two-page "tráfego hotel" occurrence forms. They have no text layer: each page was transcribed from the image, much of it handwriting, and the date, place and state of every form were checked a second time on the image. Other details were not checked twice, so handwriting may be misread. Names, addresses, flight numbers and plane registrations are left out. Records: 175 new documents (ARX.0.0.710 already had one), 174 light reports, 4 analyses (remarks written in the files).

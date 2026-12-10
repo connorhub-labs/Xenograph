@@ -1,0 +1,62 @@
+id: brazil-2012-02-10-palmas-area-tocantins-flight-b-arx-0681
+record_type: report
+source: brazil
+source_ref:
+  document: doc-arx-0681
+  pages: PDF p. 1-2
+  note: 'Light record: one line read from the dossier scan, from the page images.'
+category: not_stated
+observed:
+  start:
+    as_written: 2012-02-10 (inferred) 19:47
+    value: '2012-02-10'
+    precision: day
+    status: known
+    origin: extracted
+    extractor: claude-haiku-5-5@2026-12-09
+    ref: doc-arx-0681
+    pages: PDF p. 1-2
+    verification: verified
+    note: Date inferred by the reader; see the as_written text.
+location:
+  as_written: Palmas area, Tocantins; flight Belém to Brasília at FL310, TO
+  status: known
+  precision: city
+  origin: extracted
+  ref: doc-arx-0681
+  note: Read from the dossier by claude-haiku-5-5@2026-12-09 (PDF p. 1-2).
+witnesses:
+  count:
+    status: not_stated
+  kind:
+  - pilot
+summary: Unknown traffic on the plane's TCAS, about 20 NM away, moving south to north; the pilot turned left. The area control
+  radar then showed a duplicate (multiple) track in the same area at that time
+privacy:
+  names_removed: true
+  note: Names and addresses in the dossier are left out.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), brazil dossier reading
+  extractor: claude-haiku-5-5@2026-12-09
+  derived_from: tools/brazil/generate_images.py from a transcription of the dossier scans
+details:
+- text: 'Dossier entry: questionnaire, Air Force occurrence form (Ocorrência de Tráfego Hotel), from an airline pilot''s
+    report and the area control radar record.'
+  origin: extracted
+  ref: doc-arx-0681
+  pages: PDF p. 1-2
+  verification: verified
+- text: 'Day written as ''10'' with no month; reception stamp 10/02/2012 19:50Z used to infer the date. Observer: airline
+    pilot, age and education not stated. Form received by a sergeant (CINDACTA IV).'
+  origin: extracted
+  ref: doc-arx-0681
+  pages: PDF p. 1-2
+  verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: Radar is mentioned in the dossier entry.
+  refs:
+  - ref: doc-arx-0681
+    pages: PDF p. 1-2
