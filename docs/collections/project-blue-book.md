@@ -49,6 +49,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-usaf-bb-case-listing-1966-1969` | The same listing's 1966-1969 part, from The Black Vault; used for 1966 | Page images, transcribed by a model (Claude Haiku), six pages checked on the images |
 | `doc-nara-t1206-roll-59` ... `-67` | The microfilm rolls holding the 1966 case files (roll 59 also holds late 1965) | Pointers only |
 | `doc-nara-t1206-roll-41` ... `-44` | The microfilm rolls holding the 1961 case files | Pointers only |
+| `doc-usaf-bb-case-listing-1966-1969` | The same listing for 1966-1969 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
+| `doc-nara-t1206-roll-68` ... `-77` | The microfilm rolls holding the 1967 case files (roll 77 also holds early 1968) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -767,3 +769,35 @@ and not a finding about that event); North Concord AFS, Vermont, 19 September, "
 Entries without an event that stand out: the thirteen unidentified above; Temple, Texas, with three entries (June, 19 June and
 28 June, the last "Other (INCONSISTENT DATA)"); RAF Upper Heyford, England, 10 March, "Astro (MARS)" then "Other (WEATHER
 RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries from military observers.
+
+## 1967
+
+- **Entries.** The listing has 1,214 entries under its 1967 headings (PDF pp. 44-85 of the 1966-1969 listing,
+  `doc-usaf-bb-case-listing-1966-1969`): 911 case entries and 303 "additional reported sightings (not cases)". In all,
+  1,214 light reports and 938 evaluation analyses (the not-case entries carry an analysis only where the listing prints
+  an identification or remark for them). One Galesburg and Moline, Illinois, entry of 6-11 March is typed once with four
+  observer lines and is one record.
+- **Coverage.** The Air Force's yearly count for 1967 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 937 reports and 19
+  unidentified. The 911 case entries are about 97% of 937.
+- **Evaluations as written** (case entries): insufficient data 248, aircraft 198, astronomical 147, "Other (...)" 88,
+  two or more evaluations 77, balloon 73, satellite 54, includes unidentified 17, other wording 7, none 2.
+- **Unidentified.** 17 entries have "unidentified" as the evaluation or as one of several, two fewer than the fact sheet.
+  16 are on the Gross list of cases left unexplained; Lake Charles, Louisiana (18 October) is not
+  (`oq-bb-1967-unidentified-lists`).
+- **File numbers.** 799 reports carry a Blue Book file number and roll pointer, from 11247 to 12189, on rolls 68-77
+  (`doc-nara-t1206-roll-68` to `-77`): 73 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, 2 rest on that count alone, and 724 rest on the margin reading alone (these may be off by one entry).
+  Many pages of NARA's copy are faint, so 112 case entries have no number.
+- **Reading.** The listing was transcribed by a model from page images; a few pages were checked against the images,
+  and evaluations that run off the right edge of a scanned page are marked as partly illegible. Names in the observer
+  column were not transcribed.
+
+Entries that match existing events: Belt, Montana, 24 March, unidentified (file 11551), the truck driver's landing
+report discussed in `evt-malmstrom-1967`. The listing has no entry dated for Shag Harbour (October), Falcon Lake (May)
+or Government Point (October).
+
+Entries without an event that stand out: the other unidentified entries (Odessa, Delaware; Grand Rapids and Grand Haven,
+Michigan; Stoughton and Oxford, Wisconsin; Benton Harbor, Michigan; Galesburg and Moline, Illinois; Onawa and Wapello,
+Iowa; New Winchester, Ohio; South Hill, Virginia; Rural Hall, North Carolina; Austin, Texas; Scotch Plains, New Jersey;
+Lizelia, Mississippi; Lake Charles, Louisiana); and the radar entries at Tillamook, Oregon (11-13 March) and Vandenberg
+AFB, California (6 October, typed "Vandenburg").
