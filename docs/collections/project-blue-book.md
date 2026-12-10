@@ -17,7 +17,7 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
+| Documents | 56 | 50 located, 5 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
 | Analyses | 6707 | 1 different authors |
 | Reports | 7800 |  |
@@ -42,6 +42,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
 | `doc-nara-t1206-roll-31` ... `-34` | The microfilm rolls holding the 1958 case files (roll 31 also holds late 1957, roll 34 early 1959) | Pointers only |
+| `doc-usaf-bb-case-listing-1966-1969` | The same listing's 1966-1969 part, from The Black Vault; used for 1966 | Page images, transcribed by a model (Claude Haiku), six pages checked on the images |
+| `doc-nara-t1206-roll-59` ... `-67` | The microfilm rolls holding the 1966 case files (roll 59 also holds late 1965) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -554,3 +556,56 @@ Entries without an event that stand out: the 13 unidentified above; Ridgecrest, 
 "film (photos)" note in NARA's copy); Guam, 29 September, whose first of two evaluations is "Other (ANOMALOUS PROP)";
 Sweetwater, South Carolina, 12 October, and Hendersonville, Kentucky, 17 November, both with a physical specimen noted
 in the observer or evaluation column; and the run of Echo I satellite entries.
+
+## 1966
+
+- **Entries.** The listing has 1,267 entries under its 1966 headings (PDF pp. 2-43 of the 1966-1969 listing,
+  `doc-usaf-bb-case-listing-1966-1969`, with PDF pp. 361-402 of NARA's copy): 1,070 case entries and 197 "additional
+  reported sightings (not cases)". In all, 1,267 light reports and 1,082 evaluation analyses (1,067 for case entries, 15
+  for not-case entries). Five of the entries are read from NARA's copy alone: Westerville and Columbus, Ohio (30 May) and
+  Central Valley, California (31 May), numbered 10600 to 10602 and cut off the foot of PDF p. 18 of the Air Force scan,
+  and two handwritten additions, Century, West Virginia (7 October, no evaluation; 11002) and Stamford, Connecticut (a
+  not-case line, 10 September). Two of the year's reports in the archive, Dexter and Hillsdale
+  (`bluebook-1966-03-20-dexter`, `bluebook-1966-03-21-hillsdale`), were built by hand from the case file; the listing has
+  them only inside one "Michigan Flap" entry of 20-21 March, which has its own light record.
+- **Coverage.** The Air Force's yearly count for 1966 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 1,112 reports and 32
+  unidentified. The 1,070 case entries are about 96% of 1,112, leaving a difference of 42. The Condon Report's Table 1 of
+  reports received each month (`doc-condon-1968-scientific-study-ufos`, Section V, chapter 2) adds up to 1,060 for the
+  same year, 10 fewer than the listing holds (`oq-bb-1966-listing-vs-official-count`).
+
+| 1966 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries in the listing | 39 | 19 | 144 | 142 | 100 | 95 | 97 | 109 | 66 | 129 | 86 | 44 | 1,070 |
+| Reports received (Condon Table 1) | 38 | 18 | 158 | 143 | 99 | 92 | 93 | 104 | 67 | 126 | 82 | 40 | 1,060 |
+| Difference | +1 | +1 | -14 | -1 | +1 | +3 | +4 | +5 | -1 | +3 | +4 | +4 | +10 |
+
+- **Evaluations as written** (case entries): insufficient data 262, aircraft 250, astronomical 240, satellite 101,
+  "Other (...)" 90, two or more evaluations 57, balloon 36, unidentified alone 28, other wording 3, none 3.
+- **Unidentified.** 32 entries have "unidentified" as the evaluation or as one part of it, the same number as the fact
+  sheet gives: 28 alone, and four with other parts (Weston, Massachusetts, 14-17 January; Sacramento, 29-30 April;
+  Presque Isle State Park, Pennsylvania, 31 July, where the full wording is read from NARA's copy; and Southampton, Long
+  Island, 30 October). The Gross list of cases left unexplained has 29 entries for 1966; all are matched. Weston,
+  Sacramento and Southampton are the three not on it.
+- **File numbers.** NARA's margin runs from 10151 to 11245. All of those numbers but one are accounted for: 1,067 case
+  entries, 25 groups of not-case entries (one number a group; a further group is numbered 10451B), one handwritten
+  "Summary Report" line (11060, PDF p. 396), one crossed-out number (10413, p. 371) and 10951, which was not seen
+  between the group numbered 10950 (pp. 390-391) and 10952 (p. 392). Three case entries have no number of their own:
+  Temple, Oklahoma ("missing" written beside it), Selfridge Air Force Base, 8 September (number struck, "case missing"),
+  and the "Long Island Flap" line (a handwritten pointer to file 11067). Where digits are illegible this rests on the
+  order of the entries. In the light records, 928 reports carry a file number, on rolls 59-67
+  (`doc-nara-t1206-roll-59` to `-67`): 108 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list; 820 rest on the margin reading alone and may be off by one entry. In late March the count and the
+  margin differ by one after the Temple entry; the margin readings are kept. The Gross list gives Temple as 10270 and
+  Texahoma as 10291; the margin gives 10270 to the Portsmouth entry after Temple and 10290 to Texahoma. Which numbering
+  is right needs the case files.
+- **Privacy.** The observer column names private people; the names are not carried into any record.
+
+Entries that match existing events: the "Michigan Flap" of 20-21 March, evaluated "Marsh Gas"
+(`evt-dexter-hillsdale-1966`; the light record is not yet linked to the event), and Willow Grove Naval Air Station, 21 May,
+an additional reported sighting with no evaluation (`evt-willow-grove-pennsylvania-1966-05-21`, not yet linked).
+
+Entries without an event that stand out: Ravenna and Mantua, Ohio, 17 April (three numbered evaluations: a photo defect, a
+satellite and Venus); Temple, Oklahoma, 23 March, and Texahoma, Oklahoma, 26 March (both "unidentified"); Presque Isle
+State Park, Pennsylvania, 31 July (the listing gives separate lines for lights, ground indentations and a "monster");
+and the Long Island entries of late October, among them a Southampton entry on 30 October with different evaluations for
+the visual and photograph parts.
