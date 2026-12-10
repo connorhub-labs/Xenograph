@@ -174,8 +174,10 @@ def q(s):
 def main():
     global LISTING
     merged, year, root = sys.argv[1], sys.argv[2], sys.argv[3]
-    if int(year) >= 1959:  # the clean scan is split by period: 1947-1958, 1959-1965, 1966-1969
-        LISTING = "doc-usaf-bb-case-listing-1959-1965" if int(year) <= 1965 else "doc-usaf-bb-case-listing-1966-1969"
+    if int(year) >= 1966:
+        LISTING = "doc-usaf-bb-case-listing-1966-1969"
+    elif int(year) >= 1959:
+        LISTING = "doc-usaf-bb-case-listing-1959-1965"
     extractor = "claude-haiku-5-5@2026-12-08"
     if "--extractor" in sys.argv:
         extractor = sys.argv[sys.argv.index("--extractor") + 1]
@@ -298,7 +300,9 @@ def main():
         report = {
             "id": rid, "record_type": "report", "source": "bluebook",
             "source_ref": {"document": src, "pages": pages, "also": [], "note":
-                           ("Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages for 20 July to 12 September 1956). The case file itself was not opened. "
+                           ("Light record from NARA's copy of Blue Book's case listing (index only; "
+                            + (r.get("nara_why") or "the Black Vault scan consulted has no pages for 20 July to 12 September 1956")
+                            + "). The case file itself was not opened. "
                             + BASIS_NOTE.get(basis, "")
                             if nara_list else
                             "Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
