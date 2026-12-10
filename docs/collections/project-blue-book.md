@@ -662,20 +662,57 @@ the visual and photograph parts.
   prints an identification or remark for them). One Galesburg and Moline, Illinois, entry of 6-11 March is typed once with
   four observer lines and is one record.
 - **Coverage.** The Air Force's yearly count for 1967 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 937 reports and 19
-  unidentified. The 913 case entries are about 97% of 937, which leaves 24.
-- **What is missing.** The 24 cannot be listed one by one: no date range of the listing is skipped, and the margin file
-  numbers run from 11246 to 12190 (1966 ends at 11245 and 1968 begins at 12191) with no block absent. Number 11667 is
-  noted "No 11667" in the margin and 11941 was not seen; neither is known to be a case. A possible reason, not confirmed,
-  is that the Air Force counted reports where the listing has one entry (27 entries have numbered evaluations, and the
-  Galesburg entry has four observer lines). See `oq-bb-1967-listing-vs-official-count`.
+  unidentified. The listing and NARA's copy hold 913 case entries, 24 fewer. The 937 equals the 1967 row of the Condon
+  Report's Table 1 (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2), which counts reports *received* each month
+  from Air Force bases and the public. That is a different unit from a dated case entry.
+- **File numbers, 11246 to 12190.** All 945 are accounted for (1966 ends at 11245, 1968 begins at 12191; the last pages of
+  the 1966 lists and the first of the 1968 lists hold no 1967-dated entry or 1967 number).
+
+| What | Numbers | Case entries |
+|---|---|---|
+| Case entries with a plain number | 909 | 909 |
+| Blocks of "additional reported sightings (not cases)", one number a block | 34 | 0 |
+| 11667: given to a second evaluation line, struck, noted "No 11667" (PDF p. 422) | 1 | 0 |
+| 11869: not used plain; 11869A is used (p. 429) | 1 | 0 |
+| 11867A, 11868A, 11869A (Shreveport, 9 July; Lebanon, Missouri, and Lizelia, 10 July) | suffix | 3 |
+| Brazil, Indiana, 9 March, "case missing", unnumbered (p. 412) | none | 1 |
+| Total | 945 | 913 |
+
+  The not-case blocks are 11275, 11299, 11321, 11353A, 11389, 11431, 11467, 11468, 11508, 11547, 11588, 11624, 11660,
+  11683, 11703, 11737, 11768, 11798, 11819, 11839, 11872, 11893, 11915, 11938, 11960, 11986, 12011, 12033, 12053, 12076,
+  12097, 12124, 12154, 12170 and 12190. The margin digit by 11941 (p. 433) is overwritten; the page has as many entries
+  as numbers, so it belongs to a case and is not a gap.
+- **Month by month.** "By lines" adds one report for each further numbered evaluation (33 in 27 entries) and each further
+  Galesburg observer line (3).
+
+| 1967 | Entries | By lines | Official (received) | Official minus entries |
+|---|---|---|---|---|
+| January | 73 | 75 | 81 | 8 |
+| February | 108 | 112 | 115 | 7 |
+| March | 153 | 158 | 165 | 12 |
+| April | 110 | 114 | 112 | 2 |
+| May | 63 | 65 | 63 | 0 |
+| June | 68 | 75 | 77 | 9 |
+| July | 75 | 79 | 75 | 0 |
+| August | 43 | 44 | 44 | 1 |
+| September | 70 | 73 | 69 | -1 |
+| October | 61 | 64 | 58 | -3 |
+| November | 55 | 56 | 54 | -1 |
+| December | 34 | 34 | 24 | -10 |
+| Year | 913 | 949 | 937 | 24 |
+
+- **Still unmatched.** No counting rule tried reproduces the official months. The 24 is a net difference between two
+  tallies (39 more in the official table in some months, 15 fewer in others), and no single missing entry can be named
+  from the listing. See `oq-bb-1967-listing-vs-official-count`.
 - **Evaluations as written** (case entries): insufficient data 248, aircraft 198, astronomical 147, "Other (...)" 88,
   two or more evaluations 77, balloon 73, satellite 54, includes unidentified 17, other wording 7, none 2, plus the two
   handwritten entries above.
 - **Unidentified.** 17 entries have "unidentified" as the evaluation or as one of several, two fewer than the fact sheet.
   16 are on the Gross list of cases left unexplained (all of its 1967 entries); Lake Charles, Louisiana (18 October) is
-  not. A second reading of every case page found no other entry with the word. The Galesburg entry has two observer lines
-  marked "unidentified" (18 if lines are counted); Berliner's list (`doc-nicap-berliner-bluebook-unknowns-list`) has a
-  Galesburg entry of 9 March as well as the Galesburg-Moline one of 6 March. The nineteenth was not found
+  not. A second reading of every case page found no other entry with the word. Berliner's list
+  (`doc-nicap-berliner-bluebook-unknowns-list`) has 17 for 1967, with Lake Charles and a Galesburg entry of 9 March, which
+  the listing carries only inside the 6-11 March Galesburg and Moline entry (probably its second "unidentified" observer
+  line). That accounts for 18. One of the 19 was not found in the listing or either list
   (`oq-bb-1967-unidentified-lists`).
 - **File numbers.** 801 reports carry a Blue Book file number and roll pointer, from 11247 to 12189, on rolls 68-77
   (`doc-nara-t1206-roll-68` to `-77`): 73 were read in NARA's margin and agree with a count between two numbered cases on
