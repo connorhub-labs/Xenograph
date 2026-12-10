@@ -22,7 +22,7 @@ that deserve more get a full event, which then lists the light record among its 
 | Analyses | 7100 | 1 different authors |
 | Reports | 8417 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -549,7 +549,15 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
   `doc-usaf-bb-case-listing-1959-1965`): 394 case entries and 227 "additional reported sightings (not cases)", mostly
   news clippings. In all, 621 light reports and 394 evaluation analyses (the not-case entries carry no evaluation).
 - **Coverage.** The Air Force's yearly count for 1963 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 399 reports and 14
-  unidentified. The 394 case entries are about 99% of 399.
+  unidentified. The 394 case entries are about 99% of 399. NARA's file numbers for the year run from 8253 to 8660 with
+  no case number left over, and no handwritten-only case entry is on NARA's pages, so the five-report difference cannot be
+  tied to particular cases (`oq-bb-1963-listing-vs-official-count`). By month, against the Condon report's table of reports
+  received (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2, Table 1; its months sum to 398):
+
+  | | J | F | M | A | M | J | J | A | S | O | N | D |
+  |---|---|---|---|---|---|---|---|---|---|---|---|---|
+  | Table 1 | 17 | 17 | 30 | 26 | 23 | 64 | 43 | 52 | 43 | 39 | 22 | 22 |
+  | Case entries | 17 | 17 | 30 | 26 | 23 | 61 | 44 | 49 | 42 | 39 | 23 | 23 |
 - **Evaluations as written** (case entries): astronomical 84, satellite 79, aircraft 72, insufficient data 58,
   "Other (...)" 56, balloon 27, unidentified 14, two or more evaluations 4.
 - **Unidentified.** 14 entries are typed "unidentified", the same number as the fact sheet: New Plymouth, New Zealand
@@ -557,9 +565,10 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
   Glen Ellyn, Illinois (1 July), Warrenville, Illinois (11 August), St. Galen, Switzerland (13-14 August), Susanville,
   California (14 September), Vandalia, Ohio (15 September), Bedford, Ohio (4 October), Meridian, Idaho (23 October),
   Cupar Fife, Scotland (24 October), McMinnville, Oregon (11 December) and the Pacific at 40.00 N 175.54 W
-  (16 December). All 14 are on the Gross list of cases left unexplained (file numbers 8360 to 8654).
-- **File numbers.** 385 case reports carry a Blue Book file number, on rolls 47-49 (`doc-nara-t1206-roll-47` to
-  `-49`): 47 were read in NARA's margin and agree with a count between two numbered cases on the Gross list, 309 rest on
+  (16 December). All 14 are on the Gross list of cases left unexplained (file numbers 8360 to 8654); the four 1963 entries found on the
+  Berliner list (Pequannock, the Indian Ocean, Middletown, Glen Ellyn) are among them.
+- **File numbers.** All 394 case reports carry a Blue Book file number, on rolls 47-49 (`doc-nara-t1206-roll-47` to
+  `-49`): 47 were read in NARA's margin and agree with a count between two numbered cases on the Gross list, 318 rest on
   the margin reading alone (these may be off by one entry), 2 were read beside a faded line, 4 have one digit supplied
   from the numbers that follow, and 23 November numbers are computed. For November, NARA's margin writes 85.. and
   repeats August's numbers; October ends and December begins in the 86.. range, so the records give 86.. and say so.
