@@ -17,7 +17,7 @@ DOCKIND = {"press_cutting": "newspaper_article", "official_report": "investigati
            "letter": "letter", "questionnaire": "statement", "other": "other"}
 WKIND = {"civilian": "civilian", "pilot": "pilot", "military": "military", "police": "law_enforcement"}
 EXISTING_DOC = {"0060": "doc-anoticia-1969-policiais-pavuna-discos", "0059": "doc-fab-1969-sioani-boletim-arx-0059"}
-FOREIGN = re.compile(r"USA|Uruguay|Mexico|Uganda|Peru|Australia|Italy|foreign|Montana|\bVIC\b|\bNSW\b|Montevideo", re.I)
+FOREIGN = re.compile(r"USA|Uruguay|Mexico|Uganda|\bPeru\b|Australia|Italy|foreign|Montana|\bVIC\b|\bNSW\b|Montevideo", re.I)
 IDENT =re.compile(r"balloon|balão|forj|asteroid|avião|airplane|aircraft|hypothesis|boat|planet", re.I)
 
 
@@ -49,6 +49,11 @@ def main():
     rows_dir, root, pages_tsv = sys.argv[1:4]
     extractor = sys.argv[sys.argv.index("--extractor") + 1]
     today = extractor.split("@")[1]
+    images = "--images" in sys.argv  # part 5 onward: every page was read as an image, not from the OCR layer
+    how = ("Read from the page images; handwritten fields are partly hard to read." if images else
+           "Read from the OCR text layer; garbled or unclear passages were checked on the page image.")
+    short = ("The dossier was read from its page images by a model; handwritten values may be misread." if images else
+             "The dossier was read through its OCR text, with unclear pages checked on the image.")
     rows = []
     for f in sorted(glob.glob(os.path.join(rows_dir, "rows_*.tsv"))):
         rows += list(csv.DictReader(open(f, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -96,7 +101,7 @@ def main():
                 "depth": "read_in_full",
                 "locations": [{"holder": "Arquivo Nacional (SIAN file server)", "url": url,
                                "identifier": "BR DFANBSB ARX.0.0.%d" % n_int, "form": "PDF scan", "retrieved": today}],
-                "notes": "Read from the OCR text layer; garbled or unclear passages were checked on the page image."},
+                "notes": how},
             "record_meta": {"created": today, "created_by": "xenograph (claude), brazil dossier reading"},
         }
         if y == "undated":
@@ -127,19 +132,18 @@ def main():
         if "inferred" in r["obs_date"].lower() or "printing" in r["notes"].lower() or "printed" in r["obs_date"].lower():
             start["note"] = "Date inferred or taken from the printing date; see the as_written text."
         rid_date = val or "undated"
-        place = r["place"].strip()
+        place = r["place"].strip().replace("not_stated", "not stated")
         rid = "brazil-%s-%s-arx-%s" % (rid_date, slug(place, 30), r["code"].lower())
         y = rid_date[:4] if val else "undated"
         kind = WKIND.get(r["observer_type"].strip())
         rep = {
             "id": rid, "record_type": "report", "source": "brazil",
             "source_ref": {"document": did, "pages": "PDF p. " + r["pages"],
-                           "note": "Light record: one line read from the dossier scan. The dossier was read through its "
-                                   "OCR text, with unclear pages checked on the image."},
+                           "note": "Light record: one line read from the dossier scan. " + short},
             "category": "not_stated",
             "observed": {"start": start},
             "location": {"as_written": ("%s, %s" % (place, st)) if st else place,
-                         "status": "unknown" if place.lower().startswith(("not stated", "unknown")) else "known",
+                         "status": "unknown" if place.lower().startswith(("not stated", "not_stated", "unknown", "illegible")) else "known",
                          "precision": "city",
                          "origin": "extracted", "ref": did,
                          "note": "Read from the dossier by %s (PDF p. %s)." % (extractor, r["pages"])},
@@ -192,7 +196,7 @@ def main():
                 "points": [{"claim": "As quoted in the dossier (English gloss): " + oa[:400],
                             "evidence": [{"ref": did, "pages": "PDF p. " + r["pages"], "verification": "verified_ocr"}],
                             "bearing": "neutral", "verification": "verified_ocr"}],
-                "limitations": "Read from OCR text, with unclear pages checked on the image; the speaker's basis is not always stated.",
+                "limitations": short + " The speaker's basis is not always stated.",
                 "verification": "verified_ocr",
                 "record_meta": dict(meta),
             }
