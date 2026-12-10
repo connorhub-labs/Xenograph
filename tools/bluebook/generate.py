@@ -174,7 +174,9 @@ def q(s):
 def main():
     global LISTING
     merged, year, root = sys.argv[1], sys.argv[2], sys.argv[3]
-    if int(year) >= 1959:
+    if int(year) >= 1966:
+        LISTING = "doc-usaf-bb-case-listing-1966-1969"
+    elif int(year) >= 1959:
         LISTING = "doc-usaf-bb-case-listing-1959-1965"
     extractor = "claude-haiku-5-5@2026-12-08"
     if "--extractor" in sys.argv:
