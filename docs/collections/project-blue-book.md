@@ -649,3 +649,39 @@ Entries without an event that stand out: the 18 unidentified other than Socorro;
 such as Dale, Indiana (14 June, "Other (HOAX)"), Westfield, Wisconsin (June, "Other (NATURAL COPPER)") and St. Georges
 De Bouce, Quebec (spelled as typed) (15 June, "Other (LIGHTNING ARRESTOR)"); and radar entries such as Fallon AFS, Nevada (17 April,
 "Other (RADAR INVERSION)") and Minot AFB (28 April, two evaluations).
+
+## 1965
+
+- **Entries.** The listing has 1,164 entries under its 1965 headings (PDF pp. 121-155 of
+  `doc-usaf-bb-case-listing-1959-1965`): 875 case entries and 289 "additional reported sightings (not cases)". In all,
+  1,164 light reports and 873 evaluation analyses (seven case entries carry no evaluation and five not-case entries
+  carry one). NARA's copy adds a numbered sub-list of 43 Houston-area lines under one carried file ("See file 9665");
+  these are not added as separate records.
+- **Coverage.** The Air Force's yearly count for 1965 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 887 reports and 16
+  unidentified. The 875 case entries are 98.6% of 887.
+- **Evaluations as written** (case entries): astronomical 225, aircraft 194, satellite 139, "Other (...)" 116,
+  insufficient data 94, two or more evaluations 44, balloon 34, includes unidentified 16, other wording 6, none 7. In 42
+  entries the scan's right edge cuts the wording short; it is kept as far as it can be read.
+- **Unidentified.** 16 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
+  sheet: Williamsburg, Virginia (23 January), Corvallis, Oregon (4 March), Mt. Airy, Maryland (8 March), Keesler AFB,
+  Mississippi (4 April), Oxford, Michigan (7 May), Kiel, Wisconsin (6 July), Castalia, Ohio (25 July), Dallas, Texas and
+  Tinley Park, Illinois (4 August), Cherry Creek, New York (19 August), Urbana, Ohio (30 August), Exeter, New Hampshire
+  (2-3 September), Damon, Texas (3 September), Chisholm, Minnesota and "Rodio", New Mexico (25 September) and Middletown,
+  Ohio (4 November). All 16 are on the Gross list of cases left unexplained, which also has Lone Prairie, Minnesota
+  (23 October), typed "Other" in the listing.
+- **File numbers.** 637 reports carry a Blue Book file number, from 9215 to 10150, on rolls 53-59
+  (`doc-nara-t1206-roll-53` to `-59`): 69 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, 3 rest on that count alone, 565 on the margin reading alone (these may be off by one entry). Two pages
+  of NARA's copy are too faint to match most of their lines. For Exeter the margin reads 9891 and the Gross list gives
+  9890.
+- **Days.** The clean scan's days were checked on the page images for April, August and November, where NARA's margin
+  copy had been read differently. One day (the 9 December fireball line) is taken from NARA's copy.
+- **Privacy.** Names in the observer column are not carried; records say "a named private observer".
+
+Entries that match existing events (light records not yet linked): Santa Ana, California, 3 August (photographs,
+evaluated "Other (HOAX)"; `evt-santa-ana-california-1965-08-03`); Exeter (`evt-exeter-new-hampshire-1965-09-03`); Damon
+(`evt-damon-texas-1965-09-03`); and the 9 December line "Ind, Ohio, Pa, Mich, Canada", evaluated "Astro (METEOR)"
+(`evt-kecksburg-pennsylvania-1965-12-09`).
+
+Entries without an event that stand out: the other unidentified entries above, among them Corvallis (a physical specimen
+noted), Cherry Creek, and the pair of 25 September; and the "Midwest Flap" folder entries of 31 July to early August.
