@@ -59,6 +59,16 @@ Notes from 1956:
   cites NARA's copy and words what is not legible. Merge only the other NARA pages with the scan reading.
 - Faded film pages can be read far better after a gamma darkening of the rendered page.
 
+Notes from the 1960 gap check:
+- A number written out of sequence breaks the count between two Gross anchors and shifts the counted numbers. After
+  merging, check that the case numbers plus the not-case group numbers fill the year's run, and look at every row where
+  the counted and the read number differ.
+- A line written by hand on NARA's copy and absent from the scan goes into `merged.tsv` with `reading: nara_added`.
+- `af_unid_list: <PDF page>` marks a case on the Air Force's separate yearly unidentified list; the generator adds the
+  point to its analysis.
+- The generator rewrites `created` dates and reformats the collection file: review the diff and restore what only
+  changed that way.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape
