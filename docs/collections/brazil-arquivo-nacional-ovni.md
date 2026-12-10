@@ -50,7 +50,7 @@ The grouping is ours, from the listing's titles and dates. Counts per range are 
 | 60-127 | 1969 | Press cuttings | about 75 | 60 only |
 | 128-182 | 1970-78 | Police, Army and Air Force reports; civilian groups; 1975 symposium | about 55 | 131 in full (1971 informant report on Varginha) |
 | 183-197 | 1977-79 | CINDACTA I case list (183), I COMAR register for Pará (184), Brasília and Gama detachment reports, covering letter and index (197) | about 15 | 183, 184 and 197 read |
-| 198-244 | 1979-85 | Air crew, radar and base reports (Anápolis and others) | about 47 | all 47 opened and summarized; 201, 205, 216, 218, 222, 224, 237, 239 and 241 read on the images |
+| 198-244 | 1979-85 | Air crew, radar and base reports (Anápolis and others) | about 47 | all 47 opened and summarized; 201, 205, 216, 218, 222, 224, 237, 239 and 241 read on the images; light records for the rest |
 | 245-263 | 1985-86 | The night of 19 May 1986: the Air Defence Command report (249), the operations centre's chronology, working papers and log transcripts (253, 262, 263), the Anápolis base reports (256), two pilots' accounts (254, 255), the 29 May letter sending eight tapes (252), press cuttings (257, 258) and a UFO society's 1986 bulletin (259); other 1985-86 cases: Belo Horizonte T-25 of Nov 1985 (250), May-June call-ins and log entries (246, 252, 253, 260), Paraná (245), August and September monthly-report annexes (247, 248), Uberaba (251), vessels at sea (261). All 19 dossiers, 227 pages, read in full | 19 | all 19 dossiers |
 | 264-280 | 1987-89 | Orders on keeping UFO records (267, 268), directive 04/89 (279), a UFO magazine's document anthology (280) | about 17 | 267, 268, 279 in full on the images; 280 not read |
 | 281-638 | 1990-2003 | Standard sighting questionnaires, letters from researchers, cuttings | about 360 | 443, 451, 462 in full (Varginha cuttings); 502, 514 text layer |
@@ -59,7 +59,7 @@ The grouping is ours, from the listing's titles and dates. Counts per range are 
 | 691-708 | dated by content | 16 audio cassettes (691-706: 24 MP3 files at 128 kbit/s, about 12.7 hours by file size; none heard), 2 VHS (707-708 have no MP3; not checked) | 18 | none heard |
 | 709-741 | 1954-2005 | Statistical summaries (709, 710, 719, 720), questionnaires | about 33 | none |
 | 742-743 | | Radar-screen photograph, video of flashes | 2 | none |
-| 744-932 | later accessions, undated in the listing | One-form occurrence sheets | about 189 | none |
+| 744-932 | later accessions, undated in the listing | One-form occurrence sheets (last found: 932) | about 189 | all (743 returned HTTP 404) |
 
 ## 3. Transfers
 
@@ -243,6 +243,17 @@ These 176 dossiers (ARX.0.0.712, 742 and 743 returned HTTP 404 from the file ser
 - ARX.0.0.796 is a blank form with the date and time of 795; ARX.0.0.800 is a copy of 718.
 
 Remarks written in the files are attributed analyses beside the reports: an official note that a crew's reported traffic could not be identified (723), a form that enters a weather balloon in the shape field (752), a control remark that a collision-system return was probably a helicopter with its altitude reporting off (769) and a staff officer's note that a navigation warning could not be tied to the lights or to a system fault (816). Radar is mentioned in 718, 734, 766, 842 and 846. Source mix of this range: official only (the Air Force's own forms and one staff annex); press, UFO-research, skeptic and academic accounts were not searched for these forms.
+
+### Dossiers read: ARX.0.0.889-932, 3-11, and light records for 198-244
+
+The last occurrence forms in the numbering (ARX.0.0.889-932, 80 pages, sightings of January to December 2025 and of 2024; ARX.0.0.933-940 returned HTTP 404 from the file server) were read from the page images, as were the early dossiers ARX.0.0.3-5 and 7-11 (20 pages). The text layer of these scans carries the printed form but little of the handwriting. Every transcribed row was then checked a second time against the image; handwriting can still be misread. Names, addresses, flight numbers and plane registrations are left out.
+
+- 2024-2025: almost every form comes from air traffic units, mostly relaying plane crews or tower staff. Several are repeated sightings from the Londrina tower in November and December 2025.
+- ARX.0.0.3 is an airline crew's statement from a night flight (August 1954, date taken from a stamp) and ARX.0.0.7 a civilian group's file on Duas Pontes (Diamantina), 1962. ARX.0.0.5 and 9-11 are investigation forms for accounts already recorded from the anthology in ARX.0.0.280; they are linked from those reports and not recorded twice. ARX.0.0.4 is a press article retelling older cases.
+
+ARX.0.0.198-244 (1979-1985) had been opened and summarized earlier. The dossiers without their own document records (251 pages) now have them, with one light report per distinct occurrence in Brazil, built from the reading notes and, where the notes were unclear, the page images. This covers, among others, a transport plane crew near Rio de Janeiro (ARX.0.0.206), airliner and control radio transcripts of February 1982 (217), the 16 March 1983 reports that the CINDACTA I commander attributed with great probability to the re-entry of a Russian rocket body (227, 228) and the Goiânia-Anápolis transcript of October 1984 (238; pages 2-6 of ARX.0.0.207 belong to it). ARX.0.0.201, 205, 216, 218, 222, 224, 237, 239 and 241, already recorded with their events, have no light reports.
+
+Source mix: official (the Air Force's own forms, logs and transcripts), press (cuttings held in the files), UFO-research (the civilian group's Duas Pontes file); skeptic: only the official remarks quoted above; academic: none.
 
 ## 5. Cases linked so far
 

@@ -52,9 +52,9 @@ def main():
     today = extractor.split("@")[1]
     # --images: the scans have no text layer, so every row was transcribed from the page images
     images = "--images" in sys.argv
-    doc_note = ("Image-only scan, with no text layer: each page was transcribed from the page image, much of it "
-                "handwriting. Dates, places and states were checked a second time on the image; other details "
-                "were not, and handwriting can be misread." if images else
+    doc_note = ("Read from the page images (the scan's text layer is missing or does not carry the handwriting). "
+                "Dates, places and states were checked a second time on the image; handwriting can still be "
+                "misread." if images else
                 "Read from the OCR text layer; garbled or unclear passages were checked on the page image.")
     ref_note = ("Light record: one line transcribed from the image of the form." if images else
                 "Light record: one line read from the dossier scan. The dossier was read through its "
@@ -123,6 +123,9 @@ def main():
         did = EXISTING_DOC.get(base, "doc-arx-%s" % base)
         if "not_a_sighting" in r["notes"] or r["place"].lower().startswith("not applicable"):
             skipped.append((r["code"], "not a sighting"))
+            continue
+        if r["notes"].startswith("duplicate_of:"):
+            skipped.append((r["code"], r["notes"].split(";")[0]))
             continue
         st = r["state"].strip()
         if FOREIGN.search(r["place"] + " " + st) or r["place"].lower().startswith("multiple"):
