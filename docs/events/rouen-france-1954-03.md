@@ -4,7 +4,7 @@
 
 A single photograph of a disc-like shape, captioned as taken over Rouen, France, reached print in 1957 and was later often dated March 1954 (`cf-rouen-date`). No photographer, negative or French record has been found. The record ID keeps the 1954 date first filed.
 
-**Source mix:** official none (the 1968 congressional symposium reprints a researcher's passing remark) / press: one British newspaper item, not seen / UFO-research and proponent: two 1957 magazine captions (known second-hand), NICAP 1964 and 2004, Gross, Powell, Ballester-Olmos, Sparks, Maccabee / skeptic: none found from outside UFO research / academic: Shepard's remark only. The French side is missing altogether.
+**Source mix:** official none (the 1968 congressional symposium reprints a researcher's passing remark) / press: one British newspaper item, not seen / UFO-research and proponent: two 1957 magazine captions (read in search-inside text), NICAP 1964 and 2004, Gross, Powell, Ballester-Olmos, Sparks, Maccabee / skeptic: none found from outside UFO research / academic: Shepard's remark only. The French side is missing altogether.
 
 > **Records are authoritative.** Event record: `evt-rouen-france-1954-03`.
 
@@ -12,7 +12,7 @@ A single photograph of a disc-like shape, captioned as taken over Rouen, France,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 5 verified, 2 secondary_only, 1 known_unlocated |
+| Documents | 8 | 5 verified, 2 verified_ocr, 1 known_unlocated |
 | People | 10 | 9 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |

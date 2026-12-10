@@ -6,7 +6,7 @@ This record is a proceeding (`evt-condon-study-1966-1969`, type `other`): the Ai
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 39 | 21 verified, 9 located, 8 known_unlocated, 1 sought |
+| Documents | 39 | 21 verified, 9 located, 7 known_unlocated, 1 sought, 1 verified_ocr |
 | People | 31 | 31 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 12 different authors |
 | Links | 0 |  |
@@ -114,7 +114,7 @@ All analyses carry equal weight. They are listed by date.
 | Later accounts read | `doc-mccarthy-dissertation-ch3-condon-study` (1975), `doc-klass-1986-condon-ufo-study-trick-or-conspiracy`, `doc-swords-1995-usaf-sponsored-colorado-project`, `doc-haines-1997-cia-role-study-ufos`, CU retrospectives 2018-2021 | verified |
 | Project papers, not read | `doc-low-1966-08-09-some-thoughts-ufo-project`, `doc-cu-1966-11-01-proposal-afosr`, `doc-cuproject-1967-01-12-air-force-briefing`, `doc-hippler-1967-01-16-letter-condon`, `doc-armstrong-1968-02-24-letter-condon` | located (APS, CUFOS, per Swords) |
 | Letters known only by citation | `doc-atkinson-1966-08-31-afosr-letter-university`, `doc-mcdonald-1968-01-31-letter-low` | known_unlocated |
-| Press leads, not read | `doc-press-1966-10-07-colorado-ufo-contract-announcement` (sought), `doc-denverpost-1966-10-cu-aide-slaps-ufo-study`, `doc-nation-1966-10-31-editorial-condon`, `doc-stargazette-1967-01-26-condon-talk`, `doc-ufoinvestigator-1967-01-colorado-project`, `doc-rmn-1967-09-27-ufo-research-chief-disenchanted`, `doc-nyt-1967-10-16-condon-ufo-studies`, `doc-science-1968-boffey-colorado-project`, `doc-science-1969-01-17-boffey-condon-group`, `doc-nature-1969-03-08-sledgehammer-for-nuts` | known_unlocated |
+| Press leads, not read | `doc-press-1966-10-07-colorado-ufo-contract-announcement` (sought), `doc-denverpost-1966-10-cu-aide-slaps-ufo-study`, `doc-nation-1966-10-31-editorial-condon`, `doc-stargazette-1967-01-26-condon-talk`, `doc-rmn-1967-09-27-ufo-research-chief-disenchanted`, `doc-nyt-1967-10-16-condon-ufo-studies`, `doc-science-1968-boffey-colorado-project`, `doc-science-1969-01-17-boffey-condon-group`, `doc-nature-1969-03-08-sledgehammer-for-nuts` | known_unlocated |
 
 ## 6. Timeline (short)
 
