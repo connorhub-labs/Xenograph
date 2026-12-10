@@ -59,6 +59,10 @@ Notes from 1956:
   cites NARA's copy and words what is not legible. Merge only the other NARA pages with the scan reading.
 - Faded film pages can be read far better after a gamma darkening of the rendered page.
 
+Note from 1951:
+- `merge_rows.py` drops a clean-scan line it cannot align with NARA's copy (three handwritten December lines were lost
+  that way). Compare the row counts in `merge_report.txt` with `merged.tsv`, and read both margins for handwritten lines.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape
