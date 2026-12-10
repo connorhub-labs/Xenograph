@@ -20,9 +20,9 @@ that deserve more get a full event, which then lists the light record among its 
 | Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
 | Analyses | 6706 | 1 different authors |
-| Reports | 7796 |  |
+| Reports | 7797 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -283,15 +283,29 @@ information-only line "KINROSS INCIDENT" dated 23 November.
 ## 1954
 
 - **Entries.** The listing has 540 entries under its 1954 headings (PDF pp. 98-112): 523 case entries, of which 41 are
-  marked "(INFO)" and 482 are not, and 17 "additional reported sightings (not cases)". In all, 540 light reports and
+  marked "(INFO)" and 482 are not, and 17 "additional reported sightings (not cases)". NARA's copy adds one handwritten
+  case line that the typed copy lacks (Amarillo, Texas, 30 June, file 3081, no evaluation). In all, 541 light reports and
   483 evaluation analyses (the INFO entries have no evaluation; of the not-case entries one has).
 - **Coverage.** The Air Force's yearly count for 1954 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 487 reports and 46
-  unidentified. The 482 case entries not marked INFO are about 99% of 487.
+  unidentified. The 483 case entries not marked INFO are about 99% of 487. The remaining four are not identified
+  (`oq-bb-1954-listing-vs-official-count`).
+- **By month** (our case entries not marked INFO / reports received per month in Table 1 of Section V, chapter 2 of the
+  Condon Report, `doc-condon-1968-scientific-study-ufos`): January 34/36, February 21/20, March 30/34, April 33/34,
+  May 35/34, June 55/51, July 60/60, August 43/43, September 47/48, October 50/51, November 46/46, December 29/30. The
+  two count different things, so the monthly differences do not identify missing entries.
+- **File numbers by month** (NARA margin): January 2852-2892 (2867 and 2868 each written twice), February 2893-2918,
+  2919 not used on either page, March 2920-2950, April 2951-2985, May 2986-3024, June 3025-3081, July 3082-3144, August
+  3145-3192, September 3193-3240 (one A-suffix, 3225b), October 3241-3290 with not-case entries 3291-3298, November
+  3299-3342 and 3346 (3343-3345 and 3347 not seen), December 3348-3376 with not-case entries 3377-3380. Seven lines
+  carry no number of their own. The November not-case entries are on a page of NARA's copy that was not filmed or not
+  in the copy consulted, so their numbers are not known.
 - **Evaluations as written** (those 482 entries): astronomical 134, insufficient data 100, aircraft 79, balloon 62,
   "Other (...)" 53, includes unidentified 46, two or more other evaluations 7, other wording 1.
 - **Unidentified.** 46 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
   sheet gives. 41 are matched to the Gross list by date and place. For Chicago and Texarkana the listing has 8 April
-  and 8 June where Gross has 9, so those two are not linked.
+  and 8 June where Gross has 9, so those two are not linked. Don Berliner's list of unexplained cases (NICAP web copy,
+  http://www.nicap.org/bluebook/unknowns.htm) has 46 entries for 1954 that correspond to the listing's 46 by date and
+  place (for the 11 August Pacific Ocean entry it names Yoron Jima).
 - **File numbers.** 482 reports carry a Blue Book file number, from 2852 to 3376, on rolls 20-22
   (`doc-nara-t1206-roll-20` to `-22`): 233 were read in NARA's margin and agree with a count between two numbered cases
   on the Gross list, 21 rest on that count alone, 228 on the margin reading alone (these may be off by one entry). The
