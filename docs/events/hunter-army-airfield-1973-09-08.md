@@ -30,9 +30,11 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 2. Sources
 
-**Source mix:** official (the Army report and 1975 Army letters, known only as transcribed and quoted by a researcher; the Army's base history) / press (the Savannah Morning News and Atlanta Constitution, known only through quotations) / UFO-research and proponent (Paul Dean's study; Clear Intent) / skeptic: none found / academic: none.
+**Source mix:** official (the Army report and 1975 Army letters, known only as transcribed and quoted by a researcher; the Army's base history) / press (AP and UPI stories of 9 and 10 September 1973 in four papers, read on the page images; the Savannah Morning News and an Atlanta Constitution article known only through quotations) / UFO-research and proponent (Paul Dean's study; Clear Intent) / skeptic: none found / academic: none.
 
-**Thin or missing:** none of the primary papers was seen; no independent investigator's field report; no skeptic or other proposed identification; no radar record.
+**Wire press, read 10 December 2026:** The Atlanta Journal and Constitution (AP, `doc-ap-1973-09-09-gis-say-ufo-forced-patrol-car-off-road`), The Tennessean and The Columbus Sunday Ledger-Enquirer (UPI), and The Atlanta Journal of 10 September (UPI round-up). They add reports by a Savannah police officer, a newspaper reporter and south Savannah residents, a Fernbank astronomer's space-debris suggestion, and two differences (`cf-hunter1973-departure`, `cf-hunter1973-holland-lead`).
+
+**Thin or missing:** none of the official papers was seen; no independent investigator's field report; no skeptic or other proposed identification; no radar record.
 
 **Needs access:** Clear Intent figure 6 (p. 240); Savannah Morning News and Atlanta Constitution, 9 September 1973; the Todd collection; Army FOIA records.
 
@@ -42,4 +44,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Analyses
 
-The base public information officer's statement of how the report was handled (`ana-army-1973-hunter-pio-reporting-channel`) and Dean's reading (`ana-dean-2018-army-treated-as-significant-unsolved`), which answers it. No identification has been proposed by anyone.
+The base public information officer's statement of how the report was handled (`ana-army-1973-hunter-pio-reporting-channel`) and Dean's reading (`ana-dean-2018-army-treated-as-significant-unsolved`), which answers it. An astronomer's earlier suggestion about the Georgia wave, satellites and falling space debris (`ana-buice-1973-georgia-space-debris`), is also recorded. No identification of the patrol sighting itself was found.

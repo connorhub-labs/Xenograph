@@ -22,7 +22,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Source mix
 
-Official: strong (the forms and letters in DEFE 24/1953, read in a mirror; Hansard). Press: good (one 1991 article, several of 2008). UFO research and proponent: thin (David Clarke's comment and Jenny Randles' reply; Good, BUFORA and Italian research not read). Skeptic: present (Peter Brookesmith). Academic: none found.
+Official: strong (the forms and letters in DEFE 24/1953, read in a mirror; Hansard). Press: good (the Independent of 6 May 1991 and an AP story of 5 May 1991, both read on the page images; several of 2008). The two 1991 stories differ on what is fired at the Lydd ranges (`cf-lydd-range-weapons`). UFO research and proponent: thin (David Clarke's comment and Jenny Randles' reply; Good, BUFORA and Italian research not read). Skeptic: present (Peter Brookesmith). Academic: none found.
 
 ## Interpretations on record
 

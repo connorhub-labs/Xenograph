@@ -25,7 +25,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Source mix
 
 - **Official:** the preliminary crew debriefing (selected pages, text layer) and the Condon Report chapter on astronaut observations.
-- **Press:** none from 1965 was read; this side is missing.
+- **Press:** five newspaper pages of 5 to 7 June 1965 read on the page images (Nashua Telegraph, The Commercial Appeal, The Houston Chronicle, Buffalo Evening News): wire and staff accounts, including AP and UPI. They add a second sighting on the evening of 5 June (`rpt-1965-06-05-gemini-4-second-unidentified-satellite`), a television editor's secret-satellite identification and the Space Center's denial (`cf-g4-secret-satellite`).
 - **UFO-research and proponent:** Patrick Gross's compilation and a Black Vault case page; no 1965 UFO-periodical account was found.
 - **Skeptic:** James Oberg (1978), Brian Dunning (about 2010), Philip Klass as reported.
 - **Academic:** the Condon chapter by an astronomer, counted under official above.

@@ -22,6 +22,9 @@ members:
     - rpt-1973-09-08-hunter-army-airfield-mp-patrol
     - rpt-1973-09-09-hunter-army-airfield-red-light
     - rpt-1973-09-08-savannah-chatham-county-police-observers
+    - rpt-1973-09-08-savannah-police-officer-circular-object
+    - rpt-1973-09-08-savannah-holland-object
+    - rpt-1973-09-07-south-savannah-residents-yellow-object
   documents:
     - doc-dean-2018-03-ufo-dives-at-military-police-officers
     - doc-army-1973-09-10-serious-incident-report-hunter
@@ -30,6 +33,10 @@ members:
     - doc-army-1975-todd-foia-correspondence-hunter
     - doc-army-2012-70th-anniversary-of-hunter-army-airfield
     - doc-fawcett-greenwood-1984-clear-intent
+    - doc-upi-1973-09-09-2-gis-report-ufo-forced-car-off-road
+    - doc-upi-1973-09-09-police-mps-see-ufo-in-savannah
+    - doc-ap-1973-09-09-gis-say-ufo-forced-patrol-car-off-road
+    - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
   people:
     - group:hunter-1973-09-08-mp-patrol
     - group:hunter-1973-09-09-mp-pair
@@ -39,9 +46,13 @@ members:
     - person:francis-a-dahmer-army
     - person:paul-dean
     - person:robert-todd
+    - person:marcus-holland-savannah
+    - person:john-kitchell-savannah-police
+    - person:ralph-buice-fernbank
   analyses:
     - ana-army-1973-hunter-pio-reporting-channel
     - ana-dean-2018-army-treated-as-significant-unsolved
+    - ana-buice-1973-georgia-space-debris
 timeline:
   - when: Sep 6-7, 1973
     start: '1973-09-06'
@@ -97,6 +108,15 @@ timeline:
         strength: secondary_only
       - ref: doc-atlantaconstitution-1973-09-09-saucers-sighted-at-savannah
         strength: secondary_only
+  - when: 8 Sep, night
+    start: '1973-09-08'
+    what: A Savannah police officer sent to a residents' report describes a circular shape with a colour-changing spotlight
+      (UPI).
+    records:
+      - rpt-1973-09-08-savannah-police-officer-circular-object
+    sources:
+      - ref: doc-upi-1973-09-09-2-gis-report-ufo-forced-car-off-road
+        strength: verified_primary
   - when: 9 Sep, ~04:30
     start: 1973-09-09T04:30
     what: Two military police see a red light at the end of the airfield that moves off and vanishes into woods.
@@ -144,6 +164,15 @@ timeline:
     sources:
       - ref: doc-dean-2018-03-ufo-dives-at-military-police-officers
         strength: verified_ocr_or_transcription
+  - when: 10 Sep 1973 (afternoon paper)
+    start: '1973-09-10'
+    what: UPI round-up from Griffin of Georgia and Alabama reports, with a recap of the Hunter account.
+    records:
+      - evt-griffin-georgia-1973-09-09
+      - evt-auburn-alabama-1973-09-09
+    sources:
+      - ref: doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+        strength: verified_primary
 conflicts:
   - id: cf-hunter1973-time
     record: rpt-1973-09-08-hunter-army-airfield-mp-patrol
@@ -201,6 +230,34 @@ conflicts:
       - value: a Serious Incident Report exists (28 July 1975)
         refs:
           - doc-army-1975-todd-foia-correspondence-hunter
+  - id: cf-hunter1973-departure
+    record: rpt-1973-09-08-hunter-army-airfield-mp-patrol
+    field: features.motion
+    description: What the object did when the patrol drove back to headquarters, in the two wire stories of 9 September.
+    status: open
+    candidates:
+      - value: it disappeared as the men returned (AP)
+        refs:
+          - doc-ap-1973-09-09-gis-say-ufo-forced-patrol-car-off-road
+      - value: it pursued them as they returned (UPI)
+        refs:
+          - doc-upi-1973-09-09-2-gis-report-ufo-forced-car-off-road
+          - doc-upi-1973-09-09-police-mps-see-ufo-in-savannah
+    next_step: The Army report as transcribed has the car followed and contact then lost; compare the Savannah Morning
+      News text.
+  - id: cf-hunter1973-holland-lead
+    record: rpt-1973-09-08-savannah-holland-object
+    field: observed.start
+    description: How long before the military police sighting the reporter saw his object.
+    status: open
+    candidates:
+      - value: about 45 minutes before (AP)
+        refs:
+          - doc-ap-1973-09-09-gis-say-ufo-forced-patrol-car-off-road
+      - value: about 30 minutes before (UPI)
+        refs:
+          - doc-upi-1973-09-09-2-gis-report-ufo-forced-car-off-road
+    next_step: Read the reporter's own story in the Savannah paper.
 open_questions:
   - id: oq-hunter1973-sir
     question: 'What does the Serious Incident Report say in the image? Next: Clear Intent figure 6 (p. 240), the Todd files,
@@ -264,4 +321,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-10'

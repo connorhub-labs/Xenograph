@@ -20,6 +20,8 @@ White, at debriefing, described looking into pitch black and seeing sparkles eve
 
 ## Identifications
 
+**Press, June 1965:** the AP reported the object as seen on the 19th orbit, with Pegasus suggested; a second sighting on the evening of 5 June; Jules Bergman of ABC named a secret reconnaissance satellite (`ana-bergman-1965-gemini-4-secret-reconnaissance-satellite`) and Julian Scheer of the Space Center denied that any was near (`ana-scheer-1965-gemini-4-no-secret-satellite`). The UPI log also records the Titan booster re-entering on the 32nd orbit, after the 4 June sighting.
+
 **McDivitt:** an unidentified man-made satellite (`ana-mcdivitt-1965-gemini-4-satellite`). Oberg wrote in 1978 that McDivitt stipulates his sense of the term covers the probability of an unidentified satellite and that he does not think it came from elsewhere.
 
 **NORAD:** a preliminary suggestion of Pegasus B, which McDivitt questioned (`ana-norad-1965-gemini-4-pegasus-b`).
@@ -49,5 +51,5 @@ NASA issued a photograph captioned as showing the satellite McDivitt observed on
 - The exact time and revolution (`oq-g4-time`).
 - Where the booster was (`oq-g4-booster-position`).
 - The particle pages of the experiment debriefing (`oq-g4-d018`).
-- The 1965 press (`oq-g4-press-1965`).
+- Whether the sighting the press reported on the evening of 5 June is the same as the high moving light (`oq-g4-press-1965`).
 - McDivitt's 1999 oral history (`oq-g4-oral-history`).
