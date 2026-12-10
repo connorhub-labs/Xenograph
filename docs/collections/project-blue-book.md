@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
+| Documents | 47 | 41 located, 4 verified_ocr, 1 verified, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
 | Analyses | 6706 | 1 different authors |
 | Reports | 7796 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -129,14 +129,28 @@ Fairfield-Suisun.
   marked "no cards" (58) or "case missing" (6).
 - **Coverage.** The Air Force's yearly count for 1949 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 186 reports and 22
   unidentified. The listing has more case entries than that count (346, or 186% of it), so for this year the count and
-  the listing do not measure the same thing; the difference is not explained here (`oq-bb-listing-vs-official-count`
-  covers the same question for 1952). The file numbers run from 272 to 618 on rolls 4-7.
+  the listing do not appear to measure the same thing. One 12 August entry is struck through by hand in NARA's copy, 58
+  entries are typed "no cards" or "cards missing" and 9 are marked "case missing" (3 of them by hand in NARA's copy
+  only). Leaving all of these out would still give 278 entries, 92 more than the count, so the difference is not
+  explained (`oq-bb-1949-listing-vs-official-count`). A month-by-month comparison is not possible: the Condon Report's
+  monthly table of reports received starts in January 1950.
+- **File numbers accounted for.** The numbers run from 272 to 618 on rolls 4-7 (1948 ends at 271, 1950 starts at 619).
+  All 347 are on an entry: 341 case entries and 6 numbers on "not cases" lines (287, 450-452, 536, 618). Five further case
+  entries have no number (Rogue River, Bend, 24 May; West Newport Beach, 12 August; Payerne, 13 October; Dayton, 23
+  October; Garden City, 24 October). There are no unused or suffixed numbers.
+
+| 1949 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries | 15 | 13 | 27 | 40 | 43 | 40 | 48 | 36 | 24 | 31 | 13 | 16 | 346 |
+| Evaluated unidentified | 2 | 0 | 1 | 4 | 4 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 13 |
+| No evaluation | 2 | 2 | 0 | 0 | 1 | 0 | 0 | 1 | 14 | 29 | 9 | 13 | 71 |
 - **Evaluations as written** (case entries): astronomical 86, aircraft 65, "Other (...)" 49, balloon 31, insufficient
   data 20, unidentified 13, two numbered evaluations 10, "probable" other 1, none 71.
 - **Unidentified.** 13 entries are evaluated "unidentified", nine fewer than the fact sheet's 22. Eleven are on the Gross
   list of cases left unexplained; the other two (Dillon, Montana, 3 April, marked "case missing", and Merced,
-  California, 4 April) are not. The Gross list has 11 entries for the year, so it is no check on the other nine of the
-  22.
+  California, 4 April) are not. Don Berliner's list for the Fund for UFO Research
+  (`doc-nicap-berliner-bluebook-unknowns-list`) has 13 entries for 1949, the same sightings as the listing's 13. Neither
+  list, the clean scan or NARA's handwriting points to the other nine of the 22.
 - **File numbers.** 343 reports carry a Blue Book file number. 74 were read in NARA's margin and agree with a count
   between two numbered cases on the Gross list, 18 rest on that count alone, and 251 on the margin reading alone (they
   may be off by one entry). On NARA's page for 20-30 April the margin is cut off at the page edge and only the first two
