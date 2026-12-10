@@ -58,7 +58,7 @@ This is the first time "Aztec" appears in the sources read. The record's compile
 
 ## 7. Autumn 1950 to 1951: the first responses
 
-**Time** reviewed the book in September 1950. The review was not read (`doc-time-1950-09-25-behind-the-flying-saucers-review`, `known_unlocated`). An FBI memo of 1951 quotes it as putting the book's science below that of a comic book (`doc-fbi-vault-silas-newton-file`, Part 02 p. 6).
+**Time** reviewed the book in September 1950. The review (`doc-time-1950-09-25-behind-the-flying-saucers-review`; `ana-time-1950-scully-book-review`) said the book's science ranked below comic books, that no firm evidence or convincing photograph existed, and that test flights of disc-shaped helicopters might have given reports a basis. An FBI memo of 1951 quotes the comic-book line (`doc-fbi-vault-silas-newton-file`, Part 02 p. 6). In January 1951 Bob Considine's Cosmopolitan article described a months-long Air Force tracing of the story through second- and third-hand tellers (`doc-considine-1951-01-cosmopolitan-saucer-article`; `ana-considine-1951-great-falls-and-newton`).
 
 **Meade Layne** of Borderland Sciences Research Associates in San Diego (`person:meade-layne`) reviewed the book for his members in October 1950 (`doc-layne-1950-10-bsra-release-10-a-50`, OCR text). He praised Scully for taking on the Air Force. He wrote that Dr. Gee's account confirmed every detail the group had printed over four years about falls and landings of disks. He also wrote that the group could not prove those accounts, which had become mixed with denials, retractions and inventions. The record holds both points in `ana-layne-1950-10-bsra-scully-confirms` (stance `agrees` with the book). The second point is marked `complicates`.
 

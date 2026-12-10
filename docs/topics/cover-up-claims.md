@@ -10,7 +10,7 @@ any government hid anything.
 |---|---|---|
 | Events | 35 | 3 encounters, 32 proceedings |
 | Claims | 7 | 6 allegation, 1 identification |
-| Documents | 53 | 32 verified, 11 verified_ocr, 7 located, 3 known_unlocated |
+| Documents | 53 | 33 verified, 11 verified_ocr, 6 located, 3 known_unlocated |
 | People | 56 |  |
 | Collections | 4 |  |
 | Analyses | 42 |  |

@@ -34,9 +34,9 @@ Mariana said from 1952 on that the Air Force cut the best frames. The file denie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 36 | 15 verified, 14 verified_ocr, 5 located, 2 known_unlocated |
+| Documents | 36 | 15 verified_ocr, 15 verified, 5 located, 1 known_unlocated |
 | People | 41 | 37 named (public role or publicly tied to the case), 1 groups, 3 pseudonymous individuals |
-| Analyses | 27 | 23 different authors |
+| Analyses | 28 | 24 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 17 | 17 open |

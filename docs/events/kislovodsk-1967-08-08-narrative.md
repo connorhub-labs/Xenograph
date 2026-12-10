@@ -14,13 +14,13 @@ So the three accounts read give eleven, ten and nine witnesses (`cf-kis-witness-
 
 ## The route to the West
 
-McDonald says an astronomer he knew had toured Soviet observatories and reported that most Russian astronomers paid little attention to UFO reports, often citing the optical explanations offered by the American astronomer Donald Menzel. McDonald sided with Zigel, who wrote in *Soviet Life* (February 1968, pp. 27-29) that such atmospheric optics did not account for the Soviet cases. That article (`doc-zigel-1968-02-soviet-life-ufos`) was not obtained.
+McDonald says an astronomer he knew had toured Soviet observatories and reported that most Russian astronomers paid little attention to UFO reports, often citing the optical explanations offered by the American astronomer Donald Menzel. McDonald sided with Zigel, who wrote in *Soviet Life* (February 1968, pp. 27-29) that such atmospheric optics did not account for the Soviet cases. A reproduction of that article (`doc-zigel-1968-02-soviet-life-ufos`) gives ten station witnesses, Sazanov's estimate of at least 500 feet across at 12 miles, newspaper correspondents' reddish crescent at 9:20 p.m. on 17 July, and a white cloud with a red nucleus seen from the station at 2:50 a.m. on 18 July.
 
 Oberg places the account within a 1967 wave of reports in the southwestern USSR and the formation in Moscow of a study group in which Zigel was active, which on 10 November 1967 asked television viewers to send in sightings. He says the semi-official interest ended early in 1968, and that the Kislovodsk case was later listed in the 1979 statistical report by Lev Gindilis and colleagues (`doc-gindilis-1979-anomalous-atmospheric-phenomena-ussr`), which was not obtained.
 
 ## Interpretations
 
-**Zigel** presented it among cases he regarded as unexplained; Oberg describes it as one of his best such cases (`ana-zigel-1968-kislovodsk-unexplained`, known second-hand).
+**Zigel** presented it among cases he regarded as unexplained; Oberg describes it as one of his best such cases (`ana-zigel-1968-kislovodsk-unexplained`, pp. 27-29).
 
 **McDonald (1968)** accepted the account provisionally and reasoned from it (`ana-mcdonald-1968-kislovodsk-unexplained`). The trails suggested a high jet, but the asymmetry and colour did not fit. A plane of about 150 feet wingspan showing that angular size would have been about five miles away and audible on a quiet mountain, and about 9,000 feet above the station, where, with the sun about ten degrees below the horizon, it would not have been sunlit. He wrote that satellites and meteors could be ruled out and that the observation could not readily be explained conventionally.
 
@@ -49,7 +49,7 @@ No published reply to Oberg's identification of this case was found or searched 
 
 ## Still open
 
-- Zigel's article itself (`oq-kis-zigel-article`).
+- Any station record or statement by Sazanov (`oq-kis-station-record`).
 - Any station log or photograph (`oq-kis-station-record`).
 - Soviet and local press of 1967 (`oq-kis-soviet-press`).
 - The Cosmos-171 descent time and track (`oq-kis-track`).

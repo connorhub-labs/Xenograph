@@ -6,7 +6,7 @@ This record is a proceeding (`evt-aaro-ornl-specimen-release-2024-07-11`, type `
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 23 | 22 verified, 1 located |
+| Documents | 23 | 23 verified |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |

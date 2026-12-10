@@ -19,13 +19,13 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 45 | 23 verified, 14 verified_ocr, 7 located, 1 known_unlocated |
+| Documents | 45 | 24 verified, 14 verified_ocr, 6 located, 1 known_unlocated |
 | People | 41 | 35 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
 | Analyses | 19 | 17 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 14 | 14 open |
-| Open questions | 7 |  |
+| Open questions | 6 |  |
 | Timeline entries | 43 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._

@@ -10,13 +10,13 @@ A letter dated 22 August 1936, among anonymous papers mailed to Italian ufologis
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 15 | 11 verified, 2 secondary_only, 1 known_unlocated, 1 located |
+| Documents | 15 | 12 verified, 2 secondary_only, 1 known_unlocated |
 | People | 9 | 5 named (public role or publicly tied to the case), 1 groups, 3 pseudonymous individuals |
 | Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
-| Open questions | 5 |  |
+| Open questions | 4 |  |
 | Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._

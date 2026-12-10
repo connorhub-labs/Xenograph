@@ -171,7 +171,7 @@ The Air Force cited the report when it ended Project Blue Book on 17 December 19
 - The AIAA's UFO subcommittee, in November 1970, partly agreed with it (`ana-aiaa-1970-appraisal`).
 - Peter Sturrock in 1974 called it a landmark that later work had to address (`ana-sturrock-1974-condon-landmark`).
 - Physics Today's March 1969 news story noted that the report appeared alongside an attack on it by Saunders (`doc-physics-today-1969-03-condon-study-rebuts`).
-- Science (Boffey) and Nature covered the project and the report (`doc-science-1968-boffey-colorado-project`, `doc-science-1969-01-17-boffey-condon-group`, `doc-nature-1969-03-08-sledgehammer-for-nuts`). The archive has not read those articles.
+- Science (Boffey) and Nature covered the project and the report: "UFO Project: Trouble on the Ground" of 26 July 1968 (`doc-science-1968-boffey-colorado-project`), the report news of 17 January 1969 (`doc-science-1969-01-17-boffey-condon-group`) and Nature's "A Sledgehammer for Nuts" (`doc-nature-1969-03-08-sledgehammer-for-nuts`). The archive has not read those articles.
 
 ## 10. Later accounts
 

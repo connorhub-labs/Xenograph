@@ -10,10 +10,10 @@ any case.
 |---|---|---|
 | Events | 5 | 5 encounters, 0 proceedings, 5 stubs |
 | Claims | 0 |  |
-| Documents | 54 | 50 verified, 2 secondary_only, 2 located |
+| Documents | 54 | 51 verified, 2 secondary_only, 1 located |
 | People | 6 |  |
 | Collections | 1 |  |
-| Analyses | 5 |  |
+| Analyses | 6 |  |
 | Gaps (not in the archive yet) | 6 | 3 document, 1 source_hunt, 1 event, 1 other |
 | Timeline entries | 9 |  |
 
@@ -70,7 +70,7 @@ The case papers show the system at work. The Ibiúna file (`doc-sioani-1969-ibiu
 delegate, Carlos Mauro Alves Pereira (`person:carlos-mauro-alves-pereira`), sending a witness statement on 8 May 1969 to
 Lt Col Gilberto Zani de Melo at the IV Zona Aérea (`person:gilberto-zani-de-melo`). The head of the local nucleus, a
 lawyer, writes to "Colonel Zani" on 23 May asking for identification cards for his nine members. A 2009 article by a
-retired colonel, known here only through quotations (`doc-incaer-2009-videira-sinais-inteligentes`), describes Zani as
+retired colonel, in the journal of the Air Force's historical institute (`doc-incaer-2009-videira-sinais-inteligentes`), describes Zani as
 head of CIOANI and selecting observers. It also mentions five small planes at the São Paulo materiel park that were
 available to the system.
 
@@ -169,5 +169,5 @@ See `gaps` in the record:
   a soldier's account of being taken away);
 - anything after August 1969;
 - the 1968-69 São Paulo press;
-- Suenaga (1999), the 1987 PSI-UFO issue and Videira (2009) at first hand;
+- Suenaga (1999), the 1987 PSI-UFO issue at first hand, and pp. 26-28 and 42-44 of Videira (2009);
 - any skeptic or scientific assessment.

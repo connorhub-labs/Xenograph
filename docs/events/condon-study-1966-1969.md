@@ -6,7 +6,7 @@ This record is a proceeding (`evt-condon-study-1966-1969`, type `other`): the Ai
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 39 | 21 verified, 11 known_unlocated, 6 located, 1 sought |
+| Documents | 39 | 21 verified, 9 located, 8 known_unlocated, 1 sought |
 | People | 31 | 31 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 12 different authors |
 | Links | 0 |  |
