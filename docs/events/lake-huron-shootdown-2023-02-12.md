@@ -12,12 +12,12 @@ A small, slow object at about 20,000 ft was shot down by a U.S. F-16 over Lake H
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 16 | 12 verified, 3 secondary_only, 1 located |
+| Documents | 18 | 14 verified, 3 secondary_only, 1 located |
 | People | 4 | 3 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
 | Timeline entries | 9 |  |
 
@@ -27,3 +27,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## What is on record
 
 Three reports (the intercept, the released video, the pilots' radio talk as quoted), eight analyses, and conflicts on the Guard unit (`cf-lh23-unit`), the airspace (`cf-lh23-airspace`), the shape (`cf-lh23-shape`) and a bright spot in the clip (`cf-lh23-bright-spot`). Conflicts on detection time, shots and debris are kept in `evt-shootdowns-2023`.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Two newspaper pages were read on images: a Washington Post story in the Grand Rapids Press (`doc-washingtonpost-2023-02-15-f16-first-shot-missed-grand-rapids`) and the St. Ignace News continuation (`doc-stignacenews-2023-02-16-object-shot-down-over-lake-huron-slow-moving`). They repeat the official account and differ on when the object was first followed (`cf-lh-first-spotted`).

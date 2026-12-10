@@ -23,6 +23,7 @@ members:
     - rpt-1965-06-04-gemini-4-cylinder-with-arm
     - rpt-1965-06-05-gemini-4-high-moving-light
     - rpt-1965-06-gemini-4-sparkles
+    - rpt-1965-06-05-gemini-4-second-unidentified-satellite
   documents:
     - doc-pursue-nasa-uap-d016
     - doc-pursue-nasa-uap-d017
@@ -32,6 +33,12 @@ members:
     - doc-oberg-1978-skeptical-inquirer-astronaut-ufo-sightings
     - doc-skeptoid-218-astronaut-ufos
     - doc-blackvault-mcdivitt-gemini-photo
+    - doc-ap-1965-06-05-space-duo-at-halfway-point
+    - doc-houstonchronicle-1965-06-07-astronauts-prepare-for-return
+    - doc-ap-1965-06-07-white-fails-to-locate-pegasus
+    - doc-ap-1965-06-07-astronauts-see-2d-satellite
+    - doc-upi-1965-06-06-gemini-4-passes-mid-point
+    - doc-commercialappeal-1965-06-06-wives-direct-flight-from-back-seat
   people:
     - person:james-mcdivitt
     - person:edward-white-astronaut
@@ -40,6 +47,9 @@ members:
     - person:james-oberg
     - person:brian-dunning
     - person:patrick-gross
+    - person:julian-scheer
+    - person:jules-bergman
+    - person:virgil-grissom
   analyses:
     - ana-mcdivitt-1965-gemini-4-satellite
     - ana-norad-1965-gemini-4-pegasus-b
@@ -48,6 +58,8 @@ members:
     - ana-oberg-1978-gemini-4-reflection-photo
     - ana-dunning-2010-gemini-4-titan-booster
     - ana-gross-2001-gemini-4-inconclusive
+    - ana-bergman-1965-gemini-4-secret-reconnaissance-satellite
+    - ana-scheer-1965-gemini-4-no-secret-satellite
 timeline:
   - when: 3 Jun 1965
     start: '1965-06-03'
@@ -73,6 +85,21 @@ timeline:
     sources:
       - ref: doc-condon-1969-sec3-ch6-astronaut-observations
         strength: secondary_only
+  - when: 5-7 Jun 1965
+    start: '1965-06-05'
+    what: Newspapers report the object seen on 4 June, Pegasus is suggested, a second sighting on the evening of 5 June
+      is reported, a television editor names a secret reconnaissance satellite and the Space Center denies it.
+    records:
+      - rpt-1965-06-05-gemini-4-second-unidentified-satellite
+      - ana-bergman-1965-gemini-4-secret-reconnaissance-satellite
+      - ana-scheer-1965-gemini-4-no-secret-satellite
+    sources:
+      - ref: doc-ap-1965-06-05-space-duo-at-halfway-point
+        strength: verified_primary
+      - ref: doc-upi-1965-06-06-gemini-4-passes-mid-point
+        strength: verified_primary
+      - ref: doc-ap-1965-06-07-white-fails-to-locate-pegasus
+        strength: verified_primary
   - when: 7 Jun 1965
     start: '1965-06-07'
     what: Splashdown.
@@ -219,6 +246,24 @@ conflicts:
         refs:
           - doc-pursue-nasa-uap-d016
     next_step: Check the page images.
+  - id: cf-g4-secret-satellite
+    record: rpt-1965-06-04-gemini-4-cylinder-with-arm
+    field: identification
+    description: Whether the object was a secret military satellite, as argued in June 1965.
+    status: open
+    candidates:
+      - value: a secret U.S. military reconnaissance satellite (Bergman, ABC)
+        refs:
+          - doc-ap-1965-06-07-white-fails-to-locate-pegasus
+          - doc-ap-1965-06-07-astronauts-see-2d-satellite
+      - value: no secret satellite was near; all within 1,000 km had been identified (Scheer)
+        refs:
+          - doc-ap-1965-06-07-white-fails-to-locate-pegasus
+          - doc-ap-1965-06-07-astronauts-see-2d-satellite
+    related_analyses:
+      - ana-bergman-1965-gemini-4-secret-reconnaissance-satellite
+      - ana-scheer-1965-gemini-4-no-secret-satellite
+    next_step: Declassified reconnaissance-satellite ephemerides for 4 June 1965.
 open_questions:
   - id: oq-g4-time
     question: 'What was the exact time and revolution of the sighting? Sources give 3:00 CST on 4 June and, in a photo caption,
@@ -229,8 +274,8 @@ open_questions:
   - id: oq-g4-d018
     question: What do the particle observations on pages 78-81 and 101 of the experiment debriefing say?
   - id: oq-g4-press-1965
-    question: 'How did the June 1965 press report the sighting? No 1965 article about it was read. Next places to look:
-      newspaper archives.'
+    question: 'Is the UPI sighting of 8:38 p.m. on 5 June (38th orbit) the same as the high moving light Roach dates to 50h 58m
+      elapsed time, or a third observation? The elapsed time and the orbit number do not match. Next: the air-to-ground transcript.'
   - id: oq-g4-oral-history
     question: What did McDivitt say in the 1999 NASA oral history? The page did not load.
 claims_ledger:
@@ -282,4 +327,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-10'

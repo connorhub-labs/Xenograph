@@ -9,15 +9,15 @@ On Gemini 7, Frank Borman radioed a "bogey" at ten o'clock high and hundreds of 
 <!-- xenograph:counts evt-gemini-7-1965 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 11 | 5 verified, 2 verified_ocr, 2 secondary_only, 1 located, 1 known_unlocated |
-| People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 6 | 5 different authors |
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
+| Documents | 17 | 11 verified, 2 verified_ocr, 2 secondary_only, 1 located, 1 known_unlocated |
+| People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 8 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -46,3 +46,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **UFO-research and proponent:** thin: only the 2026 tracker essay was read; Hynek and Vallee's book and Steiger's article are known second-hand. No NICAP, APRO or MUFON item was found.
 - **Skeptic:** Oberg (1978, 1995), Dunning (2010).
 - **Academic:** the University of Colorado chapter (1968).
+
+## Newspaper pages added (read on page images, December 2026)
+
+Press of 5-6 December 1965 (`doc-houstonpost-1965-12-05-gt7-plays-tag-2nd-stage-rocket`, `doc-ap-1965-12-05-unidentified-objects-sighted-by-astronauts`, `doc-upi-1965-12-06-bogeys-were-junk-tampa`, `doc-ap-1965-12-06-gemini-7-fliers-going-strong`, `doc-upi-1965-12-06-those-space-bogeys-remains-of-super-rocket`, `doc-ap-1965-12-06-gemini-6-may-go-and-astronauts-chatter-star-ledger`) prints the radio exchanges and dates them to Saturday 4 December (`cf-gem7-date`). It adds a strap or paper-like piece at the right window (`rpt-1965-12-04-gemini-7-strap-at-window`), Kraft's suggestion of metal not cleanly cut (`ana-kraft-1965-gemini-7-uncut-metal-at-window`) and a United Press International account, from unnamed sources, linking the particles to Titan 3C debris, with the air defense catalogue showing no match (`ana-upi-1965-gemini-7-titan-3c-debris`). This replaces the earlier note that no contemporary press had been found.

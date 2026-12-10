@@ -10,14 +10,14 @@ Walter Schirra reported drifting white particles, a burst of light in the window
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 6 | 2 verified_ocr, 2 verified, 1 located, 1 secondary_only |
+| Documents | 10 | 6 verified, 2 verified_ocr, 1 located, 1 secondary_only |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 5 | 5 different authors |
+| Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 2 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -29,3 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **UFO-research and proponent:** thin: Everitt (2026); the 1970s list is known second-hand. No NICAP, APRO or MUFON item was found.
 - **Skeptic:** Oberg (1978).
 - **Academic:** the University of Colorado chapter (1968).
+
+## Newspaper pages added (read on page images, December 2026)
+
+Four wire items of 3 October 1962 (`doc-upi-1962-10-03-schirra-voice-from-space-i-too-see-fireflies`, `doc-ap-1962-10-03-timetable-report-schirra-progress`, `doc-upi-1962-10-03-jubilant-in-space-trenton`, `doc-upi-1962-10-03-flight-expected-to-go-6-orbits`) report Schirra telling Glenn he too saw fireflies and give the explanation current that day, particles or frost from the capsule (`ana-wire-1962-ma-8-fireflies-frost-from-capsule`). None mentions the burst of light or the glowing layer. This updates the press line of the source mix, which had found no mention.

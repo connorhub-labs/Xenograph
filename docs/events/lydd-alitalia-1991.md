@@ -8,12 +8,12 @@ An Alitalia captain descending towards Heathrow reported a light brown, missile-
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 13 | 6 verified, 6 verified_ocr, 1 located |
+| Documents | 14 | 7 verified, 6 verified_ocr, 1 located |
 | People | 3 | 2 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
 | Timeline entries | 7 |  |
 
@@ -22,7 +22,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Source mix
 
-Official: strong (the forms and letters in DEFE 24/1953, read in a mirror; Hansard). Press: good (one 1991 article, several of 2008). UFO research and proponent: thin (David Clarke's comment and Jenny Randles' reply; Good, BUFORA and Italian research not read). Skeptic: present (Peter Brookesmith). Academic: none found.
+Official: strong (the forms and letters in DEFE 24/1953, read in a mirror; Hansard). Press: good (the Independent of 6 May 1991 and an AP story of 5 May 1991, both read on the page images; several of 2008). The two 1991 stories differ on what is fired at the Lydd ranges (`cf-lydd-range-weapons`). UFO research and proponent: thin (David Clarke's comment and Jenny Randles' reply; Good, BUFORA and Italian research not read). Skeptic: present (Peter Brookesmith). Academic: none found.
 
 ## Interpretations on record
 

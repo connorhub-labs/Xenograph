@@ -8,14 +8,14 @@ Reports say what was reported. The Air Force verdict and the later objections to
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 13 | 10 verified, 2 verified_ocr, 1 known_unlocated |
-| People | 22 | 20 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 4 | 4 different authors |
+| Documents | 25 | 22 verified, 2 verified_ocr, 1 known_unlocated |
+| People | 25 | 23 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
+| Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 6 open, 1 resolved_by_primary |
+| Conflicts | 8 | 7 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
-| Timeline entries | 15 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -64,6 +64,8 @@ Levelland's police took calls from Saucedo "and about 14 others" (`group:levella
 | `doc-gross-1957-ufos-history-nov-3-5`, Gross's compilation for 3-5 November | pp. 1-16 and 62-64 read in the OCR text (7 Dec 2026) |
 | `doc-farmington-times-1957-11-06-observes-object`, a New Mexico paper's interview | read in the clipping reproduced by Gross |
 | `doc-hssa-1968-07-29-symposium` and `doc-mcdonald-1969-12-27-science-in-default`, McDonald's symposium volume and 1969 paper (already in the archive) | cited for context; Levelland passages not reread here |
+
+**Texas papers of 4-5 November 1957** (read on Newspapers.com page images, 9 December 2026): the Abilene Reporter-News, Lubbock Morning Avalanche, Lubbock Evening Journal and Fort Worth Star-Telegram (AP, UP and staff stories; `doc-lubbockavalanche-1957-11-04-levelland-flaming-thing`, `doc-fwst-1957-11-04-dolan-object-left-no-tracks` and others). Several continuation pages were not read. They put James Long west of town where NICAP says north (`cf-levelland-long-place`), count seven close witnesses and at least 14 observers, give 22:50 for the first police call, and report rain mostly from sunrise on 3 November. The same pages carry Lincoln LaPaz's view (man-made or meteoritic, `ana-lapaz-1957-levelland-man-made-or-meteoritic`) and Donald Keyhoe's (from another planet, `ana-keyhoe-1957-levelland-from-another-planet`), and other reports of the weekend that now have stubs (Abilene, Amarillo tower, Brenham, Odessa, McKinney-Sherman, Elmwood Park).
 
 ## 4. Analyses
 

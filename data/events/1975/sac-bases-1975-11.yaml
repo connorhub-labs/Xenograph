@@ -23,11 +23,14 @@ members:
     doc-hansard-1979-01-18-hl-unidentified-flying-objects, doc-norad-1975-11-11-suspicious-air-activity,
     doc-ufocasebook-sac-weapons-areas-1975, doc-rowland-2025-11-11-falconbridge, doc-sudbury-star-1975-11-12-falconbridge,
     doc-washpost-1979-01-19-mysterious-story, doc-hastings-washpost-1979-recap, doc-randle-2013-01-30-klass-loring,
-    doc-bangor-daily-news-day-klass-loring, doc-uapglobe-2026-06-14-sac-overflights]
+    doc-bangor-daily-news-day-klass-loring, doc-uapglobe-2026-06-14-sac-overflights,
+    doc-ap-1975-10-30-copter-buzzes-loring, doc-ap-1975-10-30-search-for-unknown-helicopter, doc-ap-1975-11-18-air-force-says-star-or-planet,
+    doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical, doc-greatfallstribune-1975-12-05-beam-phantom-aircraft]
   people: ['group:loring-1975-personnel', 'group:wurtsmith-1975-personnel', 'group:malmstrom-1975-site-teams',
     'group:minot-1975-radar-site', 'group:falconbridge-1975-personnel', 'person:lawrence-fawcett', 'person:barry-greenwood',
     'person:robert-todd', 'person:philip-klass', 'person:kevin-randle', 'person:j-allen-hynek', 'person:ian-halliday',
-    'person:robin-rowland', 'person:earl-of-clancarty']
+    'person:robin-rowland', 'person:earl-of-clancarty',
+    'person:richard-quimby-loring', 'person:robert-barca-loring']
   analyses: [ana-norad-1975-11-11-sac-suspicious-activity, ana-halliday-1975-falconbridge-planets,
     ana-hynek-1975-falconbridge-radar-visual, ana-usaf-1977-sac-not-identified, ana-klass-loring-helicopter,
     ana-fawcett-greenwood-1984-sac-unidentified, ana-randle-2013-klass-loring]
@@ -48,6 +51,11 @@ timeline:
     what: A Strategic Air Command message on helicopter assault puts northern-tier bases on a higher night security level; a
       Maine National Guard helicopter is brought to Loring.
     sources: [{ref: doc-nicap-2007-clear-intent-loring, strength: secondary_only}]
+  - when: 30 October 1975
+    start: '1975-10-30'
+    what: The Associated Press reports a security alert at Loring for an unidentified helicopter after two low passes.
+    records: [doc-ap-1975-10-30-copter-buzzes-loring]
+    sources: [{ref: doc-ap-1975-10-30-copter-buzzes-loring, strength: verified_primary}]
   - when: 30 October 1975, about 10:10 p.m.
     start: '1975-10-30T22:10-05:00'
     what: Personnel at Wurtsmith report lights and a suspected helicopter over the weapons storage area; a tanker is vectored
@@ -84,6 +92,16 @@ timeline:
     start: '1975-11-13'
     what: NORAD issues a press release in Sudbury about the Falconbridge radar track and scramble.
     sources: [{ref: doc-fawcett-greenwood-1984-clear-intent, strength: verified_ocr_or_transcription}]
+  - when: 16 November 1975, about 2 a.m.
+    start: '1975-11-16T02:00-05:00'
+    what: Police and others near Caribou, Maine, report a bright light; Loring calls it a planet or star.
+    records: [evt-caribou-maine-1975-11-16, ana-barca-1975-caribou-star-or-planet]
+    sources: [{ref: doc-ap-1975-11-18-air-force-says-star-or-planet, strength: verified_primary}]
+  - when: 3 December 1975
+    start: '1975-12-03'
+    what: Lights are again reported near Malmstrom missile sites; the Great Falls Tribune says jets were scrambled twice in the previous two months.
+    records: [evt-great-falls-montana-1975-12-03]
+    sources: [{ref: doc-greatfallstribune-1975-12-05-beam-phantom-aircraft, strength: verified_primary}]
   - when: 26 March 1976
     start: '1976-03-26'
     what: NORAD command director's logs are released to researcher Robert Todd under the Freedom of Information Act.
@@ -127,6 +145,15 @@ conflicts:
     candidates:
       - {value: 18 January 1979, refs: [doc-nicap-2007-clear-intent-loring]}
       - {value: 19 January 1979, refs: [doc-hastings-washpost-1979-recap]}
+  - id: cf-sac-1975-loring-second-pass
+    record: rpt-1975-10-28-loring-afb
+    field: observed.start
+    description: When the second pass over Loring happened.
+    status: open
+    candidates:
+      - {value: 'From about 7:45 p.m. on 28 October (messages as transcribed)', refs: [doc-nicap-2007-clear-intent-loring]}
+      - {value: '1 a.m. Wednesday, 29 October (base information officer to the AP)', refs: [doc-ap-1975-10-30-copter-buzzes-loring, doc-ap-1975-10-30-search-for-unknown-helicopter]}
+    next_step: 'The two may be one night''s activity running past midnight. Next: the Loring messages read directly.'
 open_questions:
   - id: oq-sac-1975-originals
     question: What do the released messages and logs say, read directly? They are used here as transcribed or quoted by others.
@@ -141,7 +168,7 @@ open_questions:
   - id: oq-sac-1975-sky
     question: Which planets and stars stood where the Montana, Minot and Falconbridge lights were reported?
   - id: oq-sac-1975-press
-    question: What did the Bangor Daily News, Great Falls Tribune and Sudbury Star print in 1975?
+    question: What did the Bangor Daily News and Sudbury Star print in 1975, and the unread continuations of the Maine and Great Falls stories?
     next_sources: [doc-sudbury-star-1975-11-12-falconbridge]
 claims_ledger:
   - claim: Unidentified low-flying objects came close to nuclear weapons storage areas at Loring and Wurtsmith.
@@ -164,6 +191,10 @@ narrative_drift:
     later: Unidentified objects that evaded all pursuit (Washington Post, 1979, as quoted by Hastings); UFOs at nuclear
       sites (UFO writers).
     refs: [doc-nicap-2007-clear-intent-loring, doc-hastings-washpost-1979-recap, doc-uapglobe-2026-06-14-sac-overflights]
+  - topic: Press wording at the time
+    earliest: An unidentified helicopter that made two low passes over Loring (AP, 30 October 1975).
+    later: UFOs near missile sites and phantom aircraft (Great Falls Tribune, December 1975); UFO sighters (Maine Sunday Telegram, 30 November 1975).
+    refs: [doc-ap-1975-10-30-copter-buzzes-loring, doc-greatfallstribune-1975-12-05-beam-phantom-aircraft, doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical]
   - topic: Length of the run
     earliest: Reports since 28 October 1975 (NORAD, 11 November).
     later: Thirteen days of sightings (House of Lords, 1979); two weeks (Washington Post, 1979); 27 October to 11 November
@@ -177,4 +208,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-09'

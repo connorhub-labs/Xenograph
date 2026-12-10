@@ -29,6 +29,7 @@ members:
     - doc-kentonline-2008-10-20-airline-pilot-near-miss
     - doc-skytg24-2008-10-21-difesa-inglese-archivi-ufo
     - doc-telegraph-2008-10-21-italian-pilot-near-miss
+    - doc-ap-1991-05-05-did-missile-fly-by-jet
   people:
     - person:achille-zaghetti
     - group:alitalia-1991-04-21-copilot
@@ -61,6 +62,8 @@ timeline:
       - ana-independent-1991-05-06-target-missile-or-balloon
     sources:
       - ref: doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+        strength: verified_primary
+      - ref: doc-ap-1991-05-05-did-missile-fly-by-jet
         strength: verified_primary
   - when: 10 May
     start: '1991-05-10'
@@ -146,6 +149,19 @@ conflicts:
         refs:
           - doc-skytg24-2008-10-21-difesa-inglese-archivi-ufo
           - doc-telegraph-2008-10-21-italian-pilot-near-miss
+  - id: cf-lydd-range-weapons
+    record: evt-lydd-alitalia-near-miss-1991-04-21
+    field: description
+    description: What the Ministry of Defence was reported as saying is fired at the Lydd ranges.
+    status: open
+    candidates:
+      - value: anti-tank missiles were the only missiles used there (AP, unnamed spokesman)
+        refs:
+          - doc-ap-1991-05-05-did-missile-fly-by-jet
+      - value: Lydd and Hythe are used for small arms only (The Independent, spokesman)
+        refs:
+          - doc-independent-1991-05-06-inquiry-pilots-sighting-missile
+    next_step: Range safety records for April 1991. Both versions say nothing from the range could account for the object.
 open_questions:
   - id: oq-lydd-radar
     question: Was the primary radar target the object the crew saw? The captain was told of it 10 NM behind; no
@@ -208,5 +224,5 @@ narrative_drift:
 write_up: docs/events/lydd-alitalia-1991.md
 record_meta:
   created: '2026-12-06'
-  updated: '2026-12-08'
+  updated: '2026-12-10'
   created_by: xenograph (claude)

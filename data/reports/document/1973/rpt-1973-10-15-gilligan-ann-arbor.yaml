@@ -4,31 +4,97 @@ source: document
 source_ref:
   document: doc-columbuscitizenjournal-1973-10-18-skygazer
   also:
-  - {ref: doc-ohiomagazine-2023-coyne-best-documented-ufo}
-  - {ref: doc-columbusfreepress-2013-ohio-ufo-flap-40-years}
-  - {ref: doc-roundtownufosociety-ufo-sightings-october-1973}
+    - ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+    - ref: doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+    - ref: doc-ohiomagazine-2023-coyne-best-documented-ufo
+    - ref: doc-columbusfreepress-2013-ohio-ufo-flap-40-years
+    - ref: doc-roundtownufosociety-ufo-sightings-october-1973
 category: aerial
 observed:
   start:
     status: conflicting
     candidates:
-    - {value: '1973-10-15', as_written: 'Monday (paper of Thursday 18 October)', precision: day, origin: press, ref: doc-columbuscitizenjournal-1973-10-18-skygazer, note: Date worked out from the weekday.}
-    - {value: '1973-10-17', as_written: 'On October 17, 1973', precision: day, origin: secondary, ref: doc-wikipedia-john-j-gilligan-2026, note: The same sentence may mean the day the report was made public.}
-  duration: {as_written: 30 minutes, value: 30, unit: minutes, precision: approx, status: known, origin: secondary, ref: doc-columbusfreepress-2013-ohio-ufo-flap-40-years, verification: secondary_only}
-location: {as_written: travelling back to Ohio from Ann Arbor, precision: region, status: known, origin: press, ref: doc-columbuscitizenjournal-1973-10-18-skygazer, note: Later accounts place it over Michigan; no road or time of day is given in anything read.}
+      - value: '1973-10-15'
+        as_written: Monday night
+        precision: day
+        origin: press
+        ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+        verification: verified
+      - value: '1973-10-15'
+        as_written: Monday (paper of Thursday 18 October)
+        precision: day
+        origin: press
+        ref: doc-columbuscitizenjournal-1973-10-18-skygazer
+        note: Date worked out from the weekday.
+      - value: '1973-10-17'
+        as_written: On October 17, 1973
+        precision: day
+        origin: secondary
+        ref: doc-wikipedia-john-j-gilligan-2026
+        note: The same sentence may mean the day the report was made public.
+  duration:
+    as_written: 30 to 35 minutes
+    value: PT35M
+    precision: approx
+    status: known
+    origin: press
+    ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+    verification: verified
+location:
+  as_written: driving toward Ohio near Ann Arbor, Michigan, on U.S. 23
+  precision: region
+  status: known
+  origin: press
+  ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+  note: The road is given by the Cincinnati Post.
 witnesses:
-  count: {status: not_stated, note: 'The 1973 item names only the governor; later accounts add the governor''s wife.'}
-  kind: [official]
+  count:
+    value: 2
+    as_written: Gilligan and his wife
+    status: known
+    origin: press
+    ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+  kind:
+    - official
   people:
-  - {ref: person:john-gilligan, role: witness, origin: press}
-  - {ref: group:gilligan-1973-spouse, role: witness, origin: secondary, source: doc-ohiomagazine-2023-coyne-best-documented-ufo}
+    - ref: person:john-gilligan
+      role: witness
+      origin: press
+    - ref: group:gilligan-1973-spouse
+      role: witness
+      origin: press
+      source: doc-ap-1973-10-17-gilligan-spots-strange-object
 features:
   light:
-  - {color: orange_yellow, as_written: amber, origin: secondary, ref: doc-roundtownufosociety-ufo-sightings-october-1973}
+    - color: orange_yellow
+      as_written: amber colored
+      origin: press
+      ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+  shape:
+    - term: not_stated
+      as_written: vertical shaped
+      origin: press
+      ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+details:
+  - text: He said it seemed to be penetrating a cloud cover, that the cloud broke up near Ann Arbor and they saw nothing,
+      and that it was not a bird or a plane.
+    origin: press
+    ref: doc-ap-1973-10-17-gilligan-spots-strange-object
+    pages: '1'
+    attributed_to: person:john-gilligan
+    verification: verified
+  - text: The Cincinnati Post quotes him calling it a vertical beam of light and saying they lost it before reaching
+      Ohio.
+    origin: press
+    ref: doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+    pages: '1'
+    attributed_to: person:john-gilligan
+    verification: verified
 sensors: []
-summary: Governor Gilligan reported seeing a vertical beam of light in the sky while travelling back to Ohio from Ann Arbor.
-  Later tellings call it amber and say it was watched for half an hour.
-privacy: {names_removed: true}
+summary: At a news conference on 17 October 1973 Governor Gilligan said that on Monday night, driving toward Ohio near
+  Ann Arbor, he and his wife watched a vertical, amber-coloured light above the cloud cover for 30 to 35 minutes.
+privacy:
+  names_removed: true
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)

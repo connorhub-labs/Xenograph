@@ -12,11 +12,15 @@ referenced_by: [evt-kecksburg-pennsylvania-1965-12-09, doc-si-1991-young-kecksbu
 write_up: docs/events/east-coast-fireball-1990-01-28.md
 members:
   reports: [rpt-1990-01-27-pennsylvania-fireball, rpt-1990-01-27-washington-virginia-fireball, rpt-1990-01-27-pilot-mountain,
-    rpt-1990-01-27-greensburg-landing-relay]
+    rpt-1990-01-27-greensburg-landing-relay,
+    rpt-1990-01-27-gainer-fireball-latrobe]
   documents: [doc-upi-1990-01-27-fiery-object-east, doc-sciencefrontiers-1990-05-trio-of-strange-meteors, doc-winstonsalemjournal-1990-01-29-in-the-dark,
-    doc-patriotnews-1990-01-28-fireball, doc-si-1991-young-kecksburg-incident]
-  people: [person:john-french-buhl, person:robert-d-barry, group:east-coast-1990-fireball-callers]
-  analyses: [ana-french-1990-fireball-bolide, ana-corliss-1990-fireball-direction-changes, ana-young-1991-barry-landing-relay]
+    doc-patriotnews-1990-01-28-fireball, doc-si-1991-young-kecksburg-incident,
+    doc-morningcall-1990-01-29-meteors-brightness, doc-postgazette-1990-01-29-fireball-streaks-through-night-sky, doc-upi-1990-01-29-ball-of-fire-whizzes-across-east-coast-sky, doc-upi-1990-01-29-fiery-object-in-sky-baffles-experts]
+  people: [person:john-french-buhl, person:robert-d-barry, group:east-coast-1990-fireball-callers,
+    person:stan-gordon, person:robert-gribble, person:dick-adams-spacecom, person:gary-becker-allentown, person:michael-gainer-stvincent]
+  analyses: [ana-french-1990-fireball-bolide, ana-corliss-1990-fireball-direction-changes, ana-young-1991-barry-landing-relay,
+    ana-spacecom-1990-fireball-not-reentry, ana-gordon-1990-fireball-bolide, ana-becker-1990-fireball-did-not-land-nearby]
 timeline:
   - when: Sat 27 January 1990, about 7 p.m. EST
     start: '1990-01-27'
@@ -41,6 +45,11 @@ timeline:
     start: '1990-01-29'
     what: The Winston-Salem Journal carries the pilot's account.
     sources: [{ref: doc-winstonsalemjournal-1990-01-29-in-the-dark, strength: secondary_only}]
+  - when: 29 January 1990 (Monday papers)
+    start: '1990-01-29'
+    what: Staff and UPI stories carry Space Command's statement that no tracked object re-entered, astronomers favouring a meteor, and callers who thought it had landed near them.
+    records: [ana-spacecom-1990-fireball-not-reentry, ana-gordon-1990-fireball-bolide, ana-becker-1990-fireball-did-not-land-nearby]
+    sources: [{ref: doc-upi-1990-01-29-ball-of-fire-whizzes-across-east-coast-sky, strength: verified_primary}, {ref: doc-postgazette-1990-01-29-fireball-streaks-through-night-sky, strength: verified_primary}]
   - when: May 1990
     start: 1990-05
     what: Science Frontiers lists the light among three strange meteors.
@@ -70,10 +79,23 @@ conflicts:
   - {value: 'Crossed fast toward the south', refs: [doc-upi-1990-01-27-fiery-object-east]}
   - {value: 'Changed direction (a Slippery Rock caller; a pilot over Pilot Mountain)', refs: [doc-upi-1990-01-27-fiery-object-east, doc-sciencefrontiers-1990-05-trio-of-strange-meteors]}
   related_analyses: [ana-french-1990-fireball-bolide, ana-corliss-1990-fireball-direction-changes]
+- id: cf-ecf-end
+  record: evt-east-coast-fireball-1990-01-28
+  field: description
+  description: Where the object ended.
+  status: open
+  candidates:
+    - value: ended very high in the sky and fizzled out (an astronomer who saw it)
+      refs:
+        - doc-postgazette-1990-01-29-fireball-streaks-through-night-sky
+    - value: came down and hit the ground in the callers' own areas (calls to the National UFO Reporting Center)
+      refs:
+        - doc-postgazette-1990-01-29-fireball-streaks-through-night-sky
+  next_step: A trajectory from timed sightings; none found.
 open_questions:
 - id: oq-ecf-trajectory
-  question: What was the path? No trajectory, photograph, meteorite recovery or re-entry check was found. A catalogue of satellite
-    and rocket re-entries for 28 January 1990 about 00:10 UTC would test the other main kind of slow bright light.
+  question: What was the path? No trajectory, photograph or meteorite recovery was found. U.S. Space Command told the press that
+    no tracked object re-entered at the time; the catalogue itself was not checked.
 - id: oq-ecf-broadcast
   question: Does a recording of the ET Monitor programme survive, and was anything ever said about the landing call afterwards?
 claims_ledger:
@@ -94,5 +116,5 @@ narrative_drift:
   refs: [doc-upi-1990-01-27-fiery-object-east, doc-si-1991-young-kecksburg-incident]
 record_meta:
   created: '2026-12-06'
-  updated: '2026-12-08'
+  updated: '2026-12-10'
   created_by: xenograph (claude)

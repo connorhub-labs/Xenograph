@@ -19,7 +19,7 @@ The event was filed in this archive as a stub because a questioner at the June 2
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 69 | 55 verified, 6 secondary_only, 3 located, 2 sought, 2 known_unlocated, 1 verified_ocr |
+| Documents | 73 | 59 verified, 6 secondary_only, 3 located, 2 sought, 2 known_unlocated, 1 verified_ocr |
 | People | 28 | 25 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 17 different authors |
 | Links | 0 |  |
@@ -139,3 +139,7 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 - Social-media posts and statements printed in full by the outlet that received them recorded as their own documents, separate from the stories quoting them.
 - Analyses attributed to anonymous groups of officials, distinct from the newsrooms that carried them.
 - Time-zone slips (local vs UTC end dates; a wrong GMT conversion) recorded as conflicts resolved by the NOTAM.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Four printed-edition items were read on page images: El Paso Times of 15 February (`doc-usatoday-2026-02-15-behind-the-el-paso-shutdown`, `doc-usatoday-2026-02-15-cbp-may-have-downed-a-balloon`) and 14 February (`doc-usatoday-2026-02-14-faa-airspace-closed-because-of-laser-firing`), and the Houston Chronicle of 12 February (`doc-ap-2026-02-12-el-paso-airspace-closure-houston-chronicle`). They agree with the accounts already on file and add no new object or sighting. Continuation pages were not saved.

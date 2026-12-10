@@ -8,7 +8,7 @@ Reports say what was reported. The base's statements, the Security Forces' own j
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 38 | 32 verified, 3 verified_ocr, 3 located |
+| Documents | 41 | 35 verified, 3 verified_ocr, 3 located |
 | People | 14 | 8 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
 | Analyses | 12 | 9 different authors |
 | Links | 0 |  |
