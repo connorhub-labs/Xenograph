@@ -80,12 +80,14 @@ OG_IMAGE = "/assets/og-image.png"     # 1200 x 630, drawn on every build by site
 OGI = _load_module("xenograph_og_image", os.path.join(HERE, "make_og_image.py"))
 # Countries and places for browsing and search filters (a navigation aid read from region/title; never data).
 PL = _load_module("xenograph_places", os.path.join(HERE, "places.py"))
+# Browse pages: years, countries and the Project Blue Book hub (mixed into Site; see site/browse.py).
+BR = _load_module("xenograph_browse", os.path.join(HERE, "browse.py"))
 
 # Top-level navigation: (label, path, path prefixes that count as being in the section).
-# The Blue Book entry points at the Project Blue Book collection page until a dedicated hub exists.
+# The Blue Book entry points at the Blue Book hub (/blue-book/, site/browse.py).
 BLUEBOOK_COL = "col-project-blue-book"
-NAV = [("Cases", "/events/", ("/events/", "/stubs/", "/categories/")),
-       ("Blue Book", "/collections/project-blue-book/", ("/collections/project-blue-book/",)),
+NAV = [("Cases", "/events/", ("/events/", "/stubs/", "/categories/", "/years/", "/countries/")),
+       ("Blue Book", "/blue-book/", ("/blue-book/", "/collections/project-blue-book/")),
        ("Government files", "/government/", ("/government/", "/proceedings/", "/collections/")),
        ("Topics", "/topics/", ("/topics/", "/claims/")),
        ("Method", "/about/", ("/about/",))]
@@ -329,7 +331,10 @@ def jsonld(obj):
             + "</script>")
 
 
-class Site:
+BR.bind(globals())
+
+
+class Site(BR.BrowsePages):
     def __init__(self, out, base_url, repo_url, release, data_root):
         self.out = out
         self.base = base_url.rstrip("/")
@@ -773,7 +778,7 @@ class Site:
         if not part:
             return avail_badge(st)
         return (f'{badge(AVAIL_LABEL.get(st, st) + ", in part", "warn")} '
-                f'<span class="small muted">Read: {E(part)}</span>')
+                f'<span class="small muted">Read: {E(no_model(part))}</span>')
 
     def md(self, text, md_relpath):
         """Render repository markdown: raw HTML escaped, backticked record IDs linked, relative links -> GitHub."""
@@ -1112,7 +1117,8 @@ class Site:
 <p>Our data: <a href="{CC_BY}">CC BY 4.0</a>. Code: <a href="{E(self.gh_blob('LICENSE'))}">Apache-2.0</a>. Source material keeps its own rights; the archive holds pointers and short quotations only.</p>
 </div>
 <nav class="foot-col foot-nav" aria-label="Browse"><p class="foot-h">Browse</p><ul>
-<li><a href="/events/">Cases</a></li><li><a href="/collections/project-blue-book/">Project Blue Book</a></li>
+<li><a href="/events/">Cases</a></li><li><a href="/years/">Year by year</a></li><li><a href="/countries/">Countries</a></li>
+<li><a href="/blue-book/">Project Blue Book</a></li>
 <li><a href="/government/">Government files</a></li><li><a href="/topics/">Topics</a></li><li><a href="/claims/">Claims</a></li>
 <li><a href="/media/">Books and media</a></li><li><a href="/search/">Search</a></li><li><a href="/about/">Method</a></li>
 </ul></nav>
@@ -1297,7 +1303,7 @@ class Site:
         n_reports = len(self.recs["report"])
         n_docs = len(self.recs["document"])
         bb = self.by_id.get(BLUEBOOK_COL, (None, None))[1]
-        bb_href = self.rec_url(BLUEBOOK_COL) if bb else "/collections/"
+        bb_href = "/blue-book/"
         bb_n = len((bb or {}).get("members", {}).get("reports") or []) if bb else 0
         bb_n = bb_n or sum(1 for r in self.recs["report"] if r.get("source") == "bluebook")
         body = f"""<section class="hero">
@@ -1315,13 +1321,13 @@ class Site:
 </section>
 <section class="entry-cards" aria-label="Ways in">
 <a class="entry" href="#popular"><strong>Famous cases</strong><span>Roswell, Socorro, Rendlesham and the other best-known cases, each compiled from every source found.</span></a>
-<a class="entry" href="{bb_href}"><strong>Project Blue Book, year by year</strong><span>The US Air Force's case files, {bb_n:,} case entries, with the Air Force's evaluation where the files give one.</span></a>
+<a class="entry" href="{bb_href}"><strong>Project Blue Book, year by year</strong><span>The US Air Force's case files, 1947 to 1969: {bb_n:,} entries so far, each with the Air Force's own evaluation, file number and microfilm roll.</span></a>
 <a class="entry" href="/government/"><strong>Government files</strong><span>{plural(len(self.collections), "file release")} and archives, and the hearings and briefings where officials answered.</span></a>
 </section>
 {popular_html}
 <section id="events" class="block" aria-labelledby="events-h">
 <h2 id="events-h">Browse by decade</h2>
-<p class="intro">Witness reports and full cases in each decade. Also browse <a href="/events/#by-country">by country</a> or <a href="/events/#a-z">A to Z</a>.</p>
+<p class="intro">Witness reports and full cases in each decade, each opening its year-by-year list. Also browse <a href="/countries/">by country</a> or <a href="/events/#a-z">A to Z</a>.</p>
 <ul class="tiles-light decade-tiles">{decades}</ul>
 <p class="kinds"><span class="muted">By kind of case:</span></p><ul class="inline-links">{cats}</ul>
 </section>
@@ -1397,7 +1403,8 @@ class Site:
             bits.append(plural(k, "full case"))
             if ks and not with_reports:
                 bits.append(plural(ks, "short entry"))
-            out.append(f'<li><a class="tile" href="/events/decades/{d}/"><strong>{d}</strong>'
+            href = f"/years/#y{d}" if with_reports else f"/events/decades/{d}/"    # home: the decade's year list
+            out.append(f'<li><a class="tile" href="{href}"><strong>{d}</strong>'
                        f'<span>{E(", ".join(bits))}</span></a></li>')
         return "".join(out)
 
@@ -1410,10 +1417,10 @@ class Site:
                         f'<a href="{self.rec_url(e["id"])}">{E(t)}</a>{stub}</li>')
         return '<ul class="plain-list compact">' + "".join(rows) + "</ul>"
 
-    def browse_page(self, path, eyebrow, title, lead, evs, crumbs):
+    def browse_page(self, path, eyebrow, title, lead, evs, crumbs, pre=""):
         full = [e for e in evs if not self.is_stub(e)]
         stubs = [e for e in evs if self.is_stub(e)]
-        body = (f'<p class="eyebrow">{E(eyebrow)}</p><h1>{E(title)}</h1><p class="lead">{E(lead)}</p>'
+        body = (f'<p class="eyebrow">{E(eyebrow)}</p><h1>{E(title)}</h1><p class="lead">{E(lead)}</p>{pre}'
                 f'<section class="block" id="compiled" aria-labelledby="compiled-h"><h2 id="compiled-h">Full cases ({len(full)})</h2>'
                 + (f'<ul class="event-list">{"".join(self.event_card(e) for e in full)}</ul>' if full
                    else '<p class="muted">No full cases yet.</p>') + "</section>"
@@ -1440,9 +1447,9 @@ class Site:
         for e in stubs:
             per_cs.update(self.ev_countries[e["id"]])
         countries = sorted(set(per_c) | set(per_cs), key=lambda c: (c in PL.GROUPS, -per_c[c], -per_cs[c], c))
-        c_items = "".join(f'<li><a class="tile" href="/events/countries/{self.country_slug[c]}/"><strong>{E(c)}</strong>'
-                          f'<span>{E(plural(per_c[c], "full case") + (", " + plural(per_cs[c], "short entry") if per_cs[c] else ""))}</span></a></li>'
-                          for c in countries)
+        _cr, _ce, c_order = self.country_sets()
+        c_items = "".join(self.country_tile(c) for c in c_order if c not in PL.GROUPS)
+        c_items += "".join(self.country_tile(c) for c in c_order if c in PL.GROUPS)
         unplaced = [e for e in full if not self.ev_countries[e["id"]]]
         # A-Z of compiled events
         az = defaultdict(list)
@@ -1462,9 +1469,10 @@ class Site:
 <li><a href="/proceedings/">Hearings &amp; briefings</a></li></ul></nav>
 <section class="block" id="by-decade" aria-labelledby="by-decade-h"><h2 id="by-decade-h">By decade</h2>
 <ul class="tiles-light">{self.decade_tiles()}</ul>
+<p><a href="/years/">Year by year</a>: every witness report of each year, from every source.</p>
 <details class="fold"><summary>Full cases, decade by decade</summary>{"".join(dec_sections)}</details></section>
 <section class="block" id="by-country" aria-labelledby="by-country-h"><h2 id="by-country-h">By country</h2>
-<p class="muted small">Read from each case's stated region (or its title). A case in several countries is listed under each. Seas, space missions and Antarctica have their own groups.</p>
+<p class="muted small">Read from each case's stated region (or its title) and each report's place as written. A case in several countries is listed under each. Seas, space missions and Antarctica have their own groups.</p>
 <ul class="tiles-light">{c_items}</ul>
 {f'<p class="small muted">Place not given for {plural(len(unplaced), "full case")}: ' + ", ".join(f'<a href="{self.rec_url(e["id"])}">{E(TITLE_MONTH.sub("", e.get("title") or e["id"]))}</a>' for e in unplaced) + ".</p>" if unplaced else ""}
 </section>
@@ -1484,7 +1492,7 @@ class Site:
             evs = fd.get(d, []) + sd.get(d, [])
             self.browse_page(f"/events/decades/{d}/", "Cases by decade", f"Cases of the {d}",
                              f"{plural(len(fd.get(d, [])), 'full case')} and {plural(len(sd.get(d, [])), 'short entry')} dated to the {d}, in date order.",
-                             evs, [("Home", "/"), ("Cases", "/events/"), (d, None)])
+                             evs, [("Home", "/"), ("Cases", "/events/"), (d, None)], pre=self.decade_years_html(d))
         for c in countries:
             evs = [e for e in full + stubs if c in self.ev_countries[e["id"]]]
             what = "at sea" if c == PL.SEA else "in space" if c == PL.SPACE else f"in {c}"
@@ -1492,7 +1500,9 @@ class Site:
                              f"{plural(per_c[c], 'full case')} and {plural(per_cs[c], 'short entry')} {what}, in date order. "
                              f"Places are read from each case's stated region or title.",
                              sorted(evs, key=lambda e: (self.period_key(e), e["id"])),
-                             [("Home", "/"), ("Cases", "/events/"), ("By country", "/events/#by-country"), (c, None)])
+                             [("Home", "/"), ("Cases", "/events/"), ("Countries", "/countries/"), (c, None)],
+                             pre=f'<p class="btn-row"><a class="btn" href="/countries/{self.country_slug[c]}/">'
+                                 f'Every witness report {E(what)}, year by year</a></p>')
 
     # ------------------------------------------------------------------ categories
     def build_categories(self):
@@ -2342,13 +2352,25 @@ class Site:
         meta = [E(COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))), E(self.publisher_name(col))]
         if p.get("start"):
             meta.insert(0, f'<span class="when">{E(fmt_range(p.get("start"), p.get("end")))}</span>')
+        # reader terms: how big the body of files is, which years, and what the archive holds from it
         chips = []
-        if s["files"] is not None:
-            chips.append(f'<span class="chip">{plural(s["files"], "file")}</span>')
-        chips += [f'<span class="chip">{plural(s["releases"], "release")}</span>',
-                  f'<span class="chip">{plural(s["documents"], "document")} recorded</span>',
-                  f'<span class="chip">{plural(s["events"], "case")} covered</span>',
-                  f'<span class="chip">{plural(s["analyses"], "explanation")}</span>']
+        if col["id"] == BLUEBOOK_COL:
+            tot = self.bb_official()[0]["total"]
+            chips.append(f'<span class="chip">{tot["reported"]:,} cases (Air Force count)</span>')
+        elif s["files"] is not None:
+            chips.append(f'<span class="chip">{plural(s["files"], "file")}'
+                         + (f' in {plural(s["releases"], "release")}' if s["releases"] > 1 else "") + "</span>")
+        cov = col.get("coverage") or {}
+        yrs = year_span([cov.get("incidents_from"), cov.get("incidents_to")]) if cov.get("incidents_from") else ""
+        if yrs:
+            chips.append(f'<span class="chip">incidents {E(yrs)}</span>')
+        nrep = self.col_report_count(col["id"])
+        if nrep:
+            chips.append(f'<span class="chip">{plural(nrep, "witness report")} in the archive</span>')
+        if s["events"]:
+            chips.append(f'<span class="chip">{plural(s["events"], "case")} drawn from it</span>')
+        if s["documents"]:
+            chips.append(f'<span class="chip chip-quiet">{plural(s["documents"], "document")} recorded</span>')
         return f"""<li class="card event-card col-card">
 <p class="event-meta">{DOT.join(meta)}</p>
 <h3><a href="{self.rec_url(col['id'])}">{E(col.get('title') or col['id'])}</a></h3>
@@ -2386,6 +2408,12 @@ class Site:
                 summary_html = self.md(m.group(1).strip(), narr)
         if not summary_html:
             summary_html = f"<p>{E(col.get('summary') or '')}</p>"
+        if col["id"] == BLUEBOOK_COL:
+            # coverage computed from the records on every build (a sentence typed in the summary goes stale)
+            _d, yrs = self.bb_official()
+            n_cases = sum(self.bb_year_stats(y)["cases"] for y in yrs)
+            summary_html += (f'<p class="bb-cov">In the archive now: {n_cases:,} case entries, '
+                             + E(self.bb_coverage_text()) + '. <a href="/blue-book/">Browse them year by year</a>.</p>')
         eyebrow = ["Collection", COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))]
         if p.get("start"):
             eyebrow.append(fmt_range(p.get("start"), p.get("end")))
@@ -2519,6 +2547,19 @@ class Site:
         other = []
         for grp, lbl in (("reports", "Witness reports"), ("people", "People")):
             ids = [x for x in mem.get(grp) or [] if x in self.by_id]
+            if grp == "reports" and len(ids) > self.LIST_CAP:
+                # thousands of reports: one tile per year, opening that year's table (every report listed there)
+                self.rep_index()
+                yc = Counter(self.rep_by_id[x]["bb_year"] or self.rep_by_id[x]["y"] for x in ids if x in self.rep_by_id)
+                bb = col["id"] == BLUEBOOK_COL
+                tiles = "".join(f'<li><a class="tile tile-sm" href="/{"blue-book" if bb else "years"}/{y}/"><strong>{y}</strong>'
+                                f'<span>{plural(n, "report")}</span></a></li>' for y, n in sorted((k, v) for k, v in yc.items() if k))
+                if yc.get(None):
+                    tiles += f'<li><span class="tile tile-sm"><strong>No date</strong><span>{plural(yc[None], "report")}</span></span></li>'
+                other.append(f'<h3>{lbl} ({len(ids):,}), by year</h3><p class="intro">Each year opens a table of every '
+                             f'report of that year{" in the Blue Book files" if bb else ""}.</p>'
+                             f'<ul class="tiles-light tiles-years">{tiles}</ul>')
+                continue
             if ids:
                 other.append(f'<h3>{lbl} ({len(ids):,})</h3><ul class="plain-list">'
                              + self.capped_lis([f"<li>{self.rec_link(x)}</li>" for x in ids]) + "</ul>")
@@ -3098,6 +3139,12 @@ class Site:
                      ("About", ", ".join(self.rec_link(x, n=80) for x in list(dict.fromkeys(r.get("about") or []))[:6]))] + facts
             if r.get("evaluation_as_written"):
                 facts.insert(0, ("Their words", f'<q>{E(r["evaluation_as_written"])}</q>'))
+            # an evaluation of one witness report: the report's page is the case page, linked first
+            about_reps = [x for x in dict.fromkeys(r.get("about") or []) if self.by_id.get(x, ("",))[0] == "report"]
+            if len(about_reps) == 1:
+                lbl = "Open the case page" if self.is_bluebook_case(about_reps[0]) else "Open the witness report"
+                extra.append(f'<p class="btn-row"><a class="btn" href="{self.rec_url(about_reps[0])}">{lbl}: '
+                             f'{E(self.short_title(about_reps[0], 70))}</a></p>')
             if r.get("method"):
                 facts.append(("Method", E(r["method"])))
             if r.get("limitations"):
@@ -3450,7 +3497,7 @@ class Site:
         self.seo.build_verification()
         self.write("/favicon.svg", FAVICON)
         os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
-        for fn in ("site.css", "search.js"):
+        for fn in ("site.css", "search.js", "browse.js"):
             shutil.copyfile(os.path.join(HERE, fn), os.path.join(self.out, "assets", fn))
         domain = re.sub(r"^https?://", "", self.base).split("/")[0]
         OGI.draw(os.path.join(self.out, *OG_IMAGE.strip("/").split("/")), domain)
@@ -3476,6 +3523,9 @@ class Site:
         self.write("/" + MARKER, "Generated by site/build_site.py; this folder is cleared on every build.\n")
         self.build_home()
         self.build_events_index()
+        self.build_years()
+        self.build_countries()
+        self.build_bluebook()
         self.build_government()
         self.build_about()
         self.build_data_page()
@@ -3497,7 +3547,10 @@ class Site:
         self.build_media()
         for rid, (t, _r) in sorted(self.by_id.items()):
             if t not in ("event", "collection", "claim", "topic"):
-                self.build_record(rid)
+                if self.is_bluebook_case(rid):
+                    self.build_bluebook_case(rid)
+                else:
+                    self.build_record(rid)
         self.build_records_index()
         self.seo.build_api()
         self.build_404()

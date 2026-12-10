@@ -127,5 +127,95 @@ def countries(pl):
     return list(dict.fromkeys(c for c, _p in pl))
 
 
+# ---- witness reports: the place as the source wrote it ("Asbury Park, N.J.", "Lins, SP", "Arnheim, Holland")
+# US state abbreviations as Blue Book's typed listing writes them, matched only as the last comma-separated part of
+# the place (so "Del Rio" or "La Mesa" is never read as a state on its own).
+US_ABBR = {
+    "ala": "Alabama", "alas": "Alaska", "ak": "Alaska", "ariz": "Arizona", "az": "Arizona", "ark": "Arkansas",
+    "calif": "California", "cal": "California", "ca": "California", "colo": "Colorado", "co": "Colorado",
+    "conn": "Connecticut", "ct": "Connecticut", "del": "Delaware", "de": "Delaware", "fla": "Florida", "fl": "Florida",
+    "ga": "Georgia", "ida": "Idaho", "id": "Idaho", "ill": "Illinois", "il": "Illinois", "ind": "Indiana",
+    "in": "Indiana", "ia": "Iowa", "kan": "Kansas", "kans": "Kansas", "ks": "Kansas", "ky": "Kentucky",
+    "la": "Louisiana", "me": "Maine", "md": "Maryland", "mass": "Massachusetts", "ma": "Massachusetts",
+    "mich": "Michigan", "mi": "Michigan", "minn": "Minnesota", "mn": "Minnesota", "miss": "Mississippi",
+    "ms": "Mississippi", "mo": "Missouri", "mont": "Montana", "mt": "Montana", "neb": "Nebraska", "nebr": "Nebraska",
+    "ne": "Nebraska", "nev": "Nevada", "nv": "Nevada", "nh": "New Hampshire", "nj": "New Jersey", "nm": "New Mexico",
+    "nmex": "New Mexico", "ny": "New York", "nc": "North Carolina", "nd": "North Dakota", "ndak": "North Dakota",
+    "oh": "Ohio", "okla": "Oklahoma", "ok": "Oklahoma", "ore": "Oregon", "oreg": "Oregon", "or": "Oregon",
+    "pa": "Pennsylvania", "penn": "Pennsylvania", "penna": "Pennsylvania", "ri": "Rhode Island",
+    "sc": "South Carolina", "sd": "South Dakota", "sdak": "South Dakota", "tenn": "Tennessee", "tn": "Tennessee",
+    "tex": "Texas", "tx": "Texas", "ut": "Utah", "vt": "Vermont", "va": "Virginia", "wash": "Washington",
+    "wa": "Washington", "wva": "West Virginia", "westva": "West Virginia", "wv": "West Virginia",
+    "wis": "Wisconsin", "wisc": "Wisconsin", "wi": "Wisconsin", "wyo": "Wyoming", "wy": "Wyoming",
+    "dc": "District of Columbia", "hi": "Hawaii", "th": "Hawaii", "njersey": "New Jersey",
+}
+# Brazilian state codes, read only for reports from the Brazilian national archive's files (source: brazil),
+# where the place is written "Lins, SP".
+BR_STATES = {"AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", "PA", "PB", "PR", "PE",
+             "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"}
+# Countries and places that occur in report locations but not in event regions (report places only, so the events
+# browse pages are unchanged). Historic names map to today's country only where the place is unambiguous.
+REPORT_ALIASES = {
+    "Holland": ("Netherlands", None), "Netherlands": ("Netherlands", None), "Labrador": ("Canada", "Newfoundland"),
+    "Crete": ("Greece", None), "Turkey": ("Turkey", None), "Paraguay": ("Paraguay", None),
+    "Azores": ("Portugal", None), "Portugal": ("Portugal", None), "Bermuda": ("Bermuda", None),
+    "Panama": ("Panama", None), "Canal Zone": ("Panama", None), "South Korea": ("South Korea", None),
+    "Korea": ("Korea", None), "Philippines": ("Philippines", None), "Philippine Islands": ("Philippines", None),
+    "Okinawa": ("Japan", None), "Greenland": ("Greenland", None), "Iceland": ("Iceland", None),
+    "Libya": ("Libya", None), "Lybia": ("Libya", None), "Mozambique": ("Mozambique", None), "Tripoli": ("Libya", None), "Egypt": ("Egypt", None), "Israel": ("Israel", None),
+    "Cuba": ("Cuba", None), "Venezuela": ("Venezuela", None), "Colombia": ("Colombia", None),
+    "Austria": ("Austria", None), "Switzerland": ("Switzerland", None), "Poland": ("Poland", None),
+    "Thailand": ("Thailand", None), "Vietnam": ("Vietnam", None), "Formosa": ("Taiwan", None),
+    "Taiwan": ("Taiwan", None), "Ethiopia": ("Ethiopia", None), "Kuwait": ("Kuwait", None),
+    "Pakistan": ("Pakistan", None), "Indonesia": ("Indonesia", None), "Algeria": ("Algeria", None),
+    "Tunisia": ("Tunisia", None), "Ireland": ("Ireland", None), "Luxembourg": ("Luxembourg", None),
+    "Dominican Republic": ("Dominican Republic", None), "Haiti": ("Haiti", None), "Jamaica": ("Jamaica", None),
+    "Bahamas": ("Bahamas", None), "Nicaragua": ("Nicaragua", None), "Guatemala": ("Guatemala", None),
+    "Honduras": ("Honduras", None), "Costa Rica": ("Costa Rica", None), "Ecuador": ("Ecuador", None),
+    "Bolivia": ("Bolivia", None), "Uruguay": ("Uruguay", None), "Nigeria": ("Nigeria", None),
+    "Kenya": ("Kenya", None), "Nairobi": ("Kenya", None), "Lebanon": ("Lebanon", None), "Jordan": ("Jordan", None),
+    "Singapore": ("Singapore", None), "Malaya": ("Malaysia", None), "Burma": ("Myanmar", None),
+    "Ceylon": ("Sri Lanka", None), "Nepal": ("Nepal", None), "Cyprus": ("Cyprus", None), "Malta": ("Malta", None),
+    "Gibraltar": ("Gibraltar", None), "Romania": ("Romania", None), "Bulgaria": ("Bulgaria", None),
+    "Newfoundland": ("Canada", "Newfoundland"), "Saudi Arabia": ("Saudi Arabia", None),
+    "Dhahran": ("Saudi Arabia", None), "Tokyo": ("Japan", None), "Germany": ("Germany", None),
+    "England": ("United Kingdom", "England"), "Scotland": ("United Kingdom", "Scotland"),
+    "Wake Island": (US, "Wake Island"), "Wake, Island": (US, "Wake Island"), "Midway": (US, "Midway"),
+    "Hawaiian Islands": (US, "Hawaii"), "Honolulu": (US, "Hawaii"), "Caribbean": (SEA, None),
+    "Carribean": (SEA, None), "Gulf of Mexico": (SEA, None), "Atlantic Ocean": (SEA, None),
+    "Pacific Ocean": (SEA, None), "Antartic": (ANTARCTICA, None), "Antartica": (ANTARCTICA, None),
+}
+_RGAZ = sorted(list(dict(GAZ).items()) + list(REPORT_ALIASES.items()), key=lambda kv: -len(kv[0]))
+
+
+def report_places(loc, source=None):
+    """[(country, place-or-None)] for a witness report's place as written, or [] when it names no known place.
+    Reads the gazetteer (as for events) plus report-only names, a US state abbreviation as the last part of the
+    place ("Fruita, Colo."), and, for the Brazilian archive's reports, a Brazilian state code ("Lins, SP"). Nothing is
+    inferred from anything but the words of the place."""
+    s = _fold(loc or "").strip()
+    if not s:
+        return []
+    last = re.split(r",", s)[-1].strip() if "," in s else ""
+    if last:
+        if source == "brazil" and re.sub(r"[^A-Z]", "", last) in BR_STATES and len(last.strip(" .()")) <= 3:
+            return [("Brazil", None)]
+        key = re.sub(r"[\s.]", "", last).lower()
+        if key in US_ABBR and len(last) <= 9 and source != "brazil":
+            return [(US, US_ABBR[key])]
+    found = []
+    for name, val in _RGAZ:
+        pat = r"(?<![\w-])" + re.escape(name) + (r"" if name.endswith(("-", ".")) else r"(?![\w])")
+        for m in re.finditer(pat, s):
+            found.append((m.start(), val))
+            s = s[:m.start()] + " " * len(m.group(0)) + s[m.end():]
+    found.sort(key=lambda x: x[0])
+    out = []
+    for _i, val in found:
+        if val not in out:
+            out.append(val)
+    return [v for v in out if not (v[1] is None and any(o[0] == v[0] and o[1] for o in out))]
+
+
 def slugify(name):
     return re.sub(r"[^a-z0-9]+", "-", _fold(name).lower()).strip("-")
