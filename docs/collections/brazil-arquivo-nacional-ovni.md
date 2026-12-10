@@ -8,10 +8,10 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 254 | 122 verified_ocr, 111 verified, 21 located |
+| Documents | 377 | 245 verified_ocr, 111 verified, 21 located |
 | Events | 15 | 10 stubs, 5 compiled |
-| Analyses | 25 | 21 different authors |
-| Reports | 126 |  |
+| Analyses | 48 | 37 different authors |
+| Reports | 318 |  |
 | People | 10 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
