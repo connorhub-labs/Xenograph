@@ -8,10 +8,10 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 626 | 381 verified_ocr, 224 verified, 21 located |
+| Documents | 699 | 382 verified_ocr, 296 verified, 21 located |
 | Events | 15 | 10 stubs, 5 compiled |
 | Analyses | 62 | 48 different authors |
-| Reports | 604 |  |
+| Reports | 672 |  |
 | People | 10 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
@@ -268,6 +268,22 @@ Assessments quoted in the dossiers are attributed analyses beside the reports: a
 | 612-618 | A research group's report on sightings around Pelotas and Piratini (612) and forms of mid to late 2001, including one with airline-crew sightings near São Luís (613). |
 
 Official wording on the forms themselves is rare. Two cases have an attributed analysis from it: a handwritten note on the Porecatu form of 20 November 2000 saying a UNESP weather balloon was confirmed (588), where the same form records a primary radar plot; and a receiving sergeant's remark on the observer's state (579). A third analysis is a press-quoted preliminary opinion that a photographed object appeared to be a condensation trail (490). The 1991 Papuda accounts (491) and the May 1986 retelling (493) have no new report because the occurrences are already recorded. Radar is mentioned in 495, 568 (airport staff reported no radar sighting), 588 and 603. Source mix of this range: official (forms, a dispatch, the Anápolis report, the Cachimbo letters), UFO-research (group bulletins, a study group's report, letters), press (cuttings); skeptic: none apart from the official remarks.
+
+### 4f. Dossiers read: ARX.0.0.619-690 and 709 (2002-2012, with a 2000 summary)
+
+73 dossiers, 302 pages. The 72 dossiers 619-690 (146 pages) were read on the page images; 709 (156 pages) was read only in part, from its text layer. 68 light reports (observers: 37 civilian, 21 pilots, 5 military, 5 not stated), 73 documents. Nearly all are the Air Defence Command's "tráfego hotel" occurrence form, handwritten in the earlier years and often typed from about 2010. Handwriting in several 2002-2008 forms is largely illegible, so single values should be checked against the scan before they are relied on.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 619-637 | Forms of January 2002 to August 2003, many from Paraná and Rio Grande do Sul, one with four photographs mentioned (619); 634 relays other people's calls and records no sighting by the caller. |
+| 638 | A control centre's transcript of an airline crew's light near Curitiba on 7 August 2003; the controllers reported no radar target at that position. |
+| 639-653 | Forms of 2004-2006, including four observers and a radar object noted at Anápolis on 1 March 2004 (639) and a radar track (644). 645-647 are papers of 2004: the Air Defence Command's reply to a congressional request, with a summary of 19 May 1986; a fax on a file search; and a research group's request for access. |
+| 654-668 | Forms of late 2006 to April 2009, including airline crews and a Manaus tour guide who reported twice (661, 663). |
+| 669-676 | Forms of mid-2009 to March 2011: an F5M fighter pilot's radar contact near Anápolis (670), a dark V-shaped object seen by Manaus tower staff (675) and a white object over Londrina with 20 observers listed and filming (676). |
+| 677-690 | Forms of June 2011 to December 2012, mostly short; two note the plane's collision-warning display (677, 681), 681 with duplicate tracks on area radar. |
+| 709 | A COMDABRA statistical summary of 27 March 2000 covering 614 occurrences from 1954 to 1999. It says the cases had no scientific research and cannot be considered confirmed. Its entries are not repeated as reports. |
+
+No dossier in this range carries an official assessment of an individual sighting, so there are no new analyses. Radar is mentioned in 639, 644, 670, 677 and 681. Source mix of this range: official (forms, a transcript, a command reply, a statistical summary), UFO-research (one access request); press and skeptic: none.
 
 ## 5. Cases linked so far
 

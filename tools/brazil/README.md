@@ -14,7 +14,7 @@ Rules: AGENTS.md. Source datasheet: `data/sources/brazil.yaml`.
    adds them to the collection's members. It skips foreign cases and multi-place summaries, and never overwrites a file.
 4. `python build/tidy.py`, `python validate/validate.py` (0 errors), `python site/check_site.py`.
 
-Done so far: ARX.0.0.60-177, 178-182, 185-195, 197, 264-280 (183-184 are the Pará register, 196 has no scan, 245-263 are the 1986 night).
+Done so far: ARX.0.0.60-177, 178-182, 185-195, 197, 264-690, 709, of which 709 only in part (next: 710) (183-184 are the Pará register, 196 has no scan, 245-263 are the 1986 night).
 When one dossier holds several rows, give the extra rows a suffix on the code (`0280-2`) so report IDs stay unique.
 
 `generate_images.py <rows_dir>` takes the same 17 columns for rows read from the page images (`_pages.tsv` in the same
