@@ -9,10 +9,10 @@ Event record: `evt-bahia-brazil-1963-11`. Full account: [narrative](bahia-1963-n
 <!-- xenograph:counts evt-bahia-brazil-1963-11 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 2 | 0 Project Blue Book, 2 from other documents |
+| Reports | 3 | 1 Project Blue Book, 2 from other documents |
 | Documents | 8 | 6 verified, 2 secondary_only |
 | People | 3 | 3 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 4 | 4 different authors |
+| Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 2 open, 1 resolved_by_primary |
