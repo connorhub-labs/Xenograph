@@ -372,12 +372,53 @@ Arlington, Virginia, 23 August; and Washington, D.C., 7 September.
   read is recorded; places, days and evaluations that could not are marked as not legible. Entries read from this film
   are less secure than the rest.
 - **Coverage.** The Air Force's yearly count for 1956 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 670 reports and 14
-  unidentified. The 638 case entries are about 95% of 670.
+  unidentified. The 638 case entries are about 95% of 670, which leaves 32. The 670 equals the 1956 row of the Condon
+  Report's Table 1 (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2), which counts reports *received* each month
+  from Air Force bases and the public. That is a different unit from a dated case entry.
+- **File numbers, 3901 to 4579.** All 679 are accounted for on NARA's copy (PDF pp. 140-160; January 1957 opens with
+  4580 on p. 161).
+
+| What | Numbers | Case entries |
+|---|---|---|
+| Case entries with a plain number | 637 | 637 |
+| Not-case entries numbered one by one: 3940-3949, 3990-4000, 4039-4044 | 27 | 0 |
+| Blocks of "additional reported sightings (not cases)", one number a block | 15 | 0 |
+| 4038b (Honolulu, 5 March), the first not-case entry of March | suffix | 0 |
+| Cadillac, Michigan, July, no number and no day (p. 148) | none | 1 |
+| Total | 679 | 638 |
+
+  The not-case blocks are 4078, 4120, 4163, 4201, 4237, 4278, 4320, 4360, 4395, 4433, 4462, 4487, 4518, 4544 and 4579.
+  The margin numbers were checked by eye on the page images; the 1957 listing starts at 4580.
+- **Month by month.**
+
+| 1956 | Case entries | Official (received) | Official minus entries | Not-case entries |
+|---|---|---|---|---|
+| January | 39 | 43 | 4 | 10 |
+| February | 40 | 46 | 6 | 11 |
+| March | 38 | 44 | 6 | 7 |
+| April | 33 | 39 | 6 | 12 |
+| May | 41 | 46 | 5 | 6 |
+| June | 42 | 43 | 1 | 6 |
+| July | 73 | 72 | -1 | 15 |
+| August | 120 | 123 | 3 | 28 |
+| September | 71 | 71 | 0 | 24 |
+| October | 52 | 53 | 1 | 11 |
+| November | 55 | 56 | 1 | 17 |
+| December | 34 | 34 | 0 | 6 |
+| Year | 638 | 670 | 32 | 153 |
+
+- **Still unmatched.** June to December differ by one or three at most; 27 of the 32 fall in January to May. Adding the
+  not-case entries overshoots those months, and counting numbered evaluations or the "ten reports" style notes does not
+  reproduce them either. A late or early receipt date could move a report between months, which is an inference only.
+  No single missing entry can be named from the listing. See `oq-bb-1956-listing-vs-official-count`.
 - **Evaluations as written** (case entries): astronomical 208, aircraft 130, insufficient data 121, balloon 85,
   "Other (...)" 55, unidentified 11, two or more evaluations 6, other wording 2, none or not legible 20.
 - **Unidentified.** 11 entries are typed "unidentified" (`oq-bb-1956-unidentified-lists`). Ten of them are on the Gross
   list. The eleventh, Wheelus AB, Libya, 18 October, is struck through in NARA's copy with a handwritten "Other (...)"
-  above it. The Gross list also has file 4270, near Quartzsite, Arizona, whose evaluation cannot be read on the film.
+  above it. The Gross list also has file 4270, near Quartzsite, Arizona, whose evaluation cannot be read on the film (a
+  grey block about as long as the word "UNIDENTIFIED", which is an inference, not a reading). Berliner's list
+  (`doc-nicap-berliner-bluebook-unknowns-list`) gives the same 11 for 1956 as the Gross list. Listing and lists together
+  name 12; the other two of the official 14 were not found.
 - **File numbers.** 611 reports carry a Blue Book file number, from 3901 to 4578, on rolls 24-27
   (`doc-nara-t1206-roll-24` to `-27`): 9 were read in NARA's margin and agree with a count between two numbered cases on
   the Gross list, the rest rest on the margin reading alone and may be off by one entry. Not-case entries carry none.
