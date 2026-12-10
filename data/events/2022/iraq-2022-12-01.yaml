@@ -1,25 +1,122 @@
 id: evt-iraq-2022-12-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Iraq, 1 December 2022 (mission report)
+record_status: in_progress
+title: Iraq, 1 December 2022 (mission report and ten-second clip over Baghdad)
 category: uap
+region: Baghdad area, Iraq
+description: A U.S. Air Force mission report records one possible UAP or UAV flying west to east at 16:20 Z on 1
+  December 2022, near Baghdad. The release pairs it with a ten-second infrared clip. Skeptic posters placed the
+  view in Baghdad and argued for a small object. The report gives no size, shape, speed or altitude.
 period:
-  start:
-    as_written: 12/1/22
-    value: '2022-12-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d018
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one “possible UAP”
-  flying from west to east." Place: Iraq. Covered by 2 files in the Department of War''s 2026 PURSUE release. Not
-  compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2022-12-01T16:20Z
+  end: 2022-12-01T16:20Z
+write_up: docs/events/iraq-2022-12-01.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d018
   - doc-pursue-dow-uap-pr023
-members: {}
+members:
+  reports:
+    - rpt-2022-12-01-iraq-possible-uap
+  documents:
+    - doc-pursue-dow-uap-d018
+    - doc-pursue-dow-uap-pr023
+    - doc-pursue-catalog-2026
+    - doc-metabunk-2026-05-12-pr023-baghdad-thread
+  analyses:
+    - ana-iraq-2022-12-01-crew-possible-uav
+    - ana-dow-2026-iraq-december-2022-unresolved
+    - ana-west-2026-pr023-baghdad-geolocation
+    - ana-metabunk-2026-pr023-small-object
+timeline:
+  - when: 1 December 2022, 1206Z
+    start: '2022-12-01'
+    what: The mission takes off from OKAS.
+    records:
+      - rpt-2022-12-01-iraq-possible-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d018
+        strength: verified_ocr_or_transcription
+  - when: 1 December 2022, 1620Z
+    start: '2022-12-01'
+    what: One possible UAP or UAV is seen flying west to east; the plane does not follow it.
+    records:
+      - rpt-2022-12-01-iraq-possible-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d018
+        strength: verified_ocr_or_transcription
+  - when: 2 December 2022, 0723Z
+    start: '2022-12-02'
+    what: The plane lands at OKAS.
+    records:
+      - rpt-2022-12-01-iraq-possible-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d018
+        strength: verified_ocr_or_transcription
+  - when: 8 October 2025
+    start: '2025-10-08'
+    what: USCENTCOM declassifies the mission report.
+    records:
+      - doc-pursue-dow-uap-d018
+    sources:
+      - ref: doc-pursue-dow-uap-d018
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report and the clip.
+    records:
+      - ana-dow-2026-iraq-december-2022-unresolved
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: 12 May 2026
+    start: '2026-05-12'
+    what: Metabunk posters geolocate the clip to Baghdad and argue for a small object.
+    records:
+      - ana-west-2026-pr023-baghdad-geolocation
+      - ana-metabunk-2026-pr023-small-object
+    sources:
+      - ref: doc-metabunk-2026-05-12-pr023-baghdad-thread
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-iraq1222-identity
+    question: What was the object? No resolution report was found.
+    records:
+      - rpt-2022-12-01-iraq-possible-uap
+  - id: oq-iraq1222-size
+    question: How far was the object from the sensor, and so how large was it? The released material gives no range.
+    records:
+      - rpt-2022-12-01-iraq-possible-uap
+  - id: oq-iraq1222-footage
+    question: What does the clip show when viewed frame by frame, and is longer footage held?
+    records:
+      - rpt-2022-12-01-iraq-possible-uap
+claims_ledger:
+  - claim: One possible UAP or UAV flew west to east near Baghdad at 16:20 Z.
+    status_as_written: Official mission report, declassified 2025
+    refs:
+      - doc-pursue-dow-uap-d018
+  - claim: The object was no bigger than a brick or a bird.
+    status_as_written: Forum posters, from apparent size in the clip; not measured
+    refs:
+      - doc-metabunk-2026-05-12-pr023-baghdad-thread
+narrative_drift:
+  - topic: What it was called
+    earliest: One possible UAP/UAV (mission report, December 2022)
+    later: Unresolved UAP report (release, May 2026); a possible bird or other small object (forum, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d018
+      - doc-pursue-dow-uap-pr023
+      - doc-metabunk-2026-05-12-pr023-baghdad-thread
+  - topic: Place
+    earliest: IVO Baghdad, with a partly redacted grid (mission report)
+    later: Iraq (catalog); a point in Baghdad (forum geolocation)
+    refs:
+      - doc-pursue-dow-uap-d018
+      - doc-pursue-dow-uap-pr023
+      - doc-metabunk-2026-05-12-pr023-baghdad-thread
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

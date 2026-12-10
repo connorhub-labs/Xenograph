@@ -1,24 +1,149 @@
 id: evt-syria-2023-02-21
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Syria, 21 February 2023 (mission report)
+record_status: in_progress
+title: Syria, 21 February 2023 (three possible UAP and a possible balloon near Shaddadi)
 category: uap
+region: Near Shaddadi, north-eastern Syria
+description: A mission report from a two-plane F-15E patrol records three possible UAP at flight level 240 at 00:25
+  Z on 21 February 2023 and one possible balloon at flight level 210 at 01:35 Z, just after three minutes of radar
+  jamming. The release catalog describes only the balloon, and at 2,100 feet.
 period:
-  start:
-    as_written: 2/21/23
-    value: '2023-02-21'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d019
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one “possible balloon”
-  at approximately 2,100 feet." Place: Syria. Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2023-02-21T00:25Z
+  end: 2023-02-21T01:35Z
+write_up: docs/events/syria-2023-02-21.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d019
-members: {}
+members:
+  reports:
+    - rpt-2023-02-21-syria-three-possible-uap
+    - rpt-2023-02-21-syria-possible-balloon
+  documents:
+    - doc-pursue-dow-uap-d019
+    - doc-pursue-catalog-2026
+  analyses:
+    - ana-syria-2023-02-21-crew-uap-and-balloon
+    - ana-dow-2026-syria-february-2023-possible-balloon
+timeline:
+  - when: 20 February 2023, 2330Z
+    start: '2023-02-20'
+    what: Two F-15E planes take off from Muwaffaq Salti Air Base for a defensive patrol.
+    sources:
+      - ref: doc-pursue-dow-uap-d019
+        strength: verified_ocr_or_transcription
+  - when: 21 February 2023, 0021-0024Z
+    start: '2023-02-21'
+    what: Radar jamming near Shaddadi at flight level 270.
+    records:
+      - rpt-2023-02-21-syria-three-possible-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d019
+        strength: verified_ocr_or_transcription
+  - when: 21 February 2023, 0025Z
+    start: '2023-02-21'
+    what: Three possible UAP near Shaddadi at flight level 240.
+    records:
+      - rpt-2023-02-21-syria-three-possible-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d019
+        strength: verified_ocr_or_transcription
+  - when: 21 February 2023, 0135Z
+    start: '2023-02-21'
+    what: One possible balloon near Shaddadi at flight level 210.
+    records:
+      - rpt-2023-02-21-syria-possible-balloon
+    sources:
+      - ref: doc-pursue-dow-uap-d019
+        strength: verified_ocr_or_transcription
+  - when: 21 February 2023, 0425Z
+    start: '2023-02-21'
+    what: The flight lands at Muwaffaq Salti Air Base.
+    sources:
+      - ref: doc-pursue-dow-uap-d019
+        strength: verified_ocr_or_transcription
+  - when: 8 October 2025
+    start: '2025-10-08'
+    what: USCENTCOM declassifies the mission report.
+    records:
+      - doc-pursue-dow-uap-d019
+    sources:
+      - ref: doc-pursue-dow-uap-d019
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report with a catalog line about a possible balloon.
+    records:
+      - ana-dow-2026-syria-february-2023-possible-balloon
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+conflicts:
+  - id: cf-syria0223-altitude
+    record: rpt-2023-02-21-syria-possible-balloon
+    field: features.altitude
+    description: Height of the possible balloon.
+    status: open
+    candidates:
+      - value: FL210, about 21,000 ft (mission report, twice)
+        refs:
+          - doc-pursue-dow-uap-d019
+      - value: about 2,100 ft (release catalog)
+        refs:
+          - doc-pursue-catalog-2026
+    next_step: A corrected catalog entry or an AARO case page. The two figures differ by a factor of ten.
+  - id: cf-syria0223-count
+    record: rpt-2023-02-21-syria-three-possible-uap
+    field: features.object_count
+    description: How many objects the first entry records.
+    status: open
+    candidates:
+      - value: three possible UAP
+        refs:
+          - doc-pursue-dow-uap-d019
+      - value: two white objects significant in infrared
+        refs:
+          - doc-pursue-dow-uap-d019
+    next_step: The video product made for the entry, which was not released.
+open_questions:
+  - id: oq-syria0223-videos
+    question: What do the video products made for the two entries show? Neither was released.
+    records:
+      - rpt-2023-02-21-syria-three-possible-uap
+      - rpt-2023-02-21-syria-possible-balloon
+  - id: oq-syria0223-balloon
+    question: Was the 01:35 Z balloon one of the three objects logged at 00:25 Z?
+    records:
+      - rpt-2023-02-21-syria-three-possible-uap
+      - rpt-2023-02-21-syria-possible-balloon
+  - id: oq-syria0223-jamming
+    question: Did the jamming a minute before the first sighting bear on what the crew saw or on their sensors?
+      The report gives the jamming a theory of its own and does not link the two.
+    records:
+      - rpt-2023-02-21-syria-three-possible-uap
+claims_ledger:
+  - claim: Three possible UAP flew near Shaddadi at flight level 240 with no radar return.
+    status_as_written: Official mission report, declassified 2025
+    refs:
+      - doc-pursue-dow-uap-d019
+  - claim: One possible balloon was seen at about 2,100 feet.
+    status_as_written: Release catalog; the mission report it describes says flight level 210
+    refs:
+      - doc-pursue-catalog-2026
+      - doc-pursue-dow-uap-d019
+narrative_drift:
+  - topic: What the file reports
+    earliest: Three possible UAP at 00:25 Z and one possible balloon at 01:35 Z (mission report)
+    later: One possible balloon (release catalog, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d019
+      - doc-pursue-catalog-2026
+  - topic: Height
+    earliest: FL210 (mission report)
+    later: About 2,100 feet (release catalog)
+    refs:
+      - doc-pursue-dow-uap-d019
+      - doc-pursue-catalog-2026
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

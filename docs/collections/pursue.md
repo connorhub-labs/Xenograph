@@ -105,7 +105,7 @@ Catalog count; by type: 59 PDF, 15 video, 1 audio; largest agencies: Department 
 - 37 AAWSAP research papers that the DIA had released under FOIA years before; the new copies restore some withheld details (ClearanceJobs, citing CBS). (`doc-clearancejobs-2026-09-22-release-6`)
 - EarthSky reported a 14 September waiver letting personnel under nondisclosure agreements talk to the PURSUE office. (`doc-earthsky-2026-09-20-release-6`)
 
-- **Records listed (files and documents about the release):** 75 (66 located, 6 verified, 3 verified_ocr)
+- **Records listed (files and documents about the release):** 75 (65 located, 7 verified, 3 verified_ocr)
 - **Events with files in this release (5):** `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-colorado-lle-2023-10`, `evt-colorado-lle-2024-01`, `evt-east-china-sea-2023`
 - **Coverage:** `doc-earthsky-2026-09-20-release-6`, `doc-clearancejobs-2026-09-22-release-6`
 - **Where sources disagree:** `cf-pursue-r06-count`
@@ -303,7 +303,6 @@ One per incident with a specific place and date, in date order; each needs compi
 - Syria, 9 November 2023 (mission report) (`evt-syria-2023-11-09`)
 - East China Sea, 2024 (unresolved UAP report) (`evt-east-china-sea-2024`)
 - Greece, 2024 (unresolved UAP report) (`evt-greece-2024`)
-- Gulf of Oman, 2024 (unresolved UAP report) (`evt-gulf-of-oman-2024`)
 - South China Sea, 2024 (unresolved UAP report) (`evt-south-china-sea-2024`)
 - Law-enforcement report, Colorado, January 2024 (`evt-colorado-lle-2024-01`)
 - Mediterranean Sea, 25 January 2024 (mission report) (`evt-mediterranean-sea-2024-01-25`)
