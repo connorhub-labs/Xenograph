@@ -200,6 +200,23 @@ These 118 dossiers (304 PDF pages) were read through their OCR text layers, with
 
 Where the dossiers quote an assessment (a police list of possibilities, a Navy remark on the photographs, a ministry source, an Army intelligence informe that excluded an aircraft, a press presumption), it is an attributed analysis next to the report and not a finding about it. Radar appears in the Brasília air-traffic control entry of December 1978 (0176), where radar was used and the dossier records no effective contact. Source mix of this range: official (police, Air Zone and intelligence forwarding papers), press (cuttings), UFO-research (the 1975 symposium compilation, a size-estimation manual); skeptic: none in these dossiers.
 
+### 4b. Dossiers read: ARX.0.0.178-182, 185-195, 197 and 264-280 (1974-1989)
+
+These 34 dossiers (306 PDF pages) were read through their OCR text layers, with unclear and handwritten pages checked on the page image. Dossiers 183 and 184 (the Pará register) and 196 (no scan on the file server, HTTP 404) are not in this range; 245-263 were read as part of the 1986 night. Same method and privacy rules as 4a: one light report per distinct occurrence in Brazil, names left out. Records: 96 reports, 15 analyses (attributed quotations from the dossiers), 34 documents.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 178, 191, 195 | Rio Grande do Norte press cuttings of December 1978 and 1979 (Acari, Macaíba, a rural area near the launch centre), with a regional command's covering letters; a ground-damage story near Anápolis (July 1979) and a "disco voador" cutting from the São José do Rio Preto area are kept as press items. The same Acari and Macaíba stories sit in two dossiers; one report each. |
+| 179, 180 | A 41-page photography manual by a civilian research group (179) and an exchange of 1978-79 between the air attaché in Washington and a US encyclopedia author, with the Air Force's typed questionnaire answers and a list of civilian research groups (180). No sightings; the answers say reports rose after July 1978. |
+| 181, 182 | A V COMAR letter with an amateur-radio log extract and a Porto Alegre cutting (a car followed on 15 Oct 1978); an IV COMAR investigation report on two stacked disc-like parts seen by a boy and a police sergeant, with the date in conflict inside the dossier (3 July 1978 in the report, 16-17 September in the interview and drawing). |
+| 185-190 | Papers on the Gama (DF) night of 20 June 1978 (guard statements, the Sixth COMAR report of 17 Oct 1978, CINDACTA covering letter), an airline crew's light on 6 Dec 1978, another crew's light on 8 Sep 1978, a Paracatu-area light on 23 Aug 1978 and the Broa reservoir (SP) case of Oct 1978. |
+| 192-194 | Two magazine analyses of the Wellington-Blenheim (New Zealand) film of 31 Dec 1978: foreign, so no report; and a 1979 letter on an object seen over Brasília. |
+| 197 | The covering letter of 14 Feb 1979 sending the I COMAR register (130 records, 159 sheets) and an index of 1969-76 papers. Not a sighting. |
+| 264-279 | 1987-89 questionnaires and reports on the standard form: Nova Viçosa, Guarulhos (with the observer's remark about radar), two pilots' lights on 3 Oct 1988, Brasília and Salvador (March-April 1989), a Campinas-area pilot's round light (30 May 1989), a Uruguayan radar query (foreign), and a reprinted summary of the 1977 Pará cases (271). 267, 268 and 279 are the 1989 Minister's Aviso, its forwarding and the air-traffic directive already listed above. |
+| 280 | The UFO-magazine anthology of Air Force documents: the 1969 SIOANI doctrine (pp. 4-17), bulletin presentations and 69 case summaries from the 1968-69 bulletins (pp. 24-53, mostly São Paulo interior), and 1984 replies about the unit's history. The cases overlap the witness files read under 12-59. |
+
+Assessments quoted in these dossiers (a regional command's remark that it made no investigation, a civilian group's size estimates, a police doubt that appears in a cutting) are attributed analyses beside the reports. Radar appears in the Guarulhos form (1987), in the 1989 Campinas-area letter (unknown radar targets) and in the Gama papers (Air Defence radars registered nothing, in partly legible text). Source mix of this range: official (regional command and CINDACTA papers, standard forms), press (Natal and Porto Alegre cuttings), UFO-research (the 179 manual, the 193 magazine analysis, the 280 anthology); skeptic: none in these dossiers.
+
 ## 5. Cases linked so far
 
 - `evt-barra-da-tijuca-1952-05-07`: ARX.0.0.1-2.
