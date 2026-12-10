@@ -63,7 +63,7 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
 - **Records listed (files and documents about the release):** 64 (60 located, 3 verified, 1 verified_ocr)
-- **Events with files in this release (18):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-pantex-2015-09-01`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-kazakhstan-2022`
+- **Events with files in this release (19):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-pantex-2015-09-01`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-iran-2020-11-02`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
 

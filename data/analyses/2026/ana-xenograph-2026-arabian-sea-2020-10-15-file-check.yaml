@@ -1,0 +1,49 @@
+id: ana-xenograph-2026-arabian-sea-2020-10-15-file-check
+record_type: analysis
+kind: data_quality
+title: 'Xenograph 2026: the D044 form disagrees with itself on motion and place'
+about:
+- rpt-2020-10-15-arabian-sea-range-fouler
+- doc-pursue-dow-uap-d044
+author:
+  type: organization
+  name: Xenograph
+responds_to:
+- ana-uapanalysis-2026-arabian-sea-2020-10-15
+response_stance:
+  ana-uapanalysis-2026-arabian-sea-2020-10-15: partly_agrees
+date: '2026'
+method: Read the page image; computed the geometry and the grid square.
+evidence_docs:
+- doc-pursue-dow-uap-d044
+- doc-uapanalysis-2026-arabian-sea-2020-10-15
+points:
+- claim: The direction/speed box (261/30) and the narrative (319 degrees, 20 mph) give different motion for the same contact.
+  evidence:
+  - ref: doc-pursue-dow-uap-d044
+    verification: verified
+  bearing: complicates
+- claim: Grid 40Q BD lies off the coast of Oman in the Arabian Sea (computed), which fits the catalog place and not the
+    narrative's Gulf of Aden; the file title also says Gulf of Aden in the catalog.
+  evidence:
+  - ref: doc-pursue-dow-uap-d044
+    verification: verified
+  bearing: complicates
+- claim: Slant range 4.06 NM at 50 degrees down gives a drop of about 18,900 ft, nearly the stated 19,073 ft; the range
+    reaches close to the sea surface (computed). The form does not say whether it was measured to the object.
+  evidence:
+  - ref: doc-pursue-dow-uap-d044
+    verification: verified
+  bearing: complicates
+- claim: The 31.9-degree reading on the independent page is not on the form, which reads 319.
+  evidence:
+  - ref: doc-uapanalysis-2026-arabian-sea-2020-10-15
+    verification: verified
+  - ref: doc-pursue-dow-uap-d044
+    verification: verified
+  bearing: neutral
+limitations: No video was viewed; platform motion is not published.
+verification: verified
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude)
