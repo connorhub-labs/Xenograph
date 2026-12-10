@@ -584,11 +584,17 @@ The project's last year. Blue Book was closed in December 1969.
   `doc-usaf-bb-case-listing-1966-1969`, plus three on NARA's copy only): 144 case entries and 19 "additional reported
   sightings (not cases)". In all, 163 light reports and 142 evaluation analyses.
 - **Coverage.** The Air Force's yearly count for 1969 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 146 reports and 1
-  unidentified. The 144 case entries are about 99% of 146 (`oq-bb-1969-listing-vs-official-count`).
+  unidentified. The 144 case entries are about 99% of 146; the other 2 are not accounted for
+  (`oq-bb-1969-listing-vs-official-count`). The Condon Report's monthly table does not reach 1969, so no month-by-month
+  official figure is compared. Entries by month: January 20, February 23, March 12, April 10, May 10, June 10, July 11,
+  August 21, September 8, October 13, November 4, December 2.
+- **Number run.** Margin numbers 12594 to 12750 (157): 145 beside case entries (one entry carries two, 12729 and 12730),
+  8 bracketing additional reported sightings, and 4 (12745 to 12748) on none of the listing pages read. NARA's August page
+  also has a handwritten 12716A for weather maps, which is not a case.
 - **Evaluations as written** (case entries): astronomical 35, aircraft 26, "Other (...)" 23, insufficient data 23,
   balloon 22, two or more evaluations 6, satellite 6, unidentified 1, none 2. Many are worded "probable" or "possible".
-- **Unidentified.** One entry: Crittenden, Virginia, 17 January (file 12607). The Gross list used as a cross-check for
-  other years has no 1969 rows.
+- **Unidentified.** One entry: Crittenden, Virginia, 17 January (file 12607), which matches the official 1. The Gross
+  list used as a cross-check has the same file as its only 1969 case (spelled "Crittendon").
 - **File numbers.** 142 reports carry a Blue Book file number and roll pointer, from 12594 to 12750, on rolls 82-84.
   All rest on the margin reading alone (these may be off by one entry); the roll table's first and last places for rolls
   83 and 84 agree with the entries numbered there. NARA's January page is very faint, so its numbers were read on a
