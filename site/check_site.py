@@ -3,7 +3,7 @@
 
 Checks:
   * every internal link (href/src, including #fragments) resolves to a generated file / element id
-  * every HTML page has the "For AI agents" box, the llms.txt alternate link, a meta description
+  * every HTML page has the "For developers and AI agents" links (footer), the llms.txt alternate link, a meta description
     and the AI-agent comment at the top of <body>
   * every HTML page has a canonical link and an og:url on the base URL (--base-url), and the two agree; no
     in-page link (<a>, <img>, <form>...) points at the base URL, so a copy served elsewhere still works
@@ -221,7 +221,7 @@ def check(out, site):
 
     for rel, p in sorted(pages.items()):
         if not p.ai_box:
-            errors.append(f"{rel}: no 'For AI agents' box")
+            errors.append(f"{rel}: no 'For developers and AI agents' links (data-ai-box, in the footer)")
         if not p.llms_alt:
             errors.append(f"{rel}: no <link rel=alternate type=text/plain href=/llms.txt>")
         if not p.meta_desc:
@@ -400,6 +400,12 @@ def check(out, site):
 
     # privacy
     private ={r["id"]: r for r in site.recs["person"] if r.get("public") is not True or r.get("minor")}
+    priv_hrefs = {site.rec_url(pid) for pid in private}
+    links_to = {}                      # href -> [(page, link text)], built once (not once per private person)
+    for prel, p in pages.items():
+        for h, txt in p.anchors:
+            if h in priv_hrefs:
+                links_to.setdefault(h, []).append((prel, txt))
     for pid, r in private.items():
         bad = NAME_FIELDS & set(r)
         if bad:
@@ -411,10 +417,11 @@ def check(out, site):
         elif pages[rel].h1 != " ".join(label.split()):
             errors.append(f"{rel}: heading is {pages[rel].h1!r}, expected the label {label!r}")
         href = site.rec_url(pid)
-        for prel, p in pages.items():
-            for h, txt in p.anchors:
-                if h == href and txt not in (pid, f"{pid} {' '.join(label.split())}"):
-                    errors.append(f"{prel}: link to {pid} reads {txt!r} (expected its ID / label)")
+        lab = " ".join(label.split())
+        for prel, txt in links_to.get(href, []):
+            if txt not in (pid, lab, f"{pid} {lab}") and not (
+                    txt.endswith("…") and lab.startswith(txt[:-1].rstrip())):
+                errors.append(f"{prel}: link to {pid} reads {txt!r} (expected its label)")
     errors += check_internal_notes(out, site)
     return errors
 

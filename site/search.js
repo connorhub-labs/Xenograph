@@ -1,12 +1,15 @@
 /* The Xenograph: search box, search page, mobile menu and table-of-contents highlight.
    Search runs in the browser on the static Pagefind index (/pagefind/), built with the site; no server.
-   A full record ID typed in any search box goes straight to the record (/data/ids.json). */
+   A full record ID typed in any search box still goes straight to the record (/data/ids.json), silently: results
+   never show record IDs. Each result reads: type in words, title, date and place, a snippet that is not the title,
+   and the official verdict badge where the record is an official evaluation (Pagefind meta set by build_site.py:
+   type, date, place, verdict, snippet, year, source). */
 (function () {
   "use strict";
   var doc = document;
   doc.documentElement.classList.add("js");
 
-  var HUB = { "Event": 1, "Topic": 1, "Claim": 1, "Collection": 1, "Hearing or briefing": 1 };
+  var HUB = { "Full case": 1, "Short entry": 1, "Topic": 1, "Claim": 1, "File collection": 1, "Hearing or briefing": 1 };
   var ID_LIKE =/^[a-z]+[-:][a-z0-9:._-]*$/i;
   var pfPromise = null, idsPromise = null;
 
@@ -53,26 +56,44 @@
   function debounce(fn, ms) {
     var t; return function () { var a = arguments, s = this; clearTimeout(t); t = setTimeout(function () { fn.apply(s, a); }, ms); };
   }
-  function resultItem(href, type, title, sub, excerptHtml) {
+  function plain(h) { var d = doc.createElement("div"); d.innerHTML = h || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
+  function squash(s) { return (s || "").toLowerCase().replace(/[^a-z0-9]+/g, ""); }
+  /* the snippet under a result: the matched excerpt unless it only repeats the title, else the page's summary */
+  function snippetHtml(d) {
+    var ex = d.excerpt || "", title = (d.meta && d.meta.title) || "";
+    var t = squash(title), e = squash(plain(ex));
+    var hasMark = ex.indexOf("<mark>") >= 0;
+    var startsWithTitle = !e || (t && (e.indexOf(t) === 0 || t.indexOf(e) === 0));
+    if (hasMark && !startsWithTitle) return ex;
+    var sn = d.meta && d.meta.snippet;
+    if (sn && squash(sn) !== t) { var x = el("span"); x.textContent = sn; return x.innerHTML; }
+    return hasMark && e.length > t.length + 30 ? ex : "";
+  }
+  function resultItem(href, type, title, sub, excerptHtml, verdict) {
     var li = el("li", "result");
     var a = el("a", "result-link"); a.href = href;
     var top = el("span", "result-top");
-    top.appendChild(el("span", "badge badge-type", type || "Page"));
-    if (sub) top.appendChild(el("span", "result-sub", sub));
+    top.appendChild(el("span", "result-type", type || "Page"));
+    if (verdict) top.appendChild(el("span", "badge badge-verdict badge-sm", verdict));
     a.appendChild(top);
     a.appendChild(el("span", "result-title", title));
+    if (sub) a.appendChild(el("span", "result-sub", sub));
     if (excerptHtml) { var p = el("span", "result-excerpt"); p.innerHTML = excerptHtml; a.appendChild(p); }
     li.appendChild(a);
     return li;
   }
+  function fromData(d) {
+    return resultItem(d.url, d.meta.type, d.meta.title, subLine(d.meta), snippetHtml(d), d.meta.verdict);
+  }
   function subLine(m) {
     var bits = [];
-    if (m.rid) bits.push(m.rid);
-    if (m.year) bits.push(m.year);
-    if (m.place) bits.push(m.place);
+    if (m.date) bits.push(m.date); else if (m.year) bits.push(m.year);
+    if (m.place && m.place !== m.title) bits.push(m.place);
     if (m.source) bits.push(m.source);
     return bits.join(" · ");
   }
+  /* an ID typed by hand: one silent "go to" row (title and type only, never the ID itself) */
+  function idItem(map, k, label) { return resultItem(map[k][0], label || map[k][2], map[k][1], "", ""); }
 
   /* ---------------------------------------------------------------- header and home search boxes */
   function setupBox(form) {
@@ -104,11 +125,9 @@
             pop.textContent = "";
             var ul = el("ul", "pop-list");
             ul.setAttribute("aria-label", "Search suggestions");
-            if (hit) ul.appendChild(resultItem(map[hit][0], "Go to record", map[hit][1], hit + " · " + map[hit][2]));
-            pre.forEach(function (k) { if (k !== hit) ul.appendChild(resultItem(map[k][0], map[k][2], map[k][1], k)); });
-            data.forEach(function (d) {
-              ul.appendChild(resultItem(d.url, d.meta.type, d.meta.title, subLine(d.meta), d.excerpt));
-            });
+            if (hit) ul.appendChild(idItem(map, hit, "Go to"));
+            pre.forEach(function (k) { if (k !== hit) ul.appendChild(idItem(map, k)); });
+            data.forEach(function (d) { ul.appendChild(fromData(d)); });
             if (!pf) ul.appendChild(el("li", "pop-note", "The search index is not available on this copy of the site."));
             else if (!data.length && !hit && !pre.length) ul.appendChild(el("li", "pop-note", "No matches."));
             pop.appendChild(ul);
@@ -152,7 +171,8 @@
     var params = new URLSearchParams(location.search);
     input.value = params.get("q") || "";
     var fold = filters.querySelector("details");
-    if (fold && window.matchMedia && matchMedia("(max-width: 960px)").matches) fold.open = false;
+    var filterN = filters.querySelector("[data-filter-n]");
+    if (fold && window.matchMedia && matchMedia("(min-width: 961px)").matches) fold.open = true;
     params.getAll("type").forEach(function (t) {
       var c = filters.querySelector('input[name="type"][value="' + CSS.escape(t) + '"]'); if (c) c.checked = true;
     });
@@ -213,7 +233,7 @@
             batch.push(d);
           });
           if (batch.length < need && state.shown < state.list.length) return take();
-          batch.forEach(function (d) { results.appendChild(resultItem(d.url, d.meta.type, d.meta.title, subLine(d.meta), d.excerpt)); });
+          batch.forEach(function (d) { results.appendChild(fromData(d)); });
           more.hidden = state.shown >= state.list.length;
           if (!results.children.length) status.textContent = "No results in that year range.";
         });
@@ -224,8 +244,10 @@
       var q = norm(input.value), r = readFilters(), my = ++state.seq;
       syncUrl(q, r);
       results.textContent = ""; more.hidden = true;
-      var hasFilter = Object.keys(r.filters).length > 0;
-      if (!q && !hasFilter) { status.textContent = "Type a word, a name, a place or a record ID, or choose a filter."; countLabels(null); return; }
+      var nf = Object.keys(r.filters).length;
+      var hasFilter = nf > 0;
+      if (filterN) filterN.textContent = nf ? "(" + nf + " on)" : "";
+      if (!q && !hasFilter) { status.textContent = "Type a case, a place, a year or a name, or choose a filter."; countLabels(null); return; }
       status.textContent = "Searching…";
       Promise.all([ids(), pagefind()]).then(function (x) {
         var map = x[0], pf = x[1];
@@ -240,12 +262,12 @@
           var n = res.results.length;
           status.textContent = n + " result" + (n === 1 ? "" : "s") + (q ? " for “" + q + "”" : "") +
             ((r.from || r.to) ? " (year range applied as results load)" : "");
-          if (hit) results.appendChild(resultItem(map[hit][0], "Go to record", map[hit][1], hit + " · " + map[hit][2]));
-          prefixIds(map, q, 5).forEach(function (k) { if (k !== hit) results.appendChild(resultItem(map[k][0], map[k][2], map[k][1], k)); });
+          if (hit) results.appendChild(idItem(map, hit, "Go to"));
+          prefixIds(map, q, 5).forEach(function (k) { if (k !== hit) results.appendChild(idItem(map, k)); });
           showMore();
         });
       }).catch(function () {
-        status.textContent = "The search index could not be loaded. Browse events or every record instead.";
+        status.textContent = "The search index could not be loaded. Browse the cases or every record instead.";
       });
     }, 120);
     input.addEventListener("input", run);
@@ -297,9 +319,44 @@
     Object.keys(links).forEach(function (id) { var s = doc.getElementById(id); if (s) io.observe(s); });
   }
 
+  /* ---------------------------------------------------------------- 404: search the words in the address */
+  function setupNotFound() {
+    var box = doc.querySelector("[data-notfound]");
+    if (!box) return;
+    var list = box.querySelector("[data-nf-results]"), status = box.querySelector("[data-nf-status]");
+    var path = decodeURIComponent(location.pathname || "").replace(/\/(index\.html)?$/, "");
+    var seg = path.split("/").filter(Boolean);
+    var last = seg[seg.length - 1] || "";
+    ids().then(function (map) {
+      /* a known record ID or page slug at the wrong address: go there */
+      var k = exactId(map, last) || exactId(map, "evt-" + last) || exactId(map, "col-" + last) ||
+              exactId(map, "clm-" + last) || exactId(map, "top-" + last);
+      if (k && map[k][0] !== location.pathname) { location.replace(map[k][0]); return; }
+      var q = last.replace(/^(evt|col|clm|top|doc|ana|ctx|lnk|rpt|records?)[-:]/i, "").replace(/\.html?$/i, "")
+        .replace(/[-_:.]+/g, " ").replace(/\s+/g, " ").trim();
+      var input = doc.getElementById("nf-q"); if (input) input.value = q;
+      if (!q) { status.textContent = "Search the archive, or start from the home page."; return; }
+      pagefind().then(function (pf) {
+        return pf.search(q).then(function (res) {
+          if (!res.results.length) {
+            /* fall back to the longest word alone */
+            var w = q.split(" ").sort(function (a, b) { return b.length - a.length; })[0];
+            return w && w !== q ? pf.search(w) : res;
+          }
+          return res;
+        }).then(function (res) {
+          return Promise.all(res.results.slice(0, 8).map(function (x) { return x.data(); })).then(function (data) {
+            status.textContent = data.length ? "Pages that match “" + q + "”:" : "Nothing matches “" + q + "”.";
+            data.forEach(function (d) { list.appendChild(fromData(d)); });
+          });
+        });
+      }).catch(function () { status.textContent = "Search is not available on this copy of the site."; });
+    });
+  }
+
   function start() {
     doc.querySelectorAll("form.search-form").forEach(function (f) { if (f.id !== "page-form") setupBoxIfNotPage(f); });
-    setupPage(); setupMenu(); setupToc();
+    setupPage(); setupNotFound(); setupMenu(); setupToc();
   }
   function setupBoxIfNotPage(f) {
     if (f.classList.contains("search-page")) {
