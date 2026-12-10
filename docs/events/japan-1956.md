@@ -11,7 +11,7 @@ Full account: [narrative](japan-1956-narrative.md).
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 4 secondary_only, 2 verified_ocr, 1 verified, 1 known_unlocated |
+| Documents | 8 | 3 secondary_only, 2 verified_ocr, 1 verified, 1 known_unlocated, 1 located |
 | People | 6 | 5 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

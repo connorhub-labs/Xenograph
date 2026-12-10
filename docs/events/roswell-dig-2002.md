@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 - **Official / institutional:** the university's release, the museum's 2020 note, Doleman's synopsis (a reproduction). The final report was not read.
 - **Press:** Reuters, the Daily Lobo, KOAT, the Santa Fe New Mexican, VOA; the network's own release. The Albuquerque Journal stories were not read.
-- **UFO-research and proponent:** a volunteer's two accounts (Zukowski). Robert Durant's IUR article and the advisers' diaries were not read.
+- **UFO-research and proponent:** a volunteer's two accounts (Zukowski). Robert Durant's 2004 IUR book review and the advisers' diaries were not read.
 - **Skeptic:** Dave Thomas (2003, 2009); a blog review by an author who describes himself or herself as an archaeologist (2007).
 - **Academic:** none peer reviewed was found.
 
