@@ -132,6 +132,10 @@ def gloss(ev):
         if "MOON" in e:
             return "an astronomical source (the Moon)"
         return "an astronomical source (star, planet or similar)"
+    if "STROBE" in e and "JET" in e:
+        return "a strobe light on a jet plane"
+    if "HELICOPTER" in e:
+        return "a helicopter"
     if "BALLOON" in e:
         return "a balloon"
     if "AIRCRAFT" in e or e.startswith("A/C"):
@@ -232,7 +236,9 @@ def main():
         heading = f"{MONTH_NAMES[month - 1]} {year}"
         nara_only = r.get("reading") == "nara_only"
         # pages the clean scan lacks: the whole entry is read from NARA's copy of the listing
-        nara_list = r.get("reading") == "nara_listing"
+        nara_hand = r.get("reading") == "nara_handwritten"  # added by hand on NARA's copy, not typed in the clean scan
+        # (merged.tsv rows with reading nara_handwritten also need nara_page and file_no_final)
+        nara_list = r.get("reading") == "nara_listing" or nara_hand
         src = NARA_INDEX if nara_only or nara_list else LISTING
         flags = [x.strip() for x in (r.get("remark") or "").split(";")]
         bad_day, bad_loc, bad_ev = (f"illegible: {k}" in flags for k in ("day", "location", "evaluation"))
@@ -241,6 +247,8 @@ def main():
             pages = f"PDF p. {r['nara_page']}, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file {r['file_no']}"
         else:
             pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + f", entry {rowno}"
+        if nara_hand:
+            pages = f"PDF p. {r['nara_page']}, {heading} list, handwritten line at the foot of the case list"
         file_no = (r.get("file_no_final") or "").strip()
         basis = r.get("file_no_basis") or ""
         BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
@@ -304,7 +312,9 @@ def main():
                             + (r.get("nara_why") or "the Black Vault scan consulted has no pages for 20 July to 12 September 1956")
                             + "). The case file itself was not opened. "
                             + BASIS_NOTE.get(basis, "")
-                            if nara_list else
+                            if nara_list and not nara_hand else
+                            "Light record from a line added by hand to NARA's copy of Blue Book's case listing (index only); the Black Vault scan of the typed listing does not have it. The case file itself was not opened. "
+                            + BASIS_NOTE.get(basis, "") if nara_hand else
                             "Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
                             if nara_only else "Light record from Blue Book's own case listing (index only). The case file itself was not opened.")},
             "category": "not_stated",
@@ -358,6 +368,9 @@ def main():
                             "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
         if r["section"] == "not_case":
             details.append({"text": "Listed under additional reported sightings that Blue Book did not count as cases.",
+                            "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
+        if nara_hand:
+            details.append({"text": "The entry, including its evaluation, is written by hand on NARA's copy of the listing; the observer column is blacked out there.",
                             "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
         if details:
             report["details"] = details
