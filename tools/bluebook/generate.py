@@ -160,7 +160,7 @@ def kind_for(ev):
 
 def roll_for(file_no, rolls):
     try:
-        n = int(file_no)
+        n = int(str(file_no).rstrip("A"))
     except (TypeError, ValueError):
         return None
     hits = [r for r in rolls if int(r["file_first"]) <= n <= int(r["file_last"])]
@@ -240,12 +240,16 @@ def main():
         else:
             pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + f", entry {rowno}"
         file_no = (r.get("file_no_final") or "").strip()
+        hand = bool(r.get("handwritten"))  # a line written by hand on NARA's copy, not in the typed listing
+        if hand:
+            pages = f"PDF p. {r['nara_page']}, {heading} list, handwritten line" + (f" numbered {file_no}" if file_no else "") + (
+                " (additional reported sightings, not cases)" if r["section"] == "not_case" else "")
         basis = r.get("file_no_basis") or ""
         BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
                       "counted": "File number counted from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).",
                       "streak": "File number read in NARA's margin except the second digit, hidden by a mark on the film and supplied from the range of numbers on that page; not otherwise cross-checked.",
                       "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry."}
-        file_ok = bool(re.fullmatch(r"\d{1,5}", file_no))
+        file_ok = bool(re.fullmatch(r"\d{1,5}A?", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
         if named:
@@ -298,7 +302,10 @@ def main():
         report = {
             "id": rid, "record_type": "report", "source": "bluebook",
             "source_ref": {"document": src, "pages": pages, "also": [], "note":
-                           ("Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages for 20 July to 12 September 1956). The case file itself was not opened. "
+                           ("Light record from a line written by hand on NARA's copy of Blue Book's case listing; the typed listing consulted does not have it. The case file itself was not opened. "
+                            + BASIS_NOTE.get(basis, "")
+                            if hand else
+                            "Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages for 20 July to 12 September 1956). The case file itself was not opened. "
                             + BASIS_NOTE.get(basis, "")
                             if nara_list else
                             "Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
