@@ -29,3 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **UFO-research and proponent:** thin: Everitt (2026); the 1970s list is known second-hand. No NICAP, APRO or MUFON item was found.
 - **Skeptic:** Oberg (1978).
 - **Academic:** the University of Colorado chapter (1968).
+
+## Newspaper pages added (read on page images, December 2026)
+
+Four wire items of 3 October 1962 (`doc-upi-1962-10-03-schirra-voice-from-space-i-too-see-fireflies`, `doc-ap-1962-10-03-timetable-report-schirra-progress`, `doc-upi-1962-10-03-jubilant-in-space-trenton`, `doc-upi-1962-10-03-flight-expected-to-go-6-orbits`) report Schirra telling Glenn he too saw fireflies and give the explanation current that day, particles or frost from the capsule (`ana-wire-1962-ma-8-fireflies-frost-from-capsule`). None mentions the burst of light or the glowing layer. This updates the press line of the source mix, which had found no mention.

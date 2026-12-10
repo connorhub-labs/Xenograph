@@ -39,3 +39,7 @@ None. No identification of this light was proposed in anything read, so none is 
 ## Stubs created
 
 Three other reports in the Ohio papers' pages got stubs: `evt-slidell-louisiana-light-1973-10-08`, `evt-eaton-indiana-police-1973-10-09` and `evt-beckley-west-virginia-airport-1973-10-15`.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Press of 17 October 1973 is now read on page images: AP in the Hamilton Journal-News (`doc-ap-1973-10-17-gilligan-spots-strange-object`) and the Cincinnati Post (`doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk`). Both come from the governor's news conference: Monday night, driving from Ann Arbor on U.S. 23 with his wife, a vertical amber-coloured light above the cloud for 30 to 35 minutes. So the amber colour, the duration and the second witness are in the 1973 record and are not later additions, and the date conflict is settled for Monday 15 October (`cf-gilligan-date`). Where this differs from the text above, these records are the newer reading.

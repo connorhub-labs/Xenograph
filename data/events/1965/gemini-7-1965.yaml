@@ -24,6 +24,7 @@ members:
     - rpt-1965-12-04-gemini-7-bogey-and-particles
     - rpt-1965-12-04-gemini-7-burn-through-debris
     - rpt-1965-12-gemini-7-two-satellites
+    - rpt-1965-12-04-gemini-7-strap-at-window
   documents:
     - doc-pursue-nasa-uap-d003
     - doc-pursue-nasa-uap-d003a
@@ -36,6 +37,12 @@ members:
     - doc-hynek-vallee-1975-edge-of-reality
     - doc-steiger-1994-alien-efforts-space-programs
     - doc-nasa-1966-01-gemini-vii-mission-report
+    - doc-houstonpost-1965-12-05-gt7-plays-tag-2nd-stage-rocket
+    - doc-ap-1965-12-05-unidentified-objects-sighted-by-astronauts
+    - doc-upi-1965-12-06-bogeys-were-junk-tampa
+    - doc-ap-1965-12-06-gemini-7-fliers-going-strong
+    - doc-upi-1965-12-06-those-space-bogeys-remains-of-super-rocket
+    - doc-ap-1965-12-06-gemini-6-may-go-and-astronauts-chatter-star-ledger
   people:
     - person:frank-borman
     - person:james-a-lovell
@@ -44,6 +51,7 @@ members:
     - person:brian-dunning
     - person:j-allen-hynek
     - person:brad-steiger
+    - person:christopher-kraft
   analyses:
     - ana-dow-2026-gemini-7-catalog-description
     - ana-roach-1968-gemini-7-bogey-unexplained
@@ -51,6 +59,8 @@ members:
     - ana-oberg-1978-gemini-7-photo-retouched
     - ana-dunning-2010-gemini-7-frozen-propellant
     - ana-pursueufotracker-2026-gemini-7-booster-timing
+    - ana-upi-1965-gemini-7-titan-3c-debris
+    - ana-kraft-1965-gemini-7-uncut-metal-at-window
 timeline:
   - when: 4 Dec 1965, 2:30 p.m. EST
     start: 1965-12-04T14:30-05:00
@@ -138,6 +148,20 @@ timeline:
         strength: verified_primary
       - ref: doc-pursue-nasa-uap-d003a
         strength: located
+  - when: 5-6 December 1965
+    start: '1965-12-05'
+    what: Newspapers print the 'bogey' and strap exchanges; Kraft suggests uncut metal at the window; UPI sources point
+      to Titan 3C debris.
+    records:
+      - rpt-1965-12-04-gemini-7-strap-at-window
+      - ana-upi-1965-gemini-7-titan-3c-debris
+    sources:
+      - ref: doc-ap-1965-12-05-unidentified-objects-sighted-by-astronauts
+        strength: verified_primary
+      - ref: doc-houstonpost-1965-12-05-gt7-plays-tag-2nd-stage-rocket
+        strength: verified_primary
+      - ref: doc-upi-1965-12-06-those-space-bogeys-remains-of-super-rocket
+        strength: verified_primary
 conflicts:
   - id: cf-gem7-date
     record: rpt-1965-12-04-gemini-7-bogey-and-particles
@@ -149,6 +173,8 @@ conflicts:
         refs:
           - doc-oberg-1995-09-15-gemini-7-lessons-legends
           - doc-condon-1968-scientific-study-ufos
+          - doc-ap-1965-12-05-unidentified-objects-sighted-by-astronauts
+          - doc-houstonpost-1965-12-05-gt7-plays-tag-2nd-stage-rocket
       - value: 5 December 1965
         refs:
           - doc-pursue-nasa-uap-d003a
@@ -201,6 +227,9 @@ conflicts:
         refs:
           - doc-oberg-1995-09-15-gemini-7-lessons-legends
           - doc-dunning-2010-08-10-astronauts-and-aliens
+      - value: debris of a Titan 3C upper stage that broke up in orbit (unnamed sources, UPI, December 1965)
+        refs:
+          - doc-upi-1965-12-06-those-space-bogeys-remains-of-super-rocket
       - value: booster reading plausible but not conclusive
         refs:
           - doc-pursueufotracker-2026-borman-incident
@@ -209,6 +238,7 @@ conflicts:
       - ana-oberg-1995-gemini-7-booster-debris
       - ana-dunning-2010-gemini-7-frozen-propellant
       - ana-pursueufotracker-2026-gemini-7-booster-timing
+      - ana-upi-1965-gemini-7-titan-3c-debris
 open_questions:
   - id: oq-gem7-audio
     question: What do the released audio (D003A) and the original tape say, word for word and at what elapsed time? The
@@ -220,8 +250,8 @@ open_questions:
     question: Where are the 1994 letters from Borman and Lovell that Oberg reports, and did either crew member comment
       publicly on the reconstruction?
   - id: oq-gem7-press
-    question: 'How did the newspapers of 5-6 December 1965 report the replayed tape? Next places to look: Houston, New
-      York and wire-service papers.'
+    question: 'Houston, Philadelphia, Tampa and Newark papers of 5-6 December 1965 were read. Did the Titan 3C suggestion get an official
+      answer, and what did the page 1 parts of these stories say?'
   - id: oq-gem7-mission-report
     question: Does the Gemini VII mission report (MSC-G-R-66-1) mention the exchange?
 claims_ledger:
@@ -278,4 +308,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-10'

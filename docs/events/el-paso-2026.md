@@ -139,3 +139,7 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 - Social-media posts and statements printed in full by the outlet that received them recorded as their own documents, separate from the stories quoting them.
 - Analyses attributed to anonymous groups of officials, distinct from the newsrooms that carried them.
 - Time-zone slips (local vs UTC end dates; a wrong GMT conversion) recorded as conflicts resolved by the NOTAM.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Four printed-edition items were read on page images: El Paso Times of 15 February (`doc-usatoday-2026-02-15-behind-the-el-paso-shutdown`, `doc-usatoday-2026-02-15-cbp-may-have-downed-a-balloon`) and 14 February (`doc-usatoday-2026-02-14-faa-airspace-closed-because-of-laser-firing`), and the Houston Chronicle of 12 February (`doc-ap-2026-02-12-el-paso-airspace-closure-houston-chronicle`). They agree with the accounts already on file and add no new object or sighting. Continuation pages were not saved.

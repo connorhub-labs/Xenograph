@@ -27,3 +27,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## What is on record
 
 Three reports (the intercept, the released video, the pilots' radio talk as quoted), eight analyses, and conflicts on the Guard unit (`cf-lh23-unit`), the airspace (`cf-lh23-airspace`), the shape (`cf-lh23-shape`) and a bright spot in the clip (`cf-lh23-bright-spot`). Conflicts on detection time, shots and debris are kept in `evt-shootdowns-2023`.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Two newspaper pages were read on images: a Washington Post story in the Grand Rapids Press (`doc-washingtonpost-2023-02-15-f16-first-shot-missed-grand-rapids`) and the St. Ignace News continuation (`doc-stignacenews-2023-02-16-object-shot-down-over-lake-huron-slow-moving`). They repeat the official account and differ on when the object was first followed (`cf-lh-first-spotted`).

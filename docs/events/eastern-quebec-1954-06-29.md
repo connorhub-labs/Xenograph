@@ -54,3 +54,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - British papers of 1-7 July 1954 (Daily Express, Daily Telegraph, News Chronicle, Daily Mail, Daily Sketch, Bristol Evening Post) and U.S. wire stories of 30 June 1954; Canadian press.
 - James Howard, "The BOAC Labrador Sighting of 1954", *Flying Saucer Review*, vol. 27 no. 6 (1982); Leonard Cramp in *Flying Saucer Review* vol. 1 no. 1 (1955); Donald Menzel's skeptic treatment in *The World of Flying Saucers* (1963).
 - A forum post that collects citations (read only through a summary) and a researcher's letter on the Seven Islands position.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Original press of 1-2 July 1954 is now read on page images: the Bristol Evening Post interview (`doc-bristoleveningpost-1954-07-01-flying-object-as-big-as-block-of-flats`), Reuters in the Toledo Blade (`doc-reuters-1954-07-02-flying-objects-he-saw-defy-explanation-blade`) and AP with log extracts in the York Gazette and Daily (`doc-ap-1954-07-02-british-airliner-trailed-by-objects-york`). The log extracts agree with 0105-0123 GMT; Reuters gives about 9:30 p.m. (`cf-boac-1954-time`). The back-page continuation in Bristol was not saved. This reduces the press gap noted in the source mix.

@@ -46,3 +46,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **UFO-research and proponent:** thin: only the 2026 tracker essay was read; Hynek and Vallee's book and Steiger's article are known second-hand. No NICAP, APRO or MUFON item was found.
 - **Skeptic:** Oberg (1978, 1995), Dunning (2010).
 - **Academic:** the University of Colorado chapter (1968).
+
+## Newspaper pages added (read on page images, December 2026)
+
+Press of 5-6 December 1965 (`doc-houstonpost-1965-12-05-gt7-plays-tag-2nd-stage-rocket`, `doc-ap-1965-12-05-unidentified-objects-sighted-by-astronauts`, `doc-upi-1965-12-06-bogeys-were-junk-tampa`, `doc-ap-1965-12-06-gemini-7-fliers-going-strong`, `doc-upi-1965-12-06-those-space-bogeys-remains-of-super-rocket`, `doc-ap-1965-12-06-gemini-6-may-go-and-astronauts-chatter-star-ledger`) prints the radio exchanges and dates them to Saturday 4 December (`cf-gem7-date`). It adds a strap or paper-like piece at the right window (`rpt-1965-12-04-gemini-7-strap-at-window`), Kraft's suggestion of metal not cleanly cut (`ana-kraft-1965-gemini-7-uncut-metal-at-window`) and a United Press International account, from unnamed sources, linking the particles to Titan 3C debris, with the air defense catalogue showing no match (`ana-upi-1965-gemini-7-titan-3c-debris`). This replaces the earlier note that no contemporary press had been found.

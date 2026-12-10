@@ -90,3 +90,7 @@ Verified (images or clean text): the Blue Book file documents, `doc-apro-1960-03
 ### Newspaper leads not yet read
 
 Correio da Manha, O Jornal, O Globo, Ultima Hora, Diario da Noite and Jornal do Brasil (Rio), 21-28 February and 16-17 April 1958; Folha da Manha and Folha da Tarde (Sao Paulo), 25 February and 1 March 1958; O Cruzeiro, 8 March 1958. Brazil's Hemeroteca Digital is the place to look.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Four North American items of 26-28 February 1958 were read on page images: United Press in Boston (`doc-up-1958-02-26-flying-saucer-real-brazil-navy-says-boston`), Tulsa (`doc-up-1958-02-26-saucer-pictures-brazil-navy-office-tulsa`) and Miami Springs (`doc-up-1958-02-28-flying-saucer-seen-in-brazil-americas-daily`), and the Toronto Daily Star picture and caption (`doc-torontostar-1958-02-26-brazil-vouches-authenticity-of-saucer-picture`). They agree with the wire copy already on file; the longer versions give the minister's words with the reason that it could not be explained. None adds a new sighting.

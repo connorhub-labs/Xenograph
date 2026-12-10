@@ -43,3 +43,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## 4. Analyses
 
 The local group's sorting of the weekend calls (`ana-central-ohio-committee-1973-planets-and-prank-calls`), the Reynoldsburg police's attribution of their reports to C-130 cargo planes (`ana-reynoldsburg-police-1973-c130-holding-pattern`), an astronomy student's comments (`ana-moses-1973-planets-planes-and-people-look-up`), NICAP's Jack Acuff (`ana-acuff-1973-nicap-treat-as-scientific-problem`), the Wright-Patterson statement (`ana-wpafb-1973-no-investigation-without-imminent-danger`) and a 2013 journalist's cargo-plane question (`ana-lasker-2013-cargo-flights-question`). They point in different directions and are not ranked.
+
+## Newspaper pages added (read on page images, December 2026)
+
+Wire items of 17 October 1973 read on page images (`doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk`, `doc-upi-1973-10-17-silver-creatures-xenia`, `doc-ap-1973-10-17-woman-foiled-by-spacemen-xenia`) add the Xenia pranksters as caught on Tuesday night on the U.S. 35 bypass (`cf-ohio1973-silver-figures`) and fuller Greenfield police quotations. Southwestern Ohio reports from the same papers have their own stub, `evt-southwest-ohio-reports-1973-10`.

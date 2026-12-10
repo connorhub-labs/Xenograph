@@ -39,6 +39,8 @@ members:
     - doc-metabunk-2026-05-pr071-thread
     - doc-dailygrail-2026-05-shootdown-hype
     - doc-fox2detroit-2026-05-lake-huron-video
+    - doc-washingtonpost-2023-02-15-f16-first-shot-missed-grand-rapids
+    - doc-stignacenews-2023-02-16-object-shot-down-over-lake-huron-slow-moving
   people:
     - group:shootdowns-2023-lake-huron-aircrew
     - person:glen-vanherck
@@ -201,6 +203,22 @@ conflicts:
         refs:
           - doc-metabunk-2026-05-pr071-thread
           - doc-dvids-2026-05-22-pr071-description
+  - id: cf-lh-first-spotted
+    record: rpt-2023-02-12-lake-huron-object
+    field: observed.start
+    description: Where and when the object was first followed, and whether the Montana contact was the same object.
+    status: open
+    candidates:
+      - value: detected Sunday morning, 12 February (Defense Department statement)
+        refs:
+          - doc-dod-2023-02-12-statement-lake-huron
+      - value: first spotted 11 February about 70 miles north of the U.S. in Canadian airspace
+        refs:
+          - doc-stignacenews-2023-02-16-object-shot-down-over-lake-huron-slow-moving
+      - value: tracked over Canada and then Montana on Saturday, trail lost until Sunday (unnamed official)
+        refs:
+          - doc-washingtonpost-2023-02-15-f16-first-shot-missed-grand-rapids
+    next_step: Compare with cf-sd23-lake-huron-detection in the 2023 shoot-downs event.
 open_questions:
   - id: oq-lh23-video-chain
     question: Does the PR071 clip record the 12 February engagement, and from which plane and pod? AARO says only that it
@@ -278,4 +296,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-10'
