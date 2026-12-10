@@ -1,0 +1,56 @@
+id: rpt-2020-07-16-arabian-gulf-obs-3-2345z
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d065
+  note: Observation line 3 of a mission report (MISREP 4472514); the only description is the words "unidentified aerial phenomenon" and "UAP".
+category: aerial
+observed:
+  start:
+    value: '2020-07-16T23:45:00Z'
+    as_written: 'Observation DTG 16234500ZJUL20 (AT 2345Z in the text)'
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d065
+    verification: verified_ocr
+    precision: minute
+    note: Zulu time; the form's own date-time group, read from the text layer.
+location:
+  as_written: In the vicinity of a redacted grid, Arabian Gulf area
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-d065
+  note: The observed-activity grid is redacted or garbled; no position is transcribed.
+witnesses:
+  count:
+    status: not_stated
+    note: The report does not say who in the crew saw it; the method of observation is FMV (full-motion video).
+  kind:
+    - military
+features:
+  object_count:
+    status: not_stated
+    note: The line names "an unidentified aerial phenomenon" and gives no count, shape, light or motion.
+sensors:
+  - kind: video
+    status: known
+    value: Full-motion video (method of observation) from an Air Force ISR aircraft using a targeting pod (ANDAS4 as read) as primary sensor
+    refs:
+      - ref: doc-pursue-dow-uap-d065
+    detail: 'Observing aircraft at the time of the third observation: heading 331 M, FL 191, airspeed 115 KIAS. Range, clock position and bearing to the object are blank.'
+    note: The footage, if kept, is not released with this report.
+details:
+  - text: The weather field for this observation reads "WEATHER WAS NOT A FACTOR".
+    origin: source_text
+    ref: doc-pursue-dow-uap-d065
+    verification: verified_ocr
+summary: The third of three observation lines in a mission report of an Air Force ISR sortie on 16 July 2020, at 2345 Z.
+  A single line says the aircraft observed an unidentified aerial phenomenon by full-motion video; nothing of its
+  appearance or movement is written.
+privacy:
+  names_removed: true
+  note: Callsign, tail number, unit contacts and names are redacted or omitted.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude)

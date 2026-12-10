@@ -1,25 +1,158 @@
 id: evt-arabian-gulf-2020-05-14
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Gulf, 14 May 2020 (range fouler report)
+record_status: in_progress
+title: Arabian Gulf, 14 May 2020 (range fouler report and infrared clip, D038 and PR036)
 category: uap
+region: Arabian Gulf (catalog place; titled "Middle East"; DVIDS location undisclosed)
+description: 'A one-page Range Fouler Debrief Form dated 14 May 2020 at 20:40 Z (night) says that during an ISR tasking a solid
+  white object flew through the sensor field of view, was lost and re-acquired, and appeared to move erratically above the
+  water; the crew reached 4x zoom and lost it through poor track placement. A paired infrared clip of 2 min 17 s (PR036,
+  "Unresolved UAP Report") was released with it on 8 May 2026 and is dated 1 May 2020 on its DVIDS page. Both files are
+  in the first PURSUE release. The form was read in full; the clip was not viewed; no case-specific analysis by
+  researchers or skeptics was found.'
 period:
-  start:
-    as_written: 5/14/20
-    value: '2020-05-14'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d038
-description: 'A range fouler report; the catalog says: "These reports contain a narrative description of the observer’s
-  experiences." Place: Arabian Gulf (catalog place; the title says Middle East). Covered by 2 files in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2020-05-14'
+  end: '2020-05-14'
+write_up: docs/events/arabian-gulf-2020-05-14.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d038
   - doc-pursue-dow-uap-pr036
-members: {}
+members:
+  reports:
+    - rpt-2020-05-14-arabian-gulf-solid-white-object
+  documents:
+    - doc-pursue-dow-uap-d038
+    - doc-pursue-dow-uap-pr036
+    - doc-thenational-2026-05-08-uae-waters-files
+    - doc-debrief-2026-08-20-limits-pursue-videos
+    - doc-haqqmisra-2026-08-limits-velocity-pursue-videos
+  analyses:
+    - ana-dow-2026-pr036-description-informational
+    - ana-thenational-2026-05-08-middle-east-files-reading
+    - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+    - ana-dow-2026-pursue-caveats
+timeline:
+  - when: 1 May 2020
+    start: '2020-05-01'
+    what: The date taken given on the DVIDS page for the paired clip (its file identifier starts 200502). The form gives a different date.
+    sources:
+      - ref: doc-pursue-dow-uap-pr036
+        strength: verified_primary
+  - when: 14 May 2020, 20:40 Z
+    start: '2020-05-14T20:40:00Z'
+    what: Date and time of detection on the range fouler form (night). During an ISR tasking a solid white object flies through the sensor field of view, is lost and re-acquired, appears to move erratically above the water, is followed to 4x zoom and is lost through poor track placement.
+    records:
+      - rpt-2020-05-14-arabian-gulf-solid-white-object
+    sources:
+      - ref: doc-pursue-dow-uap-d038
+        strength: verified_ocr_or_transcription
+  - when: 26 January 2026
+    start: '2026-01-26'
+    what: The form carries a USCENTCOM release stamp (MDR 26-0019) with the Chief of Staff's declassification line and "Approved for Release to AARO".
+    sources:
+      - ref: doc-pursue-dow-uap-d038
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The form (D038) and the clip (PR036, posted on DVIDS 08.05.2026) are published in the first PURSUE release; the same day The National reports on Middle East files without naming these.
+    records:
+      - ana-dow-2026-pr036-description-informational
+      - ana-thenational-2026-05-08-middle-east-files-reading
+    sources:
+      - ref: doc-pursue-dow-uap-pr036
+        strength: verified_primary
+      - ref: doc-thenational-2026-05-08-uae-waters-files
+        strength: secondary_only
+  - when: 20 August 2026
+    start: '2026-08-20'
+    what: Two UAP Science Advisory Council members report that the PURSUE videos cannot fix or exclude anomalous speeds without range data.
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+    sources:
+      - ref: doc-debrief-2026-08-20-limits-pursue-videos
+        strength: verified_primary
+conflicts:
+  - id: cf-0514-date
+    record: rpt-2020-05-14-arabian-gulf-solid-white-object
+    field: observed.start
+    description: The date of the observation.
+    status: open
+    candidates:
+      - value: 14 May 2020, 20:40:00 Z (the form, and the catalog's incident date)
+        refs:
+          - doc-pursue-dow-uap-d038
+      - value: 1 May 2020 (date taken, DVIDS page of the paired clip)
+        refs:
+          - doc-pursue-dow-uap-pr036
+    related_analyses:
+      - ana-dow-2026-pr036-description-informational
+    next_step: View the clip's on-screen data, if any is unredacted; the DVIDS file identifier (200502) points to early May.
+  - id: cf-0514-place
+    record: rpt-2020-05-14-arabian-gulf-solid-white-object
+    field: location
+    description: Where it happened.
+    status: open
+    candidates:
+      - value: Arabian Gulf (the catalog's place field)
+        refs:
+          - doc-pursue-dow-uap-d038
+      - value: Middle East (the titles of both files)
+        refs:
+          - doc-pursue-dow-uap-d038
+          - doc-pursue-dow-uap-pr036
+      - value: Undisclosed location (DVIDS)
+        refs:
+          - doc-pursue-dow-uap-pr036
+    next_step: Read the form's coordinate fields from the image; they are garbled in the text layer.
+open_questions:
+  - id: oq-0514-footage
+    question: What does the clip show when viewed, and does it match the form's solid white object, or the Department's "area of contrast"?
+    records:
+      - rpt-2020-05-14-arabian-gulf-solid-white-object
+  - id: oq-0514-date
+    question: Is the clip from 1 May or from 14 May 2020, and are the form and the clip the same observation?
+    records:
+      - rpt-2020-05-14-arabian-gulf-solid-white-object
+  - id: oq-0514-range
+    question: Is range, field of view or platform motion available anywhere (the on-screen data appear to be redacted)?
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+claims_ledger:
+  - claim: A solid white object flew through the field of view and appeared to make erratic movements above the water.
+    status_as_written: The writer's account on the form; restated by the Department's catalog and by the clip's DVIDS description
+    refs:
+      - doc-pursue-dow-uap-d038
+      - doc-pursue-dow-uap-pr036
+  - claim: The apparent movement may owe something to the sensor operator's manipulation of the sensor.
+    status_as_written: The form's own remark, tied to the waves in the background coming into and out of view; not developed further
+    refs:
+      - doc-pursue-dow-uap-d038
+  - claim: Most of the Middle East videos show small objects, and some could be hobby or commercial drones.
+    status_as_written: A reporter's general reading of the release; names no file
+    refs:
+      - doc-thenational-2026-05-08-uae-waters-files
+narrative_drift:
+  - topic: Wording of what flew past
+    earliest: '"a solid white object flew through the FOV" and "erratic moments above the water" (the form, 14 May 2020)'
+    later: 'The Department''s catalog (8 May 2026): the reporter "described the UAP as making erratic [movements] above the water"; the clip page calls it an "area of contrast"'
+    refs:
+      - doc-pursue-dow-uap-d038
+      - doc-pursue-dow-uap-pr036
+  - topic: Date
+    earliest: 14 May 2020 (form)
+    later: 1 May 2020 (DVIDS date taken for the paired clip, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d038
+      - doc-pursue-dow-uap-pr036
+  - topic: Place
+    earliest: Contact position fields on the form (not read)
+    later: '"Middle East" in titles; "Arabian Gulf" in the catalog; "undisclosed location" on DVIDS (May 2026)'
+    refs:
+      - doc-pursue-dow-uap-d038
+      - doc-pursue-dow-uap-pr036
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'

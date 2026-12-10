@@ -1,25 +1,160 @@
 id: evt-arabian-gulf-2020-08-27
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Gulf, 27 August 2020 (mission report)
+record_status: in_progress
+title: Arabian Gulf, 27 August 2020 (mission report, formation of unknown flying objects, D061)
 category: uap
+region: Arabian Gulf coast, near the Strait of Hormuz (mission area as stated in the report; grid partly redacted)
+description: 'A mission report (MISREP 4685903) for an Air Force ISR sortie of about 21 hours on 26-27 August 2020 says that
+  from 1527Z to 1529Z on 27 August the aircrew observed a formation of flying objects traveling northeast to northwest along
+  the coast, tracked it for about two minutes, and lost positive identification in light cloud without regaining it. The
+  number of objects is not stated. The same sortie lists a hail from Iranian air defense and conventional vessel and
+  airfield sightings as separate items. The report was declassified on 22 January 2026 and published in the first PURSUE
+  release on 8 May 2026. It was read in full; no footage, press, skeptic or case-specific investigator account was found.
+  An independent database and an AI-agent-written paper restate it.'
 period:
-  start:
-    as_written: 8/27/20
-    value: '2020-08-27'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d061
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing a “formation of unknown
-  flying objects” traveling northeast to northwest along the coast for approximately two minutes." Place: Arabian
-  Gulf. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the
-  PURSUE catalog has been checked.'
+  start: '2020-08-27'
+  end: '2020-08-27'
+write_up: docs/events/arabian-gulf-2020-08-27.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d061
-members: {}
+members:
+  reports:
+    - rpt-2020-08-27-arabian-gulf-formation-1527z
+  documents:
+    - doc-pursue-dow-uap-d061
+    - doc-uapanalysis-2026-incident-b4c80e348361
+    - doc-filingcabinet-2026-arabian-gulf-pattern
+    - doc-thenational-2026-05-08-uae-waters-files
+  analyses:
+    - ana-uapanalysis-2026-d61-formation-summary
+    - ana-filingcabinet-2026-arabian-gulf-pattern
+    - ana-thenational-2026-05-08-middle-east-files-reading
+    - ana-dow-2026-pursue-caveats
+timeline:
+  - when: 26 August 2020, 23:07 Z
+    start: '2020-08-26T23:07:00Z'
+    what: The aircraft takes off from the airfield coded OKAS; handover at 2320 Z; on station at 0041 Z on 27 August for an ISR task supporting a Navy command, to characterize vessels, UAS activity and activity outside ports.
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_ocr_or_transcription
+  - when: 27 August 2020, 05:32 Z
+    start: '2020-08-27T05:32:00Z'
+    what: The aircraft is hailed on guard frequency by Iranian air defense; the tone is professional and a standard response is given, with no mission impact.
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_ocr_or_transcription
+  - when: 27 August 2020, 15:27 Z to 15:29 Z
+    start: '2020-08-27T15:27:00Z'
+    what: The aircrew observes a formation of flying objects traveling NE-NW along the coast, tracks it for about two minutes, and loses positive identification in light cloud; identification is not regained.
+    records:
+      - rpt-2020-08-27-arabian-gulf-formation-1527z
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_ocr_or_transcription
+  - when: 27 August 2020, 17:42 Z
+    start: '2020-08-27T17:42:00Z'
+    what: The aircraft observes a probable Naser-class vessel beside another vessel, both dead in the water, with two adult males on the rear deck; listed in the same narrative as ordinary activity.
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_ocr_or_transcription
+  - when: 27 August 2020, 18:40 Z to 20:12 Z
+    start: '2020-08-27T18:40:00Z'
+    what: Cleared off tasking at 1840 Z, handed back at 1944 Z, landed at 2012 Z after a mission of 21 hours.
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_ocr_or_transcription
+  - when: 2026 (undated)
+    start: "2026"
+    what: An independent database record and a blog paper credited to an AI agent restate the report; the database adds its own approximate position and sensor tags, and the paper counts it in a 2020 Gulf cluster.
+    records:
+      - ana-uapanalysis-2026-d61-formation-summary
+      - ana-filingcabinet-2026-arabian-gulf-pattern
+    sources:
+      - ref: doc-uapanalysis-2026-incident-b4c80e348361
+        strength: secondary_only
+      - ref: doc-filingcabinet-2026-arabian-gulf-pattern
+        strength: secondary_only
+  - when: 22 January 2026
+    start: '2026-01-22'
+    what: The report's header gives a declassification date of 22 January 2026 by the U.S. Central Command Chief of Staff; the release stamp (MDR 26-0019) is dated 26 January 2026.
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: D061 is published in the first PURSUE release; the same day The National reports on Middle East files without naming it.
+    records:
+      - ana-thenational-2026-05-08-middle-east-files-reading
+    sources:
+      - ref: doc-pursue-dow-uap-d061
+        strength: verified_primary
+      - ref: doc-thenational-2026-05-08-uae-waters-files
+        strength: secondary_only
+conflicts:
+  - id: cf-0827-sensor
+    record: rpt-2020-08-27-arabian-gulf-formation-1527z
+    field: sensors
+    description: How the formation was observed.
+    status: open
+    candidates:
+      - value: A partly redacted sensor, the field ending "SENSOR"; no wavelength given (the report)
+        refs:
+          - doc-pursue-dow-uap-d061
+      - value: Infrared / FLIR and visual band, two independent channels (the independent database's tags)
+        refs:
+          - doc-uapanalysis-2026-incident-b4c80e348361
+    related_analyses:
+      - ana-uapanalysis-2026-d61-formation-summary
+    next_step: Prefer the report; the database's tags are its own inference.
+open_questions:
+  - id: oq-0827-count
+    question: How many objects were in the formation? Neither the narrative nor the observation line says.
+    records:
+      - rpt-2020-08-27-arabian-gulf-formation-1527z
+  - id: oq-0827-footage
+    question: Is there full-motion video of the two minutes, and is any DVIDS clip from this sortie?
+    records:
+      - rpt-2020-08-27-arabian-gulf-formation-1527z
+  - id: oq-0827-position
+    question: Where along the coast? The grid is partly redacted; the database's coordinates come from a fragment of it.
+    records:
+      - rpt-2020-08-27-arabian-gulf-formation-1527z
+claims_ledger:
+  - claim: A formation of unknown flying objects traveled NE-NW along the coast for about two minutes, 1527Z to 1529Z on 27 August 2020, before identification was lost in cloud.
+    status_as_written: The mission report's observation line and narrative; the catalog restates it
+    refs:
+      - doc-pursue-dow-uap-d061
+  - claim: The other contacts on the sortie (vessels, a possible IL-76 at an airfield) are conventional.
+    status_as_written: The independent database's reading; the report lists them as separate non-UAP lines
+    refs:
+      - doc-uapanalysis-2026-incident-b4c80e348361
+      - doc-pursue-dow-uap-d061
+  - claim: The report is part of a repeated, concentrated 2020 Gulf pattern showing that something was present.
+    status_as_written: The conclusion of an AI-agent-authored blog paper; the report draws no pattern
+    refs:
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+narrative_drift:
+  - topic: What was observed
+    earliest: '"FORMATION OF UNK FLYING OBJECTS", "1X UNK FORMATION" (the report, August 2020)'
+    later: 'a "formation of unknown flying objects" (catalog, 8 May 2026); "formations of unknown craft" (blog paper, 2026, in its abstract)'
+    refs:
+      - doc-pursue-dow-uap-d061
+      - doc-filingcabinet-2026-arabian-gulf-pattern
+  - topic: Sensor and corroboration
+    earliest: 'A partly redacted "SENSOR" (the report)'
+    later: 'Infrared and visual-band sensors, "2 independent channels" (independent database, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d061
+      - doc-uapanalysis-2026-incident-b4c80e348361
+  - topic: Position
+    earliest: 'A partly redacted grid, "along the coast" (the report)'
+    later: 'An approximate position near the Strait of Hormuz coast set by the database from the fragment of the grid'
+    refs:
+      - doc-pursue-dow-uap-d061
+      - doc-uapanalysis-2026-incident-b4c80e348361
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
