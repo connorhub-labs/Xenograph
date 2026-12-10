@@ -10,14 +10,14 @@ The captain, first officer, navigator and others on a BOAC Stratocruiser flying 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 6 | 6 verified |
+| Documents | 7 | 7 verified |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 6 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -54,3 +54,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - British papers of 1-7 July 1954 (Daily Express, Daily Telegraph, News Chronicle, Daily Mail, Daily Sketch, Bristol Evening Post) and U.S. wire stories of 30 June 1954; Canadian press.
 - James Howard, "The BOAC Labrador Sighting of 1954", *Flying Saucer Review*, vol. 27 no. 6 (1982); Leonard Cramp in *Flying Saucer Review* vol. 1 no. 1 (1955); Donald Menzel's skeptic treatment in *The World of Flying Saucers* (1963).
 - A forum post that collects citations (read only through a summary) and a researcher's letter on the Seven Islands position.
+
+## Newspaper pages added, December 2026
+
+The Montreal Star of 7 July 1954 (`doc-montrealstar-1954-07-07-eclipse-saucers`) prints three sketches from Captain Howard's voyage report beside a United Press item about eclipse-flight pictures, which now has a placeholder, `evt-eclipse-flight-photographs-1954-06-30`.

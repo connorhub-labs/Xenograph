@@ -10,14 +10,14 @@ Walter Schirra reported drifting white particles, a burst of light in the window
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 6 | 2 verified_ocr, 2 verified, 1 located, 1 secondary_only |
+| Documents | 7 | 3 verified, 2 verified_ocr, 1 located, 1 secondary_only |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 2 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -29,3 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - **UFO-research and proponent:** thin: Everitt (2026); the 1970s list is known second-hand. No NICAP, APRO or MUFON item was found.
 - **Skeptic:** Oberg (1978).
 - **Academic:** the University of Colorado chapter (1968).
+
+## Newspaper pages added, December 2026
+
+The Chicago Daily Tribune of 4 October 1962 (`doc-chitribune-1962-10-04-schirra-orbits`) reports Schirra's remarks on the particles, which partly answers the question of whether newspapers carried them.

@@ -10,14 +10,14 @@ Event record: `evt-barra-da-tijuca-1952-05-07`. Full account: [narrative](barra-
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 20 | 11 verified, 3 verified_ocr, 3 secondary_only, 2 known_unlocated, 1 located |
+| Documents | 23 | 14 verified, 3 verified_ocr, 3 secondary_only, 2 known_unlocated, 1 located |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -42,3 +42,7 @@ Covo, Mori, a science magazine review / academic the Condon study.
 
 The negatives, the author and method of the Air Force drawings, the 1952 printing and whether anyone else saw the object.
 record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
+
+## Newspaper pages added, December 2026
+
+Three U.S. dailies of 9 May 1952 carry one International News Service dispatch (`doc-greensburg-daily-news-1952-05-09-two-photographers`, `doc-journalnews-nyack-1952-05-09-photographers-say`, `doc-springfield-daily-news-1952-05-09-flying-saucer-photographs`; the third only to its page-one break). It gives no date or hour for the sighting.

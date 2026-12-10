@@ -32,6 +32,8 @@ members:
     - rpt-1967-03-24-belt-montana-landing
     - rpt-1966-12-19-malmstrom-alpha-flight-shutdown
     - rpt-1967-04-malmstrom-india-flight-partial-shutdown
+    - rpt-1966-09-malmstrom-mcdonough-launch-facility-disc
+    - rpt-1967-03-malmstrom-ortyl-launch-control-object
   documents:
     - doc-usaf-2001-06-14-malmstrom-foia-release
     - doc-341smw-1967-q1-history
@@ -83,6 +85,8 @@ members:
     - doc-gpo-2025-chrg-119hhrg61718
     - doc-twz-2022-05-17-down-to-earth
     - doc-hotair-2022-06-01-not-asking
+    - doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+    - doc-gftribune-2010-09-28-malmstrom-witness-reports
   people:
     - person:robert-salas
     - person:walter-figel
@@ -115,6 +119,8 @@ members:
     - group:malm67-oscar-security
     - group:malm67-november-mobile-strike-team
     - anon:malm67-belt-truck-driver
+    - person:patrick-mcdonough
+    - person:james-ortyl
   analyses:
     - ana-341smw-1967-q1-echo-no-logical-cause
     - ana-ooama-1967-06-02-emp-or-electrostatic
@@ -138,6 +144,14 @@ members:
     - ana-xenograph-2026-malm67-records-and-retellings
     - ana-mellon-2022-questions-unasked
 timeline:
+  - when: Sep 1966
+    start: 1966-09
+    what: McDonough's recalled sighting of a disc over a launch facility (first printed here in 2010).
+    records:
+      - rpt-1966-09-malmstrom-mcdonough-launch-facility-disc
+    sources:
+      - ref: doc-gftribune-2010-09-28-malmstrom-witness-reports
+        strength: verified_primary
   - when: 19 Dec 1966
     start: '1966-12-19'
     what: Three Alpha Flight missiles (A-6, A-7, A-10) lose alert with the crew later on duty at Echo; the Q1 1967 history
@@ -147,6 +161,14 @@ timeline:
     sources:
       - ref: doc-341smw-1967-q1-history
         strength: verified_ocr_or_transcription
+  - when: Mar 1967
+    start: 1967-03
+    what: Ortyl's recalled sighting at a launch control facility south of Lewistown (told in 1997).
+    records:
+      - rpt-1967-03-malmstrom-ortyl-launch-control-object
+    sources:
+      - ref: doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+        strength: verified_primary
   - when: 16 Mar 1967, morning
     start: '1967-03-16'
     what: Later accounts (from 1996) say a guard told the deputy, Figel, that an object hovered over a launch facility and
@@ -367,6 +389,13 @@ timeline:
     sources:
       - ref: doc-kaminski-1997-02-01-letter-to-klotz
         strength: verified_primary
+  - when: Mar 10, 1997
+    start: '1997-03-10'
+    what: The Great Falls Tribune reports Salas's account ahead of a television segment, with Carlson's, Ortyl's, Kaminski's
+      and the base's statements.
+    sources:
+      - ref: doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+        strength: verified_primary
   - when: 15 May 2000
     start: '2000-05-15'
     what: 'CUFON update: Salas was at Oscar, not November; Echo crew named (Carlson, Figel); strike-team reports and Crawford
@@ -463,6 +492,12 @@ timeline:
       - ref: doc-hastings-2010-09-22-echo-oscar-witch-hunt
         strength: verified_primary
       - ref: doc-cbs-2010-09-28-ufos-deactivated-nukes
+        strength: verified_primary
+  - when: Sep 28, 2010
+    start: '2010-09-28'
+    what: The Great Falls Tribune prints excerpts of four affidavits released at the National Press Club.
+    sources:
+      - ref: doc-gftribune-2010-09-28-malmstrom-witness-reports
         strength: verified_primary
   - when: Jun 2011
     start: '2011-06-14'
@@ -758,6 +793,31 @@ conflicts:
         refs:
           - doc-341smw-1967-q2-history
     next_step: 'Lean: typing slips for 30 March 1967. Next: the message itself.'
+  - id: cf-malm67-echo-debrief
+    record: rpt-1967-03-16-malmstrom-echo-flight-shutdown
+    field: details
+    description: Whether the Echo Flight launch officers were flown to SAC headquarters to be debriefed.
+    status: open
+    candidates:
+      - value: 'Salas: the Echo controllers were flown at once to SAC headquarters in Nebraska and debriefed by the commanding
+          general'
+        refs:
+          - doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+      - value: 'Carlson: not flown there; a brigadier general interviewed him by telephone'
+        refs:
+          - doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+  - id: cf-malm67-echo-restart
+    record: rpt-1967-03-16-malmstrom-echo-flight-shutdown
+    field: sensors
+    description: Whether the Echo missiles came back without repair.
+    status: open
+    candidates:
+      - value: 'Sightings segment: back on line three hours later with no repair'
+        refs:
+          - doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+      - value: 'Salas: the segment is wrong on that point'
+        refs:
+          - doc-gftribune-1997-03-10-did-ufos-cause-shutdown
 open_questions:
   - id: oq-malm67-engineering-report
     question: What does the 23 March 1967 engineering investigation report say on p. 27 about UFO reports, and who was questioned?
@@ -939,4 +999,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-07'
+  updated: '2026-12-10'

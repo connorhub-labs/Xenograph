@@ -11,24 +11,27 @@ Full account: [narrative](nowra-1954-narrative.md).
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 13 | 7 secondary_only, 4 verified, 2 located |
+| Documents | 13 | 7 verified, 4 secondary_only, 2 located |
 | People | 7 | 6 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 6 | 6 different authors |
+| Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 3 resolved_by_primary, 1 open |
+| Conflicts | 6 | 3 resolved_by_primary, 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix:** official the 1954 reports through transcription, the files not opened / press December 1954 stories as
-reprinted and one 2023 local history / UFO-research and proponent McDonald, Chalker, Basterfield / skeptic thin (the
+**Source mix:** official the 1954 reports through transcription, the files not opened / press December 1954 stories
+(three read on Trove, two as reprinted) and one 2023 local history / UFO-research and proponent McDonald, Chalker, Basterfield / skeptic thin (the
 2017 jet hypothesis and a captain's remark are the nearest) / academic none.
 
 ## Still open
 
 The missing intelligence files, the two ground observers, whether the pilot flew the identification turn, and whether
 any jet was airborne.
-record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
+
+## Newspaper pages added, December 2026
+
+Three of the December 1954 stories are now read on Trove: the Herald of 15 December, the Sun News-Pictorial of 16 December and the Argus of 17 December. They differ on how the Navy Minister learned of the report (`cf-nowra54-minister-told`) and on whose radar showed the lights (`cf-nowra54-whose-radar`). The Sun also prints unnamed Air Force officers pointing to guided projectiles (`ana-raaf-officers-1954-guided-projectiles`).

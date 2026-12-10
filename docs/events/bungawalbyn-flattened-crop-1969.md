@@ -17,14 +17,14 @@ In mid-April 1969 the share farmer who worked federal MP Ian Robinson's farm at 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 13 | 6 verified, 3 verified_ocr, 2 secondary_only, 2 known_unlocated |
+| Documents | 14 | 7 verified, 3 verified_ocr, 2 secondary_only, 2 known_unlocated |
 | People | 8 | 5 named (public role or publicly tied to the case), 1 groups, 2 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 7 |  |
-| Timeline entries | 17 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -128,3 +128,7 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 - A press story known only as a cutting reprinted in a UFO magazine, recorded as its own document with the magazine as its location.
 - A share farmer named in a 1969 UFO newsletter, kept pseudonymous because nothing else ties him publicly to the case.
 - A 1969 official file searched in full and recorded as a negative result, so the next person knows where not to look again.
+
+## Newspaper pages added, December 2026
+
+The Canberra Times of 25 April 1969, page 3 (`doc-canberratimes-1969-04-25-raaf-saucer-photos`), read on Trove, gives the MP's telephone account. It does not carry the CSIRO comments attributed to Dr Downes, so that question stays open.

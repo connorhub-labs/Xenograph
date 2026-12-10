@@ -10,14 +10,14 @@ A wave of reports of dead livestock with parts missing, what officials did about
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 17 | 10 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
+| Documents | 19 | 12 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 11 | 11 different authors |
+| Analyses | 13 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -33,3 +33,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Where the weight sits
 
 The best documented thread is the paper trail: senators' letters, the FBI's jurisdiction answers, the 1979 order and Rommel's inquiry. Individual carcass cases are mostly known through summaries.
+
+## Newspaper pages added, December 2026
+
+The Houston Chronicle of 5 October 1975 (UPI) and the Spokesman-Review of 2 November 1975 (Washington Post) disagree on what Fort Collins examinations showed (`cf-mut-1975-colorado-lab-16`) and on the Colorado count (`cf-mut-colorado-1975-count`).
