@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
+| Documents | 49 | 44 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 6706 | 1 different authors |
-| Reports | 7796 |  |
+| Analyses | 7100 | 1 different authors |
+| Reports | 8417 |  |
 | Conflicts | 0 |  |
 | Open questions | 8 |  |
 | Timeline entries | 0 |  |
@@ -42,6 +42,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
 | `doc-nara-t1206-roll-31` ... `-34` | The microfilm rolls holding the 1958 case files (roll 31 also holds late 1957, roll 34 early 1959) | Pointers only |
+| `doc-usaf-bb-case-listing-1959-1965` | The same typed listing for 1959 to 1965 | Page images, transcribed by a model, spot-checked on the images |
+| `doc-nara-t1206-roll-47` ... `-49` | The microfilm rolls holding the 1963 case files (roll 47 also holds late 1962, roll 49 early 1964) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -540,3 +542,35 @@ Entries without an event that stand out: the 13 unidentified above; Ridgecrest, 
 "film (photos)" note in NARA's copy); Guam, 29 September, whose first of two evaluations is "Other (ANOMALOUS PROP)";
 Sweetwater, South Carolina, 12 October, and Hendersonville, Kentucky, 17 November, both with a physical specimen noted
 in the observer or evaluation column; and the run of Echo I satellite entries.
+
+## 1963
+
+- **Entries.** The listing has 621 entries under its 1963 headings (PDF pp. 76-94 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 394 case entries and 227 "additional reported sightings (not cases)", mostly
+  news clippings. In all, 621 light reports and 394 evaluation analyses (the not-case entries carry no evaluation).
+- **Coverage.** The Air Force's yearly count for 1963 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 399 reports and 14
+  unidentified. The 394 case entries are about 99% of 399.
+- **Evaluations as written** (case entries): astronomical 84, satellite 79, aircraft 72, insufficient data 58,
+  "Other (...)" 56, balloon 27, unidentified 14, two or more evaluations 4.
+- **Unidentified.** 14 entries are typed "unidentified", the same number as the fact sheet: New Plymouth, New Zealand
+  (18 May), Pequannock, New Jersey (22 May), Middletown, New York (June, no day printed), the Indian Ocean (15 June),
+  Glen Ellyn, Illinois (1 July), Warrenville, Illinois (11 August), St. Galen, Switzerland (13-14 August), Susanville,
+  California (14 September), Vandalia, Ohio (15 September), Bedford, Ohio (4 October), Meridian, Idaho (23 October),
+  Cupar Fife, Scotland (24 October), McMinnville, Oregon (11 December) and the Pacific at 40.00 N 175.54 W
+  (16 December). All 14 are on the Gross list of cases left unexplained (file numbers 8360 to 8654).
+- **File numbers.** 385 case reports carry a Blue Book file number, on rolls 47-49 (`doc-nara-t1206-roll-47` to
+  `-49`): 47 were read in NARA's margin and agree with a count between two numbered cases on the Gross list, 309 rest on
+  the margin reading alone (these may be off by one entry), 2 were read beside a faded line, 4 have one digit supplied
+  from the numbers that follow, and 23 November numbers are computed. For November, NARA's margin writes 85.. and
+  repeats August's numbers; October ends and December begins in the 86.. range, so the records give 86.. and say so.
+- **Days.** Where the clean scan shows no day, or only part of one, and NARA's copy does, the day is taken from NARA's
+  copy and the record says so. 42 reports are dated to their month.
+- **Privacy.** Names in the observer column were not transcribed; 304 records say "a named private observer".
+
+One entry matches an existing event: Conde, Bahia, Brazil, 8 November, evaluated "Other (HOAX)"
+(`evt-bahia-brazil-1963-11`, which holds the broadcast item and the diplomatic and press accounts; the evaluation is the
+listing's wording, not a finding here).
+
+Entries without an event that stand out: the 14 unidentified above; Fairfield, Illinois, 5-7 August (a folder with four
+numbered evaluations); Oxford, Maine, 4 September, "Other (HOLE IN GROUND)"; Fairfield, Illinois, 29 October,
+"Other (ROCK)"; and France, 6-7 December, a radar and physical specimen entry evaluated "Other (RADAR REFLECTOR)".
