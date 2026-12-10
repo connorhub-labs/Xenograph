@@ -42,6 +42,9 @@ The event file lists every record in `members`, and holds `timeline` (each entry
 and `narrative_drift`. Give it a `category` from `schema/vocab/category.yaml` (`uap`, `apparitions`, `cryptids`,
 `other`) so the website files it. When sources disagree on a report's value, make that value `status: conflicting` with
 `candidates`, and add a `cf-` conflict to the event. People acting in an official role get an `agency`.
+Once the records are in, fill the fact-box fields (`case_types`, `duration`, `witnesses_summary`, `objects_summary`,
+`explanation_families`, and `family` on the analyses) from them, as in
+[how-to/fact-box-fields.md](how-to/fact-box-fields.md).
 
 ## 2. Write-ups
 
