@@ -14,5 +14,7 @@ Rules: AGENTS.md. Source datasheet: `data/sources/brazil.yaml`.
    adds them to the collection's members. It skips foreign cases and multi-place summaries, and never overwrites a file.
 4. `python build/tidy.py`, `python validate/validate.py` (0 errors), `python site/check_site.py`.
 
-Done so far: ARX.0.0.60-177, 178-182, 185-195, 197, 264-280 (183-184 are the Pará register, 196 has no scan, 245-263 are the 1986 night).
+Done so far: ARX.0.0.60-177, 178-182, 185-195, 197, 264-280 (183-184 are the Pará register, 196 has no scan, 245-263 are the 1986 night),
+3-5, 7-11, 198-244 (those without event documents) and 889-932. A row whose notes start `duplicate_of: <report id>;` makes
+a document but no report.
 When one dossier holds several rows, give the extra rows a suffix on the code (`0280-2`) so report IDs stay unique.

@@ -16,9 +16,10 @@ URL = ("https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/%s/"
 DOCKIND = {"press_cutting": "newspaper_article", "official_report": "investigation_report",
            "letter": "letter", "questionnaire": "statement", "other": "other"}
 WKIND = {"civilian": "civilian", "pilot": "pilot", "military": "military", "police": "law_enforcement"}
-EXISTING_DOC = {"0060": "doc-anoticia-1969-policiais-pavuna-discos", "0059": "doc-fab-1969-sioani-boletim-arx-0059"}
-FOREIGN = re.compile(r"USA|Uruguay|Mexico|Uganda|Peru|Australia|Italy|foreign|Montana|\bVIC\b|\bNSW\b|Montevideo", re.I)
-IDENT =re.compile(r"balloon|balão|forj|asteroid|avião|airplane|aircraft|hypothesis|boat|planet", re.I)
+EXISTING_DOC = {"0060": "doc-anoticia-1969-policiais-pavuna-discos", "0059": "doc-fab-1969-sioani-boletim-arx-0059",
+                "0710": "doc-fab-statistics-arx-0710"}
+FOREIGN = re.compile(r"USA|Uruguay|Mexico|Uganda|\bPeru\b|Australia|Italy|foreign|Montana|\bVIC\b|\bNSW\b|Montevideo", re.I)
+IDENT =re.compile(r"balloon|balão|helicopter|forj|asteroid|avião|airplane|aircraft|hypothesis|boat|planet", re.I)
 
 
 def slug(s, n=40):
@@ -49,6 +50,18 @@ def main():
     rows_dir, root, pages_tsv = sys.argv[1:4]
     extractor = sys.argv[sys.argv.index("--extractor") + 1]
     today = extractor.split("@")[1]
+    # --images: the scans have no text layer, so every row was transcribed from the page images
+    images = "--images" in sys.argv
+    doc_note = ("Read from the page images (the scan's text layer is missing or does not carry the handwriting). "
+                "The transcription was checked a second time against the image; handwriting can still be misread."
+                if images else
+                "Read from the OCR text layer; garbled or unclear passages were checked on the page image.")
+    ref_note = ("Light record: one line transcribed from the image of the form." if images else
+                "Light record: one line read from the dossier scan. The dossier was read through its "
+                "OCR text, with unclear pages checked on the image.")
+    limits = ("Transcribed from the page image; the speaker's basis is not always stated." if images else
+              "Read from OCR text, with unclear pages checked on the image; "
+              "the speaker's basis is not always stated.")
     rows = []
     for f in sorted(glob.glob(os.path.join(rows_dir, "rows_*.tsv"))):
         rows += list(csv.DictReader(open(f, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -96,7 +109,7 @@ def main():
                 "depth": "read_in_full",
                 "locations": [{"holder": "Arquivo Nacional (SIAN file server)", "url": url,
                                "identifier": "BR DFANBSB ARX.0.0.%d" % n_int, "form": "PDF scan", "retrieved": today}],
-                "notes": "Read from the OCR text layer; garbled or unclear passages were checked on the page image."},
+                "notes": doc_note},
             "record_meta": {"created": today, "created_by": "xenograph (claude), brazil dossier reading"},
         }
         if y == "undated":
@@ -110,6 +123,9 @@ def main():
         did = EXISTING_DOC.get(base, "doc-arx-%s" % base)
         if "not_a_sighting" in r["notes"] or r["place"].lower().startswith("not applicable"):
             skipped.append((r["code"], "not a sighting"))
+            continue
+        if r["notes"].startswith("duplicate_of:"):
+            skipped.append((r["code"], r["notes"].split(";")[0]))
             continue
         st = r["state"].strip()
         if FOREIGN.search(r["place"] + " " + st) or r["place"].lower().startswith("multiple"):
@@ -134,8 +150,7 @@ def main():
         rep = {
             "id": rid, "record_type": "report", "source": "brazil",
             "source_ref": {"document": did, "pages": "PDF p. " + r["pages"],
-                           "note": "Light record: one line read from the dossier scan. The dossier was read through its "
-                                   "OCR text, with unclear pages checked on the image."},
+                           "note": ref_note},
             "category": "not_stated",
             "observed": {"start": start},
             "location": {"as_written": ("%s, %s" % (place, st)) if st else place,
@@ -192,7 +207,7 @@ def main():
                 "points": [{"claim": "As quoted in the dossier (English gloss): " + oa[:400],
                             "evidence": [{"ref": did, "pages": "PDF p. " + r["pages"], "verification": "verified_ocr"}],
                             "bearing": "neutral", "verification": "verified_ocr"}],
-                "limitations": "Read from OCR text, with unclear pages checked on the image; the speaker's basis is not always stated.",
+                "limitations": limits,
                 "verification": "verified_ocr",
                 "record_meta": dict(meta),
             }
