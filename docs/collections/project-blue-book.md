@@ -52,6 +52,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-usaf-bb-case-listing-1966-1969` | The same listing for 1966-1969 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-t1206-roll-68` ... `-77` | The microfilm rolls holding the 1967 case files (roll 77 also holds early 1968) | Pointers only |
 | `doc-nara-t1206-roll-82` ... `-84` | The microfilm rolls holding the 1969 case files (roll 82 also holds late 1968) | Pointers only |
+| `doc-nara-t1206-roll-78` ... `-82` | With roll 77, the microfilm rolls holding the 1968 case files (roll 82 also holds early 1969) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -802,6 +803,33 @@ Michigan; Stoughton and Oxford, Wisconsin; Benton Harbor, Michigan; Galesburg an
 Iowa; New Winchester, Ohio; South Hill, Virginia; Rural Hall, North Carolina; Austin, Texas; Scotch Plains, New Jersey;
 Lizelia, Mississippi; Lake Charles, Louisiana); and the radar entries at Tillamook, Oregon (11-13 March) and Vandenberg
 AFB, California (6 October, typed "Vandenburg").
+
+## 1968
+
+- **Entries.** The listing has 502 entries under its 1968 headings (PDF pp. 86-106 of the 1966-1969 listing,
+  `doc-usaf-bb-case-listing-1966-1969`): 373 case entries and 129 "additional reported sightings (not cases)". In all,
+  502 light reports and 373 evaluation analyses.
+- **Coverage.** The Air Force's yearly count for 1968 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 375 reports and 3
+  unidentified. The 373 case entries are about 99.5% of 375.
+- **Evaluations as written** (case entries): insufficient data 128, "Other (...)" 80, aircraft 46, balloon 39,
+  astronomical 39, satellite 25, two or more evaluations 12, unidentified 3, "CONFUSING DATA" 1.
+- **Unidentified.** Three, the same number as the fact sheet, all three on the Gross list of cases left unexplained:
+  Groveton, Missouri (9 February); Ocala, Florida (15 September); and Newton, Georgia (23 November).
+- **File numbers.** 310 case entries carry a Blue Book file number and roll pointer, from 12191 to 12546, on rolls
+  77-82. All rest on a reading of NARA's margin alone and may be off by one entry. The numbers on the November and
+  December pages of NARA's copy are overprinted and were not used. The 24 numbers for the 7-31 March page were read
+  from a darkened rendering of a badly faded frame.
+- **Reading.** The listing was transcribed by a model from page images; a few pages were checked against the images.
+  Some day digits and some evaluations at the right edge of a scanned page are marked as partly illegible. Names in
+  the observer column were not transcribed.
+
+Entries that match existing events: Redlands, California, 4 February, "AIRCRAFT"
+(`evt-redlands-california-1968-02-04`; the light record is not yet linked to the event). The listing's case entries show
+no Beallsville, Ohio, entry (`evt-beallsville-ohio-1968-03-19`) under that name.
+
+Entries without an event that stand out: the three unidentified above; Eielson AFB, Alaska, 11 July (visual and radar
+lines, "Astro (MOON)" and "Other (ANOMALOUS PROPAGATION)"); and the entries with a physical specimen noted at Manden,
+North Dakota (17 April) and Southampton, New York (23 July).
 
 ## 1969
 
