@@ -20,9 +20,9 @@ that deserve more get a full event, which then lists the light record among its 
 | Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
 | Analyses | 6706 | 1 different authors |
-| Reports | 7796 |  |
+| Reports | 7797 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -381,11 +381,55 @@ unidentified.
 
 ## 1957
 
-- **Entries.** The listing has 1,160 entries under its 1957 headings (PDF pp. 147-178): 987 case entries and 173
-  "additional reported sightings (not cases)". In all, 1,160 light reports and 986 evaluation analyses (the not-case
-  entries and one case entry have no evaluation). November has 357 of the case entries.
+- **Entries.** The listing has 1,161 entries for 1957 (PDF pp. 147-178, and one handwritten line on NARA's copy): 987
+  case entries and 174 "additional reported sightings (not cases)". In all, 1,161 light reports and 986 evaluation
+  analyses (the not-case entries and one case entry have no evaluation). November has 357 of the case entries.
 - **Coverage.** The Air Force's yearly count for 1957 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 1,006 reports and 14
-  unidentified. The 987 case entries are about 98% of 1,006.
+  unidentified. The 987 case entries are about 98% of 1,006, which leaves 19. The Condon Report's Table 1
+  (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2) gives the same 1,006 as reports *received* each month
+  (`oq-bb-1957-listing-vs-official-count`).
+- **File numbers, 4580 to 5587.** All 1,008 have a place on NARA's copy (PDF pp. 161-190). December 1956 ends with
+  4579 (p. 160 of the same copy) and January 1958 starts with 5588 (p. 191).
+
+| What | Numbers | Case entries |
+|---|---|---|
+| Case entries with one number each (below: eleven with a margin that is hard to read or out of order) | 978 | 978 |
+| One entry with two numbers: Edwards AFB, 2 May (4715 and 4750) | 2 | 1 |
+| One entry with a range: Minot, 30 November (5443 to 5444) | 2 | 1 |
+| Case entries with no number of their own | 0 | 7 |
+| Lists of sightings that were not cases, one number each | 26 | 0 |
+| Total | 1,008 | 987 |
+
+  The 26 not-case list numbers are 4608, 4636, 4674, 4713, 4749, 4785, 4821, 4857, 4895, 4927, 4955, 4986, 5027,
+  5063, 5089, 5119, 5215, 5261, 5304, 5354, 5404, 5451, 5488, 5526, 5555 and 5587. The seven entries without a number
+  are East Nassau, New York (February, bracketed as one case with the entry before), USSR, 8 March (noted "Not in
+  File"), Red Oak, Georgia (October, one number bracketed with the previous row), Mindanao, 28 October (noted
+  missing), Brazil (November) and two at Kirtland AFB, 4 November (the last three marked "case missing"). The ten
+  numbers hard to read, placed by their neighbors, are 4755, 4851, 4877, 4878, 4879, 4884, 5120, 5168, 5506 and 5522.
+  The eleventh: the margin writes 4643 beside Blaisdell, North Dakota, where 4637 would fall, and again further down
+  that page; taking the first as 4637 is an inference.
+- **Month by month.** "Numbers" counts every file number of the month, not-case list numbers included; a month is
+  taken to start at the first number under its heading.
+
+| Month | Official | Case entries | Official minus entries | Numbers | Official minus numbers |
+|---|---|---|---|---|---|
+| January | 27 | 28 | -1 | 29 | -2 |
+| February | 29 | 28 | 1 | 28 | 1 |
+| March | 39 | 38 | 1 | 38 | 1 |
+| April | 39 | 38 | 1 | 39 | 0 |
+| May | 38 | 36 | 2 | 38 | 0 |
+| June | 35 | 33 | 2 | 34 | 1 |
+| July | 70 | 70 | 0 | 72 | -2 |
+| August | 70 | 68 | 2 | 70 | 0 |
+| September | 59 | 57 | 2 | 59 | 0 |
+| October | 103 | 102 | 1 | 103 | 0 |
+| November | 361 | 357 | 4 | 362 | -1 |
+| December | 136 | 132 | 4 | 136 | 0 |
+| Year | 1,006 | 987 | 19 | 1,008 | -2 |
+
+- **The shortfall of 19.** No missing case can be named: the number run shows no case without an entry. The closeness
+  of the official months to the number counts suggests that the official figure counts file numbers, including those
+  of the not-case lists. This is an inference, not a documented counting rule, and it does not match to the unit.
 - **Evaluations as written** (case entries): astronomical 326, aircraft 210, insufficient data 191, balloon 113,
   "Other (...)" 110, two or more evaluations 19, unidentified 14, other wording 3, none 1.
 - **Unidentified.** 14 entries, the same number as the fact sheet, and all 14 match the Gross list by file number, date
@@ -393,14 +437,16 @@ unidentified.
   Oldsmar, Florida (29 July); Kadena AFB, Okinawa (20 September); Seattle (8 October); Boerne, Texas and Radium Springs,
   New Mexico (6 November); Merrick, New York (8 November); Robins AFB, Georgia (26 November); New Orleans (30 November);
   Col Anahuac, Mexico (13 December); Fruita, Colorado (17 December).
-- **File numbers.** 964 case reports carry a Blue Book file number, from 4580 to 5586, on rolls 27-31: 34 were read in
-  NARA's margin and agree with a count between two numbered cases on the Gross list, 2 rest on that count alone, 928 on
-  the margin reading alone (these may be off by one entry). The margin writes 4643 twice. Not-case lists carry one
-  number for a whole group, which is not copied to the records.
+- **File numbers on the records.** 964 case reports carry a Blue Book file number, from 4580 to 5586, on rolls 27-31:
+  34 were read in NARA's margin and agree with a count between two numbered cases on the Gross list, 2 rest on that
+  count alone, 928 on the margin reading alone (these may be off by one entry). Not-case lists carry one number for a
+  whole group, which is not copied to the records.
 - **Days.** The clean scan hides or cuts a number of date cells; where NARA's copy shows the day, it is taken from there
   and the record says so (76 records). Entries with no usable day are dated to the month of their heading.
-- **Not added.** NARA's copy has handwritten not-case additions (for example Calhoun, Georgia, 15 November) that are not
-  in the Black Vault scan.
+- **Handwritten on NARA's copy only.** A not-case line for Calhoun, Georgia, 15 November, is not in the Black Vault
+  scan (`bluebook-1957-11-15-calhoun-georgia`). A handwritten line under 6 November (number 5215: Massachusetts,
+  California, New Jersey, Canada, Indiana, "Sputnik") appears to sum up a typed not-case list that the scan has entry
+  by entry, and has no record of its own.
 - **Privacy.** Names in the observer column were not transcribed; 662 records say "a named private observer".
 
 Entries that match existing events or stubs, with the evaluation in the listing: Levelland, 2-3 November, "Other (BALL
