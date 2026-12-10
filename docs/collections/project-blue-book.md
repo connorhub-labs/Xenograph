@@ -22,7 +22,7 @@ that deserve more get a full event, which then lists the light record among its 
 | Analyses | 6706 | 1 different authors |
 | Reports | 7796 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -51,6 +51,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-41` ... `-44` | The microfilm rolls holding the 1961 case files | Pointers only |
 | `doc-usaf-bb-case-listing-1966-1969` | The same listing for 1966-1969 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-t1206-roll-68` ... `-77` | The microfilm rolls holding the 1967 case files (roll 77 also holds early 1968) | Pointers only |
+| `doc-nara-t1206-roll-82` ... `-84` | The microfilm rolls holding the 1969 case files (roll 82 also holds late 1968) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -801,3 +802,31 @@ Michigan; Stoughton and Oxford, Wisconsin; Benton Harbor, Michigan; Galesburg an
 Iowa; New Winchester, Ohio; South Hill, Virginia; Rural Hall, North Carolina; Austin, Texas; Scotch Plains, New Jersey;
 Lizelia, Mississippi; Lake Charles, Louisiana); and the radar entries at Tillamook, Oregon (11-13 March) and Vandenberg
 AFB, California (6 October, typed "Vandenburg").
+
+## 1969
+
+The project's last year. Blue Book was closed in December 1969.
+
+- **Entries.** The listing has 163 entries under its 1969 headings (PDF pp. 107-118 of
+  `doc-usaf-bb-case-listing-1966-1969`, plus three on NARA's copy only): 144 case entries and 19 "additional reported
+  sightings (not cases)". In all, 163 light reports and 142 evaluation analyses.
+- **Coverage.** The Air Force's yearly count for 1969 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 146 reports and 1
+  unidentified. The 144 case entries are about 99% of 146 (`oq-bb-1969-listing-vs-official-count`).
+- **Evaluations as written** (case entries): astronomical 35, aircraft 26, "Other (...)" 23, insufficient data 23,
+  balloon 22, two or more evaluations 6, satellite 6, unidentified 1, none 2. Many are worded "probable" or "possible".
+- **Unidentified.** One entry: Crittenden, Virginia, 17 January (file 12607). The Gross list used as a cross-check for
+  other years has no 1969 rows.
+- **File numbers.** 142 reports carry a Blue Book file number and roll pointer, from 12594 to 12750, on rolls 82-84.
+  All rest on the margin reading alone (these may be off by one entry); the roll table's first and last places for rolls
+  83 and 84 agree with the entries numbered there. NARA's January page is very faint, so its numbers were read on a
+  darkened rendering. Two May entries have no legible number.
+- **NARA's copy only.** Three case entries are not in the clean scan: Hamburg, New York (February, file 12615); an
+  entry dated 25 October at "New Mexico" (file 12739), with no evaluation; and a faint January line (file 12613) of which
+  only the number can be read. A handwritten note under the December entries says a Salt Lake City case was forwarded
+  to the Air Force historical research agency after the project closed; it has no number and no record here.
+- **Reading.** The listing was transcribed by a model from page images; several pages were checked against the images.
+  Names in the observer column were not transcribed.
+
+None of the 1969 entries matches an existing event. Entries that stand out: the one unidentified entry (Crittenden,
+Virginia); "California and Oregon" (30 June, "Other (MISSILE)"); Kirtland AFB, New Mexico (8 August, meteor); and the 32
+entries from Dayton, Kettering and Fairborn, around Wright-Patterson Air Force Base, where Blue Book was based.
