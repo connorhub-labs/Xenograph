@@ -17,10 +17,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 42 | 37 located, 4 verified_ocr, 1 secondary_only |
+| Documents | 52 | 46 located, 5 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 6154 | 1 different authors |
-| Reports | 7116 |  |
+| Analyses | 7233 | 1 different authors |
+| Reports | 8380 |  |
 | Conflicts | 0 |  |
 | Open questions | 7 |  |
 | Timeline entries | 0 |  |
@@ -42,6 +42,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
 | `doc-nara-t1206-roll-31` ... `-34` | The microfilm rolls holding the 1958 case files (roll 31 also holds late 1957, roll 34 early 1959) | Pointers only |
+| `doc-usaf-bb-case-listing-1966-1969` | The same listing's 1966-1969 part, from The Black Vault; used for 1966 | Page images, transcribed by a model (Claude Haiku), six pages checked on the images |
+| `doc-nara-t1206-roll-59` ... `-67` | The microfilm rolls holding the 1966 case files (roll 59 also holds late 1965) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -500,3 +502,38 @@ Virginia entries (February, "Other (MISINTERPRETATION)", and August, "Other (HOA
 NARA's copy); Elko, Nevada, 12 October (photo and visual lines, evaluated "Other (HOAX)" and "Psychological Causes");
 Frick Park, Pittsburgh, 15 September (a physical specimen noted, "Other (HOAX)"); and a Toledo, Ohio entry of mid-
 September evaluated "Other (FILM FLAW)".
+
+## 1966
+
+- **Entries.** The listing has 1,262 entries under its 1966 headings (PDF pp. 2-43 of the 1966-1969 listing,
+  `doc-usaf-bb-case-listing-1966-1969`): 1,066 case entries and 196 "additional reported sightings (not cases)". In all,
+  1,262 light reports and 1,079 evaluation analyses (1,064 for case entries, 15 for not-case entries). Two of the
+  year's reports in the archive, Dexter and Hillsdale (`bluebook-1966-03-20-dexter`, `bluebook-1966-03-21-hillsdale`),
+  were built by hand from the case file; the listing has them only inside one "Michigan Flap" entry of 20-21 March,
+  which has its own light record.
+- **Coverage.** The Air Force's yearly count for 1966 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 1,112 reports and 32
+  unidentified. The 1,066 case entries are about 96% of 1,112. Some entries stand for many reports (the Michigan Flap in
+  March, the Long Island Flap in October), which may account for part of the difference; this has not been checked.
+- **Evaluations as written** (case entries): insufficient data 262, aircraft 249, astronomical 240, satellite 101,
+  "Other (...)" 90, two or more evaluations 56, balloon 35, unidentified alone 28, other wording 3, none 2.
+- **Unidentified.** 32 entries have "unidentified" as the evaluation or as one part of it, the same number as the fact
+  sheet gives: 28 alone, and four with other parts (Weston, Massachusetts, 14-17 January; Sacramento, 29-30 April;
+  Presque Isle State Park, Pennsylvania, 31 July, where the full wording is read from NARA's copy; and Southampton, Long
+  Island, 30 October). The Gross list of cases left unexplained has 29 entries for 1966; all are matched.
+- **File numbers.** 924 reports carry a Blue Book file number, from 10155 to 11244, on rolls 59-67
+  (`doc-nara-t1206-roll-59` to `-67`): 108 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list; 816 rest on the margin reading alone and may be off by one entry. In late March the count and the
+  margin differ by one after the Temple, Oklahoma entry, which has no number in the margin; the margin readings are kept.
+  The Gross list gives Temple as 10270 and Texahoma as 10291; the margin gives 10270 to the Portsmouth entry after
+  Temple and 10290 to Texahoma. Which numbering is right needs the case files.
+- **Privacy.** The observer column names private people; the names are not carried into any record.
+
+Entries that match existing events: the "Michigan Flap" of 20-21 March, evaluated "Marsh Gas"
+(`evt-dexter-hillsdale-1966`; the light record is not yet linked to the event), and Willow Grove Naval Air Station, 21 May,
+an additional reported sighting with no evaluation (`evt-willow-grove-pennsylvania-1966-05-21`, not yet linked).
+
+Entries without an event that stand out: Ravenna and Mantua, Ohio, 17 April (three numbered evaluations: a photo defect, a
+satellite and Venus); Temple, Oklahoma, 23 March, and Texahoma, Oklahoma, 26 March (both "unidentified"); Presque Isle
+State Park, Pennsylvania, 31 July (the listing gives separate lines for lights, ground indentations and a "monster");
+and the Long Island entries of late October, among them a Southampton entry on 30 October with different evaluations for
+the visual and photograph parts.
