@@ -1,25 +1,186 @@
 id: evt-syria-2022-05-29
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Syria, 29 May 2022 (mission report)
+title: UAP seen from a U.S. mission off the Syrian coast, 30 May 2022 ("probable SU-27/35" label)
 category: uap
 period:
-  start:
-    as_written: 5/29/22
-    value: '2022-05-29'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d014
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP flying north
-  to northeast." Place: Syria (catalog place; the title says Iraq). Covered by 2 files in the Department of War''s
-  2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2022-05-30'
+  end: '2022-05-30'
+description: A declassified U.S. mission report records one small UAP flying north to north-east at 0117Z on 30 May 2022,
+  which the screener could not identify. The Department of War released it in May 2026 with a 10-second infrared clip whose
+  description says the report called the UAP a "probable SU-27/35"; in the report that phrase belongs to a separate landing
+  observation 66 minutes earlier.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d014
   - doc-pursue-dow-uap-pr021
-members: {}
+members:
+  reports:
+    - rpt-2022-05-30-eastern-mediterranean-uap
+  documents:
+    - doc-pursue-dow-uap-d014
+    - doc-pursue-dow-uap-pr021
+    - doc-pursue-catalog-2026
+    - doc-metabunk-2026-05-pursue-release-1-thread
+    - doc-haqqmisra-2026-kinematic-limits
+  analyses:
+    - ana-misrep-2022-syria-30may-no-id
+    - ana-dow-2026-syria-29may-su27
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Eastern Mediterranean off Syria (catalog place Syria; file title Iraq)
+write_up: docs/events/syria-2022-05-29.md
+timeline:
+  - when: 29 May 2022, 1355Z
+    start: '2022-05-29'
+    what: The mission takes off from Sigonella.
+    records:
+      - rpt-2022-05-30-eastern-mediterranean-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d014
+        strength: verified_ocr_or_transcription
+  - when: 29 May 2022, 2147Z
+    start: '2022-05-29'
+    what: A possible Russian Su-30 approaches the plane to about 5 nautical miles.
+    records:
+      - rpt-2022-05-30-eastern-mediterranean-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d014
+        strength: verified_ocr_or_transcription
+  - when: 30 May 2022, 0011Z
+    start: '2022-05-30'
+    what: A probable SU-27/35 is observed landing at an airfield.
+    records:
+      - rpt-2022-05-30-eastern-mediterranean-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d014
+        strength: verified_ocr_or_transcription
+  - when: 30 May 2022, 0117Z
+    start: '2022-05-30'
+    what: One UAP is seen flying north to north-east and not identified.
+    records:
+      - rpt-2022-05-30-eastern-mediterranean-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d014
+        strength: verified_ocr_or_transcription
+  - when: 30 May 2022, 1025Z
+    start: '2022-05-30'
+    what: The plane lands.
+    records:
+      - rpt-2022-05-30-eastern-mediterranean-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d014
+        strength: verified_ocr_or_transcription
+  - when: 8 October 2025
+    start: '2025-10-08'
+    what: USCENTCOM declassifies the report.
+    records:
+      - doc-pursue-dow-uap-d014
+    sources:
+      - ref: doc-pursue-dow-uap-d014
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report and the clip, with the SU-27/35 wording.
+    records:
+      - ana-dow-2026-syria-29may-su27
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+conflicts:
+  - id: cf-syr0529-identification
+    record: rpt-2022-05-30-eastern-mediterranean-uap
+    field: features
+    description: Whether the mission report called the UAP a probable SU-27/35.
+    status: open
+    candidates:
+      - value: The report described the UAP as a probable SU-27/35 (video page, 2026)
+        refs:
+          - doc-pursue-dow-uap-pr021
+      - value: 'UAP entry: no positive identification; probable SU-27/35 is a separate landing observation (mission report)'
+        refs:
+          - doc-pursue-dow-uap-d014
+    next_step: The mission report is the earlier and fuller text. A redacted passage or an unreleased AARO case card could
+      show a link between the two lines.
+  - id: cf-syr0529-date
+    record: rpt-2022-05-30-eastern-mediterranean-uap
+    field: observed.start
+    description: Date of the UAP.
+    status: open
+    candidates:
+      - value: 29 May 2022 (catalog and file date, the takeoff day)
+        refs:
+          - doc-pursue-catalog-2026
+          - doc-pursue-dow-uap-d014
+      - value: 30 May 2022 at 0117Z (UAP entry)
+        refs:
+          - doc-pursue-dow-uap-d014
+    next_step: The timed UAP entry gives the sighting date; 29 May is the mission start.
+  - id: cf-syr0529-place
+    record: doc-pursue-dow-uap-d014
+    field: place
+    description: Iraq or Syria.
+    status: open
+    candidates:
+      - value: Iraq (titles of the report and clip)
+        refs:
+          - doc-pursue-dow-uap-d014
+          - doc-pursue-dow-uap-pr021
+      - value: Syria (catalog place); eastern Mediterranean off Syria (report text)
+        refs:
+          - doc-pursue-catalog-2026
+          - doc-pursue-dow-uap-d014
+    next_step: The report text and grids point off the Syrian coast; no source explains the Iraq title.
+open_questions:
+  - id: oq-syr0529-pairing
+    question: Does PR021 show the 0117Z UAP, the 0011Z plane, or something else?
+    records:
+      - doc-pursue-dow-uap-pr021
+      - doc-pursue-dow-uap-d014
+    next_sources:
+      - doc-pursue-dow-uap-pr021
+  - id: oq-syr0529-two
+    question: The clip description gives two areas of contrast and the preview frame shows one small point; what does the
+      full clip show?
+    records:
+      - doc-pursue-dow-uap-pr021
+    next_sources:
+      - doc-pursue-dow-uap-pr021
+  - id: oq-syr0529-disposition
+    question: Has AARO assessed this case? No finding was found.
+    records:
+      - ana-dow-2026-syria-29may-su27
+    next_sources:
+      - doc-pursue-catalog-2026
+claims_ledger:
+  - claim: One UAP flew north to north-east at 0117Z on 30 May 2022 and was not identified.
+    status_as_written: Stated in the mission report; no corroborating report found.
+    refs:
+      - doc-pursue-dow-uap-d014
+  - claim: The UAP was a probable Russian SU-27/35.
+    status_as_written: Said by the 2026 video page; the released report attaches the phrase to a different observation.
+    refs:
+      - doc-pursue-dow-uap-pr021
+      - doc-pursue-dow-uap-d014
+narrative_drift:
+  - topic: Identification
+    earliest: no positive ID (2022 report)
+    later: '"probable SU-27/35" (2026 video page)'
+    refs:
+      - doc-pursue-dow-uap-d014
+      - doc-pursue-dow-uap-pr021
+  - topic: Date
+    earliest: 300117Z May 2022 (report)
+    later: 5/29/22 (catalog); "Date Taken" 1 May (video page)
+    refs:
+      - doc-pursue-dow-uap-d014
+      - doc-pursue-catalog-2026
+      - doc-pursue-dow-uap-pr021
+  - topic: Place
+    earliest: eastern Mediterranean off Syria (report)
+    later: Iraq (titles); Syria (catalog place)
+    refs:
+      - doc-pursue-dow-uap-d014
+      - doc-pursue-dow-uap-pr021
+      - doc-pursue-catalog-2026
