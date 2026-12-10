@@ -19,6 +19,10 @@ cross-record checks that a schema cannot express:
     lists, and claim/topic links that only go one way, are warnings
   * a read_in_full document that looks like part of a work has part_of; part_of.document is another document
   * vocabulary terms exist in schema/vocab/*.yaml (document `medium` in medium.yaml; a film without one is a warning)
+  * event fact box (docs/how-to/fact-box-fields.md): case_types in case_type.yaml, witnesses_summary roles in
+    witness_role.yaml (one entry per role), duration / objects_summary / witness sources are the event's own
+    report, document or analysis members, family ids and labels unique; an analysis's `family` is defined on an
+    event that lists it; objects_summary text and witness notes get the report-summary neutrality lint
   * verification claimed on a reference matches the cited document's availability
   * neutrality lint: banned words in our own text, verdict-like fields
   * privacy lint: no name fields on non-public people; minors never public
@@ -233,6 +237,8 @@ def load_vocab():
         "category": ids(v["category"]["terms"]),
         "proceeding_type": ids(v["proceeding_type"]["terms"]),
         "medium": ids(v["medium"]["terms"]),
+        "case_type": ids(v["case_type"]["terms"]),
+        "witness_role": ids(v["witness_role"]["terms"]),
         "_raw": v,
     }
 
@@ -286,6 +292,54 @@ def check_event_kinds(rep, rel, doc, records, vocab):
         if not has_members and not doc.get("referenced_by"):
             rep.err(rel, "stub event needs referenced_by (the proceeding, collection or document that mentions it) "
                          "or at least one member")
+
+
+FACT_SOURCE_TYPES = {"report", "document", "analysis"}
+
+
+def check_fact_box(rep, rel, doc, records, vocab):
+    """Event fact-box fields (docs/how-to/fact-box-fields.md): vocabulary, family ids, and sources that are the
+    event's own records. Every field is optional."""
+    members = {x for lst in (doc.get("members") or {}).values() for x in lst or []}
+
+    def own_source(path, rid):
+        if not isinstance(rid, str) or rid not in records:
+            return  # unknown ids are reported by the reference check
+        if records[rid][1] not in FACT_SOURCE_TYPES:
+            rep.err(rel, f"{path}: '{rid}' is a {records[rid][1]}, not a report, document or analysis")
+        elif rid not in members:
+            rep.err(rel, f"{path}: '{rid}' is not a member of this event (fact-box values come from the event's "
+                         "own records)")
+
+    for i, t in enumerate(doc.get("case_types") or []):
+        if t not in vocab["case_type"]:
+            rep.err(rel, f"case_types/{i}: '{t}' not in schema/vocab/case_type.yaml")
+    roles = []
+    for i, w in enumerate(doc.get("witnesses_summary") or []):
+        r = w.get("role")
+        if r not in vocab["witness_role"]:
+            rep.err(rel, f"witnesses_summary/{i}/role: '{r}' not in schema/vocab/witness_role.yaml")
+        roles.append(r)
+        if "source" in w:
+            own_source(f"witnesses_summary/{i}/source", w["source"])
+    for r in sorted({r for r in roles if r and roles.count(r) > 1}):
+        rep.err(rel, f"witnesses_summary: role '{r}' is listed more than once (one entry per role)")
+    for key in ("duration", "objects_summary"):
+        if isinstance(doc.get(key), dict):
+            own_source(f"{key}/source", doc[key].get("source"))
+    # descriptive text: the report-summary lint applies too (no 'ship', 'alien', 'explained' ...)
+    texts = [("objects_summary/text", (doc.get("objects_summary") or {}).get("text") or "")]
+    texts += [(f"witnesses_summary/{i}/note", w.get("note") or "")
+              for i, w in enumerate(doc.get("witnesses_summary") or [])]
+    for key, s in texts:
+        for rx in BANNED_REPORT_TEXT:
+            m = re.search(rx, s, re.I)
+            if m:
+                rep.err(rel, f"neutrality: '{m.group(0)}' not allowed in {key}: {s[:80]!r}")
+    for field in ("id", "label"):
+        vals = [f.get(field) for f in doc.get("explanation_families") or []]
+        for x in sorted({x for x in vals if vals.count(x) > 1}):
+            rep.err(rel, f"explanation_families: {field} '{x}' is used more than once")
 
 
 CLAIM_LINK_TYPES = {"proponents": {"analysis"}, "critics": {"analysis"}, "other_analyses": {"analysis"},
@@ -537,6 +591,7 @@ def validate(data_root, scan_media=True):
             rep.err(rel, f"event category '{doc['category']}' not in schema/vocab/category.yaml")
         if rtype == "event":
             check_event_kinds(rep, rel, doc, records, vocab)
+            check_fact_box(rep, rel, doc, records, vocab)
         if rtype == "document":
             if "medium" in doc and doc["medium"] not in vocab["medium"]:
                 rep.err(rel, f"medium '{doc['medium']}' not in schema/vocab/medium.yaml")
@@ -630,6 +685,19 @@ def validate(data_root, scan_media=True):
             extra = set(doc.get("response_stance") or {}) - set(doc.get("responds_to") or [])
             if extra:
                 rep.err(rel, f"response_stance names analyses not in responds_to: {', '.join(sorted(extra))}")
+
+    # explanation families: an analysis's family is defined on an event that lists the analysis as a member
+    families_for = defaultdict(set)    # analysis id -> family ids defined on the events that list it
+    for rel, (rtype, doc) in by_path.items():
+        if rtype == "event":
+            here = {f.get("id") for f in doc.get("explanation_families") or []}
+            for a in (doc.get("members") or {}).get("analyses") or []:
+                families_for[a].update(here)
+    for rel, (rtype, doc) in by_path.items():
+        if rtype == "analysis" and doc.get("family") is not None:
+            if doc["family"] not in families_for.get(doc.get("id"), set()):
+                rep.err(rel, f"family '{doc['family']}' is not in the explanation_families of any event that lists "
+                             f"{doc.get('id')} in members.analyses")
 
     # orphans: every record should belong to an event or a collection (nothing stands alone)
     in_group = set()

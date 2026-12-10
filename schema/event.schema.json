@@ -89,6 +89,60 @@
     "region": {"type": "string"},
     "category": {"type": "string", "description": "Term id from schema/vocab/category.yaml (checked by validate.py)."},
     "write_up": {"type": "string"},
+    "case_types": {"type": "array", "uniqueItems": true, "minItems": 1, "items": {"type": "string"},
+                   "description": "Fact box: what kinds of material the event holds, term ids from schema/vocab/case_type.yaml (checked by validate.py). Files the event by what its records report, never by what was seen. docs/how-to/fact-box-fields.md."},
+    "duration": {
+      "type": "object",
+      "description": "Fact box: how long the main observation lasted, from one of the event's own records (source). Where records disagree, the earliest primary source, with the disagreement in note.",
+      "required": ["as_written", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "as_written": {"type": "string", "description": "The duration as the source gives it (short wording, or our paraphrase of it)."},
+        "approx_minutes": {"type": "number", "minimum": 0, "description": "Rough length in minutes, only when the source gives one."},
+        "source": {"$ref": "urn:xenograph:schema:common#/$defs/recordId", "description": "A report, document or analysis that is a member of this event."},
+        "note": {"type": "string"}
+      }
+    },
+    "witnesses_summary": {
+      "type": "array",
+      "description": "Fact box: who the witnesses were, by role only (never names). One entry per role.",
+      "items": {
+        "type": "object",
+        "required": ["role"],
+        "additionalProperties": false,
+        "properties": {
+          "role": {"type": "string", "description": "Term id from schema/vocab/witness_role.yaml (checked by validate.py)."},
+          "count": {"type": "integer", "minimum": 1, "description": "How many, only when the records give a number."},
+          "note": {"type": "string", "description": "Short own-words note (where they were, what they did). No private names."},
+          "source": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"}
+        }
+      }
+    },
+    "objects_summary": {
+      "type": "object",
+      "description": "Fact box: one short line in our own words on what was reported (shape, colour, behaviour), from one of the event's own records.",
+      "required": ["text", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "text": {"type": "string", "maxLength": 240},
+        "source": {"$ref": "urn:xenograph:schema:common#/$defs/recordId", "description": "A report, document or analysis that is a member of this event."},
+        "note": {"type": "string"}
+      }
+    },
+    "explanation_families": {
+      "type": "array",
+      "description": "Fact box: the camps the event's analyses fall into (for example 'object not identified' and 'student prank'). Each analysis of the event names its camp with family: <id>. Labels are short and neutral; no camp is ranked or presented as the answer.",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_]*$"},
+          "label": {"type": "string", "maxLength": 80},
+          "note": {"type": "string"}
+        }
+      }
+    },
     "members": {
       "type": "object",
       "additionalProperties": false,

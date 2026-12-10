@@ -15,7 +15,11 @@ Tables (DESIGN section 9, "AI access"):
   proceeding_participants, proceeding_statements, proceeding_topics,
   claims, claim_versions, claim_people, claim_analyses, claim_links, claim_status_notes, claim_conflicts,
   claim_open_questions, claim_drift, topics, topic_members, topic_gaps, topic_timeline,
-  report_people, citations
+  event_case_types, event_witnesses, event_families, report_people, citations
+
+The event fact box (docs/how-to/fact-box-fields.md): `events` has case_types, duration and objects_summary
+columns; `event_case_types`, `event_witnesses` (by role, never names) and `event_families` (explanation families)
+hold one row each; `analyses.family` names the family an analysis belongs to (grouping, never a ranking).
 
 `claims` holds one row per claim (statement, kind, first appearance); `claim_analyses.side` is proponent, critic or
 other (never ranked); `claim_links` holds relies_on (events, reports, documents), related_claims and topics.
@@ -94,6 +98,9 @@ EMPTY_COLUMNS = {
     "topic_members": ["topic_id", "member_type", "member_id"],
     "topic_gaps": ["topic_id", "idx", "kind", "label", "note", "refs"],
     "topic_timeline": ["topic_id", "idx", "when_as_written", "start", "what", "records", "sources"],
+    "event_case_types": ["event_id", "case_type"],
+    "event_witnesses": ["event_id", "idx", "role", "count", "note", "source"],
+    "event_families": ["event_id", "idx", "family_id", "label", "note"],
 }
 
 
@@ -281,6 +288,7 @@ def build_tables(recs):
                                "claims", "claim_versions", "claim_people", "claim_analyses", "claim_links",
                                "claim_status_notes", "claim_conflicts", "claim_open_questions", "claim_drift", "topics",
                                "topic_members", "topic_gaps", "topic_timeline",
+                               "event_case_types", "event_witnesses", "event_families",
                                "report_people", "citations"]}
     PEOPLE.clear()
     PEOPLE.update({r["id"]: r.get("display") for r in recs["person"] if r.get("public") and r.get("display")})
@@ -371,6 +379,7 @@ def build_tables(recs):
             "verification": r.get("verification"), "points_status": r.get("points_status"),
             "scope_source": (r.get("scope") or {}).get("source"),
             "scope_collection": (r.get("scope") or {}).get("collection"), "limitations": r.get("limitations"),
+            "family": r.get("family"),
             "path": r["_path"], "json": full(r)})
         stance = r.get("response_stance") or {}
         for rel in ("about", "responds_to"):
@@ -444,6 +453,7 @@ def build_tables(recs):
         p = r.get("period") or {}
         st = p.get("start")
         pr = r.get("proceeding") or {}
+        dur, obj = r.get("duration") or {}, r.get("objects_summary") or {}
         T["events"].append({"id": r["id"], "title": r.get("title"),
                             "event_kind": r.get("event_kind") or "encounter",
                             "record_status": r.get("record_status") or "complete",
@@ -453,7 +463,19 @@ def build_tables(recs):
                             "proceeding_body": pr.get("body"), "related_events": js(r.get("related_events")),
                             "referenced_by": js(r.get("referenced_by")),
                             "conflicts": js(r.get("conflicts")), "open_questions": js(r.get("open_questions")),
+                            "case_types": js(r.get("case_types")),
+                            "duration_as_written": dur.get("as_written"), "duration_minutes": dur.get("approx_minutes"),
+                            "duration_source": dur.get("source"), "objects_summary": obj.get("text"),
+                            "objects_source": obj.get("source"),
                             "path": r["_path"], "json": full(r)})
+        for t in r.get("case_types") or []:
+            T["event_case_types"].append({"event_id": r["id"], "case_type": t})
+        for i, w in enumerate(r.get("witnesses_summary") or []):
+            T["event_witnesses"].append({"event_id": r["id"], "idx": i, "role": w.get("role"), "count": w.get("count"),
+                                         "note": w.get("note"), "source": w.get("source")})
+        for i, f in enumerate(r.get("explanation_families") or []):
+            T["event_families"].append({"event_id": r["id"], "idx": i, "family_id": f.get("id"),
+                                        "label": f.get("label"), "note": f.get("note")})
         for group, lst in (r.get("members") or {}).items():
             for m in lst or []:
                 T["event_members"].append({"event_id": r["id"], "member_type": group, "member_id": m})

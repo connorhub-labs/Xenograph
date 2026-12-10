@@ -148,6 +148,7 @@ Dexter-Hillsdale, Michigan, March 1966.
 | `sources` | source datasheet |
 | `people` | public people by name; everyone else pseudonymous (no name column) |
 | `events`, `event_members`, `event_timeline` | event snapshot: members, timeline, conflicts, open questions; `event_kind` (encounter / proceeding) and `record_status` (stub / in_progress / complete) |
+| `event_case_types`, `event_witnesses`, `event_families` | the event fact box: kinds of case (`schema/vocab/case_type.yaml`), witnesses by role (never names), and the explanation families its analyses fall into (`analyses.family` names each analysis's family; grouping only, never ranked). `events` also has `case_types`, `duration_as_written`, `duration_minutes`, `objects_summary` and their source ids |
 | `event_conflicts` | disagreement between sources recorded in an event, with candidates and status |
 | `event_open_questions`, `event_claims`, `event_drift` | an event's open questions, claims ledger, and how details changed between first report and retellings |
 | `collections`, `collection_members`, `collection_releases` | body of records released or held together (a file release, an archive, a database): its members (documents, the events its files cover, analyses about it) and each release with date, file count and records |
