@@ -1,0 +1,23 @@
+# BAD FIXTURE: fact-box fields with a case type and a witness role that are not in the vocabularies, the same role
+# twice, a duplicate family id, a source that is not one of the event's members, and 'spaceship' in the
+# objects line.
+id: evt-bad-fact-box
+record_type: event
+event_kind: encounter
+record_status: stub
+category: uap
+title: Bad fact box
+period: {start: {status: not_stated}}
+description: Placeholder with fact-box errors.
+referenced_by: [doc-bad-private]
+case_types: [landing_trace, flying_saucer]
+duration: {as_written: about ten minutes, approx_minutes: 10, source: doc-bad-private}
+witnesses_summary:
+  - {role: police, count: 1}
+  - {role: police, count: 2}
+  - {role: astronaut}
+objects_summary: {text: A silver spaceship hovering., source: doc-bad-private}
+explanation_families:
+  - {id: unidentified, label: Object not identified}
+  - {id: unidentified, label: Planet Venus}
+record_meta: {created: "2026-12-09"}
