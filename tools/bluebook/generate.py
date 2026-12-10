@@ -241,7 +241,8 @@ def main():
             pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + f", entry {rowno}"
         file_no = (r.get("file_no_final") or "").strip()
         basis = r.get("file_no_basis") or ""
-        BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
+        BASIS_NOTE = {"partly_read": "File number only partly legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible digits agree with.",
+"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
                       "counted": "File number counted from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).",
                       "streak": "File number read in NARA's margin except the second digit, hidden by a mark on the film and supplied from the range of numbers on that page; not otherwise cross-checked.",
                       "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry."}
@@ -298,8 +299,10 @@ def main():
         report = {
             "id": rid, "record_type": "report", "source": "bluebook",
             "source_ref": {"document": src, "pages": pages, "also": [], "note":
-                           ("Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages for 20 July to 12 September 1956). The case file itself was not opened. "
-                            + BASIS_NOTE.get(basis, "")
+                           ("Light record from NARA's copy of Blue Book's case listing (index only; "
+                            + ("the Black Vault scan consulted has no pages for 20 July to 12 September 1956"
+                               if year == "1956" else "this entry is not on the page of the Black Vault scan consulted")
+                            + "). The case file itself was not opened. " + BASIS_NOTE.get(basis, "")
                             if nara_list else
                             "Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
                             if nara_only else "Light record from Blue Book's own case listing (index only). The case file itself was not opened.")},

@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
+| Documents | 51 | 46 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 6706 | 1 different authors |
-| Reports | 7796 |  |
+| Analyses | 7245 | 1 different authors |
+| Reports | 8588 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -42,6 +42,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
 | `doc-nara-t1206-roll-31` ... `-34` | The microfilm rolls holding the 1958 case files (roll 31 also holds late 1957, roll 34 early 1959) | Pointers only |
+| `doc-nara-t1206-roll-49` ... `-53` | The microfilm rolls holding the 1964 case files (roll 49 also holds late 1963, roll 53 early 1965) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -540,3 +541,79 @@ Entries without an event that stand out: the 13 unidentified above; Ridgecrest, 
 "film (photos)" note in NARA's copy); Guam, 29 September, whose first of two evaluations is "Other (ANOMALOUS PROP)";
 Sweetwater, South Carolina, 12 October, and Hendersonville, Kentucky, 17 November, both with a physical specimen noted
 in the observer or evaluation column; and the run of Echo I satellite entries.
+## 1964
+
+- **Entries.** The listing has 792 entries under its 1964 headings (one of them only in NARA's copy) (PDF pp. 95-120 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 539 case entries and 253 "additional reported sightings (not cases)". One
+  not-case page (p. 109) prints its heading without the year and is read as 18-27 July 1964 from its place in the list.
+  In all, 792 records (791 light reports and the hand-built Socorro report) and 539 evaluation analyses; the not-case
+  entries carry no evaluation.
+- **Coverage.** The Air Force's yearly count for 1964 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 562 reports and 19
+  unidentified. The 539 case entries are about 96% of 562, 23 fewer (see below).
+- **Evaluations as written** (case entries): satellite 137, astronomical 107, insufficient data 94, "Other (...)" 79,
+  aircraft 60, two or more evaluations 25, unidentified 19, balloon 18.
+- **Unidentified.** 19 entries are typed "unidentified", the same number as the fact sheet: Monticello, Wisconsin (3
+  April); Homer, New York (11 April); Socorro, New Mexico (24 April); Chicago (9 May); Mount Vernon, Virginia (18 May);
+  Cambridge, Massachusetts, and Pleasantview, Pennsylvania (26 May); Toledo, Ohio (13 June); south of Houghton Lake,
+  Michigan (16 July); Clinton, Iowa, and Littleton, Illinois (20 July); Norwich, New York, and Denver (27 July); Wake
+  Island (10 August); New York City and Yosemite Park (15 August); 200 miles east of Dover, Atlantic (18 August); Cedar
+  Grove, New Jersey (10 September); Menomonee Falls, Wisconsin (14 November); and a Pacific position, 34.55N 164.05E (19
+  November). All 19 are on the Gross list of cases left unexplained. That list has a twentieth 1964 line (Asheville,
+  North Carolina, 9 May, file 8787), which the listing evaluates "Other (MISINTERPRETATION OF CONVENTIONAL OBJECTS)".
+- **File numbers.** 537 case reports carry a Blue Book file number, from 8661 to 9213, on rolls 49-53: 328 were read in
+  NARA's margin (not cross-checked, may be off by one entry), 67 were read and agree with a count between two numbered
+  cases on the Gross list, 3 rest on that count alone, and 139 are only partly legible on the film or sit beside an
+  illegible line and are taken from the sequence of entries, which the legible digits agree with. Two case entries have
+  none (Miami, 15 March; Abidjan, 23 June). Socorro is numbered 8766, out of date order, as are a few other entries
+  kept in separate folders. Not-case lists carry one number for a whole group, which is not copied to the records.
+- **Faded pages.** NARA's copy is badly faded for 1-17 July and has a dark margin for May and for October to December.
+  The records' dates, places and evaluations for those weeks come from the clean scan.
+- **Days.** Date cells that hold a month word, a "DR" mark or a faded digit leave the entry dated to its month.
+- **Privacy.** Names in the observer column were not transcribed; reports say "a named private observer".
+
+Entries that match existing events, with the evaluation in the listing: Socorro, 24 April, unidentified
+(`evt-socorro-new-mexico-1964-04-24`); La Madera, 26 April, "Other (FIRE IN DUMP)"
+(`evt-la-madera-new-mexico-1964-04-26`). The entry dated 19 (16-24) November at 18.10N 66.12W, observer "USS GYATT
+(RADAR)" and a visual observer, with "(SCOPE PHOTOS)" and "Aircraft" in the evaluation column, matches the date and ship
+of `rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar`; the case file has not been compared.
+
+Entries without an event that stand out: the 18 unidentified other than Socorro; entries noting a physical specimen,
+such as Dale, Indiana (14 June, "Other (HOAX)"), Westfield, Wisconsin (June, "Other (NATURAL COPPER)") and St. Georges
+De Bouce, Quebec (spelled as typed) (15 June, "Other (LIGHTNING ARRESTOR)"); and radar entries such as Fallon AFS, Nevada (17 April,
+"Other (RADAR INVERSION)") and Minot AFB (28 April, two evaluations).
+
+### 1964 against the official count
+
+**Number run.** NARA's margin numbers for 1964 run from 8661 (January) to 9214 (the December not-case group); 1963 ends
+before them and January 1965 opens at 9215. That is 554 numbers (PDF pp. 301-326 of NARA's copy):
+
+| Numbers | How many | What they are |
+|---|---|---|
+| carrying one case entry | 535 | includes 8726, 8765 and 9084, each shared with a not-case group by an A or B suffix |
+| 8958a and 8958b | 1 | two case entries |
+| 8680, 8707, 8797, 8851, 8873, 8891, 8931, 8968, 8997, 9046, 9120, 9148, 9172, 9199, 9214 | 15 | one braced not-case group each |
+| 8777 | 1 | skipped: 8776 is followed by 8778 on p. 306, and the clean scan has no entry between those two |
+| 8907, 8988 | 2 | written beside the second line of an entry (8907 struck through) |
+
+With the 8958 pair and two entries that have no number (Miami, 15 March; Abidjan, 23 June, which is not on NARA's page
+311) this gives the 539 case entries. The numbers 9148, 9172, 9199 and 9214 are partly hidden on the film and are
+placed by their position in the sequence. One entry is on NARA's copy only, added by hand: Dayton, Ohio, 14 August,
+"Satellite", file 9045 (p. 317). No file number from 1964 was found under the 1963 or 1965 headings.
+
+**By month.** The Condon Report's Table 1 (`doc-condon-1968-scientific-study-ufos`, Section V, chapter 2) counts reports
+by the month Blue Book received them. Its 1964 months, as in the text copy consulted, add to 561 against its printed
+total of 562.
+
+| | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Sum |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Table 1 (received) | 19 | 26 | 20 | 43 | 83 | 42 | 110 | 85 | 41 | 26 | 51 | 15 | 561 |
+| Case entries (by sighting) | 19 | 26 | 19 | 41 | 82 | 39 | 102 | 86 | 36 | 26 | 49 | 14 | 539 |
+| Difference | 0 | 0 | 1 | 2 | 1 | 3 | 8 | -1 | 5 | 0 | 2 | 1 | 22 |
+
+**The 23.** The difference from the yearly total (22 by month, plus the one the printed months do not add up to) is not
+explained. No missing entry can be named: apart from 8777 no number lacks an entry or a stated use. The two tables count
+different things (month received against month of sighting), and the listing's entries with several numbered
+evaluations or observers may or may not have been counted more than once; neither is established as the cause.
+
+**Unidentified.** 19 entries against the official 19. Don Berliner's compilation (NICAP web copy; headings read) gives 19
+for 1964 at the same places and dates; the Gross list has those and Asheville, 9 May.
