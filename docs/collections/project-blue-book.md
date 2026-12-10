@@ -48,6 +48,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-49` ... `-53` | The microfilm rolls holding the 1964 case files (roll 49 also holds late 1963, roll 53 early 1965) | Pointers only |
 | `doc-usaf-bb-case-listing-1966-1969` | The same listing's 1966-1969 part, from The Black Vault; used for 1966 | Page images, transcribed by a model (Claude Haiku), six pages checked on the images |
 | `doc-nara-t1206-roll-59` ... `-67` | The microfilm rolls holding the 1966 case files (roll 59 also holds late 1965) | Pointers only |
+| `doc-nara-t1206-roll-41` ... `-44` | The microfilm rolls holding the 1961 case files | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -722,3 +723,47 @@ satellite and Venus); Temple, Oklahoma, 23 March, and Texahoma, Oklahoma, 26 Mar
 State Park, Pennsylvania, 31 July (the listing gives separate lines for lights, ground indentations and a "monster");
 and the Long Island entries of late October, among them a Southampton entry on 30 October with different evaluations for
 the visual and photograph parts.
+
+## 1961
+
+- **Entries.** The listing has 720 entries under its 1961 headings (PDF pp. 35-56): 573 case entries and 147
+  "additional reported sightings (not cases)". In all, 720 light reports and 573 evaluation analyses (the not-case
+  entries carry no evaluation). Each month has two pages except April, November and December (one each) and July
+  (three: the not-case table runs onto a page of its own). NARA's copy splits some months differently (October is 1-14
+  and 16-31 there).
+- **Coverage.** The Air Force's yearly count for 1961 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 591 reports and 13
+  unidentified. The 573 case entries are about 97% of 591 (720 entries with the not-case ones, about 122%). The gap of
+  18 is open (`oq-bb-1961-listing-vs-official-count`).
+- **Evaluations as written** (case entries): astronomical 196, insufficient data 115, aircraft 70, satellite 70, "Other
+  (...)" 64, balloon 34, two numbered evaluations 11 (none containing "unidentified"), unidentified 11, two numbered
+  evaluations one of which is "unidentified" 2.
+- **Unidentified.** 13 case entries have "unidentified" as the evaluation or as one of two, the same number as the fact
+  sheet gives. Eleven are plain: Bark River, Michigan (27 February), 35.50N 125.40W in the Pacific (24 April), Tyndall AFB,
+  Florida (22 May), Miyako Jima, Japan (2 June), Copemish, Michigan (7 July), Springfield, Ohio (11 July), Houston, Texas
+  (20 July, an airline observer with ground radar), Kansas City, Kansas (12 August), Oldtown, Florida (21 November),
+  Sioux City, Iowa (23 November) and Washington, D.C. (13 December). Two carry it as a second evaluation: Kemah, Texas
+  ("Spring": spider web, then unidentified) and N of Tonopah, Nevada (24 September: Jupiter, then unidentified). The Gross
+  list has 12 for the year; all 12 are matched to the listing, Tonopah is the one it lacks.
+- **File numbers.** 505 case reports carry a Blue Book file number, from 7189 to 7768 (rolls 41-44 of the microfilm,
+  `doc-nara-t1206-roll-41` to `-44`): 30 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, one rests on a count, and 474 on the margin reading alone (they may be off by one entry). The margin on
+  the 16-28 February page is too dark to read, so those 34 entries have no number here, nor do a few single entries
+  elsewhere (31 July Fundamori, two entries on 4 August, one on 8 August). The margin also writes 7719 in November
+  beside no entry. The July and August numbers after 7511 were taken from the margin, not from a count, because a
+  not-case bracket uses a number between two case blocks. Not-case lists carry one number for a whole group, which is
+  not copied to the records.
+- **Days.** The clean scan gives a legible day for most entries. Where a date cell is smudged ("2?", "1?") the day is
+  taken from NARA's copy and the record says so (eight entries), and 36 reports have no day printed and are dated to
+  their month. The days of a sample of five pages (April, July, August, plus the two read earlier) were compared with
+  the page images and agree.
+- **Privacy.** Names in the observer column were not transcribed; 333 records say "a named private observer".
+
+Entries that match existing events, with the evaluation in the listing: Lincoln, New Hampshire, 20 September, two
+evaluations both "Insufficient Data", file 7641 (`evt-hill-new-hampshire-1961-09-19`; the entry is the listing's wording
+and not a finding about that event); North Concord AFS, Vermont, 19 September, "Balloon", file 7640
+(`evt-north-concord-vermont-1961-09-19`); Salt Lake City, 2 October, "Astro (SUN DOG)", file 7666
+(`evt-salt-lake-city-utah-1961-10-03`). The Admiralty Bay (Antarctica) event of 16 March has no entry in the listing.
+
+Entries without an event that stand out: the thirteen unidentified above; Temple, Texas, with three entries (June, 19 June and
+28 June, the last "Other (INCONSISTENT DATA)"); RAF Upper Heyford, England, 10 March, "Astro (MARS)" then "Other (WEATHER
+RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries from military observers.
