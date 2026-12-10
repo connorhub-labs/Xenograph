@@ -19,10 +19,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Releases | 0 |  |
 | Documents | 53 | 48 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 7579 | 1 different authors |
-| Reports | 8960 |  |
+| Analyses | 7580 | 1 different authors |
+| Reports | 8958 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -543,15 +543,55 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
 
 ## 1965
 
-- **Entries.** The listing has 1,164 entries under its 1965 headings (PDF pp. 121-155 of
-  `doc-usaf-bb-case-listing-1959-1965`): 875 case entries and 289 "additional reported sightings (not cases)". In all,
-  1,164 light reports and 873 evaluation analyses (seven case entries carry no evaluation and five not-case entries
-  carry one). NARA's copy adds a numbered sub-list of 43 Houston-area lines under one carried file ("See file 9665");
-  these are not added as separate records.
+- **Entries.** The listing has 1,162 entries under its 1965 headings (PDF pp. 121-155 of
+  `doc-usaf-bb-case-listing-1959-1965`, with four entries read only on NARA's copy): 870 case entries and 292
+  "additional reported sightings (not cases)". In all, 1,162 light reports and 874 evaluation analyses (one case entry
+  carries no evaluation and five not-case entries carry one). Entries typed over several place lines are one record.
+  NARA's copy adds a numbered sub-list of 43 Houston-area lines under one carried file ("See file 9665"); these are not
+  added as separate records.
+- **Read only on NARA's copy.** A handwritten case, Oak Park, Illinois, 30 November, file 10113 (PDF p. 359), and three
+  typed not-case lines cut off at the foot of the other scan's pages: Elkins, Arkansas, 26 February (p. 329); Ceredo,
+  West Virginia, 15 October, and a place in Minnesota whose name is only partly legible (p. 356).
 - **Coverage.** The Air Force's yearly count for 1965 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 887 reports and 16
-  unidentified. The 875 case entries are 98.6% of 887.
-- **Evaluations as written** (case entries): astronomical 225, aircraft 194, satellite 139, "Other (...)" 116,
-  insufficient data 94, two or more evaluations 44, balloon 34, includes unidentified 16, other wording 6, none 7. In 42
+  unidentified. The 870 case entries are 98.1% of 887, leaving a difference of 17 that is not explained
+  (`oq-bb-1965-listing-vs-official-count`).
+
+| 1965 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries in the listing | 44 | 35 | 42 | 35 | 39 | 33 | 129 | 246 | 106 | 69 | 58 | 34 | 870 |
+| Reports received (Condon Table 1) | 45 | 35 | 43 | 36 | 41 | 33 | 135 | 262 | 104 | 70 | 55 | 28 | 887 |
+| Difference | -1 | 0 | -1 | -1 | -2 | 0 | -6 | -16 | +2 | -1 | +3 | +6 | -17 |
+
+  The table is in the Condon Report (`doc-condon-1968-scientific-study-ufos`, Section V, chapter 2). It counts reports by
+  month received, which can differ from the month of the sighting.
+
+**Number run.** NARA's margin runs from 9215 (January) to 10150 (the December not-case group), 936 numbers; the 1964
+listing ends at 9214 and 1966 opens at 10151. Where digits are illegible the placing rests on the order of the entries.
+
+| Numbers | Count | What they are |
+|---|---|---|
+| Case entries with a plain number | 864 | one each |
+| 9244, 9260, 9296, 9337, 9375, 9414, 9448, 9479, 9503, 9530, 9579, 9666, 9708, 9751, 9799, 9914, 9949 (as 9949A), 9983, 10020, 10055, 10114, 10150 | 22 | one braced not-case group each |
+| 9581-9623 | 43 | lines of the Ellington Air Force Base sub-list (p. 341) |
+| 9759, 9763, 9892 | 3 | crossed out beside another number (pp. 348, 353) |
+| 9867, 9868, 10022, 10141 | 4 | not seen between their neighbours (pp. 352, 356-357, 360); no line is missing from the typed listing there |
+
+Six further case entries have no plain number of their own: 9411a, 9679A, 9918b and 9949b (suffixes), Watauga, South
+Dakota, 30 July (number crossed out, "case missing", p. 339) and Waynesville, Ohio, 3 September ("case missing", p. 353).
+This gives the 870 case entries.
+
+**What is missing.**
+
+| Missing | Count | How |
+|---|---|---|
+| Cases that can be named | 0 | no page, number or entry of the listing points to a particular file |
+| Unplaced remainder against the official 887 | 17 | by month received: Aug 16, Jul 6, May 2, Jan, Mar, Apr and Oct 1 each, offset by Dec +6, Nov +3 and Sep +2 |
+
+Whether the official count includes some of the 43 sub-list lines, or files behind the 7 empty numbers, is not known;
+the case files on rolls 53-59 were not opened.
+
+- **Evaluations as written** (case entries): astronomical 226, aircraft 194, satellite 139, "Other (...)" 116,
+  insufficient data 94, two or more evaluations 44, balloon 34, includes unidentified 16, other wording 6, none 1. In 42
   entries the scan's right edge cuts the wording short; it is kept as far as it can be read.
 - **Unidentified.** 16 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
   sheet: Williamsburg, Virginia (23 January), Corvallis, Oregon (4 March), Mt. Airy, Maryland (8 March), Keesler AFB,
@@ -560,11 +600,10 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
   (2-3 September), Damon, Texas (3 September), Chisholm, Minnesota and "Rodio", New Mexico (25 September) and Middletown,
   Ohio (4 November). All 16 are on the Gross list of cases left unexplained, which also has Lone Prairie, Minnesota
   (23 October), typed "Other" in the listing.
-- **File numbers.** 637 reports carry a Blue Book file number, from 9215 to 10150, on rolls 53-59
+- **File numbers.** 638 reports carry a Blue Book file number, from 9215 to 10149, on rolls 53-59
   (`doc-nara-t1206-roll-53` to `-59`): 69 were read in NARA's margin and agree with a count between two numbered cases on
-  the Gross list, 3 rest on that count alone, 565 on the margin reading alone (these may be off by one entry). Two pages
-  of NARA's copy are too faint to match most of their lines. For Exeter the margin reads 9891 and the Gross list gives
-  9890.
+  the Gross list, 569 rest on the margin reading alone (these may be off by one entry). Two pages of NARA's copy are too
+  faint to match most of their lines. For Exeter the margin reads 9891 and the Gross list gives 9890.
 - **Days.** The clean scan's days were checked on the page images for April, August and November, where NARA's margin
   copy had been read differently. One day (the 9 December fireball line) is taken from NARA's copy.
 - **Privacy.** Names in the observer column are not carried; records say "a named private observer".

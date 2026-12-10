@@ -59,6 +59,12 @@ Notes from 1956:
   cites NARA's copy and words what is not legible. Merge only the other NARA pages with the scan reading.
 - Faded film pages can be read far better after a gamma darkening of the rendered page.
 
+Notes from 1965:
+- A line with no day, number or evaluation of its own under an entry is a continuation of that entry (a second place of
+  a braced group), not a case. Join it in `merged.tsv` before generating.
+- Compare each month's case rows between the two copies after merging: NARA's copy can hold a handwritten case, and the
+  clean scan can lose the last lines of a page. Add those rows to `merged.tsv` with `reading: nara_listing`.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape
