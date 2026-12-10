@@ -19,10 +19,10 @@ that deserve more get a full event, which then lists the light record among its 
 | Releases | 0 |  |
 | Documents | 46 | 41 located, 4 verified_ocr, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 6706 | 1 different authors |
-| Reports | 7796 |  |
+| Analyses | 6707 | 1 different authors |
+| Reports | 7800 |  |
 | Conflicts | 0 |  |
-| Open questions | 8 |  |
+| Open questions | 9 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -314,24 +314,38 @@ Sylacauga, Alabama, 30 November, evaluated "Astro (METEOR)".
 
 ## 1955
 
-- **Entries.** The 1955 headings of the listing (PDF pp. 113-130) give 527 records: 491 case entries and 36 "additional
-  reported sightings (not cases)". Sixteen entries typed over two to four place lines under one file number or brace are
-  one record each. In all, 527 light reports and 501 evaluation analyses (491 for the case entries, 10 for not-case
-  entries that carry a wording). Six not-case entries on PDF p. 123 have no printed heading and are filed under August,
-  the month written by hand on the page.
+- **Entries.** The 1955 headings of the listing (PDF pp. 113-130) and four entries found only as handwritten lines in
+  NARA's copy (PDF pp. 127, 134 and 137: files 3576, 3836, 3837 and 3842) give 531 records: 493 case entries and 38
+  "additional reported sightings (not cases)". Sixteen entries typed over two to four place lines under one file number
+  or brace are one record each. In all, 531 light reports and 502 evaluation analyses (492 for the case entries, 10 for
+  not-case entries that carry a wording). Six not-case entries on PDF p. 123 have no printed heading and are filed under
+  August, the month written by hand on the page.
 - **Coverage.** The Air Force's yearly count for 1955 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 545 reports and 24
-  unidentified. The 491 case entries are about 90% of 545 (527 entries with the not-case ones, about 97%).
+  unidentified. The 493 case entries are about 90% of 545 (531 entries with the not-case ones, about 97%). The
+  difference is not explained (`oq-bb-1955-listing-vs-official-count`).
+- **By month** (listing by month of sighting; the official figure is reports received each month, Condon Report Table 1,
+  whose printed months add to 540, not 545):
+
+  | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Sum |
+  |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+  | Case entries | 30 | 31 | 40 | 32 | 54 | 39 | 61 | 53 | 50 | 49 | 29 | 25 | 493 |
+  | With not-case | 33 | 35 | 47 | 34 | 56 | 42 | 62 | 59 | 52 | 54 | 30 | 27 | 531 |
+  | Official | 30 | 34 | 41 | 33 | 54 | 48 | 63 | 68 | 57 | 55 | 32 | 25 | 540 |
+
 - **Evaluations as written** (case entries): aircraft 114, astronomical 113, insufficient data 93, balloon 82,
-  "Other (...)" 61, unidentified 20, two or more evaluations 8.
+  "Other (...)" 61, unidentified 20, two or more evaluations 8; the handwritten line for file 3836 reads "meteor" and
+  the one for 3837 has none.
 - **Unidentified.** 20 entries are evaluated "unidentified", four fewer than the fact sheet's 24
   (`oq-bb-1955-unidentified-lists`). All 20 are on the Gross list; for Iceland in August the day is unreadable in the
   listing, and the match rests on the place and the file number 3699.
-- **File numbers.** 479 reports carry a Blue Book file number, from 3381 to 3896, on rolls 22-24
+- **File numbers.** 483 reports carry a Blue Book file number, from 3381 to 3898, on rolls 22-24
   (`doc-nara-t1206-roll-22` to `-24`): 89 were read in NARA's margin and agree with a count between two numbered cases
-  on the Gross list, 366 rest on the margin reading alone (these may be off by one entry), and in 24 October numbers a
-  mark on the film hides the second digit, which is supplied from the page's number range. Not-case entries carry none.
-- **Not added.** NARA's copy has handwritten and struck-out lines that are not in the clean scan (among them lines
-  under March, May and October). They have no light record yet.
+  on the Gross list, 370 rest on the margin reading alone (these may be off by one entry), and in 24 October numbers a
+  mark on the film hides the second digit, which is supplied from the page's number range. Typed not-case entries carry
+  none. The year's numbers run to 3900; 3732-3734 and 3737 are on no filmed page that was found.
+- **Not added.** NARA's struck-out lines under March repeat entries typed on the not-case pages, and its handwritten
+  copies of three October not-case lines (files 3838-3840; one dates Medicine Bow Peak 4 November where the typed line
+  has 6 October) were not entered twice.
 - **Privacy.** Names in the observer column or beside entries were not transcribed; 376 records say "a named private
   observer" or mark the observer's name as left out.
 
