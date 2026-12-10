@@ -475,7 +475,7 @@ curl -s {E(s.base)}{E(s.seo.api_url(ex_id))}</pre>
                                 "contentUrl": f"{s.base}{API}/{k}.json"} for k in ("index", "events", "search")]
               + [{"@type": "DataDownload", "name": "OpenAPI description", "encodingFormat": "application/vnd.oai.openapi+json",
                   "contentUrl": f"{s.base}{API}/openapi.json"}]}
-        s.page("/api/", "Read-only API", lead, body, ld=ld, crumbs=[("Home", "/"), ("Data & API", "/data/"), ("API", None)], sidebar=s.ai_box(),
+        s.page("/api/", "Read-only API", lead, body, ld=ld, crumbs=[("Home", "/"), ("Data & API", "/data/"), ("API", None)], sidebar=s.dev_box(),
                extra_alt=[("application/json", f"{API}/index.json", "API index"),
                           ("application/vnd.oai.openapi+json", f"{API}/openapi.json", "OpenAPI description")])
 

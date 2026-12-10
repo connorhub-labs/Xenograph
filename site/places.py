@@ -3,7 +3,7 @@ event's free-text `region` (or, when it has none, its title).
 
 This is a navigation aid, not data: it never changes a record. It matches place names against the small gazetteer
 below, longest name first, so "New Mexico" is not read as Mexico. Seas and oceans file under "Oceans and seas",
-space missions under "Space". An event that matches nothing is "Place not given" and gets no country page.
+space missions under "Space", the Antarctic under "Antarctica" (a group like seas and space). An event that matches nothing is "Place not given" and gets no country page.
 Add names here when a new event's place is not picked up (the events index lists the unplaced ones).
 """
 from __future__ import annotations
@@ -14,6 +14,8 @@ import unicodedata
 US = "United States"
 SEA = "Oceans and seas"
 SPACE = "Space"
+ANTARCTICA = "Antarctica"
+GROUPS = (SEA, SPACE, ANTARCTICA)   # not countries: listed after the countries, as their own groups
 
 US_STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware",
              "Florida", "Georgia", "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky",
@@ -57,6 +59,8 @@ ALIASES = {
     "Halifax": ("Canada", "Nova Scotia"), "Territory of Papua": ("Papua New Guinea", None),
     "Tehran": ("Iran", None), "Budapest": ("Hungary", None), "Harare": ("Zimbabwe", None),
     "Cape Town": ("South Africa", None), "Cape Province": ("South Africa", None),
+    "USSR": ("Russia", None), "South Shetland Islands": (ANTARCTICA, None), "King George Island": (ANTARCTICA, None),
+    "Antarctic": (ANTARCTICA, None),
     "Sydney": ("Australia", "New South Wales"), "Cairns": ("Australia", "Queensland"),
     # seas and space
     "Atlantic": (SEA, None), "Pacific": (SEA, None), "Arabian Gulf": (SEA, None), "Persian Gulf": (SEA, None),
@@ -115,8 +119,8 @@ def places(text):
 
 
 def event_places(ev):
-    """Places for an event: its region when it has one, otherwise its title."""
-    return places(ev.get("region") or ev.get("title") or "")
+    """Places for an event: its region when that names a known place, otherwise its title."""
+    return places(ev.get("region") or "") or places(ev.get("title") or "")
 
 
 def countries(pl):
