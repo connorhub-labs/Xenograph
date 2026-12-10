@@ -8,10 +8,10 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
-| Documents | 377 | 245 verified_ocr, 111 verified, 21 located |
+| Documents | 552 | 420 verified_ocr, 112 verified, 20 located |
 | Events | 15 | 10 stubs, 5 compiled |
-| Analyses | 48 | 37 different authors |
-| Reports | 318 |  |
+| Analyses | 52 | 40 different authors |
+| Reports | 492 |  |
 | People | 10 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 7 |  |
@@ -128,7 +128,7 @@ Ten folders of the Air Force's 1990-1999 records from the Air Force documentatio
 
 Dossiers not covered by the 2008-2010 accounts: "tráfego hotel" forms of 2004-2010, questionnaires of 2011, 16 digitized audio cassettes and two VHS tapes, statistical summaries, and one-form occurrence sheets numbered after ARX.0.0.743 that carry no dates in the listing. The archive counted 743 records in 2018, 758 digitized documents in 2021 and the listing 942 dossiers in 2026. When each group arrived is not established in the sources read; a secondary source says the 1986 audio became available in 2015.
 
-- **Records listed (files and documents about the release):** 22 (18 located, 3 verified, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 22 (17 located, 4 verified, 1 verified_ocr)
 - **Events with files in this release (1):** `evt-brazil-official-ufo-night-1986`
 - **Coverage:** `doc-cmri-2015-11-25-decisao-0349`
 
@@ -184,7 +184,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | ARX.0.0.502, 514 | A researcher's letters asking for the Prato photographs and films; no reply in the files | 1997-98 | text layer | `doc-letter-1997-11-comdabra-prato-arx-0502`, `doc-letter-1998-03-23-comdabra-prato-arx-0514` |
 | ARX.0.0.674 | A "tráfego hotel" form (GOL 1131) | 13 Nov 2010 | text layer | `doc-comdabra-2010-11-13-trafego-hotel-gol-1131` |
 | ARX.0.0.691-706 | Audio cassettes 1-16 (lengths by file size: 691 63 min, 692 63, 693 64, 694 48, 695 63, 696 54, 697 26, 698 63, 699 55, 700 21, 701 5, 702 13, 703 122, 704 16, 705 14, 706 72) | | not heard | `doc-arx-0691-audio-cassette-1` to `doc-arx-0706-audio-cassette-16` |
-| ARX.0.0.709, 710 | Statistical summaries | | not read | `doc-fab-statistics-arx-0709`, `doc-fab-statistics-arx-0710` |
+| ARX.0.0.709, 710 | Statistical summaries | | first pages only | `doc-fab-statistics-arx-0709`, `doc-fab-statistics-arx-0710` |
 
 Related, in another fundo of the same archive: the intelligence service's (SNI) Belém report on the 1977 Pará investigation, Informação 1802/320/ABE/77 of 29 November 1977, filed as ACE 3252/83, fundo V8 (`doc-sni-1977-ovni-informe-belem`).
 
@@ -231,6 +231,18 @@ These 89 dossiers (301 PDF pages) are the first stretch of the standard-question
 | 333 | A 46-page university study group's report on the 11 April 1991 Papuda night, with police, prison-staff and radar accounts and the Air Force's weather-balloon answer, plus five earlier lights reported by prison staff (1985, 1988, 1990, 1991). |
 
 Assessments quoted here are attributed analyses beside the reports: the Air Force's preliminary remark that the São Paulo photograph appeared to show a condensation trail (300), its reply that a weather balloon was launched at the stated time and place (312, 333), a Rio control remark about radar plots caused by technical problems (289) and a NuCOMDABRA reply with no assessment (297). Radar appears in 289, 306, 308, 312 (log), 314 and 333. Source mix of this range: official (the Air Force's own forms, radar logs and replies), UFO-research (a university study group's report and two magazine items), press (a Brasília newspaper account in 304); skeptic: none apart from the Air Force's balloon reply; the Papuda night is thin on witnesses' own accounts beyond the police and prison staff.
+
+### Dossiers read: ARX.0.0.710-741 and 744-888 (2012-2023)
+
+These 176 dossiers (ARX.0.0.712, 742 and 743 returned HTTP 404 from the file server) are mostly one- or two-page "tráfego hotel" occurrence forms. They have no text layer: each page was transcribed from the image, much of it handwriting, and the date, place and state of every form were checked a second time on the image. Other details were not checked twice, so handwriting may be misread. Names, addresses, flight numbers and plane registrations are left out. Records: 175 new documents (ARX.0.0.710 already had one), 174 light reports, 4 analyses (remarks written in the files).
+
+- The sightings are dated from December 2012 to December 2023, past the 2016 end date given for the fundo's listing. By year: 2012: 1, 2013: 6, 2014: 8, 2015: 15, 2016: 5, 2017: 17, 2019: 10, 2020: 23, 2021: 9, 2022: 44, 2023: 35, and one undetermined.
+- Of the 174 reports, 91 are from plane crews (many relayed through air traffic control), 40 from civilians, 9 from military personnel and 1 from police; the rest do not say.
+- 31 reports are dated November 2022, mostly lights seen from planes over Paraná, Santa Catarina and Rio Grande do Sul. One is a typed staff annex from a military crew of six on 5 November 2022, which also mentions reports by at least four civil pilots (ARX.0.0.816).
+- ARX.0.0.710, 719 and 720 are statistical summaries (dated 9 February 2001, 9 February 2001 and 4 April 2005). Only their first pages were looked at; their listings are not repeated as reports.
+- ARX.0.0.796 is a blank form with the date and time of 795; ARX.0.0.800 is a copy of 718.
+
+Remarks written in the files are attributed analyses beside the reports: an official note that a crew's reported traffic could not be identified (723), a form that enters a weather balloon in the shape field (752), a control remark that a collision-system return was probably a helicopter with its altitude reporting off (769) and a staff officer's note that a navigation warning could not be tied to the lights or to a system fault (816). Radar is mentioned in 718, 734, 766, 842 and 846. Source mix of this range: official only (the Air Force's own forms and one staff annex); press, UFO-research, skeptic and academic accounts were not searched for these forms.
 
 ## 5. Cases linked so far
 
