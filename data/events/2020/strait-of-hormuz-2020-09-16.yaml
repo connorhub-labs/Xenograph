@@ -1,24 +1,124 @@
 id: evt-strait-of-hormuz-2020-09-16
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Strait of Hormuz, 16 September 2020 (mission report)
+record_status: in_progress
+title: 'Persian Gulf, 16 September 2020: one UAP logged on video (mission report D062, titled Strait of Hormuz)'
 category: uap
+region: 'Persian Gulf (catalog place: Strait of Hormuz)'
+description: A nine-page Air Force mission report records one unidentified aerial phenomenon seen on video from the reporting
+  plane at 17:32Z on 16 September 2020, with no description of it. The catalog says the object was at an estimated 1,800
+  feet; no page of the file says so. One official page set and one independent page read; no press or skeptic account
+  of this file found.
 period:
-  start:
-    as_written: 9/16/20
-    value: '2020-09-16'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d062
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP at an estimated
-  altitude of 1,800 feet." Place: Strait of Hormuz. Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2020-09-16'
+  end: '2020-09-16'
+write_up: docs/events/strait-of-hormuz-2020-09-16.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d062
-members: {}
+members:
+  reports:
+    - rpt-2020-09-16-persian-gulf-uap-misrep
+  documents:
+    - doc-pursue-dow-uap-d062
+    - doc-uapanalysis-2026-strait-of-hormuz-2020-09-16
+  analyses:
+    - ana-uapanalysis-2026-strait-of-hormuz-2020-09-16
+    - ana-xenograph-2026-strait-of-hormuz-2020-09-16-file-check
+timeline:
+  - when: 15 September 2020, 23:02Z
+    start: '2020-09-15T23:02:00Z'
+    what: The reporting plane takes off.
+    sources:
+      - ref: doc-pursue-dow-uap-d062
+        strength: verified_primary
+  - when: 16 September 2020, 17:32Z
+    start: '2020-09-16T17:32:00Z'
+    what: A UAP is observed on video.
+    records:
+      - rpt-2020-09-16-persian-gulf-uap-misrep
+    sources:
+      - ref: doc-pursue-dow-uap-d062
+        strength: verified_primary
+  - when: 16 September 2020, 19:58Z
+    start: '2020-09-16T19:58:00Z'
+    what: The plane lands.
+    sources:
+      - ref: doc-pursue-dow-uap-d062
+        strength: verified_primary
+  - when: 22 January 2026
+    start: '2026-01-22'
+    what: U.S. Central Command declassifies the report (page stamps).
+    sources:
+      - ref: doc-pursue-dow-uap-d062
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The Department of War publishes it in the first PURSUE release.
+    sources:
+      - ref: doc-pursue-dow-uap-d062
+        strength: verified_primary
+conflicts:
+  - id: cf-hormuz0916-altitude
+    record: rpt-2020-09-16-persian-gulf-uap-misrep
+    field: features.altitude
+    description: The object's altitude.
+    status: open
+    candidates:
+      - value: An estimated 1,800 feet (catalog description)
+        refs:
+          - doc-pursue-dow-uap-d062
+      - value: No altitude for the object on any page of the file
+        refs:
+          - doc-pursue-dow-uap-d062
+    next_step: Ask the publisher which page the figure comes from; FL180 (18,000 ft) is the reporting plane's height.
+  - id: cf-hormuz0916-place
+    record: rpt-2020-09-16-persian-gulf-uap-misrep
+    field: location
+    description: Where the observation was.
+    status: open
+    candidates:
+      - value: Strait of Hormuz (catalog place and title)
+        refs:
+          - doc-pursue-dow-uap-d062
+      - value: Grid 39R VM, northern Persian Gulf (page 000008; position computed)
+        refs:
+          - doc-pursue-dow-uap-d062
+    next_step: The mission area covered the Gulf, the Strait and the Gulf of Oman; the grid is the observation line itself.
+open_questions:
+  - id: oq-hormuz0916-video
+    question: Is the video of the 17:32Z observation held, and does it match any released clip?
+    records:
+      - rpt-2020-09-16-persian-gulf-uap-misrep
+  - id: oq-hormuz0916-figure
+    question: Where does the catalog's 1,800 feet come from?
+    records:
+      - ana-xenograph-2026-strait-of-hormuz-2020-09-16-file-check
+  - id: oq-hormuz0916-aaro
+    question: Has AARO assessed this report? No case-specific assessment was found.
+    records:
+      - rpt-2020-09-16-persian-gulf-uap-misrep
+claims_ledger:
+  - claim: One UAP was observed on video at 17:32Z.
+    status_as_written: The mission report; no description
+    refs:
+      - doc-pursue-dow-uap-d062
+  - claim: The UAP was at an estimated 1,800 feet.
+    status_as_written: Catalog description only; not in the released pages
+    refs:
+      - doc-pursue-dow-uap-d062
+narrative_drift:
+  - topic: Altitude
+    earliest: No object altitude in the report (September 2020)
+    later: An estimated 1,800 feet (catalog, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d062
+  - topic: Place
+    earliest: Grid in the northern Persian Gulf (report)
+    later: Strait of Hormuz (catalog title and place, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d062
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'
