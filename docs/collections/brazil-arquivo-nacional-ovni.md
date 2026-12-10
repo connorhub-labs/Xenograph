@@ -250,6 +250,25 @@ No report was made for retellings of cases recorded elsewhere (Varginha, the May
 
 Assessments quoted in the dossiers are attributed analyses beside the reports: a hill at the plotted position (370), a radiosonde balloon launched after the observation began (386), a handwritten 'meteoro' of uncertain reading (421), tower and approach control reporting nothing abnormal (390), the Recife operations centre finding no radar track to correlate (457, 461, 464), a telephoned balloon remark about April 1991 (465) and an air base commander's view that a filmed light was a plane (466). Radar is mentioned in 370, 444 and 468. Source mix of this range: official (forms, radar and service logs, letters), UFO-research (group bulletins, letters and a university study group), press (cuttings and magazine features); skeptic: none apart from the official remarks.
 
+### 4e. Dossiers read: ARX.0.0.483-618 (1997-2001, with older matter)
+
+136 dossiers, 301 pages, read on the page images. 144 light reports (source `brazil`), 3 analyses, 136 documents. Most are two-page Air Force forms: the "Anexo III" OVNI questionnaire in 1997 and, from late 1997, the Air Defence Command's occurrence form ("tráfego hotel"). Handwriting is often hard to make out, so single values (compass directions, times and place names in particular) should be checked against the scan before they are relied on. Some forms carry a 2010 declassification stamp.
+
+| Codes | What the dossiers hold |
+|---|---|
+| 483-489 | Forms of April and May 1997, including a pilot's report of three lights near Corumbá (484). |
+| 490-495 | A 1997 press report on São Paulo police files about 1973-74 claims (490), a university group's study of the April 1991 Papuda night (491), a UFO-group bulletin (492), a Veja feature on May 1986 and later airline-crew accounts (493), a crew's light on a commercial flight (494), and a confidential Air Force intelligence note forwarding two reports by personnel at the Cachimbo test range (July 1997) and a fax from near Ilhéus (495). |
+| 496-505 | Forms and letters of late 1997: requests to see the Pará films (502), a 1997 world UFO forum's letter to the Minister of Aeronautics asking for the files (504), and a researcher's e-mails with an account from Salvador (499). |
+| 506-523 | Occurrence forms of late 1997 and the first half of 1998, mostly from Paraná and the Federal District; a pilot's report on a flight from Uberaba to Rio de Janeiro that a passenger filmed (523). |
+| 524 | A June 1998 dispatch from the Air Defence Command on an outside group's proposal for joint UFO research, weighing the cost and the personnel it would need. No sighting. |
+| 525-546 | Occurrence forms of mid-1998 to April 1999, some barely legible. |
+| 547-566 | Forms of May to December 1999, with airline-crew accounts (554, 558, 559). |
+| 567-589 | Forms of December 1999 to November 2000, including a dermatologist's report of a large object near Matinhos (PR) (579). |
+| 590-611 | Forms of December 2000 to May 2001; a report by Air Force officers at Anápolis on 23 March 2001, with radar contact and an alert plane sent up (603). |
+| 612-618 | A research group's report on sightings around Pelotas and Piratini (612) and forms of mid to late 2001, including one with airline-crew sightings near São Luís (613). |
+
+Official wording on the forms themselves is rare. Two cases have an attributed analysis from it: a handwritten note on the Porecatu form of 20 November 2000 saying a UNESP weather balloon was confirmed (588), where the same form records a primary radar plot; and a receiving sergeant's remark on the observer's state (579). A third analysis is a press-quoted preliminary opinion that a photographed object appeared to be a condensation trail (490). The 1991 Papuda accounts (491) and the May 1986 retelling (493) have no new report because the occurrences are already recorded. Radar is mentioned in 495, 568 (airport staff reported no radar sighting), 588 and 603. Source mix of this range: official (forms, a dispatch, the Anápolis report, the Cachimbo letters), UFO-research (group bulletins, a study group's report, letters), press (cuttings); skeptic: none apart from the official remarks.
+
 ## 5. Cases linked so far
 
 - `evt-barra-da-tijuca-1952-05-07`: ARX.0.0.1-2.
