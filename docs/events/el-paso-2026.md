@@ -19,7 +19,7 @@ The event was filed in this archive as a stub because a questioner at the June 2
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 69 | 55 verified, 6 secondary_only, 3 located, 2 sought, 2 known_unlocated, 1 verified_ocr |
+| Documents | 73 | 59 verified, 6 secondary_only, 3 located, 2 sought, 2 known_unlocated, 1 verified_ocr |
 | People | 28 | 25 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 17 different authors |
 | Links | 0 |  |

@@ -12,12 +12,12 @@ A small, slow object at about 20,000 ft was shot down by a U.S. F-16 over Lake H
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 16 | 12 verified, 3 secondary_only, 1 located |
+| Documents | 18 | 14 verified, 3 secondary_only, 1 located |
 | People | 4 | 3 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
 | Timeline entries | 9 |  |
 

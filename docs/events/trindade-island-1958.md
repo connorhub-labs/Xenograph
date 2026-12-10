@@ -12,14 +12,14 @@ On 16 January 1958 the Brazilian Navy training vessel Almirante Saldanha was pre
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 31 | 17 verified, 6 secondary_only, 5 verified_ocr, 2 known_unlocated, 1 located |
+| Documents | 35 | 21 verified, 6 secondary_only, 5 verified_ocr, 2 known_unlocated, 1 located |
 | People | 22 | 20 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 10 | 10 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 8 | 8 open |
 | Open questions | 6 |  |
-| Timeline entries | 26 |  |
+| Timeline entries | 27 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

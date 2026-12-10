@@ -9,15 +9,15 @@ On the flight that made the first American walk in space, McDivitt reported a wh
 <!-- xenograph:counts evt-gemini-4-1965 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 8 | 4 verified, 3 verified_ocr, 1 located |
-| People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 7 | 7 different authors |
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
+| Documents | 14 | 10 verified, 3 verified_ocr, 1 located |
+| People | 10 | 10 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

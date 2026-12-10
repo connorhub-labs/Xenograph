@@ -8,12 +8,12 @@ An Alitalia captain descending towards Heathrow reported a light brown, missile-
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 13 | 6 verified, 6 verified_ocr, 1 located |
+| Documents | 14 | 7 verified, 6 verified_ocr, 1 located |
 | People | 3 | 2 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
 | Timeline entries | 7 |  |
 

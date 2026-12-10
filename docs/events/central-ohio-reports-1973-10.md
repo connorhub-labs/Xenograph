@@ -6,7 +6,7 @@ An encounter (`evt-central-ohio-reports-1973-10`): a run of UFO reports in and a
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 7 | 4 verified_ocr, 3 verified |
+| Documents | 10 | 6 verified, 4 verified_ocr |
 | People | 14 | 7 named (public role or publicly tied to the case), 5 groups, 2 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |

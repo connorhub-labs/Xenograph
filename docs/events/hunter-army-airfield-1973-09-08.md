@@ -5,15 +5,15 @@ An encounter (`evt-hunter-army-airfield-1973-09-08`): two military policemen on 
 <!-- xenograph:counts evt-hunter-army-airfield-1973-09-08 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 7 | 4 secondary_only, 3 verified |
-| People | 8 | 5 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Reports | 6 | 0 Project Blue Book, 6 from other documents |
+| Documents | 11 | 7 verified, 4 secondary_only |
+| People | 11 | 8 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
+| Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

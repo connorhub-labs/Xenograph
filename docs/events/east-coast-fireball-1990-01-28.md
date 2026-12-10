@@ -11,15 +11,15 @@ A coloured fireball with a tail was reported from several eastern states shortly
 <!-- xenograph:counts evt-east-coast-fireball-1990-01-28 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 5 | 2 verified, 1 verified_ocr, 1 secondary_only, 1 known_unlocated |
-| People | 3 | 2 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 3 | 3 different authors |
+| Reports | 5 | 0 Project Blue Book, 5 from other documents |
+| Documents | 9 | 6 verified, 1 verified_ocr, 1 secondary_only, 1 known_unlocated |
+| People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
+| Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 3 | 3 open |
 | Open questions | 2 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

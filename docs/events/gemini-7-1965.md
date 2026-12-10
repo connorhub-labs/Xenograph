@@ -9,15 +9,15 @@ On Gemini 7, Frank Borman radioed a "bogey" at ten o'clock high and hundreds of 
 <!-- xenograph:counts evt-gemini-7-1965 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 11 | 5 verified, 2 verified_ocr, 2 secondary_only, 1 located, 1 known_unlocated |
-| People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 6 | 5 different authors |
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
+| Documents | 17 | 11 verified, 2 verified_ocr, 2 secondary_only, 1 located, 1 known_unlocated |
+| People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 8 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
