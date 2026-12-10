@@ -45,6 +45,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-usaf-bb-case-listing-1959-1965` | The same typed listing for 1959 to 1965 | Page images, transcribed by a model, spot-checked on the images |
 | `doc-nara-t1206-roll-47` ... `-49` | The microfilm rolls holding the 1963 case files (roll 47 also holds late 1962, roll 49 early 1964) | Pointers only |
 | `doc-nara-t1206-roll-44` ... `-47` | The microfilm rolls holding the 1962 case files (rolls 44 and 47 also hold late 1961 and early 1963) | Pointers only |
+| `doc-nara-t1206-roll-49` ... `-53` | The microfilm rolls holding the 1964 case files (roll 49 also holds late 1963, roll 53 early 1965) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -607,3 +608,44 @@ Entries without an event that stand out: the fifteen numbered unidentified above
 April ("Other (ROCK)" and "Other (HOAX)"); and the Eureka, Utah entry of 19 April, "Astro (METEOR)", marked on NARA's
 copy as kept in a separate folder. The Mercury MA-8 flight's observations of 3 October are separate records and no line
 of this listing is linked to them.
+
+## 1964
+
+- **Entries.** The listing has 791 entries under its 1964 headings (PDF pp. 95-120 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 538 case entries and 253 "additional reported sightings (not cases)". One
+  not-case page (p. 109) prints its heading without the year and is read as 18-27 July 1964 from its place in the list.
+  In all, 791 records (790 light reports and the hand-built Socorro report) and 538 evaluation analyses; the not-case
+  entries carry no evaluation.
+- **Coverage.** The Air Force's yearly count for 1964 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 562 reports and 19
+  unidentified. The 538 case entries are about 96% of 562.
+- **Evaluations as written** (case entries): satellite 136, astronomical 107, insufficient data 94, "Other (...)" 79,
+  aircraft 60, two or more evaluations 25, unidentified 19, balloon 18.
+- **Unidentified.** 19 entries are typed "unidentified", the same number as the fact sheet: Monticello, Wisconsin (3
+  April); Homer, New York (11 April); Socorro, New Mexico (24 April); Chicago (9 May); Mount Vernon, Virginia (18 May);
+  Cambridge, Massachusetts, and Pleasantview, Pennsylvania (26 May); Toledo, Ohio (13 June); south of Houghton Lake,
+  Michigan (16 July); Clinton, Iowa, and Littleton, Illinois (20 July); Norwich, New York, and Denver (27 July); Wake
+  Island (10 August); New York City and Yosemite Park (15 August); 200 miles east of Dover, Atlantic (18 August); Cedar
+  Grove, New Jersey (10 September); Menomonee Falls, Wisconsin (14 November); and a Pacific position, 34.55N 164.05E (19
+  November). All 19 are on the Gross list of cases left unexplained. That list has a twentieth 1964 line (Asheville,
+  North Carolina, 9 May, file 8787), which the listing evaluates "Other (MISINTERPRETATION OF CONVENTIONAL OBJECTS)".
+- **File numbers.** 536 case reports carry a Blue Book file number, from 8661 to 9213, on rolls 49-53: 327 were read in
+  NARA's margin (not cross-checked, may be off by one entry), 67 were read and agree with a count between two numbered
+  cases on the Gross list, 3 rest on that count alone, and 139 are only partly legible on the film or sit beside an
+  illegible line and are taken from the sequence of entries, which the legible digits agree with. Two case entries have
+  none (Miami, 15 March; Abidjan, 23 June). Socorro is numbered 8766, out of date order, as are a few other entries
+  kept in separate folders. Not-case lists carry one number for a whole group, which is not copied to the records.
+- **Faded pages.** NARA's copy is badly faded for 1-17 July and has a dark margin for May and for October to December.
+  The records' dates, places and evaluations for those weeks come from the clean scan.
+- **Days.** Date cells that hold a month word, a "DR" mark or a faded digit leave the entry dated to its month.
+- **Privacy.** Names in the observer column were not transcribed; reports say "a named private observer".
+
+Entries that match existing events, with the evaluation in the listing: Socorro, 24 April, unidentified
+(`evt-socorro-new-mexico-1964-04-24`); La Madera, 26 April, "Other (FIRE IN DUMP)"
+(`evt-la-madera-new-mexico-1964-04-26`). The entry dated 19 (16-24) November at 18.10N 66.12W, observer "USS GYATT
+(RADAR)" and a visual observer, with "(SCOPE PHOTOS)" and "Aircraft" in the evaluation column, matches the date and ship
+of `rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar`; the case file has not been compared.
+
+Entries without an event that stand out: the 18 unidentified other than Socorro; entries noting a physical specimen,
+such as Dale, Indiana (14 June, "Other (HOAX)"), Westfield, Wisconsin (June, "Other (NATURAL COPPER)") and St. Georges
+De Bouce, Quebec (spelled as typed) (15 June, "Other (LIGHTNING ARRESTOR)"); and radar entries such as Fallon AFS, Nevada (17 April,
+"Other (RADAR INVERSION)") and Minot AFB (28 April, two evaluations).

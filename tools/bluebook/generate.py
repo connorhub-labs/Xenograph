@@ -241,7 +241,8 @@ def main():
             pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + (", line handwritten onto the page" if r.get("handwritten") else f", entry {rowno}")
         file_no = (r.get("file_no_final") or "").strip()
         basis = r.get("file_no_basis") or ""
-        BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
+        BASIS_NOTE = {"partly_read": "File number only partly legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible digits agree with.",
+"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
                       "counted": "File number counted from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).",
                       "streak": "File number read in NARA's margin except the second digit, hidden by a mark on the film and supplied from the range of numbers on that page; not otherwise cross-checked.",
                       "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.",
