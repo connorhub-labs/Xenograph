@@ -8,7 +8,7 @@ Reports say what was reported. The Department of Transport's opinions (the publi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 52 | 17 verified, 13 verified_ocr, 12 known_unlocated, 10 located |
+| Documents | 52 | 17 verified, 13 verified_ocr, 11 known_unlocated, 10 located, 1 secondary_only |
 | People | 34 | 27 named (public role or publicly tied to the case), 4 groups, 3 pseudonymous individuals |
 | Analyses | 21 | 20 different authors |
 | Links | 0 |  |

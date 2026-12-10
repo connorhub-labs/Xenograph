@@ -15,12 +15,12 @@ On the evening of Thursday 11 May 1950, by their account, Evelyn Trent was feedi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 41 | 19 verified, 9 verified_ocr, 7 known_unlocated, 5 located, 1 secondary_only |
+| Documents | 41 | 20 verified, 9 verified_ocr, 7 known_unlocated, 4 located, 1 secondary_only |
 | People | 34 | 32 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 17 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 17 | 17 open |
+| Conflicts | 17 | 16 open, 1 resolved_by_primary |
 | Open questions | 10 |  |
 | Timeline entries | 36 |  |
 
@@ -51,7 +51,7 @@ Named because publicly tied to the case or acting in their role: reporter Bill P
 - **Read as a third-party transcription** (`verified_ocr`): the Telephone-Register of 8 June 1950 (`doc-telephoneregister-1950-06-08-authentic-photographs`) and four News-Register pieces of 2000-2001, all from Patrick Gross's site; Loren Gross's 1990 volume through its OCR text layer (`doc-gross-1990-ufos-history-vol6`); Hynek's 1977 book through an archive.org OCR text.
 - **Read as web text:** Condon Case 46 (NCAS edition), Sheaffer's 1969 paper and 2014 page, Klass 1995, Maccabee 1976 and 1981/2000 (part 1), IPACO 2013-14, the NICAP replies of 2013, Carpenter 2004, Valdés 2016, the East Oregonian 2017, Patrick Gross's case page, Wikipedia (as a lead).
 - **Known through quotation** (`secondary_only`): Edwards's book (via Gross), the 1965 Air Force letter (via Hynek and Gross), Terry Halstead's documentary interviews.
-- **Not obtained** (`located` / `known_unlocated`): Life of 26 June 1950 (Google Books would not serve the page), the Los Angeles Examiner of 11 June, the OSI note of 26 June 1950, McDonald's 1969 notes and Wortmann's letter, Maccabee's interview tapes, his 1995 JSE letter, Klass's UFOs Explained (1974), Sheaffer's The UFO Verdict (1981), Poher's 1977 GEPAN study, Bragalia 2012, and the two Oregonian retrospectives (1997, 2015), which the site and the Wayback Machine refused during this session.
+- **Not obtained** (`located` / `known_unlocated`): the Los Angeles Examiner of 11 June, the OSI note of 26 June 1950, McDonald's 1969 notes and Wortmann's letter, Maccabee's interview tapes, his 1995 JSE letter, Klass's UFOs Explained (1974), Sheaffer's The UFO Verdict (1981), Poher's 1977 GEPAN study, Bragalia 2012, and the two Oregonian retrospectives (1997, 2015), which the site and the Wayback Machine refused during this session.
 
 Local evidence copies are kept (not published); records hold pointers only.
 
@@ -100,7 +100,7 @@ Every analysis lists what complicates it. None is ranked.
 | `cf-mcm50-negatives-custody` | Life misplaced them vs Life mailed them back vs INS kept them; found 1967 / 1968 / 'the 1960s'; Bladine 1970-75 | open |
 | `cf-mcm50-other-witnesses` | none (1950) vs the father (1969) vs in-laws and neighbours (1976) | open |
 | `cf-mcm50-how-photos-surfaced` | bankers' tip vs a casual mention at the bank vs the bank window vs an Army friend's urging vs film not yet developed | open |
-| `cf-mcm50-life-date` | 26 June vs 'the following week' vs 'June issue' vs 'July' | open |
+| `cf-mcm50-life-date` | 26 June vs 'the following week' vs 'June issue' vs 'July' | resolved by the issue (26 June) |
 | `cf-mcm50-ny-appearance` | television ('We the People') vs radio | open |
 | `cf-mcm50-visitors` | no investigation planned vs Air Force intelligence vs FBI vs OSI | open |
 

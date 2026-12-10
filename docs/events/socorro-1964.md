@@ -15,9 +15,9 @@ A Socorro police officer, Lonnie Zamora, broke off a speeding chase late on Frid
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 57 | 29 verified, 18 verified_ocr, 5 secondary_only, 3 located, 2 sought |
+| Documents | 57 | 30 verified, 18 verified_ocr, 4 secondary_only, 3 located, 2 sought |
 | People | 31 | 29 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
-| Analyses | 20 | 16 different authors |
+| Analyses | 21 | 16 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 19 | 15 open, 4 resolved_by_primary |
@@ -50,7 +50,7 @@ Spellings differ across sources and are kept as notes on the person records: Byr
 - **Read on the page image:** the Blue Book record card, Holder's distance notes and the typed statement (NICAP's resized scans); the FBI teletype of 25 April, Byrnes's memorandum and page 7 of the FBI copy of the statement (Black Vault FOIPA release); an AP roundup clipping in the Blue Book file; the APRO Bulletin's time line; the Pauling-Colgate letter (an image saved in 2011); the insignia line of the CIA reprint.
 - **Read through OCR of a scan** (`verified_ocr`): the rest of the Blue Book file (Moody's and Hynek's reports, the Air Force summary, phone and memo records, Hynek's 1965 report and letter to Menzel, the 1968 Dubuque letters); other FBI pages; the 1966 House hearing reprint of a Washington Post story; Hynek's 1977 book.
 - **Transcriptions only:** the AP story in the Calgary Herald and the Tucson Daily Citizen story (patrickgross.org).
-- **Known through quotation** (`secondary_only`): El Defensor Chieftain of 28 and 30 April 1964 (Harden 2008); Menzel's letters (Randle 2009, Hynek 1965); Klass's 1974 book; Bragalia's 2012 post; Sheaffer's 2010 column.
+- **Known through quotation** (`secondary_only`): El Defensor Chieftain of 28 and 30 April 1964 (Harden 2008); Menzel's letters (Randle 2009, Hynek 1965); Klass's 1974 book; Bragalia's 2012 post.
 - **Not obtained** (`located` / `sought`): Holder's typed report; the Dubuque Telegraph-Herald of 29 April 1964; Stanford's 1976 book. Newspapers.com was not used for this pass.
 
 Evidence copies are kept locally (not published); records hold pointers only.
@@ -59,6 +59,7 @@ Evidence copies are kept locally (not published); records hold pointers only.
 
 | Analysis | Author, year | Reading | Responds to |
 |---|---|---|---|
+| `ana-sheaffer-2010-student-prank` | Sheaffer, 2010 | A student prank plausible, more so than collusion; the pranksters' exit unexplained | partly agrees with Bragalia and Klass |
 | `ana-moody-1964-04-26-no-conclusion` | Moody, 1964 | No conclusion as to cause; Zamora sincere | |
 | `ana-kirtland-1964-04-26-cannot-explain` | Kirtland officers (via FBI), 1964 | Cannot explain it | |
 | `ana-hynek-1964-physical-object` | Hynek, 1964 | A tangible object seen at close range; find out what it was | |

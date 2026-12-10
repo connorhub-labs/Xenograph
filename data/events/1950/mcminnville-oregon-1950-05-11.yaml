@@ -277,7 +277,7 @@ timeline:
       - rpt-1950-05-11-mcminnville-trent
     sources:
       - ref: doc-life-1950-06-26-farmer-trents-flying-saucer
-        strength: located
+        strength: verified_primary
       - ref: doc-usaf-1950-06-osi-19th-district-trent
         strength: secondary_only
   - when: late June 1950
@@ -839,7 +839,7 @@ conflicts:
     description: Whether anyone besides the Trents saw the object.
     status: open
     candidates:
-      - value: no one else; none of the neighbours saw it (Life 1950, as quoted)
+      - value: no one else; none of the neighbours saw it, though his wife did (Life 1950)
         refs:
           - doc-life-1950-06-26-farmer-trents-flying-saucer
           - doc-klass-1995-11-26-what-maccabee-doesnt-tell
@@ -890,11 +890,12 @@ conflicts:
   - id: cf-mcm50-life-date
     record: doc-life-1950-06-26-farmer-trents-flying-saucer
     field: date
-    description: When Life printed the photographs.
-    status: open
+    description: When Life printed the photographs. The issue carrying them, read on the page image, is dated 26 June 1950.
+    status: resolved_by_primary
     candidates:
-      - value: 26 June 1950, p. 40 (Wikipedia's citation)
+      - value: 26 June 1950, p. 40 (the issue itself)
         refs:
+          - doc-life-1950-06-26-farmer-trents-flying-saucer
           - doc-wikipedia-en-mcminnville-ufo-photographs
       - value: '''the following week'' after 9-10 June (Condon)'
         refs:
@@ -966,7 +967,7 @@ open_questions:
       - doc-laexaminer-1950-06-11-trent
       - doc-condon-1968-scientific-study-ufos
   - id: oq-mcm50-life
-    question: What does Life's 26 June item say, and what do Loomis Dean's unpublished photographs show of the wires?
+    question: What do Loomis Dean's unpublished photographs show of the wires?
     records:
       - rpt-1950-05-11-mcminnville-trent
       - ana-ipaco-2013-mcminnville-suspended-model

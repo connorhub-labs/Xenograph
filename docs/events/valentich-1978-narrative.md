@@ -185,7 +185,7 @@ Paul Norman's VUFORS write-up (`ana-norman-vufors-ufo-caused`) concluded there w
 
 ### Haines and Norman, 2000
 
-Richard Haines's book *Melbourne Episode* (1987, `doc-haines-1987-melbourne-episode`) and his 2000 paper with Norman were not read here. As quoted, the paper presents the Apollo Bay witnesses and the 20 green-light reports as new evidence (`ana-haines-norman-2000-new-evidence`), together with Haines's filtered reading of "chasing me". Its conclusion is not stated in the quotations read.
+Richard Haines's book *Melbourne Episode* (1987, `doc-haines-1987-melbourne-episode`) and his 2000 paper with Norman were not read here. As quoted, the paper presents the Apollo Bay witnesses and the 20 green-light reports as new evidence (`ana-haines-norman-2000-new-evidence`), together with Haines's filtered reading of "chasing me". A later web summary says the authors conclude the plane probably went into the sea 5 to 19 km south-east of Cape Marengo, without claiming to know what the light was.
 
 ### The file released, 2012
 

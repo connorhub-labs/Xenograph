@@ -40,7 +40,7 @@ The decision's four paragraphs (A/33/512, para. 9, checked on the page image): t
 
 ## 6. Afterwards
 
-A month later, in the House of Lords (`evt-lords-ufo-debate-1979-01-18`), the Earl of Kimberley described Grenada's proposal as postponed and threatened by American and Soviet vetoes, while the Government spokesman, Lord Strabolgi, said a compromise decision had been taken. The UN records support the compromise account; the General Assembly has no veto (`cf-gr78-outcome`, `cf-hl79-grenada`). In March 1979 Gairy was overthrown; Time's report is saved but not read, and where he was at the time is not settled here (`doc-time-1979-03-fall-of-a-warlock`, `oq-gr78-gairy-whereabouts`). Whether Grenada ever presented its views to the Outer Space Committee in 1979 is still open (`oq-gr78-copuos-1979`).
+A month later, in the House of Lords (`evt-lords-ufo-debate-1979-01-18`), the Earl of Kimberley described Grenada's proposal as postponed and threatened by American and Soviet vetoes, while the Government spokesman, Lord Strabolgi, said a compromise decision had been taken. The UN records support the compromise account; the General Assembly has no veto (`cf-gr78-outcome`, `cf-hl79-grenada`). In March 1979 Gairy was overthrown; Time's report of 2 April (first page read) says he had gone to the United States earlier that month, and does not say whether he was at the UN (`doc-time-1979-03-fall-of-a-warlock`, `oq-gr78-gairy-whereabouts`). Whether Grenada ever presented its views to the Outer Space Committee in 1979 is still open (`oq-gr78-copuos-1979`).
 
 ## 7. What changed between the request and the decision
 
