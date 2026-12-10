@@ -357,6 +357,12 @@ class Site(BR.BrowsePages):
         self.cat_by_id = {c["id"]: c for c in self.categories}
         self.kind_label = {k["id"]: humanize(k["id"]) for k in self.vocab["analysis_terms"]["kinds"]}
         self.avail_def = {t["id"]: t["definition"] for t in self.vocab["availability"]["terms"]}
+        # fact-box vocabularies: kinds of case (event case_types) and witness roles (event witnesses_summary)
+        self.case_types = (self.vocab.get("case_type") or {}).get("terms") or []
+        self.case_type_by_id = {t["id"]: t for t in self.case_types}
+        self.role_label = {t["id"]: t.get("label") or humanize(t["id"])
+                           for t in (self.vocab.get("witness_role") or {}).get("terms") or []}
+        self.role_label["unknown"] = "Role not stated"
         self.events = sorted(self.recs["event"], key=lambda e: (self.period_key(e), e["id"]))
         self.encounters = [e for e in self.events if not self.is_proceeding(e)]
         self.full_encounters = [e for e in self.encounters if not self.is_stub(e)]
@@ -451,6 +457,14 @@ class Site(BR.BrowsePages):
         self.visible_cats = [c for c in self.categories if c["id"] in with_compiled]
         self.visible_cat_ids = {c["id"] for c in self.visible_cats}
         self.hidden_cats = [c for c in self.categories if c["id"] not in with_compiled]
+        # kinds of case (case_types): event lists per term, full cases and short entries alike (stubs rarely carry
+        # them); terms not in the vocabulary are skipped (the validator refuses them anyway)
+        self.kind_events = defaultdict(list)
+        for e in self.encounters:
+            for k in dict.fromkeys(e.get("case_types") or []):
+                if k in self.case_type_by_id:
+                    self.kind_events[k].append(e)
+        self.visible_kinds = [t for t in self.case_types if self.kind_events.get(t["id"])]
         # places, decades, people and topics per event: browse pages, related links and search filters
         self.ev_places = {e["id"]: PL.event_places(e) for e in self.events}
         self.ev_countries = {k: PL.countries(v) for k, v in self.ev_places.items()}
@@ -686,7 +700,7 @@ class Site(BR.BrowsePages):
         st = (r.get("observed") or {}).get("start")
         d = human_date(st)
         if not d:
-            return "Date not given" if not (isinstance(st, dict) and st.get("status") == "conflicting") \
+            return "Date not stated" if not (isinstance(st, dict) and st.get("status") == "conflicting") \
                 else "Date differs between sources"
         v = str(st.get("value") or "") if isinstance(st, dict) else str(st or "")
         m = re.search(r"T(\d{2}):(\d{2})", v)
@@ -726,6 +740,119 @@ class Site(BR.BrowsePages):
             if links and self.doc_status(d) in ("verified", "verified_ocr"):
                 return links[0][0], "Original document: " + self.short_title(d, 48)
         return None
+
+    # ------------------------------------------------------------------ event fact box
+    @staticmethod
+    def kind_path(term):
+        return f"/kinds/{term.replace('_', '-')}/"
+
+    def case_kind_label(self, term):
+        return (self.case_type_by_id.get(term) or {}).get("label") or humanize(term)
+
+    def kind_links(self, ev, cls="chip chip-link"):
+        return "".join(f'<a class="{cls}" href="{self.kind_path(k)}">{E(self.case_kind_label(k))}</a>'
+                       for k in dict.fromkeys(ev.get("case_types") or []) if k in self.case_type_by_id)
+
+    def witnesses_html(self, ev):
+        """'Police: 1 · Civilian: 3 · Military' from witnesses_summary (roles only, never names)."""
+        out = []
+        for w in ev.get("witnesses_summary") or []:
+            if not isinstance(w, dict) or not w.get("role"):
+                continue
+            lbl = self.role_label.get(w["role"], humanize(w["role"]))
+            n = w.get("count")
+            txt = f"{lbl}: {n}" if isinstance(n, int) else lbl
+            note = clip(w.get("note") or "", 300)
+            out.append(f'<span class="wit"{f" title={chr(34)}{E(note)}{chr(34)}" if note else ""}>{E(txt)}</span>')
+        return DOT.join(out)
+
+    def official_verdicts_html(self, ev):
+        """Official evaluations among an event's analyses, grouped by agency: 'Air Force: Unidentified, Balloon'."""
+        by_agency = {}
+        for a in (ev.get("members") or {}).get("analyses") or []:
+            if a in self.by_id:
+                v = self.verdict_of(self.by_id[a][1])
+                if v:
+                    who, _, what = v.partition(": ")
+                    lst = by_agency.setdefault(who, [])
+                    if what and what not in lst:
+                        lst.append(what)
+        rows = []
+        for who, whats in by_agency.items():
+            inner = ", ".join(f'<q class="vq">{E(w)}</q>' for w in whats[:4]) + (
+                f" and {len(whats) - 4} more" if len(whats) > 4 else "")
+            rows.append(f'<a class="badge badge-verdict" href="#analyses">{E(who)}: {inner}</a>')
+        return " ".join(rows), sum(1 for _ in by_agency)
+
+    PRIMARY_KINDS = {"case_file", "record_card", "investigation_report", "trip_log", "letter", "teletype", "statement",
+                     "hearing_transcript", "press_release", "complaint_log", "photograph", "drawing", "film", "map",
+                     "data_record", "resolution"}
+    SECONDARY_KINDS = {"book", "encyclopedia_article", "catalog_entry", "web_page", "magazine_article", "newsletter"}
+
+    @staticmethod
+    def open_label(form, url):
+        f = f"{form} {url}".lower()
+        if re.search(r"video|youtube|dvids|film", f):
+            return "Watch"
+        if re.search(r"audio|mp3|podcast", f):
+            return "Listen"
+        if re.search(r"scan|image|microfilm|pdf|fold3|photo", f):
+            return "Open scan"
+        return "Open original"
+
+    def key_documents(self, ev, n=5):
+        """Up to n primary documents for the case's head: read documents (in full first, then OCR) that can be
+        opened online, ranked by how primary they are (an official file, statement, photograph or contemporary
+        press report before books and web pages), how close to the incident, and how often the case's own records
+        cite them. [(doc id, url, button label)]."""
+        mem = ev.get("members") or {}
+        docs = [d for d in mem.get("documents") or [] if self.doc_status(d) in ("verified", "verified_ocr")]
+        if not docs:
+            return []
+        blob = json.dumps(clean(ev), default=str)
+        for g in ("reports", "analyses"):
+            for rid in mem.get(g) or []:
+                if rid in self.by_id:
+                    blob += json.dumps(clean(self.by_id[rid][1]), default=str)
+        report_src = {(self.by_id.get(r, (None, {}))[1].get("source_ref") or {}).get("document") for r in mem.get("reports") or []}
+        inc = (_date_parts((ev.get("period") or {}).get("start")) or (None,))[0]
+        inc = int(inc) if inc and inc.lstrip("-").isdigit() else None
+        scored = []
+        for d in docs:
+            links = self.doc_links(d)
+            if not links:
+                continue
+            r = self.by_id[d][1]
+            kind = r.get("kind")
+            if kind in ("book", "encyclopedia_article", "catalog_entry"):
+                continue
+            dy = (_date_parts(r.get("date")) or (None,))[0]
+            dy = int(dy) if dy and dy.lstrip("-").isdigit() else None
+            contemporary = inc is not None and dy is not None and 0 <= dy - inc <= 1
+            score = (4 if kind in self.PRIMARY_KINDS else 0 if kind in self.SECONDARY_KINDS else 1.5) \
+                + (2 if contemporary else 0) + (2 if d in report_src else 0) \
+                + (1 if self.doc_status(d) == "verified" else 0) + min(blob.count(d), 12) / 3
+            u, _holder, form, _pages = links[0]
+            scored.append((-score, self.doc_sort_key(d), d, u, self.open_label(form, u)))
+        scored.sort()
+        return [(d, u, lbl) for _s, _k, d, u, lbl in scored[:n]]
+
+    def key_docs_html(self, ev):
+        items = []
+        for d, u, lbl in self.key_documents(ev):
+            r = self.by_id[d][1]
+            meta = SEP.join(x for x in (human_date(r.get("date")), r.get("publication") or r.get("holder") or "",
+                                        AVAIL_LABEL.get(self.doc_status(d), "")) if x)
+            items.append(f'<li class="card kd-card"><p class="kd-t"><a href="{self.rec_url(d)}">{E(clip(r.get("title") or "Document", 140))}</a></p>'
+                         f'<p class="small muted">{E(meta)}</p>'
+                         f'<p class="kd-btn"><a class="btn btn-ghost btn-sm" href="{E(u)}" rel="nofollow noopener">{E(lbl)}</a></p></li>')
+        if not items:
+            return ""
+        return ('<section class="block key-docs" id="key-documents" aria-labelledby="key-documents-h">'
+                '<h2 id="key-documents-h">Key documents</h2>'
+                '<p class="intro">Original documents that can be opened online, most direct first. '
+                'Every source is listed under <a href="#sources">Sources</a>.</p>'
+                f'<ul class="kd-list">{"".join(items)}</ul></section>')
 
     def author_name(self, a):
         au = a.get("author") or {}
@@ -841,6 +968,8 @@ class Site(BR.BrowsePages):
             info["place"] = r.get("region")
             info["date"] = self.incident_dates(r)[0] if not self.is_stub(r) else self.period_text(r)
             info["snippet"] = r.get("description")
+            info["kinds"] = [self.case_kind_label(k) for k in dict.fromkeys(r.get("case_types") or [])
+                             if k in self.case_type_by_id]
         elif t == "document":
             y = XM.year_of(r)
             info["depth"] = XM.DEPTH_LABEL.get(XM.depth_of(r))
@@ -904,6 +1033,8 @@ class Site(BR.BrowsePages):
             out.append(f'<span data-pagefind-sort="year">{info["year"]}</span>')
         for c in info.get("countries") or []:
             tag("data-pagefind-filter", "country", c)
+        for k in info.get("kinds") or []:
+            tag("data-pagefind-filter", "kind", k)
         if info.get("place"):
             tag("data-pagefind-meta", "place", clip(info["place"], 90))
         if info.get("date"):
@@ -1329,8 +1460,9 @@ class Site(BR.BrowsePages):
 <h2 id="events-h">Browse by decade</h2>
 <p class="intro">Witness reports and full cases in each decade, each opening its year-by-year list. Also browse <a href="/countries/">by country</a> or <a href="/events/#a-z">A to Z</a>.</p>
 <ul class="tiles-light decade-tiles">{decades}</ul>
-<p class="kinds"><span class="muted">By kind of case:</span></p><ul class="inline-links">{cats}</ul>
+<p class="kinds"><span class="muted">By subject:</span></p><ul class="inline-links">{cats}</ul>
 </section>
+{self.kinds_block("kinds")}
 <section id="recent" class="block" aria-labelledby="recent-h">
 <h2 id="recent-h">New and revised</h2>
 <ul class="row-list">{recent_html}</ul>
@@ -1417,12 +1549,14 @@ class Site(BR.BrowsePages):
                         f'<a href="{self.rec_url(e["id"])}">{E(t)}</a>{stub}</li>')
         return '<ul class="plain-list compact">' + "".join(rows) + "</ul>"
 
-    def browse_page(self, path, eyebrow, title, lead, evs, crumbs, pre=""):
+    def browse_page(self, path, eyebrow, title, lead, evs, crumbs, pre="", card_cap=None):
         full = [e for e in evs if not self.is_stub(e)]
         stubs = [e for e in evs if self.is_stub(e)]
+        cards = (self.compact_list(full) if card_cap and len(full) > card_cap
+                 else f'<ul class="event-list">{"".join(self.event_card(e) for e in full)}</ul>')
         body = (f'<p class="eyebrow">{E(eyebrow)}</p><h1>{E(title)}</h1><p class="lead">{E(lead)}</p>{pre}'
                 f'<section class="block" id="compiled" aria-labelledby="compiled-h"><h2 id="compiled-h">Full cases ({len(full)})</h2>'
-                + (f'<ul class="event-list">{"".join(self.event_card(e) for e in full)}</ul>' if full
+                + (cards if full
                    else '<p class="muted">No full cases yet.</p>') + "</section>"
                 + (f'<section class="block" id="stubs" aria-labelledby="stubs-h"><h2 id="stubs-h">Short entries, not yet researched ({len(stubs)})</h2>'
                    '<p class="muted small">Cases other records mention that have not been researched yet.</p>'
@@ -1465,12 +1599,13 @@ class Site(BR.BrowsePages):
                 f"cases other records mention that have not been researched yet. Browse by decade, by country or A to Z.")
         body = f"""<p class="eyebrow">Cases</p><h1>Cases</h1><p class="lead">{E(lead)}</p>
 <nav class="toc" aria-label="On this page"><ul><li><a href="#by-decade">By decade</a></li><li><a href="#by-country">By country</a></li>
-<li><a href="#a-z">A to Z</a></li><li><a href="#categories">Kinds of case</a></li><li><a href="/stubs/">Short entries ({len(stubs)})</a></li>
+<li><a href="#a-z">A to Z</a></li>{'<li><a href="#kinds">Kinds of case</a></li>' if self.visible_kinds else ''}<li><a href="#categories">Subjects</a></li><li><a href="/stubs/">Short entries ({len(stubs)})</a></li>
 <li><a href="/proceedings/">Hearings &amp; briefings</a></li></ul></nav>
 <section class="block" id="by-decade" aria-labelledby="by-decade-h"><h2 id="by-decade-h">By decade</h2>
 <ul class="tiles-light">{self.decade_tiles()}</ul>
 <p><a href="/years/">Year by year</a>: every witness report of each year, from every source.</p>
 <details class="fold"><summary>Full cases, decade by decade</summary>{"".join(dec_sections)}</details></section>
+{self.kinds_block("kinds")}
 <section class="block" id="by-country" aria-labelledby="by-country-h"><h2 id="by-country-h">By country</h2>
 <p class="muted small">Read from each case's stated region (or its title) and each report's place as written. A case in several countries is listed under each. Seas, space missions and Antarctica have their own groups.</p>
 <ul class="tiles-light">{c_items}</ul>
@@ -1478,7 +1613,7 @@ class Site(BR.BrowsePages):
 </section>
 <section class="block" id="a-z" aria-labelledby="a-z-h"><h2 id="a-z-h">A to Z (full cases)</h2>
 <p class="az-letters">{letters}</p>{az_html}</section>
-<section class="block" id="categories" aria-labelledby="categories-h"><h2 id="categories-h">Kinds of case</h2>
+<section class="block" id="categories" aria-labelledby="categories-h"><h2 id="categories-h">By subject</h2>
 <p class="muted small">Cases are filed by what their reports describe; that is not a finding about what was seen. Only kinds with full cases are listed.</p>
 <ul class="tiles-light">{cats}</ul></section>
 <section class="block" id="stubs-note" aria-labelledby="stubs-note-h"><h2 id="stubs-note-h">Short entries</h2>
@@ -1522,7 +1657,7 @@ class Site(BR.BrowsePages):
                     'It will appear once one of its cases is researched.</p>' if hidden else "")
             cards = (self.compact_list(evs) if len(evs) > self.CARD_CAP else
                      f'<ul class="event-list">{"".join(self.event_card(e) for e in evs)}</ul>')
-            body = f"""<p class="eyebrow">Kind of case</p>
+            body = f"""<p class="eyebrow">Subject</p>
 <h1>{E(label)}</h1>
 <p class="lead">{E(desc)}</p>{note}
 <p class="muted small">Cases are filed by what their reports describe. That is not a finding about what was seen.</p>
@@ -1534,6 +1669,65 @@ class Site(BR.BrowsePages):
             self.page(f"/categories/{c['id']}/", label, desc, body, yaml_paths=[e["_path"] for e in evs + stubs], ld=ld,
                       crumbs=[("Home", "/"), ("Cases", "/events/"), (label, None)],
                       sidebar=self.ai_box(), robots="noindex, follow" if hidden else None)
+
+    # ------------------------------------------------------------------ kinds of case (event case_types)
+    def kind_tiles(self):
+        """'Browse by kind of case' tiles: only kinds that have at least one case."""
+        out = []
+        for t in self.visible_kinds:
+            evs = self.kind_events[t["id"]]
+            nf = sum(1 for e in evs if not self.is_stub(e))
+            ns = len(evs) - nf
+            bits = [plural(nf, "full case")] + ([plural(ns, "short entry")] if ns else [])
+            out.append(f'<li><a class="tile" href="{self.kind_path(t["id"])}"><strong>{E(t.get("label") or t["id"])}</strong>'
+                       f'<span>{E(", ".join(bits))}</span></a></li>')
+        return "".join(out)
+
+    def kinds_block(self, ident="kinds", h="h2"):
+        tiles = self.kind_tiles()
+        if not tiles:
+            return ""
+        return (f'<section class="block" id="{ident}" aria-labelledby="{ident}-h"><{h} id="{ident}-h">Browse by kind of case</{h}>'
+                '<p class="intro">Cases filed by what their records hold (ground traces, radar, pilots, photographs ...). '
+                'A kind of case says what was reported, not what anything was. More cases are filed with each release.</p>'
+                f'<ul class="tiles-light">{tiles}</ul><p class="small"><a href="/kinds/">All kinds of case</a></p></section>')
+
+    def build_kinds(self):
+        lead = ("Cases filed by what their records hold: an object on the ground, radar, pilots' sightings, photographs, "
+                "effects on witnesses, official files. A case can be of several kinds. The kind says what was reported, "
+                "never what was seen; cases are filed as they are researched, so the lists grow with each release.")
+        rows = []
+        for t in self.case_types:
+            evs = self.kind_events.get(t["id"], [])
+            cnt = plural(len(evs), "case") if evs else "No cases filed yet"
+            name = (f'<a href="{self.kind_path(t["id"])}">{E(t.get("label") or t["id"])}</a>' if evs
+                    else E(t.get("label") or t["id"]))
+            rows.append(f'<li class="card"><h3>{name}</h3><p>{E(t.get("definition") or "")}</p>'
+                        f'<p class="small muted">{E(cnt)}</p></li>')
+        body = (f'<p class="eyebrow">Kinds of case</p><h1>Browse by kind of case</h1><p class="lead">{E(lead)}</p>'
+                f'<ul class="grid kind-grid">{"".join(rows)}</ul>'
+                '<p class="small muted">Older groupings by subject remain under <a href="/events/#categories">Cases</a>.</p>')
+        self.page("/kinds/", "Kinds of case", lead, body, crumbs=[("Home", "/"), ("Cases", "/events/"), ("Kinds of case", None)],
+                  ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Kinds of case",
+                      "description": lead, "url": self.base + "/kinds/"})
+        for t in self.case_types:
+            evs = sorted(self.kind_events.get(t["id"], []), key=lambda e: (self.period_key(e), e["id"]))
+            if not evs:
+                continue
+            label = t.get("label") or t["id"]
+            nf = sum(1 for e in evs if not self.is_stub(e))
+            ex = [x for x in t.get("examples") or [] if x]
+            lead = (f"{t.get('definition') or ''} {plural(nf, 'full case')}"
+                    + (f" and {plural(len(evs) - nf, 'short entry')}" if len(evs) > nf else "") + ", in date order.")
+            others = " ".join(f'<a class="chip chip-link" href="{self.kind_path(o["id"])}">{E(o.get("label"))}</a>'
+                              for o in self.visible_kinds if o["id"] != t["id"])
+            pre = ('<p class="muted small">Filed by what the case\'s records hold. That is not a finding about what was '
+                   'seen. Cases are filed as they are researched, so this list grows with each release.</p>'
+                   + (f'<p class="small"><span class="lbl">For example</span> {E("; ".join(ex))}</p>' if ex else "")
+                   + (f'<nav class="chips" aria-label="Other kinds of case">{others}</nav>' if others else ""))
+            self.browse_page(self.kind_path(t["id"]), "Kind of case", label, lead, evs,
+                             [("Home", "/"), ("Cases", "/events/"), ("Kinds of case", "/kinds/"), (label, None)], pre=pre,
+                             card_cap=self.CARD_CAP)
 
     # ------------------------------------------------------------------ government, about, data, search
     def build_government(self):
@@ -1636,6 +1830,7 @@ class Site(BR.BrowsePages):
         countries = sorted({c for v in self.ev_countries.values() for c in v})
         copts = "".join(f'<option value="{E(c)}">{E(c)}</option>' for c in countries)
         depths = "".join(f'<option value="{E(lbl)}">{E(lbl)}</option>' for _k, lbl in XM.DEPTHS)
+        kopts = "".join(f'<option value="{E(t.get("label"))}">{E(t.get("label"))}</option>' for t in self.visible_kinds)
         body = f"""<p class="eyebrow">Search</p><h1>Search the archive</h1>
 {self.search_form("search-page", autofocus=True, ident="page-q")}
 <noscript><p class="note">Search runs in your browser and needs JavaScript. Without it, browse <a href="/events/">cases</a> or <a href="/records/">every record</a>.</p></noscript>
@@ -1652,6 +1847,7 @@ class Site(BR.BrowsePages):
 <fieldset><legend>Year</legend><div class="yr"><label>From <input type="number" name="from" inputmode="numeric" min="1000" max="2100" placeholder="1600"></label>
 <label>To <input type="number" name="to" inputmode="numeric" min="1000" max="2100" placeholder="2026"></label></div></fieldset>
 <fieldset><legend>Place</legend><label class="vh" for="f-country">Country or region</label><select id="f-country" name="country"><option value="">Any country or region</option>{copts}</select></fieldset>
+{f'<fieldset><legend>Kind of case</legend><label class="vh" for="f-kind">Kind of case</label><select id="f-kind" name="kind"><option value="">Any kind of case</option>{kopts}</select></fieldset>' if kopts else ''}
 <fieldset><legend>Cases</legend><label class="chk"><input type="radio" name="event" value="" checked> Any</label>
 <label class="chk"><input type="radio" name="event" value="Full case"> Full cases</label><label class="chk"><input type="radio" name="event" value="Short entry"> Short entries (not yet researched)</label></fieldset>
 <fieldset><legend>How far a source was read</legend><label class="vh" for="f-source">How far a document was read</label><select id="f-source" name="source"><option value="">Any</option>{depths}</select></fieldset>
@@ -1689,7 +1885,55 @@ class Site(BR.BrowsePages):
         return (f'<p class="intro">Every entry in date order, with its sources and how strong each source is.</p>'
                 f'<ol class="timeline">{"".join(items)}</ol>')
 
-    def analyses_html(self, analyses, sides=None):
+    @staticmethod
+    def family_labels(ev):
+        return {f["id"]: f.get("label") or humanize(f["id"]) for f in ev.get("explanation_families") or []
+                if isinstance(f, dict) and f.get("id")}
+
+    def camps_html(self, ev):
+        """The camps an event's explanations fall into (explanation_families), each with who holds it and when.
+        Camps are listed in the record's order and never ranked; an empty string when the event names none."""
+        fams = self.family_labels(ev)
+        if not fams:
+            return ""
+        ana = [a for a in (ev.get("members") or {}).get("analyses") or [] if a in self.by_id]
+        ana.sort(key=lambda a: (self.date_key(self.by_id[a][1].get("date")), a))
+        holders = defaultdict(list)
+        loose = 0
+        for a in ana:
+            f = self.by_id[a][1].get("family")
+            if f in fams:
+                holders[f].append(a)
+            else:
+                loose += 1
+        cards = []
+        for fid, lbl in fams.items():
+            hs = holders.get(fid, [])
+            seen, who = set(), []
+            for a in hs:
+                r = self.by_id[a][1]
+                name = self.author_name(r)
+                y = (_date_parts(r.get("date")) or ("",))[0]
+                key = (name, y)
+                if key in seen:
+                    continue
+                seen.add(key)
+                who.append(f'<li><a href="#{E(a)}">{E(name)}</a>{f" <span class={chr(34)}muted{chr(34)}>{E(y)}</span>" if y else ""}</li>')
+            more = ""
+            if len(who) > 6:
+                more = f'<li class="muted small">and {len(who) - 6} more</li>'
+                who = who[:6]
+            cards.append(f'<li class="camp"><p class="camp-l">{E(lbl)}</p>'
+                         f'<p class="small muted camp-n">{plural(len(hs), "explanation")}</p>'
+                         + (f'<ul class="camp-who">{"".join(who)}{more}</ul>' if who else
+                            '<p class="small muted">No explanation for this camp is in the archive yet.</p>') + "</li>")
+        note = (f'<p class="small muted">{plural(loose, "other explanation")} below {"does" if loose == 1 else "do"} not argue for '
+                f'one camp (records searches, studies of one document, witness statements and the like).</p>' if loose else "")
+        return ('<h3 class="camps-h">Camps</h3><p class="small muted">The explanations below, grouped by what they propose. '
+                f'A camp is not a finding, and the camps are not ranked.</p><ul class="camps">{"".join(cards)}</ul>{note}'
+                '<h3 class="camps-h">Every explanation, by date</h3>')
+
+    def analyses_html(self, analyses, sides=None, families=None):
         """Analysis cards side by side, by date, with responds_to / response stances linked within the page.
         sides: analysis id -> proponents | critics | other_analyses (a claim page labels each card; never grouped
         or ranked)."""
@@ -1716,6 +1960,9 @@ class Site(BR.BrowsePages):
             if sides and a in sides:
                 lbl, cls = CLAIM_SIDE[sides[a]]
                 add_chip(lbl, f'<span class="chip{cls}">{E(lbl)}</span>')
+            if families and r.get("family") in families:
+                lbl = "Camp: " + families[r["family"]]
+                add_chip(lbl, f'<span class="chip chip-camp">{E(lbl)}</span>')
             for tgt in r.get("responds_to") or []:
                 st = (r.get("response_stance") or {}).get(tgt)
                 who = self.author_name(self.by_id[tgt][1]) if tgt in self.by_id else "an explanation not in this release"
@@ -1912,7 +2159,7 @@ class Site(BR.BrowsePages):
             what = (self.rec_link(x["event"], title=True) if x.get("event") else "") + \
                    (f' <span>{E(x["text"])}</span>' if x.get("text") else "")
             if x.get("event") in self.by_id and self.is_stub(self.by_id[x["event"]][1]):
-                what += " " + badge("Stub", "muted")
+                what += " " + badge("Short entry", "muted")
             extra = []
             if x.get("by"):
                 extra.append(f'<span class="lbl">Cited by</span> {self.person_link(x["by"])}')
@@ -2006,7 +2253,7 @@ class Site(BR.BrowsePages):
             disc = [e for e in self.events_discussed(ev) if e in self.by_id]
             disc_html = ", ".join(f'<a href="{self.rec_url(e)}">{E(TITLE_MONTH.sub("", self.title_of(e)))}</a>'
                                   for e in disc)
-            stub = " " + badge("Stub", "muted") if self.is_stub(ev) else ""
+            stub = " " + badge("Short entry", "muted") if self.is_stub(ev) else ""
             rows.append(f'<tr><td class="when">{E(self.period_text(ev))}</td>'
                         f'<th scope="row"><a href="{self.rec_url(ev["id"])}">{E(TITLE_MONTH.sub("", ev.get("title") or ev["id"]))}</a>{stub}</th>'
                         f'<td>{E(self.proceeding_type_label(ev))}</td><td>{E(pr.get("body") or "")}</td>'
@@ -2057,30 +2304,45 @@ class Site(BR.BrowsePages):
                 facts.append(("Held by", E(ev["proceeding"]["body"])))
         if ev.get("region"):
             facts.append(("Where", E(ev["region"])))
-        if cat and not proc:
-            facts.append(("Kind of case", self.cat_label_html(cat)))
-        verdicts = []
-        for a in mem.get("analyses") or []:
-            if a in self.by_id and self.verdict_of(self.by_id[a][1]):
-                v = self.verdict_of(self.by_id[a][1])
-                if v not in verdicts:
-                    verdicts.append(v)
+        dur = ev.get("duration") if isinstance(ev.get("duration"), dict) else {}
+        if dur.get("as_written"):
+            facts.append(("Duration", E(dur["as_written"][:1].upper() + dur["as_written"][1:])))
+        wit = self.witnesses_html(ev)
+        if wit:
+            facts.append(("Witnesses", wit))
+        objs = ev.get("objects_summary") if isinstance(ev.get("objects_summary"), dict) else {}
+        if objs.get("text"):
+            facts.append(("Seen", E(objs["text"])))
+        kinds = self.kind_links(ev, cls="chip chip-link chip-kind")
+        if kinds and not proc:
+            facts.append(("Kind of case", f'<span class="chips chips-in">{kinds}</span>'))
+        elif cat and not proc:
+            facts.append(("Subject", self.cat_label_html(cat)))
+        verdicts, n_ag = self.official_verdicts_html(ev)
         if verdicts:
-            facts.append(("Official verdict" if len(verdicts) == 1 else "Official verdicts",
-                          " ".join(self.verdict_html(v, href="#analyses") for v in verdicts[:4])))
-        facts.append(("In the archive", E(SEP.join([plural(s["reports"], "witness report"), plural(s["analyses"], "explanation"),
-                                                     plural(s["documents"], "document")]))
-                      + (f' · <a href="#conflicts">{plural(s["open"], "open disagreement")}</a>' if s["open"] else "")))
+            facts.append(("Official verdict" if n_ag == 1 and verdicts.count("<q") == 1 else "Official verdicts", verdicts))
+        if s["open"]:
+            facts.append(("Disputes", f'<a href="#conflicts">{plural(s["open"], "open disagreement")} between sources</a>'))
         links = []
         if narr:
-            links.append(f'<a class="btn" href="/{base}/{E(slug)}/narrative/">Read the full account</a>')
-        first_scan = self.first_scan(ev)
-        if first_scan:
-            links.append(f'<a class="btn btn-ghost" href="{E(first_scan[0])}" rel="nofollow noopener">{E(first_scan[1])}</a>')
+            links.append(f'<a class="btn" href="/{base}/{E(slug)}/narrative/">Read the full narrative</a>')
+        key_docs = self.key_docs_html(ev)
+        if not key_docs:
+            first_scan = self.first_scan(ev)
+            if first_scan:
+                links.append(f'<a class="btn btn-ghost" href="{E(first_scan[0])}" rel="nofollow noopener">{E(first_scan[1])}</a>')
         facts_html = ('<dl class="facts">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts) + "</dl>")
+        archive_line = (f'<p class="small muted in-archive">In the archive: '
+                        f'{E(SEP.join(plural(n_, w_) for n_, w_ in ((s["reports"], "witness report"), (s["analyses"], "explanation"), (s["documents"], "document")) if n_ or not proc))}</p>')
 
-        sections = [("summary", "Summary", f'<div class="summary">{summary_html}</div>')]
+        sections = []
         sections += self.proceeding_sections(ev) if proc else []
+
+        # explanations first: camps (when the event names explanation families), then the dated cards
+        sections.append(("analyses", "Explanations",
+                         '<p class="intro">Each explanation is attributed to whoever gave it, shown side by side. None '
+                         'is presented as the answer.</p>'
+                         + self.camps_html(ev) + self.analyses_html(mem.get("analyses"), families=self.family_labels(ev))))
 
         # reports
         reps = []
@@ -2089,11 +2351,13 @@ class Site(BR.BrowsePages):
                 continue
             r = self.by_id[rid][1]
             start = self.report_when(r)
+            if re.match(r"^\d{1,2} [A-Z][a-z]{2} \d{4}$", start):
+                start += SEP + "time not stated"
             loc = (r.get("location") or {}).get("as_written") or ""
             vb = "".join(" " + self.verdict_html(v, "badge badge-verdict badge-sm") for v in self.report_verdicts(rid))
             reps.append(f"""<li class="card rep-card">
 <p class="small muted">{E(start)}</p>
-<h3><a href="{self.rec_url(rid)}">{E(loc or "Place not given")}</a></h3>
+<h3><a href="{self.rec_url(rid)}">{E(loc or "Place not stated")}</a></h3>
 <p>{E(r.get('summary'))}</p>{f'<p>{vb}</p>' if vb else ''}
 </li>""")
         if reps or not proc:
@@ -2101,14 +2365,7 @@ class Site(BR.BrowsePages):
                              '<p class="intro">What was reported, without verdicts. Times and places as the sources give them.</p>'
                              f'<ul class="rep-list">{"".join(reps)}</ul>'))
         sections.append(("timeline", "Timeline", self.timeline_html(ev.get("timeline"))))
-        sections.append(("analyses", "Explanations offered",
-                         '<p class="intro">Each explanation is attributed to whoever gave it, shown side by side. None '
-                         'is presented as the answer. Listed by date.</p>' + self.analyses_html(mem.get("analyses"))))
         sections.append(("conflicts", "Where the sources disagree", self.conflicts_html(ev.get("conflicts"))))
-        drift = self.drift_html(ev.get("narrative_drift"))
-        if drift:
-            sections.append(("drift", "How the story changed", drift))
-
         oqs = self.questions_html(ev.get("open_questions"))
         if oqs:
             sections.append(("questions", "Open questions", oqs))
@@ -2118,6 +2375,10 @@ class Site(BR.BrowsePages):
         sections.append(("sources", "Sources",
                          f'<p class="intro">{plural(len(docs), "document")}, read or not, grouped by how far they have been checked.</p>'
                          + self.docs_by_status_html(docs)))
+
+        drift = self.drift_html(ev.get("narrative_drift"))
+        if drift:
+            sections.append(("drift", "How the story changed", drift))
 
         # other members
         other = []
@@ -2134,12 +2395,18 @@ class Site(BR.BrowsePages):
         related = self.related_html(ev)
         if related:
             sections.append(("related", "Related", related))
-        toc = "".join(f'<li><a href="#{k}">{E(h)}</a></li>' for k, h, _ in sections)
+        chip_lbl = {"analyses": "Explanations", "reports": "Reports", "timeline": "Timeline",
+                    "conflicts": "Where sources disagree", "questions": "Open questions", "sources": "Sources"}
+        toc = "".join(f'<li><a href="#{k}">{E(chip_lbl.get(k, h))}</a></li>' for k, h, _c in sections
+                      if k not in ("other", "related", "drift"))
         body = f"""<p class="eyebrow">{E(eyebrow)}</p>
 <h1>{E(title)}</h1>
-<div class="summary-block">{facts_html}
-{f'<p class="btn-row">{"".join(links)}</p>' if links else ''}{self.in_collections_html(ev["id"])}{self.discussed_in_html(ev["id"])}{self.claims_topics_html(ev["id"])}</div>
-<nav class="toc toc-inline" aria-label="On this page (top)" data-pagefind-ignore><ul>{toc}</ul></nav>
+<div class="summary-block">{facts_html}{archive_line}</div>
+{key_docs}
+<section class="block" id="summary" aria-labelledby="summary-h"><h2 id="summary-h">Summary</h2>
+<div class="summary">{summary_html}</div>
+{f'<p class="btn-row">{"".join(links)}</p>' if links else ''}{self.in_collections_html(ev["id"])}{self.discussed_in_html(ev["id"])}{self.claims_topics_html(ev["id"])}</section>
+<nav class="toc sec-nav" aria-label="Sections of this page" data-pagefind-ignore><ul>{toc}</ul></nav>
 """ + "".join(f'<section class="block" id="{k}" aria-labelledby="{k}-h"{" data-pagefind-ignore" if k == "related" else ""}>'
               f'<h2 id="{k}-h">{E(h)}</h2>{c}</section>' for k, h, c in sections) + self.prev_next_html(ev)
         glance = [plural(s["people"], "person"), plural(s["context"], "context fact"), plural(s["links"], "link"),
@@ -2157,9 +2424,10 @@ class Site(BR.BrowsePages):
             pr = ev.get("proceeding") or {}
             counts.update({"participants": len(pr.get("participants") or []),
                            "statements": len(pr.get("statements") or [])})
+        head = ([("key-documents", "Key documents", "")] if key_docs else []) + [("summary", "Summary", "")]
         side_toc = "".join(f'<li><a href="#{k}"><span>{E(h)}</span>'
                            f'{f"<span class={chr(34)}toc-n{chr(34)}>{counts[k]}</span>" if k in counts else ""}</a></li>'
-                           for k, h, _ in sections)
+                           for k, h, _ in head + sections)
         glance_txt = SEP.join(glance)
         sidebar = (f'<nav class="side-box toc-side" aria-label="On this page" data-toc><h2 class="side-h">On this page</h2>'
                    f'<ul>{side_toc}</ul><p class="small muted toc-glance">{E(glance_txt)}</p>'
@@ -2254,7 +2522,7 @@ class Site(BR.BrowsePages):
                 continue
             items = "".join(
                 f'<li><a href="{self.rec_url(i)}">{E(TITLE_MONTH.sub("", self.by_id[i][1].get("title") or i))}</a>'
-                f'{" " + badge("Stub", "muted") if self.is_stub(self.by_id[i][1]) else ""}</li>' for i in ids[:8])
+                f'{" " + badge("Short entry", "muted") if self.is_stub(self.by_id[i][1]) else ""}</li>' for i in ids[:8])
             extra = f'<li class="muted small">and {len(ids) - 8} more</li>' if len(ids) > 8 else ""
             out.append(f'<div class="rel-group"><h3>{E(lbl)}</h3><ul class="plain-list compact">{items}{extra}</ul>'
                        f'{f"<p class={chr(34)}small{chr(34)}>{more}</p>" if more else ""}</div>')
@@ -3111,9 +3379,9 @@ class Site(BR.BrowsePages):
                                 + (f' <span class="ref-code">{E(x["item"])}</span>' if x.get("item") else "")
                                 + (f' <span class="muted small">{E(x["pages"])}</span>' if x.get("pages") else ""))
             facts = [("When", E(self.report_when(r))),
-                     ("Where", E(loc.get("as_written") or "") or '<span class="muted">Place not given</span>'),
+                     ("Where", E(loc.get("as_written") or "") or '<span class="muted">Place not stated</span>'),
                      ("Witnesses", E(SEP.join(x for x in ([plural(int(cnt_txt), "witness")] if cnt_txt.isdigit() else []) + kinds if x))
-                      or '<span class="muted">Not stated</span>'),
+                      or '<span class="muted">Number and kind of witnesses not stated</span>'),
                      ("Official verdict", " ".join(self.verdict_html(v, href=self.rec_url(a))
                                                    for a, v in verdicts))] + facts
             facts.append(("Source", src))
@@ -3134,7 +3402,7 @@ class Site(BR.BrowsePages):
             facts = [("Who", E(self.author_name(r))),
                      ("Acting for", E(r["acting_for"] if isinstance(r.get("acting_for"), str) else
                                       (r.get("acting_for") or {}).get("name", "")) if r.get("acting_for") else ""),
-                     ("Date", E(human_date(r.get("date")) or "Not stated")),
+                     ("Date", E(human_date(r.get("date")) or "Date not stated")),
                      ("Kind", E(self.kind_label.get(r.get("kind"), humanize(r.get("kind") or "")))),
                      ("About", ", ".join(self.rec_link(x, n=80) for x in list(dict.fromkeys(r.get("about") or []))[:6]))] + facts
             if r.get("evaluation_as_written"):
@@ -3531,6 +3799,7 @@ class Site(BR.BrowsePages):
         self.build_data_page()
         self.build_search_page()
         self.build_categories()
+        self.build_kinds()
         for ev in self.events:
             self.build_event(ev)
         self.build_proceedings_index()

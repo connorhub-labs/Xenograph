@@ -176,7 +176,7 @@
     params.getAll("type").forEach(function (t) {
       var c = filters.querySelector('input[name="type"][value="' + CSS.escape(t) + '"]'); if (c) c.checked = true;
     });
-    ["from", "to", "country", "source", "sort"].forEach(function (k) { if (params.get(k) && filters.elements[k]) filters.elements[k].value = params.get(k); });
+    ["from", "to", "country", "kind", "source", "sort"].forEach(function (k) { if (params.get(k) && filters.elements[k]) filters.elements[k].value = params.get(k); });
     if (params.get("event")) { var r = filters.querySelector('input[name="event"][value="' + CSS.escape(params.get("event")) + '"]'); if (r) r.checked = true; }
 
     var state = { list: [], shown: 0, seq: 0 };
@@ -186,7 +186,9 @@
       if (types.length) f.type = { any: types };
       var country = filters.elements.country.value, source = filters.elements.source.value;
       var ev = (filters.querySelector('input[name="event"]:checked') || {}).value;
+      var kind = filters.elements.kind ? filters.elements.kind.value : "";
       if (country) f.country = country;
+      if (kind) f.kind = kind;
       if (source) f.source = source;
       if (ev) f.event = ev;
       var from = parseInt(filters.elements.from.value, 10), to = parseInt(filters.elements.to.value, 10);
@@ -197,7 +199,7 @@
         for (var d = Math.floor(from / 10) * 10; d <= to; d += 10) decs.push(d + "s");
         f.decade = { any: decs };
       }
-      return { filters: f, types: types, from: from, to: to, country: country, source: source, event: ev };
+      return { filters: f, types: types, from: from, to: to, country: country, kind: kind, source: source, event: ev };
     }
     function syncUrl(q, r) {
       var p = new URLSearchParams();
@@ -206,6 +208,7 @@
       if (filters.elements.from.value) p.set("from", filters.elements.from.value);
       if (filters.elements.to.value) p.set("to", filters.elements.to.value);
       if (r.country) p.set("country", r.country);
+      if (r.kind) p.set("kind", r.kind);
       if (r.event) p.set("event", r.event);
       if (r.source) p.set("source", r.source);
       if (filters.elements.sort.value) p.set("sort", filters.elements.sort.value);

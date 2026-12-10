@@ -847,6 +847,27 @@ def check_nav_search(out, site, pages, raw):
     for c in site.visible_cats:
         if f'href="/categories/{c["id"]}/"' not in raw.get("index.html", ""):
             errors.append(f"index.html: no link to shown category {c['id']}")
+    # kinds of case (event case_types): a page per kind that has cases, listing each of them, linked from the
+    # home page and the events hub; kinds with no cases are not linked
+    for t in site.case_types:
+        kp = site.kind_path(t["id"])
+        evs = site.kind_events.get(t["id"], [])
+        if not evs:
+            for rel_ in ("index.html", rel_of("/events/")):
+                if f'href="{kp}"' in raw.get(rel_, ""):
+                    errors.append(f"{rel_}: links to kind of case {t['id']}, which has no cases")
+            continue
+        kr = rel_of(kp)
+        if kr not in pages:
+            errors.append(f"missing kind-of-case page {kp}")
+            continue
+        got = {h for h, _ in pages[kr].anchors}
+        for e in evs:
+            if site.rec_url(e["id"]) not in got:
+                errors.append(f"{kr}: does not list {e['id']}")
+        for rel_ in ("index.html", rel_of("/events/")):
+            if f'href="{kp}"' not in raw.get(rel_, ""):
+                errors.append(f"{rel_}: no link to kind of case {kp}")
     llms = open(os.path.join(out, "llms.txt"), encoding="utf-8").read()
     for u in ("/search/", "/events/", "/media/", "/data/"):
         if site.base + u not in llms:
