@@ -1,25 +1,144 @@
 id: evt-arabian-sea-2020-10-15
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Sea, 15 October 2020 (range fouler report)
+record_status: in_progress
+title: 'Arabian Sea, 15 October 2020: a round, cold object on infrared (range fouler form D044)'
 category: uap
+region: Arabian Sea (the form says Gulf of Aden)
+description: A U.S. Air Force crew's Range Fouler Reporting Form records one round, cold object tracked on infrared for
+  73 seconds on 15 October 2020. The form gives two different motions (261/30 and 319 degrees at 20 mph) and says Gulf
+  of Aden while its grid is in the Arabian Sea. The catalog pairs it with an infrared clip (PR040), not viewed.
 period:
-  start:
-    as_written: 10/15/20
-    value: '2020-10-15'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d044
-description: 'A range fouler report; the catalog says: "These reports contain a narrative description of the observer’s
-  experiences." Place: Arabian Sea (catalog place; the title says Gulf of Aden). Covered by 2 files in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2020-10-15'
+  end: '2020-10-15'
+write_up: docs/events/arabian-sea-2020-10-15.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d044
   - doc-pursue-dow-uap-pr040
-members: {}
+members:
+  reports:
+    - rpt-2020-10-15-arabian-sea-range-fouler
+  documents:
+    - doc-pursue-dow-uap-d044
+    - doc-pursue-dow-uap-pr040
+    - doc-uapanalysis-2026-arabian-sea-2020-10-15
+    - doc-uapatlas-2026-d044
+    - doc-debrief-2026-08-20-limits-pursue-videos
+    - doc-haqqmisra-2026-08-limits-velocity-pursue-videos
+  analyses:
+    - ana-uapanalysis-2026-arabian-sea-2020-10-15
+    - ana-xenograph-2026-arabian-sea-2020-10-15-file-check
+    - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+timeline:
+  - when: 15 October 2020, 14:18:39Z
+    start: '2020-10-15T14:18:39Z'
+    what: Contact begins; tracked until 14:19:52Z.
+    records:
+      - rpt-2020-10-15-arabian-sea-range-fouler
+    sources:
+      - ref: doc-pursue-dow-uap-d044
+        strength: verified_primary
+  - when: 27 March 2026
+    start: '2026-03-27'
+    what: The form is released to AARO (page footer).
+    sources:
+      - ref: doc-pursue-dow-uap-d044
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The Department of War publishes the form and, paired with it in the catalog, clip PR040.
+    sources:
+      - ref: doc-pursue-dow-uap-d044
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-pr040
+        strength: located
+  - when: 20 August 2026
+    start: '2026-08-20'
+    what: Two researchers report that the PURSUE videos cannot fix or exclude anomalous speeds without range data.
+    records:
+      - ana-haqqmisra-kopparapu-2026-pursue-velocity-limits
+    sources:
+      - ref: doc-debrief-2026-08-20-limits-pursue-videos
+        strength: verified_primary
+conflicts:
+  - id: cf-arabian1015-motion
+    record: rpt-2020-10-15-arabian-sea-range-fouler
+    field: details
+    description: Direction and speed of the contact.
+    status: open
+    candidates:
+      - value: 261/30 (box on the form)
+        refs:
+          - doc-pursue-dow-uap-d044
+      - value: 319 degrees at 20 mph (narrative)
+        refs:
+          - doc-pursue-dow-uap-d044
+      - value: 31.9 degrees (quotation on an independent page; not on the form)
+        refs:
+          - doc-uapanalysis-2026-arabian-sea-2020-10-15
+    next_step: The recording or mission log would settle it.
+  - id: cf-arabian1015-place
+    record: rpt-2020-10-15-arabian-sea-range-fouler
+    field: location
+    description: Gulf of Aden or Arabian Sea.
+    status: open
+    candidates:
+      - value: Gulf of Aden (narrative and catalog title)
+        refs:
+          - doc-pursue-dow-uap-d044
+      - value: Arabian Sea (catalog place; grid 40Q BD, computed)
+        refs:
+          - doc-pursue-dow-uap-d044
+    next_step: The narrative may reuse wording from the unit's 4 September form, which is an inference.
+  - id: cf-arabian1015-clip
+    record: doc-pursue-dow-uap-pr040
+    field: details
+    description: Whether clip PR040 shows this contact.
+    status: open
+    candidates:
+      - value: Paired with D044 (catalog)
+        refs:
+          - doc-pursue-dow-uap-pr040
+      - value: Clip described only as Middle East 2020, place Arabian Gulf, no date (DVIDS and catalog)
+        refs:
+          - doc-pursue-dow-uap-pr040
+    next_step: View the clip and compare its on-screen times and angles with the form.
+open_questions:
+  - id: oq-arabian1015-clip
+    question: Does PR040 show the 15 October contact?
+    records:
+      - rpt-2020-10-15-arabian-sea-range-fouler
+  - id: oq-arabian1015-range
+    question: Was the 4.06 NM range measured to the object or the sea?
+    records:
+      - ana-xenograph-2026-arabian-sea-2020-10-15-file-check
+  - id: oq-arabian1015-aaro
+    question: Has AARO assessed this form? No case-specific assessment was found.
+    records:
+      - rpt-2020-10-15-arabian-sea-range-fouler
+claims_ledger:
+  - claim: A round, cold object moved at 20 mph and made abrupt changes of direction.
+    status_as_written: The reporter's narrative; the form's box gives another motion
+    refs:
+      - doc-pursue-dow-uap-d044
+  - claim: Clip PR040 shows this contact.
+    status_as_written: Catalog pairing; not checked
+    refs:
+      - doc-pursue-dow-uap-pr040
+narrative_drift:
+  - topic: Place
+    earliest: Gulf of Aden in the narrative, with a grid in the Arabian Sea (October 2020)
+    later: Title Gulf of Aden, place Arabian Sea (catalog, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d044
+  - topic: Heading
+    earliest: 261 in the box, 319 in the narrative
+    later: 319 in the catalog; 31.9 quoted on an independent page
+    refs:
+      - doc-pursue-dow-uap-d044
+      - doc-uapanalysis-2026-arabian-sea-2020-10-15
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'

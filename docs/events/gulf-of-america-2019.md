@@ -10,7 +10,7 @@ An 8-second infrared clip from a U.S. military platform in 2019, submitted by th
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 5 | 4 verified, 1 secondary_only |
+| Documents | 5 | 4 verified, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |

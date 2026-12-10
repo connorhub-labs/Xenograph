@@ -10,7 +10,7 @@ An infrared clip dated 26 August 2022 and titled by an uploader "4 UAP Formation
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 3 verified, 1 secondary_only |
+| Documents | 4 | 3 verified, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
