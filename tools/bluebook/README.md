@@ -59,6 +59,13 @@ Notes from 1956:
   cites NARA's copy and words what is not legible. Merge only the other NARA pages with the scan reading.
 - Faded film pages can be read far better after a gamma darkening of the rendered page.
 
+Notes from 1961:
+- NARA's margin looks unreadable on some pages at reading size but can often be read on a 3x to 10x crop.
+- An entry handwritten between typed lines on NARA's copy goes into `merged.tsv` with `reading: nara_listing`,
+  `handwritten: 1`, `entry` (its position on the page) and `nara_page`.
+- `nara_note: missing` records a handwritten "missing" note on NARA's copy. `file_no_basis` can also be `margin_reread`,
+  `repeated`, `suffix_a` or `suffix_b`.
+
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
 ## Light record shape
