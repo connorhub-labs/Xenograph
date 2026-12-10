@@ -15,14 +15,14 @@ Late on the morning of Wednesday 2 July 1952, about seven miles from Tremonton, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 26 | 11 verified_ocr, 10 verified, 3 secondary_only, 2 located |
+| Documents | 31 | 15 verified, 11 verified_ocr, 3 secondary_only, 2 located |
 | People | 26 | 25 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 22 | 18 different authors |
+| Analyses | 23 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 20 | 20 open |
+| Conflicts | 22 | 22 open |
 | Open questions | 8 |  |
-| Timeline entries | 34 |  |
+| Timeline entries | 36 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -56,6 +56,8 @@ Officials in their role: Maj. Dewey J. Fournet Jr. (`person:dewey-fournet`) and 
 - **Not obtained:** contemporary newspapers (Utah Digital Newspapers did not respond; Newspapers.com not used in this compilation pass), the 1956 documentary film itself, the full Page and McDonald correspondence, Menzel and Boyd's 1963 treatment (Hartmann criticises it; not re-read here), Sagan and Page's 1972 volume (Baker's 1969 remarks), Randle's third December 2013 post.
 
 Local evidence copies are kept (not published); the large PDFs were deleted after reading. Records hold pointers only.
+
+**Newspapers (read on Newspapers.com page images, 9 December 2026):** wire stories of 29-30 September 1953 on Keyhoe's claim that the Air Force held the film (AP in the Ogden Standard-Examiner; INS in the Indianapolis Star, Cincinnati Enquirer and Salt Lake Tribune), with the Air Force's denial, and the AP preview of the 1956 documentary (Ogden Standard-Examiner, 24 April 1956). Records: `doc-ap-1953-09-29-air-force-denies-tremonton-saucer`, `doc-ins-1953-09-29-saucers-not-from-earth`, `doc-ap-1956-04-24-saucers-films-utah-montana`; see `cf-trem52-films-withheld` and `cf-trem52-spot-count-1956`. Keyhoe's reading is `ana-keyhoe-1953-tremonton-from-another-planet`.
 
 ## 5. Analyses
 

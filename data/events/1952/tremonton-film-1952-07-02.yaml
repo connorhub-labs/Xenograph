@@ -59,6 +59,11 @@ members:
     - doc-randle-2013-12-24-newhouse-utah-movie-part-two
     - doc-livenowfox-2026-09-18-pentagon-sixth-batch
     - doc-ibtimes-2026-09-21-1952-flying-disc-seagulls
+    - doc-ap-1953-09-29-air-force-denies-tremonton-saucer
+    - doc-ins-1953-09-29-top-saucer-man-calls-them-real
+    - doc-ins-1953-09-29-saucers-not-from-earth
+    - doc-ins-1953-09-30-utah-film-proof-saucers
+    - doc-ap-1956-04-24-saucers-films-utah-montana
   people:
     - person:delbert-newhouse
     - group:tremonton-1952-07-02-newhouse-family
@@ -109,6 +114,7 @@ members:
     - ana-hill-tremonton-maneuvers
     - ana-gross-2002-tremonton-casebook
     - ana-randle-2013-tremonton-unresolved
+    - ana-keyhoe-1953-tremonton-from-another-planet
   context:
     - ctx-astro-1952-07-02-tremonton-sun
 timeline:
@@ -286,6 +292,18 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-pursue-dow-uap-d102
         strength: verified_ocr_or_transcription
+  - when: 28-30 Sep 1953
+    start: '1953-09-28'
+    what: 'Press: Keyhoe says the Air Force has films proving the objects are from another planet; the Air Force denies
+      holding any back.'
+    records:
+      - doc-ap-1953-09-29-air-force-denies-tremonton-saucer
+      - ana-keyhoe-1953-tremonton-from-another-planet
+    sources:
+      - ref: doc-ap-1953-09-29-air-force-denies-tremonton-saucer
+        strength: verified_primary
+      - ref: doc-ins-1953-09-29-top-saucer-man-calls-them-real
+        strength: verified_primary
   - when: 17-29 Dec 1953
     start: '1953-12-17'
     what: Newhouse asks for the original film back (his copy was damaged in a projector); Col. William A. Adams replies
@@ -316,6 +334,14 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-greenrouse-1956-ufo-documentary
         strength: secondary_only
+  - when: 23 Apr 1956
+    start: '1956-04-23'
+    what: The Greene-Rouse documentary is previewed for the press in Hollywood with the Utah and Montana films.
+    records:
+      - doc-ap-1956-04-24-saucers-films-utah-montana
+    sources:
+      - ref: doc-ap-1956-04-24-saucers-films-utah-montana
+        strength: verified_primary
   - when: 16 May 1956
     start: '1956-05-16'
     what: 'Baker''s photogrammetric study for Douglas ("Douglas Aircraft"): no definite conclusion.'
@@ -851,6 +877,34 @@ conflicts:
         refs:
           - doc-randle-2013-12-12-tremonton-movie-revisited
     next_step: 'Lean: 17 December 1953 is on the letter. Next: none needed.'
+  - id: cf-trem52-films-withheld
+    record: evt-tremonton-film-1952-07-02
+    field: description
+    description: Whether the Air Force was holding the film back in September 1953.
+    status: open
+    candidates:
+      - value: The Air Force has films proving the objects are from another planet and had not released them (Keyhoe)
+        refs:
+          - doc-ins-1953-09-29-top-saucer-man-calls-them-real
+          - doc-ins-1953-09-29-saucers-not-from-earth
+      - value: Films sent in were returned after study, none secret or withheld, and the owner may publish them (Air Force
+          spokesman)
+        refs:
+          - doc-ap-1953-09-29-air-force-denies-tremonton-saucer
+          - doc-ins-1953-09-29-top-saucer-man-calls-them-real
+    next_step: 'The record has a copy returned to Newhouse in February 1953; next: the 1953 Air Force release text itself.'
+  - id: cf-trem52-spot-count-1956
+    record: evt-tremonton-film-1952-07-02
+    field: description
+    description: How many objects the footage shows, as the 1956 press preview put it.
+    status: open
+    candidates:
+      - value: 7 to 16 white spots (AP on the Greene-Rouse preview)
+        refs:
+          - doc-ap-1956-04-24-saucers-films-utah-montana
+      - value: 10 to 14 objects (witness and analysts)
+        refs:
+          - doc-pursue-dow-uap-d102
 open_questions:
   - id: oq-trem52-description-1952
     question: Did Newhouse describe a disc shape to the interviewing officer on 10 Sep 1952, as he later said? Only the

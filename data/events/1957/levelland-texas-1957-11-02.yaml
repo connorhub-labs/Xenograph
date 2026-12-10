@@ -49,6 +49,18 @@ members:
     - doc-up-1957-11-04-fiery-object-reported-texas
     - doc-upi-1957-11-05-patrols-report-white-sands
     - doc-usaf-1957-11-15-release-1108-57
+    - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+    - doc-lubbockavalanche-1957-11-04-levelland-flaming-thing
+    - doc-lubbockavalanche-1957-11-04-rains-douse-south-plains
+    - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+    - doc-up-1957-11-04-lapaz-doubts-object-from-mars
+    - doc-up-1957-11-04-keyhoe-backs-up-reports
+    - doc-lubbockjournal-1957-11-05-sky-phantom-stalls-cars
+    - doc-ap-1957-11-05-air-force-investigators-assigned
+    - doc-up-1957-11-05-menzel-objects-physical-oddities
+    - doc-ap-1957-11-04-approaching-vehicles-stalled
+    - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+    - doc-up-1957-11-04-chicago-cops-see-the-thing
   people:
     - group:levelland-1957-11-02-callers
     - group:pettit-1957-11-02-combine-operators
@@ -72,11 +84,16 @@ members:
     - person:walter-webb
     - person:weir-clem
     - person:william-p-brunson
+    - person:floyd-cavin
+    - person:james-a-lee-isp
+    - person:lincoln-lapaz-meteoritics
   analyses:
     - ana-usaf-1957-levelland-ball-lightning
     - ana-barth-1957-aiir-comments
     - ana-nicap-1964-levelland-webb
     - ana-mcdonald-1968-levelland
+    - ana-lapaz-1957-levelland-man-made-or-meteoritic
+    - ana-keyhoe-1957-levelland-from-another-planet
 timeline:
   - when: 2 Nov, 22:50
     start: 1957-11-02T22:50-06:00
@@ -181,6 +198,20 @@ timeline:
     sources:
       - ref: doc-pursue-dow-uap-d191
         strength: verified_ocr_or_transcription
+  - when: 4 Nov (morning and evening papers)
+    start: '1957-11-04'
+    what: 'Texas papers report the night: AP and Lubbock staff stories, a LaPaz interview, Keyhoe''s statement; Elmwood
+      Park police report an object.'
+    records:
+      - doc-lubbockavalanche-1957-11-04-levelland-flaming-thing
+      - ana-lapaz-1957-levelland-man-made-or-meteoritic
+      - ana-keyhoe-1957-levelland-from-another-planet
+      - evt-elmwood-park-illinois-1957-11-04
+    sources:
+      - ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        strength: verified_primary
+      - ref: doc-lubbockavalanche-1957-11-04-levelland-flaming-thing
+        strength: verified_primary
   - when: 8 Nov
     start: '1957-11-08'
     what: 1006th AISS report AISS-UFOB-386-57 completed.
@@ -242,6 +273,15 @@ conflicts:
       - value: more than 300 similar reports within six days, set off by the publicity (card)
         refs:
           - doc-bb-casefile-1957-levelland
+      - value: seven persons said they saw it close up by late 3 November (Lubbock Avalanche)
+        refs:
+          - doc-lubbockavalanche-1957-11-04-levelland-flaming-thing
+      - value: at least five cases of stalled engines (AP, 3 November)
+        refs:
+          - doc-ap-1957-11-04-approaching-vehicles-stalled
+      - value: at least 14 persons (Lubbock Evening Journal, 4 November)
+        refs:
+          - doc-lubbockjournal-1957-11-04-fiery-object-mystery
     next_step: 'Lean: the counts measure different things (calls, stalled cars and trucks, interviewed witnesses,
       the national wave). Next: the Levelland Daily Sun-News of 4-5 November.'
   - id: cf-levelland-weather
@@ -261,6 +301,9 @@ conflicts:
           clear (via Gross pp. 3, 5, from later sources)
         refs:
           - doc-gross-1957-ufos-history-nov-3-5
+      - value: most area points had rain from about sunrise Sunday; some towns had rain Saturday night (Lubbock Avalanche weather story of 4 November, which gives Levelland .45 inch)
+        refs:
+          - doc-lubbockavalanche-1957-11-04-rains-douse-south-plains
       - value: no lightning or thunderstorm, only a trace of rain (McDonald)
         refs:
           - doc-project1947-mcdonald-symposium-1968-remarks
@@ -291,6 +334,7 @@ conflicts:
       - value: his call at 22:50 (NICAP), which would put the sighting before 22:50
         refs:
           - doc-nicap-1964-the-ufo-evidence
+          - doc-lubbockavalanche-1957-11-04-levelland-flaming-thing
     next_step: 'The two cannot both be right: the call cannot come before the sighting. Next: the police log or
       local press of 3-4 November.'
   - id: cf-levelland-clem
@@ -333,12 +377,27 @@ conflicts:
         refs:
           - doc-pursue-dow-uap-d191
     next_step: Resolved by the 1957 report; the 1967 date is a slip in the oral remarks.
+  - id: cf-levelland-long-place
+    record: rpt-1957-11-03-levelland-long
+    field: location
+    description: Which side of Levelland James Long was on.
+    status: open
+    candidates:
+      - value: a farm-to-market highway just north of town (NICAP)
+        refs:
+          - doc-nicap-1964-the-ufo-evidence
+      - value: a farm-to-market road west of town, about four miles out (Lubbock Evening Journal; Clem in the Star-Telegram)
+        refs:
+          - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+          - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+    next_step: 'Lean: west, as the 1957 papers give it. Next: the Lubbock and Levelland papers of 5 November.'
 narrative_drift:
   - topic: Sheriff Clem's sighting
     earliest: a two-second streak of reddish light (his 1957 interview in the Air Force report)
     later: a huge football shape with bright white lights passing right over the car (after his retirement, via Berliner and
       Gross)
     refs:
+      - doc-lubbockavalanche-1957-11-04-levelland-flaming-thing
       - doc-pursue-dow-uap-d191
       - doc-gross-1957-ufos-history-nov-3-5
   - topic: Number of incidents
@@ -401,4 +460,4 @@ claims_ledger:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-07'
+  updated: '2026-12-09'
