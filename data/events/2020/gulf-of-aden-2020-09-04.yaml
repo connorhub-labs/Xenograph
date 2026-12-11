@@ -1,24 +1,117 @@
 id: evt-gulf-of-aden-2020-09-04
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gulf of Aden, 4 September 2020 (range fouler report)
+record_status: in_progress
+title: 'Gulf of Aden, 4 September 2020: a round, cold object on infrared (range fouler form D057)'
 category: uap
+region: Gulf of Aden
+description: A U.S. Air Force crew's Range Fouler Reporting Form, released on 8 May 2026, records one round, cold object
+  tracked on infrared over the Gulf of Aden for 8 minutes on the night of 4 September 2020, with a stated 168 degrees
+  at 277 mph and a few abrupt changes of direction. One official page and one independent page read; no press or skeptic
+  account of this file found.
 period:
-  start:
-    as_written: 9/4/20
-    value: '2020-09-04'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d057
-description: 'A range fouler report; the catalog says: "These reports contain a narrative description of the observer’s
-  experiences." Place: Gulf of Aden. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled
-  yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2020-09-04'
+  end: '2020-09-04'
+write_up: docs/events/gulf-of-aden-2020-09-04.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d057
-members: {}
+members:
+  reports:
+    - rpt-2020-09-04-gulf-of-aden-range-fouler
+  documents:
+    - doc-pursue-dow-uap-d057
+    - doc-uapanalysis-2026-gulf-of-aden-2020-09-04
+  analyses:
+    - ana-uapanalysis-2026-gulf-of-aden-2020-09-04
+    - ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check
+timeline:
+  - when: 4 September 2020, 21:09Z
+    start: '2020-09-04T21:09:00Z'
+    what: Contact begins; it is tracked until 21:17Z.
+    records:
+      - rpt-2020-09-04-gulf-of-aden-range-fouler
+    sources:
+      - ref: doc-pursue-dow-uap-d057
+        strength: verified_primary
+  - when: 16 March 2026
+    start: '2026-03-16'
+    what: U.S. Central Command declassifies and releases the form to AARO (page stamp).
+    sources:
+      - ref: doc-pursue-dow-uap-d057
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The Department of War publishes the form in the first PURSUE release.
+    sources:
+      - ref: doc-pursue-dow-uap-d057
+        strength: verified_primary
+conflicts:
+  - id: cf-aden0904-altitude
+    record: rpt-2020-09-04-gulf-of-aden-range-fouler
+    field: details
+    description: Whose height 23,819 is.
+    status: open
+    candidates:
+      - value: The contact's altitude (the box labelled Contact Altitude)
+        refs:
+          - doc-pursue-dow-uap-d057
+      - value: The reporting plane's height (the narrative)
+        refs:
+          - doc-pursue-dow-uap-d057
+    next_step: The sensor recording or the mission log would show it.
+  - id: cf-aden0904-doctype
+    record: doc-pursue-dow-uap-d057
+    field: kind
+    description: What kind of file D057 is.
+    status: open
+    candidates:
+      - value: Range Fouler Reporting Form (the page and the catalog title)
+        refs:
+          - doc-pursue-dow-uap-d057
+      - value: Mission report (the PDF's file name)
+        refs:
+          - doc-pursue-dow-uap-d057
+    next_step: The page itself is a range fouler form; the file name appears to be a publishing slip.
+open_questions:
+  - id: oq-aden0904-video
+    question: Is there a sensor recording of this contact, and was it released under another title?
+    records:
+      - rpt-2020-09-04-gulf-of-aden-range-fouler
+  - id: oq-aden0904-range
+    question: Was the 6.17 NM range measured to the object or to the sea behind it?
+    records:
+      - ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check
+  - id: oq-aden0904-aaro
+    question: Has AARO assessed this form? No case-specific assessment was found.
+    records:
+      - rpt-2020-09-04-gulf-of-aden-range-fouler
+claims_ledger:
+  - claim: A round, cold object moved at 277 mph on 168 degrees.
+    status_as_written: The reporter's own words; one sensor, unmeasured range
+    refs:
+      - doc-pursue-dow-uap-d057
+  - claim: It made abrupt changes of direction.
+    status_as_written: The reporter's account; no recording published
+    refs:
+      - doc-pursue-dow-uap-d057
+  - claim: The object was at 23,819 ft.
+    status_as_written: Box on the form; the narrative gives the figure as the plane's height
+    refs:
+      - doc-pursue-dow-uap-d057
+narrative_drift:
+  - topic: The figure 23,819
+    earliest: Box labelled contact altitude and, in the narrative, the plane's height (form, September 2020)
+    later: The catalog description (May 2026) omits it; the independent page treats it as the plane's height
+    refs:
+      - doc-pursue-dow-uap-d057
+      - doc-uapanalysis-2026-gulf-of-aden-2020-09-04
+  - topic: File type
+    earliest: Range Fouler Reporting Form (the page)
+    later: Published under a file name saying mission report (May 2026)
+    refs:
+      - doc-pursue-dow-uap-d057
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-09'

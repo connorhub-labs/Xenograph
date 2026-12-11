@@ -23,6 +23,8 @@
       },
       "minProperties": 1
     },
+    "family": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_]*$",
+               "description": "Fact box: the explanation family (camp) this analysis belongs to, an id from explanation_families on an event that lists this analysis in its members (checked by validate.py). Grouping only, never a ranking."},
     "author": {"$ref": "urn:xenograph:schema:common#/$defs/author"},
     "acting_for": {
       "oneOf": [

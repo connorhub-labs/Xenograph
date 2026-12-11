@@ -1,26 +1,198 @@
 id: evt-gulf-of-oman-2023
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gulf of Oman, 2023 (mission report)
+record_status: in_progress
+title: Gulf of Oman, 7 June 2024 (mission report and 21-second clip of a hot sphere with a bar below)
 category: uap
+region: Gulf of Oman
+description: A mission report records a hot spherical object with a straight bar below it, flying just over the
+  water at an estimated 140 knots at 04:57 Z on 7 June 2024; the observer offered that the bar may be a reflection.
+  A 21-second infrared clip matches it. The release files them under October 2023 and June 2024, and its figures
+  of 24,000 feet and 163 knots are those of the observing plane.
 period:
-  start:
-    as_written: 6/7/24
-    value: '2023'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d027
-    note: The catalog's incident date '6/7/24' disagrees with the title's year; the title year is used.
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP at an estimated
-  altitude of approximately 24,000 feet." Place: Gulf of Oman (catalog place; the title says United Arab Emirates).
-  Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE
-  catalog has been checked.'
+  start: 2024-06-07T04:57Z
+  end: 2024-06-07T04:57Z
+write_up: docs/events/gulf-of-oman-2023.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d027
-members: {}
+  - doc-pursue-dow-uap-pr029
+members:
+  reports:
+    - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+  documents:
+    - doc-pursue-dow-uap-d027
+    - doc-pursue-dow-uap-pr029
+    - doc-pursue-catalog-2026
+    - doc-thenational-2026-05-08-ufo-files-uae-waters
+    - doc-metabunk-2026-05-pursue-release-1-thread-d27-posts
+  analyses:
+    - ana-gulf-of-oman-2024-observer-possible-reflection
+    - ana-dow-2026-gulf-of-oman-june-2024-unresolved
+    - ana-metabunk-2026-jplaza-pr029-pairs-with-d027
+    - ana-metabunk-2026-scombrid-gulf-of-oman-buoy
+timeline:
+  - when: 6 June 2024, 2100Z
+    start: '2024-06-06'
+    what: The mission takes off from OMAM.
+    records:
+      - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+    sources:
+      - ref: doc-pursue-dow-uap-d027
+        strength: verified_ocr_or_transcription
+  - when: 7 June 2024, 0457Z
+    start: '2024-06-07'
+    what: The object is seen over the water during the return.
+    records:
+      - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+    sources:
+      - ref: doc-pursue-dow-uap-d027
+        strength: verified_ocr_or_transcription
+  - when: 7 June 2024, 0713Z
+    start: '2024-06-07'
+    what: The plane lands at OMAM.
+    records:
+      - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+    sources:
+      - ref: doc-pursue-dow-uap-d027
+        strength: verified_ocr_or_transcription
+  - when: 24 October 2025
+    start: '2025-10-24'
+    what: USCENTCOM declassifies the mission report.
+    records:
+      - doc-pursue-dow-uap-d027
+    sources:
+      - ref: doc-pursue-dow-uap-d027
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report and the clip; The National reports the clip.
+    records:
+      - ana-dow-2026-gulf-of-oman-june-2024-unresolved
+    sources:
+      - ref: doc-pursue-dow-uap-pr029
+        strength: verified_primary
+      - ref: doc-thenational-2026-05-08-ufo-files-uae-waters
+        strength: verified_primary
+  - when: 9 May 2026
+    start: '2026-05-09'
+    what: A forum poster pairs the clip with D27.
+    records:
+      - ana-metabunk-2026-jplaza-pr029-pairs-with-d027
+    sources:
+      - ref: doc-metabunk-2026-05-pursue-release-1-thread-d27-posts
+        strength: verified_primary
+  - when: 5 June 2026
+    start: '2026-06-05'
+    what: A forum poster suggests a fishing buoy.
+    records:
+      - ana-metabunk-2026-scombrid-gulf-of-oman-buoy
+    sources:
+      - ref: doc-metabunk-2026-05-pursue-release-1-thread-d27-posts
+        strength: verified_primary
+conflicts:
+  - id: cf-goo2024-date
+    record: rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+    field: observed.start
+    description: When the object was seen.
+    status: open
+    candidates:
+      - value: 7 June 2024, 0457Z (mission report)
+        refs:
+          - doc-pursue-dow-uap-d027
+      - value: 1 June 2024 (DVIDS date taken; repeated by the press)
+        refs:
+          - doc-pursue-dow-uap-pr029
+          - doc-thenational-2026-05-08-ufo-files-uae-waters
+      - value: October 2023 (title of the mission report file)
+        refs:
+          - doc-pursue-dow-uap-d027
+          - doc-pursue-catalog-2026
+    next_step: The report times are internally consistent; the clip date may be a month placeholder. Corrected catalog
+      metadata would settle it.
+  - id: cf-goo2024-figures
+    record: rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+    field: features.motion
+    description: Height and speed of the object.
+    status: open
+    candidates:
+      - value: About 24,000 ft and 163 knots (release catalog, as the object)
+        refs:
+          - doc-pursue-catalog-2026
+      - value: Just over the water, 140 knots (mission report); 23,999 ft and 163 knots are the observing plane
+        refs:
+          - doc-pursue-dow-uap-d027
+    next_step: One sentence in the report is open to either reading; its separate form fields support the second.
+  - id: cf-goo2024-paired-report
+    record: doc-pursue-dow-uap-pr029
+    field: paired_report
+    description: Which mission report belongs to the clip.
+    status: open
+    candidates:
+      - value: DoW-UAP-D8 (clip page)
+        refs:
+          - doc-pursue-dow-uap-pr029
+      - value: DOW-UAP-D027 (description matches; forum poster)
+        refs:
+          - doc-pursue-dow-uap-d027
+          - doc-metabunk-2026-05-pursue-release-1-thread-d27-posts
+    related_analyses:
+      - ana-metabunk-2026-jplaza-pr029-pairs-with-d027
+    next_step: A corrected clip page. This record follows the match of content.
+open_questions:
+  - id: oq-goo2024-bar
+    question: Is the bar below the sphere a reflection, a part of the object, or an effect of the sensor?
+    records:
+      - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+  - id: oq-goo2024-buoy
+    question: Can a surface marker or other object on the water give an apparent 140 knots as seen from a moving
+      plane? No range or geometry has been published.
+    records:
+      - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+  - id: oq-goo2024-footage
+    question: What does the clip show when viewed?
+    records:
+      - rpt-2024-06-07-gulf-of-oman-glowing-sphere-pole
+claims_ledger:
+  - claim: A hot sphere with a bar below flew just over the water at 140 knots.
+    status_as_written: Official mission report
+    refs:
+      - doc-pursue-dow-uap-d027
+  - claim: The bar may be a reflection from an object in the water.
+    status_as_written: The observer, on the report
+    refs:
+      - doc-pursue-dow-uap-d027
+      - doc-pursue-dow-uap-pr029
+  - claim: The object was at about 24,000 feet and 163 knots.
+    status_as_written: Release catalog; the file gives these for the observing plane
+    refs:
+      - doc-pursue-catalog-2026
+      - doc-pursue-dow-uap-d027
+  - claim: The shape looks like a long-line fishing buoy.
+    status_as_written: Forum poster, from a still; not tested
+    refs:
+      - doc-metabunk-2026-05-pursue-release-1-thread-d27-posts
+narrative_drift:
+  - topic: Shape
+    earliest: Glowing hot sphere with a vertical pole or bar on the bottom (mission report, June 2024)
+    later: Inverted teardrop with a trailing mass (clip page, May 2026); fishing buoy (forum, June 2026)
+    refs:
+      - doc-pursue-dow-uap-d027
+      - doc-pursue-dow-uap-pr029
+      - doc-metabunk-2026-05-pursue-release-1-thread-d27-posts
+  - topic: Height
+    earliest: Just over the water (mission report)
+    later: About 24,000 feet (release catalog)
+    refs:
+      - doc-pursue-dow-uap-d027
+      - doc-pursue-catalog-2026
+  - topic: Date
+    earliest: 7 June 2024 (mission report)
+    later: October 2023 (file title); 1 June 2024 (clip page and press)
+    refs:
+      - doc-pursue-dow-uap-d027
+      - doc-pursue-dow-uap-pr029
+      - doc-thenational-2026-05-08-ufo-files-uae-waters
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

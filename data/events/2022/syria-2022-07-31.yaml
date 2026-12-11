@@ -1,25 +1,115 @@
 id: evt-syria-2022-07-31
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Syria, 31 July 2022 (mission report)
+title: UAP moving north to south on a U.S. mission video over Syria, 31 July 2022
 category: uap
 period:
-  start:
-    as_written: 7/31/22
-    value: '2022-07-31'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d016
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP move from
-  north to south, with a total duration of under one minute." Place: Syria. Covered by 2 files in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2022-07-31'
+  end: '2022-07-31'
+description: A declassified U.S. mission report records that at 0239Z on 31 July 2022 a UAP moved from north to south for
+  less than a minute over Syria. The Department of War released the report in May 2026 with a 14-second infrared and electro-optical
+  clip, as unresolved. No identification hypothesis for this item was found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d016
   - doc-pursue-dow-uap-pr022
-members: {}
+members:
+  reports:
+    - rpt-2022-07-31-syria-uap
+  documents:
+    - doc-pursue-dow-uap-d016
+    - doc-pursue-dow-uap-pr022
+    - doc-pursue-catalog-2026
+    - doc-haqqmisra-2026-kinematic-limits
+  analyses:
+    - ana-dow-2026-syria-31jul-unresolved
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Syria (partly redacted military grid)
+write_up: docs/events/syria-2022-07-31.md
+timeline:
+  - when: 30 July 2022, 1822Z
+    start: '2022-07-30'
+    what: The mission takes off from Jordan.
+    records:
+      - rpt-2022-07-31-syria-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d016
+        strength: verified_ocr_or_transcription
+  - when: 31 July 2022, 0239Z
+    start: '2022-07-31'
+    what: A UAP moves from north to south for less than a minute.
+    records:
+      - rpt-2022-07-31-syria-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d016
+        strength: verified_ocr_or_transcription
+  - when: 31 July 2022, 1519Z
+    start: '2022-07-31'
+    what: The plane lands.
+    records:
+      - rpt-2022-07-31-syria-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d016
+        strength: verified_ocr_or_transcription
+  - when: 8 October 2025
+    start: '2025-10-08'
+    what: USCENTCOM declassifies the report.
+    records:
+      - doc-pursue-dow-uap-d016
+    sources:
+      - ref: doc-pursue-dow-uap-d016
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report and the clip.
+    records:
+      - ana-dow-2026-syria-31jul-unresolved
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-syr0731-object
+    question: What is visible at the five-second mark of the clip? The preview frame shows ground scenes and no marked object.
+    records:
+      - doc-pursue-dow-uap-pr022
+    next_sources:
+      - doc-pursue-dow-uap-pr022
+  - id: oq-syr0731-direction
+    question: Does the right-to-left motion in the clip correspond to the north to south of the report? The released frame
+      gives no north reference.
+    records:
+      - doc-pursue-dow-uap-pr022
+      - doc-pursue-dow-uap-d016
+    next_sources:
+      - doc-pursue-dow-uap-pr022
+  - id: oq-syr0731-disposition
+    question: Has AARO assessed this case? No finding was found.
+    records:
+      - ana-dow-2026-syria-31jul-unresolved
+    next_sources:
+      - doc-pursue-catalog-2026
+claims_ledger:
+  - claim: A UAP moved from north to south for less than a minute at 0239Z on 31 July 2022.
+    status_as_written: Stated in the mission report; no corroborating report found.
+    refs:
+      - doc-pursue-dow-uap-d016
+  - claim: The released 14-second clip shows that UAP.
+    status_as_written: Rests on the release catalog pairing; the clip was not viewed.
+    refs:
+      - doc-pursue-dow-uap-pr022
+narrative_drift:
+  - topic: Direction
+    earliest: north to south (2022 report)
+    later: right to left in the frame (2026 video description)
+    refs:
+      - doc-pursue-dow-uap-d016
+      - doc-pursue-dow-uap-pr022
+  - topic: Date
+    earliest: 310239Z July 2022 (report)
+    later: '"Date Taken" 1 July (video page)'
+    refs:
+      - doc-pursue-dow-uap-d016
+      - doc-pursue-dow-uap-pr022

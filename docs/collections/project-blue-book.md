@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 67 | 60 located, 5 verified_ocr, 1 verified, 1 secondary_only |
+| Documents | 91 | 84 located, 5 verified_ocr, 1 verified, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 8729 | 1 different authors |
-| Reports | 10285 |  |
+| Analyses | 12090 | 1 different authors |
+| Reports | 14868 |  |
 | Conflicts | 0 |  |
-| Open questions | 13 |  |
+| Open questions | 16 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -34,6 +34,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|
 | `doc-usaf-bb-case-listing-1947-1958` | The Air Force's typed case listing (date, location, observer, evaluation), clean scan from The Black Vault's "From the Desks of Project Blue Book" papers | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-1976-t1206-roll-1-index` | NARA's 1976 roll 1 index: the roll table and a copy of the same listing with observer names blacked out and file numbers written in the margin | Page images; the margin numbers transcribed by a model and checked as below |
+| `doc-usaf-bb-case-listing-1959-1965` | The same typed listing for 1959 to 1965 | Page images, transcribed by a model, spot-checked on the images |
+| `doc-usaf-bb-case-listing-1966-1969` | The same listing for 1966 to 1969 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-t1206-roll-07`, `-08` | The microfilm rolls holding the 1950 case files (files 619-858) | Pointers only |
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
@@ -42,9 +44,14 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-nara-t1206-roll-24` ... `-27` | The microfilm rolls holding the 1956 case files (roll 24 also holds late 1955, roll 27 early 1957) | Pointers only |
 | `doc-nara-t1206-roll-27` ... `-31` | The microfilm rolls holding the 1957 case files (roll 27 also holds late 1956, roll 31 early 1958) | Pointers only |
 | `doc-nara-t1206-roll-31` ... `-34` | The microfilm rolls holding the 1958 case files (roll 31 also holds late 1957, roll 34 early 1959) | Pointers only |
-| `doc-usaf-bb-case-listing-1966-1969` | The same listing's 1966-1969 part, from The Black Vault; used for 1966 and 1967 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
+| `doc-nara-t1206-roll-41` ... `-44` | The microfilm rolls holding the 1961 case files | Pointers only |
+| `doc-nara-t1206-roll-44` ... `-47` | The microfilm rolls holding the 1962 case files (rolls 44 and 47 also hold late 1961 and early 1963) | Pointers only |
+| `doc-nara-t1206-roll-47` ... `-49` | The microfilm rolls holding the 1963 case files (roll 47 also holds late 1962, roll 49 early 1964) | Pointers only |
+| `doc-nara-t1206-roll-49` ... `-53` | The microfilm rolls holding the 1964 case files (roll 49 also holds late 1963, roll 53 early 1965) | Pointers only |
 | `doc-nara-t1206-roll-59` ... `-67` | The microfilm rolls holding the 1966 case files (roll 59 also holds late 1965) | Pointers only |
 | `doc-nara-t1206-roll-68` ... `-77` | The microfilm rolls holding the 1967 case files (roll 77 also holds early 1968) | Pointers only |
+| `doc-nara-t1206-roll-78` ... `-82` | With roll 77, the microfilm rolls holding the 1968 case files (roll 82 also holds early 1969) | Pointers only |
+| `doc-nara-t1206-roll-82` ... `-84` | The microfilm rolls holding the 1969 case files (roll 82 also holds late 1968) | Pointers only |
 | `doc-usaf-bb-sightings-statistics-1947-1969` | Air Force yearly lists and tables, including a 1953 list of unidentified cases | PDF pp. 18-20 only, page images; cross-check |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | A secondary list of the cases Blue Book left unexplained (case number, date, place) | Cross-check only |
 
@@ -599,6 +606,191 @@ Entries without an event that stand out: the 13 unidentified above; Ridgecrest, 
 Sweetwater, South Carolina, 12 October, and Hendersonville, Kentucky, 17 November, both with a physical specimen noted
 in the observer or evaluation column; and the run of Echo I satellite entries.
 
+## 1961
+
+- **Entries.** The listing has 720 entries under its 1961 headings (PDF pp. 35-56): 573 case entries and 147
+  "additional reported sightings (not cases)". In all, 720 light reports and 573 evaluation analyses (the not-case
+  entries carry no evaluation). Each month has two pages except April, November and December (one each) and July
+  (three: the not-case table runs onto a page of its own). NARA's copy splits some months differently (October is 1-14
+  and 16-31 there).
+- **Coverage.** The Air Force's yearly count for 1961 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 591 reports and 13
+  unidentified. The 573 case entries are about 97% of 591 (720 entries with the not-case ones, about 122%). The gap of
+  18 is open (`oq-bb-1961-listing-vs-official-count`).
+- **Evaluations as written** (case entries): astronomical 196, insufficient data 115, aircraft 70, satellite 70, "Other
+  (...)" 64, balloon 34, two numbered evaluations 11 (none containing "unidentified"), unidentified 11, two numbered
+  evaluations one of which is "unidentified" 2.
+- **Unidentified.** 13 case entries have "unidentified" as the evaluation or as one of two, the same number as the fact
+  sheet gives. Eleven are plain: Bark River, Michigan (27 February), 35.50N 125.40W in the Pacific (24 April), Tyndall AFB,
+  Florida (22 May), Miyako Jima, Japan (2 June), Copemish, Michigan (7 July), Springfield, Ohio (11 July), Houston, Texas
+  (20 July, an airline observer with ground radar), Kansas City, Kansas (12 August), Oldtown, Florida (21 November),
+  Sioux City, Iowa (23 November) and Washington, D.C. (13 December). Two carry it as a second evaluation: Kemah, Texas
+  ("Spring": spider web, then unidentified) and N of Tonopah, Nevada (24 September: Jupiter, then unidentified). The Gross
+  list has 12 for the year; all 12 are matched to the listing, Tonopah is the one it lacks.
+- **File numbers.** 505 case reports carry a Blue Book file number, from 7189 to 7768 (rolls 41-44 of the microfilm,
+  `doc-nara-t1206-roll-41` to `-44`): 30 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, one rests on a count, and 474 on the margin reading alone (they may be off by one entry). The margin on
+  the 16-28 February page is too dark to read, so those 34 entries have no number here, nor do a few single entries
+  elsewhere (31 July Fundamori, two entries on 4 August, one on 8 August). The margin also writes 7719 in November
+  beside no entry. The July and August numbers after 7511 were taken from the margin, not from a count, because a
+  not-case bracket uses a number between two case blocks. Not-case lists carry one number for a whole group, which is
+  not copied to the records.
+- **Days.** The clean scan gives a legible day for most entries. Where a date cell is smudged ("2?", "1?") the day is
+  taken from NARA's copy and the record says so (eight entries), and 36 reports have no day printed and are dated to
+  their month. The days of a sample of five pages (April, July, August, plus the two read earlier) were compared with
+  the page images and agree.
+- **Privacy.** Names in the observer column were not transcribed; 333 records say "a named private observer".
+
+Entries that match existing events, with the evaluation in the listing: Lincoln, New Hampshire, 20 September, two
+evaluations both "Insufficient Data", file 7641 (`evt-hill-new-hampshire-1961-09-19`; the entry is the listing's wording
+and not a finding about that event); North Concord AFS, Vermont, 19 September, "Balloon", file 7640
+(`evt-north-concord-vermont-1961-09-19`); Salt Lake City, 2 October, "Astro (SUN DOG)", file 7666
+(`evt-salt-lake-city-utah-1961-10-03`). The Admiralty Bay (Antarctica) event of 16 March has no entry in the listing.
+
+Entries without an event that stand out: the thirteen unidentified above; Temple, Texas, with three entries (June, 19 June and
+28 June, the last "Other (INCONSISTENT DATA)"); RAF Upper Heyford, England, 10 March, "Astro (MARS)" then "Other (WEATHER
+RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries from military observers.
+
+## 1962
+
+- **Entries.** The listing has 622 entries under its 1962 headings (PDF pp. 57-75 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 468 case entries and 154 "additional reported sightings (not cases)". Two of the
+  case entries, Mackenzie Bay (31 March) and Sheffield, England (March), are written by hand on NARA's copy and are not
+  on the scan. In all, 622 light reports and 468 evaluation analyses (the not-case entries carry no evaluation).
+- **Coverage.** The Air Force's yearly count for 1962 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 474 reports and 15
+  unidentified. The 468 case entries are about 99% of 474.
+- **Evaluations as written** (case entries): astronomical 132, insufficient data 92, satellite 77, aircraft 67, "Other
+  (...)" 62, balloon 18, unidentified 16, two or more evaluations 4.
+- **Unidentified.** 16 entries have "unidentified" as the evaluation or as one of two (`oq-bb-1962-unidentified-lists`).
+  The 15 that carry a file number match the Gross list of cases left unexplained: Kotzebue, Alaska (25 February), Salem,
+  New York (1 March), Ramstein AFB, Germany and Naperville, Illinois (26 March), Wurtland, Kentucky (4 April),
+  Westfield, Massachusetts (26 May), Palmer, Alaska (27 May), Indianapolis (21 June), Richmond, Virginia (30 June-1 July,
+  also "Satellite"), Metuchen, New Jersey (19 July), Ocean Springs, Mississippi (30 July), Bermuda (18 August; Gross
+  gives the 19th), off Biloxi, Mississippi (21 September), Farmington, Utah (23 October) and Tampa, Florida (17 November).
+  The sixteenth is a March line for Westfield with no file number.
+- **File numbers.** 464 case reports carry a Blue Book file number, from 7770 to 8251, on rolls 44-47
+  (`doc-nara-t1206-roll-44` to `-47`): 39 were read in NARA's margin and agree with a count between two numbered cases
+  on the Gross list, 425 rest on the margin reading alone (these may be off by one entry). Four have none: the March
+  Westfield and Palmer lines (not numbered on the page), Eureka, Utah (19 April, its number repeats one in May) and a
+  USSR entry of May marked missing. Not-case lists carry one number for a whole group, which is not copied to the records.
+- **Days.** Where the clean scan shows no legible day and NARA's copy does, the day is taken from NARA's copy and the
+  record says so; this includes Lynn, Massachusetts (17 January) and Kirksville, Missouri (22 January), where a mark
+  covers part of the number.
+- **Privacy.** Names in the observer column were not transcribed; the records say "a named private observer".
+
+Entries without an event that stand out: the fifteen numbered unidentified above; the West Manchester, Ohio entry of
+April ("Other (ROCK)" and "Other (HOAX)"); and the Eureka, Utah entry of 19 April, "Astro (METEOR)", marked on NARA's
+copy as kept in a separate folder. The Mercury MA-8 flight's observations of 3 October are separate records and no line
+of this listing is linked to them.
+
+## 1963
+
+- **Entries.** The listing has 621 entries under its 1963 headings (PDF pp. 76-94 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 394 case entries and 227 "additional reported sightings (not cases)", mostly
+  news clippings. In all, 621 light reports and 394 evaluation analyses (the not-case entries carry no evaluation).
+- **Coverage.** The Air Force's yearly count for 1963 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 399 reports and 14
+  unidentified. The 394 case entries are about 99% of 399.
+- **Evaluations as written** (case entries): astronomical 84, satellite 79, aircraft 72, insufficient data 58,
+  "Other (...)" 56, balloon 27, unidentified 14, two or more evaluations 4.
+- **Unidentified.** 14 entries are typed "unidentified", the same number as the fact sheet: New Plymouth, New Zealand
+  (18 May), Pequannock, New Jersey (22 May), Middletown, New York (June, no day printed), the Indian Ocean (15 June),
+  Glen Ellyn, Illinois (1 July), Warrenville, Illinois (11 August), St. Galen, Switzerland (13-14 August), Susanville,
+  California (14 September), Vandalia, Ohio (15 September), Bedford, Ohio (4 October), Meridian, Idaho (23 October),
+  Cupar Fife, Scotland (24 October), McMinnville, Oregon (11 December) and the Pacific at 40.00 N 175.54 W
+  (16 December). All 14 are on the Gross list of cases left unexplained (file numbers 8360 to 8654).
+- **File numbers.** 385 case reports carry a Blue Book file number, on rolls 47-49 (`doc-nara-t1206-roll-47` to
+  `-49`): 47 were read in NARA's margin and agree with a count between two numbered cases on the Gross list, 309 rest on
+  the margin reading alone (these may be off by one entry), 2 were read beside a faded line, 4 have one digit supplied
+  from the numbers that follow, and 23 November numbers are computed. For November, NARA's margin writes 85.. and
+  repeats August's numbers; October ends and December begins in the 86.. range, so the records give 86.. and say so.
+- **Days.** Where the clean scan shows no day, or only part of one, and NARA's copy does, the day is taken from NARA's
+  copy and the record says so. 42 reports are dated to their month.
+- **Privacy.** Names in the observer column were not transcribed; 304 records say "a named private observer".
+
+One entry matches an existing event: Conde, Bahia, Brazil, 8 November, evaluated "Other (HOAX)"
+(`evt-bahia-brazil-1963-11`, which holds the broadcast item and the diplomatic and press accounts; the evaluation is the
+listing's wording, not a finding here).
+
+Entries without an event that stand out: the 14 unidentified above; Fairfield, Illinois, 5-7 August (a folder with four
+numbered evaluations); Oxford, Maine, 4 September, "Other (HOLE IN GROUND)"; Fairfield, Illinois, 29 October,
+"Other (ROCK)"; and France, 6-7 December, a radar and physical specimen entry evaluated "Other (RADAR REFLECTOR)".
+
+## 1964
+
+- **Entries.** The listing has 791 entries under its 1964 headings (PDF pp. 95-120 of the 1959-1965 listing,
+  `doc-usaf-bb-case-listing-1959-1965`): 538 case entries and 253 "additional reported sightings (not cases)". One
+  not-case page (p. 109) prints its heading without the year and is read as 18-27 July 1964 from its place in the list.
+  In all, 791 records (790 light reports and the hand-built Socorro report) and 538 evaluation analyses; the not-case
+  entries carry no evaluation.
+- **Coverage.** The Air Force's yearly count for 1964 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 562 reports and 19
+  unidentified. The 538 case entries are about 96% of 562.
+- **Evaluations as written** (case entries): satellite 136, astronomical 107, insufficient data 94, "Other (...)" 79,
+  aircraft 60, two or more evaluations 25, unidentified 19, balloon 18.
+- **Unidentified.** 19 entries are typed "unidentified", the same number as the fact sheet: Monticello, Wisconsin (3
+  April); Homer, New York (11 April); Socorro, New Mexico (24 April); Chicago (9 May); Mount Vernon, Virginia (18 May);
+  Cambridge, Massachusetts, and Pleasantview, Pennsylvania (26 May); Toledo, Ohio (13 June); south of Houghton Lake,
+  Michigan (16 July); Clinton, Iowa, and Littleton, Illinois (20 July); Norwich, New York, and Denver (27 July); Wake
+  Island (10 August); New York City and Yosemite Park (15 August); 200 miles east of Dover, Atlantic (18 August); Cedar
+  Grove, New Jersey (10 September); Menomonee Falls, Wisconsin (14 November); and a Pacific position, 34.55N 164.05E (19
+  November). All 19 are on the Gross list of cases left unexplained. That list has a twentieth 1964 line (Asheville,
+  North Carolina, 9 May, file 8787), which the listing evaluates "Other (MISINTERPRETATION OF CONVENTIONAL OBJECTS)".
+- **File numbers.** 536 case reports carry a Blue Book file number, from 8661 to 9213, on rolls 49-53: 327 were read in
+  NARA's margin (not cross-checked, may be off by one entry), 67 were read and agree with a count between two numbered
+  cases on the Gross list, 3 rest on that count alone, and 139 are only partly legible on the film or sit beside an
+  illegible line and are taken from the sequence of entries, which the legible digits agree with. Two case entries have
+  none (Miami, 15 March; Abidjan, 23 June). Socorro is numbered 8766, out of date order, as are a few other entries
+  kept in separate folders. Not-case lists carry one number for a whole group, which is not copied to the records.
+- **Faded pages.** NARA's copy is badly faded for 1-17 July and has a dark margin for May and for October to December.
+  The records' dates, places and evaluations for those weeks come from the clean scan.
+- **Days.** Date cells that hold a month word, a "DR" mark or a faded digit leave the entry dated to its month.
+- **Privacy.** Names in the observer column were not transcribed; reports say "a named private observer".
+
+Entries that match existing events, with the evaluation in the listing: Socorro, 24 April, unidentified
+(`evt-socorro-new-mexico-1964-04-24`); La Madera, 26 April, "Other (FIRE IN DUMP)"
+(`evt-la-madera-new-mexico-1964-04-26`). The entry dated 19 (16-24) November at 18.10N 66.12W, observer "USS GYATT
+(RADAR)" and a visual observer, with "(SCOPE PHOTOS)" and "Aircraft" in the evaluation column, matches the date and ship
+of `rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar`; the case file has not been compared.
+
+Entries without an event that stand out: the 18 unidentified other than Socorro; entries noting a physical specimen,
+such as Dale, Indiana (14 June, "Other (HOAX)"), Westfield, Wisconsin (June, "Other (NATURAL COPPER)") and St. Georges
+De Bouce, Quebec (spelled as typed) (15 June, "Other (LIGHTNING ARRESTOR)"); and radar entries such as Fallon AFS, Nevada (17 April,
+"Other (RADAR INVERSION)") and Minot AFB (28 April, two evaluations).
+
+## 1965
+
+- **Entries.** The listing has 1,164 entries under its 1965 headings (PDF pp. 121-155 of
+  `doc-usaf-bb-case-listing-1959-1965`): 875 case entries and 289 "additional reported sightings (not cases)". In all,
+  1,164 light reports and 873 evaluation analyses (seven case entries carry no evaluation and five not-case entries
+  carry one). NARA's copy adds a numbered sub-list of 43 Houston-area lines under one carried file ("See file 9665");
+  these are not added as separate records.
+- **Coverage.** The Air Force's yearly count for 1965 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 887 reports and 16
+  unidentified. The 875 case entries are 98.6% of 887.
+- **Evaluations as written** (case entries): astronomical 225, aircraft 194, satellite 139, "Other (...)" 116,
+  insufficient data 94, two or more evaluations 44, balloon 34, includes unidentified 16, other wording 6, none 7. In 42
+  entries the scan's right edge cuts the wording short; it is kept as far as it can be read.
+- **Unidentified.** 16 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
+  sheet: Williamsburg, Virginia (23 January), Corvallis, Oregon (4 March), Mt. Airy, Maryland (8 March), Keesler AFB,
+  Mississippi (4 April), Oxford, Michigan (7 May), Kiel, Wisconsin (6 July), Castalia, Ohio (25 July), Dallas, Texas and
+  Tinley Park, Illinois (4 August), Cherry Creek, New York (19 August), Urbana, Ohio (30 August), Exeter, New Hampshire
+  (2-3 September), Damon, Texas (3 September), Chisholm, Minnesota and "Rodio", New Mexico (25 September) and Middletown,
+  Ohio (4 November). All 16 are on the Gross list of cases left unexplained, which also has Lone Prairie, Minnesota
+  (23 October), typed "Other" in the listing.
+- **File numbers.** 637 reports carry a Blue Book file number, from 9215 to 10150, on rolls 53-59
+  (`doc-nara-t1206-roll-53` to `-59`): 69 were read in NARA's margin and agree with a count between two numbered cases on
+  the Gross list, 3 rest on that count alone, 565 on the margin reading alone (these may be off by one entry). Two pages
+  of NARA's copy are too faint to match most of their lines. For Exeter the margin reads 9891 and the Gross list gives
+  9890.
+- **Days.** The clean scan's days were checked on the page images for April, August and November, where NARA's margin
+  copy had been read differently. One day (the 9 December fireball line) is taken from NARA's copy.
+- **Privacy.** Names in the observer column are not carried; records say "a named private observer".
+
+Entries that match existing events (light records not yet linked): Santa Ana, California, 3 August (photographs,
+evaluated "Other (HOAX)"; `evt-santa-ana-california-1965-08-03`); Exeter (`evt-exeter-new-hampshire-1965-09-03`); Damon
+(`evt-damon-texas-1965-09-03`); and the 9 December line "Ind, Ohio, Pa, Mich, Canada", evaluated "Astro (METEOR)"
+(`evt-kecksburg-pennsylvania-1965-12-09`).
+
+Entries without an event that stand out: the other unidentified entries above, among them Corvallis (a physical specimen
+noted), Cherry Creek, and the pair of 25 September; and the "Midwest Flap" folder entries of 31 July to early August.
+
 ## 1966
 
 - **Entries.** The listing has 1,267 entries under its 1966 headings (PDF pp. 2-43 of the 1966-1969 listing,
@@ -732,3 +924,58 @@ Michigan; Stoughton and Oxford, Wisconsin; Benton Harbor, Michigan; Galesburg an
 Iowa; New Winchester, Ohio; South Hill, Virginia; Rural Hall, North Carolina; Austin, Texas; Scotch Plains, New Jersey;
 Lizelia, Mississippi; Lake Charles, Louisiana); and the radar entries at Tillamook, Oregon (11-13 March) and Vandenberg
 AFB, California (6 October, typed "Vandenburg").
+
+## 1968
+
+- **Entries.** The listing has 502 entries under its 1968 headings (PDF pp. 86-106 of the 1966-1969 listing,
+  `doc-usaf-bb-case-listing-1966-1969`): 373 case entries and 129 "additional reported sightings (not cases)". In all,
+  502 light reports and 373 evaluation analyses.
+- **Coverage.** The Air Force's yearly count for 1968 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 375 reports and 3
+  unidentified. The 373 case entries are about 99.5% of 375.
+- **Evaluations as written** (case entries): insufficient data 128, "Other (...)" 80, aircraft 46, balloon 39,
+  astronomical 39, satellite 25, two or more evaluations 12, unidentified 3, "CONFUSING DATA" 1.
+- **Unidentified.** Three, the same number as the fact sheet, all three on the Gross list of cases left unexplained:
+  Groveton, Missouri (9 February); Ocala, Florida (15 September); and Newton, Georgia (23 November).
+- **File numbers.** 310 case entries carry a Blue Book file number and roll pointer, from 12191 to 12546, on rolls
+  77-82. All rest on a reading of NARA's margin alone and may be off by one entry. The numbers on the November and
+  December pages of NARA's copy are overprinted and were not used. The 24 numbers for the 7-31 March page were read
+  from a darkened rendering of a badly faded frame.
+- **Reading.** The listing was transcribed by a model from page images; a few pages were checked against the images.
+  Some day digits and some evaluations at the right edge of a scanned page are marked as partly illegible. Names in
+  the observer column were not transcribed.
+
+Entries that match existing events: Redlands, California, 4 February, "AIRCRAFT"
+(`evt-redlands-california-1968-02-04`; the light record is not yet linked to the event). The listing's case entries show
+no Beallsville, Ohio, entry (`evt-beallsville-ohio-1968-03-19`) under that name.
+
+Entries without an event that stand out: the three unidentified above; Eielson AFB, Alaska, 11 July (visual and radar
+lines, "Astro (MOON)" and "Other (ANOMALOUS PROPAGATION)"); and the entries with a physical specimen noted at Manden,
+North Dakota (17 April) and Southampton, New York (23 July).
+
+## 1969
+
+The project's last year. Blue Book was closed in December 1969.
+
+- **Entries.** The listing has 163 entries under its 1969 headings (PDF pp. 107-118 of
+  `doc-usaf-bb-case-listing-1966-1969`, plus three on NARA's copy only): 144 case entries and 19 "additional reported
+  sightings (not cases)". In all, 163 light reports and 142 evaluation analyses.
+- **Coverage.** The Air Force's yearly count for 1969 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 146 reports and 1
+  unidentified. The 144 case entries are about 99% of 146 (`oq-bb-1969-listing-vs-official-count`).
+- **Evaluations as written** (case entries): astronomical 35, aircraft 26, "Other (...)" 23, insufficient data 23,
+  balloon 22, two or more evaluations 6, satellite 6, unidentified 1, none 2. Many are worded "probable" or "possible".
+- **Unidentified.** One entry: Crittenden, Virginia, 17 January (file 12607). The Gross list used as a cross-check for
+  other years has no 1969 rows.
+- **File numbers.** 142 reports carry a Blue Book file number and roll pointer, from 12594 to 12750, on rolls 82-84.
+  All rest on the margin reading alone (these may be off by one entry); the roll table's first and last places for rolls
+  83 and 84 agree with the entries numbered there. NARA's January page is very faint, so its numbers were read on a
+  darkened rendering. Two May entries have no legible number.
+- **NARA's copy only.** Three case entries are not in the clean scan: Hamburg, New York (February, file 12615); an
+  entry dated 25 October at "New Mexico" (file 12739), with no evaluation; and a faint January line (file 12613) of which
+  only the number can be read. A handwritten note under the December entries says a Salt Lake City case was forwarded
+  to the Air Force historical research agency after the project closed; it has no number and no record here.
+- **Reading.** The listing was transcribed by a model from page images; several pages were checked against the images.
+  Names in the observer column were not transcribed.
+
+None of the 1969 entries matches an existing event. Entries that stand out: the one unidentified entry (Crittenden,
+Virginia); "California and Oregon" (30 June, "Other (MISSILE)"); Kirtland AFB, New Mexico (8 August, meteor); and the 32
+entries from Dayton, Kettering and Fairborn, around Wright-Patterson Air Force Base, where Blue Book was based.

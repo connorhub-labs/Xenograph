@@ -10,7 +10,7 @@ A one-page range fouler debrief form dated 14 May 2020 at 20:40 Z, at night, say
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 5 | 3 verified, 1 verified_ocr, 1 secondary_only |
+| Documents | 5 | 3 verified, 1 verified_ocr, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |

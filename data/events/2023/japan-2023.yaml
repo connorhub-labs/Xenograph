@@ -1,26 +1,81 @@
 id: evt-japan-2023
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Japan, 2023 (unresolved UAP report)
+record_status: in_progress
+title: Indo-Pacific, 2023 (clip of three areas of contrast; catalog place Japan)
 category: uap
+region: "U.S. Indo-Pacific Command area (catalog: Japan)"
+description: A clip of about two minutes from 2023 in which an infrared sensor tracks three areas of contrast that
+  keep a fixed arrangement. The reporter gave no description. The catalog gives the place as Japan; the clip page
+  says it is undisclosed.
 period:
-  start:
-    as_written: N/A
-    value: '2023'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr047
-description: 'An unresolved UAP report; the catalog says: "The United States Indo-Pacific Command submitted a report
-  of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of one minute
-  and 59 seconds of video footage from an infrared sensor aboard a U.S. military platform in 2023." Place: Japan
-  (catalog place; the title says INDOPACOM). Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2023'
+  end: '2023'
+write_up: docs/events/japan-2023.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr047
-members: {}
+members:
+  reports:
+    - rpt-2023-indopacom-three-areas-of-contrast
+  documents:
+    - doc-pursue-dow-uap-pr047
+    - doc-pursue-catalog-2026
+  analyses:
+    - ana-dow-2026-indopacom-2023-three-areas-unresolved
+timeline:
+  - when: '2023'
+    start: '2023'
+    what: The clip is recorded (year only).
+    records:
+      - rpt-2023-indopacom-three-areas-of-contrast
+    sources:
+      - ref: doc-pursue-dow-uap-pr047
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the clip.
+    records:
+      - ana-dow-2026-indopacom-2023-three-areas-unresolved
+    sources:
+      - ref: doc-pursue-dow-uap-pr047
+        strength: verified_primary
+conflicts:
+  - id: cf-japan2023-place
+    record: rpt-2023-indopacom-three-areas-of-contrast
+    field: location
+    description: Where the clip was recorded.
+    status: open
+    candidates:
+      - value: Japan (release catalog)
+        refs:
+          - doc-pursue-catalog-2026
+      - value: undisclosed (clip page)
+        refs:
+          - doc-pursue-dow-uap-pr047
+    next_step: A corrected entry or case page; the clip page and title give only Indo-Pacific Command.
+open_questions:
+  - id: oq-japan2023-identity
+    question: Are the three areas separate objects, parts of one object, or an effect of the sensor? The footage
+      was not viewed and no analysis was found.
+    records:
+      - rpt-2023-indopacom-three-areas-of-contrast
+  - id: oq-japan2023-place
+    question: Does anything beyond the catalog field put the recording near Japan?
+    records:
+      - rpt-2023-indopacom-three-areas-of-contrast
+claims_ledger:
+  - claim: Three areas of contrast keep a fixed position relative to one another for two minutes.
+    status_as_written: Official clip description
+    refs:
+      - doc-pursue-dow-uap-pr047
+narrative_drift:
+  - topic: Place
+    earliest: Undisclosed location, U.S. Indo-Pacific Command (clip page)
+    later: Japan (release catalog)
+    refs:
+      - doc-pursue-dow-uap-pr047
+      - doc-pursue-catalog-2026
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

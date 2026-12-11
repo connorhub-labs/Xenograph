@@ -113,6 +113,9 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 - To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); a hearing or briefing, [docs/HOWTO_add_proceeding.md](docs/HOWTO_add_proceeding.md); a collection, [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md); a claim or a topic, [docs/HOWTO_add_claim_topic.md](docs/HOWTO_add_claim_topic.md).
 - A new argument for or against a claim is a new analysis, listed under the claim's `proponents` or `critics`;
   link the claim from the records it relies on by listing them in `relies_on`, and add the claim to a topic.
+- A compiled encounter can carry the fact-box fields (`case_types`, `duration`, `witnesses_summary`, `objects_summary`,
+  `explanation_families`, and `family` on its analyses): fill them from the event's own records only, following
+  [docs/how-to/fact-box-fields.md](docs/how-to/fact-box-fields.md).
 - When a record mentions an event that has no record yet, add a stub (`record_status: stub`, with `referenced_by`) rather than leaving the mention unlinked ([HOWTO_add_event.md](docs/HOWTO_add_event.md) section 5).
 - Run `python build/tidy.py` (sorts timelines, refreshes write-up counts), then `python validate/validate.py` (must say 0 errors) before proposing changes.
 - People acting in an official role get an `agency` value object (status `not_stated` when no source names it).
@@ -187,6 +190,8 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 | depth (`availability.depth`) | how much of a work the archive read: `read_in_full` or `pages_checked`; the Books and media list adds pointer only, known second-hand and not located from the availability status |
 | `part_of` | on a document that is part of a larger work: `unit` (chapter, section, volume, episode, segment), the work's `title` and its `document` ID if it has one; a full read of it is not a full read of the work |
 | `pages_read` (`availability.pages_read`) | with `pages_checked`: exactly which pages or parts were read, and how (page image, search-inside text, transcription); a column in the `documents` table |
+| fact box (`case_types`, `duration`, `witnesses_summary`, `objects_summary`) | optional event summary fields drawn from the event's own records, each with a `source`: kinds of case (`schema/vocab/case_type.yaml`), how long, witnesses by role only (`schema/vocab/witness_role.yaml`), one line on what was reported ([docs/how-to/fact-box-fields.md](docs/how-to/fact-box-fields.md)) |
+| `explanation_families` / `family` | on an event: the camps its analyses fall into (`id`, neutral `label`); on an analysis: the camp it belongs to. Grouping only, never a ranking |
 
 "Conflicts with" in section 2 is vocabulary for prose; in the data, disagreement is `status: conflicting` (values),
 event `conflicts` (sources) and `response_stance: disagrees` (analyses).
@@ -210,7 +215,7 @@ Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `anal
 `claims`, `claim_versions`, `claim_people` (originators), `claim_analyses` (`side`: proponent / critic / other),
 `claim_links` (`relation`: relies_on, topic, or a related-claim relation), `claim_status_notes`, `claim_conflicts`,
 `claim_open_questions`, `claim_drift`, `topics`, `topic_members` (`topic_id`, `member_type`, `member_id`), `topic_gaps`,
-`topic_timeline`, the view
+`topic_timeline`, the fact-box tables `event_case_types`, `event_witnesses` and `event_families` (with `analyses.family`), the view
 `analysis_disagreements`, and `citations` (one row per place
 any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table
 (`reports`, `documents`, `people`, `analyses`, `context`, `links`, `events`, `collections`) has a `json` column with the full record

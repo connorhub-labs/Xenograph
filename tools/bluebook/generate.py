@@ -93,7 +93,7 @@ def looks_like_name(obs):
                  r"merint|cirvis|radar|photo|ltr|letter|bulletin|message|newsclipping|clipping|ground|air|stated|reported|scientist|meteor|inc|co|corp|company|laboratory|lab|rsch|research|university|observatory|club|"
                  r"station|tower|crew|personnel|staff|family|students|employees|wire|news|times|journal|"
                  r"fsia|wx|official|visual|boys|eskimo|witnesses|miners|residents|observers|ship|boac|"
-                 r"photos|pilots|medical|doctor)\b",
+                 r"photos|pilots|medical|doctor|msg|mulit|uscg|usgg|dept)\b",
                  o, re.I):
         return False
     return bool(re.fullmatch(r"[A-Z][a-zA-Z'\-]+(,?\s*(&|and)?\s*[A-Z][a-zA-Z'\-]+){0,3}", o))
@@ -178,7 +178,7 @@ def q(s):
 def main():
     global LISTING
     merged, year, root = sys.argv[1], sys.argv[2], sys.argv[3]
-    if int(year) >= 1966:
+    if int(year) >= 1966:  # the clean scan is split by period: 1947-1958, 1959-1965, 1966-1969
         LISTING = "doc-usaf-bb-case-listing-1966-1969"
     elif int(year) >= 1959:
         LISTING = "doc-usaf-bb-case-listing-1959-1965"
@@ -246,15 +246,19 @@ def main():
         if nara_only:
             pages = f"PDF p. {r['nara_page']}, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file {r['file_no']}"
         else:
-            pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + f", entry {rowno}"
+            pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + (", line handwritten onto the page" if r.get("handwritten") else f", entry {rowno}")
         if nara_hand:
             pages = f"PDF p. {r['nara_page']}, {heading} list, handwritten line at the foot of the case list"
         file_no = (r.get("file_no_final") or "").strip()
         basis = r.get("file_no_basis") or ""
-        BASIS_NOTE = {"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
+        BASIS_NOTE = {"partly_read": "File number only partly legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible digits agree with.",
+"counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
                       "counted": "File number counted from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).",
                       "streak": "File number read in NARA's margin except the second digit, hidden by a mark on the film and supplied from the range of numbers on that page; not otherwise cross-checked.",
-                      "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry."}
+                      "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.",
+                      "faded": "File number read in NARA's margin beside a faded line, matched to this entry by its position; not cross-checked.",
+                      "hidden_digit": "File number read in NARA's margin except the third digit, which is not legible; it is supplied from the numbers that follow.",
+                      "century": "NARA's margin writes 85.. for the November 1963 entries, repeating August's numbers. The number given here is 86.. (computed): October's entries end in the 86.. range and December's continue it."}
         file_ok = bool(re.fullmatch(r"\d{1,5}", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
@@ -308,9 +312,11 @@ def main():
         report = {
             "id": rid, "record_type": "report", "source": "bluebook",
             "source_ref": {"document": src, "pages": pages, "also": [], "note":
-                           ("Light record from NARA's copy of Blue Book's case listing (index only; "
-                            + (r.get("nara_why") or "the Black Vault scan consulted has no pages for 20 July to 12 September 1956")
-                            + "). The case file itself was not opened. "
+                           (("Light record from a line handwritten onto NARA's copy of Blue Book's case listing (index only; the line is not on the Black Vault scan consulted). The case file itself was not opened. " if r.get("handwritten") else
+                             "Light record from NARA's copy of Blue Book's case listing (index only; "
+                             + (r.get("nara_why") or ("the Black Vault scan consulted has no pages for 20 July to 12 September 1956"
+                                if year == "1956" else "the entry is not in the Black Vault scan consulted"))
+                             + "). The case file itself was not opened. ")
                             + BASIS_NOTE.get(basis, "")
                             if nara_list and not nara_hand else
                             "Light record from a line added by hand to NARA's copy of Blue Book's case listing (index only); the Black Vault scan of the typed listing does not have it. The case file itself was not opened. "
