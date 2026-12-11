@@ -38,6 +38,12 @@ a train-like shape with dozens of lights (Newmarket) (`doc-clarke-2014-magonia-u
 Dumfries web page recalls a silver cigar shape seen in Liverpool at about 4:30 p.m.; it is a single recollection decades on
 and is not recorded as a report here.
 
+The St Albans Review of 4 January 1979 adds two reports from Hertfordshire, read on the page (`doc-stalbansreview-1979-01-04-three-see-ufo`). A man
+out walking saw white fire move north to south at about 7:06 p.m. (`rpt-1978-12-31-st-albans-walker`), and three
+members of one family saw a cigar-shaped object with fire at the front at 7:15 p.m.
+(`rpt-1978-12-31-st-albans-family`). A Luton Airport spokesman said what tower staff saw must have been a meteorite or
+a satellite (`ana-luton-tower-1979-nye-meteorite-or-satellite`).
+
 ## Identifications
 
 RAF Fylingdales identified the source as the Cosmos 1068 re-entry, as Clarke describes the Ministry file

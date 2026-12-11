@@ -35,6 +35,8 @@ members:
     - doc-faa-1987-jal1628-release-inquiry-file
     - doc-upi-1987-03-06-final-faa-report-cant-explain
     - doc-noufors-captain-kenju-terauchi
+    - doc-adn-1987-03-06-faa-no-conclusion-about-ufo
+    - doc-anchoragetimes-1987-03-06-alaska-airlines-crew-spots-ufo
   people:
     - group:as53-1987-01-29-flight-crew
     - person:richard-o-gordon
@@ -42,10 +44,14 @@ members:
     - person:paul-steucke
     - person:philip-klass
     - person:john-callahan-faa
+    - person:bruce-maccabee
+    - person:richard-f-haines
   analyses:
     - ana-as53-captain-1987-01-29-usaf-plane
     - ana-willoughby-1987-02-03-as53-radar-data
     - ana-faa-1987-03-05-as53-no-conclusion
+    - ana-haines-1987-03-06-as53-radar-only
+    - ana-maccabee-1987-03-06-as53
 timeline:
   - when: 29 Jan, 18:00 AKST
     start: 1987-01-29T18:00-09:00
@@ -107,8 +113,12 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: 6 Mar 1987
     start: '1987-03-06'
-    what: UPI reports the sighting in its story on the FAA release.
+    what: UPI and both Anchorage dailies report the sighting; the Anchorage Times quotes Haines and Maccabee on it.
     sources:
+      - ref: doc-adn-1987-03-06-faa-no-conclusion-about-ufo
+        strength: verified_primary
+      - ref: doc-anchoragetimes-1987-03-06-alaska-airlines-crew-spots-ufo
+        strength: verified_primary
       - ref: doc-upi-1987-03-06-final-faa-report-cant-explain
         strength: verified_ocr_or_transcription
 conflicts:
@@ -161,7 +171,7 @@ conflicts:
         refs:
           - doc-faa-1987-01-29-alaska-airlines-53-incident-record
           - doc-faa-1987-03-05-unidentified-air-traffic-sightings-alaska
-        note: Crew interview and releases; UPI words it as 300 miles a minute.
+        note: Crew interview and releases; UPI and both Anchorage dailies word it as 300 miles a minute.
   - id: cf-as53-ground-radar
     record: evt-alaska-airlines-53-mcgrath-1987-01-29
     field: ground radar
@@ -192,7 +202,7 @@ open_questions:
     records:
       - rpt-1987-01-29-mcgrath-alaska-airlines-53
   - id: oq-as53-skeptic
-    question: Has any radar specialist or skeptic writer proposed a cause for the return? None was found; Klass's 1987 article has not been checked for it.
+    question: Has any radar specialist or skeptic writer proposed a cause for the return? Haines told the Anchorage Times such a signal could have many explanations, including false returns from weather, without naming one for this case. No fuller study was found; Klass's 1987 article has not been checked for it.
 claims_ledger:
   - claim: A target on the plane's weather radar drew away ahead of it and left the display.
     status_as_written: Reported by both pilots; recorded the same evening
@@ -204,13 +214,14 @@ claims_ledger:
     refs:
       - ana-willoughby-1987-02-03-as53-radar-data
   - claim: It was a military plane.
-    status_as_written: Suggested by the captain; the controller reported that Alaska Air Command had no planes there
+    status_as_written: Suggested by the captain; the controller reported that Alaska Air Command had no planes there, and the Anchorage Times reports the military saying the same
     refs:
+      - doc-anchoragetimes-1987-03-06-alaska-airlines-crew-spots-ufo
       - ana-as53-captain-1987-01-29-usaf-plane
 narrative_drift:
   - topic: speed
     earliest: On the radio, minutes afterwards, about a mile a second.
-    later: At the interview and in the releases, 5 miles per sweep (5 miles per second); UPI on 6 March, 300 miles a minute; NOUFORS works it out as 18,000 mph.
+    later: At the interview and in the releases, 5 miles per sweep (5 miles per second); UPI and the Anchorage papers on 6 March, 300 miles a minute; NOUFORS works it out as 18,000 mph.
     refs:
       - doc-faa-1987-01-29-alaska-airlines-53-incident-record
       - doc-upi-1987-03-06-final-faa-report-cant-explain
@@ -230,5 +241,5 @@ narrative_drift:
 write_up: docs/events/alaska-airlines-53-mcgrath-1987.md
 record_meta:
   created: '2026-12-06'
-  updated: '2026-12-08'
+  updated: '2026-12-10'
   created_by: xenograph (claude)

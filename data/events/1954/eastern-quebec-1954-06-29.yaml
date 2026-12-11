@@ -57,6 +57,11 @@ members:
     - doc-everybodys-weekly-1954-12-11-howard-shadowed
     - doc-shough-2009-boac-labrador-sighting
     - doc-sparks-2026-bluebook-unknowns-catalog
+    - doc-bristol-evening-post-1954-07-01-flying-object-as-big-as-flats
+    - doc-manchester-evening-news-1954-07-01-mr-manchesters-diary
+    - doc-toledoblade-1954-07-02-flying-objects-defy-explanation
+    - doc-gazetteanddaily-1954-07-02-airliner-trailed-80-miles
+    - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
   people:
     - person:james-howard
     - group:eastern-quebec-1954-boac-crew-passengers
@@ -75,6 +80,8 @@ members:
     - ana-thayer-1970-boac-superior-mirage
     - ana-sparks-2026-boac-bird-flock
     - ana-shough-2009-boac-unusual-mirage
+    - ana-gregory-1954-boac-attitude-changes
+    - ana-lovell-1954-boac-no-extraterrestrial-evidence
 timeline:
   - when: 29 June 1954, about 5 p.m. New York time
     start: 1954-06-29T17:00-04:00
@@ -120,14 +127,22 @@ timeline:
     records:
       - ana-pincher-1954-boac-inversion-reflection
     sources:
+      - ref: doc-bristol-evening-post-1954-07-01-flying-object-as-big-as-flats
+        strength: verified_primary
+      - ref: doc-manchester-evening-news-1954-07-01-mr-manchesters-diary
+        strength: verified_primary
       - ref: doc-fate-1954-11-carnell-boacs-flying-jellyfish
         strength: verified_ocr_or_transcription
       - ref: doc-shough-2009-boac-labrador-sighting
         strength: verified_ocr_or_transcription
   - when: 2 July 1954
     start: '1954-07-02'
-    what: A Paris daily carries a London dispatch with the captain's account.
+    what: Wire accounts reach U.S. papers (Reuters; AP with extracts from the captain's log) and a Paris daily carries a London dispatch.
     sources:
+      - ref: doc-toledoblade-1954-07-02-flying-objects-defy-explanation
+        strength: verified_primary
+      - ref: doc-gazetteanddaily-1954-07-02-airliner-trailed-80-miles
+        strength: verified_primary
       - ref: doc-francesoir-1954-07-02-saucer-follows-british-plane
         strength: secondary_only
   - when: 3-5 July 1954
@@ -138,6 +153,12 @@ timeline:
     sources:
       - ref: doc-fate-1954-11-carnell-boacs-flying-jellyfish
         strength: verified_ocr_or_transcription
+  - when: 7 July 1954
+    start: '1954-07-07'
+    what: The Montreal Star prints three of the captain's sketches beside a report of white objects on eclipse film from the same day.
+    sources:
+      - ref: doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+        strength: verified_primary
   - when: 13 July 1954
     start: '1954-07-13'
     what: Arthur C. Clarke gives his view in an interview after returning to London.
@@ -198,6 +219,9 @@ conflicts:
       - value: 0109 GMT (first Blue Book telex, later corrected)
         refs:
           - doc-shough-2009-boac-labrador-sighting
+      - value: about 9:30 p.m., just after sunset (Reuters, 2 July 1954)
+        refs:
+          - doc-toledoblade-1954-07-02-flying-objects-defy-explanation
   - id: cf-boac-1954-place
     record: rpt-1954-06-29-boac-labrador-objects
     field: location
@@ -248,6 +272,8 @@ conflicts:
     candidates:
       - value: A Sabre jet (captain, 1954)
         refs:
+          - doc-bristol-evening-post-1954-07-01-flying-object-as-big-as-flats
+          - doc-toledoblade-1954-07-02-flying-objects-defy-explanation
           - doc-everybodys-weekly-1954-12-11-howard-shadowed
       - value: An F-86 (McDonald, 1968)
         refs:
@@ -255,6 +281,21 @@ conflicts:
       - value: An F-94 that was already airborne (its pilot, 2009)
         refs:
           - doc-shough-2009-boac-labrador-sighting
+  - id: cf-boac-1954-passengers-saw
+    record: rpt-1954-06-29-boac-labrador-objects
+    field: witnesses.count
+    status: open
+    description: How many of those aboard saw the objects, as first printed.
+    candidates:
+      - value: all 51 passengers (Bristol Evening Post, 1 July)
+        refs:
+          - doc-bristol-evening-post-1954-07-01-flying-object-as-big-as-flats
+      - value: many of the 51 passengers (Reuters, 2 July)
+        refs:
+          - doc-toledoblade-1954-07-02-flying-objects-defy-explanation
+      - value: 21 passengers and a crew of 10 (Manchester Evening News, 1 July)
+        refs:
+          - doc-manchester-evening-news-1954-07-01-mr-manchesters-diary
 open_questions:
   - id: oq-boac-1954-bbfile
     question: What does the full Blue Book file (29 pages) say, and how was the Mars conclusion reached? The file was seen only through a researcher's description.
@@ -269,7 +310,7 @@ open_questions:
     records:
       - rpt-1954-06-29-boac-labrador-objects
   - id: oq-boac-1954-press
-    question: What do the original British papers of 1-7 July 1954 and the U.S. wire stories of 30 June say? Canadian and Quebec press were not reached.
+    question: 'What do the other British papers of 1-7 July 1954 say, including the London dailies and the back page of the Bristol Evening Post? Two British and three North American pages have been read; no Quebec French-language or Labrador paper was reached.'
     records:
       - rpt-1954-06-29-boac-labrador-objects
   - id: oq-boac-1954-fsr
@@ -334,7 +375,13 @@ narrative_drift:
     refs:
       - doc-fate-1954-11-carnell-boacs-flying-jellyfish
       - doc-shough-2009-boac-labrador-sighting
+  - topic: Mars
+    earliest: '2 Jul 1954: a wire story notes the Daily Express observing that Mars was unusually close that week.'
+    later: 'Blue Book card: concluded the planet Mars.'
+    refs:
+      - doc-toledoblade-1954-07-02-flying-objects-defy-explanation
+      - doc-shough-2009-boac-labrador-sighting
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-10'

@@ -11,21 +11,25 @@ Full account: [narrative](nowra-1954-narrative.md).
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 13 | 7 secondary_only, 4 verified, 2 located |
+| Documents | 15 | 7 secondary_only, 6 verified, 2 located |
 | People | 7 | 6 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 6 | 6 different authors |
+| Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 3 resolved_by_primary, 1 open |
+| Conflicts | 5 | 3 resolved_by_primary, 2 open |
 | Open questions | 4 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix:** official the 1954 reports through transcription, the files not opened / press December 1954 stories as
-reprinted and one 2023 local history / UFO-research and proponent McDonald, Chalker, Basterfield / skeptic thin (the
+**Source mix:** official the 1954 reports through transcription, the files not opened / press two December 1954 stories read on the page
+and others as reprinted, and one 2023 local history / UFO-research and proponent McDonald, Chalker, Basterfield / skeptic thin (the
 2017 jet hypothesis and a captain's remark are the nearest) / academic none.
+
+## Press read on the page
+
+The Goulburn Evening Post of 16 December (`doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers`) and the Northern Star of 17 December (`doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar`).
 
 ## Still open
 

@@ -54,6 +54,7 @@ members:
     - doc-arquivonacional-fab-barra-da-tijuca-dossier
     - doc-fab-1952-barra-da-tijuca-photographs
     - doc-fab-1952-barra-da-tijuca-technical-study
+    - doc-bryantimes-1952-05-09-claim-photo-flying-saucer
   people: [person:ed-keffel, person:joao-martins, person:joao-adil-de-oliveira, person:olavo-fontes, person:william-k-hartmann, person:richard-hall, person:claudeir-covo, person:kevin-randle]
   analyses:
     - ana-atic-1952-barra-da-tijuca
@@ -71,6 +72,10 @@ timeline:
     what: Keffel takes five photographs at Barra da Tijuca.
     records: [rpt-1952-05-07-barra-da-tijuca-photographs]
     sources: [{ref: doc-condon-1968-scientific-study-ufos, strength: secondary_only}]
+  - when: May 8-9, 1952
+    start: '1952-05-08'
+    what: A Rio evening paper's extra edition carries the photographs on 8 May; a U.S. wire account follows on 9 May.
+    sources: [{ref: doc-bryantimes-1952-05-09-claim-photo-flying-saucer, strength: verified_primary}]
   - when: May 17, 1952
     start: '1952-05-17'
     what: O Cruzeiro publishes the pictures and the story in a special section.
@@ -123,6 +128,14 @@ conflicts:
     candidates:
       - {value: "dozens, or about forty, saw it", refs: [doc-ocruzeiro-1959-10-31-segredo-barra, doc-randle-2007-barra-da-tijuca-photos]}
       - {value: people asked at the spot saw nothing, refs: [doc-alemdaciencia-2002-03-14-covo-analysis, doc-ufo-borges-2010-barra-da-tijuca-55-anos]}
+  - id: cf-barra52-height
+    record: rpt-1952-05-07-barra-da-tijuca-photographs
+    field: altitude
+    description: How low the disc was said to have come.
+    status: open
+    candidates:
+      - {value: "over 1000 meters (Blue Book report)", refs: [doc-bluebook-1952-05-31-status-report-7]}
+      - {value: "descended to several hundred yards (wire account, 9 May)", refs: [doc-bryantimes-1952-05-09-claim-photo-flying-saucer]}
   - id: cf-barra52-air-forces
     record: rpt-1952-05-07-barra-da-tijuca-photographs
     field: official evaluation
@@ -174,6 +187,10 @@ narrative_drift:
     earliest: 'Blue Book, May 1952: two photographers.'
     later: '1959: dozens saw it; 2007: about forty bystanders. Covo (2002) reports that people asked on the spot saw nothing.'
     refs: [doc-bluebook-1952-05-31-status-report-7, doc-ocruzeiro-1959-10-31-segredo-barra, doc-randle-2007-barra-da-tijuca-photos, doc-alemdaciencia-2002-03-14-covo-analysis]
+  - topic: How it moved
+    earliest: '9 May 1952 wire account: rocking like a falling leaf, no noise, then out to sea at great speed.'
+    later: 'Blue Book, 31 May 1952: came from the south-east, turned and left toward the sea at high speed.'
+    refs: [doc-bryantimes-1952-05-09-claim-photo-flying-saucer, doc-bluebook-1952-05-31-status-report-7]
   - topic: Who the two men were
     earliest: 'Blue Book, 1952: two photographers.'
     later: 'Condon, 1968: a press photographer and a reporter; Randle: Keffel and a man sometimes called an assistant.'
@@ -182,4 +199,4 @@ narrative_drift:
     earliest: 'May 1952: doubtful, negatives not seen.'
     later: '1959 text: a US military attache had no doubt after seeing the negatives; 2022 column: the US Air Force confirmed a fabrication.'
     refs: [doc-bluebook-1952-05-31-status-report-7, doc-ocruzeiro-1959-10-31-segredo-barra, doc-agencialume-2022-08-06-discos-barra-da-tijuca]
-record_meta: {created: '2026-12-07', updated: '2026-12-08', created_by: xenograph (claude)}
+record_meta: {created: '2026-12-07', updated: '2026-12-11', created_by: xenograph (claude)}
