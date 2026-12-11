@@ -976,7 +976,7 @@ numbered evaluations); Oxford, Maine, 4 September, "Other (HOLE IN GROUND)"; Fai
 Entries that match existing events, with the evaluation in the listing: Socorro, 24 April, unidentified
 (`evt-socorro-new-mexico-1964-04-24`); La Madera, 26 April, "Other (FIRE IN DUMP)"
 (`evt-la-madera-new-mexico-1964-04-26`). The entry dated 19 (16-24) November at 18.10N 66.12W, observer "USS GYATT
-(RADAR)" and a visual observer, with "(SCOPE PHOTOS)" and "Aircraft" in the evaluation column, matches the date and ship
+(RADAR)" and a visual observer, with "(SCOPE PHOTOS)" and "Aircraft" in the evaluation column, matches the date and radar observer
 of `rpt-1964-11-19-puerto-rico-usn-pilot-and-gyatt-radar`; the case file has not been compared.
 
 Entries without an event that stand out: the 18 unidentified other than Socorro; entries noting a physical specimen,
