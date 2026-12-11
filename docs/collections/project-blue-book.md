@@ -283,7 +283,7 @@ with ground returns and aircraft.
   16 January, which the listing marks case missing and evaluates as insufficient data.
 - **Privacy.** The observer column names private people in about 80 entries; the names were never transcribed.
 
-The 1953 official row (509 reports, 42 unidentified; the 488 entries not marked INFO are about 96%) is read from the
+The 1953 official row (509 reports, 42 unidentified; the 490 entries not marked INFO are about 96%) is read from the
 saved fact sheet and is no longer a gap.
 
 Entries that stand out (none has an event or stub yet): Fort Monmouth, New Jersey, 10-11 September (a radar entry with
@@ -329,17 +329,35 @@ Haneda, Yaak, Bellefontaine, Presque Isle, Odessa, Catalina Island and Barra da 
 
 ## 1953
 
-- **Entries.** The listing has 536 entries under its 1953 headings (PDF pp. 81-97): 48 marked "(INFO)" (items such as
-  bulletin or newsletter notes, nearly all without an evaluation) and 488 others. Three entries that run over two place
-  names are one record each. There is no "not cases" list for the year. In all, 536 light reports and 490 evaluation
-  analyses. NARA's copy also has four handwritten additions under July that are not in the Black Vault scan; they are
-  not added yet.
+- **Entries.** The listing has 536 entries under its 1953 headings (PDF pp. 81-97), and NARA's copy adds four
+  handwritten ones under July that are not in the Black Vault scan (files 2613, 2628, 2635 and 2655; none has an
+  evaluation, and 2635 and 2655 are marked information only). Of the 540, 50 are marked "(INFO)" (items such as
+  bulletin or newsletter notes, nearly all without an evaluation) and 490 are others. Three entries that run over two
+  place names are one record each. There is no "not cases" list for the year. In all, 540 light reports and 490
+  evaluation analyses.
 - **Coverage.** The Air Force's yearly count for 1953 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 509 reports and 42
-  unidentified. The 488 entries not marked INFO are about 96% of 509. The file numbers read for the year run
-  from 2312 to 2851, and 520 reports carry one: 153 were read in NARA's margin and agree with a count between two
-  numbered cases on the Gross list, 367 rest on the margin reading alone and may be off by one entry.
-- **Evaluations as written** (the 488 entries not marked INFO): astronomical 156, insufficient data 78, balloon 75,
-  aircraft 68, "Other (...)" 50, includes unidentified 42, two or more other evaluations 14, other wording 4, none 1.
+  unidentified. The 490 entries not marked INFO are about 96% of 509.
+- **File numbers.** The year's numbers run from 2311 to 2851 (1952 ends at 2310; 1954 follows). 537 reports carry one.
+  Three entries have none of their own (the Cherry Point and Nevada information lines, and Stockton, bracketed with
+  Pittsburg under 2425). The other four numbers are 2788 (marked "NO 2788" in the margin), 2828 (skipped), and 2698 and
+  2699, written below the August list beside blacked-out marks with no date, place or evaluation; no record is made for
+  those two. 153 numbers were read in NARA's margin and agree with a count between two numbered cases on the Gross
+  list; the others rest on the margin reading alone and may be off by one entry (2791 is overwritten and read from its
+  place in the run).
+- **By month.** Condon Report Table 1 (Sect. V ch. 2, reports received per month; its months add to 508, its total
+  reads 509) against the entries not marked INFO:
+
+  | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+  |---|---|---|---|---|---|---|---|---|---|---|---|---|
+  | Condon Table 1 | 67 | 91 | 70 | 24 | 25 | 32 | 41 | 35 | 22 | 37 | 35 | 29 |
+  | Our entries, not INFO | 63 | 85 | 66 | 23 | 25 | 31 | 40 | 35 | 21 | 37 | 35 | 29 |
+  | Our entries, INFO | 2 | 5 | 2 | 1 | 1 | 1 | 3 | 7 | 6 | 7 | 10 | 5 |
+
+  The shortfall is not explained. The short months hold most of the entries with two or more evaluations, so the Air
+  Force may have counted some of those more than once (an inference; the figures do not match exactly)
+  (`oq-bb-1953-listing-vs-official-count`).
+- **Evaluations as written** (the 490 entries not marked INFO): astronomical 156, insufficient data 78, balloon 75,
+  aircraft 68, "Other (...)" 50, includes unidentified 42, two or more other evaluations 14, other wording 4, none 3.
 - **Unidentified.** 42 entries have "unidentified" as the evaluation or as one of several, the same number as the
   fact sheet gives. The Air Force's separate
   1953 unidentified list (`doc-usaf-bb-sightings-statistics-1947-1969`, pp. 19-20) has 40: it lacks California Area
