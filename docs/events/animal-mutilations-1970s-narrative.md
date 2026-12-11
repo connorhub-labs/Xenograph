@@ -34,6 +34,10 @@ The report of June 1980 found, in all 25 reported mutilations among 27 incidents
 - A veterinary pathologist, Nick Nation, attributes such cases mainly to coyotes (`ana-nation-2021-coyote-scavenging`).
 - Historians have read the wave against hard times on ranches and distrust of government (`ana-goleman-2011-ranch-crisis-context`) and the file as a story about jurisdiction (`ana-painter-2021-jurisdiction-limit`).
 
+## The release of Rommel's report in the New Mexico press
+
+Both the Albuquerque Journal and the Santa Fe New Mexican reported on 8 July 1980 that the 297-page report had been released the day before, after an April summary (`doc-abqjournal-1980-07-08-cattle-mutilations-ex-agent`; `doc-newmexican-1980-07-08-mutilations-scavengers`). Both give the finding as predators and scavengers. The New Mexican says Rommel investigated 117 cases since 1975 under a $50,000 federal grant (`cf-mut-rommel-case-number`, `cf-mut-rommel-release-date`).
+
 ## What changed between first report and retelling
 
 | Subject | First | Later |

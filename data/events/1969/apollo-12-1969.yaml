@@ -68,6 +68,8 @@ members:
     - doc-wmtw-2026-05-apollo-moon-photos
     - doc-nasa-apollo-12-tv-object-analysis
     - doc-day-2014-08-25-space-review-apollo-11
+    - doc-smh-1969-11-18-apollo-mystery-follower
+    - doc-newstribune-1969-11-17-astronauts-twilight-zone
   people:
     - person:charles-conrad
     - person:richard-gordon-astronaut
@@ -109,6 +111,15 @@ timeline:
     sources:
       - ref: doc-afj-apollo-12-day2-tumbling-object
         strength: verified_ocr_or_transcription
+  - when: 18 Nov 1969
+    start: '1969-11-18'
+    what: A Sydney newspaper reports from Houston that an unexplained object is still following the spacecraft, with a lunar module
+      adapter panel suggested.
+    records:
+      - rpt-1969-11-16-apollo-12-tumbling-object
+    sources:
+      - ref: doc-smh-1969-11-18-apollo-mystery-follower
+        strength: verified_primary
   - when: 20 Nov 1969, about 11:49 UTC
     start: 1969-11-20T11:49Z
     what: Bean describes particles and flashes seen through the lunar module telescope.
@@ -254,8 +265,8 @@ open_questions:
   - id: oq-ap12-film
     question: Do the marks appear on the original flight film or only on later copies and scans?
   - id: oq-ap12-press-1969
-    question: 'Did the November 1969 press report the tumbling object? No 1969 article was read. Next places to look: newspaper
-      archives.'
+    question: How widely did the November 1969 press report the tumbling object, and did the AP stories name it? One Australian
+      report and one American front page without it were read.
 claims_ledger:
   - claim: The crew reported a tumbling object that kept station with them.
     status_as_written: In the air-to-ground transcript
@@ -278,7 +289,9 @@ narrative_drift:
   - topic: The outbound object
     earliest: '1969: the S-IVB, then a panel or unknown, with ground estimates against the S-IVB'
     later: '2014: stated as an adapter panel'
+    note: The press report of 18 November 1969 already gives a panel as the suggestion of Houston experts.
     refs:
+      - doc-smh-1969-11-18-apollo-mystery-follower
       - doc-afj-apollo-12-day2-tumbling-object
       - doc-day-2014-08-25-space-review-apollo-11
   - topic: The surface photographs

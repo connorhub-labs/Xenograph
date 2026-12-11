@@ -37,6 +37,10 @@ No published reply to Oberg's identification of this case was found or searched 
 - 17 July 1967: another reddish crescent in the area (`evt-south-russia-crescent-1967-07-17`, stub). Oberg matches that evening's reports to Cosmos-169.
 - 3 December 1967: the Cape Kamenny sighting from a plane, which Oberg identifies as a satellite launch (`evt-cape-kamenny-1967-12-03`, stub).
 
+## Retellings in American newspapers, 1968
+
+On 18 January 1968 the Orlando Sentinel quoted Zigel on the 1967 crescent reports, naming the mountain station near Kislovodsk among the sources but not the 8 August observation (`doc-orlandosentinel-1968-01-18-ufo-crosses-fences`). On 4 March The Register of Santa Ana printed a syndicated adaptation of Zigel's Soviet Life article with the 8 August account and the same figures; it is not a separate source (`doc-theregister-1968-03-04-russian-scientist-credence`). The same page reported a Soviet academy vice president, Boris Konstantinov, saying casual observations were no basis for asserting such objects exist (`doc-theregister-1968-03-04-russian-physicist-pooh-poohs`).
+
 ## What changed between first report and retelling
 
 | Item | Earliest read | Later |

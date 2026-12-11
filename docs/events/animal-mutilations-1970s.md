@@ -10,14 +10,14 @@ A wave of reports of dead livestock with parts missing, what officials did about
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 17 | 10 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
+| Documents | 19 | 12 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -25,7 +25,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Source mix
 
 - **Official:** passages of the FBI file (text layer), Rommel's 1980 report (online transcription, in part). No Colorado state record was read.
-- **Press:** Cowboy State Daily, Capital Press, Deseret News, High Plains Journal (all later). No 1970s newspaper was read directly.
+- **Press:** Cowboy State Daily, Capital Press, Deseret News, High Plains Journal (all later). From 8 July 1980, the Albuquerque Journal and Santa Fe New Mexican on the release of Rommel's report, read on the page images.
 - **UFO-research and proponent:** Howe's film and book are pointers only; researchers' views come from interviews. Thin on primary proponent work.
 - **Skeptic:** The Skeptic's Dictionary; Nation's veterinary interview.
 - **Academic:** Painter (2021), read; Goleman (2011), summaries only.

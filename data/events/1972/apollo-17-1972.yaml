@@ -73,6 +73,8 @@ members:
     - doc-otherworlders-2026-05-12-apollo-17-dots
     - doc-ibtimes-2026-05-09-apollo-17-never-return
     - doc-ap-2026-05-08-pentagon-ufo-files
+    - doc-winstonsalemjournal-1972-12-11-flash-spotted-on-moon
+    - doc-birminghampost-1972-12-11-astronaut-sees-light
   people:
     - person:eugene-cernan
     - person:ronald-evans-astronaut
@@ -128,6 +130,16 @@ timeline:
     sources:
       - ref: doc-pursue-nasa-uap-d002
         strength: verified_ocr_or_transcription
+  - when: 11 Dec 1972
+    start: '1972-12-11'
+    what: Wire reports of Schmitt's flash run in American and British newspapers.
+    records:
+      - rpt-1972-12-10-apollo-17-lunar-flash
+    sources:
+      - ref: doc-winstonsalemjournal-1972-12-11-flash-spotted-on-moon
+        strength: verified_primary
+      - ref: doc-birminghampost-1972-12-11-astronaut-sees-light
+        strength: verified_primary
   - when: 19 Dec 1972
     start: '1972-12-19'
     what: Splashdown.
@@ -244,6 +256,18 @@ conflicts:
           - doc-west-2026-11-skeptical-inquirer-ufo-circus
     next_step: The debriefing carries a declassification stamp of May 2026 and a 1973 automatic-declassification line; check
       what was public when.
+  - id: cf-ap17-flash-novelty
+    record: rpt-1972-12-10-apollo-17-lunar-flash
+    field: details
+    description: How new an observation the flash was, as put in the press.
+    status: open
+    candidates:
+      - value: no flash like it seen before; too early to say what it means (flight director, by UPI)
+        refs:
+          - doc-winstonsalemjournal-1972-12-11-flash-spotted-on-moon
+      - value: the first time any such active event had been seen on the Moon (space officials, by Reuter)
+        refs:
+          - doc-birminghampost-1972-12-11-astronaut-sees-light
 open_questions:
   - id: oq-ap17-film-analysis
     question: 'What does the full NASA and Department of War analysis of the original film find? Next places to look: later
@@ -298,6 +322,13 @@ narrative_drift:
     refs:
       - doc-pursue-nasa-uap-d002
       - doc-cbsnews-2026-05-08-apollo-17-crew-objects
+  - topic: The surface flash
+    earliest: '1972 press: a meteoroid impact guessed by Schmitt; volcanic activity also speculated.'
+    later: '2026: a preprint models Apollo 17 flashes as meteoroid impacts.'
+    refs:
+      - doc-winstonsalemjournal-1972-12-11-flash-spotted-on-moon
+      - doc-birminghampost-1972-12-11-astronaut-sees-light
+      - doc-fernando-2026-apollo-impact-flashes-preprint
   - topic: Release status
     earliest: 1973 debriefing marked to declassify automatically after 90 days.
     later: '2026: coverage calls the Apollo files newly declassified; others dispute that.'
