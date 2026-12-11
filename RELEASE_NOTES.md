@@ -1,20 +1,28 @@
-# v0.99.0
+# v0.100.0
 
-5 build branches merged. New write-ups: 7.
+11 build branches merged. New event write-ups: none.
 
-- **`bb1960`.** Project Blue Book 1960 case listing: 680 light reports, 552 Air Force evaluation analyses, 4 documents; the 1959-1965 listing document now covers the 1959 and 1960 pages; write-up section.
-- **`stubbatch30`.** Two stubs expanded: Mercury-Atlas 7, 1962 (3 reports, 12 documents, 8 people, 8 analyses, 3 conflicts) and Mercury-Atlas 9, 1963 (4 reports, 12 documents, 8 people, 8 analyses, 6 conflicts). Counts are event members, and some records existed before.
-- **`brazil-fullread2`.** Arquivo Nacional dossiers from ARX.0.0.178-182, 185-195, 197 and 264-280: 96 light reports, 34 document records, 15 analyses.
-- **`stubbatch31`.** Five stubs expanded and marked `in_progress`, from 2020 Department of War releases: Arabian Gulf 14 May, 16 July, 8 August and 27 August, and Arabian Sea 24 August. Event members: 7 reports, 21 documents, 17 analyses, no people. The sources are thin; the 14 May infrared clip was not viewed.
-- **`brazil-fullread3`.** Arquivo Nacional dossiers from ARX.0.0.281 to 369: 96 light reports, 89 document records, 8 analyses.
+- **`brazil-fullread7`.** Arquivo Nacional dossiers from ARX.0.0.710 to 888 (712, 742 and 743 returned HTTP 404): 174 light reports, 175 document records, 4 analyses.
+- **`siteui`.** First of six parts of a website redesign: new header and footer, reader wording with titles in place of record IDs in links, summary blocks on case, document, report and explanation pages, reworked home page and search, shorter collection pages. The site check now looks for the AI links in the footer, and a link to a private person's page may read as their label.
+- **`npfoldc4`.** Newspaper pages folded into existing events: 71 document records, 13 analyses, 6 reports, 16 people and 21 new event stubs; 17 existing reports and 20 existing events changed.
+- **`brazil-fullread8`.** Dossiers ARX.0.0.889-932, 3-5, 7-11, and light records for those in 198-244 that had no document record: 90 document records, 74 light reports, 5 analyses.
+- **`bb1955gap`.** Project Blue Book 1955: four handwritten entries found only in NARA's copy of the listing, 1 analysis, and open questions on the count difference.
+- **`bb1966gap`.** Project Blue Book 1966 case listing and its gap check: 1,267 light reports, 1,082 analyses, 10 document records, write-up section.
+- **`bb1956gap`.** Project Blue Book 1956 gap check: file numbers compared with the monthly tally, 1 document record added and 2 updated, open question on the missing count.
+- **`brazil-fullread6`.** Dossiers ARX.0.0.370-690 and part of 709, read in three parts: 354 light reports, 322 document records, 14 analyses.
+- **`artcatch1`.** Periodical, magazine and book records read or searched for: 39 document records moved to a verified status (28 read in full, 11 pages checked), search notes added to others, 13 analyses added and 12 changed, with related changes to events, reports, claims and topics.
+- **`bb1967gap`.** Project Blue Book 1967 case listing and its gap check: 1,216 light reports, 940 analyses, 10 document records, write-up section.
+- **`bb1967gap2`.** 1967 file numbers 11246-12190 compared with the official monthly tally; 1967 open questions updated.
 
-Fold-in citation check (`bb1960`, `brazil-fullread2`, `brazil-fullread3`, taken from the merged changes): every document record added or changed is cited by another record. 12 dossier records from `brazil-fullread2` and 10 from `brazil-fullread3` are listed by their collection but cited by no other record. The branches' own lists of sources consulted were not available for this check.
+Fold-in citation check (`npfoldc4`, `artcatch1`, taken from the merged changes): every document record added or changed is cited by a record other than a collection. The branches' own lists of sources consulted were not available for this check.
 
 Not done yet:
 
 - The Brazil and Blue Book light records are catalog-level entries, not worked events.
-- The five 2020 events are `in_progress`.
-- The Project Blue Book collection record repeats the 1956 and 1958 official count keys with equal values (present before this release).
-- Items listed as not done in v0.98.0 (the two records for ARX.0.0.131, the five uncompiled Brazil stubs) were not addressed.
+- The 21 new events from `npfoldc4` are stubs.
+- Project Blue Book 1961-1965, 1968 and 1969 are not in this release.
+- Brazil dossiers ARX.0.0.691-708 are not in this release, and 709 was read only in part.
+- The official yearly counts for 1955, 1956, 1966 and 1967 differ from the case listing; these remain open questions.
+- The other five parts of the website redesign are not in this release.
 
 The sources behind these changes were not re-read for the release.

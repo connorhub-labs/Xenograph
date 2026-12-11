@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 56 | 50 located, 5 verified_ocr, 1 secondary_only |
+| Documents | 67 | 60 located, 5 verified_ocr, 1 verified, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 6707 | 1 different authors |
-| Reports | 7800 |  |
+| Analyses | 8729 | 1 different authors |
+| Reports | 10285 |  |
 | Conflicts | 0 |  |
-| Open questions | 9 |  |
+| Open questions | 13 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
