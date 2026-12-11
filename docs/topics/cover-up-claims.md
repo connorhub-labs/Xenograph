@@ -12,9 +12,9 @@ any government hid anything.
 | Claims | 7 | 6 allegation, 1 identification |
 | Documents | 53 | 32 verified, 10 verified_ocr, 7 located, 4 known_unlocated |
 | People | 56 |  |
-| Collections | 4 |  |
+| Collections | 5 |  |
 | Analyses | 42 |  |
-| Gaps (not in the archive yet) | 18 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt |
+| Gaps (not in the archive yet) | 17 | 5 event, 4 document, 4 analysis, 2 claim, 1 source_hunt, 1 collection |
 | Timeline entries | 33 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
