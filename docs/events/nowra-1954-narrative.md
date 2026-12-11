@@ -35,7 +35,7 @@ that naval authorities could find no human source (`doc-herald-melbourne-1954-12
 Sydney University professor who thought such objects were military experiments. The Argus gave 15,000 feet and about
 9.30 p.m. (`doc-argus-1954-12-16-navy-saw-saucers`). That evening Francis gave 31 August and 13,000 feet above
 Goulburn, spoke of lights with vague shapes, and said a TAA Convair was the only other plane in the vicinity
-(`doc-argus-1954-12-17-minister-saucers`). All these items were read as reprinted, not on the page.
+(`doc-argus-1954-12-17-minister-saucers`). The Herald of 15 December, the Sun and the Argus of 17 December have since been read on Trove; the other two items were read as reprinted.
 
 A 2023 local newspaper story says a minute paper held by the Fleet Air Arm Museum records the Nowra captain calling
 the matter "flying sauceritis" and noting the Convair (`ana-ran-1954-nowra-captain-sauceritis`).

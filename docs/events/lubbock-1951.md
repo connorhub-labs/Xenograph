@@ -8,14 +8,14 @@ Reports say what was reported. The Project Grudge status reports, the photo labo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 37 | 15 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
+| Documents | 39 | 17 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
 | People | 30 | 22 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 23 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 25 | 25 open |
 | Open questions | 12 |  |
-| Timeline entries | 44 |  |
+| Timeline entries | 46 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -114,3 +114,7 @@ The 25 open conflicts are in the event record. The main ones:
 - The Lubbock papers (Avalanche-Journal 26 and 28 Aug, Morning Avalanche 1 and 6 Sept 1951) do not appear to be on Newspapers.com and stay `known_unlocated`; the AP wire versions of 25 and 31 August have been read in other papers.
 - J. Russell Heitman is named because the AP named him with his college post; nothing more is known of his sighting (`oq-lubbock-heitman`).
 - The Condon Report, Hynek's later books and Klass's books were not checked for Lubbock (`oq-lubbock-condon-klass-hynek`).
+
+## Newspaper pages added, December 2026
+
+The Lubbock Evening Journal of 2 June 1952 (`doc-lubbockjournal-1952-06-02-menzel-mirage`) previews Menzel's mirage account in Look. The San Angelo Evening Standard of 7 September 1951 (`doc-sanangelo-standard-1951-09-07-traveling-lights`) reports fast lights there too, put down locally to meteors (`ana-sanangelo-1951-meteors`); they have their own placeholder, `evt-san-angelo-texas-lights-1951-09-06`.

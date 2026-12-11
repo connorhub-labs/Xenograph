@@ -10,7 +10,7 @@ The captain, first officer, navigator and others on a BOAC Stratocruiser flying 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 9 | 9 verified |
+| Documents | 7 | 7 verified |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
@@ -58,3 +58,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Newspaper pages added (read on page images, December 2026)
 
 Original press of 1-2 July 1954 is now read on page images: the Bristol Evening Post interview (`doc-bristoleveningpost-1954-07-01-flying-object-as-big-as-block-of-flats`), Reuters in the Toledo Blade (`doc-reuters-1954-07-02-flying-objects-he-saw-defy-explanation-blade`) and AP with log extracts in the York Gazette and Daily (`doc-ap-1954-07-02-british-airliner-trailed-by-objects-york`). The log extracts agree with 0105-0123 GMT; Reuters gives about 9:30 p.m. (`cf-boac-1954-time`). The back-page continuation in Bristol was not saved. This reduces the press gap noted in the source mix.
+The Montreal Star of 7 July 1954 (`doc-montrealstar-1954-07-07-eclipse-saucers`) prints three sketches from Captain Howard's voyage report beside a United Press item about eclipse-flight pictures, which now has a placeholder, `evt-eclipse-flight-photographs-1954-06-30`.

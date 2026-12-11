@@ -54,6 +54,7 @@ members:
     - ana-chalker-1996-nowra-radar-visual
     - ana-basterfield-2012-nowra-files-vs-book
     - ana-adelaide-researcher-2017-nowra-sabres
+    - ana-raaf-officers-1954-guided-projectiles
 timeline:
   - when: Aug 31, 1954, about 19:07-19:12
     start: '1954-08-31T19:07'
@@ -63,16 +64,25 @@ timeline:
   - when: Dec 15, 1954
     start: '1954-12-15'
     what: First newspaper story found, from the Navy Minister's visit to Nowra.
-    sources: [{ref: doc-herald-melbourne-1954-12-15-navy-radar-saucers, strength: secondary_only}]
+    sources: [{ref: doc-herald-melbourne-1954-12-15-navy-radar-saucers, strength: verified_primary}]
   - when: Dec 16, 1954
     start: '1954-12-16'
     what: Navy says it cannot explain the objects; the Minister orders an investigation.
     records: [ana-ran-1954-nowra-no-explanation]
-    sources: [{ref: doc-sun-melbourne-1954-12-16-saucers-on-our-radar, strength: secondary_only}]
+    sources: [{ref: doc-sun-melbourne-1954-12-16-saucers-on-our-radar, strength: verified_primary}]
   - when: Dec 16, 1954, evening
     start: '1954-12-16'
     what: The Minister confirms the 31 August date and height and mentions a TAA Convair.
-    sources: [{ref: doc-argus-1954-12-17-minister-saucers, strength: secondary_only}]
+    sources: [{ref: doc-argus-1954-12-17-minister-saucers, strength: verified_primary}]
+  - when: Dec 16, 1954
+    start: '1954-12-16'
+    what: The Sun News-Pictorial reports the Navy Minister saying the matter had not been mentioned to him, and Air Force
+      officers pointing to guided projectiles.
+    records:
+      - ana-raaf-officers-1954-guided-projectiles
+    sources:
+      - ref: doc-sun-melbourne-1954-12-16-saucers-on-our-radar
+        strength: verified_primary
   - when: Jul 29, 1968
     start: '1968-07-29'
     what: McDonald presents it as Case 36 at the House symposium.
@@ -106,6 +116,9 @@ conflicts:
       - {value: 31 August 1954 (naval reports and Minister), refs: [doc-project1947-2017-sea-fury-radar-incident-revisited, doc-argus-1954-12-17-minister-saucers]}
       - {value: September 1954, refs: [doc-hssa-1968-07-29-symposium]}
       - {value: 15 December 1954, refs: [doc-llewelyn-1991-flight-into-the-ages]}
+      - value: a few days before 15 December 1954 (Herald, first report)
+        refs:
+          - doc-herald-melbourne-1954-12-15-navy-radar-saucers
   - id: cf-nowra54-height
     record: rpt-1954-08-31-nowra-sea-fury-pilot
     field: location
@@ -131,6 +144,31 @@ conflicts:
     candidates:
       - {value: "a TAA Convair at 14,000 feet", refs: [doc-argus-1954-12-17-minister-saucers, doc-project1947-2017-sea-fury-radar-incident-revisited]}
       - {value: no other aircraft, refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages]}
+  - id: cf-nowra54-minister-told
+    record: evt-nowra-australia-1954-09
+    field: description
+    description: How and when the Navy Minister learned of the report.
+    status: open
+    candidates:
+      - value: It was revealed on the Minister's visit to Nowra (Herald, 15 December)
+        refs:
+          - doc-herald-melbourne-1954-12-15-navy-radar-saucers
+      - value: In Brisbane the Minister said it had not been mentioned to him and he would order an inquiry (Sun, 16 December)
+        refs:
+          - doc-sun-melbourne-1954-12-16-saucers-on-our-radar
+  - id: cf-nowra54-whose-radar
+    record: rpt-1954-08-31-nowra-sea-fury-pilot
+    field: sensors
+    description: Whether the two lights were on the pilot's radar or were radar returns at Nowra.
+    status: open
+    candidates:
+      - value: 'The Minister: the pilot observed two lights on his radar with vague shapes'
+        refs:
+          - doc-argus-1954-12-17-minister-saucers
+      - value: Nowra radar showed three planes or echoes flying together
+        refs:
+          - doc-herald-melbourne-1954-12-15-navy-radar-saucers
+          - doc-sun-melbourne-1954-12-16-saucers-on-our-radar
 open_questions:
   - id: oq-nowra54-jib
     question: 'Where are the Joint Intelligence Bureau files the pilot said he read in 1973? Next to check: Defence and National Archives of Australia.'
@@ -174,4 +212,4 @@ narrative_drift:
     earliest: 'December 1954 press found: none mentioned.'
     later: '1991 and 1993 on: a man at the Marulan beacon and a Sydney controller.'
     refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages, doc-ufocasebook-sea-fury-incident-chalker]
-record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}
+record_meta: {created: '2026-12-06', updated: '2026-12-10', created_by: xenograph (claude)}

@@ -33,3 +33,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Newspaper pages added (read on page images, December 2026)
 
 Four wire items of 3 October 1962 (`doc-upi-1962-10-03-schirra-voice-from-space-i-too-see-fireflies`, `doc-ap-1962-10-03-timetable-report-schirra-progress`, `doc-upi-1962-10-03-jubilant-in-space-trenton`, `doc-upi-1962-10-03-flight-expected-to-go-6-orbits`) report Schirra telling Glenn he too saw fireflies and give the explanation current that day, particles or frost from the capsule (`ana-wire-1962-ma-8-fireflies-frost-from-capsule`). None mentions the burst of light or the glowing layer. This updates the press line of the source mix, which had found no mention.
+The Chicago Daily Tribune of 4 October 1962 (`doc-chitribune-1962-10-04-schirra-orbits`) reports Schirra's remarks on the particles, which partly answers the question of whether newspapers carried them.

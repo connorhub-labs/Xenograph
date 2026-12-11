@@ -15,14 +15,14 @@ On an evening in 1969, while waiting outside for a Lions Club meeting in Leary, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 34 | 13 verified, 7 located, 5 secondary_only, 5 verified_ocr, 4 known_unlocated |
+| Documents | 35 | 14 verified, 7 located, 5 secondary_only, 5 verified_ocr, 4 known_unlocated |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 12 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 9 | 8 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 26 |  |
+| Timeline entries | 27 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -159,3 +159,7 @@ The timeline in the event file runs from sunset at Leary on 6 January 1969 to th
 ## 12. What this adds
 
 A sighting by a later President, documented in his own hand, with a date that only an outside record fixes, and two identification hypotheses whose authors both revised themselves. The new stub `evt-southeast-lights-1969-01-06` holds the same-night South Carolina reports for a later compilation.
+
+## Newspaper pages added, December 2026
+
+A reprint of the Washington Post story of 30 April 1977 in the Idaho Statesman (`doc-idahostatesman-1977-04-30-carter-filed-ufo-reports`) was read. It dates the sighting to October 1969 (`cf-carter-date`).

@@ -70,6 +70,8 @@ members:
     - doc-deseret-1999-07-28-whiting-mutilations
     - doc-howe-1980-a-strange-harvest
     - doc-howe-1989-an-alien-harvest
+    - doc-houstonchronicle-1975-10-05-animal-mutilation-ranchers
+    - doc-spokesman-review-1975-11-02-colorado-cattle-baffling
   people:
     - person:kenneth-rommel
     - person:gabe-valdez
@@ -92,6 +94,8 @@ members:
     - ana-carroll-skepdic-natural-causes
     - ana-goleman-2011-ranch-crisis-context
     - ana-painter-2021-jurisdiction-limit
+    - ana-mcchesney-1975-human-mutilation-16-animals
+    - ana-csu-veterinary-1975-coyote-samples
 timeline:
   - when: August-September 1974
     start: 1974-08
@@ -119,6 +123,20 @@ timeline:
     what: The FBI director tells Haskell the Bureau lacks jurisdiction.
     sources:
       - ref: doc-painter-2021-aicrj-fbi-animal-mutilation-files
+        strength: verified_primary
+  - when: Oct 5, 1975
+    start: '1975-10-05'
+    what: UPI reports more than 150 Colorado cases that year and at least 11 other states.
+    records:
+      - rpt-1975-08-colorado-cattle-reports-haskell
+    sources:
+      - ref: doc-houstonchronicle-1975-10-05-animal-mutilation-ranchers
+        strength: verified_primary
+  - when: Nov 2, 1975
+    start: '1975-11-02'
+    what: A Washington Post report from Elbert County gives nearly 200 reports since June.
+    sources:
+      - ref: doc-spokesman-review-1975-11-02-colorado-cattle-baffling
         strength: verified_primary
   - when: 15 December 1976
     start: '1976-12-15'
@@ -248,6 +266,12 @@ conflicts:
       - value: nearly 200 in two counties over 1975 to 1977
         refs:
           - doc-deseret-1999-07-28-whiting-mutilations
+      - value: More than 150 cattle cases in Colorado so far in 1975 (UPI, 5 October)
+        refs:
+          - doc-houstonchronicle-1975-10-05-animal-mutilation-ranchers
+      - value: Nearly 200 reports since June (Washington Post, 2 November)
+        refs:
+          - doc-spokesman-review-1975-11-02-colorado-cattle-baffling
     next_step: Find the Colorado Bureau of Investigation's own tally.
   - id: cf-mut-january-1980-statement
     record: evt-animal-mutilations-1970s
@@ -274,6 +298,21 @@ conflicts:
       - value: a majority were predators, with certain cases not explained
         refs:
           - doc-hpj-2022-10-28-vilhauer-mutilations
+  - id: cf-mut-1975-colorado-lab-16
+    record: evt-animal-mutilations-1970s
+    field: description
+    description: What Fort Collins examinations of 16 animals or samples showed in 1975.
+    status: open
+    candidates:
+      - value: 'McChesney: most of 16 animals were definitely mutilated by people'
+        refs:
+          - doc-houstonchronicle-1975-10-05-animal-mutilation-ranchers
+      - value: 'Veterinary doctors, via the CBI: all but five of 16 samples showed coyote, not human, mutilation'
+        refs:
+          - doc-spokesman-review-1975-11-02-colorado-cattle-baffling
+    related_analyses:
+      - ana-mcchesney-1975-human-mutilation-16-animals
+      - ana-csu-veterinary-1975-coyote-samples
 open_questions:
   - id: oq-mut-cbi-1975
     question: What did the Colorado Bureau of Investigation and its laboratory report in 1975? No document of theirs was
@@ -347,4 +386,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-10'
