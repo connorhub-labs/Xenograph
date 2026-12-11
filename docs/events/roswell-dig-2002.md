@@ -10,14 +10,14 @@ In September 2002 a University of New Mexico team, funded by the SCI FI Channel,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 24 | 12 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
+| Documents | 26 | 15 verified, 5 verified_ocr, 3 located, 3 known_unlocated |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 17 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -52,3 +52,7 @@ Duration of the field work, the number of items, the nature of the trench featur
 ## Not read
 
 The final report, *The Roswell Dig Diaries*, the 2002 documentary, the 26 November 2002 audio interview, the Albuquerque Journal stories and the IUR article. A correction: the file `doc-doleman-2003-03-roswell-dig` had been listed as Doleman's own summary; it is a skeptics' group's account of Doleman's talk, followed by an article by Dave Thomas.
+
+## Newspaper pages added
+
+Read on page images: Alamogordo Daily News (22 November 2002), Albuquerque Journal (5 November, continuation page; 23 November, front page only). The 23 November story reports no find tying the site to the account, and a furrow that might be a coyote burrow.

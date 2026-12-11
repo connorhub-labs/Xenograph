@@ -8,7 +8,7 @@ Reports say what was reported. The Air National Guard's flare statement, Luke AF
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 28 | 0 Project Blue Book, 28 from other documents |
-| Documents | 110 | 36 verified, 32 sought, 31 known_unlocated, 8 located, 3 verified_ocr |
+| Documents | 111 | 37 verified, 32 sought, 31 known_unlocated, 8 located, 3 verified_ocr |
 | People | 65 | 43 named (public role or publicly tied to the case), 11 groups, 11 pseudonymous individuals |
 | Analyses | 33 | 24 different authors |
 | Links | 0 |  |
@@ -176,3 +176,7 @@ The timing of the A-10s does not line up across sources (`cf-phoenix-a10-schedul
 - Symington's own sighting is known only from 2007 on. His 1997 press conference does not mention it.
 - No document from the FAA, Luke AFB, Davis-Monthan or the Maryland ANG that records flight times has been read. Every time for the A-10s comes from spokesmen quoted in the press.
 - A source register and copies are kept outside the repository.
+
+## Newspaper pages added
+
+An Associated Press item of 16 January 1998 (`doc-yumadailysun-1998-01-16-national-guard-explanation`) restates that the 13 March lights may have been Maryland Air National Guard flares.

@@ -10,14 +10,14 @@ Event record: `evt-campinas-brazil-1954-12-14`. Full account: [narrative](campin
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 13 | 6 verified, 5 verified_ocr, 2 known_unlocated |
+| Documents | 15 | 8 verified, 5 verified_ocr, 2 known_unlocated |
 | People | 6 | 4 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 8 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -39,3 +39,7 @@ the Campinas daily not seen / UFO-research and proponent several / skeptic Menze
 
 The date (12 to 19 December), the time of day, what the Air Force found, and whether any later sample came from the
 1954 collection.
+
+## Newspaper pages added
+
+Two United Press items, Greensboro Daily News (25 December 1954) and Buffalo Evening News (27 December), report the fragments as 89 per cent tin and an Air Ministry representative sent to examine them. They date the report differently (`cf-campinas54-report-day`).

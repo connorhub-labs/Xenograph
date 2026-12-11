@@ -38,7 +38,7 @@ explanation_families:
   label: Lost after intercepting an unidentified object
 members:
   reports: [rpt-1970-09-08-xs894-lights-contact, rpt-1970-09-08-alnmouth-family]
-  documents: [doc-raf-1972-06-xs894-accident-report, doc-tna-defe-24-2039-1, doc-tna-defe-24-1972-1,
+  documents: [doc-hulldailymail-1970-10-12-recovered-jet-riddle, doc-raf-1972-06-xs894-accident-report, doc-tna-defe-24-2039-1, doc-tna-defe-24-1972-1,
     doc-grimsby-telegraph-1992-10-riddle-foxtrot-94, doc-hulldailymail-1992-10-22-foxtrot-94,
     doc-ufomagazine-1993-fatal-flight-foxtrot-94, doc-airclues-1994-03-dont-believe, doc-tna-2009-03-highlights-guide,
     doc-clarke-schaffner-last-flight, doc-wrigley-2016-04-01-foxtrot-94, doc-grimsbylive-2017-11-05-ufos-fighter-jet,
@@ -77,6 +77,8 @@ timeline:
     what: Another Lightning pilot and the Shackleton crew see the plane; the pilot then fails to answer and emergency action
       begins.
     sources: [{ref: doc-raf-1972-06-xs894-accident-report, strength: verified_ocr_or_transcription}]
+  - {"when": "11 October 1970", "start": "1970-10-11", "what": "HMS Kinloss reaches Middlesbrough with the wreck, lifted from the sea; the pilot is not in it (press of 12 October).", "sources": [{"ref": "doc-hulldailymail-1970-10-12-recovered-jet-riddle", "strength": "verified_primary"}]}
+  - {"when": "12 October 1970", "start": "1970-10-12", "what": "An RAF inquiry into the missing pilot starts (press).", "sources": [{"ref": "doc-hulldailymail-1970-10-12-recovered-jet-riddle", "strength": "verified_primary"}]}
   - when: nearly two months later (autumn 1970)
     start: 1970-11
     what: A naval search locates the wreckage; the pilot is not in it.
@@ -152,6 +154,7 @@ conflicts:
     candidates:
       - {value: 'A short exchange with Patrington about a set of lights, then no reply', refs: [doc-clarke-schaffner-last-flight]}
       - {value: 'A long exchange with Staxton Wold describing a blue conical shape, ending in an order to ditch', refs: [doc-ufomagazine-1993-fatal-flight-foxtrot-94, doc-airclues-1994-03-dont-believe]}
+  - {"id": "cf-xs894-recovery-date", "record": "evt-lightning-f6-crash-1970-09-08", "field": "timeline", "description": "When the wreck was found and recovered.", "status": "open", "candidates": [{"value": "recovered and landed at Middlesbrough by 11 October", "refs": ["doc-hulldailymail-1970-10-12-recovered-jet-riddle"]}, {"value": "located nearly two months after the loss", "refs": ["doc-raf-1972-06-xs894-accident-report"]}]}
 open_questions:
   - id: oq-xs894-source
     question: Who was the anonymous source of the 1992 account and its transcript, and what documents did they have?
@@ -167,7 +170,7 @@ open_questions:
     question: Is there any 1970 police or RAF record of the Alnmouth Bay statement, and at what time was it?
     records: [doc-ufomagazine-1993-fatal-flight-foxtrot-94]
   - id: oq-xs894-1970-press
-    question: What did the Grimsby, Hull and Scarborough papers print on 9 September and 7 October 1970?
+    question: What did the Grimsby, Hull and Scarborough papers print on 9 September and 7 October 1970? The Hull Daily Mail of 12 October is now read (doc-hulldailymail-1970-10-12-recovered-jet-riddle).
 claims_ledger:
   - claim: The plane flew into the sea during a night exercise against Shackleton targets.
     status_as_written: Board of Inquiry conclusion in the June 1972 accident report; endorsed by the Air Officer
@@ -208,4 +211,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-11'

@@ -10,14 +10,14 @@ On the morning of 30 June 1908 people across central Siberia reported a fiery bo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 19 | 11 verified, 6 secondary_only, 2 known_unlocated |
+| Documents | 21 | 13 verified, 6 secondary_only, 2 known_unlocated |
 | People | 15 | 13 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 10 | 10 different authors |
+| Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -41,3 +41,7 @@ All 1908 wording is read **in translation** (Andrei Ol'khovatov's preprints), so
 - **UFO-research and proponent:** thin. Kazantsev, Zigel, Zolotov, Baxter and Atkins and Lavbin are known only through others; Lavbin's statements are quoted in the press. No Flying Saucer Review or UFO-group article was found.
 - **Skeptic:** Oberg, Peiser, Plait, Jaroff, Atkinson.
 - **Academic:** Chyba et al. 1993 (abstract), Ol'khovatov preprints (not journal-reviewed as far as checked). Krinov, Vasil'ev and Bruno's 2022 book were not read.
+
+## Newspaper pages added
+
+The Birmingham Daily Post and Midland Daily Telegraph of 3 July 1908 were read on the bright night skies in Britain. W. J. Lancaster's afterglow reading is recorded as `ana-lancaster-1908-midnight-sky-afterglow`. Neither paper connects the skies with Siberia.

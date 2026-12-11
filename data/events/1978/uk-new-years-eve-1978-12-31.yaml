@@ -44,12 +44,12 @@ explanation_families:
 - id: not_identified
   label: Unidentified or not fitting the re-entry
 members:
-  reports: [rpt-1978-12-31-tayvallich-argyll, rpt-1978-12-31-cromer-coastguards, rpt-1978-12-31-boyle-sligo, rpt-1978-12-31-runcorn-boy]
-  documents: [doc-hansard-1979-01-18-hl-unidentified-flying-objects, doc-randles-1985-iur-case-against-ifo,
+  reports: [rpt-1978-12-31-worcester-constable, rpt-1978-12-31-saltney-motorist, rpt-1978-12-31-litcham-couple, rpt-1978-12-31-mattishall-friends, rpt-1978-12-31-tayvallich-argyll, rpt-1978-12-31-cromer-coastguards, rpt-1978-12-31-boyle-sligo, rpt-1978-12-31-runcorn-boy]
+  documents: [doc-birminghampost-1979-01-02-dazzling-new-year, doc-cheshireobserver-1979-01-05-new-years-eve-ufo, doc-derehamfakenhamtimes-1979-01-05-mystery-lights, doc-hansard-1979-01-18-hl-unidentified-flying-objects, doc-randles-1985-iur-case-against-ifo,
     doc-clarke-2014-magonia-ufos-national-archives, doc-forteanireland-2019-sligo-saucer-story,
     doc-northnorfolknews-weird-norfolk-cromer-ufo, doc-edp-1979-01-02-cromer-ufo, doc-sligo-champion-1979-01-05-ufo,
     doc-belfast-telegraph-1979-01-26-new-years-eve, doc-tna-defe-24-1212]
-  people: ['person:lord-gainford', 'person:lord-strabolgi', 'person:jenny-randles', 'person:david-clarke',
+  people: ['witness:worcester-1978-constable', 'witness:saltney-1978-motorist', 'group:litcham-1978-couple', 'group:mattishall-1978-friends', 'person:lord-gainford', 'person:lord-strabolgi', 'person:jenny-randles', 'person:david-clarke',
     'group:tayvallich-1978-party', 'group:cromer-1978-coastguards', 'group:boyle-sligo-1978-witnesses', 'witness:runcorn-1978-boy']
   analyses: [ana-strabolgi-1979-government-reply, ana-fylingdales-1978-nye-cosmos-1068, ana-armagh-1978-nye-cosmos-1068,
     ana-coastguard-1979-cromer-unidentified, ana-randles-1985-nye-witness-study, ana-forteanireland-2019-sligo-timing]
@@ -58,6 +58,7 @@ timeline:
     start: '1978-12-26'
     what: The Soviet satellite Cosmos 1068 is launched.
     sources: [{ref: doc-hansard-1979-01-18-hl-unidentified-flying-objects, strength: verified_primary}]
+  - {"when": "31 December 1978, around 7 p.m.", "start": "1978-12-31T19:00+00:00", "what": "Newspapers carry accounts from Worcester, Saltney, Litcham and Mattishall.", "records": ["rpt-1978-12-31-worcester-constable", "rpt-1978-12-31-saltney-motorist", "rpt-1978-12-31-litcham-couple", "rpt-1978-12-31-mattishall-friends"], "sources": [{"ref": "doc-birminghampost-1979-01-02-dazzling-new-year", "strength": "verified_primary"}]}
   - when: 31 December 1978, about 19:05
     start: '1978-12-31T19:05+00:00'
     what: A bright, shape-changing train of light crosses British skies for some minutes.
@@ -85,6 +86,7 @@ timeline:
     start: '1979-01-02'
     what: The Eastern Daily Press leads its front page with the Cromer report; other papers carry sightings.
     sources: [{ref: doc-edp-1979-01-02-cromer-ufo, strength: secondary_only}]
+  - {"when": "5 January 1979", "start": "1979-01-05", "what": "A Norfolk weekly prints local accounts and the coastguards' descriptions; a Chester weekly prints a motorist's letter.", "sources": [{"ref": "doc-derehamfakenhamtimes-1979-01-05-mystery-lights", "strength": "verified_primary"}]}
   - when: 18 January 1979
     start: '1979-01-18'
     what: In the House of Lords, Lord Gainford describes the sighting and Lord Strabolgi says it was probably the re-entry
@@ -115,6 +117,14 @@ conflicts:
       - {value: Eastwards (Argyll), refs: [doc-hansard-1979-01-18-hl-unidentified-flying-objects]}
       - {value: 'North to south at Cromer; west to east at Skegness', refs: [doc-northnorfolknews-weird-norfolk-cromer-ufo]}
       - {value: North-easterly (Boyle), refs: [doc-forteanireland-2019-sligo-saucer-story]}
+  - id: cf-nye-1978-direction-press
+    record: evt-uk-new-years-eve-1978-12-31
+    field: features.motion
+    description: Further directions in contemporary press accounts.
+    status: open
+    candidates:
+      - {value: South to north (Worcester), refs: [doc-birminghampost-1979-01-02-dazzling-new-year]}
+      - {value: Toward Norwich (Mattishall), refs: [doc-derehamfakenhamtimes-1979-01-05-mystery-lights]}
   - id: cf-nye-1978-report-count
     record: evt-uk-new-years-eve-1978-12-31
     field: description
@@ -137,6 +147,7 @@ open_questions:
   - id: oq-nye-1978-press
     question: What did the Eastern Daily Press, Sligo Champion, Belfast Telegraph and Scottish papers print?
     next_sources: [doc-edp-1979-01-02-cromer-ufo, doc-sligo-champion-1979-01-05-ufo]
+    records: [doc-birminghampost-1979-01-02-dazzling-new-year, doc-cheshireobserver-1979-01-05-new-years-eve-ufo, doc-derehamfakenhamtimes-1979-01-05-mystery-lights]
 claims_ledger:
   - claim: The sights were the re-entry of a launcher stage from Cosmos 1068.
     status_as_written: Government reply said probably; attributed to RAF Fylingdales by Clarke and to Armagh Planetarium by a
@@ -164,4 +175,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-11'

@@ -8,7 +8,7 @@ Reports say what was reported. The RNZAF and DSIR findings, Bruce Maccabee's rep
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 71 | 37 verified_ocr, 16 located, 12 verified, 6 known_unlocated |
+| Documents | 72 | 37 verified_ocr, 16 located, 13 verified, 6 known_unlocated |
 | People | 50 | 46 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
 | Analyses | 31 | 28 different authors |
 | Links | 0 |  |

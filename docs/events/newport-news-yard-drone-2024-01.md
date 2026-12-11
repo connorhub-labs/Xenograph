@@ -12,12 +12,12 @@ A visiting graduate student lost a small commercial drone in a tree beside the N
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 13 | 13 verified |
+| Documents | 15 | 15 verified |
 | People | 2 | 1 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 4 | 4 open |
 | Open questions | 3 |  |
 | Timeline entries | 8 |  |
 
@@ -34,3 +34,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Related
 
 `evt-langley-drones-2023-12` (its conflict `cf-langley-shi-date` concerns the date here).
+
+## Newspaper pages added
+
+Daily Press, 29 December 2024 (A1, A14), and The Minnesota Star Tribune, 17 October 2024 (A12), were read. They differ on how the drone came down and on whether the first flight yielded photographs (`cf-nnshi-drone-recovery`, `cf-nnshi-bae-photos`).

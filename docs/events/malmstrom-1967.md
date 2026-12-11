@@ -14,7 +14,7 @@ At 0845 MST on 16 March 1967 all ten Minuteman I missiles of Echo Flight, 341st 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 50 | 40 verified, 5 located, 3 known_unlocated, 1 sought, 1 secondary_only |
+| Documents | 51 | 41 verified, 5 located, 3 known_unlocated, 1 sought, 1 secondary_only |
 | People | 31 | 27 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
 | Analyses | 21 | 18 different authors |
 | Links | 0 |  |
@@ -274,3 +274,7 @@ The full dated timeline is in the event record. In outline:
 - **A conflict about place, not only time.** `cf-malm67-which-flight` records the same account set at three different launch control centers in succession.
 - **An official statement whose basis is withheld.** The history's "disproven" (`ana-341smw-1967-q1-echo-no-logical-cause`) rests on an engineering report that has not been released. The analysis records that gap as a `complicates` point, without weighing it.
 - **A context report kept in the event.** Belt has no missile element in its own file. It is included because a retelling dates itself by it. It is not merged with the Oscar report.
+
+## Newspaper pages added
+
+The Great Falls Tribune of 28 September 2010 (pages 1A and 3A) was read for the National Press Club news conference. Two further matters it mentions have stubs: a September 1966 Malmstrom observation and an undated F.E. Warren one.
