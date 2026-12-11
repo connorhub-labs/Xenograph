@@ -25,6 +25,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 Roswell has its own hub (`top-roswell`), and Area 51 and Bob Lazar have theirs (`top-area-51`); this page links their
 claims and does not retell them. The wider claim that the government hides the subject is in `top-cover-up-claims`.
+The Air Force's Blue Book programme, its case cards (Kecksburg's among them) and the claim that security-relevant
+reports went elsewhere (`clm-blue-book-a-front`) are in `top-project-blue-book`.
 Physical-trace landings with no recovery claim, and fragment analyses such as Ubatuba (`evt-brazil-magnesium-fragments`),
 are pointed to only.
 

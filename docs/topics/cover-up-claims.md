@@ -304,5 +304,8 @@ It covers, among other things:
 - the 1958 Armstrong Circle Theatre broadcast with Keyhoe, not verified, so no stub yet;
 - Grusch's 2022 Inspector General complaint;
 - the MJ-12 and Bennewitz strands;
-- the Blue Book records at the National Archives (RG 341);
 - the CIA reading-room UFO collection.
+
+The Blue Book records at the National Archives are now linked as `col-project-blue-book`. The Air Force programme
+itself (Sign, Grudge and Blue Book, its reviews, statistics and files) has its own hub, `top-project-blue-book`, which
+shares four of this hub's claims.

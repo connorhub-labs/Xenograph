@@ -288,4 +288,5 @@ The main items:
 - Exon's 1990 interviews as an analysis of their own
 
 The claim-level open questions are `oq-rwc-*` on the claim records; the event's are `oq-rw-*` on `evt-roswell-1947`.
-Related hubs: `top-alien-technology`, `top-area-51`, `top-crash-retrievals` and `top-mj-12`.
+Related hubs: `top-alien-technology`, `top-area-51`, `top-crash-retrievals`, `top-mj-12` and `top-project-blue-book`
+(the Air Force programme; its 1947 case listing has no Roswell entry).
