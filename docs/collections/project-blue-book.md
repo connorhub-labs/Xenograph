@@ -551,33 +551,46 @@ have not been reviewed case by case.
 
 ## 1958
 
-- **Entries.** The listing has 720 entries under its 1958 headings (PDF pp. 179-199): 617 case entries and 103
-  "additional reported sightings (not cases)". In all, 720 light reports and 617 evaluation analyses (the not-case
+- **Entries.** The listing has 721 entries under its 1958 headings (PDF pp. 179-199): 618 case entries and 103
+  "additional reported sightings (not cases)". In all, 721 light reports and 618 evaluation analyses (the not-case
   entries carry no evaluation). The scan has one page for each of May, June, November and December; August and
-  September have two or three. The December page is the last of the 1947-1958 listing.
+  September have two or three. The December page is the last of the 1947-1958 listing. One case entry is typed under
+  1-13 October 1958 with a date cell of 13-31 March 1959 (Black Sea, Turkey, "Other (CHAFF)").
 - **Coverage.** The Air Force's yearly count for 1958 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 627 reports and 10
-  unidentified. The 617 case entries are about 98% of 627 (720 entries with the not-case ones, about 115%).
-- **Evaluations as written** (case entries): astronomical 224, insufficient data 111, aircraft 102, "Other (...)" 86,
+  unidentified. The 618 case entries are 9 fewer (721 entries with the not-case ones).
+- **The difference of 9.** Condon Report Table 1 (printed p. 861) gives reports received per month. In eight months
+  the case entries equal the table's figure (January 61, May 40, June 36, July 63, August 84, October 63, November 33,
+  December 37). The other four are short by the number of extra numbered evaluation lines in that month: February 38 of
+  41 (three entries with two), March 46 of 47 (the Panama entry), April 56 of 57 (Ottawa, Ohio), September 61 of 65 (San
+  Antonio, Montana and the Dakotas, Darwood, Andrews AFB). This points to the official figure counting such lines as
+  reports; no source read here says so. Two limits: the page prints 53 for October, but the row only reaches its own
+  total of 627 with 63; and the September match needs the Montana entry (three evaluations) to count twice. No missing
+  case can be named (`oq-bb-1958-listing-vs-official-count`). The same rule closes March and May 1959, but July 1959
+  has 2 case entries more than the table.
+- **Evaluations as written** (case entries): astronomical 224, insufficient data 111, aircraft 102, "Other (...)" 87,
   balloon 55, satellite 18 (13 name Sputnik III), unidentified 11, two or more evaluations 8, other wording 2
   (`Anode`, `Magnetometer`).
 - **Unidentified.** 11 entries are typed "unidentified" in the clean scan; the fact sheet gives 10. One of the 11, Panama
   Canal Zone, 9-11 March, is amended in NARA's copy: "Insufficient Data" is entered as the first evaluation, a second
   line is struck through, and some handwriting is not legible. Without it the count is 10
-  (`oq-bb-1958-unidentified-lists`). Ten of the 11 are on the Gross list of cases left unexplained: Healdsburg,
-  California (14 March), Lynchburg, Virginia (14 April), Bohol Island, Philippines (9 May), Pueblo, Colorado (14 June), Fort
+  (`oq-bb-1958-unidentified-lists`). Don
+  Berliner's list (`doc-nicap-berliner-bluebook-unknowns`) has ten 1958 entries, the other ten. Ten of the 11 are also on
+  the Gross list of cases left unexplained: Healdsburg, California (14 March), Lynchburg, Virginia (14 April), Bohol Island, Philippines (9 May), Pueblo, Colorado (14 June), Fort
   Bragg, North Carolina (20 June), Warren, Michigan (17 August), Wheelus AFB, Tripoli (1 September), Stroudsburg,
   Pennsylvania (2 October), Lock Raven Dam, Maryland (27 October) and Minot, North Dakota (3 November). The Gross list's
   eleventh 1958 line, Corsica, Pennsylvania ("Mar 26 or 27", file 6317), has a file number that falls in 1959 and is not in
   the 1958 listing.
-- **File numbers.** 605 case reports carry a Blue Book file number, from 5588 to 6219, on rolls 31-34
-  (`doc-nara-t1206-roll-31` to `-34`): 84 were read in NARA's margin and agree with a count between two numbered cases
-  on the Gross list, 3 rest on that count alone, 518 on the margin reading alone (these may be off by one entry). 33
-  January numbers (5588-5620) are legible only on an enlarged crop; the margin writes the December entry for the East
-  Coast of the U.S., 13-14 December, as 6219 between 6204 and 6205, and Lock Raven Dam as 6148 after 6137. Twelve case
-  entries have none (a mark on the film, a faded margin or a hidden digit). Not-case lists carry one number for a whole group, which is
-  not copied to the records.
-- **Days.** The clean scan gives a day for 597 of the 617 case entries; for three more (and for Alsea, Oregon, 10 March, whose first digit is lost) it is taken from NARA's copy. Date cells that hold a
-  month word, a season, or a mark that is not a number ("DR13", "?0") leave the entry dated to its month.
+- **File numbers.** The year's run is 5588 to 6219, on rolls 31-34 (`doc-nara-t1206-roll-31` to `-34`); 1957 ends with
+  a not-case group at 5587, and 6220 stands beside the first line of the January 1959 page. Of the 632 numbers, 604 are
+  on case reports, 18 more are one number each for a whole not-case list (a nineteenth, 5835, is shared with a case),
+  and 10 have no entry beside them: 5872, 5909 (struck through), 5919, 5950, 5959, 6081, 6083, 6084, 6183 and 6218.
+  Several of these fall where a neighbouring entry's number is overwritten or cut off. Fourteen case reports carry no
+  number. Most numbers rest on the margin reading alone and may be off by one entry; 33 January numbers (5588-5620) are
+  legible only on an enlarged crop; the margin writes the December entry for the East Coast of the U.S. as 6219 between
+  6204 and 6205, and Lock Raven Dam as 6148 after 6137. Not-case numbers are not copied to the records.
+- **Days.** The clean scan gives a day for 597 of the 618 case entries; for three more (and for Alsea, Oregon, 10 March, whose first digit is lost) it is taken from NARA's copy. Date cells that hold a
+  month word, a season, or a mark that is not a number ("DR13", "?0") leave the entry dated to its month. The Black Sea entry
+  keeps both its date cell and its page heading, as a conflicting value.
 - **Not added.** NARA's copy has handwritten additions to the not-case lists (and struck typed lines) that are not in the
   clean scan; they have no light record.
 - **Privacy.** Names in the observer column were not transcribed; 384 records say "a named private observer".
