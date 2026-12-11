@@ -223,7 +223,7 @@ def main():
         month = int(r["month"])
         day = firstday(r["day"])
         page_row[r["page"]] = page_row.get(r["page"], 0) + 1
-        rowno = page_row[r["page"]]
+        rowno = r.get("entry") or page_row[r["page"]]  # entry: position given by hand
         loc = (r["location"] or "").strip()
         base = f"bluebook-{year}-{month:02d}-{day:02d}-{slugify(loc)}" if day else f"bluebook-{year}-{month:02d}-{slugify(loc)}"
         rid, k = base, 2
@@ -258,7 +258,11 @@ def main():
                       "read_only":"File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.",
                       "faded": "File number read in NARA's margin beside a faded line, matched to this entry by its position; not cross-checked.",
                       "hidden_digit": "File number read in NARA's margin except the third digit, which is not legible; it is supplied from the numbers that follow.",
-                      "century": "NARA's margin writes 85.. for the November 1963 entries, repeating August's numbers. The number given here is 86.. (computed): October's entries end in the 86.. range and December's continue it."}
+                      "century": "NARA's margin writes 85.. for the November 1963 entries, repeating August's numbers. The number given here is 86.. (computed): October's entries end in the 86.. range and December's continue it.",
+                      "margin_reread": "File number read in NARA's margin on an enlarged page image by a model, in sequence with its neighbours.",
+                      "repeated": "NARA's margin writes the numbers 7275 to 7277 twice (to six entries); read on an enlarged page image by a model.",
+                      "suffix_a": "NARA's margin writes this number with the suffix a (a second entry has it with b).",
+                      "suffix_b": "NARA's margin writes this number with the suffix b (an earlier entry has it with a)."}
         file_ok = bool(re.fullmatch(r"\d{1,5}", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
@@ -351,7 +355,16 @@ def main():
                                                  "verification": "secondary_only"})
         if not report["source_ref"]["also"]:
             del report["source_ref"]["also"]
+        if r.get("handwritten"):
+            report["source_ref"]["note"] = ("Light record from an entry handwritten into NARA's copy of the Blue Book listing; it is not "
+                                            "in the Black Vault scan. The case file itself was not opened. " + BASIS_NOTE.get(basis, ""))
         details = []
+        if r.get("handwritten"):
+            details.append({"text": "The entry is handwritten on NARA's copy of the listing, with no evaluation of its own written beside it.",
+                            "origin": "extracted", "ref": src, "pages": pages, "verification": "verified_ocr"})
+        if r.get("nara_note") == "missing":
+            details.append({"text": "NARA's copy of the listing has a handwritten note beside this entry saying that the case is missing.",
+                            "origin": "extracted", "ref": NARA_INDEX, "pages": f"PDF p. {r['nara_page']}", "verification": "verified_ocr"})
         if obs:
             if nara_list:
                 obs_clean = obs_clean.replace("a named private observer", "a private observer (name blacked out on this copy)")

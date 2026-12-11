@@ -658,14 +658,24 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
 
 ## 1961
 
-- **Entries.** The listing has 720 entries under its 1961 headings (PDF pp. 35-56): 573 case entries and 147
-  "additional reported sightings (not cases)". In all, 720 light reports and 573 evaluation analyses (the not-case
-  entries carry no evaluation). Each month has two pages except April, November and December (one each) and July
-  (three: the not-case table runs onto a page of its own). NARA's copy splits some months differently (October is 1-14
-  and 16-31 there).
+- **Entries.** The listing has 720 entries under its 1961 headings (PDF pp. 35-56 of the 1959-1965 part,
+  `doc-usaf-bb-case-listing-1959-1965`): 573 case entries and 147 "additional reported sightings (not cases)". NARA's copy
+  adds one entry handwritten between two typed lines (Westboro, Massachusetts, 18 June, file 7462, no evaluation of its
+  own). In all, 721 light reports (574 case entries) and 573 evaluation analyses (the not-case entries and the
+  handwritten entry carry no evaluation). Each month has two pages except April, November and December (one each) and
+  July (three: the not-case table runs onto a page of its own). NARA's copy splits some months differently (October is
+  1-14 and 16-31 there).
 - **Coverage.** The Air Force's yearly count for 1961 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 591 reports and 13
-  unidentified. The 573 case entries are about 97% of 591 (720 entries with the not-case ones, about 122%). The gap of
-  18 is open (`oq-bb-1961-listing-vs-official-count`).
+  unidentified. The 574 case entries are about 97% of 591 (721 entries with the not-case ones, about 122%). The 17 fewer
+  are not identified (`oq-bb-1961-listing-vs-official-count`).
+- **By month.** The Condon Report's Table 1 (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2) counts reports
+  *received* each month; our columns count sightings, so the two are not the same measure.
+
+| 1961 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries | 47 | 58 | 46 | 31 | 57 | 45 | 69 | 62 | 59 | 40 | 40 | 20 | 574 |
+| Reports received (Condon Table 1) | 47 | 61 | 49 | 31 | 60 | 45 | 71 | 63 | 62 | 41 | 40 | 21 | 591 |
+| Difference | 0 | -3 | -3 | 0 | -3 | 0 | -2 | -1 | -3 | -1 | 0 | -1 | -17 |
 - **Evaluations as written** (case entries): astronomical 196, insufficient data 115, aircraft 70, satellite 70, "Other
   (...)" 64, balloon 34, two numbered evaluations 11 (none containing "unidentified"), unidentified 11, two numbered
   evaluations one of which is "unidentified" 2.
@@ -675,15 +685,15 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
   (20 July, an airline observer with ground radar), Kansas City, Kansas (12 August), Oldtown, Florida (21 November),
   Sioux City, Iowa (23 November) and Washington, D.C. (13 December). Two carry it as a second evaluation: Kemah, Texas
   ("Spring": spider web, then unidentified) and N of Tonopah, Nevada (24 September: Jupiter, then unidentified). The Gross
-  list has 12 for the year; all 12 are matched to the listing, Tonopah is the one it lacks.
-- **File numbers.** 505 case reports carry a Blue Book file number, from 7189 to 7768 (rolls 41-44 of the microfilm,
-  `doc-nara-t1206-roll-41` to `-44`): 30 were read in NARA's margin and agree with a count between two numbered cases on
-  the Gross list, one rests on a count, and 474 on the margin reading alone (they may be off by one entry). The margin on
-  the 16-28 February page is too dark to read, so those 34 entries have no number here, nor do a few single entries
-  elsewhere (31 July Fundamori, two entries on 4 August, one on 8 August). The margin also writes 7719 in November
-  beside no entry. The July and August numbers after 7511 were taken from the margin, not from a count, because a
-  not-case bracket uses a number between two case blocks. Not-case lists carry one number for a whole group, which is
-  not copied to the records.
+  list has 12 for the year; all 12 are matched to the listing, Tonopah is the one it lacks. A NICAP web copy of Don
+  Berliner's list of unexplained cases, consulted for 1961, has the same 12 and notes the Kemah case file as missing.
+- **File numbers.** 564 case reports carry a Blue Book file number (rolls 41-44 of the microfilm,
+  `doc-nara-t1206-roll-41` to `-44`). NARA's margin runs from 7189 to 7769 and every number is accounted for: 559 numbers
+  go to case entries (7237 also to a bracket of not-case entries), 20 only to not-case brackets, and 7569 and 7719 are
+  noted as unused. The margin writes 7275 to 7277 twice and gives 7498 and 7499 suffixes a and b. Ten case entries have
+  no number (31 July Fundamori and nine marked as missing); a tenth marked entry, Las Vegas, 6 August, has number 7565.
+  The twelve numbers on the Gross list agree with the margin. A second reading on enlarged page images supplied 58
+  numbers that the first reading could not make out, among them the whole 16-28 February page.
 - **Days.** The clean scan gives a legible day for most entries. Where a date cell is smudged ("2?", "1?") the day is
   taken from NARA's copy and the record says so (eight entries), and 36 reports have no day printed and are dated to
   their month. The days of a sample of five pages (April, July, August, plus the two read earlier) were compared with
