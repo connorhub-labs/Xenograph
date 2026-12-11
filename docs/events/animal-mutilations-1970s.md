@@ -9,15 +9,15 @@ A wave of reports of dead livestock with parts missing, what officials did about
 <!-- xenograph:counts evt-animal-mutilations-1970s -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 19 | 12 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
+| Reports | 6 | 0 Project Blue Book, 6 from other documents |
+| Documents | 23 | 16 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

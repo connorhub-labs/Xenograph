@@ -10,14 +10,14 @@ The captain, first officer, navigator and others on a BOAC Stratocruiser flying 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 7 | 7 verified |
+| Documents | 10 | 10 verified |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 6 |  |
-| Timeline entries | 15 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

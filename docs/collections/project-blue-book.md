@@ -17,12 +17,12 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 91 | 84 located, 5 verified_ocr, 1 verified, 1 secondary_only |
+| Documents | 92 | 84 located, 5 verified_ocr, 2 verified, 1 secondary_only |
 | Events | 38 | 22 stubs, 16 compiled |
-| Analyses | 12090 | 1 different authors |
-| Reports | 14868 |  |
+| Analyses | 12121 | 1 different authors |
+| Reports | 14915 |  |
 | Conflicts | 0 |  |
-| Open questions | 16 |  |
+| Open questions | 32 |  |
 | Timeline entries | 0 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -37,7 +37,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-usaf-bb-case-listing-1959-1965` | The same typed listing for 1959 to 1965 | Page images, transcribed by a model, spot-checked on the images |
 | `doc-usaf-bb-case-listing-1966-1969` | The same listing for 1966 to 1969 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-t1206-roll-07`, `-08` | The microfilm rolls holding the 1950 case files (files 619-858) | Pointers only |
-| `doc-berliner-bluebook-unknowns-nicap` | A UFO researcher's catalogue of unidentified cases | 1952 date and place headings only; cross-check |
+| `doc-nicap-berliner-bluebook-unknowns-list` | A UFO researcher's catalogue of unidentified cases | 1952 date and place headings only; cross-check |
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
 | `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
@@ -75,7 +75,7 @@ unknowns) and the skeptic literature are not yet linked case by case; they come 
 - **Evaluations as written** (104 typed entries): "Other (...)" 25, astronomical 22, insufficient data 20, balloon 13,
   unidentified 9, aircraft 6, birds 2, "Info Only" 1, none 6. The three handwritten entries carry no evaluation (one reads
   "None"). The 9 unidentified are fewer than the 12 of the fact sheet; all 9 are on the Gross list, which has 9 for 1947.
-  Don Berliner's compilation (`doc-berliner-bluebook-unknowns`) has ten for 1947, including 9 July (Meridian, Idaho) and
+  Don Berliner's compilation (`doc-nicap-berliner-bluebook-unknowns-list`) has ten for 1947, including 9 July (Meridian, Idaho) and
   10 July (Harmon Field, Newfoundland), which the listing evaluates "Balloon" and "Astro (Meteor)", and not the 24 June
   Portland entry (`oq-bb-1947-unidentified-lists`).
 - **File numbers.** 95 light reports carry a Blue Book file number and a roll pointer (rolls 1 and 2). 35 were read in
@@ -318,7 +318,7 @@ two numbered evaluations, balloon and anomalous propagation); Niagara Falls, 31 
 | Received | 15 | 17 | 23 | 82 | 79 | 148 | 536 | 326 | 124 | 61 | 50 | 42 |
 
 - **Evaluations as written.** 214 entries are "unidentified" (one is a second line for file 1661), 89 fewer than 303.
-  The Gross list and the Berliner catalogue (`doc-berliner-bluebook-unknowns-nicap`) each give 208 for 1952.
+  The Gross list and the Berliner catalogue (`doc-nicap-berliner-bluebook-unknowns-list`) each give 208 for 1952.
 - **Privacy.** The observer column names private people in hundreds of entries. Those names were never transcribed: the
   records say "a named private observer".
 
@@ -658,7 +658,7 @@ have not been reviewed case by case.
   Canal Zone, 9-11 March, is amended in NARA's copy: "Insufficient Data" is entered as the first evaluation, a second
   line is struck through, and some handwriting is not legible. Without it the count is 10
   (`oq-bb-1958-unidentified-lists`). Don
-  Berliner's list (`doc-nicap-berliner-bluebook-unknowns`) has ten 1958 entries, the other ten. Ten of the 11 are also on
+  Berliner's list (`doc-nicap-berliner-bluebook-unknowns-list`) has ten 1958 entries, the other ten. Ten of the 11 are also on
   the Gross list of cases left unexplained: Healdsburg, California (14 March), Lynchburg, Virginia (14 April), Bohol Island, Philippines (9 May), Pueblo, Colorado (14 June), Fort
   Bragg, North Carolina (20 June), Warren, Michigan (17 August), Wheelus AFB, Tripoli (1 September), Stroudsburg,
   Pennsylvania (2 October), Lock Raven Dam, Maryland (27 October) and Minot, North Dakota (3 November). The Gross list's
@@ -885,7 +885,7 @@ RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries f
   also "Satellite"), Metuchen, New Jersey (19 July), Ocean Springs, Mississippi (30 July), Bermuda (18 August; Gross
   gives the 19th), off Biloxi, Mississippi (21 September), Farmington, Utah (23 October) and Tampa, Florida (17 November).
   The sixteenth is the March line for Westfield with no file number; without it the count is the fact sheet's 15. Berliner's
-  list (`doc-berliner-1974-bluebook-unknowns-list`) puts Westfield under 26 March with the note "May 26?", gives Bayhead,
+  list (`doc-nicap-berliner-bluebook-unknowns-list`) puts Westfield under 26 March with the note "May 26?", gives Bayhead,
   New Jersey for 19 July where the listing has Metuchen, and has no Palmer entry.
 - **File numbers.** 464 case reports carry a Blue Book file number, from 7770 to 8251, on rolls 44-47
   (`doc-nara-t1206-roll-44` to `-47`): 39 were read in NARA's margin and agree with a count between two numbered cases

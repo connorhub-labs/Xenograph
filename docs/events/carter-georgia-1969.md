@@ -15,14 +15,14 @@ On an evening in 1969, while waiting outside for a Lions Club meeting in Leary, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 35 | 14 verified, 7 located, 5 secondary_only, 5 verified_ocr, 4 known_unlocated |
+| Documents | 38 | 18 verified, 7 located, 5 secondary_only, 4 known_unlocated, 4 verified_ocr |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 12 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 9 | 8 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 27 |  |
+| Timeline entries | 28 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

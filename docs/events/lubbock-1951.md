@@ -8,14 +8,14 @@ Reports say what was reported. The Project Grudge status reports, the photo labo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 39 | 17 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
+| Documents | 43 | 21 verified, 12 verified_ocr, 8 known_unlocated, 2 located |
 | People | 30 | 22 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 23 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 25 | 25 open |
 | Open questions | 12 |  |
-| Timeline entries | 46 |  |
+| Timeline entries | 47 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

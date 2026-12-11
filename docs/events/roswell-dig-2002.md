@@ -10,7 +10,7 @@ In September 2002 a University of New Mexico team, funded by the SCI FI Channel,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 25 | 13 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
+| Documents | 26 | 14 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 7 different authors |
 | Links | 0 |  |

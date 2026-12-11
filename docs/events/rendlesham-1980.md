@@ -15,14 +15,14 @@ Britain's best-known UFO case: over two nights after Christmas 1980, US Air Forc
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 93 | 65 verified, 23 verified_ocr, 4 secondary_only, 1 located |
+| Documents | 95 | 67 verified, 23 verified_ocr, 4 secondary_only, 1 located |
 | People | 30 | 29 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 16 | 14 open, 2 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 69 |  |
+| Timeline entries | 71 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

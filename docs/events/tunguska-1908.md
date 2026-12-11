@@ -10,7 +10,7 @@ On the morning of 30 June 1908 people across central Siberia reported a fiery bo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 21 | 13 verified, 6 secondary_only, 2 known_unlocated |
+| Documents | 24 | 16 verified, 6 secondary_only, 2 known_unlocated |
 | People | 15 | 13 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 10 | 10 different authors |
 | Links | 0 |  |

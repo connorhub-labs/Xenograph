@@ -8,14 +8,14 @@ published from 1992 that tied it to an unidentified object. Full account:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 15 | 6 verified_ocr, 5 verified, 2 known_unlocated, 1 located, 1 secondary_only |
+| Documents | 18 | 8 verified, 6 verified_ocr, 2 known_unlocated, 1 located, 1 secondary_only |
 | People | 6 | 5 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 17 |  |
+| Timeline entries | 19 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
