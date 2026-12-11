@@ -843,7 +843,7 @@ class Site(BR.BrowsePages):
             r = self.by_id[d][1]
             meta = SEP.join(x for x in (human_date(r.get("date")), r.get("publication") or r.get("holder") or "",
                                         AVAIL_LABEL.get(self.doc_status(d), "")) if x)
-            items.append(f'<li class="card kd-card"><p class="kd-t"><a href="{self.rec_url(d)}">{E(clip(r.get("title") or "Document", 140))}</a></p>'
+            items.append(f'<li class="card kd-card"><p class="kd-t"><a href="{self.rec_url(d)}"><cite>{E(clip(r.get("title") or "Document", 140))}</cite></a></p>'
                          f'<p class="small muted">{E(meta)}</p>'
                          f'<p class="kd-btn"><a class="btn btn-ghost btn-sm" href="{E(u)}" rel="nofollow noopener">{E(lbl)}</a></p></li>')
         if not items:
