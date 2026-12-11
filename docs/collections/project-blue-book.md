@@ -1151,12 +1151,25 @@ AFB, California (6 October, typed "Vandenburg").
 ## 1968
 
 - **Entries.** The listing has 502 entries under its 1968 headings (PDF pp. 86-106 of the 1966-1969 listing,
-  `doc-usaf-bb-case-listing-1966-1969`): 373 case entries and 129 "additional reported sightings (not cases)". In all,
-  502 light reports and 373 evaluation analyses.
+  `doc-usaf-bb-case-listing-1966-1969`): 373 case entries and 129 "additional reported sightings (not cases)". NARA's copy
+  (`doc-nara-1976-t1206-roll-1-index`) adds twelve lines written by hand: nine in the case tables and three not-case ones.
+  In all, 514 light reports (382 case, 132 not-case) and 375 evaluation analyses.
 - **Coverage.** The Air Force's yearly count for 1968 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 375 reports and 3
-  unidentified. The 373 case entries are about 99.5% of 375.
-- **Evaluations as written** (case entries): insufficient data 128, "Other (...)" 80, aircraft 46, balloon 39,
-  astronomical 39, satellite 25, two or more evaluations 12, unidentified 3, "CONFUSING DATA" 1.
+  unidentified. The 373 typed case entries plus the two handwritten ones that carry an evaluation make 375. With the
+  seven handwritten lines that carry none, there are 382. That the count left those seven out is an inference from the
+  arithmetic, not something a document read here says (`oq-bb-1968-listing-vs-official-count`).
+- **Handwritten case lines.** With an evaluation: Wyoming (June, file 12352) and Minot AFB, North Dakota (24 October,
+  file 12548, roll 82; the handwritten evaluation is only partly legible). Without one: Albuquerque, New Mexico, or New
+  Mexico (files 12251, 12335, 12350A, 12463, 12498A, 12514A) and a line whose place is not legible (12297A). The Minot
+  record is a light record only; the case has no event record yet.
+- **File numbers.** The year runs from 12191 to 12593 (1967 ends at 12190 and 1969 starts at 12594). Of those 403
+  numbers, 378 belong to case entries (one entry carries two), 20 to not-case groups, and 5 have no entry seen: 12272,
+  12273, 12547, 12591 and 12592. The five lettered numbers (12253A, 12297A, 12350A, 12498A, 12514A) are extra. The
+  November, December and 12298 and 12573 assignments are by position, since those margins are largely unreadable. 320
+  case reports carry a file number and roll pointer, on rolls 77-82; all rest on a reading of NARA's margin alone and may
+  be off by one entry. The numbers for the 7-31 March page were read from a badly faded frame.
+- **Evaluations as written** (case entries): insufficient data 129, "Other (...)" 80, aircraft 46, balloon 39,
+  astronomical 39, satellite 25, two or more evaluations 13, unidentified 3, "CONFUSING DATA" 1.
 - **Unidentified.** Three, the same number as the fact sheet, all three on the Gross list of cases left unexplained:
   Groveton, Missouri (9 February); Ocala, Florida (15 September); and Newton, Georgia (23 November).
 - **File numbers.** 310 case entries carry a Blue Book file number and roll pointer, from 12191 to 12546, on rolls

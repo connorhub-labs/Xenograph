@@ -165,7 +165,7 @@ def kind_for(ev):
 
 def roll_for(file_no, rolls):
     try:
-        n = int(file_no)
+        n = int(str(file_no).rstrip("A"))
     except (TypeError, ValueError):
         return None
     hits = [r for r in rolls if int(r["file_first"]) <= n <= int(r["file_last"])]
@@ -255,6 +255,10 @@ def main():
         if nara_hand:
             pages = f"PDF p. {r['nara_page']}, {heading} list, handwritten line at the foot of the case list"
         file_no = (r.get("file_no_final") or "").strip()
+        hand = bool(r.get("handwritten"))  # a line written by hand on NARA's copy, not in the typed listing
+        if hand:
+            pages = f"PDF p. {r['nara_page']}, {heading} list, handwritten line" + (f" numbered {file_no}" if file_no else "") + (
+                " (additional reported sightings, not cases)" if r["section"] == "not_case" else "")
         basis = r.get("file_no_basis") or ""
         BASIS_NOTE = {"partly_read": "File number only partly legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible digits agree with.",
 "counted_and_read": "File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.",
@@ -269,7 +273,7 @@ def main():
                       "suffix_a": "NARA's margin writes this number with the suffix a (a second entry has it with b).",
                       "suffix_b": "NARA's margin writes this number with the suffix b (an earlier entry has it with a).",
                       "reread": "File number read again in NARA's margin at higher resolution; it follows the run of numbers on the page."}
-        file_ok = bool(re.fullmatch(r"\d{1,5}", file_no))
+        file_ok = bool(re.fullmatch(r"\d{1,5}A?", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
         if named:
@@ -344,6 +348,10 @@ def main():
             "record_meta": {"created": TODAY, "created_by": "xenograph (claude), bb-pilot", "extractor": extractor,
                             "derived_from": "tools/bluebook/generate.py from a transcription of the case listing (index only)"},
         }
+        if hand:
+            report["source_ref"]["note"] = ("Light record from a line written by hand on NARA's copy of Blue Book's case "
+                                            "listing; the typed listing consulted does not have it. The case file itself "
+                                            "was not opened. " + BASIS_NOTE.get(basis, ""))
         if r.get("nara_page") and not nara_only and not nara_list and not nara_added:
             item = f"file {file_no}" if file_ok else "file number not read"
             report["source_ref"]["also"].append({"ref": NARA_INDEX, "pages": f"PDF p. {r['nara_page']}", "item": item,
