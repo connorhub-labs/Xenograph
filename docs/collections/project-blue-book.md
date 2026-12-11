@@ -670,7 +670,18 @@ Sputnik III entries from July to October.
   Springs and Plymouth, North Carolina, 10 January; Loring AFB, 22-23 October) and are one record each; NARA's copy
   gives two further lines under Loring, Maine, no file number of their own ("SEE LORING").
 - **Coverage.** The Air Force's yearly count for 1959 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 390 reports and 12
-  unidentified. The listing has 390 case entries, the same number (100%); 449 with the not-case ones.
+  unidentified. The listing has 390 case lines, the same number; 449 with the not-case ones. The Condon Report's Table 1
+  (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2), which counts reports *received* each month, also sums to 390.
+- **By month** (case lines / Table 1): January 34/34, February 33/33, March 33/34, April 26/26, May 28/29, June 34/34,
+  July 42/40, August 37/37, September 40/40, October 47/47, November 26/26, December 10/10. The March, May and July
+  differences are not explained.
+- **File numbers, 6220 to 6617.** 1958 ends at 6219 and January 1960 opens with 6618. The 398 numbers are 387 on
+  numbered case lines, 10 on not-case groups (6254, 6320, 6347, 6376, 6410, 6455, 6532, 6557, 6606, 6617) and one unused
+  (6434, marked "no 6434" on NARA's copy). Three case lines have no number of their own (the second Antigo and Madison,
+  Wisconsin line, marked "one case" by hand, and two lines under Loring, Maine), so the match of 390 with 390 holds line
+  for line; counted by number it is 387, or 390 with the letter parts of Coburn (6287a&b) and Duluth (6321a,b,c). The
+  Air Force's counting unit is not stated (`oq-bb-1959-listing-vs-official-count`). No handwritten entry absent from the
+  typed listing was seen on NARA's pages 209-221.
 - **Evaluations as written** (case entries): astronomical 141, "Other (...)" 72, insufficient data 67, aircraft 63,
   balloon 32, unidentified 12, two or more evaluations 2, other wording 1.
 - **Unidentified.** 12 entries are typed "unidentified", the same number as the fact sheet: Corsica, Pennsylvania (26 or 27
@@ -678,11 +689,11 @@ Sputnik III entries from July to October.
   evaluation is blacked out in NARA's copy), Goose AFB, Labrador (10 August), Gills Rock, Wisconsin and Bunker Hill AFB,
   Indiana (both 13 September), Telephone Ridge, Oregon (October, no day printed), the Philippines (4 October), Lincoln,
   Nebraska (6 October), Plainville, Kansas (19 October) and south of Crystal Springs, Mississippi (18 November). All 12
-  are on the Gross list of cases left unexplained (file numbers 6317 to 6600); the Gross list's Corsica line, which the
+  are on the Gross and Berliner lists of cases left unexplained (file numbers 6317 to 6600); the Gross list's Corsica line, which the
   1958 section notes, belongs here.
-- **File numbers.** 369 case and not-case reports carry a Blue Book file number, from 6221 to 6617, on rolls 35-37
+- **File numbers.** 370 case and not-case reports carry a Blue Book file number, from 6221 to 6617, on rolls 35-37
   (`doc-nara-t1206-roll-35` to `-37`): 61 were read in NARA's margin and agree with a count between two numbered cases on
-  the Gross list, 1 rests on that count alone, 307 on the margin reading alone (these may be off by one entry). Twenty-one
+  the Gross list, 3 rest on a count alone, 306 on the margin reading alone (these may be off by one entry). Twenty
   entries have none: in February the numbers overwrite the typed dates and several last digits are blotted, and the
   Coburn, Virginia entry is written "6287a&b" ("separate folder"), which is not copied as a number. Not-case lists carry
   one number for a whole group, which is not copied to the records.
