@@ -103,24 +103,30 @@ Roswell in the listing.
 
 - **Entries.** The listing has 172 entries under its 1948 headings (PDF pp. 5-9, in five date blocks), all typed as
   cases; there is no "not cases" list. They include information-only lines, news-clipping lines, rows with no place
-  printed and a seven-line "Kirtland AFB, New Mexico fireball folder (December 1948)" block. In all, 172 light reports
-  and 155 evaluation analyses (17 entries have no evaluation printed). From July the listing also prints an incident
-  number; it is kept in the transcription but is not the file number. NARA's copy has one handwritten addition at the
-  foot of the July-August page (Columbus, S.C., file 202, month not stated) that is not in the clean scan; it has no
-  light record yet.
+  printed and a seven-line "Kirtland AFB, New Mexico fireball folder (December 1948)" block. From July the listing also
+  prints an incident number; it is kept in the transcription but is not the file number. NARA's copy has one handwritten
+  addition at the foot of the July-August page (Columbus, South Carolina, file 202, day 5, month not stated) that is not
+  in the clean scan; it has its own light record, without an evaluation because that cell is not legible. In all, 173
+  light reports and 155 evaluation analyses.
 - **Coverage.** The Air Force's yearly count for 1948 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 156 reports and 7
-  unidentified. The listing's 172 entries are 110% of 156, so for this year the listing holds more entries than the
-  count; the difference is open (`oq-bb-1948-listing-vs-official-count`).
+  unidentified. The 173 entries are 111% of 156, so this year the listing holds more entries than the count. Which
+  entries the count left out is not known (`oq-bb-1948-listing-vs-official-count`). The Condon Report's monthly table
+  starts in 1950, so there is no official 1948 month-by-month figure to compare. Entries by listing heading: January 15,
+  February 6, March 8, April 11, May 10, June 8, July 28, August 10, September 7, October 25, November 19, December 25,
+  and the handwritten Columbus line (month not stated).
 - **Evaluations as written** (172 entries): astronomical 58, "Other (...)" 29, balloon 21, "A/C" (aircraft) 20,
   insufficient data 19, none printed 17, unidentified 7, two numbered evaluations 1.
-- **Unidentified.** The listing's 7 unidentified entries equal the fact sheet's 7, and all 7 are on the Gross list of
-  cases left unexplained: Holloman AFB (5 April), Indianapolis (29 and 31 July), Marion, Virginia (July-August),
-  San Pablo (23 September), Kyushu, Japan (15 October) and Fairfield-Suisun AFB (3 December).
-- **File numbers.** 164 light reports carry a file number (109 to 271, on T1206 rolls 2 and 3; 8 rows have none
-  written). 21 were read in NARA's margin and agree with a count between two Gross numbers, 25 rest on that count
-  alone, 118 rest on the margin reading alone and may be off by one entry. The September-October page of NARA's copy is
-  smudged at the margin, so its hundreds digit is inferred; the seven Kirtland fireball entries share file 271. Each
-  record says which.
+- **Unidentified.** The listing's 7 unidentified entries equal the fact sheet's 7, and all 7 are on both the Gross list
+  and the Berliner list of cases left unexplained: Holloman AFB (5 April), Indianapolis (29 and 31 July), Marion,
+  Virginia (July-August), San Pablo (23 September), Kyushu, Japan (15 October) and Fairfield-Suisun AFB (3 December).
+- **File numbers.** Every number from 109 to 271 appears on NARA's copy (1947 ends at 107, 1949 starts at 272). 169
+  light reports carry one (T1206 rolls 2 and 3), the seven Kirtland fireball entries sharing 271. Godman (136) and
+  Fargo, 1 October (234) are numbered out of date order; both are marked as folders. Four entries have no number:
+  Antarctic, Longmont, San Acacia Dam and a December line with no date or place. Number 108 is written on no line seen;
+  it may belong to the Antarctic entry, which comes first in 1948 and is marked not in folder (inference). The
+  September-October page is smudged at the margin, so its hundreds digit is inferred. The November and December numbers
+  were re-checked on the page image, which moved 21 records up by one and removed the number from the blank December
+  line. Each record says how its number was read.
 - **Days.** Days were compared between the clean scan and NARA's copy on every page; six differ (Rouen and Smyrna print
   no day in the scan, Belmont's printed day is unclear, and Antarctic, Warren and a "1 Nov" line show only a year or
   month word) and the scan's printed value is kept. One day the transcription got wrong (Fargo, 24 October) was corrected from the images.

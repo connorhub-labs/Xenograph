@@ -272,7 +272,9 @@ def main():
                       "repeated": "NARA's margin writes the numbers 7275 to 7277 twice (to six entries); read on an enlarged page image by a model.",
                       "suffix_a": "NARA's margin writes this number with the suffix a (a second entry has it with b).",
                       "suffix_b": "NARA's margin writes this number with the suffix b (an earlier entry has it with a).",
-                      "reread": "File number read again in NARA's margin at higher resolution; it follows the run of numbers on the page."}
+                      "reread": "File number read again in NARA's margin at higher resolution; it follows the run of numbers on the page.",
+                      "image_checked": "File number read in NARA's margin and re-checked on the page image in sequence with its neighbors.",
+                      "shadow": "File number read in NARA's margin with the first digit hidden by the binder shadow; 234 is otherwise unused in the 1948 run, and the separately foldered Godman entry (136) is numbered out of sequence in the same way."}
         file_ok = bool(re.fullmatch(r"\d{1,5}A?", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
