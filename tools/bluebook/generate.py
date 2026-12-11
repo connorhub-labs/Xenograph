@@ -24,6 +24,7 @@ import yaml
 LISTING = "doc-usaf-bb-case-listing-1947-1958"
 NARA_INDEX = "doc-nara-1976-t1206-roll-1-index"
 COLLECTION = "col-project-blue-book"
+STATS = "doc-usaf-bb-sightings-statistics-1947-1969"
 TODAY = datetime.date.today().isoformat()
 MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
                "November", "December"]
@@ -239,11 +240,15 @@ def main():
         nara_hand = r.get("reading") == "nara_handwritten"  # added by hand on NARA's copy, not typed in the clean scan
         # (merged.tsv rows with reading nara_handwritten also need nara_page and file_no_final)
         nara_list = r.get("reading") == "nara_listing" or nara_hand
-        src = NARA_INDEX if nara_only or nara_list else LISTING
+        # an entry written by hand on NARA's copy, absent from the typed listing
+        nara_added = r.get("reading") == "nara_added"
+        src = NARA_INDEX if nara_only or nara_list or nara_added else LISTING
         flags = [x.strip() for x in (r.get("remark") or "").split(";")]
         bad_day, bad_loc, bad_ev = (f"illegible: {k}" in flags for k in ("day", "location", "evaluation"))
         no_day_words = "day not legible" if bad_day else "no day printed"
-        if nara_only:
+        if nara_added:
+            pages = f"PDF p. {r['nara_page']}, {heading} list (additional reported sightings, not cases), handwritten line"
+        elif nara_only:
             pages = f"PDF p. {r['nara_page']}, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file {r['file_no']}"
         else:
             pages = f"PDF p. {r['nara_page'] if nara_list else r['page']}, {heading} list" + (" (additional reported sightings, not cases)" if r["section"] == "not_case" else "") + (", line handwritten onto the page" if r.get("handwritten") else f", entry {rowno}")
@@ -262,7 +267,8 @@ def main():
                       "margin_reread": "File number read in NARA's margin on an enlarged page image by a model, in sequence with its neighbours.",
                       "repeated": "NARA's margin writes the numbers 7275 to 7277 twice (to six entries); read on an enlarged page image by a model.",
                       "suffix_a": "NARA's margin writes this number with the suffix a (a second entry has it with b).",
-                      "suffix_b": "NARA's margin writes this number with the suffix b (an earlier entry has it with a)."}
+                      "suffix_b": "NARA's margin writes this number with the suffix b (an earlier entry has it with a).",
+                      "reread": "File number read again in NARA's margin at higher resolution; it follows the run of numbers on the page."}
         file_ok = bool(re.fullmatch(r"\d{1,5}", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
@@ -326,7 +332,9 @@ def main():
                             "Light record from a line added by hand to NARA's copy of Blue Book's case listing (index only); the Black Vault scan of the typed listing does not have it. The case file itself was not opened. "
                             + BASIS_NOTE.get(basis, "") if nara_hand else
                             "Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in the Black Vault scan). The case file itself was not opened."
-                            if nara_only else "Light record from Blue Book's own case listing (index only). The case file itself was not opened.")},
+                            if nara_only else
+                            "Light record from a line written by hand on NARA's copy of Blue Book's case listing; it is not typed in the Black Vault scan."
+                            if nara_added else "Light record from Blue Book's own case listing (index only). The case file itself was not opened.")},
             "category": "not_stated",
             "observed": {"start": start},
             "location": location,
@@ -336,7 +344,7 @@ def main():
             "record_meta": {"created": TODAY, "created_by": "xenograph (claude), bb-pilot", "extractor": extractor,
                             "derived_from": "tools/bluebook/generate.py from a transcription of the case listing (index only)"},
         }
-        if r.get("nara_page") and not nara_only and not nara_list:
+        if r.get("nara_page") and not nara_only and not nara_list and not nara_added:
             item = f"file {file_no}" if file_ok else "file number not read"
             report["source_ref"]["also"].append({"ref": NARA_INDEX, "pages": f"PDF p. {r['nara_page']}", "item": item,
                                                  "note": "NARA's copy of the same listing, with the Blue Book file number written in the margin. " + BASIS_NOTE.get(basis, ""),
@@ -459,6 +467,12 @@ def main():
                                   "bearing": "supports" if re.search(r"UNI\w*DENTIFIED", ev.upper()) else "complicates",
                                   "verification": "secondary_only"})
             ana["evidence_docs"].append("doc-patrickgross-2015-bluebook-unknowns-list")
+        if r.get("af_unid_list"):
+            ana["points"].append({"claim": "The Air Force's separate typed list of the year's unidentified cases includes this case.",
+                                  "evidence": [{"ref": STATS, "pages": f"PDF p. {r['af_unid_list']}", "verification": "verified_ocr"}],
+                                  "bearing": "supports" if re.search(r"UNI\w*DENTIFIED", ev.upper()) else "complicates",
+                                  "verification": "verified_ocr"})
+            ana["evidence_docs"].append(STATS)
         with open(os.path.join(ana_dir, aid + ".yaml"), "w", encoding="utf-8", newline="\n") as f:
             yaml.safe_dump(ana, f, sort_keys=False, allow_unicode=True, width=120)
         ana_ids.append(aid)

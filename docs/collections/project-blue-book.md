@@ -645,40 +645,58 @@ September evaluated "Other (FILM FLAW)".
 
 ## 1960
 
-- **Entries.** The listing has 680 entries under its 1960 headings (PDF pp. 15-34 of the 1959-1965 part,
-  `doc-usaf-bb-case-listing-1959-1965`): 552 case entries and 128 "additional reported sightings (not cases)". In all,
-  680 light reports and 552 evaluation analyses (the not-case entries carry no evaluation).
+- **Entries.** 681 light reports and 552 evaluation analyses: 552 case entries and 129 "additional reported sightings
+  (not cases)", which carry no evaluation. 680 are typed under the listing's 1960 headings (PDF pp. 15-34 of the
+  1959-1965 part, `doc-usaf-bb-case-listing-1959-1965`); one, Emmett, Idaho (June-July), is written by hand on NARA's
+  copy only.
 - **Coverage.** The Air Force's yearly count for 1960 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 557 reports and 14
-  unidentified. The 552 case entries are about 99% of 557 (680 entries with the not-case ones, about 122%).
+  unidentified. The 552 case entries are 99% of 557. The Condon Report's table of reports received by month
+  (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2, Table 1) also totals 557:
+
+| 1960 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries | 23 | 23 | 25 | 39 | 40 | 45 | 59 | 60 | 105 | 52 | 31 | 50 | 552 |
+| Condon Table 1 | 23 | 23 | 25 | 39 | 40 | 44 | 59 | 60 | 106 | 54 | 33 | 51 | 557 |
+| Difference | 0 | 0 | 0 | 0 | 0 | +1 | 0 | 0 | -1 | -2 | -2 | -1 | -5 |
+
+  Seven months agree exactly. The shortfall of September-December is not explained: no further line is typed or
+  written on NARA's copy of these pages, and no 1960 entry was found under the December 1959 or January 1961 headings
+  of that copy (their case entries, 10 and 47, equal the Condon table's figures). Eight entries carry two evaluations
+  and may have been counted differently; that does not fit June, and nothing read says so
+  (`oq-bb-1960-listing-vs-official-count`).
 - **Evaluations as written** (case entries): astronomical 229, insufficient data 105, "Other (...)" 83, aircraft 61,
-  satellite 31 (ten name Echo I), balloon 22, unidentified 13, two evaluations 8.
-- **Unidentified.** 13 entries are typed "unidentified"; the fact sheet gives 14 (`oq-bb-1960-unidentified-lists`). All 13
-  are on the Gross list of cases left unexplained: Rome, New York (27 February), Dubuque, Iowa (4 March), Indianapolis,
-  Indiana (23 March), La Camp, Louisiana (12 April), Richards-Gebaur AB, Missouri (17 April), Shelby, Montana (25 April),
-  St Louis, Missouri (19-21 July), Wichita, Kansas (23 August), Crete, Illinois (29 August), Ridgecrest, California (10
-  September), Mount Kisco, New York (5 October), Chula Vista, California (27 November) and a place south of Kyushu, Japan
-  (29 November). The Gross list gives file 6691 for Indianapolis; NARA's margin gives 6681, which follows 6680 (Hawaiian
-  Islands, 22 March), the first case the roll table puts on roll 38.
-- **File numbers.** 539 case reports carry a Blue Book file number, from 6618 to 7188, on rolls 37-41
-  (`doc-nara-t1206-roll-37` to `-41`): 43 were read in NARA's margin and agree with a count between two numbered cases on
-  the Gross list, 15 rest on that count alone, and 481 on the margin reading alone (these may be off by one entry).
-  Thirteen case entries have none (a faint or crowded margin, or no number written). Two numbers are out of sequence in
-  the margin: 6909 (Red Bluff Area, with a handwritten "separate folder" note) and 6977 (Hartford, beside a circled
-  asterisk). Not-case lists carry one number for a whole group, which is not copied to the records.
-- **Days.** The clean scan gives a day for most entries; 21 entries have only a month word (or a season) in the date cell
-  and are dated to the month. Where the two readings of a day differed they were checked on the page images
-  (pp. 15, 16, 30, 32, 33): the clean-scan reading was right in all but two cases (one not-case day, and 21 January,
-  which is read from NARA's copy).
-- **Not added.** NARA's copy has one handwritten line under June (Emmett, Idaho, numbered 6818) that is not typed in the
-  clean scan; it has no light record.
-- **Privacy.** Names in the observer column were not transcribed; 388 records say "a named private observer".
+  satellite 31 (ten name Echo I), balloon 22, unidentified 13, two evaluations 8. The Air Force's table by category
+  (`doc-usaf-bb-sightings-statistics-1947-1969`, PDF p. 65) gives astronomical 235, aircraft 66, balloon 22,
+  insufficient data 105, other 94, satellite 21, unidentified 14; its categories are not the listing's wording.
+- **Unidentified.** The Air Force's separate 1960 list (statistics PDF p. 35) has 14 cases, all with a record here:
+  Rome, New York (27 February), Dubuque, Iowa (4 March), Indianapolis, Indiana (23 March), Dalton, Massachusetts (25
+  March), La Camp, Louisiana (12 April), Richards-Gebaur AB, Missouri (17 April), Shelby, Montana (25 April), St Louis,
+  Missouri (19-21 July), Wichita, Kansas (23 August), Crete, Illinois (29 August), Ridgecrest, California (10
+  September), Mount Kisco, New York (5 October), Chula Vista, California (27 November) and a place south of Kyushu,
+  Japan (29 November). The case listing types 13 of them "unidentified" (the same 13 as on the Gross list); it types
+  Dalton, file 6684, "Other (ICE)", and the separate list notes an ice fall of unknown source. The Gross list gives
+  file 6691 for Indianapolis; NARA's margin gives 6681, which follows 6680 (Hawaiian Islands, 22 March), the first case
+  the roll table puts on roll 38.
+- **File numbers.** 549 case reports carry a Blue Book file number, on rolls 37-41 (`doc-nara-t1206-roll-37` to
+  `-41`). The run from 6618 to 7188 is accounted for: 549 case entries, 19 numbers each given to a month's or
+  half-month's not-case list (not copied to those records), and three used by no line (6716; 7066, marked "NO 7066";
+  7122). Three case entries have no number (Sea of Japan, 22 January; Saratoga Springs, 12 April, blotted; Mexico, 18
+  September). 50 numbers were read in the margin and agree with a count between two numbered cases on the Gross list,
+  23 were read again at higher resolution, and 476 rest on the first margin reading alone (these may be off by one
+  entry). Red Bluff (6909) and Hartford (6977) are written out of listing order. December 1959 ends at 6617 and January
+  1961 starts at 7189.
+- **Days.** The clean scan gives a day for most entries; 21 typed entries and the handwritten one have only a month
+  word (or a season) in the date cell and are dated to the month. Where the two readings of a day differed they were
+  checked on the page images (pp. 15, 16, 30, 32, 33): the clean-scan reading was right in all but two cases (one
+  not-case day, and 21 January, which is read from NARA's copy).
+- **Privacy.** Names in the observer column were not transcribed.
 
 Entries that match existing events, with the evaluation in the listing: Hollywood, California, 5-6 February (a not-case
 entry with "NICAP Report" as source, so no Air Force evaluation; `evt-hollywood-california-1960-02-05`) and Red Bluff
 Area, California, 12-20 August, "Other (INVERSION)", file 6909 (`evt-red-bluff-california-1960`; the Air Force wording
 is the listing's, not a finding here).
 
-Entries without an event that stand out: the 13 unidentified above; Ridgecrest, California, 10 September (a handwritten
+Entries without an event that stand out: the 14 unidentified above; Ridgecrest, California, 10 September (a handwritten
 "film (photos)" note in NARA's copy); Guam, 29 September, whose first of two evaluations is "Other (ANOMALOUS PROP)";
 Sweetwater, South Carolina, 12 October, and Hendersonville, Kentucky, 17 November, both with a physical specimen noted
 in the observer or evaluation column; and the run of Echo I satellite entries.
