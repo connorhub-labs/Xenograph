@@ -65,6 +65,11 @@ Notes from 1961:
   `handwritten: 1`, `entry` (its position on the page) and `nara_page`.
 - `nara_note: missing` records a handwritten "missing" note on NARA's copy. `file_no_basis` can also be `margin_reread`,
   `repeated`, `suffix_a` or `suffix_b`.
+Notes from 1965:
+- A line with no day, number or evaluation of its own under an entry is a continuation of that entry (a second place of
+  a braced group), not a case. Join it in `merged.tsv` before generating.
+- Compare each month's case rows between the two copies after merging: NARA's copy can hold a handwritten case, and the
+  clean scan can lose the last lines of a page. Add those rows to `merged.tsv` with `reading: nara_listing`.
 
 `t1206_rolls.tsv` is the roll table from the 1976 index (rolls 1-60 so far; rolls 61-94 are on PDF p. 6).
 
