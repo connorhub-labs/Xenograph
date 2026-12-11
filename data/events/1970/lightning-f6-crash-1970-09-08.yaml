@@ -38,7 +38,8 @@ explanation_families:
   label: Lost after intercepting an unidentified object
 members:
   reports: [rpt-1970-09-08-xs894-lights-contact, rpt-1970-09-08-alnmouth-family]
-  documents: [doc-raf-1972-06-xs894-accident-report, doc-tna-defe-24-2039-1, doc-tna-defe-24-1972-1,
+  documents: [doc-grimsby-telegraph-1970-09-09-hopes-fade-jet-pilot, doc-hulldailymail-1970-09-09-hope-fades-sea-hunt, doc-grimsby-telegraph-1970-10-07-binbrook-jet-found,
+    doc-raf-1972-06-xs894-accident-report, doc-tna-defe-24-2039-1, doc-tna-defe-24-1972-1,
     doc-grimsby-telegraph-1992-10-riddle-foxtrot-94, doc-hulldailymail-1992-10-22-foxtrot-94,
     doc-ufomagazine-1993-fatal-flight-foxtrot-94, doc-airclues-1994-03-dont-believe, doc-tna-2009-03-highlights-guide,
     doc-clarke-schaffner-last-flight, doc-wrigley-2016-04-01-foxtrot-94, doc-grimsbylive-2017-11-05-ufos-fighter-jet,
@@ -83,6 +84,28 @@ timeline:
     sources:
       - ref: doc-hulldailymail-1970-10-12-recovered-jet
         strength: verified_primary
+  - when: 8-9 September 1970
+    start: '1970-09-09'
+    what: >-
+      Local papers report flares offshore during the search, some of them said to be dropped by the Shackleton to mark the
+      last known position.
+    records:
+    - doc-grimsby-telegraph-1970-09-09-hopes-fade-jet-pilot
+    - doc-hulldailymail-1970-09-09-hope-fades-sea-hunt
+    sources:
+    - ref: doc-grimsby-telegraph-1970-09-09-hopes-fade-jet-pilot
+      strength: verified_primary
+    - ref: doc-hulldailymail-1970-09-09-hope-fades-sea-hunt
+      strength: verified_primary
+  - when: 7 October 1970
+    start: '1970-10-07'
+    what: >-
+      Grimsby Evening Telegraph reports navy divers have found the wreck, with the pilot's body still in it (see cf-xs894-pilot-body).
+    records:
+    - doc-grimsby-telegraph-1970-10-07-binbrook-jet-found
+    sources:
+    - ref: doc-grimsby-telegraph-1970-10-07-binbrook-jet-found
+      strength: verified_primary
   - when: nearly two months later (autumn 1970)
     start: 1970-11
     what: A naval search locates the wreckage; the pilot is not in it.
@@ -126,6 +149,15 @@ timeline:
     what: DEFE 24/1972/1, titled for the alleged UFO incident, opens at The National Archives.
     sources: [{ref: doc-tna-defe-24-1972-1, strength: located}]
 conflicts:
+  - id: cf-xs894-pilot-body
+    record: evt-lightning-f6-crash-1970-09-08
+    field: description
+    description: Whether the pilot's body was in the wreck found in October 1970.
+    status: open
+    candidates:
+      - {value: "The pilot's body was still in the wreckage (press, 7 October 1970)", refs: [doc-grimsby-telegraph-1970-10-07-binbrook-jet-found]}
+      - {value: No sign of the pilot (accident report), refs: [doc-raf-1972-06-xs894-accident-report]}
+    next_step: Read the October 1970 salvage reporting and the Board of Inquiry file.
   - id: cf-xs894-takeoff-time
     record: evt-lightning-f6-crash-1970-09-08
     field: timeline
@@ -173,7 +205,8 @@ open_questions:
     question: Is there any 1970 police or RAF record of the Alnmouth Bay statement, and at what time was it?
     records: [doc-ufomagazine-1993-fatal-flight-foxtrot-94]
   - id: oq-xs894-1970-press
-    question: What did the Grimsby, Hull and Scarborough papers print on 9 September and 7 October 1970?
+    question: What did the Scarborough papers, and the Hull paper on 7 October 1970, print, and what did later 1970
+      reporting say when the wreck was lifted?
 claims_ledger:
   - claim: The plane flew into the sea during a night exercise against Shackleton targets.
     status_as_written: Board of Inquiry conclusion in the June 1972 accident report; endorsed by the Air Officer
@@ -217,6 +250,11 @@ narrative_drift:
     refs:
       - doc-hulldailymail-1970-10-12-recovered-jet
       - doc-clarke-schaffner-last-flight
+  - topic: The pilot after the wreck was found
+    earliest: Body still in the wreckage (Grimsby Evening Telegraph, 7 October 1970).
+    later: Cockpit empty and no sign of the pilot (accident report, 1972; 1992 series and later retellings).
+    refs: [doc-grimsby-telegraph-1970-10-07-binbrook-jet-found, doc-raf-1972-06-xs894-accident-report,
+      doc-grimsby-telegraph-1992-10-riddle-foxtrot-94]
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

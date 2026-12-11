@@ -163,3 +163,10 @@ A sighting by a later President, documented in his own hand, with a date that on
 ## Newspaper pages added, December 2026
 
 A reprint of the Washington Post story of 30 April 1977 in the Idaho Statesman (`doc-idahostatesman-1977-04-30-carter-filed-ufo-reports`) was read. It dates the sighting to October 1969 (`cf-carter-date`).
+
+Read on page images (Newspapers.com): the Atlanta Constitution page of 14 September 1973 already on file, and two
+Associated Press stories in the Honolulu Star-Bulletin, of 11 May 1976 (`doc-starbulletin-1976-05-11-ap-carter-saw-ufo`,
+a spokesman confirming the account; Jody Powell's recollection) and 30 April 1977
+(`doc-starbulletin-1977-04-30-ap-carter-saucer-cited`, Hayden Hewes on the handwritten form). The 1977 story gives the
+same October 1969 date and ten members as the form. A Macon Telegraph page of 21 November 1975 reports a separate wave
+of lights across south Georgia, including Calhoun County; see the stub `evt-south-georgia-lights-1975-11-20`.

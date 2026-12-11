@@ -45,3 +45,10 @@ All 1908 wording is read **in translation** (Andrei Ol'khovatov's preprints), so
 ## Newspaper pages added, December 2026
 
 Two retrospective pieces read on the page image: the Brooklyn Daily Eagle of 11 January 1929 (`doc-brooklyneagle-1929-01-11-comet-siberian-wilderness`) and the Manchester Guardian of 27 December 1930 (`doc-manchesterguardian-1930-12-27-great-meteorite`), an interview with Kulik. Neither is 1908 press.
+
+Three pages from 1929-30 were read on the image (Newspapers.com), all retrospective popular accounts after Kulik's
+expeditions: an American Weekly feature in the Seattle Post-Intelligencer (`doc-seattlepi-1929-02-10-american-weekly-siberia-meteorite`),
+Talman in The Sphere (`doc-sphere-1929-05-11-talman-will-jove-destroy-us`) and a Winnipeg Evening Tribune magazine
+page (`doc-winnipegtribune-1930-09-06-air-cushion-meteors`). The first dates the fall to 30 July and the last to the
+evening of 30 June; neither matches the morning of 30 June in the 1908 accounts. The 1908 press was not searched on
+these sites.

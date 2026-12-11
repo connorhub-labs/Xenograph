@@ -13,7 +13,7 @@ published from 1992 that tied it to an unidentified object. Full account:
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
 | Timeline entries | 17 |  |
 
@@ -47,3 +47,10 @@ Collection `col-tna-mod-ufo-files`.
 ## Newspaper pages added, December 2026
 
 The Hull Daily Mail of 12 October 1970 (`doc-hulldailymail-1970-10-12-recovered-jet`) reports the raised wreck without the pilot and the opening of an RAF inquiry; it prints the pilot's initial as R.
+
+Read on page images (Newspapers.com): the Grimsby Evening Telegraph of 9 September 1970
+(`doc-grimsby-telegraph-1970-09-09-hopes-fade-jet-pilot`) and 7 October 1970
+(`doc-grimsby-telegraph-1970-10-07-binbrook-jet-found`) and the Hull Daily Mail of 9 September
+(`doc-hulldailymail-1970-09-09-hope-fades-sea-hunt`). The 9 September stories report flares offshore, some said to be
+the Shackleton's marker flares, and no signal from the pilot. The 7 October story says the pilot's body was still in the
+wreckage; the 1972 accident report says there was no sign of the pilot (`cf-xs894-pilot-body`).

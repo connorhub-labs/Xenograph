@@ -171,3 +171,10 @@ The ledger (eight claims) separates what the 1980-81 documents say from later ad
 ## Newspaper pages added, December 2026
 
 The Daily Telegraph of 11 October 1983 (`doc-dailytelegraph-1983-10-11-ufo-lighthouse`) reports a Forestry Commission forester's account that the light was the Orford Ness lighthouse.
+
+Read on page images (Newspapers.com): the Guardian page of 5 January 1985 carrying Ridpath's article and Halt's memo
+(already on file), the Manchester Evening News of 12 October 1983
+(`doc-manchestereveningnews-1983-10-12-space-craft-landing-inquiry`) and a Reuters story in the Globe and Mail of
+8 November 1984 (`doc-globeandmail-1984-11-08-reuters-book-ufo-coverup`). The Reuters story dates the tape of Halt's
+party to 30 December, which differs from the dates in the memo and elsewhere on file. East Anglian papers were not
+among the pages.

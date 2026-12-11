@@ -8,14 +8,14 @@ an astronomical institution to the re-entry of a Cosmos 1068 rocket stage. Full 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 9 | 4 verified, 4 secondary_only, 1 verified_ocr |
+| Documents | 11 | 7 verified, 3 secondary_only, 1 verified_ocr |
 | People | 8 | 4 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
-| Analyses | 6 | 6 different authors |
+| Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -42,3 +42,13 @@ UFO-research: Randles (read in part); a Fortean blog. Skeptic: none separate fro
 ## Related
 
 `evt-lords-ufo-debate-1979-01-18`.
+
+## Newspaper pages added, December 2026
+
+Read on page images (Newspapers.com): the Eastern Daily Press front page of 2 January 1979 (`doc-edp-1979-01-02-cromer-ufo`,
+until now known only from a later feature), an astronomy column in the Newcastle Journal the same day
+(`doc-journal-1979-01-02-gooch-most-likely-meteorite`) and the Daily Post of 3 January
+(`doc-dailypost-1979-01-03-nz-ufo-hunt-mod-rocket`), which reports a Ministry of Defence statement that the object over
+north-east England was probably a Russian launch rocket breaking up. The Eastern Daily Press gives about 30 seconds, one to
+three miles offshore and about 800 to 1,000 ft, and says a Gorleston spokesman noted the Cromer object moved horizontally
+rather than coming down. The New Zealand items belong to the Kaikoura record.

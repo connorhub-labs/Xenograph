@@ -37,3 +37,11 @@ The best documented thread is the paper trail: senators' letters, the FBI's juri
 ## Newspaper pages added, December 2026
 
 The Houston Chronicle of 5 October 1975 (UPI) and the Spokesman-Review of 2 November 1975 (Washington Post) disagree on what Fort Collins examinations showed (`cf-mut-1975-colorado-lab-16`) and on the Colorado count (`cf-mut-colorado-1975-count`).
+
+Read on page images (Newspapers.com): the Colorado Springs Gazette Telegraph of 13 June 1975
+(`doc-gazettetelegraph-1975-06-13-aldridge-satans-phantom-killers`), two items in the Grand Junction Daily Sentinel of
+2 September 1975 (`doc-dailysentinel-1975-09-02-heifer-mutilated-near-mesa`,
+`doc-dailysentinel-1975-09-02-copter-expenses`) and the Pueblo Chieftain of 2 October 1975
+(`doc-pueblochieftain-1975-10-02-gregory-mutilations-copters`). The Mesa heifer is `rpt-1975-08-31-mesa-heifer`.
+Official views in these pages differ: a state investigator reported predator kills where a cause was fixed; an
+undersheriff and a district attorney's investigator held that people with helicopters were involved.

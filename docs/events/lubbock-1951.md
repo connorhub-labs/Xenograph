@@ -118,3 +118,10 @@ The 25 open conflicts are in the event record. The main ones:
 ## Newspaper pages added, December 2026
 
 The Lubbock Evening Journal of 2 June 1952 (`doc-lubbockjournal-1952-06-02-menzel-mirage`) previews Menzel's mirage account in Look. The San Angelo Evening Standard of 7 September 1951 (`doc-sanangelo-standard-1951-09-07-traveling-lights`) reports fast lights there too, put down locally to meteors (`ana-sanangelo-1951-meteors`); they have their own placeholder, `evt-san-angelo-texas-lights-1951-09-06`.
+
+Read on page images (Newspapers.com): the Associated Press story as run by the Corpus Christi Caller and the Abilene
+Reporter-News on 27 August (`doc-corpuschristi-1951-08-27-ap-aerial-beads`,
+`doc-abilene-1951-08-27-ap-flying-beads`), a longer AP account of Hart's photographs in the San Antonio Express of
+1 September (`doc-sanantonio-1951-09-01-hart-proof`) and an AP round-up in the Odessa American of 2 September
+(`doc-odessa-1951-09-02-ap-still-wondering`). The two September items name Thursday night (30 August) for the
+photographs. A Midland Reporter-Telegram page of 14 October was checked and no item about the lights was found.

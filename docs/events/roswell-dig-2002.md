@@ -56,3 +56,7 @@ The final report, *The Roswell Dig Diaries*, the 2002 documentary, the 26 Novemb
 ## Newspaper pages added, December 2026
 
 The Albuquerque Journal of 5 November 2002 (`doc-abqjournal-2002-11-05-ufo-search-roswell-surprise`) reports the dig before the broadcast, with Pflock's criticism of the commercial tie.
+
+Read on page images (Newspapers.com): a television preview of the Sci Fi Channel special in the Daytona Beach
+News-Journal of 17 November 2002 (`doc-daytonabeachnewsjournal-2002-11-17-ohare-scifi-roswell`). A Santa Fe New Mexican
+page of 5 July 2003 was checked; its dig story is about excavation behind the Palace of the Governors, not this event.
