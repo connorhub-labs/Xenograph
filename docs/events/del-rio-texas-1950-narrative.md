@@ -63,7 +63,7 @@ A sightings catalogue (`doc-thinkaboutit-2015-del-rio-crash`) describes an elabo
 | Detail | Earliest found | Later |
 |---|---|---|
 | Date | 1948 (Skylook, 1968) | 6 Dec 1950 (Zechel era; briefing document); 1954, 1955 or 1957 (to Randle); 1955 (2008-2010) |
-| Aircraft | F-94 jets, squadron he led, three UFOs on radar | F-86 from Carswell, simulated bombing run, DEW Line warning |
+| Plane | F-94 jets, squadron he led, three UFOs on radar | F-86 from Carswell, simulated bombing run, DEW Line warning |
 | Place | Near the border; crash a few miles into Mexico | Laredo area and NW of Del Rio (1980); El Indio-Guerrero (briefing document); Rio Grande south bank, Langtry (2008-2010) |
 | The wreck | Pieces of polished metal | Silver disc-shaped body in a hillside, 20-25 ft with a dome; 300-yard skid |
 | Occupants | None | Three bodies glimpsed (2010); two dead, one escaping (catalogue page) |

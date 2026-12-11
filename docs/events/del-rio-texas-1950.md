@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Analysis | Author | Gist |
 |---|---|---|
-| `ana-randle-2010-07-21-willingham-account-review` | Randle | Service record checked; date and aircraft changed; the briefing document's entry has nothing under it |
+| `ana-randle-2010-07-21-willingham-account-review` | Randle | Service record checked; date and plane changed; the briefing document's entry has nothing under it |
 | `ana-randle-2025-12-11-no-second-witness` | Randle | No second witness in two decades; answers Davis's relayed reply |
 | `ana-davis-2018-08-del-rio-1950s-case` | Davis | Del Rio called a 1950s case; classified briefings invoked |
 | `ana-torres-uriarte-2008-willingham-eyewitness` | Torres, Uriarte | Willingham as a living eyewitness; (per a comment) the briefing-document crash is a different one |
@@ -40,7 +40,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 3. Conflicts
 
-Year (`cf-delrio-year`), place (`cf-delrio-location`), aircraft (`cf-delrio-aircraft`), the witness's service (`cf-delrio-service`) and whether the briefing document's entry is the same event (`cf-delrio-same-event`) are all open.
+Year (`cf-delrio-year`), place (`cf-delrio-location`), plane (`cf-delrio-plane`), the witness's service (`cf-delrio-service`) and whether the briefing document's entry is the same event (`cf-delrio-same-event`) are all open.
 
 ## 4. Documents and how they were read
 
