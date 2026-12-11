@@ -165,7 +165,7 @@ def kind_for(ev):
 
 def roll_for(file_no, rolls):
     try:
-        n = int(str(file_no).rstrip("A"))
+        n = int(re.sub(r"[AB]$", "", file_no))
     except (TypeError, ValueError):
         return None
     hits = [r for r in rolls if int(r["file_first"]) <= n <= int(r["file_last"])]
@@ -274,8 +274,9 @@ def main():
                       "suffix_b": "NARA's margin writes this number with the suffix b (an earlier entry has it with a).",
                       "reread": "File number read again in NARA's margin at higher resolution; it follows the run of numbers on the page.",
                       "image_checked": "File number read in NARA's margin and re-checked on the page image in sequence with its neighbors.",
-                      "shadow": "File number read in NARA's margin with the first digit hidden by the binder shadow; 234 is otherwise unused in the 1948 run, and the separately foldered Godman entry (136) is numbered out of sequence in the same way."}
-        file_ok = bool(re.fullmatch(r"\d{1,5}A?", file_no))
+                      "shadow": "File number read in NARA's margin with the first digit hidden by the binder shadow; 234 is otherwise unused in the 1948 run, and the separately foldered Godman entry (136) is numbered out of sequence in the same way.",
+                      "read_zoom": "File number read on an enlarged crop of NARA's margin by a model; not cross-checked."}
+        file_ok = bool(re.fullmatch(r"\d{1,5}[AB]?", file_no))
         obs = (r.get("observer") or "").strip()
         named = "[name]" in obs or looks_like_name(obs)
         if named:

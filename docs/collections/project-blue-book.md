@@ -194,24 +194,51 @@ ballast ring from a balloon; and Lebec, California, 5 September, with photograph
 
 ## 1950
 
-- **Entries.** The listing has 241 case entries under its 1950 headings (PDF pp. 24-29): 26 marked "(Info)" (newspaper
-  clippings, bulletin items, nearly all without an evaluation) and 215 others. It also has 11 "additional reported
-  sightings (not cases)" for March. NARA's copy adds one handwritten line (Birmingham, 17 March, file 699) that is not in
-  the Black Vault scan. In all, 253 light reports and 212 evaluation analyses. Entries printed under one brace
-  (Knoxville radar and visual entries of 12-16 October, three observers at Wright-Patterson AFB on 8 March, two at Pope AFB on
-  15 October) are one record each with numbered evaluations.
+- **Entries.** The listing has 244 case entries under its 1950 headings (PDF pp. 24-29 of the clean scan): 27 marked
+  information only (newspaper clippings, bulletin items, nearly all without an evaluation) and 217 others. It also has
+  11 "additional reported sightings (not cases)" for March. NARA's copy adds two handwritten lines that are not on the
+  clean scan: Birmingham, 17 March (file 699, a not-case line), and London, Ontario, summer 1950 (file 729B, no observer or
+  evaluation). In all, 256 light reports and 214 evaluation analyses. Entries printed under one brace (Knoxville radar and
+  visual entries of 12-16 October, three observers at Wright-Patterson AFB on 8 March, two at Pope AFB on 15 October) are
+  one record each with numbered evaluations.
+- **Handwritten insertions.** Two lines written between typed rows have their own margin number on NARA's copy and are now
+  records: Camp Carson, Colorado, spring 1950 (file 648, "Insufficient Da", cut off at the page edge) and Kirtland AFB, 18
+  March (file 667, "Balloon"). Reading each as a separate entry, not a note on the row beside it, rests on that number.
 - **Coverage.** The Air Force's yearly count for 1950 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 210 reports and 27
-  unidentified. The 215 entries not marked Info are about 102% of 210. File numbers read for the year run from 619 to
-  858, and 226 reports carry one: 87 were read in NARA's margin and agree with a count between two numbered cases on the
-  Gross list, 137 rest on the margin reading alone and may be off by one entry, 2 rest on the count alone.
-- **Evaluations as written** (the 215 entries not marked Info): astronomical 63, aircraft 41, "Other (...)" 29,
-  includes unidentified 27, insufficient data 26, balloon (or birds) 23, other wording 3, none 3.
+  unidentified. The 217 entries not marked information only are about 103% of 210. Every file number from 619 to 859 is on
+  NARA's copy, with 729A, 729B, 803A and 849A; 1949 ends at 618 and 1951 starts at 860. 252 reports carry a number: 82 were
+  read in NARA's margin and agree with a count between two numbered cases on the Gross list, 136 rest on the margin reading
+  alone and may be off by one entry, and 34 were read on enlarged crops of the page images. Four information-only entries
+  have no readable number of their own (two April lines with overwritten numbers, Montrose and Keating Summit).
+- **Month by month.** The Condon Report's table of reports Blue Book received each month (Sect. V, ch. 2, Table 1) also
+  totals 210. The listing's entries not marked information only, then the margin-number count described in
+  `oq-bb-1950-listing-vs-official-count`, compare with it as follows. That count rule is inferred, not stated by the Air Force.
+
+| Month | Listing entries | Margin-number count | Condon Table 1 |
+|---|---|---|---|
+| Jan | 16 | 15 | 15 |
+| Feb | 18 | 13 | 13 |
+| Mar | 43 | 40 | 41 |
+| Apr | 17 | 17 | 17 |
+| May | 8 | 8 | 8 |
+| Jun | 11 | 9 | 9 |
+| Jul | 21 | 21 | 21 |
+| Aug | 21 | 21 | 21 |
+| Sep | 19 | 19 | 19 |
+| Oct | 13 | 17 | 17 |
+| Nov | 14 | 14 | 14 |
+| Dec | 16 | 16 | 15 |
+| Total | 217 | 210 | 210 |
+
+- **Evaluations as written** (the 217 entries not marked information only): astronomical 63, aircraft 41, "Other (...)" 29,
+  includes unidentified 27, insufficient data 27, balloon (or birds) 24, other wording 3, none 3.
 - **Unidentified.** 27 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
-  sheet gives; All 26 cases on the Gross list are matched (24 by file number; Bermuda, 24 August, and Knoxville, 12-16 October, by hand).
-  One entry is typed "UNIDENTIFIE D" in the listing.
-- **Days.** 23 entries print no day; one handwritten line has its day (6 January) read from the clean scan. Where
-  NARA's copy and the scan differ on a day, the scan is used.
-- **Privacy.** Names in the observer column were not transcribed; 192 records say "a named private observer".
+  sheet gives. All 26 cases on the Gross list are matched (24 by file number; Bermuda, 24 August, and Knoxville, 12-16
+  October, by hand). The one not on that list is Teaticket, Massachusetts, 5 February (file 635). One entry is typed
+  "UNIDENTIFIE D" in the listing.
+- **Days.** 25 entries print no day; one handwritten line has its day (6 January) read from the clean scan. Where NARA's
+  copy and the scan differ on a day, the scan is used.
+- **Privacy.** Names in the observer column were not transcribed; 193 records say "a named private observer".
 
 Entries that match existing events: Great Falls, 15 August, "A/C" in the listing with a "folder" note, handwritten in
 NARA's copy as held in a separate folder (`evt-montana-film-1950`); McMinnville, 11 May, an "Info" entry
