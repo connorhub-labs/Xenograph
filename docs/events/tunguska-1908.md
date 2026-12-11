@@ -9,15 +9,15 @@ On the morning of 30 June 1908 people across central Siberia reported a fiery bo
 <!-- xenograph:counts evt-tunguska-1908 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 19 | 11 verified, 6 secondary_only, 2 known_unlocated |
+| Reports | 7 | 0 Project Blue Book, 7 from other documents |
+| Documents | 22 | 14 verified, 6 secondary_only, 2 known_unlocated |
 | People | 15 | 13 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 10 | 10 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -41,3 +41,7 @@ All 1908 wording is read **in translation** (Andrei Ol'khovatov's preprints), so
 - **UFO-research and proponent:** thin. Kazantsev, Zigel, Zolotov, Baxter and Atkins and Lavbin are known only through others; Lavbin's statements are quoted in the press. No Flying Saucer Review or UFO-group article was found.
 - **Skeptic:** Oberg, Peiser, Plait, Jaroff, Atkinson.
 - **Academic:** Chyba et al. 1993 (abstract), Ol'khovatov preprints (not journal-reviewed as far as checked). Krinov, Vasil'ev and Bruno's 2022 book were not read.
+
+## Newspaper pages added (December 2026)
+
+Three British papers of 3 and 4 July 1908 describe the bright nights of 30 June and 1 July and argue over aurora, high cloud and dust (`doc-westernmail-1908-07-03-remarkable-sky-effect`, `doc-times-1908-07-04-recent-nocturnal-glows`, `doc-gloucesterjournal-1908-07-04-remarkable-night-skies`). None of the pages read links them with Siberia.

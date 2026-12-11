@@ -7,15 +7,15 @@ In the early hours of 31 March 1993 police officers, military personnel and memb
 <!-- xenograph:counts evt-cosford-1993-03-31 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 15 | 7 verified, 7 verified_ocr, 1 located |
-| People | 7 | 4 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
+| Reports | 5 | 0 Project Blue Book, 5 from other documents |
+| Documents | 16 | 8 verified, 7 verified_ocr, 1 located |
+| People | 8 | 4 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
 | Analyses | 7 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 4 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -39,3 +39,7 @@ Official: strong (parts of DEFE 24/2086, read in a mirror). Press: thin (a 2013 
 ## Sources still to read
 
 1993 newspapers; Nick Pope's books and 2007 statement; the 1996 Met Office *Mercury* article; Gary Anthony's study; the rest of DEFE 24/2086.
+
+## Newspaper pages added (December 2026)
+
+`doc-tivyside-1993-04-02-ufo-baffles-air-experts`: a Welsh weekly's account of two silent lights seen near Crymych soon after 1 a.m. (`rpt-1993-03-31-pentregalar`), which says neither the Ministry of Defence nor Cardiff Wales Airport had a radar record of them.

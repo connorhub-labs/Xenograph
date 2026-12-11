@@ -16,7 +16,7 @@ members:
   documents: [doc-edva-2024-01-18-shi-complaint-affidavit, doc-edva-2024-07-08-shi-statement-of-facts, doc-courtlistener-2024-shi-docket,
     doc-ice-2025-05-14-shi-removal, doc-doj-2025-07-22-hardee-torphy-drone-statement, doc-dissenter-2024-06-03-shi-charges,
     doc-dissenter-2024-07-15-shi-plea, doc-wavy-2024-07-24-shi-plea, doc-startribune-2024-10-15-shi-sentence, doc-washtimes-2024-10-16-langley-drone-swarm,
-    doc-hill-2024-10-16-pentagon-confirms-incursions, doc-flyingmag-2024-10-14-mystery-drone-sensitive-sites, doc-fox-2024-10-21-langley-protocol-experts]
+    doc-hill-2024-10-16-pentagon-confirms-incursions, doc-flyingmag-2024-10-14-mystery-drone-sensitive-sites, doc-fox-2024-10-21-langley-protocol-experts, doc-dailypress-2024-12-29-dujardin-eye-in-sky, doc-dailypress-2025-01-18-dujardin-drone-bills]
   people: ['person:fengyun-shi', 'witness:newport-news-drone-resident-2024']
   analyses: [ana-usdoj-2024-newport-news-shi-facts, ana-cheng-2024-newport-news-accidental, ana-dissenter-2024-newport-news-prosecution]
 timeline:
@@ -50,6 +50,8 @@ timeline:
     start: '2024-10-02'
     what: Sentence of six months on each count, concurrent, and one year of supervised release.
     sources: [{ref: doc-courtlistener-2024-shi-docket, strength: verified_primary}]
+  - {"when": "29 December 2024", "start": "2024-12-29", "what": "A Daily Press feature adds the accounts of two neighbours and the sentencing arguments of both sides.", "sources": [{"ref": "doc-dailypress-2024-12-29-dujardin-eye-in-sky", "strength": "verified_primary"}]}
+  - {"when": "18 January 2025", "start": "2025-01-18", "what": "The Daily Press reports Virginia bills on drone flights over defence contractors that cite this case.", "sources": [{"ref": "doc-dailypress-2025-01-18-dujardin-drone-bills", "strength": "verified_primary"}]}
   - when: 7 May 2025
     start: '2025-05-07'
     what: Removed to China.
@@ -71,6 +73,9 @@ conflicts:
   candidates:
   - {value: Before boarding a one-way flight to China, refs: [doc-edva-2024-07-08-shi-statement-of-facts]}
   - {value: After boarding a one-way flight (citing media reports), refs: [doc-washtimes-2024-10-16-langley-drone-swarm]}
+- {"id": "cf-nnshi-arrest-date", "record": "evt-newport-news-yard-drone-2024-01", "field": "timeline", "description": "The day of the arrest. The 29 December 2024 article gives 19 January in its narrative and 18 January where it reports the defence argument.", "status": "open", "candidates": [{"value": "18 January 2024", "refs": ["doc-courtlistener-2024-shi-docket", "doc-startribune-2024-10-15-shi-sentence"]}, {"value": "19 January 2024", "refs": ["doc-dailypress-2024-12-29-dujardin-eye-in-sky"]}]}
+- {"id": "cf-nnshi-jan5-photos", "record": "evt-newport-news-yard-drone-2024-01", "field": "description", "description": "Whether pictures were taken of the Norfolk yards on 5 January.", "status": "open", "candidates": [{"value": "Several pictures taken (the affidavit, as reported)", "refs": ["doc-dailypress-2024-12-29-dujardin-eye-in-sky", "doc-edva-2024-01-18-shi-complaint-affidavit"]}, {"value": "Flew over one yard that day and took none (as reported from the plea agreement)", "refs": ["doc-startribune-2024-10-15-shi-sentence"]}]}
+- {"id": "cf-nnshi-charge-count", "record": "evt-newport-news-yard-drone-2024-01", "field": "description", "description": "How many misdemeanour counts were first charged.", "status": "open", "candidates": [{"value": "six", "refs": ["doc-dailypress-2024-12-29-dujardin-eye-in-sky"]}, {"value": "four", "refs": ["doc-dailypress-2025-01-18-dujardin-drone-bills"]}]}
 open_questions:
 - id: oq-nnshi-purpose
   question: Why were the pictures taken? The stipulated facts give no motive; the defence called the incident accidental.

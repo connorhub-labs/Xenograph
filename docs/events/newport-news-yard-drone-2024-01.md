@@ -12,14 +12,14 @@ A visiting graduate student lost a small commercial drone in a tree beside the N
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 13 | 13 verified |
+| Documents | 15 | 15 verified |
 | People | 2 | 1 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 3 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -34,3 +34,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Related
 
 `evt-langley-drones-2023-12` (its conflict `cf-langley-shi-date` concerns the date here).
+
+## Newspaper pages added (December 2026)
+
+Read on page images: `doc-dailypress-2024-12-29-dujardin-eye-in-sky` (neighbours' accounts, charges, sentencing arguments), `doc-dailypress-2025-01-18-dujardin-drone-bills` (state bills citing the case) and the print copy of `doc-startribune-2024-10-15-shi-sentence`. They differ on the arrest day (`cf-nnshi-arrest-date`), on pictures of the Norfolk yards on 5 January (`cf-nnshi-jan5-photos`) and on the number of first charges (`cf-nnshi-charge-count`).
