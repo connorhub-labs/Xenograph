@@ -251,25 +251,35 @@ with ground returns and aircraft.
 
 ## 1951
 
-- **Entries.** The listing has 170 entries under its 1951 headings (PDF pp. 30-34), three of them marked "(INFO ONLY)".
-  There is no "not cases" list for the year. In all, 170 light reports and 168 evaluation analyses (two entries have no
-  evaluation in the listing). NARA's copy has a few handwritten lines that are not in the typed listing (for
-  example Los Alamos, 12 January; Rodeo, 19 February; Pine Bluff, March; Earnest Harmon AFB, December); the Black Vault
-  scan has three different handwritten lines at the foot of December. None of these is added.
+- **Entries.** The listing and NARA's copy give 178 entries for 1951: 170 typed or handwritten lines on PDF pp. 30-34,
+  three more handwritten December lines on p. 34 that NARA's copy shows struck through (Hanover, Phoenix and Robinson,
+  Illinois), and five handwritten lines that only NARA's copy has (Los Alamos, 12 January; Holloman, 16 February; Rodeo,
+  19 February; Pine Bluff, March; Ernest Harmon AFB, 19-24 December). Eleven are marked information only. There is no
+  "not cases" list for the year. In all, 178 light reports and 174 evaluation analyses (four entries have no evaluation).
+- **File numbers.** The year runs from 860 to 1031 (1950 ends at 859, 1952 starts at 1032). Of those 172 numbers, 170
+  are on entries; 909 is noted in the margin as not used and 978 does not appear. 170 reports carry a number and a roll
+  pointer (rolls 8 and 9): 57 were read in NARA's margin and agree with a count between two numbered Gross cases, and
+  113 rest on the margin reading alone and may be off by one entry. Eight entries have no number, among them Lubbock, 25
+  August, whose number is overwritten. The clean scan and NARA's copy disagree on a few days (Sioux City, Marion, Goose
+  AFB and others); NARA's reading is used where the scan has none.
 - **Coverage.** The Air Force's yearly count for 1951 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 169 reports and 22
-  unidentified. The 170 entries (167 not marked INFO ONLY) match that count to within one. The file numbers run from
-  861 to 1030.
-- **Evaluations as written:** insufficient data 36, astronomical 35, "Other (...)" 29, balloon 22, aircraft and other
-  wording 23, unidentified 21, two numbered evaluations 2 (one of them "1. UNIDENTIFIED | 2. Balloon"), none 2.
+  unidentified, and Table 1 of the Condon report (Sect. V, ch. 2; reports received each month) also adds to 169.
+  Without the 11 information-only lines and the struck Robinson line there are 166:
+
+| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Counted here | 24 | 15 | 13 | 6 | 6 | 6 | 10 | 18 | 15 | 24 | 16 | 13 |
+| Condon table | 25 | 18 | 13 | 6 | 5 | 6 | 10 | 18 | 16 | 24 | 16 | 12 |
+
+  The difference of three is not explained, and no missing item can be named (`oq-bb-1951-listing-vs-official-count`).
+  NARA's separate Washington-area list has no 1951 entries.
+- **Evaluations as written:** astronomical 37, insufficient data 36, "Other (...)" 29, aircraft and other wording 25,
+  balloon 24, unidentified 21, two numbered evaluations 2 (one of them "1. UNIDENTIFIED | 2. Balloon"), none 4.
 - **Unidentified.** 22 entries have "unidentified" as the evaluation or as one of several, the same number as the fact
-  sheet gives. 18 of the 21 cases on the Gross list for 1951 are matched by file number; Gross dates Andrews AFB (18
-  November) and Mankato (24 November) in December and gives 925 for Niagara Falls where NARA's margin reads 928; those
-  entries sit under the November heading in both copies.
-- **File numbers.** 166 reports carry a Blue Book file number and roll pointer (rolls 8 and 9). 57 were read in NARA's
-  margin and agree with a count between two numbered Gross cases; 109 rest on the margin reading alone and may be off
-  by one entry. Four entries (three INFO ONLY lines and Lubbock, 25 August, whose number is overwritten) have none.
-  The clean scan and NARA's copy disagree on a few days (Sioux City, Marion, Goose AFB and others); NARA's reading is
-  used where the scan has none.
+  sheet gives. All 21 cases on the Gross list for 1951 correspond to entries here (18 by file number; Gross dates Andrews
+  AFB, 18 November, and Mankato, 24 November, in December and gives 925 for Niagara Falls where NARA's margin reads 928;
+  Goose AFB differs by a day). The 22nd is Chinnampo, 10 March. Berliner's list has 23: these 22 and Artesia, New Mexico,
+  16 January, which the listing marks case missing and evaluates as insufficient data.
 - **Privacy.** The observer column names private people in about 80 entries; the names were never transcribed.
 
 The 1953 official row (509 reports, 42 unidentified; the 488 entries not marked INFO are about 96%) is read from the
