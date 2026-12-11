@@ -47,6 +47,8 @@ members:
     - doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
     - doc-pursuetracker-astronaut-light-flashes
     - doc-svecova-2026-08-12-arxiv-cherenkov-light-flashes
+    - doc-dailynews-1971-02-09-astros-race-home-chasing-cosmic-beams
+    - doc-sanantonioexpress-1971-03-05-light-flashes-seen-by-astronauts
   people:
     - person:alan-shepard
     - person:edgar-mitchell
@@ -81,6 +83,14 @@ timeline:
     sources:
       - ref: doc-nasa-sp-4029-apollo-14-summary
         strength: verified_primary
+  - when: 9 Feb 1971
+    start: '1971-02-09'
+    what: A New York paper prints the crew's radio calls from the flash test, with physicists' view that heavy cosmic-ray nuclei hit the eyes and that the rays are harmless as far as is known.
+    records:
+      - rpt-1971-02-08-apollo-14-timed-flash-session
+    sources:
+      - ref: doc-dailynews-1971-02-09-astros-race-home-chasing-cosmic-beams
+        strength: verified_primary
   - when: 17 Feb 1971
     start: '1971-02-17'
     what: Technical crew debriefing; the flashes are noted as already reported in real time.
@@ -97,6 +107,14 @@ timeline:
     sources:
       - ref: doc-pursue-nasa-uap-d026
         strength: located
+  - when: 5 Mar 1971
+    start: '1971-03-05'
+    what: A Washington Post wire story in a Texas paper says scientists now think cosmic-ray particles in the eye cause the flashes and are concerned about long flights.
+    records:
+      - rpt-1971-02-apollo-14-light-flashes
+    sources:
+      - ref: doc-sanantonioexpress-1971-03-05-light-flashes-seen-by-astronauts
+        strength: verified_primary
   - when: May 1971
     start: 1971-05
     what: The mission report summarizes the flashes.
@@ -174,8 +192,10 @@ open_questions:
     records:
       - doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
   - id: oq-ap14-press-1971
-    question: 'How did the February 1971 press report the flashes? No contemporary article was read. Next places to look:
-      newspaper archives.'
+    question: 'Two press pieces were read (9 Feb and 5 Mar 1971), both treating the flashes as a radiation question. Did any 1971 paper describe them as unidentified objects? Next places to look: other newspaper archives.'
+    records:
+      - doc-dailynews-1971-02-09-astros-race-home-chasing-cosmic-beams
+      - doc-sanantonioexpress-1971-03-05-light-flashes-seen-by-astronauts
 claims_ledger:
   - claim: The crew saw flashes of light in the dark.
     status_as_written: Transcript, crew debriefing note and mission report
@@ -202,6 +222,12 @@ narrative_drift:
     refs:
       - doc-nasa-1971-05-apollo-14-mission-report
       - doc-pursue-nasa-uap-d026
+  - topic: How the press framed the flashes
+    earliest: '9 Feb 1971, Daily News: crew radio calls from the test; physicists point to heavy cosmic-ray nuclei and call the rays harmless as far as known'
+    later: '5 Mar 1971, San Antonio Express: cosmic rays through the eye now believed the cause, with concern for long flights and a 48-flash count'
+    refs:
+      - doc-dailynews-1971-02-09-astros-race-home-chasing-cosmic-beams
+      - doc-sanantonioexpress-1971-03-05-light-flashes-seen-by-astronauts
   - topic: Mitchell and UFOs
     earliest: '1971 records read: no report of an unidentified object'
     later: '2008: Mitchell asserts visits on others'' word while saying no sightings came from the flight'
@@ -212,4 +238,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-11'

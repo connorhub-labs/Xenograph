@@ -40,6 +40,8 @@ members:
     - doc-argus-1954-12-16-navy-saw-saucers
     - doc-herald-melbourne-1954-12-16-saucers-baffle-navy
     - doc-argus-1954-12-17-minister-saucers
+    - doc-smh-1954-12-16-saucer-check-at-nowra
+    - doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen
     - doc-hssa-1968-07-29-symposium
     - doc-llewelyn-1991-flight-into-the-ages
     - doc-chalker-1996-oz-files-sea-fury
@@ -66,13 +68,16 @@ timeline:
     sources: [{ref: doc-herald-melbourne-1954-12-15-navy-radar-saucers, strength: secondary_only}]
   - when: Dec 16, 1954
     start: '1954-12-16'
-    what: Navy says it cannot explain the objects; the Minister orders an investigation.
+    what: Navy says it cannot explain the objects; the Minister orders an investigation. Sydney papers call the report 'secret' or 'top secret'; the Navy Secretary says he had never heard of it.
     records: [ana-ran-1954-nowra-no-explanation]
-    sources: [{ref: doc-sun-melbourne-1954-12-16-saucers-on-our-radar, strength: secondary_only}]
+    sources:
+      - {ref: doc-sun-melbourne-1954-12-16-saucers-on-our-radar, strength: secondary_only}
+      - {ref: doc-smh-1954-12-16-saucer-check-at-nowra, strength: verified_primary}
+      - {ref: doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen, strength: verified_primary}
   - when: Dec 16, 1954, evening
     start: '1954-12-16'
     what: The Minister confirms the 31 August date and height and mentions a TAA Convair.
-    sources: [{ref: doc-argus-1954-12-17-minister-saucers, strength: secondary_only}]
+    sources: [{ref: doc-argus-1954-12-17-minister-saucers, strength: verified_primary}]
   - when: Jul 29, 1968
     start: '1968-07-29'
     what: McDonald presents it as Case 36 at the House symposium.
@@ -113,7 +118,7 @@ conflicts:
     status: resolved_by_primary
     candidates:
       - {value: "13,000 feet", refs: [doc-argus-1954-12-17-minister-saucers, doc-project1947-2017-sea-fury-radar-incident-revisited]}
-      - {value: "15,000 feet", refs: [doc-argus-1954-12-16-navy-saw-saucers]}
+      - {value: "15,000 feet", refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen]}
       - {value: "just over 12,000 feet", refs: [doc-llewelyn-1991-flight-into-the-ages]}
   - id: cf-nowra54-turn
     record: rpt-1954-08-31-nowra-radar
@@ -130,7 +135,27 @@ conflicts:
     status: resolved_by_primary
     candidates:
       - {value: "a TAA Convair at 14,000 feet", refs: [doc-argus-1954-12-17-minister-saucers, doc-project1947-2017-sea-fury-radar-incident-revisited]}
-      - {value: no other aircraft, refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages]}
+      - {value: no other aircraft, refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages, doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen, doc-smh-1954-12-16-saucer-check-at-nowra]}
+  - id: cf-nowra54-press-time-date
+    record: rpt-1954-08-31-nowra-sea-fury-pilot
+    field: observed.start
+    description: When the pilot's report was made, as the December 1954 press gave it.
+    status: open
+    candidates:
+      - {value: "about 9.30 p.m. (pilot's report to radar, Daily Telegraph 16 Dec 1954)", refs: [doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen, doc-argus-1954-12-16-navy-saw-saucers]}
+      - {value: "about 1910 (the pilot's written report, as transcribed)", refs: [doc-project1947-2017-sea-fury-radar-incident-revisited]}
+      - {value: 'three months before the Minister''s visit, no date given (Sydney Morning Herald)', refs: [doc-smh-1954-12-16-saucer-check-at-nowra]}
+    next_step: Read the navy radar log and the pilot's report for the clock time.
+  - id: cf-nowra54-speed-sensor
+    record: rpt-1954-08-31-nowra-sea-fury-pilot
+    field: motion
+    description: How the first press described what the pilot saw and how fast.
+    status: open
+    candidates:
+      - {value: "two lighted objects that flashed past in a few seconds, seen by eye, said to be spinning at 'fantastic' speed (lead says supersonic) (Daily Telegraph)", refs: [doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen]}
+      - {value: "two lights on his radar with vague shapes underneath, passing ahead of him at very high speed (the Minister, as quoted in The Argus)", refs: [doc-argus-1954-12-17-minister-saucers]}
+      - {value: lighted objects that travelled faster than his plane and passed him (Sydney Morning Herald), refs: [doc-smh-1954-12-16-saucer-check-at-nowra]}
+    next_step: Compare with the transcribed report, which has the lights closing, orbiting and leaving.
 open_questions:
   - id: oq-nowra54-jib
     question: 'Where are the Joint Intelligence Bureau files the pilot said he read in 1973? Next to check: Defence and National Archives of Australia.'
@@ -138,6 +163,9 @@ open_questions:
   - id: oq-nowra54-originals
     question: 'What do the two Navy files say beyond the transcribed passages, including the minute on the TAA Convair? Next to check: NAA MP926/1 and SP338/3.'
     records: [doc-naa-mp926-1-3079-101-1-goulburn-saucers, doc-naa-sp338-3-13-4-10-unidentified-objects]
+  - id: oq-nowra54-press
+    question: 'Three December 1954 front pages were read (Sydney Morning Herald, Daily Telegraph, The Argus of 17 Dec). The Melbourne Herald and Sun stories of 15-16 Dec and the Argus of 16 Dec are still known only second-hand. What did the later Sydney Sun-Herald and Sunday papers say?'
+    records: [doc-smh-1954-12-16-saucer-check-at-nowra, doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen, doc-argus-1954-12-17-minister-saucers]
   - id: oq-nowra54-ground
     question: Is there any 1954 record from the Marulan beacon or Sydney airport?
     records: [ana-chalker-1996-nowra-radar-visual]
@@ -170,8 +198,12 @@ narrative_drift:
     earliest: 'Radar report, 1954: the pilot answered negative.'
     later: 'Press from December 1954 and later accounts: he turned and was identified.'
     refs: [doc-project1947-2017-sea-fury-radar-incident-revisited, doc-herald-melbourne-1954-12-15-navy-radar-saucers, doc-hssa-1968-07-29-symposium]
+  - topic: Standing alert and earlier reports
+    earliest: '16 Dec 1954, Daily Telegraph: a standing order to all services after similar reports by service and civil pilots in the past six months, mostly on the east coast'
+    later: 'Later accounts centre on this one night flight without the wider reports'
+    refs: [doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen, doc-llewelyn-1991-flight-into-the-ages]
   - topic: Ground observers
     earliest: 'December 1954 press found: none mentioned.'
     later: '1991 and 1993 on: a man at the Marulan beacon and a Sydney controller.'
     refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages, doc-ufocasebook-sea-fury-incident-chalker]
-record_meta: {created: '2026-12-06', updated: '2026-12-08', created_by: xenograph (claude)}
+record_meta: {created: '2026-12-06', updated: '2026-12-11', created_by: xenograph (claude)}
