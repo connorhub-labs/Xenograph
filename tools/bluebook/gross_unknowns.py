@@ -12,15 +12,14 @@ def main():
     src, year, out = sys.argv[1], sys.argv[2], sys.argv[3]
     t = open(src, encoding="utf-8", errors="replace").read()
     rows, cur = [], None
-    for line in t.splitlines():
-        m = re.search(r'<th colspan="3">(\d{4})</th>', line)
-        if m:
+    # A table row may be split over several lines, so match over the whole text, not line by line.
+    pat = r'<th colspan="3">(\d{4})</th>|<tr>\s*<th>(\d+)</th>\s*<td>(.*?)</td>\s*<td>(.*?)</td>'
+    for m in re.finditer(pat, t, re.S):
+        if m.group(1):
             cur = m.group(1)
-            continue
-        m = re.search(r"<tr><th>(\d+)</th><td>(.*?)</td><td>(.*?)</td></tr>", line)
-        if m and cur == year:
-            place = html.unescape(re.sub(r"<[^>]+>", "", m.group(3))).strip()
-            rows.append((m.group(1), html.unescape(m.group(2)).strip(), place))
+        elif cur == year:
+            place = " ".join(html.unescape(re.sub(r"<[^>]+>", "", m.group(4))).split())
+            rows.append((m.group(2), html.unescape(m.group(3)).strip(), place))
     with open(out, "w", encoding="utf-8", newline="") as f:
         f.write("file_no\tdate_as_written\tplace\n")
         for r in rows:
