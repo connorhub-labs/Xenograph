@@ -745,6 +745,24 @@ RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries f
   on the scan. In all, 622 light reports and 468 evaluation analyses (the not-case entries carry no evaluation).
 - **Coverage.** The Air Force's yearly count for 1962 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 474 reports and 15
   unidentified. The 468 case entries are about 99% of 474.
+- **By month.** The Condon Report's Table 1 (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2) counts reports
+  received each month:
+
+| 1962 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries in the listing | 26 | 24 | 23 | 48 | 44 | 31 | 65 | 51 | 56 | 43 | 34 | 23 | 468 |
+| Reports received (Condon Table 1) | 26 | 24 | 21 | 48 | 44 | 36 | 65 | 52 | 57 | 44 | 34 | 23 | 474 |
+
+- **The difference.** NARA's file numbers run from 7770 (the first 1962 entry; 7769 is the December 1961 not-case group)
+  to 8252 (the December 1962 not-case group; January 1963 begins at 8253) with no gap: 464 on case entries and 19 on
+  not-case groups. Four case entries have no number of their own. Two of them, Westfield (26 March) and Palmer (27 March),
+  repeat the day and place of May cases 7930 and 7931, and March without them matches Table 1; reading them as second
+  typings of the May cases is an inference, and their records are kept. The listing would then hold 466 cases, 8 short.
+  Typed second evaluations account for as many as 5 in June (Columbus, Georgia has four; Beloit and Richmond two each)
+  and 1 in August (Liberal) if each was counted as a report, which is also an inference (April's West Manchester entry
+  has two and April already agrees, unless the Eureka line is left out). One report in September and one in October have
+  no such lead (`oq-bb-1962-listing-vs-official-count`). No January 1963 or December 1961 page of NARA's copy carries a
+  1962 case.
 - **Evaluations as written** (case entries): astronomical 132, insufficient data 92, satellite 77, aircraft 67, "Other
   (...)" 62, balloon 18, unidentified 16, two or more evaluations 4.
 - **Unidentified.** 16 entries have "unidentified" as the evaluation or as one of two (`oq-bb-1962-unidentified-lists`).
@@ -753,7 +771,9 @@ RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries f
   Westfield, Massachusetts (26 May), Palmer, Alaska (27 May), Indianapolis (21 June), Richmond, Virginia (30 June-1 July,
   also "Satellite"), Metuchen, New Jersey (19 July), Ocean Springs, Mississippi (30 July), Bermuda (18 August; Gross
   gives the 19th), off Biloxi, Mississippi (21 September), Farmington, Utah (23 October) and Tampa, Florida (17 November).
-  The sixteenth is a March line for Westfield with no file number.
+  The sixteenth is the March line for Westfield with no file number; without it the count is the fact sheet's 15. Berliner's
+  list (`doc-berliner-1974-bluebook-unknowns-list`) puts Westfield under 26 March with the note "May 26?", gives Bayhead,
+  New Jersey for 19 July where the listing has Metuchen, and has no Palmer entry.
 - **File numbers.** 464 case reports carry a Blue Book file number, from 7770 to 8251, on rolls 44-47
   (`doc-nara-t1206-roll-44` to `-47`): 39 were read in NARA's margin and agree with a count between two numbered cases
   on the Gross list, 425 rest on the margin reading alone (these may be off by one entry). Four have none: the March
