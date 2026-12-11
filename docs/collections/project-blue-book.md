@@ -64,15 +64,19 @@ unknowns) and the skeptic literature are not yet linked case by case; they come 
 - **Entries.** The listing has 104 case entries for 1947 (PDF pp. 2-4: June, July, and August to December on one
   page); it has no "not cases" list for the year. Three are information-only (the "Madeline Merchant File (INFO)" line,
   Condon, Oregon, typed "Info Only", and Oakland, California, with a handwritten "(INFO ONLY)" and no typed
-  evaluation). 104 light reports and 98 evaluation analyses; six entries carry no evaluation (three Newfoundland
+  evaluation). 104 typed entries and 98 evaluation analyses; six entries carry no evaluation (three Newfoundland
   folder entries, Morristown, Oakland and the "File" line).
 - **Coverage.** The Air Force's yearly count for 1947 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 122 reports and 12
-  unidentified. The 104 case entries are about 85% of 122 (101 without the three information-only entries, about 83%).
-  NARA's copy numbers the entries 1 to 107 with the note "no file 24", so the gap to 122 is not a gap in the file
-  numbers; it is open (`oq-bb-listing-vs-official-count` asks the same of 1952).
-- **Evaluations as written:** "Other (...)" 25, astronomical 22, insufficient data 20, balloon 13, unidentified 9,
-  aircraft 6, birds 2, "Info Only" 1, none 6. The 9 unidentified are fewer than the 12 of the fact sheet; all 9 are on
-  the Gross list of cases left unexplained, which has 9 for 1947 (`oq-bb-1947-unidentified-lists`).
+  unidentified. With three handwritten entries that are only on NARA's copy (below), 107 entries are known, about 88% of
+  122 (104 without the three information-only entries, about 85%). NARA's margin numbers run 1 to 107 with the note "no
+  file 24"; no entry numbered 108 was found before the 1948 numbering starts at 109. The other 15 cannot be identified
+  from the listing (`oq-bb-1947-listing-vs-official-count`). No official monthly figure for 1947 was available.
+- **Evaluations as written** (104 typed entries): "Other (...)" 25, astronomical 22, insufficient data 20, balloon 13,
+  unidentified 9, aircraft 6, birds 2, "Info Only" 1, none 6. The three handwritten entries carry no evaluation (one reads
+  "None"). The 9 unidentified are fewer than the 12 of the fact sheet; all 9 are on the Gross list, which has 9 for 1947.
+  Don Berliner's compilation (`doc-berliner-bluebook-unknowns`) has ten for 1947, including 9 July (Meridian, Idaho) and
+  10 July (Harmon Field, Newfoundland), which the listing evaluates "Balloon" and "Astro (Meteor)", and not the 24 June
+  Portland entry (`oq-bb-1947-unidentified-lists`).
 - **File numbers.** 95 light reports carry a Blue Book file number and a roll pointer (rolls 1 and 2). 35 were read in
   NARA's margin and agree with a count of case entries between two numbered cases on the Gross list; 60 rest on the
   margin reading alone and may be off by one entry (one of them, Montgomery, Alabama, with a day that differs, below). The
@@ -80,8 +84,8 @@ unknowns) and the skeptic literature are not yet linked case by case; they come 
   margin also shows an entry with no separate number (the second of the Nova Scotia and Newfoundland lines).
 - **Where NARA's copy differs.** The typed June line for Montgomery, Alabama, reads day 20; NARA's copy has a handwritten
   28 and an arrow moving the line to after Illinois, where file 15 sits. The record keeps the typed day. Handwritten
-  additions with no typed counterpart (St. Louis, Missouri, 11 August, file 78, "None"; an entry in early December
-  that cannot be read, file 103; Nairobi, East Africa, file 70) are not added as light records. The August
+  additions with no typed counterpart (St. Louis, Missouri, 11 August, file 78, "None"; a December entry
+  that cannot be read, file 103; Nairobi, East Africa, file 70) have light records with no evaluation analysis. The August
   evaluation for Weaver, South Dakota is typed "UNIDENTIFIED", struck through, with "Birds" written beside it; the
   record gives "Birds".
 - **Privacy.** Names in the observer column were not transcribed; 75 records say "a named private observer".
