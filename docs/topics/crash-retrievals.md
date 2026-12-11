@@ -11,7 +11,7 @@ academic literature side by side. Being listed here is not a finding about any c
 |---|---|---|
 | Events | 28 | 18 encounters, 10 proceedings, 5 stubs |
 | Claims | 16 | 8 allegation, 5 testimony_claim, 2 theory, 1 other |
-| Documents | 61 | 19 verified, 15 known_unlocated, 12 located, 9 verified_ocr, 6 secondary_only |
+| Documents | 61 | 20 verified, 15 known_unlocated, 11 located, 9 verified_ocr, 6 secondary_only |
 | People | 60 |  |
 | Collections | 0 |  |
 | Analyses | 98 |  |
