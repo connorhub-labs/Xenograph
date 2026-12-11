@@ -49,10 +49,10 @@ sections:
       - doc-greenwood-1987-09-just-cause-13
       - doc-good-1987-above-top-secret
   - heading: Official responses
-    text: Besides NARA, the FBI opened a file in 1988 after an Air Force investigator contacted its Dallas office; as quoted
-      second-hand, Air Force investigators advised that the document was not authentic. The file is image-only and has not
-      been read. MuckRock argued in 2017 that the FBI did little itself. The 1995 GAO report on Roswell records does not
-      mention MJ-12; that is not a finding about it.
+    text: Besides NARA, the FBI opened a file in 1988 after an Air Force investigator contacted its Dallas office. A
+      December 1988 Headquarters teletype relays the Air Force advice, calls the document completely bogus and closes
+      the case. A text copy of the file was read, not the page images. MuckRock argued in 2017 that the FBI did little
+      itself. The 1995 GAO report on Roswell records does not mention MJ-12; that is not a finding about it.
     refs:
       - doc-fbi-vault-majestic-12
       - ana-afosi-fbi-1988-mj12
@@ -103,6 +103,11 @@ members:
     - evt-roswell-1947
     - evt-battle-of-los-angeles-1942-02-25
     - evt-el-indio-guerrero-1950
+    - evt-mj12-film-shandera-1984-12
+    - evt-mj12-cutler-twining-find-1985-07
+    - evt-mj12-public-release-1987
+    - evt-mj12-fbi-afosi-1988
+    - evt-mj12-majestic-documents-1994
   claims:
     - clm-mj12-documents-authentic
     - clm-mj12-cutler-twining-memo-authentic
@@ -143,6 +148,12 @@ members:
     - person:brian-dunning
     - person:hoyt-vandenberg
     - person:john-greenewald
+    - person:ed-reese
+    - person:jo-ann-williamson
+    - person:harry-b-brandon-iii
+    - person:howard-blum
+    - person:henry-azadehdel
+    - anon:mj12-1988-osi-agent
   documents:
     - doc-mj12-1952-11-18-eisenhower-briefing
     - doc-mj12-1947-09-24-truman-forrestal-memo
@@ -191,6 +202,19 @@ members:
     - doc-moore-1986-iur-klass-deceived
     - doc-skeptoid-2009-09-15-battle-of-los-angeles
     - doc-peebles-1994-watch-the-skies
+    - doc-greenwood-2014-myth-of-mj12-appendix
+    - doc-randle-2014-06-30-myth-mj12-appendix-pt2
+    - doc-space-com-1999-10-14-majestic
+    - doc-azadehdel-1989-mj12-european-connections
+    - doc-bismarck-tribune-1987-05-31-ufo-memo
+    - doc-ocregister-1987-08-24-humes
+    - doc-friedman-1987-08-26-rebuts-csicop
+    - doc-mufon-1987-symposium-proceedings
+    - doc-mufon-1988-symposium-proceedings
+    - doc-blum-1990-out-there
+    - doc-stacy-wood-2017-thesis
+    - doc-basis-1987-10
+    - doc-korff-1997-roswell-ufo-crash
   collections:
     - col-fbi-vault-ufo
   analyses:
@@ -243,8 +267,8 @@ gaps:
       - doc-nightline-1987-06-24-mj12
       - doc-ufo-coverup-live-1988-10-14
   - kind: document
-    label: The FBI file text
-    note: Image-only PDF; needs OCR or page reading.
+    label: Page images of the FBI file
+    note: Only a machine text copy has been read.
     refs:
       - doc-fbi-vault-majestic-12
   - kind: document
@@ -340,6 +364,7 @@ timeline:
     what: Film reaches Shandera.
     records:
       - doc-mj12-1952-11-18-eisenhower-briefing
+      - evt-mj12-film-shandera-1984-12
     sources:
       - ref: doc-wood-2001-mufon-mounting-evidence
         strength: verified_ocr_or_transcription
@@ -348,6 +373,7 @@ timeline:
     what: Cutler-Twining memo found at the National Archives.
     records:
       - doc-mj12-1954-07-14-cutler-twining-memo
+      - evt-mj12-cutler-twining-find-1985-07
     sources:
       - ref: doc-wood-2001-mufon-mounting-evidence
         strength: verified_ocr_or_transcription
@@ -356,6 +382,7 @@ timeline:
     what: Moore releases the papers.
     records:
       - clm-mj12-documents-authentic
+      - evt-mj12-public-release-1987
     sources:
       - ref: doc-klass-1991-01-sun-07
         strength: verified_ocr_or_transcription
@@ -388,14 +415,16 @@ timeline:
     what: An Air Force investigator contacts the FBI Dallas office.
     records:
       - doc-fbi-vault-majestic-12
+      - evt-mj12-fbi-afosi-1988
     sources:
-      - ref: doc-skeptoid-2016-07-19-majestic-12
-        strength: secondary_only
+      - ref: doc-fbi-vault-majestic-12
+        strength: verified_ocr_or_transcription
   - when: Nov 30, 1988
     start: '1988-11-30'
     what: Air Force investigators advise the FBI the document is not authentic.
     records:
       - ana-afosi-fbi-1988-mj12
+      - evt-mj12-fbi-afosi-1988
     sources:
       - ref: doc-skeptoid-2016-07-19-majestic-12
         strength: secondary_only
@@ -420,6 +449,7 @@ timeline:
     what: SOM1-01 film reaches Berliner.
     records:
       - clm-mj12-later-majestic-documents
+      - evt-mj12-majestic-documents-1994
     sources:
       - ref: doc-wood-2001-mufon-mounting-evidence
         strength: verified_ocr_or_transcription
@@ -457,7 +487,7 @@ timeline:
         strength: located
 open_questions:
   - id: oq-mj12-fbi-file
-    question: What does the FBI file itself say about offices, dates and the Air Force wording?
+    question: Do the FBI file page images confirm the dates and Air Force wording read in the text copy?
     records:
       - doc-fbi-vault-majestic-12
   - id: oq-mj12-hillenkoetter-number
@@ -478,5 +508,5 @@ open_questions:
 write_up: docs/topics/mj-12.md
 record_meta:
   created: '2026-12-07'
-  updated: '2026-12-08'
+  updated: '2026-12-10'
   created_by: xenograph (claude)

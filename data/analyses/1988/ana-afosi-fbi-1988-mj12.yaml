@@ -1,7 +1,7 @@
 id: ana-afosi-fbi-1988-mj12
 record_type: analysis
 kind: identification_hypothesis
-title: 'AFOSI, as recorded in the FBI''s 1988 file: the document is not authentic'
+title: 'AFOSI, as relayed in the FBI''s 1988 file: the document is not authentic'
 about:
   - clm-mj12-documents-authentic
   - doc-mj12-1952-11-18-eisenhower-briefing
@@ -9,20 +9,32 @@ author:
   type: organization
   name: U.S. Air Force Office of Special Investigations
 date: '1988-11-30'
-method: Reply to the FBI's inquiry, as quoted second-hand.
+method: Advice to the FBI, relayed in an FBI Headquarters teletype of December 1988; wording and day also known
+  from a later summary.
 evidence_docs:
+  - doc-fbi-vault-majestic-12
   - doc-skeptoid-2016-07-19-majestic-12
 points:
-  - claim: AFOSI advised that no such committee had been authorized and the document was not authentic; the FBI report of
-      December 1988 records it as 'completely bogus'.
+  - claim: OSI advised the FBI about the document; the Headquarters teletype that relays the advice then states
+      in its own words that the document is 'completely bogus'.
+    evidence:
+      - ref: doc-fbi-vault-majestic-12
+        verification: verified_ocr
+        pages: FBI Headquarters teletype, pp. 2-3
+    bearing: supports
+    verification: verified_ocr
+  - claim: As later summarised, AFOSI advised that no such committee had been authorized and the document was not
+      authentic.
     evidence:
       - ref: doc-skeptoid-2016-07-19-majestic-12
         verification: secondary_only
     bearing: supports
     verification: secondary_only
 points_status: partial
-limitations: The FBI file is an image-only PDF not yet read; the method by which AFOSI reached its view is not known.
-verification: secondary_only
+limitations: The file was read as a garbled text copy, not page images; the method by which AFOSI reached its view
+  is not known.
+verification: verified_ocr
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-10'
