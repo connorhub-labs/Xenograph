@@ -37,6 +37,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-usaf-bb-case-listing-1959-1965` | The same typed listing for 1959 to 1965 | Page images, transcribed by a model, spot-checked on the images |
 | `doc-usaf-bb-case-listing-1966-1969` | The same listing for 1966 to 1969 | Page images, transcribed by a model (Claude Haiku), spot-checked on the images |
 | `doc-nara-t1206-roll-07`, `-08` | The microfilm rolls holding the 1950 case files (files 619-858) | Pointers only |
+| `doc-berliner-bluebook-unknowns-nicap` | A UFO researcher's catalogue of unidentified cases | 1952 date and place headings only; cross-check |
 | `doc-nara-t1206-roll-09` ... `-17` | The microfilm rolls holding the 1952 case files | Pointers only |
 | `doc-nara-t1206-roll-17` ... `-20` | The microfilm rolls holding the 1953 case files (roll 17 also holds late 1952) | Pointers only |
 | `doc-nara-t1206-roll-20` ... `-22` | The microfilm rolls holding the 1954 case files (roll 20 also holds late 1953, roll 22 early 1955) | Pointers only |
@@ -294,23 +295,31 @@ two numbered evaluations, balloon and anomalous propagation); Niagara Falls, 31 
 
 1952 was the pilot year and the busiest year Blue Book had.
 
-- **Entries.** The listing has 1,227 case entries for 1952 and 88 "additional reported sightings (not cases)". NARA's
-  copy adds a separate list, "Washington D.C. and surrounding area, Nov/Dec 49 - July 52", whose 27 numbered 1952
-  entries are not in the Black Vault scan; they are added from the NARA copy alone, without evaluations. In all, 1,342
-  light reports (one of them the existing hand-built O'Hare report, `bluebook-1952-06-29-ohare`) and 1,159 evaluation
-  analyses (entries with no evaluation in the listing, mostly those marked "cards missing", have none).
-- **Coverage.** The Air Force's yearly count for 1952 is 1,501 reports and 303 unidentified. The 1,254 case entries are
-  83.5% of 1,501 (89.4% with the not-case entries). The file numbers run from about 1032 to 2310, so the listing and the
-  files agree with each other; the gap to 1,501 is open (`oq-bb-listing-vs-official-count`).
-- **Evaluations as written in the listing** (case entries): balloon 246, insufficient data 223, unidentified 209,
-  astronomical 194, aircraft 168, "Other (...)" 94, other wording 12, two numbered evaluations 6, none 102. The
-  listing's 209 unidentified are fewer than the 303 of the 1952 count; 199 of them are on the Gross list of cases left
-  unexplained.
-- **File numbers.** 1,216 light reports carry a Blue Book file number and roll pointer. 540 were read in NARA's margin
-  and agree with a count of case entries between two numbered cases on the Gross list; 147 rest on that count alone
-  (the margin was read differently); 529 rest on the margin reading alone and may be off by one entry. Each record
-  says which.
-- **Privacy.** The observer column names private people in 724 entries. Those names were never transcribed: the
+- **Entries.** There are 1,263 case entries and 91 entries for reported sightings not counted as cases: 1,354 light
+  reports (one of them the existing hand-built O'Hare report, `bluebook-1952-06-29-ohare`) and 1,177 evaluation
+  analyses. Most come from the typed listing (1,227 case entries and 88 not-case lines in the Black Vault scan). NARA's
+  copy adds a "Washington D.C. and surrounding area" list (30 lines, 3 of them without a file number) and a few lines
+  that the scan lacks: Springfield and vicinity (23-24 July), Iran (25 July, information only), Port Huron (29 July,
+  typed), Lorain, Ohio (6 August), a case off Greenland at 77N (29 August, "unidentified"), the Canal Zone
+  (25 November) and three not-case lines (Little Fort, British Columbia; Moulay Bouselham; Skylight Mountain,
+  Arkansas). The Washington list types evaluations beside 14 of its lines; they are carried as analyses.
+- **Coverage.** The Air Force's yearly count for 1952 is 1,501 reports and 303 unidentified. The case entries are
+  84% of 1,501 (90% with the not-case entries). Three lines of the Washington list (files 1660, 1661, 1662) point at
+  files that also have a line in the main listing, so the distinct count is a little lower.
+- **File numbers.** The margin numbers run from 1032 to 2310 and every one is accounted for (one of 2101 and 2102 has no
+  legible entry), so the 238 short cannot be tied to unused numbers. It is not explained
+  (`oq-bb-1952-listing-vs-official-count`).
+- **By month**, against the Condon Report's table of reports received (`doc-condon-1968-scientific-study-ufos`, Sec. V
+  ch. 2, Table 1; the months add to 1,503, the printed total is 1,501):
+
+| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Case entries | 14 | 18 | 23 | 84 | 71 | 129 | 407 | 242 | 114 | 58 | 53 | 50 |
+| Received | 15 | 17 | 23 | 82 | 79 | 148 | 536 | 326 | 124 | 61 | 50 | 42 |
+
+- **Evaluations as written.** 214 entries are "unidentified" (one is a second line for file 1661), 89 fewer than 303.
+  The Gross list and the Berliner catalogue (`doc-berliner-bluebook-unknowns-nicap`) each give 208 for 1952.
+- **Privacy.** The observer column names private people in hundreds of entries. Those names were never transcribed: the
   records say "a named private observer".
 
 Cases from 1952 that already have events (and whose listing entries are matched in the collection): Washington, D.C.,
