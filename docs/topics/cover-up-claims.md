@@ -12,9 +12,9 @@ any government hid anything.
 | Claims | 7 | 6 allegation, 1 identification |
 | Documents | 53 | 33 verified, 11 verified_ocr, 6 located, 3 known_unlocated |
 | People | 56 |  |
-| Collections | 4 |  |
+| Collections | 5 |  |
 | Analyses | 42 |  |
-| Gaps (not in the archive yet) | 18 | 5 event, 4 document, 4 analysis, 2 claim, 2 collection, 1 source_hunt |
+| Gaps (not in the archive yet) | 17 | 5 event, 4 document, 4 analysis, 2 claim, 1 source_hunt, 1 collection |
 | Timeline entries | 33 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -306,5 +306,8 @@ It covers, among other things:
 - the 1958 Armstrong Circle Theatre broadcast with Keyhoe, not verified, so no stub yet;
 - Grusch's 2022 Inspector General complaint;
 - the MJ-12 and Bennewitz strands;
-- the Blue Book records at the National Archives (RG 341);
 - the CIA reading-room UFO collection.
+
+The Blue Book records at the National Archives are now linked as `col-project-blue-book`. The Air Force programme
+itself (Sign, Grudge and Blue Book, its reviews, statistics and files) has its own hub, `top-project-blue-book`, which
+shares four of this hub's claims.
