@@ -24,8 +24,12 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 **Source mix:** official the 1954 reports through transcription, the files not opened / press December 1954 stories
-(three read on Trove, two as reprinted) and one 2023 local history / UFO-research and proponent McDonald, Chalker, Basterfield / skeptic thin (the
+(three read on Trove, two read on the page in a second pass, others as reprinted) and one 2023 local history / UFO-research and proponent McDonald, Chalker, Basterfield / skeptic thin (the
 2017 jet hypothesis and a captain's remark are the nearest) / academic none.
+
+## Press read on the page
+
+The Goulburn Evening Post of 16 December (`doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers`) and the Northern Star of 17 December (`doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar`).
 
 ## Still open
 

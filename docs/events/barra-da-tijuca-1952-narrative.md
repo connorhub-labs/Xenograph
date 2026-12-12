@@ -20,6 +20,10 @@ the story was released on 17 May (`doc-menzel-boyd-1963-world-of-flying-saucers`
 
 ## May and June 1952
 
+An International News Service dispatch printed on 9 May (`doc-bryantimes-1952-05-09-claim-photo-flying-saucer`) gives the two men's radio account two days after the
+event: a round, wingless, silent object rocking like a falling leaf, down to several hundred yards before it left over
+the sea. It says Diario da Noite carried the photographs in an extra edition on the night of 8 May.
+
 Project Blue Book's Status Report 7, dated 31 May, says the photographers were reportedly asking 25,000 dollars for the
 negatives, that these were therefore not available, and that although no definite conclusion was possible without them
 it was doubtful that the pictures and story were authentic (`ana-atic-1952-barra-da-tijuca`). A later writer for the

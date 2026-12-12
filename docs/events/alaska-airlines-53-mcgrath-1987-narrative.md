@@ -49,3 +49,7 @@ A NOUFORS page on the Japan Air Lines case includes the sighting among later Ala
 - Whether the exercises the captain mentioned were under way, and where.
 - What radar set the plane carried and whether it was checked.
 - Whether anyone has analyzed the return itself.
+
+## The Anchorage papers of 6 March 1987
+
+The Anchorage Daily News reported the sighting within its story on the Japan Air Lines release (`doc-adn-1987-03-06-faa-no-conclusion-about-ufo`). The Anchorage Times gave it a story of its own, with the position as 60 miles west of McGrath, the speed as about 300 miles a minute and the military saying it had no planes there (`doc-anchoragetimes-1987-03-06-alaska-airlines-crew-spots-ufo`). It quoted Richard Haines, who said a radar-only signal could have many explanations and little scientific value, and Bruce Maccabee, who said they would still take it seriously (`ana-haines-1987-03-06-as53-radar-only`, `ana-maccabee-1987-03-06-as53`).

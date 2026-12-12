@@ -10,6 +10,8 @@ Walter Schirra flew six orbits in Sigma 7 on 3 October 1962. The flight record h
 
 About three quarters of an hour into the flight Schirra radioed that he had noticed minute objects he could knock off the capsule, and soon after that he was seeing the "so-called fireflies" drift, white, apparently in the same orbit (`doc-nasa-1962-sp-12-results-third-manned-orbital-flight`, printed p. 63; `rpt-1962-10-03-ma-8-fireflies-first-orbit`). Late in the third pass John Glenn, speaking from California, asked about their motion; Schirra said they were going away from him and that he could get a blast of green fireflies or white ice crystals by rapping the capsule (p. 91). In the pilot's flight report he wrote that he saw both the particles Glenn reported and those Carpenter reported, and believed they differed in appearance with the lighting (p. 53; `ana-schirra-1962-ma-8-particles-and-lighting`).
 
+The press carried the particles the same day. Wire stories said Schirra told Glenn at the California station that they too saw fireflies, and described them as white, like ice crystals (`doc-vancouversun-1962-10-03-i-too-see-fireflies`, `doc-eveningjournal-wilmington-1962-10-03-sigma-7-orbits`). The Associated Press said the fireflies of earlier flights were believed to be frost crystals on the side of the capsule, and the Chicago Daily Tribune of 4 October called them frost from the metal skin (`ana-press-1962-ma-8-fireflies-frost`). None of the six pages read mentions the burst of light, the glowing layer or the lightning.
+
 ## 2. White objects and a burst of light
 
 On the fourth pass, shortly before a sunset, Schirra reported a batch of white particles. A few minutes later he spoke of little white objects that seemed to come from the capsule and drift off; one that he first took for Arcturus was one of them and only seemed to approach; he compared the particle to a lathe shaving, as Glenn had. He then said he was getting a real burst of light in the window, that he did not know what it was, and that he should be coming up on sunset (p. 95; `rpt-1962-10-03-ma-8-white-objects-and-burst-of-light`). About two hours later, while putting away the camera, he exclaimed at a pretty flash of light (p. 105). The speaker and time columns in the scanned text are misaligned, so times here are approximate.
@@ -42,5 +44,5 @@ Ladd Everitt's 2026 article calls the burst of light an unexplained flash and as
 
 - The audio against the transcript (`oq-ma8-audio`).
 - Debriefing questions about the light (`oq-ma8-debriefing`).
-- Press coverage (`oq-ma8-press`).
+- Press coverage of the light, the layer and the lightning (`oq-ma8-press`).
 - The list's source (`oq-ma8-list`).

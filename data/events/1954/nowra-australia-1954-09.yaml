@@ -46,6 +46,8 @@ members:
     - doc-ufocasebook-sea-fury-incident-chalker
     - doc-project1947-2017-sea-fury-radar-incident-revisited
     - doc-southcoastregister-2023-08-06-nowra-ufo
+    - doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers
+    - doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar
   people: [person:shamus-ofarrell, person:keith-jessop, person:josiah-francis, group:nowra-1954-other-observers, person:james-mcdonald, person:bill-chalker, person:keith-basterfield]
   analyses:
     - ana-ran-1954-nowra-no-explanation
@@ -55,6 +57,8 @@ members:
     - ana-basterfield-2012-nowra-files-vs-book
     - ana-adelaide-researcher-2017-nowra-sabres
     - ana-raaf-officers-1954-guided-projectiles
+    - ana-messel-1954-nowra-secret-manoeuvres
+    - ana-gascoigne-1954-nowra-not-meteorites
 timeline:
   - when: Aug 31, 1954, about 19:07-19:12
     start: '1954-08-31T19:07'
@@ -83,6 +87,14 @@ timeline:
     sources:
       - ref: doc-sun-melbourne-1954-12-16-saucers-on-our-radar
         strength: verified_primary
+  - when: Dec 16, 1954
+    start: '1954-12-16'
+    what: A Goulburn paper carries a Sydney dispatch saying radar tracked two further objects, with no other planes about.
+    sources: [{ref: doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers, strength: verified_primary}]
+  - when: Dec 17, 1954
+    start: '1954-12-17'
+    what: A Lismore paper prints a Canberra dispatch naming the pilot and quoting the Minister's statement.
+    sources: [{ref: doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar, strength: verified_primary}]
   - when: Jul 29, 1968
     start: '1968-07-29'
     what: McDonald presents it as Case 36 at the House symposium.
@@ -119,6 +131,7 @@ conflicts:
       - value: a few days before 15 December 1954 (Herald, first report)
         refs:
           - doc-herald-melbourne-1954-12-15-navy-radar-saucers
+      - {value: "3 August (the Minister as printed by one paper; perhaps a dropped digit)", refs: [doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar]}
   - id: cf-nowra54-height
     record: rpt-1954-08-31-nowra-sea-fury-pilot
     field: location
@@ -142,8 +155,8 @@ conflicts:
     description: Whether any other plane was airborne nearby.
     status: resolved_by_primary
     candidates:
-      - {value: "a TAA Convair at 14,000 feet", refs: [doc-argus-1954-12-17-minister-saucers, doc-project1947-2017-sea-fury-radar-incident-revisited]}
-      - {value: no other aircraft, refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages]}
+      - {value: "a TAA Convair at 14,000 feet", refs: [doc-argus-1954-12-17-minister-saucers, doc-project1947-2017-sea-fury-radar-incident-revisited, doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar]}
+      - {value: no other aircraft, refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages, doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers]}
   - id: cf-nowra54-minister-told
     record: evt-nowra-australia-1954-09
     field: description
@@ -169,6 +182,15 @@ conflicts:
         refs:
           - doc-herald-melbourne-1954-12-15-navy-radar-saucers
           - doc-sun-melbourne-1954-12-16-saucers-on-our-radar
+  - id: cf-nowra54-echo-count
+    record: rpt-1954-08-31-nowra-radar
+    field: sensors
+    description: How many returns besides the Sea Fury the radar showed.
+    status: open
+    candidates:
+      - {value: "two, then a third (radar operator's report)", refs: [doc-project1947-2017-sea-fury-radar-incident-revisited]}
+      - {value: "two other objects (16 December press)", refs: [doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers]}
+      - {value: "one other object moving along with the plane (17 December press)", refs: [doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar]}
 open_questions:
   - id: oq-nowra54-jib
     question: 'Where are the Joint Intelligence Bureau files the pilot said he read in 1973? Next to check: Defence and National Archives of Australia.'
@@ -208,8 +230,12 @@ narrative_drift:
     earliest: 'Radar report, 1954: the pilot answered negative.'
     later: 'Press from December 1954 and later accounts: he turned and was identified.'
     refs: [doc-project1947-2017-sea-fury-radar-incident-revisited, doc-herald-melbourne-1954-12-15-navy-radar-saucers, doc-hssa-1968-07-29-symposium]
+  - topic: What the lights did around the plane
+    earliest: 'Report, 1954: one light orbited on the left while another passed ahead.'
+    later: 'Press, 17 December 1954: one on each side, circling the plane.'
+    refs: [doc-project1947-2017-sea-fury-radar-incident-revisited, doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar]
   - topic: Ground observers
     earliest: 'December 1954 press found: none mentioned.'
     later: '1991 and 1993 on: a man at the Marulan beacon and a Sydney controller.'
     refs: [doc-argus-1954-12-16-navy-saw-saucers, doc-llewelyn-1991-flight-into-the-ages, doc-ufocasebook-sea-fury-incident-chalker]
-record_meta: {created: '2026-12-06', updated: '2026-12-10', created_by: xenograph (claude)}
+record_meta: {created: '2026-12-06', updated: '2026-12-11', created_by: xenograph (claude)}

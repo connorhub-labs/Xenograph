@@ -25,7 +25,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Source mix
 
 - **Official:** the 1962 post-flight report with pilot's report and transcript (selected pages); the 2026 catalog description.
-- **Press:** thin: one 4 October 1962 newspaper searched, no mention of these items.
+- **Press:** six U.S. and Canadian pages of 3-4 October 1962, read on the page images on 10 December 2026, report the "fireflies"; none mentions the burst of light, glowing layer or lightning. An earlier search of one 4 October paper found nothing.
 - **UFO-research and proponent:** thin: Everitt (2026); the 1970s list is known second-hand. No NICAP, APRO or MUFON item was found.
 - **Skeptic:** Oberg (1978).
 - **Academic:** the University of Colorado chapter (1968).

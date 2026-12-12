@@ -44,17 +44,21 @@ explanation_families:
 - id: not_identified
   label: Unidentified or not fitting the re-entry
 members:
-  reports: [rpt-1978-12-31-tayvallich-argyll, rpt-1978-12-31-cromer-coastguards, rpt-1978-12-31-boyle-sligo, rpt-1978-12-31-runcorn-boy]
+  reports: [rpt-1978-12-31-tayvallich-argyll, rpt-1978-12-31-cromer-coastguards, rpt-1978-12-31-boyle-sligo, rpt-1978-12-31-runcorn-boy,
+    rpt-1978-12-31-st-albans-family, rpt-1978-12-31-st-albans-walker]
   documents: [doc-journal-1979-01-02-gooch-most-likely-meteorite, doc-dailypost-1979-01-03-nz-ufo-hunt-mod-rocket,
     doc-hansard-1979-01-18-hl-unidentified-flying-objects, doc-randles-1985-iur-case-against-ifo,
     doc-clarke-2014-magonia-ufos-national-archives, doc-forteanireland-2019-sligo-saucer-story,
     doc-northnorfolknews-weird-norfolk-cromer-ufo, doc-edp-1979-01-02-cromer-ufo, doc-sligo-champion-1979-01-05-ufo,
-    doc-belfast-telegraph-1979-01-26-new-years-eve, doc-tna-defe-24-1212]
+    doc-belfast-telegraph-1979-01-26-new-years-eve, doc-tna-defe-24-1212,
+    doc-stalbansreview-1979-01-04-three-see-ufo]
   people: ['person:lord-gainford', 'person:lord-strabolgi', 'person:jenny-randles', 'person:david-clarke',
-    'group:tayvallich-1978-party', 'group:cromer-1978-coastguards', 'group:boyle-sligo-1978-witnesses', 'witness:runcorn-1978-boy']
+    'group:tayvallich-1978-party', 'group:cromer-1978-coastguards', 'group:boyle-sligo-1978-witnesses', 'witness:runcorn-1978-boy',
+    'group:stalbans-1978-family', 'witness:stalbans-1978-walker']
   analyses: [ana-strabolgi-1979-government-reply, ana-fylingdales-1978-nye-cosmos-1068, ana-armagh-1978-nye-cosmos-1068,
     ana-coastguard-1979-cromer-unidentified, ana-gooch-1979-01-02-nye-meteorite,
-    ana-mod-1979-01-02-nye-russian-rocket, ana-randles-1985-nye-witness-study, ana-forteanireland-2019-sligo-timing]
+    ana-mod-1979-01-02-nye-russian-rocket, ana-randles-1985-nye-witness-study, ana-forteanireland-2019-sligo-timing,
+    ana-luton-tower-1979-nye-meteorite-or-satellite]
 timeline:
   - when: 26 December 1978
     start: '1978-12-26'
@@ -69,6 +73,11 @@ timeline:
     what: Coastguards at Cromer, and an observer at Skegness, report a lit object off the coast.
     records: [rpt-1978-12-31-cromer-coastguards]
     sources: [{ref: doc-northnorfolknews-weird-norfolk-cromer-ufo, strength: secondary_only}]
+  - when: 31 December 1978, about 7:06 to 7:15 p.m.
+    start: '1978-12-31T19:06+00:00'
+    what: A man out walking and then three members of a family near St Albans report white fire crossing the sky.
+    records: [rpt-1978-12-31-st-albans-walker, rpt-1978-12-31-st-albans-family]
+    sources: [{ref: doc-stalbansreview-1979-01-04-three-see-ufo, strength: verified_primary}]
   - when: 31 December 1978, about 7:30 p.m.
     start: '1978-12-31T19:30+00:00'
     what: People near Boyle and Riverstown, Ireland, including a Garda, report a fiery object.
@@ -129,6 +138,7 @@ conflicts:
       - {value: North-west to south-east (most of 100 accounts), refs: [doc-randles-1985-iur-case-against-ifo]}
       - {value: Eastwards (Argyll), refs: [doc-hansard-1979-01-18-hl-unidentified-flying-objects]}
       - {value: 'North to south at Cromer; west to east at Skegness', refs: [doc-northnorfolknews-weird-norfolk-cromer-ufo]}
+      - {value: North to south (a walker near St Albans), refs: [doc-stalbansreview-1979-01-04-three-see-ufo]}
       - {value: North-easterly (Boyle), refs: [doc-forteanireland-2019-sligo-saucer-story]}
   - id: cf-nye-1978-report-count
     record: evt-uk-new-years-eve-1978-12-31
@@ -150,7 +160,8 @@ open_questions:
       and some something else.
     records: [doc-forteanireland-2019-sligo-saucer-story]
   - id: oq-nye-1978-press
-    question: What did the Eastern Daily Press, Sligo Champion, Belfast Telegraph and Scottish papers print?
+    question: What did the Eastern Daily Press, Sligo Champion, Belfast Telegraph and Scottish papers print, and what is on
+      page 15 of the St Albans Review of 4 January?
     next_sources: [doc-edp-1979-01-02-cromer-ufo, doc-sligo-champion-1979-01-05-ufo]
 claims_ledger:
   - claim: The sights were the re-entry of a launcher stage from Cosmos 1068.
@@ -179,4 +190,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-11'

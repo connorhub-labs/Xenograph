@@ -12,17 +12,17 @@ The captain, first officer, navigator and others on a BOAC Stratocruiser flying 
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 10 | 10 verified |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 8 | 8 different authors |
+| Analyses | 10 | 10 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
 | Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix:** official 1 (the printed House hearing, carrying McDonald's statement) plus Blue Book and Air Ministry items known only through a researcher / press 2 read second-hand (a French wire item in English translation; a magazine article that quotes the London dailies) / UFO-research and proponent 4 (the captain's own accounts, the magazine article, McDonald's statement, a catalogue entry) / skeptic 3 (a journalist's article, an author's interview, the radar-propagation analyst, all through other texts) / academic 1 (the radar-propagation chapter of the Colorado study, known only through a later study). Missing: the Blue Book file, the Condon Report text, the original British and any Canadian press, and the captain's 1982 article.
+**Source mix:** official 1 (the printed House hearing, carrying McDonald's statement) plus Blue Book and Air Ministry items known only through a researcher / press: five newspaper pages of 1-7 July 1954 read on the image (Bristol, Manchester, Toledo, York, Montreal), plus 2 read second-hand (a French wire item in English translation; a magazine article that quotes the London dailies) / UFO-research and proponent 4 (the captain's own accounts, the magazine article, McDonald's statement, a catalogue entry) / skeptic 3 (a journalist's article, an author's interview, the radar-propagation analyst, all through other texts) / academic 1 (the radar-propagation chapter of the Colorado study, known only through a later study). Missing: the Blue Book file, the Condon Report text, the London dailies and the French-language Canadian press, and the captain's 1982 article.
 
 ## Documents and how they were read
 
@@ -34,6 +34,11 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `doc-francesoir-1954-07-02-saucer-follows-british-plane` | French dispatch | English translation |
 | `doc-shough-2009-boac-labrador-sighting` | research study | chapters 2, 3 and 5 |
 | `doc-sparks-2026-bluebook-unknowns-catalog` | catalogue | the case entry |
+| `doc-bristol-evening-post-1954-07-01-flying-object-as-big-as-flats` | captain and first officer, 1 July | page 1 image |
+| `doc-manchester-evening-news-1954-07-01-mr-manchesters-diary` | local experts on the report | page 4 image |
+| `doc-toledoblade-1954-07-02-flying-objects-defy-explanation` | Reuters, 2 July | page 2 image |
+| `doc-gazetteanddaily-1954-07-02-airliner-trailed-80-miles` | AP with log extracts, 2 July | page 2 image |
+| `doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers` | eclipse film item with three of the sketches | page 25 image |
 
 ## Analyses
 
@@ -47,11 +52,13 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `ana-thayer-1970-boac-superior-mirage` | Thayer | superior mirage |
 | `ana-sparks-2026-boac-bird-flock` | Sparks | possibly a mass flock of birds |
 | `ana-shough-2009-boac-unusual-mirage` | Shough | unusual mirage, least implausible, open issues |
+| `ana-gregory-1954-boac-attitude-changes` | Gregory | shape changes might be changes of attitude |
+| `ana-lovell-1954-boac-no-extraterrestrial-evidence` | Lovell | no evidence of an extra-terrestrial origin (general remark) |
 
 ## Leads not yet followed
 
 - The Blue Book file (29 pages, National Archives) and the Condon Report, pp. 139-140.
-- British papers of 1-7 July 1954 (Daily Express, Daily Telegraph, News Chronicle, Daily Mail, Daily Sketch, Bristol Evening Post) and U.S. wire stories of 30 June 1954; Canadian press.
+- The London dailies of 1-7 July 1954 (Daily Express, Daily Telegraph, News Chronicle, Daily Mail, Daily Sketch), the back page of the Bristol Evening Post of 1 July, and French-language Canadian press.
 - James Howard, "The BOAC Labrador Sighting of 1954", *Flying Saucer Review*, vol. 27 no. 6 (1982); Leonard Cramp in *Flying Saucer Review* vol. 1 no. 1 (1955); Donald Menzel's skeptic treatment in *The World of Flying Saucers* (1963).
 - A forum post that collects citations (read only through a summary) and a researcher's letter on the Seven Islands position.
 

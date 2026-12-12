@@ -37,6 +37,13 @@ Sydney University professor who thought such objects were military experiments. 
 Goulburn, spoke of lights with vague shapes, and said a TAA Convair was the only other plane in the vicinity
 (`doc-argus-1954-12-17-minister-saucers`). The Herald of 15 December, the Sun and the Argus of 17 December have since been read on Trove; the other two items were read as reprinted.
 
+Two further stories were read on the page. The Goulburn Evening Post of 16 December said radar operators had tracked
+two other objects and that no other planes were about (`doc-goulburneveningpost-1954-12-16-nowra-pilot-saw-saucers`); it quoted Professor Harry Messel's view that any such
+objects were secret military manoeuvres (`ana-messel-1954-nowra-secret-manoeuvres`). The Northern Star of 17 December
+named the pilot, had a light on each side circling the plane, mentioned one radar echo moving with it, and printed the
+Minister's date as August 3 (`doc-northernstar-1954-12-17-saucers-confirmed-by-nowra-radar`). The astronomer S. C. B. Gascoigne ruled meteorites highly unlikely
+(`ana-gascoigne-1954-nowra-not-meteorites`).
+
 A 2023 local newspaper story says a minute paper held by the Fleet Air Arm Museum records the Nowra captain calling
 the matter "flying sauceritis" and noting the Convair (`ana-ran-1954-nowra-captain-sauceritis`).
 

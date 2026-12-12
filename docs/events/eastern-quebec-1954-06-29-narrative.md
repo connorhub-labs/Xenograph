@@ -52,3 +52,7 @@ A Blue Book telex from the 641st Aircraft Control and Warning Squadron at Goose 
 - The original British, U.S. and Canadian press.
 - The captain's 1982 account and what it adds.
 - Who spoke for the passengers.
+
+## Added from newspaper pages of 1-7 July 1954
+
+The Bristol Evening Post of 1 July printed an interview with the captain and first officer, saying all 51 passengers saw the objects (`doc-bristol-evening-post-1954-07-01-flying-object-as-big-as-flats`). A Reuters story the next day said many of the passengers saw them, gave the time as about 9:30 p.m., quoted a stewardess who likened the large object to a jellyfish, and noted the Daily Express observing that Mars was unusually close (`doc-toledoblade-1954-07-02-flying-objects-defy-explanation`). The Manchester Evening News gave 21 passengers and a crew of 10 and collected local opinions, including Lovell's and Gregory's (`doc-manchester-evening-news-1954-07-01-mr-manchesters-diary`, `ana-lovell-1954-boac-no-extraterrestrial-evidence`, `ana-gregory-1954-boac-attitude-changes`). The Associated Press printed extracts from the captain's log (`doc-gazetteanddaily-1954-07-02-airliner-trailed-80-miles`). The Montreal Star of 7 July printed three of the captain's sketches beside a report of white objects on film of that day's solar eclipse (`doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers`), now a separate placeholder (`evt-solar-eclipse-sas-film-1954-06-30`). The differences are recorded in `cf-boac-1954-passengers-saw` and `cf-boac-1954-time`.

@@ -34,3 +34,7 @@ David Russell's archive page calls the file a memorandum with routing slips and 
 - What the lights and sparkles were (`oq-gem9-lights`).
 - Press of June 1966 (`oq-gem9-press`).
 - Any research or skeptic treatment (`oq-gem9-literature`).
+
+## Press of 3 and 6 June 1966
+
+UPI copy printed on the launch day has the crew radioing that they could see the flashing red running lights of the target satellite, which was tumbling (`doc-lansingstatejournal-1966-06-03-third-time-is-charm`, `doc-berkeleygazette-1966-06-03-space-walk-slated`). The front-page AP account of the splashdown mentions no lights (`doc-dailytimes-1966-06-06-gemini-9-safe-landing`). No page read mentions sparkles, and no source read says whether the lights in the 2026 catalog description are the target's.

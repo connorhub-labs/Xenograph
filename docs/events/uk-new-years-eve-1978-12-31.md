@@ -26,6 +26,8 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - `rpt-1978-12-31-boyle-sligo`
 - `rpt-1978-12-31-tayvallich-argyll`
 - `rpt-1978-12-31-runcorn-boy`
+- `rpt-1978-12-31-st-albans-family`
+- `rpt-1978-12-31-st-albans-walker`
 
 ## Analyses
 
@@ -33,10 +35,11 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - `ana-coastguard-1979-cromer-unidentified`
 - `ana-randles-1985-nye-witness-study`
 - `ana-forteanireland-2019-sligo-timing`
+- `ana-luton-tower-1979-nye-meteorite-or-satellite`
 
 ## Source mix
 
-Official: Hansard (read); the Ministry file and Fylingdales identification second-hand. Press: none of 1979 read directly.
+Official: Hansard (read); the Ministry file and Fylingdales identification second-hand. Press: one 1979 page read (`doc-stalbansreview-1979-01-04-three-see-ufo`, p. 13).
 UFO-research: Randles (read in part); a Fortean blog. Skeptic: none separate from the researchers above. Academic: none.
 
 ## Related

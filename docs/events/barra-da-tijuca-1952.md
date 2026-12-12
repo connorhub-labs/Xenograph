@@ -15,7 +15,7 @@ Event record: `evt-barra-da-tijuca-1952-05-07`. Full account: [narrative](barra-
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 3 | 3 open |
+| Conflicts | 4 | 4 open |
 | Open questions | 4 |  |
 | Timeline entries | 11 |  |
 
@@ -35,7 +35,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Covo and Lucherini, 2002 | double exposure of a model | summaries |
 
 **Source mix:** official US report read; Brazilian Air Force dossier ARX.0.0.1-2 read on the images (prints and drawings only, no text) / press magazine text of 1959 in
-part, 1952 issue not seen / UFO-research and proponent APRO and NICAP (mostly second-hand) / skeptic Menzel and Boyd,
+part, a 9 May 1952 wire account read on the page, the O Cruzeiro 1952 issue not seen / UFO-research and proponent APRO and NICAP (mostly second-hand) / skeptic Menzel and Boyd,
 Covo, Mori, a science magazine review / academic the Condon study.
 
 ## Still open
