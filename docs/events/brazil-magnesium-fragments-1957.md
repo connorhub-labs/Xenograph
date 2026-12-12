@@ -32,7 +32,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The core is the letter of September 1957 and what was done with the fragments it came with. There is one report: no other account of the observation exists. Everything after that is analysis of pieces of metal, so most of this event is documents and analyses. Later retellings (1960-2022) are members where they argue about these fragments. The ORNL 2024 synopsis is a member only because it plots a "Brazilian specimen"; its own analysis (`ana-ornl-2024-07-synopsis`) is about AARO's specimen and stays with `evt-aaro-ornl-specimen-release-2024-07-11`.
 
-A second, older event is claimed as the material's possible source: Pierre Kaufmann's report of a bolide that fell at a beach near Ubatuba in 1933 or 1934. It has its own stub, `evt-ubatuba-bolide-1933-34`.
+A second, older event is put forward as the material's possible source: Pierre Kaufmann's report of a bright object that crossed Ubatuba at night in 1933 or 1934 and exploded near Ilha Anchieta, with a hearsay story of a very light stone caught in a fishing net there. It is compiled as its own event, `evt-ubatuba-bolide-1933-34` ([write-up](ubatuba-bolide-1933-34.md)); the 1985 abstract placed the fall "at a nearby beach", the 2004 paper near the island (`cf-ubatuba-bolide-place` on that event).
 
 ## 2. Reports
 
@@ -52,7 +52,7 @@ The letter-writer and his friends are not named because no source names them.
 
 The key primary documents were read on page images: the Brazilian laboratory bulletin of 24 September 1957 (`doc-dnpm-1957-09-24-boletim-15001`), Busk's Dow letter of 15 December 1961 (`doc-dow-1961-12-15-busk-letter`), page 1 of Craig's letter of 5 March 1968 (`doc-craig-1968-03-05-letter-lorenzens`), the magnesium-26 page of the IRS laboratory report of 27 February 1968 (`doc-nolat-1968-02-27-ubatuba-naa`), the first and last pages of the Dow microprobe report of May 1968 (`doc-colorado-1968-05-ubatuba-microprobe`), the first page of the 1958 national laboratory report (`doc-natlab-1958-09-magnesium-sample-report`) and pp. 3 and 5 of Bourron's 1978 article. These copies come from NICAP's Ubatuba PDFs (some stamped by the American Philosophical Society Library, which holds Condon's papers). The other pages of those PDFs were read in a delegated pass and not all rechecked; each document's `availability.notes` says which.
 
-The column itself was read in Peter Sturrock's Portuguese transcription (2001, Appendix 1). The clipping on the NICAP scan has no masthead or date. Fontes's report was read in full from a web transcription of the 1966 printing, and in part on the 1957 typescript. The APRO Bulletins (1957-70) were read in the Internet Archive's OCR text. The 1957-59 issues were searched and do not mention the case; the first APRO story is March 1960. Sturrock 2001 was read in full; Powell et al. 2022 from a full-text extraction. Read only through others' quotations: Sturrock's 1984 abstract (Kaufmann's statements), Sparks 2019 and Sued's 1985 column. Not read at all: Kaufmann and Sturrock 2004 (repository blocked), Lorenzen 1962, and pp. 11 onward of Walker and Johnson 1992.
+The column itself was read in Peter Sturrock's Portuguese transcription (2001, Appendix 1). The clipping on the NICAP scan has no masthead or date. Fontes's report was read in full from a web transcription of the 1966 printing, and in part on the 1957 typescript. The APRO Bulletins (1957-70) were read in the Internet Archive's OCR text. The 1957-59 issues were searched and do not mention the case; the first APRO story is March 1960. Sturrock 2001 was read in full; Powell et al. 2022 from a full-text extraction. Read only through others' quotations: Sturrock's 1984 abstract (Kaufmann's statements), Sparks 2019 and Sued's 1985 column. Kaufmann and Sturrock 2004 was read in full from an archived copy of the journal PDF; its 1930s material is recorded on `evt-ubatuba-bolide-1933-34`, and its 1957 material (pp. 286-289) is not yet abstracted here (`oq-ubatuba-kaufmann-2004`). Not read at all: Lorenzen 1962, and pp. 11 onward of Walker and Johnson 1992.
 
 ## 5. Analyses
 
@@ -100,7 +100,7 @@ No context facts. The sky and weather are irrelevant without a date, and no date
 
 ### Verified (read on the image or in clean text)
 
-`doc-dnpm-1957-09-24-boletim-15001`, `doc-fontes-1957-especial-report` (delegated reading), `doc-natlab-1958-09-magnesium-sample-report` (p. 1 rechecked), `doc-dow-1961-12-15-busk-letter`, `doc-nolat-1968-02-27-ubatuba-naa` (p. 2 rechecked), `doc-craig-1968-03-05-letter-lorenzens` (p. 1 rechecked), `doc-colorado-1968-05-ubatuba-microprobe`, `doc-craig-1970-03-23-letter-sullivan` (delegated reading), `doc-ldln-1976-10-158-scornaux-ubatuba` (delegated reading), `doc-ldln-1978-04-174-bourron-ubatuba`, `doc-walker-johnson-1992-jufos-ubatuba` (pp. 1-10 read in a delegated pass), `doc-barrow-2000-nicap-ubatuba`, `doc-sturrock-2001-jse-brazil-magnesium`, `doc-gross-2002-ubatuba-page`, `doc-shg-fontes-papers-inventory`, `doc-condon-1968-scientific-study-ufos`, `doc-hssa-1968-07-29-symposium`, `doc-ornl-2024-07-synopsis-metallic-specimen`.
+`doc-dnpm-1957-09-24-boletim-15001`, `doc-fontes-1957-especial-report` (delegated reading), `doc-natlab-1958-09-magnesium-sample-report` (p. 1 rechecked), `doc-dow-1961-12-15-busk-letter`, `doc-nolat-1968-02-27-ubatuba-naa` (p. 2 rechecked), `doc-craig-1968-03-05-letter-lorenzens` (p. 1 rechecked), `doc-colorado-1968-05-ubatuba-microprobe`, `doc-craig-1970-03-23-letter-sullivan` (delegated reading), `doc-ldln-1976-10-158-scornaux-ubatuba` (delegated reading), `doc-ldln-1978-04-174-bourron-ubatuba`, `doc-walker-johnson-1992-jufos-ubatuba` (pp. 1-10 read in a delegated pass), `doc-barrow-2000-nicap-ubatuba`, `doc-sturrock-2001-jse-brazil-magnesium`, `doc-gross-2002-ubatuba-page`, `doc-kaufmann-sturrock-2004-jse-ubatuba-events`, `doc-shg-fontes-papers-inventory`, `doc-condon-1968-scientific-study-ufos`, `doc-hssa-1968-07-29-symposium`, `doc-ornl-2024-07-synopsis-metallic-specimen`.
 
 ### OCR or transcription only (verified_ocr)
 
@@ -112,7 +112,7 @@ No context facts. The sky and weather are irrelevant without a date, and no date
 
 ### Located or sought, not read
 
-`doc-lorenzen-1962-great-flying-saucer-book`, `doc-kaufmann-sturrock-2004-jse-ubatuba-events`. Newspaper leads not yet in the records: UPI, 22 March 1960; *O Cruzeiro* and *Visão*, 1960; *Arizona Daily Star*, *Tucson Citizen*, *Phoenix Gazette* and *Arizona Daily Wildcat* after 19 September 1970; *Industrial Research*, June 1968.
+`doc-lorenzen-1962-great-flying-saucer-book`. Newspaper leads not yet in the records: UPI, 22 March 1960; *O Cruzeiro* and *Visão*, 1960; *Arizona Daily Star*, *Tucson Citizen*, *Phoenix Gazette* and *Arizona Daily Wildcat* after 19 September 1970; *Industrial Research*, June 1968.
 
 ## 9. Timeline (UTC-3 for 1957)
 
