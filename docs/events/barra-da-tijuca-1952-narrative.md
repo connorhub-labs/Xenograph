@@ -87,6 +87,10 @@ retract them. A 2018 review in a science magazine treats the pictures as darkroo
 (`doc-rqc-2018-12-12-resenha-ufologia-brasileira`), and a 2022 local-history column says the same and adds that the US
 Air Force, when consulted, agreed (`doc-agencialume-2022-08-06-discos-barra-da-tijuca`).
 
+## The first American wire account
+
+An International News Service item printed in Ohio on 12 May 1952 relayed Martins's radio description: like a plane head on, then flying sideways, and close up round, wingless and silent, bluish-grey, like a pot lid with a knob, rocking as it came down to several hundred yards before speeding out to sea (`doc-ins-1952-05-12-flying-saucers-seen-in-brazil`). The height differs from the more than 1,000 metres in the Blue Book report. The item says Diario da Noite had printed the pictures in an extra on Thursday and O Cruzeiro would do so on Tuesday.
+
 ## What changed between first report and retelling
 
 | Detail | First | Later |

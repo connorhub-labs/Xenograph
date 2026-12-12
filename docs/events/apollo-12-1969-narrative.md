@@ -12,6 +12,8 @@ Mission Control then estimated that panels given little separation speed would b
 
 The crew's reading and Mission Control's are separate analyses (`ana-apollo-12-crew-1969-s-ivb-and-panel`, `ana-mission-control-1969-apollo-12-object`). Dwayne Day, writing about Apollo 11 in 2014, says the Apollo 12 crew saw the same thing and treats it as a panel (`ana-day-2014-apollo-12-adapter-panel`).
 
+The object reached the newspapers during the flight. The Sydney Morning Herald of 18 November 1969 carried a report from Houston by Derryn Hinch: Conrad had first taken the object for the discarded third stage, star checks showed it could not be, and experts at the space center suggested one of the lunar module's protective panels (`doc-smh-1969-11-18-apollo-mystery-follower`). A Fort Pierce, Florida, front page of 17 November, with an AP account of the approach to the Moon, does not mention it (`doc-newstribune-1969-11-17-astronauts-twilight-zone`).
+
 ## From the lunar module
 
 The PURSUE release excerpt of the technical air-to-ground transcription has two relevant passages (`doc-pursue-nasa-uap-d001`).
@@ -59,4 +61,4 @@ A search result indicates that James Oberg's site reproduces a NASA analysis of 
 - The NASA television-object analysis (`oq-ap12-tv-object`).
 - The medical debriefing audio (`oq-ap12-audio`).
 - Whether the marks are on the original film (`oq-ap12-film`).
-- What the 1969 press printed (`oq-ap12-press-1969`).
+- How widely the 1969 press reported the object (`oq-ap12-press-1969`).

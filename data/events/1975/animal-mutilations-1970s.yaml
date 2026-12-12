@@ -77,6 +77,8 @@ members:
     - doc-dailysentinel-1975-09-02-heifer-mutilated-near-mesa
     - doc-dailysentinel-1975-09-02-copter-expenses
     - doc-pueblochieftain-1975-10-02-gregory-mutilations-copters
+    - doc-abqjournal-1980-07-08-cattle-mutilations-ex-agent
+    - doc-newmexican-1980-07-08-mutilations-scavengers
   people:
     - person:kenneth-rommel
     - person:gabe-valdez
@@ -227,6 +229,14 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-skepdic-cattle-mutilation
         strength: verified_primary
+  - when: 7 July 1980
+    start: '1980-07-07'
+    what: Rommel's 297-page report is released, after a summary in April.
+    sources:
+      - ref: doc-abqjournal-1980-07-08-cattle-mutilations-ex-agent
+        strength: verified_primary
+      - ref: doc-newmexican-1980-07-08-mutilations-scavengers
+        strength: verified_primary
   - when: '1989'
     start: '1989'
     what: Howe publishes An Alien Harvest.
@@ -341,6 +351,31 @@ conflicts:
     related_analyses:
       - ana-mcchesney-1975-human-mutilation-16-animals
       - ana-csu-veterinary-1975-coyote-samples
+  - id: cf-mut-rommel-release-date
+    record: doc-rommel-1980-06-operation-animal-mutilation
+    field: date
+    description: When Rommel's report came out. It may be dated June and released in July.
+    status: open
+    candidates:
+      - value: June 1980 (report date as recorded)
+        refs:
+          - doc-rommel-1980-06-operation-animal-mutilation
+      - value: released Monday 7 July 1980 (two New Mexico newspapers)
+        refs:
+          - doc-abqjournal-1980-07-08-cattle-mutilations-ex-agent
+          - doc-newmexican-1980-07-08-mutilations-scavengers
+  - id: cf-mut-rommel-case-number
+    record: ana-rommel-1980-predators-and-scavengers
+    field: findings
+    description: How many New Mexico cases the report's finding covers.
+    status: open
+    candidates:
+      - value: 25 reported mutilations examined
+        refs:
+          - doc-rommel-1980-06-operation-animal-mutilation
+      - value: 117 cattle deaths investigated since 1975 (press)
+        refs:
+          - doc-newmexican-1980-07-08-mutilations-scavengers
 open_questions:
   - id: oq-mut-cbi-1975
     question: What did the Colorado Bureau of Investigation and its laboratory report in 1975? No document of theirs was

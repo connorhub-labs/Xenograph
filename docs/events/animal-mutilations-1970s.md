@@ -25,7 +25,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Source mix
 
 - **Official:** passages of the FBI file (text layer), Rommel's 1980 report (online transcription, in part). No Colorado state record was read.
-- **Press:** Cowboy State Daily, Capital Press, Deseret News, High Plains Journal (all later). No 1970s newspaper was read directly.
+- **Press:** Cowboy State Daily, Capital Press, Deseret News, High Plains Journal (all later). From 8 July 1980, the Albuquerque Journal and Santa Fe New Mexican on the release of Rommel's report, read on the page images.
 - **UFO-research and proponent:** Howe's film and book are pointers only; researchers' views come from interviews. Thin on primary proponent work.
 - **Skeptic:** The Skeptic's Dictionary; Nation's veterinary interview.
 - **Academic:** Painter (2021), read; Goleman (2011), summaries only.

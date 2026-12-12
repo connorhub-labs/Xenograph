@@ -40,6 +40,10 @@ Mick West reads the file metadata as naming frame AS17-147-22470, says it was pr
 
 IBTimes reported on 9 May 2026 that Takano Jousen, described as a friend of Cernan, says Cernan told of a mental warning not to return. The article itself says nothing corroborates it and it is not in the official files (`ana-takano-2026-apollo-17-never-return-claim`).
 
+## In the newspapers, 11 December 1972
+
+Two wire accounts of the surface flash ran the next day. UPI, in the Winston-Salem Journal, gave Schmitt's guess of a small meteoroid, his request that the seismometers left by earlier crews be checked, and the flight director saying none had been seen before and that it was too early to say what it meant (`doc-winstonsalemjournal-1972-12-11-flash-spotted-on-moon`). Reuter, in the Birmingham Post, had space officials calling it the first time any such active event had been seen on the Moon, with a meteorite or volcanic activity speculated (`doc-birminghampost-1972-12-11-astronaut-sees-light`; `cf-ap17-flash-novelty`).
+
 ## 8. What changed between first telling and retelling
 
 | Topic | 1972-73 | Later |
