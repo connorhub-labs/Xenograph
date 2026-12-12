@@ -8,7 +8,7 @@ records who said what and when. It does not say whether anything was recovered.
 <!-- xenograph:counts top-alien-technology -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 17 | 6 encounters, 11 proceedings, 2 stubs |
+| Events | 17 | 6 encounters, 11 proceedings, 1 stubs |
 | Claims | 13 | 6 allegation, 4 testimony_claim, 2 theory, 1 other |
 | Documents | 79 | 46 verified, 14 located, 8 verified_ocr, 8 known_unlocated, 3 secondary_only |
 | People | 50 |  |

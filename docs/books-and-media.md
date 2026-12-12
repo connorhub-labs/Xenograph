@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 96 | 59 | 28 | 60 | 246 |
+| [Books](#books) | 1 | 2 | 96 | 59 | 29 | 60 | 247 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 25 | 4 | 58 | 97 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 10 | 1 | 1 | 48 |
-| **All** | 2 | 6 | 138 | 108 | 34 | 126 | **414** |
+| **All** | 2 | 6 | 138 | 108 | 35 | 126 | **415** |
 
 Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -146,7 +146,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *Controversy of the Circles* (`doc-bufora-1989-controversy-of-the-circles`) | BUFORA | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *MUFON 1989 International UFO Symposium Proceedings, pp. 13-30 (Coyne case)* (`doc-mufon-1989-symposium-coyne`)<br>Section of MUFON 1989 International UFO Symposium Proceedings | Mutual UFO Network | 1989 | Not located | [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md) |  |
 | *The Circles Effect and its Mysteries* (`doc-meaden-1989-circles-effect`) | G. T. Meaden | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
-| *Confrontations: A Scientist's Search for Alien Contact* (`doc-vallee-1990-confrontations`) | Jacques Vallee | 1990 | Not located | [Colares reports, Para, Brazil, 1977-1978](events/colares-1977.md) |  |
+| *Confrontations: A Scientist's Search for Alien Contact* (`doc-vallee-1990-confrontations`) | Jacques Vallee | 1990 | Not located | [Colares reports, Para, Brazil, 1977-1978](events/colares-1977.md); [Ubatuba bolide and net find, 1933 or 1934 (Kaufmann and Sturrock account)](events/ubatuba-bolide-1933-34.md) |  |
 | *Enquete sur les OVNI* (`doc-petit-1990-enquete-sur-les-ovnis`) | Jean-Pierre Petit | 1990 | Pointer only | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
 | *The UFO Cover-Up: What the Government Won't Say* (`doc-fawcett-greenwood-1990-ufo-cover-up`) | Lawrence Fawcett and Barry J. Greenwood | 1990 | Known second-hand | [Morocco, night of 18-19 September 1976 (reports to the Royal Gendarmerie)](events/morocco-1976-09-19.md) |  |
 | *UFOs: A History, Volume 6: April-July 1950* (`doc-gross-1990-ufos-history-vol6`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | 1990 | Pages or parts checked | [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [O'Hare Field Air Police sighting, Park Ridge, Illinois, 29 June 1952 (retold in 2007 as a 1951 tower report)](events/ohare-1952.md); [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
@@ -191,6 +191,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *Alien Investigator* (`doc-dodd-1999-alien-investigator`) | Tony Dodd | 1999 | Not located | [Loss of RAF Lightning F6 XS894 off Flamborough Head, 8 September 1970, and the later UFO account](events/lightning-f6-crash-1970-09-08.md) |  |
 | *Ball Lightning: An Unsolved Problem in Atmospheric Physics* (`doc-stenhoff-1999-ball-lightning`) | Mark Stenhoff | 1999 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *Passport to the Cosmos: Human Transformation and Alien Encounters* (`doc-mack-1999-passport-to-the-cosmos`) | John E. Mack | 1999 | Pages or parts checked | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
+| *The UFO Enigma: A New Review of the Physical Evidence* (`doc-sturrock-1999-ufo-enigma`) | Peter A. Sturrock | 1999 | Known second-hand | [Ubatuba bolide and net find, 1933 or 1934 (Kaufmann and Sturrock account)](events/ubatuba-bolide-1933-34.md) |  |
 | *A Paranormal File* (`doc-pinkney-2000-paranormal-file`) | John Pinkney | 2000 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Captain Edward J. Ruppelt: Summer of the Saucers, 1952 (pp. 30-35, 'The Lubbock Lights: The Detailed Story')* (`doc-hall-connors-2000-ruppelt-summer-of-saucers`)<br>Section of Captain Edward J. Ruppelt: Summer of the Saucers, 1952 (Hall and Connors, 2000) | Michael David Hall and Wendy Ann Connors | 2000 | Pages or parts checked | [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Extraordinary Encounters: An Encyclopedia of Extraterrestrial and Other Beings* (`doc-clark-2000-extraordinary-encounters`) | Jerome Clark | 2000 | Pages or parts checked | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md); Charles Moody, near Holloman AFB, New Mexico, 13 August 1975 (`evt-moody-holloman-new-mexico-1975-08-13`); [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
