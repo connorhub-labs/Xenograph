@@ -8,7 +8,7 @@ Robert Willingham, a Civil Air Patrol officer from Pennsylvania who was later pr
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 42 | 13 verified, 11 verified_ocr, 6 secondary_only, 6 located, 6 known_unlocated |
+| Documents | 42 | 13 verified, 12 verified_ocr, 6 secondary_only, 6 known_unlocated, 5 located |
 | People | 18 | 18 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 12 | 9 different authors |
 | Links | 0 |  |

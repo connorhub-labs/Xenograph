@@ -6,7 +6,7 @@ Record: `evt-navy-night-vision-triangles-2019`.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 11 | 10 verified, 1 verified_ocr |
+| Documents | 13 | 12 verified, 1 verified_ocr |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 5 different authors |
 | Links | 0 |  |
