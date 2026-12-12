@@ -148,3 +148,9 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 ## Newspaper pages added, December 2026
 
 A Star Tribune reprint of the New York Times story of 26 May 2019 (`doc-startribune-2019-05-28-navy-pilots-report`) was read.
+
+Further pages read in a second pass:
+
+Read on the page images.
+
+- `doc-startribune-2019-05-28-navy-pilots-unexplained-objects`: the New York Times story as reprinted in the Star Tribune.

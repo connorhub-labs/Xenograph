@@ -37,6 +37,9 @@ members:
     - rpt-1971-02-apollo-14-light-flashes
     - rpt-1971-02-08-apollo-14-timed-flash-session
   documents:
+    - doc-dailynews-1971-02-09-astros-chasing-cosmic-beams
+    - doc-sanantonioexpress-1971-03-05-light-flashes-eyes-brain
+    - doc-anchoragetimes-1971-03-09-light-flashes-harmful-eyes
     - doc-pursue-nasa-uap-d026
     - doc-pursue-nasa-uap-d027
     - doc-nasa-1971-02-17-apollo-14-technical-crew-debriefing
@@ -177,6 +180,22 @@ conflicts:
         refs:
           - doc-pursue-nasa-uap-d026
     next_step: Hear the recording and compare it with the typed debriefing.
+  - id: cf-ap14-session-length
+    record: rpt-1971-02-08-apollo-14-timed-flash-session
+    field: observed.duration
+    description: How long the timed flash session lasted, as the 1971 press gives it.
+    status: open
+    candidates:
+      - value: an hour (Daily News, 9 February)
+        refs:
+          - doc-dailynews-1971-02-09-astros-chasing-cosmic-beams
+      - value: 45 minutes (Washington Post story as printed in San Antonio, 5 March)
+        refs:
+          - doc-sanantonioexpress-1971-03-05-light-flashes-eyes-brain
+      - value: 46 minutes (the same story as printed in Anchorage, 9 March)
+        refs:
+          - doc-anchoragetimes-1971-03-09-light-flashes-harmful-eyes
+    next_step: Compare with the transcript times of the session.
 open_questions:
   - id: oq-ap14-audio
     question: What do the crew say on the two released recordings? They were not heard.
@@ -192,10 +211,14 @@ open_questions:
     records:
       - doc-ibtimesuk-2026-07-23-derakhshani-apollo-photos
   - id: oq-ap14-press-1971
-    question: 'Two press pieces were read (9 Feb and 5 Mar 1971), both treating the flashes as a radiation question. Did any 1971 paper describe them as unidentified objects? Next places to look: other newspaper archives.'
+    question: 'Press coverage is only partly surveyed. Four newspaper pages (9 February and 5-9 March 1971) were read; the two '
+      earliest-read pieces treat the flashes as a radiation question. Did any 1971 paper describe them as unidentified objects? Wire coverage from the flight days and later follow-ups have not been surveyed.'
     records:
       - doc-dailynews-1971-02-09-astros-race-home-chasing-cosmic-beams
       - doc-sanantonioexpress-1971-03-05-light-flashes-seen-by-astronauts
+      - doc-dailynews-1971-02-09-astros-chasing-cosmic-beams
+      - doc-sanantonioexpress-1971-03-05-light-flashes-eyes-brain
+      - doc-anchoragetimes-1971-03-09-light-flashes-harmful-eyes
 claims_ledger:
   - claim: The crew saw flashes of light in the dark.
     status_as_written: Transcript, crew debriefing note and mission report

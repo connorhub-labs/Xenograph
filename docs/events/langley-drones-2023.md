@@ -8,7 +8,7 @@ Reports say what was reported. The base's statement, the Pentagon's and Air Forc
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 50 | 47 verified, 3 located |
+| Documents | 51 | 48 verified, 3 located |
 | People | 29 | 28 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 17 | 16 different authors |
 | Links | 0 |  |
@@ -192,3 +192,9 @@ See `open_questions` in the event record. The main ones:
 ## 11. Citing
 
 Cite as `xenograph:evt-langley-drones-2023-12@<release or commit>`. The WSJ's details are `secondary_only` everywhere: give the rewrite you rely on.
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-dailypress-2024-10-17-pentagon-confirms-drones` (Daily Press, 17 October 2024): the Pentagon confirmation as the local paper reported it, with the Journal's places in Hampton and the police pursuit.

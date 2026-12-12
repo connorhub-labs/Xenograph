@@ -39,3 +39,10 @@ who filmed it was read; the proponent response on bokeh is known only as quoted 
 ## Newspaper pages added, December 2026
 
 An Ottawa Citizen page of 15 April 2021 (`doc-ottawacitizen-2021-04-15-ufos-investigated-by-pentagon`), from the Daily Telegraph, reports the Pentagon confirming that navy personnel took the images.
+
+Further pages read in a second pass:
+
+Read on the page images.
+
+- `doc-nationalpost-2021-04-15-ufos-investigated-by-pentagon` (National Post, also printed in the Ottawa Citizen, 15 April 2021): the first reports of the leaked images.
+- `doc-herald-2021-04-19-pandemic-fuels-interest-in-ufos` (The Herald, 19 April 2021): Admiral Gilday had said he did not know where the swarm came from.

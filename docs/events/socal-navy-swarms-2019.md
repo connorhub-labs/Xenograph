@@ -15,7 +15,7 @@ Between 14 and 30 July 2019, at least nine U.S. Navy vessels training in the Sou
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 20 | 0 Project Blue Book, 20 from other documents |
-| Documents | 55 | 45 verified, 4 known_unlocated, 2 secondary_only, 2 sought, 1 verified_ocr, 1 located |
+| Documents | 57 | 47 verified, 4 known_unlocated, 2 secondary_only, 2 sought, 1 verified_ocr, 1 located |
 | People | 27 | 15 named (public role or publicly tied to the case), 10 groups, 2 pseudonymous individuals |
 | Analyses | 16 | 13 different authors |
 | Links | 0 |  |
@@ -165,3 +165,9 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 - Primary records known only as images in a news article, filed as documents in their own right (`verified`, with notes saying they are excerpts) rather than through the article.
 - Zulu-dated slides beside local-zone deck logs, with the conversion in each report's `observed` note and two date and time conflicts resolved by the logs.
 - An official statement filed as an analysis whose claim is provenance, not identification (`ana-dod-2021-04-gough-taken-by-navy-personnel`).
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-herald-2021-04-19-pandemic-fuels-interest-in-ufos` and `doc-nationalpost-2021-04-15-ufos-investigated-by-pentagon`: April 2021 coverage of the July 2019 events.
