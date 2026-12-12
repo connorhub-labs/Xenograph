@@ -108,10 +108,12 @@ against from inside UFO research as well as by skeptic writers:
   1948, 1950 and 1955 (`cf-delrio-year`, open), and some tellings place it at Laredo. Randle (December 2025) argues
   that Willingham made it up; only a search snippet has been seen (`doc-randle-2025-12-willingham-del-rio`), so no
   analysis is recorded yet.
-- **Kingman, Arizona, May 1953** (`evt-kingman-arizona-1953`, stub). Patrick Gross traces it to a contact of Richard
-  Hall in April 1964 (`doc-gross-kingman-1953`); Raymond Fowler publicised it in 1973 and published an affidavit under
-  the name "Fritz Werner" in UFO Magazine in April 1976 (`doc-fowler-1976-04-ufo-magazine-werner-affidavit`, not
-  located). The publication date and the claimed event date differ by design, not by conflict.
+- **Kingman, Arizona, May 1953** (`evt-kingman-arizona-1953`). One first-hand source, an engineer published as "Fritz
+  Werner", whose statement of 7 June 1973 was witnessed by Raymond Fowler and printed in Stringfield's *Situation Red*
+  (1977, `doc-stringfield-1977-situation-red`); a 1971 telling to two teenagers differs on the year, the object and the
+  place. Stringfield's Wright-Patterson informants, a 1979 New York Times mention of retired colonels' sworn statements
+  and later relays are second-hand. Moore (1982, 1986) and Randle (1995-2025) found no corroboration; Gross's April
+  1964 date traces, by Randle's account, to a letter Hall received in 1977 (`cf-kingman-earliest-reference`).
 
 **Kecksburg and Shag Harbour.** Both rest on events whose 1960s paperwork records searches that found nothing.
 
@@ -213,7 +215,8 @@ built cases hold several hundred more, with a similar spread.
 - Official includes Goldwater's letters (a senator writing), the Condon study and Kirkpatrick's op-ed (written after he
   left AARO).
 - Skeptic literature is present for Kecksburg, Magenta, Varginha, Shag Harbour, San Antonio and Grusch, and absent for
-  Cape Girardeau, Kingman, Del Rio and Spitsbergen apart from Randle.
+  Cape Girardeau, Del Rio and Spitsbergen apart from Randle; for Kingman it is Moore and Randle, both writing from
+  inside UFO research.
 - Thin: the academic side. Saler, Ziegler and Moore, Eghigian, Toby Smith, Peebles and Pilkington are listed but not read
   for their treatment of crash stories, so the genre has no academic analysis recorded yet. Most proponent books (Scully
   1950, Stringfield II-IV and VI-VII, Wood, Randle 2010, Vallée and Harris) are unread, which leaves several first
