@@ -8,7 +8,7 @@ any case.
 <!-- xenograph:counts top-sioani -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 5 | 5 encounters, 0 proceedings, 5 stubs |
+| Events | 5 | 5 encounters, 0 proceedings, 4 stubs |
 | Claims | 0 |  |
 | Documents | 54 | 51 verified, 2 secondary_only, 1 located |
 | People | 6 |  |
@@ -99,7 +99,7 @@ the sheets mostly agree; where they differ, both are kept (`oq-sioani-sheet-bull
 - Two sheets carry the number CI-023; the bulletin gives the Pirassununga one as CI-028.
 - The CI-045 sheet does not match the bulletin's CI-045.
 
-The cases opened as stub events so far:
+The cases opened as events so far (stubs unless marked compiled):
 - `evt-lins-sioani-1968-1969`: fourteen Lins sheets, August 1968 to March 1969, including:
   - a sanatorium attendant's account of a silent woman who took water and walked to a luminous object
     (`rpt-1968-08-25-lins-sanatorium-visitor`);
@@ -107,8 +107,9 @@ The cases opened as stub events so far:
     (`rpt-1968-10-07-lins-school-balcony-lights`);
   - a farm where, as a light rose, the lights of the farm and the workers' houses went out and two fuse switches burst
     (`rpt-1969-02-04-lins-farm-lights-out`; one of the system's four "current cut" cases by the bulletin's chart).
-- `evt-ibiuna-sioani-1969`: Ibiúna, March to June 1969:
-  - evening lights;
+- `evt-ibiuna-sioani-1969` (compiled; [write-up](../events/ibiuna-sioani-1969.md)): Ibiúna, March to June 1969:
+  - evening lights seen from a farm (`rpt-1969-03-ibiuna-farm-orange-balls`), and a press rumour of a landing on 21 March
+    that reporters and the police could not confirm (`ana-ultimahora-1969-03-22-ibiuna-rumour-unconfirmed`);
   - a merchant's police statement about a lit dome beside the road before dawn on 26 April
     (`rpt-1969-04-26-ibiuna-roadside-dome`);
   - about a dozen people watching three orange lights on 17 May (`rpt-1969-05-17-ibiuna-three-orange-lights`), which the
