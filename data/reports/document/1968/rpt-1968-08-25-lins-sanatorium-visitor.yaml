@@ -4,17 +4,37 @@ source: document
 source_ref:
   document: doc-sioani-1968-08-25-lins-ci-006
   pages: PDF pp. 1-2
+  note: Also the full case file (doc-cioani-1968-09-26-caso-006-lins) and FSR 15/1 and 15/4.
 category: surface
 observed:
   start:
-    as_written: madrugada de 25 ago 68
-    value: '1968-08-25'
+    as_written: madrugada de 25 ago 68 (sheet); Tuesday 27 August (FSR)
+    status: conflicting
     precision: day
-    status: known
-    origin: source_text
-    ref: doc-sioani-1968-08-25-lins-ci-006
-    pages: PDF pp. 1-2
-    verification: verified
+    candidates:
+      - value: '1968-08-25'
+        as_written: madrugada de 25 ago 68
+        precision: day
+        origin: source_text
+        ref: doc-sioani-1968-08-25-lins-ci-006
+        pages: PDF pp. 1-2
+        verification: verified
+        note: Sheet; the investigators' form was filled on 26 September, about a month later.
+      - value: '1968-08-27'
+        as_written: Tuesday, August 27
+        precision: day
+        origin: secondary
+        ref: doc-fsr-1969-01-rimes-another-hospital-visited
+        pages: pp. 4-5
+        verification: verified_ocr
+        note: Also Creighton (14 Sep press) and Vallée catalogue 918.
+      - value: '1968-09-05'
+        as_written: '"September 5" (landing)'
+        precision: day
+        origin: press
+        ref: doc-edicaonacional-1968-09-20-lins-gallo
+        verification: secondary_only
+        note: Edição Nacional of 20 Sep 1968 via Rimes, FSR 15/4.
 location:
   as_written: Lins, SP; ermo; sanatório
   precision: locality
@@ -30,44 +50,76 @@ witnesses:
     pages: PDF pp. 1-2
     verification: verified
   kind:
-  - civilian
+    - civilian
 features:
   shape:
-  - term: figure_reported
-    origin: source_text
-    ref: doc-sioani-1968-08-25-lins-ci-006
-    detail: a woman at the sanatorium door who did not answer when spoken to
-    verification: verified
-    pages: PDF pp. 1-2
+    - term: figure_reported
+      origin: source_text
+      ref: doc-sioani-1968-08-25-lins-ci-006
+      detail: a woman at the sanatorium door who did not answer when spoken to
+      verification: verified
+      pages: PDF pp. 1-2
   light:
-  - behavior: glow
-    origin: source_text
-    ref: doc-sioani-1968-08-25-lins-ci-006
-    detail: the object left with great brightness
-    verification: verified
-    pages: PDF pp. 1-2
+    - behavior: glow
+      origin: source_text
+      ref: doc-sioani-1968-08-25-lins-ci-006
+      detail: the object left with great brightness
+      verification: verified
+      pages: PDF pp. 1-2
   motion:
-  - term: departure_reported
+    - term: departure_reported
+      origin: source_text
+      ref: doc-sioani-1968-08-25-lins-ci-006
+      verification: verified
+      pages: PDF pp. 1-2
+details:
+  - text: The attendant, asleep, heard what sounded like a car braking on gravel, saw a woman at the door, and went with her
+      to the drinking fountain when she held out an empty bottle; the woman filled it, drank from a small cup, tapped the
+      attendant's shoulder saying a word three times, walked to an object and it rose with strong light.
     origin: source_text
     ref: doc-sioani-1968-08-25-lins-ci-006
-    verification: verified
     pages: PDF pp. 1-2
-details:
-- text: The attendant, asleep, heard what sounded like a car braking on gravel, saw a woman at the door, and went with her
-    to the drinking fountain when she held out an empty bottle; the woman filled it, drank from a small cup, tapped the
-    attendant's shoulder saying a word three times, walked to an object and it rose with strong light.
-  origin: source_text
-  ref: doc-sioani-1968-08-25-lins-ci-006
-  pages: PDF pp. 1-2
-  verification: verified
-- text: The sheet says that some hours later army officers and the sanatorium's director saw footprints at the entrance;
-    none of them is named and no statement of theirs is in the file.
-  origin: source_text
-  ref: doc-sioani-1968-08-25-lins-ci-006
-  pages: PDF pp. 1-2
-  verification: verified
-summary: An attendant at a sanatorium near Lins said that before dawn a silent woman came to the door, took water, and
-  walked to a luminous object that rose with a strong glow; footprints were reported at the entrance later.
+    verification: verified
+  - text: The sheet says that some hours later army officers and the sanatorium's director saw footprints at the entrance;
+      none of them is named and no statement of theirs is in the file.
+    origin: source_text
+    ref: doc-sioani-1968-08-25-lins-ci-006
+    pages: PDF pp. 1-2
+    verification: verified
+  - text: The full investigation file (form filled 26 September 1968) describes a dome on a disc, light metallic, about 25-30
+      m away and about 1 m up, with a soft sound like a small motor; the woman wore a cape with a high collar and a cap over
+      head and ears, and a second occupant was inside the object.
+    origin: source_text
+    ref: doc-cioani-1968-09-26-caso-006-lins
+    pages: file pp. 2-8
+    verification: verified
+  - text: The word the woman said is written "Umbaura" or "imbaúra" on the sheets and file; Rimes and Vallée give "Rempaua".
+    origin: secondary
+    ref: doc-fsr-1969-01-rimes-another-hospital-visited
+    pages: p. 4
+    verification: verified_ocr
+  - text: 'Rimes (interview at Guaiçara, late 1968): the object was pear-shaped and bright, with a noise like wings plus a
+      whistle; a second person helped the woman in; it climbed in a slow spiral. The attendant sweated and lost appetite afterwards;
+      a doctor that morning found no marks; the porter doubted the story but vouched for her honesty.'
+    origin: secondary
+    ref: doc-fsr-1969-01-rimes-another-hospital-visited
+    pages: pp. 4-5, 24
+    verification: verified_ocr
+  - text: The case file records footprints of about 44 cm, seen by the sanatorium administrator, his wife and an army lieutenant
+      sent to check; the file shows an entry mark only. A drawing in FSR 15/4 shows a footmark with no heel on a polished
+      floor.
+    origin: source_text
+    ref: doc-cioani-1968-10-13-caso-013-lins
+    pages: file p. 10
+    verification: verified
+  - text: The Air Force investigators' psychiatric form on the attendant is recorded as a separate analysis (ana-cioani-1968-caso006-psychiatric-evaluation);
+      it is not a finding about what she saw.
+    origin: source_text
+    ref: doc-cioani-1968-09-26-caso-006-lins
+    pages: file pp. 10-12
+    verification: verified
+summary: An attendant at a sanatorium near Lins said that before dawn a silent woman came to the door, took water, and walked
+  to a luminous object that rose with a strong glow; footprints were reported at the entrance later.
 privacy:
   names_removed: true
   note: The sheet names the attendant; the name is left out.
