@@ -9,18 +9,17 @@ source_ref:
 category: not_stated
 observed:
   start:
-    as_written: '1969-04-25 (inferred: ''sexta-feira última'') about 22:00'
-    value: '1969-04-25'
-    precision: day
+    as_written: sexta-feira última (Friday 25 April), about 22:00; the article is stamped 29 Apr 1969
+    verbatim: false
+    value: 1969-04-25T22:00-03:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
+    origin: press
     ref: doc-arx-0075
     pages: PDF p. 1
-    verification: verified_ocr
-    note: Date inferred or taken from the printing date; see the as_written text.
+    verification: verified
 location:
-  as_written: Ibiúna (highway near Raposo Tavares, km 23), SP
+  as_written: km 23 of the Raposo Tavares road, near Ibiúna, SP
   status: known
   precision: city
   origin: extracted
@@ -37,8 +36,11 @@ witnesses:
     verification: verified_ocr
     note: The dossier describes several observers; the number is not given.
   kind:
-  - not_stated
-summary: Red ball that sometimes changed shade, seen from a moving car; residents of a nearby district also watched its movements
+    - official
+    - civilian
+summary: The mayor of Ibiúna, returning from São Paulo by car with a companion, saw a red ball that changed shade at km
+  23 of the Raposo Tavares road; several residents of the bairro dos Pintos are said to have confirmed it. He said it seemed
+  moved by a force with a will of its own (his words, "força inteligente", as quoted by O Estado de S. Paulo).
 privacy:
   names_removed: true
   note: Witnesses, officials and reporters are named in the dossier; the names are left out.
@@ -47,14 +49,15 @@ record_meta:
   created_by: xenograph (claude), brazil dossier reading
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/brazil/generate.py from a transcription of the dossier scans
+  updated: '2026-12-11'
 details:
-- text: 'Dossier entry: press cutting, Estado de S. Paulo (Ibiúna correspondents), printed 29 ABR 1969.'
-  origin: extracted
-  ref: doc-arx-0075
-  pages: PDF p. 1
-  verification: verified_ocr
-- text: Mayor with a companion (name omitted).
-  origin: extracted
-  ref: doc-arx-0075
-  pages: PDF p. 1
-  verification: verified_ocr
+  - text: 'Dossier entry: press cutting, Estado de S. Paulo (Ibiúna correspondents), printed 29 ABR 1969.'
+    origin: extracted
+    ref: doc-arx-0075
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: Mayor with a companion (name omitted).
+    origin: extracted
+    ref: doc-arx-0075
+    pages: PDF p. 1
+    verification: verified_ocr

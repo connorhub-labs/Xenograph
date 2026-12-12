@@ -9,16 +9,16 @@ source_ref:
 category: not_stated
 observed:
   start:
-    as_written: 1969-03-21 (inferred from 'madrugada passada') early hours
+    as_written: madrugada passada (the cutting is stamped 22 Mar 1969)
+    verbatim: false
     value: '1969-03-21'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
+    origin: source_text
     ref: doc-arx-0092
     pages: PDF p. 1
-    verification: verified_ocr
-    note: Date inferred or taken from the printing date; see the as_written text.
+    verification: verified
+    note: Date inferred from the wording and the printing date.
 location:
   as_written: Ibiúna (SP), SP
   status: known
@@ -37,8 +37,11 @@ witnesses:
     verification: verified_ocr
     note: The dossier describes several observers; the number is not given.
   kind:
-  - not_stated
-summary: Rumoured discs over the town; a lawyer reported an object over his property; rumour of an object landing in a field
+    - not_stated
+summary: 'Notícias Populares (São Paulo): rumours of discs over Ibiúna; a lawyer said to have seen an object over his farm;
+  a health-post worker whose worry was a skin disease with fever; and a sidebar on disrupted telephone lines and a disc
+  said to have landed in a field and taken a couple of farm workers aboard, which a petrol-station employee knew nothing
+  about. The article records no first-hand witness of the landing.'
 privacy:
   names_removed: true
   note: Witnesses, officials and reporters are named in the dossier; the names are left out.
@@ -47,16 +50,22 @@ record_meta:
   created_by: xenograph (claude), brazil dossier reading
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/brazil/generate.py from a transcription of the dossier scans
+  updated: '2026-12-11'
 details:
-- text: 'Dossier entry: press cutting, Notícias Populares (São Paulo), printed 22 MAR 1969.'
-  origin: extracted
-  ref: doc-arx-0092
-  pages: PDF p. 1
-  verification: verified_ocr
-- text: Radio station, telephone operators, health-post staff and a gas-station employee (roles only). Article reports rashes
-    and fever among residents without linking them to objects. Whereabouts of a farm-worker couple (rumour) left unresolved
-    in the article.
-  origin: extracted
-  ref: doc-arx-0092
-  pages: PDF p. 1
-  verification: verified_ocr
+  - text: 'Dossier entry: press cutting, Notícias Populares (São Paulo), printed 22 MAR 1969.'
+    origin: extracted
+    ref: doc-arx-0092
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: Radio station, telephone operators, health-post staff and a gas-station employee (roles only). Article reports
+      rashes and fever among residents without linking them to objects. Whereabouts of a farm-worker couple (rumour) left
+      unresolved in the article.
+    origin: extracted
+    ref: doc-arx-0092
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: 'Re-read on the page image (poor print): the paper asks where the couple are and gives no answer.'
+    origin: manual
+    ref: doc-arx-0092
+    pages: PDF p. 1
+    verification: verified

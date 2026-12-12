@@ -7,21 +7,34 @@ source_ref:
 category: surface
 observed:
   start:
-    as_written: 4:30 on 26 April 1969 (drawing caption)
+    as_written: 'caption 4:30 on 26 April; statement: left at about 4:30, at km 57 about 5 hours'
     verbatim: false
-    value: 1969-04-26T04:30-03:00
+    status: conflicting
     precision: approx_hour
-    status: known
     origin: source_text
     ref: doc-sioani-1969-ibiuna-ci-038
-    pages: PDF pp. 5, 7
-    verification: verified
+    candidates:
+      - as_written: 'caption of the drawing: 4:30, 26 April 1969'
+        value: 1969-04-26T04:30-03:00
+        origin: source_text
+        ref: doc-sioani-1969-ibiuna-ci-038
+        pages: PDF p. 5
+        verification: verified
+      - as_written: 'statement of 30 April: set out about 4:30, saw the dome "by about 5 hours" at km 57'
+        value: 1969-04-26T05:00-03:00
+        origin: source_text
+        ref: doc-sioani-1969-ibiuna-ci-038
+        pages: PDF pp. 7-8
+        verification: verified
 location:
-  as_written: beside the asphalt road from Ibiúna toward São Paulo, municipality of Ibiúna, SP
+  as_written: Rodovia Bandeirantes, km 57, on the way from Ibiúna to the capital (statement wording), municipality of Ibiúna,
+    SP
   precision: locality
   status: known
   origin: source_text
   ref: doc-sioani-1969-ibiuna-ci-038
+  note: The statement calls the road "rodovia Bandeirantes"; the Bandeirantes highway of today opened later, so the name
+    may be local usage. Not resolved.
 witnesses:
   count:
     value: 1
@@ -31,61 +44,67 @@ witnesses:
     pages: PDF pp. 7-8
     verification: verified
   kind:
-  - civilian
+    - civilian
   people:
-  - ref: person:carlos-mauro-alves-pereira
-    role: other
-    origin: source_text
+    - ref: person:carlos-mauro-alves-pereira
+      role: other
+      origin: source_text
 features:
   shape:
-  - term: dome_on_flat_base
-    origin: source_text
-    ref: doc-sioani-1969-ibiuna-ci-038
-    detail: a lit hemisphere about 2 m round, glass-like above with metal-looking joints, blood-red band below
-    verification: verified
-    pages: PDF pp. 5, 7
+    - term: dome_on_flat_base
+      origin: source_text
+      ref: doc-sioani-1969-ibiuna-ci-038
+      detail: a lit hemisphere about 2 m round, glass-like above with metal-looking joints, blood-red band below
+      verification: verified
+      pages: PDF pp. 5, 7
   light:
-  - color: yellow
-    behavior: glow
-    origin: source_text
-    ref: doc-sioani-1969-ibiuna-ci-038
-    detail: the upper part was the source of light; the drawing marks it yellow
-    verification: verified
-    pages: PDF pp. 5, 7
-  - color: red
-    behavior: glow
-    origin: source_text
-    ref: doc-sioani-1969-ibiuna-ci-038
-    detail: lower part; he could not tell whether it was its own light or his headlights' reflection
-    verification: verified
-    pages: PDF pp. 5, 7-8
+    - color: yellow
+      behavior: glow
+      origin: source_text
+      ref: doc-sioani-1969-ibiuna-ci-038
+      detail: the upper part was the source of light; the drawing marks it yellow
+      verification: verified
+      pages: PDF pp. 5, 7
+    - color: red
+      behavior: glow
+      origin: source_text
+      ref: doc-sioani-1969-ibiuna-ci-038
+      detail: lower part; he could not tell whether it was its own light or his headlights' reflection
+      verification: verified
+      pages: PDF pp. 5, 7-8
   motion:
-  - term: stationary
-    origin: source_text
-    ref: doc-sioani-1969-ibiuna-ci-038
-    detail: 5 to 7 m from the asphalt
-    verification: verified
-    pages: PDF p. 7
+    - term: stationary
+      origin: source_text
+      ref: doc-sioani-1969-ibiuna-ci-038
+      detail: 5 to 7 m from the asphalt
+      verification: verified
+      pages: PDF p. 7
   sound:
-  - term: none_reported
+    - term: none_reported
+      origin: source_text
+      ref: doc-sioani-1969-ibiuna-ci-038
+      verification: verified
+      pages: PDF p. 7
+details:
+  - text: A sweets merchant driving his van to São Paulo before dawn passed the dome without stopping; on his return with
+      an acquaintance he stopped at the place, saw nothing and did not get out to look for marks. He did not take it for
+      a helicopter or a plane.
     origin: source_text
     ref: doc-sioani-1969-ibiuna-ci-038
+    pages: PDF pp. 7-8
     verification: verified
+  - text: The statement was taken at the Ibiúna police station on 30 April 1969 before the police delegate, at the request
+      of the head of the local SIOANI nucleus, and sent to Lt Col Gilberto Zani de Melo at the IV Zona Aérea on 8 May.
+    origin: source_text
+    ref: doc-sioani-1969-ibiuna-ci-038
+    pages: PDF pp. 6-8
+    verification: verified
+  - text: The statement has the witness driving alone in his own van on his regular route to the state capital, with the
+      dome on the left side, 5 to 7 m from the asphalt.
+    origin: source_text
+    ref: doc-sioani-1969-ibiuna-ci-038
     pages: PDF p. 7
-details:
-- text: A sweets merchant driving his van to São Paulo before dawn passed the dome without stopping; on his return with
-    an acquaintance he stopped at the place, saw nothing and did not get out to look for marks. He did not take it for a
-    helicopter or a plane.
-  origin: source_text
-  ref: doc-sioani-1969-ibiuna-ci-038
-  pages: PDF pp. 7-8
-  verification: verified
-- text: The statement was taken at the Ibiúna police station on 30 April 1969 before the police delegate, at the request
-    of the head of the local SIOANI nucleus, and sent to Lt Col Gilberto Zani de Melo at the IV Zona Aérea on 8 May.
-  origin: source_text
-  ref: doc-sioani-1969-ibiuna-ci-038
-  pages: PDF pp. 6-8
-  verification: verified
+    verification: verified
 summary: A merchant driving from Ibiúna before dawn passed a lit dome about 2 m round standing a few metres from the road,
   glass-like above and red below; nothing was there when he came back. He made a statement to the local police.
 privacy:
@@ -94,3 +113,4 @@ privacy:
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-11'
