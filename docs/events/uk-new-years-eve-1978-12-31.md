@@ -7,15 +7,15 @@ an astronomical institution to the re-entry of a Cosmos 1068 rocket stage. Full 
 <!-- xenograph:counts evt-uk-new-years-eve-1978-12-31 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 11 | 7 verified, 3 secondary_only, 1 verified_ocr |
-| People | 8 | 4 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
-| Analyses | 8 | 8 different authors |
+| Reports | 6 | 0 Project Blue Book, 6 from other documents |
+| Documents | 12 | 8 verified, 3 secondary_only, 1 verified_ocr |
+| People | 10 | 4 named (public role or publicly tied to the case), 4 groups, 2 pseudonymous individuals |
+| Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

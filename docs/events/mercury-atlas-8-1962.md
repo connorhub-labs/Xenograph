@@ -10,14 +10,14 @@ Walter Schirra reported drifting white particles, a burst of light in the window
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 11 | 7 verified, 2 verified_ocr, 1 located, 1 secondary_only |
+| Documents | 17 | 13 verified, 2 verified_ocr, 1 located, 1 secondary_only |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 6 | 6 different authors |
+| Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 2 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

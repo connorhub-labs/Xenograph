@@ -10,14 +10,14 @@ In September 2002 a University of New Mexico team, funded by the SCI FI Channel,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 26 | 14 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
+| Documents | 27 | 15 verified, 5 verified_ocr, 4 known_unlocated, 3 located |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 18 |  |
+| Timeline entries | 19 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

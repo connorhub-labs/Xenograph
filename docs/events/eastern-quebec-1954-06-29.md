@@ -10,7 +10,7 @@ The captain, first officer, navigator and others on a BOAC Stratocruiser flying 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 10 | 10 verified |
+| Documents | 15 | 15 verified |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 10 | 10 different authors |
 | Links | 0 |  |

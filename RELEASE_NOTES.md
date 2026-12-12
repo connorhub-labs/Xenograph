@@ -1,7 +1,12 @@
-# v0.103.0
+# v0.104.0
 
-1 build branch merged. New write-ups: 1.
+4 build branches merged. New write-ups: 1. The other three branches fold newspaper pages into existing events.
 
-- **`p-capegirardeau`.** New write-up: Reported crash and recovery near Cape Girardeau, Missouri, 1941 (`evt-cape-girardeau-missouri-1941`): 1 report, 20 documents, 15 people, 6 analyses, 10 conflicts (10 open), 9 open questions. Record files: 26 added, 8 changed. Commits: Compile Cape Girardeau 1941 event records: report, 15 documents, 6 people, 5 analyses, conflicts, drift; Cape Girardeau 1941: event write-up and narrative.
+- **`npfoldc9`** (fold-in, no new write-up). 20 new document records for newspaper pages read on page images, added to the events on Barra da Tijuca 1952, the BOAC Labrador sighting 1954 (eastern Quebec), Nowra 1954, Mercury-Atlas 8 (1962), the UK New Year's Eve 1978 sightings (two more reports, a St Albans family and a walker, with a Luton tower analysis) and Japan Air Lines flight 1628 (1986). Several of these events had been folded in separately on main with different document IDs for some of the same articles; both sets are kept, so a few articles have two records (for example the Bristol Evening Post of 1 July 1954 and the Montreal Star of 7 July 1954). They have not been merged into one record each.
+- **`npfoldc10`** (fold-in, no new write-up). 10 new document records. Barra da Tijuca 1952 gains an International News Service item of 12 May 1952 (now 25 documents). The animal mutilation reports of the 1970s gain two New Mexico newspapers of 8 July 1980 on the release of Rommel's report, with two new open conflicts (release date; number of cases covered); the event now has 6 reports, 25 documents, 9 people, 13 analyses.
+- **`p-spitsbergen`.** New write-up: Press story of a disc recovered on Spitsbergen, summer 1952 (`evt-spitsbergen-1952`): 4 reports, 40 documents, 18 people, 17 analyses. It is about the press story and its retellings; the Norwegian denials, US Air Force reports and later readings are recorded as attributed analyses. The crash-retrieval claim and topic now also list an analysis of the 1966 board of inquiry and two further analyses (Braenne 1992, Condon 1969).
+- **`npfoldc11`** (fold-in, no new write-up). 10 new document records: further Nowra 1954 pages (Sydney Morning Herald and Daily Telegraph of 16 December 1954, with The Argus of 17 December now also read on the page image, so its record lists both the Trove and Newspapers.com copies), the Albuquerque Journal of 5 November 2002 on the Roswell dig, and the Houston Chronicle (17 December 2017) and Boston Globe (27 May 2019) for the 2015 Gimbal clip. Nowra gains two open conflicts (press time and date; speed and sensor).
 
-These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
+Checks: every document record these three fold-in branches added is cited by at least one event, report, analysis, claim or topic record. Not done yet: the duplicate article records noted above are not combined, and the newspaper continuation pages (for example the Albuquerque Journal page A2 and the Bristol Evening Post back page) were not read.
+
+These notes were assembled from the merged changes; the sources behind them were not re-read for the release.

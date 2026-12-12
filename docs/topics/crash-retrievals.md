@@ -9,12 +9,12 @@ academic literature side by side. Being listed here is not a finding about any c
 <!-- xenograph:counts top-crash-retrievals -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 28 | 18 encounters, 10 proceedings, 5 stubs |
+| Events | 28 | 18 encounters, 10 proceedings, 4 stubs |
 | Claims | 16 | 8 allegation, 5 testimony_claim, 2 theory, 1 other |
-| Documents | 73 | 29 verified, 18 known_unlocated, 12 located, 7 verified_ocr, 7 secondary_only |
+| Documents | 75 | 30 verified, 18 known_unlocated, 11 located, 9 verified_ocr, 7 secondary_only |
 | People | 60 |  |
 | Collections | 0 |  |
-| Analyses | 100 |  |
+| Analyses | 103 |  |
 | Gaps (not in the archive yet) | 21 | 8 document, 4 source_hunt, 3 claim, 3 analysis, 2 event, 1 topic |
 | Timeline entries | 18 |  |
 
