@@ -99,8 +99,9 @@ the sheets mostly agree; where they differ, both are kept (`oq-sioani-sheet-bull
 - Two sheets carry the number CI-023; the bulletin gives the Pirassununga one as CI-028.
 - The CI-045 sheet does not match the bulletin's CI-045.
 
-The cases opened as stub events so far:
-- `evt-lins-sioani-1968-1969`: fourteen Lins sheets, August 1968 to March 1969, including:
+The cases opened as events so far (Lins is compiled; the others are stubs):
+- `evt-lins-sioani-1968-1969`: fourteen Lins sheets, August 1968 to March 1969, with the full case files 006 and 013, the
+  Flying Saucer Review articles and later retellings (write-up: [Lins, 1968-1969](../events/lins-sioani-1968-1969.md)), including:
   - a sanatorium attendant's account of a silent woman who took water and walked to a luminous object
     (`rpt-1968-08-25-lins-sanatorium-visitor`);
   - a teacher and about ten others watching a red light with a second light circling it
