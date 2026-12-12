@@ -1,0 +1,36 @@
+id: ctx-wx-1977-12-17-council-bluffs
+record_type: context
+layer: weather
+about:
+  - rpt-1977-12-17-council-bluffs-levee-fall
+  - rpt-1977-12-17-council-bluffs-hovering-red-object
+  - rpt-1977-12-17-council-bluffs-red-object-descent
+site:
+  name: Council Bluffs / Eppley area, Iowa-Nebraska (as given in the 1998 paper)
+time_window:
+  start: 1977-12-17T19:00-06:00
+  end: 1977-12-17T21:00-06:00
+  timezone: CST (UTC-6)
+fact: Overcast, ceiling 2,500 ft, visibility 10 miles, 32 F, wind from the west-northwest at 16 mph gusting to 25.
+values:
+  sky: overcast
+  ceiling_ft: 2500
+  visibility_mi: 10
+  temp_f: 32
+  wind: WNW 16 mph, gusts 25
+method: Conditions as stated in the 1998 paper (p. 368); not re-derived from station data.
+inputs:
+  - Vallee 1998, p. 368
+data_source:
+  - name: Vallee 1998 (secondary statement of conditions)
+    identifier: doc-vallee-1998-physical-analyses-ten-cases
+    license: copyright
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-11'
+  note: Transcribed from the paper; no station data consulted.
+limitations: The paper does not name its weather station. Origin is secondary.
+record_meta:
+  created: '2026-12-11'
+  created_by: xenograph (claude)
