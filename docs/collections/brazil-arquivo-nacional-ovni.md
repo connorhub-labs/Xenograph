@@ -9,7 +9,7 @@ Being in the fundo is not a finding about a paper. Views on how complete the fun
 |---|---|---|
 | Releases | 6 | 19 files in the publisher's counts |
 | Documents | 964 | 647 verified_ocr, 297 verified, 20 located |
-| Events | 15 | 10 stubs, 5 compiled |
+| Events | 15 | 9 stubs, 6 compiled |
 | Analyses | 71 | 54 different authors |
 | Reports | 920 |  |
 | People | 10 |  |
@@ -86,7 +86,7 @@ Nine folders of copies, 213 pages, sent by the Ministry of Defence to COREG (CBU
 - CBU called the transfer under 1% of what its Dossiê UFO Brasil asked for, and copies rather than originals. (`doc-revistaufo-2008-documentos-disponiveis-coreg`, `ana-ramalho-2008-first-transfer-incomplete`)
 
 - **Records listed (files and documents about the release):** 7 (5 verified, 2 verified_ocr)
-- **Events with files in this release (5):** `evt-barra-da-tijuca-1952-05-07`, `evt-lins-sioani-1968-1969`, `evt-bauru-watchman-1968-10-01`, `evt-pirassununga-1969-02-06`, `evt-ibiuna-sioani-1969`
+- **Events with files in this release (6):** `evt-barra-da-tijuca-1952-05-07`, `evt-lins-sioani-1968-1969`, `evt-serra-negra-1968-10-12`, `evt-bauru-watchman-1968-10-01`, `evt-pirassununga-1969-02-06`, `evt-ibiuna-sioani-1969`
 - **Coverage:** `doc-revistaufo-2008-documentos-disponiveis-coreg`
 
 ### T2008-12: Second transfer (December 2008), 2008-12

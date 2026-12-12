@@ -16,15 +16,24 @@ observed:
     pages: PDF pp. 1-2
     verification: verified
   duration:
-    as_written: about 5 minutes (before it moved off)
-    verbatim: false
-    value: PT5M
-    precision: approx_minute
-    status: known
+    as_written: about 5 minutes (before it moved off) on the sheet; 15 minutes in the technical item of the full questionnaire
+    status: conflicting
     origin: source_text
-    ref: doc-sioani-1968-10-12-serra-negra-ci-036
-    pages: PDF pp. 1-2
-    verification: verified
+    candidates:
+    - value: PT5M
+      as_written: cerca de 5 minutos
+      precision: approx_minute
+      origin: source_text
+      ref: doc-sioani-1968-10-12-serra-negra-ci-036
+      pages: PDF pp. 1-2
+      verification: verified
+    - value: PT15M
+      as_written: 15 minutos
+      precision: approx_minute
+      origin: source_text
+      ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+      pages: PDF pp. 11-14
+      verification: verified
 location:
   as_written: Serra Negra, SP; near unoccupied buildings, nearest house about 600 m
   precision: locality
@@ -33,26 +42,50 @@ location:
   ref: doc-sioani-1968-10-12-serra-negra-ci-036
 witnesses:
   count:
-    as_written: the park administrator, his daughter and other people
-    verbatim: false
-    value: 3
-    precision: lower_bound
-    status: known
+    as_written: the park administrator, his daughter and other people (sheet); 7 people (questionnaire)
+    status: conflicting
     origin: source_text
-    ref: doc-sioani-1968-10-12-serra-negra-ci-036
-    pages: PDF pp. 1-2
-    verification: verified
+    candidates:
+    - value: 3
+      precision: lower_bound
+      as_written: mais outras pessoas
+      origin: source_text
+      ref: doc-sioani-1968-10-12-serra-negra-ci-036
+      pages: PDF pp. 1-2
+      verification: verified
+    - value: 7
+      as_written: 7 pessoas
+      origin: source_text
+      ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+      pages: PDF p. 8
+      verification: verified
   kind:
   - civilian
+  people:
+  - ref: witness:serra-negra-1968-park-administrator
+    role: witness
+    origin: source_text
+    source: doc-sioani-1969-05-serra-negra-ci-036-full-report
+    verification: verified
+  - ref: person:sergio-desiderio-moises
+    role: investigator
+    origin: source_text
+    source: doc-sioani-1969-05-serra-negra-ci-036-full-report
+    verification: verified
 features:
   shape:
   - term: dome_on_flat_base
     origin: source_text
     ref: doc-sioani-1968-10-12-serra-negra-ci-036
-    detail: drawn as a domed saucer with short rays and a lower frame; described as the size of a car with luminous
-      antennas
+    detail: drawn as a domed saucer with short rays and a lower frame; described as the size of a car with luminous antennas
     verification: verified
     pages: PDF p. 1
+  - term: pear_shaped
+    origin: source_text
+    ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+    pages: PDF p. 11
+    verification: verified
+    detail: recorded in the technical items as rounded and pear-shaped, about 4-5 m, solid, opaque and wholly luminous
   light:
   - color: blue
     behavior: glow
@@ -74,6 +107,12 @@ features:
     detail: moved to about 400 m when people approached and came down on the ground
     verification: verified
     pages: PDF pp. 1-2
+  - term: ascending
+    origin: source_text
+    ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+    pages: PDF pp. 13-14
+    verification: verified
+    detail: after coming down it rose about 2 m and vanished with its lights going off
   sound:
   - term: none_reported
     origin: source_text
@@ -81,17 +120,56 @@ features:
     verification: verified
     pages: PDF pp. 1-2
 details:
-- text: A ravine kept the group from getting closer than about 50 m to where it came down; no mark was found because it
-    rained the next day.
+- text: A ravine kept the group from getting closer than about 50 m to where it came down; no mark was found because it rained
+    the next day.
   origin: source_text
   ref: doc-sioani-1968-10-12-serra-negra-ci-036
   pages: PDF pp. 1-2
   verification: verified
-summary: The administrator of a tourist park at Serra Negra, his daughter and others saw a bright blue, car-sized object
-  with luminous antennas hover about 50 m away for five minutes, then move off and come down about 400 m away.
+- text: The questionnaire gives the site as about 6 km from the town, hilly, at about 1,020 m, a clearing with trees and a
+    few empty buildings; nearest other dwelling about 600 m; height of the object 15-17 m (15 m on the sheet).
+  origin: source_text
+  ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+  pages: PDF pp. 5-9
+  verification: verified
+- text: 'The questionnaire records electrical effects while the object was near: the transformer stopped and the area went
+    dark, radios lost power and the television did not work, the 12 street lamps on site went out, and power returned after
+    it left. These effects are not on the sheet, the bulletin form or the 1968 press article.'
+  origin: source_text
+  ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+  pages: PDF pp. 18-19
+  verification: verified
+- text: The questionnaire says the observer's daughter and wife saw it first; the sheet says he was called to the window by
+    his younger daughter.
+  origin: source_text
+  ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+  pages: PDF pp. 5, 7, 11
+  verification: verified
+- text: Night starry and somewhat dark, no clouds, mild, moderate wind; the moon items are blank.
+  origin: source_text
+  ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+  pages: PDF pp. 7-8
+  verification: verified
+- text: 'No photographs. The site was not examined: it rained next day and the observer, who did not want publicity, was not
+    interested. The final appraisal is unsigned and states no conclusion; it says the observer had forgotten many facts.'
+  origin: source_text
+  ref: doc-sioani-1969-05-serra-negra-ci-036-full-report
+  pages: PDF pp. 1, 17, 20
+  verification: verified
+- text: A second copy of the sheet and form (Black Vault 1968 envelope, pp. 57-58) agrees with the Arquivo Nacional copy;
+    the schooling is given as incomplete commercial course on one and incomplete secondary on the other.
+  origin: source_text
+  ref: doc-tbv-brazil-1968-envelope-06
+  pages: PDF pp. 57-58
+  verification: verified
+summary: The administrator of a tourist park at Serra Negra, his daughter and others saw a bright blue, car-sized object with
+  luminous antennas hover about 50 m away for five minutes, then move off and come down about 400 m away. The fuller questionnaire
+  of May 1969 gives seven witnesses, a 15-minute duration in its technical item, a pear shape, a rise of about 2 m before
+  the lights went off, and electrical effects at the site.
 privacy:
   names_removed: true
   note: The minor who first saw it is not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-11'

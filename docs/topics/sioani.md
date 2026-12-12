@@ -8,9 +8,9 @@ any case.
 <!-- xenograph:counts top-sioani -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 5 | 5 encounters, 0 proceedings, 5 stubs |
+| Events | 5 | 5 encounters, 0 proceedings, 4 stubs |
 | Claims | 0 |  |
-| Documents | 54 | 51 verified, 2 secondary_only, 1 located |
+| Documents | 58 | 54 verified, 2 secondary_only, 1 known_unlocated, 1 located |
 | People | 6 |  |
 | Collections | 1 |  |
 | Analyses | 6 |  |
