@@ -9,13 +9,15 @@ source_ref:
 category: not_stated
 observed:
   start:
-    as_written: unknown early hours (phone call, as written)
-    status: unknown
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
+    as_written: ontem de madrugada (yesterday in the small hours); the cutting is stamped 22 Mar 1969 (CI-038 p. 3 has "21-3-69")
+    verbatim: false
+    value: '1969-03-21'
+    precision: day
+    status: known
+    origin: source_text
     ref: doc-arx-0117
     pages: PDF p. 1
-    verification: verified_ocr
+    verification: verified
 location:
   as_written: Ibiuna, SP
   status: known
@@ -27,9 +29,11 @@ witnesses:
   count:
     status: not_stated
   kind:
-  - not_stated
-summary: Rumour that a disc landed and its occupants took a couple; not confirmed (police knew nothing and the paper could
-  not verify it).
+    - not_stated
+summary: 'Última Hora (São Paulo): an unconfirmed report that a disc landed near Ibiúna in the small hours of 21 March and
+  its crew took a couple; reporters drove 74 km to the town and found nothing, and the police knew nothing. The same article
+  says two orange or yellow silent balls of light appeared over Fazenda Bonanza every day, and mentions a skin disease in
+  the town.'
 privacy:
   names_removed: true
   note: Witnesses, officials and reporters are named in the dossier; the names are left out.
@@ -38,20 +42,27 @@ record_meta:
   created_by: xenograph (claude), brazil dossier reading
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/brazil/generate.py from a transcription of the dossier scans
+  updated: '2026-12-11'
 details:
-- text: 'Dossier entry: press cutting, newspaper article (masthead and date not legible).'
-  origin: extracted
-  ref: doc-arx-0117
-  pages: PDF p. 1
-  verification: verified_ocr
-- text: 'Duration as written: not stated.'
-  origin: extracted
-  ref: doc-arx-0117
-  pages: PDF p. 1
-  verification: verified_ocr
-- text: 'kind=rumour: unconfirmed abduction claim relayed by telephone to the press; reporters then went to the town. Separate
-    item from the lights (0117 second row).'
-  origin: extracted
-  ref: doc-arx-0117
-  pages: PDF p. 1
-  verification: verified_ocr
+  - text: 'Dossier entry: press cutting, newspaper article (masthead and date not legible).'
+    origin: extracted
+    ref: doc-arx-0117
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: 'Duration as written: not stated.'
+    origin: extracted
+    ref: doc-arx-0117
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: 'kind=rumour: unconfirmed abduction claim relayed by telephone to the press; reporters then went to the town.
+      Separate item from the lights (0117 second row).'
+    origin: extracted
+    ref: doc-arx-0117
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: 'Re-read on the page image: the same article is cut at the top on p. 3 of the SIOANI file (CI-038), with a handwritten
+      date 21-3-69.'
+    origin: manual
+    ref: doc-sioani-1969-ibiuna-ci-038
+    pages: PDF p. 3
+    verification: verified

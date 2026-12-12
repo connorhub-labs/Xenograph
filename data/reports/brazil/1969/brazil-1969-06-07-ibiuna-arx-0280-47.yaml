@@ -9,15 +9,29 @@ source_ref:
 category: not_stated
 observed:
   start:
-    as_written: 1969-06-07 2,00 p
-    value: '1969-06-07'
-    precision: day
+    as_written: 7-6-69, 2,00 p
+    value: 1969-06-07T02:00-03:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-arx-0280
-    pages: PDF p. 43
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-sioani-1969-06-07-ibiuna-ci-050
+    pages: PDF p. 2
+    verification: verified
+    note: Read as 02:00 because the witness says he was going to bed; one web snippet of the gov.br copy reads it as about
+      14:00. Not resolved.
+    attestations:
+      - ref: doc-arx-0280
+        origin: source_text
+        note: bulletin form p. 43, same date
+        verification: verified_ocr
+  duration:
+    as_written: about 40 minutes through binoculars
+    verbatim: false
+    status: known
+    origin: source_text
+    ref: doc-sioani-1969-06-07-ibiuna-ci-050
+    pages: PDF p. 2
+    verification: verified
 location:
   as_written: Ibiuna, SP
   status: known
@@ -29,8 +43,9 @@ witnesses:
   count:
     status: not_stated
   kind:
-  - civilian
-summary: Luminous source with a windscreen-like shape divided into rectangular parts; large for the observation distance
+    - civilian
+summary: A merchant and his wife at Ibiúna, on a veranda before going to bed, watched a glow on a hill for about 40 minutes
+  through binoculars; the bulletin describes a windscreen-like light divided into rectangles, drawn about 8 m by 2 m.
 privacy:
   names_removed: true
   note: Witnesses, officials and reporters are named in the dossier; the names are left out.
@@ -39,15 +54,17 @@ record_meta:
   created_by: xenograph (claude), brazil dossier reading
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/brazil/generate.py from a transcription of the dossier scans
+  updated: '2026-12-11'
 details:
-- text: 'Dossier entry: official report, reprint of SIOANI bulletin no. 2 case form (Air Force UFO investigation unit, 1969).'
-  origin: extracted
-  ref: doc-arx-0280
-  pages: PDF p. 43
-  verification: verified_ocr
-- text: case CI-050; witness a merchant (secondary schooling); uninhabited village; a house, electric substation and baseball
-    field nearby
-  origin: extracted
-  ref: doc-arx-0280
-  pages: PDF p. 43
-  verification: verified_ocr
+  - text: 'Dossier entry: official report, reprint of SIOANI bulletin no. 2 case form (Air Force UFO investigation unit,
+      1969).'
+    origin: extracted
+    ref: doc-arx-0280
+    pages: PDF p. 43
+    verification: verified_ocr
+  - text: case CI-050; witness a merchant (secondary schooling); uninhabited village; a house, electric substation and baseball
+      field nearby
+    origin: extracted
+    ref: doc-arx-0280
+    pages: PDF p. 43
+    verification: verified_ocr
