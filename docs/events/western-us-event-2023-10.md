@@ -6,7 +6,7 @@ Record: `evt-western-us-event-2023-10`.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 25 | 13 verified_ocr, 9 located, 3 verified |
+| Documents | 26 | 13 verified_ocr, 9 located, 4 verified |
 | People | 7 | 1 named (public role or publicly tied to the case), 1 groups, 5 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
@@ -39,3 +39,9 @@ The witnesses are unnamed in the released files and stay so here. Redacted place
 reconstructed.
 
 ## Evidence Local evidence copies (not published) include Wayback copies of the war.gov files.
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-greatfallstribune-2026-06-15-ufo-files-continuation`: syndicated June 2026 coverage (continuation page only).

@@ -16,7 +16,7 @@ Super Hornet crews flying from Naval Air Station Oceana, Virginia, reported unid
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 11 | 0 Project Blue Book, 11 from other documents |
-| Documents | 24 | 17 verified, 5 located, 1 verified_ocr, 1 secondary_only |
+| Documents | 25 | 18 verified, 5 located, 1 verified_ocr, 1 secondary_only |
 | People | 11 | 8 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
 | Analyses | 12 | 10 different authors |
 | Links | 1 |  |
@@ -144,3 +144,9 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 - A FOIA case file recorded as one document with a page map, cited page by page from each report it supports, with `verified_ocr` kept even where a page was checked on the image (the note says which).
 - A compiler analysis (`ana-xenograph-2026-hazard-report-correspondence`) that lays out candidate matches between official reports and testimony without asserting any.
 - An event that links sibling stubs (Gimbal, Go Fast) and a proceeding (the 2020 video release) through members and timeline entries rather than copying their records.
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-startribune-2019-05-28-navy-pilots-unexplained-objects`: the New York Times story as reprinted in the Star Tribune.

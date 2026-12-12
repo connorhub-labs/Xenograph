@@ -12,7 +12,7 @@ Five Army service members at Fort Carson reported a stationary white object over
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 10 | 9 verified, 1 located |
+| Documents | 11 | 10 verified, 1 located |
 | People | 4 | 1 named (public role or publicly tied to the case), 1 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
@@ -40,3 +40,9 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## Related
 
 A separate set of Colorado Springs reports from 2023: `evt-colorado-springs-triangles-2023`.
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-honoluluadvertiser-2026-06-14-colorado-potato`: the New York Times account of the released files, giving both 9:35 and about 11:25 a.m.

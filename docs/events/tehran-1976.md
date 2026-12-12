@@ -12,7 +12,7 @@ The U.S. account is one message from the Defense Attache Office in Tehran. By it
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 27 | 12 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
+| Documents | 29 | 14 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
 | People | 25 | 20 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
@@ -144,3 +144,10 @@ Later versions add hours to the start, objects to the count, a KC-135, a tower b
 - `oq-tehran-sky`: where Jupiter, the Moon and bright stars were.
 - `oq-tehran-npc-transcript`: Jafari's exact words in 2007.
 - `oq-tehran-other-reports`: whether the Rabat cable and the Egyptian and KLM reports exist as documents.
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-eveningherald-1977-03-21-its-after-me-cries-pilot`: a six-months-on retelling with the controller's and General Azarbarzin's quotes, and a Lisbon airliner added (`evt-lisbon-airliner-1976-09-19`).
+- `doc-sanantonioexpressnews-1979-01-14-cia-lied-about-ufos`: a UFO group's reading of released documents, including a report of the incident.

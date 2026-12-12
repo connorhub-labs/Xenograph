@@ -6,7 +6,7 @@ Record: `evt-navy-night-vision-triangles-2019`.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 10 | 9 verified, 1 verified_ocr |
+| Documents | 12 | 11 verified, 1 verified_ocr |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 5 different authors |
 | Links | 0 |  |
@@ -35,3 +35,10 @@ who filmed it was read; the proponent response on bokeh is known only as quoted 
 | `ana-west-2022-sphere-balloon-triangles-bokeh` | Mick West | agrees the triangles are an optical effect |
 | `ana-corbell-knapp-triangles-not-bokeh` | Corbell and Knapp | not bokeh (second-hand) |
 | `ana-kehoe-cecotti-2022-06-drones-documented` | Kehoe and Cecotti | the 2019 swarms are documented as drones |
+
+## Newspaper pages added (December 2026)
+
+Read on the page images.
+
+- `doc-nationalpost-2021-04-15-ufos-investigated-by-pentagon` (National Post, also printed in the Ottawa Citizen, 15 April 2021): the first reports of the leaked images.
+- `doc-herald-2021-04-19-pandemic-fuels-interest-in-ufos` (The Herald, 19 April 2021): Admiral Gilday had said he did not know where the swarm came from.
