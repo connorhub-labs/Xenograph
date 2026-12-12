@@ -8,7 +8,7 @@ Reports say what was reported. The undated executive report's 'Key Assessments',
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 108 | 91 verified, 6 located, 5 known_unlocated, 4 sought, 1 secondary_only, 1 verified_ocr |
+| Documents | 109 | 92 verified, 6 located, 5 known_unlocated, 4 sought, 1 secondary_only, 1 verified_ocr |
 | People | 45 | 37 named (public role or publicly tied to the case), 2 groups, 6 pseudonymous individuals |
 | Analyses | 30 | 28 different authors |
 | Links | 0 |  |
@@ -101,3 +101,7 @@ The open conflicts cover the engagement time (`cf-nimitz-intercept-time`), FLIR1
 - The FLIR1 crew never saw the object by eye and could not confirm it was what Fravor saw; FLIR1 is not a recording of Fravor's encounter (`rpt-2004-11-14-flir1-second-section`).
 - The 13-page report carries no date, author or marking; '2009' and 'AATIP' come from KLAS and TWZ, 'DIA personnel' from BAASS (`cf-nimitz-report-author`).
 - Many press copies mix details: the 50-100 m disturbance given as the object's size, Day placed on the Nimitz, Hughes placed on the Princeton, the Gimbal analysis set in 2004. The records note these where they occur.
+
+## Newspaper pages added (read on page images, December 2026)
+
+A Houston Chronicle page of 17 December 2017 (`doc-houstonchronicle-2017-12-17-fighter-pilot-i-want-to-fly-one`) prints the New York Times sidebar built on the commander's own account to that paper; it was read as one more telling, alongside the earlier Times piece.

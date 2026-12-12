@@ -64,6 +64,8 @@ members:
     - doc-skeptoid-218-astronauts-and-aliens
     - doc-breezyscroll-2026-06-16-apollo-16-alien-base
     - doc-caliberaz-2026-06-17-apollo-16-star-base
+    - doc-austinamerican-1972-04-17-apollo-16-flashes-of-light-cosmic-rays
+    - doc-blade-1972-04-23-soaring-in-solitude
   people:
     - person:john-young
     - person:ken-mattingly
@@ -89,6 +91,14 @@ timeline:
     sources:
       - ref: doc-nasa-sp-4029-apollo-16-summary
         strength: verified_primary
+  - when: 17 Apr 1972
+    start: '1972-04-17'
+    what: A Texas paper previews the light-flash experiment, describing the flashes as specks and streaks seen by crews since Apollo 11.
+    records:
+      - rpt-1972-04-18-apollo-16-light-flash-experiment
+    sources:
+      - ref: doc-austinamerican-1972-04-17-apollo-16-flashes-of-light-cosmic-rays
+        strength: verified_primary
   - when: 18 Apr 1972
     start: '1972-04-18'
     what: Light-flash experiment on the way out.
@@ -112,6 +122,14 @@ timeline:
       - rpt-1972-04-21-apollo-16-small-tumbling-object
     sources:
       - ref: doc-afj-apollo-16-day6-part2-particles
+        strength: verified_primary
+  - when: 23 Apr 1972
+    start: '1972-04-23'
+    what: A wire feature in a Sunday paper quotes Mattingly on something tumbling and flashing outside, 'quite a few of them', and calls it probably space junk.
+    records:
+      - rpt-1972-04-21-apollo-16-small-tumbling-object
+    sources:
+      - ref: doc-blade-1972-04-23-soaring-in-solitude
         strength: verified_primary
   - when: 25 Apr 1972
     start: '1972-04-25'
@@ -246,8 +264,10 @@ open_questions:
     records:
       - rpt-1972-04-25-apollo-16-film-object
   - id: oq-ap16-press-1972
-    question: 'Did the April and May 1972 press report any of these? No contemporary article was read. Next places to look:
-      newspaper archives.'
+    question: 'Two April 1972 pages were read (a preview of the flash experiment and a wire feature quoting the tumbling remark). Did the press report the flash below the horizon, or the film, in April or May 1972? Next places to look: other newspaper archives.'
+    records:
+      - doc-austinamerican-1972-04-17-apollo-16-flashes-of-light-cosmic-rays
+      - doc-blade-1972-04-23-soaring-in-solitude
 claims_ledger:
   - claim: The film shows a flying saucer near the Moon.
     status_as_written: Argued in a 2003 paper; NASA identified a boom-mounted floodlight in 2004
@@ -276,6 +296,13 @@ narrative_drift:
       - doc-nakamura-2003-jse-apollo-16-image
       - doc-nasa-2004-04-19-ufo-no-longer-unidentified
     note: Oberg's check of transcripts is relayed by Gross.
+  - topic: The tumbling object
+    earliest: '23 Apr 1972, Toledo Blade (wire): something tumbling and flashing outside, "quite a few of them", with the writer''s remark that it was probably space junk from earlier visitors'
+    later: 'Flight transcript read here: little particles and one small thing apparently tumbling and flashing; the paper''s plural and its space-junk gloss are the writer''s wording'
+    refs:
+      - doc-blade-1972-04-23-soaring-in-solitude
+      - doc-afj-apollo-16-day6-part2-particles
+    note: The press passage and the transcript were not matched word for word.
   - topic: The starbase line
     earliest: '1972: an aside while discussing data correlations'
     later: 'June 2026: headlines about an alien base'
@@ -292,4 +319,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-08'
+  updated: '2026-12-11'

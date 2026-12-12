@@ -39,3 +39,7 @@ any jet was airborne.
 ## Newspaper pages added, December 2026
 
 Three of the December 1954 stories are now read on Trove: the Herald of 15 December, the Sun News-Pictorial of 16 December and the Argus of 17 December. They differ on how the Navy Minister learned of the report (`cf-nowra54-minister-told`) and on whose radar showed the lights (`cf-nowra54-whose-radar`). The Sun also prints unnamed Air Force officers pointing to guided projectiles (`ana-raaf-officers-1954-guided-projectiles`).
+
+## More newspaper pages (read on page images, December 2026)
+
+Three December 1954 pages were read: the Sydney Morning Herald of 16 December (`doc-smh-1954-12-16-saucer-check-at-nowra`), the Daily Telegraph of 16 December (`doc-dailytelegraph-1954-12-16-navy-sees-flying-saucers-on-radar-screen`) and The Argus of 17 December (`doc-argus-1954-12-17-minister-saucers`, now read directly). They differ on whether the objects were seen by eye or on radar, on speed (the Telegraph lead says supersonic) and on clock time (`cf-nowra54-speed-sensor`, `cf-nowra54-press-time-date`). The Telegraph adds that a standing order followed similar reports by other pilots in the previous six months.

@@ -60,3 +60,7 @@ The Albuquerque Journal of 5 November 2002 (`doc-abqjournal-2002-11-05-ufo-searc
 Read on page images (Newspapers.com): a television preview of the Sci Fi Channel special in the Daytona Beach
 News-Journal of 17 November 2002 (`doc-daytonabeachnewsjournal-2002-11-17-ohare-scifi-roswell`). A Santa Fe New Mexican
 page of 5 July 2003 was checked; its dig story is about excavation behind the Palace of the Governors, not this event.
+
+## Newspaper pages added (read on page images, December 2026)
+
+The Albuquerque Journal of 5 November 2002 (`doc-abqjournal-2002-11-05-fleck-ufo-search-in-roswell-turns-up-surprise`, page 1 only; the continuation on A2 was not read) reports that the lead archaeologist said the team "found something" that surprised them and that his contract with the network barred him from saying what before the 22 November broadcast. It adds a date and a quotation to the weeks between the university's announcement and the broadcast, and says nothing yet about the trench feature or the items.
