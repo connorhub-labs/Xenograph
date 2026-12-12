@@ -1,28 +1,332 @@
 id: evt-ubatuba-bolide-1933-34
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Ubatuba bolide, 1933 or 1934 (Kaufmann's account)
+record_status: complete
+title: Ubatuba bolide and net find, 1933 or 1934 (Kaufmann and Sturrock account)
 category: uap
+region: Ubatuba and Ilha Anchieta, Sao Paulo state, Brazil
 period:
-  start:
-    as_written: 1933 or 1934
-    value: '1933'
-    precision: year
-    status: known
-    origin: secondary
-    ref: doc-sturrock-1985-explorer-abstract
-    verification: secondary_only
-    note: 1933 or 1934; no closer date.
-description: 'Pierre Kaufmann told Peter Sturrock (1984 abstract, quoted by Swords 1992) that a bolide passed over Ubatuba
-  in 1933 or 1934 and fell at a nearby beach, and that fishermen found unusually light material in their nets at about that
-  time; it has been put forward as a possible source of the ''Brazil magnesium''. Not compiled yet: no source of the period
-  has been checked.'
+  start: '1933'
+  end: '1934'
+  note: The eyewitness gives 1933 or 1934; the net find and the fishermen are placed in the early 1930s.
+description: A former mayor of Ubatuba told Pierre Kaufmann (interviewed from 1982) that on a night in 1933 or 1934 he and
+  a friend saw a flash and a bright white object cross the sky north to south, whistling, then heard an explosion 15 to 20
+  seconds later that shook houses. A separate hearsay story, from an informant told about 1942, says a fisherman found a light
+  stone-like object in a net off Ilha Anchieta in the early 1930s and gave it to the prison director. Kaufmann and Sturrock
+  (2004) call the evidence strong that something fell or exploded near Ilha Anchieta; Kaufmann had proposed it in 1984-85
+  as a possible source of the Brazil magnesium. Michael Swords (1992) set the claim aside as undocumented. No 1933-34 press
+  item, official record or laboratory report has been found.
+write_up: docs/events/ubatuba-bolide-1933-34.md
 referenced_by:
   - doc-sturrock-1985-explorer-abstract
   - doc-swords-1992-jufos-ubatuba-introduction
   - evt-brazil-magnesium-fragments
-members: {}
+case_types:
+  - lights
+  - other
+duration:
+  as_written: A few seconds in view; explosion 15 to 20 seconds later.
+  source: rpt-1933-ubatuba-de-oliveira-flash-explosion
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: The eyewitness and a friend walking in Ubatuba town at night; the friend had died by 1982. Fishermen appear only
+      second-hand through one informant.
+    source: rpt-1933-ubatuba-de-oliveira-flash-explosion
+objects_summary:
+  text: A sudden flash, then a bright white light crossing north to south with a whistle and a delayed explosion; separately,
+    a light brown, stone-like object about 20 cm long, very light, said to have come up in a net.
+  source: rpt-1933-ubatuba-de-oliveira-flash-explosion
+explanation_families:
+  - id: other_event
+    label: A fireball or meteorite-type fall near Ilha Anchieta
+  - id: meteor_physics_query
+    label: Questions about what such a fall would imply
+  - id: not_identified
+    label: Not documented; set aside
+members:
+  reports:
+    - rpt-1933-ubatuba-de-oliveira-flash-explosion
+    - rpt-1930s-ubatuba-anchieta-net-find
+    - rpt-1930s-ubatuba-fishermen-night-light
+  documents:
+    - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+    - doc-sturrock-1985-explorer-abstract
+    - doc-swords-1992-jufos-ubatuba-introduction
+    - doc-sturrock-1999-ufo-enigma
+    - doc-gross-bourdais-vallee-ubatuba
+    - doc-vallee-1990-confrontations
+  people:
+    - person:washington-de-oliveira
+    - witness:ubatuba-1933-dentist
+    - witness:ubatuba-1930s-net-informant
+    - witness:ubatuba-1930s-fisherman
+    - person:nilton-feliciano-dos-santos
+    - person:richard-mccroskey
+    - person:pierre-kaufmann
+    - person:peter-sturrock
+    - person:michael-swords
+  analyses:
+    - ana-kaufmann-1984-local-inquiries
+    - ana-kaufmann-sturrock-2004-ubatuba-1930s-bolide
+    - ana-mccroskey-1984-ubatuba-bolide-letter
+    - ana-swords-1992-ubatuba-introduction
+timeline:
+  - when: About 1930 to 1934 or 1935
+    start: '1930'
+    what: Major Nilton Feliciano dos Santos directs the prison on Ilha Anchieta (per the eyewitness, who knew him).
+    records:
+      - person:nilton-feliciano-dos-santos
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: Early 1930s
+    start: '1930'
+    what: A fisherman is said to find a light, stone-like object in a net off Ilha Anchieta and hand it to the prison director;
+      later said to have gone to a Sao Paulo laboratory (hearsay).
+    records:
+      - rpt-1930s-ubatuba-anchieta-net-find
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: The 1930s, at night
+    start: '1930'
+    what: Fishermen are said to have seen a light and an explosion in the sky (hearsay via the informant).
+    records:
+      - rpt-1930s-ubatuba-fishermen-night-light
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: 1933 or 1934, night
+    start: '1933'
+    what: The eyewitness and a friend see a flash and a bright white object cross north to south, then hear an explosion 15-20
+      s later (account given 1982-1984).
+    records:
+      - rpt-1933-ubatuba-de-oliveira-flash-explosion
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: About 1942
+    start: '1942'
+    what: The fisherman tells his nephew, then 11, of the net find.
+    records:
+      - rpt-1930s-ubatuba-anchieta-net-find
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: 10 Apr 1957
+    start: '1957-04-10'
+    what: A Real-Aerovias DC-3 crashes on Ilha Anchieta (context; the 1957 event covers it).
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: 14 Sep 1957
+    start: '1957-09-14'
+    what: O Globo column prints the letter that begins the 1957 magnesium story (see evt-brazil-magnesium-fragments).
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: Mar 1982
+    start: 1982-03
+    what: Kaufmann and Sturrock visit Ubatuba; Kaufmann meets the net-find informant (again at New Year 1982-83, Dec 1984
+      and Jan 1985).
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: Sep 1982 to Dec 1984
+    start: 1982-09
+    what: Kaufmann interviews the former mayor (Sept 1982 twice, Aug 1984, Dec 1984) and finds his accounts consistent.
+    records:
+      - rpt-1933-ubatuba-de-oliveira-flash-explosion
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: '1984'
+    start: '1984'
+    what: Sturrock writes to Fred Whipple; Richard McCroskey replies with his doubts about a street-lighting object.
+    records:
+      - ana-mccroskey-1984-ubatuba-bolide-letter
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: 29 Dec 1984
+    start: '1984-12-29'
+    what: A 72-year-old lifelong resident, interviewed, has heard of no event in 1957 or the 1930s.
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: secondary_only
+  - when: 1984 meeting; printed 1985
+    start: '1985'
+    what: Sturrock's abstract (The Explorer 2(2):6) is the earliest print found of the bolide story.
+    records:
+      - ana-kaufmann-1984-local-inquiries
+    sources:
+      - ref: doc-sturrock-1985-explorer-abstract
+        strength: secondary_only
+      - ref: doc-swords-1992-jufos-ubatuba-introduction
+        strength: verified_ocr_or_transcription
+  - when: '1990'
+    start: '1990'
+    what: Vallee's Confrontations is cited by Swords for the 1930s claim (not read).
+    sources:
+      - ref: doc-vallee-1990-confrontations
+        strength: located
+  - when: '1992'
+    start: '1992'
+    what: Swords sets the 1930s claim aside as undocumented and in conflict with Fontes.
+    records:
+      - ana-swords-1992-ubatuba-introduction
+    sources:
+      - ref: doc-swords-1992-jufos-ubatuba-introduction
+        strength: verified_ocr_or_transcription
+  - when: 1997 / 1999
+    start: '1999'
+    what: Vallee's Pocantico remarks, printed in Sturrock's The UFO Enigma, repeat Kaufmann's dating to 1933 or 1934.
+    sources:
+      - ref: doc-sturrock-1999-ufo-enigma
+        strength: secondary_only
+      - ref: doc-gross-bourdais-vallee-ubatuba
+        strength: located
+  - when: '2004'
+    start: '2004'
+    what: Kaufmann and Sturrock publish the fullest account in the Journal of Scientific Exploration.
+    records:
+      - ana-kaufmann-sturrock-2004-ubatuba-1930s-bolide
+    sources:
+      - ref: doc-kaufmann-sturrock-2004-jse-ubatuba-events
+        strength: verified_primary
+conflicts:
+  - id: cf-ubatuba-bolide-place
+    record: rpt-1933-ubatuba-de-oliveira-flash-explosion
+    field: where the object came down
+    status: open
+    description: The 1985 abstract (and the 1999 book passage) says the bolide fell at a nearby beach; the 2004 paper puts
+      the impact 5-6 km south, at or near Ilha Anchieta, or an airburst above the island with fragments in the sea.
+    candidates:
+      - value: a nearby beach
+        refs:
+          - doc-sturrock-1985-explorer-abstract
+          - doc-sturrock-1999-ufo-enigma
+      - value: at or near Ilha Anchieta, 5-6 km south of the town, or an airburst above it
+        refs:
+          - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+    related_analyses:
+      - ana-kaufmann-1984-local-inquiries
+      - ana-kaufmann-sturrock-2004-ubatuba-1930s-bolide
+    next_step: 'Lean: the 2004 paper is the detailed version; the beach may be Grande Beach, where the net was hauled. Next:
+      Sturrock''s 1985 abstract itself (The Explorer 2(2):6).'
+  - id: cf-ubatuba-bolide-finders
+    record: rpt-1930s-ubatuba-anchieta-net-find
+    field: who found the light material
+    status: open
+    description: The 1985 abstract says fishermen found unusually light material in their nets; the 2004 paper names one fisherman,
+      known only through his nephew.
+    candidates:
+      - value: fishermen, in their nets
+        refs:
+          - doc-sturrock-1985-explorer-abstract
+      - value: one fisherman, an uncle of the informant (hearsay)
+        refs:
+          - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+    related_analyses:
+      - ana-kaufmann-1984-local-inquiries
+      - ana-kaufmann-sturrock-2004-ubatuba-1930s-bolide
+    next_step: 'Lean: likely compression of the story in a short abstract. Next: the 1985 abstract itself.'
+open_questions:
+  - id: oq-ubatuba-bolide-press
+    question: 'Did any 1933-34 newspaper report the flash, the explosion or the net find? The eyewitness was a press correspondent.
+      Leads: Hemeroteca Digital Brasileira (Correio Paulistano, A Gazeta, Diario Nacional); Estadao acervo.'
+    records:
+      - rpt-1933-ubatuba-de-oliveira-flash-explosion
+    next_sources: []
+  - id: oq-ubatuba-bolide-object
+    question: 'What became of the net object and the reported Sao Paulo laboratory analysis? Leads: Ilha Anchieta prison records;
+      Sao Paulo state institute archives.'
+    records:
+      - rpt-1930s-ubatuba-anchieta-net-find
+    next_sources: []
+  - id: oq-ubatuba-bolide-vallee
+    question: Does Vallee's Confrontations (1990) carry the 1930s story, and in what words?
+    records: []
+    next_sources:
+      - doc-vallee-1990-confrontations
+  - id: oq-ubatuba-bolide-sturrock-1999
+    question: What exact page and wording does The UFO Enigma (1999) give for the Pocantico remarks?
+    records: []
+    next_sources:
+      - doc-sturrock-1999-ufo-enigma
+  - id: oq-ubatuba-bolide-1985-abstract
+    question: What does Sturrock's 1985 abstract itself say? It is known only as Swords quotes it.
+    records:
+      - ana-kaufmann-1984-local-inquiries
+    next_sources:
+      - doc-sturrock-1985-explorer-abstract
+  - id: oq-ubatuba-bolide-catalogues
+    question: Is there a meteorite, seismic or other catalogue trace of a fall near Ubatuba in 1933-34? None was found in
+      the Meteoritical Bulletin database; Brazilian seismological records unchecked.
+    records:
+      - rpt-1933-ubatuba-de-oliveira-flash-explosion
+    next_sources: []
+  - id: oq-ubatuba-bolide-mccroskey
+    question: What does McCroskey's 1984 letter say in full, and was the authors' airburst reply put to him?
+    records:
+      - ana-mccroskey-1984-ubatuba-bolide-letter
+    next_sources:
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+claims_ledger:
+  - claim: A bright object passed over Ubatuba at night in 1933 or 1934 and exploded near Ilha Anchieta.
+    status_as_written: One named eyewitness, interviewed from 1982 (about 50 years later); the authors call the evidence strong.
+      No 1933-34 press item or official record cited.
+    refs:
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+      - doc-sturrock-1985-explorer-abstract
+  - claim: A fisherman found a very light stone-like object in a net off Ilha Anchieta and it was analysed in Sao Paulo.
+    status_as_written: Hearsay chain; no surviving companion; the object and laboratory record are untraced.
+    refs:
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+  - claim: The 1930s object is the source of the Brazil magnesium.
+    status_as_written: Kaufmann put it forward as an alternative origin (1985); the 2004 paper says only 'possibly related';
+      Swords (1992) sets it aside. Nothing ties the two.
+    refs:
+      - doc-sturrock-1985-explorer-abstract
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+      - doc-swords-1992-jufos-ubatuba-introduction
+narrative_drift:
+  - topic: Where it fell
+    earliest: '1985 abstract (via Swords): ''a nearby beach''.'
+    later: '1999: same wording; 2004: at or near Ilha Anchieta, 5-6 km south, or an airburst above it.'
+    refs:
+      - doc-sturrock-1985-explorer-abstract
+      - doc-sturrock-1999-ufo-enigma
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+  - topic: Who found the material
+    earliest: '1985: fishermen, in their nets.'
+    later: '2004: one fisherman, hearsay through his nephew about 1942.'
+    refs:
+      - doc-sturrock-1985-explorer-abstract
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+  - topic: Date
+    earliest: '1985: 1933 or 1934.'
+    later: '2004: 1933 or 1934 for the sighting, ''early 1930s'' for the net; a web catalogue lists ''1934 (or 1933)'' (lead,
+      not read).'
+    refs:
+      - doc-sturrock-1985-explorer-abstract
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+  - topic: Tie to the magnesium
+    earliest: '1985 and 1999: Kaufmann''s alternative origin or ''original incident''.'
+    later: '1992: Swords sets it aside; 2004: ''possibly related'', not established.'
+    refs:
+      - doc-sturrock-1985-explorer-abstract
+      - doc-sturrock-1999-ufo-enigma
+      - doc-swords-1992-jufos-ubatuba-introduction
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
+  - topic: Strength of evidence
+    earliest: '1985: reported findings of local inquiries.'
+    later: '2004 abstract: ''strong'' evidence (the authors'' wording).'
+    refs:
+      - doc-sturrock-1985-explorer-abstract
+      - doc-kaufmann-sturrock-2004-jse-ubatuba-events
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-11'
