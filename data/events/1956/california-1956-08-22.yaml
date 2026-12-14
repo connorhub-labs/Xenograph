@@ -1,25 +1,132 @@
 id: evt-california-1956-08-22
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 22 August 1956 (unresolved UAP report)
+record_status: in_progress
+title: Fontana and La Jolla, California, 22 August 1956
 category: uap
 period:
-  start:
-    as_written: 8/22/56
-    value: '1956-08-22'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d207
-description: 'An unresolved UAP report; the catalog says: "This file contains documentation of three visual observations
-  of aerial lights near Fontana and La Jolla, California, on August 22, 1956." Place: California. Covered by 1 file
-  in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been
-  checked.'
+  start: '1956-08-22'
+  end: '1956-08-22'
+  note: Day only (card, ref doc-pursue-dow-uap-d207); no times read.
+description: 'Three observations of aerial lights on 22 August 1956 by three civilians, as summarized on an Air Force record
+  card in the Department of War PURSUE release: a round object the size of a pea, a brilliant red light with a fiery red tail
+  "such as a comet", that faded (first sighting); a brilliant red object with a comet-like tail (second); and two round yellow-white
+  lights in formation, straight and level with turns, that faded out (third). The card gives the length of observation as
+  5 to 10 minutes and evaluates all three as aircraft. The catalog places the first two at Fontana and the third at La Jolla.
+  Only the card page was read; the teletype and observer accounts on the other four pages were not legible, so times, directions
+  and observer details are open.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d207
-members: {}
+members:
+  reports:
+    - bluebook-1956-08-22-fontana-la-jolla-california
+    - rpt-1956-08-22-fontana-first
+    - rpt-1956-08-22-fontana-second
+    - rpt-1956-08-22-la-jolla
+  documents:
+    - doc-pursue-dow-uap-d207
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-26
+  analyses:
+    - ana-bluebook-1956-08-22-fontana-la-jolla-california-af-evaluation
+    - ana-usaf-1956-08-22-fontana-la-jolla-card-evaluation
+    - ana-dow-2026-pursue-catalog-fontana-la-jolla-comet-afterburner
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-13'
+region: Fontana and La Jolla, California, United States
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 5 to 10 minutes
+  source: rpt-1956-08-22-fontana-first
+  note: Length of observation box on the card; one figure for all three sightings.
+witnesses_summary:
+  - role: civilian
+    count: 3
+    note: Three civilian sources for three sightings, per the card; no names read.
+    source: rpt-1956-08-22-fontana-first
+objects_summary:
+  text: A red light with a fiery comet-like tail that faded (two Fontana-area reports); two yellow-white round lights in formation,
+    straight and level with turns, that faded out (La Jolla).
+  source: rpt-1956-08-22-fontana-first
+explanation_families:
+  - id: aircraft
+    label: Identified as aircraft by the Air Force evaluation
+timeline:
+  - when: 1956 (card date not read)
+    start: 1956-08
+    what: The Air Force record card evaluates all three sightings as aircraft ("a/c"). The evaluation date was not read.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d207
+        strength: verified_ocr_or_transcription
+  - when: 22 August 1956
+    start: '1956-08-22'
+    what: 'Three observations by three civilians: two reports from the Fontana area (a red light with a fiery tail) and one
+      from La Jolla (two yellow-white lights). Times are not read.'
+    records:
+      - rpt-1956-08-22-fontana-first
+      - rpt-1956-08-22-fontana-second
+      - rpt-1956-08-22-la-jolla
+    sources:
+      - ref: doc-pursue-dow-uap-d207
+        strength: verified_ocr_or_transcription
+  - when: '1976'
+    start: '1976'
+    what: NARA's copy of the Blue Book case listing carries the case (Multi, 3 sightings), evaluated "Aircraft", file 4333
+      as read by a model.
+    records:
+      - bluebook-1956-08-22-fontana-la-jolla-california
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 20 November 2026
+    start: '2026-11-20'
+    what: The file is released as DOW-UAP-D207 in PURSUE release 8, with a catalog description.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d207
+        strength: verified_ocr_or_transcription
+open_questions:
+  - id: oq-calif-1956-08-22-pages
+    question: 'What do pages 2-5 of the file (teletype and observer accounts) say: times, directions, observer positions,
+      weather, any named officers? They were not legible in the text layer.'
+    records:
+      - doc-pursue-dow-uap-d207
+  - id: oq-calif-1956-08-22-catalog-wording
+    question: Does the catalog's "afterburner", "westward toward Catalina Island" and "115 knots" wording come from the observer
+      accounts or teletype? The card page read says only "comet" and "straight & level".
+    records:
+      - doc-pursue-dow-uap-d207
+      - ana-dow-2026-pursue-catalog-fontana-la-jolla-comet-afterburner
+  - id: oq-calif-1956-08-22-press
+    question: Did a California paper (San Bernardino Sun, San Diego Union, Los Angeles papers, 23 August 1956) report the
+      lights? None was found in the archive's saved pages or in a short search.
+    records: []
+  - id: oq-calif-1956-08-22-ufoscans
+    question: Does a copy of the file on a hobbyist scan site (a different byte size from the official copy) differ from the
+      released file?
+    records:
+      - doc-pursue-dow-uap-d207
+claims_ledger:
+  - claim: All three sightings were aircraft.
+    status_as_written: 'Air Force card: "All three sightings evaluated as a/c"; Blue Book listing: "Aircraft". No reasoning
+      read.'
+    refs:
+      - doc-pursue-dow-uap-d207
+      - bluebook-1956-08-22-fontana-la-jolla-california
+  - claim: The Fontana light moved slowly west toward Catalina Island at about 115 knots.
+    status_as_written: PURSUE catalog description only; not matched to the card page read.
+    refs:
+      - doc-pursue-dow-uap-d207
+narrative_drift:
+  - topic: What the red light resembled
+    earliest: '"such as a comet" (card, p. 1, 1956)'
+    later: '"a comet or an aircraft using afterburner" (PURSUE catalog, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d207
+conflicts: []
