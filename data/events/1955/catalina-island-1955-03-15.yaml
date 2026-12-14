@@ -1,25 +1,212 @@
 id: evt-catalina-island-1955-03-15
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Catalina Island, California, 15 March 1955 (unresolved UAP report)
+record_status: complete
+title: Avalon, Catalina Island, California, 15 March 1955
 category: uap
 period:
-  start:
-    as_written: 3/15/55
-    value: '1955-03-15'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d177
-description: 'An unresolved UAP report; the catalog says: "The file contains a report by Paul J. Carr of Avalon,
-  California, who reported observing a bright orange object, approximately the size of a nickel held at arm’s length,
-  on the evening of March 15, 1955." Place: Catalina Island, California. Covered by 1 file in the Department of
-  War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1955-03-15'
+  end: '1955-03-15'
+  note: Day from the cards; the time of day is not read (the catalog says evening; cf-cat55-time).
+description: One civilian at Avalon reported a very bright round object, about the size of a nickel held at arm's length,
+  that changed from orange to red and fell straight down in about two seconds. The Air Force record card, index card and a
+  message (released in 2026 as PURSUE files D177 and D209) record it as a probable meteor; the Blue Book case listing says
+  "Astro (METEOR)". No press item, UFO-research account or later retelling has been found; the sources are the Air Force cards
+  only.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d177
-members: {}
+  - doc-pursue-dow-uap-d209
+members:
+  reports:
+    - rpt-1955-03-15-avalon-catalina-island-light
+    - bluebook-1955-03-15-avalon-catalina-is-california
+  documents:
+    - doc-pursue-dow-uap-d177
+    - doc-pursue-dow-uap-d209
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-22
+    - doc-bb-casefile-3462-1955-03-15-avalon
+    - doc-santa-catalina-islander-1955-03
+    - doc-latimes-1955-03-16
+    - doc-ufoscans-bb-1955-03-15-record-card
+    - doc-ufoscans-bb-1955-03-15-index-card
+  analyses:
+    - ana-usaf-1955-03-15-catalina-record-card-probable-meteor
+    - ana-usaf-1955-03-15-catalina-form5-possibly-astronomical
+    - ana-usaf-1955-03-15-catalina-message-probably-meteor
+    - ana-bluebook-1955-03-15-avalon-catalina-is-california-af-evaluation
+  people:
+    - anon:catalina-island-1955-03-15-observer
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-13'
+region: Avalon, Catalina Island, California
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: About two seconds.
+  source: rpt-1955-03-15-avalon-catalina-island-light
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A private resident of Avalon; not named here.
+    source: rpt-1955-03-15-avalon-catalina-island-light
+objects_summary:
+  text: One very bright round object, orange changing to red, that fell straight down.
+  source: rpt-1955-03-15-avalon-catalina-island-light
+explanation_families:
+  - id: meteor_astronomical
+    label: A meteor or other astronomical source
+timeline:
+  - when: 1955 (date not read)
+    start: '1955'
+    what: The Project 10073 record card is completed with "Probable meteor".
+    records:
+      - rpt-1955-03-15-avalon-catalina-island-light
+    sources:
+      - ref: doc-pursue-dow-uap-d177
+        strength: verified_ocr_or_transcription
+  - when: Mar 1955 (day not read)
+    start: 1955-03
+    what: The local air intelligence unit sends a message to Air Defense Command, ATIC and HQ USAF; the index card carries
+      the unit's comment.
+    records:
+      - rpt-1955-03-15-avalon-catalina-island-light
+    sources:
+      - ref: doc-pursue-dow-uap-d209
+        strength: verified_ocr_or_transcription
+        text: Message date-time group not legible.
+      - ref: doc-pursue-dow-uap-d177
+        strength: verified_ocr_or_transcription
+  - when: 15 Mar 1955
+    start: '1955-03-15'
+    what: An observer at Avalon sees a bright round object change from orange to red and fall straight down in about two seconds.
+    records:
+      - rpt-1955-03-15-avalon-catalina-island-light
+    sources:
+      - ref: doc-pursue-dow-uap-d177
+        strength: verified_ocr_or_transcription
+        text: Record card and index card, read from garbled text.
+      - ref: doc-pursue-dow-uap-d209
+        strength: verified_ocr_or_transcription
+  - when: '1976'
+    start: '1976'
+    what: NARA's microfilm index (T1206) lists the case as file 3462.
+    records:
+      - bluebook-1955-03-15-avalon-catalina-is-california
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 23 Oct 2026
+    start: '2026-10-23'
+    what: The Department of War posts D177 in PURSUE release 7.
+    sources:
+      - ref: doc-pursue-dow-uap-d177
+        strength: secondary_only
+        text: Release date only; the catalog page was not read as a source for the sighting.
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: The Department of War posts D209 in PURSUE release 8.
+    sources:
+      - ref: doc-pursue-dow-uap-d209
+        strength: secondary_only
+        text: Release date only; the catalog page was not read as a source for the sighting.
+conflicts:
+  - id: cf-cat55-evaluation-wording
+    record: rpt-1955-03-15-avalon-catalina-island-light
+    field: analyses
+    description: The Air Force layers use different wording for the same judgement.
+    status: open
+    candidates:
+      - value: '"Probable meteor" (record card)'
+        refs:
+          - doc-pursue-dow-uap-d177
+      - value: '"possibly astronomical" (index card comment)'
+        refs:
+          - doc-pursue-dow-uap-d177
+      - value: '"probably a meteor" (message)'
+        refs:
+          - doc-pursue-dow-uap-d209
+      - value: '"Astro (METEOR)" (Blue Book case listing)'
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    related_analyses:
+      - ana-usaf-1955-03-15-catalina-record-card-probable-meteor
+      - ana-usaf-1955-03-15-catalina-form5-possibly-astronomical
+      - ana-usaf-1955-03-15-catalina-message-probably-meteor
+    next_step: 'Lean: layers of one judgement, not a disagreement. The catalog for D209 says the card reads "possibly astronomical";
+      the text read shows "Probable meteor" on the card. Next: view the page images.'
+  - id: cf-cat55-time
+    record: rpt-1955-03-15-avalon-catalina-island-light
+    field: observed.start
+    description: Time of day of the sighting.
+    status: open
+    candidates:
+      - value: '"evening" of 15 March (PURSUE catalog)'
+        refs:
+          - doc-pursue-dow-uap-d177
+          - doc-pursue-dow-uap-d209
+      - value: a Z-time of about 2231 on the message (garbled; may be the message's own date-time group)
+        refs:
+          - doc-pursue-dow-uap-d209
+    next_step: 'Lean: none. Next: view the card and message images.'
+open_questions:
+  - id: oq-cat55-time
+    question: What was the local time of the sighting, and what does the message date-time group read?
+    records:
+      - rpt-1955-03-15-avalon-catalina-island-light
+    next_sources:
+      - doc-pursue-dow-uap-d209
+  - id: oq-cat55-observer
+    question: What are the observer's age and occupation (the lines are not legible in the text read)?
+    next_sources:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209
+  - id: oq-cat55-signer
+    question: Which unit and which officer signed the message and the form 5 comment (4602d AISS is the reading from garbled
+      text)?
+    next_sources:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209
+  - id: oq-cat55-casefile
+    question: Does Blue Book file 3462 hold anything beyond the cards and message?
+    next_sources:
+      - doc-bb-casefile-3462-1955-03-15-avalon
+  - id: oq-cat55-press
+    question: Did the island weekly or the Los Angeles papers carry an item, or did other southern California observers report
+      a fireball that evening?
+    next_sources:
+      - doc-santa-catalina-islander-1955-03
+      - doc-latimes-1955-03-16
+claims_ledger:
+  - claim: A single bright orange-to-red round object fell straight down in about two seconds near Avalon.
+    status_as_written: The observer's report on the Air Force cards; one witness, no photographs, no other source found.
+    independent_sources: none found
+    refs:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209
+  - claim: The object was a meteor.
+    status_as_written: Air Force card, unit comment and message, in wording from "probable" to "possibly astronomical"; no
+      reasons beyond flight path and brevity are given.
+    refs:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Air Force evaluation wording
+    earliest: '"Probable meteor" (card), "possibly astronomical" (unit comment), "probably a meteor" (message), 1955'
+    later: '"Astro (METEOR)" (Blue Book listing); the PURSUE catalog repeats both wordings (2026)'
+    refs:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209
+      - doc-usaf-bb-case-listing-1947-1958
+  - topic: Later retellings
+    earliest: None found
+    later: None found; the 2026 PURSUE catalog notes are the only later text
+    refs:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209

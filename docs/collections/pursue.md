@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 378 located, 117 verified, 58 verified_ocr |
-| Events | 132 | 48 stubs, 84 compiled |
+| Documents | 553 | 376 located, 117 verified, 60 verified_ocr |
+| Events | 131 | 46 stubs, 85 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -117,7 +117,7 @@ Catalog count; by type: 28 PDF; largest agencies: Department of War 25, Executiv
 - A federal agent's report of a silent black triangle near a secure facility, date and place withheld. (`doc-tnnd-2026-10-23-black-triangle`)
 - The 2008 BAASS project management plan carrying Walter Haut's 2002 Roswell affidavit. (`doc-baass-2008-12-02-project-management-plan`, `evt-roswell-1947`)
 
-- **Records listed (files and documents about the release):** 28 (21 located, 6 verified, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 28 (20 located, 6 verified, 2 verified_ocr)
 - **Events with files in this release (14):** `evt-roswell-1947`, `evt-alaska-1953-10-06`, `evt-alaska-1953-12-01`, `evt-canada-1953-11-13`, `evt-catalina-island-1953-11-16`, `evt-catalina-island-1955-03-15`, `evt-catalina-island-1949-04-28`, `evt-catalina-island-1952-06-25`, `evt-germany-1953-08-10`, `evt-guam-1956-12-31`, `evt-italy-1952-08-27`, `evt-morocco-1953-12-16`, `evt-saudi-arabia-1957-01-18`, `evt-sweden-1953-12-17`
 - **Coverage:** `doc-tnnd-2026-10-23-black-triangle`, `doc-ibtimes-2026-10-26-coulthart`
 
@@ -128,8 +128,8 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The CIA's 1952 Office of Scientific Intelligence briefing, a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report. (`doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`)
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
-- **Records listed (files and documents about the release):** 43 (33 located, 9 verified_ocr, 1 verified)
-- **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
+- **Records listed (files and documents about the release):** 43 (32 located, 10 verified_ocr, 1 verified)
+- **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-catalina-island-1955-03-15`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 
 ### Next release (R09 and later)
@@ -208,7 +208,6 @@ One per incident with a specific place and date, in date order; each needs compi
 - Morocco, 16 December 1953 (air intelligence report) (`evt-morocco-1953-12-16`)
 - Sweden, 17 December 1953 (air intelligence report) (`evt-sweden-1953-12-17`)
 - Hungary, 1955 (report) (`evt-hungary-1955`)
-- California, 15 March 1955 (unresolved UAP report) (`evt-california-1955-03-15`)
 - Catalina Island, California, 15 March 1955 (unresolved UAP report) (`evt-catalina-island-1955-03-15`)
 - Senator Russell's party sighting near Baku, 4 October 1955 (`evt-azerbaijan-russell-1955-10-04`)
 - California, 21 August 1956 (unresolved UAP report) (`evt-california-1956-08-21`)

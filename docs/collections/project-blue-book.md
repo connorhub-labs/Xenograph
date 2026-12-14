@@ -18,7 +18,7 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 92 | 84 located, 5 verified_ocr, 2 verified, 1 secondary_only |
-| Events | 38 | 22 stubs, 16 compiled |
+| Events | 37 | 20 stubs, 17 compiled |
 | Analyses | 12121 | 1 different authors |
 | Reports | 14915 |  |
 | Conflicts | 0 |  |
@@ -462,7 +462,7 @@ Sylacauga, Alabama, 30 November, evaluated "Astro (METEOR)".
   observer" or mark the observer's name as left out.
 
 Entries that match existing events or stubs, with the evaluation in the listing: Avalon, Catalina Island, 15 March,
-"Astro (METEOR)" (`evt-catalina-island-1955-03-15`, `evt-california-1955-03-15`). Hopkinsville, Kentucky, 21-22 August,
+"Astro (METEOR)" (`evt-catalina-island-1955-03-15`). Hopkinsville, Kentucky, 21-22 August,
 is listed under the sightings that were not cases, marked "FOLDER", with no evaluation
 (`evt-kelly-hopkinsville-kentucky-1955-08-21` records what other sources say Blue Book's card reads). The listing has an
 undated November entry for Hungary, "Insufficient Data"; it is not linked to `evt-hungary-1955`.
