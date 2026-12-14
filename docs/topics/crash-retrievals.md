@@ -9,9 +9,9 @@ academic literature side by side. Being listed here is not a finding about any c
 <!-- xenograph:counts top-crash-retrievals -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 28 | 18 encounters, 10 proceedings, 1 stubs |
+| Events | 28 | 18 encounters, 10 proceedings |
 | Claims | 16 | 8 allegation, 5 testimony_claim, 2 theory, 1 other |
-| Documents | 75 | 35 verified, 15 known_unlocated, 12 verified_ocr, 7 located, 6 secondary_only |
+| Documents | 75 | 35 verified, 15 known_unlocated, 10 verified_ocr, 9 located, 6 secondary_only |
 | People | 60 |  |
 | Collections | 0 |  |
 | Analyses | 103 |  |
