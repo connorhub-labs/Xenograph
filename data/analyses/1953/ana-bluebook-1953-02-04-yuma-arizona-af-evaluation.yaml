@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 4 February 1953 at Yuma, Arizona'
 about:
-- bluebook-1953-02-04-yuma-arizona
+  - bluebook-1953-02-04-yuma-arizona
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,25 +13,34 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
   read.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-hssa-1968-07-29-symposium
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 83, February 1953 list, entry 13
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 83, February 1953 list, entry 13
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '2388'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '2388'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
+  - claim: McDonald (1968) reports that the official files carry the case as Unidentified.
+    as_written: carried as Unidentified
+    evidence:
+      - ref: doc-hssa-1968-07-29-symposium
+        pages: '63'
+        verification: verified_ocr
+    bearing: supports
+    verification: verified_ocr
 limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
 verification: verified_ocr
 record_meta:
@@ -39,3 +48,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+family: not_identified
