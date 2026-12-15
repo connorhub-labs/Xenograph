@@ -1,26 +1,174 @@
 id: evt-djibouti-2025
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Djibouti, 2025 (unresolved UAP report)
 category: uap
 period:
-  start:
-    as_written: N/A
-    value: '2025'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr043
-description: 'An unresolved UAP report; the catalog says: "The United States Africa Command submitted a report of
-  an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of two seconds
-  of video footage from an infrared sensor aboard a U.S. military platform in 2025." Place: Djibouti (catalog place;
-  the title says Africa). Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing
-  beyond the PURSUE catalog has been checked.'
+  start: '2025'
+  end: '2025'
+description: 'Two PURSUE files bear on this entry. PR043 is two seconds of infrared video from a US military platform that
+  US Africa Command submitted to AARO in 2025, with no description from the reporter; the catalog places it in Djibouti and
+  gives no incident date. D8 is a mission report, titled Djibouti 2025, in which an observer reported two white-hot objects
+  moving south at about "240NM/HOUR"; the catalog gives its place as the Mediterranean Sea. Neither file says they are the
+  same event. A Metabunk thread offers a geolocation in Djibouti and a parallax reading. Sources are thin: two official files
+  and one forum thread; the footage was not viewed and no press coverage naming Djibouti was found.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr043
-members: {}
+  - ana-dow-2026-gulf-of-oman-june-2024-unresolved
+members:
+  documents:
+    - doc-pursue-dow-uap-pr043
+    - doc-pursue-dow-uap-d008
+    - doc-pursue-dow-uap-pr029
+    - doc-pursue-catalog-2026
+    - doc-metabunk-2026-pr043-africa-djibouti
+  people:
+    - person:mick-west
+  analyses:
+    - ana-dow-2026-djibouti-2025-unresolved
+    - ana-west-2026-pr043-parallax
+    - ana-flarkey-2026-pr043-geolocation
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+write_up: docs/events/djibouti-2025.md
+case_types:
+  - government_release
+  - photo_film
+objects_summary:
+  text: 'PR043: a small, barely distinguishable area of contrast moving left to right in infrared video. D8: two round white-hot
+    objects reported moving south.'
+  source: doc-pursue-dow-uap-pr043
+explanation_families:
+  - id: unresolved_official
+    label: Released as unresolved, no judgment (Department of War)
+  - id: parallax_artefact
+    label: Parallax and motion blur (forum posters, West)
+timeline:
+  - when: Date not stated
+    start: '2025'
+    what: AFRICOM reports two seconds of infrared sensor video to AARO (PR043). The D8 report gives an observation time of
+      1653Z but no date in the text read.
+    sources:
+      - ref: doc-pursue-dow-uap-pr043
+        strength: located
+      - ref: doc-pursue-dow-uap-d008
+        strength: verified_ocr_or_transcription
+  - when: May 8, 2026
+    start: '2026-05-08'
+    what: PURSUE release 1 posts PR043 on DVIDS and D8 on the department site.
+    sources:
+      - ref: doc-pursue-dow-uap-pr043
+        strength: located
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: May 12, 2026
+    start: '2026-05-12'
+    what: The Metabunk thread on PR043 opens.
+    sources:
+      - ref: doc-metabunk-2026-pr043-africa-djibouti
+        strength: located
+  - when: Aug 7, 2026
+    start: '2026-08-07'
+    what: Mick West describes the motion as parallax and blur, about 21 knots.
+    sources:
+      - ref: doc-metabunk-2026-pr043-africa-djibouti
+        strength: located
+  - when: Aug 10, 2026
+    start: '2026-08-10'
+    what: Last post of the thread read.
+    sources:
+      - ref: doc-metabunk-2026-pr043-africa-djibouti
+        strength: located
+conflicts:
+  - id: cf-d8-place
+    record: doc-pursue-dow-uap-d008
+    field: place of the D8 report
+    description: The file title names Djibouti; the catalog row names the Mediterranean Sea.
+    status: open
+    candidates:
+      - value: Djibouti
+        refs:
+          - doc-pursue-dow-uap-d008
+      - value: Mediterranean Sea
+        refs:
+          - doc-pursue-catalog-2026
+    related_analyses:
+      - ana-dow-2026-djibouti-2025-unresolved
+    next_step: 'Lean: none. Next: view the page images of D8.'
+  - id: cf-d8-pr043-link
+    record: doc-pursue-dow-uap-pr043
+    field: whether D8 and PR043 are one event
+    description: D8 describes two white-hot objects moving south; PR043 describes one faint area of contrast moving left to
+      right. The DVIDS page for a UAE clip (PR029) also names D8 as its report.
+    status: open
+    candidates:
+      - value: D8 title says Djibouti 2025, as does the PR043 catalog place
+        refs:
+          - doc-pursue-dow-uap-d008
+          - doc-pursue-dow-uap-pr043
+      - value: The PR029 page names D8 as the report for a June 2024 clip
+        refs:
+          - doc-pursue-dow-uap-pr029
+    related_analyses:
+      - ana-dow-2026-djibouti-2025-unresolved
+      - ana-dow-2026-gulf-of-oman-june-2024-unresolved
+    next_step: 'Lean: none. Next: an AARO statement or the D8 images.'
+  - id: cf-date
+    record: doc-pursue-dow-uap-pr043
+    field: incident date
+    description: No incident date is given in the catalog; DVIDS has a "Date Taken" that may be a placeholder.
+    status: open
+    candidates:
+      - value: N/A (catalog, both files)
+        refs:
+          - doc-pursue-catalog-2026
+      - value: 2025-01-01 (DVIDS Date Taken)
+        refs:
+          - doc-pursue-dow-uap-pr043
+    next_step: 'Lean: none. Next: a dated source.'
+open_questions:
+  - id: oq-d8-same-event
+    question: Is D8 the same event as PR043, and which place is right for D8?
+    records:
+      - doc-pursue-dow-uap-d008
+  - id: oq-d8-pages
+    question: How many pages does D8 have, and how much is redacted? The text layer only was read.
+    records:
+      - doc-pursue-dow-uap-d008
+  - id: oq-date
+    question: What is the actual incident date of PR043?
+    records:
+      - doc-pursue-dow-uap-pr043
+  - id: oq-loeb-nandal
+    question: 'A paper by Loeb and Nandal is said in the Metabunk thread to favour a missile: does it exist, and what does
+      it say? Not found; no content recorded.'
+    records:
+      - doc-metabunk-2026-pr043-africa-djibouti
+  - id: oq-aaro-statement
+    question: Has AARO said anything on either file? None found.
+    records:
+      - doc-pursue-dow-uap-pr043
+claims_ledger:
+  - claim: The PR043 footage shows a small area of contrast moving left to right.
+    status_as_written: The official description, offered as informational and not a judgment; footage not viewed here.
+    refs:
+      - doc-pursue-dow-uap-pr043
+  - claim: The scene is in Djibouti, about 20 km from Camp Lemonnier.
+    status_as_written: Forum posters' inference; the DVIDS page says undisclosed location.
+    refs:
+      - doc-metabunk-2026-pr043-africa-djibouti
+  - claim: The motion is parallax and blur at about 21 knots.
+    status_as_written: Mick West, forum post, 7 August 2026; not tested by an official source.
+    refs:
+      - doc-metabunk-2026-pr043-africa-djibouti
+narrative_drift:
+  - topic: Place of the D8 report
+    earliest: 'File title, 8 May 2026: Djibouti 2025'
+    later: 'Catalog row, same release: Mediterranean Sea'
+    refs:
+      - doc-pursue-dow-uap-d008
+      - doc-pursue-catalog-2026
