@@ -713,6 +713,7 @@ def check_seo(out, site, pages):
     site.verify = {"google_site_verification": "TESTTOKEN", "google_html_file": "google0123abcd.html",
                    "bing_site_auth": "BINGTEST"}
     site.seo.build_verification()
+    site.flush_writes()     # writes are queued on a thread pool: wait before reading the files back
     try:
         if read(out, "google0123abcd.html") != "google-site-verification: google0123abcd.html":
             errors.append("verification: Google HTML file content is wrong")
@@ -730,6 +731,7 @@ def check_seo(out, site, pages):
                     os.remove(os.path.join(out, f))
         site.verify = saved
         site.seo.build_verification()
+        site.flush_writes()
     return errors
 
 
