@@ -1,25 +1,278 @@
 id: evt-virginia-1957-11-06
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Virginia, 6 November 1957 (air intelligence report)
+record_status: complete
+title: Abingdon and Lebanon, Virginia, 6 November 1957
 category: uap
 period:
-  start:
-    as_written: 11/6/57
-    value: '1957-11-06'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d204
-description: 'An air intelligence report; the catalog says: "This AIIR documents a November 6, 1957, incident in
-  which three civilian observers reported an unidentified flying object (UFO) near Abingdon and Lebanon, Virginia."
-  Place: Virginia. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing
-  beyond the PURSUE catalog has been checked.'
+  start: '1957-11-06'
+  end: '1957-11-06'
+  note: 'Time of day conflicts: 1730 or 1735 EST (cf-virginia-time).'
+description: Three adult residents of Abingdon and Lebanon, Virginia, told an Air Force OSI agent on 13 Nov 1957 that they
+  had watched a bright red-orange glowing object very high in the sky for about five minutes on the evening of 6 Nov 1957,
+  moving north-westerly or northerly. They described it as carrot-shaped, as an elongated egg and as an elongated diamond.
+  The account is known from one Air Force air intelligence report dated 25 Nov 1957, released in 2026. A Blue Book case listing
+  entry for the same date at "Abington, West Virginia" is evaluated "Aircraft"; whether it is this case is not established.
+  No press, UFO-research or skeptic account was found.
+case_types:
+  - government_release
+duration:
+  as_written: about five minutes
+  approx_minutes: 5
+  source: rpt-1957-11-06-abingdon-a
+  note: Witness B gives 3-4 minutes plus 2-3 more (cf-virginia-duration).
+witnesses_summary:
+  - role: civilian
+    count: 3
+    note: Three adult residents interviewed; a wife and a child were also shown the object but not interviewed.
+    source: rpt-1957-11-06-abingdon-a
+objects_summary:
+  text: A single bright red-orange glowing object very high in the sky, soundless, shape described three different ways, moving
+    north-westerly or northerly over about five minutes.
+  source: rpt-1957-11-06-abingdon-a
+  note: See cf-virginia-shape.
+explanation_families:
+  - id: aircraft
+    label: Plane (Blue Book evaluation, as listed)
+members:
+  reports:
+    - rpt-1957-11-06-abingdon-a
+    - rpt-1957-11-06-abingdon-b
+    - rpt-1957-11-06-abingdon-c
+    - bluebook-1957-11-06-abington-west-virginia
+  documents:
+    - doc-pursue-dow-uap-d204
+    - doc-ufoscans-1957-11-abington-bluebook-copy
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-30
+    - doc-usaf-afr-200-2-1954-08-12
+  people:
+    - person:clarke-e-johnston
+    - person:albert-w-satterwhite
+    - person:john-r-mcneill
+    - person:clifford-c-marz
+    - person:w-d-stone
+    - person:william-k-little
+    - witness:virginia-1957-11-06-a
+    - witness:virginia-1957-11-06-b
+    - witness:virginia-1957-11-06-c
+  analyses:
+    - ana-bluebook-1957-11-06-abington-west-virginia-af-evaluation
+timeline:
+  - when: 6 Nov 1957, about 17:30-17:35
+    start: 1957-11-06T17:35-05:00
+    what: Three residents of Abingdon and Lebanon see a glowing red-orange object high in the sky for about five minutes (time
+      conflicts, cf-virginia-time).
+    records:
+      - rpt-1957-11-06-abingdon-a
+      - rpt-1957-11-06-abingdon-b
+      - rpt-1957-11-06-abingdon-c
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+  - when: 7 Nov 1957
+    start: '1957-11-07'
+    what: The Army counterintelligence agent at Abingdon passes the first witness's account, via the Richmond CIC, to the
+      Air Force OSI detachment at Richmond.
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+  - when: 9 Nov 1957
+    start: '1957-11-09'
+    what: The matter reaches the 345th Bomb Wing intelligence officer, who says he cannot collect more data and asks the OSI
+      to do so.
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+  - when: 13 Nov 1957
+    start: '1957-11-13'
+    what: An OSI special agent interviews the three witnesses.
+    records:
+      - rpt-1957-11-06-abingdon-a
+      - rpt-1957-11-06-abingdon-b
+      - rpt-1957-11-06-abingdon-c
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+  - when: 25 Nov 1957
+    start: '1957-11-25'
+    what: Report IR-1-57 dated and signed at the 345th Bomb Wing.
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+  - when: 17-27 Dec 1957
+    start: '1957-12-17'
+    what: 'Distribution record stamps: received 17 Dec, screened 19 Dec, dispatched 27 Dec.'
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: Report published in the Department of War PURSUE release 08.
+    sources:
+      - ref: doc-pursue-dow-uap-d204
+        strength: verified_primary
+conflicts:
+  - id: cf-virginia-time
+    record: evt-virginia-1957-11-06
+    field: time of the sighting
+    status: open
+    description: The front sheet, relaying the Army agent, gives 1730; the three interviews give 1735 EST.
+    candidates:
+      - value: 1730 hours
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: front sheet, PDF p. 3, relayed from the Abingdon CIC agent
+      - value: 1735 EST
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: interviews, PDF pp. 5, 7, 8
+  - id: cf-virginia-direction
+    record: evt-virginia-1957-11-06
+    field: direction of travel
+    status: open
+    description: The report gives several directions for the object.
+    candidates:
+      - value: northwest
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: front sheet summary, PDF p. 3
+      - value: northeast of Abingdon, slower than an airliner
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: relayed account of the first witness, PDF p. 3
+      - value: from the south-west, north-westerly, "predominately North"
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness A, PDF p. 5
+      - value: from North Carolina toward St. Paul, Va. (northerly)
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness C, PDF p. 8
+  - id: cf-virginia-shape
+    record: evt-virginia-1957-11-06
+    field: shape
+    status: open
+    description: The front sheet says it appeared somewhat differently to each viewer.
+    candidates:
+      - value: carrot-shaped
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness A
+      - value: elongated egg with a short trailing section
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness B
+      - value: elongated diamond
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness C
+  - id: cf-virginia-path
+    record: evt-virginia-1957-11-06
+    field: path as seen
+    status: open
+    description: Witness A describes an object that seemed to hold position while sinking; witness B a straight, apparently
+      level path.
+    candidates:
+      - value: seemed to hold position while descending gradually below the horizon, held vertical
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness A, PDF p. 5
+      - value: straight, apparently level path until below the horizon
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness B, PDF p. 6
+  - id: cf-virginia-duration
+    record: evt-virginia-1957-11-06
+    field: duration of the sighting
+    status: open
+    description: Durations differ slightly between accounts.
+    candidates:
+      - value: about five minutes
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: front sheet and witness A
+      - value: 3-4 minutes, then 2-3 minutes more (five or six)
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness B, PDF pp. 6-7
+  - id: cf-virginia-size
+    record: evt-virginia-1957-11-06
+    field: apparent size
+    status: open
+    description: One witness gives a size, another says he could not.
+    candidates:
+      - value: 12-14 ft long, 2 ft wide at the wide end (apparent)
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness A
+      - value: could not be estimated because of the altitude
+        refs:
+          - doc-pursue-dow-uap-d204
+        note: witness B
+open_questions:
+  - id: oq-virginia-bb-same
+    question: Is the Blue Book listing "Abington, West Virginia", 6 Nov 1957, evaluated "Aircraft" (file 5196) this case?
+      Date and place name match; the state differs. The Blue Book case file was not opened.
+    records:
+      - bluebook-1957-11-06-abington-west-virginia
+      - ana-bluebook-1957-11-06-abington-west-virginia-af-evaluation
+  - id: oq-virginia-bb-copy
+    question: Does the Blue Book copy on a third-party site carry an assessment page that the Department of War copy lacks?
+      Second-hand relay only; the page and its PDF need to be read.
+    records:
+      - doc-ufoscans-1957-11-abington-bluebook-copy
+  - id: oq-virginia-time
+    question: Why does the front sheet give 1730 and a north-west or north-east direction while the interviews give 1735 and
+      a northerly track?
+    records:
+      - doc-pursue-dow-uap-d204
+  - id: oq-virginia-sky
+    question: Was any satellite, rocket body or plane in that part of the sky at about 22:35 UT on 6 Nov 1957? No source consulted
+      says; orbital and flight data were not looked at.
+  - id: oq-virginia-press
+    question: 'Did local papers print the sighting? Leads: Bristol Herald Courier and Bristol Virginia-Tennessean (7-8 Nov
+      1957), Washington County News (Abingdon weekly), Johnson City Press-Chronicle, Kingsport Times-News, Roanoke Times.
+      None found in archive pages already read.'
+  - id: oq-virginia-routing
+    question: Why did the report reach Air Force headquarters only in December 1957, and did ATIC or Air Defense Command reply?
+    records:
+      - doc-pursue-dow-uap-d204
+  - id: oq-virginia-same-day
+    question: Other 6 Nov 1957 Blue Book index entries exist for nearby states (for example Knoxville, Tennessee; Greensboro,
+      North Carolina; St. Albans, West Virginia). Whether any concerns the same object is unknown; their files were not read.
+  - id: oq-virginia-readings
+    question: 'Reading uncertainties on the report: the declassification stamp date, a 9 Dec 1957 stamp on the enclosure reverse,
+      and the evaluation "F-6" (kept as written).'
+    records:
+      - doc-pursue-dow-uap-d204
+claims_ledger:
+  - claim: Three residents saw a glowing red-orange object high in the sky on 6 Nov 1957.
+    status_as_written: Interviewed by an OSI agent on 13 Nov 1957; the report sets the evaluation as "F-6" and adds no assessment.
+    independent_sources: Three witnesses in one report; no press or second report found.
+    refs:
+      - doc-pursue-dow-uap-d204
+  - claim: The Blue Book entry for Abington on 6 Nov 1957 is evaluated as a plane.
+    status_as_written: Listing gives "Aircraft" without reasons; the match to this event is not established.
+    refs:
+      - ana-bluebook-1957-11-06-abington-west-virginia-af-evaluation
+narrative_drift:
+  - topic: Place name
+    earliest: Abingdon and Lebanon, Virginia (report, 25 Nov 1957)
+    later: '"Abington, West Virginia" in the Blue Book case listing'
+    refs:
+      - doc-pursue-dow-uap-d204
+      - doc-usaf-bb-case-listing-1947-1958
+  - topic: Direction and time
+    earliest: 1735, northerly (interviews of 13 Nov 1957)
+    later: 1730, north-west (front sheet) and "northwest or north" (2026 catalog)
+    refs:
+      - doc-pursue-dow-uap-d204
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d204
-members: {}
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
