@@ -1,24 +1,198 @@
 id: evt-sts-61c-1986
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: STS-61C photographs of a dark object, 1986
 category: uap
 period:
-  start:
-    as_written: January 12, 1986
-    value: '1986-01-12'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
-    verification: verified
-    pages: section 16
-description: 'A 2026 article says a dark, sharply outlined object was photographed twice outside Columbia. Not compiled
-  yet: nothing beyond this mention has been checked.'
+  start: '1986-01-12'
+  end: '1986-01-12'
+description: Two Hasselblad frames taken from Columbia on 12 January 1986, 17 seconds apart, show a dark shape against the
+  Earth. NASA's catalogue gives "SPACE DEBRIS" as the Features term and no caption. The frames appear in UFO discussion from
+  2013 (a 2011 mention is known only second-hand); explanations offered include a TR-3B, a weather balloon and a piece of
+  tile.
 referenced_by:
   - doc-everitt-2026-08-26-astronaut-ufo-sightings
-members: {}
+members:
+  reports:
+    - rpt-sts61c-1986-01-12-frames-31-2-31-3
+  documents:
+    - doc-nasa-gap-sts61c-31-2
+    - doc-nasa-gap-sts61c-31-3
+    - doc-waring-2013-01-24-giant-black-triangle-columbia
+    - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+    - doc-monkeyandelf-undated-sts61c-triangle-explained
+    - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  analyses:
+    - ana-nasa-jsc-gap-space-debris-label
+    - ana-waring-2013-triangle-weather-balloon-code
+    - ana-salla-2013-triangle-open-options
+    - ana-monkeyandelf-sts61c-tile
+  people:
+    - person:scott-waring
+    - person:ladd-everitt
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+case_types:
+  - photo_film
+objects_summary:
+  text: A dark, sharply outlined shape against the Earth in two frames, broadly triangular in the second and narrower in the
+    third, in the proponent articles' wording; the catalogue gives no caption.
+  source: rpt-sts61c-1986-01-12-frames-31-2-31-3
+explanation_families:
+  - id: debris
+    label: Debris or tile near the shuttle
+  - id: unidentified
+    label: Unidentified or unconventional object
+timeline:
+  - when: 12 Jan 1986, 13:59:25 GMT
+    start: '1986-01-12T13:59:25Z'
+    what: Frame STS61C-31-2 is taken from Columbia at 175 nautical miles over the Atlantic.
+    records:
+      - rpt-sts61c-1986-01-12-frames-31-2-31-3
+    sources:
+      - ref: doc-nasa-gap-sts61c-31-2
+        strength: verified_primary
+  - when: 12 Jan 1986, 13:59:42 GMT
+    start: '1986-01-12T13:59:42Z'
+    what: Frame STS61C-31-3 is taken 17 seconds later.
+    records:
+      - rpt-sts61c-1986-01-12-frames-31-2-31-3
+    sources:
+      - ref: doc-nasa-gap-sts61c-31-3
+        strength: verified_primary
+  - when: Sept 2011
+    start: 2011-09
+    what: Edgar Fouche is reported as having cited the first photo (second-hand; original not seen).
+    records:
+      - rpt-sts61c-1986-01-12-frames-31-2-31-3
+    sources:
+      - ref: doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+        strength: secondary_only
+  - when: 24 Jan 2013
+    start: '2013-01-24'
+    what: Waring posts the frames as a giant black triangle.
+    records:
+      - ana-waring-2013-triangle-weather-balloon-code
+    sources:
+      - ref: doc-waring-2013-01-24-giant-black-triangle-columbia
+        strength: verified_primary
+  - when: 25 Jan 2013
+    start: '2013-01-25'
+    what: Salla publishes an article on the frames and disputes the frame order.
+    records:
+      - ana-salla-2013-triangle-open-options
+    sources:
+      - ref: doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+        strength: verified_primary
+  - when: 26 Aug 2026
+    start: '2026-08-26'
+    what: Everitt's article lists the two frames among astronaut sightings.
+    records: []
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+conflicts:
+  - id: cf-sts61c-frame-order
+    field: apparent size of the object across the frames
+    record: rpt-sts61c-1986-01-12-frames-31-2-31-3
+    description: Whether the object is larger in the second frame (and so approaching) or in the first.
+    status: open
+    candidates:
+      - refs:
+          - doc-waring-2013-01-24-giant-black-triangle-columbia
+        value: Object rotated and came nearer the shuttle (Waring)
+      - refs:
+          - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+        value: Larger image is in the first frame (Salla)
+    next_step: Compare the two images directly.
+  - id: cf-sts61c-caption
+    field: NASA caption
+    record: rpt-sts61c-1986-01-12-frames-31-2-31-3
+    description: The catalogue pages read show a blank caption and the Features term "SPACE DEBRIS"; a blog quotes a tile
+      caption.
+    status: open
+    candidates:
+      - refs:
+          - doc-nasa-gap-sts61c-31-2
+          - doc-nasa-gap-sts61c-31-3
+        value: Blank caption; Features "SPACE DEBRIS"
+      - refs:
+          - doc-monkeyandelf-undated-sts61c-triangle-explained
+        value: '"Piece of thermal insulation tile floating in space"'
+    next_step: Look for an older version of the catalogue page or the film-roll log.
+  - id: cf-sts61c-platform
+    field: platform
+    record: rpt-sts61c-1986-01-12-frames-31-2-31-3
+    description: Which spacecraft the frames come from.
+    status: resolved_by_primary
+    candidates:
+      - refs:
+          - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+        value: International Space Station (YouTube posting, as reported by Salla)
+      - refs:
+          - doc-nasa-gap-sts61c-31-2
+        value: Columbia, STS-61C, 1986 (catalogue)
+    next_step: 'None: the catalogue entries name the mission.'
+open_questions:
+  - id: oq-sts61c-identity
+    question: What object was photographed, and what are its size and distance? No source read says.
+    records:
+      - rpt-sts61c-1986-01-12-frames-31-2-31-3
+    next_sources:
+      - doc-nasa-gap-sts61c-31-2
+  - id: oq-sts61c-mission-records
+    question: Do the STS-61C mission report, press kit or crew debrief mention the frames or who took them?
+    records:
+      - rpt-sts61c-1986-01-12-frames-31-2-31-3
+  - id: oq-sts61c-fouche
+    question: Where did Fouche first cite the photo in 2011, and did the frames appear in print before that?
+    records:
+      - rpt-sts61c-1986-01-12-frames-31-2-31-3
+claims_ledger:
+  - claim: The object rotated and approached the shuttle.
+    independent_sources: Waring only; Salla disputes the order of frames.
+    refs:
+      - doc-waring-2013-01-24-giant-black-triangle-columbia
+      - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+    status_as_written: 'Waring: it rotated and neared; Salla: the larger image is in the first frame.'
+  - claim: NASA's "debris" label is code for a weather balloon.
+    independent_sources: Waring only.
+    refs:
+      - doc-waring-2013-01-24-giant-black-triangle-columbia
+    status_as_written: Asserted without a source.
+  - claim: The shape is a TR-3B.
+    independent_sources: Fouche, second-hand through Salla.
+    refs:
+      - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+    status_as_written: Reported as Fouche's view; original not seen.
+  - claim: The shape is a piece of insulation tile.
+    independent_sources: One undated blog.
+    refs:
+      - doc-monkeyandelf-undated-sts61c-triangle-explained
+    status_as_written: Quotes a caption not found on the catalogue pages read.
+narrative_drift:
+  - topic: What the object is
+    earliest: Catalogue Features term "SPACE DEBRIS", no caption (date of entry not stated)
+    later: TR-3B (Fouche via Salla, 2011/2013); giant black triangle (Waring, 2013); weather balloon "code" (Waring, 2013);
+      tile (blog, undated)
+    refs:
+      - doc-nasa-gap-sts61c-31-2
+      - doc-waring-2013-01-24-giant-black-triangle-columbia
+      - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+      - doc-monkeyandelf-undated-sts61c-triangle-explained
+  - topic: Which spacecraft
+    earliest: Columbia, 1986 (catalogue)
+    later: International Space Station (YouTube posting, 2013, per Salla)
+    refs:
+      - doc-nasa-gap-sts61c-31-2
+      - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+  - topic: Motion between frames
+    earliest: Rotated and approached (Waring, 24 Jan 2013)
+    later: Larger in the first frame (Salla, 25 Jan 2013); listed in Everitt, 2026
+    refs:
+      - doc-waring-2013-01-24-giant-black-triangle-columbia
+      - doc-salla-2013-01-25-giant-triangular-ufo-nasa-website
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
