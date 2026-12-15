@@ -1,24 +1,157 @@
 id: evt-pine-louisiana-1973-10
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Pine, Louisiana, deputies' chase, October 1973
+record_status: in_progress
+title: Pine, Louisiana, deputies' chase, 15-16 October 1973
 category: uap
+region: Washington Parish, Louisiana, USA
 period:
-  start:
-    as_written: (reported in UPI's roundup of 17 October 1973)
-    value: 1973-10
-    precision: month
-    status: known
-    origin: press
-    ref: doc-upi-1973-10-17-ufo-sightings-information-mounting
-description: 'Sheriff''s deputies at Pine, Louisiana, chased five orange-red objects 12 miles through the woods,
-  per UPI''s roundup of 17 October 1973. Not compiled yet: these details come only from the records that mention
-  it.'
+  start: '1973-10-15'
+  end: '1973-10-16'
+description: Several Washington Parish sheriff's deputies reported chasing five orange-reddish objects about 12 miles through the woods near Pine, Louisiana, late on Monday 15 October 1973 into early Tuesday. One deputy, Michael Moore, said the objects came down toward the patrol car when red lights were used and vanished when they went off; one deputy tried to take pictures and none is reported. The account rests on one UPI wire story printed on 16 October and a later catalogue entry. No official file, follow-up, sheriff's statement or identification was found.
 referenced_by:
   - evt-pascagoula-mississippi-1973-10-11
   - doc-upi-1973-10-17-ufo-sightings-information-mounting
-members: {}
+write_up: docs/events/pine-louisiana-1973-10.md
+case_types: [lights, multiple_witness_wave]
+duration:
+  as_written: late Monday into early Tuesday
+  source: doc-upi-1973-10-16-ufo-attacks-cruiser
+  note: No clock times; the chase is given as about 12 miles.
+witnesses_summary:
+  - role: police
+    note: Several sheriff's deputies, one named in the press; others reportedly saw the objects.
+    source: rpt-1973-10-15-pine-louisiana-deputies-chase
+objects_summary:
+  text: Five orange-reddish objects, chased about 12 miles; said to come down toward a patrol car when red lights were used and to vanish when they went off.
+  source: rpt-1973-10-15-pine-louisiana-deputies-chase
+members:
+  reports:
+    - rpt-1973-10-15-pine-louisiana-deputies-chase
+  documents:
+    - doc-upi-1973-10-16-ufo-attacks-cruiser
+    - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+    - doc-upi-1973-10-17-ufo-sightings-information-mounting
+    - doc-intcat-1973-oct-dec
+    - doc-nicap-1973-chronology-full-report
+    - doc-sfexaminer-1973-10-16-upi-pine-deputies-chase
+    - doc-ufo-investigator-1973-11-pine-item
+    - doc-ufo-register-5-1-case-714-pine
+  people:
+    - person:moore-michael-washington-parish
+    - group:pine-1973-10-washington-parish-deputies
+timeline:
+  - when: "Mon 15 Oct 1973, late to early 16 Oct"
+    start: "1973-10-15T23:00"
+    what: "Deputies chase five orange-reddish objects about 12 miles through woods; Moore says they came down toward the patrol car when red lights were used and vanished when the lights went off. Clock times are not given; the start value is an approximate placeholder for 'late Monday'."
+    records:
+      - rpt-1973-10-15-pine-louisiana-deputies-chase
+    sources:
+      - ref: doc-upi-1973-10-16-ufo-attacks-cruiser
+        strength: verified_ocr_or_transcription
+      - ref: doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+        strength: verified_ocr_or_transcription
+  - when: "16 Oct 1973"
+    start: "1973-10-16"
+    what: "UPI story datelined Pine, La., printed in the Crescent-News and the Cincinnati Post; the San Francisco Examiner, the Toronto Daily Star and others are cited by INTCAT."
+    sources:
+      - ref: doc-upi-1973-10-16-ufo-attacks-cruiser
+        strength: verified_ocr_or_transcription
+      - ref: doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-intcat-1973-oct-dec
+        strength: secondary_only
+      - ref: doc-sfexaminer-1973-10-16-upi-pine-deputies-chase
+        strength: located
+  - when: "17 Oct 1973"
+    start: "1973-10-17"
+    what: "UPI roundup repeats the chase among the week's southern reports."
+    sources:
+      - ref: doc-upi-1973-10-17-ufo-sightings-information-mounting
+        strength: verified_ocr_or_transcription
+  - when: "Nov 1973"
+    start: "1973-11"
+    what: "UFO Investigator (NICAP) carries an item on the case (p. 4), per INTCAT; not read."
+    sources:
+      - ref: doc-ufo-investigator-1973-11-pine-item
+        strength: located
+conflicts:
+  - id: cf-pine1973-date
+    record: rpt-1973-10-15-pine-louisiana-deputies-chase
+    field: observed.start
+    description: UPI places the chase late Monday 15 October into early Tuesday the 16th; INTCAT says one UFO periodical it cites gives the date as the 10th. That periodical was not seen, so the 10th rests on the catalogue's remark alone.
+    status: open
+    candidates:
+      - value: 15-16 October 1973
+        refs:
+          - doc-upi-1973-10-16-ufo-attacks-cruiser
+          - doc-intcat-1973-oct-dec
+      - value: the 10th
+        refs:
+          - doc-intcat-1973-oct-dec
+    next_step: Locate UFO Magazine News Bulletin 1(1), p. 4.
+  - id: cf-pine1973-detail
+    record: rpt-1973-10-15-pine-louisiana-deputies-chase
+    field: features.motion
+    description: The 1973 wire story says the objects came down toward the patrol car and vanished when the lights went off; INTCAT adds that they dropped below treetop level several times; the NICAP chronology (as it cites UFOE II) says pulsating objects alternately hovered, swung like a pendulum and darted at high speed. Each later wording adds movements the wire story does not give.
+    status: open
+    candidates:
+      - value: came down toward the car; vanished when lights off
+        refs:
+          - doc-upi-1973-10-16-ufo-attacks-cruiser
+      - value: dropped below treetops several times
+        refs:
+          - doc-intcat-1973-oct-dec
+      - value: pulsating objects hovering, swinging like a pendulum, darting at high speed
+        refs:
+          - doc-nicap-1973-chronology-full-report
+open_questions:
+  - id: oq-pine1973-press
+    question: What did Louisiana papers (Bogalusa, Franklinton, New Orleans, Baton Rouge) print, and does any name the sheriff or the other deputies? Next source, newspaper archives.
+    next_sources:
+      - doc-sfexaminer-1973-10-16-upi-pine-deputies-chase
+  - id: oq-pine1973-periodicals
+    question: What do UFO Investigator (Nov 1973), Flying Saucers 83, Contact, Quest, UFO Magazine News Bulletin and UFO Register say, and where does the 'pulsating, pendulum' wording come from?
+    next_sources:
+      - doc-ufo-investigator-1973-11-pine-item
+      - doc-ufo-register-5-1-case-714-pine
+  - id: oq-pine1973-followup
+    question: Did any deputy, the sheriff's office, an investigator or the Air Force follow up, and did anyone propose an identification? None was found.
+  - id: oq-pine1973-photo
+    question: Was a photograph ever taken? The wire story says one deputy tried; none is reported.
+claims_ledger:
+  - claim: Deputies chased five orange-reddish objects about 12 miles.
+    status_as_written: UPI wire story, 16 Oct 1973, repeated 17 Oct
+    independent_sources: none
+    refs:
+      - doc-upi-1973-10-16-ufo-attacks-cruiser
+      - doc-upi-1973-10-17-ufo-sightings-information-mounting
+  - claim: The objects came down toward the patrol car when red lights were used and vanished when they went off.
+    status_as_written: Attributed to Deputy Moore in the wire story
+    independent_sources: none
+    refs:
+      - doc-upi-1973-10-16-ufo-attacks-cruiser
+      - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+  - claim: Other witnesses saw the objects.
+    status_as_written: Moore's statement as reported; no other witness named
+    independent_sources: none
+    refs:
+      - doc-upi-1973-10-16-ufo-attacks-cruiser
+narrative_drift:
+  - topic: Movements of the objects
+    earliest: '16 Oct 1973 UPI: came down toward the car when red lights were used; vanished when the lights went off'
+    later: 'INTCAT (2012): dropped below treetops several times; NICAP chronology (citing UFOE II): pulsating, hovering, swinging like a pendulum, darting at high speed'
+    refs:
+      - doc-upi-1973-10-16-ufo-attacks-cruiser
+      - doc-intcat-1973-oct-dec
+      - doc-nicap-1973-chronology-full-report
+  - topic: Date
+    earliest: '16 Oct 1973 UPI: late Monday (15 Oct) into early Tuesday'
+    later: 'UFO Magazine News Bulletin, per INTCAT: the 10th'
+    refs:
+      - doc-upi-1973-10-16-ufo-attacks-cruiser
+      - doc-intcat-1973-oct-dec
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
