@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% from "macros/browse.html" import year_tiles %}
+{% block body %}
+<p class="eyebrow">Cases by year</p><h1>Year by year</h1><p class="lead">{{ lead }}</p><p class="az-letters">{% for d in decades %}{% if not loop.first %}{{ " " }}{% endif %}<a class="az-l az-w" href="#y{{ d.label }}">{{ d.label }}</a>{% endfor %}</p>
+{% for d in decades %}
+<h2 id="y{{ d.label }}">{{ d.label }}</h2><ul class="tiles-light tiles-years">{{ year_tiles(d.years) }}</ul>
+{% endfor %}
+{% endblock %}

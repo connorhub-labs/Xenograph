@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "macros/browse.html" import stats %}
+{% block body %}
+{% if has_col %}
+<p class="eyebrow">Government files</p><h1>Project Blue Book</h1><p class="lead">{{ lead }}</p>{{ stats(stat_items, "stats") }}<p class="bb-cov">{{ cov }}</p>
+<section class="block" id="years" aria-labelledby="years-h"><h2 id="years-h">Year by year</h2><p class="intro">Each tile: the Air Force's count for the year and its unidentified cases ({% if src_link %}{{ src_link|safe }}{% else %}the Air Force's fact sheet{% endif %}), then how many of the year's case entries the archive holds.</p>{{ site.bb_grid() }}{% if over_years %}<p class="small muted">For {{ over_years }} the case listing has more entries than the Air Force's yearly count, so a share above 100% means the two do not count the same thing; each year's notes say what is known.</p>{% endif %}</section>
+<section class="block" id="how" aria-labelledby="how-h"><h2 id="how-h">How the case files are held here</h2><p>{{ how }}</p>{% if docs %}<ul class="plain-list">{% for d in docs %}<li>{{ d.link|safe }} {{ d.badge|safe }}</li>{% endfor %}</ul>{% endif %}<p class="btn-row"><a class="btn btn-ghost" href="{{ col_url }}">The collection: releases, documents, open questions</a></p></section>
+{% endif %}
+{% if full %}
+<section class="block" id="full-cases" aria-labelledby="fc-h"><h2 id="fc-h">Full cases from the Blue Book files ({{ n_full }})</h2>{{ site.compact_list(full)|safe }}</section>
+{% endif %}
+{% endblock %}

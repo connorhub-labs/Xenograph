@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% from "macros/browse.html" import full_and_stubs %}
+{% block body %}
+<p class="eyebrow">{{ eyebrow }}</p><h1>{{ c }}</h1>
+{% if k == 1 %}
+<p class="lead">{{ lead }}</p>{{ full_and_stubs(full, stubs, what) }}
+{% else %}
+<p class="lead">Witness reports {{ what }}, page {{ k }} of {{ n }}. <a href="{{ base }}">Back to the full cases and short entries</a>.</p>
+{% endif %}
+{% if has_rows %}
+<section class="block" id="reports" aria-labelledby="reports-h"><h2 id="reports-h">Witness reports by year ({{ n_rows }})</h2>{% if jump %}<p class="az-letters year-jump">{% for j in jump %}{% if not loop.first %}{{ " " }}{% endif %}<a class="az-l az-w" href="{{ j.href }}">{{ j.y }}<span class="az-n">{{ j.n }}</span></a>{% endfor %}</p>{% endif %}{{ tbl }}</section>
+{% endif %}
+{% if browse_js %}<script src="/assets/browse.js" defer></script>{% endif %}
+{% endblock %}
