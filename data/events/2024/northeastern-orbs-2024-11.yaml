@@ -1,27 +1,198 @@
 id: evt-northeastern-orbs-2024-11
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Orb reports, northeastern United States, November 2024
+record_status: complete
+title: FBI site survey and agents' evening observations, northeastern United States, November 2024
 category: uap
 period:
-  start:
-    as_written: November 2024
-    value: 2024-11
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d006
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''November,
-      2024'').'
-description: 'FBI FD-1057 reports, November 2024. Place: northeastern United States. Covered by 2 files in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2024-11
+  end: 2024-11
+description: Two FBI forms released in 2026 under PURSUE record what happened after a resident's reports of recurring lights
+  near home. In early November 2024 FBI personnel surveyed the property, including a west-facing trail camera. On a November
+  evening two special agents stood on the resident's patio for about ninety minutes and described pulsing and flashing lights
+  near the pond and tree line, including a white light above a red one seen by both. The forms state no identification. The
+  resident's earlier videos and interviews are a separate event.
 referenced_by:
   - evt-east-coast-drones-2024-11
   - col-pursue
   - doc-pursue-fbi-uap-d006
   - doc-pursue-fbi-uap-d007
-members: {}
+members:
+  reports:
+    - rpt-2024-11-northeastern-site-survey
+    - rpt-2024-11-northeastern-agent-white-pulsation
+    - rpt-2024-11-northeastern-treeline-lights
+    - rpt-2024-11-northeastern-white-over-red-light
+  documents:
+    - doc-pursue-fbi-uap-d006
+    - doc-pursue-fbi-uap-d007
+    - doc-kutv-2026-06-12-northeast-orb-files
+    - doc-metabunk-2026-06-12-northeastern-orb-cases
+  people:
+    - witness:northeastern-orbs-resident
+  analyses:
+    - ana-fbi-2026-northeastern-nov-forms-no-identification
+    - ana-west-2026-northeastern-nov-drone-flap-window
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Northeastern United States (place withheld)
+write_up: docs/events/northeastern-orbs-2024-11.md
+case_types:
+  - lights
+  - photo_film
+  - government_release
+duration:
+  as_written: about 4:45 p.m. to about 6:10 p.m. on the patio
+  approx_minutes: 85
+  source: doc-pursue-fbi-uap-d007
+  note: The agents' watch; each individual light lasted seconds.
+witnesses_summary:
+  - role: official
+    note: Two FBI special agents (names redacted) who watched from the resident's patio.
+    source: rpt-2024-11-northeastern-white-over-red-light
+  - role: civilian
+    note: The resident, who guided the survey and the visit.
+    source: rpt-2024-11-northeastern-site-survey
+objects_summary:
+  text: Brief white, white-blue and red lights near the pond and tree line, pulsing or flashing, moving sideways and vanishing;
+    one white-over-red pair seen by both agents.
+  source: rpt-2024-11-northeastern-white-over-red-light
+explanation_families:
+  - id: unresolved
+    label: No identification stated in the forms
+  - id: drone
+    label: Drone or other conventional light source (period context)
+timeline:
+  - when: August 2024
+    start: 2024-08
+    what: The resident is referred to the FBI (sibling event).
+    sources:
+      - ref: doc-pursue-fbi-uap-d004
+        strength: verified_primary
+  - when: early November 2024 (day redacted)
+    start: 2024-11
+    what: FBI personnel survey the resident's property, walk to a west-facing trail camera and receive a video.
+    records:
+      - rpt-2024-11-northeastern-site-survey
+    sources:
+      - ref: doc-pursue-fbi-uap-d006
+        strength: verified_ocr_or_transcription
+  - when: a November 2024 evening, about 4:45 p.m.
+    start: 2024-11
+    what: Two agents and the resident go to the north patio; the resident points to distant lights.
+    sources:
+      - ref: doc-pursue-fbi-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: about 5:05 p.m. (same evening)
+    start: 2024-11
+    what: One agent sees a white pulsing light at the pond's northern edge for under ten seconds; tree-line lights are also
+      seen on several occasions.
+    records:
+      - rpt-2024-11-northeastern-agent-white-pulsation
+      - rpt-2024-11-northeastern-treeline-lights
+    sources:
+      - ref: doc-pursue-fbi-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: about 5:15 p.m.
+    start: 2024-11
+    what: The resident and household members arrive home; the agents go in briefly.
+    sources:
+      - ref: doc-pursue-fbi-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: about 5:30 p.m.
+    start: 2024-11
+    what: Both agents see a white light above a red light at the far end of the pond.
+    records:
+      - rpt-2024-11-northeastern-white-over-red-light
+    sources:
+      - ref: doc-pursue-fbi-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: about 6:10 to 6:15 p.m.
+    start: 2024-11
+    what: The agents go inside to download the resident's recent photos and videos and leave.
+    sources:
+      - ref: doc-pursue-fbi-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: December 2024
+    start: 2024-12
+    what: A further FBI report is dated this month (separate stub event).
+    sources:
+      - ref: doc-pursue-fbi-uap-d008
+        strength: located
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: PURSUE Release 03 publishes both forms; KUTV and a Metabunk thread comment the same day.
+    sources:
+      - ref: doc-kutv-2026-06-12-northeast-orb-files
+        strength: verified_primary
+      - ref: doc-metabunk-2026-06-12-northeastern-orb-cases
+        strength: verified_primary
+conflicts:
+  - id: cf-ne-orbs-nov-agent-explanations
+    record: evt-northeastern-orbs-2024-11
+    field: description
+    description: Whether the agents offered an explanation for what they saw.
+    status: open
+    candidates:
+      - value: The agents offered explanations such as drones or other planes
+        refs:
+          - doc-kutv-2026-06-12-northeast-orb-files
+      - value: The text layer of the visit form states no identification; page images not viewed
+        refs:
+          - doc-pursue-fbi-uap-d007
+open_questions:
+  - id: oq-ne-orbs-nov-dates
+    question: On which days were the survey and the visit? Both days are redacted or unreadable, and the order relative to
+      the form approvals is not stated.
+    records:
+      - doc-pursue-fbi-uap-d006
+      - doc-pursue-fbi-uap-d007
+  - id: oq-ne-orbs-nov-closing
+    question: Do the page images of the visit form carry an inference or closing assessment that the text layer omits?
+    records:
+      - doc-pursue-fbi-uap-d007
+  - id: oq-ne-orbs-nov-enclosures
+    question: What do the 24 enclosures, including four redacted "photos of" items, and the video the resident handed over
+      show? None is in the release text.
+    records:
+      - doc-pursue-fbi-uap-d006
+  - id: oq-ne-orbs-nov-place
+    question: Where do the pond, tree line and homes with a line of sight stand? The place is withheld.
+  - id: oq-ne-orbs-nov-d008
+    question: How does the December 2024 report relate to these two forms and to the New Jersey drone reports of the same
+      weeks?
+    records:
+      - doc-pursue-fbi-uap-d008
+      - evt-east-coast-drones-2024-11
+claims_ledger:
+  - claim: The resident has seen unidentified phenomena near the home over three years.
+    status_as_written: Stated by the resident to the agents, as written on the survey form; no data released.
+    refs:
+      - doc-pursue-fbi-uap-d006
+  - claim: A trail camera facing west has captured activity.
+    status_as_written: The resident's statement on the survey form; footage not released.
+    refs:
+      - doc-pursue-fbi-uap-d006
+  - claim: Several homes to the east would have a line of sight to the activity area.
+    status_as_written: The agents' note on the survey form.
+    refs:
+      - doc-pursue-fbi-uap-d006
+  - claim: The agents saw pulsing and flashing lights on the evening of the visit.
+    status_as_written: The agents' first-hand account on the visit form; five photos, mostly blurry.
+    refs:
+      - doc-pursue-fbi-uap-d007
+narrative_drift:
+  - topic: What the agents concluded
+    earliest: 'Form text (2024): sightings and photos described, no identification stated in the text read.'
+    later: '12 June 2026, press: the agents are said to have offered explanations such as drones or other planes.'
+    refs:
+      - doc-pursue-fbi-uap-d007
+      - doc-kutv-2026-06-12-northeast-orb-files
+  - topic: Setting in time
+    earliest: 'Form text (2024): a November evening, from about 4:45 to 6:15 p.m.'
+    later: '12 June 2026, forum post: the observations fall inside the New Jersey drone-flap window.'
+    refs:
+      - doc-pursue-fbi-uap-d007
+      - doc-metabunk-2026-06-12-northeastern-orb-cases
