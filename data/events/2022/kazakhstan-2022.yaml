@@ -1,25 +1,168 @@
 id: evt-kazakhstan-2022
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Kazakhstan, 2022 (report)
+record_status: complete
+title: Kazakhstan, 2022 (17-second video near Karaganda airport)
 category: uap
 period:
-  start:
-    as_written: '2022'
-    value: '2022'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr072
-description: 'A report; the catalog says: "On March 6, 2026, eight members of the U.S. House of Representatives
-  requested access to 51 potentially UAP-related records allegedly held by the Department of War and the Intelligence
-  Community." Place: Kazakhstan. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled
-  yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2022-02
+  end: 2022-03
+description: A 17-second video, released by the Department of War in PURSUE Release 02 on 22 May 2026, shows a luminous object
+  near the frame centre with fading trails while the camera pans and zooms and then fades to black. Its uploader-defined title
+  places it in the vicinity of Karaganda International Airport. AARO says it is likely from a phone rear-facing camera, was
+  digitally altered before upload to a classified network in April 2023, and is presented as received. No witness account,
+  time of day or direction is given. The video file was not viewed here; the sources are the release description, a forum
+  thread and one aggregator page.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr072
-members: {}
+members:
+  reports:
+    - rpt-2022-kazakhstan-karaganda-video
+  documents:
+    - doc-pursue-dow-uap-pr072
+    - doc-metabunk-2026-05-25-dow-uap-pr072
+    - doc-spookyvalley-2022-iir-1777-j0032-22-kazakhstan
+  analyses:
+    - ana-aaro-2026-05-22-pr072-provenance
+    - ana-metabunk-2026-rocket-plume
+    - ana-metabunk-2026-rocket-plume-withdrawn
+    - ana-metabunk-2026-other-identifications
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Kazakhstan
+write_up: docs/events/kazakhstan-2022.md
+case_types:
+  - government_release
+  - photo_film
+duration:
+  as_written: 00:00:17 (video length)
+  source: doc-pursue-dow-uap-pr072
+objects_summary:
+  text: A luminous object near the frame centre with fading trails; the camera pans and zooms, then the video fades to black.
+  source: rpt-2022-kazakhstan-karaganda-video
+explanation_families:
+  - id: file_provenance
+    label: Origin of the file (AARO)
+    note: Describes where the file came from, not what the light was.
+  - id: identification_hypotheses
+    label: Natural or ordinary sources suggested by forum users
+timeline:
+  - when: February or 1 March 2022
+    start: 2022-02
+    what: Footage date; the catalog says February 2022 and the DVIDS page says March 2022 with Date Taken 03.01.2022. See
+      cf-kz22-footage-date.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+    sources:
+      - ref: doc-pursue-dow-uap-pr072
+        strength: located
+  - when: 24 February 2022
+    start: '2022-02-24'
+    what: A classification header seen in one frame by a forum user shows this dissemination date (a user report, not a filming
+      date).
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+    sources:
+      - ref: doc-metabunk-2026-05-25-dow-uap-pr072
+        strength: secondary_only
+  - when: April 2023
+    start: 2023-04
+    what: A user uploads the video to a classified network, per AARO.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+    sources:
+      - ref: doc-pursue-dow-uap-pr072
+        strength: located
+  - when: 6 March 2026
+    start: '2026-03-06'
+    what: Eight House members request access to 51 UAP-related records; AARO later finds responsive material on a classified
+      network.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-pr072
+        strength: located
+  - when: 22 May 2026
+    start: '2026-05-22'
+    what: The file is released in PURSUE Release 02 and posted on DVIDS.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+    sources:
+      - ref: doc-pursue-dow-uap-pr072
+        strength: located
+  - when: 25 May 2026
+    start: '2026-05-25'
+    what: A Metabunk thread on the clip is opened.
+    records: []
+    sources:
+      - ref: doc-metabunk-2026-05-25-dow-uap-pr072
+        strength: located
+  - when: About 5 June 2026
+    start: '2026-06-05'
+    what: Last activity found in the thread.
+    records: []
+    sources:
+      - ref: doc-metabunk-2026-05-25-dow-uap-pr072
+        strength: located
+conflicts:
+  - id: cf-kz22-footage-date
+    record: rpt-2022-kazakhstan-karaganda-video
+    field: observed.start
+    status: open
+    description: The catalog description says the video is likely from a phone camera "in February 2022"; the DVIDS page text
+      says March 2022 and gives Date Taken 03.01.2022. The page does not say whether that is 1 March or 3 January. A forum
+      user separately reports a dissemination date of 24 February 2022 in a frame header, which is not a filming date.
+    candidates:
+      - value: February 2022
+        refs:
+          - doc-pursue-dow-uap-pr072
+        note: Catalog wording
+      - value: March 2022 (Date Taken 03.01.2022)
+        refs:
+          - doc-pursue-dow-uap-pr072
+        note: DVIDS page wording and metadata
+    next_step: View the video file and its metadata; compare the release page with the catalog.
+open_questions:
+  - id: oq-kz22-place
+    question: Where, in which direction and by whom was it filmed? No source says; the airport place comes from the uploader
+      title.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+  - id: oq-kz22-altered
+    question: What did "digitally altered" cover (cropping, redaction, stretching)? Not stated.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+  - id: oq-kz22-stretch
+    question: Does the frame-stretching argument (16:9 against 3:4) hold? It rests on one forum user claim.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+  - id: oq-kz22-viewed
+    question: What does the video show? The archive copy has not been viewed.
+    records:
+      - rpt-2022-kazakhstan-karaganda-video
+  - id: oq-kz22-coverage
+    question: Is there press, UFO-research or academic coverage of this clip? None was found or read.
+    records: []
+claims_ledger:
+  - claim: The video is likely from a commercially available phone rear-facing camera and was digitally altered before upload.
+    status_as_written: 'AARO release note: "likely derived"; many materials lack a substantiated chain of custody'
+    refs:
+      - doc-pursue-dow-uap-pr072
+      - ana-aaro-2026-05-22-pr072-provenance
+  - claim: The glow is a rocket plume, the Moon, a planet or a plane.
+    status_as_written: Forum suggestions, not agreed; one suggestion withdrawn by its author
+    refs:
+      - doc-metabunk-2026-05-25-dow-uap-pr072
+      - ana-metabunk-2026-rocket-plume
+      - ana-metabunk-2026-rocket-plume-withdrawn
+      - ana-metabunk-2026-other-identifications
+narrative_drift:
+  - topic: Date of the footage
+    earliest: 'Catalog wording: February 2022 (doc-pursue-dow-uap-pr072).'
+    later: 'DVIDS page wording: March 2022, Date Taken 03.01.2022 (read 15 Dec 2026); a forum user cites 24 February 2022
+      as a header dissemination date (25 May 2026).'
+  - topic: What is described
+    earliest: 'Release text of 22 May 2026: a luminous object with fading trails, camera panning and zooming.'
+    later: Forum thread of May-June 2026 discusses it as a possible plume, Moon, planet or plane; no later official account
+      found.
