@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 369 located, 117 verified, 67 verified_ocr |
-| Events | 131 | 39 stubs, 92 compiled |
+| Documents | 553 | 368 located, 117 verified, 68 verified_ocr |
+| Events | 131 | 38 stubs, 93 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -105,7 +105,7 @@ Catalog count; by type: 59 PDF, 15 video, 1 audio; largest agencies: Department 
 - 37 AAWSAP research papers that the DIA had released under FOIA years before; the new copies restore some withheld details (ClearanceJobs, citing CBS). (`doc-clearancejobs-2026-09-22-release-6`)
 - EarthSky reported a 14 September waiver letting personnel under nondisclosure agreements talk to the PURSUE office. (`doc-earthsky-2026-09-20-release-6`)
 
-- **Records listed (files and documents about the release):** 75 (65 located, 7 verified, 3 verified_ocr)
+- **Records listed (files and documents about the release):** 75 (64 located, 7 verified, 4 verified_ocr)
 - **Events with files in this release (5):** `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-colorado-lle-2023-10`, `evt-colorado-lle-2024-01`, `evt-east-china-sea-2023`
 - **Coverage:** `doc-earthsky-2026-09-20-release-6`, `doc-clearancejobs-2026-09-22-release-6`
 - **Where sources disagree:** `cf-pursue-r06-count`
