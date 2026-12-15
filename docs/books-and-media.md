@@ -33,9 +33,9 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 2 | 100 | 63 | 38 | 74 | 278 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 61 | 100 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 13 | 2 | 3 | 54 |
-| **All** | 2 | 6 | 142 | 114 | 46 | 144 | **454** |
+| **All** | 2 | 6 | 142 | 114 | 46 | 145 | **455** |
 
 Not listed: 191 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -418,6 +418,7 @@ Not listed: 191 footage and recording documents (medium `recording`: sensor vide
 | *Inside Out (BBC North) item on the loss of Captain Schaffner* (`doc-bbc-2002-inside-out-schaffner`) | BBC | 2002 | Television | Not located | [Loss of RAF Lightning F6 XS894 off Flamborough Head, 8 September 1970, and the later UFO account](events/lightning-f6-crash-1970-09-08.md) |  |
 | *The Secret: Evidence We Are Not Alone* (`doc-scifi-2002-the-secret`) | Sci-Fi Channel | 2002 | Television | Not located | [Reported crash and recovery near Cape Girardeau, Missouri, 1941](events/cape-girardeau-missouri-1941.md); [Crash retrievals](topics/crash-retrievals.md) |  |
 | *The New Roswell: Kecksburg Exposed* (`doc-scifi-2003-10-kecksburg-exposed`) | Sci Fi Channel (MPH Entertainment) | 2003 | Television | Not located | [Kecksburg, Pennsylvania, and the Great Lakes fireball, 9 December 1965](events/kecksburg-1965.md) |  |
+| *Univision programme of 6 Aug 2004 with a recording of a distant object (lead, not located)* (`doc-univision-2004-08-06-peru-recording`) | Univision | 2004 | Television | Not located | Lights recorded on video over Chulucanas, Peru (`evt-chulucanas-peru-2001-10`) |  |
 | *UFO Files: Texas' Roswell* (`doc-history-2005-12-19-ufo-files-texas-roswell`)<br>Episode of UFO Files (History) | History Channel | 2005 | Television | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *Eamonn Investigates: Alien Autopsy* (`doc-sky-2006-04-04-eamonn-investigates`) | Sky One | 2006 | Television | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); Film of an autopsy on a body from the Roswell crash (`clm-alien-autopsy-film`) |  |
 | *CNN Headline News segment with an O'Hare mechanic witness (Gary Tuchman), 6 Jan 2007* (`doc-cnn-2007-01-06-tuchman-ohare`) | CNN | 2007 | Television | Not located | [O'Hare International Airport, Chicago, 7 November 2006](events/ohare-2006.md) |  |
