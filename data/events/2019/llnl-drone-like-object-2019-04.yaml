@@ -1,30 +1,167 @@
 id: evt-llnl-drone-like-object-2019-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Round silver object reported over Lawrence Livermore National Laboratory, April 2019
 category: uap
 period:
-  start:
-    status: conflicting
-    candidates:
-      - value: '2019-04-20'
-        as_written: April 20th, 2019
-        precision: day
-        origin: secondary
-        ref: doc-uapregister-2025-01-16-pantex-image
-      - value: '2019-04-30'
-        as_written: April 30, 2019
-        precision: day
-        origin: secondary
-        ref: doc-uapregister-2024-06-06-pantex-incursion
-description: 'The UAP Register (2024, 2025) quotes Rep. Anna Paulina Luna raising this report at a May 2024 House hearing;
-  the 2024 article describes security personnel reporting a "round silver drone" that stopped and hovered at times. The
-  two articles give the date differently. Not compiled yet: neither the report nor the hearing transcript was read.'
+  start: '2019-04-30'
+  end: '2019-04-30'
+  note: Day given as 30 April in most sources and 20 April in one; see cf-llnl19-date.
+description: A Department of Energy protective-force operations report (number 190430-13) says security personnel at Lawrence
+  Livermore National Laboratory saw a round silver drone around the Process Area, stopping and hovering for several seconds
+  at a time, very high under the clouds, with no drone flights scheduled. The report itself was not seen; its wording comes
+  from The Debrief (2023) and the UAP Register (2024). Rep. Anna Paulina Luna raised it as a report of "metallic spheres"
+  at a House hearing on 23 May 2024, and the Energy Secretary offered to follow up. No answer has been found. The date is
+  given as 30 April and as 20 April 2019, and sources are thin.
 referenced_by:
   - doc-uapregister-2024-06-06-pantex-incursion
   - doc-uapregister-2025-01-16-pantex-image
-members: {}
+  - doc-hcoa-2024-05-23-oversight-doe-hearing
+members:
+  reports:
+    - rpt-2019-04-30-llnl-round-silver
+  documents:
+    - doc-doe-nnsa-2019-04-30-protective-force-report-190430-13
+    - doc-thedebrief-2023-09-29-doe-uap-documents
+    - doc-uapregister-2024-06-06-pantex-incursion
+    - doc-uapregister-2025-01-16-pantex-image
+    - doc-hcoa-2024-05-23-oversight-doe-hearing
+    - doc-libtimes-2024-07-20-luna-doe
+  people:
+    - person:anna-paulina-luna
+    - person:jennifer-granholm
+    - witness:llnl-2019-04-security-observer
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Lawrence Livermore National Laboratory, California
+write_up: docs/events/llnl-drone-like-object-2019-04.md
+case_types:
+  - government_release
+witnesses_summary:
+  - role: official
+    note: Laboratory security personnel; one observer in The Debrief, plural in the UAP Register.
+    source: rpt-2019-04-30-llnl-round-silver
+objects_summary:
+  text: A round silver object called a drone, very high under the clouds, stopping and hovering for several seconds at a time,
+    then leaving southeast.
+  source: rpt-2019-04-30-llnl-round-silver
+timeline:
+  - when: 30 Apr 2019
+    start: '2019-04-30'
+    what: Operations report 190430-13 records a round silver drone over the Process Area (date from the report number, The
+      Debrief and the UAP Register; one article gives 20 April).
+    records:
+      - rpt-2019-04-30-llnl-round-silver
+    sources:
+      - ref: doc-thedebrief-2023-09-29-doe-uap-documents
+        strength: secondary_only
+      - ref: doc-uapregister-2024-06-06-pantex-incursion
+        strength: secondary_only
+  - when: 29 Sep 2023
+    start: '2023-09-29'
+    what: 'The Debrief quotes the report (page updated 25 Nov 2023): earliest print found.'
+    sources:
+      - ref: doc-thedebrief-2023-09-29-doe-uap-documents
+        strength: located
+  - when: 23 May 2024
+    start: '2024-05-23'
+    what: At a House hearing Luna cites the report; Granholm offers to follow up.
+    sources:
+      - ref: doc-hcoa-2024-05-23-oversight-doe-hearing
+        strength: located
+  - when: 6 Jun 2024
+    start: '2024-06-06'
+    what: The UAP Register describes the report, says Luna's spokesperson confirmed it was the one cited, and says it filed
+      a FOIA request to DOE.
+    sources:
+      - ref: doc-uapregister-2024-06-06-pantex-incursion
+        strength: verified_primary
+  - when: 20 Jul 2024
+    start: '2024-07-20'
+    what: Liberation Times reports Luna's written questions to DOE; no reply reported.
+    sources:
+      - ref: doc-libtimes-2024-07-20-luna-doe
+        strength: located
+  - when: 16 Jan 2025
+    start: '2025-01-16'
+    what: A second UAP Register article quotes Luna with the date "April 20th"; no reply to its FOIA request.
+    sources:
+      - ref: doc-uapregister-2025-01-16-pantex-image
+        strength: verified_primary
+conflicts:
+  - id: cf-llnl19-date
+    record: rpt-2019-04-30-llnl-round-silver
+    field: observed.start
+    description: Day of the report.
+    status: open
+    candidates:
+      - value: 30 April 2019 (UAP Register 2024; printed hearing transcript; report number 190430)
+        refs:
+          - doc-uapregister-2024-06-06-pantex-incursion
+          - doc-hcoa-2024-05-23-oversight-doe-hearing
+          - doc-thedebrief-2023-09-29-doe-uap-documents
+      - value: 20 April 2019 (UAP Register 2025, quoting Luna)
+        refs:
+          - doc-uapregister-2025-01-16-pantex-image
+    next_step: The report number encodes 30 April; see the report itself and the hearing video.
+  - id: cf-llnl19-witnesses
+    record: rpt-2019-04-30-llnl-round-silver
+    field: witnesses.count
+    description: How many people saw it.
+    status: open
+    candidates:
+      - value: security personnel (plural)
+        refs:
+          - doc-uapregister-2024-06-06-pantex-incursion
+      - value: one unnamed observer
+        refs:
+          - doc-thedebrief-2023-09-29-doe-uap-documents
+    next_step: Needs the report.
+open_questions:
+  - id: oq-llnl19-report
+    question: 'What does report 190430-13 itself say: time, place within the laboratory, number of witnesses, action taken?'
+    next_sources:
+      - doc-doe-nnsa-2019-04-30-protective-force-report-190430-13
+  - id: oq-llnl19-answer
+    question: Did DOE answer Luna's follow-up or the FOIA requests?
+    next_sources:
+      - doc-libtimes-2024-07-20-luna-doe
+  - id: oq-llnl19-site
+    question: Is the Process Area at the Livermore main site or Site 300?
+    next_sources:
+      - doc-doe-nnsa-2019-04-30-protective-force-report-190430-13
+  - id: oq-llnl19-date
+    question: Which date did Luna say aloud at the hearing?
+    next_sources:
+      - doc-hcoa-2024-05-23-oversight-doe-hearing
+claims_ledger:
+  - claim: Security personnel reported a round silver drone around the Process Area, stopping and hovering.
+    status_as_written: Quoted from the operations report by The Debrief; report not seen.
+    refs:
+      - doc-thedebrief-2023-09-29-doe-uap-documents
+      - doc-uapregister-2024-06-06-pantex-incursion
+  - claim: No drone flights were scheduled that day.
+    status_as_written: Stated by the UAP Register.
+    refs:
+      - doc-uapregister-2024-06-06-pantex-incursion
+  - claim: The report concerns metallic spheres.
+    status_as_written: Luna's wording at the hearing; the report says drone.
+    refs:
+      - doc-hcoa-2024-05-23-oversight-doe-hearing
+narrative_drift:
+  - topic: What the object is called
+    earliest: '"round silver drone" (operations report, as quoted by The Debrief, 2023)'
+    later: '"metallic spheres" (Luna, 2024); "drone-like object" (UAP Register 2024)'
+    refs:
+      - doc-thedebrief-2023-09-29-doe-uap-documents
+      - doc-hcoa-2024-05-23-oversight-doe-hearing
+      - doc-uapregister-2024-06-06-pantex-incursion
+  - topic: Date
+    earliest: 30 April 2019 (report number; Debrief 2023)
+    later: '"April 20th" (UAP Register 2025 quoting Luna)'
+    refs:
+      - doc-thedebrief-2023-09-29-doe-uap-documents
+      - doc-uapregister-2025-01-16-pantex-image
