@@ -355,6 +355,7 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
                 open(p, "w", encoding="utf-8").write(new)
                 wrote = True
     if wrote:
+        recs = None                  # free the first copy before parsing everything again
         recs = load_all(data_root)   # counts after a timeline fix; nothing changed on disk otherwise
     cache = {}
 
