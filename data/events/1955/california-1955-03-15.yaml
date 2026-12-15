@@ -1,25 +1,177 @@
 id: evt-california-1955-03-15
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 15 March 1955 (unresolved UAP report)
+record_status: in_progress
+title: 'Avalon, Catalina Island, California, 15 March 1955: round object changing from orange to red, falling straight down'
 category: uap
-period:
-  start:
-    as_written: 3/15/55
-    value: '1955-03-15'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d209
-description: 'An unresolved UAP report; the catalog says: "This file contains a U.S. Air Force Project 10073 Record
-  Card and associated message traffic concerning a reported observation of an unidentified flying object near Avalon,
-  Catalina Island, California, on 15 March 1955." Place: California. Covered by 1 file in the Department of War''s
-  2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+region: Avalon, Catalina Island, California
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d209
-members: {}
+  - doc-pursue-dow-uap-d177
+description: 'A civilian in Avalon on Catalina Island reported one round, very bright object, about the size of a nickel at
+  arm''s length, that changed from orange to red and fell straight down in about two seconds. The 4602d Air Intelligence Service
+  Squadron sent the report to Air Defense Command, the Air Technical Intelligence Center, Headquarters USAF and Norton AFB,
+  with its intelligence officer''s opinion that it was probably a meteor. Blue Book lists the case (file 3462) as "Astro (METEOR)".
+  The Air Force file was released twice in the 2026 PURSUE release. Only Air Force records were found: no press of the time,
+  UFO-research or skeptic account.'
+period:
+  start: '1955-03-15'
+  end: '1955-03-15'
+write_up: docs/events/california-1955-03-15.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: approx 2 seconds
+  source: rpt-1955-03-15-avalon-catalina-island
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A resident of Avalon; not named here.
+    source: rpt-1955-03-15-avalon-catalina-island
+objects_summary:
+  text: One round, very bright object, nickel-sized at arm's length, changing from orange to red and falling straight down.
+  source: rpt-1955-03-15-avalon-catalina-island
+explanation_families:
+  - id: meteor_astronomical
+    label: Meteor or other astronomical source
+members:
+  reports:
+    - rpt-1955-03-15-avalon-catalina-island
+    - bluebook-1955-03-15-avalon-catalina-is-california
+  documents:
+    - doc-pursue-dow-uap-d209
+    - doc-pursue-dow-uap-d177
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-22
+  people:
+    - witness:california-1955-03-15-w1
+    - person:brant-4602d-aiss-1955
+  analyses:
+    - ana-usaf-1955-03-15-avalon-meteor-4602d-aiss
+    - ana-usaf-1955-03-15-avalon-record-card-astronomical
+    - ana-bluebook-1955-03-15-avalon-catalina-is-california-af-evaluation
+timeline:
+  - when: 1955 (undated)
+    start: "1955"
+    what: The Project 10073 record card is completed with the comment "Probable meteor".
+    records:
+      - ana-usaf-1955-03-15-avalon-record-card-astronomical
+    sources:
+      - ref: doc-pursue-dow-uap-d209
+        strength: verified_ocr_or_transcription
+  - when: 1955 (undated)
+    start: "1955"
+    what: Blue Book's case listing enters the case as Astro (METEOR), file 3462.
+    records:
+      - ana-bluebook-1955-03-15-avalon-catalina-is-california-af-evaluation
+      - bluebook-1955-03-15-avalon-catalina-is-california
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: March 1955 (undated)
+    start: "1955-03"
+    what: The 4602d Air Intelligence Service Squadron prepares an AISOP Form 5 report and a teletype message; its intelligence
+      officer writes that the object was probably a meteor.
+    records:
+      - ana-usaf-1955-03-15-avalon-meteor-4602d-aiss
+    sources:
+      - ref: doc-pursue-dow-uap-d209
+        strength: verified_ocr_or_transcription
+  - when: 15 March 1955
+    start: '1955-03-15'
+    what: The observer sees the object fall at Avalon on Catalina Island. The time of day is unsettled (see the conflict).
+    records:
+      - rpt-1955-03-15-avalon-catalina-island
+    sources:
+      - ref: doc-pursue-dow-uap-d209
+        strength: verified_ocr_or_transcription
+  - when: '1976'
+    start: "1976"
+    what: NARA's microfilm index lists file 3462 in the Blue Book roll index.
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 23 October 2026
+    start: '2026-10-23'
+    what: The file is released in the Department of War's PURSUE release 07.
+    sources:
+      - ref: doc-pursue-dow-uap-d177
+        strength: verified_ocr_or_transcription
+  - when: 20 November 2026
+    start: '2026-11-20'
+    what: The same three pages are released again in PURSUE release 08, under a different catalog title and place.
+    sources:
+      - ref: doc-pursue-dow-uap-d209
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-california-1955-time
+    record: rpt-1955-03-15-avalon-catalina-island
+    field: observed.start
+    status: open
+    description: The time of day is not settled. The record card says local time with GMT unknown; the message's date-time
+      group ends 2231Z with a garbled day digit (2231Z is 14:31 Pacific standard time); the PURSUE catalog says "evening".
+    candidates:
+      - value: Date-time group ending 2231Z (day digit garbled)
+        refs:
+          - doc-pursue-dow-uap-d209
+      - value: Evening of 15 March (PURSUE catalog wording)
+        refs:
+          - doc-pursue-dow-uap-d177
+    next_step: View page images of the AISOP Form 5 and the teletype; open Blue Book file 3462 on NARA roll 22.
+open_questions:
+  - id: oq-california-1955-time
+    question: When on 15 March 1955 was the object seen, and what does the date-time group on the message refer to?
+    records:
+      - rpt-1955-03-15-avalon-catalina-island
+  - id: oq-california-1955-file
+    question: What does Blue Book file 3462 (NARA T1206 roll 22) add to the three pages released by PURSUE?
+    records:
+      - bluebook-1955-03-15-avalon-catalina-is-california
+  - id: oq-california-1955-fireball
+    question: Was a fireball or bolide recorded elsewhere in southern California on 15 March 1955? No such record was found;
+      none is claimed.
+    records:
+      - rpt-1955-03-15-avalon-catalina-island
+  - id: oq-california-1955-press
+    question: Did the Catalina Islander or a Los Angeles paper mention the sighting in March 1955? Not found in free archives;
+      not proof of absence.
+    records:
+      - rpt-1955-03-15-avalon-catalina-island
+claims_ledger:
+  - claim: A round, very bright object about the size of a nickel at arm's length changed from orange to red and fell straight
+      down in about two seconds.
+    status_as_written: The civilian observer's report as written up on the Air Force report form and message.
+    refs:
+      - doc-pursue-dow-uap-d209
+  - claim: The object was probably a meteor.
+    status_as_written: The opinion of the squadron's intelligence officer; the record card says "Probable meteor" and Blue
+      Book's listing says Astro (METEOR).
+    refs:
+      - doc-pursue-dow-uap-d209
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: No further investigation was worthwhile.
+    status_as_written: The 4602d AISS's own comment on the report form, citing the brevity of the sighting.
+    refs:
+      - doc-pursue-dow-uap-d209
+narrative_drift:
+  - topic: What was seen
+    earliest: 'Air Force report and message, 1955: one round, very bright object, nickel-sized, orange to red, falling straight
+      down, about 2 seconds'
+    later: 'PURSUE catalog, 2026 (both copies): the same, with "evening" added to the timing and a single, very bright, round
+      object'
+    refs:
+      - doc-pursue-dow-uap-d209
+      - doc-pursue-dow-uap-d177
+  - topic: Where the case is filed
+    earliest: 'Blue Book listing: Avalon, Catalina Is., California; file 3462'
+    later: 'PURSUE release: filed under "Catalina Island" in release 07 and "California" in release 08'
+    refs:
+      - doc-pursue-dow-uap-d177
+      - doc-pursue-dow-uap-d209
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-13'
