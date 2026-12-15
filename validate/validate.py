@@ -35,6 +35,14 @@ Usage:
   python validate/validate.py --data DIR            # validate another data root
   python validate/validate.py --data validate/fixtures/bad --expect-errors
         # succeeds only if EVERY fixture file produces at least one error
+  python validate/validate.py --changed-since origin/main
+        # incremental: schema, lint, privacy and the other per-record checks run only on the files that differ from
+        # that git ref; every record is still parsed for the id index, reference checks run on all of them, and the
+        # tidy check stays global. Cross-record warnings (orphans, duplicates, topic links) and errors that need a
+        # changed record to break an unchanged one (e.g. a changed document availability) are only reported for the
+        # changed files. Run without the flag for the full check.
+  python validate/validate.py --files PATH [PATH ...]    # same, for an explicit list of files
+  python validate/validate.py -j 1                       # single process (default: one worker per CPU, max 8)
 
 Dependencies: Python 3.9+, jsonschema (>=4.18), pyyaml. Nothing else.
 """
@@ -880,14 +888,17 @@ def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
             continue
         key = (re.sub(r"[^a-z0-9]", "", str(doc["title"]).lower()), str(doc.get("publication") or ""))
         d = str(doc.get("date") if not isinstance(doc.get("date"), dict) else doc["date"].get("value") or "")
-        same = [x for t, lst in seen_docs.items() if len(min(t, key[0], key=len)) >= 12 and (t in key[0] or key[0] in t)
+        # Only titles of 12+ characters can match (the shorter of the two must have 12), so shorter ones are
+        # neither compared nor remembered; the order of the candidates is unchanged.
+        same = [x for t, lst in seen_docs.items() if len(key[0]) >= 12 and (t in key[0] or key[0] in t)
                 for x in lst]
         for orel, od, oid in same:
             if (not od or not d or od.startswith(d) or d.startswith(od)) and \
                     (key[1] == by_path[orel][1].get("publication", "") or not key[1] or not by_path[orel][1].get("publication")):
                 if act(rel) or act(orel):
                     rep.warn(rel, f"looks like a duplicate of {oid} (same title, compatible date); merge them or make the titles distinct")
-        seen_docs.setdefault(key[0], []).append((rel, d, doc.get("id")))
+        if len(key[0]) >= 12:
+            seen_docs.setdefault(key[0], []).append((rel, d, doc.get("id")))
 
     # people referenced from reports must exist and be person records
     for rel, (rtype, doc) in by_path.items():
