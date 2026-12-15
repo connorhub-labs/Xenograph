@@ -1,16 +1,182 @@
 id: evt-eaton-indiana-police-1973-10-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Eaton, Indiana, police follow an object, 9 October 1973
 category: uap
 period:
-  start: {as_written: Tuesday night, value: '1973-10-09', precision: day, status: known, origin: press, ref: doc-columbusdispatch-1973-10-10-two-ufos}
-description: 'A United Press International item says police at Eaton, Indiana, followed an object with coloured flashing lights
-  for several hours, that police said 750 people saw it and that radar at Baer Field picked it up. Not compiled yet: nothing
-  beyond that item has been checked.'
-referenced_by: [doc-columbusdispatch-1973-10-10-two-ufos]
-members: {}
+  start: '1973-10-09'
+  end: '1973-10-09'
+  note: Tuesday night; hours not stated.
+description: UPI items say police at Eaton, Indiana, followed for several hours on the night of 9 October 1973 an object showing
+  flashing red, white and blue lights, at times hovering near the ground. Military radar at Baer Field is said to have shown
+  a blip; hundreds of people phoned police and agencies; Ball State astronomy students said they photographed it. Police suggested
+  a weather balloon, mirage or star. Sources are two wire items and a secondary chronology; no named witness, official statement
+  or investigation was found.
+referenced_by:
+  - doc-columbusdispatch-1973-10-10-two-ufos
+members:
+  reports:
+    - rpt-1973-10-09-eaton-indiana-police-light
+  documents:
+    - doc-columbusdispatch-1973-10-10-two-ufos
+    - doc-cincinnatipost-1973-10-11-switchboard-ufo
+    - doc-nicap-madar-years-chronology
+    - doc-ipm-2026-04-27-muncie-ufo-mania-1973
+    - doc-skylook-1973-11-mufon-monthly
+    - doc-muncie-star-1973-10-10-eaton-lead
+  analyses:
+    - ana-eaton-indiana-1973-10-11-police-balloon-mirage-star
+  people:
+    - group:eaton-indiana-1973-police
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
+region: Delaware County, Indiana, United States
+case_types:
+  - lights
+  - radar_visual
+  - multiple_witness_wave
+duration:
+  as_written: several hours
+  source: doc-columbusdispatch-1973-10-10-two-ufos
+  note: Lower bound; times of day not stated.
+witnesses_summary:
+  - role: police
+    note: Officers who followed the object.
+    source: rpt-1973-10-09-eaton-indiana-police-light
+  - role: civilian
+    note: Hundreds of callers (700 to 750 depending on the item).
+    source: rpt-1973-10-09-eaton-indiana-police-light
+objects_summary:
+  text: A light flashing red, white and blue, said to hover near the ground at times.
+  source: rpt-1973-10-09-eaton-indiana-police-light
+timeline:
+  - when: undated
+    start: "1973"
+    what: A NICAP chronology lists an Eaton entry for 9 October with a Baer Field radar track and over 750 calls, citing no
+      source.
+    sources:
+      - ref: doc-nicap-madar-years-chronology
+        strength: secondary_only
+  - when: Tue 9 October 1973 (night)
+    start: '1973-10-09'
+    what: Police at Eaton follow an object with red, white and blue lights for several hours.
+    records:
+      - rpt-1973-10-09-eaton-indiana-police-light
+    sources:
+      - ref: doc-columbusdispatch-1973-10-10-two-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-cincinnatipost-1973-10-11-switchboard-ufo
+        strength: verified_ocr_or_transcription
+  - when: Tue 9 October 1973 (night)
+    start: '1973-10-09'
+    what: Baer Field military radar is said to show a blip; a light plane sent to look does not find the object.
+    records:
+      - rpt-1973-10-09-eaton-indiana-police-light
+    sources:
+      - ref: doc-columbusdispatch-1973-10-10-two-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-cincinnatipost-1973-10-11-switchboard-ufo
+        strength: verified_ocr_or_transcription
+  - when: Tue 9 October 1973 (night)
+    start: '1973-10-09'
+    what: Calls from at least 700 people reach law-enforcement switchboards in central Indiana; Ball State astronomy students
+      say they took pictures not yet developed.
+    records:
+      - rpt-1973-10-09-eaton-indiana-police-light
+    sources:
+      - ref: doc-cincinnatipost-1973-10-11-switchboard-ufo
+        strength: verified_ocr_or_transcription
+  - when: Wed 10 October 1973
+    start: '1973-10-10'
+    what: UPI item in the Columbus Dispatch reports the Eaton object beside a Slidell, Louisiana, light.
+    sources:
+      - ref: doc-columbusdispatch-1973-10-10-two-ufos
+        strength: verified_ocr_or_transcription
+  - when: Thu 11 October 1973
+    start: '1973-10-11'
+    what: UPI item datelined Eaton in the Cincinnati Post gives the fuller account and the balloon, mirage or star remark.
+    records:
+      - ana-eaton-indiana-1973-10-11-police-balloon-mirage-star
+    sources:
+      - ref: doc-cincinnatipost-1973-10-11-switchboard-ufo
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-eaton-witness-count
+    record: rpt-1973-10-09-eaton-indiana-police-light
+    field: witnesses.count
+    description: How many people saw or phoned about the object.
+    status: open
+    candidates:
+      - value: 750 persons spotted it; calls from 15 areas
+        refs:
+          - doc-columbusdispatch-1973-10-10-two-ufos
+      - value: calls from at least 700 citizens
+        refs:
+          - doc-cincinnatipost-1973-10-11-switchboard-ufo
+      - value: over 750 calls
+        refs:
+          - doc-nicap-madar-years-chronology
+    next_step: The items count different things (people who saw it, callers); local papers of 10 to 11 October may give the
+      police figure.
+  - id: cf-eaton-radar
+    record: rpt-1973-10-09-eaton-indiana-police-light
+    field: sensors
+    description: What the radar showed and what followed.
+    status: open
+    candidates:
+      - value: Radar at Baer Field picked it up
+        refs:
+          - doc-columbusdispatch-1973-10-10-two-ufos
+      - value: An unexplained blip; a light plane sent out did not find it; no radio response
+        refs:
+          - doc-cincinnatipost-1973-10-11-switchboard-ufo
+      - value: A radar track at Baer Field
+        refs:
+          - doc-nicap-madar-years-chronology
+    next_step: No military or FAA statement was found.
+open_questions:
+  - id: oq-eaton-time
+    question: At what hours, in which direction and at what height was the object seen, and which officers followed it? The
+      items give none.
+  - id: oq-eaton-radar
+    question: What did the Baer Field radar show, and did any Air Force or FAA statement follow?
+  - id: oq-eaton-photos
+    question: Were the Ball State students' pictures developed, and what did they show?
+    records:
+      - rpt-1973-10-09-eaton-indiana-police-light
+  - id: oq-eaton-local
+    question: Do Muncie, Fort Wayne and Indianapolis papers of 10 to 11 October 1973, or a 2026 public-radio retelling, add
+      names or details?
+claims_ledger:
+  - claim: Police followed a light for hours on 9 October 1973 near Eaton, Indiana.
+    status_as_written: Reported by UPI on 10 and 11 October; the police are unnamed.
+    independent_sources: One wire service in two papers; one secondary chronology.
+    refs:
+      - doc-columbusdispatch-1973-10-10-two-ufos
+      - doc-cincinnatipost-1973-10-11-switchboard-ufo
+  - claim: Military radar at Baer Field picked up the object.
+    status_as_written: Attributed to Baer Field radar personnel in the Post item; no military statement was read.
+    refs:
+      - doc-columbusdispatch-1973-10-10-two-ufos
+      - doc-cincinnatipost-1973-10-11-switchboard-ufo
+  - claim: Ball State astronomy students photographed the object.
+    status_as_written: Said by the students in one item; film undeveloped when printed.
+    refs:
+      - doc-cincinnatipost-1973-10-11-switchboard-ufo
+narrative_drift:
+  - topic: How many people were involved
+    earliest: '10 October 1973: police said 750 people spotted it.'
+    later: '11 October 1973: calls from at least 700 people; the NICAP chronology (undated) gives over 750 calls.'
+    refs:
+      - doc-columbusdispatch-1973-10-10-two-ufos
+      - doc-cincinnatipost-1973-10-11-switchboard-ufo
+      - doc-nicap-madar-years-chronology
+  - topic: The radar result
+    earliest: '10 October 1973: radar at Baer Field picked it up.'
+    later: '11 October 1973: an unexplained blip, a light plane found nothing.'
+    refs:
+      - doc-columbusdispatch-1973-10-10-two-ufos
+      - doc-cincinnatipost-1973-10-11-switchboard-ufo
