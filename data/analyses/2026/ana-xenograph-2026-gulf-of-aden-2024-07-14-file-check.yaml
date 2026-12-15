@@ -1,0 +1,49 @@
+id: ana-xenograph-2026-gulf-of-aden-2024-07-14-file-check
+record_type: analysis
+kind: data_quality
+title: 'Xenograph 2026: what the D75 mission report does and does not fix'
+about:
+- rpt-2024-07-14-gulf-of-aden-mission-report
+author:
+  type: organization
+  name: Xenograph
+responds_to:
+- ana-uapanalysis-2026-gulf-of-aden-2024-07-14
+response_stance:
+  ana-uapanalysis-2026-gulf-of-aden-2024-07-14: partly_agrees
+date: '2026'
+method: Read the extracted text of the form in full and compared it with the independent page.
+evidence_docs:
+- doc-pursue-dow-uap-d075
+- doc-uapanalysis-2026-gulf-of-aden-2024-07-14
+points:
+- claim: 'The form fixes a time (05:17Z), a first and last grid coordinate, a northwest trajectory, low altitude and the
+    observer''s note that the aircraft followed until the distance was too great. It does not fix the object''s appearance:
+    the description fields are redacted or blank.'
+  evidence:
+  - ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+    pages: 000007-000008
+  bearing: complicates
+- claim: 'The statement that the UAP was faster than a redacted flying speed cannot be read as a measured speed: the compared
+    speed and the object''s own velocity are both redacted.'
+  evidence:
+  - ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+    pages: 000008
+  bearing: complicates
+- claim: The independent page reports one witness and one object, which matches the narrative ("1X UAP") but not the blank
+    "Number of UAP Sighted" field; the "two independent channels" it mentions are not visible in the form text, which names
+    full motion video as the primary sensor.
+  evidence:
+  - ref: doc-uapanalysis-2026-gulf-of-aden-2024-07-14
+    verification: unverified
+  - ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+    pages: 000001, 000005-000008
+  bearing: neutral
+limitations: Text layer only; page images, any video and the unredacted form are not available.
+verification: verified_ocr
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

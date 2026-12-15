@@ -1,0 +1,100 @@
+id: rpt-2024-07-14-gulf-of-aden-mission-report
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d075
+  pages: 000001-000008
+  note: One Mission Report (MISREP) from a 124 ATKS / 132 Wing observer; aircraft, units, names, speed and most of the description
+    are redacted.
+category: aerial
+observed:
+  start:
+    value: '2024-07-14T05:17:00Z'
+    as_written: OBSERVED 1X UAP AT 140517ZJUL24
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
+    precision: minute
+    verification: verified_ocr
+location:
+  as_written: near 38P MT 53 17 (digits partly redacted); the catalog says Gulf of Aden
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-d075
+  note: The form names only an MGRS grid zone and square (38P MT); the sea is named by the catalog. We did not locate square
+    MT.
+witnesses:
+  count:
+    value: 1
+    as_written: Observer (name redacted)
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
+    precision: exact
+    verification: verified_ocr
+  kind:
+    - military
+features:
+  motion:
+    - term: transit
+      as_written: STRAIGHT FLIGHT PATH AT SAME ALTI (truncated in the source)
+      origin: source_text
+      ref: doc-pursue-dow-uap-d075
+      verification: verified_ocr
+  object_count:
+    status: conflicting
+    as_written: '"1X UAP" in the narrative; "Number of UAP Sighted" left blank'
+    precision: exact
+    candidates:
+      - value: 1
+        as_written: OBSERVED 1X UAP AT 140517ZJUL24
+        origin: source_text
+        ref: doc-pursue-dow-uap-d075
+      - value: blank
+        as_written: 'Number of UAP sighted: (blank)'
+        origin: source_text
+        ref: doc-pursue-dow-uap-d075
+sensors:
+  - kind: video
+    status: known
+    value: full motion video (FMV) was the primary sensor on the form; units redacted
+    refs:
+      - ref: doc-pursue-dow-uap-d075
+    note: Whether video of this observation exists, or was released, was not checked.
+details:
+  - text: Initial contact 140517:00Z, event type "UAP Incident". First coordinate 38P MT 53 17, last coordinate 38P MT 22
+      49 (all marked Estimated); first and last seen radius 5; altitude LOW; depth UNKNOWN; trajectory NW; velocity redacted.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+  - text: 'Reaction: "FOLLOWED THE UAP TILL THE DISTANCE BECAME TOO FAR TO FOLLOW" (subject redacted). Anomalous characteristics:
+      the UAP speed was faster than a redacted flying speed.'
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+  - text: Observer assessment "Benign"; interrogation by sensor NO; observer engagement NO; effects on persons NO; effects
+      on equipment NONE; objects recovered NO. Response to observer actions, means of movement and advanced capabilities
+      answered UNKNOWN. A form field about control was answered UNKNOWN.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+  - text: The UAP description and event description text are redacted or blank (the description begins "UAP HAD" and stops),
+      so no shape, colour or size is available.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+  - text: The sighting came during a planned target-development tasking for NAVCENT (about 03:34Z to 09:25Z); weather "not
+      a factor". 05:17Z is 08:17 local at UTC+3 (computed).
+    origin: computed
+    ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+summary: 'A U.S. Air Force mission report: during a sortie on 14 July 2024 an observer logged one UAP at 05:17Z near MGRS
+  38P MT 53 17, low, on a straight path at the same altitude, moving northwest; the crew followed it until it was too far,
+  and the form says it was faster than a redacted speed. Description, aircraft and units are redacted.'
+privacy:
+  names_removed: true
+  note: Observer and contact names are redacted in the release.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
