@@ -22,6 +22,8 @@ A letter written at Avalon on 1 May 1949 to Kenneth Arnold says the writer's wif
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
+**Conflicts:** `cf-catalina-1949-writer-name` (Wackey or Mackey) and `cf-catalina-1949-object-count` (six on the card, six plus four in the letter); both are open and nothing is picked.
+
 **Source mix:** official 1 file (the PURSUE file, with the Blue Book listing entry) / press 2 (both from 2026, one read only as a snippet) / UFO-research and proponent 1 (a hobby page showing the same scans) / skeptic 0 / academic 0. Every side except the one file is thin or missing; no analysis other than the Air Force card was found.
 
 ## Documents and how they were read

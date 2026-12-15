@@ -1,6 +1,6 @@
 # Catalina Island, 28 April 1949: narrative
 
-**Summary.** A handwritten letter dated 1 May 1949, sent from Avalon on Catalina Island to Kenneth Arnold in Boise, Idaho, says the writer's wife and a school teacher saw six objects in the sky at about 8 o'clock on the night of 28 April, "not in a group, but singly", and that a few minutes later the wife, a daughter and a grandson saw four more. The letter gives no shape, colour, duration or direction beyond "the same direction". It reached the Air Force, probably through a Kirtland Field district office, and a typed record card marks it INSUFFICIENT DATA FOR EVALUATION. The archive holds this three-page file (released in 2026) and little else; the account below is short because the sources are.
+**Summary.** A handwritten letter dated 1 May 1949, sent from Avalon on Catalina Island to Kenneth Arnold in Boise, Idaho, says the writer's wife and a school teacher saw six objects in the sky at about 8 o'clock on the night of 28 April, "not in a group, but singly", and that a few minutes later the wife, a daughter and a grandson saw four more. The letter gives no shape, colour, duration or direction beyond "the same direction". It reached the Air Force (a May 1949 slip comes from a Kirtland Field district office, and the route is not documented), and a typed record card marks it INSUFFICIENT DATA FOR EVALUATION. The archive holds this three-page file (released in 2026) and little else; the account below is short because the sources are.
 
 ## What the file contains
 
