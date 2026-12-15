@@ -1,26 +1,157 @@
 id: evt-east-china-sea-2024
 record_type: event
 event_kind: encounter
-record_status: stub
-title: East China Sea, 2024 (unresolved UAP report)
+record_status: in_progress
+title: East China Sea, 2024 (nine-second infrared clip, PR046)
 category: uap
+region: East China Sea
+description: 'A nine-second infrared clip from 2024, released with no reporter account: the sensor focuses on an area of contrast
+  that the release says resembles a football-shaped body with three radial projections. The release lists it as unresolved.
+  Date and place are given differently in different places, and the footage was not viewed here.'
 period:
-  start:
-    as_written: N/A
-    value: '2024'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr046
-description: 'An unresolved UAP report; the catalog says: "The United States Indo-Pacific Command submitted a report
-  of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of nine
-  seconds of video footage from an infrared sensor aboard a U.S. military platform in 2024." Place: East China Sea
-  (catalog place; the title says INDOPACOM). Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2024'
+  end: '2024'
+write_up: docs/events/east-china-sea-2024.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr046
-members: {}
+members:
+  reports:
+    - rpt-2024-east-china-sea-infrared-football-shape
+  documents:
+    - doc-pursue-dow-uap-pr046
+    - doc-pursue-catalog-2026
+    - doc-metabunk-2026-05-08-pr046-thread
+    - doc-uapglobe-2026-indopacom-radial-2024
+    - doc-times-2026-05-09-pr046-caption-near-japan
+  analyses:
+    - ana-dow-2026-east-china-sea-2024-unresolved
+    - ana-metabunk-2026-pr046-aerostat
+    - ana-uapglobe-2026-pr046-open-list
+timeline:
+  - when: '2024'
+    start: '2024'
+    what: The clip is recorded (year only; the release gives no date).
+    records:
+      - rpt-2024-east-china-sea-infrared-football-shape
+    sources:
+      - ref: doc-pursue-dow-uap-pr046
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the clip as DOW-UAP-PR046.
+    records:
+      - ana-dow-2026-east-china-sea-2024-unresolved
+    sources:
+      - ref: doc-pursue-dow-uap-pr046
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: A Metabunk thread on the clip is opened; a participant proposes a surveillance aerostat.
+    records:
+      - ana-metabunk-2026-pr046-aerostat
+    sources:
+      - ref: doc-metabunk-2026-05-08-pr046-thread
+        strength: secondary_only
+  - when: 9 May 2026
+    start: '2026-05-09'
+    what: The Times runs a caption placing the clip "near Japan" (known only through the thread).
+    records: []
+    sources:
+      - ref: doc-times-2026-05-09-pr046-caption-near-japan
+        strength: secondary_only
+conflicts:
+  - id: cf-ecs2024-place
+    record: rpt-2024-east-china-sea-infrared-football-shape
+    field: location
+    description: Where the clip was recorded, as each source gives it.
+    status: open
+    candidates:
+      - value: East China Sea (catalog place)
+        refs:
+          - doc-pursue-catalog-2026
+      - value: '"(Undisclosed location)" (DVIDS page)'
+        refs:
+          - doc-pursue-dow-uap-pr046
+      - value: '"Near Japan" (a caption in The Times, 9 May 2026, known second-hand)'
+        refs:
+          - doc-times-2026-05-09-pr046-caption-near-japan
+          - doc-metabunk-2026-05-08-pr046-thread
+  - id: cf-ecs2024-date
+    record: rpt-2024-east-china-sea-infrared-football-shape
+    field: observed.start
+    description: The date of the clip, as each source gives it.
+    status: open
+    candidates:
+      - value: '"N/A" (catalog incident date)'
+        refs:
+          - doc-pursue-catalog-2026
+      - value: 2024 (title)
+        refs:
+          - doc-pursue-dow-uap-pr046
+      - value: 01.01.2024 (DVIDS "date taken", likely a placeholder)
+        refs:
+          - doc-pursue-dow-uap-pr046
+open_questions:
+  - id: oq-ecs2024-view
+    question: What does the clip show? The footage was not viewed here, so the description (and whether any overlay is present)
+      is unchecked.
+    records:
+      - rpt-2024-east-china-sea-infrared-football-shape
+  - id: oq-ecs2024-where
+    question: Where and when was it recorded, and from what platform and sensor? The release gives none of these.
+    records:
+      - rpt-2024-east-china-sea-infrared-football-shape
+  - id: oq-ecs2024-redaction
+    question: The catalog Redaction column says yes; what was redacted is not stated.
+    records:
+      - rpt-2024-east-china-sea-infrared-football-shape
+  - id: oq-ecs2024-related
+    question: Is the clip related to PR102 and PR103, also listed as East China Sea 2024? No record connects or separates
+      them.
+    records:
+      - rpt-2024-east-china-sea-infrared-football-shape
+  - id: oq-ecs2024-iraq-file
+    question: The web address of the Iraq mission report DOW-UAP-D28 contains "east-china-sea-2024" while its catalog place
+      is Iraq; that file belongs to the Iraq event, not this one.
+    records:
+      - rpt-2024-east-china-sea-infrared-football-shape
+claims_ledger:
+  - claim: Nine seconds of infrared video from a U.S. military platform were submitted to AARO by INDOPACOM in 2024.
+    status_as_written: Official catalog description
+    refs:
+      - doc-pursue-dow-uap-pr046
+  - claim: The area of contrast resembles a football-shaped body with three radial projections.
+    status_as_written: Official video description, no analytical judgment
+    refs:
+      - doc-pursue-dow-uap-pr046
+  - claim: The clip may show a tethered surveillance aerostat.
+    status_as_written: Forum proposal, no firm identification
+    refs:
+      - doc-metabunk-2026-05-08-pr046-thread
+  - claim: JLENS is ruled out because it was retired and not deployed in the region.
+    status_as_written: Aggregator page, unsigned
+    refs:
+      - doc-uapglobe-2026-indopacom-radial-2024
+narrative_drift:
+  - topic: Place
+    earliest: East China Sea (catalog), "(undisclosed location)" (DVIDS page), both 8 May 2026
+    later: '"Near Japan" (caption in The Times, 9 May 2026, known second-hand)'
+    refs:
+      - doc-pursue-dow-uap-pr046
+      - doc-pursue-catalog-2026
+      - doc-times-2026-05-09-pr046-caption-near-japan
+  - topic: Shape
+    earliest: Football-shaped body with three radial projections (release description, 8 May 2026)
+    later: '"Irregular shaped balloon-like object" (thread title, 8 May 2026)'
+    refs:
+      - doc-pursue-dow-uap-pr046
+      - doc-metabunk-2026-05-08-pr046-thread
+explanation_families:
+  - id: aerostat_balloon
+    label: A tethered surveillance aerostat or balloon
+  - id: undetermined
+    label: Several possibilities, none testable, or no judgment
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
