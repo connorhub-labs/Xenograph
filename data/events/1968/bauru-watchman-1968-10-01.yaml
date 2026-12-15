@@ -1,29 +1,244 @@
 id: evt-bauru-watchman-1968-10-01
 record_type: event
 event_kind: encounter
-record_status: stub
 title: 'Bauru, São Paulo: night watchman reports being held by three figures, 1 October 1968'
 category: uap
 period:
-  start:
-    as_written: 1,10p - 1/10/68
-    value: 1968-10-01T01:10-03:00
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-fab-1969-sioani-boletim-arx-0059
-    pages: PDF p. 14
-    verification: verified
-region: Bauru, São Paulo state, Brazil
-description: 'A night watchman at a power installation at Bauru said figures held him before they left in an object. The
-  SIOANI case sheet (ARX.0.0.18) describes the figures as dressed in yellow and the object leaving with a frying sound;
-  the second SIOANI bulletin, as summarized by Schramm (2016), has three human-like occupants in ordinary clothes and a
-  hat-shaped object. Not compiled yet: nothing beyond the sheet and the bulletin summary has been checked.'
+  start: '1968-10-01'
+  end: '1968-10-01'
+region: Bauru, São Paulo state, Brazil (an isolated electric power installation)
+description: 'A night watchman, 22 years old with primary schooling, at an isolated electric power installation near Bauru told
+  Air Force investigators that a person in yellow clothes had twice stood by the fence, the second time two days after the first,
+  and that on the night in question he went into the wooden control house, struck at a covered-faced figure with a piece of pipe,
+  was overpowered by that figure and a second one who came through the window, was lifted and dropped several times, was told to
+  go away because "we will come back", and then saw the three close a door in an object, which left with a frying-like noise. The
+  archive holds three Air Force papers on it: a two-page case sheet (ARX.0.0.18), a four-page observation form numbered 004 and
+  signed by a major and a warrant officer of the IV Zona Aérea, and the summary printed as case III-CI-004 in the second SIOANI
+  bulletin of August 1969. The sheet and the bulletin date it to 1 October 1968 at 01:10; the form is dated 19 September 1968 and
+  puts the event about 40 days before it, so the papers disagree and the archive does not choose. The sheet and form say the
+  watchman fought the three; the bulletin says they held him; the form says they meant no harm. The object is "like a Kombi with the
+  front up" in the form and "hat-shaped" in the bulletin. No press item, witness interview outside the forms, skeptical review
+  or later Air Force assessment was found: the record rests on the Air Force papers and one historian''s quotation of the bulletin.'
 referenced_by:
-- top-sioani
-- doc-sioani-1968-10-01-bauru-watchman
-- doc-fab-1969-sioani-boletim-arx-0059
-members: {}
+  - top-sioani
+  - doc-sioani-1968-10-01-bauru-watchman
+  - doc-fab-1969-sioani-boletim-arx-0059
+members:
+  reports:
+    - rpt-1968-10-01-bauru-watchman-held-by-three
+  documents:
+    - doc-sioani-1968-10-01-bauru-watchman
+    - doc-cioani-1968-09-19-oni-004-bauru
+    - doc-fab-1969-sioani-boletim-arx-0059
+    - doc-arx-0280
+    - doc-tbv-brazil-1968-envelope-06
+    - doc-schramm-2016-fab-objetos-aereos
+    - doc-ufoscans-sioani-case-pages
+  people:
+    - witness:bauru-1968-night-watchman
+    - person:gilberto-zani-de-melo
+    - person:joao-francisco-schramm
+  analyses:
+    - ana-cioani-1968-bauru-oni004-observer-conditions
+    - ana-schramm-2016-bauru-case-4-described
+    - ana-sioani-1969-boletim2-final-considerations
+    - ana-schramm-2016-sioani-descriptions-without-conclusions
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-14'
+record_status: complete
+write_up: docs/events/bauru-watchman-1968-10-01.md
+case_types:
+  - close_encounter
+  - government_release
+duration:
+  as_written: physical contact for about 10 minutes (observation form)
+  approx_minutes: 10
+  source: doc-cioani-1968-09-19-oni-004-bauru
+  note: The form gives the length of the contact, not of the whole event; the object's slow movement away is put at about one minute.
+witnesses_summary:
+  - role: civilian
+    note: One night watchman, 22, primary schooling, doing his round; no second witness is recorded.
+    source: rpt-1968-10-01-bauru-watchman-held-by-three
+objects_summary:
+  text: An object about 5 m high on the ground, hat-shaped (bulletin) or Kombi-like (form), with three figures who entered it before it left.
+  source: rpt-1968-10-01-bauru-watchman-held-by-three
+explanation_families:
+  - id: account_assessment
+    label: Assessments of the witness and his account
+  - id: not_identified
+    label: No identification offered
+timeline:
+  - when: 19 Sep 1968 (date on the observation form)
+    start: '1968-09-19'
+    what: The IV Zona Aérea's observation form no. 004, reporters Maj. Zani and a warrant officer surnamed Aragão, is dated this day at "CESP"; it
+      lists four photographs as annexes and says about 40 days passed between the event and the statement. This date comes before the
+      1 October of the other papers.
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+    sources:
+      - ref: doc-cioani-1968-09-19-oni-004-bauru
+        strength: verified_primary
+  - when: 1 Oct 1968, 01:10 (case sheet and second bulletin)
+    start: '1968-10-01T01:10-03:00'
+    what: The night in which, on the sheet's account, the watchman fights three figures in and by the control house of an isolated power
+      installation near Bauru, is held and dropped, and sees them close a door in an object that leaves with a frying-like noise.
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+    sources:
+      - ref: doc-sioani-1968-10-01-bauru-watchman
+        strength: verified_primary
+      - ref: doc-fab-1969-sioani-boletim-arx-0059
+        strength: verified_primary
+  - when: Aug 1969
+    start: 1969-08
+    what: The second SIOANI bulletin prints the case as III-CI-004 with a hat-shaped drawing; its closing remarks say some cases
+      are accepted because nothing invalidates them and others are doubted, without naming this one.
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+    sources:
+      - ref: doc-fab-1969-sioani-boletim-arx-0059
+        strength: verified_primary
+      - ref: doc-arx-0280
+        strength: verified_ocr_or_transcription
+  - when: '2016'
+    start: '2016-01'
+    what: Schramm quotes the bulletin's summary of case four in a dissertation and calls it an unfriendly meeting; he gives no assessment.
+    records: []
+    sources:
+      - ref: doc-schramm-2016-fab-objetos-aereos
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-bauru-watchman-date
+    record: rpt-1968-10-01-bauru-watchman-held-by-three
+    field: observed.start
+    description: When the watchman's encounter happened.
+    status: open
+    candidates:
+      - value: 1 Oct 1968, 01:10 (sheet; second bulletin and its reprint; Schramm 2016)
+        refs:
+          - doc-sioani-1968-10-01-bauru-watchman
+          - doc-fab-1969-sioani-boletim-arx-0059
+          - doc-arx-0280
+          - doc-schramm-2016-fab-objetos-aereos
+      - value: Form dated 19 Sep 1968 with an interval of "about 40 days" since the event, which counts back to about 10 Aug 1968; the form gives only the hour "0110P"
+        refs:
+          - doc-cioani-1968-09-19-oni-004-bauru
+    next_step: 'Lean: none. The form''s date and interval cannot both fit 1 October, and no paper says which is a slip. Next: the Air Force
+      covering letters or the four photographs, and any Bauru press from August to October 1968.'
+  - id: cf-bauru-watchman-object
+    record: rpt-1968-10-01-bauru-watchman-held-by-three
+    field: features
+    description: Shape, colour and inside light of the object.
+    status: open
+    candidates:
+      - value: A tall rounded body with a small door at its base and a flange, a yellow light marked on the drawing (sheet)
+        refs:
+          - doc-sioani-1968-10-01-bauru-watchman
+      - value: Like a Kombi with the front up, 5 m by 3 m, light blue, opaque, a weak bluish light inside (observation form)
+        refs:
+          - doc-cioani-1968-09-19-oni-004-bauru
+      - value: Hat-shaped with a circular platform below, light-blue metallic outside, yellowish light through the door (bulletin)
+        refs:
+          - doc-fab-1969-sioani-boletim-arx-0059
+          - doc-arx-0280
+    next_step: 'Lean: none. Next: the four photographs listed on the form.'
+  - id: cf-bauru-watchman-clothes
+    record: rpt-1968-10-01-bauru-watchman-held-by-three
+    field: details
+    description: How the three figures were dressed.
+    status: open
+    candidates:
+      - value: Two in yellow shirt and trousers (one later in a yellow top and light trousers), a third in dark clothes with the face covered except the eyes (sheet)
+        refs:
+          - doc-sioani-1968-10-01-bauru-watchman
+      - value: Ordinary human clothes, normal human look (form and bulletin)
+        refs:
+          - doc-cioani-1968-09-19-oni-004-bauru
+          - doc-fab-1969-sioani-boletim-arx-0059
+    next_step: 'Lean: none; the form and bulletin may be summarising. Next: nothing further found.'
+  - id: cf-bauru-watchman-contact
+    record: rpt-1968-10-01-bauru-watchman-held-by-three
+    field: details
+    description: What the three did to him.
+    status: open
+    candidates:
+      - value: Two seized him after he swung a pipe twice; he was lifted and dropped several times, then slapped on the back (sheet)
+        refs:
+          - doc-sioani-1968-10-01-bauru-watchman
+      - value: Bodily struggle for about 10 minutes in which they only held him and did not mean to hurt him (form)
+        refs:
+          - doc-cioani-1968-09-19-oni-004-bauru
+      - value: He was physically immobilised by the three before they boarded (bulletin)
+        refs:
+          - doc-fab-1969-sioani-boletim-arx-0059
+    next_step: 'Lean: none; the three agree on the hold and differ in detail. Next: none.'
+open_questions:
+  - id: oq-bauru-watchman-date
+    question: Which date is right, and why does the observation form (19 Sep 1968, about 40 days after the event) pre-date the
+      1 October on the sheet and in the bulletin? Is "p" after the hour on the form and in the bulletin a unit or code, and was
+      the form possibly dated in error?
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+  - id: oq-bauru-watchman-photographs
+    question: What are the four photographs the form lists as annexes? They are not in the copy read.
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+  - id: oq-bauru-watchman-press
+    question: Did a Bauru or São Paulo newspaper print anything in 1968? None was found. A web article on 1960s cases in the interior of São
+      Paulo (Band; read only as a search snippet) says a Bauru case was the first the Air Force investigated and was first printed
+      by Diário da Região; it dates that case to December, so it may be another case.
+    records: []
+  - id: oq-bauru-watchman-who
+    question: Why does the form name the place of observation as "CESP" while the sheet says only an electric power installation, and
+      did the utility or the police record the assault? No such record was found.
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+  - id: oq-bauru-watchman-skeptic
+    question: No skeptical, psychological or technical review of this case was found, and no Air Force assessment beyond the
+      forms. Does one exist?
+    records:
+      - rpt-1968-10-01-bauru-watchman-held-by-three
+claims_ledger:
+  - claim: The three figures meant him no harm.
+    status_as_written: Stated in the observation form ("did not intend to hurt him, only held him"); the sheet describes blows and drops.
+    independent_sources: One form.
+    refs:
+      - doc-cioani-1968-09-19-oni-004-bauru
+      - doc-sioani-1968-10-01-bauru-watchman
+  - claim: There were more than three occupants.
+    status_as_written: An inference in the form, from the object leaving as the three entered; not stated by the sheet or bulletin.
+    independent_sources: One form.
+    refs:
+      - doc-cioani-1968-09-19-oni-004-bauru
+narrative_drift:
+  - topic: Date of the encounter
+    earliest: Form of 19 Sep 1968 with an interval of about 40 days; the sheet and bulletin give 1 Oct 1968
+    later: 1 Oct 1968 in Schramm (2016); "19 Set 68" in the title of a web page of 2026 that hosts the form
+    refs:
+      - doc-cioani-1968-09-19-oni-004-bauru
+      - doc-sioani-1968-10-01-bauru-watchman
+      - doc-schramm-2016-fab-objetos-aereos
+  - topic: The three figures' clothes
+    earliest: Yellow shirt and trousers, and a dark-clothed one with a covered face (sheet)
+    later: Ordinary clothes (form; bulletin Aug 1969); "human-like" (Schramm 2016)
+    refs:
+      - doc-sioani-1968-10-01-bauru-watchman
+      - doc-fab-1969-sioani-boletim-arx-0059
+      - doc-schramm-2016-fab-objetos-aereos
+  - topic: The object
+    earliest: A tall rounded body with a door (sheet drawing); Kombi-like, 5 m by 3 m, light blue (form)
+    later: Hat-shaped with a platform, light-blue metallic (bulletin, 1969; Schramm 2016)
+    refs:
+      - doc-sioani-1968-10-01-bauru-watchman
+      - doc-cioani-1968-09-19-oni-004-bauru
+      - doc-fab-1969-sioani-boletim-arx-0059
+      - doc-schramm-2016-fab-objetos-aereos
+  - topic: What was done to him
+    earliest: Pipe swung twice, seized by two, lifted and dropped, slapped on the back (sheet)
+    later: 'Physically immobilised by the three (bulletin); an unfriendly interaction (Schramm 2016)'
+    refs:
+      - doc-sioani-1968-10-01-bauru-watchman
+      - doc-fab-1969-sioani-boletim-arx-0059
+      - doc-schramm-2016-fab-objetos-aereos
