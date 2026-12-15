@@ -1,24 +1,188 @@
 id: evt-pantex-drone-2022-10-05
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Drone reported over Pantex, 5 October 2022
 category: uap
 period:
-  start:
-    as_written: October 5, 2022
-    value: '2022-10-05'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-blackvault-2025-07-12-pantex-drone-incursions
-description: 'The Black Vault (July 2025) reports a FOIA-released Pantex report (PX23-002): protective force personnel saw
-  a black four-rotor drone enter the property from the north around 10 a.m. Not compiled yet: the underlying sources were
-  not read.'
+  start: '2022-10-05'
+  end: '2022-10-05'
+description: At about 10 a.m. on Wednesday 5 October 2022 a Protective Force officer at the Pantex nuclear weapons plant near
+  Amarillo, Texas, saw a black four-rotor "quad" copter style drone with no markings pass directly overhead from the north
+  toward the southwest. It was lost to sight after about 30 seconds. A search by the Protective Force and the Carson County
+  Sheriff found nothing, and the site filed an Incident of Security Concern Report (PX23-002, category "A - Management Interest",
+  compromise did not occur). The report records no operator. It reached the public through an NNSA FOIA release to The Black
+  Vault in July 2025 and a September 2026 Department of Energy posting. No one in the sources calls it anything other than
+  a drone.
 referenced_by:
   - evt-pantex-2015-09-01
   - doc-blackvault-2025-07-12-pantex-drone-incursions
-members: {}
+members:
+  reports:
+    - rpt-2022-10-05-pantex-drone
+  documents:
+    - doc-nnsa-2022-10-05-px23-002
+    - doc-nnsa-2025-07-11-foia-24-00120-lb-pantex
+    - doc-doe-2026-09-foia-24-00120-lb-final-response
+    - doc-doe-2026-09-foia-21-00156-lb-page
+    - doc-blackvault-2025-07-12-pantex-drone-incursions
+  analyses:
+    - ana-pantex-2022-px23-002-security-report
+    - ana-blackvault-2025-pantex-drone-incursions
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+region: Pantex Plant, Carson County, Texas
+write_up: docs/events/pantex-drone-2022-10-05.md
+case_types:
+  - government_release
+duration:
+  as_written: lost sight after about 30 seconds
+  approx_minutes: 0.5
+  source: rpt-2022-10-05-pantex-drone
+witnesses_summary:
+  - role: police
+    note: A Protective Force officer, the officer in charge on a live-fire range (names redacted).
+    source: rpt-2022-10-05-pantex-drone
+objects_summary:
+  text: A black drone with four rotors and no markings, passing overhead from the north toward the southwest at an altitude
+    given as 120-150 ft or 100-120 yards.
+  source: rpt-2022-10-05-pantex-drone
+explanation_families:
+  - id: drone_unidentified_operator
+    label: Drone, operator not identified
+timeline:
+  - when: 5 Oct 2022, about 1000
+    start: 2022-10-05T10:00
+    what: A Protective Force officer on Range 1 sees a black four-rotor drone pass overhead; it is lost to sight after about
+      30 seconds.
+    records:
+      - rpt-2022-10-05-pantex-drone
+    sources:
+      - ref: doc-nnsa-2022-10-05-px23-002
+        strength: verified_ocr_or_transcription
+  - when: 5 Oct 2022, 1240
+    start: 2022-10-05T12:40
+    what: The Incident of Security is notified, 2 hours 40 minutes after the sighting.
+    records:
+      - rpt-2022-10-05-pantex-drone
+    sources:
+      - ref: doc-nnsa-2022-10-05-px23-002
+        strength: verified_ocr_or_transcription
+  - when: 5 Oct 2022, 1250
+    start: 2022-10-05T12:50
+    what: The report lists "NPO notified, FFA contacted, Carson county contacted" (abbreviations as written).
+    records:
+      - rpt-2022-10-05-pantex-drone
+    sources:
+      - ref: doc-nnsa-2022-10-05-px23-002
+        strength: verified_ocr_or_transcription
+  - when: 6 Oct 2022
+    start: '2022-10-06'
+    what: A Pantex "Night Note" of this date is listed in DOE material; its contents are unknown.
+    sources:
+      - ref: doc-doe-2026-09-foia-24-00120-lb-final-response
+        strength: located
+  - when: 16-24 Jan 2024
+    start: '2024-01-16'
+    what: The Black Vault requests Pantex records; the request is transferred from DOE to NNSA on 19 January and amended on
+      24 January to cover 2004-2024.
+    sources:
+      - ref: doc-nnsa-2025-07-11-foia-24-00120-lb-pantex
+        strength: verified_ocr_or_transcription
+  - when: 11 Jul 2025
+    start: '2025-07-11'
+    what: 'NNSA answers: seven records found, five released with exemptions 6, 7(C), 7(E) and 7(F); PX23-002 is item 1.'
+    sources:
+      - ref: doc-nnsa-2025-07-11-foia-24-00120-lb-pantex
+        strength: verified_ocr_or_transcription
+  - when: 12 Jul 2025
+    start: '2025-07-12'
+    what: The Black Vault publishes the release under a headline about drone incursions.
+    records:
+      - ana-blackvault-2025-pantex-drone-incursions
+    sources:
+      - ref: doc-blackvault-2025-07-12-pantex-drone-incursions
+        strength: verified_primary
+  - when: Sep 2026
+    start: 2026-09
+    what: DOE posts the report and response letters in its FOIA reading room; the reason is not stated in what was read.
+    sources:
+      - ref: doc-doe-2026-09-foia-24-00120-lb-final-response
+        strength: located
+conflicts:
+  - id: cf-pantexdrone22-altitude
+    record: rpt-2022-10-05-pantex-drone
+    field: features.altitude
+    description: The drone's height above the site.
+    status: open
+    candidates:
+      - value: 120-150 ft (summary and factors section)
+        refs:
+          - doc-nnsa-2022-10-05-px23-002
+      - value: 100-120 yards (the officer's quoted statement)
+        refs:
+          - doc-nnsa-2022-10-05-px23-002
+    next_step: '"Next: the unredacted narrative, if released; the two figures differ by a factor of about two to three."'
+open_questions:
+  - id: oq-pantexdrone22-operator
+    question: Who operated the drone? The report does not say.
+    records:
+      - rpt-2022-10-05-pantex-drone
+    next_sources:
+      - doc-nnsa-2022-10-05-px23-002
+  - id: oq-pantexdrone22-delay
+    question: Why was the Incident of Security notified 2 hours 40 minutes after the sighting?
+    records:
+      - rpt-2022-10-05-pantex-drone
+    next_sources:
+      - doc-nnsa-2022-10-05-px23-002
+  - id: oq-pantexdrone22-abbrev
+    question: What do "NPO" and "FFA" stand for in the report? They are not expanded in the pages read.
+    records:
+      - rpt-2022-10-05-pantex-drone
+    next_sources:
+      - doc-nnsa-2022-10-05-px23-002
+  - id: oq-pantexdrone22-nightnote
+    question: What does the Pantex Night Note of 6 October 2022 say?
+    records: []
+    next_sources:
+      - doc-doe-2026-09-foia-24-00120-lb-final-response
+      - doc-doe-2026-09-foia-21-00156-lb-page
+  - id: oq-pantexdrone22-doe
+    question: Is the DOE-hosted scan the same five pages, and why did DOE post it in September 2026?
+    records: []
+    next_sources:
+      - doc-doe-2026-09-foia-24-00120-lb-final-response
+      - doc-doe-2026-09-foia-21-00156-lb-page
+  - id: oq-pantexdrone22-links
+    question: Is this event linked to the June 2023 report (PX23-122) or the later report of a drone reported to be ospreys?
+      Pages beyond p. 10 of the release were not read.
+    records: []
+    next_sources:
+      - doc-nnsa-2025-07-11-foia-24-00120-lb-pantex
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+claims_ledger:
+  - claim: A drone passed over the Pantex site on 5 October 2022.
+    status_as_written: Recorded in the site's own incident report from an officer's sighting; no photograph, radar or operator.
+    refs:
+      - doc-nnsa-2022-10-05-px23-002
+  - claim: The release is "U.S. Government Confirms Multiple Drone Incursions" (headline).
+    status_as_written: The Black Vault's framing; the report itself records that compromise did not occur.
+    refs:
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+      - doc-nnsa-2022-10-05-px23-002
+narrative_drift:
+  - topic: What the event is called
+    earliest: an Incident of Security Concern, "Management Interest", compromise did not occur (report, 2022)
+    later: '"drone incursions" confirmed by the U.S. government (Black Vault headline, 2025)'
+    refs:
+      - doc-nnsa-2022-10-05-px23-002
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+  - topic: Where it stands in public record
+    earliest: an internal site report (2022)
+    later: an NNSA FOIA release (July 2025), then a DOE reading-room posting (September 2026)
+    refs:
+      - doc-nnsa-2022-10-05-px23-002
+      - doc-nnsa-2025-07-11-foia-24-00120-lb-pantex
+      - doc-doe-2026-09-foia-24-00120-lb-final-response
