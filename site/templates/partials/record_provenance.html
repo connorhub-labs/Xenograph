@@ -1,0 +1,9 @@
+<section class="provenance" aria-labelledby="prov-h"><h2 id="prov-h" class="vh">Original and copies</h2>
+{% if btns %}<div class="read-row">{% for b in btns %}<a class="read-btn" href="{{ b.url }}" rel="nofollow noopener"><strong>Read at {{ b.holder }}</strong>{% if b.sub %}<span>{{ b.sub }}</span>{% endif %}</a>{% endfor %}</div>{% endif %}
+<dl class="facts">
+{% if show_held %}<div><dt>Original held by</dt><dd>{% for h in held %}{{ h.text }}{% if h.identifier %} <span class="ref-code">{{ h.identifier }}</span>{% endif %}{% if h.note %} <span class="muted small">{{ h.note }}</span>{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd></div>{% endif %}
+{% if pages %}<div><dt>Pages</dt><dd>{{ pages }}</dd></div>{% endif %}
+{% if items_text %}<div><dt>Items inside</dt><dd>{{ items_text }}</dd></div>{% endif %}
+<div><dt>How it was read</dt><dd><span class="badge badge-{{ status_kind }}">{{ status_label }}</span>{% if read_in_full %} Read in full.{% endif %}{% if pages_read is not none %} Only part was read: {{ pages_read }}{% endif %}{% if access %} {{ access }}.{% endif %}{% if archive_copy %} An archive copy was consulted.{% endif %}</dd></div>
+{% if notes %}<div><dt>Reading notes</dt><dd>{{ notes }}</dd></div>{% endif %}
+</dl></section>

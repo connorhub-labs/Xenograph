@@ -433,51 +433,11 @@ class Seo:
     # ------------------------------------------------------------------ /api/ page
     def build_api_page(self, index):
         s = self.s
-        rows = "".join(f'<tr><th scope="row"><a href="{API}/{name}.json"><code>{API}/{name}.json</code></a></th>'
-                       f'<td>{E(what)}</td><td>{index["counts"].get(name, 0)}</td></tr>' for name, _t, what in LISTS)
-        rows += (f'<tr><th scope="row"><a href="{API}/conflicts.json"><code>{API}/conflicts.json</code></a></th>'
-                 f'<td>Every disagreement between sources (cf- IDs), with its parent record and page anchor.</td>'
-                 f'<td>{index["counts"]["conflicts"]}</td></tr>'
-                 f'<tr><th scope="row"><a href="{API}/open-questions.json"><code>{API}/open-questions.json</code></a></th>'
-                 f'<td>Every open question (oq- IDs).</td><td>{index["counts"]["open_questions"]}</td></tr>'
-                 f'<tr><th scope="row"><a href="{API}/search.json"><code>{API}/search.json</code></a></th>'
-                 f'<td>Compact search index: one <code>[id, type, title, text, page]</code> row per record.</td>'
-                 f'<td>{index["counts"]["records"]}</td></tr>')
+        lists = [{"name": name, "what": what, "count": index["counts"].get(name, 0)} for name, _t, what in LISTS]
         ex_id = next((e["id"] for e in s.full_encounters), s.events[0]["id"] if s.events else "record-id")
         ex_person = next((p["id"] for p in s.recs.get("person") or [] if ":" in p["id"]), None)
         lead = ("A read-only JSON API made of static files, generated from the records on every release. No key, GET "
                 "only, served with CORS open, so a browser, a script or an AI tool can read it directly.")
-        body = f"""<p class="eyebrow">Data</p>
-<h1>Read-only API</h1>
-<p class="lead">{E(lead)}</p>
-<p class="btn-row"><a class="btn" href="{API}/index.json">API index (JSON)</a><a class="btn btn-ghost" href="{API}/openapi.json">OpenAPI description</a><a class="btn btn-ghost" href="/search/">Search</a></p>
-<section class="block" id="endpoints" aria-labelledby="endpoints-h"><h2 id="endpoints-h">Endpoints</h2>
-<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Path</th><th scope="col">What it holds</th><th scope="col">Items</th></tr></thead>
-<tbody>{rows}
-<tr><th scope="row"><code>{API}/records/&lt;file_id&gt;.json</code></th><td>One file per record ({index["counts"]["records"]}): the record as in the repository, its citation string, what it cites and what cites it, and the events, collections, topics and claims holding or citing it. For example <a href="{s.seo.api_url(ex_id)}"><code>{E(s.seo.api_url(ex_id))}</code></a>.</td><td>{index["counts"]["records"]}</td></tr>
-<tr><th scope="row"><code>/data/events/&lt;slug&gt;.json</code></th><td>An event with every member record embedded (also <code>/data/collections/</code>, <code>/data/topics/</code>, <code>/data/claims/</code>, and <a href="/data/media.json"><code>/data/media.json</code></a> for books and media).</td><td></td></tr>
-</tbody></table></div></section>
-<section class="block" id="rules" aria-labelledby="rules-h"><h2 id="rules-h">How to use it</h2>
-<ul>
-<li><strong>File names.</strong> A record's file is its ID with every character outside <code>A-Z a-z 0-9 . _ -</code> replaced by <code>-</code>{f" (<code>{E(ex_person)}</code> is <code>{E(s.safe(ex_person))}.json</code>)" if ex_person else ""}. List rows carry the path in <code>api</code>.</li>
-<li><strong>Cite records, not pages:</strong> <code>xenograph:&lt;record-id&gt;@{E(s.release)}</code>; every file gives the string in <code>cite_as</code>.</li>
-<li><strong>Keep record kinds apart.</strong> A report says what was reported; an analysis is one attributed interpretation; a context fact says what else was present; a claim record never says whether the claim is so. See <a href="{E(s.gh_blob('AGENTS.md'))}">AGENTS.md</a>.</li>
-<li><strong>Uncertainty is data.</strong> Value objects carry <code>status</code> (known, unknown, not_stated, redacted, conflicting), <code>origin</code> and <code>verification</code>; conflicting values list every candidate and nothing is picked.</li>
-<li><strong>Privacy.</strong> Private people have only a pseudonymous ID and a role. Do not try to identify them.</li>
-<li><strong>Stability.</strong> Paths and fields under <code>{API}/</code> only grow; anything renamed or removed goes to a new version (<code>/api/v2/</code>), and <a href="/api/index.json"><code>/api/index.json</code></a> names the current one. Each file says which <code>release</code> it was built from.</li>
-<li><strong>Bulk.</strong> For queries across the whole archive use the tables: <a href="{E(s.hf)}">Hugging Face</a> (Parquet + SQLite) or the <a href="{E(s.repo)}">repository</a>.</li>
-</ul>
-<pre>curl -s {E(s.base)}{API}/events.json
-curl -s {E(s.base)}{E(s.seo.api_url(ex_id))}</pre>
-</section>
-<section class="block" id="mcp" aria-labelledby="mcp-h"><h2 id="mcp-h">For AI assistants: MCP server</h2>
-<p>Claude and other assistants can query this API through a read-only <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server with six tools: <code>search</code>, <code>get_record</code>, <code>list_conflicts</code>, <code>get_timeline</code>, <code>get_drift</code> and <code>list_events</code>. Every result carries record IDs, <code>cite_as</code> strings and source refs, and the server tells the assistant the archive gives no verdicts.</p>
-<ul>
-<li><strong>Remote</strong> (Claude.ai custom connector and other hosted clients): <code>https://mcp.xenograph.org/mcp</code>, Streamable HTTP, no sign-in.</li>
-<li><strong>Local</strong> (Claude Desktop, Claude Code, other stdio clients): <code>uvx --from "git+{E(s.repo)}#subdirectory=tools/mcp" xenograph-mcp</code>.</li>
-</ul>
-<p>Setup, example questions and how it stays in sync: <a href="{E(s.gh_blob('docs/HOWTO_mcp.md'))}">HOWTO_mcp.md</a>.</p>
-</section>"""
         ld = {"@type": "Dataset", "name": "The Xenograph: read-only API", "description": lead, "url": f"{s.base}/api/",
               "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True, "version": s.release,
               "isPartOf": {"@type": "Dataset", "name": "The Xenograph", "url": s.base + "/"},
@@ -485,9 +445,15 @@ curl -s {E(s.base)}{E(s.seo.api_url(ex_id))}</pre>
                                 "contentUrl": f"{s.base}{API}/{k}.json"} for k in ("index", "events", "search")]
               + [{"@type": "DataDownload", "name": "OpenAPI description", "encodingFormat": "application/vnd.oai.openapi+json",
                   "contentUrl": f"{s.base}{API}/openapi.json"}]}
-        s.page("/api/", "Read-only API", lead, body, ld=ld, crumbs=[("Home", "/"), ("Data & API", "/data/"), ("API", None)], sidebar=s.dev_box(),
+        ctx = dict(lead=lead, api=API, lists=lists, counts=index["counts"], ex_api_url=s.seo.api_url(ex_id),
+                   ex_person=ex_person, ex_person_file=s.safe(ex_person) if ex_person else "", release=s.release,
+                   agents_url=s.gh_blob("AGENTS.md"), hf_url=s.hf, repo_url=s.repo, site_base=s.base,
+                   mcp_howto_url=s.gh_blob("docs/HOWTO_mcp.md"))
+        s.page("/api/", "Read-only API", lead, "", ld=ld, crumbs=[("Home", "/"), ("Data & API", "/data/"), ("API", None)],
+               sidebar=s.dev_box(),
                extra_alt=[("application/json", f"{API}/index.json", "API index"),
-                          ("application/vnd.oai.openapi+json", f"{API}/openapi.json", "OpenAPI description")])
+                          ("application/vnd.oai.openapi+json", f"{API}/openapi.json", "OpenAPI description")],
+               template="pages/api.html", page_ctx=ctx)
 
     # ------------------------------------------------------------------ robots, sitemaps, verification
     def build_robots(self):

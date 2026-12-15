@@ -1,0 +1,1 @@
+{% for g in groups %}<h3 class="grp-h">{{ g.label }} ({{ g.count }})</h3><ul class="plain-list">{% for it in g["items"] %}<li>{{ it.link }}{% for v in it.verdicts %} {{ v }}{% endfor %}</li>{% endfor %}{% if g.more %}<li class="muted small">and {{ g.more }} more</li>{% endif %}</ul>{% endfor %}

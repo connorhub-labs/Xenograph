@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Data</p>
+<h1{{ h1_pf }}>Read-only API</h1>
+<p class="lead">{{ lead }}</p>
+<p class="btn-row"{{ pf_ignore }}><a class="btn" href="{{ api }}/index.json">API index (JSON)</a><a class="btn btn-ghost" href="{{ api }}/openapi.json">OpenAPI description</a><a class="btn btn-ghost" href="/search/">Search</a></p>
+<section class="block" id="endpoints" aria-labelledby="endpoints-h"><h2 id="endpoints-h">Endpoints</h2>
+<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Path</th><th scope="col">What it holds</th><th scope="col">Items</th></tr></thead>
+<tbody>{% for r in lists %}<tr><th scope="row"><a href="{{ api }}/{{ r.name }}.json"><code>{{ api }}/{{ r.name }}.json</code></a></th><td>{{ r.what }}</td><td>{{ r.count }}</td></tr>{% endfor %}<tr><th scope="row"><a href="{{ api }}/conflicts.json"><code>{{ api }}/conflicts.json</code></a></th><td>Every disagreement between sources (cf- IDs), with its parent record and page anchor.</td><td>{{ counts.conflicts }}</td></tr><tr><th scope="row"><a href="{{ api }}/open-questions.json"><code>{{ api }}/open-questions.json</code></a></th><td>Every open question (oq- IDs).</td><td>{{ counts.open_questions }}</td></tr><tr><th scope="row"><a href="{{ api }}/search.json"><code>{{ api }}/search.json</code></a></th><td>Compact search index: one <code>[id, type, title, text, page]</code> row per record.</td><td>{{ counts.records }}</td></tr>
+<tr><th scope="row"><code>{{ api }}/records/&lt;file_id&gt;.json</code></th><td>One file per record ({{ counts.records }}): the record as in the repository, its citation string, what it cites and what cites it, and the events, collections, topics and claims holding or citing it. For example <a href="{{ ex_api_url }}"><code>{{ ex_api_url }}</code></a>.</td><td>{{ counts.records }}</td></tr>
+<tr><th scope="row"><code>/data/events/&lt;slug&gt;.json</code></th><td>An event with every member record embedded (also <code>/data/collections/</code>, <code>/data/topics/</code>, <code>/data/claims/</code>, and <a href="/data/media.json"><code>/data/media.json</code></a> for books and media).</td><td></td></tr>
+</tbody></table></div></section>
+<section class="block" id="rules" aria-labelledby="rules-h"><h2 id="rules-h">How to use it</h2>
+<ul>
+<li><strong>File names.</strong> A record's file is its ID with every character outside <code>A-Z a-z 0-9 . _ -</code> replaced by <code>-</code>{% if ex_person %} (<code>{{ ex_person }}</code> is <code>{{ ex_person_file }}.json</code>){% endif %}. List rows carry the path in <code>api</code>.</li>
+<li><strong>Cite records, not pages:</strong> <code>xenograph:&lt;record-id&gt;@{{ release }}</code>; every file gives the string in <code>cite_as</code>.</li>
+<li><strong>Keep record kinds apart.</strong> A report says what was reported; an analysis is one attributed interpretation; a context fact says what else was present; a claim record never says whether the claim is so. See <a href="{{ agents_url }}">AGENTS.md</a>.</li>
+<li><strong>Uncertainty is data.</strong> Value objects carry <code>status</code> (known, unknown, not_stated, redacted, conflicting), <code>origin</code> and <code>verification</code>; conflicting values list every candidate and nothing is picked.</li>
+<li><strong>Privacy.</strong> Private people have only a pseudonymous ID and a role. Do not try to identify them.</li>
+<li><strong>Stability.</strong> Paths and fields under <code>{{ api }}/</code> only grow; anything renamed or removed goes to a new version (<code>/api/v2/</code>), and <a href="/api/index.json"><code>/api/index.json</code></a> names the current one. Each file says which <code>release</code> it was built from.</li>
+<li><strong>Bulk.</strong> For queries across the whole archive use the tables: <a href="{{ hf_url }}">Hugging Face</a> (Parquet + SQLite) or the <a href="{{ repo_url }}">repository</a>.</li>
+</ul>
+<pre>curl -s {{ site_base }}{{ api }}/events.json
+curl -s {{ site_base }}{{ ex_api_url }}</pre>
+</section>
+<section class="block" id="mcp" aria-labelledby="mcp-h"><h2 id="mcp-h">For AI assistants: MCP server</h2>
+<p>Claude and other assistants can query this API through a read-only <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server with six tools: <code>search</code>, <code>get_record</code>, <code>list_conflicts</code>, <code>get_timeline</code>, <code>get_drift</code> and <code>list_events</code>. Every result carries record IDs, <code>cite_as</code> strings and source refs, and the server tells the assistant the archive gives no verdicts.</p>
+<ul>
+<li><strong>Remote</strong> (Claude.ai custom connector and other hosted clients): <code>https://mcp.xenograph.org/mcp</code>, Streamable HTTP, no sign-in.</li>
+<li><strong>Local</strong> (Claude Desktop, Claude Code, other stdio clients): <code>uvx --from "git+{{ repo_url }}#subdirectory=tools/mcp" xenograph-mcp</code>.</li>
+</ul>
+<p>Setup, example questions and how it stays in sync: <a href="{{ mcp_howto_url }}">HOWTO_mcp.md</a>.</p>
+</section>
+{% endblock %}

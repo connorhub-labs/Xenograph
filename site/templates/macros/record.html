@@ -1,0 +1,92 @@
+{# Pieces of record pages, the media list and source write-ups. Import with {% from "macros/record.html" import ... %}. #}
+
+{# A record field as nested definition lists, lists and links (the "Every recorded field" panel). #}
+{% macro value(v, key=none, parent=none, self_id=none) -%}
+{%- if v is mapping -%}
+{%- if not v -%}<span class="muted">none</span>
+{%- else -%}<dl class="kv">{% for k, x in v.items() %}<div><dt>{{ site.humanize(k) }}</dt><dd>{{ value(x, k, v, self_id) }}</dd></div>{% endfor %}</dl>
+{%- endif -%}
+{%- elif v is sequence and v is not string -%}
+{%- if not v -%}<span class="muted">none</span>
+{%- elif site.all_scalar(v) -%}<span class="inline-list">{% for x in v %}{{ value(x, key, parent, self_id) }}{% if not loop.last %}, {% endif %}{% endfor %}</span>
+{%- else -%}<ul class="kv-list">{% for x in v %}<li>{{ value(x, key, parent, self_id) }}</li>{% endfor %}</ul>
+{%- endif -%}
+{%- elif v is boolean -%}{{ "yes" if v else "no" }}
+{%- elif v is none -%}<span class="muted">not given</span>
+{%- else -%}
+{%- set s = v|string -%}
+{%- if s != self_id and site.is_record_ref(s) -%}{{ site.rec_link(s, title=True) }}
+{%- elif site.is_verbatim_key(key) -%}
+{%- if parent is mapping and parent.get("verbatim") is false -%}<span class="as-written">{{ s }}</span> <span class="muted small">(paraphrase)</span>
+{%- else -%}<q class="as-written">{{ s }}</q>{%- endif -%}
+{%- elif key == "title" and site.is_document(self_id) -%}<cite>{{ s }}</cite>
+{%- elif site.is_url(s) -%}<a href="{{ s }}" rel="nofollow noopener">{{ s }}</a>
+{%- else -%}{{ s }}{%- endif -%}
+{%- endif -%}
+{%- endmacro %}
+
+{# The last <li> of a capped list: how many were left out. #}
+{% macro more_li(n) -%}
+<li class="muted small">and {{ "{:,}".format(n) }} more, not listed here: use <a href="/search/">search</a> to find one.</li>
+{%- endmacro %}
+
+{# <li> items (already built) and the "and N more" item. #}
+{% macro capped_lis(lis, more=0) -%}
+{% for li in lis %}{{ li }}{% endfor %}{% if more %}{{ more_li(more) }}{% endif %}
+{%- endmacro %}
+
+{# A summary block: rows of (label, html). #}
+{% macro facts_dl(rows) -%}
+<dl class="facts">{% for k, v in rows %}<div><dt>{{ k }}</dt><dd>{{ v|safe }}</dd></div>{% endfor %}</dl>
+{%- endmacro %}
+
+{% macro muted(text) -%}
+<span class="muted">{{ text }}</span>
+{%- endmacro %}
+
+{% macro q(text) -%}
+<q>{{ text }}</q>
+{%- endmacro %}
+
+{# A link with the pages it points to. #}
+{% macro link_pages(link, pages) -%}
+{{ link }}{% if pages %} <span class="muted small">{{ pages }}</span>{% endif %}
+{%- endmacro %}
+
+{# A second place a report is found: link, item code, pages. #}
+{% macro also_line(link, item, pages) -%}
+{{ link }}{% if item %} <span class="ref-code">{{ item }}</span>{% endif %}{% if pages %} <span class="muted small">{{ pages }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro part_of_work(unit, link, title) -%}
+{{ unit }} of {% if link %}{{ link }}{% else %}<cite>{{ title }}</cite>{% endif %}
+{%- endmacro %}
+
+{# Chips of the analyses an analysis answers: (href or none, extra class, label). #}
+{% macro chips(items) -%}
+<span class="chips">{% for href, cls, lbl in items %}{% if href %}<a class="chip chip-link{{ cls }}" href="{{ href }}">{{ lbl }}</a>{% else %}<span class="chip">{{ lbl }}</span>{% endif %}{% endfor %}</span>
+{%- endmacro %}
+
+{% macro details_section(items) -%}
+<section class="block" id="details" aria-labelledby="details-h"><h2 id="details-h">Details in the sources</h2><ul class="plain-list">{% for d in items %}<li>{{ d.text }}{% if d.link %} <span class="muted small">{{ d.link }}{% if d.pages %} {{ d.pages }}{% endif %}</span>{% endif %}</li>{% endfor %}</ul></section>
+{%- endmacro %}
+
+{% macro points_section(heading, pts) -%}
+<section class="block" id="points" aria-labelledby="points-h"><h2 id="points-h">{{ heading }}</h2><p class="intro">"Supports" and "complicates" are relative to this explanation's own hypothesis.</p><ul class="oq-list">
+{%- for pt in pts -%}
+<li><p>{% if pt.bearing %}<span class="badge badge-{{ pt.bearing_cls }}">{{ pt.bearing_label }}</span> {% endif %}{{ pt.claim }}</p>
+{%- if pt.as_written %}<p class="small">Their words: <q>{{ pt.as_written }}</q></p>{% endif -%}
+{%- if pt.evidence %}<p class="small"><span class="lbl">Evidence</span> {% for e in pt.evidence %}{{ link_pages(e.link, e.pages) }}{% if not loop.last %}; {% endif %}{% endfor %}</p>{% endif -%}
+{%- if pt.note %}<p class="small muted">{{ pt.note }}</p>{% endif -%}
+</li>
+{%- endfor -%}
+</ul></section>
+{%- endmacro %}
+
+{% macro other_explanations_section(items) -%}
+<section class="block" id="other-explanations" aria-labelledby="oe-h"><h2 id="oe-h">Other explanations of the same reports</h2><ul class="plain-list">{% for it in items %}<li>{{ it.link }} <span class="muted small">{{ it.author }}</span> {{ it.verdict }}</li>{% endfor %}</ul></section>
+{%- endmacro %}
+
+{% macro explanations_section(inner) -%}
+<section class="block" id="explanations" aria-labelledby="expl-h"><h2 id="expl-h">Explanations offered</h2><p class="intro">Each is attributed to whoever gave it. None is presented as the answer.</p>{{ inner }}</section>
+{%- endmacro %}

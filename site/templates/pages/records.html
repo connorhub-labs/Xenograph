@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% from "macros/record.html" import more_li %}
+{% block body %}
+<p class="eyebrow">Records</p><h1{{ h1_pf }}>Every record</h1><p class="lead">{{ total }} records by type (long lists show their first 300; every record is in the search, the sitemap and <a href="/data/ids.json">the ID list</a>). Each page shows the record, what it cites and what cites it.</p><nav class="toc" aria-label="Record types"><ul>{% for s in sections %}<li><a href="#{{ s.type }}">{{ s.label }} ({{ s.count }})</a></li>{% endfor %}</ul></nav>{% for s in sections %}<section class="block" id="{{ s.type }}" aria-labelledby="{{ s.type }}-h"><h2 id="{{ s.type }}-h">{{ s.label }} ({{ s.count }})</h2><ul class="plain-list">{% for l in s.links %}<li>{{ l }}</li>{% endfor %}{% if s.more %}{{ more_li(s.more) }}{% endif %}</ul></section>{% endfor %}
+{% endblock %}
