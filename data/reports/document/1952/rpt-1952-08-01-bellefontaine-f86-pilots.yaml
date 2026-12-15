@@ -1,0 +1,116 @@
+id: rpt-1952-08-01-bellefontaine-f86-pilots
+record_type: report
+source: document
+source_ref:
+  document: doc-bb-1952-08-01-bellefontaine-sr8-page
+  pages: p. 149 as cited
+  also:
+    - ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+      note: 'Keyhoe, True, December 1952: pilots named; first sighting at 30,000 ft; hovering, brightly glowing.'
+    - ref: doc-nicap-ridge-520801-bellefontaine
+category: aerial
+observed:
+  start:
+    status: conflicting
+    as_written: Visual contact from 1555Z to 1613Z (Blue Book page); 10:55 to 11:05 or 11:13 (NICAP)
+    candidates:
+      - as_written: 1555Z to 1613Z
+        value: 1952-08-01T15:55Z
+        origin: source_text
+        ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        verification: secondary_only
+        note: End 1613Z.
+      - as_written: 10:55 to 11:05 or 11:13
+        value: '1952-08-01'
+        origin: source_text
+        ref: doc-nicap-ridge-520801-bellefontaine
+        verification: secondary_only
+        note: Local time not stated.
+location:
+  as_written: over western Ohio near Wright-Patterson AFB (jets climbed to 48,000 ft)
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+witnesses:
+  count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: person:james-b-smith-usaf-1952
+      role: witness
+      origin: secondary
+    - ref: person:donald-j-hemer-usaf-1952
+      role: witness
+      origin: secondary
+features:
+  light:
+    - behavior: glow
+      as_written: brightly glowing
+      origin: secondary
+  shape:
+    - term: round
+      as_written: fuzzy round image on the gun-camera film
+      origin: source_text
+      ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+      verification: secondary_only
+  motion:
+    - term: hovering
+      as_written: hovering above the jets at first sighting
+      origin: secondary
+      ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+      verification: verified_ocr
+    - term: rapid_departure
+      as_written: moved off fast after the jets manoeuvred to view it
+      origin: secondary
+      ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+      verification: verified_ocr
+  size:
+    as_written: estimated 24-40 feet across
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+    verification: secondary_only
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+sensors:
+  - kind: radar
+    status: known
+    detail: The major got a weak return on his gunsight radar; the lieutenant's sight was caged.
+    refs:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        verification: secondary_only
+  - kind: photo
+    status: known
+    detail: Gun-camera film from both jets; a fuzzy round image, inconclusive.
+    refs:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        verification: secondary_only
+      - ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+        verification: verified_ocr
+details:
+  - text: 'Estimated height: 12,000-20,000 ft above the jets (Blue Book page); 60,000-70,000 ft (NICAP); about 70,000 ft (Ruppelt,
+      for the balloon he names).'
+    origin: secondary
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+  - text: Jets reached 48,000 ft (Blue Book page); Keyhoe puts the first sighting at 30,000 ft; Ruppelt says 40,000 ft.
+    origin: secondary
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+  - text: Keyhoe writes that the pilots manoeuvred to view it from several angles.
+    origin: secondary
+    ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+summary: Two F-86 pilots vectored by ground radar reported a glowing round object well above them, tried to view it from several
+  angles, got a weak gunsight radar return on one jet, and took inconclusive gun-camera film before it moved off.
+privacy:
+  names_removed: false
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

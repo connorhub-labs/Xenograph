@@ -1,0 +1,91 @@
+id: rpt-1952-08-01-bellefontaine-radar-track
+record_type: report
+source: document
+source_ref:
+  document: doc-bb-1952-08-01-bellefontaine-sr8-page
+  pages: p. 149 as cited
+  also:
+    - ref: doc-nicap-ridge-520801-bellefontaine
+      note: Gives 10:51 and 400-450 knots.
+    - ref: doc-ruppelt-1956-report-on-ufos
+      pages: pp. 174-176 as cited by Gross
+      note: Gives 10:45 and about 525 mph, south-west.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    as_written: 'Radar contact: 1551Z, 10:45, 10:51 or about 11 a.m., by source'
+    candidates:
+      - as_written: 1551Z (no time zone stated)
+        value: 1952-08-01T15:51Z
+        origin: source_text
+        ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        verification: secondary_only
+      - as_written: '10:45'
+        value: '1952-08-01'
+        origin: source_text
+        ref: doc-gross-bellefontaine-1952-casebook
+        verification: secondary_only
+        note: Local time not stated; Ruppelt as cited by Gross. Keyhoe in True gives the same time.
+      - as_written: '10:51'
+        value: '1952-08-01'
+        origin: source_text
+        ref: doc-nicap-ridge-520801-bellefontaine
+        verification: secondary_only
+      - as_written: around 11 a.m.
+        value: '1952-08-01'
+        origin: source_text
+        ref: doc-gross-bellefontaine-1952-casebook
+        verification: secondary_only
+        note: Keyhoe 1953 as cited by Gross; the book was not read.
+location:
+  as_written: about 20 miles north-north-west of Wright-Patterson AFB, Ohio
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+witnesses:
+  count:
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+  kind:
+    - military
+  people:
+    - ref: group:bellefontaine-1952-radar-crew
+      role: witness
+      origin: source_text
+features:
+  motion:
+    - term: fast_steady
+      as_written: heading 240 degrees at 400 knots
+      origin: source_text
+      ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+      verification: secondary_only
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+sensors:
+  - kind: radar
+    status: known
+    detail: Ground-control-intercept radar of the 664th AC&W Squadron; one target tracked, used to vector two F-86s.
+    refs:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        verification: secondary_only
+details:
+  - text: 'Speed: 400 knots (Blue Book page), 400-450 knots (NICAP), about 525 mph to the south-west (Ruppelt).'
+    origin: secondary
+    ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+  - text: Ruppelt writes that the target was later identified as a low-flying jet whose flight plan the radar station never
+      received; see the analyses.
+    origin: secondary
+    ref: doc-gross-bellefontaine-1952-casebook
+summary: Ground radar of a squadron near Wright-Patterson AFB tracked a target heading south-west at about 400 knots; two
+  F-86s were scrambled and vectored to it.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

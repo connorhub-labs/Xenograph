@@ -1,25 +1,408 @@
 id: evt-bellefontaine-ohio-1952-08-01
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Bellefontaine, Ohio, 1 August 1952
 category: uap
+region: Western Ohio, near Wright-Patterson AFB
 period:
-  start:
-    as_written: 1 August 1952
-    value: '1952-08-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-cia-1953-02-16-durant-report-robertson-panel
-    note: Durant report, Part II (p. 6).
-description: 'One of the case histories the Robertson panel discussed in detail in January 1953 (Durant report p.
-  6). Not compiled yet: these details come only from the records that mention it.'
+  start: '1952-08-01'
+  end: '1952-08-01'
+  note: 'Times are conflicting: the Blue Book page uses Zulu (1551Z to 1613Z), other sources give local times (about 10:45
+    to 11:13) without a stated zone.'
+description: 'Ground radar of the 664th AC&W Squadron tracked a target north-north-west of Wright-Patterson AFB on 1 August
+  1952, and two F-86 pilots vectored to it reported a glowing round object above them, a weak gunsight radar return on one
+  jet and inconclusive gun-camera film. Blue Book''s report page concluded "Unknown"; Ruppelt later wrote that an ATIC lieutenant
+  identified the radar target as a low-flying jet and the visual object as a radiosonde balloon (the Blue Book case listing
+  gives "Radar: Aircraft | Visual: Balloon"); the Condon Report concluded a weather balloon for both. The Robertson panel
+  discussed the case in January 1953. No contemporary press account and no ground witness account has been found.'
 referenced_by:
   - evt-robertson-panel-1953-01
   - doc-cia-1953-02-16-durant-report-robertson-panel
-members: {}
+write_up: docs/events/bellefontaine-ohio-1952-08-01.md
+case_types:
+  - radar_visual
+  - aircrew
+  - photo_film
+duration:
+  as_written: about 18 minutes of visual contact (1555Z to 1613Z)
+  approx_minutes: 18
+  source: doc-bb-1952-08-01-bellefontaine-sr8-page
+  note: Other sources give 10:55 to 11:05 or 11:13.
+witnesses_summary:
+  - role: pilot
+    count: 2
+    note: Two F-86 pilots.
+    source: rpt-1952-08-01-bellefontaine-f86-pilots
+  - role: military
+    note: Ground radar operators; number not stated.
+    source: rpt-1952-08-01-bellefontaine-radar-track
+  - role: civilian
+    note: Ground witnesses mentioned by Keyhoe only; number not stated.
+    source: rpt-1952-08-01-bellefontaine-ground-glow
+objects_summary:
+  text: A radar target heading south-west at about 400 knots, and a round glowing object above two F-86s, on gunsight radar
+    and gun-camera film.
+  source: rpt-1952-08-01-bellefontaine-f86-pilots
+explanation_families:
+  - id: not_identified
+    label: Not identified
+  - id: aircraft_balloon
+    label: Radar target an aircraft, visual object a balloon
+  - id: balloon
+    label: Weather balloon
+members:
+  reports:
+    - rpt-1952-08-01-bellefontaine-radar-track
+    - rpt-1952-08-01-bellefontaine-f86-pilots
+    - rpt-1952-08-01-bellefontaine-ground-glow
+    - bluebook-1952-08-01-bellefontaine-ohio
+  documents:
+    - doc-bb-1952-08-01-bellefontaine-sr8-page
+    - doc-gross-bellefontaine-1952-casebook
+    - doc-nicap-ridge-520801-bellefontaine
+    - doc-keyhoe-1952-12-true-what-radar-tells-us
+    - doc-true-1952-12-gun-camera-shots-ohio
+    - doc-keyhoe-1953-flying-saucers-from-outer-space
+    - doc-ruppelt-1956-report-on-ufos
+    - doc-condon-1968-scientific-study-ufos
+    - doc-cia-1953-02-16-durant-report-robertson-panel
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-13
+    - doc-bb-1952-08-01-bellefontaine-case-file-1779
+  people:
+    - person:james-b-smith-usaf-1952
+    - person:donald-j-hemer-usaf-1952
+    - group:bellefontaine-1952-radar-crew
+    - group:bellefontaine-1952-ground-witnesses
+    - person:a-g-flues
+    - person:edward-ruppelt
+    - person:donald-keyhoe
+    - person:gordon-thayer
+    - person:patrick-gross
+    - person:francis-ridge
+  analyses:
+    - ana-bluebook-1952-08-01-bellefontaine-sr8-unknown
+    - ana-bluebook-1952-08-01-bellefontaine-ohio-af-evaluation
+    - ana-keyhoe-1952-12-bellefontaine-radiosonde-objection
+    - ana-ruppelt-1956-bellefontaine-flues-jet-radiosonde
+    - ana-thayer-1968-bellefontaine-balloon
+    - ana-nicap-ridge-bellefontaine-unknown
+    - ana-gross-bellefontaine-casebook
+  context:
+    - ctx-balloon-1952-08-01-wright-patterson-radiosonde
+timeline:
+  - when: '1952'
+    start: '1952'
+    what: Blue Book's report page concludes "Unknown" and rejects a balloon.
+    records:
+      - ana-bluebook-1952-08-01-bellefontaine-sr8-unknown
+    sources:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        strength: located
+  - when: 1 August 1952, 1500Z
+    start: 1952-08-01T15:00Z
+    what: A rawin is released (Blue Book page); the sources also name a radiosonde released from Wright-Patterson.
+    records:
+      - ctx-balloon-1952-08-01-wright-patterson-radiosonde
+    sources:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        strength: located
+  - when: 1 August 1952, about 1551Z (10:45 to 10:51 by other sources)
+    start: 1952-08-01T15:51Z
+    what: The 664th AC&W Squadron ground radar picks up a target north-north-west of Wright-Patterson AFB, heading south-west;
+      two F-86s are scrambled.
+    records:
+      - rpt-1952-08-01-bellefontaine-radar-track
+    sources:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        strength: located
+      - ref: doc-nicap-ridge-520801-bellefontaine
+        strength: verified_ocr_or_transcription
+  - when: 1 August 1952, 1555Z (10:55 local per NICAP)
+    start: 1952-08-01T15:55Z
+    what: The pilots report visual contact; they climb, make gun-camera runs, get a weak gunsight radar return on one jet,
+      and the object moves off.
+    records:
+      - rpt-1952-08-01-bellefontaine-f86-pilots
+    sources:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        strength: located
+      - ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+        strength: verified_ocr_or_transcription
+  - when: 1 August 1952, 1613Z
+    start: 1952-08-01T16:13Z
+    what: Contact ends (NICAP gives 11:05 or 11:13 local).
+    records:
+      - rpt-1952-08-01-bellefontaine-f86-pilots
+    sources:
+      - ref: doc-bb-1952-08-01-bellefontaine-sr8-page
+        strength: located
+  - when: December 1952
+    start: 1952-12
+    what: Keyhoe's True article gives the pilots' account and says no radar-target balloon was nearby; the pilots had not
+      been available to the press.
+    records:
+      - ana-keyhoe-1952-12-bellefontaine-radiosonde-objection
+    sources:
+      - ref: doc-keyhoe-1952-12-true-what-radar-tells-us
+        strength: verified_ocr_or_transcription
+  - when: '1953'
+    start: '1953'
+    what: Keyhoe's book mentions the case (p. 107, as cited by Gross; not read).
+    sources:
+      - ref: doc-gross-bellefontaine-1952-casebook
+        strength: verified_ocr_or_transcription
+  - when: January 1953
+    start: 1953-01
+    what: The Robertson panel discusses the case among those taken in detail; the Durant report lists it (p. 6 in the archive
+      record; p. 7 on Gross's transcription).
+    sources:
+      - ref: doc-cia-1953-02-16-durant-report-robertson-panel
+        strength: verified_ocr_or_transcription
+  - when: '1956'
+    start: '1956'
+    what: 'Ruppelt tells of Lt. Flues reversing the "Unknown": a low-flying jet on radar and a radiosonde balloon in sight.'
+    records:
+      - ana-ruppelt-1956-bellefontaine-flues-jet-radiosonde
+    sources:
+      - ref: doc-gross-bellefontaine-1952-casebook
+        strength: verified_ocr_or_transcription
+  - when: '1968'
+    start: '1968'
+    what: The Condon Report (Case 93-B) re-plots the track and concludes a weather balloon.
+    records:
+      - ana-thayer-1968-bellefontaine-balloon
+    sources:
+      - ref: doc-gross-bellefontaine-1952-casebook
+        strength: verified_ocr_or_transcription
+  - when: '1976'
+    start: '1976'
+    what: NARA's T1206 index lists the case as file 1779 on roll 13.
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-bellefontaine-radar-time
+    record: rpt-1952-08-01-bellefontaine-radar-track
+    field: observed.start
+    description: Time of the radar contact (and of the end of the visual contact).
+    status: open
+    candidates:
+      - value: 1551Z, no time zone stated (Blue Book page)
+        refs:
+          - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - value: 10:45 (Ruppelt; Keyhoe in True)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+          - doc-keyhoe-1952-12-true-what-radar-tells-us
+      - value: 10:51 (NICAP)
+        refs:
+          - doc-nicap-ridge-520801-bellefontaine
+      - value: around 11 a.m. (Keyhoe 1953, as cited by Gross)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+  - id: cf-bellefontaine-speed
+    record: rpt-1952-08-01-bellefontaine-radar-track
+    field: features.motion
+    description: Speed of the radar target.
+    status: open
+    candidates:
+      - value: 400 knots (Blue Book page)
+        refs:
+          - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - value: 400-450 knots (NICAP)
+        refs:
+          - doc-nicap-ridge-520801-bellefontaine
+      - value: about 525 mph (Ruppelt)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+      - value: 'about 44 knots at 111 degrees: Condon''s re-plotted track, an analysis not an observation'
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+    related_analyses:
+      - ana-thayer-1968-bellefontaine-balloon
+  - id: cf-bellefontaine-object-altitude
+    record: rpt-1952-08-01-bellefontaine-f86-pilots
+    field: details
+    description: Height of the visual object.
+    status: open
+    candidates:
+      - value: 12,000-20,000 ft above the jets (Blue Book page)
+        refs:
+          - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - value: 60,000-70,000 ft (NICAP; Gross's Condon page)
+        refs:
+          - doc-nicap-ridge-520801-bellefontaine
+          - doc-gross-bellefontaine-1952-casebook
+      - value: about 70,000 ft, for the radiosonde (Ruppelt)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+  - id: cf-bellefontaine-jet-altitude
+    record: rpt-1952-08-01-bellefontaine-f86-pilots
+    field: details
+    description: Altitude of the F-86s at the sighting.
+    status: open
+    candidates:
+      - value: 30,000 ft at first sighting (Keyhoe)
+        refs:
+          - doc-keyhoe-1952-12-true-what-radar-tells-us
+      - value: 40,000 ft (Ruppelt)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+      - value: 48,000 ft (Blue Book page)
+        refs:
+          - doc-bb-1952-08-01-bellefontaine-sr8-page
+  - id: cf-bellefontaine-target-origin
+    record: rpt-1952-08-01-bellefontaine-radar-track
+    field: details
+    description: Where the jet that Ruppelt names as the radar target came from.
+    status: open
+    candidates:
+      - value: Cleveland (Wikisource text of Ruppelt, per the research notes)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+      - value: Landed at Memphis about 11:40 (Gross's transcription)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+    related_analyses:
+      - ana-ruppelt-1956-bellefontaine-flues-jet-radiosonde
+  - id: cf-bellefontaine-evaluation
+    record: evt-bellefontaine-ohio-1952-08-01
+    field: analyses
+    description: What the case was evaluated as.
+    status: open
+    candidates:
+      - value: Unknown (Blue Book report page; NICAP)
+        refs:
+          - doc-bb-1952-08-01-bellefontaine-sr8-page
+          - doc-nicap-ridge-520801-bellefontaine
+      - value: 'Radar: aircraft | Visual: balloon (Blue Book case listing; Ruppelt)'
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-gross-bellefontaine-1952-casebook
+      - value: Weather balloon (Condon Report)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+    related_analyses:
+      - ana-bluebook-1952-08-01-bellefontaine-sr8-unknown
+      - ana-bluebook-1952-08-01-bellefontaine-ohio-af-evaluation
+      - ana-ruppelt-1956-bellefontaine-flues-jet-radiosonde
+      - ana-thayer-1968-bellefontaine-balloon
+      - ana-nicap-ridge-bellefontaine-unknown
+  - id: cf-bellefontaine-durant-page
+    record: evt-bellefontaine-ohio-1952-08-01
+    field: period
+    description: Page of the Durant report that lists the case.
+    status: open
+    candidates:
+      - value: p. 6 (archive record)
+        refs:
+          - doc-cia-1953-02-16-durant-report-robertson-panel
+      - value: p. 7 (Gross's transcription)
+        refs:
+          - doc-gross-bellefontaine-1952-casebook
+open_questions:
+  - id: oq-bellefontaine-case-file
+    question: What does Blue Book case file 1779 (T1206 roll 13; frames MISC-PBB1 565-576, MAXW-PBB14 51-66) hold, including
+      the final evaluation card and its date?
+    records:
+      - doc-bb-1952-08-01-bellefontaine-case-file-1779
+    next_sources:
+      - doc-bb-1952-08-01-bellefontaine-case-file-1779
+  - id: oq-bellefontaine-timezone
+    question: In what time zone is the 1551Z-based timing, and which local times in the other sources correspond to it?
+    records:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+  - id: oq-bellefontaine-durant-page
+    question: Is the Bellefontaine listing on p. 6 or p. 7 of the Durant report?
+    records:
+      - doc-cia-1953-02-16-durant-report-robertson-panel
+    next_sources:
+      - doc-cia-1953-02-16-durant-report-robertson-panel
+  - id: oq-bellefontaine-true-item
+    question: Does the True item "Gun-camera Shots of UFO Over Ohio" differ from the Keyhoe article in the same issue?
+    records:
+      - doc-true-1952-12-gun-camera-shots-ohio
+    next_sources:
+      - doc-true-1952-12-gun-camera-shots-ohio
+  - id: oq-bellefontaine-ground-witnesses
+    question: Who were the ground witnesses of the glowing sphere, and what did they say at the time?
+    records:
+      - rpt-1952-08-01-bellefontaine-ground-glow
+  - id: oq-bellefontaine-press
+    question: What did the Dayton and Bellefontaine papers and the wire services print on 2-4 August 1952? None was found.
+    records:
+      - evt-bellefontaine-ohio-1952-08-01
+  - id: oq-bellefontaine-printed-sources
+    question: Do the printed Condon Report (pp. 241-244) and Ruppelt (pp. 174-176) read as the transcriptions do?
+    records:
+      - doc-condon-1968-scientific-study-ufos
+      - doc-ruppelt-1956-report-on-ufos
+claims_ledger:
+  - claim: Two F-86s were vectored by ground radar to a target and the pilots reported a glowing round object above them
+    status_as_written: Blue Book report page, Keyhoe and NICAP agree in outline; read from transcriptions.
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-keyhoe-1952-12-true-what-radar-tells-us
+      - doc-nicap-ridge-520801-bellefontaine
+  - claim: The radar target was a low-flying jet and the visual object a radiosonde balloon
+    status_as_written: 'Ruppelt, 1956, attributing it to Lt. Flues; the Blue Book listing evaluation matches ("Radar: Aircraft
+      | Visual: Balloon").'
+    refs:
+      - doc-gross-bellefontaine-1952-casebook
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: Both were one weather balloon drifting east
+    status_as_written: Condon Report, 1968; Gross comments that this fits the radar track but not the visual sighting.
+    refs:
+      - doc-gross-bellefontaine-1952-casebook
+  - claim: The case remained unidentified
+    status_as_written: Blue Book report page and NICAP; the Air Force listing later gives the aircraft-and-balloon evaluation.
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-nicap-ridge-520801-bellefontaine
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The gun-camera film showed the object
+    status_as_written: Described as a fuzzy round image, inconclusive (Blue Book page); a round shape without detail on both
+      films (Keyhoe).
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-keyhoe-1952-12-true-what-radar-tells-us
+narrative_drift:
+  - topic: The radar target
+    earliest: An unidentified target at 400 knots heading 240 degrees (Blue Book page, 1952).
+    later: A low-flying jet with an unreceived flight plan (Ruppelt, 1956); a balloon drifting east at about 44 knots (Condon,
+      1968).
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-gross-bellefontaine-1952-casebook
+  - topic: The visual object
+    earliest: Round, 24-40 ft, 12,000-20,000 ft above the jets (Blue Book page, 1952); hovering, brightly glowing at 30,000
+      ft (Keyhoe, 1952).
+    later: A 20-ft radiosonde at about 70,000 ft (Ruppelt, 1956); 60,000-70,000 ft (NICAP).
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-keyhoe-1952-12-true-what-radar-tells-us
+      - doc-gross-bellefontaine-1952-casebook
+      - doc-nicap-ridge-520801-bellefontaine
+  - topic: Evaluation
+    earliest: '"Unknown" on the report page.'
+    later: Aircraft plus balloon (Ruppelt, 1956; the case listing); weather balloon (Condon, 1968); "Unknown" again on NICAP's
+      page.
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-gross-bellefontaine-1952-casebook
+      - doc-condon-1968-scientific-study-ufos
+      - doc-nicap-ridge-520801-bellefontaine
+  - topic: Time of contact
+    earliest: 1551Z (Blue Book page).
+    later: 10:45 (Keyhoe 1952, Ruppelt); 10:51 (NICAP); around 11 a.m. (Keyhoe 1953).
+    refs:
+      - doc-bb-1952-08-01-bellefontaine-sr8-page
+      - doc-keyhoe-1952-12-true-what-radar-tells-us
+      - doc-gross-bellefontaine-1952-casebook
+      - doc-nicap-ridge-520801-bellefontaine
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-15'
