@@ -1,25 +1,77 @@
 id: evt-caus-v-faa-foia-1980
 record_type: event
 event_kind: proceeding
-record_status: stub
+record_status: in_progress
 title: Citizens Against UFO Secrecy FOIA lawsuit against the Federal Aviation Administration, 1980
 period:
-  start:
-    as_written: '1980'
-    value: '1980'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-doj-oip-1980-annual-report-foia-cases-received
-description: 'Freedom of Information Act suit, civil action 80-1564 in the District of Columbia federal court, listed in the
-  Justice Department''s 1980 report of cases received alongside the NSA suit. Not compiled yet: only the list entry has been
-  read.'
+  start: '1980'
+  end: '1980'
+description: Freedom of Information Act suit by Citizens Against UFO Secrecy against the Federal Aviation Administration (civil
+  action 80-1564, U.S. District Court for the District of Columbia), listed in the Justice Department's 1980 report of cases
+  received beside the NSA (80-1562) and DIA (80-1563) suits. A Justice Department table of later cases, seen only as a search-result
+  snippet, gives the disposition as judgment for the defendant in 1980 on exemption 1. What CAUS asked the FAA for, the judge,
+  the filing and ruling dates and the reasons are not in any source read.
 referenced_by:
-- evt-caus-v-nsa-foia-1980
-- doc-doj-oip-1980-annual-report-foia-cases-received
-members: {}
+  - evt-caus-v-nsa-foia-1980
+  - doc-doj-oip-1980-annual-report-foia-cases-received
+members:
+  documents:
+    - doc-doj-oip-1980-annual-report-foia-cases-received
+    - doc-doj-oip-1982-addendum-1980-annual-report
+    - doc-cia-1980-suit-seeks-to-lift-secrecy-veil
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
 proceeding:
   type: court_proceeding
+  body: U.S. District Court for the District of Columbia (civil action 80-1564)
+  venue: Washington, D.C.
+  format: written
+related_events:
+  - evt-caus-v-nsa-foia-1980
+  - evt-caus-v-dia-foia-1980
+  - evt-gsw-v-cia-foia-1977
+write_up: docs/events/caus-v-faa-foia-1980.md
+timeline:
+  - when: 1980 (the complaint, civil action 80-1564)
+    start: '1980'
+    what: Citizens Against UFO Secrecy sues the Federal Aviation Administration in the District of Columbia federal court;
+      the case is listed as received in 1980 beside the NSA and DIA suits.
+    sources:
+      - ref: doc-doj-oip-1980-annual-report-foia-cases-received
+        strength: verified_primary
+  - when: 1980 (judgment)
+    start: '1980'
+    what: A later Justice Department table, seen only as a search-result snippet, lists the case with exemption 1 and the
+      disposition judgment for the defendant (1980). The page itself was not read.
+    sources:
+      - ref: doc-doj-oip-1982-addendum-1980-annual-report
+        strength: located
+conflicts: []
+open_questions:
+  - id: oq-caus-faa-subject
+    question: What did CAUS ask the FAA for, and why? The FAA holds air-traffic, pilot-report and accident files; no source
+      read says which were sought.
+  - id: oq-caus-faa-dates
+    question: Who was the judge, when was the suit filed and when was judgment entered? Court docket and National Archives
+      case files for 80-1564 would answer this.
+  - id: oq-caus-faa-exemption
+    question: What exemption 1 claim did the FAA make, and was there an affidavit, as in the NSA suit? No FAA filing was read.
+  - id: oq-caus-faa-release
+    question: Were any FAA documents released before judgment?
+  - id: oq-caus-faa-addendum
+    question: Does the 1982 Justice Department addendum page, read in full, say the same? Direct fetches were refused and
+      the archive copy was rate-limited.
+claims_ledger:
+  - claim: The suit ended in judgment for the FAA in 1980 on exemption 1.
+    status_as_written: Reported in a Justice Department table seen only as a search-result snippet; unverified until the page
+      is read.
+    refs:
+      - doc-doj-oip-1982-addendum-1980-annual-report
+narrative_drift:
+  - topic: What the suit was about and how it ended
+    earliest: '1980 list of cases received: a suit numbered 80-1564 against the FAA, with no detail'
+    later: No retelling of this suit was found in press, UFO-research or skeptic sources read.
+    refs:
+      - doc-doj-oip-1980-annual-report-foia-cases-received
