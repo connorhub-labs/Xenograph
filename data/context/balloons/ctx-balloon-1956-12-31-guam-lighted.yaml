@@ -1,0 +1,42 @@
+id: ctx-balloon-1956-12-31-guam-lighted
+record_type: context
+layer: balloons
+about:
+  - rpt-1956-12-31-guam-f86d-blinking-light
+site:
+  name: U.S. Navy Communications Station, Guam (coordinates garbled in the text layer)
+  note: Launched by the U.S. Weather Bureau, per the report.
+time_window:
+  start: 1956-12-31T14:32+00:00
+  end: 1956-12-31T15:00+00:00
+  timezone: UTC
+  as_written: launched 1432Z; last tracked 1500Z
+fact: The AIIR says a lighted weather balloon was released at 1432Z and was last tracked, out of ground view, 5 miles west
+  of the station at 20,000 ft at 1500Z; the sighting was at 1610Z, 1 hour 38 minutes after launch and 1 hour 10 minutes after
+  the balloon was lost from view. The preparer adds that its ascent was slower than standard (a normal ascent near 27,500
+  ft 28 minutes after launch).
+values:
+  launch_utc: 1956-12-31T14:32Z
+  last_track_utc: 1956-12-31T15:00Z
+  last_track_altitude_ft: 20000
+  last_track_position: 5 miles west of the station
+  sighting_utc: 1956-12-31T16:10Z
+  minutes_launch_to_sighting: 98
+  minutes_last_track_to_sighting: 70
+method: Figures transcribed from pages 1, 3 and 4 of the AIIR; the elapsed times are subtraction of the report's own times
+  and agree with the report's stated intervals.
+inputs:
+  - doc-pursue-dow-uap-d156 pp. 1, 3, 4
+data_source:
+  - name: Air Intelligence Information Report IR-7-57
+    identifier: doc-pursue-dow-uap-d156
+    license: public domain (U.S. government work)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-13'
+limitations: Report figures only; no sounding, wind or track data was found, so where the balloon actually went is not computed.
+  Says what was launched, not what the pilot saw.
+record_meta:
+  created: '2026-12-13'
+  created_by: xenograph (claude)

@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 61 | 37 | 60 | 261 |
+| [Books](#books) | 1 | 2 | 100 | 61 | 37 | 61 | 262 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 12 | 2 | 3 | 53 |
-| **All** | 2 | 6 | 142 | 111 | 45 | 130 | **436** |
+| **All** | 2 | 6 | 142 | 111 | 45 | 131 | **437** |
 
 Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -168,7 +168,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *Crash at Corona* (`doc-friedman-berliner-1992-crash-at-corona`) | Stanton T. Friedman and Don Berliner | 1992 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *La vague OVNI belge ou le triomphe de la desinformation* (`doc-hallet-1992-triomphe-desinformation`) | Marc Hallet | 1992 | Not located | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
 | *Unexplained! 347 Strange Sightings (Jerome Clark), Kelly entry* (`doc-clark-1993-unexplained-kelly`)<br>Section of Unexplained! 347 Strange Sightings (Clark, 1993) | Jerome Clark | 1993 | Pointer only | [Kelly-Hopkinsville encounter, Christian County, Kentucky, 21-22 August 1955](events/kelly-hopkinsville-1955.md) |  |
-| *Loren E. Gross, UFOs: A History, 1956 November-December ('The Fifth Horseman of the Apocalypse'), 1994, pp. 52-58* (`doc-gross-1994-fifth-horseman-1956-nov-dec`) | Loren E. Gross | 1994 | Known second-hand | [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md) |  |
+| *Loren E. Gross, UFOs: A History, 1956 November-December ('The Fifth Horseman of the Apocalypse'), 1994, pp. 52-58* (`doc-gross-1994-fifth-horseman-1956-nov-dec`) | Loren E. Gross | 1994 | Known second-hand | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md); [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md) |  |
 | *Ovni : Les vérités cachées de l'enquête officielle* (`doc-roussel-1994-ovni-verites-cachees`) | Robert Roussel | 1994 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *The Truth About the UFO Crash at Roswell* (`doc-randle-schmitt-1994-truth-about`) | Kevin D. Randle and Donald R. Schmitt | 1994 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); Bodies were recovered with the Roswell object (`clm-roswell-alien-bodies`); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *The UFO Mystery - Solved* (`doc-campbell-1994-ufo-mystery-solved`) | Steuart Campbell | 1994 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md) |  |
@@ -283,6 +283,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *History of the United States (passage on Cotton Mather and a case of witchcraft in his parish)* (`doc-bancroft-history-united-states-mather-rule`)<br>Section of History of the United States (Bancroft) | George Bancroft | n.d. | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Intercept - But Don't Shoot (Intercettateli senza sparare)* (`doc-vesco-intercept-but-dont-shoot`) | Renato Vesco | n.d. | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
+| *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
 | *Richard H. Hall, The UFO Evidence: A Thirty Year Report (JAL 1628 entry)* (`doc-hall-ufo-evidence-vol2-jal1628`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md) |  |

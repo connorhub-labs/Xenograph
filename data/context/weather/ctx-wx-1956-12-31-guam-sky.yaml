@@ -1,0 +1,33 @@
+id: ctx-wx-1956-12-31-guam-sky
+record_type: context
+layer: weather
+about:
+  - rpt-1956-12-31-guam-f86d-blinking-light
+site:
+  name: Guam, as reported in the AIIR (no station named)
+time_window:
+  start: 1956-12-31T16:10+00:00
+  end: 1956-12-31T16:20+00:00
+  timezone: UTC
+  as_written: 1610Z
+fact: The report gives broken cloud about 3,000 ft with clear sky above and visibility over 15 miles (part 7A), winds aloft
+  by level, and a part 7E entry that reads overcast 10/10. The two sky-cover entries differ.
+values:
+  sky_7A: broken at about 3,000 ft, clear above
+  sky_7E: overcast 10/10
+  visibility_miles: 15 or more
+method: Transcribed from page 3 of the AIIR text layer.
+inputs:
+  - doc-pursue-dow-uap-d156 p. 3
+data_source:
+  - name: Air Intelligence Information Report IR-7-57
+    identifier: doc-pursue-dow-uap-d156
+    license: public domain (U.S. government work)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-13'
+limitations: Taken from a noisy text layer; no weather station data was consulted.
+record_meta:
+  created: '2026-12-13'
+  created_by: xenograph (claude)

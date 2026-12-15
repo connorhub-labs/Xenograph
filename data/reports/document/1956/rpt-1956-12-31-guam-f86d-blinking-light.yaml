@@ -1,0 +1,183 @@
+id: rpt-1956-12-31-guam-f86d-blinking-light
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d156
+  pages: pp. 1-4
+  also:
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 146, entry 33
+      note: 'Blue Book case listing: same date and place, UNIDENTIFIED.'
+      verification: verified_ocr
+    - ref: doc-ufoscans-1956-12-guam-record-card
+      note: Record card page, pointer only.
+category: aerial
+observed:
+  start:
+    as_written: 1610Z 31 Dec 1956, night
+    value: 1956-12-31T16:10+00:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 2 (message part 4)
+    verification: verified_ocr
+    note: Given in Zulu time; 02:10 on 1 January 1957 in Guam local time (UTC+10, computed). The sources use the 31 December
+      date.
+location:
+  as_written: over the Guam radio range, in the holding pattern
+  lat: 13.48
+  lon: 144.8
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-d156
+  note: Coordinate set by hand near the middle of Guam; the report gives no coordinates for the sighting. Pilot recovered
+    to Andersen AFB.
+witnesses:
+  count:
+    as_written: one pilot
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 3
+    verification: verified_ocr
+  kind:
+    - military
+    - pilot
+  people:
+    - ref: witness:guam-1956-f86d-pilot
+      role: witness
+      origin: source_text
+      source: doc-pursue-dow-uap-d156
+      verification: verified_ocr
+    - ref: person:charles-e-heidenreich
+      role: investigator
+      origin: source_text
+      source: doc-pursue-dow-uap-d156
+      verification: verified_ocr
+    - ref: person:alan-g-pound
+      role: investigator
+      origin: source_text
+      source: doc-pursue-dow-uap-d156
+      verification: verified_ocr
+features:
+  shape:
+    - term: round
+      as_written: round
+      origin: source_text
+      ref: doc-pursue-dow-uap-d156
+      pages: p. 2
+      verification: verified_ocr
+  light:
+    - color: white
+      behavior: flashing
+      as_written: blinking white light constant approximately 4 seconds, then off and on
+      origin: source_text
+      ref: doc-pursue-dow-uap-d156
+      pages: p. 2
+      verification: verified_ocr
+  motion:
+    - term: mirroring_reported
+      as_written: turned with him as he turned down into it
+      origin: source_text
+      ref: doc-pursue-dow-uap-d156
+      pages: p. 2
+      verification: verified_ocr
+    - term: ascending
+      as_written: climbed to approximately 30,000 ft
+      origin: source_text
+      ref: doc-pursue-dow-uap-d156
+      pages: p. 2
+      verification: verified_ocr
+    - term: course_change_reported
+      as_written: went south about 10 miles, circled over the interceptor, went west, returned and circled
+      origin: source_text
+      ref: doc-pursue-dow-uap-d156
+      pages: p. 2
+      verification: verified_ocr
+  size:
+    as_written: dime
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 2
+    verification: verified_ocr
+    note: Apparent size as the form gives it; the word is OCR-noisy.
+  altitude:
+    as_written: 20,000 ft MSL (part 2D); 26,000 feet (part 3C, own plane)
+    status: conflicting
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 2
+    verification: verified_ocr
+    note: Part 2D and part 3C of the same message give different figures; see event conflict cf-guam-altitude.
+    candidates:
+      - value: 20,000 ft MSL
+        origin: source_text
+        ref: doc-pursue-dow-uap-d156
+        pages: p. 2 (part 2D)
+        verification: verified_ocr
+      - value: 26,000 feet
+        origin: source_text
+        ref: doc-pursue-dow-uap-d156
+        pages: p. 2 (part 3C)
+        verification: verified_ocr
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 2
+    verification: verified_ocr
+sensors:
+  - kind: other
+    status: known
+    detail: Air visual only (part 3 of the message); no radar or photographs reported.
+details:
+  - text: The pilot first took it for a B-47, turned down into it, and could not close the distance; it passed between the
+      interceptor and Agana with no silhouette seen.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 2
+    verification: verified_ocr
+  - text: Afterburner was used. The pilot broke off for low fuel and recovered to Andersen AFB; contact was lost on the return.
+      Duration about 10 minutes.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 2
+    verification: verified_ocr
+  - text: No other fighters were airborne; other local planes could not turn outside the F-86D's radius. No other traffic
+      known; fields and control stations checked.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: pp. 2-3
+    verification: verified_ocr
+  - text: 'Pilot, re-questioned, did not think it a balloon: it maneuvered with the F-86D and accelerated past it.'
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 3
+    verification: verified_ocr
+  - text: Observer assessed as "considered very reliable, no other supporting" (form wording).
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 3
+    verification: verified_ocr
+  - text: 'Weather: broken cloud about 3,000 ft and clear above, visibility over 15 miles (part 7A); part 7E reads overcast
+      10/10. See cf-guam-sky-cover.'
+    origin: source_text
+    ref: doc-pursue-dow-uap-d156
+    pages: p. 3
+    verification: verified_ocr
+summary: On the night of 31 December 1956 (1610Z), an F-86D alert pilot of the 41st Fighter-Interceptor Squadron, in the Guam
+  radio-range holding pattern, reported one round white object showing a blinking light. He said it passed under his plane,
+  turned with him when he turned toward it, climbed, circled above him twice and could not be closed on, for about ten minutes,
+  before he left for fuel. The report is an Air Force intelligence form from 1957; the pilot's own words are not in the archive.
+privacy:
+  names_removed: true
+  note: The pilot is referred to by role; the officers are named in their roles as the report names them.
+record_meta:
+  created: '2026-12-13'
+  created_by: xenograph (claude)
