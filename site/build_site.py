@@ -101,14 +101,7 @@ SEARCH_TYPES = ["Full case", "Short entry", "Hearing or briefing", "Topic", "Cla
 HUB_TYPES = ("Full case", "Short entry", "Hearing or briefing", "Topic", "Claim", "File collection")
 EVENT_SUBDIRS = ("decades", "countries")       # /events/<subdir>/ browse pages; no event slug may use these
 
-LOGO = ('<svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false">'
-        '<circle cx="32" cy="32" r="29" fill="none" stroke="#121417" stroke-width="3"/>'
-        '<path d="M17 17 L47 47 M47 17 L17 47" stroke="#121417" stroke-width="3.2" stroke-linecap="round"/>'
-        '<path d="M17 17 L47 17 M17 47 L47 47" stroke="#0F6E6A" stroke-width="2" stroke-dasharray="2 4" '
-        'stroke-linecap="round"/><circle cx="17" cy="17" r="4.5" fill="#0F6E6A"/>'
-        '<circle cx="47" cy="17" r="4.5" fill="#121417"/><circle cx="17" cy="47" r="4.5" fill="#121417"/>'
-        '<circle cx="47" cy="47" r="4.5" fill="#0F6E6A"/>'
-        '<circle cx="32" cy="32" r="5.5" fill="#F4F5F2" stroke="#121417" stroke-width="3"/></svg>')
+# (The header logo is site/templates/partials/logo.svg.)
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" '
            'fill="#0F6E6A"/><path d="M19 19 L45 45 M45 19 L19 45" stroke="#F4F5F2" stroke-width="5" '
            'stroke-linecap="round"/><circle cx="32" cy="32" r="6" fill="#0F6E6A" stroke="#F4F5F2" '
