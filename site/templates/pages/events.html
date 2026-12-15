@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% from "macros/cards.html" import tile_items %}
+{% block body %}
+<p class="eyebrow">Cases</p><h1{{ h1_pf }}>Cases</h1><p class="lead">{{ lead }}</p>
+<nav class="toc" aria-label="On this page"><ul><li><a href="#by-decade">By decade</a></li><li><a href="#by-country">By country</a></li>
+<li><a href="#a-z">A to Z</a></li>{% if has_kinds %}<li><a href="#kinds">Kinds of case</a></li>{% endif %}<li><a href="#categories">Subjects</a></li><li><a href="/stubs/">Short entries ({{ n_stubs }})</a></li>
+<li><a href="/proceedings/">Hearings &amp; briefings</a></li></ul></nav>
+<section class="block" id="by-decade" aria-labelledby="by-decade-h"><h2 id="by-decade-h">By decade</h2>
+<ul class="tiles-light">{{ decade_tiles }}</ul>
+<p><a href="/years/">Year by year</a>: every witness report of each year, from every source.</p>
+<details class="fold"><summary>Full cases, decade by decade</summary>{% for s in dec_sections %}<h3 id="d-{{ s.d }}">{{ s.d }} <span class="muted small">({{ s.n }})</span></h3>{{ s.list }}{% if s.more %} <a class="small" href="/events/decades/{{ s.d }}/">Every case of the {{ s.d }}</a>{% endif %}{% endfor %}</details></section>
+{{ kinds_block }}
+<section class="block" id="by-country" aria-labelledby="by-country-h"><h2 id="by-country-h">By country</h2>
+<p class="muted small">Read from each case's stated region (or its title) and each report's place as written. A case in several countries is listed under each. Seas, space missions and Antarctica have their own groups.</p>
+<ul class="tiles-light">{{ country_tiles }}</ul>
+{% if unplaced %}
+<p class="small muted">Place not given for {{ unplaced_n }}: {% for u in unplaced %}{% if not loop.first %}, {% endif %}<a href="{{ u.href }}">{{ u.title }}</a>{% endfor %}.</p>
+{% endif %}
+</section>
+<section class="block" id="a-z" aria-labelledby="a-z-h"><h2 id="a-z-h">A to Z (full cases)</h2>
+<p class="az-letters">{% for k in az_letters %}{% if not loop.first %} {% endif %}<a class="az-l" href="#az-{{ k }}">{{ k }}</a>{% endfor %}</p>{% for g in az %}<h3 id="az-{{ g.k }}">{{ g.k }}</h3>{{ g.list }}{% endfor %}</section>
+<section class="block" id="categories" aria-labelledby="categories-h"><h2 id="categories-h">By subject</h2>
+<p class="muted small">Cases are filed by what their reports describe; that is not a finding about what was seen. Only kinds with full cases are listed.</p>
+<ul class="tiles-light">{{ tile_items(cats) }}</ul></section>
+<section class="block" id="stubs-note" aria-labelledby="stubs-note-h"><h2 id="stubs-note-h">Short entries</h2>
+<p>{{ stubs_text }} for cases not yet researched, kept apart from the full cases: <a href="/stubs/">all short entries</a>, or by decade above.</p></section>
+{% endblock %}

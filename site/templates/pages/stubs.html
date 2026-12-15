@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Cases</p><h1{{ h1_pf }}>Short entries, not yet researched ({{ n_stubs }})</h1><p class="lead">{{ intro }}</p>{% if stub_table %}{{ stub_table }}{% else %}<p class="muted">None yet.</p>{% endif %}
+{% endblock %}

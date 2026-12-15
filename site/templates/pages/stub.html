@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">{{ eyebrow }}</p>
+<h1{{ h1_pf }}>{{ h1 }}</h1>
+<div class="summary-block">{{ facts }}{{ in_collections }}{{ discussed_in }}{{ claims_topics }}</div>
+<p class="note">A short entry, not yet researched: a placeholder for a case the records below mention. Nothing on this page has been checked beyond the mention.</p>
+<div class="summary"><p>{{ stub_desc }}</p></div>
+<section class="block" id="referenced-by" aria-labelledby="referenced-by-h"><h2 id="referenced-by-h">Mentioned in ({{ n_refs }})</h2>
+{% if grouped_refs %}{{ grouped_refs }}{% else %}<p class="muted">None.</p>{% endif %}</section>
+{% if n_mem %}
+<section class="block" id="members" aria-labelledby="members-h"><h2 id="members-h">Records so far ({{ n_mem }})</h2>{{ grouped_members }}</section>
+{% endif %}
+{% if related %}
+<section class="block" id="related" aria-labelledby="related-h" data-pagefind-ignore><h2 id="related-h">Related</h2>{{ related }}</section>
+{% endif %}
+{{ prev_next }}
+{% endblock %}

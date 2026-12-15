@@ -1,0 +1,27 @@
+{# Event cards and the list / tile pieces used by the hub and listing pages. #}
+{% from "macros/ui.html" import badge %}
+
+{# c: {href, title, when, meta: [text or Html], desc, chips: [{kind: badge|chip, cls, text}]} #}
+{% macro event_card(c) -%}
+<li class="card event-card">
+<p class="event-meta"><span class="when">{{ c.when }}</span>{% for m in c.meta %}{{ DOT }}{{ m }}{% endfor %}</p>
+<h3><a href="{{ c.href }}">{{ c.title }}</a></h3>
+<p>{{ c.desc }}</p>
+<p class="chips">{% for ch in c.chips %}{% if ch.kind == "badge" %}{{ badge(ch.text, "muted") }}{% else %}<span class="{{ ch.cls }}">{{ ch.text }}</span>{% endif %}{% endfor %}</p>
+</li>
+{%- endmacro %}
+
+{# cards: already-built event_card / collection_card markup #}
+{% macro event_list(cards, cls="event-list") -%}
+<ul class="{{ cls }}">{% for c in cards %}{{ c }}{% endfor %}</ul>
+{%- endmacro %}
+
+{# rows: [{when, href, title, stub}] #}
+{% macro compact_list(rows) -%}
+<ul class="plain-list compact">{% for r in rows %}<li><span class="small muted when">{{ r.when }}</span> <a href="{{ r.href }}">{{ r.title }}</a>{% if r.stub %} {{ badge("Short entry", "muted") }}{% endif %}</li>{% endfor %}</ul>
+{%- endmacro %}
+
+{# tiles: [{href, name, text}] #}
+{% macro tile_items(tiles) -%}
+{% for t in tiles %}<li><a class="tile" href="{{ t.href }}"><strong>{{ t.name }}</strong><span>{{ t.text }}</span></a></li>{% endfor %}
+{%- endmacro %}

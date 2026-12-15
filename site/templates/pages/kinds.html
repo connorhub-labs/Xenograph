@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Kinds of case</p><h1{{ h1_pf }}>Browse by kind of case</h1><p class="lead">{{ lead }}</p><ul class="grid kind-grid">{% for r in rows %}<li class="card"><h3>{% if r.href %}<a href="{{ r.href }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</h3><p>{{ r.definition }}</p><p class="small muted">{{ r.count }}</p></li>{% endfor %}</ul><p class="small muted">Older groupings by subject remain under <a href="/events/#categories">Cases</a>.</p>
+{% endblock %}

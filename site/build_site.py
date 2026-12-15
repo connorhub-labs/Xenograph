@@ -1238,36 +1238,37 @@ class Site(BR.BrowsePages):
     def event_card(self, ev):
         s = self.event_stats(ev)
         cat = self.cat_by_id.get(ev.get("category"))
-        meta = [f'<span class="when">{E(self.ev_date(ev))}</span>']
+        meta = []
         if self.is_proceeding(ev):
-            meta.append(E(self.proceeding_type_label(ev)))
+            meta.append(self.proceeding_type_label(ev))
             if (ev.get("proceeding") or {}).get("body"):
-                meta.append(E(ev["proceeding"]["body"]))
+                meta.append(ev["proceeding"]["body"])
         if ev.get("region"):
-            meta.append(E(ev["region"]))
+            meta.append(ev["region"])
         if cat and not self.is_proceeding(ev):
             meta.append(self.cat_label_html(cat))
         if self.is_stub(ev):
             refs = len(set(ev.get("referenced_by") or []) | set(self.discussed_in.get(ev["id"], [])))
-            chips = [badge("Short entry, not yet researched", "muted"),
-                     f'<span class="chip chip-quiet">mentioned in {plural(refs, "record")}</span>']
+            chips = [{"kind": "badge", "text": "Short entry, not yet researched"},
+                     {"kind": "chip", "cls": "chip chip-quiet", "text": f'mentioned in {plural(refs, "record")}'}]
         elif self.is_proceeding(ev):
             pr = ev.get("proceeding") or {}
-            chips = [f'<span class="chip">{plural(len(pr.get("participants") or []), "participant")}</span>',
-                     f'<span class="chip">{plural(len(self.events_discussed(ev)), "case")} discussed</span>',
-                     f'<span class="chip">{plural(s["analyses"], "explanation")}</span>']
+            chips = [{"kind": "chip", "cls": "chip", "text": plural(len(pr.get("participants") or []), "participant")},
+                     {"kind": "chip", "cls": "chip", "text": f'{plural(len(self.events_discussed(ev)), "case")} discussed'},
+                     {"kind": "chip", "cls": "chip", "text": plural(s["analyses"], "explanation")}]
         else:
-            chips = [f'<span class="chip">{plural(s["reports"], "witness report")}</span>',
-                     f'<span class="chip">{plural(s["analyses"], "explanation")}</span>']
+            chips = [{"kind": "chip", "cls": "chip", "text": plural(s["reports"], "witness report")},
+                     {"kind": "chip", "cls": "chip", "text": plural(s["analyses"], "explanation")}]
             if s["open"]:
-                chips.append(f'<span class="chip chip-amber">{plural(s["open"], "open disagreement")}</span>')
+                chips.append({"kind": "chip", "cls": "chip chip-amber", "text": plural(s["open"], "open disagreement")})
         title = TITLE_MONTH.sub("", ev.get("title") or ev["id"])
-        return f"""<li class="card event-card">
-<p class="event-meta">{DOT.join(meta)}</p>
-<h3><a href="{self.rec_url(ev['id'])}">{E(title)}</a></h3>
-<p>{E(first_sentence(ev.get('description') or '', 400))}</p>
-<p class="chips">{''.join(chips)}</p>
-</li>"""
+        return self.macro("cards", "event_card", {
+            "href": self.rec_url(ev["id"]), "title": title, "when": self.ev_date(ev), "meta": meta,
+            "desc": first_sentence(ev.get("description") or "", 400), "chips": chips})
+
+    def event_list(self, cards, cls="event-list"):
+        """<ul> around already-built cards (event_card / collection_card output)."""
+        return self.macro("cards", "event_list", list(cards), cls)
 
     # ------------------------------------------------------------------ home
     def build_home(self):
@@ -1284,10 +1285,7 @@ class Site(BR.BrowsePages):
             note = (f.get("note") if isinstance(f, dict) else None) or ""
             if note:
                 card = card.replace("</h3>\n", f'</h3>\n<p class="lead-note"><strong>{E(note)}</strong></p>\n', 1)
-            popular.append(card)
-        popular_html = (f'<section id="popular" class="block" aria-labelledby="popular-h">\n'
-                        f'<h2 id="popular-h">Famous cases</h2>\n<p class="intro">The best-known cases and releases in the archive.</p>\n'
-                        f'<ul class="event-list cols-2">{"".join(popular)}</ul>\n</section>') if popular else ""
+            popular.append(Html(card))
         # recently updated: compiled events, collections, topics and claims by record_meta.updated (or created)
         recent = [r for r in self.full_encounters + self.proceedings + self.collections + self.topics + self.claims
                   if not (r.get("record_type") == "event" and self.is_stub(r))]
@@ -1299,13 +1297,10 @@ class Site(BR.BrowsePages):
             info = self.search_info(rid)
             when = self.ev_date(r) if r.get("record_type") == "event" else (info.get("date") or "")
             bits = [x for x in (when, ", ".join(self.ev_countries.get(rid, [])[:2]), info["type"]) if x]
-            rows.append(f'<li><a class="row-link" href="{self.rec_url(rid)}"><span class="row-title">'
-                        f'{E(self.short_title(rid))}</span><span class="row-meta">{E(SEP.join(bits))}</span></a></li>')
-        recent_html = "".join(rows)
+            rows.append({"href": self.rec_url(rid), "title": self.short_title(rid), "meta": SEP.join(bits)})
         decades = self.decade_tiles(with_reports=True)
-        cats = "".join(f'<li><a href="/categories/{E(c["id"])}/">{E(c.get("label") or c["id"])}</a></li>'
-                       for c in self.visible_cats)
-        topics = "".join(f'<li><a href="{self.rec_url(t["id"])}">{E(t.get("title") or t["id"])}</a></li>' for t in self.topics)
+        cats = [{"id": c["id"], "label": c.get("label") or c["id"]} for c in self.visible_cats]
+        topics = [{"href": self.rec_url(t["id"]), "title": t.get("title") or t["id"]} for t in self.topics]
         hero_p = ("An open archive of UFO reports and the documents behind them. Each case brings together every source "
                   "that can be found; what witnesses reported, how it was explained and where the sources disagree are "
                   "kept apart, each attributed and tied to its source. The archive takes no side.")
@@ -1315,53 +1310,23 @@ class Site(BR.BrowsePages):
                          ("Phoenix Lights", "evt-phoenix-lights-1997"), ("Tehran 1976", "evt-tehran-iran-1976-09"),
                          ("Shag Harbour", "evt-shag-harbour-nova-scotia-1967-10-04")):
             if eid in self.by_id:
-                sugg.append(f'<a href="{self.rec_url(eid)}">{E(lbl)}</a>')
+                sugg.append({"href": self.rec_url(eid), "label": lbl})
         if len(sugg) < 3:
             for f in self.featured:
                 fid = f.get("id") if isinstance(f, dict) else f
                 if fid in self.by_id:
-                    sugg.append(f'<a href="{self.rec_url(fid)}">{E(self.short_title(fid, 40))}</a>')
+                    sugg.append({"href": self.rec_url(fid), "label": self.short_title(fid, 40)})
         n_reports = len(self.recs["report"])
         n_docs = len(self.recs["document"])
         bb = self.by_id.get(BLUEBOOK_COL, (None, None))[1]
         bb_href = "/blue-book/"
         bb_n = len((bb or {}).get("members", {}).get("reports") or []) if bb else 0
         bb_n = bb_n or sum(1 for r in self.recs["report"] if r.get("source") == "bluebook")
-        body = f"""<section class="hero">
-<p class="eyebrow">The world's most thoroughly sourced open UFO archive</p>
-<h1>Every version of the story, each tied to its source.</h1>
-<p class="lead">{E(hero_p)}</p>
-{self.search_form("search-hero", ident="home-q", placeholder="Search a case, a place, a year or a person")}
-{f'<p class="suggest"><span class="muted">Try</span> ' + ", ".join(sugg) + "</p>" if sugg else ""}
-<dl class="stats">
-<div><dt>full cases</dt><dd>{n['event']:,}</dd></div>
-<div><dt>witness reports</dt><dd>{n_reports:,}</dd></div>
-<div><dt>documents, each graded</dt><dd>{n_docs:,}</dd></div>
-<div><dt>attributed explanations</dt><dd>{n['analysis']:,}</dd></div>
-</dl>
-</section>
-<section class="entry-cards" aria-label="Ways in">
-<a class="entry" href="#popular"><strong>Famous cases</strong><span>Roswell, Socorro, Rendlesham and the other best-known cases, each compiled from every source found.</span></a>
-<a class="entry" href="{bb_href}"><strong>Project Blue Book, year by year</strong><span>The US Air Force's case files, 1947 to 1969: {bb_n:,} entries so far, each with the Air Force's own evaluation, file number and microfilm roll.</span></a>
-<a class="entry" href="/government/"><strong>Government files</strong><span>{plural(len(self.collections), "file release")} and archives, and the hearings and briefings where officials answered.</span></a>
-</section>
-{popular_html}
-<section id="events" class="block" aria-labelledby="events-h">
-<h2 id="events-h">Browse by decade</h2>
-<p class="intro">Witness reports and full cases in each decade, each opening its year-by-year list. Also browse <a href="/countries/">by country</a> or <a href="/events/#a-z">A to Z</a>.</p>
-<ul class="tiles-light decade-tiles">{decades}</ul>
-<p class="kinds"><span class="muted">By subject:</span></p><ul class="inline-links">{cats}</ul>
-</section>
-{self.kinds_block("kinds")}
-<section id="recent" class="block" aria-labelledby="recent-h">
-<h2 id="recent-h">New and revised</h2>
-<ul class="row-list">{recent_html}</ul>
-</section>
-<section id="topics" class="block" aria-labelledby="topics-h">
-<h2 id="topics-h">Topics</h2>
-<p class="intro">Hubs for the big subjects as UFO literature uses them, with their <a href="/claims/">claims</a>: every version and every answer, attributed, with no verdict.</p>
-<ul class="inline-links">{topics or '<li class="muted">No topics yet.</li>'}</ul>
-</section>"""
+        stats = [("full cases", f"{n['event']:,}"), ("witness reports", f"{n_reports:,}"),
+                 ("documents, each graded", f"{n_docs:,}"), ("attributed explanations", f"{n['analysis']:,}")]
+        page_ctx = dict(hero_p=hero_p, sugg=sugg, stats=stats, bb_href=bb_href, bb_n=f"{bb_n:,}",
+                        releases_text=plural(len(self.collections), "file release"), popular=popular,
+                        decades=decades, cats=cats, kinds_block=self.kinds_block("kinds"), recent=rows, topics=topics)
         org = {"@type": "Organization", "@id": self.base + "/#org", "name": SITE_NAME, "url": self.base + "/",
                "logo": self.base + "/favicon.svg", "sameAs": [self.repo, HF_URL]}
         ld = [org,
@@ -1389,7 +1354,7 @@ class Site(BR.BrowsePages):
                     "contentUrl": self.base + "/api/v1/search.json", "encodingFormat": "application/json"}]}]
         if not ld[2]["temporalCoverage"]:
             del ld[2]["temporalCoverage"]
-        self.page("/", "The Xenograph", hero_p, body, yaml_paths=[], ld=ld,
+        self.page("/", "The Xenograph", hero_p, "", yaml_paths=[], ld=ld, template="pages/home.html", page_ctx=page_ctx,
                   full_title="The Xenograph · Every version of the story, each tied to its source")
 
     # ------------------------------------------------------------------ events browse
@@ -1426,34 +1391,27 @@ class Site(BR.BrowsePages):
             if ks and not with_reports:
                 bits.append(plural(ks, "short entry"))
             href = f"/years/#y{d}" if with_reports else f"/events/decades/{d}/"    # home: the decade's year list
-            out.append(f'<li><a class="tile" href="{href}"><strong>{d}</strong>'
-                       f'<span>{E(", ".join(bits))}</span></a></li>')
-        return "".join(out)
+            out.append({"href": href, "name": d, "text": ", ".join(bits)})
+        return self.macro("cards", "tile_items", out)
 
     def compact_list(self, evs):
-        rows = []
-        for e in evs:
-            t = TITLE_MONTH.sub("", e.get("title") or e["id"])
-            stub = " " + badge("Short entry", "muted") if self.is_stub(e) else ""
-            rows.append(f'<li><span class="small muted when">{E(self.ev_date(e))}</span> '
-                        f'<a href="{self.rec_url(e["id"])}">{E(t)}</a>{stub}</li>')
-        return '<ul class="plain-list compact">' + "".join(rows) + "</ul>"
+        rows = [{"when": self.ev_date(e), "href": self.rec_url(e["id"]),
+                 "title": TITLE_MONTH.sub("", e.get("title") or e["id"]), "stub": self.is_stub(e)} for e in evs]
+        return self.macro("cards", "compact_list", rows)
+
+    def case_cards(self, evs):
+        """<ul> of event cards."""
+        return self.event_list([self.event_card(e) for e in evs])
 
     def browse_page(self, path, eyebrow, title, lead, evs, crumbs, pre="", card_cap=None):
         full = [e for e in evs if not self.is_stub(e)]
         stubs = [e for e in evs if self.is_stub(e)]
-        cards = (self.compact_list(full) if card_cap and len(full) > card_cap
-                 else f'<ul class="event-list">{"".join(self.event_card(e) for e in full)}</ul>')
-        body = (f'<p class="eyebrow">{E(eyebrow)}</p><h1>{E(title)}</h1><p class="lead">{E(lead)}</p>{pre}'
-                f'<section class="block" id="compiled" aria-labelledby="compiled-h"><h2 id="compiled-h">Full cases ({len(full)})</h2>'
-                + (cards if full
-                   else '<p class="muted">No full cases yet.</p>') + "</section>"
-                + (f'<section class="block" id="stubs" aria-labelledby="stubs-h"><h2 id="stubs-h">Short entries, not yet researched ({len(stubs)})</h2>'
-                   '<p class="muted small">Cases other records mention that have not been researched yet.</p>'
-                   + self.stub_table(stubs) + "</section>" if stubs else ""))
-        self.page(path, title, lead, body, yaml_paths=[e["_path"] for e in full], crumbs=crumbs, sidebar=self.ai_box(),
+        cards = self.compact_list(full) if card_cap and len(full) > card_cap else self.case_cards(full)
+        page_ctx = dict(eyebrow=eyebrow, h1=title, lead=lead, pre=Html(pre), n_full=len(full), cards=cards,
+                        n_stubs=len(stubs), stub_table=self.stub_table(stubs) if stubs else "")
+        self.page(path, title, lead, "", yaml_paths=[e["_path"] for e in full], crumbs=crumbs, sidebar=self.ai_box(),
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": lead,
-                      "url": self.base + path})
+                      "url": self.base + path}, template="pages/hub_browse.html", page_ctx=page_ctx)
 
     def build_events_index(self):
         full, stubs = self.full_encounters, self.stub_encounters
@@ -1461,9 +1419,7 @@ class Site(BR.BrowsePages):
         fd, sd = self.decades_map(full), self.decades_map(stubs)
         dec_sections = []
         for d in sorted(fd, key=lambda x: (x == "Date not given", x)):
-            more = f' <a class="small" href="/events/decades/{d}/">Every case of the {d}</a>' if d != "Date not given" else ""
-            dec_sections.append(f'<h3 id="d-{E(d)}">{E(d)} <span class="muted small">({len(fd[d])})</span></h3>'
-                                f'{self.compact_list(fd[d])}{more}')
+            dec_sections.append({"d": d, "n": len(fd[d]), "list": self.compact_list(fd[d]), "more": d != "Date not given"})
         # by country
         per_c, per_cs = Counter(), Counter()
         for e in full:
@@ -1474,41 +1430,25 @@ class Site(BR.BrowsePages):
         _cr, _ce, c_order = self.country_sets()
         c_items = "".join(self.country_tile(c) for c in c_order if c not in PL.GROUPS)
         c_items += "".join(self.country_tile(c) for c in c_order if c in PL.GROUPS)
-        unplaced = [e for e in full if not self.ev_countries[e["id"]]]
+        unplaced = [{"href": self.rec_url(e["id"]), "title": TITLE_MONTH.sub("", e.get("title") or e["id"])}
+                    for e in full if not self.ev_countries[e["id"]]]
         # A-Z of compiled events
         az = defaultdict(list)
         for e in sorted(full, key=lambda e: TITLE_MONTH.sub("", e.get("title") or e["id"]).lower()):
             ch = (TITLE_MONTH.sub("", e.get("title") or e["id"])[:1] or "#").upper()
             az[ch if ch.isalpha() else "#"].append(e)
-        letters = " ".join(f'<a class="az-l" href="#az-{E(k)}">{E(k)}</a>' for k in sorted(az))
-        az_html = "".join(f'<h3 id="az-{E(k)}">{E(k)}</h3>{self.compact_list(v)}' for k, v in sorted(az.items()))
-        cats = "".join(f'<li><a class="tile" href="/categories/{E(c["id"])}/"><strong>{E(c.get("label") or c["id"])}</strong>'
-                       f'<span>{plural(sum(1 for e in full if e.get("category") == c["id"]), "full case")}</span></a></li>'
-                       for c in self.visible_cats)
+        cats = [{"href": f'/categories/{c["id"]}/', "name": c.get("label") or c["id"],
+                 "text": plural(sum(1 for e in full if e.get("category") == c["id"]), "full case")}
+                for c in self.visible_cats]
         lead = (f"{plural(len(full), 'full case')}, each built from every source found, and {plural(len(stubs), 'short entry')}: "
                 f"cases other records mention that have not been researched yet. Browse by decade, by country or A to Z.")
-        body = f"""<p class="eyebrow">Cases</p><h1>Cases</h1><p class="lead">{E(lead)}</p>
-<nav class="toc" aria-label="On this page"><ul><li><a href="#by-decade">By decade</a></li><li><a href="#by-country">By country</a></li>
-<li><a href="#a-z">A to Z</a></li>{'<li><a href="#kinds">Kinds of case</a></li>' if self.visible_kinds else ''}<li><a href="#categories">Subjects</a></li><li><a href="/stubs/">Short entries ({len(stubs)})</a></li>
-<li><a href="/proceedings/">Hearings &amp; briefings</a></li></ul></nav>
-<section class="block" id="by-decade" aria-labelledby="by-decade-h"><h2 id="by-decade-h">By decade</h2>
-<ul class="tiles-light">{self.decade_tiles()}</ul>
-<p><a href="/years/">Year by year</a>: every witness report of each year, from every source.</p>
-<details class="fold"><summary>Full cases, decade by decade</summary>{"".join(dec_sections)}</details></section>
-{self.kinds_block("kinds")}
-<section class="block" id="by-country" aria-labelledby="by-country-h"><h2 id="by-country-h">By country</h2>
-<p class="muted small">Read from each case's stated region (or its title) and each report's place as written. A case in several countries is listed under each. Seas, space missions and Antarctica have their own groups.</p>
-<ul class="tiles-light">{c_items}</ul>
-{f'<p class="small muted">Place not given for {plural(len(unplaced), "full case")}: ' + ", ".join(f'<a href="{self.rec_url(e["id"])}">{E(TITLE_MONTH.sub("", e.get("title") or e["id"]))}</a>' for e in unplaced) + ".</p>" if unplaced else ""}
-</section>
-<section class="block" id="a-z" aria-labelledby="a-z-h"><h2 id="a-z-h">A to Z (full cases)</h2>
-<p class="az-letters">{letters}</p>{az_html}</section>
-<section class="block" id="categories" aria-labelledby="categories-h"><h2 id="categories-h">By subject</h2>
-<p class="muted small">Cases are filed by what their reports describe; that is not a finding about what was seen. Only kinds with full cases are listed.</p>
-<ul class="tiles-light">{cats}</ul></section>
-<section class="block" id="stubs-note" aria-labelledby="stubs-note-h"><h2 id="stubs-note-h">Short entries</h2>
-<p>{plural(len(stubs), "short entry")} for cases not yet researched, kept apart from the full cases: <a href="/stubs/">all short entries</a>, or by decade above.</p></section>"""
-        self.page("/events/", "Cases", lead, body, crumbs=[("Home", "/"), ("Cases", None)], sidebar=self.ai_box(),
+        page_ctx = dict(lead=lead, has_kinds=bool(self.visible_kinds), n_stubs=len(stubs), decade_tiles=self.decade_tiles(),
+                        dec_sections=dec_sections, kinds_block=self.kinds_block("kinds"), country_tiles=Html(c_items),
+                        unplaced=unplaced, unplaced_n=plural(len(unplaced), "full case"), az_letters=sorted(az),
+                        az=[{"k": k, "list": self.compact_list(v)} for k, v in sorted(az.items())], cats=cats,
+                        stubs_text=plural(len(stubs), "short entry"))
+        self.page("/events/", "Cases", lead, "", crumbs=[("Home", "/"), ("Cases", None)], sidebar=self.ai_box(),
+                  template="pages/events.html", page_ctx=page_ctx,
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Cases", "description": lead,
                       "url": self.base + "/events/"})
         for d in sorted(set(fd) | set(sd)):
@@ -1537,31 +1477,20 @@ class Site(BR.BrowsePages):
             if not evs and not stubs:
                 continue
             hidden = c["id"] not in self.visible_cat_ids
-            stub_html = ""
-            if stubs:
-                stub_html = ("<h2>Short entries, not yet researched</h2><p class=\"muted small\">Cases other records mention "
-                             "that have not been researched yet.</p>" + self.stub_table(stubs))
             label = c.get("label") or c["id"]
             desc = c.get("definition") or c.get("description") or ""
-            note = ('<p class="note">This kind of case has no full cases yet, so the site navigation does not list it. '
-                    'It will appear once one of its cases is researched.</p>' if hidden else "")
-            cards = (self.compact_list(evs) if len(evs) > self.CARD_CAP else
-                     f'<ul class="event-list">{"".join(self.event_card(e) for e in evs)}</ul>')
-            body = f"""<p class="eyebrow">Subject</p>
-<h1>{E(label)}</h1>
-<p class="lead">{E(desc)}</p>{note}
-<p class="muted small">Cases are filed by what their reports describe. That is not a finding about what was seen.</p>
-<h2>Full cases ({len(evs):,})</h2>
-{cards if evs else '<p class="muted">No full cases yet.</p>'}
-{stub_html}"""
+            cards = self.compact_list(evs) if len(evs) > self.CARD_CAP else self.case_cards(evs)
+            page_ctx = dict(label=label, desc=desc, hidden=hidden, n_full=f"{len(evs):,}", has_full=bool(evs), cards=cards,
+                            has_stubs=bool(stubs), stub_table=self.stub_table(stubs) if stubs else "")
             ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": label, "description": desc,
                   "url": f"{self.base}/categories/{c['id']}/"}
-            self.page(f"/categories/{c['id']}/", label, desc, body, yaml_paths=[e["_path"] for e in evs + stubs], ld=ld,
+            self.page(f"/categories/{c['id']}/", label, desc, "", yaml_paths=[e["_path"] for e in evs + stubs], ld=ld,
+                      template="pages/categories.html", page_ctx=page_ctx,
                       crumbs=[("Home", "/"), ("Cases", "/events/"), (label, None)],
                       sidebar=self.ai_box(), robots="noindex, follow" if hidden else None)
 
     # ------------------------------------------------------------------ kinds of case (event case_types)
-    def kind_tiles(self):
+    def kind_tile_data(self):
         """'Browse by kind of case' tiles: only kinds that have at least one case."""
         out = []
         for t in self.visible_kinds:
@@ -1569,18 +1498,17 @@ class Site(BR.BrowsePages):
             nf = sum(1 for e in evs if not self.is_stub(e))
             ns = len(evs) - nf
             bits = [plural(nf, "full case")] + ([plural(ns, "short entry")] if ns else [])
-            out.append(f'<li><a class="tile" href="{self.kind_path(t["id"])}"><strong>{E(t.get("label") or t["id"])}</strong>'
-                       f'<span>{E(", ".join(bits))}</span></a></li>')
-        return "".join(out)
+            out.append({"href": self.kind_path(t["id"]), "name": t.get("label") or t["id"], "text": ", ".join(bits)})
+        return out
+
+    def kind_tiles(self):
+        return self.macro("cards", "tile_items", self.kind_tile_data())
 
     def kinds_block(self, ident="kinds", h="h2"):
-        tiles = self.kind_tiles()
+        tiles = self.kind_tile_data()
         if not tiles:
             return ""
-        return (f'<section class="block" id="{ident}" aria-labelledby="{ident}-h"><{h} id="{ident}-h">Browse by kind of case</{h}>'
-                '<p class="intro">Cases filed by what their records hold (ground traces, radar, pilots, photographs ...). '
-                'A kind of case says what was reported, not what anything was. More cases are filed with each release.</p>'
-                f'<ul class="tiles-light">{tiles}</ul><p class="small"><a href="/kinds/">All kinds of case</a></p></section>')
+        return self.render("partials/hub_kinds_block.html", ident=ident, h=h, tiles=tiles)
 
     def build_kinds(self):
         lead = ("Cases filed by what their records hold: an object on the ground, radar, pilots' sightings, photographs, "
@@ -1589,17 +1517,13 @@ class Site(BR.BrowsePages):
         rows = []
         for t in self.case_types:
             evs = self.kind_events.get(t["id"], [])
-            cnt = plural(len(evs), "case") if evs else "No cases filed yet"
-            name = (f'<a href="{self.kind_path(t["id"])}">{E(t.get("label") or t["id"])}</a>' if evs
-                    else E(t.get("label") or t["id"]))
-            rows.append(f'<li class="card"><h3>{name}</h3><p>{E(t.get("definition") or "")}</p>'
-                        f'<p class="small muted">{E(cnt)}</p></li>')
-        body = (f'<p class="eyebrow">Kinds of case</p><h1>Browse by kind of case</h1><p class="lead">{E(lead)}</p>'
-                f'<ul class="grid kind-grid">{"".join(rows)}</ul>'
-                '<p class="small muted">Older groupings by subject remain under <a href="/events/#categories">Cases</a>.</p>')
-        self.page("/kinds/", "Kinds of case", lead, body, crumbs=[("Home", "/"), ("Cases", "/events/"), ("Kinds of case", None)],
+            rows.append({"href": self.kind_path(t["id"]) if evs else None, "name": t.get("label") or t["id"],
+                         "definition": t.get("definition") or "",
+                         "count": plural(len(evs), "case") if evs else "No cases filed yet"})
+        self.page("/kinds/", "Kinds of case", lead, "", crumbs=[("Home", "/"), ("Cases", "/events/"), ("Kinds of case", None)],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Kinds of case",
-                      "description": lead, "url": self.base + "/kinds/"})
+                      "description": lead, "url": self.base + "/kinds/"},
+                  template="pages/kinds.html", page_ctx=dict(lead=lead, rows=rows))
         for t in self.case_types:
             evs = sorted(self.kind_events.get(t["id"], []), key=lambda e: (self.period_key(e), e["id"]))
             if not evs:
@@ -1609,12 +1533,9 @@ class Site(BR.BrowsePages):
             ex = [x for x in t.get("examples") or [] if x]
             lead = (f"{t.get('definition') or ''} {plural(nf, 'full case')}"
                     + (f" and {plural(len(evs) - nf, 'short entry')}" if len(evs) > nf else "") + ", in date order.")
-            others = " ".join(f'<a class="chip chip-link" href="{self.kind_path(o["id"])}">{E(o.get("label"))}</a>'
-                              for o in self.visible_kinds if o["id"] != t["id"])
-            pre = ('<p class="muted small">Filed by what the case\'s records hold. That is not a finding about what was '
-                   'seen. Cases are filed as they are researched, so this list grows with each release.</p>'
-                   + (f'<p class="small"><span class="lbl">For example</span> {E("; ".join(ex))}</p>' if ex else "")
-                   + (f'<nav class="chips" aria-label="Other kinds of case">{others}</nav>' if others else ""))
+            others = [{"href": self.kind_path(o["id"]), "label": o.get("label")}
+                      for o in self.visible_kinds if o["id"] != t["id"]]
+            pre = self.render("partials/hub_kind_pre.html", examples="; ".join(ex), others=others)
             self.browse_page(self.kind_path(t["id"]), "Kind of case", label, lead, evs,
                              [("Home", "/"), ("Cases", "/events/"), ("Kinds of case", "/kinds/"), (label, None)], pre=pre,
                              card_cap=self.CARD_CAP)
@@ -1623,87 +1544,38 @@ class Site(BR.BrowsePages):
     def build_government(self):
         lead = ("Where governments and legislatures presented or answered claims, and the bodies of files they released. "
                 "Statements are attributed to their speakers; a release is a record of what was released, not a finding.")
-        procs = "".join(self.event_card(e) for e in self.proceedings if not self.is_stub(e))
+        procs = [self.event_card(e) for e in self.proceedings if not self.is_stub(e)]
         pstubs = [e for e in self.proceedings if self.is_stub(e)]
-        body = (f'<p class="eyebrow">Government files</p><h1>Hearings, briefings and file releases</h1><p class="lead">{E(lead)}</p>'
-                '<nav class="toc" aria-label="On this page"><ul><li><a href="#releases">File releases and collections</a></li>'
-                '<li><a href="#hearings">Hearings and briefings</a></li></ul></nav>'
-                f'<section class="block" id="releases" aria-labelledby="releases-h"><h2 id="releases-h">File releases and collections ({len(self.collections)})</h2>'
-                f'<p class="intro">Bodies of records released or held together. See the <a href="/collections/">collections index</a>.</p>'
-                f'<ul class="event-list">{"".join(self.collection_card(c) for c in self.collections)}</ul></section>'
-                f'<section class="block" id="hearings" aria-labelledby="hearings-h"><h2 id="hearings-h">Hearings and briefings ({len(self.proceedings)})</h2>'
-                f'<p class="intro">Legislative hearings, closed briefings, press conferences and report releases. See the '
-                f'<a href="/proceedings/">hearings and briefings index</a> for the full table.</p>'
-                f'<ul class="event-list">{procs}</ul>'
-                + (f'<h3>Short entries, not yet researched ({len(pstubs)})</h3>{self.compact_list(pstubs)}' if pstubs else "") + "</section>")
-        self.page("/government/", "Government files", lead, body, crumbs=[("Home", "/"), ("Government files", None)],
+        page_ctx = dict(lead=lead, n_collections=len(self.collections), n_proceedings=len(self.proceedings), procs=procs,
+                        collections=[Html(self.collection_card(c)) for c in self.collections],
+                        pstubs=self.compact_list(pstubs) if pstubs else "", n_pstubs=len(pstubs))
+        self.page("/government/", "Government files", lead, "", crumbs=[("Home", "/"), ("Government files", None)],
+                  template="pages/government.html", page_ctx=page_ctx,
                   sidebar=self.ai_box(), ld={"@context": "https://schema.org", "@type": "CollectionPage",
                                              "name": "Government", "description": lead, "url": self.base + "/government/"})
 
     def build_about(self):
         lead = ("How the archive is built: what each kind of record holds, how sources are graded, how disagreements are "
                 "kept and how private people are protected.")
-        body = f"""<p class="eyebrow">How the archive works</p><h1>Method</h1><p class="lead">{E(lead)}</p>
-<section class="block" id="method" aria-labelledby="method-h"><h2 id="method-h">How the archive works</h2>
-<ul class="grid method">
-<li class="card"><h3>Reports, not verdicts</h3><p>A witness report records what was reported, in the source's own words where possible. It carries no verdict and no score. Explanations, official findings included, are kept separately, each with who gave it, their method and their evidence.</p></li>
-<li class="card"><h3>Every source graded</h3><p>Each document says how far the archive has read it: read in full, read from a scan (OCR), found but not read, known but not found, still sought, or known only second-hand. A fact that rests only on unread documents stays unverified.</p></li>
-<li class="card"><h3>Disagreements kept</h3><p>When sources disagree, every version is kept beside its own source. Nothing is picked; a disagreement stays open until a primary source settles it, and explanations that point different ways are shown side by side.</p></li>
-<li class="card"><h3>Private witnesses protected</h3><p>Real names appear only for officials acting in their role and people publicly tied to a case. Everyone else has a pseudonymous ID, and no minor is ever named.</p></li>
-</ul></section>
-<section class="block" id="records" aria-labelledby="records-h"><h2 id="records-h">Kinds of record</h2>
-<dl class="kv">
-<div><dt>Full case</dt><dd>A sighting, encounter or wave of reports, compiled from every source found; or a hearing, briefing or release statement. A short entry is a case other records mention that has not been researched yet.</dd></div>
-<div><dt>Witness report</dt><dd>What was reported, with times and places that keep the source's wording and say how sure they are.</dd></div>
-<div><dt>Explanation</dt><dd>One attributed interpretation: who made it, for whom, by what method and with which evidence. Official evaluations are explanations too, attributed to the office that made them.</dd></div>
-<div><dt>Document</dt><dd>A source, with how far the archive has read it.</dd></div>
-<div><dt>Context fact</dt><dd>What else was present (the Moon, planets, weather, balloons). Never what an object was.</dd></div>
-<div><dt>Claim</dt><dd>A theory, allegation, testimony claim, legend or identification, with every version and the arguments on each side, without a verdict.</dd></div>
-<div><dt>Topic</dt><dd>A hub for a big subject, with its members and what the archive does not have yet.</dd></div>
-<div><dt>Collection</dt><dd>A body of records released or held together, such as a government file release.</dd></div>
-</dl></section>
-<section class="block" id="read-more" aria-labelledby="read-more-h"><h2 id="read-more-h">Read more</h2>
-<ul class="plain-list">
-<li><a href="{E(self.gh_blob('DESIGN.md'))}">Design</a> <span class="small muted">why the records are shaped this way</span></li>
-<li><a href="{E(self.gh_blob('SOURCING.md'))}">Sourcing and grading</a> <span class="small muted">availability statuses and verification</span></li>
-<li><a href="{E(self.gh_blob('AGENTS.md'))}">AGENTS.md</a> <span class="small muted">ground rules, also for human readers</span></li>
-<li><a href="{E(self.gh_blob('CONTRIBUTING.md'))}">Contributing</a> <span class="small muted">how to add or correct a record</span></li>
-<li><a href="/media/">Books and media</a> <span class="small muted">every work used and how far it was read</span></li>
-</ul></section>"""
-        self.page("/about/", "Method", lead, body, crumbs=[("Home", "/"), ("Method", None)], sidebar=self.ai_box(),
+        self.page("/about/", "Method", lead, "", crumbs=[("Home", "/"), ("Method", None)], sidebar=self.ai_box(),
+                  template="pages/about.html", page_ctx=dict(lead=lead),
                   ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "Method", "description": lead,
                       "url": self.base + "/about/"})
 
     def build_data_page(self):
         lead = ("Everything on this site is generated from YAML records. Use the records, the JSON files or the tables; "
                 "cite the record, not the page.")
-        rows = [("/data/events/&lt;slug&gt;.json", "One file per event (encounter, proceeding or stub) with its member records", "/data/events/" + self.slug(self.full_encounters[0]["id"]) + ".json" if self.full_encounters else None),
-                ("/data/collections/&lt;slug&gt;.json", "One file per collection", "/data/collections/" + self.col_slug(self.collections[0]["id"]) + ".json" if self.collections else None),
-                ("/data/topics/&lt;slug&gt;.json", "One file per topic", "/data/topics/" + self.pfx_slug(self.topics[0]["id"]) + ".json" if self.topics else None),
-                ("/data/claims/&lt;slug&gt;.json", "One file per claim", "/data/claims/" + self.pfx_slug(self.claims[0]["id"]) + ".json" if self.claims else None),
+        rows = [("/data/events/<slug>.json","One file per event (encounter, proceeding or stub) with its member records", "/data/events/" + self.slug(self.full_encounters[0]["id"]) + ".json" if self.full_encounters else None),
+                ("/data/collections/<slug>.json", "One file per collection", "/data/collections/" + self.col_slug(self.collections[0]["id"]) + ".json" if self.collections else None),
+                ("/data/topics/<slug>.json", "One file per topic", "/data/topics/" + self.pfx_slug(self.topics[0]["id"]) + ".json" if self.topics else None),
+                ("/data/claims/<slug>.json", "One file per claim", "/data/claims/" + self.pfx_slug(self.claims[0]["id"]) + ".json" if self.claims else None),
                 ("/data/media.json", "The Books and media list with each work's depth", "/data/media.json"),
                 ("/data/ids.json", "Every record ID with its page, title and type (what the search box uses to jump to an ID)", "/data/ids.json"),
                 ("/llms.txt", "Rules for AI readers and a site map", "/llms.txt"),
                 ("/sitemap.xml", "Every page", "/sitemap.xml")]
-        trs = "".join(f'<tr><th scope="row"><code>{p}</code></th><td>{E(d)}</td><td>{f"<a href={chr(34)}{E(x)}{chr(34)}>example</a>" if x else ""}</td></tr>'
-                      for p, d, x in rows)
-        body = f"""<p class="eyebrow">Data &amp; API</p><h1>Data and API</h1><p class="lead">{E(lead)}</p>
-<section class="block" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Where the data is</h2>
-<ul class="tiles-light">
-<li><a class="tile" href="{E(self.repo)}"><strong>Repository</strong><span>Every record as YAML, with schemas and rules</span></a></li>
-<li><a class="tile" href="{HF_URL}"><strong>Hugging Face</strong><span>Parquet tables and one SQLite file</span></a></li>
-<li><a class="tile" href="/records/"><strong>Every record</strong><span>All {len(self.by_id)} records by type</span></a></li>
-<li><a class="tile" href="/search/"><strong>Search</strong><span>Full text across every record and write-up</span></a></li>
-<li><a class="tile" href="/api/"><strong>Read-only API</strong><span>Static JSON lists, one file per record, OpenAPI</span></a></li>
-</ul></section>
-<section class="block" id="json" aria-labelledby="json-h"><h2 id="json-h">Static JSON on this site</h2>
-<p class="intro">Plain files, no key, no rate limit. Each carries <code>cite_as</code>, the release and the path of the source record.</p>
-<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Path</th><th scope="col">What it holds</th><th scope="col">Example</th></tr></thead>
-<tbody>{trs}</tbody></table></div></section>
-<section class="block" id="pages" aria-labelledby="pages-h"><h2 id="pages-h">Page addresses</h2>
-<p>Events: <code>/events/&lt;slug&gt;/</code> (the ID without <code>evt-</code>); hearings and briefings: <code>/proceedings/&lt;slug&gt;/</code>; collections, topics, claims: <code>/collections/</code>, <code>/topics/</code>, <code>/claims/</code> + the slug; every other record: <code>/records/&lt;record-id&gt;/</code> with ':' written as '-'. Addresses do not change once published.</p>
-<p>Cite records as <code>xenograph:&lt;record-id&gt;@{E(self.release)}</code>.</p></section>"""
-        self.page("/data/", "Data and API", lead, body, crumbs=[("Home", "/"), ("Data & API", None)], sidebar=self.dev_box(),
+        page_ctx = dict(lead=lead, rows=rows, n_records=len(self.by_id), repo_url=self.repo, hf_url=HF_URL)
+        self.page("/data/", "Data and API", lead, "", crumbs=[("Home", "/"), ("Data & API", None)], sidebar=self.dev_box(),
+                  template="pages/data.html", page_ctx=page_ctx,
                   ld={"@context": "https://schema.org", "@type": "WebPage", "name": "Data and API", "description": lead,
                       "url": self.base + "/data/"})
         ids = {}
@@ -1716,37 +1588,11 @@ class Site(BR.BrowsePages):
 
     def build_search_page(self):
         lead = "Full-text search across every record, narrative and write-up, with filters."
-        types = "".join(f'<label class="chk"><input type="checkbox" name="type" value="{E(t)}"> {E(t)}</label>' for t in SEARCH_TYPES)
         countries = sorted({c for v in self.ev_countries.values() for c in v})
-        copts = "".join(f'<option value="{E(c)}">{E(c)}</option>' for c in countries)
-        depths = "".join(f'<option value="{E(lbl)}">{E(lbl)}</option>' for _k, lbl in XM.DEPTHS)
-        kopts = "".join(f'<option value="{E(t.get("label"))}">{E(t.get("label"))}</option>' for t in self.visible_kinds)
-        body = f"""<p class="eyebrow">Search</p><h1>Search the archive</h1>
-{self.search_form("search-page", autofocus=True, ident="page-q")}
-<noscript><p class="note">Search runs in your browser and needs JavaScript. Without it, browse <a href="/events/">cases</a> or <a href="/records/">every record</a>.</p></noscript>
-<div class="search-layout">
-<section class="results" aria-labelledby="results-h">
-<h2 id="results-h" class="vh">Results</h2>
-<p class="result-count" data-search-status role="status" aria-live="polite"></p>
-<ol class="result-list" data-search-results></ol>
-<p><button type="button" class="btn btn-ghost" data-search-more hidden>More results</button></p>
-</section>
-<form class="filters" data-search-filters aria-label="Filters">
-<details class="fold"><summary>Filters <span class="filter-n" data-filter-n></span></summary>
-<fieldset><legend>Kind of record</legend><div class="chk-grid">{types}</div></fieldset>
-<fieldset><legend>Year</legend><div class="yr"><label>From <input type="number" name="from" inputmode="numeric" min="1000" max="2100" placeholder="1600"></label>
-<label>To <input type="number" name="to" inputmode="numeric" min="1000" max="2100" placeholder="2026"></label></div></fieldset>
-<fieldset><legend>Place</legend><label class="vh" for="f-country">Country or region</label><select id="f-country" name="country"><option value="">Any country or region</option>{copts}</select></fieldset>
-{f'<fieldset><legend>Kind of case</legend><label class="vh" for="f-kind">Kind of case</label><select id="f-kind" name="kind"><option value="">Any kind of case</option>{kopts}</select></fieldset>' if kopts else ''}
-<fieldset><legend>Cases</legend><label class="chk"><input type="radio" name="event" value="" checked> Any</label>
-<label class="chk"><input type="radio" name="event" value="Full case"> Full cases</label><label class="chk"><input type="radio" name="event" value="Short entry"> Short entries (not yet researched)</label></fieldset>
-<fieldset><legend>How far a source was read</legend><label class="vh" for="f-source">How far a document was read</label><select id="f-source" name="source"><option value="">Any</option>{depths}</select></fieldset>
-<fieldset><legend>Order</legend><label class="vh" for="f-sort">Order results</label><select id="f-sort" name="sort"><option value="">Best match</option><option value="asc">Oldest first</option><option value="desc">Newest first</option></select></fieldset>
-<p><button type="reset" class="btn btn-ghost">Clear filters</button></p>
-</details>
-</form>
-</div>"""
-        self.page("/search/", "Search", lead, body, crumbs=[("Home", "/"), ("Search", None)],
+        page_ctx = dict(types=SEARCH_TYPES, countries=countries, depths=[lbl for _k, lbl in XM.DEPTHS],
+                        kinds=[t.get("label") for t in self.visible_kinds])
+        self.page("/search/", "Search", lead, "", crumbs=[("Home", "/"), ("Search", None)],
+                  template="pages/search.html", page_ctx=page_ctx,
                   ld={"@context": "https://schema.org", "@type": "SearchResultsPage", "name": "Search",
                       "url": self.base + "/search/"})
 
@@ -2084,24 +1930,19 @@ class Site(BR.BrowsePages):
         facts = [("When", E(self.period_text(ev) or "Date not given")), ("Where", E(ev.get("region") or "")),
                  ("Kind", E(kind if self.is_proceeding(ev) else ((cat or {}).get("label") or ""))),
                  ("Status", "Short entry, not yet researched"), ("Mentioned in", plural(len(refs), "record"))]
-        body = f"""<p class="eyebrow">{"Short entry" if not self.is_proceeding(ev) else "Hearing or briefing, short entry"}</p>
-<h1>{E(title)}</h1>
-<div class="summary-block">{self.facts_dl(facts)}{self.in_collections_html(ev["id"])}{self.discussed_in_html(ev["id"])}{self.claims_topics_html(ev["id"])}</div>
-<p class="note">A short entry, not yet researched: a placeholder for a case the records below mention. Nothing on this page has been checked beyond the mention.</p>
-<div class="summary"><p>{E(ev.get('description') or '')}</p></div>
-<section class="block" id="referenced-by" aria-labelledby="referenced-by-h"><h2 id="referenced-by-h">Mentioned in ({len(refs)})</h2>
-{self.grouped_links(refs) or '<p class="muted">None.</p>'}</section>
-{f'<section class="block" id="members" aria-labelledby="members-h"><h2 id="members-h">Records so far ({len(mem)})</h2>' + self.grouped_links(mem) + "</section>" if mem else ""}"""
-        sidebar = None
         crumbs = self.event_crumbs(ev, title)
         desc = ev.get("description") or title
-        related = self.related_html(ev)
-        if related:
-            body += f'<section class="block" id="related" aria-labelledby="related-h" data-pagefind-ignore><h2 id="related-h">Related</h2>{related}</section>'
-        body += self.prev_next_html(ev)
-        self.page(f"/{base}/{slug}/", f"{title} (short entry)", desc, body, yaml_paths=[ev["_path"]], crumbs=crumbs,
-                  sidebar=sidebar, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")],
+        page_ctx = dict(
+            eyebrow="Hearing or briefing, short entry" if self.is_proceeding(ev) else "Short entry", h1=title,
+            facts=Html(self.facts_dl(facts)), in_collections=Html(self.in_collections_html(ev["id"])),
+            discussed_in=Html(self.discussed_in_html(ev["id"])), claims_topics=Html(self.claims_topics_html(ev["id"])),
+            stub_desc=ev.get("description") or "", n_refs=len(refs), grouped_refs=Html(self.grouped_links(refs)),
+            n_mem=len(mem), grouped_members=Html(self.grouped_links(mem)) if mem else "",
+            related=Html(self.related_html(ev)), prev_next=Html(self.prev_next_html(ev)))
+        self.page(f"/{base}/{slug}/", f"{title} (short entry)", desc, "", yaml_paths=[ev["_path"]], crumbs=crumbs,
+                  sidebar=None, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")],
                   search=self.search_info(ev["id"]), cite={"rid": ev["id"], "json_path": f"/data/events/{slug}.json"},
+                  template="pages/stub.html", page_ctx=page_ctx,
                   ld=[self.event_ld(ev),
                       {"@type": "CreativeWork", "name": f"{ev.get('title')} (stub record)",
                        "identifier": ev["id"], "url": f"{self.base}/{base}/{slug}/", "license": CC_BY,
@@ -2120,49 +1961,39 @@ class Site(BR.BrowsePages):
         for ev in stubs:
             refs = len(set(ev.get("referenced_by") or []) | set(self.discussed_in.get(ev["id"], [])))
             cat = self.cat_by_id.get(ev.get("category"))
-            rows.append(f'<tr><td class="when">{E(self.period_text(ev))}</td>'
-                        f'<th scope="row"><a href="{self.rec_url(ev["id"])}">{E(TITLE_MONTH.sub("", ev.get("title") or ev["id"]))}</a></th>'
-                        f'<td>{E((cat or {}).get("label") or "")}</td><td>{refs}</td></tr>')
-        return ('<div class="table-wrap"><table class="data"><thead><tr><th scope="col">When</th><th scope="col">Case</th>'
-                '<th scope="col">Kind</th><th scope="col">Mentioned in</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>")
+            rows.append({"when": self.period_text(ev), "href": self.rec_url(ev["id"]),
+                         "title": TITLE_MONTH.sub("", ev.get("title") or ev["id"]),
+                         "kind": (cat or {}).get("label") or "", "refs": refs})
+        return self.render("partials/hub_stub_table.html", rows=rows)
 
     def build_stubs_index(self):
         stubs = self.stub_encounters
         intro = ("Short entries are cases that a hearing, a file collection or a document mentions but that have not been "
                  "researched yet. Each page lists what mentions it; nothing else about it has been checked.")
-        body = (f'<p class="eyebrow">Cases</p><h1>Short entries, not yet researched ({len(stubs):,})</h1><p class="lead">{E(intro)}</p>'
-                + (self.stub_table(stubs) if stubs else '<p class="muted">None yet.</p>'))
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Short entries", "description": intro, "url": f"{self.base}/stubs/"}
-        self.page("/stubs/", "Short entries", intro, body, yaml_paths=[e["_path"] for e in stubs], ld=ld,
-                  crumbs=[("Home", "/"), ("Cases", "/events/"), ("Short entries", None)], sidebar=self.ai_box())
+        self.page("/stubs/", "Short entries", intro, "", yaml_paths=[e["_path"] for e in stubs], ld=ld,
+                  crumbs=[("Home", "/"), ("Cases", "/events/"), ("Short entries", None)], sidebar=self.ai_box(),
+                  template="pages/stubs.html",
+                  page_ctx=dict(n_stubs=f"{len(stubs):,}", intro=intro, stub_table=self.stub_table(stubs) if stubs else ""))
 
     def build_proceedings_index(self):
         rows = []
         for ev in self.proceedings:
             pr = ev.get("proceeding") or {}
             disc = [e for e in self.events_discussed(ev) if e in self.by_id]
-            disc_html = ", ".join(f'<a href="{self.rec_url(e)}">{E(TITLE_MONTH.sub("", self.title_of(e)))}</a>'
-                                  for e in disc)
-            stub = " " + badge("Short entry", "muted") if self.is_stub(ev) else ""
-            rows.append(f'<tr><td class="when">{E(self.period_text(ev))}</td>'
-                        f'<th scope="row"><a href="{self.rec_url(ev["id"])}">{E(TITLE_MONTH.sub("", ev.get("title") or ev["id"]))}</a>{stub}</th>'
-                        f'<td>{E(self.proceeding_type_label(ev))}</td><td>{E(pr.get("body") or "")}</td>'
-                        f'<td>{len(pr.get("participants") or [])}</td><td>{disc_html or len(disc)}</td></tr>')
+            rows.append({"when": self.period_text(ev), "href": self.rec_url(ev["id"]),
+                         "title": TITLE_MONTH.sub("", ev.get("title") or ev["id"]), "stub": self.is_stub(ev),
+                         "type": self.proceeding_type_label(ev), "body": pr.get("body") or "",
+                         "n_part": len(pr.get("participants") or []),
+                         "disc": [{"href": self.rec_url(e), "title": TITLE_MONTH.sub("", self.title_of(e))} for e in disc]})
         lead = ("Official or public occasions where claims were presented or answered: legislative hearings, closed "
                 "briefings, press conferences, official briefings and report releases. Each page lists who took part, "
                 "what each speaker said and which events they cited.")
-        table = ('<div class="table-wrap"><table class="proceedings"><thead><tr><th scope="col">Date</th>'
-                 '<th scope="col">Proceeding</th><th scope="col">Type</th><th scope="col">Held by</th>'
-                 '<th scope="col">Participants</th><th scope="col">Events discussed</th></tr></thead>'
-                 f'<tbody>{"".join(rows)}</tbody></table></div>')
-        body = (f'<p class="eyebrow">Hearings &amp; briefings</p><h1>Hearings and briefings</h1><p class="lead">{E(lead)}</p>'
-                '<p class="muted small">Statements made at a proceeding are attributed to their speakers. They are not '
-                'findings about the events they mention; the events keep their own pages.</p>'
-                + (table if rows else '<p class="muted">No hearings or briefings yet.</p>'))
-        self.page("/proceedings/", "Hearings and briefings", lead, body, yaml_paths=[e["_path"] for e in self.proceedings],
+        self.page("/proceedings/", "Hearings and briefings", lead, "", yaml_paths=[e["_path"] for e in self.proceedings],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hearings and briefings",
                       "description": lead, "url": f"{self.base}/proceedings/"},
-                  crumbs=[("Home", "/"), ("Government files", "/government/"), ("Hearings & briefings", None)], sidebar=self.ai_box())
+                  crumbs=[("Home", "/"), ("Government files", "/government/"), ("Hearings & briefings", None)], sidebar=self.ai_box(),
+                  template="pages/proceedings.html", page_ctx=dict(lead=lead, rows=rows))
 
     # ------------------------------------------------------------------ events
     def build_event(self, ev):
