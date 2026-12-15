@@ -1,24 +1,180 @@
 id: evt-virginia-1957-10-13
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Virginia, 13 October 1957 (air intelligence report)
+title: Great Falls, Virginia, 13 October 1957 (two observers looking for Sputnik)
 category: uap
 period:
-  start:
-    as_written: 10/13/57
-    value: '1957-10-13'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d189
-description: 'An air intelligence report; the catalog says: "This AIIR records an October 13, 1957, incident approximately
-  one half-mile south of Great Falls, Viginia, near the Potomac River." Place: Virginia. Covered by 1 file in the
-  Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1957-10-13'
+  end: '1957-10-13'
+description: 'On the evening of 13 October 1957 two private adults, looking for Sputnik about half a mile south of Great Falls,
+  Virginia, near the Potomac, reported one small round black speck crossing overhead in a straight line for 5 to 6 seconds.
+  The record is an Air Force Air Intelligence Information Report prepared on 15 October, left unevaluated; Project Blue Book
+  later listed the case (file 5017) as insufficient data. Only official papers were found: no press, UFO-research or skeptic
+  account.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d189
-members: {}
+members:
+  reports:
+    - rpt-1957-10-13-great-falls-virginia-aiir
+    - bluebook-1957-10-13-great-falls-virginia
+  documents:
+    - doc-pursue-dow-uap-d189
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-29
+    - doc-ufoscans-1957-10-greatfalls-virginia-record-card
+  people:
+    - person:james-e-geurtz
+    - witness:virginia-1957-10-13-a
+    - witness:virginia-1957-10-13-b
+  analyses:
+    - ana-hqcommand-usaf-1957-10-15-aiir-unevaluated
+    - ana-bluebook-1957-10-13-great-falls-virginia-card-note
+    - ana-bluebook-1957-10-13-great-falls-virginia-af-evaluation
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Great Falls, Virginia (near the Potomac River)
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 5 to 6 seconds
+  source: rpt-1957-10-13-great-falls-virginia-aiir
+  note: Ended when trees blocked the view.
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A man and a woman, both adults, private individuals.
+    source: rpt-1957-10-13-great-falls-virginia-aiir
+objects_summary:
+  text: One black round speck, about the size of a pin end (the form says the end of a common pin), passing directly overhead
+    in a straight line without sound.
+  source: rpt-1957-10-13-great-falls-virginia-aiir
+explanation_families:
+  - id: navy_plane
+    label: A Navy plane (note on the record card, second-hand)
+write_up: docs/events/virginia-1957-10-13.md
+timeline:
+  - when: Undated
+    start: '1957'
+    what: Project Blue Book lists the case as file 5017, evaluation Insufficient Data.
+    records:
+      - ana-bluebook-1957-10-13-great-falls-virginia-af-evaluation
+      - bluebook-1957-10-13-great-falls-virginia
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 13 Oct 1957, 2105Z
+    start: '1957-10-13T21:05:00+00:00'
+    what: Two observers see a black speck cross overhead for 5 to 6 seconds, half a mile south of Great Falls. The local clock
+      time is computed (5:05 p.m. EDT if daylight time applied).
+    records:
+      - rpt-1957-10-13-great-falls-virginia-aiir
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 14 Oct 1957
+    start: '1957-10-14'
+    what: Date of collection on the report form.
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 15 Oct 1957
+    start: '1957-10-15'
+    what: AIIR 5-57 prepared and dated; evaluation entered as unevaluated.
+    records:
+      - ana-hqcommand-usaf-1957-10-15-aiir-unevaluated
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 5 Nov 1957
+    start: '1957-11-05'
+    what: 'Distribution control record: received stamp (moderately legible).'
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 7 Nov 1957
+    start: '1957-11-07'
+    what: 'Distribution control record: screened stamp (as read).'
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 19 Nov 1957
+    start: '1957-11-19'
+    what: 'Distribution control record: operator date (as read).'
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 22 Nov 1957
+    start: '1957-11-22'
+    what: 'Distribution control record: dispatched stamp (as read).'
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: The AIIR is released in PURSUE release 8.
+    sources:
+      - ref: doc-pursue-dow-uap-d189
+        strength: verified_ocr_or_transcription
+conflicts: []
+open_questions:
+  - id: oq-gf-cloud
+    question: The supplement gives 10/10 cloud at 5,000 ft and also a speck seen overhead. Was it seen below or above the
+      overcast? The form does not say.
+    records:
+      - rpt-1957-10-13-great-falls-virginia-aiir
+  - id: oq-gf-item10
+    question: What does the preparer's "Not determined" for the conclusions item mean, and why was the report left unevaluated?
+    records:
+      - ana-hqcommand-usaf-1957-10-15-aiir-unevaluated
+  - id: oq-gf-sputnik
+    question: Which Sputnik-related body the observers expected to see at that time was not checked; no source says.
+    records:
+      - rpt-1957-10-13-great-falls-virginia-aiir
+  - id: oq-gf-card
+    question: What does the record card itself say? The note about a nearby Naval Air Station is known only from a page summary;
+      the PDF was not opened.
+    records:
+      - ana-bluebook-1957-10-13-great-falls-virginia-card-note
+      - doc-ufoscans-1957-10-greatfalls-virginia-record-card
+  - id: oq-gf-file
+    question: Does Blue Book file 5017 (NARA roll 29) hold more than the card? It was not opened.
+    records:
+      - doc-nara-t1206-roll-29
+  - id: oq-gf-time
+    question: Local time is computed from 2105Z and assumes daylight time in Washington; the form gives no local time.
+    records:
+      - rpt-1957-10-13-great-falls-virginia-aiir
+claims_ledger:
+  - claim: Two observers saw a black round speck pass overhead for 5 to 6 seconds.
+    status_as_written: 'Entered on the form as "Unevaluated"; Blue Book listing: Insufficient Data. No investigation report
+      was found.'
+    refs:
+      - doc-pursue-dow-uap-d189
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The object may have been a Navy plane.
+    status_as_written: A handwritten card note, per a second-hand web summary; unconfirmed.
+    refs:
+      - doc-ufoscans-1957-10-greatfalls-virginia-record-card
+narrative_drift:
+  - topic: Size
+    earliest: '15 Oct 1957 form: "end of a common pin"'
+    later: '2026 PURSUE catalog: "head of a pin"'
+    refs:
+      - doc-pursue-dow-uap-d189
+  - topic: Local time
+    earliest: '1957 form: 2105Z only'
+    later: 2026 catalog adds 5:05 p.m. local time
+    refs:
+      - doc-pursue-dow-uap-d189
+  - topic: Evaluation
+    earliest: '1957 form: Unevaluated'
+    later: 'Blue Book listing: Insufficient Data; 2026 web summary of the card adds a note suggesting a plane'
+    refs:
+      - doc-pursue-dow-uap-d189
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-ufoscans-1957-10-greatfalls-virginia-record-card
