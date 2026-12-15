@@ -1,24 +1,129 @@
 id: evt-auburn-alabama-1973-09-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: East-central Alabama, reports from five cities, early 9 September 1973
 category: uap
 period:
-  start:
-    as_written: early Sunday
-    value: '1973-09-09'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
-    pages: 2-A
-description: 'UPI reports sightings in five east-central Alabama cities early on 9 September; an Auburn police officer
-  described a light the size of an airplane that changed from red and white to green and white before flying away. Not
-  compiled yet: nothing beyond this press account has been checked.'
+  start: '1973-09-09'
+  end: '1973-09-09'
+  note: Early Sunday 9 September 1973; hour not stated (UPI, Atlanta Journal 10 Sep 1973, p. 2-A).
+description: 'UPI said on 10 September 1973 that unidentified flying objects were also reported in five east-central Alabama
+  cities early on Sunday 9 September, during nearly two weeks of reports across Georgia, Alabama, Tennessee and Florida. The
+  one detailed account is an Auburn officer''s: something the size of an airplane, red and white, then green, then white,
+  that flew away. The five cities are not named. The record rests on one wire item as printed on one newspaper page; no Alabama
+  paper, police record, research-group file or Alabama-specific explanation has been read.'
 referenced_by:
   - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
-members: {}
+members:
+  reports:
+    - rpt-1973-09-09-auburn-officer-airplane-sized-light
+  documents:
+    - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+  people:
+    - person:keith-broach-auburn
+  analyses:
+    - ana-buice-1973-georgia-space-debris
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Alabama, United States
+case_types:
+  - multiple_witness_wave
+  - lights
+duration:
+  as_written: not stated
+  source: rpt-1973-09-09-auburn-officer-airplane-sized-light
+witnesses_summary:
+  - role: police
+    count: 1
+    note: An Auburn officer named in the press; the witnesses in the other cities are not described.
+    source: rpt-1973-09-09-auburn-officer-airplane-sized-light
+objects_summary:
+  text: One account of an airplane-sized object whose colour went from red and white to green and then white before it flew
+    away; nothing is said about the other four cities.
+  source: rpt-1973-09-09-auburn-officer-airplane-sized-light
+explanation_families:
+  - id: satellite_debris_wave
+    label: Satellites or space debris (Fernbank astronomer, Georgia wave)
+timeline:
+  - when: 31 August to about 10 September 1973
+    start: '1973-08-31'
+    what: Per the wire item, reports of unidentified flying objects for nearly two weeks across central and south Georgia,
+      Alabama, Tennessee and Florida. The Alabama share is not given.
+    sources: &id001
+      - ref: doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+        strength: verified_primary
+  - when: Early Sunday 9 September 1973
+    start: '1973-09-09'
+    what: Unidentified flying objects are reported in five east-central Alabama cities, none named. An Auburn officer, Keith
+      Broach, says he saw something the size of an airplane, red and white, then green, then white, which flew away. Hour
+      not stated.
+    records:
+      - rpt-1973-09-09-auburn-officer-airplane-sized-light
+      - person:keith-broach-auburn
+    sources: *id001
+  - when: Sunday night 9 September 1973
+    start: '1973-09-09'
+    what: In Georgia, a Spalding County deputy and a Griffin resident report lights and a cup-and-saucer shape (a separate
+      event in the archive, evt-griffin-georgia-1973-09-09).
+    sources: *id001
+  - when: 10 September 1973
+    start: '1973-09-10'
+    what: UPI item from Griffin, Georgia, 'Another UFO Seen In Spalding Skies', printed in the Atlanta Journal (p. 2-A); it
+      carries the Alabama paragraph and gives the Fernbank astronomer's space-debris remark as the only explanation offered.
+    records:
+      - ana-buice-1973-georgia-space-debris
+    sources: *id001
+conflicts: []
+open_questions:
+  - id: oq-auburn-five-cities
+    question: Which five east-central Alabama cities were meant, and what was reported in each besides Auburn?
+    next_sources:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+  - id: oq-auburn-officer
+    question: At what hour did the Auburn officer see the light, which department did he serve, and is there a police log
+      or call record?
+    records:
+      - rpt-1973-09-09-auburn-officer-airplane-sized-light
+  - id: oq-auburn-lanett
+    question: Was a Lanett report (a car-sized object within about 150 ft of the ground, and a lighted object about 20 ft
+      across around 4 a.m., per search summaries of later compilations; neither read) from the same night as the Auburn account,
+      or from 8 September? The wire item read does not mention Lanett.
+  - id: oq-auburn-press
+    question: Did the Columbus Ledger-Enquirer, Opelika-Auburn News, Montgomery Advertiser, Birmingham papers, Valley Times-News
+      (Lanett), Auburn Plainsman or other UPI client papers print more of the Alabama reports on 9-11 September 1973? The
+      Columbus Ledger-Enquirer page of 9 September that was read carries only the Savannah and Hunter items.
+  - id: oq-auburn-research
+    question: What do UFO-research sources (APRO Bulletin, MUFON and CUFOS files, Hall's The UFO Evidence vol. II, UFO Register
+      vol. 5) and any skeptic writing say about the east-central Alabama reports? None has been read.
+claims_ledger:
+  - claim: Unidentified flying objects were reported in five east-central Alabama cities early on 9 September 1973.
+    status_as_written: Stated in one UPI paragraph without naming the cities; no second source read.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+  - claim: An Auburn officer saw an airplane-sized object change from red and white to green and then white, and fly away.
+    status_as_written: Given by UPI as his statement; not seen in any other source read.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - rpt-1973-09-09-auburn-officer-airplane-sized-light
+  - claim: The wider wave may be satellites and falling space debris.
+    status_as_written: A Fernbank astronomer's suggestion, reported as the only explanation offered; made before 9 September,
+      and the item does not tie it to Alabama.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - ana-buice-1973-georgia-space-debris
+narrative_drift:
+  - topic: Colour sequence
+    earliest: 'UPI, 10 Sep 1973: appeared red and white, changed to green, then to white, before flying away.'
+    later: The archive's own stub text of 10 December 2026 shortened this to 'red and white to green and white'; the page
+      wording is the fuller one. No retelling by a witness, researcher or paper has been found.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+  - topic: Date of the Lanett report
+    earliest: 'UPI, 10 Sep 1973: reports early Sunday (9 September) in five cities, Lanett not named.'
+    later: A compilation entry seen only through a search summary places a lighted object over Lanett at about 4 a.m. on 8
+      September; not read, not recorded as a fact.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
