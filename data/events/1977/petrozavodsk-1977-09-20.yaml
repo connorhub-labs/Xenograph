@@ -1,33 +1,261 @@
 id: evt-petrozavodsk-1977-09-20
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Petrozavodsk 'jellyfish' sighting, Karelia, 20 September 1977
 category: uap
 period:
-  start:
-    as_written: 20 September 1977
-    verbatim: false
-    value: '1977-09-20'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-timesca-2026-05-25-sary-shagan
-    attestations:
-      - value: '1977'
-        origin: secondary
-        ref: doc-oberg-1994-04-soviet-saucers
-        pages: closing paragraphs
-        verification: verified_ocr
-description: 'The Times of Central Asia mentions a widely publicized sighting over Petrozavodsk on 20 September 1977, a
-  large light spreading over the city with rays, with related accounts from northern Europe and elsewhere in the USSR, and
-  says it has often been linked to the Kosmos 955 launch. Oberg (1994) describes a 1977 light display over the port,
-  identifies it as a rocket launch from Plesetsk, and notes that some Russian writers treat it as unexplained. Not
-  compiled yet: nothing beyond these mentions has been checked.'
+  start: '1977-09-20'
+  end: '1977-09-20'
+description: On 20 September 1977 residents of Petrozavodsk, Karelia, reported a bright light that took a jellyfish-like form
+  with rays and then a semicircle moving toward Lake Onega, in the early hours; accounts also came from elsewhere in Karelia,
+  Leningrad, the Baltic states and Finland. The Soviet agency TASS published the first account. Explanations offered include
+  a Kosmos-955 launch from Plesetsk (Platov, Oberg, Teerikorpi), aurora (Migulin) and chemiluminescence (Dmitriyev); Ziegel
+  and Gindilis raised objections, and some Russian writers treat it as unexplained. This record rests only on secondary pages;
+  no primary document was opened.
 referenced_by:
   - doc-timesca-2026-05-25-sary-shagan
   - doc-oberg-1994-04-soviet-saucers
-members: {}
+members:
+  reports:
+    - rpt-1977-09-20-petrozavodsk-jellyfish
+    - rpt-1977-09-20-helsinki-glowing-ball
+    - rpt-1977-09-20-turku-spinning-object
+    - rpt-1977-09-20-kurkijoki-airship-like-object
+  documents:
+    - doc-wikipedia-petrozavodsk-phenomenon
+    - doc-moscowtimes-2016-03-31-petrozavodsk
+    - doc-amusingplanet-2020-09-petrozavodsk
+    - doc-sciencefrontiers-104-1996-petrozavodsk
+    - doc-oberg-1981-12-31-fabricated-kind
+    - doc-oberg-petrozavodsk-jellyfish-dilemma
+    - doc-csm-1997-07-08-oberg-bis
+    - doc-gindilis-kolpakov-1995-riap-bulletin
+    - doc-gindilis-menkov-petrovskaya-1977-10-20-report
+    - doc-tass-1977-09-milov-petrozavodsk
+    - doc-krasnoyeznamya-1977-10-08-petrozavodsk
+    - doc-sciencenews-1977-10-08-soviet-ufo-launch
+    - doc-ilta-sanomat-1977-09-20-helsinki
+    - doc-kansan-uutiset-1977-09-21-helsinki
+    - doc-timesca-2026-05-25-sary-shagan
+    - doc-oberg-1994-04-soviet-saucers
+  people:
+    - person:gindilis
+    - person:platov
+    - person:migulin
+    - person:dmitriyev
+    - person:felix-ziegel
+    - person:teerikorpi
+    - person:nikolai-milov
+    - person:ari-hamalainen
+    - person:james-oberg
+    - group:petrozavodsk-1977-witnesses
+    - group:helsinki-1977-witnesses
+    - group:turku-1977-two-men
+    - group:kurkijoki-1977-witness
+  analyses:
+    - ana-platov-petrozavodsk-kosmos955
+    - ana-oberg-1981-petrozavodsk-plesetsk-launch
+    - ana-teerikorpi-petrozavodsk-distance
+    - ana-migulin-petrozavodsk-aurora
+    - ana-dmitriyev-petrozavodsk-chemiluminescence
+    - ana-ziegel-petrozavodsk-against-aurora
+    - ana-gindilis-1977-petrozavodsk-preliminary
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+write_up: docs/events/petrozavodsk-1977-09-20.md
+region: Karelia, USSR, with accounts from Finland and the Baltic
+case_types:
+  - lights
+  - multiple_witness_wave
+witnesses_summary:
+  - role: civilian
+    note: Residents, seamen and airport staff; count not found.
+    source: rpt-1977-09-20-petrozavodsk-jellyfish
+  - role: police
+    note: Police and paramedics are listed among witnesses by a secondary page.
+    source: rpt-1977-09-20-petrozavodsk-jellyfish
+objects_summary:
+  text: A bright light with rays, described as jellyfish-like, then a semicircle moving toward Lake Onega, lasting 10 to 15
+    minutes.
+  source: rpt-1977-09-20-petrozavodsk-jellyfish
+explanation_families:
+  - id: launch
+    label: Rocket launch from Plesetsk (Kosmos-955)
+  - id: atmospheric
+    label: Atmospheric light (aurora, chemiluminescence)
+  - id: unresolved
+    label: Objections and unresolved readings
+timeline:
+  - when: 20 September 1977
+    start: '1977-09-20'
+    what: Ilta-Sanomat is said to carry a glowing ball over Helsinki the same day.
+    records:
+      - rpt-1977-09-20-helsinki-glowing-ball
+    sources:
+      - ref: doc-ilta-sanomat-1977-09-20-helsinki
+        strength: secondary_only
+  - when: 20 September 1977, about 03:58
+    start: 1977-09-20T03:58+03:00
+    what: A launch from Plesetsk is dated about 03:58 by a retelling of Oberg's account.
+    sources:
+      - ref: doc-moscowtimes-2016-03-31-petrozavodsk
+        strength: secondary_only
+  - when: 20 September 1977, about 04:00-04:15
+    start: 1977-09-20T04:00+03:00
+    what: Petrozavodsk residents report the light (time conflicting, see cf-petrozavodsk-time).
+    records:
+      - rpt-1977-09-20-petrozavodsk-jellyfish
+    sources:
+      - ref: doc-wikipedia-petrozavodsk-phenomenon
+        strength: secondary_only
+  - when: 21 September 1977
+    start: '1977-09-21'
+    what: Kansan Uutiset is said to carry the Helsinki account.
+    sources:
+      - ref: doc-kansan-uutiset-1977-09-21-helsinki
+        strength: secondary_only
+  - when: 8 October 1977
+    start: '1977-10-08'
+    what: Krasnoye Znamya and Science News carry items, per a secondary page.
+    sources:
+      - ref: doc-krasnoyeznamya-1977-10-08-petrozavodsk
+        strength: secondary_only
+  - when: 20 October 1977
+    start: '1977-10-20'
+    what: Gindilis, Menkov and Petrovskaya date a preliminary report.
+    sources:
+      - ref: doc-gindilis-menkov-petrovskaya-1977-10-20-report
+        strength: secondary_only
+  - when: 31 December 1981
+    start: '1981-12-31'
+    what: Oberg publishes "Close encounters of a fabricated kind" in New Scientist.
+    sources:
+      - ref: doc-oberg-1981-12-31-fabricated-kind
+        strength: secondary_only
+  - when: April 1994
+    start: 1994-04
+    what: Oberg's "Soviet Saucers" mentions the 1977 display over the port and a Plesetsk launch.
+    sources:
+      - ref: doc-oberg-1994-04-soviet-saucers
+        strength: verified_ocr_or_transcription
+  - when: '1995'
+    start: '1995'
+    what: Gindilis and Kolpakov publish in the RIAP Bulletin.
+    sources:
+      - ref: doc-gindilis-kolpakov-1995-riap-bulletin
+        strength: secondary_only
+  - when: 31 March 2016
+    start: '2016-03-31'
+    what: Moscow Times retells the case.
+    sources:
+      - ref: doc-moscowtimes-2016-03-31-petrozavodsk
+        strength: secondary_only
+  - when: 25 May 2026
+    start: '2026-05-25'
+    what: The Times of Central Asia mentions the sighting, often linked to Kosmos 955.
+    sources:
+      - ref: doc-timesca-2026-05-25-sary-shagan
+        strength: verified_primary
+conflicts:
+  - id: cf-petrozavodsk-time
+    record: rpt-1977-09-20-petrozavodsk-jellyfish
+    field: observed
+    description: Time of the Petrozavodsk display.
+    status: open
+    candidates:
+      - value: About 04:00
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+      - value: About 04:05
+        refs:
+          - doc-moscowtimes-2016-03-31-petrozavodsk
+  - id: cf-petrozavodsk-size
+    record: rpt-1977-09-20-petrozavodsk-jellyfish
+    field: summary
+    description: Reported size of the object.
+    status: open
+    candidates:
+      - value: About 60 m (encyclopedia page)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+      - value: About 119 m (encyclopedia page, another figure)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+  - id: cf-petrozavodsk-count
+    record: evt-petrozavodsk-1977-09-20
+    field: description
+    description: Number of reports.
+    status: open
+    candidates:
+      - value: 85 reports by 30 Dec 1978
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+      - value: About 500 reports (Vokrug Sveta, snippet only)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+  - id: cf-petrozavodsk-helsinki-radar
+    record: rpt-1977-09-20-helsinki-glowing-ball
+    field: summary
+    description: Whether Helsinki airport radar detected the object.
+    status: open
+    candidates:
+      - value: Yes (UPI wire)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+      - value: No (controller Hämäläinen)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+  - id: cf-petrozavodsk-direction
+    record: evt-petrozavodsk-1977-09-20
+    field: description
+    description: Whether the motion fits a launch.
+    status: open
+    candidates:
+      - value: Motion fits the launch trail (Platov, Oberg)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+          - doc-moscowtimes-2016-03-31-petrozavodsk
+      - value: Westward motion against eastward launches (Gindilis, Ziegel)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+open_questions:
+  - id: oq-petrozavodsk-primary
+    question: What do the TASS text, the Gindilis report, Ziegel and the 1977 Finnish papers actually say? None was opened.
+    records:
+      - doc-wikipedia-petrozavodsk-phenomenon
+  - id: oq-petrozavodsk-cia
+    question: Which CIA Reading Room item holds the TASS dispatch? One catalogue entry carries a date before the event.
+    records:
+      - doc-wikipedia-petrozavodsk-phenomenon
+  - id: oq-petrozavodsk-counts
+    question: What were the witness counts per site, and the true size?
+    records:
+      - doc-wikipedia-petrozavodsk-phenomenon
+  - id: oq-petrozavodsk-press-west
+    question: What did Western wires and papers print on 21-22 September 1977?
+    records:
+      - doc-wikipedia-petrozavodsk-phenomenon
+claims_ledger:
+  - claim: The display was the engine flare of Kosmos-955 launched from Plesetsk.
+    status_as_written: Platov, Oberg and Teerikorpi favour it; Gindilis and Ziegel raise objections.
+    refs:
+      - doc-wikipedia-petrozavodsk-phenomenon
+      - doc-moscowtimes-2016-03-31-petrozavodsk
+  - claim: Helsinki radar detected the object.
+    status_as_written: Said by UPI; denied by controller Hämäläinen.
+    refs:
+      - doc-wikipedia-petrozavodsk-phenomenon
+narrative_drift:
+  - topic: Number of reports
+    earliest: 85 reports counted by 30 December 1978 (per the encyclopedia page).
+    later: About 500 reports (Vokrug Sveta, snippet).
+    refs:
+      - doc-wikipedia-petrozavodsk-phenomenon
+  - topic: Status of the explanation
+    earliest: 'Oberg, 1981: a launch from Plesetsk.'
+    later: '2026: often linked to Kosmos 955, with Russian writers calling it unexplained.'
+    refs:
+      - doc-oberg-1994-04-soviet-saucers
+      - doc-timesca-2026-05-25-sary-shagan
