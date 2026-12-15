@@ -1,25 +1,249 @@
 id: evt-yaak-montana-1952-09-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Yaak, Montana, 1 September 1952
+record_status: in_progress
+title: 'Yaak, Montana, 1 September 1952: lights and radar echoes at an Air Force radar site'
 category: uap
 period:
-  start:
-    as_written: 1 September 1952
-    value: '1952-09-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-cia-1953-02-16-durant-report-robertson-panel
-    note: Durant report, Part II (p. 6).
-description: 'One of the case histories the Robertson panel discussed in detail in January 1953 (Durant report p.
-  6). Not compiled yet: these details come only from the records that mention it.'
+  start: '1952-09-01'
+  end: '1952-09-01'
+  note: Date per the Blue Book case listing and the Durant report (p. 6); Ruppelt gives August 1.
+description: Airmen at an Air Force radar site outside Yaak, Montana, reported small varicolored lights, seen at dawn as dark
+  silhouettes, while the radar showed small moving echoes (NICAP page and an unverified web summary). Blue Book's case listing
+  evaluates it as unidentified (file 2023) and the Robertson panel discussed it in January 1953 (Durant report, p. 6). The
+  Blue Book file itself was not read, and no contemporary press was found, so time, unit and witnesses rest on secondary pages
+  that disagree.
 referenced_by:
   - evt-robertson-panel-1953-01
   - doc-cia-1953-02-16-durant-report-robertson-panel
-members: {}
+members:
+  reports:
+    - bluebook-1952-09-01-yaak-montana
+    - nicap-1952-09-01-yaak-montana
+  documents:
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-15
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-cia-1953-02-16-durant-report-robertson-panel
+    - doc-nicap-radcat-1952-09-01-yaak-montana
+    - doc-ufoscans-1952-09-01-yaak-montana
+    - doc-uapdiscovery-yaak-montana-thread
+    - doc-ruppelt-1956-report-on-ufos
+    - doc-ruppelt-1960-report-on-ufos-revised
+    - doc-gross-1952-ufos-history-sep-oct
+    - doc-gross-1953-ufos-history-aug-dec
+    - doc-nicap-1964-the-ufo-evidence
+    - doc-sparks-2026-bluebook-unknowns-catalog
+  people:
+    - group:yaak-1952-09-radar-airmen
+    - person:matthew-sproul-jr
+    - person:r-l-james-yaak
+    - person:edward-ruppelt
+    - person:brad-sparks
+    - person:loren-gross
+    - person:michael-swords
+    - person:richard-hall
+  analyses:
+    - ana-bluebook-1952-09-01-yaak-montana-af-evaluation
+    - ana-nicap-1952-09-01-yaak-radar-visual-unexplained
+    - ana-bluebook-1952-09-01-yaak-radar-inversion-evaluation
+    - ana-swords-yaak-ruppelt-date
+    - ana-durant-1953-02-yaak-panel-listing
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-15'
+region: Yaak, Montana
+case_types:
+  - radar_visual
+duration:
+  as_written: a window of 0445-0545 MST, with a listed duration of 30 minutes
+  approx_minutes: 30
+  source: nicap-1952-09-01-yaak-montana
+witnesses_summary:
+  - role: military
+    count: 3
+    note: Airmen on duty at the radar station; sources differ on how many saw the lights.
+    source: nicap-1952-09-01-yaak-montana
+objects_summary:
+  text: Two or more small round lights in green, blue or yellowish-white, moving fast and erratically, seen as dark silhouettes
+    at dawn, with small radar echoes.
+  source: nicap-1952-09-01-yaak-montana
+explanation_families:
+  - id: unexplained
+    label: Left unexplained in the Blue Book listing and by NICAP
+  - id: atmospheric_radar
+    label: Radar echoes from ground returns in an inversion
+write_up: docs/events/yaak-montana-1952-09-01.md
+timeline:
+  - when: 1952, date not read
+    start: '1952-09-01'
+    what: Blue Book evaluates the case as unidentified (file 2023); the evaluation date was not read.
+    records:
+      - bluebook-1952-09-01-yaak-montana
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 1 Sep 1952, about 04:45
+    start: 1952-09-01T04:45
+    what: Airmen at the radar site report lights and radar echoes (time per NICAP and a web summary; a forum thread says 8:23
+      p.m.).
+    records:
+      - nicap-1952-09-01-yaak-montana
+    sources:
+      - ref: doc-nicap-radcat-1952-09-01-yaak-montana
+        strength: secondary_only
+      - ref: doc-ufoscans-1952-09-01-yaak-montana
+        strength: secondary_only
+  - when: '1953'
+    start: '1953'
+    what: An Air Force staff sergeant who said he served at Yaak in 1953 is interviewed by Bob Barry (as cited by NICAP from
+      Gross and Hall).
+    records:
+      - nicap-1952-09-01-yaak-montana
+    sources:
+      - ref: doc-nicap-radcat-1952-09-01-yaak-montana
+        strength: secondary_only
+  - when: 14-18 Jan 1953
+    start: '1953-01-14'
+    what: The Robertson panel meets; Yaak is among the cases discussed in detail.
+    sources:
+      - ref: doc-cia-1953-02-16-durant-report-robertson-panel
+        strength: verified_primary
+  - when: 16 Feb 1953
+    start: '1953-02-16'
+    what: The Durant report lists Yaak (1 September 1952) in Part II, p. 6.
+    sources:
+      - ref: doc-cia-1953-02-16-durant-report-robertson-panel
+        strength: verified_primary
+  - when: '1956'
+    start: '1956'
+    what: Ruppelt's book describes a radar-station case at Yaak dated 'August 1' with a dark cigar-shaped object.
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: secondary_only
+  - when: '1964'
+    start: '1964'
+    what: Hall's The UFO Evidence (p. 85, as cited) covers the case.
+    sources:
+      - ref: doc-nicap-radcat-1952-09-01-yaak-montana
+        strength: secondary_only
+conflicts:
+  - id: cf-yaak-time
+    record: nicap-1952-09-01-yaak-montana
+    field: observed.start
+    status: open
+    description: Sources give about 04:45 a.m. or 8:23 p.m.
+    candidates:
+      - value: about 04:45 (NICAP; ufoscans window 0445-0545 MST)
+        refs:
+          - doc-nicap-radcat-1952-09-01-yaak-montana
+          - doc-ufoscans-1952-09-01-yaak-montana
+      - value: 8:23 p.m. (forum thread)
+        refs:
+          - doc-uapdiscovery-yaak-montana-thread
+  - id: cf-yaak-date
+    record: nicap-1952-09-01-yaak-montana
+    field: observed.start
+    status: open
+    description: Most sources give 1 September 1952; Ruppelt's book gives 'August 1' (per NICAP, probably a misdating).
+    candidates:
+      - value: 1 September 1952
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-cia-1953-02-16-durant-report-robertson-panel
+          - doc-nicap-radcat-1952-09-01-yaak-montana
+      - value: '''August 1'' (Ruppelt, 1956)'
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+  - id: cf-yaak-fileid
+    record: bluebook-1952-09-01-yaak-montana
+    field: source_ref
+    status: open
+    description: Three different file or case numbers are attached to the case.
+    candidates:
+      - value: Blue Book file 2023 (NARA margin)
+        refs:
+          - doc-nara-1976-t1206-roll-1-index
+      - value: '"Project 10073", 37 pages (web summary)'
+        refs:
+          - doc-ufoscans-1952-09-01-yaak-montana
+      - value: Sparks catalogue case 808 (forum thread)
+        refs:
+          - doc-uapdiscovery-yaak-montana-thread
+  - id: cf-yaak-duration
+    record: nicap-1952-09-01-yaak-montana
+    field: duration
+    status: open
+    description: A 0445-0545 window is given alongside a listed duration of 30 minutes; the NICAP page garbles its duration.
+    candidates:
+      - value: one hour window (0445-0545)
+        refs:
+          - doc-ufoscans-1952-09-01-yaak-montana
+      - value: 30 minutes
+        refs:
+          - doc-ufoscans-1952-09-01-yaak-montana
+open_questions:
+  - id: oq-yaak-file
+    question: What does Blue Book file 2023 (NARA T1206 roll 15) say about time, unit, observers and the evaluation?
+    records:
+      - bluebook-1952-09-01-yaak-montana
+  - id: oq-yaak-1953
+    question: Does the staff sergeant's account describe this night or later events at the site in 1953?
+    records:
+      - nicap-1952-09-01-yaak-montana
+  - id: oq-yaak-spelling
+    question: How does the Durant report spell the town on p. 6? A search snippet suggested a different spelling.
+    records:
+      - ana-durant-1953-02-yaak-panel-listing
+  - id: oq-yaak-press
+    question: Did Montana newspapers (Libby, Missoula, Great Falls) report it in September 1952? Not located.
+    records:
+      - nicap-1952-09-01-yaak-montana
+  - id: oq-yaak-inversion
+    question: Who wrote the inversion evaluation attributed to Capt. R. L. James, and when?
+    records:
+      - ana-bluebook-1952-09-01-yaak-radar-inversion-evaluation
+claims_ledger:
+  - claim: Blue Book evaluated the case as unidentified.
+    status_as_written: UNIDENTIFIED in the case listing; reasons not read.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The Robertson panel discussed the case in detail.
+    status_as_written: Listed in the Durant report, Part II p. 6; no discussion text read.
+    refs:
+      - doc-cia-1953-02-16-durant-report-robertson-panel
+  - claim: Radar tracked three targets while two airmen saw lights.
+    status_as_written: NICAP page marked Preliminary; Blue Book file not read.
+    refs:
+      - doc-nicap-radcat-1952-09-01-yaak-montana
+  - claim: The radar targets were probably ground objects from an inversion.
+    status_as_written: Attributed to Capt. R. L. James by a web summary; unverified.
+    refs:
+      - doc-ufoscans-1952-09-01-yaak-montana
+narrative_drift:
+  - topic: Date
+    earliest: '1952-53 Blue Book listing and Durant report: 1 September 1952'
+    later: '1956 Ruppelt book: ''August 1'''
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-ruppelt-1956-report-on-ufos
+  - topic: Time
+    earliest: 'NICAP and web summary: about 04:45'
+    later: 'Forum thread: 8:23 p.m.'
+    refs:
+      - doc-nicap-radcat-1952-09-01-yaak-montana
+      - doc-uapdiscovery-yaak-montana-thread
+  - topic: Object
+    earliest: '1956 Ruppelt: a ''dark, cigar-shaped object'''
+    later: 'Web summary: small round green, blue or yellowish-white lights'
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-ufoscans-1952-09-01-yaak-montana
+  - topic: Speed
+    earliest: '1953 staff sergeant interview as cited: about 1,500 mph'
+    later: 'Forum thread: 1,400-1,600 mph'
+    refs:
+      - doc-nicap-radcat-1952-09-01-yaak-montana
+      - doc-uapdiscovery-yaak-montana-thread
