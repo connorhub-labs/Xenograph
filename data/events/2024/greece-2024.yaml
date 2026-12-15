@@ -1,26 +1,228 @@
 id: evt-greece-2024
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Greece, 2024 (unresolved UAP report)
+record_status: in_progress
+title: Greece, 25 January 2024 (SWIR-only diamond-shaped object, USCENTCOM mission report)
 category: uap
 period:
-  start:
-    as_written: N/A
-    value: '2024'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr028
-description: 'An unresolved UAP report; the catalog says: "The United States Central Command submitted a report
-  of an unidentified anomalous phenomenon (UAP) to the All-domain Anomaly Resolution Office (AARO) consisting of
-  one minute and five seconds of video footage captured via multiple sensor modalities aboard a U.S. military platform
-  in 2024." Place: Greece. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet:
-  nothing beyond the PURSUE catalog has been checked.'
+  start: 2024-01-25T05:09Z
+  end: 2024-01-25T05:11Z
+description: 'An Air Force ISR crew flying for U.S. Central Command reported, at 0509Z on 25 January 2024, one object seen
+  only on the short-wave infrared camera: diamond-shaped with a non-maneuvering probe or tail, about 434 knots, estimated
+  FL200, for about two minutes. The operator called it benign. A mission report (D25) and a 1 minute 5 second clip (PR028)
+  were released in the first PURSUE release on 8 May 2026. The clip''s catalogue text names a different mission report (D7),
+  and its DVIDS date is reported as 1 January 2024. Official files read as text; the clip was not viewed; no AARO resolution
+  found.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr028
-members: {}
+  - doc-pursue-dow-uap-d025
+members:
+  reports:
+    - rpt-2024-01-25-greece-swir-diamond-d25
+  documents:
+    - doc-pursue-dow-uap-d025
+    - doc-pursue-dow-uap-pr028
+    - doc-news247-2026-05-08-pentagon-files-ufos-greece
+    - doc-metabunk-2026-05-08-pursue-r01-thread-pr28-posts
+    - doc-uapglobe-greece-swir-2024
+  analyses:
+    - ana-greece-2024-observer-benign
+    - ana-uapglobe-greece-swir-2024-aircraft-contrail
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: 'Greece (catalogue place for the mission report: Mediterranean Sea)'
+case_types:
+  - lights
+  - photo_film
+  - aircrew
+  - government_release
+duration:
+  as_written: approximately two minutes (0509Z-0511Z)
+  approx_minutes: 2
+  source: rpt-2024-01-25-greece-swir-diamond-d25
+witnesses_summary:
+  - role: aircrew
+    note: One operator aboard an Air Force ISR plane (a senior airman; name redacted).
+    source: rpt-2024-01-25-greece-swir-diamond-d25
+objects_summary:
+  text: One object seen only on the SWIR camera, diamond-shaped with a non-maneuvering probe or tail, about 434 knots, estimated
+    FL200, steady path.
+  source: rpt-2024-01-25-greece-swir-diamond-d25
+explanation_families:
+  - id: ordinary_object
+    label: Ordinary objects (plane with contrail, drone)
+  - id: as_reported
+    label: Observer's report, no identification
+timeline:
+  - when: 25 January 2024, 0109Z
+    start: 2024-01-25T01:09Z
+    what: Takeoff from "LGLR" per the mission narrative (the narrative lists its clock times out of order).
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0509Z
+    start: 2024-01-25T05:09Z
+    what: 'Initial contact: the operator sees one object in transit, only on the SWIR camera.'
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+      - ana-greece-2024-observer-benign
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0511Z
+    start: 2024-01-25T05:11Z
+    what: The event ends after about two minutes, "without any other incident" per the general text.
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0635Z-1504Z
+    start: 2024-01-25T06:35Z
+    what: Time on station 0635Z, off station 1504Z (the ISR block); landing 2149Z.
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 24 October 2025
+    start: '2025-10-24'
+    what: The U.S. Central Command chief of staff declassifies the mission report (header); release stamps read 28 October
+      2025.
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 2026, undated
+    start: '2026'
+    what: UAPGlobe posts a case page proposing a plane with a contrail as the strongest ordinary explanation.
+    records:
+      - ana-uapglobe-greece-swir-2024-aircraft-contrail
+    sources:
+      - ref: doc-uapglobe-greece-swir-2024
+        strength: secondary_only
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The mission report and the 1 minute 5 second clip (DVIDS 1006073) are published in the first PURSUE release; News
+      24/7 reports on it the same day, and Metabunk members discuss the clip on 8-9 May.
+    sources:
+      - ref: doc-pursue-dow-uap-pr028
+        strength: located
+      - ref: doc-news247-2026-05-08-pentagon-files-ufos-greece
+        strength: secondary_only
+      - ref: doc-metabunk-2026-05-08-pursue-r01-thread-pr28-posts
+        strength: secondary_only
+conflicts:
+  - id: cf-greece2024-date
+    record: rpt-2024-01-25-greece-swir-diamond-d25
+    field: observed.start
+    status: open
+    description: Which day the report and clip belong to.
+    candidates:
+      - value: 25 January 2024, 0509Z (mission report; catalogue 1/25/24)
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: 1 January 2024 (DVIDS date, as reported by News 24/7; catalogue incident date for the clip is "N/A")
+        refs:
+          - doc-news247-2026-05-08-pentagon-files-ufos-greece
+          - doc-pursue-dow-uap-pr028
+    next_step: Open the DVIDS page and the News 24/7 article.
+  - id: cf-greece2024-report-link
+    record: rpt-2024-01-25-greece-swir-diamond-d25
+    field: source_ref
+    status: open
+    description: The clip's catalogue text names mission report "DoW-UAP-D7", but D7 in this archive is a 2020 Arabian Gulf
+      report about a balloon-like object; D25 carries the clip's figures (434 knots, diamond, SWIR only).
+    candidates:
+      - value: D25 (same figures as the clip description)
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: D7 (named in the catalogue text of the clip)
+        refs:
+          - doc-pursue-dow-uap-pr028
+          - doc-pursue-dow-uap-d007
+    next_step: Check whether the catalogue text is a typo; no source says so.
+  - id: cf-greece2024-place
+    record: rpt-2024-01-25-greece-swir-diamond-d25
+    field: location
+    status: open
+    description: Greece in the file title, "Mediterranean Sea" in the catalogue place field; coordinates are redacted.
+    candidates:
+      - value: Greece
+        refs:
+          - doc-pursue-dow-uap-d025
+          - doc-pursue-dow-uap-pr028
+      - value: Mediterranean Sea
+        refs:
+          - doc-pursue-dow-uap-d025
+  - id: cf-greece2024-narrative-times
+    record: rpt-2024-01-25-greece-swir-diamond-d25
+    field: observed.start
+    status: open
+    description: The mission narrative lists takeoff 0109Z, the object at 0509Z, a 0135Z entry after it and on station at
+      0635Z, so its clock times are not in order.
+    candidates:
+      - value: Object at 0509Z (narrative and UAP block)
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: Entry at 0135Z listed after 0509Z; on station at 0635Z, after the object
+        refs:
+          - doc-pursue-dow-uap-d025
+open_questions:
+  - id: oq-greece2024-clip
+    question: What does the 1 minute 5 second clip show, and is it an excerpt of the two-minute event? It was downloaded but
+      not viewed.
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+  - id: oq-greece2024-d7
+    question: Is the catalogue's "D7" a typo for D25?
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+  - id: oq-greece2024-aaro
+    question: Has AARO resolved or commented on this report? None found.
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+  - id: oq-greece2024-date
+    question: Is the true date 25 January or 1 January 2024?
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+  - id: oq-greece2024-pages
+    question: Does the PDF have pages beyond stamp 007?
+    records:
+      - rpt-2024-01-25-greece-swir-diamond-d25
+claims_ledger:
+  - claim: One object was seen only on the SWIR camera, diamond-shaped, at about 434 knots, for about two minutes.
+    status_as_written: Official mission report, declassified 2025 (observer's estimate)
+    refs:
+      - doc-pursue-dow-uap-d025
+  - claim: The operator assessed the object as benign.
+    status_as_written: The observer's own entry on the report form
+    refs:
+      - doc-pursue-dow-uap-d025
+  - claim: The object could not be reacquired after the sensor was switched.
+    status_as_written: Press summary only (News 24/7), not checked
+    refs:
+      - doc-news247-2026-05-08-pentagon-files-ufos-greece
+  - claim: A plane with a contrail is the strongest ordinary explanation.
+    status_as_written: A UAPGlobe case page, which also rates the case "Unknown"
+    refs:
+      - doc-uapglobe-greece-swir-2024
+narrative_drift:
+  - topic: Date
+    earliest: 25 January 2024, 0509Z (mission report)
+    later: 1 January 2024 as the DVIDS date (News 24/7, 8 May 2026)
+    refs:
+      - doc-pursue-dow-uap-d025
+      - doc-news247-2026-05-08-pentagon-files-ufos-greece
+  - topic: Which mission report goes with the clip
+    earliest: D7 named in the catalogue text of the clip (8 May 2026)
+    later: Metabunk post of 9 May 2026 points to D25 for the details
+    refs:
+      - doc-pursue-dow-uap-pr028
+      - doc-metabunk-2026-05-08-pursue-r01-thread-pr28-posts
+  - topic: What the object was
+    earliest: Benign, solid, nature left open (mission report, January 2024)
+    later: A plane with a contrail proposed as the strongest ordinary explanation (UAPGlobe, 2026)
+    refs:
+      - doc-pursue-dow-uap-d025
+      - doc-uapglobe-greece-swir-2024

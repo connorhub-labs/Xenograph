@@ -1,0 +1,138 @@
+id: rpt-2024-01-25-greece-swir-diamond-d25
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d025
+  pages: stamped pages 001-007 (UAP block and general text)
+  also:
+    - ref: doc-pursue-dow-uap-pr028
+  note: One U.S. Central Command mission report and a 1 minute 5 second clip catalogued as the same case.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2024-01-25T05:09Z
+        as_written: 250509:00Z JAN 24
+        precision: minute
+        origin: source_text
+        ref: doc-pursue-dow-uap-d025
+        verification: verified_ocr
+        note: Initial contact in the UAP block; the serial number repeats it.
+        pages: UAP block
+      - value: '2024-01-25'
+        as_written: 1/25/24
+        precision: day
+        origin: source_text
+        ref: doc-pursue-dow-uap-d025
+        verification: secondary_only
+        note: Incident date in the Department of War catalogue row for the mission report.
+      - value: '2024-01-01'
+        as_written: 1 January 2024
+        precision: day
+        origin: source_text
+        ref: doc-news247-2026-05-08-pentagon-files-ufos-greece
+        verification: secondary_only
+        note: DVIDS date given for the video, as reported by News 24/7 (not checked against DVIDS). The catalogue incident
+          date for the video is "N/A".
+    note: cf-greece2024-date.
+  end:
+    value: 2024-01-25T05:11Z
+    as_written: about 2 minutes, ending 0511Z
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified_ocr
+    pages: UAP general text
+    precision: minute
+location:
+  as_written: Greece (title); "Mediterranean Sea" (catalogue place)
+  precision: country
+  status: conflicting
+  candidates:
+    - value: Greece
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified_ocr
+      pages: title page
+      note: The title of the mission report.
+    - value: Mediterranean Sea
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: secondary_only
+      note: Place field in the catalogue row for D25.
+  note: Coordinates and place names are redacted in the report. The narrative gives the takeoff airfield as the ICAO code
+    "LGLR" as written; that it is a Greek airfield is not stated in the source.
+witnesses:
+  count:
+    status: known
+    value: 1
+    as_written: a U.S. military operator
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified_ocr
+    pages: UAP general text
+  kind:
+    - military
+features:
+  shape:
+    - term: diamond
+      as_written: round diamond shape with straight, non maneuverable tail
+      detail: The general text says a diamond shape with a non-maneuvering probe at the bottom.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified_ocr
+      pages: UAP block and general text
+  motion:
+    - term: transit
+      as_written: maintained steady flight path, increased and decreased altitude profile, did not change trajectory
+      detail: 'Seen while the plane was in transit; speed given as approximately 434 knots; trajectory west; estimated kinetic
+        altitude FL200. Maneuverability observations: none.'
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified_ocr
+      pages: UAP block and general text
+  object_count:
+    status: known
+    value: 1
+    as_written: one UAP
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified_ocr
+    pages: UAP general text
+sensors:
+  - kind: video
+    status: known
+    value: Full-motion video from the onboard target pod (AN/DAS-4); the object appeared only on the short-wave infrared (SWIR)
+      camera, signature "SWIR WHT"; a 1 minute 5 second split-screen clip (electro-optical and SWIR) is catalogued with the
+      case
+    refs:
+      - ref: doc-pursue-dow-uap-d025
+      - ref: doc-pursue-dow-uap-pr028
+    note: The clip was not viewed; its description is the catalogue text.
+details:
+  - text: The observer entered NONE for response to observer actions and for maneuverability observations, NO for sensor interrogation,
+      advanced capabilities, effects on persons or equipment and recovered material, and no third-party observers; physical
+      state "Solid"; the field on means of movement answered unknown; a form field asking whether the object was under control
+      was answered unknown; observer assessment "Benign".
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified_ocr
+    pages: UAP block
+  - text: A friendly plane is listed at FL250, trajectory 162, speed 176 knots; the observer was an Air Force senior airman
+      (name redacted). Weather is given as clear. The ISR block records time on station 250635Z and off station 251504Z (8
+      h 29 min).
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified_ocr
+    pages: ISR block and UAP block
+summary: During an Air Force ISR mission for U.S. Central Command on 25 January 2024, a military operator reported one object
+  in transit, seen only on the short-wave infrared camera, diamond-shaped with a non-maneuvering probe or tail, at about 434
+  knots and about FL200, for about two minutes ending 0511Z. The operator assessed it as benign. The date, place and which
+  mission report goes with the catalogued video differ between sources.
+privacy:
+  names_removed: true
+  note: Observer and unit fields are redacted in the file; no individual is named.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
