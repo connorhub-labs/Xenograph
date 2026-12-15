@@ -1,0 +1,33 @@
+id: ctx-wx-1975-12-03-great-falls-wind
+record_type: context
+layer: weather
+about:
+  - rpt-1975-12-03-great-falls-missile-crew
+  - rpt-1975-12-03-great-falls-deputies-reporter
+site:
+  name: Great Falls, Montana area (as given in the Tribune)
+time_window:
+  start: 1975-12-03T20:00-07:00
+  end: 1975-12-04T00:00-07:00
+  timezone: MST (UTC-7)
+fact: Winds of 45 mph with gusts to 58 mph on Wednesday night, as the Tribune gives them in its helicopter discussion.
+values:
+  wind_mph: 45
+  gust_mph: 58
+method: Conditions as stated in the Tribune, 5 December 1975, p. 8; not re-derived from station data.
+inputs:
+  - Great Falls Tribune, 5 Dec 1975, p. 8
+data_source:
+  - name: Great Falls Tribune, 5 Dec 1975, p. 8
+    identifier: doc-greatfallstribune-1975-12-05-beam-phantom-aircraft
+    license: copyright
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-15'
+  note: Transcribed from the newspaper page; no station data consulted.
+limitations: Secondary statement in a news story; the story does not name its measuring station or say where the wind was
+  clocked. Origin is press.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
