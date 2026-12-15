@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "macros/ui.html" import search_form %}
+{% block body %}
+<p class="eyebrow">Search</p><h1{{ h1_pf }}>Search the archive</h1>
+{{ search_form("search-page", autofocus=true, ident="page-q") }}
+<noscript><p class="note">Search runs in your browser and needs JavaScript. Without it, browse <a href="/events/">cases</a> or <a href="/records/">every record</a>.</p></noscript>
+<div class="search-layout">
+<section class="results" aria-labelledby="results-h">
+<h2 id="results-h" class="vh">Results</h2>
+<p class="result-count" data-search-status role="status" aria-live="polite"></p>
+<ol class="result-list" data-search-results></ol>
+<p><button type="button" class="btn btn-ghost" data-search-more hidden>More results</button></p>
+</section>
+<form class="filters" data-search-filters aria-label="Filters">
+<details class="fold"><summary>Filters <span class="filter-n" data-filter-n></span></summary>
+<fieldset><legend>Kind of record</legend><div class="chk-grid">{% for t in types %}<label class="chk"><input type="checkbox" name="type" value="{{ t }}"> {{ t }}</label>{% endfor %}</div></fieldset>
+<fieldset><legend>Year</legend><div class="yr"><label>From <input type="number" name="from" inputmode="numeric" min="1000" max="2100" placeholder="1600"></label>
+<label>To <input type="number" name="to" inputmode="numeric" min="1000" max="2100" placeholder="2026"></label></div></fieldset>
+<fieldset><legend>Place</legend><label class="vh" for="f-country">Country or region</label><select id="f-country" name="country"><option value="">Any country or region</option>{% for c in countries %}<option value="{{ c }}">{{ c }}</option>{% endfor %}</select></fieldset>
+{% if kinds %}
+<fieldset><legend>Kind of case</legend><label class="vh" for="f-kind">Kind of case</label><select id="f-kind" name="kind"><option value="">Any kind of case</option>{% for k in kinds %}<option value="{{ k }}">{{ k }}</option>{% endfor %}</select></fieldset>
+{% endif %}
+<fieldset><legend>Cases</legend><label class="chk"><input type="radio" name="event" value="" checked> Any</label>
+<label class="chk"><input type="radio" name="event" value="Full case"> Full cases</label><label class="chk"><input type="radio" name="event" value="Short entry"> Short entries (not yet researched)</label></fieldset>
+<fieldset><legend>How far a source was read</legend><label class="vh" for="f-source">How far a document was read</label><select id="f-source" name="source"><option value="">Any</option>{% for d in depths %}<option value="{{ d }}">{{ d }}</option>{% endfor %}</select></fieldset>
+<fieldset><legend>Order</legend><label class="vh" for="f-sort">Order results</label><select id="f-sort" name="sort"><option value="">Best match</option><option value="asc">Oldest first</option><option value="desc">Newest first</option></select></fieldset>
+<p><button type="reset" class="btn btn-ghost">Clear filters</button></p>
+</details>
+</form>
+</div>
+{% endblock %}

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "macros/ui.html" import search_form %}
+{% from "macros/cards.html" import event_list, tile_items %}
+{% block body %}
+<section class="hero">
+<p class="eyebrow">The world's most thoroughly sourced open UFO archive</p>
+<h1>Every version of the story, each tied to its source.</h1>
+<p class="lead">{{ hero_p }}</p>
+{{ search_form("search-hero", ident="home-q", placeholder="Search a case, a place, a year or a person") }}
+{% if sugg %}
+<p class="suggest"><span class="muted">Try</span> {% for s in sugg %}{% if not loop.first %}, {% endif %}<a href="{{ s.href }}">{{ s.label }}</a>{% endfor %}</p>
+{% endif %}
+<dl class="stats">
+{% for label, num in stats %}
+<div><dt>{{ label }}</dt><dd>{{ num }}</dd></div>
+{% endfor %}
+</dl>
+</section>
+<section class="entry-cards" aria-label="Ways in">
+<a class="entry" href="#popular"><strong>Famous cases</strong><span>Roswell, Socorro, Rendlesham and the other best-known cases, each compiled from every source found.</span></a>
+<a class="entry" href="{{ bb_href }}"><strong>Project Blue Book, year by year</strong><span>The US Air Force's case files, 1947 to 1969: {{ bb_n }} entries so far, each with the Air Force's own evaluation, file number and microfilm roll.</span></a>
+<a class="entry" href="/government/"><strong>Government files</strong><span>{{ releases_text }} and archives, and the hearings and briefings where officials answered.</span></a>
+</section>
+{% if popular %}
+<section id="popular" class="block" aria-labelledby="popular-h">
+<h2 id="popular-h">Famous cases</h2>
+<p class="intro">The best-known cases and releases in the archive.</p>
+{{ event_list(popular, "event-list cols-2") }}
+</section>
+{% endif %}
+<section id="events" class="block" aria-labelledby="events-h">
+<h2 id="events-h">Browse by decade</h2>
+<p class="intro">Witness reports and full cases in each decade, each opening its year-by-year list. Also browse <a href="/countries/">by country</a> or <a href="/events/#a-z">A to Z</a>.</p>
+<ul class="tiles-light decade-tiles">{{ decades }}</ul>
+<p class="kinds"><span class="muted">By subject:</span></p><ul class="inline-links">{% for c in cats %}<li><a href="/categories/{{ c.id }}/">{{ c.label }}</a></li>{% endfor %}</ul>
+</section>
+{{ kinds_block }}
+<section id="recent" class="block" aria-labelledby="recent-h">
+<h2 id="recent-h">New and revised</h2>
+<ul class="row-list">{% for r in recent %}<li><a class="row-link" href="{{ r.href }}"><span class="row-title">{{ r.title }}</span><span class="row-meta">{{ r.meta }}</span></a></li>{% endfor %}</ul>
+</section>
+<section id="topics" class="block" aria-labelledby="topics-h">
+<h2 id="topics-h">Topics</h2>
+<p class="intro">Hubs for the big subjects as UFO literature uses them, with their <a href="/claims/">claims</a>: every version and every answer, attributed, with no verdict.</p>
+<ul class="inline-links">{% for t in topics %}<li><a href="{{ t.href }}">{{ t.title }}</a></li>{% else %}<li class="muted">No topics yet.</li>{% endfor %}</ul>
+</section>
+{% endblock %}

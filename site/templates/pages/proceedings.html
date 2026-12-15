@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "macros/ui.html" import badge %}
+{% block body %}
+<p class="eyebrow">Hearings &amp; briefings</p><h1{{ h1_pf }}>Hearings and briefings</h1><p class="lead">{{ lead }}</p><p class="muted small">Statements made at a proceeding are attributed to their speakers. They are not findings about the events they mention; the events keep their own pages.</p>
+{% if rows %}
+<div class="table-wrap"><table class="proceedings"><thead><tr><th scope="col">Date</th><th scope="col">Proceeding</th><th scope="col">Type</th><th scope="col">Held by</th><th scope="col">Participants</th><th scope="col">Events discussed</th></tr></thead><tbody>{% for r in rows %}<tr><td class="when">{{ r.when }}</td><th scope="row"><a href="{{ r.href }}">{{ r.title }}</a>{% if r.stub %} {{ badge("Short entry", "muted") }}{% endif %}</th><td>{{ r.type }}</td><td>{{ r.body }}</td><td>{{ r.n_part }}</td><td>{% for d in r.disc %}{% if not loop.first %}, {% endif %}<a href="{{ d.href }}">{{ d.title }}</a>{% else %}0{% endfor %}</td></tr>{% endfor %}</tbody></table></div>
+{% else %}
+<p class="muted">No hearings or briefings yet.</p>
+{% endif %}
+{% endblock %}

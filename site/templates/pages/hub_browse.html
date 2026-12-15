@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">{{ eyebrow }}</p><h1{{ h1_pf }}>{{ h1 }}</h1><p class="lead">{{ lead }}</p>{{ pre }}<section class="block" id="compiled" aria-labelledby="compiled-h"><h2 id="compiled-h">Full cases ({{ n_full }})</h2>{% if n_full %}{{ cards }}{% else %}<p class="muted">No full cases yet.</p>{% endif %}</section>{% if n_stubs %}<section class="block" id="stubs" aria-labelledby="stubs-h"><h2 id="stubs-h">Short entries, not yet researched ({{ n_stubs }})</h2><p class="muted small">Cases other records mention that have not been researched yet.</p>{{ stub_table }}</section>{% endif %}
+{% endblock %}

@@ -1,0 +1,2 @@
+{% from "macros/cards.html" import tile_items %}
+<section class="block" id="{{ ident }}" aria-labelledby="{{ ident }}-h"><{{ h }} id="{{ ident }}-h">Browse by kind of case</{{ h }}><p class="intro">Cases filed by what their records hold (ground traces, radar, pilots, photographs ...). A kind of case says what was reported, not what anything was. More cases are filed with each release.</p><ul class="tiles-light">{{ tile_items(tiles) }}</ul><p class="small"><a href="/kinds/">All kinds of case</a></p></section>

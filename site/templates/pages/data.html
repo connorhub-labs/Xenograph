@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Data &amp; API</p><h1{{ h1_pf }}>Data and API</h1><p class="lead">{{ lead }}</p>
+<section class="block" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Where the data is</h2>
+<ul class="tiles-light">
+<li><a class="tile" href="{{ repo_url }}"><strong>Repository</strong><span>Every record as YAML, with schemas and rules</span></a></li>
+<li><a class="tile" href="{{ hf_url }}"><strong>Hugging Face</strong><span>Parquet tables and one SQLite file</span></a></li>
+<li><a class="tile" href="/records/"><strong>Every record</strong><span>All {{ n_records }} records by type</span></a></li>
+<li><a class="tile" href="/search/"><strong>Search</strong><span>Full text across every record and write-up</span></a></li>
+<li><a class="tile" href="/api/"><strong>Read-only API</strong><span>Static JSON lists, one file per record, OpenAPI</span></a></li>
+</ul></section>
+<section class="block" id="json" aria-labelledby="json-h"><h2 id="json-h">Static JSON on this site</h2>
+<p class="intro">Plain files, no key, no rate limit. Each carries <code>cite_as</code>, the release and the path of the source record.</p>
+<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Path</th><th scope="col">What it holds</th><th scope="col">Example</th></tr></thead>
+<tbody>{% for p, d, x in rows %}<tr><th scope="row"><code>{{ p }}</code></th><td>{{ d }}</td><td>{% if x %}<a href="{{ x }}">example</a>{% endif %}</td></tr>{% endfor %}</tbody></table></div></section>
+<section class="block" id="pages" aria-labelledby="pages-h"><h2 id="pages-h">Page addresses</h2>
+<p>Events: <code>/events/&lt;slug&gt;/</code> (the ID without <code>evt-</code>); hearings and briefings: <code>/proceedings/&lt;slug&gt;/</code>; collections, topics, claims: <code>/collections/</code>, <code>/topics/</code>, <code>/claims/</code> + the slug; every other record: <code>/records/&lt;record-id&gt;/</code> with ':' written as '-'. Addresses do not change once published.</p>
+<p>Cite records as <code>xenograph:&lt;record-id&gt;@{{ release }}</code>.</p></section>
+{% endblock %}

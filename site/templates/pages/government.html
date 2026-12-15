@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% from "macros/cards.html" import event_list %}
+{% block body %}
+<p class="eyebrow">Government files</p><h1{{ h1_pf }}>Hearings, briefings and file releases</h1><p class="lead">{{ lead }}</p><nav class="toc" aria-label="On this page"><ul><li><a href="#releases">File releases and collections</a></li><li><a href="#hearings">Hearings and briefings</a></li></ul></nav><section class="block" id="releases" aria-labelledby="releases-h"><h2 id="releases-h">File releases and collections ({{ n_collections }})</h2><p class="intro">Bodies of records released or held together. See the <a href="/collections/">collections index</a>.</p>{{ event_list(collections) }}</section><section class="block" id="hearings" aria-labelledby="hearings-h"><h2 id="hearings-h">Hearings and briefings ({{ n_proceedings }})</h2><p class="intro">Legislative hearings, closed briefings, press conferences and report releases. See the <a href="/proceedings/">hearings and briefings index</a> for the full table.</p>{{ event_list(procs) }}{% if pstubs %}<h3>Short entries, not yet researched ({{ n_pstubs }})</h3>{{ pstubs }}{% endif %}</section>
+{% endblock %}

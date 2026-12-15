@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Subject</p>
+<h1{{ h1_pf }}>{{ label }}</h1>
+<p class="lead">{{ desc }}</p>{% if hidden %}<p class="note">This kind of case has no full cases yet, so the site navigation does not list it. It will appear once one of its cases is researched.</p>{% endif %}
+
+<p class="muted small">Cases are filed by what their reports describe. That is not a finding about what was seen.</p>
+<h2>Full cases ({{ n_full }})</h2>
+{% if has_full %}{{ cards }}{% else %}<p class="muted">No full cases yet.</p>{% endif %}
+
+{% if has_stubs %}<h2>Short entries, not yet researched</h2><p class="muted small">Cases other records mention that have not been researched yet.</p>{{ stub_table }}{% endif %}
+{% endblock %}
