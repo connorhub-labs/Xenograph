@@ -1,30 +1,316 @@
 id: evt-caribou-maine-1975-11-16
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Caribou, Maine, bright hovering light, 16 November 1975
 category: uap
 period:
-  start:
-    as_written: about 2 a.m. of Nov. 16
-    value: '1975-11-16'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
-    pages: '1'
-description: 'Police officers and others near Caribou and Loring reported a bright light nearly motionless in a clear
-  sky; a Loring spokesman said it seemed to be a planet or star. Not compiled yet: nothing beyond this press account
-  has been checked.'
+  start: 1975-11-16T02:00-05:00
+  end: '1975-11-18'
+  note: From the first call at 1:30 a.m. to the AP report of the Loring remarks printed on 18 November; a UFO-research retelling
+    follows in 1984 and 2007.
+description: 'In the early hours of Sunday 16 November 1975 a woman telephoned the Caribou police about bright, colour-changing
+  lights, and at about 2 a.m. Caribou officers, among them Frank Patame and a Michaud, saw a bright light that hung nearly
+  still in a clear sky. By dawn four Caribou officers, three Aroostook County deputies, a state civil defense officer, neighbouring
+  police and on-duty Loring Air Force Base staff had reported it. A radar contact told second-hand to the police was later
+  said by Loring not to have been tracked. Loring''s Lt. Robert Barca told the Associated Press it seemed to be a planet or
+  star, an assumption from what he had heard, with no apparent link to the unidentified helicopter reported over the base
+  that autumn. The accounts differ on the desk officer''s first name and on what the light did. Sources are thin: two newspaper
+  pages (continuations unread) and a secondary UFO-research republication; no Loring, NORAD or Air Force file was found.'
 referenced_by:
   - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
   - doc-ap-1975-11-18-air-force-says-star-or-planet
 members:
-  analyses:
-    - ana-barca-1975-caribou-star-or-planet
+  reports:
+    - rpt-1975-11-16-caribou-officers-light
+    - rpt-1975-11-16-caribou-caller-lights
+    - rpt-1975-11-16-caribou-loring-radar-relay
+  documents:
+    - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+    - doc-ap-1975-11-18-air-force-says-star-or-planet
+    - doc-nicap-2007-clear-intent-loring
+    - doc-ap-1975-10-30-copter-buzzes-loring
   people:
     - person:frank-patame-caribou
     - person:gerald-michaud-caribou
+    - person:robert-barca-loring
+    - witness:caribou-1975-11-16-caller
+    - anon:loring-1975-11-16-radar-airman
+  analyses:
+    - ana-barca-1975-caribou-star-or-planet
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Aroostook County, Maine, United States
+case_types:
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: It hovered for a long time
+  source: rpt-1975-11-16-caribou-officers-light
+  note: The desk officer's words as quoted in the NICAP text (secondary). The Telegram gives no duration; the caller rang
+    more than once through the night.
+witnesses_summary:
+  - role: police
+    note: Four Caribou officers (Patame and Michaud named) and three Aroostook County deputies; police from Limestone and
+      Fort Fairchild (NICAP).
+    source: rpt-1975-11-16-caribou-officers-light
+  - role: official
+    count: 1
+    note: A state civil defense officer.
+    source: rpt-1975-11-16-caribou-officers-light
+  - role: military
+    note: On-duty Loring Air Force Base personnel.
+    source: rpt-1975-11-16-caribou-officers-light
+  - role: civilian
+    count: 1
+    note: A woman who telephoned the Caribou police more than once.
+    source: rpt-1975-11-16-caribou-caller-lights
+objects_summary:
+  text: A bright light that hung nearly still in a clear sky, said to glitter and rock; the caller and some NICAP-summarised
+    reporters described colour changes or blinking green and red lights.
+  source: rpt-1975-11-16-caribou-officers-light
+explanation_families:
+  - id: planet_star
+    label: A planet or star
+timeline:
+  - when: 16 Nov 1975, before dawn
+    start: '1975-11-16'
+    what: Four Caribou officers, three county deputies, a civil defense officer, police from neighbouring towns and on-duty
+      Loring personnel report it; a Loring airman is said to tell the police of a brief radar contact in Canada.
+    records:
+      - rpt-1975-11-16-caribou-officers-light
+      - rpt-1975-11-16-caribou-loring-radar-relay
+    sources:
+      - ref: doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+        strength: verified_primary
+      - ref: doc-nicap-2007-clear-intent-loring
+        strength: secondary_only
+  - when: 16 Nov 1975, 1:30 a.m.
+    start: 1975-11-16T01:30-05:00
+    what: An unnamed woman telephones the Caribou police about bright, glowing lights that change colours; she rings again
+      at 2:00 a.m. and later in the night.
+    records:
+      - rpt-1975-11-16-caribou-caller-lights
+    sources:
+      - ref: doc-nicap-2007-clear-intent-loring
+        strength: secondary_only
+  - when: 16 Nov 1975, about 2 a.m.
+    start: 1975-11-16T02:00-05:00
+    what: Officers Patame and Michaud see a bright light, nearly motionless in a clear sky; the desk officer goes outside
+      after the 2:00 call and sees it too.
+    records:
+      - rpt-1975-11-16-caribou-officers-light
+    sources:
+      - ref: doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+        strength: verified_primary
+      - ref: doc-nicap-2007-clear-intent-loring
+        strength: secondary_only
+  - when: 17 Nov 1975
+    start: '1975-11-17'
+    what: Lt. Robert Barca, for Loring, tells the Associated Press the object seems to be a planet or star, an assumption
+      from what he had heard, and that it has no apparent relation to the unidentified helicopter seen over the base.
+    records:
+      - ana-barca-1975-caribou-star-or-planet
+    sources:
+      - ref: doc-ap-1975-11-18-air-force-says-star-or-planet
+        strength: verified_primary
+  - when: 18 Nov 1975
+    start: '1975-11-18'
+    what: The AP report is printed on page 1 of the Lewiston Daily Sun (continued on p. 10, not read).
+    sources:
+      - ref: doc-ap-1975-11-18-air-force-says-star-or-planet
+        strength: verified_primary
+  - when: Several days after 16 Nov 1975
+    start: '1975-11-20'
+    what: Per the Bangor Daily News (Christopher Spruce, as quoted by NICAP), Barca says his office is not sure where the
+      radar information came from and that a recheck showed Loring radar did not track the object. The date is not given;
+      the day here is a placeholder for sorting.
+    records:
+      - rpt-1975-11-16-caribou-loring-radar-relay
+    sources:
+      - ref: doc-nicap-2007-clear-intent-loring
+        strength: secondary_only
+  - when: 30 Nov 1975
+    start: '1975-11-30'
+    what: Lloyd Ferriss's round-up in the Maine Sunday Telegram names Patame and Michaud, counts the reporting officials,
+      and reports a Loring lieutenant's planet-or-star remark (continued on p. 30A, not read).
+    sources:
+      - ref: doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+        strength: verified_primary
+  - when: 30 May 2007
+    start: '2007-05-30'
+    what: NICAP posts Fawcett and Greenwood's Clear Intent text on Loring, which holds the fullest account of the calls and
+      the desk officer's words.
+    sources:
+      - ref: doc-nicap-2007-clear-intent-loring
+        strength: secondary_only
+conflicts:
+  - id: cf-caribou-officer-name
+    record: rpt-1975-11-16-caribou-officers-light
+    field: witnesses.people
+    status: open
+    description: The desk officer's first name.
+    candidates:
+      - value: Gerald Michaud (with Frank Patame)
+        refs:
+          - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - value: Paul B. Michaud, on the desk after the 2:00 a.m. call
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+    next_step: 'Lean: none. The two texts may name different officers or one may be an error. Next: Caribou or Aroostook papers
+      of 16-18 Nov 1975.'
+  - id: cf-caribou-time
+    record: rpt-1975-11-16-caribou-officers-light
+    field: observed.start
+    status: open
+    description: When the light was seen.
+    candidates:
+      - value: about 2 a.m. (officers Patame and Michaud)
+        refs:
+          - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - value: calls at 1:30 a.m. and 2:00 a.m.; the desk officer went out after the 2:00 call
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+    next_step: 'Lean: none. The caller may have seen it before the officers did.'
+  - id: cf-caribou-description
+    record: rpt-1975-11-16-caribou-officers-light
+    field: features.light
+    status: open
+    description: What the light looked like and did.
+    candidates:
+      - value: bright, nearly motionless, glittering, rocking
+        refs:
+          - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - value: bright and hovering for a long time (desk officer)
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+      - value: bright, glowing lights that changed colours (caller); mainly blinking green and red, and in one case an exhaust
+          or smoke emission (unattributed)
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+    next_step: 'Lean: none. These may be different witnesses or one light described differently.'
+  - id: cf-caribou-spokesman
+    record: ana-barca-1975-caribou-star-or-planet
+    field: author
+    status: open
+    description: Who spoke for Loring, and what they said about the source of the reports.
+    candidates:
+      - value: 'Lt. Robert Barca: seems a planet or star, an assumption from what he had heard'
+        refs:
+          - doc-ap-1975-11-18-air-force-says-star-or-planet
+      - value: a Loring lieutenant (unnamed) calls it a planet or star
+        refs:
+          - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - value: 'Barca, Assistant Information Officer: not sure where the radar information came from; the radar did not track
+          it'
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+    next_step: 'Lean: the first two read as the same remark. Next: the continuation on p. 10 of the Lewiston Daily Sun of
+      18 Nov 1975.'
+  - id: cf-caribou-radar
+    record: rpt-1975-11-16-caribou-loring-radar-relay
+    field: sensors
+    status: open
+    description: Whether Loring radar showed anything.
+    candidates:
+      - value: an airman told the police an unidentified object briefly appeared on radar, about 15 miles into Canada
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+      - value: Loring later said a recheck showed the radar did not track it
+        refs:
+          - doc-nicap-2007-clear-intent-loring
+    next_step: 'Lean: none. No radar log or Loring file for the night was found.'
+open_questions:
+  - id: oq-caribou-sky
+    question: Where were the Moon, planets and bright stars over Caribou at about 2 a.m. EST on 16 November 1975? No computation
+      has been added to the archive, so Barca's planet-or-star remark is not checked against the sky.
+    records:
+      - ana-barca-1975-caribou-star-or-planet
+  - id: oq-caribou-michaud-name
+    question: Is the officer Gerald Michaud (Telegram) or Paul B. Michaud (NICAP)?
+    records:
+      - rpt-1975-11-16-caribou-officers-light
+  - id: oq-caribou-same-light
+    question: Did the caller, the officers and the Loring staff see the same light? The colour-change and blinking green and
+      red descriptions come from callers or unattributed summaries, the nearly still light from the officers.
+    records:
+      - rpt-1975-11-16-caribou-officers-light
+      - rpt-1975-11-16-caribou-caller-lights
+  - id: oq-caribou-original-press
+    question: What did the Bangor Daily News piece by Christopher Spruce and the Caribou and Presque Isle papers print on
+      16-18 November 1975? NICAP is the only route to that reporting here.
+    records:
+      - rpt-1975-11-16-caribou-caller-lights
+      - rpt-1975-11-16-caribou-loring-radar-relay
+    next_sources:
+      - doc-nicap-2007-clear-intent-loring
+  - id: oq-caribou-continuations
+    question: What do the continuations (Lewiston Daily Sun p. 10, 18 Nov 1975; Maine Sunday Telegram p. 30A, 30 Nov 1975)
+      add?
+    records:
+      - rpt-1975-11-16-caribou-officers-light
+    next_sources:
+      - doc-ap-1975-11-18-air-force-says-star-or-planet
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+  - id: oq-caribou-files
+    question: Does any Loring, NORAD, Strategic Air Command or Air Force record of the night survive? None was located; Project
+      Blue Book had closed in 1970.
+claims_ledger:
+  - claim: Officers saw a light brighter than a landing light that glittered, hovered and rocked.
+    status_as_written: Reported by the Maine Sunday Telegram of 30 Nov 1975 (wording as summarised in the existing analysis
+      record; page wording not re-checked here); the NICAP text quotes the desk officer on a very bright light that hovered.
+    refs:
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - doc-nicap-2007-clear-intent-loring
+    independent_sources: The Telegram and the Bangor Daily News (via NICAP) are separate press accounts, but both are secondhand
+      to the officers.
+  - claim: The object was a planet or star.
+    status_as_written: Barca's assumption "from what he had heard"; atmospheric conditions can change apparent brightness.
+      No sky check or witness agreement is recorded.
+    refs:
+      - doc-ap-1975-11-18-air-force-says-star-or-planet
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - ana-barca-1975-caribou-star-or-planet
+  - claim: An unidentified object appeared briefly on Loring radar about fifteen miles inside Canada.
+    status_as_written: Told to the Caribou police by an airman, per NICAP; a Loring officer later said a recheck showed it
+      was not tracked. No radar record seen.
+    refs:
+      - doc-nicap-2007-clear-intent-loring
+      - rpt-1975-11-16-caribou-loring-radar-relay
+  - claim: The light was connected to the unidentified helicopter seen over Loring in late October.
+    status_as_written: Barca said there was no apparent relation; no source ties the two.
+    refs:
+      - doc-ap-1975-11-18-air-force-says-star-or-planet
+      - doc-ap-1975-10-30-copter-buzzes-loring
+narrative_drift:
+  - topic: Who the officers were
+    earliest: Frank Patame and Gerald Michaud (Maine Sunday Telegram, 30 Nov 1975).
+    later: Paul B. Michaud on the desk after the 2:00 a.m. call (NICAP text of Clear Intent, 2007).
+    refs:
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - doc-nicap-2007-clear-intent-loring
+  - topic: What the light was doing
+    earliest: Bright object nearly motionless in a clear sky; glittering, rocking (Telegram, 30 Nov 1975).
+    later: Bright, glowing lights that changed colours; mainly blinking green and red; at least one exhaust or smoke emission
+      (Clear Intent, as posted 2007; first printing 1984 not checked).
+    refs:
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - doc-nicap-2007-clear-intent-loring
+  - topic: Loring's part
+    earliest: A Loring spokesman, Lt. Robert Barca, says it seems a planet or star (AP, printed 18 Nov 1975).
+    later: A Loring lieutenant calls it a planet or star (Telegram, 30 Nov 1975); Barca as Assistant Information Officer says
+      Loring radar did not track it and he is unsure where the radar information came from (Bangor Daily News, as quoted in
+      NICAP, 2007).
+    refs:
+      - doc-ap-1975-11-18-air-force-says-star-or-planet
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - doc-nicap-2007-clear-intent-loring
+  - topic: Radar
+    earliest: Not mentioned in the AP or Telegram pages read.
+    later: An airman is said to have told the police of a brief radar contact in Canada (NICAP, 2007, citing the Bangor Daily
+      News).
+    refs:
+      - doc-ap-1975-11-18-air-force-says-star-or-planet
+      - doc-mainetelegram-1975-11-30-ferriss-ufo-sighters-skeptical
+      - doc-nicap-2007-clear-intent-loring
