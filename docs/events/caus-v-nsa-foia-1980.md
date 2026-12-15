@@ -10,7 +10,7 @@ In 1980 Citizens Against UFO Secrecy (CAUS), represented by attorney Peter Gerst
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 8 | 4 verified_ocr, 3 verified, 1 located |
+| Documents | 9 | 4 verified, 4 verified_ocr, 1 located |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 4 different authors |
 | Links | 0 |  |
