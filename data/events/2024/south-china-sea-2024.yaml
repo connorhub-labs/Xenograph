@@ -1,26 +1,95 @@
 id: evt-south-china-sea-2024
 record_type: event
 event_kind: encounter
-record_status: stub
-title: South China Sea, 2024 (unresolved UAP report)
+title: South China Sea, 2024 (infrared clip, unresolved)
 category: uap
 period:
-  start:
-    as_written: '2024'
-    value: '2024'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr101
-description: 'An unresolved UAP report; the catalog says: "The United States Indo-Pacific Command submitted a report
-  of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of 1 minute
-  and 46 seconds of video footage from an infrared sensor aboard a U.S. military platform in 2024." Place: South
-  China Sea. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond
-  the PURSUE catalog has been checked.'
+  start: '2024'
+  end: '2024'
+description: 'An infrared clip from 2024, submitted by U.S. Indo-Pacific Command to AARO and released in 2026 with
+  no reporter account: the catalogue says a sensor tracks an area of contrast, zooms in, and follows several areas
+  of contrast that become less distinct as distance grows. The footage was not viewed here, and no analysis was
+  found.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr101
-members: {}
+members:
+  reports:
+    - rpt-2024-south-china-sea-infrared-area
+  documents:
+    - doc-pursue-dow-uap-pr101
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+record_status: in_progress
+region: South China Sea
+write_up: docs/events/south-china-sea-2024.md
+case_types:
+  - government_release
+  - other
+duration:
+  as_written: 1 minute and 46 seconds (catalogue text); 00:01:44 (DVIDS running time)
+  source: doc-pursue-dow-uap-pr101
+  note: The two figures differ; see conflict cf-scs2024-runtime. Nothing is chosen.
+objects_summary:
+  text: A sensor tracks an area of contrast, then a line of several areas of contrast moving across its field of
+    view, which become less distinct over time.
+  source: rpt-2024-south-china-sea-infrared-area
+timeline:
+  - when: '2024'
+    start: '2024'
+    what: The footage is recorded by an infrared sensor aboard a U.S. military platform (year only; no day, coordinates
+      or platform type given). U.S. Indo-Pacific Command submits a report with the video to AARO, per the catalogue;
+      the date of submission is not given.
+    records:
+      - rpt-2024-south-china-sea-infrared-area
+    sources:
+      - ref: doc-pursue-dow-uap-pr101
+        strength: located
+  - when: 10 July 2026
+    start: '2026-07-10'
+    what: PURSUE Release 04 publishes the video; the DVIDS page is posted the same day.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-pr101
+        strength: located
+conflicts:
+  - id: cf-scs2024-runtime
+    record: rpt-2024-south-china-sea-infrared-area
+    field: sensors (running time)
+    description: The catalogue text gives 1 minute and 46 seconds; the DVIDS page shows a running time of 00:01:44,
+      which also matches where the last described segment ends (01:44). The footage was not viewed here.
+    status: open
+    candidates:
+      - value: 1 min 46 s
+        refs:
+          - doc-pursue-dow-uap-pr101
+        note: Catalogue text
+      - value: 00:01:44
+        refs:
+          - doc-pursue-dow-uap-pr101
+        note: DVIDS page display
+    next_step: View the video file and read its metadata.
+open_questions:
+  - id: oq-scs2024-content
+    question: What does the video show? The archive copy has not been viewed.
+    records:
+      - rpt-2024-south-china-sea-infrared-area
+  - id: oq-scs2024-details
+    question: Which platform, sensor, day and position? The catalogue gives none of them.
+    records:
+      - rpt-2024-south-china-sea-infrared-area
+  - id: oq-scs2024-finding
+    question: Has AARO reached any finding on this report? None was found in the sources read.
+    records:
+      - rpt-2024-south-china-sea-infrared-area
+claims_ledger:
+  - claim: Indo-Pacific Command submitted a report of an unidentified anomalous phenomenon to AARO consisting of
+      infrared video from a U.S. military platform in 2024.
+    status_as_written: Official catalogue description
+    refs:
+      - doc-pursue-dow-uap-pr101
+narrative_drift:
+  - topic: Account of the footage
+    earliest: Catalogue description of 10 July 2026 (doc-pursue-dow-uap-pr101), the only version found.
+    later: No later retelling found.
