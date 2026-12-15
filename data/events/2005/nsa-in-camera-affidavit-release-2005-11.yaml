@@ -1,25 +1,244 @@
 id: evt-nsa-in-camera-affidavit-release-2005-11
 record_type: event
 event_kind: proceeding
-record_status: stub
+record_status: in_progress
 title: NSA releases the redacted in camera affidavit of 1980, 3 November 2005
 period:
-  start:
-    as_written: November 3 (2005)
-    value: '2005-11-03'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
-description: 'The NSA released the Top Secret Umbra in camera affidavit from the 1980 suit, redacted, in response to a FOIA
-  request from a researcher; it was posted on the Federation of American Scientists site and reported by Space.com on 16 November
-  2005. Not compiled yet: only the press report has been read.'
+  start: '2005-11-03'
+  end: '2005-11-16'
+description: The NSA's redacted release, on 3 November 2005, of the Top Secret Umbra in camera affidavit that its official
+  Eugene F. Yeates swore on 9 October 1980 for the judge in the Citizens Against UFO Secrecy suit (civil action 80-1562).
+  The release answered a FOIA request from the researcher Michael Ravnitzky; the redacted PDF (21 pages, per the press) was
+  posted on the Federation of American Scientists site and announced in Secrecy News on 14 November and by Space.com on 16
+  November. The affidavit says 239 documents were located in NSA files and 79 referred to other agencies; the withheld NSA
+  records were mostly communications intelligence reports from intercepts of foreign government communications. Two non-COMINT
+  records were released with deletions, one of them a paper on an intelligence 'blind spot' to surprising or deceptive data.
+  Sources found are thin (the affidavit, one newsletter item, one press article, and 1986 and 1996 background); no UFO-research
+  or skeptic reaction to the 2005 release was found.
 referenced_by:
-- evt-caus-v-nsa-foia-1980
-- doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
-members: {}
+  - evt-caus-v-nsa-foia-1980
+  - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+members:
+  documents:
+    - doc-nsa-1980-10-09-yeates-in-camera-affidavit
+    - doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+    - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+    - doc-justcause-1996-03-n47-new-nsa-release
+    - doc-nsa-1980-09-30-yeates-affidavit
+    - doc-caus-v-nsa-1980-11-18-memorandum-order
+    - doc-justcause-1986-12-n10-nsa-affidavit-effort
+    - doc-nsa-ufo-declassified-documents-page
+    - doc-blackvault-nsa-ufo-collection-page
+  people:
+    - person:eugene-yeates
+    - person:michael-ravnitzky
+    - person:steven-aftergood
+    - person:peter-gersten
+  analyses:
+    - ana-aftergood-2005-11-something-to-hide-not-extraterrestrials
+    - ana-caus-1986-12-nsa-affidavit-evidence-of-cover-up
+    - ana-caus-1996-03-nsa-release-partly-meets-suit-goals
+    - ana-nsa-1980-09-30-yeates-comint-reports-exempt
+    - ana-gesell-1980-11-18-exemptions-properly-applied
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
 proceeding:
   type: report_release
+  body: National Security Agency
+  venue: Not stated in the sources read (a FOIA release by the agency, posted on the web)
+  date: '2005-11-03'
+  format: written
+  participants:
+    - ref: person:eugene-yeates
+      role: other
+      affiliation: Author in 1980 (Chief, Office of Policy, NSA) of the affidavit that was released
+    - ref: person:michael-ravnitzky
+      role: other
+      affiliation: Researcher whose FOIA request led to the release
+    - ref: person:steven-aftergood
+      role: other
+      affiliation: Director, Project on Government Secrecy, Federation of American Scientists; commented on the release
+  statements:
+    - by: person:eugene-yeates
+      summary: In 1980 stated that most withheld records were COMINT reports from intercepts directed against foreign government
+        communications systems within their territorial boundaries, and that revealing their contents would disclose NSA capability
+        to target those systems (as quoted in Secrecy News).
+      ref: doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+    - by: person:eugene-yeates
+      summary: Counted 239 documents located, 79 referred to other agencies, one not a responsive record, one newly declassified
+        and released, two non-COMINT records released with deletions and 156 COMINT reports (opening pages of the affidavit).
+      ref: doc-nsa-1980-10-09-yeates-in-camera-affidavit
+    - by: person:steven-aftergood
+      summary: Told a reporter that the government does have something to hide but it has nothing to do with extraterrestrials;
+        said the affidavit shows the scale and apparent success of NSA intercept operations, that he had no idea how the withheld
+        documents related to UFOs, and that it neither discounts nor addresses the UFO phenomenon.
+      ref: doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+  topics_cited:
+    - text: The 1980 Citizens Against UFO Secrecy suit against the NSA, in which the affidavit was filed
+      by: person:steven-aftergood
+      ref: doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+    - text: A UFO symposium attended by an NSA person, whose personal account was found not responsive
+      by: person:eugene-yeates
+      ref: doc-nsa-1980-10-09-yeates-in-camera-affidavit
+related_events:
+  - evt-caus-v-nsa-foia-1980
+  - evt-nsa-ufo-release-1996-03
+write_up: docs/events/nsa-in-camera-affidavit-release-2005-11.md
+timeline:
+  - when: 30 September 1980
+    start: '1980-09-30'
+    what: Yeates swears the public affidavit in the CAUS suit against the NSA; it says a classified supplement exists for
+      the court alone.
+    sources:
+      - ref: doc-nsa-1980-09-30-yeates-affidavit
+        strength: verified_ocr_or_transcription
+  - when: 9 October 1980
+    start: '1980-10-09'
+    what: Yeates's Top Secret Umbra in camera affidavit, 21 pages as later described, is filed for the judge alone.
+    sources:
+      - ref: doc-nsa-1980-10-09-yeates-in-camera-affidavit
+        strength: verified_ocr_or_transcription
+      - ref: doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+        strength: secondary_only
+  - when: 18 November 1980
+    start: '1980-11-18'
+    what: The court grants the NSA summary judgment without examining the documents.
+    sources:
+      - ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+        strength: verified_primary
+  - when: December 1986
+    start: 1986-12
+    what: The CAUS newsletter describes the effort to obtain the affidavit and says its members found evidence of a cover-up
+      in once Top Secret papers.
+    records:
+      - ana-caus-1986-12-nsa-affidavit-evidence-of-cover-up
+    sources:
+      - ref: doc-justcause-1986-12-n10-nsa-affidavit-effort
+        strength: verified_ocr_or_transcription
+  - when: 8 June 1992
+    start: '1992-06-08'
+    what: An independent researcher files a request for NSA UFO records (the request later behind the 1996 release).
+    sources:
+      - ref: doc-justcause-1996-03-n47-new-nsa-release
+        strength: verified_ocr_or_transcription
+  - when: October 1994
+    start: 1994-10
+    what: The researcher is told the 21-page Top Secret affidavit is under review for possible partial declassification.
+    sources:
+      - ref: doc-justcause-1996-03-n47-new-nsa-release
+        strength: verified_ocr_or_transcription
+  - when: March 1996
+    start: 1996-03
+    what: The CAUS newsletter reports that small amounts of the affidavit, held back until then, are now public, with acronym
+      explanations and a passage on a shortcoming in COMINT interception and reporting that used UFO phenomena as an illustration.
+    records:
+      - ana-caus-1996-03-nsa-release-partly-meets-suit-goals
+    sources:
+      - ref: doc-justcause-1996-03-n47-new-nsa-release
+        strength: verified_ocr_or_transcription
+  - when: 3 November 2005
+    start: '2005-11-03'
+    what: The NSA releases the in camera affidavit in redacted form in response to a FOIA request from Michael Ravnitzky.
+    sources:
+      - ref: doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+        strength: verified_primary
+      - ref: doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+        strength: secondary_only
+  - when: 14 November 2005
+    start: '2005-11-14'
+    what: Secrecy News (Federation of American Scientists) reports the release and links the redacted PDF on the FAS site.
+    sources:
+      - ref: doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+        strength: verified_primary
+  - when: 16 November 2005
+    start: '2005-11-16'
+    what: Space.com (carried by NBC News) reports the release, summarizes the affidavit and quotes Steven Aftergood.
+    records:
+      - ana-aftergood-2005-11-something-to-hide-not-extraterrestrials
+    sources:
+      - ref: doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+        strength: secondary_only
+  - when: July 2013 to July 2014
+    start: 2013-07
+    what: A website author says he filed a mandatory declassification review in July 2013 and received a less redacted version
+      in July 2014, and calls the NSA posted copy much more redacted (site statement, not read directly).
+    sources:
+      - ref: doc-blackvault-nsa-ufo-collection-page
+        strength: located
+conflicts:
+  - id: cf-nsa05-comint-period
+    record: evt-nsa-in-camera-affidavit-release-2005-11
+    field: years covered by the COMINT reports
+    status: open
+    description: The affidavit record summary and the press give different spans for the COMINT reports.
+    candidates:
+      - value: 1950 to 1979 (the affidavit, as read in OCR)
+        refs:
+          - doc-nsa-1980-10-09-yeates-in-camera-affidavit
+      - value: many produced between 1958 and 1979 (press summary)
+        refs:
+          - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+    next_step: Read the COMINT description pages of the affidavit; the two may be compatible, since the press says "many".
+open_questions:
+  - id: oq-nsa05-request
+    question: When did Michael Ravnitzky file his FOIA request, and under what tracking number? Neither Secrecy News nor Space.com
+      says.
+  - id: oq-nsa05-1996
+    question: How does the text released in 1996 relate to the 2005 redacted release? The 1996 newsletter reports small portions
+      made public; the sources read do not compare the two.
+  - id: oq-nsa05-copies
+    question: Which copy does the NSA post now, and how does it differ from the copy on the FAS site? A website says the NSA
+      copy is more redacted than a later, less redacted version it obtained.
+  - id: oq-nsa05-ufo-link
+    question: Which of the 239 documents relate to UFOs? Aftergood said he had no idea what the connection was; the affidavit
+      pages describing the COMINT reports were not read in full.
+  - id: oq-nsa05-1971
+    question: What are the details of the 1971 intercept and the other intercepts of lights and unidentified planes the press
+      mentions? Only a press summary was read.
+  - id: oq-nsa05-reaction
+    question: How did UFO researchers and skeptic writers react in 2005? None was found; archives of UFO mailing lists and
+      group periodicals were not searched in full.
+claims_ledger:
+  - claim: The withheld NSA records are communications intelligence whose release would reveal NSA targeting capability.
+    status_as_written: Yeates's sworn statement of 1980, quoted in Secrecy News in 2005; the court accepted it in 1980 without
+      examining the documents.
+    refs:
+      - doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+      - doc-caus-v-nsa-1980-11-18-memorandum-order
+  - claim: The released affidavit shows the government hides something that has nothing to do with extraterrestrials.
+    status_as_written: Aftergood's comment to a reporter, 2005; he also said the affidavit neither discounts nor addresses
+      the UFO phenomenon.
+    refs:
+      - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+  - claim: The NSA affidavit is evidence of a cover-up.
+    status_as_written: The CAUS newsletter's view in December 1986, before the 2005 release; no 2005 restatement found.
+    refs:
+      - doc-justcause-1986-12-n10-nsa-affidavit-effort
+  - claim: The posted NSA copy is much more redacted than a copy obtained by review.
+    status_as_written: A website author's statement (not read directly).
+    refs:
+      - doc-blackvault-nsa-ufo-collection-page
+narrative_drift:
+  - topic: What the affidavit shows
+    earliest: '1980 affidavit: the withheld records are COMINT reports; releasing them would show NSA targeting capability'
+    later: '1986 CAUS: evidence of a cover-up; 2005 Aftergood: something to hide, but not about extraterrestrials, and no
+      stance on the phenomenon'
+    refs:
+      - doc-nsa-1980-10-09-yeates-in-camera-affidavit
+      - doc-justcause-1986-12-n10-nsa-affidavit-effort
+      - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+  - topic: When the affidavit became public
+    earliest: 'March 1996 CAUS newsletter: small amounts made public that year'
+    later: 'November 2005: described as largely declassified and released in redacted form on 3 November'
+    refs:
+      - doc-justcause-1996-03-n47-new-nsa-release
+      - doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+  - topic: How redacted the public copy is
+    earliest: '2005: Secrecy News and Space.com describe a redacted release (names, technologies, foreign connections)'
+    later: 'Black Vault page (undated, 2013-2014 events): NSA copy much more redacted than a later reviewed copy'
+    refs:
+      - doc-fas-2005-11-14-secrecy-news-nsa-affidavit-on-ufo-secrecy
+      - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
+      - doc-blackvault-nsa-ufo-collection-page
