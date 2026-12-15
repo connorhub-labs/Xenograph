@@ -58,7 +58,7 @@ None recorded: there is one source, so nothing to disagree with. A possible geog
 
 - `oq-farmington75-p30a`: what the continuation on p. 30A says about Farmington (times, numbers, descriptions, any official or skeptical comment).
 - `oq-farmington75-local`: whether local papers of 19-20 November 1975 reported it, and what sheriff or police dispatchers said; the undated Sun Journal item needs dating.
-- `oq-farmington75-sky`: what was in the sky that night (eclipse phase and Moon visibility from Maine, planets, aircraft); no source read addresses it.
+- `oq-farmington75-sky`: what was in the sky that night (eclipse phase and Moon visibility from Maine, planets, planes); no source read addresses it.
 - `oq-farmington75-research`: whether UFO-research periodicals or skeptical writers cover it; none found.
 
 ## 8. Leads not followed
