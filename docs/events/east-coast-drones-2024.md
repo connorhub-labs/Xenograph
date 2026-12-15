@@ -8,7 +8,7 @@ Reports say what was reported. The statements of the FBI, DHS, FAA, Pentagon and
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 18 | 0 Project Blue Book, 18 from other documents |
-| Documents | 89 | 79 verified, 3 sought, 3 secondary_only, 3 located, 1 known_unlocated |
+| Documents | 89 | 80 verified, 3 sought, 3 secondary_only, 2 located, 1 known_unlocated |
 | People | 57 | 36 named (public role or publicly tied to the case), 19 groups, 2 pseudonymous individuals |
 | Analyses | 28 | 28 different authors |
 | Links | 1 |  |
