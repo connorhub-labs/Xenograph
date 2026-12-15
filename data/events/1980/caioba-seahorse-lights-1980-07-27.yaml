@@ -1,32 +1,336 @@
 id: evt-caioba-seahorse-lights-1980-07-27
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Lights seen from the tug Caioba Seahorse and the launch Teche Seahorse off Rio Grande do Norte, 27 July 1980
 category: uap
 period:
-  start:
-    as_written: 27 Jul 1980, about 18:50-19:20 local
-    value: 1980-07-27T18:50-03:00
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-fab-1980-caioba-seahorse
-    verification: verified
-    pages: PDF pp.3, 7-9
+  end: '1980-07-27'
+  start: '1980-07-27'
+  note: Timeline runs from the sighting through the telex, the newspapers of August 1980, the inquiry report and covering
+    letter, to blogs of 2023 and 2025.
 region: Atlantic off Rio Grande do Norte, north of Natal, Brazil
-description: 'On the evening of 27 July 1980 crew of a Petrobras-contract tug and of a launch following it reported a very
-  bright white light close to the tug; the helmsman described a mast-mounted light on a floating base, the master a disc
-  with a beam, the mate a globe of yellow lights, while the launch''s master saw nothing abnormal and the launch''s radar
-  showed only the tug. A radio message relayed by the Navy led an Air Force rocket-launch centre to hold an inquiry, whose
-  report of 13 November 1980 says no plane was involved and that most statements fit a boat on a converging course, and
-  treats two statements as not valid. Stub: compiled from one dossier (ARX.0.0.201) read in the Arquivo Nacional file; the
-  four newspapers it lists were not checked.'
+description: 'On the evening of 27 July 1980 crew of a tug working for Petrobras, the Caioba Seahorse, and of the launch Teche
+  Seahorse following it reported lights off the coast of Rio Grande do Norte, north of Natal. A radio message from the tug,
+  relayed by the 3rd Naval District in a telex of 28 July, said its mate and a sailor saw an object lit only by white lights
+  about 100 m ahead of the bow, 50-60 m up, for about a minute before it rose. The Barreira do Inferno rocket-launch centre,
+  an Air Force unit, took statements: the helmsman described a very bright white oval light on a mast above a floating base;
+  the ill master, a disc with blue and orange colours and a beam that left to the south-west; the mate, a globe of yellow
+  lights about 50 m ahead; the launch''s chief engineer, a very bright white light that vanished at the horizon; and the launch''s
+  master saw nothing abnormal, with only the tug on the radar. The inquiry report, signed 13 November 1980, says no plane
+  was involved, that three statements fit a boat with a bright masthead light on a converging course, and that two are not
+  valid. Four newspapers (Diário de Natal, O Poti, Diário de Pernambuco, Tribuna do Norte) printed the story on 16-17 August
+  1980; none was seen. The sources are thin: one official dossier read in full, two UFO-research blogs and one retelling,
+  and no skeptic or UFO-group periodical has been found.'
 referenced_by:
-- col-brazil-arquivo-nacional-ovni
+  - col-brazil-arquivo-nacional-ovni
 members:
+  reports: &id001
+    - brazil-1980-07-27-caioba-seahorse-helmsman
+    - brazil-1980-07-27-caioba-seahorse-master
+    - brazil-1980-07-27-caioba-seahorse-mate
+    - brazil-1980-07-27-caioba-seahorse-launch-engineer
+    - brazil-1980-07-27-caioba-seahorse-telex
   documents:
-  - doc-fab-1980-caioba-seahorse
+    - doc-fab-1980-caioba-seahorse
+    - doc-blogp47-2025-caioba-seahorse
+    - doc-ismaelsousa-2023-ufologo-revela-arquivo-nacional
+    - doc-lentedotrairy-2023-discos-voadores-rn
+    - doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+    - doc-opoti-1980-08-17-caioba-seahorse
+    - doc-diariodepernambuco-1980-08-17-caioba-seahorse
+    - doc-tribunadonorte-1980-08-17-caioba-seahorse
+  people:
+    - person:hennemann-filho-francisco
+    - witness:caioba-1980-07-27-helmsman
+    - witness:caioba-1980-07-27-master
+    - witness:caioba-1980-07-27-mate
+    - witness:caioba-1980-07-27-sailor
+    - witness:caioba-1980-07-27-launch-engineer
+    - witness:caioba-1980-07-27-launch-master
+  analyses:
+    - ana-fab-1980-caioba-seahorse-inquiry
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+write_up: docs/events/caioba-seahorse-lights-1980-07-27.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 20-30 seconds (helmsman); about a minute (telex)
+  approx_minutes: 1
+  source: doc-fab-1980-caioba-seahorse
+  note: The helmsman says the base lit for 20-30 seconds; the telex says the object stayed about a minute.
+witnesses_summary:
+  - role: civilian
+    count: 6
+    note: Tug crew (helmsman, master, mate, a sailor) and the chief engineer and master of the launch; the sailor appears
+      only in the telex.
+    source: doc-fab-1980-caioba-seahorse
+objects_summary:
+  text: A very bright white light close to the tug, described as an oval light on a mast above a floating base, a disc with
+    blue and orange colours and a beam, or a globe of yellow lights; the launch master saw nothing.
+  source: doc-fab-1980-caioba-seahorse
+explanation_families:
+  - id: boat_converging
+    label: Boat with a bright masthead light on a converging course
+  - id: unidentified_light
+    label: Reported as an unidentified light or object
+timeline:
+  - when: 27 Jul 1980, 18:50-19:20 local
+    start: 1980-07-27T18:50-03:00
+    what: The helmsman sees a very bright white oval light on a mast above a floating base, lit with ordinary bulbs for 20-30
+      seconds.
+    records:
+      - brazil-1980-07-27-caioba-seahorse-helmsman
+      - doc-fab-1980-caioba-seahorse
+    sources:
+      - ref: doc-fab-1980-caioba-seahorse
+        strength: verified_primary
+  - when: 27 Jul 1980, about 19:30 local (telex time)
+    start: 1980-07-27T19:30-03:00
+    what: The mate and a sailor see an object lit only by white lights about 100 m ahead of the bow, 50-60 m up; it stays
+      about a minute and rises. The other tug and launch statements are taken later by the inquiry.
+    records:
+      - brazil-1980-07-27-caioba-seahorse-telex
+      - doc-fab-1980-caioba-seahorse
+    sources:
+      - ref: doc-fab-1980-caioba-seahorse
+        strength: verified_primary
+  - when: 28 Jul 1980
+    start: '1980-07-28'
+    what: A telex of the 3rd Naval District relays the tug's radio message (Blog P-47 gives its number as TLX R-282053Z JUL
+      80).
+    records:
+      - doc-fab-1980-caioba-seahorse
+      - doc-blogp47-2025-caioba-seahorse
+    sources:
+      - ref: doc-fab-1980-caioba-seahorse
+        strength: verified_primary
+  - when: 16 Aug 1980
+    start: '1980-08-16'
+    what: Diário de Natal prints the story; the headline, as quoted second-hand, has a disc at sea stopping the tug's engines.
+      Page not seen.
+    records:
+      - doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+    sources:
+      - ref: doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+        strength: located
+  - when: 17 Aug 1980
+    start: '1980-08-17'
+    what: O Poti, Diário de Pernambuco and Tribuna do Norte print the story. Pages not seen.
+    records:
+      - doc-opoti-1980-08-17-caioba-seahorse
+      - doc-diariodepernambuco-1980-08-17-caioba-seahorse
+      - doc-tribunadonorte-1980-08-17-caioba-seahorse
+    sources:
+      - ref: doc-opoti-1980-08-17-caioba-seahorse
+        strength: located
+      - ref: doc-diariodepernambuco-1980-08-17-caioba-seahorse
+        strength: located
+      - ref: doc-tribunadonorte-1980-08-17-caioba-seahorse
+        strength: located
+  - when: Sep-13 Nov 1980
+    start: '1980-11-13'
+    what: The Barreira do Inferno inquiry report (title page Sept 1980) is signed on 13 November by the interim director;
+      it finds no plane involved and a boat on a converging course fitting three statements.
+    records:
+      - ana-fab-1980-caioba-seahorse-inquiry
+      - doc-fab-1980-caioba-seahorse
+    sources:
+      - ref: doc-fab-1980-caioba-seahorse
+        strength: verified_primary
+  - when: 23 Dec 1980
+    start: '1980-12-23'
+    what: The 2nd Regional Air Command in Recife forwards the report with covering letter Of 023/A2-C-1218 to the Air Staff.
+    records:
+      - doc-fab-1980-caioba-seahorse
+    sources:
+      - ref: doc-fab-1980-caioba-seahorse
+        strength: verified_primary
+  - when: 30 Nov-2 Dec 2023
+    start: '2023-11-30'
+    what: 'Two blogs present the Arquivo Nacional file: Lente do Trairy cites ARX.0.0.201 (time about 19:00); Ismael Sousa
+      shows material from the researcher Edvaldo Gomes naming the four newspapers.'
+    records:
+      - doc-lentedotrairy-2023-discos-voadores-rn
+      - doc-ismaelsousa-2023-ufologo-revela-arquivo-nacional
+    sources:
+      - ref: doc-lentedotrairy-2023-discos-voadores-rn
+        strength: secondary_only
+      - ref: doc-ismaelsousa-2023-ufologo-revela-arquivo-nacional
+        strength: secondary_only
+  - when: 26 Jul 2025
+    start: '2025-07-26'
+    what: Blog P-47 marks the 45th anniversary with a retelling that adds a cable, a distance of about 20 m and an offshore
+      platform.
+    records:
+      - doc-blogp47-2025-caioba-seahorse
+    sources:
+      - ref: doc-blogp47-2025-caioba-seahorse
+        strength: secondary_only
+conflicts:
+  - id: cf-caioba-time
+    record: brazil-1980-07-27-caioba-seahorse-helmsman
+    field: observed.start
+    description: When the sighting happened.
+    status: open
+    candidates:
+      - value: 18:50 to 19:20 local (helmsman)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: about 19:30 local (telex)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: about 19:00 (2023 blog)
+        refs:
+          - doc-lentedotrairy-2023-discos-voadores-rn
+      - value: an hour of the morning (mate's account as read in the report)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+    next_step: 'Lean: none; the helmsman''s window and the telex time overlap in the evening, the mate''s hour needs a re-check
+      on the page image. Next: the signed statements (annexes).'
+  - id: cf-caioba-position
+    record: brazil-1980-07-27-caioba-seahorse-telex
+    field: location
+    description: Where the tug was.
+    status: open
+    candidates:
+      - value: telex position 06 40 S, which falls on land
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: the helmsman's position, about 83 nautical miles from the telex position
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: about 82 miles from the telex position; about 12 nautical miles off Pititinga (blog retelling)
+        refs:
+          - doc-blogp47-2025-caioba-seahorse
+    related_analyses:
+      - ana-fab-1980-caioba-seahorse-inquiry
+    next_step: 'Lean: none. Next: the tug''s log and the telex original.'
+  - id: cf-caioba-description
+    record: brazil-1980-07-27-caioba-seahorse-helmsman
+    field: features.shape
+    description: What the witnesses saw.
+    status: open
+    candidates:
+      - value: oval light on a mast above a floating base (helmsman)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: disc with blue and orange colours and a beam (tug master)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: globe of yellow lights about 50 m ahead (mate)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: very bright white light vanishing at the horizon (launch chief engineer)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: nothing abnormal; only the tug on radar (launch master)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+    related_analyses:
+      - ana-fab-1980-caioba-seahorse-inquiry
+    next_step: 'Lean: none; the inquiry report weighs them but the signed statements are not available. Next: the annexes.'
+  - id: cf-caioba-distance
+    record: brazil-1980-07-27-caioba-seahorse-telex
+    field: features.distance
+    description: How close the object came to the tug.
+    status: open
+    candidates:
+      - value: about 100 m ahead of the bow, 50-60 m up (telex)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: about 50 m ahead (mate)
+        refs:
+          - doc-fab-1980-caioba-seahorse
+      - value: about 20 m (blog retelling)
+        refs:
+          - doc-blogp47-2025-caioba-seahorse
+    next_step: 'Lean: none. Next: the signed statements.'
+open_questions:
+  - id: oq-caioba-engines
+    question: Were the tug's engines stopped? Only the Diário de Natal headline, as quoted second-hand, says so; the inquiry
+      summary read does not mention it.
+    records:
+      - brazil-1980-07-27-caioba-seahorse-telex
+    next_sources:
+      - doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+  - id: oq-caioba-annexes
+    question: What do the signed statements and the four newspaper clippings listed as annexes of the inquiry say? They are
+      not in the scanned file.
+    records: *id001
+    next_sources:
+      - doc-fab-1980-caioba-seahorse
+      - doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+      - doc-opoti-1980-08-17-caioba-seahorse
+      - doc-diariodepernambuco-1980-08-17-caioba-seahorse
+      - doc-tribunadonorte-1980-08-17-caioba-seahorse
+  - id: oq-caioba-boat
+    question: Which boat, if any, was on a converging course? The report does not name one, and the launch radar showed only
+      the tug.
+    records:
+      - brazil-1980-07-27-caioba-seahorse-helmsman
+    next_sources:
+      - ana-fab-1980-caioba-seahorse-inquiry
+  - id: oq-caioba-blog-details
+    question: Do the tug returning from the Ubarana platform, the absence of radar aboard, the cable and the military denial,
+      given only by Blog P-47, come from a source?
+    records:
+      - brazil-1980-07-27-caioba-seahorse-telex
+    next_sources:
+      - doc-blogp47-2025-caioba-seahorse
+  - id: oq-caioba-skeptic
+    question: Is there UFO-group, skeptic or academic literature on the case beyond the blogs found?
+    records:
+      - brazil-1980-07-27-caioba-seahorse-helmsman
+    next_sources: []
+claims_ledger:
+  - claim: No plane was near the tug.
+    status_as_written: The inquiry report says so (Air Force unit).
+    refs:
+      - doc-fab-1980-caioba-seahorse
+  - claim: Three statements fit a boat with a bright masthead light on a converging course; the master's and mate's accounts
+      are not valid.
+    status_as_written: The inquiry report's weighing; the launch radar showed only the tug.
+    refs:
+      - ana-fab-1980-caioba-seahorse-inquiry
+      - doc-fab-1980-caioba-seahorse
+  - claim: A disc stopped the tug's engines.
+    status_as_written: Appears only in the Diário de Natal headline as quoted by Blog P-47; the inquiry summary read does
+      not mention engines.
+    refs:
+      - doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+      - doc-blogp47-2025-caioba-seahorse
+  - claim: A cable hung from the light, which came within about 20 m.
+    status_as_written: Blog P-47 only; not found in the inquiry summary.
+    refs:
+      - doc-blogp47-2025-caioba-seahorse
+narrative_drift:
+  - topic: Distance of the object
+    earliest: About 100 m ahead of the bow, 50-60 m up (telex, 28 Jul 1980); 50 m (mate, inquiry)
+    later: Within about 20 m (Blog P-47, 2025)
+    refs:
+      - doc-fab-1980-caioba-seahorse
+      - doc-blogp47-2025-caioba-seahorse
+  - topic: Time
+    earliest: 18:50-19:20 (helmsman) and about 19:30 (telex), 1980
+    later: About 19:00 (Lente do Trairy, 2023)
+    refs:
+      - doc-fab-1980-caioba-seahorse
+      - doc-lentedotrairy-2023-discos-voadores-rn
+  - topic: Effect on the tug
+    earliest: No effect on the tug is mentioned in the inquiry summary read (1980)
+    later: A disc stopping the tug's engines (Diário de Natal headline, 16 Aug 1980, as quoted in 2025); a cable hanging from
+      the light (Blog P-47, 2025)
+    refs:
+      - doc-fab-1980-caioba-seahorse
+      - doc-diariodenatal-1980-08-16-caioba-seahorse-disco-voador
+      - doc-blogp47-2025-caioba-seahorse
+  - topic: Distance between telex and helmsman positions
+    earliest: About 83 nautical miles (inquiry report, 1980)
+    later: 82 miles (Blog P-47, 2025)
+    refs:
+      - doc-fab-1980-caioba-seahorse
+      - doc-blogp47-2025-caioba-seahorse
