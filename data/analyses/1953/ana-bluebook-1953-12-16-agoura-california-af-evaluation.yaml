@@ -4,6 +4,8 @@ kind: identification_hypothesis
 title: 'Project Blue Book evaluation in its case listing: 16 December 1953 at Agoura, California'
 about:
 - bluebook-1953-12-16-agoura-california
+- rpt-1953-12-16-agoura-johnson-ranch
+- rpt-1953-12-16-wv2-crew-off-point-mugu
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -14,6 +16,7 @@ method: Blue Book's case evaluation as entered in its typed case listing. The re
   read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1947-1958
+- doc-bluebook-1953-12-16-agoura-sighting-form
 evaluation_as_written: Other (LENTICULAR CLOUD)
 points:
 - claim: Blue Book's case listing evaluates this entry as another stated cause (named in the listing).
@@ -24,10 +27,20 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: 'The sighting form in the compiled file gives the conclusion as Other: Cloud / Lenticular Cloud, with the summary
+    that the object first appeared as a black stationary cloud and then moved rapidly in a long shallow climb.'
+  evidence:
+  - ref: doc-bluebook-1953-12-16-agoura-sighting-form
+    pages: item (a)
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+limitations: The listing and the form give the evaluation without reasons; the case file was not opened and the evaluation
+  date was not read. Read by a model from page images and OCR text.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+family: cloud

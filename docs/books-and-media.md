@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 62 | 37 | 61 | 263 |
+| [Books](#books) | 1 | 2 | 100 | 62 | 37 | 62 | 264 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 12 | 2 | 3 | 53 |
-| **All** | 2 | 6 | 142 | 112 | 45 | 131 | **438** |
+| **All** | 2 | 6 | 142 | 112 | 45 | 132 | **439** |
 
 Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -138,6 +138,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *Clear Intent: The Government Coverup of the UFO Experience* (`doc-fawcett-greenwood-1984-clear-intent`) | Lawrence Fawcett and Barry J. Greenwood | 1984 | Pages or parts checked | [Hunter Army Airfield sighting, Georgia, 8 September 1973](events/hunter-army-airfield-1973-09-08.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [Reports at northern-tier Strategic Air Command bases and Falconbridge, October-November 1975](events/sac-bases-1975-11.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md); The Air Force knows more about UFOs than it tells the public (`clm-air-force-withholding-ufo-facts`); Project Blue Book was a public front while significant reports went elsewhere (`clm-blue-book-a-front`); The CIA hid its interest in UFOs and its UFO records (`clm-cia-concealed-ufo-role`) |  |
 | *The Life and Times of Cotton Mather* (`doc-silverman-1984-life-times-cotton-mather`) | Kenneth Silverman | 1984 | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Crashed Saucers: Evidence in Search of Proof* (`doc-moore-1985-mufon-crashed-saucers`) | William L. Moore | 1985 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
+| *Kelly: More Than My Share of It All* (`doc-johnson-1985-kelly-more-than-my-share`) | Clarence L. Johnson | 1985 | Not located | [Agoura and Point Mugu, California, 16 December 1953 (Lockheed personnel sighting)](events/california-1953-12-16.md) |  |
 | *Above Top Secret: The Worldwide UFO Cover-Up (first London edition)* (`doc-good-1987-above-top-secret`) | Timothy Good | 1987 | Pointer only | [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |
 | *Melbourne Episode: Case Study of a Missing Pilot* (`doc-haines-1987-melbourne-episode`) | Richard F. Haines | 1987 | Not located | [Alaska Airlines flight 53 radar target west of McGrath, Alaska, 29 January 1987](events/alaska-airlines-53-mcgrath-1987.md); [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md); [O'Hare International Airport, Chicago, 7 November 2006](events/ohare-2006.md); [Frederick Valentich and Cessna VH-DSJ, Bass Strait, 21 October 1978](events/valentich-1978.md) |  |
 | *Night Siege: The Hudson Valley UFO Sightings* (`doc-ballantine-1987-night-siege`) | J. Allen Hynek, Philip J. Imbrogno and Bob Pratt | 1987 | Not located | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
