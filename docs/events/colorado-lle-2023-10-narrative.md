@@ -23,6 +23,8 @@ The releasing office offers no identification (`ana-aaro-2026-colorado-lle-camer
 | Number of October videos | Three | Two (KATU); four (Denver Gazette, The UFO Times) |
 | Radar-check narration | Not in the three October transcripts | Given as October (Denver Gazette, The UFO Times); assigned to January 2024 (UAP Globe, Disclosure Archives) |
 
+The 300-foot, radar-check and 15-minute narration is in the one-page transcript of the January 2024 recording (`doc-pursue-lle-uap-d004`, `evt-colorado-lle-2024-01`), not in the three October transcripts.
+
 ## Still open
 
 - Date, time, place and viewing direction (`oq-colorado-lle-sky`).
