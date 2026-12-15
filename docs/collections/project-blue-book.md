@@ -18,7 +18,7 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 92 | 84 located, 5 verified_ocr, 2 verified, 1 secondary_only |
-| Events | 37 | 14 stubs, 23 compiled |
+| Events | 37 | 13 stubs, 24 compiled |
 | Analyses | 12121 | 1 different authors |
 | Reports | 14915 |  |
 | Conflicts | 0 |  |
@@ -618,7 +618,7 @@ unidentified.
 
 Entries that match existing events or stubs, with the evaluation in the listing: Levelland, 2-3 November, "Other (BALL
 LIGHTNING)" (`evt-levelland-texas-1957-11-02`); White Sands, 3 November, "Astro (MOON/VENUS)"
-(`evt-white-sands-1957-11-03`); Kearney, 5 November, "Other (HOAX)" (`evt-kearney-nebraska-1957-11-05`); Teheran, 23
+(`evt-new-mexico-1957-11-13`); Kearney, 5 November, "Other (HOAX)" (`evt-kearney-nebraska-1957-11-05`); Teheran, 23
 October, "Other (CONTRAILS)" (`evt-iran-1957-10-23`); and a not-case line for Ubatuba Beach in early September
 (`evt-brazil-magnesium-fragments`). The Dallas-Fort Worth entry of 17 July, observer "Military (Vis & RADAR)", evaluated
 "Aircraft", is taken to belong to the RB-47 case (`evt-rb47-1957-07-17`) on date, place and observer category; its case
