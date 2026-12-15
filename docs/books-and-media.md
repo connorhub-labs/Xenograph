@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 62 | 37 | 73 | 275 |
+| [Books](#books) | 1 | 2 | 100 | 62 | 38 | 73 | 276 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 13 | 2 | 3 | 54 |
-| **All** | 2 | 6 | 142 | 113 | 45 | 143 | **451** |
+| **All** | 2 | 6 | 142 | 113 | 46 | 143 | **452** |
 
 Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -259,6 +259,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *Alien Viruses: Crashed UFOs, MJ-12 & Biowarfare* (`doc-wood-redfern-2013-alien-viruses`)<br>Chapter of Alien Viruses: Crashed UFOs, MJ-12 & Biowarfare | Robert M. Wood and Nick Redfern | 2013 | Pages or parts checked | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
 | *Impact to Contact: The Shag Harbour Incident* (`doc-styles-simms-2013-impact-to-contact`) | Chris Styles and Graham Simms | 2013 | Not located | [Government Point / Shelburne Harbour underwater search claim, October 1967 (later claim)](events/government-point-1967.md); [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
 | *Triangular UFOs: An Estimate of the Situation (Damon passage)* (`doc-marler-2013-triangular-ufos-damon`)<br>Section of Triangular UFOs: An Estimate of the Situation (Marler, 2013) | David Marler | 2013 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
+| *Heaven's Gate: America's UFO Religion* (`doc-zeller-2014-heavens-gate`) | Benjamin E. Zeller | 2014 | Known second-hand | Followers join 'The Two' (Human Individual Metamorphosis), expecting departure by UFO, 1975 (`evt-the-two-human-individual-metamorphosis-1975`) |  |
 | *Neil Armstrong: A Life of Flight* (`doc-barbree-2014-neil-armstrong-life-of-flight`) | Jay Barbree | 2014 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
 | *Georgia Myths & Legends* (`doc-rhodes-2016-georgia-myths-legends`) | Don Rhodes | 2016 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
 | *MO41: The Bombshell Before Roswell* (`doc-smith-2016-mo41`) | Paul Blake Smith | 2016 | Not located | [Reported crash and recovery near Cape Girardeau, Missouri, 1941](events/cape-girardeau-missouri-1941.md); [Crash retrievals](topics/crash-retrievals.md) |  |
