@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 62 | 38 | 73 | 276 |
+| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 73 | 277 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 13 | 2 | 3 | 54 |
-| **All** | 2 | 6 | 142 | 113 | 46 | 143 | **452** |
+| **All** | 2 | 6 | 142 | 114 | 46 | 143 | **453** |
 
 Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -130,6 +130,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *The Roswell Incident* (`doc-berlitz-moore-1980-roswell-incident`) | Charles Berlitz and William L. Moore | 1980 | Known second-hand | [Reported crash on the Texas-Mexico border near Del Rio (Willingham account; El Indio-Guerrero entry), 1948-1955](events/del-rio-texas-1950.md); [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md); [Roswell](topics/roswell.md); Bodies were recovered with the Roswell object (`clm-roswell-alien-bodies`); The balloon shown in Ramey's office was a cover (`clm-roswell-balloon-cover-story`); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *UFO in Italia, vol. II: L'ondata 1954* (`doc-tedeschi-1980-ufo-in-italia-vol2`)<br>Volume of UFO in Italia | AA. VV. (Boncompagni et al.) | 1980 | Known second-hand | [Florence, October 1954: objects over the Comunale stadium and the 'glass fluff'](events/florence-1954.md) |  |
 | *Casebook of a UFO Investigator* (`doc-fowler-1981-casebook-ufo-investigator`) | Raymond E. Fowler | 1981 | Pointer only | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
+| *Project Identification: The First Scientific Field Study of UFO Phenomena* (`doc-rutledge-1981-project-identification`) | Harley D. Rutledge | 1981 | Pointer only | [Jackson, Missouri, truck driver and a turnip-shaped object, 3 October 1973](events/missouri-truck-driver-turnip-object-1973-10.md) |  |
 | *The Great Airship Mystery: A UFO of the 1890s* (`doc-cohen-1981-great-airship-mystery`) | Daniel Cohen | 1981 | Pages or parts checked | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *The UFO Verdict: Examining the Evidence* (`doc-sheaffer-1981-ufo-verdict`) | Robert Sheaffer | 1981 | Pages or parts checked | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md) |  |
 | *UFOs: The Image Hypothesis* (`doc-basterfield-1981-ufos-image-hypothesis`) | Keith Basterfield | 1981 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
