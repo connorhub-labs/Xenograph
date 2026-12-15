@@ -1,25 +1,197 @@
 id: evt-washington-1957-10-19
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Washington, 19 October 1957 (air intelligence report)
+record_status: complete
+title: Larson AFB, Moses Lake, Washington, 19-20 October 1957 (air intelligence report)
 category: uap
 period:
-  start:
-    as_written: 10/19/57
-    value: '1957-10-19'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d196
-description: 'An air intelligence report; the catalog says: "This AIIR documents an October 19, 1957, observation
-  made from the Larson Air Force Base Operations and Control Tower, Washington, from 0110Z to 0250Z (5:10 p.m."
-  Place: Washington. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing
-  beyond the PURSUE catalog has been checked.'
+  start: '1957-10-19'
+  end: '1957-10-20'
+  note: The form gives 0110Z to 0250Z on 20 October; the catalog gives 5:10 p.m. to 6:50 p.m. local on 19 October. The two
+    agree if local time was Pacific Standard (computed). The record keeps the 19 October ID given in the catalog; see cf-washington-1957-date.
+description: On the evening of 19 October 1957 local time (0110Z to 0250Z on 20 October by the form), staff at Larson Air
+  Force Base, Moses Lake, Washington, watched one bright, silvery, circular object south-southwest of the base move west and
+  drop below the horizon. A 62d Troop Carrier Wing intelligence report (AF Form 112, IR-1-57, 25 October 1957) says its colour
+  changed, that it seemed to split and reform, that a small spot stayed to its west, and that "Igloo Control" could not find
+  it on radar. One officer first took it for a balloon, then for part of the solar system. The report is the only source found;
+  it was released in 2026 in the Department of War PURSUE release.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d196
-members: {}
+members:
+  reports:
+    - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+  documents:
+    - doc-pursue-dow-uap-d196
+    - doc-project10073-1957-10-compilation
+  people:
+    - person:leo-polnaszek
+    - person:harold-f-przygocki
+    - person:addison-w-stone
+    - witness:washington-1957-10-19-caller
+    - group:igloo-control-1957
+  analyses:
+    - ana-polnaszek-1957-10-20-balloon-then-solar-system
+    - ana-igloo-control-1957-10-20-believed-pluto
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Moses Lake, Washington, United States
+write_up: docs/events/washington-1957-10-19.md
+case_types:
+  - government_release
+  - lights
+duration:
+  as_written: 0110Z to 0250Z
+  approx_minutes: 100
+  source: rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+  note: From the form; the catalog gives 5:10 p.m. to 6:50 p.m. local.
+witnesses_summary:
+  - role: military
+    note: The base officer who prepared the report and an airdrome officer, from the Operations roof and control tower.
+    source: rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+  - role: civilian
+    count: 1
+    note: A telephone caller to Base Operations.
+    source: rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+objects_summary:
+  text: One bright silvery circular object, south-southwest of Moses Lake, moving west, with colour changes and a small adjacent
+    spot.
+  source: rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+explanation_families:
+  - id: astronomical
+    label: An astronomical body
+  - id: not_identified
+    label: Object not identified
+timeline:
+  - when: 19 Oct 1957, 17:10 PST (20 Oct 0110Z)
+    start: 1957-10-20 01:10:00+00:00
+    what: A civilian telephones Base Operations about the object, seen at about 30 degrees elevation. The preparing officer
+      goes to the Operations roof, then the control tower, and watches with the naked eye and field glasses. "Igloo Control"
+      is called on the hot line; the time of that call is not stated.
+    records:
+      - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+    sources:
+      - ref: doc-pursue-dow-uap-d196
+        strength: verified_ocr_or_transcription
+  - when: 20 Oct 1957, 0145Z
+    start: 1957-10-20 01:45:00+00:00
+    what: The object is lower and brighter, with colour changes; a speck stays just west of it (the form says "by 0145Z" and
+      "latter part").
+    records:
+      - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+    sources:
+      - ref: doc-pursue-dow-uap-d196
+        strength: verified_ocr_or_transcription
+  - when: 20 Oct 1957, 0250Z
+    start: 1957-10-20 02:50:00+00:00
+    what: The larger body goes below the horizon at about 240 degrees.
+    records:
+      - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+    sources:
+      - ref: doc-pursue-dow-uap-d196
+        strength: verified_ocr_or_transcription
+  - when: 25 Oct 1957
+    start: 1957-10-25
+    what: The 62d Troop Carrier Wing intelligence report (IR-1-57) is dated, with copies to ATIC and ADC.
+    records:
+      - doc-pursue-dow-uap-d196
+    sources:
+      - ref: doc-pursue-dow-uap-d196
+        strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: 2026-11-20
+    what: The form is released in the Department of War PURSUE release 08.
+    records:
+      - doc-pursue-dow-uap-d196
+    sources:
+      - ref: doc-pursue-dow-uap-d196
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-washington-1957-date
+    record: rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+    field: observed.start
+    description: 'Date of the observation: the form types 20 Oct 57 (Zulu), the catalog says 10/19/57 and 5:10 p.m. local.'
+    candidates:
+      - value: 19 Oct 1957, 5:10 p.m. to 6:50 p.m. local (catalog)
+        refs:
+          - doc-pursue-dow-uap-d196
+      - value: 20 Oct 57, 0110Z to 0250Z (form, item 4)
+        refs:
+          - doc-pursue-dow-uap-d196
+    next_step: 'Lean: none. The two agree if local time was Pacific Standard (computed). Next: page image of item 4; whether
+      daylight time applied at Moses Lake in October 1957.'
+    status: open
+  - id: cf-washington-1957-distance
+    record: rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+    field: features.altitude
+    description: 'The form''s own figures for distance and size do not sit together: an estimate of 40-50 thousand feet and
+      150-200 miles away, a first elevation of about 30 degrees, and a body that looked larger than a 120-foot balloon at
+      50 miles yet seemed much farther away.'
+    candidates:
+      - value: 40-50 thousand feet, 150-200 miles away, possibly over Portland, Oregon (item 3)
+        refs:
+          - doc-pursue-dow-uap-d196
+      - value: larger than a 120-foot balloon at 50 miles, yet seemed much farther away (item 1)
+        refs:
+          - doc-pursue-dow-uap-d196
+    next_step: 'Lean: none. Next: page images; any other account.'
+    status: open
+open_questions:
+  - id: oq-washington-date
+    question: Was the observation on 19 or 20 October local time, and was daylight time in force at Moses Lake?
+    records:
+      - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+  - id: oq-washington-igloo
+    question: 'What was "Igloo Control", and what does "PLUTO" mean in the form: a typing error, a code word or the planet?'
+    records:
+      - ana-igloo-control-1957-10-20-believed-pluto
+  - id: oq-washington-file
+    question: Does a Blue Book or ATIC file exist for this report? It is not in the October 1957 monthly case list seen. Is
+      the form in the Project 10073 compilation?
+    records:
+      - doc-pursue-dow-uap-d196
+      - doc-project10073-1957-10-compilation
+  - id: oq-washington-sky
+    question: What known bodies were in the sky to the south-southwest and west at the time? No sourced sky data has been
+      found, so no context record is made.
+    records:
+      - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+  - id: oq-washington-distance
+    question: How should the form's distance and size figures be read, and are the bearings and coordinates right? Page images
+      have not been checked.
+    records:
+      - rpt-1957-10-19-larson-afb-moses-lake-silvery-circular
+  - id: oq-washington-press
+    question: Was there local press (Columbia Basin Herald, Spokane or Seattle papers, 20-22 Oct 1957)? None has been found.
+    records: []
+claims_ledger:
+  - claim: One bright silvery circular object moved west south-southwest of Moses Lake for about 1 h 40 min.
+    refs:
+      - doc-pursue-dow-uap-d196
+    status_as_written: Recorded in the Air Force form by the preparing officer; the form lists no other signed witness statement.
+  - claim: The object seemed to split and then reform.
+    refs:
+      - doc-pursue-dow-uap-d196
+    status_as_written: In the form, which adds that this "could have been an illusion".
+  - claim: '"Igloo Control" could not find it on radar and believed it to be "PLUTO".'
+    refs:
+      - doc-pursue-dow-uap-d196
+    status_as_written: Relayed second-hand in item 9 of the form.
+narrative_drift:
+  - topic: Shape and colour
+    earliest: Circular, "global", silver changing through light blue, golden, pink and pinkish red (IR-1-57, 25 Oct 1957)
+    later: '"Apparently circular", changing colors, "an apparent smaller adjacent object late in the observation" (PURSUE
+      catalog, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d196
+  - topic: Splitting and the "Igloo Control" view
+    earliest: Seemed to split and reform, possibly an illusion; "Igloo Control" believed it to be "PLUTO" (IR-1-57)
+    later: Neither point appears in the catalog description (2026)
+    refs:
+      - doc-pursue-dow-uap-d196
+  - topic: Date
+    earliest: 20 Oct 57, 0110Z to 0250Z (IR-1-57)
+    later: October 19, 1957, 5:10 p.m. to 6:50 p.m. local (PURSUE catalog, 2026)
+    refs:
+      - doc-pursue-dow-uap-d196
