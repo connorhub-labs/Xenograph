@@ -1,14 +1,196 @@
 id: evt-derzhavinsk-1979-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Derzhavinsk camp account, Kazakhstan, June 1979
 category: uap
-period: {start: 1979-06}
-description: The Times of Central Asia describes an account from a translated Russian file made public by George Knapp, of
-  children from a camp near Derzhavinsk and an adult reporting a flash and tall dark figures in late June 1979 (27 June in
-  the translation, 26 June in older accounts), and calls it unconfirmed. Not compiled yet; nothing beyond this mention has
-  been checked.
-referenced_by: [doc-timesca-2026-05-25-sary-shagan]
-members: {}
-record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
+referenced_by:
+  - doc-timesca-2026-05-25-sary-shagan
+description: Retellings from 2008 to 2026 describe children and adults at the Berezka pioneer camp, about 12 km from Derzhavinsk
+  in the Kazakh SSR, seeing a flash at a forest edge and then tall, dark, slender figures with large pink eyes in late June
+  1979. The date is 26 June in older accounts and 27 June in the translated file the Times of Central Asia links to George
+  Knapp. A 1980 commission report is said to exist, with unknown conclusions. No 1979 document, official file or skeptic account
+  was read; the Times says the account is unconfirmed. Sources are thin, so this record is short.
+period:
+  start: '1979-06-26'
+  end: '1979-06-27'
+  note: The account is dated 26 or 27 June 1979 (cf-derzhavinsk-date); the timeline runs on to 2026.
+region: Turgay region, Kazakh SSR (now Kostanay region, Kazakhstan)
+write_up: docs/events/derzhavinsk-1979-06.md
+case_types:
+  - close_encounter
+witnesses_summary:
+  - role: civilian
+    count: 20
+    note: Camp children and adult staff; about 20 children in one retelling.
+    source: rpt-1979-06-26-derzhavinsk-camp
+objects_summary:
+  text: A flash at a forest edge, then tall, dark, slender figures with large pink eyes (four in one retelling).
+  source: rpt-1979-06-26-derzhavinsk-camp
+members:
+  reports:
+    - rpt-1979-06-26-derzhavinsk-camp
+  documents:
+    - doc-timesca-2026-05-25-sary-shagan
+    - doc-8newsnow-2026-01-thread-three-russian-documents
+    - doc-8newsnow-2026-russian-ufo-program-mystery-wire
+    - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+    - doc-vk-2019-05-27-alekperov-derzhavinsk
+    - doc-kazinform-2026-derzhavinsk-first-contact
+  people:
+    - group:derzhavinsk-1979-06-camp-children
+    - group:derzhavinsk-1979-06-camp-adults
+    - person:a-p-listratov
+  analyses:
+    - ana-timesca-2026-05-25-derzhavinsk-unconfirmed
+timeline:
+  - when: 26 or 27 Jun 1979
+    start: 1979-06
+    what: Camp account at Berezka near Derzhavinsk (date conflicting).
+    records:
+      - rpt-1979-06-26-derzhavinsk-camp
+    sources:
+      - ref: doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+        strength: secondary_only
+      - ref: doc-timesca-2026-05-25-sary-shagan
+        strength: secondary_only
+  - when: 19 Jul 1979
+    start: '1979-07-19'
+    what: Letter to the magazine Tekhnika Molodezhi gives an older version, according to the Times (second-hand; not seen).
+    records:
+      - doc-timesca-2026-05-25-sary-shagan
+    sources:
+      - ref: doc-timesca-2026-05-25-sary-shagan
+        strength: secondary_only
+  - when: '1980'
+    start: '1980'
+    what: A commission of the Moscow All-Union Research Institute of High Energies is said to have written a report on a landing
+      and contact; conclusions unknown.
+    records:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+      - person:a-p-listratov
+    sources:
+      - ref: doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+        strength: secondary_only
+  - when: 15 Dec 2008
+    start: '2008-12-15'
+    what: Lyubushkin article in Tayny XX veka (web repost read).
+    records:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+    sources:
+      - ref: doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+        strength: secondary_only
+  - when: 27 May 2019
+    start: '2019-05-27'
+    what: Alekperov VK post retells the account.
+    records:
+      - doc-vk-2019-05-27-alekperov-derzhavinsk
+    sources:
+      - ref: doc-vk-2019-05-27-alekperov-derzhavinsk
+        strength: secondary_only
+  - when: Jan 2026
+    start: 2026-01
+    what: 8NewsNow posts the Thread Three PDF of translated Russian documents.
+    records:
+      - doc-8newsnow-2026-01-thread-three-russian-documents
+      - doc-8newsnow-2026-russian-ufo-program-mystery-wire
+    sources:
+      - ref: doc-8newsnow-2026-01-thread-three-russian-documents
+        strength: located
+  - when: 25 May 2026
+    start: '2026-05-25'
+    what: Times of Central Asia mentions the account as unconfirmed and links it to Knapp's file.
+    records:
+      - doc-timesca-2026-05-25-sary-shagan
+      - ana-timesca-2026-05-25-derzhavinsk-unconfirmed
+    sources:
+      - ref: doc-timesca-2026-05-25-sary-shagan
+        strength: verified_primary
+conflicts:
+  - id: cf-derzhavinsk-date
+    record: rpt-1979-06-26-derzhavinsk-camp
+    field: observed.start
+    description: Date of the camp account.
+    candidates:
+      - value: 26 June 1979
+        refs:
+          - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+          - doc-timesca-2026-05-25-sary-shagan
+      - value: 27 June 1979 (translated file)
+        refs:
+          - doc-timesca-2026-05-25-sary-shagan
+    status: open
+    next_step: Read the Thread Three PDF and the 1979 letter.
+  - id: cf-derzhavinsk-count
+    record: rpt-1979-06-26-derzhavinsk-camp
+    field: witnesses.count
+    description: Who and how many saw it.
+    candidates:
+      - value: about 20 children and their leader; four figures
+        refs:
+          - doc-vk-2019-05-27-alekperov-derzhavinsk
+      - value: pioneers plus an adult educator, no numbers
+        refs:
+          - doc-timesca-2026-05-25-sary-shagan
+      - value: adults quoted by role; no numbers
+        refs:
+          - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+    status: open
+    next_step: Find the original letter or regional report.
+open_questions:
+  - id: oq-derzhavinsk-threadthree
+    question: Does the Thread Three PDF contain the Derzhavinsk account, and who wrote and translated it?
+    records:
+      - rpt-1979-06-26-derzhavinsk-camp
+    next_sources:
+      - doc-8newsnow-2026-01-thread-three-russian-documents
+  - id: oq-derzhavinsk-commission
+    question: Does the 1980 commission report exist, and what did it conclude?
+    records:
+      - rpt-1979-06-26-derzhavinsk-camp
+    next_sources:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+  - id: oq-derzhavinsk-original
+    question: What did the 19 July 1979 letter and the Turgayskaya Nov' reports say, and is Berezka camp documented elsewhere?
+    records:
+      - rpt-1979-06-26-derzhavinsk-camp
+    next_sources:
+      - doc-timesca-2026-05-25-sary-shagan
+  - id: oq-derzhavinsk-skeptic
+    question: Is there any skeptic or Soviet-era press response to the account?
+    records:
+      - rpt-1979-06-26-derzhavinsk-camp
+    next_sources:
+      - doc-kazinform-2026-derzhavinsk-first-contact
+claims_ledger:
+  - claim: The account has not been verified through an official archive.
+    refs:
+      - doc-timesca-2026-05-25-sary-shagan
+    status_as_written: The Times says it should be treated as unconfirmed.
+  - claim: A 1980 commission report on a landing and contact exists.
+    refs:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+    status_as_written: Stated by Lyubushkin; the report was not seen and its conclusions are unknown to him.
+narrative_drift:
+  - topic: Date
+    earliest: 26 June 1979 (Lyubushkin 2008; older accounts per the Times)
+    later: 27 June 1979 (translated file, per the Times 2026)
+    refs:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+      - doc-timesca-2026-05-25-sary-shagan
+  - topic: Number of witnesses and figures
+    earliest: No numbers (Lyubushkin 2008)
+    later: About 20 children and four figures (Alekperov 2019)
+    refs:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+      - doc-vk-2019-05-27-alekperov-derzhavinsk
+  - topic: Eyes
+    earliest: Eyes pale pink (Lyubushkin 2008)
+    later: Large pink eyes (Times 2026)
+    refs:
+      - doc-tayny-2008-12-15-lyubushkin-derzhavinsk
+      - doc-timesca-2026-05-25-sary-shagan
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
+  updated: '2026-12-15'
