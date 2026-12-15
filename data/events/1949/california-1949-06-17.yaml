@@ -1,25 +1,300 @@
 id: evt-california-1949-06-17
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 17 June 1949 (unresolved UAP report)
+record_status: complete
+title: 'California, 17 June 1949: two reports, La Jolla and Glendale'
 category: uap
 period:
-  start:
-    as_written: 6/17/49
-    value: '1949-06-17'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d213
-description: 'An unresolved UAP report; the catalog says: "This file contains U.S. Air Force investigative records
-  and related correspondence concerning two separate reported observations of unidentified flying objects in Southern
-  California on June 17, 1949." Place: California. Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 1949-06-17T11:10-07:00
+  end: '1949-08-29'
+  note: From the La Jolla observation to the last routing slip in the compiled file; both sightings were on 17 June 1949.
+description: Two unrelated reports from Southern California on 17 June 1949 sit in one Air Force file. At about 11:10 a.m. a woman in La Jolla
+  saw one large, bright, round object, like a chromium-plated pie tin, that moved rapidly away and turned in a wide arc in about 30 seconds; Navy
+  intelligence and the Office of Special Investigations took her account the same day. At about 3:30 p.m. a Lockheed employee driving near Glendale
+  saw two bright metallic oval objects cross the valley; he reported it to a colleague weeks later and Air Materiel Command had him interviewed
+  on 1 August. The file records the Project 10073 card conclusion for Glendale ("AIRCRAFT", on the ground that no data showed the objects could
+  not have been planes) and no conclusion for La Jolla. Sources are one compiled official file; no press, UFO-research or skeptic coverage was
+  found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d213
-members: {}
+members:
+  reports:
+    - rpt-1949-06-17-la-jolla-osi-372
+    - rpt-1949-06-17-glendale-372a
+    - bluebook-1949-06-17-glendale-california
+  documents:
+    - doc-pursue-dow-uap-d213
+    - doc-osi18-1949-06-17-mcardle-la-jolla-memo
+    - doc-osi18-1949-06-21-okeefe-transmittal
+    - doc-lockheed-1949-07-08-johnson-memo
+    - doc-amc-1949-07-18-iaxs-letter-whitton-interview
+    - doc-amc-1949-08-01-guide-to-investigation-glendale
+    - doc-amc-1949-incident-372-form
+    - doc-amc-1949-incident-372a-form
+    - doc-amc-project10073-card-372
+    - doc-glendale-1949-06-17-observer-sketch
+    - doc-ufoscans-1949-06-project10073-369-372
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-05
+  people:
+    - witness:la-jolla-1949-06-17-a
+    - witness:glendale-1949-06-17-a
+    - person:thomas-j-mcardle
+    - person:keefe-okeefe
+    - person:charles-moorehead
+    - person:clarence-l-johnson
+    - person:w-r-clingerman
+  analyses:
+    - ana-bluebook-1949-06-17-glendale-372a-card-aircraft
+    - ana-bluebook-1949-06-17-glendale-california-af-evaluation
+    - ana-osi-1949-06-17-mcardle-observer-assessment
+    - ana-lockheed-1949-07-08-johnson-observer-assessment
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Southern California, United States
+write_up: docs/events/california-1949-06-17.md
+case_types:
+  - government_release
+duration:
+  approx_minutes: 1
+  as_written: about 30 seconds (La Jolla); 1.5 minutes (Glendale)
+  source: rpt-1949-06-17-la-jolla-osi-372
+  note: Two separate observations; the figures come from the Project 10073 forms.
+witnesses_summary:
+  - count: 2
+    role: civilian
+    note: 'Two separate observers: a woman in her back yard in La Jolla, and a Lockheed employee in a moving car near Glendale.'
+    source: rpt-1949-06-17-la-jolla-osi-372
+objects_summary:
+  text: 'La Jolla: one large round bright object, like a chromium-plated pie tin, moving away. Glendale: two bright metallic oval objects crossing
+    a valley, with a signed sketch showing about 20 shapes.'
+  source: rpt-1949-06-17-la-jolla-osi-372
+explanation_families:
+  - id: plane
+    label: A plane or planes (Project 10073 card, Glendale)
+  - id: not_identified
+    label: No conclusion recorded (La Jolla)
+timeline:
+  - when: 17 Jun 1949, ~11:10 PDT
+    start: 1949-06-17T11:10-07:00
+    what: A woman in La Jolla sees one large round bright object about four miles to the southeast; it moves rapidly away and turns in a wide
+      arc, in about 30 seconds.
+    records:
+      - rpt-1949-06-17-la-jolla-osi-372
+    sources:
+      - ref: doc-osi18-1949-06-17-mcardle-la-jolla-memo
+        strength: verified_primary
+      - ref: doc-amc-1949-incident-372-form
+        strength: verified_primary
+  - when: 17 Jun 1949, 11:30
+    start: 1949-06-17T11:30-07:00
+    what: 'The executive officer of the 11th Naval District intelligence office phones OSI San Diego: the observer''s husband, a Navy officer,
+      had reported his wife''s sighting.'
+    records:
+      - rpt-1949-06-17-la-jolla-osi-372
+    sources:
+      - ref: doc-osi18-1949-06-17-mcardle-la-jolla-memo
+        strength: verified_primary
+  - when: 17 Jun 1949, ~13:05
+    start: 1949-06-17T13:05-07:00
+    what: Two OSI agents interview the La Jolla observer; the memo is dated the same day.
+    records:
+      - rpt-1949-06-17-la-jolla-osi-372
+    sources:
+      - ref: doc-osi18-1949-06-17-mcardle-la-jolla-memo
+        strength: verified_primary
+  - when: 17 Jun 1949, ~15:30 PDT
+    start: 1949-06-17T15:30-07:00
+    what: A Lockheed employee driving near Grand Central Airport, Glendale, sees two bright metallic oval objects approach from the northeast,
+      cross the valley slowly and leave rapidly to the northwest; he later signs a sketch dated 3:30 P.M. (the Project 10073 card gives a time
+      group of 18/0330Z).
+    records:
+      - rpt-1949-06-17-glendale-372a
+    sources:
+      - ref: doc-amc-1949-08-01-guide-to-investigation-glendale
+        strength: verified_primary
+      - ref: doc-glendale-1949-06-17-observer-sketch
+        strength: verified_primary
+  - when: 21 Jun 1949
+    start: '1949-06-21'
+    what: 18th District OSI (Lt Col O'Keefe) forwards the San Diego memo to Air Materiel Command as of possible interest.
+    records:
+      - rpt-1949-06-17-la-jolla-osi-372
+    sources:
+      - ref: doc-osi18-1949-06-21-okeefe-transmittal
+        strength: verified_primary
+  - when: 27 Jun 1949
+    start: '1949-06-27'
+    what: AMC receives the memo and records it on routing slip R-1069.
+    records:
+      - rpt-1949-06-17-la-jolla-osi-372
+    sources:
+      - ref: doc-amc-1949-07-18-iaxs-letter-whitton-interview
+        strength: verified_primary
+  - when: about 1 Jul 1949
+    start: '1949-07-01'
+    what: A Lockheed employee phones a colleague about two flying discs he says he saw on 17 June ("a week or so" before the 8 July memo), asking
+      for no publicity.
+    records:
+      - rpt-1949-06-17-glendale-372a
+    sources:
+      - ref: doc-lockheed-1949-07-08-johnson-memo
+        strength: verified_primary
+  - when: 8 Jul 1949
+    start: '1949-07-08'
+    what: C. L. Johnson, Chief Research Engineer, writes to a colleague passing on the report, calls the observer not a crack-pot, and asks that
+      Wright Field be asked whether the Air Force is interested.
+    records:
+      - rpt-1949-06-17-glendale-372a
+    sources:
+      - ref: doc-lockheed-1949-07-08-johnson-memo
+        strength: verified_primary
+  - when: 18 Jul 1949
+    start: '1949-07-18'
+    what: AMC (Col. Clingerman) asks the Air Force plant office at Lockheed Burbank to interview the employee through Johnson.
+    records:
+      - rpt-1949-06-17-glendale-372a
+    sources:
+      - ref: doc-amc-1949-07-18-iaxs-letter-whitton-interview
+        strength: verified_primary
+  - when: 1 Aug 1949
+    start: '1949-08-01'
+    what: The Glendale observer is interviewed with the Guide to Investigation questionnaire.
+    records:
+      - rpt-1949-06-17-glendale-372a
+    sources:
+      - ref: doc-amc-1949-08-01-guide-to-investigation-glendale
+        strength: verified_primary
+  - when: 24 Aug 1949
+    start: '1949-08-24'
+    what: 'First indorsement: the interview is done; the report is Inclosure 2. AMC records routing slip B-2818 on 29 Aug.'
+    records:
+      - rpt-1949-06-17-glendale-372a
+    sources:
+      - ref: doc-amc-1949-07-18-iaxs-letter-whitton-interview
+        strength: verified_primary
+  - when: undated, after 1 Aug 1949
+    start: '1949-08-30'
+    what: The Project 10073 record card for Glendale gives the conclusion "AIRCRAFT" ("No data presented to indicate objects could not have been
+      A/C"). Blue Book's case listing also evaluates Glendale 17 June 1949 as AIRCRAFT. The date is not known; the entry is placed after the last
+      dated paper.
+    records:
+      - rpt-1949-06-17-glendale-372a
+      - bluebook-1949-06-17-glendale-california
+    sources:
+      - ref: doc-amc-project10073-card-372
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: The compiled file is released in the Department of War PURSUE release 8.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d213
+        strength: verified_primary
+conflicts:
+  - id: cf-glendale-object-count
+    field: features.object_count
+    record: rpt-1949-06-17-glendale-372a
+    status: open
+    description: 'How many objects the Glendale observer reported: two on the forms, card and Johnson memo, but about 20 shapes on his signed
+      sketch.'
+    candidates:
+      - refs:
+          - doc-amc-1949-incident-372a-form
+          - doc-amc-project10073-card-372
+          - doc-lockheed-1949-07-08-johnson-memo
+        value: two
+      - refs:
+          - doc-glendale-1949-06-17-observer-sketch
+        value: about 20 small shapes in a line (reading of the page image; count approximate)
+    next_step: 'Lean: none. Next: the original sketch and any covering note; the observer''s own account, if one survives.'
+  - id: cf-glendale-time
+    field: observed.start
+    record: rpt-1949-06-17-glendale-372a
+    status: open
+    description: 'Time of the Glendale observation: 1530 local on the forms, guide and sketch; the record card''s time group reads 18/0330Z.'
+    candidates:
+      - refs:
+          - doc-amc-1949-08-01-guide-to-investigation-glendale
+          - doc-glendale-1949-06-17-observer-sketch
+        value: 3:30 p.m. / 1530 (17 June)
+      - refs:
+          - doc-amc-project10073-card-372
+        value: 18/0330Z, which read as Zulu is 8:30 p.m. PDT on 17 June
+    next_step: 'Lean: none. Next: other Project 10073 cards, to see whether their time groups follow the same pattern.'
+  - id: cf-bb-numbering
+    field: source_ref
+    record: bluebook-1949-06-17-glendale-california
+    status: open
+    description: Blue Book's case listing and NARA index number the Glendale case as file 430; the compiled file numbers it incident 372A (La
+      Jolla is 372) on the Project 10073 forms.
+    candidates:
+      - refs:
+          - doc-nara-1976-t1206-roll-1-index
+          - doc-usaf-bb-case-listing-1947-1958
+        value: Blue Book file 430 (as read in the margin by a model)
+      - refs:
+          - doc-amc-1949-incident-372a-form
+          - doc-amc-1949-incident-372-form
+        value: Project 10073 incident 372A (Glendale), 372 (La Jolla)
+    next_step: 'Lean: none. Likely two numbering systems; unconfirmed. Next: open NARA T1206 roll 5, file 430.'
+open_questions:
+  - id: oq-cal1949-glendale-reason
+    question: Why did Project 10073 conclude "AIRCRAFT" for Glendale? The card says only that no data showed the objects could not have been planes;
+      no plane is named.
+    records:
+      - ana-bluebook-1949-06-17-glendale-372a-card-aircraft
+    next_sources:
+      - doc-nara-t1206-roll-05
+  - id: oq-cal1949-lajolla-conclusion
+    question: What, if anything, was concluded about La Jolla? No conclusion is on the pages of the compiled file, and Blue Book's case listing
+      has no La Jolla entry for 17 June 1949 in this archive.
+    records:
+      - rpt-1949-06-17-la-jolla-osi-372
+  - id: oq-cal1949-numbering
+    question: Is Blue Book file 430 the same case as incident 372A, and does Blue Book hold a separate La Jolla entry?
+    records:
+      - bluebook-1949-06-17-glendale-california
+  - id: oq-cal1949-sketch
+    question: Why does the sketch show about 20 shapes when the forms say two? The file does not say whether it shows a different moment.
+    records:
+      - rpt-1949-06-17-glendale-372a
+  - id: oq-cal1949-press
+    question: 'Was either sighting reported in the press? The Johnson memo mentions "late newspaper reports" in general only. Leads not searched
+      here: California Digital Newspaper Collection, San Diego and Los Angeles papers, Glendale and Burbank local papers, June to August 1949.'
+    next_sources:
+      - doc-pursue-dow-uap-d213
+claims_ledger:
+  - claim: The La Jolla observer saw a large round bright object, like a chromium-plated pie tin, moving rapidly away.
+    refs:
+      - doc-osi18-1949-06-17-mcardle-la-jolla-memo
+      - doc-amc-1949-incident-372-form
+    status_as_written: Her account as typed by OSI San Diego and entered on form 372; no independent witness, no stated conclusion.
+  - claim: The Glendale objects were planes.
+    refs:
+      - doc-amc-project10073-card-372
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: Card conclusion "AIRCRAFT" with the reason "No data presented to indicate objects could not have been A/C"; the Blue Book
+      listing evaluates the entry the same way.
+  - claim: The Glendale observer was reliable.
+    refs:
+      - doc-lockheed-1949-07-08-johnson-memo
+    status_as_written: 'Johnson: "definitely not a crack-pot". An opinion about the person, not the objects.'
+narrative_drift:
+  - topic: Retellings
+    earliest: The 1949 file is the only account found; no later retelling in print, UFO-research or skeptic literature was found.
+    later: The 2026 PURSUE catalog summarises the La Jolla report only (about 11:10 a.m., DC-4 size, "chromium plated pie tin", about 30 seconds).
+    refs:
+      - doc-pursue-dow-uap-d213
+  - topic: Glendale object count
+    earliest: Two objects (Johnson memo, 8 Jul 1949; forms and card).
+    later: About 20 shapes on the observer's own sketch, dated 17 June 1949 but undated as to drawing.
+    refs:
+      - doc-lockheed-1949-07-08-johnson-memo
+      - doc-glendale-1949-06-17-observer-sketch
