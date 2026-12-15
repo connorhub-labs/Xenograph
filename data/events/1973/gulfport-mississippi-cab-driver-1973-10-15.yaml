@@ -1,28 +1,272 @@
 id: evt-gulfport-mississippi-cab-driver-1973-10-15
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gulfport, Mississippi, taxi driver report, October 1973
+record_status: in_progress
+title: Gulfport, Mississippi, cab driver report, October 1973
 category: uap
 period:
-  start:
-    as_written: Monday night (AP); about 4 a.m. Tuesday (UPI)
-    value: '1973-10-15'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
-    pages: '1'
-description: 'A Gulfport taxi driver told police that a blue object landed in front of his cab on U.S. 90, the engine,
-  lights and radio failed, and he heard tapping on the windshield and saw a figure with a claw-like hand. The two wire
-  versions differ on the time. Not compiled yet: nothing beyond this press account has been checked.'
+  end: '1973-10-16'
+  start: '1973-10-15'
+  note: Start is the AP date (Monday night), kept for sorting only. The two wire versions, a chronology and later pages disagree
+    on the date and time; they may agree if "Monday night" means the small hours after midnight. See cf-gulfport-date.
+description: 'A cab driver told police in the Gulfport area, according to Associated Press and UPI roundups of 17 October
+  1973, that a blue oblong object landed in front of his cab on U.S. 90, the engine, lights and radio failed, and something
+  tapped on the windshield; the AP text mentions a claw-like hand. A NICAP chronology entry adds a crab-claw-like thing and
+  two shiny spots and says the driver reportedly confessed to a "hoax", which it calls unconfirmed. Webb (1976) lists the
+  report as discredited by some but not yet a proven "hoax"; a hobbyist list and a French chronology say it was an excuse
+  for falling asleep, without a source. A 2013 AP feature mentions a Long Beach taxi driver who said days later that his account
+  was not real; whether that is the same incident is not established. Sources are thin: no police record, no original local
+  paper and no official file (Project Blue Book closed in 1969) were found, and the driver is unnamed here.'
 referenced_by:
   - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
   - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
 members:
+  reports:
+    - rpt-1973-10-15-gulfport-cab-driver-blue-object
   documents:
     - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
     - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+    - doc-nicap-1973-chronology-gulfport-biloxi-entry
+    - doc-webb-1976-year-of-the-humanoids
+    - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+    - doc-midimagic-ufoprank
+    - doc-rr0-1973-10-gulfport-taxi-entry
+  analyses:
+    - ana-nicap-1973-gulfport-biloxi-hoax-admission-unconfirmed
+    - ana-webb-1976-cab-driver-report-not-proven-hoax
+    - ana-ap-2013-taxi-driver-said-not-real
+    - ana-midimagic-gulfport-cab-driver-alibi
+  people:
+    - witness:gulfport-1973-10-cab-driver
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+region: Gulfport, Harrison County, Mississippi, USA
+write_up: docs/events/gulfport-mississippi-cab-driver-1973-10-15.md
+case_types:
+  - close_encounter
+  - other
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A cab driver; unnamed. He told police, per the AP roundup.
+    source: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+objects_summary:
+  text: A blue oblong object that landed in front of the cab; a claw-like hand or crab-claw-like thing and two shiny spots
+    at the window.
+  source: rpt-1973-10-15-gulfport-cab-driver-blue-object
+explanation_families:
+  - id: account_as_reported
+    label: Account as the driver gave it
+  - id: admission_reported
+    label: Reported admission that the account was not real
+  - id: alibi_for_sleeping
+    label: Story as an excuse for falling asleep (unsourced)
+  - id: not_settled
+    label: Left open
+conflicts:
+  - id: cf-gulfport-date
+    record: evt-gulfport-mississippi-cab-driver-1973-10-15
+    field: period.start
+    description: When the incident happened.
+    status: open
+    candidates:
+      - value: Monday night, 15 October (AP, 17 Oct)
+        refs:
+          - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - value: about 4 a.m. Tuesday, 16 October (UPI, 17 Oct)
+        refs:
+          - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+      - value: Oct. 16 (NICAP chronology); four days after Pascagoula (Webb, 1976); 15 October at 04:00 (RR0, hobbyist list,
+          unsourced)
+        refs:
+          - doc-nicap-1973-chronology-gulfport-biloxi-entry
+          - doc-webb-1976-year-of-the-humanoids
+          - doc-rr0-1973-10-gulfport-taxi-entry
+          - doc-midimagic-ufoprank
+    next_step: Original local papers of 16 October (Mississippi Press Register) and the police log.
+  - id: cf-gulfport-place
+    record: evt-gulfport-mississippi-cab-driver-1973-10-15
+    field: region
+    description: Where it happened.
+    status: open
+    candidates:
+      - value: Gulfport, U.S. 90 (AP, UPI)
+        refs:
+          - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+          - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+      - value: Between Gulfport and Biloxi, "Interstate 90" [sic] (NICAP); about 25 miles west of Pascagoula (Webb)
+        refs:
+          - doc-nicap-1973-chronology-gulfport-biloxi-entry
+          - doc-webb-1976-year-of-the-humanoids
+      - value: Long Beach, if the 2013 AP item is the same incident
+        refs:
+          - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+    next_step: Local press of 16 October 1973.
+  - id: cf-gulfport-retraction
+    record: evt-gulfport-mississippi-cab-driver-1973-10-15
+    field: claims_ledger
+    description: Whether the driver admitted the account was not true.
+    status: open
+    candidates:
+      - value: Reportedly confessed to a "hoax", not confirmed (NICAP)
+        refs:
+          - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - value: Discredited by some, not yet a proven "hoax" (Webb, 1976)
+        refs:
+          - doc-webb-1976-year-of-the-humanoids
+      - value: A taxi driver said days later it was fake (AP 2013; possible match)
+        refs:
+          - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+      - value: Excuse for falling asleep (hobbyist list, RR0; unsourced)
+        refs:
+          - doc-midimagic-ufoprank
+          - doc-rr0-1973-10-gulfport-taxi-entry
+      - value: No admission in the AP or UPI roundups of 17 October
+        refs:
+          - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+          - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+    next_step: NICAP "Ref. 5", the Detroit Free Press of 17 October 1973 and the NICAP Investigator of November 1973.
+  - id: cf-gulfport-description
+    record: rpt-1973-10-15-gulfport-cab-driver-blue-object
+    field: details
+    description: What was seen at the window.
+    status: open
+    candidates:
+      - value: A claw-like hand (AP)
+        refs:
+          - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - value: A crab-claw-like thing and two shiny spots (NICAP)
+        refs:
+          - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - value: Pincers (AP 2013, possible match)
+        refs:
+          - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+    next_step: Reread the AP and Cincinnati Post page images; the earlier stub text said "figure".
+timeline:
+  - when: 11 October 1973
+    start: '1973-10-11'
+    what: 'Context: the Pascagoula report, four days earlier.'
+    records:
+      - evt-pascagoula-mississippi-1973-10-11
+    sources:
+      - ref: doc-webb-1976-year-of-the-humanoids
+        strength: located
+  - when: 15 or 16 October 1973 (conflicting)
+    start: '1973-10-15'
+    what: 'The incident, by the sources: Monday night, about 4 a.m. Tuesday, or 16 October; the driver tells police in the
+      Gulfport area.'
+    records:
+      - rpt-1973-10-15-gulfport-cab-driver-blue-object
+    sources:
+      - ref: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+        strength: verified_primary
+      - ref: doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+        strength: verified_primary
+      - ref: doc-nicap-1973-chronology-gulfport-biloxi-entry
+        strength: located
+  - when: 17 October 1973
+    start: '1973-10-17'
+    what: AP and UPI roundups carry the account (Journal-News, Hamilton, Ohio; Cincinnati Post).
+    records:
+      - rpt-1973-10-15-gulfport-cab-driver-blue-object
+    sources:
+      - ref: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+        strength: verified_primary
+      - ref: doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+        strength: verified_primary
+  - when: '1976'
+    start: '1976-01-01'
+    what: Webb lists the report as discredited by some, not yet a proven "hoax".
+    records:
+      - ana-webb-1976-cab-driver-report-not-proven-hoax
+    sources:
+      - ref: doc-webb-1976-year-of-the-humanoids
+        strength: located
+  - when: 12 October 2013
+    start: '2013-10-12'
+    what: An AP anniversary feature mentions a Long Beach taxi driver who said days later it was not real (possible match).
+    records:
+      - ana-ap-2013-taxi-driver-said-not-real
+    sources:
+      - ref: doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+        strength: located
+claims_ledger:
+  - claim: A blue oblong object landed in front of the cab on U.S. 90.
+    status_as_written: Driver's account to police, in two wire roundups and a chronology; no police record or second witness
+      found.
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+  - claim: The engine, lights and radio failed.
+    status_as_written: Driver's account; same sources.
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+  - claim: The driver later admitted a "hoax".
+    status_as_written: '"Reportedly" (NICAP), "not confirmed"; the wire roundups do not say so; no date, place or hearer.'
+    refs:
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - doc-webb-1976-year-of-the-humanoids
+      - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+  - claim: The story was an excuse for falling asleep.
+    status_as_written: Hobbyist list and French chronology, unsourced; not found in Webb as cited.
+    refs:
+      - doc-midimagic-ufoprank
+      - doc-rr0-1973-10-gulfport-taxi-entry
+narrative_drift:
+  - topic: What was at the window
+    earliest: tapping on the windshield and a claw-like hand (AP/UPI, 17 Oct 1973)
+    later: a crab-claw-like thing and two shiny spots (NICAP chronology); crab-like pincers (RR0); a being with pincers (AP
+      2013, possible match)
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - doc-rr0-1973-10-gulfport-taxi-entry
+      - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+  - topic: Whether the account stood
+    earliest: reported to police without comment (AP/UPI, 17 Oct 1973)
+    later: discredited by some, not yet proven a "hoax" (Webb 1976); reportedly confessed, unconfirmed (NICAP); said days
+      later it was fake (AP 2013); excuse for falling asleep (hobbyist list, RR0)
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-webb-1976-year-of-the-humanoids
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+      - doc-midimagic-ufoprank
+      - doc-rr0-1973-10-gulfport-taxi-entry
+  - topic: When and where
+    earliest: Gulfport, Monday night (AP) or about 4 a.m. Tuesday (UPI)
+    later: between Gulfport and Biloxi, 16 October (NICAP); 15 October 04:00 (RR0); Long Beach, no date (AP 2013)
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - doc-rr0-1973-10-gulfport-taxi-entry
+      - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+open_questions:
+  - id: oq-gulfport-police
+    question: What did the driver tell police, on what date and time, and which department took the report?
+    next_sources:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
+  - id: oq-gulfport-admission
+    question: To whom, when and where did the driver reportedly admit it was not true, and is the 2013 AP item the same incident?
+    next_sources:
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+      - doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down
+  - id: oq-gulfport-ref5
+    question: What is "Ref. 5" in the NICAP entry?
+    next_sources:
+      - doc-nicap-1973-chronology-gulfport-biloxi-entry
+  - id: oq-gulfport-original
+    question: Do the Mississippi Press Register of 16 Oct 1973, the Detroit Free Press of 17 Oct 1973 or the NICAP Investigator
+      of November 1973 carry fuller text?
+    next_sources:
+      - doc-webb-1976-year-of-the-humanoids
+  - id: oq-gulfport-figure
+    question: Do the AP and Cincinnati Post page images say "figure", or only a hand?
+    next_sources:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk
