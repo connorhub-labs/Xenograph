@@ -587,9 +587,10 @@ def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
     ids = set(records)
 
     for rel, (rtype, doc) in by_path.items():
-        if not act(rel):
-            continue
-        W = list(walk(doc))   # one walk of the record, shared by the checks below
+        # Reference checks run for every record, even in incremental mode: a changed or removed id breaks the
+        # records that point at it, and those files are not in the changed set.
+        full_check = act(rel)
+        W = list(walk(doc)) if full_check else walk(doc)   # one walk of the record, shared by the checks below
         # ---------------------------------------------------------- references
         for path, k, v in W:
             if k in REF_KEYS_SCALAR and isinstance(v, str):
@@ -641,6 +642,8 @@ def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
             col = (doc.get("scope") or {}).get("collection")
             if col in records and records[col][1] != "collection":
                 rep.err(rel, f"scope/collection: '{col}' is a {records[col][1]}, not a collection")
+        if not full_check:
+            continue
 
         # ---------------------------------------------------------- conflicts carry candidates
         for path, k, v in W:
