@@ -69,7 +69,7 @@ Another report reached the Air Force but not NICAP, as Hargrove's and Cogburn's 
 
 ## 5. The investigation
 
-The UP story of 4 November reported that peace officers checking reported landing places found no trace (`doc-up-1957-11-04-fiery-object-reported-texas`). White Sands Proving Ground announced the same day that two military police patrols had seen a huge oval object on 3 November near the bunkers of the first atomic test. Some of the men had heard of the Texas reports, and neither jeep had motor trouble (`doc-upi-1957-11-05-patrols-report-white-sands`; stub `evt-white-sands-1957-11-03`).
+The UP story of 4 November reported that peace officers checking reported landing places found no trace (`doc-up-1957-11-04-fiery-object-reported-texas`). White Sands Proving Ground announced the same day that two military police patrols had seen a huge oval object on 3 November near the bunkers of the first atomic test. Some of the men had heard of the Texas reports, and neither jeep had motor trouble (`doc-upi-1957-11-05-patrols-report-white-sands`; record `evt-white-sands-1957-11-03`; [write-up](white-sands-1957.md)).
 
 From 4 to 6 November S/Sgt Norman P. Barth of the 1006th Air Intelligence Service Squadron interviewed witnesses. The report, AISS-UFOB-386-57, was completed on 8 November under Lt Col William P. Brunson (`doc-pursue-dow-uap-d191`). It holds six parts: Newell Wright, Saucedo, Clem, Hargrove, Harold Wright, and J. B. Cogburn. Cogburn and his wife watched a red light swing under a balloon-like object near Sundown on the evening of 4 November (`rpt-1957-11-04-sundown-cogburn`).
 
