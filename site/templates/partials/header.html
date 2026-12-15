@@ -1,6 +1,6 @@
 {% from "macros/ui.html" import search_form %}
 <header class="site-header"><div class="wrap header-inner">
-<a class="brand" href="/" aria-label="The Xenograph, home">{% include "partials/logo.svg" %}<span class="wordmark">The Xenograph</span></a>
+<a class="brand" href="/" aria-label="{{ site.name }}, home">{% include "partials/logo.svg" %}<span class="wordmark">{{ site.name }}</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
 {% if not hide_header_search %}{{ search_form("search-head", ident="site-q") }}{% endif %}
 

@@ -1,0 +1,111 @@
+# Site settings: the one file to edit for names, links, navigation, footer, home page order and list sizes.
+# Loaded once by site/build_site.py and given to every template as `site` (site.name, site.nav, site.footer ...).
+# Markup lives in site/templates/, looks in site/site.css; this file holds the choices in between.
+# How to restyle or re-arrange the site: site/templates/README.md.
+
+name: The Xenograph                 # header wordmark, page titles ("<page> · The Xenograph"), JSON-LD, footer heading
+alternate_name: Xenograph           # short form for JSON-LD
+cite_scheme: xenograph              # prefix of machine citations: xenograph:<record-id>@<release>
+locale: en_US
+
+urls:
+  base: https://xenograph.org       # default for --base-url (the XENOGRAPH_BASE_URL environment variable still wins)
+  repository: https://github.com/connorhub-labs/Xenograph   # default for --repo-url
+  dataset: https://huggingface.co/datasets/xenograph-org/xenograph
+  mcp: https://mcp.xenograph.org/mcp
+  data_license: https://creativecommons.org/licenses/by/4.0/
+  fonts: >-
+    https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap
+
+# Files in the repository the pages link to (relative to the repository root).
+files:
+  license: LICENSE
+  agents: AGENTS.md
+
+# Share image (drawn by site/make_og_image.py on every build).
+og_image:
+  path: /assets/og-image.png
+  width: 1200
+  height: 630
+  alt: "every version of the story, each tied to its source"    # follows the site name
+
+# Main navigation, in order. `current` lists the path prefixes that mark the item as the current section.
+nav:
+  - {label: Cases, href: /events/, current: [/events/, /stubs/, /categories/, /years/, /countries/]}
+  - {label: Blue Book, href: /blue-book/, current: [/blue-book/, /collections/project-blue-book/]}
+  - {label: Government files, href: /government/, current: [/government/, /proceedings/, /collections/]}
+  - {label: Topics, href: /topics/, current: [/topics/, /claims/]}
+  - {label: Method, href: /about/, current: [/about/]}
+
+# Footer. Link hrefs may use {repository}, {dataset}, {data_license}, {license}, {agents}, {release}.
+footer:
+  about:
+    - - "Release {release}. Every page is generated from the records in the "
+      - {text: repository, href: "{repository}"}
+      - "; where a page and the records differ, the records win."
+    - - "Our data: "
+      - {text: CC BY 4.0, href: "{data_license}"}
+      - ". Code: "
+      - {text: Apache-2.0, href: "{license}"}
+      - ". Source material keeps its own rights; the archive holds pointers and short quotations only."
+  columns:
+    - heading: Browse
+      label: Browse
+      links:
+        - {label: Cases, href: /events/}
+        - {label: Year by year, href: /years/}
+        - {label: Countries, href: /countries/}
+        - {label: Project Blue Book, href: /blue-book/}
+        - {label: Government files, href: /government/}
+        - {label: Topics, href: /topics/}
+        - {label: Claims, href: /claims/}
+        - {label: Books and media, href: /media/}
+        - {label: Search, href: /search/}
+        - {label: Method, href: /about/}
+    - heading: For developers and AI agents
+      label: For developers and AI agents
+      ai_box: true                  # marks the column that the page script treats as the AI box
+      links:
+        - {label: Data downloads, href: /data/}
+        - {label: AGENTS.md, href: "{agents}"}
+        - {label: llms.txt, href: /llms.txt}
+        - {label: API, href: /api/}
+        - {label: Hugging Face, href: "{dataset}"}
+        - {label: Every record, href: /records/}
+
+# Home page.
+home:
+  # Section order. Names are the files partials/home_<name>.html; drop one to hide it, move one to reorder.
+  sections: [hero, entries, popular, decades, kinds, recent, topics]
+  hero:
+    eyebrow: The world's most thoroughly sourced open UFO archive
+    headline: Every version of the story, each tied to its source.
+    lead: >-
+      An open archive of UFO reports and the documents behind them. Each case brings together every source
+      that can be found; what witnesses reported, how it was explained and where the sources disagree are
+      kept apart, each attributed and tied to its source. The archive takes no side.
+    search_placeholder: Search a case, a place, a year or a person
+  # "Try ..." links under the search box: well-known cases (shown when the case exists in the data).
+  suggestions:
+    - {label: Socorro, event: evt-socorro-new-mexico-1964-04-24}
+    - {label: Rendlesham, event: evt-rendlesham-forest-1980-12}
+    - {label: Phoenix Lights, event: evt-phoenix-lights-1997}
+    - {label: Tehran 1976, event: evt-tehran-iran-1976-09}
+    - {label: Shag Harbour, event: evt-shag-harbour-nova-scotia-1967-10-04}
+  suggestions_min: 3                # fewer than this: the featured cases are added
+  recent_count: 10                  # rows in "New and revised"
+  recent_countries: 2               # most countries named in one of those rows
+
+# How many items a list shows before it is cut or turned compact.
+limits:
+  card_cap: 40                      # more cases than this on one page: compact rows instead of cards
+  list_cap: 150                     # longest plain list on a collection page; the rest are counted
+  cited_cap: 40                     # longest list of one kind on a record page
+  part_of: 6                        # events named in "Part of" on a record page
+  browse_rows: 200                  # rows per page of a long report table
+  sitemap_urls: 5000                # URLs per sitemap file
+
+# Choices in how dates are written.
+formats:
+  months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+  separator: "·"                    # between items in a line of text and in markup (the dot in .dot)

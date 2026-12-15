@@ -1,0 +1,6 @@
+<section id="events" class="block" aria-labelledby="events-h">
+<h2 id="events-h">Browse by decade</h2>
+<p class="intro">Witness reports and full cases in each decade, each opening its year-by-year list. Also browse <a href="/countries/">by country</a> or <a href="/events/#a-z">A to Z</a>.</p>
+<ul class="tiles-light decade-tiles">{{ decades }}</ul>
+<p class="kinds"><span class="muted">By subject:</span></p><ul class="inline-links">{% for c in cats %}<li><a href="/categories/{{ c.id }}/">{{ c.label }}</a></li>{% endfor %}</ul>
+</section>

@@ -1,0 +1,5 @@
+<section id="topics" class="block" aria-labelledby="topics-h">
+<h2 id="topics-h">Topics</h2>
+<p class="intro">Hubs for the big subjects as UFO literature uses them, with their <a href="/claims/">claims</a>: every version and every answer, attributed, with no verdict.</p>
+<ul class="inline-links">{% for t in topics %}<li><a href="{{ t.href }}">{{ t.title }}</a></li>{% else %}<li class="muted">No topics yet.</li>{% endfor %}</ul>
+</section>

@@ -1,0 +1,15 @@
+{% from "macros/ui.html" import search_form %}
+<section class="hero">
+<p class="eyebrow">{{ site.home.hero.eyebrow|safe }}</p>
+<h1>{{ site.home.hero.headline|safe }}</h1>
+<p class="lead">{{ site.home.hero.lead|trim|safe }}</p>
+{{ search_form("search-hero", ident="home-q", placeholder=site.home.hero.search_placeholder) }}
+{% if sugg %}
+<p class="suggest"><span class="muted">Try</span> {% for s in sugg %}{% if not loop.first %}, {% endif %}<a href="{{ s.href }}">{{ s.label }}</a>{% endfor %}</p>
+{% endif %}
+<dl class="stats">
+{% for label, num in stats %}
+<div><dt>{{ label }}</dt><dd>{{ num }}</dd></div>
+{% endfor %}
+</dl>
+</section>

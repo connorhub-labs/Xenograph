@@ -1,5 +1,5 @@
 {# Small UI pieces shared by every page. Import with {% from "macros/ui.html" import ... %}.
-   Inside templates the Site object is available as `site` (py.rec_link(id), py.rec_url(id), py.doc_badge(id)...). #}
+   Inside templates the Site object is available as `py` (py.rec_link(id), py.rec_url(id), py.doc_badge(id)...). #}
 
 {% macro search_form(cls, autofocus=false, ident="q", placeholder="Search cases, places, people") %}
 <form class="search-form {{ cls }}" role="search" action="/search/" method="get"><label class="vh" for="{{ ident }}">Search the archive</label><input id="{{ ident }}" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="{{ placeholder }}"{% if autofocus %} autofocus{% endif %} data-search-input enterkeyhint="search"><button type="submit" class="search-btn">Search</button><div class="search-pop" data-search-pop hidden></div></form>

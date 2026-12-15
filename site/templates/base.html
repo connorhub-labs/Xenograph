@@ -12,11 +12,11 @@
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ url }}">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="{{ site.locale }}">
 <meta property="og:image" content="{{ og_image }}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ site_name }}: every version of the story, each tied to its source">
+<meta property="og:image:width" content="{{ site.og_image.width }}">
+<meta property="og:image:height" content="{{ site.og_image.height }}">
+<meta property="og:image:alt" content="{{ site_name }}: {{ site.og_image.alt }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ title }}">
 <meta name="twitter:description" content="{{ description }}">

@@ -1,0 +1,4 @@
+<section id="recent" class="block" aria-labelledby="recent-h">
+<h2 id="recent-h">New and revised</h2>
+<ul class="row-list">{% for r in recent %}<li><a class="row-link" href="{{ r.href }}"><span class="row-title">{{ r.title }}</span><span class="row-meta">{{ r.meta }}</span></a></li>{% endfor %}</ul>
+</section>

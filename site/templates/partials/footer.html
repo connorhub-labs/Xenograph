@@ -1,18 +1,13 @@
 <footer class="site-footer"><div class="wrap foot-grid">
 <div class="foot-col">
-<p class="foot-h">The Xenograph</p>
-<p>Release {{ release }}. Every page is generated from the records in the <a href="{{ repo_url }}">repository</a>; where a page and the records differ, the records win.</p>
-<p>Our data: <a href="{{ cc_by_url }}">CC BY 4.0</a>. Code: <a href="{{ license_url }}">Apache-2.0</a>. Source material keeps its own rights; the archive holds pointers and short quotations only.</p>
+<p class="foot-h">{{ site.name }}</p>
+{% for para in site.footer.about %}
+<p>{% for seg in para %}{% if seg is string %}{{ seg|expand }}{% else %}<a href="{{ seg.href|expand }}">{{ seg.text }}</a>{% endif %}{% endfor %}</p>
+{% endfor %}
 </div>
-<nav class="foot-col foot-nav" aria-label="Browse"><p class="foot-h">Browse</p><ul>
-<li><a href="/events/">Cases</a></li><li><a href="/years/">Year by year</a></li><li><a href="/countries/">Countries</a></li>
-<li><a href="/blue-book/">Project Blue Book</a></li>
-<li><a href="/government/">Government files</a></li><li><a href="/topics/">Topics</a></li><li><a href="/claims/">Claims</a></li>
-<li><a href="/media/">Books and media</a></li><li><a href="/search/">Search</a></li><li><a href="/about/">Method</a></li>
+{% for col in site.footer.columns %}
+<nav class="foot-col foot-nav{% if col.get('ai_box') %} foot-dev{% endif %}" aria-label="{{ col.label }}"{% if col.get('ai_box') %} data-ai-box{% endif %}><p class="foot-h">{{ col.heading }}</p><ul>
+{% for l in col.links %}<li><a href="{{ l.href|expand }}">{{ l.label }}</a></li>{% endfor %}
 </ul></nav>
-<nav class="foot-col foot-nav foot-dev" aria-label="For developers and AI agents" data-ai-box><p class="foot-h">For developers and AI agents</p><ul>
-<li><a href="/data/">Data downloads</a></li><li><a href="{{ agents_url }}">AGENTS.md</a></li>
-<li><a href="/llms.txt">llms.txt</a></li><li><a href="/api/">API</a></li><li><a href="{{ hf_url }}">Hugging Face</a></li>
-<li><a href="/records/">Every record</a></li>
-</ul></nav>
+{% endfor %}
 </div></footer>

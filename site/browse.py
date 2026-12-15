@@ -34,7 +34,7 @@ import yaml
 E = human_date = plural = badge = clip = first_sentence = safe_id = _date_parts = None
 TITLE_MONTH = SEP = PL = REPO = HERE = BLUEBOOK_COL = AVAIL_LABEL = None
 _NAMES = ("E", "human_date", "plural", "badge", "clip", "first_sentence", "safe_id", "_date_parts", "TITLE_MONTH",
-          "SEP", "PL", "REPO", "HERE", "BLUEBOOK_COL", "AVAIL_LABEL")
+          "SEP", "ROWS", "PL", "REPO", "HERE", "BLUEBOOK_COL", "AVAIL_LABEL")
 
 
 def bind(ns):
@@ -52,7 +52,7 @@ UNID = re.compile(r"unidentifi(?!ed flying)", re.I)
 ROLL_DOC = re.compile(r"^doc-nara-t1206-roll-(\d+)$")
 FILE_NO = re.compile(r"\bfile\s+(\d+[a-z]?)\b", re.I)
 PDF_PAGE = re.compile(r"PDF p(?:p)?\.\s*(\d+)")
-ROWS = 200          # rows per page of a long table
+ROWS = None         # rows per page of a long table (site_config.yaml limits.browse_rows; bound by bind())
 
 
 class BrowsePages:

@@ -56,11 +56,15 @@ import yaml
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_BASE_URL = os.environ.get("XENOGRAPH_BASE_URL") or "https://xenograph.org"
-HF_URL = "https://huggingface.co/datasets/xenograph-org/xenograph"
-CC_BY = "https://creativecommons.org/licenses/by/4.0/"
-FONTS = ("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600"
-         "&family=Space+Grotesk:wght@500;600;700&display=swap")
+# Every choice that is not markup or style (names, links, navigation, footer, home order, list sizes) is in
+# site/site_config.yaml; templates read it as `site`.
+with open(os.path.join(HERE, "site_config.yaml"), encoding="utf-8") as _f:
+    CFG = yaml.safe_load(_f)
+DEFAULT_BASE_URL = os.environ.get("XENOGRAPH_BASE_URL") or CFG["urls"]["base"]
+DEFAULT_REPO_URL = CFG["urls"]["repository"]
+HF_URL = CFG["urls"]["dataset"]
+CC_BY = CFG["urls"]["data_license"]
+FONTS = CFG["urls"]["fonts"]
 
 
 def _load_module(name, path):
@@ -76,8 +80,10 @@ XB = _load_module("xenograph_build", os.path.join(REPO, "build", "build.py"))
 XM = _load_module("xenograph_media", os.path.join(REPO, "build", "media.py"))
 # Search-engine, AI-crawler and static-API output (robots.txt, sitemaps, llms-full.txt, /api/).
 SEO = _load_module("xenograph_site_seo", os.path.join(HERE, "site_seo.py"))
-SITE_NAME = "The Xenograph"
-OG_IMAGE = "/assets/og-image.png"     # 1200 x 630, drawn on every build by site/make_og_image.py
+SITE_NAME = CFG["name"]
+OG_IMAGE = CFG["og_image"]["path"]     # drawn on every build by site/make_og_image.py
+SEO.SITEMAP_CHUNK = CFG["limits"]["sitemap_urls"]
+ROWS = CFG["limits"]["browse_rows"]
 OGI = _load_module("xenograph_og_image", os.path.join(HERE, "make_og_image.py"))
 # Countries and places for browsing and search filters (a navigation aid read from region/title; never data).
 PL = _load_module("xenograph_places", os.path.join(HERE, "places.py"))
@@ -90,11 +96,7 @@ Html = TPL.Html       # marks a string as HTML that is already safe (templates l
 # Top-level navigation: (label, path, path prefixes that count as being in the section).
 # The Blue Book entry points at the Blue Book hub (/blue-book/, site/browse.py).
 BLUEBOOK_COL = "col-project-blue-book"
-NAV = [("Cases", "/events/", ("/events/", "/stubs/", "/categories/", "/years/", "/countries/")),
-       ("Blue Book", "/blue-book/", ("/blue-book/", "/collections/project-blue-book/")),
-       ("Government files", "/government/", ("/government/", "/proceedings/", "/collections/")),
-       ("Topics", "/topics/", ("/topics/", "/claims/")),
-       ("Method", "/about/", ("/about/",))]
+NAV = [(n["label"], n["href"], tuple(n["current"])) for n in CFG["nav"]]
 # Search result types (Pagefind filter "type"), in reader words, in the order the search page lists them.
 SEARCH_TYPES = ["Full case", "Short entry", "Hearing or briefing", "Topic", "Claim", "File collection", "Book or media",
                 "Document", "Person", "Witness report", "Explanation", "Context fact", "Link", "Source datasheet",
@@ -108,7 +110,7 @@ FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect wi
            'stroke-linecap="round"/><circle cx="32" cy="32" r="6" fill="#0F6E6A" stroke="#F4F5F2" '
            'stroke-width="4"/></svg>\n')
 
-MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MON = CFG["formats"]["months"]
 # Record types in reader words (eyebrows, badges, search). Database words never reach the main view.
 TYPE_LABEL = {"report": "Witness report", "document": "Document", "person": "Person", "link": "Link",
               "analysis": "Explanation", "context": "Context fact", "source": "Source datasheet", "event": "Case",
@@ -147,7 +149,7 @@ VERBATIM_KEYS = {"as_written", "evaluation_as_written", "time_as_written", "date
 TITLE_MONTH = re.compile(r",\s*(?:January|February|March|April|May|June|July|August|September|October|November|"
                          r"December)\s+\d{4}\s*$")
 CODE_ID = re.compile(r"<code>([A-Za-z0-9:._-]+)</code>")
-SEP = " · "                                              # plain-text separator
+SEP = f" {CFG['formats']['separator']} "                  # plain-text separator
 MARKER = ".xenograph-site"                                   # marks an output folder this script may clear
 
 
@@ -328,7 +330,7 @@ def jsonld_json(obj):
 
 # One shared Jinja environment (site/templating.py); Site.__init__ adds the Site itself as the global `site`.
 TPLR = TPL.Renderer(filters={"clip": clip, "plural": plural, "human_date": human_date},
-                    extra_globals={"SEP": SEP, "SITE_NAME": SITE_NAME})
+                    extra_globals={"SEP": SEP, "SITE_NAME": SITE_NAME, "site": CFG})
 TPLR.env.globals["DOT"] = TPLR.render("partials/dot.html")   # the separator in markup
 
 BR.bind(globals())
@@ -497,7 +499,10 @@ class Site(BR.BrowsePages):
         self.verify = SEO.load_verification(os.path.join(HERE, "verification.yaml"))
         self.seo = SEO.Seo(self)
         self.tpl = TPLR
-        self.tpl.env.globals["py"] = self   # `py.rec_link(...)` etc. in templates; `site` is the settings file
+        self.tpl.env.globals["py"] = self
+        self.url_vars = {"repository": self.repo, "dataset": HF_URL, "data_license": CC_BY, "release": self.release,
+                         "license": self.gh_blob(CFG["files"]["license"]), "agents": self.gh_blob(CFG["files"]["agents"])}
+        self.tpl.env.filters["expand"] = lambda s: str(s).format(**self.url_vars)   # `py.rec_link(...)` etc. in templates; `site` is the settings file
 
     def render(self, template, **ctx):
         """Render site/templates/<template> to Html (safe to embed in another template or a page body)."""
@@ -1318,26 +1323,22 @@ class Site(BR.BrowsePages):
         recent.sort(key=lambda r: (str((r.get("record_meta") or {}).get("updated") or (r.get("record_meta") or {}).get("created") or ""),
                                    r["id"]), reverse=True)
         rows = []
-        for r in recent[:10]:
+        for r in recent[:CFG["home"]["recent_count"]]:
             rid = r["id"]
             info = self.search_info(rid)
             when = self.ev_date(r) if r.get("record_type") == "event" else (info.get("date") or "")
-            bits = [x for x in (when, ", ".join(self.ev_countries.get(rid, [])[:2]), info["type"]) if x]
+            bits = [x for x in (when, ", ".join(self.ev_countries.get(rid, [])[:CFG["home"]["recent_countries"]]), info["type"]) if x]
             rows.append({"href": self.rec_url(rid), "title": self.short_title(rid), "meta": SEP.join(bits)})
         decades = self.decade_tiles(with_reports=True)
         cats = [{"id": c["id"], "label": c.get("label") or c["id"]} for c in self.visible_cats]
         topics = [{"href": self.rec_url(t["id"]), "title": t.get("title") or t["id"]} for t in self.topics]
-        hero_p = ("An open archive of UFO reports and the documents behind them. Each case brings together every source "
-                  "that can be found; what witnesses reported, how it was explained and where the sources disagree are "
-                  "kept apart, each attributed and tied to its source. The archive takes no side.")
+        hero_p = CFG["home"]["hero"]["lead"].strip()
         # search suggestions: well-known cases that exist here (falls back to the featured list)
         sugg = []
-        for lbl, eid in (("Socorro", "evt-socorro-new-mexico-1964-04-24"), ("Rendlesham", "evt-rendlesham-forest-1980-12"),
-                         ("Phoenix Lights", "evt-phoenix-lights-1997"), ("Tehran 1976", "evt-tehran-iran-1976-09"),
-                         ("Shag Harbour", "evt-shag-harbour-nova-scotia-1967-10-04")):
-            if eid in self.by_id:
-                sugg.append({"href": self.rec_url(eid), "label": lbl})
-        if len(sugg) < 3:
+        for s in CFG["home"]["suggestions"]:
+            if s["event"] in self.by_id:
+                sugg.append({"href": self.rec_url(s["event"]), "label": s["label"]})
+        if len(sugg) < CFG["home"]["suggestions_min"]:
             for f in self.featured:
                 fid = f.get("id") if isinstance(f, dict) else f
                 if fid in self.by_id:
@@ -2709,9 +2710,9 @@ class Site(BR.BrowsePages):
                     ("claim", "Claims"), ("topic", "Topics"), ("collection", "File collections"),
                     ("document", "Other documents"), ("person", "People"), ("context", "Context facts"),
                     ("link", "Links"), ("source", "Source datasheets"))
-    CITED_CAP = 40     # longest list of one kind printed on a record page (the rest are counted, not listed)
-    CARD_CAP = 40      # more cases than this on one page: compact rows instead of cards
-    LIST_CAP = 150     # longest plain list on a collection page; the rest are counted (page size stays sane)
+    CITED_CAP = CFG["limits"]["cited_cap"]     # longest list of one kind printed on a record page (the rest are counted, not listed)
+    CARD_CAP = CFG["limits"]["card_cap"]      # more cases than this on one page: compact rows instead of cards
+    LIST_CAP = CFG["limits"]["list_cap"]     # longest plain list on a collection page; the rest are counted (page size stays sane)
 
     def capped_lis(self, lis, cap=None):
         """Join <li> items, keeping at most `cap` and saying how many more there are."""
@@ -2788,8 +2789,8 @@ class Site(BR.BrowsePages):
         facts, btns, extra = [], [], []
         events = self.member_of.get(rid, [])
         if events:
-            facts.append(("Part of", self.macro("record", "part_of_list", [self.rec_link(e, n=70) for e in events[:6]],
-                                                len(events) - 6 if len(events) > 6 else 0)))
+            facts.append(("Part of", self.macro("record", "part_of_list", [self.rec_link(e, n=70) for e in events[:CFG["limits"]["part_of"]]],
+                                                max(0, len(events) - CFG["limits"]["part_of"]))))
         if t == "document":
             au = r.get("author")
             au = au.get("name") or (self.title_of(au["ref"]) if au.get("ref") in self.by_id else au.get("ref")) \
@@ -3260,7 +3261,7 @@ def main(argv=None):
     ap.add_argument("--out", default=os.path.join(REPO, "build", "site"))
     ap.add_argument("--base-url", default=DEFAULT_BASE_URL,
                     help="absolute URL the site is published at (default: $XENOGRAPH_BASE_URL or https://xenograph.org)")
-    ap.add_argument("--repo-url", default="https://github.com/connorhub-labs/Xenograph")
+    ap.add_argument("--repo-url", default=DEFAULT_REPO_URL)
     ap.add_argument("--release", default=None, help="release tag shown and used in citations (default: VERSION)")
     ap.add_argument("--data", default=os.path.join(REPO, "data"))
     ap.add_argument("--no-search", action="store_true", help="skip the Pagefind search index (search box shows an error)")
