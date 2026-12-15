@@ -1,30 +1,292 @@
 id: evt-crab-island-1977-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Ilha dos Caranguejos (Crab Island), Maranhão, Brazil, April 1977
 category: uap
 period:
-  start:
-    as_written: 25 de abril de 1977
-    value: '1977-04-25'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-wikipedia-pt-operacao-prato
-    verification: verified
-    pages: sections read
-description: 'Portuguese Wikipedia reports that four men sleeping aboard a boat at Crab Island, São Marcos Bay, woke with
-  one dead and two burned; it says the state forensic institute gave a stroke brought on by shock as the cause of death
-  and that police reached no conclusion, and that accounts of the time offered both a lightning-like discharge and the flying
-  lights. Not compiled yet: nothing beyond the records that mention it has been checked.'
+  start: '1977-04-25'
+  end: 1977-05
+description: 'Four men who had gone to an uninhabited island in São Marcos Bay to gather wood slept aboard their boat; one
+  was found dead and two burned, the survivors remembering nothing. Every account is second-hand: Portuguese Wikipedia, a
+  Bob Pratt article, a 2015 Revista UFO article and a Navy file with a clipping. Sources disagree on the date (late April
+  or mid-May), the names, the burns and the cause (a stroke from shock, a lightning-like discharge, or the flying lights of
+  Maranhão). No primary text was seen.'
 referenced_by:
   - doc-wikipedia-pt-operacao-prato
   - doc-revistaufo-novos-dados-operacao-prato
   - doc-pratt-2009-operacao-prato-files
   - doc-marinha-1977-11-23-informe-045
   - doc-oliberal-1977-07-14-maranhao
-members: {}
+members:
+  reports:
+    - rpt-1977-04-25-crab-island-boat
+  documents:
+    - doc-wikipedia-pt-operacao-prato
+    - doc-oliberal-1977-07-14-maranhao
+    - doc-marinha-1977-11-23-informe-045
+    - doc-pratt-2009-operacao-prato-files
+    - doc-pratt-2012-03-25-crab-island-repost
+    - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+    - doc-revistaufo-novos-dados-operacao-prato
+    - doc-jornalpequeno-1977-04-29-ilha-caranguejos
+    - doc-oestadoma-1977-05-01-sobreviventes-incomunicaveis
+  people:
+    - group:crab-island-1977-04-survivors
+    - witness:crab-island-1977-04-man-died
+    - person:pablo-villarrubia-mauso
+    - person:jose-argolo
+    - person:silvio-lago
+    - person:carneiro-belfort
+    - person:bob-pratt
+  analyses:
+    - ana-iml-maranhao-1977-crab-island-stroke
+    - ana-belfort-1977-crab-island-lightning-like
+    - ana-pratt-2012-crab-island-flying-lights
+    - ana-villarrubia-2015-crab-island-unresolved
+write_up: docs/events/crab-island-1977-04.md
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+duration:
+  as_written: The men slept from about 8 p.m. until about 5 a.m.
+  source: rpt-1977-04-25-crab-island-boat
+witnesses_summary:
+  - role: civilian
+    count: 4
+    note: Four men aboard the boat; one died.
+    source: rpt-1977-04-25-crab-island-boat
+objects_summary:
+  text: No object is described by the survivors, who recalled nothing; the burns and the death are the reported effects.
+  source: rpt-1977-04-25-crab-island-boat
+explanation_families:
+  - id: medical_cause
+    label: Stroke from emotional shock (forensic finding as reported)
+  - id: natural_discharge
+    label: Lightning-like electric discharge
+  - id: flying_lights
+    label: Linked to the flying lights of Maranhão
+  - id: unresolved
+    label: Cause not settled
+timeline:
+  - when: 25 Apr 1977, evening
+    start: '1977-04-25'
+    what: Four men gather wood on the island, wait for the midnight tide and go to sleep aboard the boat at about 8 p.m. (per
+      Wikipedia PT and Pratt).
+    records:
+      - rpt-1977-04-25-crab-island-boat
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+      - ref: doc-pratt-2012-03-25-crab-island-repost
+        strength: secondary_only
+  - when: 26 Apr 1977, about 5 a.m.
+    start: '1977-04-26'
+    what: 'The survivors wake: one man dead in a hammock, two with burns, one unharmed who sails them to the mainland (per
+      Wikipedia PT and Revista UFO).'
+    records:
+      - rpt-1977-04-25-crab-island-boat
+    sources:
+      - ref: doc-wikipedia-pt-operacao-prato
+        strength: secondary_only
+      - ref: doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+        strength: secondary_only
+  - when: 29 Apr 1977
+    start: '1977-04-29'
+    what: Jornal Pequeno (São Luís) is cited as running "Misterioso acontecimento na Ilha dos Caranguejos"; text not seen.
+    sources:
+      - ref: doc-jornalpequeno-1977-04-29-ilha-caranguejos
+        strength: located
+  - when: Mid-May 1977 (per O Liberal)
+    start: 1977-05
+    what: O Liberal of 14 July places the death in mid-May; this conflicts with the late-April date.
+    sources:
+      - ref: doc-oliberal-1977-07-14-maranhao
+        strength: verified_primary
+  - when: 1 May 1977
+    start: '1977-05-01'
+    what: O Estado do Maranhão is cited as reporting that the survivors are incommunicado; text not seen.
+    sources:
+      - ref: doc-oestadoma-1977-05-01-sobreviventes-incomunicaveis
+        strength: located
+  - when: 14 Jul 1977
+    start: '1977-07-14'
+    what: O Liberal (Belém) recalls the incident while reporting a new light in Maranhão.
+    sources:
+      - ref: doc-oliberal-1977-07-14-maranhao
+        strength: verified_primary
+  - when: 23 Nov 1977
+    start: '1977-11-23'
+    what: Navy informe 045 attaches a clipping on a man found with chest burns in a boat off the island.
+    sources:
+      - ref: doc-marinha-1977-11-23-informe-045
+        strength: verified_primary
+  - when: 14-17 Dec 1978
+    start: '1978-12-14'
+    what: Hypnotic sessions with the survivors by Dr Sílvio Lago, about ten hours in all, do not recover the night (per Revista
+      UFO).
+    sources:
+      - ref: doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+        strength: secondary_only
+  - when: 25 Mar 2012
+    start: '2012-03-25'
+    what: Pratt's Crab Island article is reposted online.
+    sources:
+      - ref: doc-pratt-2012-03-25-crab-island-repost
+        strength: secondary_only
+  - when: 11 Jul 2015
+    start: '2015-07-11'
+    what: Revista UFO publishes Villarrubia Mauso's article (updated date).
+    sources:
+      - ref: doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+        strength: secondary_only
+conflicts:
+  - id: cf-crab-island-date
+    record: rpt-1977-04-25-crab-island-boat
+    field: observed.start
+    status: open
+    description: The sources give three dates.
+    candidates:
+      - value: Evening of 25 April 1977
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+          - doc-pratt-2012-03-25-crab-island-repost
+      - value: Night of 25-26 April, waking on 26 April
+        refs:
+          - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+      - value: Mid-May 1977
+        refs:
+          - doc-oliberal-1977-07-14-maranhao
+    next_step: Find the 29 April 1977 Jornal Pequeno text.
+  - id: cf-crab-island-names
+    record: rpt-1977-04-25-crab-island-boat
+    field: witnesses
+    status: open
+    description: The surname and age of the dead man differ between sources.
+    candidates:
+      - value: A different surname and age 22 (Pratt)
+        refs:
+          - doc-pratt-2012-03-25-crab-island-repost
+      - value: A different surname and age 29 (Revista UFO)
+        refs:
+          - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+      - value: First names only (Wikipedia PT)
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+    next_step: Find a 1977 press text or the police file.
+  - id: cf-crab-island-burned
+    record: rpt-1977-04-25-crab-island-boat
+    field: witnesses
+    status: open
+    description: The number and sites of burns differ.
+    candidates:
+      - value: Three men with chest burns (O Liberal)
+        refs:
+          - doc-oliberal-1977-07-14-maranhao
+      - value: Two burned, one unharmed (Wikipedia PT, Revista UFO)
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+          - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+    next_step: Find the Navy clipping text or the hospital record.
+  - id: cf-crab-island-cause
+    record: rpt-1977-04-25-crab-island-boat
+    field: summary
+    status: open
+    description: Sources give different causes.
+    candidates:
+      - value: Stroke from emotional shock in a man with hypertension; no autopsy (forensic institute, as reported)
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+          - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+      - value: Burns characteristic of lightning, unconfirmed; no lightning logged at the airport weather station (Pratt)
+        refs:
+          - doc-pratt-2012-03-25-crab-island-repost
+      - value: Electric discharge (O Liberal, forensic doctors)
+        refs:
+          - doc-oliberal-1977-07-14-maranhao
+      - value: A light from an object entering the hold (O Liberal, as summarised by Wikipedia PT)
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+    next_step: Find the death certificate and any police inquiry.
+open_questions:
+  - id: oq-crab-island-date
+    question: What was the true date, late April or mid-May?
+    records:
+      - rpt-1977-04-25-crab-island-boat
+  - id: oq-crab-island-press
+    question: What do the 1977 newspaper texts in São Luís say?
+    records:
+      - doc-jornalpequeno-1977-04-29-ilha-caranguejos
+      - doc-oestadoma-1977-05-01-sobreviventes-incomunicaveis
+  - id: oq-crab-island-file
+    question: Do a police inquiry file or death certificate exist, and was there an autopsy?
+    records:
+      - rpt-1977-04-25-crab-island-boat
+  - id: oq-crab-island-pratt
+    question: When did Pratt's original article appear on the MUFON site?
+    records:
+      - doc-pratt-2012-03-25-crab-island-repost
+  - id: oq-crab-island-fenomenum
+    question: What does the Fenomenum article by Edson Boaventura Junior say (page returned 404, try an archived copy)?
+    records:
+      - rpt-1977-04-25-crab-island-boat
+  - id: oq-crab-island-skeptic
+    question: Is there a skeptical or academic treatment (Schramm 2016 was not read)?
+    records:
+      - rpt-1977-04-25-crab-island-boat
+claims_ledger:
+  - claim: Four men slept on a boat; one died and two were burned.
+    status_as_written: Stated in Wikipedia PT, Pratt and Revista UFO; no primary text seen.
+    refs:
+      - doc-wikipedia-pt-operacao-prato
+      - doc-pratt-2012-03-25-crab-island-repost
+      - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+  - claim: The forensic institute found a stroke from emotional shock.
+    status_as_written: Reported second-hand; no autopsy, per Pratt and Revista UFO.
+    refs:
+      - doc-wikipedia-pt-operacao-prato
+      - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+      - doc-pratt-2012-03-25-crab-island-repost
+  - claim: The burns resembled those of lightning.
+    status_as_written: A doctor's impression as relayed by Pratt, unconfirmed; no lightning logged by a weather station.
+    refs:
+      - doc-pratt-2012-03-25-crab-island-repost
+  - claim: A bright light entered the hold from a heavy object.
+    status_as_written: O Liberal as summarised by Wikipedia PT; the O Liberal record itself says only a light preceded the
+      death.
+    refs:
+      - doc-wikipedia-pt-operacao-prato
+      - doc-oliberal-1977-07-14-maranhao
+  - claim: Hypnosis recovered nothing.
+    status_as_written: Reported in Wikipedia PT, Pratt and Revista UFO.
+    refs:
+      - doc-wikipedia-pt-operacao-prato
+      - doc-pratt-2012-03-25-crab-island-repost
+      - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+narrative_drift:
+  - topic: Date
+    earliest: 'Jornal Pequeno 29 Apr 1977 (cited): the incident already in print by late April'
+    later: 'O Liberal 14 Jul 1977: "mid-May"; Pratt 2012: 25 April evening; Revista UFO 2015: night of 25-26 April'
+    refs:
+      - doc-oliberal-1977-07-14-maranhao
+      - doc-pratt-2012-03-25-crab-island-repost
+      - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+  - topic: Number burned
+    earliest: 'O Liberal 14 Jul 1977: three men with chest burns'
+    later: 'Revista UFO 2015: two burned, one unharmed'
+    refs:
+      - doc-oliberal-1977-07-14-maranhao
+      - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+  - topic: What entered the boat
+    earliest: 'O Liberal 14 Jul 1977: a light preceded the death'
+    later: 'Wikipedia PT: a bright light entering the hold from a heavy object'
+    refs:
+      - doc-oliberal-1977-07-14-maranhao
+      - doc-wikipedia-pt-operacao-prato
+  - topic: Medical explanation
+    earliest: Forensic finding of stroke from shock (April 1977, as reported)
+    later: 'Pratt 2012 and Revista UFO 2015: no autopsy, a family denial of hypertension, burns like lightning'
+    refs:
+      - doc-pratt-2012-03-25-crab-island-repost
+      - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
