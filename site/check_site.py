@@ -718,7 +718,7 @@ def check_seo(out, site, pages):
             errors.append("verification: Google HTML file content is wrong")
         if "<user>BINGTEST</user>" not in read(out, "BingSiteAuth.xml"):
             errors.append("verification: BingSiteAuth.xml content is wrong")
-        tags = " ".join(seo.verification_meta(site.verify))
+        tags = " ".join(f'<meta name="{n}" content="{c}">' for n, c in seo.verification_pairs(site.verify))
         if 'content="TESTTOKEN"' not in tags or 'name="msvalidate.01" content="BINGTEST"' not in tags:
             errors.append("verification: meta tags are wrong")
     except OSError as e:
