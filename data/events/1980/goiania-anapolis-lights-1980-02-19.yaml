@@ -1,31 +1,224 @@
 id: evt-goiania-anapolis-lights-1980-02-19
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Lights and radar plots near Goiânia and Anápolis, 19 February 1980
 category: uap
 period:
-  start:
-    as_written: 19 Feb 1980
-    value: '1980-02-19'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-cindacta-1980-04-24-luzes-goiania
-    verification: verified
-    pages: PDF pp.1-3
+  start: '1980-02-19'
+  end: '1980-02-19'
+  note: Local time (UTC-3); the tower operator watched the lights until about 23:00 (CINDACTA report, Arquivo Nacional ARX.0.0.205).
 region: Goiânia and Anápolis, Goiás, Brazil
-description: 'On the evening of 19 February 1980 the Goiânia tower operator and other tower staff reported a group of lights
-  east of the airport; a VASP flight''s co-pilot reported a light that seemed to accompany the aeroplane; and Anápolis approach
-  radar and the Brasília air-defence centre''s radar showed stationary and slow tracks in the same area, with a 110-minute
-  video recording. Two alert fighters were readied and none launched. The air-defence centre''s report of 17 March 1980
-  compares the radar chains with cloud returns and does not state a conclusion. Stub: compiled from one dossier (ARX.0.0.205)
-  read in the Arquivo Nacional file; no outside sources checked.'
+description: On the evening of 19 February 1980 the Goiânia tower operator, a sergeant, reported one, then three, later up
+  to six orange-glowing lights east of the airport, which he watched until about 23:00 local. The co-pilot of VASP flight
+  229 reported a light that seemed to accompany the plane, and Anápolis approach radar and the Brasília air-defence centre's
+  radar showed stationary and slow tracks in the same area, with a 110-minute video recording. Two alert fighters were readied
+  and none launched. The air-defence centre's report of 17 March 1980 compares the radar chains with cloud returns and does
+  not state a conclusion. The archive has one primary dossier (ARX.0.0.205) and two later summaries; no contemporary press
+  and no UFO-research or skeptic text has been found, so this record is short.
 referenced_by:
-- col-brazil-arquivo-nacional-ovni
+  - col-brazil-arquivo-nacional-ovni
 members:
   documents:
-  - doc-cindacta-1980-04-24-luzes-goiania
+    - doc-cindacta-1980-04-24-luzes-goiania
+    - doc-arquivonacional-2017-06-19-goiania-anapolis-1980
+    - doc-brazilianufoarchives-2020-07-14-goiania-1980
+  reports:
+    - rpt-1980-02-19-goiania-tower-lights
+    - rpt-1980-02-19-vasp-229-light
+    - rpt-1980-02-19-anapolis-cindacta-radar
+  analyses:
+    - ana-bellon-1980-03-17-cloud-chains
+  people:
+    - witness:goiania-tower-operator-1980
+    - witness:vasp-229-co-pilot-1980
+    - person:jose-orlando-bellon
+    - person:socrates-da-costa-monteiro
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+case_types:
+  - lights
+  - radar_visual
+  - aircrew
+  - government_release
+witnesses_summary:
+  - role: military
+    note: The Goiânia tower operator, a sergeant; control-centre and approach radar staff.
+    source: rpt-1980-02-19-goiania-tower-lights
+  - role: aircrew
+    note: The co-pilot of VASP flight 229.
+    source: rpt-1980-02-19-vasp-229-light
+objects_summary:
+  text: Orange-glowing lights, some cigar- or canoe-shaped through binoculars, silent, slow or stationary, apparently changing
+    colour; stationary and slow radar tracks in the same area.
+  source: doc-cindacta-1980-04-24-luzes-goiania
+duration:
+  as_written: from the evening until about 23:00 local; radar video recording of 110 minutes
+  source: doc-cindacta-1980-04-24-luzes-goiania
+explanation_families:
+  - id: cloud_returns
+    label: Cloud reflection on radar video
+  - id: not_identified
+    label: Unknown phenomenon not excluded
+timeline:
+  - when: Feb 19, evening
+    start: '1980-02-19'
+    what: The tower operator at Goiânia sees lights east of the field; a blog summary adds that the tower asks the Brasília
+      centre, which reports no traffic.
+    records:
+      - rpt-1980-02-19-goiania-tower-lights
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+      - ref: doc-brazilianufoarchives-2020-07-14-goiania-1980
+        strength: secondary_only
+  - when: Feb 19, evening
+    start: '1980-02-19'
+    what: Anápolis approach radar and the control-centre radar show stationary and slow plots to the south-west; the picture
+      is video-recorded for 110 minutes.
+    records:
+      - rpt-1980-02-19-anapolis-cindacta-radar
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Feb 19, evening
+    start: '1980-02-19'
+    what: The co-pilot of VASP flight 229 at FL290 reports a light that seems to accompany the plane.
+    records:
+      - rpt-1980-02-19-vasp-229-light
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Feb 19, evening
+    start: '1980-02-19'
+    what: Two alert fighters are readied at Anápolis; none is launched.
+    records: []
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Feb 19, about 23:00
+    start: 1980-02-19T23:00-03:00
+    what: The tower operator goes home, having kept the lights in view until then.
+    records:
+      - rpt-1980-02-19-goiania-tower-lights
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Feb 20
+    start: '1980-02-20'
+    what: A duty-team note records the night.
+    records: []
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Mar 12
+    start: '1980-03-12'
+    what: An internal note precedes the report.
+    records: []
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Mar 17
+    start: '1980-03-17'
+    what: The CINDACTA report by Maj. Bellon is dated.
+    records:
+      - ana-bellon-1980-03-17-cloud-chains
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Apr 24
+    start: '1980-04-24'
+    what: A covering letter sends the report to the Air Staff.
+    records: []
+    sources:
+      - ref: doc-cindacta-1980-04-24-luzes-goiania
+        strength: verified_primary
+  - when: Jun 19, 2017
+    start: '2017-06-19'
+    what: The Arquivo Nacional publishes a news page on the file.
+    records: []
+    sources:
+      - ref: doc-arquivonacional-2017-06-19-goiania-anapolis-1980
+        strength: located
+  - when: Jul 14, 2020
+    start: '2020-07-14'
+    what: A UFO-interest blog publishes an English summary of the dossier.
+    records: []
+    sources:
+      - ref: doc-brazilianufoarchives-2020-07-14-goiania-1980
+        strength: located
+conflicts:
+  - id: cf-vasp-aircraft
+    record: evt-goiania-anapolis-lights-1980-02-19
+    field: what the VASP crew saw and when
+    description: The dossier pages read have the co-pilot of flight 229 at FL290 seeing a light accompany the plane. The Arquivo
+      Nacional news page and the blog summary also have VASP pilots aborting a landing after a light crossed near the plane.
+      It is not settled whether these are two aircraft, one flight at two stages, or a blurred retelling.
+    status: open
+    candidates:
+      - value: Co-pilot of flight 229 at FL290; light seems to accompany the plane
+        refs:
+          - doc-cindacta-1980-04-24-luzes-goiania
+      - value: VASP pilots abort a landing when a light crosses near the plane
+        refs:
+          - doc-arquivonacional-2017-06-19-goiania-anapolis-1980
+          - doc-brazilianufoarchives-2020-07-14-goiania-1980
+open_questions:
+  - id: oq-goiania-start-time
+    question: The blog summary gives a start of about 19:00; the dossier has the tower operator watching until about 23:00
+      local. These may be start and end, but the dossier's local (P) and Zulu times are not reconciled in the pages read.
+    records:
+      - doc-cindacta-1980-04-24-luzes-goiania
+      - doc-brazilianufoarchives-2020-07-14-goiania-1980
+  - id: oq-goiania-press
+    question: No contemporary press, UFO-research periodical or skeptic discussion has been found. O Popular (Goiânia), Correio
+      Braziliense, Folha de S.Paulo and O Estado de S. Paulo for 20-21 February 1980 are not yet searched.
+    records:
+      - doc-cindacta-1980-04-24-luzes-goiania
+  - id: oq-goiania-recording
+    question: The 110-minute radar video recording and the sketch map are described in the dossier; whether the recording
+      survives is not stated.
+    records:
+      - doc-cindacta-1980-04-24-luzes-goiania
+claims_ledger:
+  - claim: Lights were seen east of Goiânia airport and radar showed stationary and slow tracks in the area.
+    status_as_written: Recorded in the CINDACTA report of 17 March 1980.
+    independent_sources: One dossier; later summaries follow it
+    refs:
+      - doc-cindacta-1980-04-24-luzes-goiania
+      - doc-arquivonacional-2017-06-19-goiania-anapolis-1980
+      - doc-brazilianufoarchives-2020-07-14-goiania-1980
+  - claim: The radar chains resemble cloud returns, though an unknown phenomenon cannot be excluded.
+    status_as_written: The report writer's own comparison.
+    independent_sources: Same dossier
+    refs:
+      - doc-cindacta-1980-04-24-luzes-goiania
+  - claim: Fighters were scrambled.
+    status_as_written: The dossier says two alert fighters were readied and none launched.
+    independent_sources: Dossier; blog summary agrees
+    refs:
+      - doc-cindacta-1980-04-24-luzes-goiania
+      - doc-brazilianufoarchives-2020-07-14-goiania-1980
+narrative_drift:
+  - topic: the VASP crew
+    earliest: '1980 dossier: the co-pilot of flight 229 at FL290 sees a light accompany the plane.'
+    later: '2017 news page: VASP pilots aborted a landing. 2020 blog: a landing plane aborts after a light crosses near it,
+      plus bearing and distance.'
+    refs:
+      - doc-cindacta-1980-04-24-luzes-goiania
+      - doc-arquivonacional-2017-06-19-goiania-anapolis-1980
+      - doc-brazilianufoarchives-2020-07-14-goiania-1980
+  - topic: the start time
+    earliest: '1980 dossier: observation runs to about 23:00 local.'
+    later: '2020 blog: about 19:00.'
+    refs:
+      - doc-cindacta-1980-04-24-luzes-goiania
+      - doc-brazilianufoarchives-2020-07-14-goiania-1980
+  - topic: the outcome
+    earliest: '1980 dossier: cloud-return comparison with an unknown phenomenon not excluded.'
+    later: '2020 blog title: the lights were "observed and detected by pilots and air traffic controllers".'
+    refs:
+      - doc-cindacta-1980-04-24-luzes-goiania
+      - doc-brazilianufoarchives-2020-07-14-goiania-1980
