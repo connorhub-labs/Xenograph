@@ -1,4 +1,5 @@
-{# Small UI pieces shared by every page. Import with {% from "macros/ui.html" import ... %}. #}
+{# Small UI pieces shared by every page. Import with {% from "macros/ui.html" import ... %}.
+   Inside templates the Site object is available as `site` (site.rec_link(id), site.rec_url(id), site.doc_badge(id)...). #}
 
 {% macro search_form(cls, autofocus=false, ident="q", placeholder="Search cases, places, people") %}
 <form class="search-form {{ cls }}" role="search" action="/search/" method="get"><label class="vh" for="{{ ident }}">Search the archive</label><input id="{{ ident }}" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="{{ placeholder }}"{% if autofocus %} autofocus{% endif %} data-search-input enterkeyhint="search"><button type="submit" class="search-btn">Search</button><div class="search-pop" data-search-pop hidden></div></form>
@@ -9,6 +10,35 @@
 <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore><ol>{% for c in items %}{% if c.href %}<li><a href="{{ c.href }}">{{ c.text }}</a></li>{% else %}<li class="crumb-here"><span aria-current="page">{% if c.cite %}<cite>{{ c.text }}</cite>{% else %}{{ c.text }}{% endif %}</span></li>{% endif %}{% endfor %}</ol></nav>
 {%- endmacro %}
 
+{# A small coloured label. kind: plain, ok, warn, muted, verdict ... (CSS: .badge-<kind>) #}
 {% macro badge(text, kind="plain") -%}
 <span class="badge badge-{{ kind }}">{{ text }}</span>
+{%- endmacro %}
+
+{# The availability badge of a partly-read document, with which parts were read. #}
+{% macro doc_badge_part(label, read) -%}
+{{ badge(label, "warn") }} <span class="small muted">Read: {{ read }}</span>
+{%- endmacro %}
+
+{# A link to a record page; documents read as <cite>. #}
+{% macro rec_link(href, text, cite=false) -%}
+<a class="rlink" href="{{ href }}">{% if cite %}<cite>{{ text }}</cite>{% else %}<span class="rtitle">{{ text }}</span>{% endif %}</a>
+{%- endmacro %}
+
+{# The stand-in for a record that is not in this release. #}
+{% macro rec_missing(text) -%}
+<span class="muted">{{ text }}</span>
+{%- endmacro %}
+
+{# An official evaluation: "Air Force: " then the office's own wording, marked as quoted (<q>). #}
+{% macro verdict(label, cls="badge badge-verdict", href=none) -%}
+{% set who, sep, what = label.partition(": ") %}
+{% if href %}<a class="{{ cls }}" href="{{ href }}">{% else %}<span class="{{ cls }}">{% endif %}
+{%- if what %}{{ who }}: <q class="vq">{{ what }}</q>{% else %}{{ label }}{% endif %}
+{%- if href %}</a>{% else %}</span>{% endif %}
+{%- endmacro %}
+
+{# A category name, linked only when the category appears in navigation. #}
+{% macro category_label(cat_id, label, linked) -%}
+{% if linked %}<a href="/categories/{{ cat_id }}/">{{ label }}</a>{% else %}{{ label }}{% endif %}
 {%- endmacro %}

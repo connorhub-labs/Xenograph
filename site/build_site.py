@@ -52,7 +52,6 @@ from collections import Counter, defaultdict
 
 import markdown
 import yaml
-from markupsafe import Markup
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -85,6 +84,7 @@ PL = _load_module("xenograph_places", os.path.join(HERE, "places.py"))
 BR = _load_module("xenograph_browse", os.path.join(HERE, "browse.py"))
 # Jinja2 setup (site/templating.py); the markup itself lives in site/templates/.
 TPL = _load_module("xenograph_templating", os.path.join(HERE, "templating.py"))
+Html = TPL.Html       # marks a string as HTML that is already safe (templates leave it unescaped)
 
 # Top-level navigation: (label, path, path prefixes that count as being in the section).
 # The Blue Book entry points at the Blue Book hub (/blue-book/, site/browse.py).
@@ -153,8 +153,8 @@ VERBATIM_KEYS = {"as_written", "evaluation_as_written", "time_as_written", "date
 TITLE_MONTH = re.compile(r",\s*(?:January|February|March|April|May|June|July|August|September|October|November|"
                          r"December)\s+\d{4}\s*$")
 CODE_ID = re.compile(r"<code>([A-Za-z0-9:._-]+)</code>")
-SEP = " · "                                              # plain-text separator
-DOT = ' <span class="dot" aria-hidden="true">·</span> '   # separator in markup
+SEP = " Â· "                                              # plain-text separator
+DOT = ' <span class="dot" aria-hidden="true">Â·</span> '   # separator in markup
 SMALL = ' <span class="small">{}</span>'
 MARKER = ".xenograph-site"                                   # marks an output folder this script may clear
 
@@ -210,17 +210,17 @@ def human_date(a, b=None, fallback=""):
         return pre + one(pa)
     if pa[0] == pb[0]:
         if pa[1] and pb[1] and pa[1] == pb[1] and pa[2] and pb[2]:
-            return f"{pa[2]}–{pb[2]} {MON[pa[1] - 1]} {pa[0]}"
+            return f"{pa[2]}â€“{pb[2]} {MON[pa[1] - 1]} {pa[0]}"
         if pa[1] and pa[1] == pb[1]:                      # one end known only to the month: 'Jul 1947'
             return f"{MON[pa[1] - 1]} {pa[0]}"
-        if pa[1] and pb[1] and not (pa[2] and pb[2]):     # months only on at least one end: 'Jun – Jul 1947'
-            return f"{MON[pa[1] - 1]} – {MON[pb[1] - 1]} {pa[0]}"
+        if pa[1] and pb[1] and not (pa[2] and pb[2]):     # months only on at least one end: 'Jun â€“ Jul 1947'
+            return f"{MON[pa[1] - 1]} â€“ {MON[pb[1] - 1]} {pa[0]}"
         if pa[1] and pb[1]:
-            return f"{one(pa, False)} – {one(pb)}"
+            return f"{one(pa, False)} â€“ {one(pb)}"
         return pa[0]
     if not pa[1] and not pb[1]:
-        return f"{pa[0]}–{pb[0]}"
-    return f"{one(pa)} – {one(pb)}"
+        return f"{pa[0]}â€“{pb[0]}"
+    return f"{one(pa)} â€“ {one(pb)}"
 
 
 def fmt_date(s):
@@ -249,7 +249,7 @@ def year_span(dates):
     ys = sorted({int(p[0]) for p in (_date_parts(d) for d in dates) if p and p[0].lstrip("-").isdigit()})
     if not ys:
         return ""
-    return str(ys[0]) if ys[0] == ys[-1] else f"{ys[0]}–{ys[-1]}"
+    return str(ys[0]) if ys[0] == ys[-1] else f"{ys[0]}â€“{ys[-1]}"
 
 
 # Which organisations count as official (badge 'Air Force: Unidentified'); research groups, newspapers and the
@@ -257,7 +257,7 @@ def year_span(dates):
 OFFICIAL_ORG = re.compile(r"air force|blue book|army|navy|department|ministry|government|aaro|anomaly resolution|"
                           r"geipan|cnes|bureau|fbi|central intelligence|agency|police|sheriff|attorney general|"
                           r"defen[cs]e|aviation administration|air technical intelligence|command|congress|senate|"
-                          r"parliament|national archives|\braf\b|nasa|war department|comar|force aérea|armada", re.I)
+                          r"parliament|national archives|\braf\b|nasa|war department|comar|force aÃ©rea|armada", re.I)
 VERDICT_ORG = (("Air Force", "Air Force"), ("Blue Book", "Air Force"), ("GEIPAN", "GEIPAN"), ("AARO", "AARO"),
                ("Ministry of Defence", "MoD"), ("FBI", "FBI"), ("Navy", "Navy"))
 
@@ -307,12 +307,12 @@ def clip(s, n):
     s = " ".join(str(s or "").split())
     if len(s) <= n:
         return s
-    out = s[: n - 1].rsplit(" ", 1)[0].rstrip(",;: ") + "…"
+    out = s[: n - 1].rsplit(" ", 1)[0].rstrip(",;: ") + "â€¦"
     # a quotation cut in half is closed again, so quoted source wording still reads as a quotation
     if out.count('"') % 2:
         out += '"'
-    if out.count("“") > out.count("”"):
-        out += "”"
+    if out.count("â€œ") > out.count("â€"):
+        out += "â€"
     return out
 
 
@@ -321,7 +321,7 @@ def clean(rec):
 
 
 def badge(text, kind="plain"):
-    return f'<span class="badge badge-{kind}">{E(text)}</span>'
+    return TPLR.macro("ui", "badge", text, kind)
 
 
 def avail_badge(status):
@@ -333,6 +333,10 @@ def jsonld_json(obj):
     """JSON for a <script type="application/ld+json"> block (base.html writes the tag)."""
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
+
+# One shared Jinja environment (site/templating.py); Site.__init__ adds the Site itself as the global `site`.
+TPLR = TPL.Renderer(filters={"clip": clip, "plural": plural, "human_date": human_date},
+                    extra_globals={"DOT": Html(DOT), "SEP": SEP, "SITE_NAME": SITE_NAME})
 
 BR.bind(globals())
 
@@ -495,15 +499,15 @@ class Site(BR.BrowsePages):
         self.REPO, self.hf, self.TITLE_MONTH, self.safe = REPO, HF_URL, TITLE_MONTH, safe_id
         self.verify = SEO.load_verification(os.path.join(HERE, "verification.yaml"))
         self.seo = SEO.Seo(self)
-        self.tpl = TPL.Renderer(filters={"clip": clip, "plural": plural, "human_date": human_date},
-                                extra_globals={"DOT": Markup(DOT), "SEP": SEP, "SITE_NAME": SITE_NAME})
+        self.tpl = TPLR
+        self.tpl.env.globals["site"] = self
 
     def render(self, template, **ctx):
-        """Render site/templates/<template> to Markup (safe to embed in another template or a page body)."""
+        """Render site/templates/<template> to Html (safe to embed in another template or a page body)."""
         return self.tpl.render(template, **ctx)
 
     def macro(self, file, name, *args, **kwargs):
-        """One macro from site/templates/macros/<file>.html, as Markup."""
+        """One macro from site/templates/macros/<file>.html, as Html."""
         return self.tpl.macro(file, name, *args, **kwargs)
 
     # ------------------------------------------------------------------ urls and names
@@ -556,8 +560,8 @@ class Site(BR.BrowsePages):
 
     def cat_label_html(self, cat):
         """A category name, linked only when the category is shown in navigation."""
-        lbl = E(cat.get("label") or cat["id"])
-        return f'<a href="/categories/{E(cat["id"])}/">{lbl}</a>' if cat["id"] in self.visible_cat_ids else lbl
+        return self.macro("ui", "category_label", cat["id"], cat.get("label") or cat["id"],
+                          cat["id"] in self.visible_cat_ids)
 
     def event_crumbs(self, ev, title):
         if self.is_proceeding(ev):
@@ -631,13 +635,10 @@ class Site(BR.BrowsePages):
         `title` is kept for older call sites and ignored."""
         if rid not in self.by_id:
             if rid in self.sub_anchor:
-                return f'<a class="rlink" href="{self.sub_anchor[rid]}"><span class="rtitle">{E(self.short_title(rid, n))}</span></a>'
-            return f'<span class="muted">{E(self.short_title(rid, n))}</span>'
-        t = self.by_id[rid][0]
-        tt = self.short_title(rid, n)
-        inner = f"<cite>{E(tt)}</cite>" if t == "document" else f'<span class="rtitle">{E(tt)}</span>'
+                return self.macro("ui", "rec_link", self.sub_anchor[rid], self.short_title(rid, n))
+            return self.macro("ui", "rec_missing", self.short_title(rid, n))
         href = f"#{rid}" if anchor_on else self.rec_url(rid)
-        return f'<a class="rlink" href="{E(href)}">{inner}</a>'
+        return self.macro("ui", "rec_link", href, self.short_title(rid, n), self.by_id[rid][0] == "document")
 
     def type_word(self, rid):
         """Reader-word type of a record ('Full case', 'Explanation', 'Witness report' ...)."""
@@ -660,11 +661,7 @@ class Site(BR.BrowsePages):
     def verdict_html(lbl, cls="badge badge-verdict", href=None):
         """A verdict badge: 'Air Force: ' then the evaluation as the office worded it, marked as quoted wording
         (<q>, shown without quotation marks), so the official's words stay theirs."""
-        who, _, what = str(lbl).partition(": ")
-        inner = f'{E(who)}: <q class="vq">{E(what)}</q>' if what else E(lbl)
-        if href:
-            return f'<a class="{cls}" href="{E(href)}">{inner}</a>'
-        return f'<span class="{cls}">{inner}</span>'
+        return TPLR.macro("ui", "verdict", str(lbl), cls, href)
 
     def verdict_badge(self, aid, small=False):
         """The verdict badge of one official evaluation (empty string for other analyses)."""
@@ -767,7 +764,7 @@ class Site(BR.BrowsePages):
                        for k in dict.fromkeys(ev.get("case_types") or []) if k in self.case_type_by_id)
 
     def witnesses_html(self, ev):
-        """'Police: 1 · Civilian: 3 · Military' from witnesses_summary (roles only, never names)."""
+        """'Police: 1 Â· Civilian: 3 Â· Military' from witnesses_summary (roles only, never names)."""
         out = []
         for w in ev.get("witnesses_summary") or []:
             if not isinstance(w, dict) or not w.get("role"):
@@ -917,8 +914,7 @@ class Site(BR.BrowsePages):
         part = self.pages_read(rid)
         if not part:
             return avail_badge(st)
-        return (f'{badge(AVAIL_LABEL.get(st, st) + ", in part", "warn")} '
-                f'<span class="small muted">Read: {E(no_model(part))}</span>')
+        return self.macro("ui", "doc_badge_part", AVAIL_LABEL.get(st, st) + ", in part", no_model(part))
 
     def md(self, text, md_relpath):
         """Render repository markdown: raw HTML escaped, backticked record IDs linked, relative links -> GitHub."""
@@ -1062,7 +1058,7 @@ class Site(BR.BrowsePages):
 </aside>"""
 
     def cite_panel(self, path, title, rid=None, yaml_path=None, json_path=None, extra=()):
-        """The collapsed 'Cite this page · record details' panel at the foot of every page: a human citation, and
+        """The collapsed 'Cite this page Â· record details' panel at the foot of every page: a human citation, and
         for record pages the record ID, the machine citation, YAML / JSON / GitHub links and the record's
         provenance metadata (who or what made it, extractor, derived from). extra: (label, html) rows to add,
         such as the raw fields of a record page."""
@@ -1091,14 +1087,14 @@ class Site(BR.BrowsePages):
             if meta.get(k):
                 val = human_date(meta[k]) if k in ("created", "updated") else meta[k]
                 rows.append({"label": lbl, "text": val})
-        rows += [{"label": k, "html": Markup(v)} for k, v in extra]
+        rows += [{"label": k, "html": Html(v)} for k, v in extra]
         return self.render("partials/cite_panel.html", rows=rows, title=title, release=self.release, url=url)
 
     def unique(self, seen, text, path):
         """Keep <title>s and meta descriptions unique: a repeat gets the page's own identifier added."""
         if text in seen and seen[text] != path:
             ident = path.strip("/").split("/")[-1] or "home"
-            text = f"{text} ({ident})" if not text.endswith("…") else f"{text[:-1].rstrip()}… ({ident})"
+            text = f"{text} ({ident})" if not text.endswith("â€¦") else f"{text[:-1].rstrip()}â€¦ ({ident})"
             if text in seen and seen[text] != path:
                 text = f"{text} [{path}]"
         seen.setdefault(text, path)
@@ -1159,12 +1155,12 @@ class Site(BR.BrowsePages):
             + list(extra_alt),
             ld_json=self.ld_json(path, ld, crumbs), release=self.release, agents_url=self.gh_blob("AGENTS.md"),
             repo_url=self.repo, hf_url=HF_URL, cc_by_url=CC_BY, license_url=self.gh_blob("LICENSE"),
-            nav=nav, hide_header_search=(path == "/search/"), sidebar=Markup(sidebar) if sidebar else None, side_cls=side_cls,
-            pagefind_attr=Markup(pf), crumbs_html=self.macro("ui", "crumbs", crumb_items) if crumbs else "",
-            body=Markup(body),
-            after_body=Markup(cite_html + (self.search_tags(search) if search else "")),
-            pf_ignore=Markup(" data-pagefind-ignore" if search else ""),
-            h1_pf=Markup(' data-pagefind-weight="10"' if hub else ""), search=search)
+            nav=nav, hide_header_search=(path == "/search/"), sidebar=Html(sidebar) if sidebar else None, side_cls=side_cls,
+            pagefind_attr=Html(pf), crumbs_html=self.macro("ui", "crumbs", crumb_items) if crumbs else "",
+            body=Html(body),
+            after_body=Html(cite_html + (self.search_tags(search) if search else "")),
+            pf_ignore=Html(" data-pagefind-ignore" if search else ""),
+            h1_pf=Html(' data-pagefind-weight="10"' if hub else ""), search=search)
         ctx.update(page_ctx or {})
         doc = self.tpl.render(template or "base.html", **ctx)
         self.write(path, str(doc) + "\n")
@@ -1405,7 +1401,7 @@ class Site(BR.BrowsePages):
         if not ld[2]["temporalCoverage"]:
             del ld[2]["temporalCoverage"]
         self.page("/", "The Xenograph", hero_p, body, yaml_paths=[], ld=ld,
-                  full_title="The Xenograph · Every version of the story, each tied to its source")
+                  full_title="The Xenograph Â· Every version of the story, each tied to its source")
 
     # ------------------------------------------------------------------ events browse
     def decades_map(self, evs):
@@ -1894,7 +1890,7 @@ class Site(BR.BrowsePages):
             when = human_date(r.get("date")) or "Date not given"
             npts = len(r.get("points") or [])
             cards.append(f"""<li class="card ana-card" id="{E(a)}">
-<p class="ana-meta">{E(when)} <span class="dot" aria-hidden="true">·</span> {E(self.kind_label.get(r.get('kind'), humanize(r.get('kind') or '')))}</p>
+<p class="ana-meta">{E(when)} <span class="dot" aria-hidden="true">Â·</span> {E(self.kind_label.get(r.get('kind'), humanize(r.get('kind') or '')))}</p>
 <h3><a href="{self.rec_url(a)}">{E(r.get('title') or 'Explanation')}</a></h3>
 <p class="ana-author">{E(self.author_name(r))}</p>
 {f'<p>{self.verdict_badge(a)}</p>' if self.verdict_of(r) else ''}
@@ -1902,7 +1898,7 @@ class Site(BR.BrowsePages):
 {f'<p class="chips">{"".join(chips)}</p>' if chips else ''}
 {f'<p class="small"><span class="lbl">About</span> {about}</p>' if about else ''}
 {note}
-<p class="small muted">{plural(npts, "claim")} · {plural(len(docs), "document")} cited</p>
+<p class="small muted">{plural(npts, "claim")} Â· {plural(len(docs), "document")} cited</p>
 </li>""")
         return f'<ul class="grid ana-grid">{"".join(cards)}</ul>' if cards else '<p class="muted">No explanations yet.</p>'
 
@@ -1931,7 +1927,7 @@ class Site(BR.BrowsePages):
 <span class="cf-title">{E(first_sentence(c.get('description'), 140))}</span></summary>
 <div class="cf-body">
 <p>{E(c.get('description'))}</p>
-{f'<p class="small">{on}{(" · " if on and settled else "") + settled}</p>' if on or settled else ''}
+{f'<p class="small">{on}{(" Â· " if on and settled else "") + settled}</p>' if on or settled else ''}
 <ol class="cands">{''.join(cands)}</ol>
 {f'<p class="small"><span class="lbl">Related explanations</span> {rel}</p>' if rel else ''}
 {nxt}
@@ -1964,7 +1960,7 @@ class Site(BR.BrowsePages):
 
     def doc_li(self, d, st):
         r = self.by_id[d][1]
-        meta = " · ".join(x for x in [E(r.get("publication") or ""), E(human_date(r.get("date")))] if x)
+        meta = " Â· ".join(x for x in [E(r.get("publication") or ""), E(human_date(r.get("date")))] if x)
         return (f'<li><a href="{self.rec_url(d)}"><cite>{E(r.get("title") or d)}</cite></a>'
                 f'{SMALL.format(meta) if meta else ""} {self.doc_badge(d, st)}</li>')
 
@@ -2071,7 +2067,7 @@ class Site(BR.BrowsePages):
             if x.get("ref"):
                 extra.append(f'<span class="lbl">Source</span> {self.rec_link(x["ref"])}'
                              + (f' <span class="small muted">p. {E(x["pages"])}</span>' if x.get("pages") else ""))
-            tops.append(f'<li><p>{what}</p>' + (f'<p class="small">{" · ".join(extra)}</p>' if extra else "") + "</li>")
+            tops.append(f'<li><p>{what}</p>' + (f'<p class="small">{" Â· ".join(extra)}</p>' if extra else "") + "</li>")
         rel = [e for e in ev.get("related_events") or [] if e in self.by_id]
         rel_html = ""
         if rel:
@@ -2850,7 +2846,7 @@ class Site(BR.BrowsePages):
         bits = [self.rec_link(ref, title=True)] + ([f'<span class="small muted">p. {E(pages)}</span>'] if pages else [])
         if st:
             bits.append(self.doc_badge(ref))
-        bits += ["· " + self.rec_link(x) for x in extra]
+        bits += ["Â· " + self.rec_link(x) for x in extra]
         return '<p class="small"><span class="lbl">Source</span> ' + " ".join(bits) + "</p>"
 
     def side_page(self, path, title, desc, body, rec, glance, crumbs, kind):
