@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% from "macros/browse.html" import country_tile %}
+{% block body %}
+<p class="eyebrow">Cases by country</p><h1>Countries</h1><p class="lead">{{ lead }}</p><p class="muted small">Read from each report's place as its source wrote it (and from each case's stated region). {{ unplaced }} name no place that can be placed in a country (an airway, an orbit, a farm with no town) and are not on these pages; they are on the year pages.</p><ul class="tiles-light">{% for t in tiles %}{{ country_tile(t.name, t.slug, t.summary) }}{% endfor %}</ul>
+{% if groups %}
+<h2 id="groups">Seas, space and Antarctica</h2><ul class="tiles-light">{% for t in groups %}{{ country_tile(t.name, t.slug, t.summary) }}{% endfor %}</ul>
+{% endif %}
+{% endblock %}

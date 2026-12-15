@@ -1,0 +1,8 @@
+{# One page of a long report list: filter bar, "Rows a-b of n" note, table, pager. #}
+{% from "macros/browse.html" import rep_table, pager, filter_bar %}
+{% if fb %}{{ filter_bar(fb.json_path, fb.sources, true, fb.page) }}{% endif %}
+{% if note %}<p class="small muted rows-note">Rows {{ note.first }}–{{ note.last }} of {{ note.total }}.</p>{% endif %}
+{{ intro|safe }}
+{{ rep_table(rows, cols, head, year_heads, sortable, anchor_years) }}
+{% if pg %}{{ pager(pg.base, pg.n, pg.cur) }}{% endif %}
+{% if js_pager %}<nav class="pager pager-js" aria-label="Pages of this list" data-js-pager hidden></nav>{% endif %}

@@ -137,52 +137,12 @@ class BrowsePages:
         return self._col_reps.get(col_id, 0)
 
     # ------------------------------------------------------------------ table pieces
-    def verdict_cell(self, row):
-        if row["verdict"]:
-            return self.verdict_html(row["verdict"], "badge badge-verdict badge-sm")
-        if row["notcase"]:
-            return '<span class="badge badge-muted badge-sm">Not a case</span>'
-        return ""
-
-    def row_html(self, row, cols):
-        cells = []
-        for c in cols:
-            if c == "date":
-                cells.append(f'<td class="when">{E(row["date"])}</td>')
-            elif c == "place":
-                cells.append(f'<th scope="row"><a href="{E(row["url"])}">{E(clip(row["place"], 80))}</a></th>')
-            elif c == "src":
-                cells.append(f'<td>{E(row["src"])}</td>')
-            elif c == "verdict":
-                cells.append(f'<td>{self.verdict_cell(row)}</td>')
-            elif c == "file":
-                cells.append(f'<td class="num">{E(row["file"])}</td>')
-            elif c == "roll":
-                cells.append(f'<td class="num">{E(row["roll"])}</td>')
-            elif c == "case":
-                cells.append(f'<td>{self.case_cell(row)}</td>')
-        return "<tr>" + "".join(cells) + "</tr>"
-
-    def case_cell(self, row):
-        if row["case"]:
-            return f'<a href="{self.rec_url(row["case"])}">{E(self.short_title(row["case"], 40))}</a>'
-        return ""
-
     COL_HEAD = {"date": "Date", "place": "Place", "src": "Source", "verdict": "Official verdict",
                 "file": "File no.", "roll": "Roll", "case": "Full case"}
 
-    def table_html(self, rows, cols, year_heads=False, head=None, sortable=False):
-        head = dict(self.COL_HEAD, **(head or {}))
-        ths = "".join(f'<th scope="col" data-col="{c}">{E(head[c])}</th>' for c in cols)
-        body, cur = [], object()
-        for row in rows:
-            if year_heads and row["y"] != cur:
-                cur = row["y"]
-                lbl = str(cur) if cur else "Date not given"
-                body.append(f'<tr class="yr-row"><th scope="rowgroup" colspan="{len(cols)}">{E(lbl)}</th></tr>')
-            body.append(self.row_html(row, cols))
-        return (f'<div class="table-wrap"><table class="data rep-table"{" data-sortable" if sortable else ""}>'
-                f'<thead><tr>{ths}</tr></thead><tbody data-rows>{"".join(body)}</tbody></table></div>')
+    def table_html(self, rows, cols, year_heads=False, head=None, sortable=False, anchor_years=False):
+        return self.macro("browse", "rep_table", rows, cols, dict(self.COL_HEAD, **(head or {})), year_heads, sortable,
+                          anchor_years)
 
     @staticmethod
     def page_path(base, k):
@@ -191,16 +151,7 @@ class BrowsePages:
     def pager_html(self, base, n, cur):
         if n <= 1:
             return ""
-        items = []
-        for k in range(1, n + 1):
-            if k == cur:
-                items.append(f'<li><span class="pg pg-cur" aria-current="page">{k}</span></li>')
-            else:
-                items.append(f'<li><a class="pg" href="{self.page_path(base, k)}">{k}</a></li>')
-        prev = f'<a class="pg pg-step" href="{self.page_path(base, cur - 1)}">Previous</a>' if cur > 1 else ""
-        nxt = f'<a class="pg pg-step" href="{self.page_path(base, cur + 1)}">Next</a>' if cur < n else ""
-        return (f'<nav class="pager" aria-label="Pages of this list" data-static-pager>{prev}<ol>{"".join(items)}</ol>'
-                f'{nxt}</nav>')
+        return self.macro("browse", "pager", base, n, cur)
 
     def rows_json(self, rows, extra=None):
         """Compact JSON for browse.js: the column values of every row of a list (one array per row)."""
@@ -214,39 +165,30 @@ class BrowsePages:
         out.update(extra or {})
         return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 
-    def filter_bar(self, json_path, sources, unid=True, total=0):
-        """Filters for browse.js (hidden until the script runs; the static pages work without it)."""
-        opts = "".join(f'<option value="{E(s)}">{E(s)}</option>' for s in sources)
-        src = (f'<label class="fb-item"><span>Source</span><select data-f-src><option value="">All sources</option>'
-               f'{opts}</select></label>' if len(sources) > 1 else "")
-        un = ('<label class="fb-item fb-chk"><input type="checkbox" data-f-unid> <span>Unidentified only</span></label>'
-              if unid else "")
-        return (f'<div class="filter-bar" data-browse="{E(json_path)}" hidden>{src}{un}'
-                f'<p class="fb-count small muted" data-f-count role="status" aria-live="polite"></p></div>')
-
     def paged_list(self, base, rows, cols, render, year_heads=False, json_path=None, sortable=False, filters=True,
-                   head=None, intro=""):
-        """Write a long list of report rows as pages of ROWS: render(k, n, table_html, pager) -> (title, desc, body,
-        crumbs) for page k of n. Returns the page each year starts on ({year: k})."""
+                   head=None, intro="", anchor_years=False):
+        """Write a long list of report rows as pages of ROWS: render(k, n, tbl) -> (title, desc, template, ctx, crumbs)
+        for page k of n (tbl is the list block: filters, table, pager). Returns the page each year starts on
+        ({year: k})."""
         n = max(1, -(-len(rows) // ROWS))
         starts = {}
         for i, row in enumerate(rows):
             starts.setdefault(row["y"], i // ROWS + 1)
+        sources = sorted({r["src"] for r in rows})
         for k in range(1, n + 1):
             chunk = rows[(k - 1) * ROWS: k * ROWS]
-            pager = self.pager_html(base, n, k)
-            fb = self.filter_bar(json_path, sorted({r["src"] for r in rows}), total=len(rows)) if json_path and filters else ""
-            fb = fb.replace('<div class="filter-bar" ', f'<div class="filter-bar" data-page="{k - 1}" ', 1)
-            tbl = (fb + (f'<p class="small muted rows-note">Rows {(k - 1) * ROWS + 1:,}–{(k - 1) * ROWS + len(chunk):,} of '
-                         f'{len(rows):,}.</p>' if n > 1 else "") + intro
-                   + self.table_html(chunk, cols, year_heads=year_heads, head=head, sortable=sortable) + pager
-                   + (f'<nav class="pager pager-js" aria-label="Pages of this list" data-js-pager hidden></nav>' if json_path else ""))
-            title, desc, body, crumbs = render(k, n, tbl)
-            if json_path:
-                body += '<script src="/assets/browse.js" defer></script>'
-            self.page(self.page_path(base, k), title, desc, body, crumbs=crumbs,
+            tbl = self.render("partials/browse_list.html",
+                              fb={"json_path": json_path, "sources": sources, "page": k - 1} if json_path and filters else None,
+                              note={"first": f"{(k - 1) * ROWS + 1:,}", "last": f"{(k - 1) * ROWS + len(chunk):,}",
+                                    "total": f"{len(rows):,}"} if n > 1 else None,
+                              intro=intro, rows=chunk, cols=cols, head=dict(self.COL_HEAD, **(head or {})),
+                              year_heads=year_heads, sortable=sortable, anchor_years=anchor_years,
+                              pg={"base": base, "n": n, "cur": k} if n > 1 else None, js_pager=bool(json_path))
+            title, desc, template, ctx, crumbs = render(k, n, tbl)
+            self.page(self.page_path(base, k), title, desc, "", crumbs=crumbs,
                       ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
-                          "description": desc, "url": self.base + self.page_path(base, k)})
+                          "description": desc, "url": self.base + self.page_path(base, k)},
+                      template=template, page_ctx=dict(ctx, tbl=tbl, browse_js=bool(json_path)))
         return starts
 
     # ------------------------------------------------------------------ years
@@ -273,8 +215,7 @@ class BrowsePages:
         return ", ".join(bits)
 
     def year_tiles(self, years):
-        return "".join(f'<li><a class="tile tile-sm" href="/years/{y}/"><strong>{y}</strong>'
-                       f'<span>{E(self.year_summary(y))}</span></a></li>' for y in years)
+        return self.macro("browse", "year_tiles", list(years))
 
     def decade_years_html(self, d):
         """The year links at the top of a decade page (/events/decades/<d>/)."""
@@ -283,44 +224,22 @@ class BrowsePages:
         mine = [y for y in ys if start <= y < start + 10]
         if not mine:
             return ""
-        return (f'<section class="block" id="years" aria-labelledby="years-h"><h2 id="years-h">Year by year</h2>'
-                f'<p class="intro">Every witness report of each year, from every source, with the full cases.</p>'
-                f'<ul class="tiles-light tiles-years">{self.year_tiles(mine)}</ul></section>')
+        return self.render("partials/browse_decade_years.html", years=mine)
 
     def build_years(self):
         reps, evs, ys = self.year_sets()
         by_dec = defaultdict(list)
         for y in ys:
             by_dec[self.decade(y)].append(y)
-        secs = "".join(f'<h2 id="y{E(d)}">{E(d)}</h2><ul class="tiles-light tiles-years">{self.year_tiles(v)}</ul>'
-                       for d, v in sorted(by_dec.items(), key=lambda kv: int(kv[0][:-1])))
+        decades = [{"label": d, "years": v} for d, v in sorted(by_dec.items(), key=lambda kv: int(kv[0][:-1]))]
         lead = (f"{plural(len(ys), 'year')} with witness reports or cases, from {ys[0]} to {ys[-1]}. Each year page "
                 "lists its full cases, its short entries and every report dated that year, from every source.")
-        jump = " ".join(f'<a class="az-l az-w" href="#y{E(d)}">{E(d)}</a>' for d in sorted(by_dec, key=lambda x: int(x[:-1])))
-        body = (f'<p class="eyebrow">Cases by year</p><h1>Year by year</h1><p class="lead">{E(lead)}</p>'
-                f'<p class="az-letters">{jump}</p>{secs}')
-        self.page("/years/", "Year by year", lead, body, crumbs=[("Home", "/"), ("Cases", "/events/"), ("Years", None)],
+        self.page("/years/", "Year by year", lead, "", crumbs=[("Home", "/"), ("Cases", "/events/"), ("Years", None)],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Year by year",
-                      "description": lead, "url": self.base + "/years/"})
+                      "description": lead, "url": self.base + "/years/"},
+                  template="pages/years.html", page_ctx={"lead": lead, "decades": decades})
         for i, y in enumerate(ys):
             self.build_year(y, ys[i - 1] if i else None, ys[i + 1] if i + 1 < len(ys) else None)
-
-    def full_and_stub_html(self, evs, what):
-        full = [e for e in evs if not self.is_stub(e)]
-        stubs = [e for e in evs if self.is_stub(e)]
-        out = (f'<section class="block" id="compiled" aria-labelledby="compiled-h"><h2 id="compiled-h">Full cases '
-               f'({len(full):,})</h2>')
-        if full:
-            out += (self.compact_list(full) if len(full) > self.CARD_CAP else
-                    f'<ul class="event-list">{"".join(self.event_card(e) for e in full)}</ul>')
-        else:
-            out += f'<p class="muted">No full cases {E(what)} yet.</p>'
-        out += "</section>"
-        if stubs:
-            out += (f'<section class="block" id="stubs" aria-labelledby="stubs-h"><h2 id="stubs-h">Short entries, not '
-                    f'yet researched ({len(stubs):,})</h2><p class="muted small">Cases other records mention that have '
-                    f'not been researched yet.</p>{self.stub_table(stubs)}</section>')
-        return out
 
     def build_year(self, y, prev, nxt):
         reps, evs, _ys = self.year_sets()
@@ -332,40 +251,24 @@ class BrowsePages:
             self.write(jpath, self.rows_json(rows, {"year": y}) + "\n")
         src = Counter(r["src"] for r in rows)
         unid = sum(1 for r in rows if r["unid"])
-        full = sum(1 for e in eyl if not self.is_stub(e))
+        full_evs = [e for e in eyl if not self.is_stub(e)]
+        stub_evs = [e for e in eyl if self.is_stub(e)]
+        full = len(full_evs)
         stats = [(f"{len(rows):,}", "witness reports"), (f"{full:,}", "full cases"),
                  (f"{len(eyl) - full:,}", "short entries"), (f"{unid:,}", "officially unidentified")]
         lead = (f"{plural(len(rows), 'witness report')} dated {y}, from every source in the archive, and "
                 f"{plural(full, 'full case')}. "
                 + ("By source: " + ", ".join(f"{s} {n:,}" for s, n in src.most_common()) + "." if src else ""))
-        pn = ('<nav class="prev-next" aria-label="Other years">'
-              + (f'<a class="pn" href="/years/{prev}/"><span class="small muted">Previous year</span><span class="pn-t">{prev}</span></a>' if prev else "<span></span>")
-              + (f'<a class="pn pn-next" href="/years/{nxt}/"><span class="small muted">Next year</span><span class="pn-t">{nxt}</span></a>' if nxt else "")
-              + "</nav>")
-        bb = (f'<p class="btn-row"><a class="btn btn-ghost" href="/blue-book/{y}/">Project Blue Book, {y}</a></p>'
-              if 1947 <= y <= 1969 else "")
-        dec = self.decade(y)
         crumbs = [("Home", "/"), ("Cases", "/events/"), ("Years", "/years/"), (str(y), None)]
 
         def render(k, n, tbl):
             title = f"Cases and reports of {y}" + (f" (page {k})" if k > 1 else "")
-            head = (f'<p class="eyebrow">Cases by year</p><h1>{y}</h1>')
-            if k == 1:
-                body = (head + f'<p class="lead">{E(lead)}</p>'
-                        + '<dl class="stats stats-sm">' + "".join(f"<div><dt>{E(b)}</dt><dd>{a}</dd></div>" for a, b in stats)
-                        + "</dl>" + bb
-                        + self.full_and_stub_html(eyl, f"from {y}")
-                        + f'<section class="block" id="reports" aria-labelledby="reports-h"><h2 id="reports-h">'
-                          f'Every witness report of {y} ({len(rows):,})</h2>'
-                        + ('<p class="intro">Each row is one report as its source gives it. The verdict, where there '
-                           'is one, is the official evaluation, attributed to the office that made it.</p>' + tbl
-                           if rows else '<p class="muted">No witness reports dated this year yet.</p>')
-                        + "</section>" + pn)
-            else:
-                body = (head + f'<p class="lead">Every witness report of {y}, page {k} of {n}. '
-                        f'<a href="{base}">Back to {y}: full cases and short entries</a>.</p>' + tbl + pn)
             cr = crumbs if k == 1 else crumbs[:-1] + [(str(y), base), (f"Page {k}", None)]
-            return title, lead, body, cr
+            ctx = {"y": y, "k": k, "n": n, "base": base, "lead": lead, "prev": prev, "nxt": nxt,
+                   "stat_items": [{"label": b, "value": a, "small": None} for a, b in stats],
+                   "blue_book": 1947 <= y <= 1969, "full": full_evs, "stubs": stub_evs,
+                   "has_rows": bool(rows), "n_rows": f"{len(rows):,}"}
+            return title, lead, "pages/year.html", ctx, cr
 
         self.paged_list(base, rows, ["date", "place", "src", "verdict", "case"], render,
                         json_path=jpath if rows else None)
@@ -389,29 +292,28 @@ class BrowsePages:
         self._ctry = (reps, evs, order)
         return self._ctry
 
-    def country_tile(self, c):
+    def country_tile_ctx(self, c):
         reps, evs, _o = self.country_sets()
         full = sum(1 for e in evs.get(c, []) if not self.is_stub(e))
         bits = [plural(len(reps.get(c, [])), "report")] + ([plural(full, "full case")] if full else [])
-        return (f'<li><a class="tile" href="/countries/{self.country_slug[c]}/"><strong>{E(c)}</strong>'
-                f'<span>{E(", ".join(bits))}</span></a></li>')
+        return {"name": c, "slug": self.country_slug[c], "summary": ", ".join(bits)}
+
+    def country_tile(self, c):
+        t = self.country_tile_ctx(c)
+        return self.macro("browse", "country_tile", t["name"], t["slug"], t["summary"])
 
     def build_countries(self):
         reps, evs, order = self.country_sets()
         unplaced = sum(1 for r in self.rep_index() if not r["countries"])
         lead = (f"{plural(len([c for c in order if c not in PL.GROUPS]), 'country')} and the seas, space and Antarctica, "
                 "each with its full cases, short entries and every witness report placed there.")
-        tiles = "".join(self.country_tile(c) for c in order if c not in PL.GROUPS)
-        groups = "".join(self.country_tile(c) for c in order if c in PL.GROUPS)
-        body = (f'<p class="eyebrow">Cases by country</p><h1>Countries</h1><p class="lead">{E(lead)}</p>'
-                f'<p class="muted small">Read from each report\'s place as its source wrote it (and from each case\'s '
-                f'stated region). {plural(unplaced, "report")} name no place that can be placed in a country '
-                f'(an airway, an orbit, a farm with no town) and are not on these pages; they are on the year pages.</p>'
-                f'<ul class="tiles-light">{tiles}</ul>'
-                + (f'<h2 id="groups">Seas, space and Antarctica</h2><ul class="tiles-light">{groups}</ul>' if groups else ""))
-        self.page("/countries/", "Countries", lead, body, crumbs=[("Home", "/"), ("Cases", "/events/"), ("Countries", None)],
+        self.page("/countries/", "Countries", lead, "", crumbs=[("Home", "/"), ("Cases", "/events/"), ("Countries", None)],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Countries",
-                      "description": lead, "url": self.base + "/countries/"})
+                      "description": lead, "url": self.base + "/countries/"},
+                  template="pages/countries.html",
+                  page_ctx={"lead": lead, "unplaced": plural(unplaced, "report"),
+                            "tiles": [self.country_tile_ctx(c) for c in order if c not in PL.GROUPS],
+                            "groups": [self.country_tile_ctx(c) for c in order if c in PL.GROUPS]})
         for c in order:
             self.build_country(c)
 
@@ -422,7 +324,9 @@ class BrowsePages:
         slug = self.country_slug[c]
         base = f"/countries/{slug}/"
         what = "at sea" if c == PL.SEA else "in space" if c == PL.SPACE else f"in {c}"
-        full = sum(1 for e in eyl if not self.is_stub(e))
+        full_evs = [e for e in eyl if not self.is_stub(e)]
+        stub_evs = [e for e in eyl if self.is_stub(e)]
+        full = len(full_evs)
         yc = Counter(r["y"] for r in rows)
         lead = (f"{plural(full, 'full case')}, {plural(len(eyl) - full, 'short entry')} and "
                 f"{plural(len(rows), 'witness report')} {what}"
@@ -431,41 +335,20 @@ class BrowsePages:
         starts = {}
         for i, row in enumerate(rows):
             starts.setdefault(row["y"], i // ROWS + 1)
-        jump = " ".join(f'<a class="az-l az-w" href="{self.page_path(base, starts[y])}#y-{y}">{y}'
-                        f'<span class="az-n">{yc[y]:,}</span></a>' for y in sorted(y for y in yc if y))
+        jump = ([{"href": f"{self.page_path(base, starts[y])}#y-{y}", "y": y, "n": f"{yc[y]:,}"}
+                 for y in sorted(y for y in yc if y)] if len(yc) > 1 else [])
         eyebrow = "Cases by place" if c in PL.GROUPS else "Cases by country"
         crumbs = [("Home", "/"), ("Cases", "/events/"), ("Countries", "/countries/"), (c, None)]
 
         def render(k, n, tbl):
             title = (c if c in PL.GROUPS else f"Cases and reports in {c}") + (f" (page {k})" if k > 1 else "")
-            # each page gets ids for the years that start on it, so the year links land on the right row
-            tbl = self.year_anchor(tbl)
-            years = (f'<section class="block" id="reports" aria-labelledby="reports-h"><h2 id="reports-h">'
-                     f'Witness reports by year ({len(rows):,})</h2>'
-                     + (f'<p class="az-letters year-jump">{jump}</p>' if len(yc) > 1 else "") + tbl + "</section>"
-                     if rows else "")
-            if k == 1:
-                body = (f'<p class="eyebrow">{eyebrow}</p><h1>{E(c)}</h1><p class="lead">{E(lead)}</p>'
-                        + self.full_and_stub_html(eyl, what) + years)
-            else:
-                body = (f'<p class="eyebrow">{eyebrow}</p><h1>{E(c)}</h1><p class="lead">Witness reports {E(what)}, '
-                        f'page {k} of {n}. <a href="{base}">Back to the full cases and short entries</a>.</p>' + years)
             cr = crumbs if k == 1 else crumbs[:-1] + [(c, base), (f"Page {k}", None)]
-            return title, lead, body, cr
+            ctx = {"c": c, "k": k, "n": n, "base": base, "lead": lead, "what": what, "eyebrow": eyebrow,
+                   "full": full_evs, "stubs": stub_evs, "has_rows": bool(rows), "n_rows": f"{len(rows):,}", "jump": jump}
+            return title, lead, "pages/country.html", ctx, cr
 
-        self.paged_list(base, rows, ["date", "place", "src", "verdict"], render, year_heads=True)
-
-    @staticmethod
-    def year_anchor(tbl):
-        seen = set()
-
-        def sub(m):
-            y = m.group(1)
-            if y in seen or not y.isdigit():
-                return m.group(0)
-            seen.add(y)
-            return m.group(0).replace('<tr class="yr-row">', f'<tr class="yr-row" id="y-{y}">', 1)
-        return re.sub(r'<tr class="yr-row"><th scope="rowgroup" colspan="\d+">([^<]+)</th></tr>', sub, tbl)
+        # each page gets ids for the years that start on it, so the year links land on the right row
+        self.paged_list(base, rows, ["date", "place", "src", "verdict"], render, year_heads=True, anchor_years=True)
 
     # ------------------------------------------------------------------ Project Blue Book
     def bb_official(self):
@@ -545,14 +428,12 @@ class BrowsePages:
         for y in sorted(yrs):
             o = yrs[y]
             s = self.bb_year_stats(y)
-            if s["cases"] * 2 >= o["reported"]:
-                have = f'<span class="bb-have">{s["cases"]:,} in the archive ({self.bb_pct(s["cases"], o["reported"])})</span>'
-            else:
-                have = '<span class="bb-have bb-pending">being added' + (f' ({s["cases"]:,} so far)' if s["cases"] else "") + "</span>"
-            here = ' aria-current="page"' if y == cur else ""
-            tiles.append(f'<li><a class="tile bb-tile" href="/blue-book/{y}/"{here}><strong>{y}</strong>'
-                         f'<span>{o["reported"]:,} cases, {o["unidentified"]:,} unidentified</span>{have}</a></li>')
-        return f'<ul class="tiles-light bb-grid">{"".join(tiles)}</ul>'
+            pending = s["cases"] * 2 < o["reported"]
+            tiles.append({"y": y, "reported": f'{o["reported"]:,}', "unid": f'{o["unidentified"]:,}', "pending": pending,
+                          "so_far": f'{s["cases"]:,}' if pending and s["cases"] else "",
+                          "cases": f'{s["cases"]:,}', "pct": self.bb_pct(s["cases"], o["reported"]),
+                          "current": y == cur})
+        return self.macro("browse", "bb_grid", tiles)
 
     def build_bluebook(self):
         d, yrs = self.bb_official()
@@ -564,7 +445,6 @@ class BrowsePages:
         full = sorted(set(full) | {e for y in yrs for e in self.bb_full_cases(y)},
                       key=lambda e: (self.period_key(self.by_id[e][1]), e))
         src_doc = d.get("source")
-        src_link = self.rec_link(src_doc) if src_doc in self.by_id else "the Air Force's fact sheet"
         lead = ("The US Air Force's UFO case files from Projects Sign, Grudge and Blue Book, 1947 to 1969: "
                 f"{tot['reported']:,} cases by its own count, {tot['unidentified']:,} of them left unidentified, held by "
                 "the National Archives on 94 rolls of microfilm T1206.")
@@ -580,31 +460,22 @@ class BrowsePages:
                "opened; a case that deserves more becomes a full case, built from every source found.")
         docs = [x for x in ("doc-usaf-bb-case-listing-1947-1958", "doc-usaf-bb-case-listing-1959-1965",
                             "doc-nara-1976-t1206-roll-1-index", src_doc) if x in self.by_id]
-        body = (f'<p class="eyebrow">Government files</p><h1>Project Blue Book</h1><p class="lead">{E(lead)}</p>'
-                + '<dl class="stats">' + "".join(f"<div><dt>{E(b)}</dt><dd>{a}</dd></div>" for a, b in stats) + "</dl>"
-                + f'<p class="bb-cov">{E(cov)}</p>'
-                + f'<section class="block" id="years" aria-labelledby="years-h"><h2 id="years-h">Year by year</h2>'
-                  f'<p class="intro">Each tile: the Air Force\'s count for the year and its unidentified cases ({src_link}), '
-                  f'then how many of the year\'s case entries the archive holds.</p>{self.bb_grid()}'
-                + (f'<p class="small muted">For {self.year_range_text(self.bb_over_years())} the case listing has more '
-                   f'entries than the Air Force\'s yearly count, so a share above 100% means the two do not count the '
-                   f'same thing; each year\'s notes say what is known.</p>' if self.bb_over_years() else "")
-                + '</section>'
-                + f'<section class="block" id="how" aria-labelledby="how-h"><h2 id="how-h">How the case files are held here</h2>'
-                  f'<p>{E(how)}</p>'
-                  + ('<ul class="plain-list">' + "".join(
-                      f"<li>{self.rec_link(x)} {badge(AVAIL_LABEL.get(self.doc_status(x), 'Status not given') +(', in part' if self.pages_read(x) else ''), 'ok' if self.doc_status(x) in ('verified', 'verified_ocr') else 'muted')}</li>"
-                      for x in docs) + "</ul>" if docs else "")
-                + f'<p class="btn-row"><a class="btn btn-ghost" href="{self.rec_url(BLUEBOOK_COL)}">The collection: releases, documents, open questions</a></p>'
-                  if BLUEBOOK_COL in self.by_id else "")
-        body += "</section>" if BLUEBOOK_COL in self.by_id else ""
-        if full:
-            body += (f'<section class="block" id="full-cases" aria-labelledby="fc-h"><h2 id="fc-h">Full cases from the '
-                     f'Blue Book files ({len(full):,})</h2>{self.compact_list([self.by_id[e][1] for e in full])}</section>')
-        self.page("/blue-book/", "Project Blue Book", lead, body,
+        has_col = BLUEBOOK_COL in self.by_id
+        ctx = {"lead": lead, "cov": cov, "stat_items": [{"label": b, "value": a, "small": None} for a, b in stats],
+               "src_link": self.rec_link(src_doc) if src_doc in self.by_id else None,
+               "over_years": self.year_range_text(self.bb_over_years()) if self.bb_over_years() else "",
+               "how": how, "has_col": has_col, "col_url": self.rec_url(BLUEBOOK_COL) if has_col else "",
+               "docs": [{"link": self.rec_link(x),
+                         "badge": badge(AVAIL_LABEL.get(self.doc_status(x), "Status not given")
+                                        + (", in part" if self.pages_read(x) else ""),
+                                        "ok" if self.doc_status(x) in ("verified", "verified_ocr") else "muted")}
+                        for x in docs],
+               "full": [self.by_id[e][1] for e in full], "n_full": f"{len(full):,}"}
+        self.page("/blue-book/", "Project Blue Book", lead, "",
                   crumbs=[("Home", "/"), ("Government files", "/government/"), ("Project Blue Book", None)],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Project Blue Book",
-                      "description": lead, "url": self.base + "/blue-book/"})
+                      "description": lead, "url": self.base + "/blue-book/"},
+                  template="pages/bluebook.html", page_ctx=ctx)
         sections = self.bb_writeup_sections()
         ys = sorted(yrs)
         for i, y in enumerate(ys):
@@ -661,10 +532,11 @@ class BrowsePages:
             self.bb_csv(y, rows)
         full = self.bb_full_cases(y)
         pct = self.bb_pct(s["cases"], o["reported"])
-        stats = [(f"{o['reported']:,}", "cases, Air Force count"),
-                 (f"{s['cases']:,}" + (f" <small>({pct})</small>" if s["cases"] else ""), "case entries in the archive"),
-                 (f"{o['unidentified']:,}", "unidentified, Air Force count"),
-                 (f"{len(full):,}", "full cases from this year")]
+        stat_items = [{"label": "cases, Air Force count", "value": f"{o['reported']:,}", "small": None},
+                      {"label": "case entries in the archive", "value": f"{s['cases']:,}",
+                       "small": pct if s["cases"] else None},
+                      {"label": "unidentified, Air Force count", "value": f"{o['unidentified']:,}", "small": None},
+                      {"label": "full cases from this year", "value": f"{len(full):,}", "small": None}]
         note = []
         if s["notcase"]:
             note.append(f"The listing also has {plural(s['notcase'], 'line')} of “additional reported sightings "
@@ -675,58 +547,30 @@ class BrowsePages:
         lead = (f"Project Blue Book's case entries for {y}, from the Air Force's own typed case listing: date, place, "
                 f"the Air Force's evaluation as written, the Blue Book file number and the NARA microfilm roll.")
         crumbs = [("Home", "/"), ("Government files", "/government/"), ("Project Blue Book", "/blue-book/"), (str(y), None)]
-        pn = ('<nav class="prev-next" aria-label="Other years">'
-              + (f'<a class="pn" href="/blue-book/{prev}/"><span class="small muted">Previous year</span><span class="pn-t">{prev}</span></a>' if prev else "<span></span>")
-              + (f'<a class="pn pn-next" href="/blue-book/{nxt}/"><span class="small muted">Next year</span><span class="pn-t">{nxt}</span></a>' if nxt else "")
-              + "</nav>")
-        foot = (f'<section class="block" id="all-years" aria-labelledby="all-years-h"><h2 id="all-years-h">Every year</h2>'
-                f'{self.bb_grid(cur=y)}</section>{pn}')
-        wu = (f'<details class="fold bb-writeup" id="writeup"><summary>Notes on the {y} listing</summary>'
-              f'<div class="prose">{writeup}</div></details>' if writeup else "")
-        tools = []
-        if rows:
-            tools.append(f'<a class="btn btn-ghost" href="/blue-book/{y}/blue-book-{y}.csv" download>Download {y} as CSV</a>')
         n_unid = sum(1 for r in rows if r["unid"])
-        if n_unid:
-            tools.append(f'<a class="btn btn-ghost" href="/blue-book/{y}/unidentified/" data-unid-link>Unidentified only ({n_unid:,})</a>')
-        tools.append(f'<a class="btn btn-ghost" href="/years/{y}/">Every report of {y}, all sources</a>' if y in self.year_sets()[0] else "")
-        tools_html = f'<p class="btn-row">{"".join(t for t in tools if t)}</p>'
         cols = ["date", "place", "verdict", "file", "roll", "case"]
         head = {"verdict": "Air Force verdict"}
 
         def render(k, n, tbl):
             title = f"Project Blue Book, {y}" + (f" (page {k})" if k > 1 else "")
-            top = (f'<p class="eyebrow">Project Blue Book</p><h1>Blue Book, {y}</h1>')
-            if k == 1:
-                body = (top + f'<p class="lead">{E(lead)}</p>'
-                        + '<dl class="stats stats-sm">' + "".join(f"<div><dt>{E(b)}</dt><dd>{a}</dd></div>" for a, b in stats) + "</dl>"
-                        + "".join(f'<p class="small muted">{E(x)}</p>' for x in note) + tools_html
-                        + (f'<section class="block" id="cases" aria-labelledby="cases-h"><h2 id="cases-h">Case entries '
-                           f'({len(rows):,})</h2><p class="intro">Tap a column heading to sort. A file number read from '
-                           f'NARA\'s margin may be off by one entry; each case page says how its number was read.</p>{tbl}</section>'
-                           if rows else '<section class="block" id="cases"><h2>Case entries</h2><p class="note">This year\'s '
-                           'entries are being added. The year grid below shows which years are in.</p></section>')
-                        + (f'<section class="block" id="full-cases" aria-labelledby="fc-h"><h2 id="fc-h">Full cases from '
-                           f'{y} ({len(full):,})</h2>{self.compact_list([self.by_id[e][1] for e in full])}</section>' if full else "")
-                        + wu + foot)
-            else:
-                body = (top + f'<p class="lead">Case entries for {y}, page {k} of {n}. <a href="{base}">Back to the '
-                        f'{y} summary</a>.</p>' + tbl + foot)
             cr = crumbs if k == 1 else crumbs[:-1] + [(str(y), base), (f"Page {k}", None)]
-            return title, lead, body, cr
+            ctx = {"y": y, "k": k, "n": n, "base": base, "lead": lead, "prev": prev, "nxt": nxt,
+                   "stat_items": stat_items, "note": note, "has_rows": bool(rows), "n_rows": f"{len(rows):,}",
+                   "n_unid": f"{n_unid:,}" if n_unid else "", "all_sources": y in self.year_sets()[0],
+                   "full": [self.by_id[e][1] for e in full], "n_full": f"{len(full):,}", "writeup": writeup}
+            return title, lead, "pages/bluebook_year.html", ctx, cr
 
         self.paged_list(base, rows, cols, render, json_path=jpath if rows else None, sortable=True, head=head)
         unid = [r for r in rows if r["unid"]]
         if unid:
-            ubody = (f'<p class="eyebrow">Project Blue Book</p><h1>Blue Book, {y}: unidentified</h1>'
-                     f'<p class="lead">The {plural(len(unid), "case entry", "case entries")} of {y} whose Air Force '
-                     f'evaluation, as typed in the listing, reads “unidentified” (alone or beside another '
-                     f'evaluation). The Air Force\'s count for the year is {o["unidentified"]:,}.</p>'
-                     f'<p class="btn-row"><a class="btn btn-ghost" href="{base}">Every case entry of {y}</a></p>'
-                     + self.table_html(unid, cols, head=head, sortable=True) + foot)
             self.page(f"{base}unidentified/", f"Project Blue Book, {y}: unidentified",
-                      f"Blue Book case entries of {y} evaluated unidentified by the Air Force.", ubody + '<script src="/assets/browse.js" defer></script>',
-                      crumbs=crumbs[:-1] + [(str(y), base), ("Unidentified", None)])
+                      f"Blue Book case entries of {y} evaluated unidentified by the Air Force.", "",
+                      crumbs=crumbs[:-1] + [(str(y), base), ("Unidentified", None)],
+                      template="pages/bluebook_unid.html",
+                      page_ctx={"y": y, "base": base, "prev": prev, "nxt": nxt,
+                                "count_text": plural(len(unid), "case entry", "case entries"),
+                                "official_unid": f"{o['unidentified']:,}",
+                                "tbl": self.table_html(unid, cols, head=head, sortable=True)})
 
     # ------------------------------------------------------------------ a Blue Book case page
     def is_bluebook_case(self, rid):
@@ -742,6 +586,7 @@ class BrowsePages:
 
     def build_bluebook_case(self, rid):
         """A Blue Book light report drawn as a case page at its own address (/records/<id>/)."""
+        M = lambda name, *a: self.macro("browse", name, *a)
         t, r = self.by_id[rid]
         self.bb_rows()
         row = self.rep_by_id[rid]
@@ -758,34 +603,32 @@ class BrowsePages:
         for dt in r.get("details") or []:
             if isinstance(dt, dict) and str(dt.get("text") or "").startswith("Observer column"):
                 observer = re.sub(r"^Observer column:\s*", "", dt["text"]).rstrip(".")
-        facts = [("When", E(self.report_when(r))), ("Where", E(row["place"]) if row["has_place"] else '<span class="muted">Place not given</span>')]
+        facts = [("When", E(self.report_when(r))), ("Where", E(row["place"]) if row["has_place"] else M("muted", "Place not given"))]
         if observer:
             facts.append(("Observer", E(observer[:1].upper() + observer[1:])))
         typed = [self.by_id[a][1].get("evaluation_as_written") for a, v in verdicts if v]
-        facts.append(("Air Force evaluation", ("As typed in the listing: " + ", ".join(f"<q>{E(x)}</q>" for x in typed)
-                                               + f' <a class="small" href="{self.rec_url(verdicts[0][0])}">about this evaluation</a>')
-                      if typed else '<span class="muted">None in the listing</span>'))
+        facts.append(("Air Force evaluation", M("bb_typed", ["" if x is None else str(x) for x in typed],
+                                                self.rec_url(verdicts[0][0])) if typed else M("muted", "None in the listing")))
         if row["case"]:
             facts.append(("Full case", self.rec_link(row["case"])))
         elif row["stub"]:
-            facts.append(("Short entry", self.rec_link(row["stub"]) + ' <span class="muted small">not yet researched</span>'))
+            facts.append(("Short entry", M("bb_stub", self.rec_link(row["stub"]))))
         # the source box: where the case is held, and where the index line is
         src = []
         if row["file"]:
-            src.append(("Blue Book file", f'<span class="ref-code">{E(row["file"])}</span>'))
+            src.append(("Blue Book file", M("ref_code", row["file"])))
         if row["roll_doc"] in self.by_id:
             rt = self.title_of(row["roll_doc"])
             rng = re.search(r"files\s+([\d\s–-]+\d)", rt)
-            src.append(("Microfilm", f'NARA T1206, <a href="{self.rec_url(row["roll_doc"])}">roll {E(row["roll"])}</a>'
-                        + (f' <span class="muted small">(files {E(rng.group(1))})</span>' if rng else "")))
+            src.append(("Microfilm", M("bb_microfilm", self.rec_url(row["roll_doc"]), row["roll"], rng.group(1) if rng else "")))
         btns = []
         doc = sr.get("document")
         if doc in self.by_id:
-            src.append(("Case listing", self.rec_link(doc) + (f' <span class="muted small">{E(sr["pages"])}</span>' if sr.get("pages") else "")))
+            src.append(("Case listing", M("link_note", self.rec_link(doc), sr["pages"] if sr.get("pages") else "")))
             links = self.doc_links(doc)
             if links:
-                btns.append(f'<a class="read-btn" href="{E(self.pdf_page_url(links[0][0], sr.get("pages")))}" rel="nofollow noopener">'
-                            f'<strong>Open the listing page</strong><span>{E(SEP.join(x for x in (links[0][1].split(" (")[0], sr.get("pages") or "") if x))}</span></a>')
+                btns.append(M("read_btn", self.pdf_page_url(links[0][0], sr.get("pages")), "Open the listing page",
+                              SEP.join(x for x in (links[0][1].split(" (")[0], sr.get("pages") or "") if x)))
         others = []
         for x in sr.get("also") or []:
             ref = x.get("ref")
@@ -793,32 +636,24 @@ class BrowsePages:
                 continue
             bits = SEP.join(str(b) for b in (x.get("item"), x.get("pages")) if b)
             if ref.startswith("doc-nara-1976-t1206"):
-                src.append(("NARA's copy", self.rec_link(ref, n=70) + (f' <span class="muted small">{E(bits)}</span>' if bits else "")))
+                src.append(("NARA's copy", M("link_note", self.rec_link(ref, n=70), bits)))
                 links = self.doc_links(ref)
                 if links:
-                    btns.append(f'<a class="read-btn" href="{E(self.pdf_page_url(links[0][0], x.get("pages")))}" rel="nofollow noopener">'
-                                f'<strong>Open NARA\'s copy</strong><span>{E(SEP.join(b for b in ("with the file number", x.get("pages") or "") if b))}</span></a>')
+                    btns.append(M("read_btn", self.pdf_page_url(links[0][0], x.get("pages")), "Open NARA's copy",
+                                  SEP.join(b for b in ("with the file number", x.get("pages") or "") if b)))
             else:
-                others.append(self.rec_link(ref, n=70) + (f' <span class="muted small">{E(bits)}</span>' if bits else ""))
+                others.append(M("link_note", self.rec_link(ref, n=70), bits))
         if others:
             src.append(("Also on", "<br>".join(others)))
         if row["roll_doc"] in self.by_id:
             links = self.doc_links(row["roll_doc"])
             if links:
-                btns.append(f'<a class="read-btn" href="{E(links[0][0])}" rel="nofollow noopener"><strong>Browse microfilm '
-                            f'roll {E(row["roll"])}</strong><span>{E(links[0][1].split(" (")[0])}'
-                            f'{(SEP + "file " + E(row["file"])) if row["file"] else ""}</span></a>')
+                btns.append(M("read_btn", links[0][0], f"Browse microfilm roll {E(row['roll'])}",
+                              links[0][1].split(" (")[0] + ((SEP + "file " + str(row["file"])) if row["file"] else "")))
         # what was seen
         index_only = "index only" in str(sr.get("note") or "").lower() or str(r.get("summary") or "").startswith("Index-only")
-        if index_only:
-            seen = ('<p>Not described yet: the listing gives only date, place and verdict; the case file has not been '
-                    'opened.</p>')
-        else:
-            seen = f'<p>{E(r.get("summary") or "")}</p>'
-        dets = [dt for dt in r.get("details") or [] if isinstance(dt, dict) and dt.get("text")
+        dets = [str(dt["text"]) for dt in r.get("details") or [] if isinstance(dt, dict) and dt.get("text")
                 and not str(dt.get("text")).startswith("Observer column")]
-        if dets:
-            seen += '<ul class="plain-list">' + "".join(f"<li>{E(dt['text'])}</li>" for dt in dets) + "</ul>"
         # caveats
         cav = []
         if row["off_by_one"]:
@@ -837,35 +672,22 @@ class BrowsePages:
             cav.append("A private observer's name in the listing is left out.")
         # previous / next case of the year
         pv, nx = self.bb_seq.get(rid, (None, None))
-        pn = ('<nav class="prev-next" aria-label="Other cases of the year">'
-              + (f'<a class="pn" href="{self.rec_url(pv)}"><span class="small muted">Previous case</span><span class="pn-t">{E(self.short_title(pv, 60))}</span></a>' if pv else "<span></span>")
-              + (f'<a class="pn pn-next" href="{self.rec_url(nx)}"><span class="small muted">Next case</span><span class="pn-t">{E(self.short_title(nx, 60))}</span></a>' if nx else "")
-              + "</nav>")
         # collapsed details: other explanations, mentions, every field
-        more = []
         others_ana = [a for a in self.analyses_about.get(rid, []) if a not in self.evaluations.get(rid, [])]
-        if others_ana:
-            more.append('<h3>Other explanations</h3>' + self.analyses_html(others_ana))
         cited_by = [c["from_id"] for c in self.cites_in.get(rid, []) if c["via"] == "cites" and c["from_id"] != rid]
         shown = {doc, row["roll_doc"], row["case"], row["stub"]} | {x.get("ref") for x in sr.get("also") or []} \
             | set(self.analyses_about.get(rid, []))
-        cb = self.grouped_links(cited_by, exclude=shown)
-        if cb:
-            more.append('<h3>Mentioned in</h3>' + cb)
         fields = {k: v for k, v in r.items() if k not in ("_path", "id", "record_type", "summary", "record_meta")}
-        more.append(f'<h3>Every recorded field</h3><div class="fields">{self.render_value(fields, self_id=rid)}</div>')
-        year_btn = (f'<a class="btn btn-ghost" href="/blue-book/{y}/">Every Blue Book case of {y}</a>' if y else "")
-        body = (f'<p class="eyebrow" data-pagefind-ignore>Project Blue Book case</p><h1 class="rec-h1">{E(title)}</h1>'
-                + (f'<p class="verdict-line">{vline}</p>' if vline else "")
-                + f'<div class="summary-block">{self.facts_dl(facts)}</div>'
-                + '<section class="provenance bb-source" aria-labelledby="bbsrc-h"><h2 id="bbsrc-h">Where the case is</h2>'
-                + (f'<div class="read-row">{"".join(btns)}</div>' if btns else "") + self.facts_dl(src) + "</section>"
-                + f'<section class="block" id="seen" aria-labelledby="seen-h"><h2 id="seen-h">What was seen</h2>{seen}</section>'
-                + (f'<section class="block" id="caveats" aria-labelledby="cav-h"><h2 id="cav-h">Caveats</h2><ul class="plain-list">'
-                   + "".join(f"<li>{E(c)}</li>" for c in cav) + "</ul></section>" if cav else "")
-                + self.in_collections_html(rid) + self.claims_topics_html(rid)
-                + (f'<p class="btn-row">{year_btn}</p>' if year_btn else "") + pn
-                + f'<details class="raw" id="fields" data-pagefind-ignore><summary>More about this record</summary>{"".join(more)}</details>')
+        body = self.render("partials/bluebook_case.html", title=title, vline=vline, facts=self.facts_dl(facts),
+                           btns="".join(btns), src_facts=self.facts_dl(src), index_only=index_only,
+                           summary=r.get("summary") or "", dets=dets, cav=cav,
+                           in_collections=self.in_collections_html(rid), claims_topics=self.claims_topics_html(rid),
+                           year_btn=y or None,
+                           pv={"url": self.rec_url(pv), "title": self.short_title(pv, 60)} if pv else None,
+                           nx={"url": self.rec_url(nx), "title": self.short_title(nx, 60)} if nx else None,
+                           has_others=bool(others_ana), others_html=self.analyses_html(others_ana) if others_ana else "",
+                           cited_html=self.grouped_links(cited_by, exclude=shown),
+                           fields_html=self.render_value(fields, self_id=rid))
         lead = r.get("summary") or ""
         ld = [{"@context": "https://schema.org", "@type": "CreativeWork", "name": title, "identifier": rid,
                "url": f"{self.base}{self.rec_url(rid)}", "genre": "Witness report", "version": self.release,
@@ -874,5 +696,7 @@ class BrowsePages:
         crumbs = [("Home", "/"), ("Project Blue Book", "/blue-book/")] + ([(str(y), f"/blue-book/{y}/")] if y else []) \
             + [(clip(title, 60), None)]
         info = self.search_info(rid)
+        # body goes to page() as a string (not template=): page() adds data-pagefind-ignore to every btn-row in it,
+        # including those in the shared fragments above
         self.page(self.rec_url(rid), title, lead or f"Project Blue Book case: {title}.", body, yaml_paths=[r["_path"]],
                   ld=ld, search=info, crumbs=crumbs)
