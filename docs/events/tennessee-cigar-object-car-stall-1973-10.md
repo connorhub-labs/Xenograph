@@ -10,7 +10,7 @@ An Associated Press roundup printed on 17 October 1973 says a woman in Tennessee
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 3 located, 1 verified |
+| Documents | 4 | 2 located, 1 verified, 1 secondary_only |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
