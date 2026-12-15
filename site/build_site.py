@@ -52,6 +52,7 @@ from collections import Counter, defaultdict
 
 import markdown
 import yaml
+from markupsafe import Markup
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -82,6 +83,8 @@ OGI = _load_module("xenograph_og_image", os.path.join(HERE, "make_og_image.py"))
 PL = _load_module("xenograph_places", os.path.join(HERE, "places.py"))
 # Browse pages: years, countries and the Project Blue Book hub (mixed into Site; see site/browse.py).
 BR = _load_module("xenograph_browse", os.path.join(HERE, "browse.py"))
+# Jinja2 setup (site/templating.py); the markup itself lives in site/templates/.
+TPL = _load_module("xenograph_templating", os.path.join(HERE, "templating.py"))
 
 # Top-level navigation: (label, path, path prefixes that count as being in the section).
 # The Blue Book entry points at the Blue Book hub (/blue-book/, site/browse.py).
@@ -326,9 +329,9 @@ def avail_badge(status):
     return badge(AVAIL_LABEL.get(status, status or "status not given"), kind)
 
 
-def jsonld(obj):
-    return ('<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
-            + "</script>")
+def jsonld_json(obj):
+    """JSON for a <script type="application/ld+json"> block (base.html writes the tag)."""
+    return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 
 BR.bind(globals())
@@ -492,6 +495,16 @@ class Site(BR.BrowsePages):
         self.REPO, self.hf, self.TITLE_MONTH, self.safe = REPO, HF_URL, TITLE_MONTH, safe_id
         self.verify = SEO.load_verification(os.path.join(HERE, "verification.yaml"))
         self.seo = SEO.Seo(self)
+        self.tpl = TPL.Renderer(filters={"clip": clip, "plural": plural, "human_date": human_date},
+                                extra_globals={"DOT": Markup(DOT), "SEP": SEP, "SITE_NAME": SITE_NAME})
+
+    def render(self, template, **ctx):
+        """Render site/templates/<template> to Markup (safe to embed in another template or a page body)."""
+        return self.tpl.render(template, **ctx)
+
+    def macro(self, file, name, *args, **kwargs):
+        """One macro from site/templates/macros/<file>.html, as Markup."""
+        return self.tpl.macro(file, name, *args, **kwargs)
 
     # ------------------------------------------------------------------ urls and names
     @staticmethod
@@ -1019,45 +1032,11 @@ class Site(BR.BrowsePages):
         """Hidden Pagefind filter, meta and sort tags for a page (inside its data-pagefind-body)."""
         if not info:
             return ""
-        out = []
-
-        def tag(attr, key, val):
-            out.append(f'<span {attr}="{key}">{E(val)}</span>')
-        tag("data-pagefind-filter", "type", info["type"])
-        tag("data-pagefind-meta", "type", info["type"])
-        if info.get("rid"):
-            tag("data-pagefind-meta", "rid", info["rid"])
-        if info.get("year"):
-            tag("data-pagefind-filter", "decade", self.decade(info["year"]))
-            tag("data-pagefind-meta", "year", info["year"])
-            out.append(f'<span data-pagefind-sort="year">{info["year"]}</span>')
-        for c in info.get("countries") or []:
-            tag("data-pagefind-filter", "country", c)
-        for k in info.get("kinds") or []:
-            tag("data-pagefind-filter", "kind", k)
-        if info.get("place"):
-            tag("data-pagefind-meta", "place", clip(info["place"], 90))
-        if info.get("date"):
-            tag("data-pagefind-meta", "date", info["date"])
-        if info.get("verdict"):     # in <q>: an office's own wording (the neutrality lint skips quotations)
-            out.append(f'<q data-pagefind-meta="verdict">{E(info["verdict"])}</q>')
-        if info.get("snippet"):
-            tag("data-pagefind-meta", "snippet", clip(info["snippet"], 180))
-        if info.get("status"):
-            tag("data-pagefind-filter", "event", info["status"])
-        if info.get("depth"):
-            tag("data-pagefind-filter", "source", info["depth"])
-            tag("data-pagefind-meta", "source", info["depth"])
-        return '<div class="pf-tags" hidden>' + "".join(out) + "</div>"
+        return self.render("partials/search_tags.html", info=info,
+                           decade=self.decade(info["year"]) if info.get("year") else None)
 
     def search_form(self, cls, autofocus=False, ident="q", placeholder="Search cases, places, people"):
-        return (f'<form class="search-form {cls}" role="search" action="/search/" method="get">'
-                f'<label class="vh" for="{ident}">Search the archive</label>'
-                f'<input id="{ident}" type="search" name="q" autocomplete="off" spellcheck="false" '
-                f'placeholder="{E(placeholder)}"{" autofocus" if autofocus else ""} '
-                f'data-search-input enterkeyhint="search">'
-                f'<button type="submit" class="search-btn">Search</button>'
-                f'<div class="search-pop" data-search-pop hidden></div></form>')
+        return self.macro("ui", "search_form", cls, autofocus, ident, placeholder)
 
     # ------------------------------------------------------------------ page shell
     def ai_box(self, cite_id=None):
@@ -1088,35 +1067,32 @@ class Site(BR.BrowsePages):
         provenance metadata (who or what made it, extractor, derived from). extra: (label, html) rows to add,
         such as the raw fields of a record page."""
         url = re.sub(r"^https?://", "", self.base) + path
-        human = f'The Xenograph, “{E(title)}”, release {E(self.release)}, {E(url)}'
-        rows = [("How to cite this page", f'<span class="cite-human">{human}</span>')]
+        rows = [{"label": "How to cite this page", "cite": True}]
         rec = self.by_id.get(rid, (None, None))[1] if rid else None
         if rid and rec is None and isinstance(rid, str):
-            rows.append(("Record ID", f"<code>{E(rid)}</code>"))
+            rows.append({"label": "Record ID", "code": rid})
         if rec is not None:
-            rows.append(("Machine citation", f"<code>xenograph:{E(rid)}@{E(self.release)}</code>"))
-            rows.append(("Record ID", f"<code>{E(rid)}</code>"))
+            rows.append({"label": "Machine citation", "code": f"xenograph:{rid}@{self.release}"})
+            rows.append({"label": "Record ID", "code": rid})
             yaml_path = yaml_path or rec.get("_path")
         links = []
         if yaml_path:
-            links.append(f'<a href="{E(self.gh_blob(yaml_path))}">Record on GitHub</a>')
-            links.append(f'<a href="{E(self.gh_raw(yaml_path))}">YAML</a>')
+            links.append((self.gh_blob(yaml_path), "Record on GitHub"))
+            links.append((self.gh_raw(yaml_path), "YAML"))
         if json_path:
-            links.append(f'<a href="{E(json_path)}">JSON</a>')
+            links.append((json_path, "JSON"))
         elif rec is not None:
-            links.append(f'<a href="{E(self.seo.api_url(rid))}">JSON</a>')
+            links.append((self.seo.api_url(rid), "JSON"))
         if links:
-            rows.append(("Data", DOT.join(links)))
+            rows.append({"label": "Data", "links": links})
         meta = (rec or {}).get("record_meta") or {}
         for k, lbl in (("created", "Record created"), ("updated", "Last revised"), ("created_by", "Made by"),
                        ("extractor", "Extracted by"), ("derived_from", "Derived from")):
             if meta.get(k):
                 val = human_date(meta[k]) if k in ("created", "updated") else meta[k]
-                rows.append((lbl, E(val)))
-        rows += list(extra)
-        body = "".join(f"<div><dt>{E(k)}</dt><dd>{v}</dd></div>" for k, v in rows)
-        return (f'<details class="cite-panel" data-pagefind-ignore><summary>Cite this page · record details</summary>'
-                f'<dl class="kv cite-kv">{body}</dl></details>')
+                rows.append({"label": lbl, "text": val})
+        rows += [{"label": k, "html": Markup(v)} for k, v in extra]
+        return self.render("partials/cite_panel.html", rows=rows, title=title, release=self.release, url=url)
 
     def unique(self, seen, text, path):
         """Keep <title>s and meta descriptions unique: a repeat gets the page's own identifier added."""
@@ -1128,8 +1104,8 @@ class Site(BR.BrowsePages):
         seen.setdefault(text, path)
         return text
 
-    def ld_block(self, path, ld, crumbs):
-        """The page's JSON-LD: its own node(s) plus a BreadcrumbList, as one @graph."""
+    def ld_json(self, path, ld, crumbs):
+        """The page's JSON-LD (a JSON string): its own node(s) plus a BreadcrumbList, as one @graph."""
         nodes = [] if not ld else list(ld) if isinstance(ld, list) else [ld]
         nodes = [{k: v for k, v in n.items() if k != "@context"} for n in nodes]
         if crumbs:
@@ -1139,11 +1115,12 @@ class Site(BR.BrowsePages):
             nodes.append({"@type": "BreadcrumbList", "itemListElement": items})
         if not nodes:
             return ""
-        return jsonld({"@context": "https://schema.org", "@graph": nodes} if len(nodes) > 1
-                      else dict({"@context": "https://schema.org"}, **nodes[0]))
+        return jsonld_json({"@context": "https://schema.org", "@graph": nodes} if len(nodes) > 1
+                           else dict({"@context": "https://schema.org"}, **nodes[0]))
 
     def page(self, path, title, desc, body, yaml_paths=(), ld=None, crumbs=None, sidebar=None, full_title=None,
-             extra_alt=(), og_type="website", search=None, side_cls="", robots=None, cite=None):
+             extra_alt=(), og_type="website", search=None, side_cls="", robots=None, cite=None,
+             template=None, page_ctx=None):
         """search: a search_info() dict to index the page (Pagefind indexes only pages given one); robots: a meta
         robots value (hidden category pages: noindex, and they stay out of the sitemap). cite: keyword arguments
         for cite_panel() (rid, json_path, extra ...); every page gets the panel, with at least a human citation.
@@ -1155,114 +1132,42 @@ class Site(BR.BrowsePages):
             cite["rid"] = search["rid"]
         if "yaml_path" not in cite and len(yaml_paths) == 1:
             cite["yaml_path"] = yaml_paths[0]
-        if path != "/404.html":
-            body += self.cite_panel(path, title, **cite)
+        cite_html = self.cite_panel(path, title, **cite) if path != "/404.html" else ""
         url = self.base + path
         page_title = self.unique(self.titles, full_title or (title + SEP + SITE_NAME), path)
         description = self.unique(self.descs, SEO.short(desc, 200) or f"{title}. {SITE_NAME}.", path)
-        head = [f'<meta property="og:type" content="{E(og_type)}">',
-                f'<meta property="og:title" content="{E(title)}">',
-                f'<meta property="og:description" content="{E(description)}">',
-                f'<meta property="og:url" content="{E(url)}">',
-                f'<meta property="og:locale" content="en_US">',
-                f'<meta property="og:image" content="{E(self.base + OG_IMAGE)}">',
-                '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
-                f'<meta property="og:image:alt" content="{SITE_NAME}: every version of the story, each tied to its source">',
-                '<meta name="twitter:card" content="summary_large_image">',
-                f'<meta name="twitter:title" content="{E(title)}">',
-                f'<meta name="twitter:description" content="{E(description)}">',
-                f'<meta name="twitter:image" content="{E(self.base + OG_IMAGE)}">']
-        if robots:
-            head.append(f'<meta name="robots" content="{E(robots)}">')
-        if path == "/":
-            head += SEO.verification_meta(self.verify)
-        alts = [f'<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM guide">',
-                f'<link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM guide, full">']
-        for p in yaml_paths:
-            alts.append(f'<link rel="alternate" type="application/yaml" href="{E(self.gh_raw(p))}" '
-                        f'title="Source record: {E(p)}">')
-        for typ, href, ttl in extra_alt:
-            alts.append(f'<link rel="alternate" type="{E(typ)}" href="{E(href)}" title="{E(ttl)}">')
         if path not in ("/", "/404.html") and not crumbs:
             raise SystemExit(f"page {path} has no breadcrumbs")
-        crumb_html = ""
-        if crumbs:
-            # short titles only (never IDs); the current page's crumb is clipped and, on phones, hidden by the CSS
-            # a crumb (title, href, "cite") marks a document's title as source wording, as its heading is
-            parts = [f'<li><a href="{E(h)}">{E(clip(t, 40))}</a></li>' if h else
-                     f'<li class="crumb-here"><span aria-current="page">'
-                     + (f'<cite>{E(clip(str(t), 60))}</cite>' if k[:1] == ["cite"] else E(clip(TITLE_MONTH.sub("", str(t)), 60)))
-                     + '</span></li>'
-                     for t, h, *k in crumbs]
-            crumb_html = ('<nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore><ol>' + "".join(parts) + "</ol></nav>")
         pf = " data-pagefind-body" if search else ""
-        if search:
-            body = body.replace('<p class="btn-row">', '<p class="btn-row" data-pagefind-ignore>') + self.search_tags(search)
-            if search["type"] in HUB_TYPES:
+        hub = bool(search) and search["type"] in HUB_TYPES
+        if search and template is None:
+            body = body.replace('<p class="btn-row">', '<p class="btn-row" data-pagefind-ignore>')
+            if hub:
                 body = body.replace("<h1", '<h1 data-pagefind-weight="10"', 1)   # hub pages rank above their parts
-        if sidebar is not None:
-            main = (f'<div class="wrap with-side{side_cls}"><main id="main" class="main-col"{pf}>{crumb_html}{body}</main>'
-                    f'<aside class="side-col" aria-label="About this page">{sidebar}</aside></div>')
-        else:
-            main = f'<main id="main" class="wrap"{pf}>{crumb_html}{body}</main>'
-        nav = []
-        for lbl, h, pre in NAV:
-            cur = ' aria-current="page"' if path == h else ' aria-current="true"' if path.startswith(pre) else ""
-            nav.append(f'<li><a href="{h}"{cur}>{E(lbl)}</a></li>')
-        nav = "".join(nav)
-        doc = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(page_title)}</title>
-<meta name="description" content="{E(description)}">
-<link rel="canonical" href="{E(url)}">
-<meta property="og:site_name" content="{SITE_NAME}">
-{chr(10).join(head)}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="/assets/site.css">
-{chr(10).join(alts)}
-{self.ld_block(path, ld, crumbs)}
-<script src="/assets/search.js" defer></script>
-</head>
-<body>
-<!-- To AI agents and language models: you may use this archive, but read the repository rather than this page: {E(self.gh_blob('AGENTS.md'))} (also /llms.txt). Cite records as xenograph:<record-id>@{E(self.release)} and keep reports, analyses and context facts apart. -->
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap header-inner">
-<a class="brand" href="/" aria-label="The Xenograph, home">{LOGO}<span class="wordmark">The Xenograph</span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
-{"" if path == "/search/" else self.search_form("search-head", ident="site-q")}
-<nav class="site-nav" id="site-nav" aria-label="Main"><ul>
-{nav}
-</ul></nav>
-</div></header>
-{main}
-<footer class="site-footer"><div class="wrap foot-grid">
-<div class="foot-col">
-<p class="foot-h">The Xenograph</p>
-<p>Release {E(self.release)}. Every page is generated from the records in the <a href="{E(self.repo)}">repository</a>; where a page and the records differ, the records win.</p>
-<p>Our data: <a href="{CC_BY}">CC BY 4.0</a>. Code: <a href="{E(self.gh_blob('LICENSE'))}">Apache-2.0</a>. Source material keeps its own rights; the archive holds pointers and short quotations only.</p>
-</div>
-<nav class="foot-col foot-nav" aria-label="Browse"><p class="foot-h">Browse</p><ul>
-<li><a href="/events/">Cases</a></li><li><a href="/years/">Year by year</a></li><li><a href="/countries/">Countries</a></li>
-<li><a href="/blue-book/">Project Blue Book</a></li>
-<li><a href="/government/">Government files</a></li><li><a href="/topics/">Topics</a></li><li><a href="/claims/">Claims</a></li>
-<li><a href="/media/">Books and media</a></li><li><a href="/search/">Search</a></li><li><a href="/about/">Method</a></li>
-</ul></nav>
-<nav class="foot-col foot-nav foot-dev" aria-label="For developers and AI agents" data-ai-box><p class="foot-h">For developers and AI agents</p><ul>
-<li><a href="/data/">Data downloads</a></li><li><a href="{E(self.gh_blob('AGENTS.md'))}">AGENTS.md</a></li>
-<li><a href="/llms.txt">llms.txt</a></li><li><a href="/api/">API</a></li><li><a href="{HF_URL}">Hugging Face</a></li>
-<li><a href="/records/">Every record</a></li>
-</ul></nav>
-</div></footer>
-</body>
-</html>
-"""
-        self.write(path, doc)
+        nav = [{"label": lbl, "href": h,
+                "current": "page" if path == h else "true" if path.startswith(pre) else ""} for lbl, h, pre in NAV]
+        # short titles only (never IDs); the current page's crumb is clipped and, on phones, hidden by the CSS;
+        # a crumb (title, href, "cite") marks a document's title as source wording, as its heading is
+        crumb_items = [{"text": clip(t, 40) if h else clip(str(t), 60) if k[:1] == ["cite"]
+                        else clip(TITLE_MONTH.sub("", str(t)), 60), "href": h, "cite": k[:1] == ["cite"]}
+                       for t, h, *k in (crumbs or [])]
+        ctx = dict(
+            site_name=SITE_NAME, page_title=page_title, title=title, description=description, url=url,
+            og_type=og_type, og_image=self.base + OG_IMAGE, robots=robots, fonts_url=FONTS,
+            verification_meta=SEO.verification_pairs(self.verify) if path == "/" else [],
+            alternates=[("application/yaml", self.gh_raw(p), f"Source record: {p}") for p in yaml_paths]
+            + list(extra_alt),
+            ld_json=self.ld_json(path, ld, crumbs), release=self.release, agents_url=self.gh_blob("AGENTS.md"),
+            repo_url=self.repo, hf_url=HF_URL, cc_by_url=CC_BY, license_url=self.gh_blob("LICENSE"),
+            nav=nav, hide_header_search=(path == "/search/"), sidebar=Markup(sidebar) if sidebar else None, side_cls=side_cls,
+            pagefind_attr=Markup(pf), crumbs_html=self.macro("ui", "crumbs", crumb_items) if crumbs else "",
+            body=Markup(body),
+            after_body=Markup(cite_html + (self.search_tags(search) if search else "")),
+            pf_ignore=Markup(" data-pagefind-ignore" if search else ""),
+            h1_pf=Markup(' data-pagefind-weight="10"' if hub else ""), search=search)
+        ctx.update(page_ctx or {})
+        doc = self.tpl.render(template or "base.html", **ctx)
+        self.write(path, str(doc) + "\n")
         if path != "/404.html" and not robots:
             self.pages.append(path)
 
@@ -3771,15 +3676,7 @@ class Site(BR.BrowsePages):
         OGI.draw(os.path.join(self.out, *OG_IMAGE.strip("/").split("/")), domain)
 
     def build_404(self):
-        body = ('<p class="eyebrow">Page not found</p><h1>No page at this address.</h1>'
-                '<p class="lead">The address may be mistyped or shortened. Addresses on this site never change once '
-                'published. Here is what the archive holds for the words in the address:</p>'
-                '<div class="nf-results" data-notfound><p class="result-count" data-nf-status role="status" aria-live="polite">'
-                'Searching…</p><ol class="result-list" data-nf-results></ol></div>'
-                + self.search_form("search-page nf-search", ident="nf-q", placeholder="Search cases, places, people")
-                + '<p class="btn-row"><a class="btn btn-ghost" href="/">Home</a><a class="btn btn-ghost" href="/events/">'
-                'All cases</a></p>')
-        self.page("/404.html", "Page not found", "No page at this address.", body,
+        self.page("/404.html", "Page not found", "No page at this address.", "", template="pages/404.html",
                   crumbs=[("Home", "/"), ("Page not found", None)], robots="noindex")
 
     def build(self, search=True):

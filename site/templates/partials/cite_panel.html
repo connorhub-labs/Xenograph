@@ -1,0 +1,13 @@
+{# The collapsed "Cite this page · record details" panel at the foot of every page.
+   rows: list of {label, and one of: cite (the human citation), code, text, links [(href, text)], html}. #}
+<details class="cite-panel" data-pagefind-ignore><summary>Cite this page · record details</summary><dl class="kv cite-kv">
+{%- for r in rows -%}
+<div><dt>{{ r.label }}</dt><dd>
+{%- if 'cite' in r -%}<span class="cite-human">The Xenograph, “{{ title }}”, release {{ release }}, {{ url }}</span>
+{%- elif 'code' in r -%}<code>{{ r.code }}</code>
+{%- elif 'links' in r -%}{% for href, text in r.links %}{% if not loop.first %}{{ DOT }}{% endif %}<a href="{{ href }}">{{ text }}</a>{% endfor %}
+{%- elif 'html' in r -%}{{ r.html }}
+{%- else -%}{{ r.text }}{%- endif -%}
+</dd></div>
+{%- endfor -%}
+</dl></details>

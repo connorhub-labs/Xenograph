@@ -105,6 +105,16 @@ def verification_meta(cfg):
     return tags
 
 
+def verification_pairs(cfg):
+    """(name, content) pairs for the home page's verification <meta> tags (empty tokens give none)."""
+    pairs = []
+    if cfg.get("google_site_verification"):
+        pairs.append(("google-site-verification", cfg["google_site_verification"]))
+    if cfg.get("bing_site_auth"):
+        pairs.append(("msvalidate.01", cfg["bing_site_auth"]))
+    return pairs
+
+
 def dump(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n"
 

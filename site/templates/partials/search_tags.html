@@ -1,0 +1,16 @@
+{# Hidden Pagefind filter, meta and sort tags (inside the page's data-pagefind-body). #}
+{% macro tag(attr, key, val) %}<span {{ attr }}="{{ key }}">{{ val }}</span>{% endmacro %}
+<div class="pf-tags" hidden>
+{%- set pf = "data-pagefind-" -%}
+{{ tag("data-pagefind-filter", "type", info.type) }}{{ tag("data-pagefind-meta", "type", info.type) }}
+{%- if info.get('rid') %}{{ tag("data-pagefind-meta", "rid", info.rid) }}{% endif %}
+{%- if info.get('year') %}{{ tag("data-pagefind-filter", "decade", decade) }}{{ tag("data-pagefind-meta", "year", info.year) }}<span data-pagefind-sort="year">{{ info.get('year') }}</span>{% endif %}
+{%- for c in info.get('countries') or [] %}{{ tag("data-pagefind-filter", "country", c) }}{% endfor %}
+{%- for k in info.get('kinds') or [] %}{{ tag("data-pagefind-filter", "kind", k) }}{% endfor %}
+{%- if info.get('place') %}{{ tag("data-pagefind-meta", "place", info.place|clip(90)) }}{% endif %}
+{%- if info.get('date') %}{{ tag("data-pagefind-meta", "date", info.date) }}{% endif %}
+{%- if info.get('verdict') %}<q data-pagefind-meta="verdict">{{ info.get('verdict') }}</q>{% endif %}
+{%- if info.get('snippet') %}{{ tag("data-pagefind-meta", "snippet", info.snippet|clip(180)) }}{% endif %}
+{%- if info.get('status') %}{{ tag("data-pagefind-filter", "event", info.status) }}{% endif %}
+{%- if info.get('depth') %}{{ tag("data-pagefind-filter", "source", info.depth) }}{{ tag("data-pagefind-meta", "source", info.depth) }}{% endif %}
+</div>

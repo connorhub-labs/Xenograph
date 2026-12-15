@@ -1,0 +1,14 @@
+{# Small UI pieces shared by every page. Import with {% from "macros/ui.html" import ... %}. #}
+
+{% macro search_form(cls, autofocus=false, ident="q", placeholder="Search cases, places, people") %}
+<form class="search-form {{ cls }}" role="search" action="/search/" method="get"><label class="vh" for="{{ ident }}">Search the archive</label><input id="{{ ident }}" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="{{ placeholder }}"{% if autofocus %} autofocus{% endif %} data-search-input enterkeyhint="search"><button type="submit" class="search-btn">Search</button><div class="search-pop" data-search-pop hidden></div></form>
+{%- endmacro %}
+
+{# crumbs: list of {text, href, cite}. The last one (empty href) is the current page. #}
+{% macro crumbs(items) %}
+<nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore><ol>{% for c in items %}{% if c.href %}<li><a href="{{ c.href }}">{{ c.text }}</a></li>{% else %}<li class="crumb-here"><span aria-current="page">{% if c.cite %}<cite>{{ c.text }}</cite>{% else %}{{ c.text }}{% endif %}</span></li>{% endif %}{% endfor %}</ol></nav>
+{%- endmacro %}
+
+{% macro badge(text, kind="plain") -%}
+<span class="badge badge-{{ kind }}">{{ text }}</span>
+{%- endmacro %}
