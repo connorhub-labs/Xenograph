@@ -1,24 +1,299 @@
 id: evt-rosalia-washington-1953-02-06
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Rosalia, Washington, 6 February 1953
+record_status: complete
+title: B-36 pilot reports a circling light near Rosalia, Washington, 6 February 1953
 category: uap
 period:
-  start:
-    as_written: February 6, 1953
-    value: '1953-02-06'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 67.
-description: 'Case 33 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 67). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1953-02-06'
+  end: '1953-02-06'
+  note: The sighting, early morning. The timeline runs from the pilot balloon release to McDonald's 1968 statement.
+description: In the early hours of 6 February 1953 Maj. Leo J. Moffatt, flying a B-36 of the 327th Bomb Squadron inbound to
+  Spokane at about 7,000 ft, reported one round white light below the plane, circling and climbing, flashing every 1-2 seconds,
+  in sight three to five minutes. He turned the B-36 down toward it and it left on a southerly heading. The sighting time
+  is 0913Z (1:13 a.m. PST) on the case card and 0134 PST in the teletype. Project Blue Book (ATIC IR-133-53, 12 February 1953)
+  evaluated it as a balloon, a pilot balloon released about 0900Z; the file gives the release site both as Fairchild AFB and
+  as Geiger Field. Keyhoe told the case in 1953, Menzel supported the balloon explanation in 1963, and James McDonald disputed
+  it as Case 33 in his 1968 House symposium statement. No contemporary press account was found.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - bluebook-1953-02-06-rosalia-washington
+  documents:
+    - doc-atic-1953-02-ir-133-53-rosalia-case-file
+    - doc-nicap-rosalia-1953-02-06-case-page
+    - doc-sparks-blue-book-unknowns-rosalia
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-hssa-1968-07-29-symposium
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-keyhoe-1953-flying-saucers-from-outer-space
+    - doc-nicap-1964-the-ufo-evidence
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-17
+  people:
+    - person:leo-moffatt
+    - person:frank-m-allen
+    - person:r-olsson
+    - person:donald-menzel
+    - person:james-mcdonald
+    - person:donald-keyhoe
+  analyses:
+    - ana-bluebook-1953-02-06-rosalia-washington-af-evaluation
+    - ana-atic-1953-02-12-ir-133-53-rosalia
+    - ana-menzel-1963-rosalia-balloon
+    - ana-mcdonald-1968-rosalia-case-33
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Whitman County, Washington, about 20 minutes south of Spokane
+write_up: docs/events/rosalia-washington-1953.md
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: 3-5 minutes
+  approx_minutes: 4
+  source: doc-atic-1953-02-ir-133-53-rosalia-case-file
+  note: Range three to five minutes.
+witnesses_summary:
+  - role: pilot
+    count: 1
+    note: The B-36 pilot, a military aviator; other crew not mentioned in the pages read.
+    source: bluebook-1953-02-06-rosalia-washington
+objects_summary:
+  text: One round white light below the plane, circling and climbing, flashing at 1-2 second intervals, leaving south.
+  source: bluebook-1953-02-06-rosalia-washington
+explanation_families:
+  - id: balloon
+    label: Pilot balloon
+  - id: not_identified
+    label: Balloon explanation not accepted
+timeline:
+  - when: '1953'
+    start: '1953'
+    what: Keyhoe's Flying Saucers from Outer Space tells the case (p. 240); known to this record only through an excerpt in
+      the case file and later citations.
+    records:
+      - doc-keyhoe-1953-flying-saucers-from-outer-space
+    sources:
+      - ref: doc-atic-1953-02-ir-133-53-rosalia-case-file
+        strength: secondary_only
+  - when: undated
+    start: '1953'
+    what: NICAP's web case page summarizes the case and cites the Air Force press-clearance list (case 34).
+    records:
+      - doc-nicap-rosalia-1953-02-06-case-page
+    sources:
+      - ref: doc-nicap-rosalia-1953-02-06-case-page
+        strength: located
+  - when: 6 Feb 1953
+    start: '1953-02-06'
+    what: McChord Flight Service teletype reports the sighting, signed Maj. John S. Bates.
+    records:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+    sources:
+      - ref: doc-atic-1953-02-ir-133-53-rosalia-case-file
+        strength: verified_primary
+  - when: 6 Feb 1953, about 0900Z (1:00 a.m. PST)
+    start: 1953-02-06T01:00-08:00
+    what: A pilot balloon is released for the Spokane winds-aloft observation (Fairchild AFB or Geiger Field); it is lost
+      in cloud after about 3,000 ft.
+    records:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+    sources:
+      - ref: doc-atic-1953-02-ir-133-53-rosalia-case-file
+        strength: verified_primary
+  - when: 6 Feb 1953, 0913Z (1:13 a.m. PST) or 0134 PST
+    start: 1953-02-06T01:13-08:00
+    what: The B-36 pilot sees one round white light below the plane near Rosalia, circling and climbing, flashing; he turns
+      down toward it; it leaves on a southerly heading after 3-5 minutes.
+    records:
+      - bluebook-1953-02-06-rosalia-washington
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+    sources:
+      - ref: doc-atic-1953-02-ir-133-53-rosalia-case-file
+        strength: verified_primary
+  - when: 12 Feb 1953
+    start: '1953-02-12'
+    what: ATIC Intelligence Report IR-133-53 (Lt Col Frank M. Allen) evaluates the case as a balloon; the card and a weather
+      analysis agree.
+    records:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - ana-atic-1953-02-12-ir-133-53-rosalia
+    sources:
+      - ref: doc-atic-1953-02-ir-133-53-rosalia-case-file
+        strength: verified_primary
+  - when: '1963'
+    start: '1963'
+    what: Menzel and Boyd retell the case and support the balloon explanation.
+    records:
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - ana-menzel-1963-rosalia-balloon
+    sources:
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: verified_ocr_or_transcription
+  - when: '1964'
+    start: '1964'
+    what: NICAP's The UFO Evidence lists the case in its chronology (p. 21) as a bomber reporting a circling UFO.
+    records:
+      - doc-nicap-1964-the-ufo-evidence
+    sources:
+      - ref: doc-nicap-1964-the-ufo-evidence
+        strength: verified_primary
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald presents the case as Case 33 to the House symposium and disputes the balloon explanation (pp. 67-68).
+    records:
+      - doc-hssa-1968-07-29-symposium
+      - ana-mcdonald-1968-rosalia-case-33
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+conflicts:
+  - id: cf-rosalia-time
+    record: bluebook-1953-02-06-rosalia-washington
+    field: observed.time_of_day
+    description: The time of the sighting.
+    status: open
+    candidates:
+      - value: 0913Z, 1:13 a.m. PST
+        refs:
+          - doc-atic-1953-02-ir-133-53-rosalia-case-file
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+          - doc-hssa-1968-07-29-symposium
+        note: Card and ATIC narrative; Menzel and McDonald repeat it.
+      - value: 0134 PST (1:34 a.m.)
+        refs:
+          - doc-atic-1953-02-ir-133-53-rosalia-case-file
+          - doc-nicap-rosalia-1953-02-06-case-page
+        note: Teletype and IR-133-53; the minute digit of the teletype entry is hard to read; a handwritten note links 0134
+          PST to 0913Z.
+    next_step: 'Lean: none. Next: reread pp. 19-21 of the file or the NARA microfilm.'
+  - id: cf-rosalia-launch-site
+    record: bluebook-1953-02-06-rosalia-washington
+    field: details (pilot balloon release site)
+    description: Where the pilot balloon was released.
+    status: open
+    candidates:
+      - value: Fairchild AFB
+        refs:
+          - doc-atic-1953-02-ir-133-53-rosalia-case-file
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+          - doc-hssa-1968-07-29-symposium
+        note: ATIC narrative p. 12; Menzel and McDonald work from this.
+      - value: Geiger Field
+        refs:
+          - doc-atic-1953-02-ir-133-53-rosalia-case-file
+          - doc-sparks-blue-book-unknowns-rosalia
+        note: Card p. 1 and the analysis p. 14, where the station is corrected by hand; a forum summary of Sparks gives the
+          same.
+    next_step: 'Lean: the corrected entries in the file itself. Next: the Weather Bureau forms (pp. 2-11) name the station;
+      compare.'
+  - id: cf-rosalia-distance
+    record: bluebook-1953-02-06-rosalia-washington
+    field: details (distance from the balloon release)
+    description: How far Rosalia is from Fairchild AFB.
+    status: open
+    candidates:
+      - value: 12.5 nautical miles
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+        note: Menzel, quoting the ATIC summary.
+      - value: 33 statute miles south-south-east
+        refs:
+          - doc-hssa-1968-07-29-symposium
+        note: McDonald.
+    next_step: 'Lean: none. Next: measure from a map and from the Geiger Field release point.'
+  - id: cf-rosalia-evaluation
+    record: bluebook-1953-02-06-rosalia-washington
+    field: evaluation wording
+    description: How the file words the evaluation.
+    status: open
+    candidates:
+      - value: Balloon
+        refs:
+          - doc-atic-1953-02-ir-133-53-rosalia-case-file
+          - doc-usaf-bb-case-listing-1947-1958
+        note: Card p. 1 and the case listing.
+      - value: Probably balloon
+        refs:
+          - doc-atic-1953-02-ir-133-53-rosalia-case-file
+        note: ATIC narrative p. 12.
+    next_step: 'Lean: none; the two wordings differ in certainty only.'
+open_questions:
+  - id: oq-rosalia-time
+    question: Was the sighting at 1:13 or 1:34 a.m. PST?
+    records:
+      - bluebook-1953-02-06-rosalia-washington
+    next_sources: []
+  - id: oq-rosalia-launch
+    question: Where was the pilot balloon released, and does the corrected site change the drift argument made by Menzel and
+      McDonald?
+    records:
+      - ana-menzel-1963-rosalia-balloon
+      - ana-mcdonald-1968-rosalia-case-33
+    next_sources: []
+  - id: oq-rosalia-press
+    question: Did a local paper (Spokane Daily Chronicle, Spokesman-Review) report the sighting on 6-8 February 1953? No press
+      account was found.
+    records:
+      - bluebook-1953-02-06-rosalia-washington
+    next_sources: []
+  - id: oq-rosalia-keyhoe
+    question: What exactly does Keyhoe (p. 240) say, and Sparks (p. 192)? Neither was read directly.
+    records:
+      - doc-keyhoe-1953-flying-saucers-from-outer-space
+      - doc-sparks-blue-book-unknowns-rosalia
+    next_sources: []
+claims_ledger:
+  - claim: The light was a pilot balloon.
+    status_as_written: ATIC evaluates it "Balloon" and "Probably balloon"; Menzel (1963) agrees; McDonald (1968) says the
+      explanation is not acceptable. Attributed analyses, no verdict.
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-hssa-1968-07-29-symposium
+  - claim: The light circled and flashed, and the B-36 turned toward it.
+    status_as_written: The pilot's report as relayed in the teletype; Menzel attributes the blinking to the plane's running
+      lights.
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - claim: The pilot balloon was released at Fairchild and drifted to Rosalia in about 15 minutes.
+    status_as_written: ATIC narrative says so; the same file corrects the site to Geiger Field; McDonald disputes the distance
+      and wind direction.
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - doc-hssa-1968-07-29-symposium
+narrative_drift:
+  - topic: Time
+    earliest: 0913Z (card); 0134 PST (teletype, 1953)
+    later: 1:13 a.m. (Menzel 1963, McDonald 1968); 1:34 a.m. (NICAP web page)
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-rosalia-1953-02-06-case-page
+  - topic: Balloon release site
+    earliest: Fairchild AFB in the narrative; Geiger Field on the card and corrected analysis (1953)
+    later: Fairchild (Menzel 1963, McDonald 1968); Geiger Field (forum summary of Sparks)
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-hssa-1968-07-29-symposium
+      - doc-sparks-blue-book-unknowns-rosalia
+  - topic: Flashing interval
+    earliest: 1-2 seconds (teletype, 1953)
+    later: about 2 seconds (Keyhoe excerpt in the file)
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+  - topic: Distance of balloon from release
+    earliest: 15 minutes of drift (ATIC, 1953)
+    later: 12.5 nautical miles (Menzel 1963); 33 statute miles (McDonald 1968)
+    refs:
+      - doc-atic-1953-02-ir-133-53-rosalia-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-hssa-1968-07-29-symposium
