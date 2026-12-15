@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 361 located, 118 verified, 74 verified_ocr |
-| Events | 132 | 31 stubs, 101 compiled |
+| Documents | 553 | 359 located, 118 verified, 76 verified_ocr |
+| Events | 132 | 30 stubs, 102 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -94,7 +94,7 @@ Catalog count; by type: 22 PDF, 16 video, 3 image; largest agencies: Department 
 
 - Six videos of a 2021 Gulf of Oman encounter, the Navy's 1953 memo on the Montana and Tremonton films, and the 1963 Bahia reports (EarthSky). (`evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-bahia-brazil-1963-11`, `doc-earthsky-2026-08-11-release-5`)
 
-- **Records listed (files and documents about the release):** 41 (26 located, 13 verified, 2 verified_ocr)
+- **Records listed (files and documents about the release):** 41 (24 located, 13 verified, 4 verified_ocr)
 - **Events with files in this release (9):** `evt-colorado-springs-triangles-2023`, `evt-afghanistan-airborne-triangle-2002`, `evt-fbi-pilot-lights-2023-2024`, `evt-gulf-of-oman-2021-09-08`, `evt-tremonton-film-1952-07-02`, `evt-montana-film-1950`, `evt-sweden-ghost-rockets-1946`, `evt-bahia-brazil-1963-11`, `evt-caribbean-sea-1965-02-01`
 - **Coverage:** `doc-earthsky-2026-08-11-release-5`
 
