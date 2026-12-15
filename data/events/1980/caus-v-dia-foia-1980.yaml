@@ -1,25 +1,96 @@
 id: evt-caus-v-dia-foia-1980
 record_type: event
 event_kind: proceeding
-record_status: stub
+record_status: in_progress
 title: Citizens Against UFO Secrecy FOIA lawsuit against the Defense Intelligence Agency, 1980
 period:
-  start:
-    as_written: '1980'
-    value: '1980'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-doj-oip-1980-annual-report-foia-cases-received
-description: 'Freedom of Information Act suit, civil action 80-1563 in the District of Columbia federal court, listed in the
-  Justice Department''s 1980 report of cases received alongside the NSA suit. Not compiled yet: only the list entry has been
-  read.'
+  start: '1980'
+  end: '1985-12-18'
+description: "Freedom of Information Act suit by Citizens Against UFO Secrecy (CAUS) against the Defense Intelligence Agency, civil action 80-1563 in the U.S. District Court for the District of Columbia. The only source read that names it is the Justice Department's list of FOIA cases received in 1980, where it stands beside the companion NSA suit (80-1562) and FAA suit (80-1564). The filing date, what the request asked for, the DIA's answer, the judge and the outcome were not found. A separate, later CAUS request to the DIA, filed on 25 March 1985, brought a partial release in December 1985; the CAUS newsletter that reports it does not link it to the 1980 suit."
+proceeding:
+  type: court_proceeding
+  body: U.S. District Court for the District of Columbia (civil action 80-1563)
+  venue: Washington, D.C.
+  format: written
+related_events:
+  - evt-caus-v-nsa-foia-1980
+  - evt-caus-v-faa-foia-1980
+  - evt-gsw-v-cia-foia-1977
 referenced_by:
-- evt-caus-v-nsa-foia-1980
-- doc-doj-oip-1980-annual-report-foia-cases-received
-members: {}
+  - evt-caus-v-nsa-foia-1980
+  - doc-doj-oip-1980-annual-report-foia-cases-received
+write_up: docs/events/caus-v-dia-foia-1980.md
+members:
+  documents:
+    - doc-doj-oip-1980-annual-report-foia-cases-received
+    - doc-justcause-1986-03-n07-caus-gains-dia-file-release
+    - doc-cia-1980-suit-seeks-to-lift-secrecy-veil
+    - doc-justcause-1996-03-n47-new-nsa-release
+  people:
+    - person:peter-gersten
+    - person:james-law-dia
+  analyses:
+    - ana-caus-1986-03-dia-held-more-than-first-said
+timeline:
+  - when: 1980 (listed as received; civil action 80-1563)
+    start: '1980'
+    what: Citizens Against UFO Secrecy v. Defense Intelligence Agency is listed among the FOIA cases received by the courts in 1980, beside the NSA (80-1562) and FAA (80-1564) suits. Whether "received" is the filing date is not stated.
+    sources:
+      - ref: doc-doj-oip-1980-annual-report-foia-cases-received
+        strength: verified_primary
+  - when: 18 November 1980
+    start: '1980-11-18'
+    what: The companion NSA suit is decided for the NSA. Nothing found says the DIA suit followed the same course.
+    sources:
+      - ref: doc-caus-v-nsa-1980-11-18-memorandum-order
+        strength: verified_primary
+  - when: 25 March 1985
+    start: '1985-03-25'
+    what: CAUS files a separate FOIA request with the DIA, built on a subject reference number in the unclassified Defense Intelligence Thesaurus (20 July 1981 edition), as the CAUS newsletter tells it.
+    sources:
+      - ref: doc-justcause-1986-03-n07-caus-gains-dia-file-release
+        strength: verified_ocr_or_transcription
+  - when: 18 December 1985
+    start: '1985-12-18'
+    what: A letter from Captain James Law, DIA Vice Executive Director (as written), says 53 documents are responsive; 37 are sent and 16 withheld on national-security exemptions, as the newsletter reports it.
+    sources:
+      - ref: doc-justcause-1986-03-n07-caus-gains-dia-file-release
+        strength: verified_ocr_or_transcription
+  - when: March 1986
+    start: '1986-03'
+    what: The CAUS newsletter reports receiving 139 pages from the DIA, mostly foreign reports of the 1960s, and says it did not believe all had been released.
+    records:
+      - ana-caus-1986-03-dia-held-more-than-first-said
+    sources:
+      - ref: doc-justcause-1986-03-n07-caus-gains-dia-file-release
+        strength: verified_ocr_or_transcription
+conflicts: []
+open_questions:
+  - id: oq-caus-dia-filing
+    question: When was 80-1563 filed and what did it ask for? Only the Justice Department's list entry was read; no complaint or docket was found.
+  - id: oq-caus-dia-outcome
+    question: How did the suit end (dismissal, settlement, release)? No source read states it, and the NSA suit's outcome is not evidence for it.
+  - id: oq-caus-dia-judge
+    question: Which judge heard it? Not found.
+  - id: oq-caus-dia-1985
+    question: Did the 1985 DIA request follow from the 1980 suit or replace it? The 1986 newsletter does not link them.
+  - id: oq-caus-dia-gersten
+    question: Was Peter Gersten counsel in this suit? He is named for the NSA suit; no source read gives counsel for 80-1563.
+  - id: oq-caus-dia-press
+    question: Does the Washington Post article of 3 November 1981 (a lead, not read) or the Lodi News-Sentinel of 15 February 1982 mention the DIA suit?
+claims_ledger:
+  - claim: The DIA held little on UFOs and had already released it.
+    status_as_written: What CAUS says it was told before 1985; the 1985 release is CAUS's reason for doubting it. The DIA's own statement was not seen.
+    refs:
+      - doc-justcause-1986-03-n07-caus-gains-dia-file-release
+narrative_drift:
+  - topic: Retellings of the suit
+    earliest: '1980 list entry: civil action 80-1563, CAUS v. DIA'
+    later: No later retelling of this suit was found; the 1986 newsletter reports a separate 1985 request.
+    refs:
+      - doc-doj-oip-1980-annual-report-foia-cases-received
+      - doc-justcause-1986-03-n07-caus-gains-dia-file-release
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
-proceeding:
-  type: court_proceeding
+  updated: '2026-12-15'
