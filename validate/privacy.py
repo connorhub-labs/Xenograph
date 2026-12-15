@@ -129,18 +129,28 @@ class Checker:
         return sorted(p for p in found if os.path.isfile(p))
 
 
-def run(data_root, repo_files=True):
-    """{repo-relative file: [messages]} for the records under data_root and, if repo_files, the public text files."""
+def run(data_root, repo_files=True, only=None, only_public=None, precomputed=None):
+    """{repo-relative file: [messages]} for the records under data_root and, if repo_files, the public text files.
+    only: absolute paths of the records to scan (None = all). only_public: repo-relative '/' paths of the public
+    text files to scan (None = all). precomputed: {normcase(abspath): messages} for records already scanned with
+    Checker.file(path, True), [] when nothing was found (a file missing from it is scanned here)."""
     c = Checker()
     out = {}
     for f, msg in c.problems:
         out.setdefault(f, []).append(msg)
     targets = [(p, True) for ext in ("yaml", "yml")
                for p in glob.glob(os.path.join(data_root, "**", "*." + ext), recursive=True)]
+    if only is not None:
+        targets = [t for t in targets if os.path.abspath(t[0]) in only]
     if repo_files:
-        targets += [(p, False) for p in c.public_files()]
+        targets += [(p, False) for p in c.public_files()
+                    if only_public is None or os.path.relpath(p, REPO).replace(os.sep, "/") in only_public]
     for path, record in sorted(targets):
-        found = c.file(path, record)
+        key = os.path.normcase(os.path.abspath(path))
+        if record and precomputed is not None and key in precomputed:
+            found = precomputed[key]
+        else:
+            found = c.file(path, record)
         if found:
             key = os.path.relpath(path, data_root if record else REPO)
             out.setdefault(key, []).extend(found)

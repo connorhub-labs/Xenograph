@@ -104,8 +104,8 @@ EMPTY_COLUMNS = {
 }
 
 
-class XenoLoader(yaml.SafeLoader):
-    """Keep dates as ISO strings (same loader as validate/validate.py)."""
+class XenoLoader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
+    """Keep dates as ISO strings (same loader as validate/validate.py); libyaml-backed when available."""
 
 
 XenoLoader.yaml_implicit_resolvers = {
