@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 369 located, 117 verified, 67 verified_ocr |
-| Events | 131 | 39 stubs, 92 compiled |
+| Documents | 553 | 368 located, 118 verified, 67 verified_ocr |
+| Events | 131 | 38 stubs, 93 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -128,8 +128,8 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The CIA's 1952 Office of Scientific Intelligence briefing, a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report. (`doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`)
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
-- **Records listed (files and documents about the release):** 43 (29 located, 13 verified_ocr, 1 verified)
-- **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
+- **Records listed (files and documents about the release):** 43 (28 located, 13 verified_ocr, 2 verified)
+- **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-kearney-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 
 ### Next release (R09 and later)
@@ -226,7 +226,7 @@ One per incident with a specific place and date, in date order; each needs compi
 - Iran, 23 October 1957 (air intelligence report) (`evt-iran-1957-10-23`)
 - Peru, 28 October 1957 (air intelligence report) (`evt-peru-1957-10-28`)
 - New Mexico, 4 November 1957 (air intelligence report) (`evt-new-mexico-1957-11-04`)
-- Nebraska, 5 November 1957 (air intelligence report) (`evt-nebraska-1957-11-05`)
+- Kearney, Nebraska (Reinhold Schmidt), 5 November 1957 (`evt-kearney-nebraska-1957-11-05`)
 - Virginia, 6 November 1957 (air intelligence report) (`evt-virginia-1957-11-06`)
 - Peru, 8 November 1957 (air intelligence report) (`evt-peru-1957-11-08`)
 - New Mexico, 13 November 1957 (air intelligence report) (`evt-new-mexico-1957-11-13`)
