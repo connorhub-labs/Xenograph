@@ -33,11 +33,11 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 2 | 100 | 63 | 38 | 74 | 278 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 61 | 100 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 13 | 2 | 3 | 54 |
-| **All** | 2 | 6 | 142 | 114 | 46 | 144 | **454** |
+| **All** | 2 | 6 | 142 | 114 | 46 | 145 | **455** |
 
-Not listed: 191 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
+Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
 ## Books
 
@@ -231,7 +231,7 @@ Not listed: 191 footage and recording documents (medium `recording`: sensor vide
 | *UFOs and the National Security State: Chronology of a Cover-up, 1941-1973* (`doc-dolan-2002-ufos-national-security-state`) | Richard M. Dolan | 2002 | Not located | [Alien technology and reverse engineering](topics/alien-technology.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md); The Air Force knows more about UFOs than it tells the public (`clm-air-force-withholding-ufo-facts`) |  |
 | *Firestorm: Dr. James E. McDonald's Fight for UFO Science* (`doc-druffel-2003-firestorm`) | Ann Druffel | 2003 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Mango Country: a journey beyond the brochures of tropical Queensland* (`doc-vantiggelen-2003-mango-country`) | John van Tiggelen | 2003 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
-| *Lynne D. Kitei, The Phoenix Lights: A Skeptic's Discovery That We Are Not Alone (2004)* (`doc-kitei-2004-phoenix-lights-book`) | Lynne D. Kitei | 2004 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md); [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md); [Amber lights south of Phoenix during Michigan ANG flare training, 12-14 January 1998](events/phoenix-lights-january-1998.md); [Amber lights south of Phoenix, 22 January - 10 March 1997](events/phoenix-lights-january-march-1997.md) |  |
+| *Lynne D. Kitei, The Phoenix Lights: A Skeptic's Discovery That We Are Not Alone (2004)* (`doc-kitei-2004-phoenix-lights-book`) | Lynne D. Kitei | 2004 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md); [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md); [Amber lights south of Phoenix during Michigan ANG flare training, 12-14 January 1998](events/phoenix-lights-january-1998.md); [Amber lights south of Phoenix, 22 January - 10 March 1997](events/phoenix-lights-january-march-1997.md); Tinley Park, Illinois, lights, 2004-2006 (`evt-tinley-park-illinois-2004-2006`) |  |
 | *Ovnis : l'évidence* (`doc-velasco-2004-ovnis-evidence`) | Jean-Jacques Velasco | 2004 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *The Braxton County Monster: The Cover-Up of the Flatwoods Monster Revealed* (`doc-feschino-2004-braxton-county-monster`) | Frank C. Feschino Jr. | 2004 | Pointer only | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *The Roswell Dig Diaries* (`doc-doleman-carey-schmitt-2004-roswell-dig-diaries`) | SCI FI Channel (with William H. Doleman, Thomas J. Carey, Donald R. Schmitt) | 2004 | Not located | [Archaeological dig at the Roswell debris field](events/roswell-dig-2002.md) |  |
@@ -427,6 +427,7 @@ Not listed: 191 footage and recording documents (medium `recording`: sensor vide
 | *KPHO Channel 5 report on the north Phoenix lights, 22 April 2008* (`doc-kpho-2008-04-22-lights-report`) | KPHO Channel 5 | 2008 | Television | Not located | [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md) |  |
 | *KTVK Channel 3 reports on the north Phoenix lights, 22 April 2008* (`doc-ktvk-2008-04-22-lights-reports`) | KTVK Channel 3 | 2008 | Television | Not located | [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md) |  |
 | *The Moment of Truth (Fox), episode with Travis Walton* (`doc-fox-2008-moment-of-truth-walton`) | Fox Broadcasting Company | 2008 | Television | Not located | [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
+| *UFO Hunters, season 2, episode 1: 'Invasion: Illinois'* (`doc-history-2008-10-29-ufo-hunters-invasion-illinois`)<br>Episode of UFO Hunters (History) | History Channel | 2008 | Television | Not located | Tinley Park, Illinois, lights, 2004-2006 (`evt-tinley-park-illinois-2004-2006`) |  |
 | *UFO Hunters: First Contact (season 2, episode 4)* (`doc-history-2008-11-19-ufo-hunters-first-contact`)<br>Episode of UFO Hunters (History) | History Channel | 2008 | Television | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFO Hunters, season 2: 'Aliens at the Airport'* (`doc-history-2009-02-11-ufo-hunters-aliens-at-airport`)<br>Episode of UFO Hunters (History) | History Channel | 2009 | Television | Not located | [O'Hare International Airport, Chicago, 7 November 2006](events/ohare-2006.md) |  |
 | *Fantastico segment on the Trindade photographs* (`doc-globo-2010-08-15-fantastico-trindade`) | TV Globo | 2010 | Television | Not located | [Trindade Island, 16 January 1958 (Barauna photographs)](events/trindade-island-1958.md) |  |
