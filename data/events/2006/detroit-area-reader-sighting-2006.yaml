@@ -1,24 +1,91 @@
 id: evt-detroit-area-reader-sighting-2006
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Detroit-area sighting recalled by a Chicago Tribune reader, about 2006'
 category: uap
+region: Detroit area, Michigan, United States
 period:
-  start:
-    as_written: 'about a year ago'
-    value: '2006'
-    precision: year
-    status: known
-    origin: press
-    ref: doc-tribune-2007-01-08-hilkevitch-readers
-    note: 'Counted back from January 2007; the letter gives no date, so the year is approximate.'
-description: 'A reader''s letter printed by the Chicago Tribune on 8 January 2007 says the writer saw something very similar
-  to the O''Hare report in the Detroit area about a year earlier, and that others saw it too. Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '2006'
+  end: '2006'
+  note: The letter says only 'about a year ago' (counted back from 8 Jan 2007), so the year is approximate and may fall in late 2005.
+description: "A reader's letter printed by the Chicago Tribune on 8 January 2007, in a column about the O'Hare report of 7 November 2006, says the writer saw something very similar in the Detroit area about a year earlier and that others saw it too. The letter gives no date, place or description, and no other source has been found that names the same sighting. It is an uncorroborated single account known only from that printed excerpt."
 referenced_by:
   - doc-tribune-2007-01-08-hilkevitch-readers
-members: {}
+witnesses_summary:
+  - role: civilian
+    note: One reader who wrote to a newspaper, and others the letter says saw it too, unspecified.
+    source: rpt-2006-detroit-area-reader-letter
+objects_summary:
+  text: Not described; the writer says only that it was very similar to the O'Hare report.
+  source: rpt-2006-detroit-area-reader-letter
+members:
+  reports:
+    - rpt-2006-detroit-area-reader-letter
+  documents:
+    - doc-tribune-2007-01-08-hilkevitch-readers
+    - doc-tribune-2007-01-01-hilkevitch-in-the-sky
+  people:
+    - witness:detroit-area-reader-2006
+    - person:jon-hilkevitch
+timeline:
+  - when: about 2006 (about a year before Jan 2007)
+    start: "2006-01"
+    what: A reader later wrote that they saw something very similar to the O'Hare report in the Detroit area, and that others saw it too. The date is approximate and the claim is unverified.
+    records:
+      - rpt-2006-detroit-area-reader-letter
+    sources:
+      - ref: doc-tribune-2007-01-08-hilkevitch-readers
+        strength: secondary_only
+  - when: 7 Nov 2006
+    start: 2006-11-07T16:30-06:00
+    what: The O'Hare gate C17 report that the writer was responding to (see the O'Hare event).
+    sources:
+      - ref: doc-tribune-2007-01-01-hilkevitch-in-the-sky
+        strength: verified_primary
+  - when: 1 Jan 2007
+    start: 2007-01-01
+    what: The Chicago Tribune column on the O'Hare report runs; readers' e-mails follow.
+    sources:
+      - ref: doc-tribune-2007-01-01-hilkevitch-in-the-sky
+        strength: verified_primary
+  - when: 8 Jan 2007
+    start: 2007-01-08
+    what: The Tribune prints the letter in a sample from more than 400 reader e-mails, without comment on the writer's claim.
+    records:
+      - rpt-2006-detroit-area-reader-letter
+    sources:
+      - ref: doc-tribune-2007-01-08-hilkevitch-readers
+        strength: verified_primary
+open_questions:
+  - id: oq-detroit-where-when-what
+    question: Where in the Detroit area, when, and what was seen? The letter is silent on all three.
+    records:
+      - rpt-2006-detroit-area-reader-letter
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+  - id: oq-detroit-other-source
+    question: Is there any contemporary report (press, a UFO reporting site or group) from about 2005-2006 that the writer meant? None found; it cannot be tied to the writer without guessing.
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+  - id: oq-detroit-others
+    question: Who were the others the writer says saw it, and how many?
+    records:
+      - rpt-2006-detroit-area-reader-letter
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+conflicts: []
+claims_ledger:
+  - claim: The writer saw something very similar to the O'Hare report in the Detroit area about a year earlier, and others saw it too.
+    status_as_written: Uncorroborated; a single printed letter. The Tribune printed it without verifying it, and no other source mentions it.
+    refs:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+narrative_drift:
+  - topic: Whether the account was retold
+    earliest: One telling only, the letter printed on 8 Jan 2007.
+    later: No later retelling found.
+    refs:
+      - doc-tribune-2007-01-08-hilkevitch-readers
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
