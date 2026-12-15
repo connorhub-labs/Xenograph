@@ -38,9 +38,9 @@ On 12 August the FBI Seattle office told headquarters, Chicago and Butte that th
 
 ## 6. Retellings
 
-- **Ruppelt, 1956.** Calls it the "Maury Island Hoax": the men admitted the fragments had nothing to do with saucers and sent them to a publisher as a joke; prosecution was considered and not pursued (`ana-ruppelt-1956-maury-island-hoax`). Substitute names and no report number limit what can be checked.
+- **Ruppelt, 1956.** Calls it the "Maury Island Hoax": the men admitted the fragments had nothing to do with saucers and sent them to a publisher as a joke; prosecution was considered and not pursued (`ana-ruppelt-1956-maury-island`). Substitute names and no report number limit what can be checked.
 - **Barker, 1956.** Named by Skeptoid as the source of the six-object details; not opened.
-- **The principals, 1967.** Letters from Dahl (22 Aug, 16 Sep) and Crisman (5, 28 Sep) to a UFO correspondent, printed in the Merseyside UFO Bulletin in January-February 1969 and reproduced on a web page in 2023. Crisman writes that it was not a "hoax" and that the Air Force and FBI knew; Dahl's letters do not address truth; neither retracts the 7 August statement in the parts read (`ana-crisman-1967-not-a-hoax`, `doc-lear-2023-merseyside-ufo-bulletin-letters`).
+- **The principals, 1967.** Letters from Dahl (22 Aug, 16 Sep) and Crisman (5, 28 Sep) to a UFO correspondent, printed in the Merseyside UFO Bulletin in January-February 1969 and reproduced on a web page in 2023. Crisman writes that it was not a "hoax" and that the Air Force and FBI knew; Dahl's letters do not address truth; neither retracts the 7 August statement in the parts read (`ana-crisman-1967-maury-island-rebuttal`, `doc-lear-2023-merseyside-ufo-bulletin-letters`).
 - **HistoryLink, 1999.** One disc, a man in black, engine fire, an admission obtained by the FBI (`ana-historylink-1999-crowley-one-disc-fabrication-admitted`).
 - **Klass, 2002-03.** Cites the gravel-pit statement; calls it a "hoax".
 - **Skeptoid, 2022.** Dunning: a story the tellers made up; reports Dahl's wife told him to admit it and an FBI agent called him "a mental case", and that Crisman was later subpoenaed in the Clay Shaw case; where these items came from was not checked (`ana-dunning-2022-maury-island-skeptoid`).

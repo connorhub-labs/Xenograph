@@ -37,8 +37,8 @@ The record covers three things that the sources tie together: the reported sight
 |---|---|---|---|
 | `ana-bluebook-1947-06-maury-island-washington-af-evaluation` | Project Blue Book listing, undated | none | none |
 | `ana-fbi-1947-08-12-seattle-teletype-story-admitted-false` | FBI Seattle office, 12 Aug 1947 | story_made_up | none |
-| `ana-ruppelt-1956-maury-island-hoax` | Ruppelt, 1956 | story_made_up | agrees with the FBI teletype |
-| `ana-crisman-1967-not-a-hoax` | Crisman, Sep 1967 | principals_maintain | disagrees with the FBI teletype |
+| `ana-ruppelt-1956-maury-island` | Ruppelt, 1956 | story_made_up | agrees with the FBI teletype |
+| `ana-crisman-1967-maury-island-rebuttal` | Crisman, Sep 1967 | principals_maintain | disagrees with the FBI teletype |
 | `ana-historylink-1999-crowley-one-disc-fabrication-admitted` | Crowley, HistoryLink, 1999 | story_made_up | agrees with the FBI teletype |
 | `ana-klass-2002-maury-island-gravel-pit-statement` | Klass, 2002-03 | story_made_up | disagrees with Crisman |
 | `ana-dunning-2022-maury-island-skeptoid` | Dunning, Skeptoid 820, 2022 | story_made_up | agrees with Ruppelt, disagrees with Crisman |
