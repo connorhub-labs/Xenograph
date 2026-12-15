@@ -1,25 +1,264 @@
 id: evt-presque-isle-maine-1952-10-10
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Presque Isle, Maine, 10 October 1952
+title: 'Presque Isle, Maine, 10 October 1952: orange object with four green lights, weather observers'
 category: uap
 period:
-  start:
-    as_written: 10 October 1952
-    value: '1952-10-10'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-cia-1953-02-16-durant-report-robertson-panel
-    note: Durant report, Part II (p. 6).
-description: 'One of the case histories the Robertson panel discussed in detail in January 1953 (Durant report p.
-  6). Not compiled yet: these details come only from the records that mention it.'
+  start: '1952-10-10'
+  end: '1952-10-11'
+description: 'Weather observers at Presque Isle AFB, Maine, reported a circular orange object with four green lights at about
+  10 p.m. on 10 October 1952, and a second station at Limestone AFB took theodolite readings. The Blue Book file holds two
+  identifications, Jupiter (record card, staff notes citing the ATIC consultant) and a Minneapolis balloon as probable (ATIC
+  message of 16 November). The case was among those the Robertson panel discussed in January 1953. Menzel and Boyd (1963)
+  retell it as a north-bearing error that pointed the Limestone lines at Jupiter. Sources are thin: one file read from page
+  images, one skeptic retelling, no press or UFO-research account found.'
 referenced_by:
   - evt-robertson-panel-1953-01
   - doc-cia-1953-02-16-durant-report-robertson-panel
-members: {}
+members:
+  reports:
+    - bluebook-1952-10-10-presque-isle-afb-maine
+    - bluebook-1952-10-10-limestone-afb-maine
+  documents:
+    - doc-usaf-bb-1952-10-10-presque-isle-case-file
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-cia-1953-02-16-durant-report-robertson-panel
+    - doc-usaf-bb-case-listing-1947-1958
+  people:
+    - group:presque-isle-afb-weather-observers
+    - group:limestone-afb-weather-observers
+    - person:j-allen-hynek
+    - person:edward-ruppelt
+    - person:a-g-flues
+    - person:capt-stangl
+  analyses:
+    - ana-bluebook-1952-10-10-presque-isle-afb-maine-af-evaluation
+    - ana-usaf-1952-presque-isle-jupiter-record-card
+    - ana-hynek-1952-presque-isle-jupiter
+    - ana-atic-1952-11-16-presque-isle-balloon
+    - ana-menzel-boyd-1963-presque-isle-true-north
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-15'
+region: Presque Isle and Limestone, Maine
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 4 hours
+  approx_minutes: 240
+  source: bluebook-1952-10-10-presque-isle-afb-maine
+  note: Record card (p. 1) and the 0300Z-0700Z span in the message of 13 October (p. 7). Readings in the file fall between
+    0538Z and 0554Z.
+witnesses_summary:
+  - role: official
+    note: Weather observers at Presque Isle AFB and a second group at Limestone AFB (second-station readings); no numbers
+      given.
+    source: bluebook-1952-10-10-presque-isle-afb-maine
+objects_summary:
+  text: A circular orange object with four green lights, low in the east at first by one account, then at an elevation near
+    59 degrees; observed for about four hours.
+  source: bluebook-1952-10-10-presque-isle-afb-maine
+explanation_families:
+  - id: planet
+    label: Jupiter or another astronomical body
+  - id: balloon
+    label: Balloon
+timeline:
+  - when: 10 Oct 1952, about 2200 EST (0300Z, 11 Oct)
+    start: 1952-10-10T22:00-05:00
+    what: Weather observers at Presque Isle report a circular orange object with four green lights.
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+    sources:
+      - ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+        strength: verified_ocr_or_transcription
+  - when: 11 Oct 1952, 0300Z-0700Z
+    start: 1952-10-11T03:00Z
+    what: Observation period given in the message of 13 October.
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+    sources:
+      - ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+        strength: verified_ocr_or_transcription
+  - when: 11 Oct 1952, 0538Z-0554Z
+    start: 1952-10-11T05:38Z
+    what: 'Theodolite readings: Limestone at 0538Z (elevation 58.0, azimuth 169.5); Presque Isle at 0550-0554Z (elevation
+      59.0-59.3, azimuth 156.2-158.1).'
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+      - bluebook-1952-10-10-limestone-afb-maine
+    sources:
+      - ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+        strength: verified_ocr_or_transcription
+  - when: 11 Oct 1952, night
+    start: 1952-10-11T20:00-05:00
+    what: According to Menzel and Boyd (1963), the original observers rechecked the object on this night and identified it
+      as Jupiter, and did not tell the Air Force.
+    records:
+      - ana-menzel-boyd-1963-presque-isle-true-north
+    sources:
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: secondary_only
+  - when: 13 Oct 1952
+    start: '1952-10-13'
+    what: Message from Presque Isle with the readings.
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+    sources:
+      - ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+        strength: verified_ocr_or_transcription
+  - when: 16 Nov 1952
+    start: '1952-11-16'
+    what: ATIC message names a Minneapolis balloon as the probable cause.
+    records:
+      - ana-atic-1952-11-16-presque-isle-balloon
+    sources:
+      - ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+        strength: verified_ocr_or_transcription
+  - when: 5 Dec 1952 (message); 9 Dec 1952 (visit)
+    start: '1952-12-05'
+    what: A message signed Ruppelt sends Lt Flues to investigate on 9 December.
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+    sources:
+      - ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+        strength: verified_ocr_or_transcription
+  - when: 14-18 Jan 1953
+    start: '1953-01-14'
+    what: The Robertson panel discusses the case among its ATIC case histories.
+    records: []
+    sources:
+      - ref: doc-cia-1953-02-16-durant-report-robertson-panel
+        strength: verified_ocr_or_transcription
+  - when: 16 Feb 1953
+    start: '1953-02-16'
+    what: Durant memorandum lists "Presque Isle, Maine (10 October 1952)" among the cases discussed (Part II, p. 6).
+    records: []
+    sources:
+      - ref: doc-cia-1953-02-16-durant-report-robertson-panel
+        strength: verified_ocr_or_transcription
+  - when: '1963'
+    start: '1963-01-01'
+    what: Menzel and Boyd retell the case with the true-north explanation.
+    records:
+      - ana-menzel-boyd-1963-presque-isle-true-north
+    sources:
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: secondary_only
+conflicts:
+  - id: cf-presque-isle-explanation
+    record: bluebook-1952-10-10-presque-isle-afb-maine
+    field: identification
+    status: open
+    description: The file gives Jupiter (record card, staff notes) and a balloon as probable (balloon memo, ATIC message,
+      form); the listing gives ASTRONOMICAL. The date of each entry is not given.
+    candidates:
+      - value: Jupiter (record card, staff notes, Menzel and Boyd)
+        refs:
+          - doc-usaf-bb-1952-10-10-presque-isle-case-file
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+      - value: Minneapolis balloon, probable (balloon memo, ATIC message of 16 November)
+        refs:
+          - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - value: ASTRONOMICAL (case listing)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+  - id: cf-presque-isle-triangulation
+    record: bluebook-1952-10-10-presque-isle-afb-maine
+    field: location of the object
+    status: open
+    description: The file's worksheet gives a distance and altitude; Menzel and Boyd give a different intersection. They may
+      be different calculations.
+    candidates:
+      - value: 36 miles distance, about 306,000 ft altitude, 27.2 mph; "No conclusions can be made"
+        refs:
+          - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - value: about 100 miles up and over 50 miles off the coast, large and fast
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+  - id: cf-presque-isle-who-corrected
+    record: bluebook-1952-10-10-limestone-afb-maine
+    field: who found the error
+    status: open
+    description: Menzel and Boyd attribute the true-north finding to the panel; the file has Jupiter from the ATIC consultant
+      earlier, with the date of his correction blacked out or absent.
+    candidates:
+      - value: The panel found the Limestone observers had misdetermined true north
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+      - value: The ATIC consultant gave Jupiter, with a report still to come
+        refs:
+          - doc-usaf-bb-1952-10-10-presque-isle-case-file
+open_questions:
+  - id: oq-presque-isle-hynek
+    question: What are the date and wording of the Jupiter identification in the ATIC consultant's own written report?
+    records:
+      - ana-hynek-1952-presque-isle-jupiter
+  - id: oq-presque-isle-limestone
+    question: Was one object seen at both stations for four hours, and what was the Limestone observers' own account?
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+      - bluebook-1952-10-10-limestone-afb-maine
+  - id: oq-presque-isle-final
+    question: Which is the final official cause, Jupiter or the balloon? The file points both ways.
+    records:
+      - ana-usaf-1952-presque-isle-jupiter-record-card
+      - ana-atic-1952-11-16-presque-isle-balloon
+  - id: oq-presque-isle-press
+    question: Did Maine papers print anything in October 1952? Not located; needs a newspaper archive.
+    records:
+      - bluebook-1952-10-10-presque-isle-afb-maine
+  - id: oq-presque-isle-books
+    question: Do Ruppelt's 1956 book or Hynek's 1972 book discuss the case? Unread.
+    records:
+      - ana-hynek-1952-presque-isle-jupiter
+  - id: oq-presque-isle-secret
+    question: Menzel and Boyd say the Air Force kept the case a strict secret; no contemporary press was found to check this.
+    records:
+      - ana-menzel-boyd-1963-presque-isle-true-north
+claims_ledger:
+  - claim: An orange object with four green lights was seen from Presque Isle AFB for about four hours.
+    status_as_written: Record card entry by the Air Force; the observers' own statements are not in the pages read.
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+  - claim: The object was Jupiter.
+    status_as_written: Record card "Was Jupiter"; staff notes citing the ATIC consultant; Menzel and Boyd (1963). The consultant's
+      report is unread.
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - claim: The object was a balloon from Minneapolis.
+    status_as_written: Marked "probable" in the balloon memo and ATIC message of 16 November.
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+  - claim: The Limestone observers misdetermined true north.
+    status_as_written: Told by Menzel and Boyd as the panel's finding; not seen in the pages of the file read.
+    refs:
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+narrative_drift:
+  - topic: Observation time
+    earliest: 'Record card and message of 13 Oct 1952: 10/2200 EST, 0300Z-0700Z, 4 hours'
+    later: 'Menzel and Boyd, 1963: about 10 p.m.'
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - topic: Explanation
+    earliest: 'Oct-Nov 1952 file: Jupiter on the record card and balloon as probable in the ATIC message'
+    later: '1963: Jupiter only, with a true-north error; the balloon is not mentioned'
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - topic: Location of the object
+    earliest: 'File worksheet: 36 miles, about 306,000 ft'
+    later: '1963: about 100 miles up, over 50 miles offshore'
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - topic: Who identified Jupiter
+    earliest: '1952 file: the ATIC consultant'
+    later: '1963: also the original observers, and the panel finding the north error'
+    refs:
+      - doc-usaf-bb-1952-10-10-presque-isle-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
