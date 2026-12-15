@@ -1,0 +1,63 @@
+{# Pieces of the event (case, hearing / briefing, short entry) pages. Import with {% from "macros/event.html" import ... %}
+   or call from Python with Site.macro("event", name, ...). #}
+
+{# The "When" value of the facts box, with the span of the sources when they run well past the incident. #}
+{% macro when_fact(when, span) -%}
+{{ when }}{% if span %} <span class="muted small">({{ span }})</span>{% endif %}
+{%- endmacro %}
+
+{% macro chips_in(kinds) -%}
+<span class="chips chips-in">{{ kinds }}</span>
+{%- endmacro %}
+
+{% macro disputes(text) -%}
+<a href="#conflicts">{{ text }} between sources</a>
+{%- endmacro %}
+
+{# items: [(href, label)] #}
+{% macro kind_links(items, cls) -%}
+{% for href, label in items %}<a class="{{ cls }}" href="{{ href }}">{{ label }}</a>{% endfor %}
+{%- endmacro %}
+
+{# items: [{text, note}]: witness roles with counts, never names #}
+{% macro witnesses(items) -%}
+{% for w in items %}{% if not loop.first %}{{ DOT }}{% endif %}<span class="wit"{% if w.note %} title="{{ w.note }}"{% endif %}>{{ w.text }}</span>{% endfor %}
+{%- endmacro %}
+
+{# rows: [{who, whats}]: official evaluations grouped by agency #}
+{% macro verdicts(rows) -%}
+{% for r in rows %}{% if not loop.first %} {% endif %}<a class="badge badge-verdict" href="#analyses">{{ r.who }}: {% for w in r.whats[:4] %}{% if not loop.first %}, {% endif %}<q class="vq">{{ w }}</q>{% endfor %}{% if r.whats|length > 4 %} and {{ r.whats|length - 4 }} more{% endif %}</a>{% endfor %}
+{%- endmacro %}
+
+{# One document in a list: title, publication and date, availability badge. meta is plain text. #}
+{% macro doc_li(href, title, meta, badge) -%}
+<li><a href="{{ href }}"><cite>{{ title }}</cite></a>{% if meta %} <span class="small">{{ meta }}</span>{% endif %} {{ badge }}</li>
+{%- endmacro %}
+
+{# "In collections", "In topics", "Discussed in" lines. links: [(href, text)] #}
+{% macro in_line(label, links) -%}
+<p class="small in-cols"><span class="lbl">{{ label }}</span> {% for href, text in links %}{% if not loop.first %}, {% endif %}<a href="{{ href }}">{{ text }}</a>{% endfor %}</p>
+{%- endmacro %}
+
+{# Section bodies #}
+{% macro sec_analyses(camps, cards) -%}
+<p class="intro">Each explanation is attributed to whoever gave it, shown side by side. None is presented as the answer.</p>{{ camps }}{{ cards }}
+{%- endmacro %}
+
+{% macro sec_reports(reps) -%}
+<p class="intro">What was reported, without verdicts. Times and places as the sources give them.</p><ul class="rep-list">{% for r in reps %}<li class="card rep-card">
+<p class="small muted">{{ r.start }}</p>
+<h3><a href="{{ r.url }}">{{ r.loc }}</a></h3>
+<p>{{ r.summary }}</p>{% if r.verdicts %}<p>{% for v in r.verdicts %} {{ v }}{% endfor %}</p>{% endif %}
+
+</li>{% endfor %}</ul>
+{%- endmacro %}
+
+{% macro sec_sources(intro, docs) -%}
+<p class="intro">{{ intro }}</p>{{ docs }}
+{%- endmacro %}
+
+{# groups: [{label, ids}] #}
+{% macro sec_other(groups) -%}
+<p class="intro">Private people appear only by role and pseudonymous ID. Context facts say what else was present; they do not say what anything was.</p>{% for g in groups %}<h3>{{ g.label }} ({{ g.ids|length }})</h3><ul class="plain-list">{% for x in g.ids %}<li>{{ site.rec_link(x, title=True) }}</li>{% endfor %}</ul>{% endfor %}
+{%- endmacro %}

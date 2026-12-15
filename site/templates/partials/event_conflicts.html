@@ -1,0 +1,28 @@
+{% from "macros/ui.html" import badge %}
+<p class="intro">{{ n_open }} open, {{ n_settled }} settled. Each version is kept with its own sources; nothing is picked.</p>{% for c in items %}<details class="conflict" id="{{ c.id }}">
+<summary>{{ badge("Open", "open") if c.is_open else badge("Settled", "ok") }}
+<span class="cf-title">{{ c.title }}</span></summary>
+<div class="cf-body">
+<p>{{ c.description }}</p>
+{% if c.record or c.settled %}
+<p class="small">{% if c.record %}<span class="lbl">In</span> {{ site.rec_link(c.record, n=80) }}{% endif %}{% if c.record and c.settled %}{{ SEP }}{% endif %}{{ c.settled }}</p>
+{% endif %}
+<ol class="cands">{% for cand in c.cands %}<li class="cand">
+<p class="cand-value">{{ cand.value }}</p>
+{% if cand.note %}
+<p class="small">{{ cand.note }}</p>
+{% endif %}
+{% if cand.refs %}
+<ul class="refs">{% for rf in cand.refs %}<li>{{ site.rec_link(rf.id, title=True) }} {{ site.doc_badge(rf.id) if rf.has_status else badge(rf.type_label, "plain") }}</li>{% endfor %}</ul>
+{% else %}
+<p class="small muted">No source document named for this version.</p>
+{% endif %}
+</li>{% endfor %}</ol>
+{% if c.related %}
+<p class="small"><span class="lbl">Related explanations</span> {% for x in c.related %}{% if not loop.first %}, {% endif %}{{ site.rec_link(x, n=70) }}{% endfor %}</p>
+{% endif %}
+{% if c.next_step %}
+<p class="small"><span class="lbl">Next step</span> {{ c.next_step }}</p>
+{% endif %}
+</div>
+</details>{% else %}<p class="muted">No disagreements recorded.</p>{% endfor %}

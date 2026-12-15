@@ -1,0 +1,10 @@
+{% from "macros/ui.html" import badge %}
+<p class="intro">Events and topics raised, with who raised them. Each cited event page links back here under "Discussed in".</p>
+{% if items %}
+<ul class="oq-list">{% for x in items %}<li><p>{% if x.event %}{{ site.rec_link(x.event, title=True) }}{% endif %}{% if x.text %} <span>{{ x.text }}</span>{% endif %}{% if x.stub %} {{ badge("Short entry", "muted") }}{% endif %}</p>{% if x.by or x.ref %}<p class="small">{% if x.by %}<span class="lbl">Cited by</span> {{ site.person_link(x.by) }}{% endif %}{% if x.by and x.ref %}{{ SEP }}{% endif %}{% if x.ref %}<span class="lbl">Source</span> {{ site.rec_link(x.ref) }}{% if x.pages %} <span class="small muted">p. {{ x.pages }}</span>{% endif %}{% endif %}</p>{% endif %}</li>{% endfor %}</ul>
+{% else %}
+<p class="muted">No topics recorded yet.</p>
+{% endif %}
+{% if related %}
+<h3>Related events</h3><ul class="event-list">{{ related }}</ul>
+{% endif %}

@@ -1,0 +1,6 @@
+<p class="intro">What each speaker said, in our wording unless quoted. A statement is attributed to its speaker; it is not a finding about the events it mentions.</p>
+{% if items %}
+<ul class="rep-list">{% for x in items %}<li class="card stmt"><p class="ana-author">{{ site.person_link(x.by) }}</p><p>{{ x.summary }}</p>{% if x.as_written %}<p class="ana-eval">As written: <q>{{ x.as_written }}</q></p>{% endif %}{% if x.ref %}<p class="small"><span class="lbl">Source</span> {{ site.rec_link(x.ref) }}{% if x.pages %} <span class="small muted">p. {{ x.pages }}</span>{% endif %} {% if x.has_status %}{{ site.doc_badge(x.ref) }}{% endif %}</p>{% endif %}</li>{% endfor %}</ul>
+{% else %}
+<p class="muted">No statements recorded yet.</p>
+{% endif %}
