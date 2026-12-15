@@ -1,26 +1,168 @@
 id: evt-hungary-silver-balls-1947-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Hungary, June 1947: silvery balls reported'
 category: uap
 period:
-  start:
-    as_written: 1947. június 10-én
-    value: '1947-06-10'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-prusi-2015-04-07-titoktartas-alol-feloldva
-    verification: verified
-    pages: Hungary passage of the web page
-description: 'A 2015 Hungarian blog says U.S. Air Force files hold reports of pulsing silvery lights seen in daylight from
-  several parts of Hungary on 10 June 1947; a 2020 article, drawing on a book by László Miskolci, speaks of silvery balls
-  reported from Budapest. Not compiled yet: no file has been opened.'
+  start: '1947-06-10'
+  end: '1947-06-10'
+description: Blue Book's case listing has a civilian case at Hungary dated 10 June 1947, evaluated Insufficient Data and marked
+  "CASE MISSING". A 2015 Hungarian blog says Air Force files hold reports of pulsing silvery lights seen in daylight from
+  several parts of Hungary that day; a 2020 article, after a book by László Miskolci, speaks of flashing silvery balls over
+  Budapest. No witness, hour, place or contemporary press item has been found, and the one file copy located (three pages
+  on a third-party host) has not been opened.
 referenced_by:
   - doc-prusi-2015-04-07-titoktartas-alol-feloldva
   - doc-cseppek-2020-07-13-ufok-magyarorszagon
-members: {}
+members:
+  reports:
+    - bluebook-1947-06-10-hungary
+  analyses:
+    - ana-bluebook-1947-06-10-hungary-af-evaluation
+    - ana-prusi-2015-hungary-1947-files-reached-usaf
+    - ana-cseppek-2020-miskolci-budapest-silver-balls-meteorites-unlikely
+  documents:
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+    - doc-cseppek-2020-07-13-ufok-magyarorszagon
+    - doc-bluebook-1947-06-hungary-project-10073-record
+    - doc-miskolci-magyar-ufo-akta-book
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Hungary (Budapest named in one source)
+write_up: docs/events/hungary-silver-balls-1947-06.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: not stated
+  source: bluebook-1947-06-10-hungary
+  note: No source read gives a length.
+witnesses_summary:
+  - role: civilian
+    note: Observer category only; number not stated.
+    source: bluebook-1947-06-10-hungary
+objects_summary:
+  text: Silvery lights or balls, described as pulsing or flashing and fast, in daylight; no further detail in any source read.
+  source: ana-prusi-2015-hungary-1947-files-reached-usaf
+timeline:
+  - when: 10 June 1947
+    start: '1947-06-10'
+    what: Date given for the reported sighting, in Blue Book's listing and a 2015 blog; the listing marks the case file "CASE
+      MISSING".
+    records:
+      - bluebook-1947-06-10-hungary
+      - ana-bluebook-1947-06-10-hungary-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-prusi-2015-04-07-titoktartas-alol-feloldva
+        strength: secondary_only
+  - when: '1976'
+    start: '1976'
+    what: NARA's microfilm roll index carries the same listing entry; the file number is obscured on the copy read.
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 7 April 2015
+    start: '2015-04-07'
+    what: A Hungarian blog says reports of pulsing silvery lights from several parts of Hungary are in Air Force files.
+    records:
+      - ana-prusi-2015-hungary-1947-files-reached-usaf
+    sources:
+      - ref: doc-prusi-2015-04-07-titoktartas-alol-feloldva
+        strength: secondary_only
+  - when: 13 July 2020
+    start: '2020-07-13'
+    what: A web article, after a book by Miskolci, describes flashing silvery balls over Budapest.
+    records:
+      - ana-cseppek-2020-miskolci-budapest-silver-balls-meteorites-unlikely
+    sources:
+      - ref: doc-cseppek-2020-07-13-ufok-magyarorszagon
+        strength: secondary_only
+conflicts:
+  - id: cf-hu47-description
+    record: bluebook-1947-06-10-hungary
+    field: details
+    description: How the objects are described.
+    status: open
+    candidates:
+      - value: pulsing silvery lights, in daylight
+        refs:
+          - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - value: flashing, spherical silvery balls, fast
+        refs:
+          - doc-cseppek-2020-07-13-ufok-magyarorszagon
+    next_step: The three-page file copy, if opened, and Hungarian press of June 1947.
+  - id: cf-hu47-extent
+    record: bluebook-1947-06-10-hungary
+    field: location
+    description: Where the objects were seen.
+    status: open
+    candidates:
+      - value: several parts of Hungary
+        refs:
+          - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - value: Budapest
+        refs:
+          - doc-cseppek-2020-07-13-ufok-magyarorszagon
+      - value: Hungary (no place)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    next_step: The file copy or contemporary press.
+open_questions:
+  - id: oq-hu47-file
+    question: What does the three-page Project 10073 copy on a scan host say, where did it come from, and is it the item the
+      listing marks "CASE MISSING"?
+    records:
+      - bluebook-1947-06-10-hungary
+    next_sources:
+      - doc-bluebook-1947-06-hungary-project-10073-record
+  - id: oq-hu47-route
+    question: How did a 1947 Hungarian report reach U.S. Air Force files? The 2020 article says this is unknown.
+    records:
+      - bluebook-1947-06-10-hungary
+    next_sources:
+      - doc-cseppek-2020-07-13-ufok-magyarorszagon
+  - id: oq-hu47-primary
+    question: Did Hungarian newspapers of 10-20 June 1947 carry the story, and does Miskolci's book cite them?
+    records:
+      - bluebook-1947-06-10-hungary
+    next_sources:
+      - doc-miskolci-magyar-ufo-akta-book
+  - id: oq-hu47-sides
+    question: No skeptic or academic treatment of this entry has been found; does one exist?
+    records:
+      - bluebook-1947-06-10-hungary
+    next_sources:
+      - doc-usaf-bb-case-listing-1947-1958
+claims_ledger:
+  - claim: Silvery lights or balls were seen over Hungary or Budapest on 10 June 1947.
+    status_as_written: Rests on one index line and two Hungarian web texts that name no witness; no firsthand account read.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - doc-cseppek-2020-07-13-ufok-magyarorszagon
+  - claim: Meteorites are an unlikely explanation.
+    status_as_written: Stated in the 2020 article after a book; author of the judgement not given.
+    refs:
+      - doc-cseppek-2020-07-13-ufok-magyarorszagon
+narrative_drift:
+  - topic: What was seen
+    earliest: 'Blue Book listing: Hungary, civilian, Insufficient Data; no description'
+    later: Pulsing silvery lights from several parts of Hungary (2015); flashing silvery balls over Budapest (2020)
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - doc-cseppek-2020-07-13-ufok-magyarorszagon
+  - topic: Where
+    earliest: Hungary (listing)
+    later: Several parts of Hungary (2015); Budapest (2020)
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-prusi-2015-04-07-titoktartas-alol-feloldva
+      - doc-cseppek-2020-07-13-ufok-magyarorszagon
