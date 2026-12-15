@@ -1,25 +1,291 @@
 id: evt-california-1957-12-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 1 December 1957 (unresolved UAP report)
+record_status: complete
+title: Southern California, 30 November 1957 (bright light seen from six places; evaluated a meteor)
 category: uap
 period:
-  start:
-    as_written: 12/1/57
-    value: '1957-12-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d210
-description: 'An unresolved UAP report; the catalog says: "This file contains a U.S. Air Force Project 10073 Record
-  Card and associated material documenting six visual reports of unidentified flying objects from locations across
-  Southern California." Place: California. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not
-  compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1957-11-30'
+  end: '1957-11-30'
+  note: Local date; 0306-0310Z on 1 December is 7:06-7:10 p.m. PST on 30 November (see cf-date). The record id keeps the 1
+    December date of the PURSUE catalog.
+region: Southern California, United States (San Clemente Island to San Bernardino)
+description: About 7:06 to 7:10 p.m. Pacific time on 30 November 1957, six observers across Southern California (a Navy seaman,
+  a Navy F-3D crew, an Air Force weather Major and three civilians) reported a bright light, in some accounts a ball with
+  a flame or tail, moving north or north-east for seconds to about half a minute. The 27th Air Division scrambled fighters
+  and found nothing. The Air Force evaluated the file as an astronomical meteor. The only source read is the Department of
+  War's PURSUE release of the file (2026) and Blue Book's index entries; no press, UFO-research or skeptic source has been
+  read.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d210
-members: {}
+write_up: docs/events/california-1957-12-01.md
+case_types:
+  - aircrew
+  - lights
+  - multiple_witness_wave
+  - government_release
+duration:
+  as_written: 3 seconds to 15-30 seconds, depending on the observer
+  source: rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+  note: See cf-duration.
+witnesses_summary:
+  - role: aircrew
+    note: A Navy ensign flying an F-3D.
+    source: rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+  - role: military
+    note: A Navy seaman and an Air Force weather Major.
+    source: rpt-1957-11-30-san-clemente-island
+  - role: civilian
+    note: Three civilians at Oxnard, Ventura and San Bernardino.
+    source: rpt-1957-11-30-oxnard
+objects_summary:
+  text: A bright blue-white light, in places a ball with a flame in a cone and a thin tail, crossing the sky north or north-east
+    and burning out; at Blythe a dish-like object followed by a smaller bluish one.
+  source: rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+explanation_families:
+  - id: astronomical_meteor
+    label: Astronomical meteor
+members:
+  reports:
+    - rpt-1957-11-30-san-clemente-island
+    - rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+    - rpt-1957-11-30-blythe
+    - rpt-1957-11-30-oxnard
+    - rpt-1957-11-30-ventura
+    - rpt-1957-11-30-san-bernardino
+    - bluebook-1957-11-30-southern-california
+  documents:
+    - doc-pursue-dow-uap-d210
+    - doc-ufoscans-bluebook-1957-11-southern-california
+    - doc-usaf-bb-case-listing-1947-1958
+  people:
+    - anon:california-1957-12-01-navy-aircrew
+    - anon:california-1957-12-01-nots-seaman
+    - anon:california-1957-12-01-blythe-weather-major
+    - anon:california-1957-12-01-oxnard-retired-army-civilian
+    - anon:california-1957-12-01-ventura-civilian
+    - anon:california-1957-12-01-san-bernardino-civilian
+    - anon:california-1957-12-01-mt-laguna-director
+  analyses:
+    - ana-usaf-1957-project-10073-card-astronomical-meteor
+    - ana-27th-ad-adcc-1957-12-02-mt-wilson-meteor
+    - ana-751st-acw-mt-laguna-1957-12-02-huge-meteor
+    - ana-bluebook-1957-11-30-southern-california-af-evaluation
+timeline:
+  - when: 30 Nov 1957, about 19:06 PST
+    start: 1957-12-01T03:06+00:00
+    what: A Navy seaman at San Clemente Island reports a falling star heading northeast (0306Z); a second teletype item describes
+      a bright light overhead from the Catalina area toward the mainland.
+    records:
+      - rpt-1957-11-30-san-clemente-island
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: verified_ocr_or_transcription
+  - when: 30 Nov 1957, about 19:08 PST
+    start: 1957-12-01T03:08+00:00
+    what: The card lists an item 8 miles SE of Borrego Springs at 0308Z; a Navy F-3D crew north of North Island reports a
+      large light falling and burning out, relayed by Mt Laguna.
+    records:
+      - rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: verified_ocr_or_transcription
+  - when: 30 Nov 1957, about 19:09 PST
+    start: 1957-12-01T03:09+00:00
+    what: A weather Major driving near Blythe sees a bright dish-like object followed by a smaller bluish one.
+    records:
+      - rpt-1957-11-30-blythe
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: verified_ocr_or_transcription
+  - when: 30 Nov 1957, about 19:10 PST
+    start: 1957-12-01T03:10+00:00
+    what: Reports from Oxnard, Ventura and San Bernardino of a bright blue-white light moving north or north-east.
+    records:
+      - rpt-1957-11-30-oxnard
+      - rpt-1957-11-30-ventura
+      - rpt-1957-11-30-san-bernardino
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: verified_ocr_or_transcription
+  - when: 2 Dec 1957
+    start: 1957-12-02T00:00+00:00
+    what: Teletypes from the 27th Air Division and the 751st squadron go to Air Defense Command, ATIC and USAF headquarters
+      (they report the scramble of four fighters and a North Island plane, negative results); the control centre and Mt Laguna
+      director give meteor views.
+    records:
+      - ana-27th-ad-adcc-1957-12-02-mt-wilson-meteor
+      - ana-751st-acw-mt-laguna-1957-12-02-huge-meteor
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: verified_ocr_or_transcription
+  - when: Date not read
+    start: 1957-12-02T12:00+00:00
+    what: The Project 10073 card concludes "Was Astronomical Meteor"; Blue Book's listing evaluates a 30 November Southern
+      California entry as Astro (METEOR).
+    records:
+      - ana-usaf-1957-project-10073-card-astronomical-meteor
+      - ana-bluebook-1957-11-30-southern-california-af-evaluation
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: verified_ocr_or_transcription
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: 2026-11-20T00:00+00:00
+    what: The Department of War publishes the file in PURSUE release 8 as DOW-UAP-D210.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d210
+        strength: secondary_only
+conflicts:
+  - id: cf-date
+    field: period.start
+    description: The date of the evening.
+    record: rpt-1957-11-30-san-clemente-island
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: '"November 1957" (record card), 1 December 1957 0306-0310Z (card summary, teletypes), 7:06-7:10 p.m. PST on
+          30 November (PURSUE catalog)'
+      - refs:
+          - doc-usaf-bb-case-listing-1947-1958
+        value: 30 November 1957 (Blue Book case listing)
+    next_step: 'These are one evening in two time zones: 0306Z on 1 December is 7:06 p.m. PST on 30 November. The record keeps
+      the event id but uses the local date.'
+  - id: cf-duration
+    field: observed.duration
+    description: How long the light was seen.
+    record: rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: 5 seconds (card; San Clemente, Oxnard)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: 3 seconds (San Bernardino)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: 15-30 seconds (Navy aircrew)
+    next_step: 'Next: read the Blue Book file for any reconciliation.'
+  - id: cf-direction
+    field: features.motion
+    description: The direction of travel.
+    record: rpt-1957-11-30-oxnard
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: northeast (card)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: south to north (Oxnard)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: southwest to north-northeast (San Bernardino)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: descending toward the mainland (Catalina item); falling from 50,000-75,000 ft (aircrew)
+    next_step: Not reconciled in the file.
+  - id: cf-appearance
+    field: features.shape
+    description: What the light looked like.
+    record: rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: '"falling star", a light (San Clemente)'
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: ball with flame in a cone and a thin tail (aircrew; Oxnard round, baseball size)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: dish-like object followed by a smaller bluish one (Blythe)
+    next_step: Not reconciled in the file.
+  - id: cf-height
+    field: altitude
+    description: Altitude and distance of the object.
+    record: rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: estimated to fall from 50,000-75,000 ft (the only height estimate; the aircrew)
+      - refs:
+          - doc-pursue-dow-uap-d210
+        value: no distance or height given by the ground observers
+    next_step: 'Next: look for a Blue Book file page that discusses a trajectory.'
+open_questions:
+  - id: oq-1
+    question: Is the Navy aircrew account the card's 0308Z Borrego Springs item or a seventh report? The card says six sightings;
+      Blue Book's listing says "Multi (7 cases)".
+    records:
+      - rpt-1957-11-30-mt-laguna-navy-f3d-aircrew
+      - bluebook-1957-11-30-southern-california
+    next_sources:
+      - doc-pursue-dow-uap-d210
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-2
+    question: Is the 24-page file hosted on ufoscans.com the same file as PURSUE D210 and the Blue Book listing entry?
+    records:
+      - bluebook-1957-11-30-southern-california
+    next_sources:
+      - doc-ufoscans-bluebook-1957-11-southern-california
+      - doc-pursue-dow-uap-d210
+  - id: oq-3
+    question: Are the Blue Book index entries for Cathedral City, 30 Nov 1957 (file 5446, evaluated meteor) and Montebello,
+      1 Dec 1957 (file 5458, evaluated balloons) related to this evening? Nothing read connects them.
+    records:
+      - bluebook-1957-11-30-cathedral-city-california
+      - bluebook-1957-12-01-montebello-california
+    next_sources:
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-4
+    question: What did contemporary California newspapers (Riverside, San Bernardino, Ventura, Oxnard, 1-2 December 1957),
+      meteor observers or UFO groups say? No such source has been read.
+    records: []
+    next_sources:
+      - doc-pursue-dow-uap-d210
+  - id: oq-5
+    question: What is the card evaluation date and what do the handwritten notes say?
+    records:
+      - ana-usaf-1957-project-10073-card-astronomical-meteor
+    next_sources:
+      - doc-pursue-dow-uap-d210
+claims_ledger:
+  - claim: Six visual reports from Southern California fell within about four minutes on the evening of 30 November 1957.
+    refs:
+      - doc-pursue-dow-uap-d210
+    status_as_written: 'Card summary: 0306Z to 0310Z; the catalog says "six visual reports". Blue Book''s listing says 7 cases.'
+  - claim: The reports were of one astronomical meteor.
+    refs:
+      - doc-pursue-dow-uap-d210
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: 'Card: "Was Astronomical Meteor"; listing: "Astro (METEOR)". Teletype remarks: control centre and Mt
+      Wilson Observatory believe meteor; Mt Laguna director "looked like huge meteor". The card does not address a smaller
+      trailing object or the 15-30 second estimate.'
+  - claim: Fighters were scrambled for the Ventura report.
+    refs:
+      - doc-pursue-dow-uap-d210
+    status_as_written: Four fighters (two from Oxnard) and a North Island plane; negative results.
+narrative_drift:
+  - topic: Description of the object
+    earliest: 'Card and teletypes (December 1957): "falling star", light, ball with flame in a cone and a thin tail, dish-like
+      object with a smaller one, several seconds to 30 seconds.'
+    later: 'PURSUE catalog (20 Nov 2026): "a bright object moving generally northeastward ... falling star, bright light,
+      or ball"; the dish-like shape, the trailing smaller object and the scramble are not mentioned.'
+    refs:
+      - doc-pursue-dow-uap-d210
+  - topic: Date
+    earliest: '"November 1957" and 1 Dec GMT on the card.'
+    later: 1 December 1957 (PURSUE catalog table); 30 November 1957 (Blue Book listing).
+    refs:
+      - doc-pursue-dow-uap-d210
+      - doc-usaf-bb-case-listing-1947-1958
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
