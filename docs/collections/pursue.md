@@ -7,7 +7,7 @@ The Department of War's continuing publication of UAP files from several agencie
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
 | Documents | 553 | 369 located, 117 verified, 67 verified_ocr |
-| Events | 131 | 39 stubs, 92 compiled |
+| Events | 131 | 38 stubs, 93 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -129,7 +129,7 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
 - **Records listed (files and documents about the release):** 43 (29 located, 13 verified_ocr, 1 verified)
-- **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
+- **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-white-sands-1957-11-03`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 
 ### Next release (R09 and later)
@@ -229,7 +229,7 @@ One per incident with a specific place and date, in date order; each needs compi
 - Nebraska, 5 November 1957 (air intelligence report) (`evt-nebraska-1957-11-05`)
 - Virginia, 6 November 1957 (air intelligence report) (`evt-virginia-1957-11-06`)
 - Peru, 8 November 1957 (air intelligence report) (`evt-peru-1957-11-08`)
-- New Mexico, 13 November 1957 (air intelligence report) (`evt-new-mexico-1957-11-13`)
+- White Sands Proving Ground military police patrols, 3 November 1957 (`evt-white-sands-1957-11-03`)
 - California, 1 December 1957 (unresolved UAP report) (`evt-california-1957-12-01`)
 - Mercury-Redstone 4, 1961 (`evt-mercury-redstone-4-1961`)
 - Mercury-Atlas 7, 1962 (`evt-mercury-atlas-7-1962`)
