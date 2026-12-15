@@ -1,26 +1,115 @@
 id: evt-phoenix-flare-reenactment-2000-03
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Air National Guard flare drop near the third anniversary, Arizona, March 2000
 category: uap
 period:
-  start:
-    as_written: Tuesday 7 March 2000 (announcement); second night about 8 March
-    value: '2000-03-07'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-kitei-2010-phoenix-lights-revised
-    note: Kitei 2010, ch. 11.
-description: 'The Arizona Guard announced that three Snowbird units would drop flares over two weeks; people who had filmed
-  13 March 1997 watched; Kitei says the runs were cancelled after the third day, and Hamilton dates the run seen to 8 March.
-  Not compiled yet: these details come only from the records that mention it.'
+  start: '2000-03-07'
+  end: '2000-03-10'
+description: "In March 2000, three years after the 13 March 1997 Phoenix lights, Lynne Kitei's account says the Arizona Republic of 7 March reported that Air National Guard Snowbird units would drop flares over southern Arizona for two weeks. She and others who had filmed the 1997 lights watched. She says a flare triangle came out upside down, small, white, with sparks and smoke, and that the runs were stopped after the third day. Later she said three Guard pilots tried to re-enact the lights on 8 March 2000 and failed. Bill Hamilton, relaying a run seen on 8 March from the Gila Bend side, called the flares obvious. Every detail comes from this one proponent's book and interview and a 2003 message she reprints; no newspaper page, Guard release or skeptic account of the 2000 drop has been read."
 referenced_by:
   - doc-kitei-2010-phoenix-lights-revised
   - evt-phoenix-lights-1997
   - doc-phoenixmag-2017-kitei-qa
-members: {}
+region: Southern Arizona (Phoenix area and the Gila Bend side), United States
+write_up: docs/events/phoenix-flare-reenactment-2000-03.md
+case_types:
+  - lights
+  - government_release
+witnesses_summary:
+  - role: civilian
+    note: People who had filmed the 13 March 1997 lights, including the author of the book, watched the 2000 flares (Kitei 2010); one MUFON investigator reports a run seen from the Gila Bend side.
+    source: doc-kitei-2010-phoenix-lights-revised
+objects_summary:
+  text: Flares dropped by Air National Guard planes; reported as a small white flare triangle, upside down, with sparks and smoke.
+  source: doc-kitei-2010-phoenix-lights-revised
+explanation_families:
+  - id: flares_as_programme
+    label: Flares dropped by Guard planes as a stated programme
+  - id: flares_not_like_1997
+    label: Flares that did not look like the 1997 lights
+members:
+  documents: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa, doc-hamilton-2003-05-17-message-to-kitei, doc-azrepublic-2000-03-07-sky-lights-to-be-flares, doc-ngb-2003-foia-reply-snowbird]
+  analyses: [ana-kitei-2004-2017-not-flares, ana-kitei-2010-10pm-lights-not-flares, ana-barwood-1997-07-reenactment]
+  people: ['person:lynne-kitei', 'person:bill-hamilton']
+timeline:
+  - when: "2000-03-07"
+    start: "2000-03-07"
+    what: "The Arizona Republic is reported to carry a story that Snowbird units from three states would drop flares over two weeks. The page has not been read; the headline and date are as Kitei gives them."
+    records: []
+    sources: [{ref: doc-azrepublic-2000-03-07-sky-lights-to-be-flares, strength: located}, {ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: "2000-03-07/08 first and second night"
+    start: "2000-03-08"
+    what: "Kitei and others who had filmed the 1997 lights watch the drop. By the second night a flare triangle appears upside down, small and white, with sparks and smoke (Kitei 2010)."
+    records: []
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: "2000-03-08"
+    start: "2000-03-08"
+    what: "Hamilton (2003, via Kitei) dates a run seen from the Gila Bend side, near North Tac, to this day and calls the flares obvious. Kitei (2017) says three Guard pilots tried to re-enact the lights this day and failed."
+    records: ["ana-kitei-2004-2017-not-flares"]
+    sources: [{ref: doc-hamilton-2003-05-17-message-to-kitei, strength: secondary_only}, {ref: doc-phoenixmag-2017-kitei-qa, strength: verified_primary}]
+  - when: "after the third day, March 2000"
+    start: "2000-03-10"
+    what: "The runs are cancelled after the third day (Kitei 2010 only). No reason or order has been found."
+    records: []
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: "2003-05-17"
+    start: "2003-05-17"
+    what: "Hamilton's message to Kitei describes the run seen on 8 March 2000; Kitei prints it in Appendix A of the revised book."
+    records: []
+    sources: [{ref: doc-hamilton-2003-05-17-message-to-kitei, strength: secondary_only}]
+  - when: "2010"
+    start: "2010"
+    what: "Kitei's revised book gives the programme account in chapter 11."
+    records: []
+    sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: "2017-03"
+    start: "2017-03"
+    what: "Phoenix magazine prints Kitei's Q&A: three Guard pilots tried to re-enact the lights on 8 March 2000 and failed; the lights have never been recreated."
+    records: []
+    sources: [{ref: doc-phoenixmag-2017-kitei-qa, strength: verified_primary}]
+conflicts:
+  - id: cf-phoenix-reenactment-nights
+    record: evt-phoenix-flare-reenactment-2000-03
+    field: period
+    description: "Whether the drop ran over several nights (Kitei 2010: a second night, cancelled after the third day) or is dated to one day, 8 March (Hamilton 2003, Kitei 2017). The same question of who and how many is open as cf-phoenix-reenactment-2000 in the 1997 event record."
+    status: open
+    candidates:
+      - value: announced about 7 March; by the second night a triangle of flares; cancelled after the third day (Kitei 2010)
+        refs: [doc-kitei-2010-phoenix-lights-revised]
+      - value: the run seen on 8 March 2000, from the Gila Bend side (Hamilton 2003, via Kitei)
+        refs: [doc-hamilton-2003-05-17-message-to-kitei, doc-kitei-2010-phoenix-lights-revised]
+      - value: three Guard pilots tried on 8 March 2000 and failed (Kitei 2017)
+        refs: [doc-phoenixmag-2017-kitei-qa]
+open_questions:
+  - id: oq-reenactment-dates-units
+    question: Which nights, which units and how many planes flew in March 2000, and who ordered the runs cancelled and why?
+  - id: oq-reenactment-republic-story
+    question: Does the Arizona Republic page of 7 March 2000 say what Kitei reports about it, and did the Arizona Guard or Luke Air Force Base issue a release?
+  - id: oq-reenactment-hamilton-source
+    question: Where was Hamilton's account of the 8 March run first published, apart from the message Kitei reprints?
+  - id: oq-reenactment-skeptic
+    question: Did any skeptic or other Arizona paper (Tucson Citizen, Arizona Daily Star, East Valley Tribune) write about the drop?
+claims_ledger:
+  - claim: The Guard announced a two-week flare programme in March 2000.
+    refs: [doc-azrepublic-2000-03-07-sky-lights-to-be-flares, doc-kitei-2010-phoenix-lights-revised]
+    status_as_written: Reported by Kitei (2010) as an Arizona Republic story of 7 March 2000; the page itself has not been read.
+  - claim: The 2000 flares did not look like the 1997 lights.
+    refs: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa]
+    status_as_written: Kitei says the flare triangle was small, white, upside down, with sparks and smoke, and that the lights were never recreated. Hamilton, relaying the 8 March run, calls the flares obvious.
+  - claim: The programme was cut short after the third day.
+    refs: [doc-kitei-2010-phoenix-lights-revised]
+    status_as_written: Kitei 2010 only; no other source found.
+narrative_drift:
+  - topic: The March 2000 flare re-enactment
+    earliest: three Snowbird units, a two-week programme cut short after the third day (book, 2010)
+    later: three Air National Guard pilots on 8 March 2000, which she says failed (2017)
+    refs: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa]
+  - topic: Date of the run
+    earliest: Hamilton's message of 17 May 2003, as reprinted in the 2010 book, dates the run seen to 8 March 2000
+    later: Kitei in 2017 gives 8 March 2000 as the single date of the attempt
+    refs: [doc-hamilton-2003-05-17-message-to-kitei, doc-phoenixmag-2017-kitei-qa]
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
