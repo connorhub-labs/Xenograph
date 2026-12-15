@@ -46,8 +46,8 @@ Context, not members: `evt-pascagoula-mississippi-1973-10-11`, and the other ite
 
 | Analysis | Author | Hypothesis | Notes |
 |---|---|---|---|
-| `ana-nicap-1973-gulfport-biloxi-hoax-admission-unconfirmed` | NICAP chronology | a "hoax" admission was reported but is unconfirmed | UFO-research side |
-| `ana-webb-1976-cab-driver-report-not-proven-hoax` | David Webb, 1976 | discredited by some, not yet a proven "hoax"; kept in the catalogue | UFO-research side |
+| `ana-nicap-1973-gulfport-biloxi-admission-unconfirmed` | NICAP chronology | a "hoax" admission was reported but is unconfirmed | UFO-research side |
+| `ana-webb-1976-cab-driver-report-not-proven` | David Webb, 1976 | discredited by some, not yet a proven "hoax"; kept in the catalogue | UFO-research side |
 | `ana-ap-2013-taxi-driver-said-not-real` | AP, 2013 | a taxi driver said days later the account was not real | possible same case |
 | `ana-midimagic-gulfport-cab-driver-alibi` | hobbyist list | an excuse for falling asleep | skeptic side, unsourced |
 

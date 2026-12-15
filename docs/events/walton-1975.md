@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The event runs from the sighting at about 6:15 p.m. on 5 November 1975 to Walton's telephone call from Heber just after midnight on 11 November (Arizona time, MST, UTC-7, no daylight saving). It also covers the investigations and claims that followed: the sheriff's searches and the state polygraph test of the crew (November 1975), APRO's investigation and the McCarthy and Pfeifer tests (1975-76), Klass's case (1976-1993), Gilson's 1993 retests and the film, the 2008 game-show test and the 2012 exchange between Michael Shermer and Walton, a 2017 soil report, and statements by crewmen Mike Rogers and Steve Pierce reported by Robert Sheaffer (2021-2026).
 
-One related report has a stub: the Charles Moody report from New Mexico of 13 August 1975, which APRO and Jerome Clark compare with Walton's (`evt-moody-holloman-new-mexico-1975-08-13`). The NBC film about the Betty and Barney Hill case, broadcast on 20 October 1975, is part of Klass's argument; the Hill event is being compiled on a separate branch and is not linked here yet.
+One related report has its own record: the Charles Moody report from New Mexico of 13 August 1975, which APRO and Jerome Clark compare with Walton's ([compiled record](moody-holloman-1975.md), `evt-moody-holloman-new-mexico-1975-08-13`). The NBC film about the Betty and Barney Hill case, broadcast on 20 October 1975, is part of Klass's argument; the Hill event is being compiled on a separate branch and is not linked here yet.
 
 ## 2. Reports
 
