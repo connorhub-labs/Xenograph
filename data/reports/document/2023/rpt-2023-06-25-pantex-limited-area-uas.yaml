@@ -1,0 +1,144 @@
+id: rpt-2023-06-25-pantex-limited-area-uas
+record_type: report
+source: document
+source_ref:
+  document: doc-pantex-px23-122-iosc-report
+  also:
+    - ref: doc-nnsa-foia-24-00120-lb-release
+      note: release package that carries the report on its pp. 10-14
+  pages: 1-5
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2023-06-25T06:40
+        as_written: at approximately 0640
+        origin: source_text
+        ref: doc-pantex-px23-122-iosc-report
+        verification: verified
+        precision: approx_minute
+        pages: 1, 4, 5
+        note: Executive summary, statements 1 and 2 and the timeline.
+      - value: 2023-06-25T06:43
+        as_written: at approximately 0643
+        origin: source_text
+        ref: doc-pantex-px23-122-iosc-report
+        verification: verified
+        precision: approx_minute
+        pages: '3'
+        note: Narrative; the timeline gives 0643 as the time of the report.
+    note: cf-pantex23-time. Local time; the zone is not stated.
+  end:
+    as_written: about 0805
+    value: 2023-06-25T08:05
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    pages: 3, 5
+    verification: verified
+    note: End of the search, not of the sighting; the object was last reported about 0651.
+location:
+  as_written: Limited Area (LA), Pantex Plant, Carson County, Texas
+  precision: site
+  status: known
+  origin: source_text
+  ref: doc-pantex-px23-122-iosc-report
+  note: A road called 293 is named in statement 2 as the one an officer drove west on.
+witnesses:
+  count:
+    status: not_stated
+    note: A Protective Force member who reported it, a second officer and a colleague in a patrol car, and a Security Police
+      Officer; their statements may overlap.
+  kind:
+    - law_enforcement
+features:
+  light:
+    - color: green
+      behavior: flashing
+      as_written: white drone with green blinking light underneath
+      origin: source_text
+      ref: doc-pantex-px23-122-iosc-report
+      pages: 1, 4
+      verification: verified
+      detail: The narrative says "lights" (plural); the executive summary and statement 1 say one light (cf-pantex23-light).
+    - color: white
+      as_written: white
+      origin: source_text
+      ref: doc-pantex-px23-122-iosc-report
+      pages: 1, 3, 4
+      verification: verified
+      detail: Colour of the body as described, not a light.
+  motion:
+    - term: hovering
+      as_written: in a hovering pattern over the Limited Area
+      origin: source_text
+      ref: doc-pantex-px23-122-iosc-report
+      pages: 3, 4
+      verification: verified
+      detail: Narrative and statement 1; the executive summary and timeline give a north-west heading instead (cf-pantex23-motion).
+    - term: transit
+      as_written: north-west trajectory ... exiting through the northern sector
+      origin: source_text
+      ref: doc-pantex-px23-122-iosc-report
+      pages: 1, 5
+      verification: verified
+      detail: Statement 3 says north; the 0651 timeline entry and statement 2 say heading west, north of the plant.
+  altitude:
+    value: 200
+    unit: ft
+    as_written: about 200 feet
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    pages: 1, 5
+    verification: verified
+  object_count:
+    value: 1
+    as_written: a UAS
+    status: known
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    pages: '1'
+    verification: verified
+sensors:
+  - kind: other
+    status: known
+    value: Eyewitness sightings by Protective Force officers; Central Alarm Station relayed reports and noted limited visibility
+      from fog or low cloud.
+details:
+  - text: Site unmanned-aircraft protocols were started at 0645 and ended at 0653, and the Carson County Sheriff's Office
+      was told at 0649; a deputy found no activity or evidence of the object.
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    verification: verified
+    pages: 1, 5
+  - text: Protective Force and law enforcement searched inside and outside the perimeter until about 0805, when the search
+      stopped for lack of further sightings.
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    verification: verified
+    pages: '3'
+  - text: One officer lost sight of the object in thick fog and wrote that he could not positively identify it as a drone;
+      another wrote that clouds "rushed in" and it was gone.
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    verification: verified
+    pages: '4'
+  - text: The report records no photograph, video, radar track, operator or identification, and finds that no compromise of
+      information occurred.
+    origin: source_text
+    ref: doc-pantex-px23-122-iosc-report
+    verification: verified
+    pages: 2-5
+summary: Early on Sunday 25 June 2023 Pantex security officers reported a white object with a green blinking light about 200
+  feet up over the plant's Limited Area. It was described as hovering and as moving north-west, north or west; fog hid it;
+  a sheriff's deputy and a search found nothing, and no operator or identification is recorded.
+privacy:
+  names_removed: true
+  note: Officers are not named; the release blacks out their names.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

@@ -1,23 +1,277 @@
 id: evt-pantex-drone-2023-06-25
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Drone with green blinking light reported over Pantex, 25 June 2023
+record_status: complete
+title: White object with a green blinking light over Pantex Limited Area, 25 June 2023
 category: uap
 period:
-  start:
-    as_written: June 25, 2023
-    value: '2023-06-25'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-blackvault-2025-07-12-pantex-drone-incursions
-description: 'The Black Vault (July 2025) reports a FOIA-released Pantex report (PX23-122): a white drone with a green blinking
-  light seen at about 6:43 a.m. over the Limited Area. Not compiled yet: the underlying sources were not read.'
+  start: '2023-06-25'
+  end: '2023-06-25'
+description: 'At about 6:40 a.m. on Sunday 25 June 2023 a Pantex Protective Force member saw what was believed to be a white
+  unmanned aircraft with a green blinking light, about 200 feet up, over the plant''s Limited Area. It was described as hovering
+  and as moving north-west, north or west. Site protocols and the Carson County Sheriff''s Office were alerted, patrols searched
+  until about 8:05, and fog or low cloud limited the view. The plant''s report records no operator, photograph, radar track
+  or identification and files it as a Management Interest incident. It reached the public through a FOIA release described
+  by The Black Vault in July 2025. Sources are few: one official report and one article.'
 referenced_by:
   - evt-pantex-2015-09-01
   - doc-blackvault-2025-07-12-pantex-drone-incursions
-members: {}
+members:
+  reports:
+    - rpt-2023-06-25-pantex-limited-area-uas
+  documents:
+    - doc-pantex-px23-122-iosc-report
+    - doc-nnsa-foia-24-00120-lb-release
+    - doc-pantex-2022-01-20-counter-uas-release
+    - doc-blackvault-2025-07-12-pantex-drone-incursions
+  analyses:
+    - ana-pantex-2023-px23-122-ami-categorisation
+    - ana-blackvault-2025-px23-122-drone-incursion
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+region: Pantex Plant, Carson County, Texas
+write_up: docs/events/pantex-drone-2023-06-25.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: about 0640 to 0653 for the site's alert; search to about 0805
+  approx_minutes: 13
+  source: rpt-2023-06-25-pantex-limited-area-uas
+witnesses_summary:
+  - role: police
+    note: Protective Force officers and a Security Police Officer; a Carson County deputy searched but saw nothing.
+    source: rpt-2023-06-25-pantex-limited-area-uas
+objects_summary:
+  text: A white object with a green blinking light underneath, about 200 feet up, described as hovering and as moving north-west,
+    north or west.
+  source: rpt-2023-06-25-pantex-limited-area-uas
+explanation_families:
+  - id: uas
+    label: Unmanned aircraft system (potential, per the report)
+timeline:
+  - when: 20 Jan 2022
+    start: '2022-01-20'
+    what: Pantex announces a system to counter unauthorized unmanned aircraft; context only.
+    sources:
+      - ref: doc-pantex-2022-01-20-counter-uas-release
+        strength: verified_primary
+  - when: 25 Jun 2023, about 0640
+    start: '2023-06-25'
+    what: A Protective Force member sees what he believes is a white drone with green blinking lights about 200 feet up in
+      the Limited Area.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, 0643
+    start: '2023-06-25'
+    what: 'The sighting is reported to two people: a potential drone flew over the track, heading north-west toward Zone 4.'
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, 0644
+    start: '2023-06-25'
+    what: Patrols report a drone over the firing sites heading north or north-west off the plant site.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, 0645
+    start: '2023-06-25'
+    what: The Central Alarm Station starts unmanned-aircraft mitigation.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, 0649
+    start: '2023-06-25'
+    what: The Carson County Sheriff's Office is notified.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, 0651
+    start: '2023-06-25'
+    what: A redacted person advises that a drone or airplane is located north of the site heading west.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, 0653
+    start: '2023-06-25'
+    what: The Central Alarm Station ends mitigation.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 25 Jun 2023, about 0805
+    start: '2023-06-25'
+    what: The search ends for lack of further sightings; the log notes areas "lifted 10-17" (meaning not stated).
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    sources:
+      - ref: doc-pantex-px23-122-iosc-report
+        strength: verified_primary
+  - when: 16 Jan 2024
+    start: '2024-01-16'
+    what: The Black Vault files the FOIA request for Pantex UAP and UFO records.
+    sources:
+      - ref: doc-blackvault-2025-07-12-pantex-drone-incursions
+        strength: secondary_only
+  - when: 11 Jul 2025
+    start: '2025-07-11'
+    what: NNSA issues its final response and releases seven records, among them the 2023 report.
+    sources:
+      - ref: doc-blackvault-2025-07-12-pantex-drone-incursions
+        strength: secondary_only
+  - when: 12 Jul 2025
+    start: '2025-07-12'
+    what: The Black Vault publishes an article on the release.
+    sources:
+      - ref: doc-blackvault-2025-07-12-pantex-drone-incursions
+        strength: verified_primary
+conflicts:
+  - id: cf-pantex23-time
+    record: rpt-2023-06-25-pantex-limited-area-uas
+    field: observed.start
+    description: Time of the first sighting.
+    status: open
+    candidates:
+      - value: 0640 (executive summary, statements 1 and 2, timeline)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: 0643 (narrative; also the time of the report)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+    next_step: Minor; the timeline gives 0640 seen, 0643 reported.
+  - id: cf-pantex23-motion
+    record: rpt-2023-06-25-pantex-limited-area-uas
+    field: features.motion
+    description: How the object moved.
+    status: open
+    candidates:
+      - value: hovering over the Limited Area (narrative, statement 1)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: moving north-west at about 200 feet (executive summary, 0643 and 0644 entries)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: flying north (statement 3)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: heading west north of the site (statement 2, 0651 entry)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+    next_step: 'Next: any radar or camera record, none listed.'
+  - id: cf-pantex23-nature
+    record: rpt-2023-06-25-pantex-limited-area-uas
+    field: summary
+    description: What the object was called.
+    status: open
+    candidates:
+      - value: drone (narrative, timeline)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: drone or plane / airplane (statement 2, 0651 entry)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: officer cannot positively identify it (statement 3)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+    next_step: 'Next: sheriff''s office or camera records, none known.'
+  - id: cf-pantex23-light
+    record: rpt-2023-06-25-pantex-limited-area-uas
+    field: features.light
+    description: Number of green lights.
+    status: open
+    candidates:
+      - value: green blinking lights (narrative)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: a green flashing light underneath (executive summary, statement 1)
+        refs:
+          - doc-pantex-px23-122-iosc-report
+    next_step: Minor.
+  - id: cf-pantex23-label
+    record: rpt-2023-06-25-pantex-limited-area-uas
+    field: summary
+    description: Whether the overflight was confirmed.
+    status: open
+    candidates:
+      - value: '"confirmed" UAS overflight meets the Management Interest category (categorisation text)'
+        refs:
+          - doc-pantex-px23-122-iosc-report
+      - value: '"believed" and "potential" UAS (all other places)'
+        refs:
+          - doc-pantex-px23-122-iosc-report
+    next_step: Both are in the report; the category text states a general rule.
+open_questions:
+  - id: oq-pantex23-id
+    question: What was the object? The report records no operator, image or radar track and no identification.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    next_sources:
+      - doc-pantex-px23-122-iosc-report
+  - id: oq-pantex23-1017
+    question: What does "lifted 10-17 all areas" at 0805 mean? The report does not say.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    next_sources:
+      - doc-pantex-px23-122-iosc-report
+  - id: oq-pantex23-sheriff
+    question: Does the Carson County Sheriff's Office hold its own record of the call at 0649 or the deputy's search?
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    next_sources:
+      - doc-pantex-px23-122-iosc-report
+  - id: oq-pantex23-px173
+    question: What is report PX23-173, hosted by the Department of Energy and said in a search snippet to concern ospreys?
+      It was not read, and its date is unknown.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    next_sources:
+      - doc-nnsa-foia-24-00120-lb-release
+  - id: oq-pantex23-press
+    question: Did local newspapers or television in Amarillo cover it in June 2023? None was found.
+    records:
+      - rpt-2023-06-25-pantex-limited-area-uas
+    next_sources:
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+claims_ledger:
+  - claim: Security officers saw a white object with a green blinking light over the Limited Area.
+    status_as_written: Recorded in three officer statements and the timeline of the site's own report.
+    refs:
+      - doc-pantex-px23-122-iosc-report
+  - claim: It was an unmanned aircraft.
+    status_as_written: The report says "believed" and "potential"; one officer says he cannot positively identify it; no operator
+      was found.
+    refs:
+      - doc-pantex-px23-122-iosc-report
+  - claim: The release confirms a drone incursion.
+    status_as_written: The Black Vault headline wording; the report's categorisation uses "confirmed" in its rule text.
+    refs:
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+      - doc-pantex-px23-122-iosc-report
+narrative_drift:
+  - topic: How sure the identification is
+    earliest: '"believed" and "potential" UAS; one officer cannot identify it (site report, 25 Jun 2023)'
+    later: a "confirmed" drone incursion (The Black Vault headline, 12 Jul 2025)
+    refs:
+      - doc-pantex-px23-122-iosc-report
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
+  - topic: Time
+    earliest: about 0640 seen, 0643 reported (site report, 2023)
+    later: about 6:43 a.m. (stub summary taken from the 2025 article)
+    refs:
+      - doc-pantex-px23-122-iosc-report
+      - doc-blackvault-2025-07-12-pantex-drone-incursions
