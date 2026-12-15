@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Claims</p><h1{{ h1_pf }}>Claims</h1><p class="lead">{{ lead }}</p><p class="muted small">Arguments for and against a claim are attributed analyses with the same structure and weight. Where officials, courts or science have answered, that answer is attributed too.</p>{% if rows %}<div class="table-wrap"><table class="data"><thead><tr><th scope="col">First found</th><th scope="col">Claim</th><th scope="col">Kind</th><th scope="col">Versions</th><th scope="col">Topics</th></tr></thead><tbody>{% for r in rows %}<tr><td class="when">{{ r.when }}</td><th scope="row"><a href="{{ r.href }}">{{ r.title }}</a></th><td>{{ r.kind }}</td><td>{{ r.versions }}</td><td>{% for t in r.topics %}{% if not loop.first %}, {% endif %}<a href="{{ t.href }}">{{ t.title }}</a>{% endfor %}</td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="muted">No claims yet.</p>{% endif %}
+{% endblock %}

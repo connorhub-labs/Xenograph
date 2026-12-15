@@ -1,0 +1,12 @@
+{# One block per release (highlights, cases with files in it, coverage, conflicts), then the "next release" note of an ongoing
+   series. blocks: [{anchor, id, date, files, highlights: [{text, links}], cov_n, cov, cov_more, coverage, conflicts}]
+   (links are HTML record links); nxt: None or {ongoing, label, state, as_of, basis, cadence, expected, expected_note, watch}. #}
+{% if blocks or nxt %}
+<h3>Release by release</h3>
+{% for b in blocks %}
+<details class="release-detail" id="release-detail-{{ b.anchor }}"><summary>{{ b.id }}, {{ b.date }}{% if b.files is not none %} ({{ b.files }} files){% endif %}</summary>{% if b.highlights %}<ul>{% for h in b.highlights %}<li>{{ h.text }} {{ h.links|join(", ") }}</li>{% endfor %}</ul>{% endif %}{% if b.cov %}<p><strong>Cases with files in this release ({{ b.cov_n }}):</strong> {{ b.cov|join(", ") }}{% if b.cov_more %} and {{ b.cov_more }} more{% endif %}</p>{% endif %}{% if b.coverage %}<p><strong>Coverage:</strong> {{ b.coverage|join(", ") }}</p>{% endif %}{% if b.conflicts %}<p><strong>Where sources disagree:</strong> {{ b.conflicts|join(", ") }}</p>{% endif %}</details>
+{% endfor %}
+{% if nxt %}
+<div class="release-next">{% if nxt.ongoing %}<h3>Next release ({{ nxt.label }} and later)</h3><p>The series is ongoing. No new release as of {{ nxt.as_of }}, when the publisher was last checked.{% if nxt.basis %} Why more are expected: {{ nxt.basis }}.{% endif %}</p>{% else %}<h3>Further releases</h3><p>Status: {{ nxt.state }} (checked {{ nxt.as_of }}).</p>{% endif %}{% if nxt.cadence %}<p><strong>Pace so far:</strong> {{ nxt.cadence }}</p>{% endif %}{% if nxt.expected is not none %}<p><strong>Next expected:</strong> {{ nxt.expected }}{% if nxt.expected_note %} ({{ nxt.expected_note }}){% endif %}</p>{% endif %}{% if nxt.watch %}<p><strong>How a new release is caught:</strong> {{ nxt.watch }}</p>{% endif %}</div>
+{% endif %}
+{% endif %}

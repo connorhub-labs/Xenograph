@@ -1,0 +1,64 @@
+{# Collections: cards, the section bodies of a collection page, and the table of contents / section wrappers that
+   collection, claim and topic pages share. Values marked |safe are HTML built elsewhere (record links, badges, other
+   helpers' lists); everything else is plain text and is escaped here. #}
+
+{# A collection in a list. meta: [{when, text}] (when = a date shown in .when); chips: [{cls, text}]. #}
+{% macro card(href, title, summary, meta, chips) -%}
+<li class="card event-card col-card">
+<p class="event-meta">{% for m in meta %}{% if not loop.first %}{{ DOT }}{% endif %}{% if m.when %}<span class="when">{{ m.text }}</span>{% else %}{{ m.text }}{% endif %}{% endfor %}</p>
+<h3><a href="{{ href }}">{{ title }}</a></h3>
+<p>{{ summary }}</p>
+<p class="chips">{% for c in chips %}<span class="{{ c.cls }}">{{ c.text }}</span>{% endfor %}</p>
+</li>
+{%- endmacro %}
+
+{# sections: [{id, heading, body}] #}
+{% macro toc(sections) -%}
+<nav class="toc" aria-label="On this page"><ul>{% for s in sections %}<li><a href="#{{ s.id }}">{{ s.heading }}</a></li>{% endfor %}</ul></nav>
+{%- endmacro %}
+
+{% macro blocks(sections) -%}
+{% for s in sections %}
+<section class="block" id="{{ s.id }}" aria-labelledby="{{ s.id }}-h"><h2 id="{{ s.id }}-h">{{ s.heading }}</h2>{{ s.body|safe }}</section>
+{% endfor %}
+{%- endmacro %}
+
+{# The "At a glance" side box's list. glance: [(label, value)] #}
+{% macro glance_box(glance) -%}
+<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2><dl class="glance">{% for k, v in glance %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl></section>
+{%- endmacro %}
+
+{# --- section bodies of a collection page --- #}
+
+{# rows: [{anchor, id, title, url, date, count, nrefs, note}]; details: the release-by-release block (HTML) #}
+{% macro releases_body(n, files_note, rows, details) -%}
+<p class="intro">{{ n }} release{{ "s" if n != 1 else "" }}, as the publisher labels them.{{ files_note }}</p><div class="table-wrap"><table class="releases"><thead><tr><th scope="col">Release</th><th scope="col">Date</th><th scope="col">Files</th><th scope="col">Records here</th><th scope="col">Note</th></tr></thead><tbody>{% for r in rows %}<tr><th scope="row" id="release-{{ r.anchor }}">{{ r.id }}{% if r.title %} <span class="small muted">{{ r.title }}</span>{% endif %}{% if r.url %} <a class="small" href="{{ r.url }}" rel="nofollow noopener">source page</a>{% endif %}</th><td class="when">{{ r.date }}</td><td>{{ r.count }}</td><td>{{ r.nrefs }}</td><td>{{ r.note }}</td></tr>{% endfor %}</tbody></table></div>{{ details|safe }}
+{%- endmacro %}
+
+{# cards: the case cards (li items) or compact: a finished compact list; both HTML #}
+{% macro events_body(count_text, cards, compact) -%}
+<p class="intro">{{ count_text }} whose records draw on this collection's files. Each case page links back here.</p>{% if compact %}{{ compact|safe }}{% elif cards %}<ul class="event-list">{{ cards|safe }}</ul>{% else %}<p class="muted">No cases linked yet.</p>{% endif %}
+{%- endmacro %}
+
+{% macro proceedings_body(cards) -%}
+<p class="intro">Hearings, briefings or press conferences tied to this collection, such as a release announcement.</p><ul class="event-list">{{ cards|safe }}</ul>
+{%- endmacro %}
+
+{# rows: [{verdict (HTML), n}] #}
+{% macro tally(total, rows, more) -%}
+<h3>Official evaluations of single cases ({{ total }})</h3><p class="intro">How the cases were evaluated, by the evaluation as written (each one is on its witness report's page, attributed to the office that made it).</p><div class="table-wrap"><table class="data"><thead><tr><th scope="col">Evaluation</th><th scope="col">Cases</th></tr></thead><tbody>{% for r in rows %}<tr><th scope="row">{{ r.verdict|safe }}</th><td>{{ r.n }}</td></tr>{% endfor %}</tbody></table></div>{% if more %}<p class="small muted">and {{ more }} other wordings.</p>{% endif %}
+{%- endmacro %}
+
+{% macro analyses_body(analyses, tally_html) -%}
+<p class="intro">Attributed views of the collection or of how it was released, shown side by side. None is presented as the answer. Listed by date.</p>{{ analyses|safe }}{{ tally_html|safe }}
+{%- endmacro %}
+
+{# counts: [{badge (HTML), n}]; groups: [{head, title, n, lis (HTML)}] #}
+{% macro documents_body(n, counts, groups) -%}
+<p class="intro">{{ n }} documents recorded in the archive, grouped by release, each with how far it has been checked.</p>{% if n %}<dl class="avail-counts">{% for c in counts %}<div><dt>{{ c.badge|safe }}</dt><dd>{{ c.n }}</dd></div>{% endfor %}</dl>{% for g in groups %}<h3 class="src-h">{{ g.head }}{% if g.title %}{{ SEP }}{{ g.title }}{% endif %} ({{ g.n }})</h3><ul class="doc-list">{{ g.lis|safe }}</ul>{% endfor %}{% else %}<p class="muted">No documents recorded yet.</p>{% endif %}
+{%- endmacro %}
+
+{# groups: either {years: true, label, n, bb, base, tiles: [{y, n}], nodate} or {years: false, label, n, lis (HTML)} #}
+{% macro other_body(groups) -%}
+<p class="intro">Private people appear only by role and pseudonymous ID.</p>{% for g in groups %}{% if g.years %}<h3>{{ g.label }} ({{ g.n }}), by year</h3><p class="intro">Each year opens a table of every report of that year{% if g.bb %} in the Blue Book files{% endif %}.</p><ul class="tiles-light tiles-years">{% for t in g.tiles %}<li><a class="tile tile-sm" href="/{{ g.base }}/{{ t.y }}/"><strong>{{ t.y }}</strong><span>{{ t.n }}</span></a></li>{% endfor %}{% if g.nodate %}<li><span class="tile tile-sm"><strong>No date</strong><span>{{ g.nodate }}</span></span></li>{% endif %}</ul>{% else %}<h3>{{ g.label }} ({{ g.n }})</h3><ul class="plain-list">{{ g.lis|safe }}</ul>{% endif %}{% endfor %}
+{%- endmacro %}

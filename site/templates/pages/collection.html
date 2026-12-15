@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "macros/collection.html" import toc, blocks %}
+{% block body %}
+<p class="eyebrow">File collection</p>
+<h1{{ h1_pf }}>{{ col_title }}</h1>
+<div class="summary-block">{{ facts|safe }}</div>
+<div class="summary">{% if summary_html %}{{ summary_html|safe }}{% else %}<p>{{ summary_text }}</p>{% endif %}{% if bb_cov %}<p class="bb-cov">In the archive now: {{ bb_cov.n }} case entries, {{ bb_cov.text }}. <a href="/blue-book/">Browse them year by year</a>.</p>{% endif %}</div>
+{% if narr or pub_url %}<p class="btn-row"{{ pf_ignore }}>{% if narr %}<a class="btn" href="/collections/{{ slug }}/narrative/">Read the full account</a>{% endif %}{% if pub_url %}<a class="btn btn-ghost" href="{{ pub_url }}" rel="nofollow noopener">Go to the publisher's release page</a>{% endif %}</p>{% endif %}{{ claims_topics|safe }}
+{{ toc(sections) }}
+{{ blocks(sections) }}
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "macros/collection.html" import toc, blocks %}
+{% block body %}
+<p class="eyebrow">Topic</p>
+<h1{{ h1_pf }}>{{ topic_title }}</h1>
+<div class="summary"><p>{{ summary }}</p></div>{% if aliases %}<p class="small"><span class="lbl">Also called</span> {{ aliases }}</p>{% endif %}
+<p class="note"><strong>Scope.</strong> {{ scope_note }}</p>
+{{ claims_topics|safe }}
+{{ toc(sections) }}
+{{ blocks(sections) }}
+{% endblock %}
