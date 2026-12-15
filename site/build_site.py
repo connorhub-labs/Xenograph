@@ -46,6 +46,7 @@ import json
 import os
 import re
 import shutil
+import concurrent.futures
 import subprocess
 import sys
 from collections import Counter, defaultdict
@@ -335,7 +336,11 @@ BR.bind(globals())
 
 
 class Site(BR.BrowsePages):
+    _writer = None   # thread pool for output files (see write)
+    _pending = {}
+
     def __init__(self, out, base_url, repo_url, release, data_root):
+        self._pending = {}
         self.out = out
         self.base = base_url.rstrip("/")
         self.repo = repo_url.rstrip("/")
@@ -1267,13 +1272,25 @@ class Site(BR.BrowsePages):
             self.pages.append(path)
 
     def write(self, path, text):
+        """Queue one output file. Files are written by a small thread pool (file creation on Windows is slow and
+        releases the GIL); a folder is made only when the first write into it fails. flush_writes() waits for all."""
         rel = path.lstrip("/")
         if rel == "" or rel.endswith("/"):
             rel += "index.html"
         full = os.path.join(self.out, *rel.split("/"))
-        os.makedirs(os.path.dirname(full), exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(text)
+        if self._writer is None:
+            self._writer = concurrent.futures.ThreadPoolExecutor(max_workers=8, thread_name_prefix="write")
+        prev = self._pending.get(full)
+        if prev is not None:   # the same file written twice: keep the order
+            prev.result()
+        self._pending[full] = self._writer.submit(_write_file, full, text)
+        if len(self._pending) >= 2048:
+            self.flush_writes()
+
+    def flush_writes(self):
+        pending, self._pending = self._pending, {}
+        for fut in pending.values():
+            fut.result()   # re-raises any write error
 
     # ------------------------------------------------------------------ shared blocks
     def event_stats(self, ev):
@@ -3797,6 +3814,7 @@ class Site(BR.BrowsePages):
         self.seo.build_sitemaps()
         self.seo.build_verification()
         self.write("/favicon.svg", FAVICON)
+        self.flush_writes()
         os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
         for fn in ("site.css", "search.js", "browse.js"):
             shutil.copyfile(os.path.join(HERE, fn), os.path.join(self.out, "assets", fn))
@@ -3857,6 +3875,7 @@ class Site(BR.BrowsePages):
         self.seo.build_api()
         self.build_404()
         self.build_text_files()
+        self.flush_writes()
         if search:
             self.build_search_index()
         return len(self.pages)
@@ -3871,6 +3890,16 @@ class Site(BR.BrowsePages):
                               "--quiet"], capture_output=True, text=True, encoding="utf-8", errors="replace")
         if res.returncode != 0:
             raise SystemExit(f"Pagefind failed:\n{res.stdout}\n{res.stderr}")
+
+
+def _write_file(full, text):
+    try:
+        fh = open(full, "w", encoding="utf-8", newline="\n")
+    except FileNotFoundError:
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        fh = open(full, "w", encoding="utf-8", newline="\n")
+    with fh:
+        fh.write(text)
 
 
 def read_version():
