@@ -1,26 +1,240 @@
 id: evt-arabian-gulf-2023-10-31
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Arabian Gulf, 31 October 2023 (mission report)
+title: Arabian Gulf, 24 or 31 October 2023 (mission report with two UAP contacts)
 category: uap
 period:
-  start:
-    as_written: 10/31/23
-    value: '2023-10-31'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d023
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP." Place:
-  Arabian Gulf (catalog place; the title says United Arab Emirates). Covered by 3 files in the Department of War''s
-  2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '2023-10-24'
+  end: '2023-10-31'
+description: A USCENTCOM mission report for a 20-hour reconnaissance sortie out of Al Dhafra records two objects logged
+  as UAP, at 02:41 Z and 03:22 Z on 24 October 2023, with no description, no maneuvering and a benign assessment, after
+  a call from Iranian air defense. The release catalog dates the file 31 October 2023, and two infrared clips are paired
+  with it. The clips carry no date and were not viewed. No identification has been published.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d023
   - doc-pursue-dow-uap-pr026
   - doc-pursue-dow-uap-pr027
-members: {}
+members:
+  reports:
+    - rpt-2023-10-24-arabian-gulf-d23-uap-1
+    - rpt-2023-10-24-arabian-gulf-d23-uap-2
+  documents:
+    - doc-pursue-dow-uap-d023
+    - doc-pursue-dow-uap-pr026
+    - doc-pursue-dow-uap-pr027
+    - doc-pursue-catalog-2026
+    - doc-metabunk-2026-05-pursue-release-1-thread-pr26-pr27-posts
+  analyses:
+    - ana-dow-2026-arabian-gulf-d23-unresolved
+    - ana-metabunk-2026-05-08-pr26-pr27-listing
+    - ana-metabunk-2026-05-11-flarkey-pr27-location
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Arabian Gulf
+case_types:
+  - aircrew
+  - photo_film
+  - government_release
+witnesses_summary:
+  - role: aircrew
+    note: The crew of one plane; the report gives no number and redacts the observer.
+    source: rpt-2023-10-24-arabian-gulf-d23-uap-1
+objects_summary:
+  source: rpt-2023-10-24-arabian-gulf-d23-uap-1
+  text: Two objects logged as UAP, each with no description; the first read "cold" on thermal, the second has no signature
+    given; one estimated at 320 mph, the other at 440 mph.
+write_up: docs/events/arabian-gulf-2023-10-31.md
+timeline:
+  - when: 24 October 2023, 0015Z
+    start: '2023-10-24'
+    what: One plane takes off from Al Dhafra (OMAM) on an ISR sortie in support of Operation Spartan Shield.
+    records:
+      - doc-pursue-dow-uap-d023
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 24 October 2023, 0145Z
+    start: '2023-10-24'
+    what: One call from Iranian air defense asks the plane to keep a safe distance from the border; the plane answers that
+      it is a coalition plane on routine operations in international airspace, and the calls stop.
+    records:
+      - doc-pursue-dow-uap-d023
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 24 October 2023, 0155Z
+    start: '2023-10-24'
+    what: The plane goes on station.
+    records:
+      - doc-pursue-dow-uap-d023
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 24 October 2023, 0241Z
+    start: '2023-10-24'
+    what: First contact logged as a UAP.
+    records:
+      - rpt-2023-10-24-arabian-gulf-d23-uap-1
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 24 October 2023, 0322Z
+    start: '2023-10-24'
+    what: Second contact logged as a UAP.
+    records:
+      - rpt-2023-10-24-arabian-gulf-d23-uap-2
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 24 October 2023, 1912Z
+    start: '2023-10-24'
+    what: The plane goes off station; it lands at 2058Z after 20 h 43 min, and the video is exploited by DGS-2.
+    records:
+      - doc-pursue-dow-uap-d023
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 31 October 2023
+    start: '2023-10-31'
+    what: The release catalog gives this as the incident date of the report.
+    records:
+      - doc-pursue-dow-uap-d023
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: located
+  - when: 12 September 2025
+    start: '2025-09-12'
+    what: The USCENTCOM Chief of Staff declassifies the mission report for release to AARO.
+    records:
+      - doc-pursue-dow-uap-d023
+    sources:
+      - ref: doc-pursue-dow-uap-d023
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The report and the two clips are released in PURSUE Release 01; a forum thread lists them the same day.
+    records:
+      - ana-dow-2026-arabian-gulf-d23-unresolved
+      - ana-metabunk-2026-05-08-pr26-pr27-listing
+    sources:
+      - ref: doc-metabunk-2026-05-pursue-release-1-thread-pr26-pr27-posts
+        strength: verified_primary
+  - when: 11 May 2026
+    start: '2026-05-11'
+    what: A forum poster relays a claimed location of the PR-27 clip on the Iranian coast.
+    records:
+      - ana-metabunk-2026-05-11-flarkey-pr27-location
+    sources:
+      - ref: doc-metabunk-2026-05-pursue-release-1-thread-pr26-pr27-posts
+        strength: secondary_only
+conflicts:
+  - id: cf-arabiangulf-date
+    record: doc-pursue-dow-uap-d023
+    field: date
+    description: When the sortie and the contacts happened.
+    status: open
+    candidates:
+      - value: '24 October 2023: takeoff 0015Z, contacts 0241Z and 0322Z (the mission report)'
+        refs:
+          - doc-pursue-dow-uap-d023
+      - value: 31 October 2023 (release catalog, "10/31/23")
+        refs:
+          - doc-pursue-dow-uap-d023
+          - doc-pursue-catalog-2026
+      - value: October 2023 (file titles of the report and both clips)
+        refs:
+          - doc-pursue-dow-uap-d023
+          - doc-pursue-dow-uap-pr026
+          - doc-pursue-dow-uap-pr027
+    next_step: A corrected catalog entry, or the report's submit date (blank in the file), would show where 31 October comes
+      from. This record keeps both dates.
+  - id: cf-arabiangulf-place
+    record: rpt-2023-10-24-arabian-gulf-d23-uap-1
+    field: location
+    description: Where the contacts were.
+    status: open
+    candidates:
+      - value: Arabian Gulf (catalog place)
+        refs:
+          - doc-pursue-dow-uap-d023
+          - doc-pursue-catalog-2026
+      - value: United Arab Emirates (titles of the report and both clips)
+        refs:
+          - doc-pursue-dow-uap-d023
+          - doc-pursue-dow-uap-pr026
+          - doc-pursue-dow-uap-pr027
+      - value: The Iranian coast, from a forum relay of a Reddit post (PR-27 clip only, unverified)
+        refs:
+          - doc-metabunk-2026-05-pursue-release-1-thread-pr26-pr27-posts
+    related_analyses:
+      - ana-metabunk-2026-05-11-flarkey-pr27-location
+    next_step: The report gives partly redacted grid references and the base only; no source read locates the contacts.
+open_questions:
+  - id: oq-arabiangulf-videos
+    question: Which contact, if either, do PR-26 and PR-27 show? Both clips carry no date and say only that D23 accompanies
+      them; the footage was not viewed.
+    records:
+      - rpt-2023-10-24-arabian-gulf-d23-uap-1
+      - rpt-2023-10-24-arabian-gulf-d23-uap-2
+  - id: oq-arabiangulf-catalog-date
+    question: Why does the catalog give 31 October 2023 when the report dates its contacts 24 October? The submit-date field
+      in the file is blank.
+    records:
+      - rpt-2023-10-24-arabian-gulf-d23-uap-1
+  - id: oq-arabiangulf-grid
+    question: Where are the contacts? The grid references are partly redacted, and the readable prefixes are not located
+      here.
+    records:
+      - rpt-2023-10-24-arabian-gulf-d23-uap-1
+      - rpt-2023-10-24-arabian-gulf-d23-uap-2
+  - id: oq-arabiangulf-aaro
+    question: Has AARO or anyone else published an assessment of these two contacts? None was found.
+    records:
+      - rpt-2023-10-24-arabian-gulf-d23-uap-1
+      - rpt-2023-10-24-arabian-gulf-d23-uap-2
+claims_ledger:
+  - claim: Two objects were logged as UAP during the sortie, with no description, maneuvering or effects.
+    status_as_written: Official mission report
+    refs:
+      - doc-pursue-dow-uap-d023
+  - claim: The observer assessment of each contact was "Benign".
+    status_as_written: Official mission report, observer field
+    refs:
+      - doc-pursue-dow-uap-d023
+  - claim: Iranian air defense called the plane once and asked it to keep a safe distance from the border.
+    status_as_written: Official mission report, narrative
+    refs:
+      - doc-pursue-dow-uap-d023
+  - claim: The incident date is 31 October 2023.
+    status_as_written: Release catalog; the report gives 24 October
+    refs:
+      - doc-pursue-dow-uap-d023
+      - doc-pursue-catalog-2026
+  - claim: The location of the PR-27 clip has been found, on the Iranian coast.
+    status_as_written: Forum poster relaying a Reddit thread; unverified
+    refs:
+      - doc-metabunk-2026-05-pursue-release-1-thread-pr26-pr27-posts
+narrative_drift:
+  - topic: Date
+    earliest: 24 October 2023, 0241Z and 0322Z (mission report)
+    later: 31 October 2023 (release catalog, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d023
+      - doc-pursue-catalog-2026
+  - topic: Place
+    earliest: Sortie from Al Dhafra; grid references only; one call from Iranian air defense (mission report)
+    later: Arabian Gulf (catalog); United Arab Emirates (titles); the Iranian coast (forum relay, 11 May 2026)
+    refs:
+      - doc-pursue-dow-uap-d023
+      - doc-pursue-catalog-2026
+      - doc-pursue-dow-uap-pr027
+      - doc-metabunk-2026-05-pursue-release-1-thread-pr26-pr27-posts
+  - topic: Number of objects
+    earliest: Two contacts, each "1x UAP" (mission report)
+    later: '"One UAP" (catalog description of D23)'
+    refs:
+      - doc-pursue-dow-uap-d023
+      - doc-pursue-catalog-2026
