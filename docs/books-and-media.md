@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 73 | 277 |
+| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 74 | 278 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 60 | 99 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 13 | 2 | 3 | 54 |
-| **All** | 2 | 6 | 142 | 114 | 46 | 143 | **453** |
+| **All** | 2 | 6 | 142 | 114 | 46 | 144 | **454** |
 
 Not listed: 190 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -208,6 +208,7 @@ Not listed: 190 footage and recording documents (medium `recording`: sensor vide
 | *UFO Sightings: The Evidence* (`doc-sheaffer-1998-ufo-sightings-evidence`) | Robert Sheaffer | 1998 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
 | *Alien Investigator* (`doc-dodd-1999-alien-investigator`) | Tony Dodd | 1999 | Not located | [Loss of RAF Lightning F6 XS894 off Flamborough Head, 8 September 1970, and the later UFO account](events/lightning-f6-crash-1970-09-08.md) |  |
 | *Ball Lightning: An Unsolved Problem in Atmospheric Physics* (`doc-stenhoff-1999-ball-lightning`) | Mark Stenhoff | 1999 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
+| *Georgia's Aerial Phenomenon, 1947 to 1987* (`doc-hitt-1999-georgias-aerial-phenomenon`) | Michael D. Hitt | 1999 | Not located | [Manchester, Georgia, treetop-level object seen by a state trooper, 8 September 1973](events/manchester-georgia-1973-09-08.md) |  |
 | *Passport to the Cosmos: Human Transformation and Alien Encounters* (`doc-mack-1999-passport-to-the-cosmos`) | John E. Mack | 1999 | Pages or parts checked | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *The UFO Enigma: A New Review of the Physical Evidence* (`doc-sturrock-1999-ufo-enigma`) | Peter A. Sturrock | 1999 | Known second-hand | [Council Bluffs, Iowa, molten metal fall, 17 December 1977](events/council-bluffs-1977-12-17.md); [Ubatuba bolide and net find, 1933 or 1934 (Kaufmann and Sturrock account)](events/ubatuba-bolide-1933-34.md) |  |
 | *A Paranormal File* (`doc-pinkney-2000-paranormal-file`) | John Pinkney | 2000 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
