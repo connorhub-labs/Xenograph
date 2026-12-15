@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "macros/record.html" import value, facts_dl %}
+{% block body %}
+<p class="eyebrow" data-pagefind-ignore>{{ type_word }}</p>
+<h1{{ h1_pf }} class="rec-h1">{% if is_doc %}<cite class="doc-title">{{ rec_title }}</cite>{% else %}{{ rec_title }}{% endif %}</h1>
+{% if verdict %}<p class="verdict-line">{{ verdict }}</p>
+{% endif %}
+<div class="summary-block">{% if facts %}{{ facts_dl(facts) }}{% endif %}{% for b in btns %}<p class="btn-row"{{ pf_ignore }}><a class="btn" href="{{ b.href }}"{% if b.rel %} rel="nofollow noopener"{% endif %}>{{ b.text }}</a></p>{% endfor %}</div>
+{{ provenance }}
+{% if lead %}<p class="lead">{{ lead }}</p>
+{% endif %}
+{% for n in notes %}<p class="note">{{ n }}</p>{% endfor %}
+
+{{ in_collections }}{{ claims_topics }}
+{% for x in extras %}{{ x }}{% endfor %}
+{% if cited_by %}<section class="block" id="cited-by" aria-labelledby="citedby-h"><h2 id="citedby-h">{{ cited_by.heading }}</h2>{{ cited_by.html }}</section>{% endif %}
+{% if cites %}<section class="block" id="cites" aria-labelledby="cites-h"><h2 id="cites-h">{{ cites.heading }}</h2>{{ cites.html }}</section>{% endif %}
+<details class="raw" id="fields" data-pagefind-ignore><summary>Every recorded field</summary><div class="fields">{{ value(fields, none, none, rec_id) }}</div></details>
+{% endblock %}
