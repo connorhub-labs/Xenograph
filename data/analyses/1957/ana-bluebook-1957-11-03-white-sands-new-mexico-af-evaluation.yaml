@@ -1,21 +1,31 @@
 id: ana-bluebook-1957-11-03-white-sands-new-mexico-af-evaluation
 record_type: analysis
 kind: identification_hypothesis
-title: 'Project Blue Book evaluation in its case listing: 3 November 1957 at White Sands, New Mexico'
+title: Project Blue Book evaluation of the White Sands military police patrol reports, 3 November 1957 (record card and case
+  folder)
 about:
   - bluebook-1957-11-03-white-sands-new-mexico
+  - rpt-1957-11-03-white-sands-first-patrol
+  - rpt-1957-11-03-white-sands-second-patrol
   - rpt-1957-11-03-white-sands-patrol-1
   - rpt-1957-11-03-white-sands-patrol-2
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
-  status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read. The case file (Black Vault copy) was later partly read; its record card gives the same two conclusions.
+  as_written: papers of 6-13 November 1957; the card is undated
+  value: '1957-11-13'
+  precision: approx
+  status: known
+  origin: source_text
+  note: Date of the last dated paper (Form 112 report); the card itself carries no date.
+method: 'Blue Book''s Project 10073 record card and case folder: the 1006th AISS interviews and calculations, summarised on
+  the card as Astro (Moon, Venus).'
 evidence_docs:
   - doc-usaf-bb-case-listing-1947-1958
+  - doc-bb-casefile-1957-11-03-white-sands
+  - doc-usaf-1957-11-10-twx-white-sands
+  - doc-usaf-1957-11-13-afform112-ufob-389-57
   - doc-blackvault-bluebook-whitesands-1957
   - doc-pursue-dow-uap-d193
 evaluation_as_written: Astro (MOON/VENUS)
@@ -28,20 +38,79 @@ points:
         verification: verified_ocr
     bearing: supports
     verification: verified_ocr
-  - claim: The case file's record card gives conclusions 1. Moon (first patrol) and 2. Venus (second patrol), and comments
-      that the report was obviously influenced by the Levelland case, that the sources were very young and impressionable
-      on duty in a lonely, isolated post, and that the interviewer agreed their statements were magnified. The card also says
-      the soldiers had discussed their sightings among themselves before reporting.
+  - claim: The case file's record card, read in a second copy, gives conclusions 1. Moon (first patrol) and 2. Venus (second
+      patrol), and comments that the sources were very young and impressionable on duty in a lonely, isolated post, and that
+      the interviewer agreed their statements were magnified. The card also says the soldiers had discussed their sightings
+      among themselves before reporting.
     evidence:
       - ref: doc-blackvault-bluebook-whitesands-1957
         pages: PDF p. 2
         verification: verified_ocr
     bearing: supports
     verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+  - claim: 'The card and the case listing evaluate the case as astronomical: the first sighting as the Moon and the second
+      as Venus.'
+    evidence:
+      - ref: doc-bb-casefile-1957-11-03-white-sands
+        pages: PDF p. 2
+        verification: verified_ocr
+    bearing: supports
+    verification: verified_ocr
+  - claim: The card comment says the report was influenced by the Levelland publicity and that the sources were very young
+      and impressionable.
+    evidence:
+      - ref: doc-bb-casefile-1957-11-03-white-sands
+        pages: PDF p. 2
+        verification: verified_ocr
+    bearing: supports
+    verification: verified_ocr
+  - claim: The Moon set at 0229 MST at azimuth 270 according to the 1006th AISS calculation, close to the time given for the
+      first sighting.
+    evidence:
+      - ref: doc-usaf-1957-11-10-twx-white-sands
+        pages: PDF pp. 8-9
+        verification: verified_ocr
+    bearing: supports
+    verification: verified_ocr
+  - claim: The interview report records the early-morning weather as cold, drizzly, windy and cloudy with no stars, which
+      complicates a view of the Moon; the teletype and the book excerpt in the folder put the Moon in refraction or broken
+      cloud.
+    evidence:
+      - ref: doc-bb-casefile-1957-11-03-white-sands
+        pages: PDF pp. 3-5, 8, 18
+        verification: verified_ocr
+    bearing: complicates
+    verification: verified_ocr
+  - claim: The soldiers describe the first light coming down to about 50 yards and hanging for about three minutes, and the
+      second climbing then hanging over a bunker; a body in the sky at a fixed azimuth is not described that way in the statements.
+    evidence:
+      - ref: doc-bb-casefile-1957-11-03-white-sands
+        pages: PDF pp. 3-5
+        verification: verified_ocr
+    bearing: complicates
+    verification: verified_ocr
+  - claim: An excerpt headed E-M and Non-E-M Saucers, from a book the page does not identify, suggests a Moon seen through
+      broken cloud and Venus as sources of such reports.
+    evidence:
+      - ref: doc-bb-casefile-1957-11-03-white-sands
+        pages: PDF p. 18
+        verification: verified_ocr
+    bearing: supports
+    verification: verified_ocr
+  - claim: The tab list names an evaluation by Dr. Menzel, but no such paper is in the folder.
+    evidence:
+      - ref: doc-bb-casefile-1957-11-03-white-sands
+        pages: PDF p. 6
+        verification: verified_ocr
+    bearing: neutral
+    verification: verified_ocr
+limitations: The case listing entry gives the evaluation without reasons. The evaluation rests on the folder read from page images (poor OCR, partly handwritten). The reasoning on the
+  card is brief; the soldiers' own descriptions are summarised, not read in the original.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-15'
+family: astronomical
