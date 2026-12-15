@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 The event covers the reports of the night, from about 10:50 p.m. on 2 November to 1:30 a.m. on 3 November (Central time). It also covers the Air Force's follow-up of 4-8 November, which added a report from near Sundown on the evening of 4 November.
 
-The same week brought a national wave of reports. Several have stubs: the White Sands patrols (`evt-white-sands-1957-11-03`), Kearney, Nebraska (`evt-kearney-nebraska-1957-11-05`), Amarillo (`evt-amarillo-texas-1957-11-02`), Plainview (`evt-plainview-texas-1957-11-03`), Scotia, Nebraska (`evt-scotia-nebraska-1957-11-03`) and Deming, N.M. (`evt-deming-new-mexico-1957-11-03`).
+The same week brought a national wave of reports. Several have stubs: the White Sands patrols (`evt-white-sands-1957-11-03`), Kearney, Nebraska (`evt-nebraska-1957-11-05`), Amarillo (`evt-amarillo-texas-1957-11-02`), Plainview (`evt-plainview-texas-1957-11-03`), Scotia, Nebraska (`evt-scotia-nebraska-1957-11-03`) and Deming, N.M. (`evt-deming-new-mexico-1957-11-03`).
 
 ## 2. Reports
 
