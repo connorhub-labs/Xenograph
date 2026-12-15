@@ -1,25 +1,119 @@
 id: evt-columbia-mississippi-radar-1973-10
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Columbia, Mississippi, civil defense radar, October 1973
 category: uap
+region: Columbia, Mississippi, USA
 period:
-  start:
-    as_written: (reported in UPI's roundup of 17 October 1973)
-    value: 1973-10
-    precision: month
-    status: known
-    origin: press
-    ref: doc-upi-1973-10-17-ufo-sightings-information-mounting
-description: 'James Thornhill, civil defense director in Columbia, Mississippi, said his radar jammed while tracking
-  an object that had stopped, after which residents reported UFOs (UPI photo caption, 17 October 1973). Not compiled
-  yet: these details come only from the records that mention it.'
+  start: '1973-10'
+  end: '1973-10'
+description: A civil defense director at Columbia in south Mississippi, James Thornhill, said in October 1973 that his radar jammed while he was tracking an object that stopped moving, and that residents then phoned him with UFO reports. The wording comes from a UPI photo caption of 17 October 1973, with a brief mention in an AP roundup of the same day. No date, duration, explanation or official file has been found, and the later leads (a thesis, a Hattiesburg paper, a list of radar reports) have not been read.
 referenced_by:
   - evt-pascagoula-mississippi-1973-10-11
   - doc-upi-1973-10-17-ufo-sightings-information-mounting
   - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
-members: {}
+write_up: docs/events/columbia-mississippi-radar-1973-10.md
+case_types: [radar_visual]
+duration:
+  as_written: not stated
+  source: doc-upi-1973-10-17-ufo-sightings-information-mounting
+  note: Search summaries of unread items say 15 to 20 minutes; unchecked.
+witnesses_summary:
+  - role: official
+    count: 1
+    note: A civil defense director, who was at the radar by his own account.
+    source: rpt-1973-10-14-columbia-mississippi-radar-jammed
+objects_summary:
+  text: An object tracked on radar that stopped moving just before the scope jammed; no visual description is given.
+  source: rpt-1973-10-14-columbia-mississippi-radar-jammed
+members:
+  reports:
+    - rpt-1973-10-14-columbia-mississippi-radar-jammed
+  documents:
+    - doc-upi-1973-10-17-ufo-sightings-information-mounting
+    - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+    - doc-journal-news-1973-10-15-marion-county-radar
+    - doc-hattiesburg-american-1973-10-15-columbia-radar-jammed
+    - doc-vidette-messenger-1973-10
+    - doc-usm-honors-thesis-ufo-reports-swamp-mississippi
+    - doc-ufoevidence-doc498-1973-radar-reports
+  people:
+    - person:james-thornhill-columbia-ms
+timeline:
+  - when: 11 Oct 1973
+    start: '1973-10-11'
+    what: The Pascagoula claim is made; the south-central reports that follow are the setting the caption describes.
+    records:
+      - evt-pascagoula-mississippi-1973-10-11
+    sources:
+      - ref: doc-upi-1973-10-17-ufo-sightings-information-mounting
+        strength: verified_ocr_or_transcription
+  - when: Sunday night, 14 Oct 1973 (unverified)
+    start: '1973-10-14'
+    what: The radar jams, per search summaries of two unread items; the caption gives no date.
+    records:
+      - rpt-1973-10-14-columbia-mississippi-radar-jammed
+    sources:
+      - ref: doc-journal-news-1973-10-15-marion-county-radar
+        strength: located
+      - ref: doc-ufoevidence-doc498-1973-radar-reports
+        strength: located
+  - when: 15 Oct 1973
+    start: '1973-10-15'
+    what: A Journal-News item and a Hattiesburg American headline report the outage, per search summaries; neither was read.
+    sources:
+      - ref: doc-journal-news-1973-10-15-marion-county-radar
+        strength: located
+      - ref: doc-hattiesburg-american-1973-10-15-columbia-radar-jammed
+        strength: secondary_only
+  - when: 17 Oct 1973
+    start: '1973-10-17'
+    what: UPI prints the photo caption with Thornhill's account in its roundup; an AP roundup the same day mentions the jammed radar.
+    records:
+      - rpt-1973-10-14-columbia-mississippi-radar-jammed
+    sources:
+      - ref: doc-upi-1973-10-17-ufo-sightings-information-mounting
+        strength: verified_ocr_or_transcription
+      - ref: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+        strength: verified_primary
+conflicts: []
+open_questions:
+  - id: oq-columbia1973-date
+    question: 'On what date and for how long did the radar jam? Search summaries say Sunday night, 14 October, and 15 to 20 minutes. Next: Hattiesburg American 15-17 October 1973, Jackson newspapers, the thesis.'
+    next_sources:
+      - doc-hattiesburg-american-1973-10-15-columbia-radar-jammed
+      - doc-usm-honors-thesis-ufo-reports-swamp-mississippi
+  - id: oq-columbia1973-radar
+    question: Which radar was it, what did it track, and what did the residents report? The caption does not say.
+    next_sources:
+      - doc-upi-1973-10-17-ufo-sightings-information-mounting
+  - id: oq-columbia1973-expl
+    question: Did any official, weather or skeptic account explain the jamming? None was found in the sources read; an ice-cloud suggestion surfaced in a search summary but could not be matched to this radar.
+  - id: oq-columbia1973-county
+    question: Is the Marion County civil defense official of the Journal-News item the same person? Not shown by the summary.
+    next_sources:
+      - doc-journal-news-1973-10-15-marion-county-radar
+claims_ledger:
+  - claim: The radar at Columbia jammed while tracking an object that had stopped.
+    status_as_written: Thornhill's own statement as reported by a UPI caption; no explanation given
+    independent_sources: none
+    refs:
+      - doc-upi-1973-10-17-ufo-sightings-information-mounting
+  - claim: Residents phoned Thornhill with UFO reports afterwards.
+    status_as_written: Thornhill's statement per the caption; callers not identified
+    independent_sources: none
+    refs:
+      - doc-upi-1973-10-17-ufo-sightings-information-mounting
+narrative_drift:
+  - topic: What the item says
+    earliest: '17 Oct 1973 (UPI caption): radar jammed while tracking an object that stopped; residents then phoned'
+    later: '17 Oct 1973 (AP): a civil defense director''s radar at Columbia jammed. Unread leads add Sunday night, hovering within about three miles and a 15-20 minute outage; unchecked.'
+    refs:
+      - doc-upi-1973-10-17-ufo-sightings-information-mounting
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+      - doc-hattiesburg-american-1973-10-15-columbia-radar-jammed
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
