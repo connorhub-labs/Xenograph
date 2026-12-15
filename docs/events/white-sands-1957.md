@@ -12,7 +12,7 @@ On Sunday 3 November 1957, a few hours after the Levelland, Texas reports, two A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 19 | 9 verified, 4 secondary_only, 3 known_unlocated, 2 verified_ocr, 1 located |
+| Documents | 19 | 9 verified, 4 secondary_only, 3 verified_ocr, 3 known_unlocated |
 | People | 7 | 5 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
