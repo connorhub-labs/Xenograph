@@ -4,7 +4,7 @@
 
 In October 2024 The Hill, summarizing the Wall Street Journal, said U.S. officials had seen unidentified drone swarms near Edwards AFB in recent months (`doc-hill-2024-10-16-pentagon-confirms-incursions`). The detailed record is about Air Force Plant 42 at Palmdale: in August 2024 a 412th Test Wing spokesperson confirmed multiple drone activities there (`ana-412tw-2024-08-19-multiple-uas-faa-notified`), and in February 2025 a news outlet summarized Air Force reports of seven nights of drones, 2-9 August (`rpt-2024-08-02-plant-42-drone-incursions`). No source read says that the Journal's sentence is about Plant 42, and no operator or purpose has been identified.
 
-> **Records are authoritative** (`data/events/2024/edwards-afb-drones-2024.yaml`, `evt-edwards-afb-drones-2024`). The separate stub `evt-plant-42-drones-2024` is kept for the records that cite it and points here.
+> **Records are authoritative** (`data/events/2024/edwards-afb-drones-2024.yaml`, `evt-edwards-afb-drones-2024`). This record is a companion: the August 2024 Plant 42 activity is compiled in [plant-42-drones-2024.md](plant-42-drones-2024.md) (`evt-plant-42-drones-2024`), and this one holds the Journal's Edwards sentence and the place conflict.
 
 <!-- xenograph:counts evt-edwards-afb-drones-2024 -->
 | Kind | Count | Breakdown |

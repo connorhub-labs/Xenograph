@@ -38,7 +38,7 @@ The summary adds that no photographs or video were made, that no detection or de
 
 ## 5. Later mentions
 
-Fox News in October 2024 listed the Nevada and Plant 42 incursions among cases (`doc-fox-2024-10-21-langley-protocol-experts`), and a House subcommittee hearing on 29 April 2025 named Plant 42 among the incursions discussed (`doc-house-2025-04-29-hearing-drone-incursions-chrg-119hhrg60196`). A separate placeholder, `evt-plant-42-drones-2024`, collects those mentions and points here.
+Fox News in October 2024 listed the Nevada and Plant 42 incursions among cases (`doc-fox-2024-10-21-langley-protocol-experts`), and a House subcommittee hearing on 29 April 2025 named Plant 42 among the incursions discussed (`doc-house-2025-04-29-hearing-drone-incursions-chrg-119hhrg60196`). The Plant 42 activity, with those mentions, is compiled in the main record `evt-plant-42-drones-2024` (see plant-42-drones-2024-narrative.md); this record is its companion for the Journal's Edwards sentence.
 
 ## What changed between first report and retelling
 
@@ -53,5 +53,5 @@ Fox News in October 2024 listed the Nevada and Plant 42 incursions among cases (
 - What the Journal article says about Edwards and who the officials were (`oq-edwards-wsj`).
 - The Air Force reports in full (`oq-edwards-reports`).
 - Who flew the drones, and whether any flight was authorized (`oq-edwards-operator`).
-- Whether the Plant 42 placeholder is the same episode (`oq-edwards-sister`).
+- Whether the Journal's sentence describes the same activity as the Plant 42 record (`oq-edwards-sister`).
 - The FAA flight-restriction record (`oq-edwards-faa`).
