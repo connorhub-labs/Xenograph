@@ -1,26 +1,96 @@
 id: evt-renfroe-alabama-weather-balloon-1973-10-15
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Renfroe, Alabama, calls about a flying saucer traced to a weather balloon, October 1973
 category: uap
 period:
-  start:
-    as_written: Monday night
-    value: '1973-10-15'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
-    pages: '1'
-description: 'Many residents of Renfroe reported a flying saucer; a deputy sheriff found an object in a tree with a National
-  Weather Service return note from Joliet, Illinois, and officials called it a weather balloon. Not compiled yet: nothing
-  beyond this press account has been checked.'
+  start: '1973-10-15'
+  end: '1973-10-17'
+description: An Associated Press roundup printed on 17 October 1973 says many residents of Renfroe, Alabama, telephoned on
+  Monday night, 15 October, to report a flying saucer. A deputy sheriff, Tom Traylor, went to an object that had come down
+  in a tree, told residents to keep back, then opened a pouch and found a note giving a National Weather Service return address
+  in Joliet, Illinois. Officials called it a weather balloon. The county, the hour, the number of callers and what they saw
+  in the air are not stated. Only this one press account has been read; no official file, local paper or UFO-research account
+  was found.
 referenced_by:
   - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
 members:
+  reports:
+    - rpt-1973-10-15-renfroe-alabama-saucer-calls
   documents:
     - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+  analyses:
+    - ana-officials-1973-renfroe-weather-balloon
+  people:
+    - person:tom-traylor
+    - group:renfroe-1973-10-15-callers
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+case_types:
+  - other
+witnesses_summary:
+  - role: civilian
+    note: Many residents who telephoned; no number given.
+    source: rpt-1973-10-15-renfroe-alabama-saucer-calls
+  - role: police
+    count: 1
+    note: A deputy sheriff who examined the object in the tree.
+    source: rpt-1973-10-15-renfroe-alabama-saucer-calls
+objects_summary:
+  text: A flying saucer reported by callers; an object lodged in a tree with a pouch and a return note, as the deputy found
+    it. Appearance in the air not stated.
+  source: rpt-1973-10-15-renfroe-alabama-saucer-calls
+explanation_families:
+  - id: weather_balloon
+    label: Weather balloon with a return note
+timeline:
+  - when: 15 Oct, night
+    start: '1973-10-15'
+    what: Many Renfroe residents telephone to report a flying saucer (hour and recipient of the calls not stated).
+    records:
+      - rpt-1973-10-15-renfroe-alabama-saucer-calls
+    sources: &id001
+      - ref: doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+        strength: verified_primary
+  - when: 15-16 Oct (date not stated)
+    start: '1973-10-16'
+    what: A deputy sheriff examines an object in a tree, finds a pouch with a National Weather Service return note from Joliet,
+      Illinois; officials call it a weather balloon. The date of the check is not stated, only that it came before the 17
+      October report.
+    records:
+      - rpt-1973-10-15-renfroe-alabama-saucer-calls
+      - ana-officials-1973-renfroe-weather-balloon
+    sources: *id001
+  - when: 17 Oct
+    start: '1973-10-17'
+    what: The AP roundup is printed on page 1 of the Journal-News, Hamilton, Ohio.
+    sources: *id001
+conflicts: []
+open_questions:
+  - id: oq-renfroe-county-date
+    question: In which county, and on what date and hour, did the deputy examine the object? The AP gives neither.
+  - id: oq-renfroe-what-seen
+    question: What did the callers see in the air, and was it the object found in the tree? The AP does not say.
+  - id: oq-renfroe-launch
+    question: Where was the balloon launched, and was a return card ever mailed back? The Illinois origin appears only as
+      a deputy's remark.
+  - id: oq-renfroe-local-press
+    question: What did Alabama papers (Anniston Star, Talladega Daily Home, Birmingham News, 16-18 October 1973) print, and
+      do APRO, NICAP or MUFON files hold the case? The NICAP 1973 chronology, read to about 19 October, has no entry.
+claims_ledger:
+  - claim: Many Renfroe residents reported a flying saucer on Monday night.
+    status_as_written: Stated by the AP as a flood of calls; one press account, no count and no description of what was seen.
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+  - claim: The object in the tree was a weather balloon with a National Weather Service return note.
+    status_as_written: Stated by the AP as the finding of a deputy and of officials; no official record found.
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
+narrative_drift:
+  - topic: What was found and said
+    earliest: 'AP, 17 Oct 1973: object in a tree, pouch with return note from Joliet, officials said weather balloon'
+    later: No later retelling found
+    refs:
+      - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
