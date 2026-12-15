@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 351 located, 123 verified, 79 verified_ocr |
-| Events | 132 | 21 stubs, 111 compiled |
+| Documents | 553 | 347 located, 126 verified, 80 verified_ocr |
+| Events | 132 | 15 stubs, 117 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -50,7 +50,7 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 - New Mexico items: the Roswell teletype, a 1950 green fireballs memo and the 1964 Socorro case (Albuquerque Journal). (`doc-abqjournal-2026-05-10-new-mexico`)
 - A NASA copy of the 1999 French COMETA report. (`doc-cometa-1999-ufos-and-defense`)
 
-- **Records listed (files and documents about the release):** 158 (98 located, 33 verified, 27 verified_ocr)
+- **Records listed (files and documents about the release):** 158 (96 located, 34 verified, 28 verified_ocr)
 - **Events with files in this release (48):** `evt-roswell-1947`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-azerbaijan-russell-1955-10-04`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-gulf-of-aden-2024-07-14`, `evt-gulf-of-aden-2020-09-04` and 23 more
 - **Coverage:** `doc-debrief-2026-05-08-pursue-launch`, `doc-ap-2026-05-08-pentagon-ufo-files`, `doc-twz-2026-05-08-shrugging`, `doc-tnw-2026-05-08-pursue-redacted`, `doc-aljazeera-2026-05-08-make-up-own-minds`, `doc-thewrap-2026-05-08-pursue-statements`, `doc-burlison-2026-05-08-press-release`, `doc-engadget-2026-05-08-ufo-website`, `doc-sciam-2026-05-08-skeptics`, `doc-abqjournal-2026-05-10-new-mexico`, `doc-blackvault-2026-05-11-pursue-archive`, `doc-defensescoop-2026-05-14-first-pursue-drop`, `doc-theweek-2026-05-18-dud-disclosure`
 - **Where sources disagree:** `cf-pursue-r01-count`
@@ -74,7 +74,7 @@ Catalog count; by type: 53 PDF, 10 image, 6 video, 3 audio; largest agencies: FB
 - The 2022 Colorado Springs object, a 2008 Harare report, the 1952-53 CIA scientific advisory panel (Robertson panel) and the October 2023 western U.S. event with FBI renderings. (`evt-colorado-springs-2022-02`, `evt-western-us-event-2023-10`, `doc-pursue-cia-uap-002`, `evt-robertson-panel-1953-01`)
 - Forum readers said the renderings are illustrations and two catalogued videos are recreations; Quartz reported 1.7 billion site visits. (`doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`)
 
-- **Records listed (files and documents about the release):** 72 (34 located, 20 verified_ocr, 18 verified)
+- **Records listed (files and documents about the release):** 72 (33 located, 20 verified_ocr, 19 verified)
 - **Events with files in this release (21):** `evt-western-us-event-2023-10`, `evt-northeastern-orbs-2025`, `evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`, `evt-colorado-springs-2022-02`, `evt-azerbaijan-russell-1955-10-04`, `evt-sary-shagan-1973-12`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-9-1963`, `evt-gemini-4-1965`, `evt-gemini-5-1965`, `evt-gemini-7-1965`, `evt-gemini-9-1966`, `evt-apollo-16-1972`, `evt-budapest-1957`, `evt-harare-2008-07`, `evt-hungary-1955`, `evt-ladakh-1968`
 - **Coverage:** `doc-metabunk-2026-06-12-release-3`, `doc-quartz-2026-06-12-release-3`, `doc-debrief-2026-06-14-what-learned`
 
@@ -117,7 +117,7 @@ Catalog count; by type: 28 PDF; largest agencies: Department of War 25, Executiv
 - A federal agent's report of a silent black triangle near a secure facility, date and place withheld. (`doc-tnnd-2026-10-23-black-triangle`)
 - The 2008 BAASS project management plan carrying Walter Haut's 2002 Roswell affidavit. (`doc-baass-2008-12-02-project-management-plan`, `evt-roswell-1947`)
 
-- **Records listed (files and documents about the release):** 28 (16 located, 7 verified, 5 verified_ocr)
+- **Records listed (files and documents about the release):** 28 (15 located, 8 verified, 5 verified_ocr)
 - **Events with files in this release (14):** `evt-roswell-1947`, `evt-alaska-1953-10-06`, `evt-alaska-1953-12-01`, `evt-california-1955-03-15`, `evt-canada-1953-11-13`, `evt-catalina-island-1953-11-16`, `evt-catalina-island-1949-04-28`, `evt-catalina-island-1952-06-25`, `evt-germany-1953-08-10`, `evt-guam-1956-12-31`, `evt-italy-1952-08-27`, `evt-morocco-1953-12-16`, `evt-saudi-arabia-1957-01-18`, `evt-sweden-1953-12-17`
 - **Coverage:** `doc-tnnd-2026-10-23-black-triangle`, `doc-ibtimes-2026-10-26-coulthart`
 

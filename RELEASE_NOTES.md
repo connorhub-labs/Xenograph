@@ -1,20 +1,15 @@
-# v0.111.0
+# v0.112.0
 
-8 build branches merged (the first is an earlier combined release branch holding four events). New write-ups: 11.
+7 build branches merged, all new write-ups (each promoted from a stub or added with a main page and a narrative): 7.
 
-- **`release12150631`.** Four new write-ups from stubs, each with a main page and a narrative:
-  - Gulf of Aden, 14 July 2024, USCENTCOM mission report D75 (`evt-gulf-of-aden-2024-07-14`, in progress): 1 report, 4 documents, 2 analyses, 2 conflicts, 7 open questions.
-  - Iraq, 20 September 2024, an object crossing infrared sensors after a missile shot (`evt-iraq-2024-09-20`, in progress): 1 report, 5 documents, 3 analyses, 4 conflicts, 7 open questions.
-  - FBI site survey, northeastern United States, December 2024 (`evt-northeastern-report-2024-12`, complete): 7 documents, 2 analyses, 3 conflicts, 6 open questions; the event lists no reports of its own.
-  - Portland, Oregon, 4 July 1947 (`evt-portland-oregon-1947-07-04`, in progress): 10 reports, 12 documents, 5 people, 6 analyses, 2 conflicts, 4 open questions; adds one stub (Emmett). Not done: conflicts and open questions remain in all four.
-- **`p-mediterraneansea20240125`.** New write-up: Mediterranean Sea, 25 January 2024, mission report D025 and video (`evt-mediterranean-sea-2024-01-25`, in progress): 1 report, 6 documents, 2 people, 3 analyses, 6 conflicts, 7 open questions. Folds in `evt-greece-2024`; adds a stub for mission report D054. Not done: conflicts and open questions remain.
-- **`p-mauryisland19470621`.** New write-up: Maury Island, Washington, 21 June 1947 (`evt-maury-island-1947-06-21`, complete): 2 reports, 25 documents, 11 people, 8 analyses, 6 conflicts, 6 open questions. Not done: conflicts and open questions remain.
-- **`p-catalinaisland19490428`.** New write-up: Catalina Island, California, 28 April 1949, six objects seen singly and reported in a letter (`evt-catalina-island-1949-04-28`, in progress): 3 reports, 6 documents, 1 person, 2 analyses, 2 conflicts, 6 open questions. Not done: conflicts and open questions remain.
-- **`p-arabiangulf20231031`.** New write-up: Arabian Gulf, 24 or 31 October 2023, mission report D23 with two contact reports (`evt-arabian-gulf-2023-10-31`): 2 reports, 5 documents, 3 analyses, 2 conflicts, 4 open questions; no people. Not done: conflicts and open questions remain.
-- **`p-newportnewsvirginia19520714`.** New write-up: Newport News, Virginia, 14 July 1952, an airline crew's report of glowing disc shapes (`evt-newport-news-virginia-1952-07-14`, in progress): 3 reports, 14 documents, 8 people, 5 analyses, 5 conflicts, 6 open questions; adds a Hampton Roads stub. Not done: conflicts and open questions remain.
-- **`p-odessawashington19521210`.** New write-up: Odessa, Washington, 10 December 1952 (`evt-odessa-washington-1952-12-10`, in progress): 2 reports, 18 documents, 7 people, 4 analyses, 7 conflicts, 5 open questions. Not done: conflicts and open questions remain.
-- **`p-yaakmontana19520901`.** New write-up: Yaak, Montana, 1 September 1952, lights and radar echoes at a radar site (`evt-yaak-montana-1952-09-01`, in progress): 2 reports, 14 documents, 8 people, 5 analyses, 4 conflicts, 5 open questions. Not done: conflicts and open questions remain.
+- **`p-northeasternredorb202203`.** New write-up: 'Red Orb Rotation', northeastern United States, March 2022, PURSUE video (`evt-northeastern-red-orb-2022-03`, complete): 1 report, 5 documents, 2 people, 1 analysis, 1 conflict, 5 open questions. Not done: the conflict and open questions remain.
+- **`p-northeasterntriangleorbs202111`.** New write-up: 'Triangle Orbs', northeastern United States, November 2021, PURSUE video (`evt-northeastern-triangle-orbs-2021-11`): 1 report, 6 documents, 1 analysis, 1 conflict, 5 open questions; no people. Not done: the conflict and open questions remain.
+- **`p-kazakhstan2022`.** New write-up: Kazakhstan, 2022, a 17-second video near Karaganda airport, PURSUE Release 02 (`evt-kazakhstan-2022`, complete): 1 report, 3 documents, 4 analyses, 1 conflict, 5 open questions; no people. Not done: the conflict and open questions remain.
+- **`p-aegeansea20231027`.** New write-up: Aegean Sea, 27 October 2023, one possible UAP making 90-degree turns above the sea (`evt-aegean-sea-2023-10-27`, in progress): 1 report, 7 documents, 1 person, 3 analyses, 3 conflicts, 8 open questions. Not done: conflicts and open questions remain.
+- **`p-aegeansea20231029`.** New write-up: Aegean Sea, 29 October 2023, mission report and 24-second infrared clip (`evt-aegean-sea-2023-10-29`, in progress): 1 report, 5 documents, 1 person, 4 analyses, 3 conflicts, 5 open questions. Not done: conflicts and open questions remain.
+- **`p-alaska19531006`.** New write-up: Little Diomede, Alaska, October 1953, a light seen on Big Diomede (`evt-alaska-1953-10-06`, in progress): 1 report, 1 document, 4 people, 1 analysis, 2 conflicts, 4 open questions. Not done: conflicts and open questions remain.
+- **`p-derzhavinsk197906`.** New write-up: Derzhavinsk camp account, Kazakhstan, June 1979 (`evt-derzhavinsk-1979-06`, in progress): 1 report, 6 documents, 3 people, 1 analysis, 2 conflicts, 4 open questions. No 1979 document or official file was read. Not done: conflicts and open questions remain.
 
-Known leftover: two document records for Ruppelt's 1956 book (`doc-ruppelt-1956-report-on-ufos` and `doc-ruppelt-1956-report-on-unidentified-flying-objects`) came in from different branches; the validator warns they look like duplicates and they are not merged yet.
+Known leftover: two document records for Ruppelt's 1956 book (`doc-ruppelt-1956-report-on-ufos` and `doc-ruppelt-1956-report-on-unidentified-flying-objects`) are still not merged; the validator warns they look like duplicates.
 
-No branch in this release is a fold-in (each adds a new write-up), so no fold-in citation check applied. No branch changed `validate/`.
+No branch in this release is a fold-in (each adds a new write-up), so no fold-in citation check applied. No branch changed `validate/`. One document record (`doc-devoutlier-2026-06-20-pondering-the-orb-pond`) was added by two branches and was merged by hand, keeping both summaries' content.
