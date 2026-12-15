@@ -1,24 +1,177 @@
 id: evt-gulf-of-aden-2024-07-14
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Gulf of Aden, 14 July 2024 (mission report)
+record_status: in_progress
+title: 'Gulf of Aden, 14 July 2024: one UAP on a straight low path, northwest (mission report D75)'
 category: uap
 period:
-  start:
-    as_written: 7/14/24
-    value: '2024-07-14'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d075
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP on July 14,
-  2024." Place: Gulf of Aden. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet:
-  nothing beyond the PURSUE catalog has been checked.'
+  start: '2024-07-14'
+  end: '2024-07-14'
+description: A U.S. Air Force mission report, released in the Department of War's PURSUE release of 8 May 2026, records
+  one UAP observed at 05:17Z on 14 July 2024 during a sortie in the U.S. Central Command area. It flew a straight, low path
+  to the northwest at an altitude the form calls the same as the observer's; the crew followed until the distance was too
+  far. The description is redacted. One official form read in full as text; no press or skeptic account found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d075
-members: {}
+members:
+  reports:
+    - rpt-2024-07-14-gulf-of-aden-mission-report
+  documents:
+    - doc-pursue-dow-uap-d075
+    - doc-uapanalysis-2026-gulf-of-aden-2024-07-14
+    - doc-uapatlas-2026-d75-file-page
+    - doc-spookyvalley-2026-gulf-of-aden-july-2024
+  analyses:
+    - ana-uapanalysis-2026-gulf-of-aden-2024-07-14
+    - ana-xenograph-2026-gulf-of-aden-2024-07-14-file-check
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Gulf of Aden
+write_up: docs/events/gulf-of-aden-2024-07-14.md
+objects_summary:
+  text: One object, shape not available (description redacted), low, on a straight path at constant altitude to the northwest;
+    reported faster than a redacted speed and followed until out of range.
+  source: rpt-2024-07-14-gulf-of-aden-mission-report
+timeline:
+  - when: 14 July 2024, 02:22Z
+    start: '2024-07-14T02:22:00Z'
+    what: The aircraft takes off; on station at 03:00Z.
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: verified_ocr_or_transcription
+  - when: 14 July 2024, 03:34Z
+    start: '2024-07-14T03:34:00Z'
+    what: Target development for NAVCENT begins near 38P MT 51 11 (digits partly redacted); it runs to 09:25Z.
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: verified_ocr_or_transcription
+  - when: 14 July 2024, 05:17Z
+    start: '2024-07-14T05:17:00Z'
+    what: The observer logs one UAP near 38P MT 53 17; it moves northwest at low altitude to 38P MT 22 49 and is followed
+      until too far.
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: verified_ocr_or_transcription
+  - when: 14 July 2024, 10:41Z
+    start: '2024-07-14T10:41:00Z'
+    what: The aircraft is retasked for AFCENT near 38P MV 24 81, to 21:30Z.
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: verified_ocr_or_transcription
+  - when: 14 July 2024, 22:59Z
+    start: '2024-07-14T22:59:00Z'
+    what: Off station 21:42Z, handback 22:38Z, landing 22:59Z.
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: verified_ocr_or_transcription
+  - when: 2 June 2025
+    start: '2025-06-02'
+    what: A U.S. Central Command stamp recommends the form for release to AARO.
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The Department of War publishes the form in the first PURSUE release.
+    sources:
+      - ref: doc-pursue-dow-uap-d075
+        strength: located
+conflicts:
+  - id: cf-aden0714-count
+    record: rpt-2024-07-14-gulf-of-aden-mission-report
+    field: features.object_count
+    description: How many UAP were sighted.
+    status: open
+    candidates:
+      - value: 'One ("OBSERVED 1X UAP"; catalog: "one UAP")'
+        refs:
+          - doc-pursue-dow-uap-d075
+      - value: Blank (the form field "Number of UAP Sighted")
+        refs:
+          - doc-pursue-dow-uap-d075
+    next_step: The page images would show whether the field is blank or only blanked by redaction.
+  - id: cf-aden0714-place
+    record: rpt-2024-07-14-gulf-of-aden-mission-report
+    field: location
+    description: Where the observation took place.
+    status: open
+    candidates:
+      - value: Gulf of Aden (the catalog)
+        refs:
+          - doc-pursue-dow-uap-d075
+      - value: MGRS 38P MT, digits redacted; no sea named (the form)
+        refs:
+          - doc-pursue-dow-uap-d075
+    next_step: Unredacted coordinates, or the war.gov page images.
+open_questions:
+  - id: oq-aden0714-look
+    question: What did the UAP look like? The description fields are redacted or blank.
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+  - id: oq-aden0714-speed
+    question: Faster than what? The aircraft type and the compared speed are redacted.
+    records:
+      - ana-xenograph-2026-gulf-of-aden-2024-07-14-file-check
+  - id: oq-aden0714-aaro
+    question: Does AARO's listing named MissionReport_MR-75 map to this form, and has AARO published an assessment? None
+      was found.
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+  - id: oq-aden0714-date
+    question: One mirror snippet seen only in search results gives 22 July; the form, catalog and other mirrors give 14
+      July. Is the snippet a slip?
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+  - id: oq-aden0714-video
+    question: Does the full motion video exist, and is it among the release videos? Not checked.
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+  - id: oq-aden0714-stamp
+    question: Why does the form carry a 2 June 2025 Central Command release recommendation, and how does it relate to the
+      PURSUE release path?
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+  - id: oq-aden0714-grid
+    question: Where is grid square 38P MT exactly? Digits are redacted and we did not locate the square.
+    records:
+      - rpt-2024-07-14-gulf-of-aden-mission-report
+claims_ledger:
+  - claim: The UAP moved on a straight path at the same altitude.
+    status_as_written: The reporter's own words on the form; truncated field; no recording published
+    refs:
+      - doc-pursue-dow-uap-d075
+  - claim: The UAP was faster than a redacted speed.
+    status_as_written: Form text; the compared speed is redacted
+    refs:
+      - doc-pursue-dow-uap-d075
+  - claim: The case has two independent channels and a confidence of 0.65.
+    status_as_written: The independent page's own score; not on the form
+    refs:
+      - doc-uapanalysis-2026-gulf-of-aden-2024-07-14
+  - claim: A conventional explanation is on the record.
+    status_as_written: Said by an aggregator's index (0/100) without naming one; nothing on the form states it
+    refs:
+      - doc-spookyvalley-2026-gulf-of-aden-july-2024
+narrative_drift:
+  - topic: What the object is called and how it moved
+    earliest: 'The form (July 2024; no submit date): "1X UAP", straight flight path at same altitude (truncated), followed
+      until too far'
+    later: The catalog (8 May 2026) shortens this to one UAP on a straight path at the same altitude; the aggregators (2026,
+      undated) add a score or a status label
+    refs:
+      - doc-pursue-dow-uap-d075
+      - doc-uapanalysis-2026-gulf-of-aden-2024-07-14
+      - doc-uapatlas-2026-d75-file-page
+      - doc-spookyvalley-2026-gulf-of-aden-july-2024
+  - topic: Number of UAP
+    earliest: Narrative "1X UAP"; the count field is blank (form)
+    later: '"One UAP" (catalog, May 2026); "one witness" and an unspecified witness count on two pages'
+    refs:
+      - doc-pursue-dow-uap-d075
+      - doc-uapanalysis-2026-gulf-of-aden-2024-07-14
+      - doc-spookyvalley-2026-gulf-of-aden-july-2024
