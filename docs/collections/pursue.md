@@ -117,7 +117,7 @@ Catalog count; by type: 28 PDF; largest agencies: Department of War 25, Executiv
 - A federal agent's report of a silent black triangle near a secure facility, date and place withheld. (`doc-tnnd-2026-10-23-black-triangle`)
 - The 2008 BAASS project management plan carrying Walter Haut's 2002 Roswell affidavit. (`doc-baass-2008-12-02-project-management-plan`, `evt-roswell-1947`)
 
-- **Records listed (files and documents about the release):** 28 (17 located, 6 verified, 5 verified_ocr)
+- **Records listed (files and documents about the release):** 28 (16 located, 7 verified, 5 verified_ocr)
 - **Events with files in this release (14):** `evt-roswell-1947`, `evt-alaska-1953-10-06`, `evt-alaska-1953-12-01`, `evt-california-1955-03-15`, `evt-canada-1953-11-13`, `evt-catalina-island-1953-11-16`, `evt-catalina-island-1949-04-28`, `evt-catalina-island-1952-06-25`, `evt-germany-1953-08-10`, `evt-guam-1956-12-31`, `evt-italy-1952-08-27`, `evt-morocco-1953-12-16`, `evt-saudi-arabia-1957-01-18`, `evt-sweden-1953-12-17`
 - **Coverage:** `doc-tnnd-2026-10-23-black-triangle`, `doc-ibtimes-2026-10-26-coulthart`
 
