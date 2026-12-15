@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">Collections</p><h1{{ h1_pf }}>Collections</h1><p class="lead">{{ lead }}</p><p class="muted small">A collection is filed by who released or holds it. The encounters its files describe are compiled as events, linked both ways. Inclusion in a collection is not a finding about any file.</p>{% if cards %}<ul class="event-list">{{ cards|safe }}</ul>{% else %}<p class="muted">No collections yet.</p>{% endif %}
+{% endblock %}

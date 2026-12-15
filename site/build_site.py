@@ -2266,6 +2266,11 @@ class Site(BR.BrowsePages):
                 f'{one(prev, "prev", "Previous " + grp)}{one(nxt, "next", "Next " + grp)}</nav>')
 
     # ------------------------------------------------------------------ collections
+    @staticmethod
+    def _t(x):
+        """Text for a template: None becomes '' (as E() did), anything else its str."""
+        return "" if x is None else str(x)
+
     def publisher_name(self, col):
         pub = col.get("publisher") or {}
         if pub.get("name"):
@@ -2293,94 +2298,72 @@ class Site(BR.BrowsePages):
         'next release' note for an ongoing series. A release added to the record gets its block automatically."""
         mem = col.get("members") or {}
         evs = [e for e in mem.get("events") or [] if e in self.by_id]
-        out = []
+        blocks = []
         for r in col.get("releases") or []:
             refs = set(r.get("refs") or [])
             cov = [e for e in evs if refs & (set(self.by_id[e][1].get("referenced_by") or [])
                                              | set((self.by_id[e][1].get("members") or {}).get("documents") or []))]
-            parts = []
-            if r.get("highlights"):
-                parts.append("<ul>" + "".join(
-                    f'<li>{E(h.get("text"))} ' + ", ".join(self.rec_link(x) for x in h.get("refs") or []) + "</li>"
-                    for h in r["highlights"]) + "</ul>")
-            if cov:
-                parts.append(f'<p><strong>Cases with files in this release ({len(cov):,}):</strong> '
-                             + ", ".join(self.rec_link(e, n=60) for e in cov[:60])
-                             + (f" and {len(cov) - 60:,} more" if len(cov) > 60 else "") + "</p>")
-            if r.get("coverage"):
-                parts.append("<p><strong>Coverage:</strong> " + ", ".join(self.rec_link(x, title=True) for x in r["coverage"]) + "</p>")
-            if r.get("conflicts"):
-                parts.append("<p><strong>Where sources disagree:</strong> " + ", ".join(self.rec_link(x, n=80) for x in r["conflicts"]) + "</p>")
-            if not parts:
+            hl = [{"text": self._t(h.get("text")), "links": [self.rec_link(x) for x in h.get("refs") or []]}
+                  for h in r.get("highlights") or []]
+            coverage = [self.rec_link(x, title=True) for x in r.get("coverage") or []]
+            conflicts = [self.rec_link(x, n=80) for x in r.get("conflicts") or []]
+            if not (hl or cov or coverage or conflicts):
                 continue
-            head = f'{E(r.get("id"))}, {E(self.date_text(r.get("date")))}' + (f' ({E(r["count"])} files)' if r.get("count") is not None else "")
-            out.append(f'<details class="release-detail" id="release-detail-{E(safe_id(str(r.get("id"))))}"><summary>{head}</summary>{"".join(parts)}</details>')
+            blocks.append({"anchor": safe_id(str(r.get("id"))), "id": self._t(r.get("id")),
+                           "date": self.date_text(r.get("date")), "files": r["count"] if r.get("count") is not None else None,
+                           "highlights": hl, "cov_n": f"{len(cov):,}", "cov": [self.rec_link(e, n=60) for e in cov[:60]],
+                           "cov_more": f"{len(cov) - 60:,}" if len(cov) > 60 else "", "coverage": coverage,
+                           "conflicts": conflicts})
+        nxt = None
         rs = col.get("release_status") or {}
         if rs:
-            nxt = len(col.get("releases") or []) + 1
-            if rs.get("state") == "ongoing":
-                txt = (f'<h3>Next release (R{nxt:02d} and later)</h3><p>The series is ongoing. No new release as of '
-                       f'{E(self.date_text(rs.get("as_of")))}, when the publisher was last checked.'
-                       + (f' Why more are expected: {E(rs["basis"])}.' if rs.get("basis") else "") + "</p>")
-            else:
-                txt = f'<h3>Further releases</h3><p>Status: {E(rs.get("state"))} (checked {E(self.date_text(rs.get("as_of")))}).</p>'
-            if rs.get("cadence"):
-                txt += f'<p><strong>Pace so far:</strong> {E(rs["cadence"])}</p>'
             ne = rs.get("next_expected") or {}
-            if ne:
-                txt += ('<p><strong>Next expected:</strong> ' + (E(self.date_text(ne)) if ne.get("status") == "known" else "not announced")
-                        + (f' ({E(ne["note"])})' if ne.get("note") else "") + "</p>")
-            if rs.get("watch"):
-                txt += f'<p><strong>How a new release is caught:</strong> {E(rs["watch"])}</p>'
-            out.append(f'<div class="release-next">{txt}</div>')
-        return ('<h3>Release by release</h3>' + "".join(out)) if out else ""
+            nxt = {"ongoing": rs.get("state") == "ongoing", "label": f"R{len(col.get('releases') or []) + 1:02d}",
+                   "state": self._t(rs.get("state")), "as_of": self.date_text(rs.get("as_of")),
+                   "basis": rs.get("basis") or "", "cadence": rs.get("cadence") or "", "watch": rs.get("watch") or "",
+                   "expected": (self.date_text(ne) if ne.get("status") == "known" else "not announced") if ne else None,
+                   "expected_note": ne.get("note") or ""}
+        return self.render("partials/collection_release_details.html", blocks=blocks, nxt=nxt)
 
     def collection_card(self, col):
         s = self.collection_stats(col)
         p = col.get("period") or {}
-        meta = [E(COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))), E(self.publisher_name(col))]
+        meta = [{"when": False, "text": COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))},
+                {"when": False, "text": self.publisher_name(col)}]
         if p.get("start"):
-            meta.insert(0, f'<span class="when">{E(fmt_range(p.get("start"), p.get("end")))}</span>')
+            meta.insert(0, {"when": True, "text": fmt_range(p.get("start"), p.get("end"))})
         # reader terms: how big the body of files is, which years, and what the archive holds from it
         chips = []
         if col["id"] == BLUEBOOK_COL:
             tot = self.bb_official()[0]["total"]
-            chips.append(f'<span class="chip">{tot["reported"]:,} cases (Air Force count)</span>')
+            chips.append({"cls": "chip", "text": f'{tot["reported"]:,} cases (Air Force count)'})
         elif s["files"] is not None:
-            chips.append(f'<span class="chip">{plural(s["files"], "file")}'
-                         + (f' in {plural(s["releases"], "release")}' if s["releases"] > 1 else "") + "</span>")
+            chips.append({"cls": "chip", "text": plural(s["files"], "file")
+                          + (f' in {plural(s["releases"], "release")}' if s["releases"] > 1 else "")})
         cov = col.get("coverage") or {}
         yrs = year_span([cov.get("incidents_from"), cov.get("incidents_to")]) if cov.get("incidents_from") else ""
         if yrs:
-            chips.append(f'<span class="chip">incidents {E(yrs)}</span>')
+            chips.append({"cls": "chip", "text": f"incidents {yrs}"})
         nrep = self.col_report_count(col["id"])
         if nrep:
-            chips.append(f'<span class="chip">{plural(nrep, "witness report")} in the archive</span>')
+            chips.append({"cls": "chip", "text": f'{plural(nrep, "witness report")} in the archive'})
         if s["events"]:
-            chips.append(f'<span class="chip">{plural(s["events"], "case")} drawn from it</span>')
+            chips.append({"cls": "chip", "text": f'{plural(s["events"], "case")} drawn from it'})
         if s["documents"]:
-            chips.append(f'<span class="chip chip-quiet">{plural(s["documents"], "document")} recorded</span>')
-        return f"""<li class="card event-card col-card">
-<p class="event-meta">{DOT.join(meta)}</p>
-<h3><a href="{self.rec_url(col['id'])}">{E(col.get('title') or col['id'])}</a></h3>
-<p>{E(first_sentence(col.get('summary') or '', 300))}</p>
-<p class="chips">{''.join(chips)}</p>
-</li>"""
+            chips.append({"cls": "chip chip-quiet", "text": f'{plural(s["documents"], "document")} recorded'})
+        return self.macro("collection", "card", self.rec_url(col["id"]), col.get("title") or col["id"],
+                          first_sentence(col.get("summary") or "", 300), meta, chips)
 
     def build_collections_index(self):
         cards = "".join(self.collection_card(c) for c in self.collections)
         lead = ("Bodies of records released or held together: government file releases, archives, databases and "
                 "compilations. Each collection page lists its releases, the events its files cover, the analyses "
                 "and critiques written about it, and where its sources disagree.")
-        body = (f'<p class="eyebrow">Collections</p><h1>Collections</h1><p class="lead">{E(lead)}</p>'
-                '<p class="muted small">A collection is filed by who released or holds it. The encounters its files '
-                'describe are compiled as events, linked both ways. Inclusion in a collection is not a finding about '
-                'any file.</p>'
-                + (f'<ul class="event-list">{cards}</ul>' if cards else '<p class="muted">No collections yet.</p>'))
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Collections", "description": lead,
               "url": f"{self.base}/collections/"}
-        self.page("/collections/", "Collections", lead, body, yaml_paths=[c["_path"] for c in self.collections],
-                  ld=ld, crumbs=[("Home", "/"), ("Government files", "/government/"), ("Collections", None)], sidebar=self.ai_box())
+        self.page("/collections/", "Collections", lead, "", yaml_paths=[c["_path"] for c in self.collections],
+                  ld=ld, crumbs=[("Home", "/"), ("Government files", "/government/"), ("Collections", None)], sidebar=self.ai_box(),
+                  template="pages/collections.html", page_ctx={"lead": lead, "cards": cards})
 
     def build_collection(self, col):
         slug = self.col_slug(col["id"])
@@ -2395,35 +2378,13 @@ class Site(BR.BrowsePages):
                 m = re.search(r"^##\s+Summary\s*\n(.*?)(?=^##\s|\Z)", fh.read(), re.S | re.M)
             if m and m.group(1).strip():
                 summary_html = self.md(m.group(1).strip(), narr)
-        if not summary_html:
-            summary_html = f"<p>{E(col.get('summary') or '')}</p>"
+        bb_cov = None
         if col["id"] == BLUEBOOK_COL:
             # coverage computed from the records on every build (a sentence typed in the summary goes stale)
             _d, yrs = self.bb_official()
             n_cases = sum(self.bb_year_stats(y)["cases"] for y in yrs)
-            summary_html += (f'<p class="bb-cov">In the archive now: {n_cases:,} case entries, '
-                             + E(self.bb_coverage_text()) + '. <a href="/blue-book/">Browse them year by year</a>.</p>')
-        eyebrow = ["Collection", COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))]
-        if p.get("start"):
-            eyebrow.append(fmt_range(p.get("start"), p.get("end")))
-        facts = [f'<span class="lbl">Publisher</span> {E(self.publisher_name(col))}']
-        if col.get("url"):
-            facts.append(f'<span class="lbl">Published at</span> <a href="{E(col["url"])}" rel="nofollow noopener">'
-                         f'{E(col["url"])}</a>')
-        if col.get("source") in self.by_id:
-            facts.append(f'<span class="lbl">Source datasheet</span> {self.rec_link(col["source"], title=True)}')
+            bb_cov = {"n": f"{n_cases:,}", "text": self.bb_coverage_text()}
         cov = col.get("coverage") or {}
-        if cov.get("incidents_from") or cov.get("incidents_to"):
-            facts.append(f'<span class="lbl">Incidents</span> {E(fmt_range(cov.get("incidents_from"), cov.get("incidents_to")))}')
-        if cov.get("agencies"):
-            facts.append(f'<span class="lbl">Agencies</span> {E(", ".join(cov["agencies"]))}')
-        if cov.get("places"):
-            facts.append(f'<span class="lbl">Places</span> {E(", ".join(cov["places"]))}')
-        links = []
-        if narr:
-            links.append(f'<a class="btn" href="/collections/{E(slug)}/narrative/">Read the full account</a>')
-        if col.get("url"):
-            links.append(f'<a class="btn btn-ghost" href="{E(col["url"])}" rel="nofollow noopener">Go to the publisher\'s release page</a>')
         col_facts = [("Kind", E(COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or "")))),
                      ("Released by", E(self.publisher_name(col))),
                      ("Dates", E(fmt_range(p.get("start"), p.get("end")) if p.get("start") else "")),
@@ -2439,26 +2400,15 @@ class Site(BR.BrowsePages):
             col_facts.append(("Source datasheet", self.rec_link(col["source"])))
 
         sections = []
+        M = lambda name, *a: self.macro("collection", name, *a)
         # releases
         rels = col.get("releases") or []
         if rels:
-            rows = []
-            for r in rels:
-                refs = [x for x in r.get("refs") or []]
-                name = E(r.get("id")) + (f' <span class="small muted">{E(r["title"])}</span>' if r.get("title") else "")
-                if r.get("url"):
-                    name += f' <a class="small" href="{E(r["url"])}" rel="nofollow noopener">source page</a>'
-                rows.append(f'<tr><th scope="row" id="release-{E(safe_id(str(r.get("id"))))}">{name}</th>'
-                            f'<td class="when">{E(self.date_text(r.get("date")))}</td>'
-                            f'<td>{E(r.get("count")) if r.get("count") is not None else ""}</td>'
-                            f'<td>{len(refs)}</td><td>{E(r.get("note") or "")}</td></tr>')
+            rows = [{"anchor": safe_id(str(r.get("id"))), "id": self._t(r.get("id")), "title": r.get("title") or "",
+                     "url": r.get("url") or "", "date": self.date_text(r.get("date")), "count": self._t(r.get("count")),
+                     "nrefs": len(r.get("refs") or []), "note": r.get("note") or ""} for r in rels]
             files = f' The publisher\'s counts add up to {s["files"]} files.' if s["files"] is not None else ""
-            sections.append(("releases", "Releases",
-                             f'<p class="intro">{len(rels)} release{"s" if len(rels) != 1 else ""}, as the publisher '
-                             f'labels them.{E(files)}</p><div class="table-wrap"><table class="releases"><thead><tr>'
-                             '<th scope="col">Release</th><th scope="col">Date</th><th scope="col">Files</th>'
-                             '<th scope="col">Records here</th><th scope="col">Note</th></tr></thead>'
-                             f'<tbody>{"".join(rows)}</tbody></table></div>' + self.release_details_html(col)))
+            sections.append(("releases", "Releases", M("releases_body", len(rels), files, rows, self.release_details_html(col))))
         # events covered
         evs = [e for e in mem.get("events") or [] if e in self.by_id]
         enc = [e for e in evs if not self.is_proceeding(self.by_id[e][1])]
@@ -2466,20 +2416,13 @@ class Site(BR.BrowsePages):
         enc_sorted = sorted(enc, key=lambda e: (self.period_key(self.by_id[e][1]), e))
         if len(enc_sorted) > self.CARD_CAP:
             # many cases: one compact row each (every case stays linked; cards would make the page megabytes long)
-            ev_cards = self.compact_list([self.by_id[e][1] for e in enc_sorted])
+            ev_cards, ev_compact = "", self.compact_list([self.by_id[e][1] for e in enc_sorted])
         else:
-            ev_cards = "".join(self.event_card(self.by_id[e][1]) for e in enc_sorted)
-            ev_cards = f'<ul class="event-list">{ev_cards}</ul>' if ev_cards else ""
-        sections.append(("events", "Cases covered",
-                         f'<p class="intro">{plural(len(enc_sorted), "case")} whose records draw on this collection\'s files. '
-                         'Each case page links back here.</p>'
-                         + (ev_cards or '<p class="muted">No cases linked yet.</p>')))
+            ev_cards, ev_compact = "".join(self.event_card(self.by_id[e][1]) for e in enc_sorted), ""
+        sections.append(("events", "Cases covered", M("events_body", plural(len(enc_sorted), "case"), ev_cards, ev_compact)))
         if procs:
-            sections.append(("proceedings", "Hearings and briefings",
-                             '<p class="intro">Hearings, briefings or press conferences tied to this collection, such as '
-                             'a release announcement.</p><ul class="event-list">'
-                             + "".join(self.event_card(self.by_id[e][1]) for e in sorted(
-                                 procs, key=lambda e: (self.period_key(self.by_id[e][1]), e))) + "</ul>"))
+            sections.append(("proceedings", "Hearings and briefings", M("proceedings_body", "".join(
+                self.event_card(self.by_id[e][1]) for e in sorted(procs, key=lambda e: (self.period_key(self.by_id[e][1]), e))))))
         # per-case official evaluations (thousands for Blue Book) are tallied; views of the collection get cards
         col_ana = [a for a in self.col_analyses.get(col["id"]) or [] if a in self.by_id]
         case_evals = [a for a in col_ana if self.verdict_of(self.by_id[a][1])
@@ -2488,18 +2431,10 @@ class Site(BR.BrowsePages):
         tally = ""
         if case_evals:
             cnt = Counter(self.verdict_of(self.by_id[a][1]) for a in case_evals)
-            trs = "".join(f'<tr><th scope="row">{self.verdict_html(v)}</th><td>{n:,}</td></tr>'
-                          for v, n in cnt.most_common(40))
-            more = f'<p class="small muted">and {len(cnt) - 40:,} other wordings.</p>' if len(cnt) > 40 else ""
-            tally = (f'<h3>Official evaluations of single cases ({len(case_evals):,})</h3>'
-                     '<p class="intro">How the cases were evaluated, by the evaluation as written (each one is on its '
-                     'witness report\'s page, attributed to the office that made it).</p>'
-                     f'<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Evaluation</th>'
-                     f'<th scope="col">Cases</th></tr></thead><tbody>{trs}</tbody></table></div>{more}')
+            trs = [{"verdict": self.verdict_html(v), "n": f"{n:,}"} for v, n in cnt.most_common(40)]
+            tally = M("tally", f"{len(case_evals):,}", trs, f"{len(cnt) - 40:,}" if len(cnt) > 40 else "")
         sections.append(("analyses", "Explanations and critiques",
-                         '<p class="intro">Attributed views of the collection or of how it was released, shown side '
-                         'by side. None is presented as the answer. Listed by date.</p>'
-                         + (self.analyses_html(views) if views or not case_evals else "") + tally))
+                         M("analyses_body", self.analyses_html(views) if views or not case_evals else "", tally)))
         if col.get("timeline"):
             sections.append(("timeline", "Timeline", self.timeline_html(col.get("timeline"))))
         sections.append(("conflicts", "Where the sources disagree", self.conflicts_html(col.get("conflicts"))))
@@ -2517,22 +2452,17 @@ class Site(BR.BrowsePages):
             placed.update(in_rel)
             if in_rel:
                 lis = self.capped_lis([self.doc_li(d, self.doc_status(d)) for d in sorted(in_rel, key=self.doc_sort_key)])
-                groups.append(f'<h3 class="src-h">{E(r.get("id"))}{(SEP + E(r["title"])) if r.get("title") else ""} '
-                              f'({len(in_rel):,})</h3><ul class="doc-list">{lis}</ul>')
+                groups.append({"head": self._t(r.get("id")), "title": r.get("title") or "", "n": f"{len(in_rel):,}", "lis": lis})
         rest = [d for d in docs if d not in placed]
         if rest:
             lis = self.capped_lis([self.doc_li(d, self.doc_status(d)) for d in sorted(rest, key=self.doc_sort_key)])
-            groups.append(f'<h3 class="src-h">{"Not assigned to a release" if rels else "Documents"} ({len(rest):,})</h3>'
-                          f'<ul class="doc-list">{lis}</ul>')
+            groups.append({"head": "Not assigned to a release" if rels else "Documents", "title": "",
+                           "n": f"{len(rest):,}", "lis": lis})
         all_docs = sorted(set(docs) | placed)
-        counts = "".join(f'<div><dt>{avail_badge(st)}</dt><dd>{n}</dd></div>' for st, n in sorted(
+        counts = [{"badge": avail_badge(st), "n": n} for st, n in sorted(
             Counter(self.doc_status(d) or "not_given" for d in all_docs).items(),
-            key=lambda kv: (AVAIL_ORDER + [kv[0]]).index(kv[0])))
-        sections.append(("documents", "Documents",
-                         f'<p class="intro">{len(all_docs)} documents recorded in the archive, grouped by release, each '
-                         'with how far it has been checked.</p>'
-                         + (f'<dl class="avail-counts">{counts}</dl>{"".join(groups)}' if all_docs else
-                            '<p class="muted">No documents recorded yet.</p>')))
+            key=lambda kv: (AVAIL_ORDER + [kv[0]]).index(kv[0]))]
+        sections.append(("documents", "Documents", M("documents_body", len(all_docs), counts, groups)))
         other = []
         for grp, lbl in (("reports", "Witness reports"), ("people", "People")):
             ids = [x for x in mem.get(grp) or [] if x in self.by_id]
@@ -2541,35 +2471,21 @@ class Site(BR.BrowsePages):
                 self.rep_index()
                 yc = Counter(self.rep_by_id[x]["bb_year"] or self.rep_by_id[x]["y"] for x in ids if x in self.rep_by_id)
                 bb = col["id"] == BLUEBOOK_COL
-                tiles = "".join(f'<li><a class="tile tile-sm" href="/{"blue-book" if bb else "years"}/{y}/"><strong>{y}</strong>'
-                                f'<span>{plural(n, "report")}</span></a></li>' for y, n in sorted((k, v) for k, v in yc.items() if k))
-                if yc.get(None):
-                    tiles += f'<li><span class="tile tile-sm"><strong>No date</strong><span>{plural(yc[None], "report")}</span></span></li>'
-                other.append(f'<h3>{lbl} ({len(ids):,}), by year</h3><p class="intro">Each year opens a table of every '
-                             f'report of that year{" in the Blue Book files" if bb else ""}.</p>'
-                             f'<ul class="tiles-light tiles-years">{tiles}</ul>')
+                other.append({"years": True, "label": lbl, "n": f"{len(ids):,}", "bb": bb,
+                              "base": "blue-book" if bb else "years",
+                              "tiles": [{"y": y, "n": plural(n, "report")} for y, n in sorted((k, v) for k, v in yc.items() if k)],
+                              "nodate": plural(yc[None], "report") if yc.get(None) else ""})
                 continue
             if ids:
-                other.append(f'<h3>{lbl} ({len(ids):,})</h3><ul class="plain-list">'
-                             + self.capped_lis([f"<li>{self.rec_link(x)}</li>" for x in ids]) + "</ul>")
+                other.append({"years": False, "label": lbl, "n": f"{len(ids):,}",
+                              "lis": self.capped_lis([f"<li>{self.rec_link(x)}</li>" for x in ids])})
         if other:
-            sections.append(("other", "Witness reports and people",
-                             '<p class="intro">Private people appear only by role and pseudonymous ID.</p>' + "".join(other)))
+            sections.append(("other", "Witness reports and people", M("other_body", other)))
 
-        toc = "".join(f'<li><a href="#{k}">{E(h)}</a></li>' for k, h, _ in sections)
-        body = f"""<p class="eyebrow">File collection</p>
-<h1>{E(title)}</h1>
-<div class="summary-block">{self.facts_dl([(lbl, v) for lbl, v in col_facts])}</div>
-<div class="summary">{summary_html}</div>
-{f'<p class="btn-row">{"".join(links)}</p>' if links else ''}{self.claims_topics_html(col["id"])}
-<nav class="toc" aria-label="On this page"><ul>{toc}</ul></nav>
-""" + "".join(f'<section class="block" id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(h)}</h2>{c}</section>'
-              for k, h, c in sections)
+        sections = [{"id": k, "heading": h, "body": c} for k, h, c in sections]
         glance = [("Explanations", s["analyses"]), ("Open disagreements", s["open"]), ("Settled disagreements", s["settled"]),
                   ("Open questions", s["questions"]), ("Timeline entries", s["timeline"])]
-        sidebar = (f'<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2>'
-                   f'<dl class="glance">' + "".join(f"<div><dt>{E(k)}</dt><dd>{v}</dd></div>" for k, v in glance) +
-                   "</dl></section>")
+        sidebar = self.macro("collection", "glance_box", glance)
         desc = col.get("summary") or title
         ld = {"@context": "https://schema.org", "@type": "Dataset", "name": title, "description": desc,
               "url": f"{self.base}/collections/{slug}/", "identifier": col["id"], "license": CC_BY,
@@ -2585,28 +2501,31 @@ class Site(BR.BrowsePages):
         if p.get("start"):
             ld["temporalCoverage"] = f"{p.get('start')}/{p.get('end') or '..'}"
         crumbs = [("Home", "/"), ("Government files", "/government/"), ("Collections", "/collections/"), (title, None)]
-        self.page(f"/collections/{slug}/", title, desc, body, yaml_paths=[col["_path"]], ld=ld, crumbs=crumbs,
+        self.page(f"/collections/{slug}/", title, desc, "", yaml_paths=[col["_path"]], ld=ld, crumbs=crumbs,
                   sidebar=sidebar, search=self.search_info(col["id"]),
                   cite={"rid": col["id"], "json_path": f"/data/collections/{slug}.json"},
-                  extra_alt=[("application/json", f"/data/collections/{slug}.json", "Collection as JSON")])
+                  extra_alt=[("application/json", f"/data/collections/{slug}.json", "Collection as JSON")],
+                  template="pages/collection.html",
+                  page_ctx={"col_title": title, "facts": self.facts_dl([(lbl, v) for lbl, v in col_facts]),
+                            "summary_html": summary_html, "summary_text": col.get("summary") or "", "bb_cov": bb_cov,
+                            "narr": bool(narr), "slug": slug, "pub_url": col.get("url") or "",
+                            "claims_topics": self.claims_topics_html(col["id"]), "sections": sections})
 
         if narr:
             with open(os.path.join(REPO, narr), encoding="utf-8") as fh:
                 text = fh.read()
             text = re.sub(r"\A#\s+[^\n]*\n", "", text)    # the page supplies its own h1
-            nbody = (f'<p class="eyebrow">Full account</p>'
-                     f'<h1>{E(title)}: the story as the sources tell it</h1>'
-                     f'<p class="btn-row"><a class="btn btn-ghost" href="/collections/{E(slug)}/">Back to the collection</a></p>'
-                     f'<article class="prose">{self.md(text, narr)}</article>')
             self.page(f"/collections/{slug}/narrative/", f"{title}: narrative",
                       f"The story of {title} as the sources report it, every statement tied to a record.",
-                      nbody, yaml_paths=[col["_path"]],
+                      "", yaml_paths=[col["_path"]],
                       crumbs=[("Home", "/"), ("Government files", "/government/"), ("Collections", "/collections/"), (title, f"/collections/{slug}/"),
                               ("Full account", None)], cite={"rid": col["id"]},
                       sidebar=self.ai_box(col["id"]), search=self.search_info(col["id"], "narrative"),
                       extra_alt=[("text/markdown", self.gh_raw(narr), "Narrative (Markdown)")],
                       og_type="article", ld=self.article_ld(f"{title}: narrative", f"/collections/{slug}/narrative/",
-                                                            narr, about=f"{self.base}/collections/{slug}/"))
+                                                            narr, about=f"{self.base}/collections/{slug}/"),
+                      template="pages/collection_narrative.html",
+                      page_ctx={"col_title": title, "slug": slug, "article": self.md(text, narr)})
 
         members = {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id and g != "events"]
                    for g, lst in mem.items()}
@@ -2625,54 +2544,40 @@ class Site(BR.BrowsePages):
     # ------------------------------------------------------------------ claims and topics
     def claim_card(self, cl):
         fa = cl.get("first_appeared") or {}
-        meta = [E(CLAIM_KIND.get(cl.get("kind"), humanize(cl.get("kind") or "")))]
+        meta = [{"when": False, "text": CLAIM_KIND.get(cl.get("kind"), humanize(cl.get("kind") or ""))}]
         if fa.get("date"):
-            meta.insert(0, f'<span class="when">first found {E(self.date_text(fa["date"]))}</span>')
-        chips = [f'<span class="chip">{len(cl.get("versions") or [])} versions</span>',
-                 f'<span class="chip">{len(cl.get("proponents") or []) + len(cl.get("critics") or []) + len(cl.get("other_analyses") or [])} explanations</span>',
-                 f'<span class="chip">{len(cl.get("status_notes") or [])} official or research answers</span>']
-        return f"""<li class="card event-card claim-card">
-<p class="event-meta">{DOT.join(meta)}</p>
-<h3><a href="{self.rec_url(cl['id'])}">{E(cl.get('title') or cl['id'])}</a></h3>
-<p>{E(first_sentence(cl.get('statement') or '', 300))}</p>
-<p class="chips">{''.join(chips)}</p>
-</li>"""
+            meta.insert(0, {"when": True, "text": f'first found {self.date_text(fa["date"])}'})
+        chips = [{"cls": "chip", "text": f'{len(cl.get("versions") or [])} versions'},
+                 {"cls": "chip", "text": f'{len(cl.get("proponents") or []) + len(cl.get("critics") or []) + len(cl.get("other_analyses") or [])} explanations'},
+                 {"cls": "chip", "text": f'{len(cl.get("status_notes") or [])} official or research answers'}]
+        return self.macro("claim", "card", "claim-card", self.rec_url(cl["id"]), cl.get("title") or cl["id"],
+                          first_sentence(cl.get("statement") or "", 300), meta, chips)
 
     def topic_card(self, tp):
         mem = tp.get("members") or {}
-        chips = [f'<span class="chip">{len(mem.get(g) or [])} {lbl}</span>' for g, lbl in
+        chips = [{"cls": "chip", "text": f'{len(mem.get(g) or [])} {lbl}'} for g, lbl in
                  (("claims", "claims"), ("events", "cases"), ("documents", "documents"))]
-        chips.append(f'<span class="chip chip-quiet">{len(tp.get("gaps") or [])} gaps to fill</span>')
-        return f"""<li class="card event-card topic-card">
-<p class="event-meta">Topic</p>
-<h3><a href="{self.rec_url(tp['id'])}">{E(tp.get('title') or tp['id'])}</a></h3>
-<p>{E(first_sentence(tp.get('summary') or '', 300))}</p>
-<p class="chips">{''.join(chips)}</p>
-</li>"""
+        chips.append({"cls": "chip chip-quiet", "text": f'{len(tp.get("gaps") or [])} gaps to fill'})
+        return self.macro("claim", "card", "topic-card", self.rec_url(tp["id"]), tp.get("title") or tp["id"],
+                          first_sentence(tp.get("summary") or "", 300), [{"when": False, "text": "Topic"}], chips)
 
     def ref_items(self, refs):
-        out = []
+        items = []
         for rf in refs or []:
             st = self.doc_status(rf)
-            out.append(f"<li>{self.rec_link(rf, title=True)} "
-                       + (self.doc_badge(rf) if st else badge(TYPE_LABEL.get(self.by_id.get(rf, ('',))[0], "record"), "plain"))
-                       + "</li>")
-        return "".join(out)
+            items.append({"link": self.rec_link(rf, title=True),
+                          "badge": self.doc_badge(rf) if st else badge(TYPE_LABEL.get(self.by_id.get(rf, ('',))[0], "record"), "plain")})
+        return self.macro("claim", "ref_items", items)
 
     def src_line(self, ref, pages=None, extra=()):
         if not ref:
             return ""
         st = self.doc_status(ref)
-        bits = [self.rec_link(ref, title=True)] + ([f'<span class="small muted">p. {E(pages)}</span>'] if pages else [])
-        if st:
-            bits.append(self.doc_badge(ref))
-        bits += ["· " + self.rec_link(x) for x in extra]
-        return '<p class="small"><span class="lbl">Source</span> ' + " ".join(bits) + "</p>"
+        return self.macro("claim", "src_line", self.rec_link(ref, title=True), pages,
+                          self.doc_badge(ref) if st else None, [self.rec_link(x) for x in extra], SEP.strip())
 
-    def side_page(self, path, title, desc, body, rec, glance, crumbs, kind):
-        sidebar = (f'<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2>'
-                   f'<dl class="glance">' + "".join(f"<div><dt>{E(k)}</dt><dd>{v}</dd></div>" for k, v in glance) +
-                   "</dl></section>" + self.ai_box(rec["id"]))
+    def side_page(self, path, title, desc, body, rec, glance, crumbs, kind, template=None, page_ctx=None):
+        sidebar = self.macro("collection", "glance_box", glance) + self.ai_box(rec["id"])
         slug = self.pfx_slug(rec["id"])
         ld = {"@context": "https://schema.org", "@type": "CreativeWork", "name": title, "description": desc,
               "identifier": rec["id"], "url": f"{self.base}{path}", "license": CC_BY, "genre": TYPE_LABEL[kind],
@@ -2684,7 +2589,8 @@ class Site(BR.BrowsePages):
                             "contentUrl": self.gh_raw(rec["_path"])}]}
         self.page(path, title, desc, body, yaml_paths=[rec["_path"]], ld=ld, crumbs=crumbs, sidebar=sidebar,
                   extra_alt=[("application/json", f"/data/{kind}s/{slug}.json", f"{TYPE_LABEL[kind]} as JSON")],
-                  search=self.search_info(rec["id"]), cite={"rid": rec["id"], "json_path": f"/data/{kind}s/{slug}.json"})
+                  search=self.search_info(rec["id"]), cite={"rid": rec["id"], "json_path": f"/data/{kind}s/{slug}.json"},
+                  template=template, page_ctx=page_ctx)
 
     def json_payload(self, kind, rec, members):
         slug = self.pfx_slug(rec["id"])
@@ -2698,14 +2604,11 @@ class Site(BR.BrowsePages):
     def build_topics_index(self):
         lead = ("Topics are the big subjects as UFO and encounter literature uses them: a hub for each, with the claims "
                 "about it, the events and documents that belong to it, and what the archive does not have yet.")
-        body = (f'<p class="eyebrow">Topics</p><h1>Topics</h1><p class="lead">{E(lead)}</p>'
-                '<p class="muted small">A topic page summarizes; the records it lists hold the detail. Mainstream '
-                'background (history, science) is pointed to, not rewritten.</p>'
-                + (f'<ul class="event-list">{"".join(self.topic_card(t) for t in self.topics)}</ul>' if self.topics
-                   else '<p class="muted">No topics yet.</p>'))
-        self.page("/topics/", "Topics", lead, body, yaml_paths=[t["_path"] for t in self.topics],
+        self.page("/topics/", "Topics", lead, "", yaml_paths=[t["_path"] for t in self.topics],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Topics", "description": lead,
-                      "url": f"{self.base}/topics/"}, crumbs=[("Home", "/"), ("Topics", None)], sidebar=self.ai_box())
+                      "url": f"{self.base}/topics/"}, crumbs=[("Home", "/"), ("Topics", None)], sidebar=self.ai_box(),
+                  template="pages/topics.html",
+                  page_ctx={"lead": lead, "cards": "".join(self.topic_card(t) for t in self.topics)})
 
     def build_claims_index(self):
         lead = ("Theories, allegations, testimony claims, legends and identifications, recorded the way events are: "
@@ -2713,100 +2616,61 @@ class Site(BR.BrowsePages):
         rows = []
         for cl in self.claims:
             fa = cl.get("first_appeared") or {}
-            tops = ", ".join(f'<a href="{self.rec_url(t)}">{E(self.title_of(t))}</a>' for t in cl.get("topics") or [] if t in self.by_id)
-            rows.append(f'<tr><td class="when">{E(self.date_text(fa.get("date")))}</td>'
-                        f'<th scope="row"><a href="{self.rec_url(cl["id"])}">{E(cl.get("title") or cl["id"])}</a></th>'
-                        f'<td>{E(CLAIM_KIND.get(cl.get("kind"), cl.get("kind")))}</td><td>{len(cl.get("versions") or [])}</td>'
-                        f'<td>{tops}</td></tr>')
-        table = ('<div class="table-wrap"><table class="data"><thead><tr><th scope="col">First found</th>'
-                 '<th scope="col">Claim</th><th scope="col">Kind</th><th scope="col">Versions</th><th scope="col">Topics</th>'
-                 f'</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
-        body = (f'<p class="eyebrow">Claims</p><h1>Claims</h1><p class="lead">{E(lead)}</p>'
-                '<p class="muted small">Arguments for and against a claim are attributed analyses with the same '
-                'structure and weight. Where officials, courts or science have answered, that answer is attributed too.</p>'
-                + (table if rows else '<p class="muted">No claims yet.</p>'))
-        self.page("/claims/", "Claims", lead, body, yaml_paths=[c["_path"] for c in self.claims],
+            rows.append({"when": self.date_text(fa.get("date")), "href": self.rec_url(cl["id"]),
+                         "title": cl.get("title") or cl["id"],
+                         "kind": self._t(CLAIM_KIND.get(cl.get("kind"), cl.get("kind"))),
+                         "versions": len(cl.get("versions") or []),
+                         "topics": [{"href": self.rec_url(t), "title": self.title_of(t)}
+                                    for t in cl.get("topics") or [] if t in self.by_id]})
+        self.page("/claims/", "Claims", lead, "", yaml_paths=[c["_path"] for c in self.claims],
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": "Claims", "description": lead,
-                      "url": f"{self.base}/claims/"}, crumbs=[("Home", "/"), ("Claims", None)], sidebar=self.ai_box())
+                      "url": f"{self.base}/claims/"}, crumbs=[("Home", "/"), ("Claims", None)], sidebar=self.ai_box(),
+                  template="pages/claims.html", page_ctx={"lead": lead, "rows": rows})
 
     def build_claim(self, cl):
         slug = self.pfx_slug(cl["id"])
         title = cl.get("title") or cl["id"]
         fa = cl.get("first_appeared") or {}
-        facts = [f'<span class="lbl">Kind</span> {E(CLAIM_KIND.get(cl.get("kind"), cl.get("kind")))}']
+        kind_text = self._t(CLAIM_KIND.get(cl.get("kind"), cl.get("kind")))
+        fa_ctx = None
         if fa:
-            facts.append(f'<span class="lbl">First found</span> {E(self.date_text(fa.get("date")))}'
-                         + (f' ({E(humanize(fa["medium"]))})' if fa.get("medium") else "") + f' in {self.rec_link(fa.get("ref"), title=True)}'
-                         + (f' <span class="small muted">p. {E(fa["pages"])}</span>' if fa.get("pages") else ""))
+            fa_ctx = {"date": self.date_text(fa.get("date")), "medium": humanize(fa["medium"]) if fa.get("medium") else "",
+                      "link": self.rec_link(fa.get("ref"), title=True), "pages": self._t(fa["pages"]) if fa.get("pages") else ""}
         tr = cl.get("traces_to") or {}
+        tr_ctx = None
         if tr:
-            facts.append(f'<span class="lbl">Traces back to</span> {E(TRACES_LABEL.get(tr.get("kind"), tr.get("kind")))}'
-                         + (f' ({self.rec_link(tr["ref"], title=True)})' if tr.get("ref") else ""))
-        if cl.get("aliases"):
-            facts.append(f'<span class="lbl">Also called</span> {E("; ".join(cl["aliases"]))}')
-        notes = ""
-        if fa.get("note"):
-            notes += f'<p class="small muted">{E(fa["note"])}</p>'
-        if tr.get("note"):
-            notes += f'<p class="small muted">{E(tr["note"])}</p>'
-        for c in cl.get("cautions") or []:
-            notes += f'<p class="note">{E(humanize(c.get("kind")))}: {E(c.get("note"))}</p>'
+            tr_ctx = {"label": self._t(TRACES_LABEL.get(tr.get("kind"), tr.get("kind"))),
+                      "link": self.rec_link(tr["ref"], title=True) if tr.get("ref") else ""}
+        cautions = [{"kind": humanize(c.get("kind")), "note": self._t(c.get("note"))} for c in cl.get("cautions") or []]
+        C = lambda name, *a: self.macro("claim", name, *a)
         sections = []
-        orig = []
-        for o in cl.get("originators") or []:
-            orig.append(f'<li>{self.person_link(o.get("ref"))}' + (f' <span class="small">{E(o["role"])}</span>' if o.get("role") else "")
-                        + (f'<p class="small">{E(o["note"])}</p>' if o.get("note") else "")
-                        + '<p class="small"><span class="lbl">Shown in</span> ' + ", ".join(self.rec_link(x) for x in o.get("refs") or []) + "</p></li>")
-        sections.append(("originators", "Who put it forward",
-                         '<p class="intro">The people the sources name as originating the claim. Living people appear '
-                         'only through what they said publicly or what was publicly reported.</p>'
-                         + (f'<ul class="oq-list">{"".join(orig)}</ul>' if orig else '<p class="muted">Not recorded yet.</p>')))
-        vers = []
-        for v in cl.get("versions") or []:
-            by = f' {self.person_link(v["by"])}' if v.get("by") else ""
-            vers.append(f'<li class="tl-item"><p class="tl-when">{E(self.date_text(v.get("date")))}</p>'
-                        f'<p class="tl-what">{E(v.get("summary"))}</p>'
-                        + (f'<p class="small"><span class="lbl">By</span>{by}</p>' if by else "")
-                        + (f'<p class="small">{E(v["notes"])}</p>' if v.get("notes") else "")
-                        + self.src_line(v.get("ref"), v.get("pages"), v.get("refs") or []) + "</li>")
-        sections.append(("versions", "How the claim changed",
-                         '<p class="intro">Each telling that added, dropped or changed something, in date order, with its source.</p>'
-                         + (f'<ol class="timeline">{"".join(vers)}</ol>' if vers else '<p class="muted">Not recorded yet.</p>')))
+        orig = [{"person": self.person_link(o.get("ref")), "role": o.get("role") or "", "note": o.get("note") or "",
+                 "refs": [self.rec_link(x) for x in o.get("refs") or []]} for o in cl.get("originators") or []]
+        sections.append(("originators", "Who put it forward", C("originators_body", orig)))
+        vers = [{"when": self.date_text(v.get("date")), "what": self._t(v.get("summary")),
+                 "by": self.person_link(v["by"]) if v.get("by") else "", "notes": v.get("notes") or "",
+                 "src": self.src_line(v.get("ref"), v.get("pages"), v.get("refs") or [])} for v in cl.get("versions") or []]
+        sections.append(("versions", "How the claim changed", C("versions_body", vers)))
         sides = {}
         for key in ("proponents", "critics", "other_analyses"):
             for a in cl.get(key) or []:
                 sides.setdefault(a, key)
-        sections.append(("analyses", "Arguments for and against",
-                         '<p class="intro">Attributed explanations, by date, each labelled with the side it argues. They have '
-                         'the same structure and weight; none is presented as the answer.</p>'
-                         + self.analyses_html(list(sides), sides=sides)))
-        sts = []
-        for x in cl.get("status_notes") or []:
-            who = E(x.get("who")) + (f' {self.person_link(x["person"])}' if x.get("person") else "")
-            sts.append(f'<li class="card stmt"><p class="ana-author">{who}'
-                       + (f' <span class="mono small">{E(self.date_text(x["date"]))}</span>' if x.get("date") else "") + "</p>"
-                       f'<p>{E(x.get("summary"))}</p>' + self.src_line(x.get("ref"), x.get("pages"))
-                       + (f'<p class="small"><span class="lbl">Analysis</span> {self.rec_link(x["analysis"], title=True)}</p>' if x.get("analysis") else "")
-                       + "</li>")
-        sections.append(("answers", "What officials, courts and researchers have said",
-                         '<p class="intro">Answers from official bodies, courts, scientists and researchers, each '
-                         'attributed to who gave it. They sit next to the case for the claim; the archive adds no verdict.</p>'
-                         + (f'<ul class="rep-list">{"".join(sts)}</ul>' if sts else '<p class="muted">None recorded yet.</p>')))
+        sections.append(("analyses", "Arguments for and against", C("analyses_body", self.analyses_html(list(sides), sides=sides))))
+        sts = [{"who": self._t(x.get("who")), "person": self.person_link(x["person"]) if x.get("person") else "",
+                "date": self.date_text(x["date"]) if x.get("date") else None, "summary": self._t(x.get("summary")),
+                "src": self.src_line(x.get("ref"), x.get("pages")),
+                "analysis": self.rec_link(x["analysis"], title=True) if x.get("analysis") else ""}
+               for x in cl.get("status_notes") or []]
+        sections.append(("answers", "What officials, courts and researchers have said", C("answers_body", sts)))
         rel = cl.get("relies_on") or []
-        sections.append(("relies-on", "What the claim draws on",
-                         '<p class="intro">Events, reports and documents the claim relies on. Each of them links back here.</p>'
-                         + (f'<ul class="refs plain-list">{self.ref_items(rel)}</ul>' if rel else '<p class="muted">None recorded yet.</p>')))
+        sections.append(("relies-on", "What the claim draws on", C("relies_body", self.ref_items(rel) if rel else "")))
         rc = cl.get("related_claims") or []
         if rc or cl.get("topics"):
-            parts = ""
-            if rc:
-                parts += "<h3>Related claims</h3><ul class=\"plain-list\">" + "".join(
-                    f'<li>{E(humanize(x.get("relation")))}: {self.rec_link(x.get("ref"), title=True)}'
-                    + (f' <span class="small muted">{E(x["note"])}</span>' if x.get("note") else "") + "</li>" for x in rc) + "</ul>"
-            if cl.get("topics"):
-                parts += "<h3>Topics</h3><ul class=\"plain-list\">" + "".join(
-                    f"<li>{self.rec_link(t, title=True)}</li>" for t in cl["topics"]) + "</ul>"
-            sections.append(("related", "Related claims and topics", parts))
+            sections.append(("related", "Related claims and topics", C(
+                "related_body",
+                [{"relation": humanize(x.get("relation")), "link": self.rec_link(x.get("ref"), title=True),
+                  "note": x.get("note") or ""} for x in rc],
+                [self.rec_link(t, title=True) for t in cl.get("topics") or []])))
         if cl.get("conflicts"):
             sections.append(("conflicts", "Where the sources disagree", self.conflicts_html(cl.get("conflicts"))))
         drift = self.drift_html(cl.get("narrative_drift"))
@@ -2815,23 +2679,20 @@ class Site(BR.BrowsePages):
         oqs = self.questions_html(cl.get("open_questions"))
         if oqs:
             sections.append(("questions", "Open questions", oqs))
-        toc = "".join(f'<li><a href="#{k}">{E(h)}</a></li>' for k, h, _ in sections)
-        body = f"""<p class="eyebrow">{E(SEP.join(["Claim", CLAIM_KIND.get(cl.get("kind"), "")]))}</p>
-<h1>{E(title)}</h1>
-<div class="summary"><p>{E(cl.get('statement') or '')}</p></div>
-<p class="note">A claim is recorded, not judged: this page says what is claimed and by whom, how it changed, and what others have answered, each tied to its source.</p>
-<p class="small col-facts">{DOT.join(facts)}</p>{notes}
-{self.claims_topics_html(cl["id"])}
-<nav class="toc" aria-label="On this page"><ul>{toc}</ul></nav>
-""" + "".join(f'<section class="block" id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(h)}</h2>{c}</section>'
-              for k, h, c in sections)
-        glance = [("Kind", E(CLAIM_KIND.get(cl.get("kind"), ""))), ("Versions", len(cl.get("versions") or [])),
+        sections = [{"id": k, "heading": h, "body": c} for k, h, c in sections]
+        ctx = {"eyebrow": SEP.join(["Claim", CLAIM_KIND.get(cl.get("kind"), "")]), "claim_title": title,
+               "statement": cl.get("statement") or "", "kind": kind_text, "fa": fa_ctx, "tr": tr_ctx,
+               "aliases": "; ".join(cl["aliases"]) if cl.get("aliases") else "",
+               "fa_note": fa.get("note") or "", "tr_note": tr.get("note") or "", "cautions": cautions,
+               "claims_topics": self.claims_topics_html(cl["id"]), "sections": sections}
+        glance = [("Kind", CLAIM_KIND.get(cl.get("kind"), "")), ("Versions", len(cl.get("versions") or [])),
                   ("Analyses for", len(cl.get("proponents") or [])), ("Analyses against", len(cl.get("critics") or [])),
                   ("Other analyses", len(cl.get("other_analyses") or [])),
                   ("Official / research answers", len(cl.get("status_notes") or [])), ("Draws on", len(rel)),
                   ("Open questions", len(cl.get("open_questions") or []))]
         crumbs = [("Home", "/"), ("Claims", "/claims/"), (title, None)]
-        self.side_page(f"/claims/{slug}/", title, cl.get("statement") or title, body, cl, glance, crumbs, "claim")
+        self.side_page(f"/claims/{slug}/", title, cl.get("statement") or title, "", cl, glance, crumbs, "claim",
+                       template="pages/claim.html", page_ctx=ctx)
         self.json_payload("claim", cl, {
             "analyses": [clean(self.by_id[a][1]) for a in sides if a in self.by_id],
             "relies_on": [{"id": x, "type": self.by_id[x][0], "title": self.title_of(x), "page": f"{self.base}{self.rec_url(x)}"}
@@ -2841,87 +2702,58 @@ class Site(BR.BrowsePages):
         slug = self.pfx_slug(tp["id"])
         title = tp.get("title") or tp["id"]
         mem = tp.get("members") or {}
+        C = lambda name, *a: self.macro("claim", name, *a)
         sections = []
         for i, sc in enumerate(tp.get("sections") or []):
-            sections.append((f"s{i + 1}", sc.get("heading"),
-                             f'<p>{E(sc.get("text"))}</p><p class="small"><span class="lbl">Records</span> '
-                             + ", ".join(self.rec_link(x) for x in sc.get("refs") or []) + "</p>"))
+            sections.append((f"s{i + 1}", self._t(sc.get("heading")),
+                             C("topic_text_body", self._t(sc.get("text")), [self.rec_link(x) for x in sc.get("refs") or []])))
         cls = [c for c in mem.get("claims") or [] if c in self.by_id]
-        sections.append(("claims", "Claims",
-                         '<p class="intro">Theories, allegations and accounts about the topic, each with its versions, '
-                         'its first appearance and the arguments on each side.</p>'
-                         + (f'<ul class="event-list">{"".join(self.claim_card(self.by_id[c][1]) for c in cls)}</ul>' if cls
-                            else '<p class="muted">No claims recorded yet.</p>')))
+        sections.append(("claims", "Claims", C("topic_claims_body", "".join(self.claim_card(self.by_id[c][1]) for c in cls))))
         evs = [e for e in mem.get("events") or [] if e in self.by_id]
         if evs:
-            sections.append(("events", "Events",
-                             '<p class="intro">Encounters, hearings and releases that belong to the topic. Each event page '
-                             'links back here.</p><ul class="event-list">'
-                             + "".join(self.event_card(self.by_id[e][1]) for e in sorted(evs, key=lambda e: (self.period_key(self.by_id[e][1]), e)))
-                             + "</ul>"))
+            sections.append(("events", "Events", C("topic_events_body", "".join(
+                self.event_card(self.by_id[e][1]) for e in sorted(evs, key=lambda e: (self.period_key(self.by_id[e][1]), e))))))
         if tp.get("timeline"):
             sections.append(("timeline", "Timeline", self.timeline_html(tp.get("timeline"))))
         ana = [a for a in mem.get("analyses") or [] if a in self.by_id]
         if ana:
-            sections.append(("analyses", "Explanations",
-                             '<p class="intro">Attributed explanations that bear on the topic as a whole, side by side, by date.</p>'
-                             + self.analyses_html(ana)))
+            sections.append(("analyses", "Explanations", C("topic_analyses_body", self.analyses_html(ana))))
         cols = [c for c in mem.get("collections") or [] if c in self.by_id]
         if cols:
             sections.append(("collections", "Collections",
-                             f'<ul class="event-list">{"".join(self.collection_card(self.by_id[c][1]) for c in cols)}</ul>'))
+                             C("topic_collections_body", "".join(self.collection_card(self.by_id[c][1]) for c in cols))))
         docs = [d for d in mem.get("documents") or [] if d in self.by_id]
         if docs:
-            sections.append(("documents", "Documents",
-                             f'<p class="intro">{len(docs)} documents, grouped by how far they have been checked.</p>'
-                             + self.docs_by_status_html(docs)))
+            sections.append(("documents", "Documents", C("topic_documents_body", len(docs), self.docs_by_status_html(docs))))
         ppl = [p for p in mem.get("people") or [] if p in self.by_id]
         if ppl:
-            sections.append(("people", "People",
-                             '<p class="intro">Public figures tied to the topic, by name only for what they said or did '
-                             'publicly. Private people appear by role and pseudonymous ID.</p><ul class="plain-list">'
-                             + "".join(f"<li>{self.rec_link(p, title=True)}</li>" for p in ppl) + "</ul>"))
+            sections.append(("people", "People", C("topic_people_body", [self.rec_link(p, title=True) for p in ppl])))
         bg = tp.get("background") or []
         if bg:
-            lis = []
-            for b in bg:
-                link = self.rec_link(b["ref"], title=True) if b.get("ref") else (
-                    f'<a href="{E(b["url"])}" rel="nofollow noopener"><cite>{E(b.get("label"))}</cite></a>')
-                lis.append(f"<li>{link}" + (f' <span class="small muted">{E(b["note"])}</span>' if b.get("note") else "") + "</li>")
-            sections.append(("background", "Background elsewhere",
-                             '<p class="intro">Mainstream background the archive points to rather than rewrites.</p>'
-                             f'<ul class="plain-list">{"".join(lis)}</ul>'))
+            sections.append(("background", "Background elsewhere", C("topic_background_body", [
+                {"link": self.rec_link(b["ref"], title=True) if b.get("ref") else "",
+                 "url": None if b.get("ref") else b["url"], "label": self._t(b.get("label")), "note": b.get("note") or ""}
+                for b in bg])))
         gaps = tp.get("gaps") or []
-        glis = "".join(f'<li><p>{badge(humanize(g.get("kind")), "muted")} <strong>{E(g.get("label"))}</strong></p>'
-                       + (f'<p class="small">{E(g["note"])}</p>' if g.get("note") else "")
-                       + (f'<p class="small"><span class="lbl">Starting points</span> ' + ", ".join(self.rec_link(x) for x in g["refs"]) + "</p>" if g.get("refs") else "")
-                       + "</li>" for g in gaps)
-        sections.append(("gaps", "Not in the archive yet",
-                         '<p class="intro">What the topic touches that has not been compiled yet. Each item is queued '
-                         'for later work; nothing here has been checked.</p>'
-                         + (f'<ul class="oq-list">{glis}</ul>' if glis else '<p class="muted">No gaps listed.</p>')))
+        sections.append(("gaps", "Not in the archive yet", C("topic_gaps_body", [
+            {"kind": humanize(g.get("kind")), "label": self._t(g.get("label")), "note": g.get("note") or "",
+             "refs": [self.rec_link(x) for x in g.get("refs") or []]} for g in gaps])))
         oqs = self.questions_html(tp.get("open_questions"))
         if oqs:
             sections.append(("questions", "Open questions", oqs))
         rt = [t for t in tp.get("related_topics") or [] if t in self.by_id]
         if rt:
-            sections.append(("related", "Related topics", '<ul class="plain-list">' + "".join(
-                f"<li>{self.rec_link(t, title=True)}</li>" for t in rt) + "</ul>"))
-        toc = "".join(f'<li><a href="#{k}">{E(h)}</a></li>' for k, h, _ in sections)
-        aka = f'<p class="small"><span class="lbl">Also called</span> {E("; ".join(tp["aliases"]))}</p>' if tp.get("aliases") else ""
-        body = f"""<p class="eyebrow">Topic</p>
-<h1>{E(title)}</h1>
-<div class="summary"><p>{E(tp.get('summary') or '')}</p></div>{aka}
-<p class="note"><strong>Scope.</strong> {E(tp.get('scope_note') or '')}</p>
-{self.claims_topics_html(tp["id"])}
-<nav class="toc" aria-label="On this page"><ul>{toc}</ul></nav>
-""" + "".join(f'<section class="block" id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(h)}</h2>{c}</section>'
-              for k, h, c in sections)
+            sections.append(("related", "Related topics", C("topic_related_body", [self.rec_link(t, title=True) for t in rt])))
+        sections = [{"id": k, "heading": h, "body": c} for k, h, c in sections]
+        ctx = {"topic_title": title, "summary": tp.get("summary") or "", "scope_note": tp.get("scope_note") or "",
+               "aliases": "; ".join(tp["aliases"]) if tp.get("aliases") else "",
+               "claims_topics": self.claims_topics_html(tp["id"]), "sections": sections}
         glance = [(lbl, len(mem.get(g) or [])) for g, lbl in (("claims", "Claims"), ("events", "Events"),
                   ("documents", "Documents"), ("people", "People"), ("collections", "Collections"), ("analyses", "Analyses"))]
         glance += [("Gaps to fill", len(gaps)), ("Timeline entries", len(tp.get("timeline") or []))]
         crumbs = [("Home", "/"), ("Topics", "/topics/"), (title, None)]
-        self.side_page(f"/topics/{slug}/", title, tp.get("summary") or title, body, tp, glance, crumbs, "topic")
+        self.side_page(f"/topics/{slug}/", title, tp.get("summary") or title, "", tp, glance, crumbs, "topic",
+                       template="pages/topic.html", page_ctx=ctx)
         self.json_payload("topic", tp, {
             "claims": [clean(self.by_id[c][1]) for c in cls],
             "events": [{"id": e, "title": self.by_id[e][1].get("title"), "page": f"{self.base}{self.rec_url(e)}"} for e in evs],

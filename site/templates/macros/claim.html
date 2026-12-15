@@ -1,0 +1,98 @@
+{# Claims and topics: cards, source lines and the section bodies of claim and topic pages (the table of contents and the
+   section wrappers come from macros/collection.html). Values marked |safe are HTML built elsewhere (record links,
+   badges, other helpers' lists); everything else is plain text and is escaped here. #}
+{% from "macros/ui.html" import badge %}
+
+{# A claim or topic in a list. cls: claim-card / topic-card; meta: [{when, text}]; chips: [{cls, text}]. #}
+{% macro card(cls, href, title, summary, meta, chips) -%}
+<li class="card event-card {{ cls }}">
+<p class="event-meta">{% for m in meta %}{% if not loop.first %}{{ DOT }}{% endif %}{% if m.when %}<span class="when">{{ m.text }}</span>{% else %}{{ m.text }}{% endif %}{% endfor %}</p>
+<h3><a href="{{ href }}">{{ title }}</a></h3>
+<p>{{ summary }}</p>
+<p class="chips">{% for c in chips %}<span class="{{ c.cls }}">{{ c.text }}</span>{% endfor %}</p>
+</li>
+{%- endmacro %}
+
+{# The "Source" line under a version or an answer: link, page, availability badge, then extra records after a dot. #}
+{% macro src_line(link, pages, badge_html, extra, dot) -%}
+<p class="small"><span class="lbl">Source</span> {{ link|safe }}{% if pages %} <span class="small muted">p. {{ pages }}</span>{% endif %}{% if badge_html %} {{ badge_html|safe }}{% endif %}{% for x in extra %} {{ dot }} {{ x|safe }}{% endfor %}</p>
+{%- endmacro %}
+
+{# items: [{link, badge}] (both HTML) #}
+{% macro ref_items(items) -%}
+{% for i in items %}<li>{{ i.link|safe }} {{ i.badge|safe }}</li>{% endfor %}
+{%- endmacro %}
+
+{# --- claim page sections --- #}
+
+{# items: [{person (HTML), role, note, refs (HTML links)}] #}
+{% macro originators_body(items) -%}
+<p class="intro">The people the sources name as originating the claim. Living people appear only through what they said publicly or what was publicly reported.</p>{% if items %}<ul class="oq-list">{% for o in items %}<li>{{ o.person|safe }}{% if o.role %} <span class="small">{{ o.role }}</span>{% endif %}{% if o.note %}<p class="small">{{ o.note }}</p>{% endif %}<p class="small"><span class="lbl">Shown in</span> {{ o.refs|join(", ") }}</p></li>{% endfor %}</ul>{% else %}<p class="muted">Not recorded yet.</p>{% endif %}
+{%- endmacro %}
+
+{# items: [{when, what, by (HTML or empty), notes, src (HTML)}] #}
+{% macro versions_body(items) -%}
+<p class="intro">Each telling that added, dropped or changed something, in date order, with its source.</p>{% if items %}<ol class="timeline">{% for v in items %}<li class="tl-item"><p class="tl-when">{{ v.when }}</p><p class="tl-what">{{ v.what }}</p>{% if v.by %}<p class="small"><span class="lbl">By</span> {{ v.by|safe }}</p>{% endif %}{% if v.notes %}<p class="small">{{ v.notes }}</p>{% endif %}{{ v.src|safe }}</li>{% endfor %}</ol>{% else %}<p class="muted">Not recorded yet.</p>{% endif %}
+{%- endmacro %}
+
+{% macro analyses_body(analyses) -%}
+<p class="intro">Attributed explanations, by date, each labelled with the side it argues. They have the same structure and weight; none is presented as the answer.</p>{{ analyses|safe }}
+{%- endmacro %}
+
+{# items: [{who, person (HTML or empty), date (text or none), summary, src (HTML), analysis (HTML or empty)}] #}
+{% macro answers_body(items) -%}
+<p class="intro">Answers from official bodies, courts, scientists and researchers, each attributed to who gave it. They sit next to the case for the claim; the archive adds no verdict.</p>{% if items %}<ul class="rep-list">{% for s in items %}<li class="card stmt"><p class="ana-author">{{ s.who }}{% if s.person %} {{ s.person|safe }}{% endif %}{% if s.date is not none %} <span class="mono small">{{ s.date }}</span>{% endif %}</p><p>{{ s.summary }}</p>{{ s.src|safe }}{% if s.analysis %}<p class="small"><span class="lbl">Analysis</span> {{ s.analysis|safe }}</p>{% endif %}</li>{% endfor %}</ul>{% else %}<p class="muted">None recorded yet.</p>{% endif %}
+{%- endmacro %}
+
+{% macro relies_body(items_html) -%}
+<p class="intro">Events, reports and documents the claim relies on. Each of them links back here.</p>{% if items_html %}<ul class="refs plain-list">{{ items_html|safe }}</ul>{% else %}<p class="muted">None recorded yet.</p>{% endif %}
+{%- endmacro %}
+
+{# related: [{relation, link (HTML), note}]; topics: [HTML links] #}
+{% macro related_body(related, topics) -%}
+{% if related %}<h3>Related claims</h3><ul class="plain-list">{% for x in related %}<li>{{ x.relation }}: {{ x.link|safe }}{% if x.note %} <span class="small muted">{{ x.note }}</span>{% endif %}</li>{% endfor %}</ul>{% endif %}{% if topics %}<h3>Topics</h3><ul class="plain-list">{% for t in topics %}<li>{{ t|safe }}</li>{% endfor %}</ul>{% endif %}
+{%- endmacro %}
+
+{# --- topic page sections --- #}
+
+{% macro topic_text_body(text, links) -%}
+<p>{{ text }}</p><p class="small"><span class="lbl">Records</span> {{ links|join(", ") }}</p>
+{%- endmacro %}
+
+{% macro topic_claims_body(cards) -%}
+<p class="intro">Theories, allegations and accounts about the topic, each with its versions, its first appearance and the arguments on each side.</p>{% if cards %}<ul class="event-list">{{ cards|safe }}</ul>{% else %}<p class="muted">No claims recorded yet.</p>{% endif %}
+{%- endmacro %}
+
+{% macro topic_events_body(cards) -%}
+<p class="intro">Encounters, hearings and releases that belong to the topic. Each event page links back here.</p><ul class="event-list">{{ cards|safe }}</ul>
+{%- endmacro %}
+
+{% macro topic_analyses_body(analyses) -%}
+<p class="intro">Attributed explanations that bear on the topic as a whole, side by side, by date.</p>{{ analyses|safe }}
+{%- endmacro %}
+
+{% macro topic_collections_body(cards) -%}
+<ul class="event-list">{{ cards|safe }}</ul>
+{%- endmacro %}
+
+{% macro topic_documents_body(n, docs_html) -%}
+<p class="intro">{{ n }} documents, grouped by how far they have been checked.</p>{{ docs_html|safe }}
+{%- endmacro %}
+
+{% macro topic_people_body(links) -%}
+<p class="intro">Public figures tied to the topic, by name only for what they said or did publicly. Private people appear by role and pseudonymous ID.</p><ul class="plain-list">{% for l in links %}<li>{{ l|safe }}</li>{% endfor %}</ul>
+{%- endmacro %}
+
+{# items: [{link (HTML or empty), url, label, note}] #}
+{% macro topic_background_body(items) -%}
+<p class="intro">Mainstream background the archive points to rather than rewrites.</p><ul class="plain-list">{% for b in items %}<li>{% if b.link %}{{ b.link|safe }}{% else %}<a href="{{ b.url }}" rel="nofollow noopener"><cite>{{ b.label }}</cite></a>{% endif %}{% if b.note %} <span class="small muted">{{ b.note }}</span>{% endif %}</li>{% endfor %}</ul>
+{%- endmacro %}
+
+{# items: [{kind, label, note, refs (HTML links)}] #}
+{% macro topic_gaps_body(items) -%}
+<p class="intro">What the topic touches that has not been compiled yet. Each item is queued for later work; nothing here has been checked.</p>{% if items %}<ul class="oq-list">{% for g in items %}<li><p>{{ badge(g.kind, "muted") }} <strong>{{ g.label }}</strong></p>{% if g.note %}<p class="small">{{ g.note }}</p>{% endif %}{% if g.refs %}<p class="small"><span class="lbl">Starting points</span> {{ g.refs|join(", ") }}</p>{% endif %}</li>{% endfor %}</ul>{% else %}<p class="muted">No gaps listed.</p>{% endif %}
+{%- endmacro %}
+
+{% macro topic_related_body(links) -%}
+<ul class="plain-list">{% for l in links %}<li>{{ l|safe }}</li>{% endfor %}</ul>
+{%- endmacro %}
