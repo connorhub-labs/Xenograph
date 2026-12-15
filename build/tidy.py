@@ -36,11 +36,15 @@ MEDIA_RE = re.compile(r"(<!-- xenograph:media -->\n)(.*?)(<!-- /xenograph:media 
 COUNTS_RE = re.compile(r"(<!-- xenograph:counts ((?:evt|col|top)-[a-z0-9-]+) -->\n)(.*?)(<!-- /xenograph:counts -->)", re.S)
 
 
+_SAFE = getattr(yaml, "CSafeLoader", yaml.SafeLoader)   # libyaml when available: same documents, much faster
+
+
 def load_all(data_root):
     recs = {}
     for p in glob.glob(os.path.join(data_root, "**", "*.yaml"), recursive=True):
         try:
-            d = yaml.safe_load(open(p, encoding="utf-8"))
+            with open(p, encoding="utf-8") as fh:
+                d = yaml.load(fh, Loader=_SAFE)
         except yaml.YAMLError:
             continue
         if isinstance(d, dict) and isinstance(d.get("id"), str):
@@ -340,6 +344,7 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
     recs = load_all(data_root)
     ids = all_ids(recs)
     out = {}
+    wrote = False
     for rid, (p, d) in sorted(recs.items()):
         if d.get("record_type") not in GROUP_TYPES:
             continue
@@ -348,7 +353,10 @@ def run(check, data_root=os.path.join(REPO, "data"), docs_root=os.path.join(REPO
             out[os.path.relpath(p, REPO)] = ch
             if not check and not any("by hand" in c or "none can be read" in c for c in ch):
                 open(p, "w", encoding="utf-8").write(new)
-    recs = load_all(data_root)   # counts after any timeline fix
+                wrote = True
+    if wrote:
+        recs = None                  # free the first copy before parsing everything again
+        recs = load_all(data_root)   # counts after a timeline fix; nothing changed on disk otherwise
     cache = {}
 
     def media_block():

@@ -1,29 +1,182 @@
 id: evt-pirassununga-1969-02-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: 'Pirassununga, São Paulo: fruit seller reports a small landed object and two figures, 6 February 1969'
 category: uap
 period:
-  start:
-    as_written: 8,15p - 6-2-69
-    value: 1969-02-06T08:15-03:00
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-fab-1969-sioani-boletim-arx-0059
-    pages: PDF p. 24
-    verification: verified
+  start: '1969-02-06'
+  end: '1969-02-06'
+  note: 'Time on the form: 8,15p - 6-2-69, read as 08:15 (doc-fab-1969-sioani-boletim-arx-0059, PDF p. 24).'
 region: Pirassununga, São Paulo state, Brazil
-description: 'A SIOANI case sheet (ARX.0.0.33) and the second bulletin as summarized by Schramm (2016): a fruit seller near a
-  tractor-drivers'' school said a small silver domed object stood on three legs; two short, fully covered figures came out
-  floating, two stayed inside, and there was an attempt to talk in a deep voice; the sheet adds a paralysing light. Not
-  compiled yet: nothing beyond the sheet and the bulletin summary has been checked.'
+description: 'On 6 February 1969 a fruit seller near a tractor-drivers'' school at Pirassununga, São Paulo state, told the
+  Brazilian Air Force''s SIOANI that he saw a small silver dome-topped object standing on three legs, with a hatch and a wide
+  window. The case sheet (ARX.0.0.33) adds in handwriting a paralysing light and fully covered occupants. The second SIOANI
+  bulletin, as summarized by Schramm (2016), has two occupants about 1.40 m tall coming out while two stay inside, and an
+  attempt to speak in a deep voice. A web post known only from a search summary (not read) gives a different framing: grapes,
+  a 19-year-old, two beings of about 1.5 m, police and a hospital, and an Air Force visit. No press report, UFO-research periodical
+  or skeptic account has been found; the sources are the Air Force file and one secondary summary.'
 referenced_by:
-- top-sioani
-- doc-sioani-1969-02-06-pirassununga-ci-023
-- doc-fab-1969-sioani-boletim-arx-0059
-members: {}
+  - top-sioani
+  - doc-sioani-1969-02-06-pirassununga-ci-023
+  - doc-fab-1969-sioani-boletim-arx-0059
+members:
+  reports:
+    - rpt-1969-02-06-pirassununga-sioani-ci-023
+    - brazil-1969-02-06-pirassununga-arx-0280-26
+  documents:
+    - doc-sioani-1969-02-06-pirassununga-ci-023
+    - doc-fab-1969-sioani-boletim-arx-0059
+    - doc-arx-0280
+    - doc-schramm-2016-fab-objetos-aereos
+    - doc-suenaga-patreon-pirassununga-1969
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-13'
+write_up: docs/events/pirassununga-1969-02-06.md
+case_types:
+  - close_encounter
+  - physiological_effects
+witnesses_summary:
+  - role: civilian
+    note: A fruit seller; name and age left out.
+    source: doc-sioani-1969-02-06-pirassununga-ci-023
+objects_summary:
+  text: A small silver dish-shaped object with a dome, on three legs, with a hatch and wide window; covered figures, a paralysing
+    light (handwritten addition).
+  source: doc-sioani-1969-02-06-pirassununga-ci-023
+timeline:
+  - when: 1969, undated
+    start: '1969'
+    what: The SIOANI case sheet XXVII-CI-023 is written up; the second bulletin lists the case as CI-028 (case XXVII) and
+      the dossier ARX.0.0.280 reprints that form.
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+      - brazil-1969-02-06-pirassununga-arx-0280-26
+    sources:
+      - ref: doc-sioani-1969-02-06-pirassununga-ci-023
+        strength: verified_primary
+      - ref: doc-fab-1969-sioani-boletim-arx-0059
+        strength: verified_primary
+      - ref: doc-arx-0280
+        strength: verified_ocr_or_transcription
+  - when: 6 Feb 1969, afternoon
+    start: '1969-02-06'
+    what: Air Force staff are said to visit the witness at home (web post, known only from a search summary; unchecked).
+    records: []
+    sources:
+      - ref: doc-suenaga-patreon-pirassununga-1969
+        strength: located
+  - when: 6 Feb 1969, 08:15 (form wording "8,15p")
+    start: 1969-02-06T08:15-03:00
+    what: A fruit seller near a tractor-drivers school at Pirassununga reports a small silver object on three legs and covered
+      figures, according to the SIOANI sheet.
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+    sources:
+      - ref: doc-sioani-1969-02-06-pirassununga-ci-023
+        strength: verified_primary
+      - ref: doc-fab-1969-sioani-boletim-arx-0059
+        strength: verified_primary
+  - when: '2016'
+    start: '2016'
+    what: 'Schramm summarizes the bulletin case as its 28th: two occupants about 1.40 m, an attempt to speak in a deep voice.'
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+    sources:
+      - ref: doc-schramm-2016-fab-objetos-aereos
+        strength: secondary_only
+conflicts:
+  - id: cf-pirassununga-case-number
+    record: rpt-1969-02-06-pirassununga-sioani-ci-023
+    field: source_ref
+    description: The case sheet is numbered 023 (a number also used on ARX.0.0.25); the second bulletin and its dossier reprint
+      call this case CI-028 (case XXVII); Schramm cites the bulletin as ARX.0.0.60, the archive record as ARX.0.0.59.
+    status: open
+    candidates:
+      - refs:
+          - doc-sioani-1969-02-06-pirassununga-ci-023
+        value: CI-023 (sheet)
+      - refs:
+          - doc-fab-1969-sioani-boletim-arx-0059
+          - doc-arx-0280
+        value: CI-028 (bulletin form, case XXVII)
+    next_step: 'Lean: two numberings of one case. Next: the SIOANI index, if it survives.'
+  - id: cf-pirassununga-goods-height
+    record: rpt-1969-02-06-pirassununga-sioani-ci-023
+    field: summary
+    description: The sheet and bulletin give a fruit seller and figures about 1.40 m tall (Schramm). The web post, as summarized
+      by a search engine, gives a grape seller and beings about 1.5 m tall.
+    status: open
+    candidates:
+      - refs:
+          - doc-sioani-1969-02-06-pirassununga-ci-023
+          - doc-schramm-2016-fab-objetos-aereos
+        value: fruit seller; about 1.40 m
+      - refs:
+          - doc-suenaga-patreon-pirassununga-1969
+        value: grape seller; about 1.5 m (unchecked summary)
+    next_step: 'Lean: unresolved until the post is read. Next: obtain the post.'
+  - id: cf-pirassununga-place
+    record: rpt-1969-02-06-pirassununga-sioani-ci-023
+    field: location
+    description: The sheet places the witness near a tractor-drivers school; the web post summary names an Air Force improvement
+      school and the Pinheiros district.
+    status: open
+    candidates:
+      - refs:
+          - doc-sioani-1969-02-06-pirassununga-ci-023
+        value: near a tractor-drivers school
+      - refs:
+          - doc-suenaga-patreon-pirassununga-1969
+        value: Pinheiros district; Air Force school visit (unchecked summary)
+    next_step: 'Next: read the post.'
+open_questions:
+  - id: oq-pirassununga-time
+    question: Does "8,15p" on the form mean 08:15 or 20:15? The archive reads it as 08:15; the web summary says morning.
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+  - id: oq-pirassununga-addition
+    question: What exactly does the handwritten addition say, and who investigated the case?
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+  - id: oq-pirassununga-press
+    question: Did a São Paulo daily or a Pirassununga paper report the case in February 1969?
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+  - id: oq-pirassununga-31may
+    question: Is the Gazeta de Notícias cutting of 31 May 1969 (report brazil-undated-pirassununga-sp-arx-0083) about this
+      case or another?
+    records:
+      - brazil-undated-pirassununga-sp-arx-0083
+  - id: oq-pirassununga-neighbours
+    question: Are the reports CI-034 (brazil-undated-pirassununga-arx-0280-32) and CI-037 (doc-sioani-1969-02-pirassununga-ci-037),
+      both at Pirassununga in early 1969, related to this case? They are separate sheets with different accounts.
+    records:
+      - brazil-undated-pirassununga-arx-0280-32
+claims_ledger:
+  - claim: A small silver object stood on three legs and covered figures came out.
+    refs:
+      - doc-sioani-1969-02-06-pirassununga-ci-023
+      - doc-schramm-2016-fab-objetos-aereos
+    status_as_written: One witness, as recorded by SIOANI; no press or independent account found.
+  - claim: A paralysing light was involved.
+    refs:
+      - doc-sioani-1969-02-06-pirassununga-ci-023
+    status_as_written: A handwritten addition on the sheet; not in Schramm's summary.
+narrative_drift:
+  - topic: The occupants
+    earliest: 'Sheet (1969): fully covered occupants and a paralysing light, added by hand'
+    later: 'Bulletin as summarized by Schramm (2016): two about 1.40 m leave, two stay, an attempt at deep-voiced speech;
+      web post (date unknown, summary only): two beings about 1.5 m board, others inside'
+    refs:
+      - doc-sioani-1969-02-06-pirassununga-ci-023
+      - doc-schramm-2016-fab-objetos-aereos
+      - doc-suenaga-patreon-pirassununga-1969
+  - topic: The witness
+    earliest: 'Sheet: a fruit seller near a tractor-drivers school'
+    later: 'Web post summary: a young grape seller, taken to hospital by police, visited at home by Air Force staff'
+    refs:
+      - doc-sioani-1969-02-06-pirassununga-ci-023
+      - doc-suenaga-patreon-pirassununga-1969

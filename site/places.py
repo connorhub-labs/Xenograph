@@ -8,6 +8,7 @@ Add names here when a new event's place is not picked up (the events index lists
 """
 from __future__ import annotations
 
+import functools
 import re
 import unicodedata
 
@@ -93,29 +94,44 @@ def _gazetteer():
 GAZ = _gazetteer()
 
 
+def _compiled(gaz):
+    """(name, value, compiled pattern) for each gazetteer entry, built once (was rebuilt on every call)."""
+    return [(name, val, re.compile(r"(?<![\w-])" + re.escape(name) + (r"" if name.endswith(("-", ".")) else r"(?![\w])")))
+            for name, val in gaz]
+
+
+_GAZ_RX = _compiled(GAZ)
+
+
 def _fold(s):
     return "".join(ch for ch in unicodedata.normalize("NFKD", s) if not unicodedata.combining(ch))
 
 
 def places(text):
     """[(country, place-or-None), ...] named in a piece of text, in first-seen order, without repeats."""
-    s = _fold(text or "")
+    return list(_places(text or ""))
+
+
+@functools.lru_cache(maxsize=None)
+def _places(text):
+    s = _fold(text)
     found = []
-    for name, val in GAZ:
-        pat = r"(?<![\w-])" + re.escape(name) + (r"" if name.endswith(("-", ".")) else r"(?![\w])")
-        for m in re.finditer(pat, s):
+    for name, val, rx in _GAZ_RX:
+        if name not in s:   # a match needs the name itself; skips the regex for almost every entry
+            continue
+        for m in rx.finditer(s):
             found.append((m.start(), val, name))
             s = s[:m.start()] + " " * len(m.group(0)) + s[m.end():]   # longest names win
     found.sort(key=lambda x: x[0])
     out = []
     for _i, val, name in found:
         # "Georgia" alone in a diplomatic cable is the country, not the state
-        if name == "Georgia" and "cable" in (text or "").lower() and len(found) == 1:
+        if name == "Georgia" and "cable" in text.lower() and len(found) == 1:
             val = ("Georgia", None)
         if val not in out:
             out.append(val)
     # a country named on its own beside one of its places adds nothing
-    return [v for v in out if not (v[1] is None and any(o[0] == v[0] and o[1] for o in out))]
+    return tuple(v for v in out if not (v[1] is None and any(o[0] == v[0] and o[1] for o in out)))
 
 
 def event_places(ev):
@@ -186,27 +202,34 @@ REPORT_ALIASES = {
     "Pacific Ocean": (SEA, None), "Antartic": (ANTARCTICA, None), "Antartica": (ANTARCTICA, None),
 }
 _RGAZ = sorted(list(dict(GAZ).items()) + list(REPORT_ALIASES.items()), key=lambda kv: -len(kv[0]))
+_RGAZ_RX = _compiled(_RGAZ)
 
 
 def report_places(loc, source=None):
+    return list(_report_places(loc or "", source))
+
+
+@functools.lru_cache(maxsize=None)
+def _report_places(loc, source):
     """[(country, place-or-None)] for a witness report's place as written, or [] when it names no known place.
     Reads the gazetteer (as for events) plus report-only names, a US state abbreviation as the last part of the
     place ("Fruita, Colo."), and, for the Brazilian archive's reports, a Brazilian state code ("Lins, SP"). Nothing is
     inferred from anything but the words of the place."""
     s = _fold(loc or "").strip()
     if not s:
-        return []
+        return ()
     last = re.split(r",", s)[-1].strip() if "," in s else ""
     if last:
         if source == "brazil" and re.sub(r"[^A-Z]", "", last) in BR_STATES and len(last.strip(" .()")) <= 3:
-            return [("Brazil", None)]
+            return (("Brazil", None),)
         key = re.sub(r"[\s.]", "", last).lower()
         if key in US_ABBR and len(last) <= 9 and source != "brazil":
-            return [(US, US_ABBR[key])]
+            return ((US, US_ABBR[key]),)
     found = []
-    for name, val in _RGAZ:
-        pat = r"(?<![\w-])" + re.escape(name) + (r"" if name.endswith(("-", ".")) else r"(?![\w])")
-        for m in re.finditer(pat, s):
+    for name, val, rx in _RGAZ_RX:
+        if name not in s:
+            continue
+        for m in rx.finditer(s):
             found.append((m.start(), val))
             s = s[:m.start()] + " " * len(m.group(0)) + s[m.end():]
     found.sort(key=lambda x: x[0])
@@ -214,7 +237,7 @@ def report_places(loc, source=None):
     for _i, val in found:
         if val not in out:
             out.append(val)
-    return [v for v in out if not (v[1] is None and any(o[0] == v[0] and o[1] for o in out))]
+    return tuple(v for v in out if not (v[1] is None and any(o[0] == v[0] and o[1] for o in out)))
 
 
 def slugify(name):

@@ -65,7 +65,30 @@ def logo_colour(u, v):
 
 
 def draw(out_path, domain="xenograph.org"):
-    """Write the PNG to out_path; returns its size in bytes."""
+    """Write the PNG to out_path; returns its size in bytes. Drawing pixel by pixel takes several seconds, so the
+    PNG is kept in the repository's ignored cache/ folder, keyed by this script's own text and the domain."""
+    import hashlib
+    import os
+    key = hashlib.sha256(open(__file__, "rb").read() + b"\0" + domain.encode("utf-8")).hexdigest()[:24]
+    cached = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "cache", "og-image", key + ".png")
+    try:
+        with open(cached, "rb") as fh:
+            png = fh.read()
+    except OSError:
+        png = _render(domain)
+        try:
+            os.makedirs(os.path.dirname(cached), exist_ok=True)
+            with open(cached + ".tmp", "wb") as fh:
+                fh.write(png)
+            os.replace(cached + ".tmp", cached)
+        except OSError:
+            pass   # no cache is fine
+    with open(out_path, "wb") as fh:
+        fh.write(png)
+    return len(png)
+
+
+def _render(domain):
     px = [[BG] * W for _ in range(H)]
 
     # logo, supersampled 3 x 3
@@ -105,9 +128,7 @@ def draw(out_path, domain="xenograph.org"):
         return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
     png = (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", W, H, 8, 2, 0, 0, 0))
            + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b""))
-    with open(out_path, "wb") as fh:
-        fh.write(png)
-    return len(png)
+    return png
 
 
 def main():

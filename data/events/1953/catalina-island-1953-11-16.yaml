@@ -1,24 +1,170 @@
 id: evt-catalina-island-1953-11-16
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Catalina Island, California, 16 November 1953 (unresolved UAP report)
+record_status: in_progress
+title: San Pedro and Catalina Island, California, 16 November 1953
 category: uap
 period:
-  start:
-    as_written: 11/16/53
-    value: '1953-11-16'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d178
-description: 'An unresolved UAP report; the catalog says: "The file contains a report of a round, purplish-white
-  object above Catalina Island on November 16, 1953." Place: Catalina Island, California. Covered by 1 file in the
-  Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1953-11-16'
+  end: '1953-11-16'
+  note: The observation date; the time of day is not read.
+description: 'An Air Force technical sergeant reported from San Pedro, California, on 16 November 1953 one round light, purplish
+  white and fading to white, first stationary over Catalina Island and then moving northwest toward Los Angeles on a level
+  path for about ten minutes. The report went by teletype to Air Force commands; Project Blue Book listed it as "Astro (JUPITER)".
+  The file is thin: one witness, no radar, and the time of day is not legible.'
 referenced_by:
-  - col-pursue
+- col-pursue
+- doc-pursue-dow-uap-d178
+members:
+  reports:
+  - rpt-1953-11-16-san-pedro-purplish-white-light
+  - bluebook-1953-11-16-catalina-california
+  analyses:
+  - ana-1953-11-16-san-pedro-reporting-unit-planet-remark
+  - ana-bluebook-1953-11-16-catalina-california-af-evaluation
+  documents:
   - doc-pursue-dow-uap-d178
-members: {}
+  - doc-ufoscans-1953-11-catalina-california
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-19
+  people:
+  - witness:catalina-1953-11-16-observer
+  - group:catalina-1953-11-16-reporting-unit
+  - group:catalina-1953-11-16-griffith-astronomers
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-13'
+region: Los Angeles County, California, United States
+write_up: docs/events/catalina-island-1953-11-16.md
+case_types:
+- lights
+duration:
+  as_written: ten minutes
+  approx_minutes: 10
+  source: rpt-1953-11-16-san-pedro-purplish-white-light
+witnesses_summary:
+- count: 1
+  role: military
+  note: An Air Force clerk; no other witnesses.
+  source: rpt-1953-11-16-san-pedro-purplish-white-light
+objects_summary:
+  source: rpt-1953-11-16-san-pedro-purplish-white-light
+  text: One round, purplish-white light that faded to white, first stationary over Catalina Island and then moving northwest
+    on a level path.
+explanation_families:
+- id: astronomical_source
+  label: Astronomical source (a planet, Jupiter)
+timeline:
+  - when: 16 November 1953
+    start: '1953-11-16'
+    what: The observer, at San Pedro, sees a round purplish-white light, first stationary over Catalina Island, then moving
+      northwest toward Los Angeles for about ten minutes (time of day not read).
+    records:
+    - rpt-1953-11-16-san-pedro-purplish-white-light
+    sources:
+    - ref: doc-pursue-dow-uap-d178
+      strength: verified_ocr_or_transcription
+  - when: 16-17 November 1953
+    start: '1953-11-16'
+    what: The reporting unit at Long Beach Municipal Airport sends a teletype to Air Defense Command, ATIC, HQ USAF and Continental
+      Air Command (date-time group garbled in the OCR text).
+    records:
+    - rpt-1953-11-16-san-pedro-purplish-white-light
+    sources:
+    - ref: doc-pursue-dow-uap-d178
+      strength: verified_ocr_or_transcription
+  - when: Date not read
+    start: '1953-11-16'
+    what: Blue Book files the case as file 2792 and evaluates it "Astro (JUPITER)"; the file itself was not opened.
+    records:
+    - bluebook-1953-11-16-catalina-california
+    - ana-bluebook-1953-11-16-catalina-california-af-evaluation
+    sources:
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      strength: verified_ocr_or_transcription
+    - ref: doc-nara-1976-t1206-roll-1-index
+      strength: verified_ocr_or_transcription
+  - when: 23 October 2026
+    start: '2026-10-23'
+    what: The file is published in the Department of War's PURSUE release 07 and catalogued as an unresolved UAP report.
+    records: []
+    sources:
+    - ref: doc-pursue-dow-uap-d178
+      strength: verified_ocr_or_transcription
+conflicts:
+- id: cf-catalina-1953-time
+  record: rpt-1953-11-16-san-pedro-purplish-white-light
+  field: observed.start
+  description: The time of observation is not legible in the OCR text of the file; a second-hand transcription reads 1305Z,
+    which is before dawn in Pacific time, while the file says "night".
+  status: open
+  candidates:
+  - value: 1305Z (about 5:05 a.m. Pacific time)
+    refs:
+    - doc-ufoscans-1953-11-catalina-california
+  - value: time not legible in the OCR text
+    refs:
+    - doc-pursue-dow-uap-d178
+open_questions:
+- id: oq-catalina-1953-time
+  question: What time was the light seen? The page images of the file need reading; the transcription's 1305Z would put it
+    before dawn.
+  records:
+  - doc-pursue-dow-uap-d178
+  - doc-ufoscans-1953-11-catalina-california
+- id: oq-catalina-1953-jupiter
+  question: Where were Jupiter and other bright planets in the sky from San Pedro at the candidate times? Jupiter was near
+    opposition (13 December 1953), so it was bright, but altitude and azimuth have not been computed here and the file's azimuth
+    reads 0.
+  records:
+  - ana-1953-11-16-san-pedro-reporting-unit-planet-remark
+  - ana-bluebook-1953-11-16-catalina-california-af-evaluation
+- id: oq-catalina-1953-form
+  question: What does the analyst's conclusion on the form (item 10) say about winds aloft and a possible planet? Partly legible
+    only.
+  records:
+  - doc-pursue-dow-uap-d178
+- id: oq-catalina-1953-casefile
+  question: What does Blue Book case file 2792 (NARA microfilm T1206, roll 19) add, including the evaluation date and reasons?
+  records:
+  - doc-nara-t1206-roll-19
+  - bluebook-1953-11-16-catalina-california
+- id: oq-catalina-1953-press
+  question: Did the Long Beach, San Pedro or Los Angeles papers of 16-18 November 1953 mention it? None has been found.
+  records: []
+claims_ledger:
+- claim: The observer is "fairly reliable" because of his association with military jet-plane activity.
+  refs:
+  - doc-pursue-dow-uap-d178
+  status_as_written: The reporting unit's own judgment in the message; the archive does not adopt it.
+- claim: Griffith Park astronomers say such objects are possibly planets which appear more clearly after rain.
+  refs:
+  - doc-pursue-dow-uap-d178
+  - ana-1953-11-16-san-pedro-reporting-unit-planet-remark
+  status_as_written: Second-hand, unnamed astronomers, relayed by the reporting unit.
+- claim: The light was Jupiter.
+  refs:
+  - ana-bluebook-1953-11-16-catalina-california-af-evaluation
+  - doc-usaf-bb-case-listing-1947-1958
+  status_as_written: '"Astro (JUPITER)" in Blue Book''s case listing; reasons are in the case file, not read.'
+narrative_drift:
+- topic: Place
+  earliest: San Pedro, California (the file)
+  later: Catalina Island (PURSUE catalog title); "Catalina, California" (Blue Book listing)
+  refs:
+  - doc-pursue-dow-uap-d178
+  - doc-usaf-bb-case-listing-1947-1958
+- topic: Explanation
+  earliest: Astronomers' view that such objects are possibly planets, "may account for" it (the unit, 1953)
+  later: '"Astro (JUPITER)" (Blue Book listing); "assessment by local astronomers that Jupiter provided a possible explanation"
+    (catalog, 2026)'
+  refs:
+  - doc-pursue-dow-uap-d178
+  - ana-bluebook-1953-11-16-catalina-california-af-evaluation
+- topic: Witness
+  earliest: '"appeared fairly reliable" because of jet-plane association (the unit)'
+  later: '"fairly reliable due to his association with military jet aircraft activities" (catalog)'
+  refs:
+  - doc-pursue-dow-uap-d178

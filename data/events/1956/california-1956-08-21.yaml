@@ -1,25 +1,156 @@
 id: evt-california-1956-08-21
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 21 August 1956 (unresolved UAP report)
+record_status: in_progress
+title: Fontana, California, 21 August 1956 (Ground Observer Corps report)
 category: uap
 period:
-  start:
-    as_written: 8/21/56
-    value: '1956-08-21'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d211
-description: 'An unresolved UAP report; the catalog says: "This file contains a U.S. Air Force Project 10073 Record
-  Card and associated materials concerning a reported observation of an unidentified flying object near Fontana,
-  California, on August 21, 1956." Place: California. Covered by 1 file in the Department of War''s 2026 PURSUE
-  release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1956-08-21'
+  end: '2026-11-20'
+description: 'On the night of 21 August 1956 a civilian Ground Observer Corps supervisor near Fontana, California, reported
+  one round red object with a tail, about basketball size at arm''s length, moving east and fading into fog after about two
+  minutes. The 751st Aircraft Control and Warning Squadron teletyped the report on 24 August with the cause undetermined;
+  the Project 10073 record card comment reads probably a jet plane with the tail a contrail; the NARA case listing reads "Aircraft".
+  The Department of War released the two-page file in PURSUE release 08 on 20 November 2026. Sources are thin: one official
+  file; no press, UFO-research or skeptic account has been found.'
 referenced_by:
-  - col-pursue
+- col-pursue
+- doc-pursue-dow-uap-d211
+members:
+  reports:
+  - bluebook-1956-08-21-fontana-california
+  analyses:
+  - ana-bluebook-1956-08-21-fontana-california-af-evaluation
+  - ana-bluebook-1956-08-21-fontana-record-card-comment
+  - ana-bluebook-1956-08-21-fontana-duty-director-undetermined
+  documents:
   - doc-pursue-dow-uap-d211
-members: {}
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-26
+  - doc-ufoscans-1956-08-fontana-la-jolla-bluebook
+  - doc-san-bernardino-sun-1956-08-22-25-fontana-sought
+  - doc-fontana-herald-1956-08-23-sought
+  - doc-gross-1956-08-ufos-history-chronology
+  people:
+  - witness:fontana-1956-08-21-goc-supervisor
+  - person:john-l-obourn
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-13'
+write_up: docs/events/california-1956-08-21.md
+region: Fontana, San Bernardino County, California
+case_types:
+- lights
+- government_release
+duration:
+  as_written: approximately two minutes
+  source: doc-pursue-dow-uap-d211
+  note: Catalog description and teletype.
+witnesses_summary:
+- role: civilian
+  count: 1
+  note: A Ground Observer Corps supervisor.
+  source: bluebook-1956-08-21-fontana-california
+objects_summary:
+  text: One round red object with a tail, basketball size at arm's length, moving east, which faded into fog.
+  source: bluebook-1956-08-21-fontana-california
+explanation_families:
+- id: jet_contrail
+  label: Jet plane and contrail
+- id: undetermined
+  label: Cause undetermined
+timeline:
+  - when: Aug 1956 (card undated in the text read)
+    start: 1956-08
+    what: An ATIC Form 329 record card for Project 10073 carries a comment of probably a jet plane, tail a contrail. Blue Book
+      file 4327 (NARA roll 26, not opened) holds the case.
+    records:
+    - ana-bluebook-1956-08-21-fontana-record-card-comment
+    - ana-bluebook-1956-08-21-fontana-california-af-evaluation
+    sources:
+    - ref: doc-pursue-dow-uap-d211
+      strength: verified_ocr_or_transcription
+    - ref: doc-nara-1976-t1206-roll-1-index
+      strength: verified_ocr_or_transcription
+  - when: Aug 21, 1956, night (about 23:45 PDT, computed)
+    start: '1956-08-21'
+    what: The observer sees a round red object with a tail for about two minutes; it moves east and fades into fog. The clock
+      time is not stated; it is inferred from the teletype date-time group, which is read in OCR.
+    records:
+    - bluebook-1956-08-21-fontana-california
+    sources:
+    - ref: doc-pursue-dow-uap-d211
+      strength: verified_ocr_or_transcription
+  - when: Aug 24, 1956
+    start: '1956-08-24'
+    what: The 751st Aircraft Control and Warning Squadron teletypes the report to Air Defense Command, the 27th Air Division,
+      ATIC and HQ USAF; item 11 gives the cause as undetermined.
+    records:
+    - ana-bluebook-1956-08-21-fontana-duty-director-undetermined
+    sources:
+    - ref: doc-pursue-dow-uap-d211
+      strength: verified_ocr_or_transcription
+  - when: Nov 20, 2026
+    start: '2026-11-20'
+    what: The two-page file is published in the Department of War's PURSUE release 08.
+    sources:
+    - ref: doc-pursue-dow-uap-d211
+      strength: verified_ocr_or_transcription
+conflicts:
+- id: cf-fontana56-assessment
+  record: bluebook-1956-08-21-fontana-california
+  field: assessment
+  description: What the object was assessed as, by document and stage.
+  status: open
+  candidates:
+  - value: 'Card comment: description indicates probably a jet plane, tail a contrail'
+    refs:
+    - doc-pursue-dow-uap-d211
+  - value: 'Teletype item 11: cause undetermined (duty director)'
+    refs:
+    - doc-pursue-dow-uap-d211
+  - value: 'Case listing evaluation: "Aircraft"'
+    refs:
+    - doc-nara-1976-t1206-roll-1-index
+open_questions:
+- id: oq-fontana56-box12
+  question: 'Which box 12 conclusion is ticked on the record card? Next to check: the page image of the PURSUE file.'
+  records:
+  - doc-pursue-dow-uap-d211
+- id: oq-fontana56-place
+  question: 'What are the exact distance and grid reference on the teletype ("about 8 miles east of Fontana" in garbled OCR),
+    and is there any clock time? Next to check: the page image.'
+  records:
+  - doc-pursue-dow-uap-d211
+- id: oq-fontana56-0822
+  question: Is the 22 August 1956 Fontana and La Jolla case (Blue Book file 4333, another Ground Observer Corps report) related?
+    No source read links them; the Hamilton entry of the same date (file 4326) is also unchecked.
+  records:
+  - doc-ufoscans-1956-08-fontana-la-jolla-bluebook
+  - bluebook-1956-08-22-fontana-la-jolla-california
+  - bluebook-1956-08-21-hamilton-california
+- id: oq-fontana56-press
+  question: 'Did local papers report it? Next to check: San Bernardino Sun and Fontana Herald, 22-25 Aug 1956; Blue Book file
+    4327; Gross''s August 1956 chronology.'
+  records:
+  - doc-san-bernardino-sun-1956-08-22-25-fontana-sought
+  - doc-fontana-herald-1956-08-23-sought
+  - doc-gross-1956-08-ufos-history-chronology
+  - doc-nara-t1206-roll-26
+claims_ledger:
+- claim: A civilian observer saw one round red object with a tail, moving east, for about two minutes, before it faded into
+    fog.
+  status_as_written: Catalog description and record card/teletype; one witness, no photographs.
+  refs:
+  - doc-pursue-dow-uap-d211
+- claim: The tail was a contrail of a jet plane.
+  status_as_written: 'Record-card comment: "probably a jet a/c"; the duty director''s teletype says cause undetermined.'
+  refs:
+  - doc-pursue-dow-uap-d211
+narrative_drift:
+- topic: Retellings
+  earliest: Record card and teletype, August 1956.
+  later: No retelling found before the 2026 PURSUE catalog description, which repeats the file.
+  refs:
+  - doc-pursue-dow-uap-d211

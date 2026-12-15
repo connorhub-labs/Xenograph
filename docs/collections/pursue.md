@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 378 located, 117 verified, 58 verified_ocr |
-| Events | 132 | 48 stubs, 84 compiled |
+| Documents | 553 | 369 located, 117 verified, 67 verified_ocr |
+| Events | 131 | 39 stubs, 92 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 3 | 3 open |
@@ -62,7 +62,7 @@ Catalog count; by type: 51 video, 7 audio, 6 PDF; largest agencies: Department o
 - Mostly video: the February 2023 Lake Huron shoot-down, CENTCOM videos from 2018 to 2023, the Sandia Base account and Mercury and Apollo audio of 'fireflies' (CBS). (`evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-sandia-base-1948`, `doc-cbs-2026-05-22-release-2`)
 - CBS called the order behind the release an executive order; NPR had reported a social media post. (`doc-cbs-2026-05-22-release-2`)
 
-- **Records listed (files and documents about the release):** 64 (59 located, 4 verified, 1 verified_ocr)
+- **Records listed (files and documents about the release):** 64 (58 located, 4 verified, 2 verified_ocr)
 - **Events with files in this release (19):** `evt-senior-usic-official-facility-2025`, `evt-lake-huron-shootdown-2023-02-12`, `evt-shootdowns-2023`, `evt-eglin-afb-2023-02-13`, `evt-tyndall-uscg-c144-2024-04-24`, `evt-kabul-2017-07`, `evt-iran-formation-2022-08-26`, `evt-east-china-sea-2021-06-09`, `evt-sandia-base-1948`, `evt-sary-shagan-1973-12`, `evt-pantex-2015-09-01`, `evt-mercury-redstone-4-1961`, `evt-mercury-atlas-7-1962`, `evt-mercury-atlas-8-1962`, `evt-mercury-atlas-9-1963`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-iran-2020-11-02`, `evt-kazakhstan-2022`
 - **Coverage:** `doc-cbs-2026-05-22-release-2`, `doc-ibtimes-2026-05-30-elizondo`
 - **Where sources disagree:** `cf-pursue-mandate`
@@ -85,7 +85,7 @@ Catalog count; by type: 19 video, 14 PDF, 4 audio, 3 image; largest agencies: De
 - STS-80 images, the Pantex report and a 2019 Navy debrief in which the object drifted with the wind (EarthSky). (`evt-sts-80-1996`, `evt-pantex-2015-09-01`, `doc-earthsky-2026-07-12-release-4`)
 
 - **Records listed (files and documents about the release):** 40 (33 located, 6 verified, 1 verified_ocr)
-- **Events with files in this release (9):** `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
+- **Events with files in this release (10):** `evt-sandia-base-1948`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
 - **Coverage:** `doc-earthsky-2026-07-12-release-4`
 
 ### R05, 2026-08-07 (41 files in the publisher's count)
@@ -117,8 +117,8 @@ Catalog count; by type: 28 PDF; largest agencies: Department of War 25, Executiv
 - A federal agent's report of a silent black triangle near a secure facility, date and place withheld. (`doc-tnnd-2026-10-23-black-triangle`)
 - The 2008 BAASS project management plan carrying Walter Haut's 2002 Roswell affidavit. (`doc-baass-2008-12-02-project-management-plan`, `evt-roswell-1947`)
 
-- **Records listed (files and documents about the release):** 28 (21 located, 6 verified, 1 verified_ocr)
-- **Events with files in this release (14):** `evt-roswell-1947`, `evt-alaska-1953-10-06`, `evt-alaska-1953-12-01`, `evt-canada-1953-11-13`, `evt-catalina-island-1953-11-16`, `evt-catalina-island-1955-03-15`, `evt-catalina-island-1949-04-28`, `evt-catalina-island-1952-06-25`, `evt-germany-1953-08-10`, `evt-guam-1956-12-31`, `evt-italy-1952-08-27`, `evt-morocco-1953-12-16`, `evt-saudi-arabia-1957-01-18`, `evt-sweden-1953-12-17`
+- **Records listed (files and documents about the release):** 28 (17 located, 6 verified, 5 verified_ocr)
+- **Events with files in this release (14):** `evt-roswell-1947`, `evt-alaska-1953-10-06`, `evt-alaska-1953-12-01`, `evt-california-1955-03-15`, `evt-canada-1953-11-13`, `evt-catalina-island-1953-11-16`, `evt-catalina-island-1949-04-28`, `evt-catalina-island-1952-06-25`, `evt-germany-1953-08-10`, `evt-guam-1956-12-31`, `evt-italy-1952-08-27`, `evt-morocco-1953-12-16`, `evt-saudi-arabia-1957-01-18`, `evt-sweden-1953-12-17`
 - **Coverage:** `doc-tnnd-2026-10-23-black-triangle`, `doc-ibtimes-2026-10-26-coulthart`
 
 ### R08, 2026-11-20 (43 files in the publisher's count)
@@ -128,7 +128,7 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The CIA's 1952 Office of Scientific Intelligence briefing, a 2023 civil radar track, three CENTCOM videos and the 2009 BAASS ten-month report. (`doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`)
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
-- **Records listed (files and documents about the release):** 43 (33 located, 9 verified_ocr, 1 verified)
+- **Records listed (files and documents about the release):** 43 (29 located, 13 verified_ocr, 1 verified)
 - **Events with files in this release (23):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 
@@ -209,7 +209,6 @@ One per incident with a specific place and date, in date order; each needs compi
 - Sweden, 17 December 1953 (air intelligence report) (`evt-sweden-1953-12-17`)
 - Hungary, 1955 (report) (`evt-hungary-1955`)
 - California, 15 March 1955 (unresolved UAP report) (`evt-california-1955-03-15`)
-- Catalina Island, California, 15 March 1955 (unresolved UAP report) (`evt-catalina-island-1955-03-15`)
 - Senator Russell's party sighting near Baku, 4 October 1955 (`evt-azerbaijan-russell-1955-10-04`)
 - California, 21 August 1956 (unresolved UAP report) (`evt-california-1956-08-21`)
 - California, 22 August 1956 (unresolved UAP report) (`evt-california-1956-08-22`)

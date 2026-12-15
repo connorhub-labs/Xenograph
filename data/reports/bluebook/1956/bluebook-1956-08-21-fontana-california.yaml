@@ -5,13 +5,17 @@ source_ref:
   document: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 153, August 1956 list, entry 7
   also:
+  - ref: doc-pursue-dow-uap-d211
+    pages: pp. 1-2
+    note: The record card and teletype for this observation, released in PURSUE R08 (2026-11-20); read in OCR text.
   - ref: doc-nara-t1206-roll-26
     item: file 4327
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
   note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
     for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
+    not cross-checked, may be off by one entry. The PURSUE file D211 (record card and teletype) is the fuller source for this
+    observation; it is read in OCR text.
 category: not_stated
 observed:
   start:
@@ -24,31 +28,101 @@ observed:
     ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 153, August 1956 list, entry 7
     verification: verified_ocr
+    note: Date only. The record card gives night; the teletype date-time group reads 22 0645Z in OCR, which would be about
+      23:45 PDT on 21 Aug (computed here, not stated by the source).
+  duration:
+    as_written: approximately two minutes
+    value: PT2M
+    status: known
+    note: Catalog description and teletype.
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-13
+    ref: doc-pursue-dow-uap-d211
+    pages: p. 2 (teletype)
+    verification: verified_ocr
 location:
   as_written: Fontana, California
   status: known
   origin: extracted
   ref: doc-nara-1976-t1206-roll-1-index
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 153, August 1956 list, entry 7).
+  note: Index entry gives Fontana. The teletype (OCR, garbled) places the point about 8 miles east of Fontana with a grid-like
+    number; to be confirmed on the page image. The observer's street address is on the teletype and not recorded.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one civilian Ground Observer Corps supervisor
+    value: 1
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-13
+    ref: doc-pursue-dow-uap-d211
+    pages: p. 2 (teletype)
+    verification: verified_ocr
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 August 1956 at Fontana, California, Blue Book file
-  4327. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  people:
+  - ref: witness:fontana-1956-08-21-goc-supervisor
+    role: witness
+    origin: extracted
+    source: doc-pursue-dow-uap-d211
+    verification: verified_ocr
+summary: 'Night observation near Fontana, California, 21 August 1956, by a civilian Ground Observer Corps supervisor: one
+  round red object with a tail, about basketball size at arm''s length, moving east and fading into fog after about two minutes.
+  Seen by eye; no photographs. The record card comment reads probably a jet plane with the tail a contrail; the 751st squadron
+  duty director''s teletype reads cause undetermined; the NARA case listing reads "Aircraft". Blue Book file 4327 was not
+  opened.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is named, with age and address, in the sources; omitted.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-13'
 details:
 - text: 'Observer column: a private observer (name blacked out on this copy).'
   origin: extracted
   ref: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 153, August 1956 list, entry 7
   verification: verified_ocr
+- text: 'Record card (ATIC Form 329, Project 10073): ground, visual, eyesight only, no photographs, civilian source. Box 11
+    comment: the description indicates probably a jet plane, the tail being the contrail. Which box 12 conclusion is ticked
+    is not legible in the OCR text.'
+  origin: extracted
+  ref: doc-pursue-dow-uap-d211
+  pages: p. 1 (ATIC Form 329 record card)
+  verification: verified_ocr
+- text: 'Teletype (unclassified), sent 24 Aug 1956 per OCR, from the 751st Aircraft Control and Warning Squadron, Mount Laguna,
+    to Air Defense Command, the 27th Air Division, ATIC and HQ USAF: speed, altitude and colour change negative or unknown;
+    item 11 reads cause undetermined (duty director).'
+  origin: extracted
+  ref: doc-pursue-dow-uap-d211
+  pages: p. 2 (teletype)
+  verification: verified_ocr
+features:
+  shape:
+  - term: round
+    as_written: one round, red object with a tail
+    detail: About the size of a basketball at arm's length; the card comment reads the tail as a contrail.
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-13
+    ref: doc-pursue-dow-uap-d211
+    pages: p. 2 (teletype)
+    verification: verified_ocr
+  light:
+  - color: red
+    as_written: round, red object
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-13
+    ref: doc-pursue-dow-uap-d211
+    pages: p. 2 (teletype)
+    verification: verified_ocr
+  motion:
+  - term: transit
+    as_written: moving eastward, and disappearing into fog
+    detail: 'Faded from sight in fog after about two minutes. Speed and altitude: not stated.'
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-13
+    ref: doc-pursue-dow-uap-d211
+    pages: p. 2 (teletype)
+    verification: verified_ocr

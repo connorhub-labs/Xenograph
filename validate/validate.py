@@ -35,6 +35,14 @@ Usage:
   python validate/validate.py --data DIR            # validate another data root
   python validate/validate.py --data validate/fixtures/bad --expect-errors
         # succeeds only if EVERY fixture file produces at least one error
+  python validate/validate.py --changed-since origin/main
+        # incremental: schema, lint, privacy and the other per-record checks run only on the files that differ from
+        # that git ref; every record is still parsed for the id index, reference checks run on all of them, and the
+        # tidy check stays global. Cross-record warnings (orphans, duplicates, topic links) and errors that need a
+        # changed record to break an unchanged one (e.g. a changed document availability) are only reported for the
+        # changed files. Run without the flag for the full check.
+  python validate/validate.py --files PATH [PATH ...]    # same, for an explicit list of files
+  python validate/validate.py -j 1                       # single process (default: one worker per CPU, max 8)
 
 Dependencies: Python 3.9+, jsonschema (>=4.18), pyyaml. Nothing else.
 """
@@ -74,19 +82,37 @@ SLUG_FILES = {"collection": "col-", "claim": "clm-", "topic": "top-"}
 
 
 # --------------------------------------------------------------------------- YAML
-class XenoLoader(yaml.SafeLoader):
-    """SafeLoader that keeps dates and timestamps as strings (schemas expect ISO strings)."""
+def _timestamps_off(cls):
+    cls.yaml_implicit_resolvers = {
+        k: [(tag, rx) for tag, rx in v if tag != "tag:yaml.org,2002:timestamp"]
+        for k, v in yaml.SafeLoader.yaml_implicit_resolvers.items()
+    }
+    return cls
 
 
-XenoLoader.yaml_implicit_resolvers = {
-    k: [(tag, rx) for tag, rx in v if tag != "tag:yaml.org,2002:timestamp"]
-    for k, v in yaml.SafeLoader.yaml_implicit_resolvers.items()
-}
+@_timestamps_off
+class PyXenoLoader(yaml.SafeLoader):
+    """SafeLoader that keeps dates and timestamps as strings (schemas expect ISO strings). Pure Python."""
+
+
+# The same loader on top of libyaml (several times faster) when PyYAML was built with it. It parses to the same
+# documents; a parse error is always re-reported through the Python loader so the message text does not change.
+XenoLoader = _timestamps_off(type("XenoLoader", (yaml.CSafeLoader,), {"__doc__": PyXenoLoader.__doc__})) \
+    if getattr(yaml, "__with_libyaml__", False) else PyXenoLoader
+
+
+def load_yaml_text(text):
+    if XenoLoader is PyXenoLoader:
+        return yaml.load(text, Loader=PyXenoLoader)
+    try:
+        return yaml.load(text, Loader=XenoLoader)
+    except yaml.YAMLError:
+        return yaml.load(text, Loader=PyXenoLoader)   # raises the pure-Python loader's own error message
 
 
 def load_yaml(path):
     with open(path, encoding="utf-8") as fh:
-        return yaml.load(fh, Loader=XenoLoader)
+        return load_yaml_text(fh.read())
 
 
 # --------------------------------------------------------------------------- lint config
@@ -111,6 +137,18 @@ BANNED_CLAIM_TEXT = [
     r"\bfalse\s+claims?\b", r"\bfalsely\s+claim(s|ed)?\b", r"\b(is|was|are)\s+false(?![\w-])",
     r"\bnonsense\b", r"\bpseudo-?science\w*", r"\bcrank\w*", r"\bgullible\b", r"\bin fact\b",
 ]
+
+
+def _compiled(patterns):
+    """(each pattern compiled, one alternation of all of them): a string no pattern matches is rejected with one
+    search; one that some pattern matches is then tried pattern by pattern, in order, as before."""
+    return ([re.compile(p, re.I) for p in patterns],
+            re.compile("|".join(f"(?:{p})" for p in patterns), re.I))
+
+
+BANNED_ALL_RX, BANNED_ALL_ANY = _compiled(BANNED_ALL)
+BANNED_REPORT_RX, BANNED_REPORT_ANY = _compiled(BANNED_REPORT_TEXT)
+BANNED_CLAIM_RX, BANNED_CLAIM_ANY = _compiled(BANNED_CLAIM_TEXT)
 # Forbidden as vocabulary term ids (DESIGN 5).
 FORBIDDEN_TERMS = {"craft", "ship", "vehicle", "anti_gravity", "antigravity", "propulsion", "evasive",
                    "intelligent", "debunked", "explained", "hoax", "genuine", "credible"}
@@ -413,44 +451,120 @@ def media_lint(rep, scan_root):
                 rep.err(p, f"media/binary file type {ext} must not be committed (store a pointer instead)")
 
 
-def validate(data_root, scan_media=True):
+def file_checks(rtype, raw, doc, validators):
+    """Messages for one parsed record that need nothing from the other records: raw TLE data, then the schema."""
+    msgs = []
+    if TLE_LINE1.search(raw) or TLE_LINE2.search(raw):
+        msgs.append("looks like raw two-line orbital element data; never commit raw TLEs")
+    if isinstance(doc, dict):
+        for e in sorted(validators[rtype].iter_errors(doc), key=lambda e: list(e.absolute_path)):
+            msgs.append(f"schema: {fmt_path(e.absolute_path)}: {e.message[:300]}")
+    return msgs
+
+
+# ---- worker processes: the per-record checks that need no other record (parse, TLE, schema, privacy) and the
+# tidy check run beside the main pass. Same code, same messages; the main process merges them in file order.
+_W = {}
+
+
+def _worker_init():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import privacy
+    _W["validators"] = build_validators()
+    _W["privacy"] = privacy.Checker()
+
+
+def _scan_chunk(items):
+    """items: [(path, rel, rtype)] -> ({rel: file_checks messages}, {abspath: privacy messages})."""
+    pre, priv = {}, {}
+    for path, rel, rtype in items:
+        if rtype is not None:
+            with open(path, encoding="utf-8") as fh:
+                raw = fh.read()
+            try:
+                doc = load_yaml_text(raw)
+            except yaml.YAMLError:
+                doc = None
+            else:
+                msgs = file_checks(rtype, raw, doc, _W["validators"])
+                if msgs:
+                    pre[rel] = msgs
+        priv[priv_key(path)] = _W["privacy"].file(path, True)   # [] = scanned, nothing found
+    return pre, priv
+
+
+def priv_key(path):
+    return os.path.normcase(os.path.abspath(path))
+
+
+def _tidy_job(data_root, docs_root):
+    sys.path.insert(0, os.path.join(REPO, "build"))
+    import tidy
+    return tidy.run(check=True, data_root=data_root, docs_root=docs_root)
+
+
+def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
+    """only: None checks every record (the default). A set of paths relative to data_root checks just those
+    records in full, after parsing all records for the id index the cross-record checks need (incremental mode).
+    only_public: with only, the repo-relative public text files (docs ...) that privacy scans; None = all.
+    jobs: worker processes for the per-record checks and the tidy check (results are the same as with 1)."""
     rep = Report()
     vocab = load_vocab()
     validators = build_validators()
+    act = (lambda rel: True) if only is None else (lambda rel: rel in only)
 
+    files = collect_files(data_root)
+    own = os.path.abspath(data_root) == os.path.join(REPO, "data")
+    pool = futs = tidy_fut = None
+    priv_pre = None
+    if jobs > 1 and len(files) >= 400:
+        from concurrent.futures import ProcessPoolExecutor
+        pool = ProcessPoolExecutor(jobs, initializer=_worker_init)
+        if scan_media:
+            tidy_fut = pool.submit(_tidy_job, data_root, os.path.join(REPO, "docs") if own else None)
+        items = []
+        for path in files:
+            rel = os.path.relpath(path, data_root)
+            if act(rel):
+                items.append((path, rel, FOLDER_TYPES.get(rel.split(os.sep)[0])))
+        n = max(20, min(400, len(items) // (jobs * 8) or 1))
+        futs = [pool.submit(_scan_chunk, items[i:i + n]) for i in range(0, len(items), n)]
+
+    pre = {}         # rel -> messages from file_checks (TLE, schema); they lead the file's message list
     records = {}     # id -> (path, type, doc)
     by_path = {}
-    for path in collect_files(data_root):
+    for path in files:
         rel = os.path.relpath(path, data_root)
         top = rel.split(os.sep)[0]
         rtype = FOLDER_TYPES.get(top)
         if rtype is None:
-            rep.err(rel, f"unknown data folder '{top}'")
-            continue
-        try:
-            doc = load_yaml(path)
-        except yaml.YAMLError as e:
-            rep.err(rel, f"YAML parse error: {e}")
+            if act(rel):
+                rep.err(rel, f"unknown data folder '{top}'")
             continue
         with open(path, encoding="utf-8") as fh:
             raw = fh.read()
-        if TLE_LINE1.search(raw) or TLE_LINE2.search(raw):
-            rep.err(rel, "looks like raw two-line orbital element data; never commit raw TLEs")
+        try:
+            doc = load_yaml_text(raw)
+        except yaml.YAMLError as e:
+            rep.err(rel, f"YAML parse error: {e}")
+            continue
+        here = act(rel)
+        if here and pool is None:
+            msgs = file_checks(rtype, raw, doc, validators)
+            if msgs:
+                pre[rel] = msgs
         if not isinstance(doc, dict):
-            rep.err(rel, "record must be a mapping")
+            if here:
+                rep.err(rel, "record must be a mapping")
             continue
         by_path[rel] = (rtype, doc)
-
-        # schema
-        for e in sorted(validators[rtype].iter_errors(doc), key=lambda e: list(e.absolute_path)):
-            rep.err(rel, f"schema: {fmt_path(e.absolute_path)}: {e.message[:300]}")
 
         rid = doc.get("id")
         if not isinstance(rid, str):
             continue
-        if doc.get("record_type") != rtype:
+        if here and doc.get("record_type") != rtype:
             rep.err(rel, f"record_type '{doc.get('record_type')}' does not match folder '{top}' ({rtype})")
-        if rid in records:
+        if rid in records and (here or act(records[rid][0])):
             rep.err(rel, f"duplicate id '{rid}' (also in {records[rid][0]})")
         records[rid] = (rel, rtype, doc)
 
@@ -458,6 +572,8 @@ def validate(data_root, scan_media=True):
         base = os.path.splitext(os.path.basename(rel))[0]
         expected = rid.replace(":", ".")
         pfx = SLUG_FILES.get(rtype)
+        if not here:
+            continue
         if pfx and base != rid[len(pfx):]:
             rep.err(rel, f"file name '{base}' should be '{rid[len(pfx):]}' (the id without '{pfx}')")
         elif rtype != "event" and not pfx and base != expected:
@@ -467,11 +583,24 @@ def validate(data_root, scan_media=True):
             if len(parts) >= 3 and parts[1] != doc.get("source"):
                 rep.err(rel, f"report is under reports/{parts[1]}/ but source is '{doc.get('source')}'")
 
+    if pool is not None:
+        priv_pre = {}
+        for f in futs:
+            p, q = f.result()
+            pre.update(p)
+            priv_pre.update(q)
+    for rel, msgs in pre.items():
+        rep.errors[rel][0:0] = msgs
+
     ids = set(records)
 
     for rel, (rtype, doc) in by_path.items():
+        # Reference checks run for every record, even in incremental mode: a changed or removed id breaks the
+        # records that point at it, and those files are not in the changed set.
+        full_check = act(rel)
+        W = list(walk(doc)) if full_check else walk(doc)   # one walk of the record, shared by the checks below
         # ---------------------------------------------------------- references
-        for path, k, v in walk(doc):
+        for path, k, v in W:
             if k in REF_KEYS_SCALAR and isinstance(v, str):
                 if v not in ids:
                     rep.err(rel, f"{fmt_path(path + (k,))}: unknown id '{v}'")
@@ -521,9 +650,11 @@ def validate(data_root, scan_media=True):
             col = (doc.get("scope") or {}).get("collection")
             if col in records and records[col][1] != "collection":
                 rep.err(rel, f"scope/collection: '{col}' is a {records[col][1]}, not a collection")
+        if not full_check:
+            continue
 
         # ---------------------------------------------------------- conflicts carry candidates
-        for path, k, v in walk(doc):
+        for path, k, v in W:
             if k == "status" and v == "conflicting":
                 parent = doc
                 for p in path:
@@ -533,7 +664,7 @@ def validate(data_root, scan_media=True):
                     rep.err(rel, f"{fmt_path(path)}: status conflicting needs >= 2 candidates")
 
         # ---------------------------------------------------------- verification vs document availability
-        for path, k, v in walk(doc):
+        for path, k, v in W:
             if isinstance(v, dict) and isinstance(v.get("ref"), str) and "verification" in v:
                 target = records.get(v["ref"])
                 if target and target[1] == "document":
@@ -627,12 +758,12 @@ def validate(data_root, scan_media=True):
             if own and not any(p.get("bearing") == "complicates" for p in doc.get("points") or []):
                 # Third-party analyses are encoded as their authors wrote them; the guard binds our own.
                 rep.err(rel, "Xenograph-authored analysis must record what complicates its hypothesis (bearing: complicates)")
-        for path, k, v in walk(doc):
+        for path, k, v in W:
             if k == "precision" and isinstance(v, str) and "location" not in path and v not in vocab["precision"]:
                 rep.err(rel, f"{fmt_path(path + (k,))}: precision '{v}' not in precision.yaml")
 
         # ---------------------------------------------------------- neutrality lint
-        for path, k, v in walk(doc):
+        for path, k, v in W:
             if isinstance(k, str) and k.lower() in BANNED_KEYS:
                 rep.err(rel, f"{fmt_path(path + (k,))}: verdict-like field '{k}' is not allowed")
         exempt_doc_title = dict(doc)
@@ -642,8 +773,10 @@ def validate(data_root, scan_media=True):
             exempt_doc_title["background"] = [{k: v for k, v in b.items() if k != "label"}
                                               for b in doc.get("background") or [] if isinstance(b, dict)]
         for key, s in strings_for_lint(exempt_doc_title):
-            for rx in BANNED_ALL:
-                m = re.search(rx, s, re.I)
+            if not BANNED_ALL_ANY.search(s):
+                continue
+            for rx in BANNED_ALL_RX:
+                m = rx.search(s)
                 if m:
                     rep.err(rel, f"neutrality: banned word '{m.group(0)}' in '{key}': {s[:80]!r}")
         if rtype in ("claim", "topic"):
@@ -651,8 +784,8 @@ def validate(data_root, scan_media=True):
             texts += [(f"sections/{i}/text", x.get("text") or "") for i, x in enumerate(doc.get("sections") or [])]
             for key, s in texts:
                 s = QUOTED.sub(" ", ID_TOKEN.sub(" ", s))
-                for rx in BANNED_CLAIM_TEXT:
-                    m = re.search(rx, s, re.I)
+                for rx in BANNED_CLAIM_RX if BANNED_CLAIM_ANY.search(s) else ():
+                    m = rx.search(s)
                     if m:
                         rep.err(rel, f"neutrality: verdict wording '{m.group(0)}' not allowed in {rtype} {key} "
                                      f"(attribute it in status_notes or an analysis instead): {s[:80]!r}")
@@ -660,11 +793,11 @@ def validate(data_root, scan_media=True):
             texts = [("summary", doc.get("summary") or "")]
             texts += [("details.text", d.get("text", "")) for d in doc.get("details") or []]
             for key, s in texts:
-                for rx in BANNED_REPORT_TEXT:
-                    m = re.search(rx, s, re.I)
+                for rx in BANNED_REPORT_RX if BANNED_REPORT_ANY.search(s) else ():
+                    m = rx.search(s)
                     if m:
                         rep.err(rel, f"neutrality: '{m.group(0)}' not allowed in report {key}: {s[:80]!r}")
-        for path, k, v in walk(doc):
+        for path, k, v in W:
             if k == "as_written" and isinstance(v, str) and len(v.split()) > WARN_QUOTE_WORDS:
                 rep.warn(rel, f"{fmt_path(path + (k,))}: as_written is {len(v.split())} words (keep quotes under ~{WARN_QUOTE_WORDS})")
 
@@ -681,7 +814,7 @@ def validate(data_root, scan_media=True):
 
     # response_stance keys must be analyses this one responds_to
     for rel, (rtype, doc) in by_path.items():
-        if rtype == "analysis":
+        if rtype == "analysis" and act(rel):
             extra = set(doc.get("response_stance") or {}) - set(doc.get("responds_to") or [])
             if extra:
                 rep.err(rel, f"response_stance names analyses not in responds_to: {', '.join(sorted(extra))}")
@@ -694,7 +827,7 @@ def validate(data_root, scan_media=True):
             for a in (doc.get("members") or {}).get("analyses") or []:
                 families_for[a].update(here)
     for rel, (rtype, doc) in by_path.items():
-        if rtype == "analysis" and doc.get("family") is not None:
+        if rtype == "analysis" and doc.get("family") is not None and act(rel):
             if doc["family"] not in families_for.get(doc.get("id"), set()):
                 rep.err(rel, f"family '{doc['family']}' is not in the explanation_families of any event that lists "
                              f"{doc.get('id')} in members.analyses")
@@ -713,10 +846,14 @@ def validate(data_root, scan_media=True):
             for key in ("proponents", "critics", "other_analyses"):
                 in_group.update(doc.get(key) or [])
     for rel, (rtype, doc) in sorted(by_path.items()):
+        if not act(rel):
+            continue
         if rtype not in ("event", "source", "collection", "claim", "topic") and doc.get("id") and doc["id"] not in in_group:
             rep.warn(rel, f"{doc['id']} is not a member of any event; add it to the event's members")
     # claims and topics: a claim belongs to at least one topic, and the claim/topic link goes both ways
     for rel, (rtype, doc) in sorted(by_path.items()):
+        if not act(rel):
+            continue
         if rtype == "claim":
             listed_in, says = topic_members.get(doc.get("id"), set()), set(doc.get("topics") or [])
             if not listed_in and not says:
@@ -732,7 +869,7 @@ def validate(data_root, scan_media=True):
     # collections: member documents that none of the collection's own events lists (soft: a collection may
     # hold files that no event covers yet)
     for rel, (rtype, doc) in sorted(by_path.items()):
-        if rtype != "collection":
+        if rtype != "collection" or not act(rel):
             continue
         mem = doc.get("members") or {}
         in_its_events = set()
@@ -751,17 +888,21 @@ def validate(data_root, scan_media=True):
             continue
         key = (re.sub(r"[^a-z0-9]", "", str(doc["title"]).lower()), str(doc.get("publication") or ""))
         d = str(doc.get("date") if not isinstance(doc.get("date"), dict) else doc["date"].get("value") or "")
-        same = [x for t, lst in seen_docs.items() if len(min(t, key[0], key=len)) >= 12 and (t in key[0] or key[0] in t)
+        # Only titles of 12+ characters can match (the shorter of the two must have 12), so shorter ones are
+        # neither compared nor remembered; the order of the candidates is unchanged.
+        same = [x for t, lst in seen_docs.items() if len(key[0]) >= 12 and (t in key[0] or key[0] in t)
                 for x in lst]
         for orel, od, oid in same:
             if (not od or not d or od.startswith(d) or d.startswith(od)) and \
                     (key[1] == by_path[orel][1].get("publication", "") or not key[1] or not by_path[orel][1].get("publication")):
-                rep.warn(rel, f"looks like a duplicate of {oid} (same title, compatible date); merge them or make the titles distinct")
-        seen_docs.setdefault(key[0], []).append((rel, d, doc.get("id")))
+                if act(rel) or act(orel):
+                    rep.warn(rel, f"looks like a duplicate of {oid} (same title, compatible date); merge them or make the titles distinct")
+        if len(key[0]) >= 12:
+            seen_docs.setdefault(key[0], []).append((rel, d, doc.get("id")))
 
     # people referenced from reports must exist and be person records
     for rel, (rtype, doc) in by_path.items():
-        if rtype == "report":
+        if rtype == "report" and act(rel):
             for i, p in enumerate((doc.get("witnesses") or {}).get("people") or []):
                 r = p.get("ref")
                 if r in records and records[r][1] != "person":
@@ -779,21 +920,58 @@ def validate(data_root, scan_media=True):
     # ---------------------------------------------------------- private details (records; with the repo scan, docs too)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import privacy
-    for f, msgs in privacy.run(data_root, repo_files=scan_media).items():
+    priv_only = None if only is None else {os.path.abspath(os.path.join(data_root, r)) for r in only}
+    for f, msgs in privacy.run(data_root, repo_files=scan_media, only=priv_only, only_public=only_public,
+                               precomputed=priv_pre).items():
         for m in msgs:
             rep.err(f, m)
 
     if scan_media:
         media_lint(rep, REPO)
         # ---------------------------------------------------------- tidiness (timeline order, write-up counts, dead IDs)
-        sys.path.insert(0, os.path.join(REPO, "build"))
-        import tidy
-        own = os.path.abspath(data_root) == os.path.join(REPO, "data")
-        for f, msgs in tidy.run(check=True, data_root=data_root, docs_root=os.path.join(REPO, "docs") if own else None).items():
+        if tidy_fut is not None:
+            tidy_res = tidy_fut.result()
+        else:
+            sys.path.insert(0, os.path.join(REPO, "build"))
+            import tidy
+            tidy_res = tidy.run(check=True, data_root=data_root, docs_root=os.path.join(REPO, "docs") if own else None)
+        for f, msgs in tidy_res.items():
             for m in msgs:
                 rep.err(f, f"tidy: {m}" + ("" if "don't exist" in m else " (run: python build/tidy.py)"))
+    if pool is not None:
+        pool.shutdown()
 
     return rep, records, by_path
+
+
+def changed_files(ref):
+    """Repo-relative '/' paths that differ from git `ref` (working tree vs ref) plus untracked files; deleted ones left out."""
+    import subprocess
+
+    def git(*a):
+        r = subprocess.run(["git", "-c", "core.quotepath=off", *a], cwd=REPO, capture_output=True, text=True,
+                           encoding="utf-8")
+        if r.returncode:
+            sys.exit(f"git {' '.join(a)} failed: {r.stderr.strip()}")
+        return [x for x in r.stdout.split("\n") if x]
+
+    return sorted(set(git("diff", "--name-only", "--diff-filter=d", ref, "--"))
+                  | set(git("ls-files", "--others", "--exclude-standard")))
+
+
+def split_paths(paths, data_root):
+    """(set of data-record paths relative to data_root, set of other repo-relative '/' paths)."""
+    only, other = set(), set()
+    for p in paths:
+        ap_ = os.path.abspath(p if os.path.isabs(p) else os.path.join(REPO, p))
+        if not os.path.isfile(ap_):
+            continue
+        rel = os.path.relpath(ap_, data_root)
+        if not rel.startswith("..") and ap_.endswith((".yaml", ".yml")):
+            only.add(rel)
+        else:
+            other.add(os.path.relpath(ap_, REPO).replace(os.sep, "/"))
+    return only, other
 
 
 def main():
@@ -802,10 +980,28 @@ def main():
     ap.add_argument("--expect-errors", action="store_true",
                     help="succeed only if every file under --data produces at least one error (for bad fixtures)")
     ap.add_argument("-q", "--quiet", action="store_true", help="do not print warnings")
+    ap.add_argument("--changed-since", metavar="REF",
+                    help="incremental: check in full only the files that differ from git REF (committed, staged, "
+                         "unstaged or untracked), e.g. origin/main; every record is still parsed for the id index")
+    ap.add_argument("--files", nargs="+", metavar="PATH",
+                    help="incremental: check in full only these files (paths relative to the repo or absolute)")
+    ap.add_argument("-j", "--jobs", type=int, default=0, metavar="N",
+                    help="worker processes for the per-record checks and the tidy check (default: one per CPU, at "
+                         "most 8; 1 = single process). The output is the same either way")
     args = ap.parse_args()
+    jobs = args.jobs if args.jobs > 0 else min(os.cpu_count() or 1, 8)
 
     data_root = os.path.abspath(args.data)
-    rep, records, by_path = validate(data_root, scan_media=not args.expect_errors)
+    only = only_public = None
+    if args.changed_since or args.files:
+        if args.expect_errors:
+            ap.error("--expect-errors checks every fixture; it cannot be combined with --changed-since / --files")
+        paths = args.files or changed_files(args.changed_since)
+        only, only_public = split_paths(paths, data_root)
+        print(f"incremental: {len(only)} data file(s) and {len(only_public)} other file(s) checked in full; "
+              "all records parsed for the cross-reference index")
+    rep, records, by_path = validate(data_root, scan_media=not args.expect_errors, only=only, only_public=only_public,
+                                        jobs=jobs)
 
     n_err = sum(len(v) for v in rep.errors.values())
     n_warn = sum(len(v) for v in rep.warnings.values())
@@ -822,7 +1018,11 @@ def main():
     for _rel, (t, _d) in by_path.items():
         counts[t] += 1
     summary = ", ".join(f"{counts[t]} {t}" for t in sorted(counts))
-    print(f"\n{len(by_path)} files checked ({summary}); {n_err} errors, {n_warn} warnings")
+    if only is None:
+        print(f"\n{len(by_path)} files checked ({summary}); {n_err} errors, {n_warn} warnings")
+    else:
+        n_chk = sum(1 for p in by_path if p in only)
+        print(f"\n{n_chk} of {len(by_path)} files checked in full ({summary} indexed); {n_err} errors, {n_warn} warnings")
 
     if args.expect_errors:
         clean = [p for p in by_path if p not in rep.errors]

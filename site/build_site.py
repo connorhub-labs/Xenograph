@@ -46,6 +46,7 @@ import json
 import os
 import re
 import shutil
+import concurrent.futures
 import subprocess
 import sys
 from collections import Counter, defaultdict
@@ -335,7 +336,11 @@ BR.bind(globals())
 
 
 class Site(BR.BrowsePages):
+    _writer = None   # thread pool for output files (see write)
+    _pending = {}
+
     def __init__(self, out, base_url, repo_url, release, data_root):
+        self._pending = {}
         self.out = out
         self.base = base_url.rstrip("/")
         self.repo = repo_url.rstrip("/")
@@ -1140,13 +1145,25 @@ class Site(BR.BrowsePages):
             self.pages.append(path)
 
     def write(self, path, text):
+        """Queue one output file. Files are written by a small thread pool (file creation on Windows is slow and
+        releases the GIL); a folder is made only when the first write into it fails. flush_writes() waits for all."""
         rel = path.lstrip("/")
         if rel == "" or rel.endswith("/"):
             rel += "index.html"
         full = os.path.join(self.out, *rel.split("/"))
-        os.makedirs(os.path.dirname(full), exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(text)
+        if self._writer is None:
+            self._writer = concurrent.futures.ThreadPoolExecutor(max_workers=8, thread_name_prefix="write")
+        prev = self._pending.get(full)
+        if prev is not None:   # the same file written twice: keep the order
+            prev.result()
+        self._pending[full] = self._writer.submit(_write_file, full, text)
+        if len(self._pending) >= 2048:
+            self.flush_writes()
+
+    def flush_writes(self):
+        pending, self._pending = self._pending, {}
+        for fut in pending.values():
+            fut.result()   # re-raises any write error
 
     # ------------------------------------------------------------------ shared blocks
     def event_stats(self, ev):
@@ -1184,13 +1201,46 @@ class Site(BR.BrowsePages):
             node["description"] = "Placeholder (stub), not compiled yet. " + node["description"]
         return node
 
+    _git_dates_map = None
+
+    @classmethod
+    def _load_git_dates(cls):
+        """Commit dates (newest first) of every file in history, from one `git log` pass.
+
+        Follows renames like `git log --follow` did per file, but reads the whole history once
+        (one call per file took ~3 s each, so ~25 min for the event pages alone)."""
+        dates, alias = {}, {}
+        try:
+            out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "-M", "--format=@%cs", "--name-status"],
+                                 cwd=REPO, capture_output=True, text=True, encoding="utf-8", timeout=300).stdout
+        except (OSError, subprocess.SubprocessError):
+            out = ""
+        day = None
+        for line in out.splitlines():
+            if line.startswith("@"):
+                day = line[1:].strip()
+                continue
+            parts = line.split("\t")
+            if len(parts) < 2 or not day:
+                continue
+            if parts[0].startswith(("R", "C")) and len(parts) >= 3:
+                path = parts[2]
+                key = alias.get(path, path)
+                if parts[0].startswith("R"):
+                    alias.setdefault(parts[1], key)
+            else:
+                path = parts[1]
+                key = alias.get(path, path)
+            lst = dates.setdefault(key, [])
+            if not lst or lst[-1] is not day:
+                lst.append(day)
+        cls._git_dates_map = dates
+        return dates
+
     def git_dates(self, rel):
         """(first, last) commit dates of a repository file, or (None, None) outside a git checkout."""
-        try:
-            out = subprocess.run(["git", "log", "--follow", "--format=%cs", "--", rel], cwd=REPO, capture_output=True,
-                                 text=True, timeout=30).stdout.split()
-        except (OSError, subprocess.SubprocessError):
-            return None, None
+        m = Site._git_dates_map if Site._git_dates_map is not None else Site._load_git_dates()
+        out = m.get(str(rel).replace("\\", "/"))
         return (out[-1], out[0]) if out else (None, None)
 
     def article_ld(self, headline, path, md_rel, about=None):
@@ -3130,6 +3180,7 @@ class Site(BR.BrowsePages):
         self.seo.build_sitemaps()
         self.seo.build_verification()
         self.write("/favicon.svg", FAVICON)
+        self.flush_writes()
         os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
         for fn in ("site.css", "search.js", "browse.js"):
             shutil.copyfile(os.path.join(HERE, fn), os.path.join(self.out, "assets", fn))
@@ -3182,6 +3233,7 @@ class Site(BR.BrowsePages):
         self.seo.build_api()
         self.build_404()
         self.build_text_files()
+        self.flush_writes()
         if search:
             self.build_search_index()
         return len(self.pages)
@@ -3196,6 +3248,16 @@ class Site(BR.BrowsePages):
                               "--quiet"], capture_output=True, text=True, encoding="utf-8", errors="replace")
         if res.returncode != 0:
             raise SystemExit(f"Pagefind failed:\n{res.stdout}\n{res.stderr}")
+
+
+def _write_file(full, text):
+    try:
+        fh = open(full, "w", encoding="utf-8", newline="\n")
+    except FileNotFoundError:
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        fh = open(full, "w", encoding="utf-8", newline="\n")
+    with fh:
+        fh.write(text)
 
 
 def read_version():

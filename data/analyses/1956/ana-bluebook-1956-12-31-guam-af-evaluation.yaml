@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 31 December 1956 at Guam'
 about:
-- bluebook-1956-12-31-guam
+  - bluebook-1956-12-31-guam
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,26 +13,36 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
   read.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-pursue-dow-uap-d156
+  - doc-ufoscans-1956-12-guam-record-card
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 146, December 1956 list, entry 33
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 146, December 1956 list, entry 33
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '4577'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '4577'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+  - claim: A scan-archive page for the record card gives the same date, 16:10Z, and the evaluation UNIDENTIFIED; its relayed
+      summary quotes the evaluator on maneuvers, unchecked.
+    evidence:
+      - ref: doc-ufoscans-1956-12-guam-record-card
+        verification: unverified
+    bearing: supports
+    verification: unverified
+limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.
+  Whether the Blue Book evaluators saw or weighed the balloon comment on the intelligence form is not known.'
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'

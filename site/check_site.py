@@ -443,7 +443,18 @@ def check_internal_notes(out, site):
                 run = max(re.findall(r"[A-Za-z0-9 ,.;:()_-]+", note), key=len, default="").strip()
                 if len(run) >= 24:
                     probes[run] = os.path.relpath(path, site.data_root)
-    wording = re.compile("|".join(map(re.escape, sorted(probes, key=len, reverse=True)))) if probes else None
+    # One big alternation regex over every output file took ~30 minutes on the full site. Instead each probe gets a
+    # key word from inside it (a whole word, not at either end of the probe); a file can only contain the probe if
+    # it contains that word as a whole word, so only those probes are searched for, with str.find. Same result as
+    # the old regex: the leftmost match, the longest probe on a tie.
+    word = re.compile(r"[A-Za-z0-9_]+")
+    keyed, unkeyed = {}, []
+    for pr in probes:
+        inner = [m.group() for m in word.finditer(pr) if m.start() > 0 and m.end() < len(pr)]
+        if inner:
+            keyed.setdefault(max(inner, key=len), []).append(pr)
+        else:
+            unkeyed.append(pr)
     field = re.compile(r'(?:"|&quot;)internal_notes(?:"|&quot;)\s*:')
     errors = []
     for dirpath, _d, files in os.walk(out):
@@ -455,9 +466,17 @@ def check_internal_notes(out, site):
                 txt = fh.read()
             if field.search(txt):
                 errors.append(f"{os.path.relpath(path, out)}: carries an internal_notes field")
-            m = wording and wording.search(txt)
-            if m:
-                errors.append(f"{os.path.relpath(path, out)}: carries internal_notes wording from {probes[m.group(0)]}")
+            cands = list(unkeyed)
+            if keyed:
+                for w in keyed.keys() & set(word.findall(txt)):
+                    cands += keyed[w]
+            hit = None
+            for pr in cands:
+                i = txt.find(pr)
+                if i >= 0 and (hit is None or i < hit[0] or (i == hit[0] and len(pr) > len(hit[1]))):
+                    hit = (i, pr)
+            if hit:
+                errors.append(f"{os.path.relpath(path, out)}: carries internal_notes wording from {probes[hit[1]]}")
     return errors
 
 

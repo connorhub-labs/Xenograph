@@ -1,0 +1,67 @@
+# The Lockheed personnel sighting, 16 December 1953: a narrative
+
+Record: `evt-california-1953-12-16`. Write-up with tables: [california-1953-12-16.md](california-1953-12-16.md).
+
+**Summary.** At about 5 pm on Wednesday 16 December 1953, just after sunset, Lockheed's chief engineer Clarence L. "Kelly" Johnson saw a dark shape above a mountain to the west from his ranch near Agoura, California. He first took it for a lenticular cloud, then watched it, through 8-power binoculars, move off fast to the west in a long shallow climb. At about the same hour the crew of a Lockheed WV-2 test flight, climbing over the sea off the coast, saw a dark object to the west at about their own altitude. They turned toward it for roughly five minutes without gaining on it before it moved away and shrank out of sight. The next morning Johnson and the flight's co-pilot compared accounts and found the times and places matched. Five written accounts reached the Air Technical Intelligence Center in early 1954 with a note that they had not gone to the press. Project Blue Book recorded the case as "Other: lenticular cloud". The accounts differ on times, durations, shape and position, and those differences are kept as conflicts. The file was made public by the Department of War in November 2026. This narrative uses only the file's own text (read from a noisy text layer), summaries of a 2014 study, and fragments of later retellings. No newspaper report has been found.
+
+All times are Pacific Standard Time, as given in the witnesses' papers.
+
+## 1. The ranch
+
+Johnson's statement of 18 December 1953 is addressed to the "Air Force Investigating Group on Flying Saucers" (`doc-lockheed-1953-12-18-johnson-statement`; `rpt-1953-12-16-agoura-johnson-ranch`). He wrote that he and his wife reached their ranch, about 3 miles west of Agoura and a mile north of Ventura Boulevard, at about sundown, around 4:45 pm. Within a couple of minutes of 5 o'clock he saw, above a mountain to the west, what he first took for a black cloud. The sun was down; the western sky was gold and red with thin high layers of haze. The outline did not change, and he thought of a lenticular cloud. It did not move for three minutes, and he did not know how long it had been there before he looked.
+
+He asked his wife for the 8-power binoculars. Then, he wrote, it moved fast on a heading between 240 and 260 degrees and went behind the first haze layer. He inferred very high speed from the way its long axis foreshortened. Through the binoculars it was black and distinct, with no detail. It was gone about 90 seconds after it began to move, in a long shallow climb, and the clouds were drifting onshore in the opposite direction. He put the whole sighting at 5:00-5:05 and the time stationary at three minutes at least. He could not estimate its size, only that it looked very large; he described an ellipse with a long axis seven to ten times the short one, and placed it roughly over Point Mugu, on a bearing of about 255 degrees from the ranch.
+
+The statement also records Johnson's account of an earlier night sighting about two years before, west of Brents Junction: a blue flame with no noise, moving east to west, which he judged not to be an afterburner. He wrote that he had for at least five years "definitely believed" in the possibility that flying saucers exist and was now more firmly convinced. That is his own statement of belief, attributed to him; it is not part of the description of the object.
+
+## 2. The WV-2
+
+The flight crew's accounts are the memo of R. L. Thoren, chief flight test engineer and co-pilot, dated 17 December (`doc-lockheed-1953-12-17-thoren-memo`), and later statements by Roy Wimmer, the pilot (12 January 1954), P. A. Colman, chief aerodynamics engineer (11 January) and J. F. Ware Jr., flight test engineer (11 January) (`doc-lockheed-1954-01-12-wimmer-statement`, `doc-lockheed-1954-01-11-colman-memo`, `doc-lockheed-1954-01-11-ware-memo`; `rpt-1953-12-16-wv2-crew-off-point-mugu`). The fifth man aboard, flight engineer Charles Grugan, wrote nothing in the file.
+
+Thoren wrote that the WV-2, a Navy Super Constellation, took off at 4:29 pm for a test flight: a level run at 10,000 ft, then a climb to 20,000. Between 15,000 and 20,000 ft Wimmer said, in Thoren's words, "Look out, there's a flying saucer." Thoren saw an object at about their altitude that appeared stationary. They turned toward it and flew for about five minutes without closing. Wimmer first took it for a small cloud; Thoren judged it was not one, because its edges were sharp and constant, and said it looked like a large flying wing. The sun was below the horizon, the sky red, the object silhouetted and the air very clear. Over about a minute it dwindled to a speck and vanished almost due west. His first guess was 7 miles away; he later thought it much farther. The flight record shows the plane level at 20,000 ft at 5:10, and he put the start of the view at roughly 5 or just before. He added that he had been skeptical of saucer stories and described the three pilots as trained observers.
+
+Wimmer's version differs in places. Climbing south-east, between 16,000 and 20,000 ft near Long Beach or Santa Ana, he turned right to a westerly heading. A cloud layer lay in the west, beginning east of Santa Cruz Island at about their altitude, and above it he saw what he took for a small cloud, remarking "look at the flying saucer" in fun. After a few minutes he decided it was not a cloud: it had a definite shape, like a crescent, though others said a flying wing. He estimated 50-60 miles or more, drawing on experience of estimating distances in rendezvous and bombing on the P2V. They flew toward it for about five minutes with no change in relative position. It then moved away west, shrinking out of sight in about a minute; he watched some seconds after the others lost it, and the shape held.
+
+Colman wrote that he was in the pilot compartment at about 5 pm, with the plane off the coast near Santa Monica at 16,000 ft. He saw what looked like a thin black line, near Point Mugu at the same altitude, and first took it for a B-36-type airplane head-on. It hovered for about ten minutes; they turned toward it; then it accelerated due west and was gone in about ten seconds. The next day he learned Johnson had seen the same object from the ground. In his reading, the difference between the two vantage points implies enough depth to eliminate a cloud (`ana-colman-1954-lockheed-depth-argument`). The memo states the argument briefly and gives no measured positions.
+
+Ware, writing to Johnson, placed the plane over the Catalina Channel at 16,000-18,000 ft above scattered broken overcast. He first saw what looked like a large plane to the right, possibly a C-124, then a large wingless object thickest in the middle and tapering both ways, somewhat above and west over the water, perhaps near Santa Barbara Island. After about five minutes it moved away and was gone within a minute or two, toward the setting sun. He added earlier sightings of lights over Catalina and a stationary circular object at dusk during the 1951 Christmas holidays; the digits in the text are unclear.
+
+## 3. Comparing notes
+
+On 17 December Johnson, back at work after about a week away, met Thoren and two senior managers. Johnson described his sighting before Thoren gave a time or place, as a test. By Thoren's account Johnson said at once that it was at 5:05 off Point Mugu, and described it as a wing with an aspect ratio of about seven, stationary for several minutes and then going west in a minute or two. Thoren noted the match of time and place and wrote his memo that day. This match is Thoren's and Johnson's own report of it; no one else's account of the meeting is in the file.
+
+## 4. Sending it on
+
+Colman, Ware and Wimmer wrote in January. On 20 January 1954 Johnson sent ATIC five reports and a map showing roughly where the object was seen, four copies of each, saying the material had not been released to the press and asking for comment (`doc-lockheed-1954-01-20-johnson-transmittal`). The map and sketches were not read. On 15 February an ATIC officer, whose name is garbled in the text and who is identified here by role, forwarded them to the ATIC commander, Col. George L. Wertenbaker. He wrote that Lockheed personnel had told him Johnson was most reluctant to write the report and refused to forward it, for fear that people who say they have seen flying saucers are not regarded as logical, practical, hard-headed engineers (`doc-lockheed-1954-02-15-atic-cover-letter`). This reason comes from the officer and is relayed from Lockheed staff, not from Johnson's papers. A secondary source reported by Shough has the papers forwarded by a general; that was not checked.
+
+## 5. Blue Book
+
+Blue Book's sighting form (`doc-bluebook-1953-12-16-agoura-sighting-form`) gives "1700 local", Agoura, one civilian-sourced object, 5-7 minutes, ground and air visual, stationary, no photographs, and the conclusion "Other: Lenticular Cloud". Its summary reads "First appeared as black stationary cloud, then rapid movement in long shallow climb." The printed case listing carries the same evaluation, with the observer column "Gd & Air Visual by Lockheed Personnel" (`doc-usaf-bb-case-listing-1947-1958`, p. 97; `ana-bluebook-1953-12-16-agoura-california-af-evaluation`). No reasoning, author or evaluation date was found in what was read. The case file itself (NARA T1206 roll 20, file 2837, a margin number not checked) has not been seen (`oq-california-1953-case-file`). Where the form says one object lasted 5-7 minutes, the witnesses' papers give about five to ten minutes of the object in view (`cf-california-1953-duration`).
+
+## 6. The cloud question
+
+The only evaluation on record is the cloud. Johnson thought of a lenticular cloud first and set it aside when it moved; Thoren and Wimmer judged it not a cloud from its sharp edges; Colman argued depth from two vantage points (`ana-thoren-1953-lockheed-not-a-cloud`, `ana-colman-1954-lockheed-depth-argument`). These come from the witnesses themselves, who also held views about saucers, and Johnson said so.
+
+Martin Shough's 2014 study, published at Project 1947, is the longest published analysis seen (`doc-shough-2014-lockheed-sightings-study`, read only as summaries of the web page). As summarised, he reconstructs the WV-2's track and the ranch position, finds the two groups looked at one object about 40 miles apart near 17,000 ft over the Point Mugu and Anacapa area, and tests the candidates. A lenticular cloud needs strong wind at barrier height and a stable layer, which his radiosonde data do not show, and the sharpness and blackness through binoculars are hard to fit. Two sightings in different directions cannot be one mirage, and contrail, blimp and plane explanations fail on timing, size or performance. He calls the result a trade-off between unlikelihoods: a cloud is the only plausible conventional candidate, and an unlikely one, while a non-conventional explanation is not proved either (`ana-shough-2014-lockheed-sightings-study`). He answers the skeptic Lance Moody, whose argument he reports as attributing the crisp outline to distance and backlighting and Johnson's emphasis on stillness to misjudging how lenticulars behave (`ana-moody-lenticular-cloud-lockheed-via-shough`). Shough replies that distant clouds can look sharp but 8-power binoculars make that harder, a thin wave cloud would be nearly transparent, and Johnson was an expert aerodynamicist. Moody's own writings were not read, so his side is known second-hand. The accounts are not ranked here.
+
+## 7. After the file: later tellings
+
+Johnson's memoir *Kelly: More Than My Share of It All* (1985) is cited by Shough as his later account; it was not read (`doc-johnson-1985-kelly-more-than-my-share`). Joel Carpenter's article in International UFO Reporter 26(3), Fall 2001, is known only as a citation (`doc-carpenter-2001-iur-lockheed-ufo-case`). A December 2025 forum post (`doc-uapdiscovery-2025-12-15-lockheed-kelly-johnson-case`) gives crew timing of 10-13 seconds, which no 1953-54 account supports, and a June 2026 Substack post (`doc-mooner-chief-2026-06-lockheed-ufo-case`) gives about 4:58 pm and a width of 170-230 ft at 30-60 miles, figures that appear nowhere in the file. Both were seen in part only.
+
+## 8. What changed between first report and retelling
+
+| Detail | 1953-54 papers | Later |
+|---|---|---|
+| Time | about 5:00-5:05; form says 1700 | about 4:58 (2026 Substack, unsourced) |
+| Time in view | 5-10 min, then 10 s to 2 min to vanish | crew timing 10-13 s (2025 forum, snippet) |
+| Distance and size | 7 miles at first then more; 50-60 miles; no size in feet | about 40 miles between observers (Shough 2014); 170-230 ft at 30-60 miles (2026, unsourced) |
+| Evaluation | "Other: lenticular cloud" | a cloud unlikely but the only conventional candidate (Shough 2014) |
+
+## 9. Still open
+
+- The Blue Book case file and the evaluator's reasoning (`oq-california-1953-case-file`).
+- Whether any contemporary or later newspaper carried the story (`oq-california-1953-press`).
+- The map and sketches (`oq-california-1953-map`).
+- What the 1985 memoir and 2001 article add (`oq-california-1953-later-accounts`).
+- Radar or other records at Point Mugu or on the islands (`oq-california-1953-radar`).
+- Whether the full Shough text, with footnotes, changes any point read from the summaries.

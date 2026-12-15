@@ -1,25 +1,274 @@
 id: evt-guam-1956-12-31
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Guam, 31 December 1956 (air intelligence report)
+record_status: in_progress
+title: 'Guam, 31 December 1956: F-86D pilot and a blinking white light'
 category: uap
 period:
-  start:
-    as_written: 12/31/56
-    value: '1956-12-31'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d156
-description: 'An air intelligence report; the catalog says: "This AIIR records a December 31, 1956, incident in
-  the vicinity of Guam in which the pilot of a U.S. Air Force F-86D aircraft reported observing an unidentified
-  aerial blinking light." Place: Guam. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled
-  yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1956-12-31'
+  end: '1956-12-31'
+  note: Sighting at 1610Z 31 Dec 1956, which is about 02:10 on 1 January 1957 in Guam local time (computed). Sources use the
+    31 December date.
+description: 'On the night of 31 December 1956 (1610Z, early 1 January local time) an F-86D alert pilot of the 41st Fighter-Interceptor
+  Squadron, in a holding pattern over the Guam radio range, reported a round white object with a blinking light that passed
+  under his plane, turned with him, climbed, circled above him and kept out of reach for about ten minutes until he left for
+  fuel. The main source is a 1957 Air Force intelligence form released in 2026. It records that a lighted weather balloon
+  had been launched 1 h 38 min earlier and lost from ground view 1 h 10 min earlier, and that the preparer thought it could
+  possibly explain the light only if it had malfunctioned and stayed low; the pilot did not think it a balloon. Project Blue
+  Book listed the case as unidentified (file 4577). The sources are thin: no 1956-57 press, no NICAP or APRO text and no skeptic
+  study was found, and the Blue Book file itself was not read.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d156
-members: {}
+members:
+  reports:
+    - rpt-1956-12-31-guam-f86d-blinking-light
+    - bluebook-1956-12-31-guam
+  documents:
+    - doc-pursue-dow-uap-d156
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-27
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-ufoscans-1956-12-guam-record-card
+    - doc-uapdiscovery-2025-12-31-guam-bbu-4577
+    - doc-pdn-2016-02-17-guams-skies-history-of-ufos
+    - doc-pit-2021-02-06-guam-residents-recall-encounters
+    - doc-smbtech-2026-10-25-declassified-guam
+    - doc-paton-book-of-ghosts-ufos-unexplained
+    - doc-stpetersburgtimes-guam-f86d-paton-cited
+    - doc-gross-1994-fifth-horseman-1956-nov-dec
+    - doc-sparks-2026-bluebook-unknowns-catalog
+  people:
+    - witness:guam-1956-f86d-pilot
+    - person:alan-g-pound
+    - person:charles-e-heidenreich
+  analyses:
+    - ana-pound-1957-guam-balloon-could-possibly-explain
+    - ana-guam-1956-pilot-rejects-balloon
+    - ana-bluebook-1956-12-31-guam-af-evaluation
+  context:
+    - ctx-balloon-1956-12-31-guam-lighted
+    - ctx-wx-1956-12-31-guam-sky
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Guam (Mariana Islands)
+write_up: docs/events/guam-1956-12-31.md
+case_types:
+  - aircrew
+  - lights
+  - government_release
+duration:
+  as_written: approximately 10 minutes
+  source: rpt-1956-12-31-guam-f86d-blinking-light
+witnesses_summary:
+  - role: pilot
+    count: 1
+    note: One F-86D alert pilot; the report adds that no other fighters were airborne and no other supporting observer is
+      known.
+    source: rpt-1956-12-31-guam-f86d-blinking-light
+objects_summary:
+  text: One round white object showing a blinking white light, said to pass under the plane, turn with it, climb and circle
+    above it.
+  source: rpt-1956-12-31-guam-f86d-blinking-light
+explanation_families:
+  - id: balloon_if_malfunctioned
+    label: Malfunctioning lighted balloon (conditional)
+  - id: not_explained
+    label: Not explained (pilot; Blue Book)
+timeline:
+  - when: 31 Dec 1956, 1432Z
+    start: 1956-12-31T14:32+00:00
+    what: A lighted weather balloon is launched by the U.S. Weather Bureau at the U.S. Navy Communications Station, Guam.
+    records:
+      - ctx-balloon-1956-12-31-guam-lighted
+    sources:
+      - ref: doc-pursue-dow-uap-d156
+        strength: verified_ocr_or_transcription
+  - when: 31 Dec 1956, 1500Z
+    start: 1956-12-31T15:00+00:00
+    what: The balloon is last tracked, 5 miles west of the station at 20,000 ft, and is then lost from ground view.
+    records:
+      - ctx-balloon-1956-12-31-guam-lighted
+    sources:
+      - ref: doc-pursue-dow-uap-d156
+        strength: verified_ocr_or_transcription
+  - when: 31 Dec 1956, 1610Z (1 Jan 1957, about 02:10 local)
+    start: 1956-12-31T16:10+00:00
+    what: The F-86D pilot, in the radio-range holding pattern, sees the light; the encounter lasts about ten minutes and ends
+      with a return to Andersen AFB for fuel.
+    records:
+      - rpt-1956-12-31-guam-f86d-blinking-light
+    sources:
+      - ref: doc-pursue-dow-uap-d156
+        strength: verified_ocr_or_transcription
+  - when: After the flight
+    start: '1957'
+    what: The pilot is re-questioned; 7th Air Force is asked to check lighted balloons and confirms the 1432Z launch.
+    records:
+      - rpt-1956-12-31-guam-f86d-blinking-light
+    sources:
+      - ref: doc-pursue-dow-uap-d156
+        strength: verified_ocr_or_transcription
+  - when: 1957 (date not legible)
+    start: '1957'
+    what: Air Intelligence Information Report IR-7-57 is prepared by the Far East Air Forces liaison officer and carries the
+      balloon comment.
+    records:
+      - rpt-1956-12-31-guam-f86d-blinking-light
+      - ana-pound-1957-guam-balloon-could-possibly-explain
+    sources:
+      - ref: doc-pursue-dow-uap-d156
+        strength: verified_ocr_or_transcription
+  - when: Undated (Blue Book file 4577)
+    start: '1957'
+    what: Project Blue Book lists the case as unidentified, file 4577; the date of the evaluation is not known.
+    records:
+      - bluebook-1956-12-31-guam
+      - ana-bluebook-1956-12-31-guam-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 17 Feb 2016
+    start: '2016-02-17'
+    what: Pacific Daily News feature on Guam UFO reports mentions the case, with the pilot's son's recollections.
+    sources:
+      - ref: doc-pdn-2016-02-17-guams-skies-history-of-ufos
+        strength: located
+  - when: 6 Feb 2021
+    start: '2021-02-06'
+    what: Pacific Island Times retells the account from a Paton book.
+    sources:
+      - ref: doc-pit-2021-02-06-guam-residents-recall-encounters
+        strength: located
+  - when: 31 Dec 2025
+    start: '2025-12-31'
+    what: A forum thread posts the case as Blue Book unknown 4577.
+    sources:
+      - ref: doc-uapdiscovery-2025-12-31-guam-bbu-4577
+        strength: located
+  - when: 23 Oct 2026
+    start: '2026-10-23'
+    what: The Department of War posts the report in PURSUE release 07.
+    sources:
+      - ref: doc-pursue-dow-uap-d156
+        strength: verified_ocr_or_transcription
+  - when: 25 Oct 2026
+    start: '2026-10-25'
+    what: A technology-news item reports the file and the balloon discussion.
+    sources:
+      - ref: doc-smbtech-2026-10-25-declassified-guam
+        strength: located
+conflicts:
+  - id: cf-guam-altitude
+    record: rpt-1956-12-31-guam-f86d-blinking-light
+    field: features.altitude
+    description: The pilot's altitude in one message.
+    status: open
+    candidates:
+      - value: 20,000 ft MSL (part 2D)
+        refs:
+          - doc-pursue-dow-uap-d156
+      - value: 26,000 feet (part 3C, own plane)
+        refs:
+          - doc-pursue-dow-uap-d156
+    next_step: 'Lean: none. Next: page images of the form.'
+  - id: cf-guam-sky-cover
+    record: rpt-1956-12-31-guam-f86d-blinking-light
+    field: weather
+    description: Sky cover on the same form.
+    status: open
+    candidates:
+      - value: Broken clouds about 3,000 ft, clear above (part 7A)
+        refs:
+          - doc-pursue-dow-uap-d156
+      - value: Overcast 10/10 (part 7E; text layer noisy)
+        refs:
+          - doc-pursue-dow-uap-d156
+    next_step: 'Lean: none. Next: page images of the form.'
+open_questions:
+  - id: oq-guam-file-4577
+    question: What does Blue Book file 4577 contain (other witnesses, radar, the evaluators' reasoning)?
+    next_sources:
+      - doc-nara-t1206-roll-27
+      - doc-ufoscans-1956-12-guam-record-card
+  - id: oq-guam-ocr
+    question: What do page images give for the report date, the evaluation letter, the approving officer, the balloon-site
+      coordinates and the "dime" wording, which are garbled in the text layer?
+    next_sources:
+      - doc-pursue-dow-uap-d156
+  - id: oq-guam-press
+    question: Did Guam or service newspapers report the encounter in January 1957, and is the St. Petersburg Times article
+      that Paton is said to cite findable?
+    next_sources:
+      - doc-stpetersburgtimes-guam-f86d-paton-cited
+      - doc-pit-2021-02-06-guam-residents-recall-encounters
+  - id: oq-guam-balloon
+    question: Where was the balloon after 1500Z? No wind or sounding data was found.
+    next_sources:
+      - ctx-balloon-1956-12-31-guam-lighted
+  - id: oq-guam-local-date
+    question: The sources use 31 December; local time was early 1 January 1957. Does any source note this?
+    next_sources:
+      - doc-pursue-dow-uap-d156
+claims_ledger:
+  - claim: The pilot saw one round white object with a blinking light for about ten minutes.
+    status_as_written: Recorded in the Air Force form from the pilot's message; observer "considered very reliable, no other
+      supporting".
+    refs:
+      - doc-pursue-dow-uap-d156
+  - claim: The object turned with the F-86D, could not be closed on, climbed and circled above it.
+    status_as_written: The pilot's account as relayed in the form; no radar or second observer.
+    refs:
+      - doc-pursue-dow-uap-d156
+  - claim: A lighted balloon launched earlier could account for the light.
+    status_as_written: The preparer says it could possibly do so only if it malfunctioned and stayed low; the pilot rejected
+      it.
+    refs:
+      - doc-pursue-dow-uap-d156
+      - ana-pound-1957-guam-balloon-could-possibly-explain
+      - ana-guam-1956-pilot-rejects-balloon
+  - claim: Blue Book evaluated the case as unidentified.
+    status_as_written: UNIDENTIFIED in the case listing; the record card page relays the same.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-ufoscans-1956-12-guam-record-card
+  - claim: The National Archives declassified the file on 3 January 2026.
+    status_as_written: Stated by a technology-news item; not checked.
+    refs:
+      - doc-smbtech-2026-10-25-declassified-guam
+narrative_drift:
+  - topic: What the light did
+    earliest: '1957 form: turned with the plane, climbed to about 30,000 ft, circled above twice, went west and returned'
+    later: 2016 and 2021 retellings summarize it as a fighter-jet encounter; details not read in full
+    refs:
+      - doc-pursue-dow-uap-d156
+      - doc-pdn-2016-02-17-guams-skies-history-of-ufos
+      - doc-pit-2021-02-06-guam-residents-recall-encounters
+  - topic: The balloon
+    earliest: '1957 form: launched 1 h 38 min before; could possibly explain it only if it malfunctioned and stayed low'
+    later: 2026 news item repeats the balloon discussion
+    refs:
+      - doc-pursue-dow-uap-d156
+      - doc-smbtech-2026-10-25-declassified-guam
+  - topic: Pilot reliability
+    earliest: '1957 form: "considered very reliable"'
+    later: '2016 feature: the Air Force called the pilot very reliable'
+    refs:
+      - doc-pursue-dow-uap-d156
+      - doc-pdn-2016-02-17-guams-skies-history-of-ufos
+  - topic: Date
+    earliest: 31 Dec 1956 (1610Z)
+    later: Forum thread titled 31 Dec 1956 - 1 Jan 1957; no source gives the local-date reasoning
+    refs:
+      - doc-pursue-dow-uap-d156
+      - doc-uapdiscovery-2025-12-31-guam-bbu-4577
+  - topic: Declassification
+    earliest: 'Blue Book listing: unidentified (undated)'
+    later: '2026 news item: declassified 3 Jan 2026 (unchecked); PURSUE release 23 Oct 2026'
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-smbtech-2026-10-25-declassified-guam
