@@ -1,24 +1,190 @@
 id: evt-moses-lake-washington-1953-01-08
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Larson AFB, Moses Lake, Washington, 8 January 1953
-category: uap
+description: Project Blue Book lists an 8 January 1953 case at Larson AFB, Washington (file 2323, evaluated unidentified), and James McDonald listed it as Case 12 of his 1968 statement to a House symposium. Second-hand retellings say squadron personnel on the ground saw a green disc about the size of a large weather balloon moving southwest, and that an F-94 searched for about 30 minutes without result. No contemporary press, witness account or skeptic analysis was found, and the Blue Book file and McDonald's passage were not read, so the record is thin.
 period:
-  start:
-    as_written: January 8, 1953
-    value: '1953-01-08'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 50.
-description: 'Case 12 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 50). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: 1953-01-08T07:15-08:00
+  end: '1968-07-29'
+  note: From the reported sighting to McDonald's listing of the case; the sighting time is conflicting (see cf-moses-lake-1953-time).
+region: Moses Lake, Washington, United States
+category: uap
+write_up: docs/events/moses-lake-washington-1953-01-08.md
+case_types: [other]
+objects_summary:
+  text: A green disc about the size of a large weather balloon, seen from the ground and reported to bob vertically and move sideways while drifting southwest (second-hand retelling).
+  source: rpt-1953-01-08-larson-afb-ground-sighting
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - bluebook-1953-01-08-larson-afb-washington
+    - rpt-1953-01-08-larson-afb-ground-sighting
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-17
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-ufoscans-bb-2323-atic-report
+    - doc-nicap-derived-larson-1953-report
+    - doc-uapdiscovery-mcdonald-case-12-thread
+    - doc-sparks-bluebook-unknowns-case-910
+    - doc-usaf-bb-status-report-10-1953-02-27
+  people:
+    - person:james-mcdonald
+    - person:brad-sparks
+    - person:loren-gross
+  analyses:
+    - ana-bluebook-1953-01-08-larson-afb-washington-af-evaluation
+    - ana-mcdonald-1953-01-08-larson-afb-listed-case-12
+timeline:
+  - when: Jan 1953
+    start: '1953-01'
+    what: ATIC Air Intelligence Information Report 53-1 on the case, seven pages (known only from a hobbyist transcription).
+    sources:
+      - ref: doc-ufoscans-bb-2323-atic-report
+        strength: located
+  - when: 8 Jan 1953, about 0715-0730 local
+    start: 1953-01-08T07:15-08:00
+    what: Squadron personnel on the ground at Larson AFB report a green disc moving southwest (blog retelling; the ATIC transcription gives the time as 0715Z and as 1515Z).
+    records:
+      - rpt-1953-01-08-larson-afb-ground-sighting
+    sources:
+      - ref: doc-nicap-derived-larson-1953-report
+        strength: secondary_only
+      - ref: doc-ufoscans-bb-2323-atic-report
+        strength: located
+  - when: 8 Jan 1953, 0743 local
+    start: 1953-01-08T07:43-08:00
+    what: An F-94 is airborne and searches about 30 minutes; the blog text says no radar tracks (blog retelling).
+    records:
+      - rpt-1953-01-08-larson-afb-ground-sighting
+    sources:
+      - ref: doc-nicap-derived-larson-1953-report
+        strength: secondary_only
+  - when: 27 Feb 1953
+    start: '1953-02-27'
+    what: Blue Book Status Report No. 10 is cited by a forum thread as covering the case (not seen).
+    sources:
+      - ref: doc-uapdiscovery-mcdonald-case-12-thread
+        strength: secondary_only
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald lists the case as Case 12 in his statement to the House symposium (printed p. 50).
+    records:
+      - ana-mcdonald-1953-01-08-larson-afb-listed-case-12
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+conflicts:
+  - id: cf-moses-lake-1953-time
+    record: rpt-1953-01-08-larson-afb-ground-sighting
+    field: observed.start
+    description: When the green disc was seen.
+    status: open
+    candidates:
+      - value: about 0715 to 0730 local
+        refs:
+          - doc-nicap-derived-larson-1953-report
+      - value: 0715Z
+        refs:
+          - doc-ufoscans-bb-2323-atic-report
+      - value: 1515Z
+        refs:
+          - doc-ufoscans-bb-2323-atic-report
+    next_step: Read the ATIC report PDF; 0715Z cannot sit with a local-morning sighting and a 0743 F-94 launch, so a transcription or summary error is possible.
+  - id: cf-moses-lake-1953-wind
+    record: rpt-1953-01-08-larson-afb-ground-sighting
+    field: details
+    description: Surface wind given in the ATIC transcription.
+    status: open
+    candidates:
+      - value: 240 degrees (blog text and ATIC transcription)
+        refs:
+          - doc-nicap-derived-larson-1953-report
+          - doc-ufoscans-bb-2323-atic-report
+      - value: S-SW at 26 (unit unclear)
+        refs:
+          - doc-ufoscans-bb-2323-atic-report
+    next_step: Read the ATIC report PDF.
+  - id: cf-moses-lake-1953-mcdonald-page
+    record: bluebook-1953-01-08-larson-afb-washington
+    field: source_ref
+    description: Page range of McDonald's Case 12.
+    status: open
+    candidates:
+      - value: p. 50
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: pp. 50-51
+        refs:
+          - doc-uapdiscovery-mcdonald-case-12-thread
+    next_step: Read the printed pages of the symposium record.
+  - id: cf-moses-lake-1953-witnesses
+    record: rpt-1953-01-08-larson-afb-ground-sighting
+    field: witnesses.count
+    description: How many people saw it.
+    status: open
+    candidates:
+      - value: about 60
+        refs:
+          - doc-ufoscans-bb-2323-atic-report
+      - value: not stated
+        refs:
+          - doc-nicap-derived-larson-1953-report
+    next_step: Read the ATIC report PDF.
+open_questions:
+  - id: oq-moses-lake-1953-mcdonald
+    question: What does McDonald's Case 12 passage say, and on what source did he rely?
+    records:
+      - ana-mcdonald-1953-01-08-larson-afb-listed-case-12
+    next_sources:
+      - doc-hssa-1968-07-29-symposium
+  - id: oq-moses-lake-1953-atic
+    question: Does the ATIC report PDF exist, and what does it give for time, witness count and wind?
+    next_sources:
+      - doc-ufoscans-bb-2323-atic-report
+  - id: oq-moses-lake-1953-bb-file
+    question: Why did Blue Book evaluate the case as unidentified? File 2323 (NARA T1206 roll 17) was not opened.
+    records:
+      - ana-bluebook-1953-01-08-larson-afb-washington-af-evaluation
+    next_sources:
+      - doc-nara-t1206-roll-17
+  - id: oq-moses-lake-1953-origin
+    question: What is the original source of the NICAP-derived narrative in the blog retelling?
+    next_sources:
+      - doc-nicap-derived-larson-1953-report
+  - id: oq-moses-lake-1953-press
+    question: Did local papers (Columbia Basin Herald, Spokane papers, Wenatchee World, 9-12 January 1953) report it?
+claims_ledger:
+  - claim: Squadron personnel on the ground saw a green disc about the size of a large weather balloon.
+    status_as_written: Stated in a blog retelling that appears NICAP-derived; not seen in a primary file.
+    refs:
+      - doc-nicap-derived-larson-1953-report
+  - claim: An F-94 searched for about 30 minutes and found no radar track.
+    status_as_written: Blog text says no radar tracks; the ATIC transcription says adjacent radar sites reported nothing unusual.
+    refs:
+      - doc-nicap-derived-larson-1953-report
+      - doc-ufoscans-bb-2323-atic-report
+  - claim: No weather balloons had been launched in the period.
+    status_as_written: Stated in the ATIC transcription as an answer to ATIC's query; not checked against the report itself.
+    refs:
+      - doc-ufoscans-bb-2323-atic-report
+  - claim: Blue Book left the case unidentified.
+    status_as_written: Blue Book's own case listing (index only); the reasons are in the file, not read.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+  - topic: Witnesses and radar
+    earliest: 'ATIC transcription (January 1953, as transcribed on a hobbyist site): about 60 witnesses, about 15 minutes, adjacent radar sites reported nothing unusual.'
+    later: 'Blog retelling (2019): squadron ground personnel and Ephrata personnel; F-94 airborne 0743 for about 30 minutes; no radar tracks; no witness count.'
+    refs:
+      - doc-ufoscans-bb-2323-atic-report
+      - doc-nicap-derived-larson-1953-report
 record_meta:
-  created: '2026-12-06'
+  created: '2026-12-15'
   created_by: xenograph (claude)
