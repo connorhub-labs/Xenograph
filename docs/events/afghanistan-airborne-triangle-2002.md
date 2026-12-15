@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The June 2002 account. The same interview form also records lights seen from airline cockpits in 2023-2024; those are the new stub `evt-fbi-pilot-lights-2023-2024`.
+The June 2002 account. The same interview form also records lights seen from airline cockpits in 2023-2024; those are the separate event `evt-fbi-pilot-lights-2023-2024` ([write-up](fbi-pilot-lights-2023-2024.md)).
 
 ## 2. Report
 
