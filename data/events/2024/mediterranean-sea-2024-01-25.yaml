@@ -1,25 +1,298 @@
 id: evt-mediterranean-sea-2024-01-25
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Mediterranean Sea, 25 January 2024 (mission report)
+record_status: in_progress
+write_up: docs/events/mediterranean-sea-2024-01-25.md
+title: Mediterranean Sea, 25 January 2024 (mission report and video)
 category: uap
 period:
-  start:
-    as_written: 1/25/24
-    value: '2024-01-25'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d025
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP, estimating
-  its speed as “approximately 434 knots (499 mph)”." Place: Mediterranean Sea (catalog place; the title says Greece).
-  Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE
-  catalog has been checked.'
+  start: 2024-01-25T05:09Z
+  end: 2024-01-25T05:11Z
+description: 'A USCENTCOM mission report from a US Air Force special-operations intelligence, surveillance and reconnaissance
+  flight records that, at 0509Z on 25 January 2024, while the plane was in transit, an observer saw one UAP for about two
+  minutes: diamond-shaped with a straight non-maneuvering "tail" or probe, at an estimated 434 knots, visible only on the
+  SWIR camera and rated benign. A 1 minute 5 second video released with the catalog is described as the same case, but it
+  names the wrong companion report and has not been viewed here. Sources are thin: the mission report is the only primary
+  account; press repeats it, and no UFO-research or skeptic analysis was found.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d025
-members: {}
+  - doc-pursue-dow-uap-pr028
+members:
+  reports:
+    - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  documents:
+    - doc-pursue-dow-uap-d025
+    - doc-pursue-dow-uap-pr028
+    - doc-pursue-catalog-2026
+    - doc-protothema-2026-05-12-ufos-over-aegean-american-pilots
+    - doc-metabunk-2026-05-08-pursue-release-1-op-and-post-40
+    - doc-uapglobe-2026-greece-swir-2024
+  people:
+    - witness:mediterranean-2024-01-25-airman
+    - person:richard-harrison-uscentcom
+  analyses:
+    - ana-mediterranean-sea-2024-01-25-observer-benign-diamond
+    - ana-dow-2026-mediterranean-sea-january-2024-catalog
+    - ana-uapglobe-2026-greece-swir-2024-prosaic-readings
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Mediterranean Sea or Greece (catalog and file title differ; coordinates partly redacted)
+case_types:
+  - aircrew
+  - government_release
+duration:
+  as_written: approx 2 minutes
+  approx_minutes: 2
+  source: rpt-2024-01-25-mediterranean-swir-diamond-uap
+witnesses_summary:
+  - role: aircrew
+    note: One Senior Airman is named as observer on the form (name redacted); the report does not give a crew position.
+    source: rpt-2024-01-25-mediterranean-swir-diamond-uap
+objects_summary:
+  text: One object described as diamond-shaped with a straight probe or tail, about 434 knots, seen only on SWIR
+  source: rpt-2024-01-25-mediterranean-swir-diamond-uap
+timeline:
+  - when: 25 January 2024, 0109Z
+    start: '2024-01-25'
+    what: The plane takes off from airfield code LGLR (page 4).
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0135Z
+    start: '2024-01-25'
+    what: A narrative line on re-tasking (page 1).
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0509Z
+    start: '2024-01-25'
+    what: The observer sees one UAP while the plane is in transit, before arrival on station (pages 1, 6-7). 0509Z is 0709
+      local time in Greece (computed, UTC+2).
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0511Z
+    start: '2024-01-25'
+    what: The sighting ends, about two minutes later, without other incident (page 7).
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 0635Z
+    start: '2024-01-25'
+    what: The plane arrives on station (page 4).
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 1353-1500Z
+    start: '2024-01-25'
+    what: Unrelated ground-surveillance activity is logged in the ISR section (page 5); the file links it to nothing about
+      the UAP.
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 1504Z
+    start: '2024-01-25'
+    what: The plane leaves station (page 5).
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 25 January 2024, 2149Z
+    start: '2024-01-25'
+    what: Landing at the same code, LGLR; mission length 20 hours 40 minutes; engines off 2159Z (page 4).
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 24 October 2025
+    start: '2025-10-24'
+    what: The USCENTCOM Chief of Staff declassifies the file (release stamps, page dates 28 October 2025).
+    records:
+      - person:richard-harrison-uscentcom
+    sources:
+      - ref: doc-pursue-dow-uap-d025
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the report and the video with catalog descriptions.
+    records:
+      - ana-dow-2026-mediterranean-sea-january-2024-catalog
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: 8-9 May 2026
+    start: '2026-05-08'
+    what: Metabunk posts quote the video description and say the matching report is D25.
+    sources:
+      - ref: doc-metabunk-2026-05-08-pursue-release-1-op-and-post-40
+        strength: secondary_only
+  - when: 12 May 2026
+    start: '2026-05-12'
+    what: Proto Thema English publishes a piece calling the area the Aegean.
+    sources:
+      - ref: doc-protothema-2026-05-12-ufos-over-aegean-american-pilots
+        strength: located
+conflicts:
+  - id: cf-med0124-date
+    record: doc-pursue-dow-uap-pr028
+    field: date
+    status: open
+    description: Date of the event or clip.
+    candidates:
+      - value: 25 January 2024, 0509Z (mission report DTG)
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: 1 January 2024 (DVIDS "date taken" for the video)
+        refs:
+          - doc-pursue-dow-uap-pr028
+      - value: N/A (catalog incident date for the video)
+        refs:
+          - doc-pursue-dow-uap-pr028
+    next_step: View the clip and its metadata; the identity of the two items rests on the catalog text.
+  - id: cf-med0124-reportid
+    record: doc-pursue-dow-uap-pr028
+    field: companion report
+    status: open
+    description: Which mission report accompanies the video.
+    candidates:
+      - value: DoW-UAP-D7 (catalog, DVIDS)
+        refs:
+          - doc-pursue-dow-uap-pr028
+      - value: D25 (forum post 40 on 9 May 2026; the content matches)
+        refs:
+          - doc-metabunk-2026-05-08-pursue-release-1-op-and-post-40
+          - doc-pursue-dow-uap-d025
+    next_step: D7 is a different file (Arabian Gulf, 2020); treat the D7 reference as a catalog discrepancy and ask whether
+      the catalog or DVIDS corrects it.
+  - id: cf-med0124-place
+    record: rpt-2024-01-25-mediterranean-swir-diamond-uap
+    field: location
+    status: open
+    description: Where the sighting took place.
+    candidates:
+      - value: Mediterranean Sea (catalog place)
+        refs:
+          - doc-pursue-catalog-2026
+      - value: Greece (file title; video catalog place)
+        refs:
+          - doc-pursue-dow-uap-d025
+          - doc-pursue-dow-uap-pr028
+      - value: Aegean (press)
+        refs:
+          - doc-protothema-2026-05-12-ufos-over-aegean-american-pilots
+    next_step: The file gives only partly redacted grid references; nothing is picked.
+  - id: cf-med0124-shape
+    record: rpt-2024-01-25-mediterranean-swir-diamond-uap
+    field: features.shape
+    status: open
+    description: Wording of the shape.
+    candidates:
+      - value: '"diamond" with a straight non-maneuvering "tail" or probe (mission report)'
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: '"inverted teardrop" with a "vertically linear trailing mass" (video description as quoted on a forum)'
+        refs:
+          - doc-metabunk-2026-05-08-pursue-release-1-op-and-post-40
+    next_step: View the clip; the forum quote has not been checked against the catalog page.
+  - id: cf-med0124-motion
+    record: rpt-2024-01-25-mediterranean-swir-diamond-uap
+    field: features.motion
+    status: open
+    description: Movement within the report itself.
+    candidates:
+      - value: maneuverability observations NONE; "did not change trajectory"
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: '"increased and decreased altitude profile"'
+        refs:
+          - doc-pursue-dow-uap-d025
+    next_step: Not resolved by the file; the altitude of the UAP (FL200) and of the plane (FL250) are different fields.
+  - id: cf-med0124-duration
+    record: rpt-2024-01-25-mediterranean-swir-diamond-uap
+    field: observed.end
+    status: open
+    description: Length of the event against the clip.
+    candidates:
+      - value: about 2 minutes, 0509Z to 0511Z (report)
+        refs:
+          - doc-pursue-dow-uap-d025
+      - value: 1 minute 5 seconds of video (catalog)
+        refs:
+          - doc-pursue-dow-uap-pr028
+    next_step: The clip may be an excerpt; not a true conflict until the clip is viewed.
+open_questions:
+  - id: oq-med0124-same
+    question: Is the video the same event as the mission report? The match rests on the catalog text; the clip has not been
+      viewed.
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  - id: oq-med0124-dvids
+    question: Why does DVIDS give 1 January 2024 as the date taken?
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  - id: oq-med0124-where
+    question: Where exactly was the plane? The grids are partly redacted and sources give three place names.
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  - id: oq-med0124-probe
+    question: What is the "probe" or "tail" in the video, and does the video show the object on SWIR only?
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  - id: oq-med0124-aaro
+    question: Has AARO assessed or resolved the case? No statement was found; the catalog disclaims any judgment.
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  - id: oq-med0124-writers
+    question: Do later pages of the Metabunk thread, UFO-research archives or other writers discuss the clip? They were not
+      read for this case.
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+  - id: oq-med0124-redacted
+    question: What do the redacted fields hold (unit, callsign, aircraft type, supported operation)?
+    records:
+      - rpt-2024-01-25-mediterranean-swir-diamond-uap
+claims_ledger:
+  - claim: One diamond-shaped UAP with a non-maneuvering probe, about 434 knots, seen only on SWIR for about two minutes,
+      assessed benign.
+    status_as_written: Official mission report, released 2026; observer subjective reading
+    refs:
+      - doc-pursue-dow-uap-d025
+  - claim: The video is "unresolved" and accompanied by report D7.
+    status_as_written: Catalog wording; content matches D025, not D7
+    refs:
+      - doc-pursue-dow-uap-pr028
+  - claim: A commercial plane with a contrail or an SWIR scattering effect is the strongest ordinary reading.
+    status_as_written: Unsigned aggregator page; secondary only
+    refs:
+      - doc-uapglobe-2026-greece-swir-2024
+narrative_drift:
+  - topic: Place
+    earliest: Grid references in zone 35S, no name (mission report, 2024; declassified 2025)
+    later: Mediterranean Sea (catalog, 8 May 2026); Greece (file title); Aegean (Proto Thema, 12 May 2026)
+    refs:
+      - doc-pursue-dow-uap-d025
+      - doc-pursue-catalog-2026
+      - doc-protothema-2026-05-12-ufos-over-aegean-american-pilots
+  - topic: Shape
+    earliest: '"diamond in shape with a non-maneuvering probe at the bottom" (mission report)'
+    later: '"inverted teardrop" with a "vertically linear trailing mass" (video description as quoted on Metabunk, 8 May 2026)'
+    refs:
+      - doc-pursue-dow-uap-d025
+      - doc-metabunk-2026-05-08-pursue-release-1-op-and-post-40
+  - topic: Speed
+    earliest: approx 434 knots (mission report)
+    later: 434 knots, 499 mph (catalog, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d025
+      - doc-pursue-catalog-2026
+  - topic: Companion report
+    earliest: D025 (the file itself)
+    later: '"DoW-UAP-D7" (video catalog, 8 May 2026); D25 restored by a forum post (9 May 2026)'
+    refs:
+      - doc-pursue-dow-uap-pr028
+      - doc-metabunk-2026-05-08-pursue-release-1-op-and-post-40

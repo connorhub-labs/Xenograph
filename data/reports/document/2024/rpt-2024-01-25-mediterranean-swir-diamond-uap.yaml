@@ -1,0 +1,133 @@
+id: rpt-2024-01-25-mediterranean-swir-diamond-uap
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d025
+  pages: pp. 1-7; UAP entry pp. 6-7
+category: aerial
+observed:
+  start:
+    value: 2024-01-25T05:09Z
+    as_written: 250509ZJAN24
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+  end:
+    value: 2024-01-25T05:11Z
+    as_written: approx 2 minutes ending at 0511Z
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+location:
+  as_written: Mediterranean Sea (catalog); Greece (file title); partly redacted MGRS grids in zone 35S
+  precision: region
+  status: conflicting
+  note: The file gives only partly redacted grid references (35SQT44.. first seen, 35SPT63.. last seen) and no place name.
+    See cf-med0124-place.
+  candidates:
+    - value: Mediterranean Sea
+      origin: source_text
+      ref: doc-pursue-catalog-2026
+    - value: Greece
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr028
+    - value: Aegean
+      origin: press
+      ref: doc-protothema-2026-05-12-ufos-over-aegean-american-pilots
+witnesses:
+  count:
+    status: not_stated
+    note: One observer is named on the form (redacted); the number-sighted field is blank.
+  kind:
+    - military
+features:
+  shape:
+    - term: diamond
+      as_written: round diamond shape with straight, non maneuverable "tail"
+      detail: 'General text: "diamond in shape with a non-maneuvering probe at the bottom".'
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified
+  light:
+    - color: white
+      as_written: SWIR WHT
+      detail: Signature field reads SWIR white; the form describes a signature, not a light source.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified
+  motion:
+    - term: transit
+      as_written: maintained steady flight path, increased and decreased altitude profile, did not change trajectory
+      detail: Trajectory west (estimated); the form gives no maneuvers, and also notes an increasing and decreasing altitude
+        profile.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified
+    - term: fast_steady
+      as_written: approx 434 knots
+      detail: Speed estimated on first observation; the velocity field is blank and the figure is in the text only.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d025
+      verification: verified
+  object_count:
+    value: 1
+    as_written: one UAP (number sighted field blank)
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+  altitude:
+    as_written: FL200 (estimated)
+    status: known
+    precision: approx
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+    note: Flight level for the UAP; the observing plane was at FL250.
+sensors:
+  - kind: video
+    status: known
+    value: short-wave infrared (SWIR) camera only; not seen in the other imagery
+    detail: 'General text: it "only appeared on the SWIR camera". The report lists an AN/DAS-4 target pod as aircraft equipment
+      but does not say that pod saw it. A 1 minute 5 second clip with electro-optical and SWIR views was released (not viewed
+      by the archive).'
+    refs:
+      - ref: doc-pursue-dow-uap-d025
+        verification: verified
+      - ref: doc-pursue-dow-uap-pr028
+        verification: unverified
+details:
+  - text: Observer assessment "Benign"; physical state "Solid"; movement-mechanism field unknown; the control field reads
+      unknown; advanced capabilities NO; no radio-frequency emission; effects on persons NO; recovered NO; equipment effects
+      none.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+  - text: 'Structured fields: maneuverability observations NONE; response to observer NONE; interrogation of the UAP NO; third-party
+      observers NONE. Weather clear; observer assessment of effectiveness satisfactory. Seen radius 20 (unit not stated).
+      Duration as written: approx 2 minutes.'
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+  - text: The plane was in transit when the object was seen (before arrival on station at 0635Z), at FL250, trajectory 162,
+      176 knots. Aircraft type, tail number and unit are redacted. The same sortie's ISR section records unrelated ground
+      surveillance later in the day; the file links it to nothing about the UAP.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d025
+    verification: verified
+  - text: 434 knots computes to about 804 km/h, or 499 mph (the catalog gives 499 mph).
+    origin: computed
+    ref: doc-pursue-dow-uap-d025
+summary: At 0509Z on 25 January 2024 a Senior Airman aboard a US Air Force special-operations ISR plane in the USCENTCOM area
+  saw one UAP for about two minutes, diamond-shaped with a straight non-maneuvering "tail" or probe, estimated at 434 knots,
+  visible only on the SWIR camera. The observer rated it benign.
+privacy:
+  names_removed: true
+  note: Operators, points of contact and approvers are redacted in the file; nobody is named.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

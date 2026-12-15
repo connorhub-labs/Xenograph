@@ -301,7 +301,6 @@ One per incident with a specific place and date, in date order; each needs compi
 - Arabian Gulf, 31 October 2023 (mission report) (`evt-arabian-gulf-2023-10-31`)
 - Syria, 9 November 2023 (mission report) (`evt-syria-2023-11-09`)
 - East China Sea, 2024 (unresolved UAP report) (`evt-east-china-sea-2024`)
-- Greece, 2024 (unresolved UAP report) (`evt-greece-2024`)
 - South China Sea, 2024 (unresolved UAP report) (`evt-south-china-sea-2024`)
 - Law-enforcement report, Colorado, January 2024 (`evt-colorado-lle-2024-01`)
 - Mediterranean Sea, 25 January 2024 (mission report) (`evt-mediterranean-sea-2024-01-25`)
