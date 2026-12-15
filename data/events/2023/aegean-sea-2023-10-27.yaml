@@ -1,27 +1,241 @@
 id: evt-aegean-sea-2023-10-27
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Aegean Sea, 27 October 2023 (mission report)
+record_status: in_progress
+title: Aegean Sea, 27 October 2023 (one possible UAP making 90-degree turns just above the sea)
 category: uap
 period:
-  start:
-    as_written: 10/27/23
-    value: '2023-10-27'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d033
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing a UAP “flying just
-  above the surface of the ocean.” The report describes the UAP as taking “multiple 90-degree turns at an estimated
-  80 mph.” All descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation
-  at the time of the event." Place: Aegean Sea (catalog place; the title says Greece). Covered by 2 files in the
-  Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2023-10-27T00:35Z
+  end: 2023-10-27T00:38Z
+description: A USCENTCOM mission report from a US Air Force intelligence, surveillance and reconnaissance flight records
+  that at 00:35 UTC on 27 October 2023, while the plane was on its way to its target area, the crew saw one possible UAP,
+  seemingly circular and too small to show detail, flying just above the sea and making multiple 90-degree turns at an estimated
+  80 mph; they lost it from their feed at 00:38. The crew rated it benign. A 2 min 57 s infrared video was released with
+  it; whether it shows this object is not settled by the files. The mission report is the only primary source found; the
+  other sources are web restatements and one proponent-side case page. No skeptic or academic account was found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d033
   - doc-pursue-dow-uap-pr034
-members: {}
+members:
+  reports:
+    - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  documents:
+    - doc-pursue-dow-uap-d033
+    - doc-pursue-dow-uap-pr034
+    - doc-pursue-catalog-2026
+    - doc-declassifiedtoday-2026-07-31-d033
+    - doc-uapledger-2026-release-1-d033
+    - doc-uapglobe-2026-greece-uap-2023
+    - doc-metabunk-2026-05-pursue-release-1-thread
+  people:
+  - group:aegean-2023-10-27-aircrew
+  analyses:
+    - ana-aegean-2023-10-27-crew-benign
+    - ana-dow-2026-aegean-october-27-catalog-line
+    - ana-uapglobe-2026-aegean-candidates
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Aegean Sea / Greece (catalog place and file title; grid partly redacted)
+write_up: docs/events/aegean-sea-2023-10-27.md
+case_types:
+  - aircrew
+duration:
+  as_written: LOST THE UAP FROM THEIR FEED AT 0038Z
+  approx_minutes: 3
+  note: About 3 minutes from the 0035Z first contact to the 0038Z loss; see cf-aegean1027-duration.
+  source: rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+witnesses_summary:
+  - role: aircrew
+    note: An Air Force ISR aircrew; the number of observers is not stated.
+    source: rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+objects_summary:
+  text: One object, seemingly circular and too small to show detail, just above the sea, multiple 90-degree turns, estimated
+    80 mph
+  source: rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+timeline:
+  - when: 26 October 2023, 2339Z
+    start: '2023-10-26'
+    what: The Air Force ISR plane takes off from LGLR (airfield code as written).
+    sources:
+      - ref: doc-pursue-dow-uap-d033
+        strength: verified_ocr_or_transcription
+  - when: 27 October 2023, 0035Z
+    start: '2023-10-27'
+    what: Initial contact with one possible UAP while the crew was en route to the target (pages 6-7).
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+    sources:
+      - ref: doc-pursue-dow-uap-d033
+        strength: verified_ocr_or_transcription
+  - when: 27 October 2023, 0038Z
+    start: '2023-10-27'
+    what: The crew loses the UAP from their feed, about 3 minutes after first contact (pages 6-7); see cf-aegean1027-duration.
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+    sources:
+      - ref: doc-pursue-dow-uap-d033
+        strength: verified_ocr_or_transcription
+  - when: 27 October 2023, 0342Z
+    start: '2023-10-27'
+    what: The plane is on station (page 5); target development against a violent extremist group, no related activity observed.
+    sources:
+      - ref: doc-pursue-dow-uap-d033
+        strength: verified_ocr_or_transcription
+  - when: 27 October 2023, 1309Z
+    start: '2023-10-27'
+    what: The plane lands at OJMS (airfield code as written); a 13 h 30 min mission.
+    sources:
+      - ref: doc-pursue-dow-uap-d033
+        strength: verified_ocr_or_transcription
+  - when: 22 January 2026
+    start: '2026-01-22'
+    what: The USCENTCOM Chief of Staff declassifies the file; the stamp reads approved for release to AARO on 26 January
+      2026.
+    sources:
+      - ref: doc-pursue-dow-uap-d033
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the mission report and the 2 min 57 s infrared video, with a catalog line.
+    records:
+      - ana-dow-2026-aegean-october-27-catalog-line
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: 31 July 2026
+    start: '2026-07-31'
+    what: A news-site article restates the file.
+    sources:
+      - ref: doc-declassifiedtoday-2026-07-31-d033
+        strength: secondary_only
+conflicts:
+  - id: cf-aegean1027-videodate
+    record: rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+    field: observed.start
+    description: The date of the infrared video released with the file, and whether it shows this event.
+    status: open
+    candidates:
+      - value: 27 October 2023, 0035Z (mission report)
+        refs:
+          - doc-pursue-dow-uap-d033
+      - value: '"Date taken 10.01.2023" and a VIRIN beginning 231002 (video page; day-month order not stated)'
+        refs:
+          - doc-pursue-dow-uap-pr034
+      - value: incident date "N/A" for the video (catalog)
+        refs:
+          - doc-pursue-catalog-2026
+    next_step: View the video file; the catalog says the mission report accompanies it, but no file gives the link in the
+      video itself.
+  - id: cf-aegean1027-platform
+    record: rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+    field: details
+    description: What the collecting platform was.
+    status: open
+    candidates:
+      - value: an Air Force asset, type redacted, with an AN/DAS-4 pod, 33 SOS (mission report)
+        refs:
+          - doc-pursue-dow-uap-d033
+      - value: an MQ-9, inferred by the case page
+        refs:
+          - doc-uapglobe-2026-greece-uap-2023
+    next_step: The unredacted file; the page gives no basis the report confirms.
+  - id: cf-aegean1027-duration
+    record: rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+    field: duration
+    description: How long the object was in view.
+    status: open
+    candidates:
+      - value: 0035:12Z to 0038Z, about 3 minutes (mission report)
+        refs:
+          - doc-pursue-dow-uap-d033
+      - value: lock lost at about 02:22 into the video (video page timed description)
+        refs:
+          - doc-pursue-dow-uap-pr034
+    next_step: The two may measure different things; nothing is picked.
+open_questions:
+  - id: oq-aegean1027-feed
+    question: Which sensor produced the "feed" the object was lost from, and is the released infrared video (PR034) the
+      same event? The sensors field is blank and the video date differs.
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-platform
+    question: What was the platform? The type is redacted; the AN/DAS-4 pod is listed.
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-enroute
+    question: Why is the 0035Z sighting entered as en route to the target when the narrative gives the plane on station
+      at 0342Z?
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-video
+    question: What does the video show? It is held but has not been viewed.
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-blank
+    question: Altitude, number of UAP and sensors are blank or redacted; are they recorded anywhere?
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-aaro
+    question: Has AARO assessed this case? No case-specific statement was found.
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-place
+    question: 'The catalog says Aegean Sea, the file title says Greece and the grid reference is partly redacted: where
+      was the object seen?'
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+  - id: oq-aegean1027-sibling
+    question: Is this related to the 29 October 2023 file (D035/PR035, evt-aegean-sea-2023-10-29) or the January 2024 Greece
+      file? Different dates and files; no source ties them, apart from outlet number swaps the case page reports.
+    records:
+      - rpt-2023-10-27-aegean-sea-uap-90-degree-turns
+claims_ledger:
+  - claim: One possible UAP, seemingly circular, made multiple 90-degree turns just above the sea at an estimated 80 mph.
+    status_as_written: Official mission report, released 2026; crew subjective reading
+    refs:
+      - doc-pursue-dow-uap-d033
+  - claim: The platform was an MQ-9.
+    status_as_written: Inference on a proponent-side case page; the mission report gives an Air Force asset with the type
+      redacted
+    refs:
+      - doc-uapglobe-2026-greece-uap-2023
+      - doc-pursue-dow-uap-d033
+  - claim: The object may have been a sea bird, a drone or a sensor effect.
+    status_as_written: Candidate list on a case page; not tested against the report
+    refs:
+      - doc-uapglobe-2026-greece-uap-2023
+  - claim: The video released with the file shows the same event.
+    status_as_written: Stated by the catalog; the video page date differs
+    refs:
+      - doc-pursue-catalog-2026
+      - doc-pursue-dow-uap-pr034
+narrative_drift:
+  - topic: Wording of the sighting
+    earliest: '"flying just above the surface of the ocean water", "Sharp 90 degree turns", 80 MPH estimated (mission report,
+      2023)'
+    later: '"multiple 90-degree turns at an estimated 80 mph", with the subjective-reading disclaimer (catalog, May 2026);
+      the same figures in a news article (31 Jul 2026)'
+    refs:
+      - doc-pursue-dow-uap-d033
+      - doc-pursue-catalog-2026
+      - doc-declassifiedtoday-2026-07-31-d033
+  - topic: Platform
+    earliest: Air Force asset, type redacted, AN/DAS-4 pod (mission report)
+    later: an MQ-9 inferred (case page, undated, 2026)
+    refs:
+      - doc-pursue-dow-uap-d033
+      - doc-uapglobe-2026-greece-uap-2023
+  - topic: Duration
+    earliest: first contact 0035Z, lost from the feed at 0038Z (mission report)
+    later: '"about three minutes" (case page, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d033
+      - doc-uapglobe-2026-greece-uap-2023
+  - topic: Whether the object was assessed
+    earliest: Observer assessment "Benign" (mission report)
+    later: '"Benign", and a NO answer on the control entry (aggregator page, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d033
+      - doc-uapledger-2026-release-1-d033
