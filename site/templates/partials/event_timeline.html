@@ -3,7 +3,7 @@
 <p class="tl-when">{{ t.when }}</p>
 <p class="tl-what">{{ t.what }}</p>
 {% if t.recs %}
-<p class="tl-recs"><span class="lbl">See</span> {% for r in t.recs %}{% if not loop.first %}, {% endif %}{{ site.rec_link(r, n=70) }}{% endfor %}</p>
+<p class="tl-recs"><span class="lbl">See</span> {% for r in t.recs %}{% if not loop.first %}, {% endif %}{{ py.rec_link(r, n=70) }}{% endfor %}</p>
 {% endif %}
-<ul class="tl-sources" aria-label="Sources">{% for s in t.sources %}<li>{% if s.ref %}{{ site.rec_link(s.ref, n=90) }} {% endif %}{% if s.text %}<span class="src-text">{{ s.text }}</span> {% endif %}{{ badge(s.label, s.kind) }}</li>{% endfor %}</ul>
+<ul class="tl-sources" aria-label="Sources">{% for s in t.sources %}<li>{% if s.ref %}{{ py.rec_link(s.ref, n=90) }} {% endif %}{% if s.text %}<span class="src-text">{{ s.text }}</span> {% endif %}{{ badge(s.label, s.kind) }}</li>{% endfor %}</ul>
 </li>{% endfor %}</ol>

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
 {% from "macros/ui.html" import badge %}
 {% block body %}
-<p class="eyebrow">Source write-up</p><h1{{ h1_pf }}>{{ heading }}</h1><ul class="plain-list">{% for w in works %}<li>{{ w.link }} {{ badge(w.depth_label, w.kind) }}</li>{% endfor %}</ul><p class="btn-row"{{ pf_ignore }}><a class="btn btn-ghost" href="{{ github_url }}">Write-up on GitHub</a><a class="btn btn-ghost" href="/media/">Books and media</a></p><article class="prose">{{ text }}</article>
+<p class="eyebrow">Source write-up</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>{{ heading }}</h1><ul class="plain-list">{% for w in works %}<li>{{ w.link }} {{ badge(w.depth_label, w.kind) }}</li>{% endfor %}</ul><p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn btn-ghost" href="{{ github_url }}">Write-up on GitHub</a><a class="btn btn-ghost" href="/media/">Books and media</a></p><article class="prose">{{ text }}</article>
 {% endblock %}

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros/cards.html" import tile_items %}
 {% block body %}
-<p class="eyebrow">Cases</p><h1{{ h1_pf }}>Cases</h1><p class="lead">{{ lead }}</p>
+<p class="eyebrow">Cases</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>Cases</h1><p class="lead">{{ lead }}</p>
 <nav class="toc" aria-label="On this page"><ul><li><a href="#by-decade">By decade</a></li><li><a href="#by-country">By country</a></li>
 <li><a href="#a-z">A to Z</a></li>{% if has_kinds %}<li><a href="#kinds">Kinds of case</a></li>{% endif %}<li><a href="#categories">Subjects</a></li><li><a href="/stubs/">Short entries ({{ n_stubs }})</a></li>
 <li><a href="/proceedings/">Hearings &amp; briefings</a></li></ul></nav>

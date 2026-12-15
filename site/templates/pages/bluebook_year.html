@@ -3,14 +3,14 @@
 {% block body %}
 <p class="eyebrow">Project Blue Book</p><h1>Blue Book, {{ y }}</h1>
 {% if k == 1 %}
-<p class="lead">{{ lead }}</p>{{ stats(stat_items, "stats stats-sm") }}{% for x in note %}<p class="small muted">{{ x }}</p>{% endfor %}<p class="btn-row"{{ pf_ignore }}>{% if has_rows %}<a class="btn btn-ghost" href="/blue-book/{{ y }}/blue-book-{{ y }}.csv" download>Download {{ y }} as CSV</a>{% endif %}{% if n_unid %}<a class="btn btn-ghost" href="/blue-book/{{ y }}/unidentified/" data-unid-link>Unidentified only ({{ n_unid }})</a>{% endif %}{% if all_sources %}<a class="btn btn-ghost" href="/years/{{ y }}/">Every report of {{ y }}, all sources</a>{% endif %}</p>
+<p class="lead">{{ lead }}</p>{{ stats(stat_items, "stats stats-sm") }}{% for x in note %}<p class="small muted">{{ x }}</p>{% endfor %}<p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}>{% if has_rows %}<a class="btn btn-ghost" href="/blue-book/{{ y }}/blue-book-{{ y }}.csv" download>Download {{ y }} as CSV</a>{% endif %}{% if n_unid %}<a class="btn btn-ghost" href="/blue-book/{{ y }}/unidentified/" data-unid-link>Unidentified only ({{ n_unid }})</a>{% endif %}{% if all_sources %}<a class="btn btn-ghost" href="/years/{{ y }}/">Every report of {{ y }}, all sources</a>{% endif %}</p>
 {% if has_rows %}
 <section class="block" id="cases" aria-labelledby="cases-h"><h2 id="cases-h">Case entries ({{ n_rows }})</h2><p class="intro">Tap a column heading to sort. A file number read from NARA's margin may be off by one entry; each case page says how its number was read.</p>{{ tbl }}</section>
 {% else %}
 <section class="block" id="cases"><h2>Case entries</h2><p class="note">This year's entries are being added. The year grid below shows which years are in.</p></section>
 {% endif %}
 {% if full %}
-<section class="block" id="full-cases" aria-labelledby="fc-h"><h2 id="fc-h">Full cases from {{ y }} ({{ n_full }})</h2>{{ site.compact_list(full)|safe }}</section>
+<section class="block" id="full-cases" aria-labelledby="fc-h"><h2 id="fc-h">Full cases from {{ y }} ({{ n_full }})</h2>{{ py.compact_list(full)|safe }}</section>
 {% endif %}
 {% if writeup %}
 <details class="fold bb-writeup" id="writeup"><summary>Notes on the {{ y }} listing</summary><div class="prose">{{ writeup|safe }}</div></details>

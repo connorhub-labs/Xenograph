@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% block body %}
 <p class="eyebrow">Data</p>
-<h1{{ h1_pf }}>Read-only API</h1>
+<h1{% if hub %} data-pagefind-weight="10"{% endif %}>Read-only API</h1>
 <p class="lead">{{ lead }}</p>
-<p class="btn-row"{{ pf_ignore }}><a class="btn" href="{{ api }}/index.json">API index (JSON)</a><a class="btn btn-ghost" href="{{ api }}/openapi.json">OpenAPI description</a><a class="btn btn-ghost" href="/search/">Search</a></p>
+<p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn" href="{{ api }}/index.json">API index (JSON)</a><a class="btn btn-ghost" href="{{ api }}/openapi.json">OpenAPI description</a><a class="btn btn-ghost" href="/search/">Search</a></p>
 <section class="block" id="endpoints" aria-labelledby="endpoints-h"><h2 id="endpoints-h">Endpoints</h2>
 <div class="table-wrap"><table class="data"><thead><tr><th scope="col">Path</th><th scope="col">What it holds</th><th scope="col">Items</th></tr></thead>
 <tbody>{% for r in lists %}<tr><th scope="row"><a href="{{ api }}/{{ r.name }}.json"><code>{{ api }}/{{ r.name }}.json</code></a></th><td>{{ r.what }}</td><td>{{ r.count }}</td></tr>{% endfor %}<tr><th scope="row"><a href="{{ api }}/conflicts.json"><code>{{ api }}/conflicts.json</code></a></th><td>Every disagreement between sources (cf- IDs), with its parent record and page anchor.</td><td>{{ counts.conflicts }}</td></tr><tr><th scope="row"><a href="{{ api }}/open-questions.json"><code>{{ api }}/open-questions.json</code></a></th><td>Every open question (oq- IDs).</td><td>{{ counts.open_questions }}</td></tr><tr><th scope="row"><a href="{{ api }}/search.json"><code>{{ api }}/search.json</code></a></th><td>Compact search index: one <code>[id, type, title, text, page]</code> row per record.</td><td>{{ counts.records }}</td></tr>

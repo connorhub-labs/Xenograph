@@ -3,11 +3,12 @@
    helpers' lists); everything else is plain text and is escaped here. #}
 
 {# A collection in a list. meta: [{when, text}] (when = a date shown in .when); chips: [{cls, text}]. #}
-{% macro card(href, title, summary, meta, chips) -%}
+{% macro card(href, title, summary, meta, chips, note="") -%}
 <li class="card event-card col-card">
 <p class="event-meta">{% for m in meta %}{% if not loop.first %}{{ DOT }}{% endif %}{% if m.when %}<span class="when">{{ m.text }}</span>{% else %}{{ m.text }}{% endif %}{% endfor %}</p>
 <h3><a href="{{ href }}">{{ title }}</a></h3>
-<p>{{ summary }}</p>
+{% if note %}<p class="lead-note"><strong>{{ note }}</strong></p>
+{% endif %}<p>{{ summary }}</p>
 <p class="chips">{% for c in chips %}<span class="{{ c.cls }}">{{ c.text }}</span>{% endfor %}</p>
 </li>
 {%- endmacro %}

@@ -6,7 +6,8 @@
 <li class="card event-card">
 <p class="event-meta"><span class="when">{{ c.when }}</span>{% for m in c.meta %}{{ DOT }}{{ m }}{% endfor %}</p>
 <h3><a href="{{ c.href }}">{{ c.title }}</a></h3>
-<p>{{ c.desc }}</p>
+{% if c.note %}<p class="lead-note"><strong>{{ c.note }}</strong></p>
+{% endif %}<p>{{ c.desc }}</p>
 <p class="chips">{% for ch in c.chips %}{% if ch.kind == "badge" %}{{ badge(ch.text, "muted") }}{% else %}<span class="{{ ch.cls }}">{{ ch.text }}</span>{% endif %}{% endfor %}</p>
 </li>
 {%- endmacro %}

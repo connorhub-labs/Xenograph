@@ -1,4 +1,4 @@
 {% extends "base.html" %}
 {% block body %}
-<p class="eyebrow">Topics</p><h1{{ h1_pf }}>Topics</h1><p class="lead">{{ lead }}</p><p class="muted small">A topic page summarizes; the records it lists hold the detail. Mainstream background (history, science) is pointed to, not rewritten.</p>{% if cards %}<ul class="event-list">{{ cards|safe }}</ul>{% else %}<p class="muted">No topics yet.</p>{% endif %}
+<p class="eyebrow">Topics</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>Topics</h1><p class="lead">{{ lead }}</p><p class="muted small">A topic page summarizes; the records it lists hold the detail. Mainstream background (history, science) is pointed to, not rewritten.</p>{% if cards %}<ul class="event-list">{{ cards|safe }}</ul>{% else %}<p class="muted">No topics yet.</p>{% endif %}
 {% endblock %}

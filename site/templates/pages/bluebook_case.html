@@ -1,13 +1,16 @@
-{# A Blue Book light report drawn as a case page (BrowsePages.build_bluebook_case). Passed to Site.page() as a body string. #}
+{# A Blue Book light report drawn as a case page (BrowsePages.build_bluebook_case). #}
+{% extends "base.html" %}
+{% block body %}
 <p class="eyebrow" data-pagefind-ignore>Project Blue Book case</p><h1 class="rec-h1">{{ title }}</h1>
-{% if vline %}<p class="verdict-line">{{ vline|safe }}</p>{% endif %}
-<div class="summary-block">{{ facts|safe }}</div>
-<section class="provenance bb-source" aria-labelledby="bbsrc-h"><h2 id="bbsrc-h">Where the case is</h2>{% if btns %}<div class="read-row">{{ btns|safe }}</div>{% endif %}{{ src_facts|safe }}</section>
+{% if vline %}<p class="verdict-line">{{ vline }}</p>{% endif %}
+<div class="summary-block">{{ facts }}</div>
+<section class="provenance bb-source" aria-labelledby="bbsrc-h"><h2 id="bbsrc-h">Where the case is</h2>{% if btns %}<div class="read-row">{% for b in btns %}{{ b }}{% endfor %}</div>{% endif %}{{ src_facts }}</section>
 <section class="block" id="seen" aria-labelledby="seen-h"><h2 id="seen-h">What was seen</h2>{% if index_only %}<p>Not described yet: the listing gives only date, place and verdict; the case file has not been opened.</p>{% else %}<p>{{ summary }}</p>{% endif %}{% if dets %}<ul class="plain-list">{% for d in dets %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}</section>
 {% if cav %}
 <section class="block" id="caveats" aria-labelledby="cav-h"><h2 id="cav-h">Caveats</h2><ul class="plain-list">{% for c in cav %}<li>{{ c }}</li>{% endfor %}</ul></section>
 {% endif %}
-{{ in_collections|safe }}{{ claims_topics|safe }}
-{% if year_btn %}<p class="btn-row"><a class="btn btn-ghost" href="/blue-book/{{ year_btn }}/">Every Blue Book case of {{ year_btn }}</a></p>{% endif %}
+{{ in_collections }}{{ claims_topics }}
+{% if year_btn %}<p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn btn-ghost" href="/blue-book/{{ year_btn }}/">Every Blue Book case of {{ year_btn }}</a></p>{% endif %}
 <nav class="prev-next" aria-label="Other cases of the year">{% if pv %}<a class="pn" href="{{ pv.url }}"><span class="small muted">Previous case</span><span class="pn-t">{{ pv.title }}</span></a>{% else %}<span></span>{% endif %}{% if nx %}<a class="pn pn-next" href="{{ nx.url }}"><span class="small muted">Next case</span><span class="pn-t">{{ nx.title }}</span></a>{% endif %}</nav>
-<details class="raw" id="fields" data-pagefind-ignore><summary>More about this record</summary>{% if has_others %}<h3>Other explanations</h3>{{ others_html|safe }}{% endif %}{% if cited_html %}<h3>Mentioned in</h3>{{ cited_html|safe }}{% endif %}<h3>Every recorded field</h3><div class="fields">{{ fields_html|safe }}</div></details>
+<details class="raw" id="fields" data-pagefind-ignore><summary>More about this record</summary>{% if has_others %}<h3>Other explanations</h3>{{ others_html }}{% endif %}{% if cited_html %}<h3>Mentioned in</h3>{{ cited_html }}{% endif %}<h3>Every recorded field</h3><div class="fields">{{ fields_html }}</div></details>
+{% endblock %}

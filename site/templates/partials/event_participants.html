@@ -1,9 +1,9 @@
 {% if facts %}
-<p class="small col-facts">{% for f in facts %}{% if not loop.first %}{{ DOT }}{% endif %}<span class="lbl">{{ f.lbl }}</span> {% if f.rid %}{{ site.rec_link(f.rid, title=True) }}{% if f.badge %} {{ site.doc_badge(f.rid) }}{% endif %}{% else %}{{ f.text }}{% endif %}{% endfor %}</p>
+<p class="small col-facts">{% for f in facts %}{% if not loop.first %}{{ DOT }}{% endif %}<span class="lbl">{{ f.lbl }}</span> {% if f.rid %}{{ py.rec_link(f.rid, title=True) }}{% if f.badge %} {{ py.doc_badge(f.rid) }}{% endif %}{% else %}{{ f.text }}{% endif %}{% endfor %}</p>
 {% endif %}
 <p class="intro">Who took part and in what role, as the sources give it.</p>
 {% if rows %}
-<div class="table-wrap"><table class="participants"><thead><tr><th scope="col">Person</th><th scope="col">Role</th><th scope="col">Affiliation</th><th scope="col">Note</th></tr></thead><tbody>{% for x in rows %}<tr><th scope="row">{{ site.person_link(x.ref) }}</th><td>{{ x.role }}</td><td>{{ x.affiliation }}</td><td>{{ x.note }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="table-wrap"><table class="participants"><thead><tr><th scope="col">Person</th><th scope="col">Role</th><th scope="col">Affiliation</th><th scope="col">Note</th></tr></thead><tbody>{% for x in rows %}<tr><th scope="row">{{ py.person_link(x.ref) }}</th><td>{{ x.role }}</td><td>{{ x.affiliation }}</td><td>{{ x.note }}</td></tr>{% endfor %}</tbody></table></div>
 {% else %}
 <p class="muted">No participants recorded yet.</p>
 {% endif %}

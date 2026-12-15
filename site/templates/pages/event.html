@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 {% block body %}
 <p class="eyebrow">{{ eyebrow }}</p>
-<h1{{ h1_pf }}>{{ ev_title }}</h1>
+<h1{% if hub %} data-pagefind-weight="10"{% endif %}>{{ ev_title }}</h1>
 <div class="summary-block"><dl class="facts">{% for k, v in facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl><p class="small muted in-archive">In the archive: {{ archive_line }}</p></div>
 {{ key_docs }}
 <section class="block" id="summary" aria-labelledby="summary-h"><h2 id="summary-h">Summary</h2>
 <div class="summary">{% if summary_html %}{{ summary_html }}{% else %}<p>{{ ev_description }}</p>{% endif %}</div>
-{% if btns %}<p class="btn-row"{{ pf_ignore }}>{% if narrative_href %}<a class="btn" href="{{ narrative_href }}">Read the full narrative</a>{% endif %}{% if scan %}<a class="btn btn-ghost" href="{{ scan[0] }}" rel="nofollow noopener">{{ scan[1] }}</a>{% endif %}</p>{% endif %}{{ in_collections }}{{ discussed_in }}{{ claims_topics }}</section>
+{% if btns %}<p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}>{% if narrative_href %}<a class="btn" href="{{ narrative_href }}">Read the full narrative</a>{% endif %}{% if scan %}<a class="btn btn-ghost" href="{{ scan[0] }}" rel="nofollow noopener">{{ scan[1] }}</a>{% endif %}</p>{% endif %}{{ in_collections }}{{ discussed_in }}{{ claims_topics }}</section>
 <nav class="toc sec-nav" aria-label="Sections of this page" data-pagefind-ignore><ul>{% for k, h in toc %}<li><a href="#{{ k }}">{{ h }}</a></li>{% endfor %}</ul></nav>
 {% for k, h, c in sections %}<section class="block" id="{{ k }}" aria-labelledby="{{ k }}-h"{% if k == "related" %} data-pagefind-ignore{% endif %}><h2 id="{{ k }}-h">{{ h }}</h2>{{ c }}</section>{% endfor %}{{ prev_next }}
 {% endblock %}

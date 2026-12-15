@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros/ui.html" import search_form %}
 {% block body %}
-<p class="eyebrow">Search</p><h1{{ h1_pf }}>Search the archive</h1>
+<p class="eyebrow">Search</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>Search the archive</h1>
 {{ search_form("search-page", autofocus=true, ident="page-q") }}
 <noscript><p class="note">Search runs in your browser and needs JavaScript. Without it, browse <a href="/events/">cases</a> or <a href="/records/">every record</a>.</p></noscript>
 <div class="search-layout">

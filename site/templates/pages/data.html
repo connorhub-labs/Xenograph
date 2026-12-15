@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block body %}
-<p class="eyebrow">Data &amp; API</p><h1{{ h1_pf }}>Data and API</h1><p class="lead">{{ lead }}</p>
+<p class="eyebrow">Data &amp; API</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>Data and API</h1><p class="lead">{{ lead }}</p>
 <section class="block" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Where the data is</h2>
 <ul class="tiles-light">
 <li><a class="tile" href="{{ repo_url }}"><strong>Repository</strong><span>Every record as YAML, with schemas and rules</span></a></li>

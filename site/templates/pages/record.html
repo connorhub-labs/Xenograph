@@ -2,10 +2,10 @@
 {% from "macros/record.html" import value, facts_dl %}
 {% block body %}
 <p class="eyebrow" data-pagefind-ignore>{{ type_word }}</p>
-<h1{{ h1_pf }} class="rec-h1">{% if is_doc %}<cite class="doc-title">{{ rec_title }}</cite>{% else %}{{ rec_title }}{% endif %}</h1>
+<h1{% if hub %} data-pagefind-weight="10"{% endif %} class="rec-h1">{% if is_doc %}<cite class="doc-title">{{ rec_title }}</cite>{% else %}{{ rec_title }}{% endif %}</h1>
 {% if verdict %}<p class="verdict-line">{{ verdict }}</p>
 {% endif %}
-<div class="summary-block">{% if facts %}{{ facts_dl(facts) }}{% endif %}{% for b in btns %}<p class="btn-row"{{ pf_ignore }}><a class="btn" href="{{ b.href }}"{% if b.rel %} rel="nofollow noopener"{% endif %}>{{ b.text }}</a></p>{% endfor %}</div>
+<div class="summary-block">{% if facts %}{{ facts_dl(facts) }}{% endif %}{% for b in btns %}<p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn" href="{{ b.href }}"{% if b.rel %} rel="nofollow noopener"{% endif %}>{{ b.text }}</a></p>{% endfor %}</div>
 {{ provenance }}
 {% if lead %}<p class="lead">{{ lead }}</p>
 {% endif %}

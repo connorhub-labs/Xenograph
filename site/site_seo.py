@@ -95,16 +95,6 @@ def load_verification(path):
     return out
 
 
-def verification_meta(cfg):
-    """<meta> tags for the home page (empty tokens give none)."""
-    tags = []
-    if cfg.get("google_site_verification"):
-        tags.append(f'<meta name="google-site-verification" content="{E(cfg["google_site_verification"])}">')
-    if cfg.get("bing_site_auth"):
-        tags.append(f'<meta name="msvalidate.01" content="{E(cfg["bing_site_auth"])}">')
-    return tags
-
-
 def verification_pairs(cfg):
     """(name, content) pairs for the home page's verification <meta> tags (empty tokens give none)."""
     pairs = []

@@ -1,4 +1,4 @@
 {% extends "base.html" %}
 {% block body %}
-<p class="eyebrow">Full account</p><h1{{ h1_pf }}>{{ ev_title }}: the story as the sources tell it</h1><p class="btn-row"{{ pf_ignore }}><a class="btn btn-ghost" href="/{{ ev_base }}/{{ ev_slug }}/">Back to the case</a></p><article class="prose">{{ md }}</article>
+<p class="eyebrow">Full account</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>{{ ev_title }}: the story as the sources tell it</h1><p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn btn-ghost" href="/{{ ev_base }}/{{ ev_slug }}/">Back to the case</a></p><article class="prose">{{ md }}</article>
 {% endblock %}

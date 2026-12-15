@@ -2,7 +2,7 @@
 {% from "macros/collection.html" import toc, blocks %}
 {% block body %}
 <p class="eyebrow">{{ eyebrow }}</p>
-<h1{{ h1_pf }}>{{ claim_title }}</h1>
+<h1{% if hub %} data-pagefind-weight="10"{% endif %}>{{ claim_title }}</h1>
 <div class="summary"><p>{{ statement }}</p></div>
 <p class="note">A claim is recorded, not judged: this page says what is claimed and by whom, how it changed, and what others have answered, each tied to its source.</p>
 <p class="small col-facts"><span class="lbl">Kind</span> {{ kind }}{% if fa %}{{ DOT }}<span class="lbl">First found</span> {{ fa.date }}{% if fa.medium %} ({{ fa.medium }}){% endif %} in {{ fa.link|safe }}{% if fa.pages %} <span class="small muted">p. {{ fa.pages }}</span>{% endif %}{% endif %}{% if tr %}{{ DOT }}<span class="lbl">Traces back to</span> {{ tr.label }}{% if tr.link %} ({{ tr.link|safe }}){% endif %}{% endif %}{% if aliases %}{{ DOT }}<span class="lbl">Also called</span> {{ aliases }}{% endif %}</p>{% if fa_note %}<p class="small muted">{{ fa_note }}</p>{% endif %}{% if tr_note %}<p class="small muted">{{ tr_note }}</p>{% endif %}{% for c in cautions %}<p class="note">{{ c.kind }}: {{ c.note }}</p>{% endfor %}

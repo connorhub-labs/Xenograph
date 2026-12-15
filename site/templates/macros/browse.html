@@ -20,7 +20,7 @@
 {% elif c == "verdict" %}<td>{% if row.verdict %}{{ verdict(row.verdict, "badge badge-verdict badge-sm") }}{% elif row.notcase %}<span class="badge badge-muted badge-sm">Not a case</span>{% endif %}</td>
 {% elif c == "file" %}<td class="num">{{ row.file }}</td>
 {% elif c == "roll" %}<td class="num">{{ row.roll }}</td>
-{% elif c == "case" %}<td>{% if row.case %}<a href="{{ site.rec_url(row.case) }}">{{ site.short_title(row.case, 40) }}</a>{% endif %}</td>
+{% elif c == "case" %}<td>{% if row.case %}<a href="{{ py.rec_url(row.case) }}">{{ py.short_title(row.case, 40) }}</a>{% endif %}</td>
 {% endif %}
 {% endfor %}</tr>
 {% endfor %}
@@ -28,7 +28,7 @@
 {%- endmacro %}
 
 {% macro pager(base, n, cur) -%}
-<nav class="pager" aria-label="Pages of this list" data-static-pager>{% if cur > 1 %}<a class="pg pg-step" href="{{ site.page_path(base, cur - 1) }}">Previous</a>{% endif %}<ol>{% for k in range(1, n + 1) %}{% if k == cur %}<li><span class="pg pg-cur" aria-current="page">{{ k }}</span></li>{% else %}<li><a class="pg" href="{{ site.page_path(base, k) }}">{{ k }}</a></li>{% endif %}{% endfor %}</ol>{% if cur < n %}<a class="pg pg-step" href="{{ site.page_path(base, cur + 1) }}">Next</a>{% endif %}</nav>
+<nav class="pager" aria-label="Pages of this list" data-static-pager>{% if cur > 1 %}<a class="pg pg-step" href="{{ py.page_path(base, cur - 1) }}">Previous</a>{% endif %}<ol>{% for k in range(1, n + 1) %}{% if k == cur %}<li><span class="pg pg-cur" aria-current="page">{{ k }}</span></li>{% else %}<li><a class="pg" href="{{ py.page_path(base, k) }}">{{ k }}</a></li>{% endif %}{% endfor %}</ol>{% if cur < n %}<a class="pg pg-step" href="{{ py.page_path(base, cur + 1) }}">Next</a>{% endif %}</nav>
 {%- endmacro %}
 
 {# Filters for browse.js (hidden until the script runs). page: 0-based page number. #}
@@ -47,7 +47,7 @@
 {%- endmacro %}
 
 {% macro year_tiles(years) -%}
-{% for y in years %}<li><a class="tile tile-sm" href="/years/{{ y }}/"><strong>{{ y }}</strong><span>{{ site.year_summary(y) }}</span></a></li>{% endfor %}
+{% for y in years %}<li><a class="tile tile-sm" href="/years/{{ y }}/"><strong>{{ y }}</strong><span>{{ py.year_summary(y) }}</span></a></li>{% endfor %}
 {%- endmacro %}
 
 {% macro country_tile(name, slug, summary) -%}
@@ -58,13 +58,13 @@
 {% macro full_and_stubs(full, stubs, what) -%}
 <section class="block" id="compiled" aria-labelledby="compiled-h"><h2 id="compiled-h">Full cases ({{ '{:,}'.format(full|length) }})</h2>
 {% if full %}
-{% if full|length > site.CARD_CAP %}{{ site.compact_list(full)|safe }}{% else %}<ul class="event-list">{% for e in full %}{{ site.event_card(e)|safe }}{% endfor %}</ul>{% endif %}
+{% if full|length > py.CARD_CAP %}{{ py.compact_list(full)|safe }}{% else %}<ul class="event-list">{% for e in full %}{{ py.event_card(e)|safe }}{% endfor %}</ul>{% endif %}
 {% else %}
 <p class="muted">No full cases {{ what }} yet.</p>
 {% endif %}
 </section>
 {% if stubs %}
-<section class="block" id="stubs" aria-labelledby="stubs-h"><h2 id="stubs-h">Short entries, not yet researched ({{ '{:,}'.format(stubs|length) }})</h2><p class="muted small">Cases other records mention that have not been researched yet.</p>{{ site.stub_table(stubs)|safe }}</section>
+<section class="block" id="stubs" aria-labelledby="stubs-h"><h2 id="stubs-h">Short entries, not yet researched ({{ '{:,}'.format(stubs|length) }})</h2><p class="muted small">Cases other records mention that have not been researched yet.</p>{{ py.stub_table(stubs)|safe }}</section>
 {% endif %}
 {%- endmacro %}
 
@@ -75,7 +75,7 @@
 
 {# The "Every year" grid and previous / next links that close a Blue Book year page. #}
 {% macro bb_foot(y, prev, nxt) -%}
-<section class="block" id="all-years" aria-labelledby="all-years-h"><h2 id="all-years-h">Every year</h2>{{ site.bb_grid(cur=y) }}</section>{{ year_pn("/blue-book", prev, nxt) }}
+<section class="block" id="all-years" aria-labelledby="all-years-h"><h2 id="all-years-h">Every year</h2>{{ py.bb_grid(cur=y) }}</section>{{ year_pn("/blue-book", prev, nxt) }}
 {%- endmacro %}
 
 {# Small pieces for the values of a Blue Book case page's fact lists (passed to Site.facts_dl). #}

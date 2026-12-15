@@ -148,8 +148,6 @@ TITLE_MONTH = re.compile(r",\s*(?:January|February|March|April|May|June|July|Aug
                          r"December)\s+\d{4}\s*$")
 CODE_ID = re.compile(r"<code>([A-Za-z0-9:._-]+)</code>")
 SEP = " · "                                              # plain-text separator
-DOT = ' <span class="dot" aria-hidden="true">·</span> '   # separator in markup
-SMALL = ' <span class="small">{}</span>'
 MARKER = ".xenograph-site"                                   # marks an output folder this script may clear
 
 
@@ -330,7 +328,8 @@ def jsonld_json(obj):
 
 # One shared Jinja environment (site/templating.py); Site.__init__ adds the Site itself as the global `site`.
 TPLR = TPL.Renderer(filters={"clip": clip, "plural": plural, "human_date": human_date},
-                    extra_globals={"DOT": Html(DOT), "SEP": SEP, "SITE_NAME": SITE_NAME})
+                    extra_globals={"SEP": SEP, "SITE_NAME": SITE_NAME})
+TPLR.env.globals["DOT"] = TPLR.render("partials/dot.html")   # the separator in markup
 
 BR.bind(globals())
 
@@ -498,7 +497,7 @@ class Site(BR.BrowsePages):
         self.verify = SEO.load_verification(os.path.join(HERE, "verification.yaml"))
         self.seo = SEO.Seo(self)
         self.tpl = TPLR
-        self.tpl.env.globals["site"] = self
+        self.tpl.env.globals["py"] = self   # `py.rec_link(...)` etc. in templates; `site` is the settings file
 
     def render(self, template, **ctx):
         """Render site/templates/<template> to Html (safe to embed in another template or a page body)."""
@@ -1111,12 +1110,9 @@ class Site(BR.BrowsePages):
         description = self.unique(self.descs, SEO.short(desc, 200) or f"{title}. {SITE_NAME}.", path)
         if path not in ("/", "/404.html") and not crumbs:
             raise SystemExit(f"page {path} has no breadcrumbs")
-        pf = " data-pagefind-body" if search else ""
         hub = bool(search) and search["type"] in HUB_TYPES
-        if search and template is None:
-            body = body.replace('<p class="btn-row">', '<p class="btn-row" data-pagefind-ignore>')
-            if hub:
-                body = body.replace("<h1", '<h1 data-pagefind-weight="10"', 1)   # hub pages rank above their parts
+        if template is None:
+            raise SystemExit(f"page {path} has no template")
         nav = [{"label": lbl, "href": h,
                 "current": "page" if path == h else "true" if path.startswith(pre) else ""} for lbl, h, pre in NAV]
         # short titles only (never IDs); the current page's crumb is clipped and, on phones, hidden by the CSS;
@@ -1133,13 +1129,12 @@ class Site(BR.BrowsePages):
             ld_json=self.ld_json(path, ld, crumbs), release=self.release, agents_url=self.gh_blob("AGENTS.md"),
             repo_url=self.repo, hf_url=HF_URL, cc_by_url=CC_BY, license_url=self.gh_blob("LICENSE"),
             nav=nav, hide_header_search=(path == "/search/"), sidebar=Html(sidebar) if sidebar else None, side_cls=side_cls,
-            pagefind_attr=Html(pf), crumbs_html=self.macro("ui", "crumbs", crumb_items) if crumbs else "",
+            crumbs_html=self.macro("ui", "crumbs", crumb_items) if crumbs else "",
             body=Html(body),
             after_body=Html(cite_html + (self.search_tags(search) if search else "")),
-            pf_ignore=Html(" data-pagefind-ignore" if search else ""),
-            h1_pf=Html(' data-pagefind-weight="10"' if hub else ""), search=search)
+            hub=hub, search=search)
         ctx.update(page_ctx or {})
-        doc = self.tpl.render(template or "base.html", **ctx)
+        doc = self.tpl.render(template, **ctx)
         self.write(path, str(doc) + "\n")
         if path != "/404.html" and not robots:
             self.pages.append(path)
@@ -1268,7 +1263,7 @@ class Site(BR.BrowsePages):
         """The date shown for an event in lists and headers: the incident's own dates (stubs: their period)."""
         return self.period_text(ev) if self.is_stub(ev) or self.is_proceeding(ev) else self.incident_dates(ev)[0]
 
-    def event_card(self, ev):
+    def event_card(self, ev, note=""):
         s = self.event_stats(ev)
         cat = self.cat_by_id.get(ev.get("category"))
         meta = []
@@ -1297,7 +1292,8 @@ class Site(BR.BrowsePages):
         title = TITLE_MONTH.sub("", ev.get("title") or ev["id"])
         return self.macro("cards", "event_card", {
             "href": self.rec_url(ev["id"]), "title": title, "when": self.ev_date(ev), "meta": meta,
-            "desc": first_sentence(ev.get("description") or "", 400), "chips": chips})
+            "desc": first_sentence(ev.get("description") or "", 400), "chips": chips,
+            "note": note})
 
     def event_list(self, cards, cls="event-list"):
         """<ul> around already-built cards (event_card / collection_card output)."""
@@ -1314,11 +1310,8 @@ class Site(BR.BrowsePages):
             if fid not in self.by_id:
                 continue
             t, r = self.by_id[fid]
-            card = self.collection_card(r) if t == "collection" else self.event_card(r)
             note = (f.get("note") if isinstance(f, dict) else None) or ""
-            if note:
-                card = card.replace("</h3>\n", f'</h3>\n<p class="lead-note"><strong>{E(note)}</strong></p>\n', 1)
-            popular.append(Html(card))
+            popular.append(self.collection_card(r, note) if t == "collection" else self.event_card(r, note))
         # recently updated: compiled events, collections, topics and claims by record_meta.updated (or created)
         recent = [r for r in self.full_encounters + self.proceedings + self.collections + self.topics + self.claims
                   if not (r.get("record_type") == "event" and self.is_stub(r))]
@@ -1440,7 +1433,7 @@ class Site(BR.BrowsePages):
         full = [e for e in evs if not self.is_stub(e)]
         stubs = [e for e in evs if self.is_stub(e)]
         cards = self.compact_list(full) if card_cap and len(full) > card_cap else self.case_cards(full)
-        page_ctx = dict(eyebrow=eyebrow, h1=title, lead=lead, pre=Html(pre), n_full=len(full), cards=cards,
+        page_ctx = dict(eyebrow=eyebrow, h1=title, lead=lead, pre=pre, n_full=len(full), cards=cards,
                         n_stubs=len(stubs), stub_table=self.stub_table(stubs) if stubs else "")
         self.page(path, title, lead, "", yaml_paths=[e["_path"] for e in full], crumbs=crumbs, sidebar=self.ai_box(),
                   ld={"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": lead,
@@ -1499,8 +1492,7 @@ class Site(BR.BrowsePages):
                              f"Places are read from each case's stated region or title.",
                              sorted(evs, key=lambda e: (self.period_key(e), e["id"])),
                              [("Home", "/"), ("Cases", "/events/"), ("Countries", "/countries/"), (c, None)],
-                             pre=f'<p class="btn-row"><a class="btn" href="/countries/{self.country_slug[c]}/">'
-                                 f'Every witness report {E(what)}, year by year</a></p>')
+                             pre=self.render("partials/hub_country_pre.html", href=f"/countries/{self.country_slug[c]}/", what=what))
 
     # ------------------------------------------------------------------ categories
     def build_categories(self):
@@ -2108,7 +2100,7 @@ class Site(BR.BrowsePages):
             self.page(f"/{base}/{slug}/narrative/", f"{title}: narrative",
                       f"The chronology of {ev.get('title')} as the sources report it, every statement tied to a record.",
                       "", yaml_paths=[ev["_path"]], crumbs=crumbs[:-1] + [(title, f"/{base}/{slug}/"), ("Full account", None)],
-                      cite={"rid": ev["id"], "extra": [("Account as Markdown", f'<a href="{E(self.gh_blob(narr))}">On GitHub</a>')]},
+                      cite={"rid": ev["id"], "extra": [("Account as Markdown", self.macro("ui", "text_link", self.gh_blob(narr), "On GitHub"))]},
                       sidebar=self.ai_box(ev["id"]), search=self.search_info(ev["id"], "narrative"),
                       extra_alt=[("text/markdown", self.gh_raw(narr), "Narrative (Markdown)")],
                       og_type="article", ld=self.article_ld(f"{title}: narrative", f"/{base}/{slug}/narrative/", narr,
@@ -2241,7 +2233,7 @@ class Site(BR.BrowsePages):
                    "expected_note": ne.get("note") or ""}
         return self.render("partials/collection_release_details.html", blocks=blocks, nxt=nxt)
 
-    def collection_card(self, col):
+    def collection_card(self, col, note=""):
         s = self.collection_stats(col)
         p = col.get("period") or {}
         meta = [{"when": False, "text": COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))},
@@ -2268,7 +2260,7 @@ class Site(BR.BrowsePages):
         if s["documents"]:
             chips.append({"cls": "chip chip-quiet", "text": f'{plural(s["documents"], "document")} recorded'})
         return self.macro("collection", "card", self.rec_url(col["id"]), col.get("title") or col["id"],
-                          first_sentence(col.get("summary") or "", 300), meta, chips)
+                          first_sentence(col.get("summary") or "", 300), meta, chips, note)
 
     def build_collections_index(self):
         cards = "".join(self.collection_card(c) for c in self.collections)
@@ -2301,17 +2293,17 @@ class Site(BR.BrowsePages):
             n_cases = sum(self.bb_year_stats(y)["cases"] for y in yrs)
             bb_cov = {"n": f"{n_cases:,}", "text": self.bb_coverage_text()}
         cov = col.get("coverage") or {}
-        col_facts = [("Kind", E(COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or "")))),
-                     ("Released by", E(self.publisher_name(col))),
-                     ("Dates", E(fmt_range(p.get("start"), p.get("end")) if p.get("start") else "")),
-                     ("Incidents", E(fmt_range(cov.get("incidents_from"), cov.get("incidents_to")))
+        col_facts = [("Kind", COLLECTION_KIND.get(col.get("kind"), humanize(col.get("kind") or ""))),
+                     ("Released by", self.publisher_name(col)),
+                     ("Dates", fmt_range(p.get("start"), p.get("end")) if p.get("start") else ""),
+                     ("Incidents", fmt_range(cov.get("incidents_from"), cov.get("incidents_to"))
                       if cov.get("incidents_from") or cov.get("incidents_to") else ""),
-                     ("Agencies", E(", ".join(cov.get("agencies") or []))),
-                     ("Places", E(", ".join(cov.get("places") or []))),
-                     ("In the archive", E(SEP.join(x for x in (
+                     ("Agencies", ", ".join(cov.get("agencies") or [])),
+                     ("Places", ", ".join(cov.get("places") or [])),
+                     ("In the archive", SEP.join(x for x in (
                          plural(s["files"], "file") + " (publisher's count)" if s["files"] is not None else "",
                          plural(s["releases"], "release") if s["releases"] else "", plural(s["documents"], "document"),
-                         plural(s["events"], "case")) if x)))]
+                         plural(s["events"], "case")) if x))]
         if col.get("source") in self.by_id:
             col_facts.append(("Source datasheet", self.rec_link(col["source"])))
 
@@ -2394,7 +2386,7 @@ class Site(BR.BrowsePages):
                 continue
             if ids:
                 other.append({"years": False, "label": lbl, "n": f"{len(ids):,}",
-                              "lis": self.capped_lis([f"<li>{self.rec_link(x)}</li>" for x in ids])})
+                              "lis": self.capped_lis([self.macro("record", "link_li", self.rec_link(x)) for x in ids])})
         if other:
             sections.append(("other", "Witness reports and people", M("other_body", other)))
 
@@ -2707,11 +2699,6 @@ class Site(BR.BrowsePages):
     def is_url(s):
         return bool(re.match(r"^https?://\S+$", s))
 
-    @staticmethod
-    def pf_btns(h):
-        """Another builder's HTML fragment inside a record body: its button rows stay out of the search index."""
-        return Html(str(h).replace('<p class="btn-row">', '<p class="btn-row" data-pagefind-ignore>'))
-
     def render_value(self, v, key=None, parent=None, self_id=None):
         return self.macro("record", "value", v, key, parent, self_id)
 
@@ -2801,16 +2788,16 @@ class Site(BR.BrowsePages):
         facts, btns, extra = [], [], []
         events = self.member_of.get(rid, [])
         if events:
-            facts.append(("Part of", ", ".join(self.rec_link(e, n=70) for e in events[:6])
-                          + (f" and {len(events) - 6} more" if len(events) > 6 else "")))
+            facts.append(("Part of", self.macro("record", "part_of_list", [self.rec_link(e, n=70) for e in events[:6]],
+                                                len(events) - 6 if len(events) > 6 else 0)))
         if t == "document":
             au = r.get("author")
             au = au.get("name") or (self.title_of(au["ref"]) if au.get("ref") in self.by_id else au.get("ref")) \
                 if isinstance(au, dict) else au
-            facts = [("Kind", E(humanize(r.get("kind") or "document"))
-                      + (f' ({E(humanize(r["medium"]))})' if r.get("medium") else "")),
-                     ("Author", E(au) if au else ""), ("Date", E(human_date(r.get("date")))),
-                     ("Published in", E(r.get("publication") or ""))] + facts
+            facts = [("Kind", humanize(r.get("kind") or "document")
+                      + (f' ({humanize(r["medium"])})' if r.get("medium") else "")),
+                     ("Author", au or ""), ("Date", human_date(r.get("date"))),
+                     ("Published in", r.get("publication") or "")] + facts
             if r.get("part_of"):
                 po = r["part_of"]
                 facts.append(("Part of the work", self.macro(
@@ -2835,15 +2822,15 @@ class Site(BR.BrowsePages):
             for x in sr.get("also") or []:
                 if x.get("ref") in self.by_id:
                     also.append(self.macro("record", "also_line", self.rec_link(x["ref"], n=80), x.get("item"), x.get("pages")))
-            facts = [("When", E(self.report_when(r))),
-                     ("Where", E(loc.get("as_written") or "") or self.macro("record", "muted", "Place not stated")),
-                     ("Witnesses", E(SEP.join(x for x in ([plural(int(cnt_txt), "witness")] if cnt_txt.isdigit() else []) + kinds if x))
+            facts = [("When", self.report_when(r)),
+                     ("Where", loc.get("as_written") or "" or self.macro("record", "muted", "Place not stated")),
+                     ("Witnesses", SEP.join(x for x in ([plural(int(cnt_txt), "witness")] if cnt_txt.isdigit() else []) + kinds if x)
                       or self.macro("record", "muted", "Number and kind of witnesses not stated")),
-                     ("Official verdict", " ".join(self.verdict_html(v, href=self.rec_url(a))
-                                                   for a, v in verdicts))] + facts
+                     ("Official verdict", self.macro("record", "join", [self.verdict_html(v, href=self.rec_url(a))
+                                                                        for a, v in verdicts], " "))] + facts
             facts.append(("Source", src))
             if also:
-                facts.append(("Also in", "<br>".join(also)))
+                facts.append(("Also in", self.macro("record", "join_br", also)))
             first = self.doc_links(sr.get("document")) if sr.get("document") else []
             if first and self.doc_status(sr["document"]) in ("verified", "verified_ocr"):
                 btns.append({"href": first[0][0], "text": "Open the original document", "rel": True})
@@ -2855,12 +2842,12 @@ class Site(BR.BrowsePages):
                      "pages": str(d["pages"]) if d.get("pages") else ""} for d in dets]))
         elif t == "analysis":
             au = r.get("author") if isinstance(r.get("author"), dict) else {}
-            facts = [("Who", E(self.author_name(r))),
-                     ("Acting for", E(r["acting_for"] if isinstance(r.get("acting_for"), str) else
-                                      (r.get("acting_for") or {}).get("name", "")) if r.get("acting_for") else ""),
-                     ("Date", E(human_date(r.get("date")) or "Date not stated")),
-                     ("Kind", E(self.kind_label.get(r.get("kind"), humanize(r.get("kind") or "")))),
-                     ("About", ", ".join(self.rec_link(x, n=80) for x in list(dict.fromkeys(r.get("about") or []))[:6]))] + facts
+            facts = [("Who", self.author_name(r)),
+                     ("Acting for", r["acting_for"] if isinstance(r.get("acting_for"), str) else
+                      (r.get("acting_for") or {}).get("name", "") if r.get("acting_for") else ""),
+                     ("Date", human_date(r.get("date")) or "Date not stated"),
+                     ("Kind", self.kind_label.get(r.get("kind"), humanize(r.get("kind") or ""))),
+                     ("About", self.macro("record", "join", [self.rec_link(x, n=80) for x in list(dict.fromkeys(r.get("about") or []))[:6]]))] + facts
             if r.get("evaluation_as_written"):
                 facts.insert(0, ("Their words", self.macro("record", "q", r["evaluation_as_written"])))
             # an evaluation of one witness report: the report's page is the case page, linked first
@@ -2870,9 +2857,9 @@ class Site(BR.BrowsePages):
                 btns.append({"href": self.rec_url(about_reps[0]),
                              "text": f"{lbl}: {self.short_title(about_reps[0], 70)}", "rel": False})
             if r.get("method"):
-                facts.append(("Method", E(r["method"])))
+                facts.append(("Method", r["method"]))
             if r.get("limitations"):
-                facts.append(("Limits", E(r["limitations"])))
+                facts.append(("Limits", r["limitations"]))
             chips = []
             for tgt in dict.fromkeys(r.get("responds_to") or []):
                 st = (r.get("response_stance") or {}).get(tgt)
@@ -2907,14 +2894,14 @@ class Site(BR.BrowsePages):
                     for a in list(dict.fromkeys(others))[:self.CITED_CAP]]))
         elif t == "person":
             ag = r.get("agency") if isinstance(r.get("agency"), dict) else {}
-            facts = [("Role", E(r.get("role") or "")),
-                     ("Worked for", E(ag.get("value") or "") if ag.get("status") == "known" else "")] + facts
+            facts = [("Role", r.get("role") or ""),
+                     ("Worked for", ag.get("value") or "" if ag.get("status") == "known" else "")] + facts
         elif t == "context":
             site_ = (r.get("site") or {}).get("name")
-            facts = [("Layer", E(humanize(r.get("layer") or ""))), ("Place", E(site_ or "")),
-                     ("Method", E(r.get("method") or ""))] + facts
+            facts = [("Layer", humanize(r.get("layer") or "")), ("Place", site_ or ""),
+                     ("Method", r.get("method") or "")] + facts
         if t in ("report",) and self.analyses_about.get(rid):
-            extra.append(self.macro("record", "explanations_section", self.pf_btns(self.analyses_html(self.analyses_about[rid]))))
+            extra.append(self.macro("record", "explanations_section", self.analyses_html(self.analyses_about[rid])))
         return facts, btns, extra
 
     def build_record(self, rid):
@@ -2954,8 +2941,8 @@ class Site(BR.BrowsePages):
             verdict=verdict if verdict.strip() else "", facts=[(k, v) for k, v in facts if v], btns=btns,
             provenance=self.provenance_html(rid) if t == "document" else "",
             lead=self.nz(lead), notes=notes,
-            in_collections=self.pf_btns(self.in_collections_html(rid)),
-            claims_topics=self.pf_btns(self.claims_topics_html(rid)), extras=extra,
+            in_collections=self.in_collections_html(rid),
+            claims_topics=self.claims_topics_html(rid), extras=extra,
             cited_by={"heading": "Cited by" if t == "document" else "Mentioned in", "html": cb} if cb else None,
             cites={"heading": "Sources and records it cites" if t != "document" else "Records it points to",
                    "html": co} if co else None,

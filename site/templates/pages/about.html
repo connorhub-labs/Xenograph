@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block body %}
-<p class="eyebrow">How the archive works</p><h1{{ h1_pf }}>Method</h1><p class="lead">{{ lead }}</p>
+<p class="eyebrow">How the archive works</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>Method</h1><p class="lead">{{ lead }}</p>
 <section class="block" id="method" aria-labelledby="method-h"><h2 id="method-h">How the archive works</h2>
 <ul class="grid method">
 <li class="card"><h3>Reports, not verdicts</h3><p>A witness report records what was reported, in the source's own words where possible. It carries no verdict and no score. Explanations, official findings included, are kept separately, each with who gave it, their method and their evidence.</p></li>
@@ -21,10 +21,10 @@
 </dl></section>
 <section class="block" id="read-more" aria-labelledby="read-more-h"><h2 id="read-more-h">Read more</h2>
 <ul class="plain-list">
-<li><a href="{{ site.gh_blob('DESIGN.md') }}">Design</a> <span class="small muted">why the records are shaped this way</span></li>
-<li><a href="{{ site.gh_blob('SOURCING.md') }}">Sourcing and grading</a> <span class="small muted">availability statuses and verification</span></li>
-<li><a href="{{ site.gh_blob('AGENTS.md') }}">AGENTS.md</a> <span class="small muted">ground rules, also for human readers</span></li>
-<li><a href="{{ site.gh_blob('CONTRIBUTING.md') }}">Contributing</a> <span class="small muted">how to add or correct a record</span></li>
+<li><a href="{{ py.gh_blob('DESIGN.md') }}">Design</a> <span class="small muted">why the records are shaped this way</span></li>
+<li><a href="{{ py.gh_blob('SOURCING.md') }}">Sourcing and grading</a> <span class="small muted">availability statuses and verification</span></li>
+<li><a href="{{ py.gh_blob('AGENTS.md') }}">AGENTS.md</a> <span class="small muted">ground rules, also for human readers</span></li>
+<li><a href="{{ py.gh_blob('CONTRIBUTING.md') }}">Contributing</a> <span class="small muted">how to add or correct a record</span></li>
 <li><a href="/media/">Books and media</a> <span class="small muted">every work used and how far it was read</span></li>
 </ul></section>
 {% endblock %}

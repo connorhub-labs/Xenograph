@@ -1,5 +1,5 @@
 {% extends "base.html" %}
 {% from "macros/browse.html" import bb_foot %}
 {% block body %}
-<p class="eyebrow">Project Blue Book</p><h1>Blue Book, {{ y }}: unidentified</h1><p class="lead">The {{ count_text }} of {{ y }} whose Air Force evaluation, as typed in the listing, reads “unidentified” (alone or beside another evaluation). The Air Force's count for the year is {{ official_unid }}.</p><p class="btn-row"{{ pf_ignore }}><a class="btn btn-ghost" href="{{ base }}">Every case entry of {{ y }}</a></p>{{ tbl }}{{ bb_foot(y, prev, nxt) }}<script src="/assets/browse.js" defer></script>
+<p class="eyebrow">Project Blue Book</p><h1>Blue Book, {{ y }}: unidentified</h1><p class="lead">The {{ count_text }} of {{ y }} whose Air Force evaluation, as typed in the listing, reads “unidentified” (alone or beside another evaluation). The Air Force's count for the year is {{ official_unid }}.</p><p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn btn-ghost" href="{{ base }}">Every case entry of {{ y }}</a></p>{{ tbl }}{{ bb_foot(y, prev, nxt) }}<script src="/assets/browse.js" defer></script>
 {% endblock %}

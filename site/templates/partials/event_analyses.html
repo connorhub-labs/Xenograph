@@ -13,7 +13,7 @@
 <p class="chips">{% for c in a.chips %}{% if c.href %}<a class="{{ c.cls }}" href="{{ c.href }}">{{ c.label }}</a>{% else %}<span class="{{ c.cls }}">{{ c.label }}</span>{% endif %}{% endfor %}</p>
 {% endif %}
 {% if a.abouts %}
-<p class="small"><span class="lbl">About</span> {% for x in a.abouts %}{% if not loop.first %}, {% endif %}{{ site.rec_link(x, n=70) }}{% endfor %}{% if a.about_more %} and {{ a.about_more }} more{% endif %}</p>
+<p class="small"><span class="lbl">About</span> {% for x in a.abouts %}{% if not loop.first %}, {% endif %}{{ py.rec_link(x, n=70) }}{% endfor %}{% if a.about_more %} and {{ a.about_more }} more{% endif %}</p>
 {% endif %}
 {% if a.unread %}
 <p class="note-amber">Every document this explanation cites is unread or second-hand (found but not read, not found, still sought, or known only second-hand).</p>

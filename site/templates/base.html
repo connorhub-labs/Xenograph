@@ -49,7 +49,7 @@
 <a class="skip" href="#main">Skip to content</a>
 {% include "partials/header.html" %}
 {% block content %}
-{% if sidebar %}<div class="wrap with-side{{ side_cls }}"><main id="main" class="main-col"{{ pagefind_attr }}>{% else %}<main id="main" class="wrap"{{ pagefind_attr }}>{% endif %}
+{% if sidebar %}<div class="wrap with-side{{ side_cls }}"><main id="main" class="main-col"{% if search %} data-pagefind-body{% endif %}>{% else %}<main id="main" class="wrap"{% if search %} data-pagefind-body{% endif %}>{% endif %}
 {{ crumbs_html }}{% block body %}{{ body }}{% endblock %}{{ after_body }}</main>
 {% if sidebar %}<aside class="side-col" aria-label="About this page">{{ sidebar }}</aside></div>{% endif %}
 

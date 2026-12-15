@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block body %}
 <p class="eyebrow">Subject</p>
-<h1{{ h1_pf }}>{{ label }}</h1>
+<h1{% if hub %} data-pagefind-weight="10"{% endif %}>{{ label }}</h1>
 <p class="lead">{{ desc }}</p>{% if hidden %}<p class="note">This kind of case has no full cases yet, so the site navigation does not list it. It will appear once one of its cases is researched.</p>{% endif %}
 
 <p class="muted small">Cases are filed by what their reports describe. That is not a finding about what was seen.</p>

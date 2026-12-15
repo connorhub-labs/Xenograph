@@ -4,25 +4,45 @@
 {% macro value(v, key=none, parent=none, self_id=none) -%}
 {%- if v is mapping -%}
 {%- if not v -%}<span class="muted">none</span>
-{%- else -%}<dl class="kv">{% for k, x in v.items() %}<div><dt>{{ site.humanize(k) }}</dt><dd>{{ value(x, k, v, self_id) }}</dd></div>{% endfor %}</dl>
+{%- else -%}<dl class="kv">{% for k, x in v.items() %}<div><dt>{{ py.humanize(k) }}</dt><dd>{{ value(x, k, v, self_id) }}</dd></div>{% endfor %}</dl>
 {%- endif -%}
 {%- elif v is sequence and v is not string -%}
 {%- if not v -%}<span class="muted">none</span>
-{%- elif site.all_scalar(v) -%}<span class="inline-list">{% for x in v %}{{ value(x, key, parent, self_id) }}{% if not loop.last %}, {% endif %}{% endfor %}</span>
+{%- elif py.all_scalar(v) -%}<span class="inline-list">{% for x in v %}{{ value(x, key, parent, self_id) }}{% if not loop.last %}, {% endif %}{% endfor %}</span>
 {%- else -%}<ul class="kv-list">{% for x in v %}<li>{{ value(x, key, parent, self_id) }}</li>{% endfor %}</ul>
 {%- endif -%}
 {%- elif v is boolean -%}{{ "yes" if v else "no" }}
 {%- elif v is none -%}<span class="muted">not given</span>
 {%- else -%}
 {%- set s = v|string -%}
-{%- if s != self_id and site.is_record_ref(s) -%}{{ site.rec_link(s, title=True) }}
-{%- elif site.is_verbatim_key(key) -%}
+{%- if s != self_id and py.is_record_ref(s) -%}{{ py.rec_link(s, title=True) }}
+{%- elif py.is_verbatim_key(key) -%}
 {%- if parent is mapping and parent.get("verbatim") is false -%}<span class="as-written">{{ s }}</span> <span class="muted small">(paraphrase)</span>
 {%- else -%}<q class="as-written">{{ s }}</q>{%- endif -%}
-{%- elif key == "title" and site.is_document(self_id) -%}<cite>{{ s }}</cite>
-{%- elif site.is_url(s) -%}<a href="{{ s }}" rel="nofollow noopener">{{ s }}</a>
+{%- elif key == "title" and py.is_document(self_id) -%}<cite>{{ s }}</cite>
+{%- elif py.is_url(s) -%}<a href="{{ s }}" rel="nofollow noopener">{{ s }}</a>
 {%- else -%}{{ s }}{%- endif -%}
 {%- endif -%}
+{%- endmacro %}
+
+{# Items on separate lines. #}
+{% macro join_br(items) -%}
+{% for i in items %}{% if not loop.first %}<br>{% endif %}{{ i }}{% endfor %}
+{%- endmacro %}
+
+{# Up to six links, then how many more. #}
+{% macro part_of_list(links, more=0) -%}
+{{ join(links) }}{% if more %} and {{ more }} more{% endif %}
+{%- endmacro %}
+
+{# One record link as a list item. #}
+{% macro link_li(link) -%}
+<li>{{ link }}</li>
+{%- endmacro %}
+
+{# A list of links joined by a separator. #}
+{% macro join(items, sep=", ") -%}
+{% for i in items %}{% if not loop.first %}{{ sep }}{% endif %}{{ i }}{% endfor %}
 {%- endmacro %}
 
 {# The last <li> of a capped list: how many were left out. #}
@@ -37,7 +57,7 @@
 
 {# A summary block: rows of (label, html). #}
 {% macro facts_dl(rows) -%}
-<dl class="facts">{% for k, v in rows %}<div><dt>{{ k }}</dt><dd>{{ v|safe }}</dd></div>{% endfor %}</dl>
+<dl class="facts">{% for k, v in rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
 {%- endmacro %}
 
 {% macro muted(text) -%}

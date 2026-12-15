@@ -32,9 +32,9 @@ import yaml
 
 # Bound from build_site by bind(): shared helpers and constants.
 E = human_date = plural = badge = clip = first_sentence = safe_id = _date_parts = None
-TITLE_MONTH = DOT = SEP = PL = REPO = HERE = BLUEBOOK_COL = AVAIL_LABEL = None
+TITLE_MONTH = SEP = PL = REPO = HERE = BLUEBOOK_COL = AVAIL_LABEL = None
 _NAMES = ("E", "human_date", "plural", "badge", "clip", "first_sentence", "safe_id", "_date_parts", "TITLE_MONTH",
-          "DOT", "SEP", "PL", "REPO", "HERE", "BLUEBOOK_COL", "AVAIL_LABEL")
+          "SEP", "PL", "REPO", "HERE", "BLUEBOOK_COL", "AVAIL_LABEL")
 
 
 def bind(ns):
@@ -595,17 +595,17 @@ class BrowsePages:
         y = row["bb_year"]
         # verdicts: the Air Force's evaluation(s), linked to their explanation pages
         verdicts = [(a, self.verdict_of(self.by_id[a][1])) for a in self.evaluations.get(rid, [])]
-        vline = " ".join(self.verdict_html(v, href=self.rec_url(a)) for a, v in verdicts if v)
-        if not vline and row["notcase"]:
+        vline = self.macro("record", "join", [self.verdict_html(v, href=self.rec_url(a)) for a, v in verdicts if v], " ")
+        if not vline.strip() and row["notcase"]:
             vline = badge("Listed as an additional reported sighting, not a case: no Air Force evaluation", "muted")
         # observer column (a detail of the record)
         observer = ""
         for dt in r.get("details") or []:
             if isinstance(dt, dict) and str(dt.get("text") or "").startswith("Observer column"):
                 observer = re.sub(r"^Observer column:\s*", "", dt["text"]).rstrip(".")
-        facts = [("When", E(self.report_when(r))), ("Where", E(row["place"]) if row["has_place"] else M("muted", "Place not given"))]
+        facts = [("When", self.report_when(r)), ("Where", row["place"] if row["has_place"] else M("muted", "Place not given"))]
         if observer:
-            facts.append(("Observer", E(observer[:1].upper() + observer[1:])))
+            facts.append(("Observer", observer[:1].upper() + observer[1:]))
         typed = [self.by_id[a][1].get("evaluation_as_written") for a, v in verdicts if v]
         facts.append(("Air Force evaluation", M("bb_typed", ["" if x is None else str(x) for x in typed],
                                                 self.rec_url(verdicts[0][0])) if typed else M("muted", "None in the listing")))
@@ -644,7 +644,7 @@ class BrowsePages:
             else:
                 others.append(M("link_note", self.rec_link(ref, n=70), bits))
         if others:
-            src.append(("Also on", "<br>".join(others)))
+            src.append(("Also on", self.macro("record", "join_br", others)))
         if row["roll_doc"] in self.by_id:
             links = self.doc_links(row["roll_doc"])
             if links:
@@ -678,8 +678,8 @@ class BrowsePages:
         shown = {doc, row["roll_doc"], row["case"], row["stub"]} | {x.get("ref") for x in sr.get("also") or []} \
             | set(self.analyses_about.get(rid, []))
         fields = {k: v for k, v in r.items() if k not in ("_path", "id", "record_type", "summary", "record_meta")}
-        body = self.render("partials/bluebook_case.html", title=title, vline=vline, facts=self.facts_dl(facts),
-                           btns="".join(btns), src_facts=self.facts_dl(src), index_only=index_only,
+        page_ctx = dict(title=title, vline=vline, facts=self.facts_dl(facts),
+                           btns=btns, src_facts=self.facts_dl(src), index_only=index_only,
                            summary=r.get("summary") or "", dets=dets, cav=cav,
                            in_collections=self.in_collections_html(rid), claims_topics=self.claims_topics_html(rid),
                            year_btn=y or None,
@@ -696,7 +696,5 @@ class BrowsePages:
         crumbs = [("Home", "/"), ("Project Blue Book", "/blue-book/")] + ([(str(y), f"/blue-book/{y}/")] if y else []) \
             + [(clip(title, 60), None)]
         info = self.search_info(rid)
-        # body goes to page() as a string (not template=): page() adds data-pagefind-ignore to every btn-row in it,
-        # including those in the shared fragments above
-        self.page(self.rec_url(rid), title, lead or f"Project Blue Book case: {title}.", body, yaml_paths=[r["_path"]],
-                  ld=ld, search=info, crumbs=crumbs)
+        self.page(self.rec_url(rid), title, lead or f"Project Blue Book case: {title}.", "", yaml_paths=[r["_path"]],
+                  ld=ld, search=info, crumbs=crumbs, template="pages/bluebook_case.html", page_ctx=page_ctx)
