@@ -28,7 +28,7 @@ There is no Project Blue Book file: Blue Book closed in 1969 (`evt-usaf-blue-boo
 
 Times are CDT (UTC-05:00): daylight time ran until 28 October 1973. Sunset was at 18:27 and civil dusk ended at 18:51 (`ctx-astro-1973-10-11-pascagoula`). No source read gives 9 p.m. for the encounter.
 
-The same weeks brought many reports across the South. Two are stubs: Pine, Louisiana (`evt-pine-louisiana-1973-10`) and the Columbia, Mississippi, radar (`evt-columbia-mississippi-radar-1973-10`). Later accounts compare the case with Betty and Barney Hill (`evt-hill-new-hampshire-1961-09-19`, compiled).
+The same weeks brought many reports across the South. Two have records: Pine, Louisiana (`evt-pine-louisiana-1973-10`, a stub) and the Columbia, Mississippi, radar (`evt-columbia-mississippi-radar-1973-10`, compiled from thin sources). Later accounts compare the case with Betty and Barney Hill (`evt-hill-new-hampshire-1961-09-19`, compiled).
 
 ## 2. Reports
 
@@ -153,7 +153,7 @@ Archives and audio:
 
 ## 10. Stubs
 
-`evt-pine-louisiana-1973-10` and `evt-columbia-mississippi-radar-1973-10` were added as stubs (the Hill case links to its compiled record, `evt-hill-new-hampshire-1961-09-19`); each records only what the citing source says.
+`evt-pine-louisiana-1973-10` was added as a stub and `evt-columbia-mississippi-radar-1973-10` has since been compiled from the wire items (the Hill case links to its compiled record, `evt-hill-new-hampshire-1961-09-19`); each records only what the citing sources say.
 
 ## 11. Timeline
 
