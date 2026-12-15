@@ -1,0 +1,1 @@
+<dl class="avail-counts">{% for g in groups %}<div><dt>{{ g.badge }}</dt><dd>{{ g.n }}</dd></div>{% endfor %}</dl>{% for g in groups %}<h3 class="src-h">{{ g.label }} ({{ g.n }})</h3><p class="small muted">{{ g.definition }}</p><ul class="doc-list">{% for li in g.lis %}{{ li }}{% endfor %}</ul>{% endfor %}

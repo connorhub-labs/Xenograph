@@ -1,0 +1,25 @@
+{% if cards %}
+<ul class="grid ana-grid">{% for a in cards %}<li class="card ana-card" id="{{ a.id }}">
+<p class="ana-meta">{{ a.when }}{{ DOT }}{{ a.kind }}</p>
+<h3><a href="{{ a.url }}">{{ a.title }}</a></h3>
+<p class="ana-author">{{ a.author }}</p>
+{% if a.verdict %}
+<p>{{ a.verdict }}</p>
+{% endif %}
+{% if a.eval_as %}
+<p class="ana-eval">Their words: <q>{{ a.eval_as }}</q></p>
+{% endif %}
+{% if a.chips %}
+<p class="chips">{% for c in a.chips %}{% if c.href %}<a class="{{ c.cls }}" href="{{ c.href }}">{{ c.label }}</a>{% else %}<span class="{{ c.cls }}">{{ c.label }}</span>{% endif %}{% endfor %}</p>
+{% endif %}
+{% if a.abouts %}
+<p class="small"><span class="lbl">About</span> {% for x in a.abouts %}{% if not loop.first %}, {% endif %}{{ site.rec_link(x, n=70) }}{% endfor %}{% if a.about_more %} and {{ a.about_more }} more{% endif %}</p>
+{% endif %}
+{% if a.unread %}
+<p class="note-amber">Every document this explanation cites is unread or second-hand (found but not read, not found, still sought, or known only second-hand).</p>
+{% endif %}
+<p class="small muted">{{ a.claims }}{{ SEP }}{{ a.docs }} cited</p>
+</li>{% endfor %}</ul>
+{% else %}
+<p class="muted">No explanations yet.</p>
+{% endif %}

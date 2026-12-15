@@ -1,0 +1,1 @@
+<nav class="side-box toc-side" aria-label="On this page" data-toc><h2 class="side-h">On this page</h2><ul>{% for i in items %}<li><a href="#{{ i.k }}"><span>{{ i.h }}</span>{% if i.n is not none %}<span class="toc-n">{{ i.n }}</span>{% endif %}</a></li>{% endfor %}</ul><p class="small muted toc-glance">{{ glance }}</p><p class="small"><a href="#main">Back to top</a></p></nav>
