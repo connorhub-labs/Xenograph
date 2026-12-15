@@ -2,57 +2,144 @@ id: bluebook-1952-10-10-presque-isle-afb-maine
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 13
+  document: doc-usaf-bb-1952-10-10-presque-isle-case-file
+  pages: pp. 1, 7, 10-13
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 84
-    item: file 2154
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-15
-    item: file 2154
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 75, October 1952 list, entry 13
+      note: 'Index entry for the same case (Observer: Military; evaluation ASTRONOMICAL).'
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 84
+      item: file 2154
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-15
+      item: file 2154
+      note: Case file on this microfilm roll, by file number; read through a copy of the file (see the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 10 (under the heading for October 1952)
-    value: '1952-10-10'
-    precision: day
+    as_written: 10/2200 EST
+    value: 1952-10-10T22:00-05:00
+    precision: approx_hour
     status: known
     origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 75, October 1952 list, entry 13
+    extractor: claude-sonnet-5-5@2026-12-15
+    ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+    pages: p. 1 (record card)
+    verification: verified_ocr
+    note: The same moment is 0300Z on 11 October. A message of 13 October gives the observation as 0300Z to 0700Z on 11 October
+      (p. 7). Menzel and Boyd say about 10 p.m.
+    attestations:
+      - value: 1952-10-10T22:00-05:00
+        as_written: about 10 P.M.
+        origin: secondary
+        ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        verification: verified
+  duration:
+    as_written: 4 hours
+    value: 240
+    unit: minute
+    precision: approx
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-15
+    ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+    pages: p. 1 (record card); p. 7 (0300Z-0700Z)
     verification: verified_ocr
 location:
   as_written: Presque Isle AFB, Maine
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 75, October 1952 list, entry 13).
+  origin: source_text
+  ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+  note: Menzel and Boyd put the second station, Limestone, about 20 miles north-east of Presque Isle.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The record card says "WX observers"; no number is given.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 10 October 1952 at Presque Isle AFB, Maine, Blue Book
-  file 2154. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - official
+  people:
+    - ref: group:presque-isle-afb-weather-observers
+      role: witness
+      origin: extracted
+summary: Weather observers at Presque Isle AFB, Maine, reported a circular orange object with four green lights at about 10
+  p.m. on 10 October 1952 (0300Z on 11 October), with an observation time of four hours on the record card. Theodolite readings
+  taken at about 0550-0554Z gave an elevation near 59 degrees; a second station at Limestone AFB took its own readings (see
+  the Limestone report). The Air Force identification and the other readings of the case are kept as separate analyses.
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-15'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 13
-  verification: verified_ocr
-  as_written: Military
+  - text: 'Record card: "Circular orange with 4 green lights", observers "WX observers", local time 10/2200 EST, duration
+      4 hours.'
+    origin: source_text
+    ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+    pages: p. 1
+    verification: verified_ocr
+    as_written: Circular orange with 4 green lights
+  - text: 'Theodolite readings from Presque Isle at 0550-0554Z: elevation 59.0-59.3 degrees, azimuth 156.2-158.1 degrees (message
+      of 13 October).'
+    origin: source_text
+    ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+    pages: pp. 7, 10
+    verification: verified_ocr
+  - text: Observers phoned Limestone to ask whether the object was visible there (Menzel and Boyd, 1963).
+    origin: secondary
+    ref: doc-menzel-boyd-1963-world-of-flying-saucers
+    verification: verified
+  - text: 'Observer column of the case listing: Military.'
+    origin: source_text
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 75, October 1952 list, entry 13
+    verification: verified_ocr
+    as_written: Military
+features:
+  shape:
+    - term: disc
+      as_written: Circular
+      detail: Record-card wording is "Circular orange with 4 green lights"; Menzel and Boyd say that through a theodolite
+        it looked like a disc with four flickering green lights, two on each side.
+      origin: extracted
+      extractor: claude-sonnet-5-5@2026-12-15
+      ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+      pages: p. 1
+      verification: verified_ocr
+  light:
+    - color: orange
+      as_written: orange
+      origin: extracted
+      extractor: claude-sonnet-5-5@2026-12-15
+      ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+      pages: p. 1
+      verification: verified_ocr
+    - color: green
+      count: 4
+      as_written: 4 green lights
+      origin: extracted
+      extractor: claude-sonnet-5-5@2026-12-15
+      ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+      pages: p. 1
+      verification: verified_ocr
+  motion:
+    - term: ascending
+      detail: Menzel and Boyd say the object was low on the eastern horizon and slowly rose. The theodolite readings in the
+        file are at an elevation of about 59 degrees.
+      origin: secondary
+      ref: doc-menzel-boyd-1963-world-of-flying-saucers
+      verification: verified
+  altitude:
+    as_written: elevation 59.0-59.3 degrees (angle above horizon, not height)
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-15
+    ref: doc-usaf-bb-1952-10-10-presque-isle-case-file
+    pages: p. 7, p. 10
+    verification: verified_ocr
+    note: Theodolite readings at 0550-0554Z, azimuth 156.2-158.1 degrees.
