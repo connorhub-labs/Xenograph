@@ -1,25 +1,153 @@
 id: evt-michigan-1957-10-13
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Michigan, 13 October 1957 (air intelligence report)
+record_status: complete
+title: Indian Trails, Monroe County, Michigan, 13 October 1957
 category: uap
 period:
-  start:
-    as_written: 10/13/57
-    value: '1957-10-13'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d197
-description: 'An air intelligence report; the catalog says: "This AIIR documents an October 13, 1957, incident involving
-  an unidentified flying object (UFO) near Indian Trails on Lake Erie, Michigan." Place: Michigan. Covered by 1
-  file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has
-  been checked.'
+  start: '1957-10-13'
+  end: '1957-10-13'
+  note: About 22:05 local time, as written on the report.
+description: Two 15-year-old students at Indian Trails on Lake Erie, Monroe County, Michigan, reported a falling white object
+  that levelled off and passed close by at about 22:05 on 13 October 1957, described in an Air Intelligence Information Report
+  as silver-grey, bell shaped, with four lights and a high-pitched hum. Project Blue Book's case listing evaluates the case
+  as Astro (meteor). The archive holds the report, the Blue Book index entry and 2026 press coverage; no 1957 press, UFO-research
+  or skeptic item has been found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d197
-members: {}
+members:
+  reports:
+    - rpt-pursue-d197-indian-trails-1957-10-13
+    - bluebook-1957-10-13-indian-trails-michigan
+  documents:
+    - doc-pursue-dow-uap-d197
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-ufoscans-1957-10-indian-trails-record-card
+    - doc-fox2-2026-11-20-ufo-over-lake-erie
+  people:
+    - witness:mi-1957-indian-trails-1
+    - witness:mi-1957-indian-trails-2
+    - anon:mi-1957-indian-trails-preparing-sergeant
+  analyses:
+    - ana-bluebook-1957-10-13-indian-trails-michigan-af-evaluation
+  context:
+    - ctx-wx-1957-10-13-indian-trails-sky
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Michigan, United States
+write_up: docs/events/michigan-1957-10-13.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 8 to 10 seconds
+  approx_minutes: 0.15
+  source: rpt-pursue-d197-indian-trails-1957-10-13
+witnesses_summary:
+  - role: civilian
+    note: Two students, aged 15 (not named).
+    source: rpt-pursue-d197-indian-trails-1957-10-13
+objects_summary:
+  text: One silver-grey bell-shaped object, about basketball size in apparent size, with four lights possibly port holes and
+    a high-pitched hum.
+  source: rpt-pursue-d197-indian-trails-1957-10-13
+explanation_families:
+  - id: astronomical
+    label: Meteor (Blue Book listing)
+timeline:
+  - when: 1957 (undated)
+    start: '1957'
+    what: Blue Book's case listing enters the case as Astro (METEOR), file 5018 as read in NARA's index.
+    records:
+      - ana-bluebook-1957-10-13-indian-trails-michigan-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: October 1957 (date not read)
+    start: 1957-10
+    what: A technical sergeant of a recruiting unit at Monroe prepares the air intelligence report; its date is unreadable
+      in the text layer.
+    records:
+      - anon:mi-1957-indian-trails-preparing-sergeant
+    sources:
+      - ref: doc-pursue-dow-uap-d197
+        strength: verified_ocr_or_transcription
+  - when: 13 October 1957, 22:05
+    start: 1957-10-13T22:05
+    what: Two students see a falling white object level off and cross in front of them in 8 to 10 seconds.
+    records:
+      - rpt-pursue-d197-indian-trails-1957-10-13
+    sources:
+      - ref: doc-pursue-dow-uap-d197
+        strength: verified_ocr_or_transcription
+  - when: 20 November 2026
+    start: '2026-11-20'
+    what: The Department of War releases the report in PURSUE release 08; a Detroit television station covers it the same
+      day.
+    sources:
+      - ref: doc-fox2-2026-11-20-ufo-over-lake-erie
+        strength: verified_primary
+conflicts:
+  - id: cf-mi57-speed
+    record: rpt-pursue-d197-indian-trails-1957-10-13
+    field: features.motion
+    status: open
+    description: The speed of the object.
+    candidates:
+      - value: about 225 mph (the report text)
+        refs:
+          - doc-pursue-dow-uap-d197
+      - value: 225 to 250 mph (summary page of a mirrored copy; unverified)
+        refs:
+          - doc-ufoscans-1957-10-indian-trails-record-card
+    next_step: Read the mirrored PDF or the Blue Book file.
+open_questions:
+  - id: oq-mi57-dates
+    question: What are the report date and date of information on the form, and what do the hand sketch and the bearing figure
+      show?
+    records:
+      - rpt-pursue-d197-indian-trails-1957-10-13
+    next_sources:
+      - doc-pursue-dow-uap-d197
+  - id: oq-mi57-file
+    question: What do the Blue Book case file (file 5018, microfilm roll 29) and the record card say about the evaluation
+      and the investigator's remarks?
+    records:
+      - bluebook-1957-10-13-indian-trails-michigan
+    next_sources:
+      - doc-nara-t1206-roll-29
+      - doc-ufoscans-1957-10-indian-trails-record-card
+  - id: oq-mi57-meteor
+    question: Was a fireball or meteor reported in the Great Lakes region on the evening of 13 October 1957, and does it fit
+      the bell shape, lights and hum in the supplement?
+    records:
+      - rpt-pursue-d197-indian-trails-1957-10-13
+  - id: oq-mi57-places
+    question: Which localities do the form's "Oldport" and "Laguna Beach" mean? They are kept as written.
+    records:
+      - rpt-pursue-d197-indian-trails-1957-10-13
+  - id: oq-mi57-press
+    question: Did Monroe, Toledo or Detroit newspapers of 14-15 October 1957 report the sighting?
+    records:
+      - rpt-pursue-d197-indian-trails-1957-10-13
+claims_ledger:
+  - claim: Two students saw a silver-grey bell-shaped object with lights pass 150 yards away.
+    status_as_written: Stated in the air intelligence report; the same form says it looked like a meteorite. No independent
+      account found.
+    refs:
+      - doc-pursue-dow-uap-d197
+  - claim: The case is an astronomical source (meteor).
+    status_as_written: Entry in Blue Book's case listing without reasons; the case file was not read.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Description
+    earliest: Bell shape, silver-grey, four lights, hum (1957 report)
+    later: The same details repeated in 2026 press coverage; no change found, and no retelling between 1957 and 2026 has been
+      found, so drift cannot be assessed.
+    refs:
+      - doc-pursue-dow-uap-d197
+      - doc-fox2-2026-11-20-ufo-over-lake-erie
