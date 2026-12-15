@@ -1,25 +1,200 @@
 id: evt-syria-2023-11-09
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Syria, 9 November 2023 (mission report)
+record_status: in_progress
+title: Syria, 9 November 2023 (one probable UAP "shaped as a bouncy ball")
 category: uap
 period:
-  start:
-    as_written: 11/9/23
-    value: '2023-11-09'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d074
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing one UAP “shaped as
-  a bouncy ball.” The observer described the UAP as traveling “~424kn (483 mph) consistently for at least 7mins.”
-  The reporter described the UAP approaching from the south." Place: Syria. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2023-11-09T21:53Z
+  end: 2023-11-09T22:00Z
+description: A USCENTCOM mission report from an Air Force intelligence, surveillance and reconnaissance flight records
+  that, while the plane was returning to base at 21:53 UTC on 9 November 2023, the crew saw one probable UAP "shaped
+  as a bouncy ball" come from the south, drop and pass the plane at an estimated 424 knots, and keep that pace for
+  at least 7 minutes. The crew rated it benign. The file is the only primary source found; no press, group or skeptic
+  account was found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d074
-members: {}
+members:
+  reports:
+    - rpt-2023-11-09-syria-bouncy-ball-uap
+  documents:
+    - doc-pursue-dow-uap-d074
+    - doc-pursue-catalog-2026
+    - doc-uapledger-2026-05-08-d074
+    - doc-uapanalysis-2026-d074-bouncy-ball
+  analyses:
+    - ana-syria-2023-11-09-crew-benign-ball
+    - ana-dow-2026-syria-november-2023-bouncy-ball
+    - ana-uapanalysis-2026-d074-unresolved
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Syria (USCENTCOM area; coordinates partly redacted)
+write_up: docs/events/syria-2023-11-09.md
+case_types:
+  - aircrew
+duration:
+  as_written: AT LEAST 7MINS
+  approx_minutes: 7
+  note: 'Lower bound: at least 7 minutes.'
+  source: rpt-2023-11-09-syria-bouncy-ball-uap
+witnesses_summary:
+  - role: aircrew
+    note: An Air Force ISR aircrew; the number of observers is not stated.
+    source: rpt-2023-11-09-syria-bouncy-ball-uap
+objects_summary:
+  text: One object described as a bouncy ball, estimated 424 knots, from the south, dropped and passed the plane
+  source: rpt-2023-11-09-syria-bouncy-ball-uap
+timeline:
+  - when: 9 November 2023, 0217Z
+    start: '2023-11-09'
+    what: The Air Force ISR plane takes off (pages 1, 5).
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 9 November 2023, 0431-0554Z
+    start: '2023-11-09'
+    what: 'First time on station: 1 hour 23 minutes, full-motion video and signals collection, no activity tied
+      to the collection requirement (page 6).'
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 9 November 2023, 0805-1933Z
+    start: '2023-11-09'
+    what: 'Second time on station: 11 hours 28 minutes, ground activity including a white SUV (page 7).'
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 9 November 2023, 1933Z
+    start: '2023-11-09'
+    what: The narrative says the plane returned to base at this time (pages 1, 7); see cf-syria1123-rtb.
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 9 November 2023, 2153Z
+    start: '2023-11-09'
+    what: Initial contact with one probable UAP "while RTB" (pages 8, 10).
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 9 November 2023, about 2200Z
+    start: '2023-11-09'
+    what: About 7 minutes later the object is out of range and the crew continues back to base (page 10); time computed
+      from the stated duration.
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: computed
+  - when: 9 November 2023, 2254Z and 2319Z
+    start: '2023-11-09'
+    what: Mission hand-back at 2254Z and landing at 2319Z (page 1).
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 2 June 2025
+    start: '2025-06-02'
+    what: The USCENTCOM Chief of Staff recommends the file for release (page 1).
+    records:
+      - doc-pursue-dow-uap-d074
+    sources:
+      - ref: doc-pursue-dow-uap-d074
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the file with a catalog line about a bouncy ball.
+    records:
+      - ana-dow-2026-syria-november-2023-bouncy-ball
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+conflicts:
+  - id: cf-syria1123-rtb
+    record: rpt-2023-11-09-syria-bouncy-ball-uap
+    field: observed.start
+    description: When the plane returned to base, relative to the UAP entry.
+    status: open
+    candidates:
+      - value: returned to base at 1933Z (narrative; also the end of the second time on station)
+        refs:
+          - doc-pursue-dow-uap-d074
+      - value: UAP seen at 2153Z "while RTB", hand-back 2254Z, landing 2319Z
+        refs:
+          - doc-pursue-dow-uap-d074
+    next_step: The unredacted mission log; the gap is unexplained in the file.
+  - id: cf-syria1123-grid
+    record: rpt-2023-11-09-syria-bouncy-ball-uap
+    field: location
+    description: Grid-zone letter in the coordinate fields.
+    status: open
+    candidates:
+      - value: first-seen coordinate beginning "37D ST 69" (pages 1, 9)
+        refs:
+          - doc-pursue-dow-uap-d074
+      - value: aircraft position beginning "37S ET 34" (page 8)
+        refs:
+          - doc-pursue-dow-uap-d074
+    next_step: The "D" may be a typing slip; nothing is picked.
+open_questions:
+  - id: oq-syria1123-altunit
+    question: What unit is the kinetic altitude "170" in, and what does "HC" in "PROB HC UAP" stand for? The file
+      explains neither.
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+  - id: oq-syria1123-gap
+    question: How can the plane be returning to base at 2153Z when the narrative has it back at 1933Z and landing
+      at 2319Z?
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+  - id: oq-syria1123-sensor
+    question: Did any sensor or video capture the object? The file says full-motion video was used for the mission,
+      not that it covers the object; none was released.
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+  - id: oq-syria1123-adv
+    question: 'What is the basis for "advanced capabilities: YES" beside "anomalous characteristics: N/A" and no
+      maneuver observations?'
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+  - id: oq-syria1123-aaro
+    question: Has AARO assessed this case? No statement was found.
+    records:
+      - rpt-2023-11-09-syria-bouncy-ball-uap
+claims_ledger:
+  - claim: One probable UAP shaped as a bouncy ball came from the south and passed the plane at about 424 knots
+      for at least 7 minutes.
+    status_as_written: Official mission report, released 2026; crew subjective reading
+    refs:
+      - doc-pursue-dow-uap-d074
+  - claim: The object was "probable helicopter-shaped".
+    status_as_written: Aggregator summary; the page itself says the source text does not support it
+    refs:
+      - doc-uapledger-2026-05-08-d074
+  - claim: The object was seen in visual and infrared.
+    status_as_written: Independent web listing; the mission report names no sensor
+    refs:
+      - doc-uapanalysis-2026-d074-bouncy-ball
+narrative_drift:
+  - topic: Speed
+    earliest: ~424 knots, estimated (mission report, 2023)
+    later: 424 knots, about 483 mph per the catalog (May 2026); 424 knots computes to about 488 mph, the figure
+      on an independent listing (2026)
+    refs:
+      - doc-pursue-dow-uap-d074
+      - doc-pursue-catalog-2026
+      - doc-uapanalysis-2026-d074-bouncy-ball
+  - topic: Shape
+    earliest: '"shaped as a bouncy ball" (mission report)'
+    later: '"probable helicopter-shaped" (aggregator machine summary, May 2026)'
+    refs:
+      - doc-pursue-dow-uap-d074
+      - doc-uapledger-2026-05-08-d074
+  - topic: Sensors
+    earliest: None named (mission report)
+    later: '"visual and infrared" (independent listing, 2026)'
+    refs:
+      - doc-pursue-dow-uap-d074
+      - doc-uapanalysis-2026-d074-bouncy-ball
