@@ -1,0 +1,81 @@
+# Portland, Oregon, 4 July 1947
+
+On 4 July 1947, ten days after Kenneth Arnold's Mount Rainier report, people in and around Portland, Oregon, reported discs, a V-shaped object and other things in the sky. The record rests on second-hand material only: a transcription of a 5 July 1947 Oregonian round-up (`doc-oregonian-1947-07-05-view-of-flying-saucers-ontario`), a Project 1947 page on the Sign/Grudge incident list (`doc-project1947-sign-grudge-incident-5`), James McDonald's 1968 statement as transcribed on Project 1947 (`doc-project1947-mcdonald-1968-symposium-statement`), and the Blue Book case listing (`doc-usaf-bb-case-listing-1947-1958`). No newspaper page, Sign file or Blue Book case file was read. Record: `evt-portland-oregon-1947-07-04` (promoted from a stub). Narrative: [portland-oregon-1947-07-04-narrative.md](portland-oregon-1947-07-04-narrative.md).
+
+Reports say what was reported. The Air Force's "chaff" evaluation (`ana-sign-1947-incident-5-chaff`) and the newspaper's items about dropped or drifting objects (`ana-oregonian-1947-07-05-ordinary-object-items`) are attributed analyses, not facts about the sightings.
+
+**Source mix.** Official: thin (the Blue Book listing and a Project 1947 page on the Sign/Grudge list; no case file read). Press: one transcription of the Oregonian round-up; the Oregon Journal story is a lead only. UFO-research and proponent: McDonald's 1968 statement (read as a transcription) and pointers to Bloecher and Ruppelt, not read. Skeptic: only the Air Force chaff evaluation and the press's ordinary-object items; the Condon Report pointer is unread. Academic: none. Every side is thin.
+
+<!-- xenograph:counts evt-portland-oregon-1947-07-04 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 10 | 4 Project Blue Book, 6 from other documents |
+| Documents | 12 | 4 secondary_only, 3 known_unlocated, 2 verified, 2 verified_ocr, 1 located |
+| People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 6 | 3 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 2 | 2 open |
+| Open questions | 4 |  |
+| Timeline entries | 8 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
+<!-- /xenograph:counts -->
+
+## 1. Scope and time
+
+The record covers Portland and its surroundings on 4 July 1947 (a Friday), from about 1 p.m. into the evening. Time zone is assumed to be Pacific daylight. Same-day reports from Emmett, Idaho (an airliner crew), Seattle and elsewhere are separate events; the airliner crew is `evt-emmett-idaho-1947-07-04`. The 24 June 1947 Portland entry in Blue Book (`bluebook-1947-06-24-portland-oregon`) and the FBI memo of 17 September 1947 about discs at Portland concern a different day and are not members.
+
+## 2. Reports
+
+| Report | When (as given) | Who | What |
+|---|---|---|---|
+| `rpt-1947-07-04-portland-mcdowell-precinct-1` | about 1:05 p.m. | a Portland patrolman | five discs, two south and three east, from the Precinct 1 parking lot |
+| `rpt-1947-07-04-portland-harbor-patrol-officers` | time not given | a Harbor Patrol captain and two officers | sharp-outlined, metallic-looking objects moving south; wobbling, zig-zagging, sudden 90-degree turns (McDonald, 1968) |
+| `rpt-1947-07-04-portland-troutdale-binocular-view` | not stated | a man, his wife and a friend | star-like object going northeast; V-shaped through binoculars |
+| `rpt-1947-07-04-portland-single-disc-east` | not stated | one man | a disc going due east, faster than a plane |
+| `rpt-1947-07-04-portland-ins-staff-journal-building` | not stated | News Service staff | discs that looked like high birds; banked, last seen heading south; two too high to confirm |
+| `rpt-1947-07-04-portland-paper-sheet-golf-course` | not stated | two men | a recovered sheet of white paper said to have fallen from 4,000 ft or more |
+| `bluebook-1947-07-04-portland-oregon`, `-2`, `-3` | July 1947 listing | not stated (index only) | Blue Book files 30-32, Insufficient Data |
+| `bluebook-1947-07-04-portland-oregon-area` | July 1947 listing | "Multiple" | Blue Book file 29, Other (Chaff) |
+
+## 3. Documents and how they were read
+
+- **Read as text, second-hand:** the Oregonian round-up (`doc-oregonian-1947-07-05-view-of-flying-saucers-ontario`, secondary_only; its headline concerns the Ontario airliner crew; the page number is unknown), the Project 1947 Sign/Grudge incident 5 page (`doc-project1947-sign-grudge-incident-5`), the Project 1947 transcription of McDonald's statement (`doc-project1947-mcdonald-1968-symposium-statement`; the passage on case 19 falls between that page's markers 57 and 58), and a forum compilation (`doc-uapdiscovery-july-4-1947-portland-thread`, a pointer list).
+- **Verified OCR, index only:** the Blue Book case listing (`doc-usaf-bb-case-listing-1947-1958`), PDF p. 3.
+- **Not read (leads):** the Oregon Journal of 5 July 1947 (`doc-oj-1947-07-05-p1-police-see-disks-sail`, known_unlocated), Ruppelt (`doc-ruppelt-1956-report-on-unidentified-flying-objects`), the Condon Report chapter 2 (`doc-condon-1969-scientific-study-ufos-chapter-2`), Bloecher's 1947 report (`doc-bloecher-1967-report-on-the-ufo-wave-of-1947`), and the NARA T1206 roll 1 index and film (`doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-01`), where the Blue Book files would be.
+- The House symposium itself is `doc-hssa-1968-07-29-symposium` (event `evt-house-ufo-symposium-1968-07-29`); McDonald's case 19 is on its p. 58 per the stub that preceded this record.
+
+## 4. Analyses
+
+| Analysis | Author | Says |
+|---|---|---|
+| `ana-bluebook-1947-07-04-portland-oregon-af-evaluation`, `-2-`, `-3-` | Air Force (Blue Book listing) | Insufficient Data |
+| `ana-bluebook-1947-07-04-portland-oregon-area-af-evaluation` | Air Force (Blue Book listing) | Other (Chaff) |
+| `ana-sign-1947-incident-5-chaff` | Air Force (Sign/Grudge), via Project 1947 | the patrolman's five discs: chaff; the page shows no radar return |
+| `ana-oregonian-1947-07-05-ordinary-object-items` | The Oregonian's round-up | foil swirling after a plane, silvered discs dropped from a light plane (Eugene), leaflets, an unexamined paper sheet; none tied to a sighting |
+
+Explanation families: chaff (aluminum strips) and dropped or drifting ordinary objects. Grouping only. No UFO-research analysis of this event beyond McDonald's inclusion of it in his list was read.
+
+## 5. Conflicts
+
+Two open conflict records.
+
+- `cf-portland47-count`: the number of objects differs by account (five in two groups; several that zig-zagged, no count in the passage read; a few discs with two too high to confirm). These may be different observations.
+- `cf-portland47-eval`: Blue Book lists Other (Chaff) for the area entry and Insufficient Data for three named entries; the Sign/Grudge list calls the patrolman's sighting chaff. Which entry covers which witness is unknown.
+
+## 6. Open questions
+
+Four: `oq-portland47-pages` (what the Oregonian and Journal pages say; named patrolmen, Harbor Patrol and Clark County items some lists attribute to them were not in the transcription read), `oq-portland47-files` (which of files 29-32 matches which witness), `oq-portland47-condon` (whether the Condon Report's Portland photograph identified as a weather balloon belongs here), `oq-portland47-mcd-source` (McDonald's 1947 source and exact printed page).
+
+## 7. Timeline
+
+Eight entries from the listing's undated July 1947 line to McDonald's 29 July 1968 statement, in the event record. Times are only as good as the second-hand source: about 1 p.m. for the foil item, about 1:05 p.m. for the patrolman, the rest untimed.
+
+## 8. People
+
+Officials in role: a patrolman (`person:kenneth-a-mcdowell`), a Harbor Patrol captain (`person:k-a-prehn`), two officers (`person:walter-lissy`, `person:earl-patterson`; agency not stated), and McDonald (`person:james-mcdonald`) as the 1968 speaker. Private civilians named in the paper are unnamed here. No minors appear.
+
+## 9. How the claims changed
+
+See the drift table in the narrative: number of discs and behavior differ between the 1947 items and McDonald's 1968 retelling.

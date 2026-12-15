@@ -1,25 +1,265 @@
 id: evt-iraq-2024-09-20
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Iraq, 20 September 2024 (mission report)
+record_status: in_progress
+title: Iraq, 20 September 2024 (an object crossing infrared sensors after a missile shot)
 category: uap
 period:
-  start:
-    as_written: 9/20/24
-    value: '2024-09-20'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d028
-description: 'A mission report; the catalog says: "While conducting a weapons calibration test, U.S. military operators
-  reported observing a lens flare via MX-20 and MX-25 IR sensors after firing an AGM-176 Griffin air-to-surface
-  missile." Place: Iraq. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing
-  beyond the PURSUE catalog has been checked.'
+  start: '2024-09-20T20:27:59Z'
+  end: 2024-09-21T00:46Z
+description: A USCENTCOM mission report from an Air Force armed overwatch flight records that, during a weapons calibration
+  at the Ayn al-Asad restricted operating zone, the crew saw an unidentified object fly through the field of view of their
+  MX-20 and MX-25 infrared sensors at high speed at 20:27:59 UTC on 20 September 2024, between the release and the impact
+  of an AGM-176 missile. The object produced an infrared flare the report reads as a significant heat source; the crew rated
+  it benign and did not see it again. The file is the only primary source found; three aggregator or analyst pages comment
+  on it, and no press, official comment or skeptic account was found.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d028
-members: {}
+members:
+  reports:
+    - rpt-2024-09-20-iraq-flare-mx20
+  documents:
+    - doc-pursue-dow-uap-d028
+    - doc-pursue-catalog-2026
+    - doc-ufotransparency-2026-d028-griffin-missile-path
+    - doc-uapledger-2026-d028
+    - doc-pantheon-2026-05-pursue-r01-top-10-findings
+  analyses:
+    - ana-iraq-2024-09-20-crew-benign-object
+    - ana-dow-2026-iraq-september-2024-lens-flare
+    - ana-pantheon-2026-d028-thermal-object
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+write_up: docs/events/iraq-2024-09-20.md
+region: Iraq (Ayn al-Asad restricted operating zone Raindrop; coordinates partly redacted)
+case_types:
+  - aircrew
+  - government_release
+duration:
+  as_written: not stated
+  note: The report gives the flight (3 h 53 min on station) but not how long the object was in view.
+  source: rpt-2024-09-20-iraq-flare-mx20
+witnesses_summary:
+  - role: aircrew
+    note: A weapons systems officer and a combat systems officer (event text); the observer form lists one captain.
+    source: rpt-2024-09-20-iraq-flare-mx20
+objects_summary:
+  text: One object that crossed the infrared sensor view at high speed with a flare read as a heat source; not seen again;
+    a possible detachment is unknown
+  source: rpt-2024-09-20-iraq-flare-mx20
+explanation_families:
+  - id: unidentified_object
+    label: An unidentified object, as the report and catalog word it
+  - id: thermal_object
+    label: A real thermal object on a predetermined path
+timeline:
+  - when: 20 September 2024, 1740Z
+    start: '2024-09-20'
+    what: The armed overwatch plane takes off from OKAS (page 4).
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 20 September 2024, about 1930Z
+    start: '2024-09-20'
+    what: On station; the plane enters ROZ Raindrop at Ayn al-Asad for a weapons calibration (pages 1, 4, 6).
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 20 September 2024, about 2025Z
+    start: '2024-09-20'
+    what: Call for fire; an AGM-176 is employed (page 6).
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 20 September 2024, 2027:59Z
+    start: '2024-09-20'
+    what: 'Initial UAP contact: an object crosses the sensor view between munition release and impact, with a flare on MX-20
+      and MX-25 (pages 5-6).'
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 20 September 2024, after 2027Z
+    start: '2024-09-20'
+    what: The crew keeps the laser on until impact and does not see the object again (page 6).
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 20 September 2024, 2323Z
+    start: '2024-09-20'
+    what: The plane is cleared off station (pages 1, 4).
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 21 September 2024, 0000Z
+    start: '2024-09-21'
+    what: The "UAP date of DoD acquisition" field reads 210000Z SEP24 (page 6); see cf-d028-time.
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 21 September 2024, 0046Z
+    start: '2024-09-21'
+    what: The plane lands at OKAS (pages 1, 4).
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 24 October 2025
+    start: '2025-10-24'
+    what: The USCENTCOM Chief of Staff declassifies the report; page stamps dated 28 October 2025 (pages 1-6).
+    records:
+      - doc-pursue-dow-uap-d028
+    sources:
+      - ref: doc-pursue-dow-uap-d028
+        strength: verified_ocr_or_transcription
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: PURSUE Release 01 publishes the file with a catalog line about a lens flare.
+    records:
+      - ana-dow-2026-iraq-september-2024-lens-flare
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+conflicts:
+  - id: cf-d028-place
+    record: rpt-2024-09-20-iraq-flare-mx20
+    field: location
+    description: The place given for the file.
+    status: open
+    candidates:
+      - value: 'Iraq: the catalog and the report body (ROZ Raindrop at Ayn al-Asad)'
+        refs:
+          - doc-pursue-dow-uap-d028
+          - doc-pursue-catalog-2026
+      - value: 'East China Sea: the release file name "east-china-sea-2024"'
+        refs:
+          - doc-pursue-dow-uap-d028
+    next_step: Nothing is picked; the report body supports Iraq and one aggregator calls the name a labeling error.
+  - id: cf-d028-time
+    record: rpt-2024-09-20-iraq-flare-mx20
+    field: observed.start
+    description: Which time field marks the event.
+    status: open
+    candidates:
+      - value: Initial contact 202027:59Z on 20 September (page 5)
+        refs:
+          - doc-pursue-dow-uap-d028
+      - value: Call for fire at about 2025Z (page 6)
+        refs:
+          - doc-pursue-dow-uap-d028
+      - value: '"UAP date of DoD acquisition" 210000Z on 21 September (page 6)'
+        refs:
+          - doc-pursue-dow-uap-d028
+    next_step: The acquisition field may be a different kind of entry; shown for completeness.
+  - id: cf-d028-ordnance
+    record: rpt-2024-09-20-iraq-flare-mx20
+    field: details
+    description: Ordnance counts in the report.
+    status: open
+    candidates:
+      - value: 20x105mm, 101x30mm and 1xAGM-176 released (page 1)
+        refs:
+          - doc-pursue-dow-uap-d028
+      - value: 1020x30mm and 80x105mm (page 4 Gentext line)
+        refs:
+          - doc-pursue-dow-uap-d028
+    next_step: The unredacted mission log.
+  - id: cf-d028-shutdown
+    record: rpt-2024-09-20-iraq-flare-mx20
+    field: details
+    description: Last engine shutdown time against takeoff.
+    status: open
+    candidates:
+      - value: Last engine shutdown 200101Z SEP24 (page 4)
+        refs:
+          - doc-pursue-dow-uap-d028
+      - value: Takeoff 201740Z and landing 210046Z SEP24 (page 4)
+        refs:
+          - doc-pursue-dow-uap-d028
+    next_step: Probably a form entry error; nothing is picked.
+open_questions:
+  - id: oq-d028-type
+    question: Which plane and callsign were involved, and what was the target? The type and callsign are redacted and the
+      report does not state the target.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+  - id: oq-d028-detach
+    question: Did an object detach from the primary object? The report says this is unknown.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+  - id: oq-d028-video
+    question: Did any video or imagery accompany the report in the release? None was located.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+  - id: oq-d028-values
+    question: What were the object's size, shape, color, altitude and speed? The fields are blank although the accuracy tags
+      read Estimated.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+  - id: oq-d028-filename
+    question: Which document explains the "east-china-sea" file name? One aggregator calls it a labeling error; one analyst
+      attributes it to a file-name pipeline.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+  - id: oq-d028-aaro
+    question: Has AARO assessed the case? No statement was found.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+  - id: oq-d028-okas
+    question: Where is the departure field "OKAS" relative to the Iraq zone? The report does not say and no source in hand
+      does.
+    records:
+      - rpt-2024-09-20-iraq-flare-mx20
+claims_ledger:
+  - claim: An unidentified object crossed the MX-20 and MX-25 sensor view at high speed between missile release and impact,
+      with a heat flare.
+    status_as_written: Official mission report, crew reading, released 2026
+    refs:
+      - doc-pursue-dow-uap-d028
+  - claim: The release file name places the event in the East China Sea.
+    status_as_written: File name only; the report body and catalog say Iraq; one aggregator calls it a labeling error
+    refs:
+      - doc-pursue-dow-uap-d028
+      - doc-uapledger-2026-d028
+  - claim: The flare was a genuinely thermal source, not a sensor artifact.
+    status_as_written: Analyst commentary (second-hand reading); the report says "lens flare" indicating a significant heat
+      source
+    refs:
+      - doc-pantheon-2026-05-pursue-r01-top-10-findings
+  - claim: The possible detachment links to the "orbs launching orbs" briefing.
+    status_as_written: Analyst inference (second-hand reading); the report says whether anything detached is unknown
+    refs:
+      - doc-pantheon-2026-05-pursue-r01-top-10-findings
+narrative_drift:
+  - topic: What crossed the sensors
+    earliest: Unidentified object flying through the sensor between release and impact, benign (mission report, 2024; released
+      2026)
+    later: A lens flare from a UAP at high speed (catalog, May 2026); an object crossing a Griffin missile path (aggregator,
+      2026)
+    refs:
+      - doc-pursue-dow-uap-d028
+      - doc-pursue-catalog-2026
+      - doc-ufotransparency-2026-d028-griffin-missile-path
+  - topic: Place
+    earliest: Ayn al-Asad ROZ Raindrop (report body)
+    later: Iraq (catalog); East China Sea in the file name; labeling error (aggregator, 2026)
+    refs:
+      - doc-pursue-dow-uap-d028
+      - doc-pursue-catalog-2026
+      - doc-uapledger-2026-d028
+  - topic: Nature of the flare
+    earliest: Infrared lens flare indicating a significant heat source (report)
+    later: A genuinely thermal source, not a sensor artifact (analyst, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d028
+      - doc-pantheon-2026-05-pursue-r01-top-10-findings
+  - topic: Detachment
+    earliest: Unknown whether an object detached (report)
+    later: Linked by an analyst to another briefing's objects releasing objects (May 2026)
+    refs:
+      - doc-pursue-dow-uap-d028
+      - doc-pantheon-2026-05-pursue-r01-top-10-findings

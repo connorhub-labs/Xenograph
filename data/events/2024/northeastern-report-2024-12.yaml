@@ -1,26 +1,184 @@
 id: evt-northeastern-report-2024-12
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Report to the FBI, northeastern United States, December 2024
+record_status: complete
+title: FBI site survey, northeastern United States, December 2024
 category: uap
 period:
-  start:
-    as_written: December 2024
-    value: 2024-12
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d008
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''December,
-      2024'').'
-description: 'An FBI FD-1057 report, December 2024. Place: northeastern United States. Covered by 1 file in the
-  Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2024-12
+  end: 2024-12
+  note: Month only; the day of the survey is redacted on the page image (see cf-nr-form-date).
+description: A two-page FBI form (FD-1057) in the Department of War's 2026 PURSUE release records a walk by three FBI special
+  agents around a trail loop and to the water's edge of a site in the northeastern United States, in December 2024. The aim
+  was to photograph and survey the places where two of the agents had seen the phenomenon on a day in November 2024. The form
+  describes no object. It records that the agents found nothing unusual on the ground or at treetop level, and that they judged
+  flying a drone or other aircraft there at night unrealistic given the tree cover. Place, names and both days are redacted.
+  The November observation is covered by the sibling files in the same group (see evt-northeastern-orbs-2024-11). This record
+  rests on one primary document; sources on every side are thin.
 referenced_by:
   - evt-east-coast-drones-2024-11
   - col-pursue
   - doc-pursue-fbi-uap-d008
-members: {}
+members:
+  documents:
+    - doc-pursue-fbi-uap-d008
+    - doc-uapledger-2026-fbi-uap-d008
+    - doc-disclosurearchives-2026-northeastern-orb-corpus
+    - doc-otherworlders-2026-northeastern-orb-sightings
+    - doc-kutv-2026-06-12-northeast-orb-files
+    - doc-metabunk-2026-06-12-northeastern-orb-cases
+    - doc-visiontimes-2026-06-15-northeast-orb-hotspot
+  analyses:
+    - ana-fbi-2024-12-northeastern-site-survey-drone-assessment
+    - ana-metabunk-2026-06-12-northeastern-pond-drone-launch-ferriter
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Northeastern United States (place redacted in the release)
+write_up: docs/events/northeastern-report-2024-12.md
+case_types:
+  - government_release
+witnesses_summary:
+  - role: official
+    count: 3
+    note: Three FBI special agents made the survey; two of them had been the November observers.
+    source: doc-pursue-fbi-uap-d008
+objects_summary:
+  text: No object is described on these pages; the form records a survey of the site where two agents had earlier reported
+    seeing the phenomenon.
+  source: doc-pursue-fbi-uap-d008
+explanation_families:
+  - id: low_flying_drone
+    label: A drone or other small aircraft flown at the site
+timeline:
+  - when: November 2024, day redacted
+    start: 2024-11
+    what: Two FBI special agents see the phenomenon at a site; the form does not describe it. A third-party page reads the
+      day as 11 November (not checked by the archive; see cf-nr-sighting-day). The sighting is the subject of evt-northeastern-orbs-2024-11.
+    sources:
+      - ref: doc-pursue-fbi-uap-d008
+        strength: verified_primary
+      - ref: doc-uapledger-2026-fbi-uap-d008
+        strength: secondary_only
+  - when: December 2024, day redacted
+    start: 2024-12
+    what: 'The survey: three special agents take photographs on an FBI-issued phone and survey the site; they walk the trail
+      loop clockwise from about 10:30 a.m. and reach the water''s edge on the northwest side at about 11:00 a.m.'
+    sources:
+      - ref: doc-pursue-fbi-uap-d008
+        strength: verified_primary
+  - when: December 2024, date line of the form
+    start: 2024-12
+    what: The FD-1057 is dated; the day is blacked out on the page image.
+    sources:
+      - ref: doc-pursue-fbi-uap-d008
+        strength: verified_primary
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: The form is released in PURSUE release 3; press, aggregator and forum coverage of the group follows (12-15 June).
+    sources:
+      - ref: doc-kutv-2026-06-12-northeast-orb-files
+        strength: secondary_only
+      - ref: doc-metabunk-2026-06-12-northeastern-orb-cases
+        strength: secondary_only
+conflicts:
+  - id: cf-nr-form-date
+    record: evt-northeastern-report-2024-12
+    field: period
+    description: The day of the form and survey. The page image shows it blacked out; a text-layer reading and a third-party
+      page give 12/1/2024. Nothing is chosen; the extracted value may be an OCR reading or a recovered one.
+    status: open
+    candidates:
+      - value: 12/[redacted]/2024
+        refs:
+          - doc-pursue-fbi-uap-d008
+      - value: 12/1/2024
+        refs:
+          - doc-uapledger-2026-fbi-uap-d008
+  - id: cf-nr-sighting-day
+    record: evt-northeastern-report-2024-12
+    field: timeline
+    description: The day of the agents' earlier observation. The form gives 11/[redacted]/2024; a third-party page reads 11
+      November 2024 for the sibling file D007.
+    status: open
+    candidates:
+      - value: a day in November 2024, redacted
+        refs:
+          - doc-pursue-fbi-uap-d008
+      - value: 11 November 2024 (day partly redacted)
+        refs:
+          - doc-uapledger-2026-fbi-uap-d008
+  - id: cf-nr-sighting-year
+    record: evt-northeastern-report-2024-12
+    field: timeline
+    description: The year of the agents' night visits. The form gives November 2024; one news piece places the FBI agents'
+      field visits in 2023.
+    status: open
+    candidates:
+      - value: November 2024
+        refs:
+          - doc-pursue-fbi-uap-d008
+      - value: '2023'
+        refs:
+          - doc-visiontimes-2026-06-15-northeast-orb-hotspot
+open_questions:
+  - id: oq-nr-days
+    question: On what days were the November observation and the December survey? Both are redacted, and readings from other
+      pages differ from the page image.
+    records:
+      - doc-pursue-fbi-uap-d008
+  - id: oq-nr-last-passage
+    question: What does the redacted passage at the end of the narrative say?
+    records:
+      - doc-pursue-fbi-uap-d008
+  - id: oq-nr-photos
+    question: What do the six enclosed photographs show? They are not in the release.
+    records:
+      - doc-pursue-fbi-uap-d008
+  - id: oq-nr-conclusion
+    question: Did the FBI reach any view about the November sighting? D008 states none.
+    records:
+      - doc-pursue-fbi-uap-d008
+  - id: oq-nr-d007
+    question: The details of the November observation rest on a third-party summary; the sibling form D007 was not read for
+      this record.
+    records:
+      - doc-pursue-fbi-uap-d007
+      - doc-uapledger-2026-fbi-uap-d008
+  - id: oq-nr-sides
+    question: No skeptic or UFO-research commentary on D008 itself was found beyond one forum post and two aggregator pages.
+    records:
+      - doc-metabunk-2026-06-12-northeastern-orb-cases
+claims_ledger:
+  - claim: Three FBI special agents surveyed the site in December 2024 and found nothing unusual where the November activity
+      was seen.
+    status_as_written: Stated in the FBI form (read in full); photographs not released.
+    refs:
+      - doc-pursue-fbi-uap-d008
+  - claim: Flying a drone or other aircraft at the site at night is unrealistic because of tree cover.
+    status_as_written: The agents' assessment on the form. A forum poster with night-flying experience says it can be done
+      from a gap or the shore.
+    refs:
+      - doc-pursue-fbi-uap-d008
+      - ana-metabunk-2026-06-12-northeastern-pond-drone-launch-ferriter
+narrative_drift:
+  - topic: The date of the survey
+    earliest: '12 June 2026, catalog and form: "December 2024", day blacked out.'
+    later: '15 December 2026 reading of the form on UAP Ledger: 12/1/2024.'
+    refs:
+      - doc-pursue-fbi-uap-d008
+      - doc-uapledger-2026-fbi-uap-d008
+  - topic: What the agents did
+    earliest: '12 June 2026, press: the agents visited the witness''s home in November; the December survey is not mentioned.'
+    later: '12 June 2026, aggregators: D008 is a follow-up site survey with a note on tree cover.'
+    refs:
+      - doc-kutv-2026-06-12-northeast-orb-files
+      - doc-disclosurearchives-2026-northeastern-orb-corpus
+      - doc-otherworlders-2026-northeastern-orb-sightings
+  - topic: The year of the agents' visits
+    earliest: 'The form: November 2024.'
+    later: '15 June 2026, Vision Times: 2023.'
+    refs:
+      - doc-pursue-fbi-uap-d008
+      - doc-visiontimes-2026-06-15-northeast-orb-hotspot
