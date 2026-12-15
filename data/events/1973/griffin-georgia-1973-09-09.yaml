@@ -1,24 +1,167 @@
 id: evt-griffin-georgia-1973-09-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Griffin and Spalding County, Georgia, lights and a coloured object, 9 September 1973
 category: uap
 period:
-  start:
-    as_written: Sunday night
-    value: '1973-09-09'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
-    pages: 2-A
-description: 'A Spalding County deputy reported two red lights descending and a Griffin resident an upside-down cup-and-saucer
-  shape with coloured lights over her house, with other reports in Griffin and at Newnan. Not compiled yet: nothing beyond
-  this press account has been checked.'
+  start: '1973-09-09'
+  end: '1973-09-09'
+  note: Sunday night 9 September 1973; hour not stated (UPI, Atlanta Journal 10 Sep 1973, p. 2-A).
+description: A UPI item datelined Griffin, Georgia, printed on 10 September 1973, says local authorities received new reports
+  on Sunday night, 9 September, of hovering objects with brightly coloured lights. A Spalding County deputy sent to a call
+  about an object over a house radioed that he saw two red lights descending slowly, and then they were gone. A Griffin woman
+  told police an upside-down cup-and-saucer-shaped object with gold, red and green lights on its underside hovered just above
+  the treetops over her house and made a "funny" noise. The item adds at least two other reports in Griffin and at Newnan,
+  about 30 miles to the west. The record rests on that one wire item as printed on one newspaper page; no Georgia local paper,
+  police record, research-group file or Griffin-specific explanation has been read.
 referenced_by:
   - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
-members: {}
+members:
+  reports: &id002
+    - rpt-1973-09-09-spalding-deputy-two-red-lights
+    - rpt-1973-09-09-griffin-cup-and-saucer-over-house
+  documents:
+    - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+    - doc-columbus-dispatch-1973-09-21-ufo-class-at-college
+    - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+  analyses:
+    - ana-buice-1973-georgia-space-debris
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Georgia, United States
+case_types:
+  - multiple_witness_wave
+  - lights
+duration:
+  as_written: not stated
+  source: rpt-1973-09-09-griffin-cup-and-saucer-over-house
+witnesses_summary:
+  - role: police
+    count: 1
+    note: A Spalding County deputy, not named in the item.
+    source: rpt-1973-09-09-spalding-deputy-two-red-lights
+  - role: civilian
+    count: 1
+    note: A Griffin woman who told police; at least two more reports are mentioned without detail.
+    source: rpt-1973-09-09-griffin-cup-and-saucer-over-house
+objects_summary:
+  text: Two red lights descending slowly and then gone (deputy), and an upside-down cup-and-saucer shape with gold, red and
+    green lights on its underside hovering just above treetop level (resident).
+  source: rpt-1973-09-09-griffin-cup-and-saucer-over-house
+explanation_families:
+  - id: satellite_debris_wave
+    label: Satellites or space debris (Fernbank astronomer, Georgia wave)
+timeline:
+  - when: 31 August to about 10 September 1973
+    start: '1973-08-31'
+    what: Per the wire item, reports from civilians, military police, local officers and state troopers across central and
+      south Georgia, Alabama, Tennessee and Florida for nearly two weeks.
+    sources: &id001
+      - ref: doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+        strength: verified_primary
+  - when: Saturday night 8 September 1973
+    start: '1973-09-08'
+    what: 'A Georgia highway patrolman at Manchester reports an object at treetop level, and military police at Hunter Army
+      Airfield report theirs (separate events: evt-manchester-georgia-1973-09-08, evt-hunter-army-airfield-1973-09-08).'
+    sources: *id001
+  - when: Early Sunday 9 September 1973
+    start: '1973-09-09'
+    what: 'An Auburn, Alabama, officer reports a changing-colour light (separate event: evt-auburn-alabama-1973-09-09).'
+    sources: *id001
+  - when: Sunday night 9 September 1973
+    start: '1973-09-09'
+    what: A Spalding County deputy answers a call about an object over a house and radios that he saw two red lights descending
+      slowly before they disappeared. A Griffin woman tells police of a cup-and-saucer-shaped object with coloured lights
+      over her house. At least two more reports come from Griffin and Newnan. Hours not stated.
+    records: *id002
+    sources: *id001
+  - when: 10 September 1973
+    start: '1973-09-10'
+    what: UPI from Griffin, 'Another UFO Seen In Spalding Skies', printed in the Atlanta Journal (p. 2-A); it gives a Fernbank
+      astronomer's satellite-and-debris remark as the only explanation offered.
+    records:
+      - ana-buice-1973-georgia-space-debris
+    sources: *id001
+  - when: 11 September 1973
+    start: '1973-09-11'
+    what: WSB-TV films a soil test in Griffin at a place where a man says a UFO landed (catalogue entry only; separate stub
+      evt-griffin-georgia-1973-09-11; link to the 9 September lights not shown).
+    sources:
+      - ref: doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+        strength: located
+  - when: 21 September 1973
+    start: '1973-09-21'
+    what: A Columbus Dispatch item mentions a Griffin resident reporting a golden, egg-shaped metallic object; its date and
+      relation to the 9 September lights are unknown (read only via a transcription page).
+    sources:
+      - ref: doc-columbus-dispatch-1973-09-21-ufo-class-at-college
+        strength: located
+conflicts: []
+open_questions:
+  - id: oq-griffin-hour
+    question: At what hour and for how long were the lights seen on Sunday night, and what were the weather, Moon and sky
+      conditions?
+    records: *id002
+  - id: oq-griffin-deputy
+    question: Who was the deputy, is there a sheriff's office log or call record, and were the deputy's call and the woman's
+      report the same one?
+    records: *id002
+  - id: oq-griffin-other-reports
+    question: What were the "at least two other reports" in Griffin and Newnan, and were they distinct from the two described?
+    next_sources:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+  - id: oq-griffin-local-press
+    question: What did the Griffin Daily News (10-11 September 1973), the Newnan Times-Herald and the Atlanta Constitution
+      print about the night? None has been read.
+  - id: oq-griffin-other-griffin-reports
+    question: Are the 11 September landing claim (WSB-TV film) and the egg-shaped object in the Columbus Dispatch of 21 September
+      linked to each other or to the 9 September lights? None of the three sources ties them.
+  - id: oq-griffin-fernbank
+    question: Did the Fernbank astronomer's remark concern the Griffin reports? The item gives it as the only explanation
+      offered; the remark was made before 9 September.
+    records:
+      - ana-buice-1973-georgia-space-debris
+  - id: oq-griffin-research
+    question: What do UFO-research sources (NICAP chronology, APRO Bulletin, MUFON and CUFOS files, Koi archive) and skeptic
+      writing say? None has been read; archive copies of a NICAP 1973 listing and a 1973 overview were searched for Spalding,
+      Newnan and Griffin without a match.
+claims_ledger:
+  - claim: Local authorities received new reports of hovering objects with coloured lights in Spalding County on Sunday night,
+      9 September 1973.
+    status_as_written: Stated by UPI; no second source read.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+  - claim: A deputy saw two red lights descend slowly and vanish.
+    status_as_written: Given as what he radioed his office; not seen in any other source.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - rpt-1973-09-09-spalding-deputy-two-red-lights
+  - claim: A Griffin woman saw an upside-down cup-and-saucer-shaped object with gold, red and green lights hover over her
+      house.
+    status_as_written: Given as what she told police; not seen in any other source.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - rpt-1973-09-09-griffin-cup-and-saucer-over-house
+  - claim: The wave of reports may be satellites and falling space debris.
+    status_as_written: A Fernbank astronomer's suggestion, reported as the only explanation offered; made before the Griffin
+      night and not tied by the item to it.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - ana-buice-1973-georgia-space-debris
+narrative_drift:
+  - topic: Shape and lights
+    earliest: 'UPI, 10 Sep 1973: upside-down cup-and-saucer shape with gold, red and green lights on the bottom, lights changing
+      colour.'
+    later: No retelling of the 9 September Griffin reports has been found. A Columbus Dispatch item of 21 Sep 1973 (seen only
+      via a transcription) mentions a "golden, egg-shaped" object from a Griffin resident; it may be a different report.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - doc-columbus-dispatch-1973-09-21-ufo-class-at-college
+  - topic: The deputy's sighting
+    earliest: 'UPI, 10 Sep 1973: two red lights descending slowly, then gone.'
+    later: No later version found.
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
