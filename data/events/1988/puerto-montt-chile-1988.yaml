@@ -1,23 +1,272 @@
 id: evt-puerto-montt-chile-1988
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Boeing 737 approach and large light at Puerto Montt, Chile, 1988
+record_status: in_progress
+title: Airline Boeing 737 approach and light at Puerto Montt, Chile, 1 June 1988
 category: uap
 period:
-  start:
-    as_written: in 1988
-    value: '1988'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-cfi-2007-11-12-panelist-statements
-description: 'Bravo Garrido described a 737 pilot turning steeply to avoid a large white light with green and red, also
-  seen from the tower. Not compiled yet: only the speaker''s 2007 account has been read.'
+  start: '1988-06-01'
+  end: '1988-06-01'
+description: A LAN Chile Boeing 737 crew and ground controllers reported a white light heading for the plane on approach to
+  El Tepual airport, Puerto Montt, said to be around midnight on 1 June 1988. The crew reported a near collision; the light
+  was followed for about five minutes. All accounts are later retellings (a 2007 statement by a Chilean Army pilot, a UFO-research
+  web page, a blog post) and they differ on colour, radar and whether the pilot turned. No contemporary press or official
+  file was found.
 referenced_by:
   - evt-npc-pilots-press-conference-2007-11-12
   - doc-cfi-2007-11-12-panelist-statements
-members: {}
+members:
+  reports:
+    - rpt-1988-06-01-puerto-montt-tepual-light
+  documents:
+    - doc-cfi-2007-11-12-panelist-statements
+    - doc-noufors-bravo-garrido
+    - doc-realtvufos-2009-07-10-air-traffic-audio
+    - doc-dgac-informacion-aeronautica-puerto-montt
+    - doc-openminds-2010-11-09-chilean-army-officer-book
+    - doc-bravo-2010-ufologia-aeronautica
+  people:
+    - person:rodrigo-bravo-garrido
+    - person:gustavo-rodriguez-navarro
+  analyses:
+    - ana-bravo-2007-puerto-montt-account
+    - ana-noufors-puerto-montt-real-object
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Puerto Montt, Los Lagos, Chile
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: about five minutes
+  source: rpt-1988-06-01-puerto-montt-tepual-light
+  note: How long the controller followed the light, per NoUFORS.
+witnesses_summary:
+  - role: aircrew
+    note: The crew of an airline Boeing 737; number not stated.
+    source: rpt-1988-06-01-puerto-montt-tepual-light
+  - role: official
+    note: An area control centre controller and a supervising controller with binoculars.
+    source: rpt-1988-06-01-puerto-montt-tepual-light
+objects_summary:
+  text: One white light, estimated by the controller as circular, about 60 m across, with a flat metallic base lit by flashes
+    from below, heading for the airport and passing within about 1,500 m.
+  source: rpt-1988-06-01-puerto-montt-tepual-light
+write_up: docs/events/puerto-montt-chile-1988.md
+timeline:
+  - when: Date not found
+    start: "1988"
+    what: Informacion Aeronautica, the DGAC magazine, is said to publish the controller report and transcript.
+    sources:
+      - ref: doc-dgac-informacion-aeronautica-puerto-montt
+        strength: secondary_only
+  - when: 1 June 1988, around midnight
+    start: '1988-06-01'
+    what: A LAN 737 on approach to El Tepual airport is reported to meet a light; crew and controllers see it; about five
+      minutes.
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    sources:
+      - ref: doc-noufors-bravo-garrido
+        strength: secondary_only
+  - when: 12 Nov 2007
+    start: '2007-11-12'
+    what: Bravo Garrido's National Press Club statement gives the case as 1988, a 737 on final approach, a steep left turn
+      and tower sightings.
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    sources:
+      - ref: doc-cfi-2007-11-12-panelist-statements
+        strength: verified_primary
+  - when: '2009'
+    start: '2009'
+    what: The NoUFORS page gives the detailed account (undated page).
+    sources:
+      - ref: doc-noufors-bravo-garrido
+        strength: secondary_only
+  - when: 10 Jul 2009
+    start: '2009-07-10'
+    what: A blog post offers a radio recording linked to "LAN 45", "probably" 1988.
+    sources:
+      - ref: doc-realtvufos-2009-07-10-air-traffic-audio
+        strength: secondary_only
+  - when: '2010'
+    start: '2010'
+    what: Bravo Garrido's book Ufologia Aeronautica appears; its text on this case was not seen.
+    sources:
+      - ref: doc-bravo-2010-ufologia-aeronautica
+        strength: located
+conflicts:
+  - id: cf-puerto-montt-date
+    record: rpt-1988-06-01-puerto-montt-tepual-light
+    field: observed.start
+    description: Which date.
+    status: open
+    candidates:
+      - value: 1 June 1988, around midnight
+        refs:
+          - doc-noufors-bravo-garrido
+          - doc-openminds-2010-11-09-chilean-army-officer-book
+      - value: probably 1988
+        refs:
+          - doc-realtvufos-2009-07-10-air-traffic-audio
+      - value: '1988'
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+    next_step: 'Lean: none. Next: the DGAC article, the transcript, a CEFAA file or June 1988 Chilean press.'
+  - id: cf-puerto-montt-light
+    record: rpt-1988-06-01-puerto-montt-tepual-light
+    field: features.light
+    description: Colour of the light.
+    status: open
+    candidates:
+      - value: white
+        refs:
+          - doc-noufors-bravo-garrido
+      - value: white surrounded by green and red
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+      - value: yellow changing to red
+        refs:
+          - doc-realtvufos-2009-07-10-air-traffic-audio
+    next_step: 'Lean: none. Next: the DGAC article, the transcript, a CEFAA file or June 1988 Chilean press.'
+  - id: cf-puerto-montt-pilot-action
+    record: rpt-1988-06-01-puerto-montt-tepual-light
+    field: details
+    description: What the pilot did.
+    status: open
+    candidates:
+      - value: steep left turn to avoid a collision
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+      - value: reported a near collision four times; landed without further disturbances
+        refs:
+          - doc-noufors-bravo-garrido
+    next_step: 'Lean: none. Next: the DGAC article, the transcript, a CEFAA file or June 1988 Chilean press.'
+  - id: cf-puerto-montt-radar
+    record: rpt-1988-06-01-puerto-montt-tepual-light
+    field: details
+    description: Whether radar showed it.
+    status: open
+    candidates:
+      - value: ground radar at times did not detect the traffic
+        refs:
+          - doc-noufors-bravo-garrido
+      - value: seen by a radar operator but not on radar
+        refs:
+          - doc-realtvufos-2009-07-10-air-traffic-audio
+      - value: not mentioned
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+    next_step: 'Lean: none. Next: the DGAC article, the transcript, a CEFAA file or June 1988 Chilean press.'
+  - id: cf-puerto-montt-observer
+    record: rpt-1988-06-01-puerto-montt-tepual-light
+    field: witnesses
+    description: Who saw it from the ground.
+    status: open
+    candidates:
+      - value: an area control centre controller and a supervising controller with binoculars
+        refs:
+          - doc-noufors-bravo-garrido
+      - value: control-tower personnel
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+      - value: a radar operator
+        refs:
+          - doc-realtvufos-2009-07-10-air-traffic-audio
+    next_step: 'Lean: none. Next: the DGAC article, the transcript, a CEFAA file or June 1988 Chilean press.'
+  - id: cf-puerto-montt-aircraft
+    record: rpt-1988-06-01-puerto-montt-tepual-light
+    field: description
+    description: Aircraft type.
+    status: open
+    candidates:
+      - value: Boeing 737, LAN flight 045
+        refs:
+          - doc-noufors-bravo-garrido
+      - value: Boeing 737
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+      - value: '"LAN 45", type not given'
+        refs:
+          - doc-realtvufos-2009-07-10-air-traffic-audio
+    next_step: 'Lean: none. Next: the DGAC article, the transcript, a CEFAA file or June 1988 Chilean press.'
+open_questions:
+  - id: oq-puerto-montt-primary
+    question: Do the DGAC magazine article, the controller report or the radio transcript survive, and do they give the date
+      and the 737 type?
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    next_sources:
+      - doc-dgac-informacion-aeronautica-puerto-montt
+  - id: oq-puerto-montt-same-event
+    question: Are the steep turn and green and red lights of the 2007 statement and the NoUFORS account the same event? Neither
+      source has the other detail.
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    next_sources:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+  - id: oq-puerto-montt-audio
+    question: Who made the blog post recording (military or civil aeronautics) and is it of this flight?
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    next_sources:
+      - doc-realtvufos-2009-07-10-air-traffic-audio
+  - id: oq-puerto-montt-press
+    question: Did Puerto Montt or national press report it in June 1988?
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    next_sources:
+      - doc-dgac-informacion-aeronautica-puerto-montt
+  - id: oq-puerto-montt-skeptic
+    question: Has any official, CEFAA or skeptical evaluation been published? None was found.
+    records:
+      - rpt-1988-06-01-puerto-montt-tepual-light
+    next_sources:
+      - doc-noufors-bravo-garrido
+claims_ledger:
+  - claim: The simultaneous air and ground sighting leaves little doubt of a real object.
+    status_as_written: The NoUFORS page opinion; no evaluation found.
+    refs:
+      - doc-noufors-bravo-garrido
+  - claim: The pilot turned steeply to avoid the light.
+    status_as_written: Bravo Garrido 2007 only; the NoUFORS account has a landing without further disturbances.
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+  - claim: The object was not on radar.
+    status_as_written: NoUFORS says at times not detected; the blog says not on radar; no radar record seen.
+    refs:
+      - doc-noufors-bravo-garrido
+      - doc-realtvufos-2009-07-10-air-traffic-audio
+narrative_drift:
+  - topic: Date
+    earliest: In 1988 (Bravo Garrido, 12 Nov 2007)
+    later: 1 June 1988 around midnight (NoUFORS, undated); "probably 1988" (blog, 10 Jul 2009)
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+      - doc-realtvufos-2009-07-10-air-traffic-audio
+  - topic: Light colour
+    earliest: White surrounded by green and red (2007)
+    later: White (NoUFORS); yellow to red (blog, 2009)
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+      - doc-realtvufos-2009-07-10-air-traffic-audio
+  - topic: Pilot action
+    earliest: Steep left turn (2007)
+    later: Near-collision calls, then a normal landing (NoUFORS)
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+  - topic: Radar
+    earliest: Not mentioned (2007)
+    later: At times not detected (NoUFORS); not on radar (blog, 2009)
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+      - doc-realtvufos-2009-07-10-air-traffic-audio
