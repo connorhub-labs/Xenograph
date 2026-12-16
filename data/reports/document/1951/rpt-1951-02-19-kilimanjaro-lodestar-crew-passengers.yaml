@@ -1,0 +1,193 @@
+id: rpt-1951-02-19-kilimanjaro-lodestar-crew-passengers
+record_type: report
+source: document
+source_ref:
+  document: doc-gross-patrick-kilimandjaro-1951
+  also:
+    - ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+      note: The Outspan, January 1954, the earliest print account read here.
+      verification: verified_ocr
+    - ref: doc-nicap-lodestar-crew-kilimanjaro
+      note: Short case entry.
+      verification: secondary_only
+category: aerial
+observed:
+  start:
+    as_written: 7 a.m. (Outspan); about 07:20 (Gross page, NICAP)
+    status: conflicting
+    origin: secondary
+    ref: doc-gross-patrick-kilimandjaro-1951
+    precision: approx_quarter_hour
+    candidates:
+      - value: 1951-02-19T07:00+03:00
+        as_written: 7 a.m.
+        precision: approx_hour
+        origin: secondary
+        ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+        verification: verified_ocr
+      - value: 1951-02-19T07:20+03:00
+        as_written: about 07:20
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-nicap-lodestar-crew-kilimanjaro
+        verification: secondary_only
+location:
+  as_written: near Kilimanjaro, Nairobi to Mombasa or Dar es Salaam
+  status: conflicting
+  origin: secondary
+  ref: doc-gross-patrick-kilimandjaro-1951
+  precision: region
+  candidates:
+    - as_written: Nairobi to Mombasa
+      origin: secondary
+      ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+      verification: verified_ocr
+    - as_written: Nairobi to Dar es Salaam
+      origin: secondary
+      ref: doc-bluebook-atic-card-1951-02-east-africa
+      verification: secondary_only
+witnesses:
+  count:
+    status: conflicting
+    origin: secondary
+    ref: doc-gross-patrick-kilimandjaro-1951
+    as_written: nine in all (Outspan); eleven in all (Gross, 2 crew and 9 passengers)
+    candidates:
+      - value: 9
+        as_written: pilot, co-pilot and 7 passengers
+        origin: secondary
+        ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+        verification: verified_ocr
+      - value: 11
+        as_written: 2 crew and 9 passengers
+        origin: secondary
+        ref: doc-gross-patrick-kilimandjaro-1951
+        verification: secondary_only
+  kind:
+    - civilian
+    - other
+  people:
+    - ref: person:bicknell-eaa-1951
+      role: witness
+      origin: secondary
+    - ref: person:merrifield-eaa-1951
+      role: witness
+      origin: secondary
+    - ref: person:fussell-1951
+      role: witness
+      origin: press
+    - ref: person:overstreet-1951
+      role: witness
+      origin: secondary
+    - ref: person:vernon-1951
+      role: witness
+      origin: secondary
+    - ref: group:kilimanjaro-1951-other-passengers
+      role: witness
+      origin: secondary
+features:
+  shape:
+    - term: elongated_cylinder
+      status: known
+      source_term: sausage-like
+      as_written: sausage-like
+      origin: secondary
+      ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+      attributed_to: person:fussell-1951
+      verification: verified_ocr
+    - term: elongated_cylinder
+      status: known
+      source_term: bullet-shaped, metallic
+      as_written: bullet-shaped
+      origin: secondary
+      ref: doc-mombasa-clipping-flying-saucer-snapped-1951-02
+      attributed_to: person:fussell-1951
+      verification: secondary_only
+  motion:
+    - term: stationary
+      status: known
+      detail: About 10 to 17 minutes depending on the account.
+      origin: secondary
+      ref: doc-nicap-lodestar-crew-kilimanjaro
+      verification: secondary_only
+    - term: ascending
+      status: known
+      detail: Rose by several thousand feet, paused, then left laterally at speed.
+      origin: secondary
+      ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+      verification: verified_ocr
+    - term: rapid_departure
+      status: known
+      detail: 'Captain Bicknell: about 60 miles in 3 minutes.'
+      origin: secondary
+      ref: doc-gross-patrick-kilimandjaro-1951
+      attributed_to: person:bicknell-eaa-1951
+      verification: secondary_only
+  altitude:
+    status: conflicting
+    origin: secondary
+    ref: doc-gross-patrick-kilimandjaro-1951
+    as_written: about 25,000 ft (Outspan) or about 10,000 ft (Gross, quoting a crew member)
+    precision: approx
+    candidates:
+      - value: 25000
+        as_written: 25,000 ft; plane at 9,000 ft
+        origin: secondary
+        ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+        verification: verified_ocr
+      - value: 10000
+        as_written: about 10,000 ft
+        origin: secondary
+        ref: doc-nicap-lodestar-crew-kilimanjaro
+        verification: secondary_only
+  size:
+    status: conflicting
+    origin: secondary
+    ref: doc-gross-patrick-kilimandjaro-1951
+    as_written: over 200 ft long (captain); twice an airliner or whale-sized (other accounts)
+    precision: approx
+    candidates:
+      - as_written: over 200 ft long, dull silver with dark bands and a square-cut fin
+        origin: secondary
+        ref: doc-gross-patrick-kilimandjaro-1951
+        verification: secondary_only
+        note: Attributed to the captain.
+      - as_written: two or three times the size of an airliner
+        origin: secondary
+        ref: doc-gross-patrick-kilimandjaro-1951
+        verification: secondary_only
+        note: Attributed to a passenger named Vernon.
+  object_count:
+    value: 1
+    status: known
+    origin: secondary
+    ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+    verification: verified_ocr
+sensors:
+  - kind: photo
+    status: conflicting
+    detail: A camera frame said to show a small dark object, and cine film, are reported; the airline wrote in 1952 that photographs
+      were non-existent.
+    refs:
+      - ref: doc-gross-patrick-kilimandjaro-1951
+        verification: secondary_only
+      - ref: doc-eaa-letter-1952-10-25
+        verification: secondary_only
+    candidates:
+      - as_written: a camera frame showed a small dark object; cine film reported
+        origin: secondary
+        ref: doc-gross-patrick-kilimandjaro-1951
+        verification: secondary_only
+      - as_written: photographs non existent (airline letter, Oct 1952)
+        origin: secondary
+        ref: doc-eaa-letter-1952-10-25
+        verification: secondary_only
+summary: From an East African Airways Lodestar early on 19 February 1951 near Kilimanjaro, the crew and passengers reported
+  an elongated, silver-grey object hanging still for about 10 to 17 minutes, then rising and leaving sideways at speed. Accounts
+  differ on route, time, altitude, duration, shape word and the number of people on board. A signed statement is said to have
+  been made at Mombasa.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-16'
+  created_by: xenograph (claude)
