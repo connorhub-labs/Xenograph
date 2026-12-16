@@ -1,23 +1,153 @@
 id: evt-st-petersburg-russia-1997-02-19
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: St. Petersburg, Russia, lights, 19 February 1997
 category: uap
 period:
-  start:
-    as_written: 19 February 1997
-    value: '1997-02-19'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-kitei-2010-phoenix-lights-revised
-    note: Kitei 2010, ch. 10 (about 55%).
-description: 'Lights videotaped over St. Petersburg that Kitei says look like her 23 January 1997 photographs. Not compiled
-  yet: these details come only from the records that mention it.'
+  start: '1997-02-19'
+  end: '1997-02-19'
+description: Orange lights in a changing formation were reported over and around St. Petersburg on the evening of 19 February 1997, for about 20 minutes. A student videotaped them from a kitchen, controllers and a pilot are said to have seen lights, and Capt. Pavel Syrchenko is quoted as saying at least three videos exist. Known only from two overlapping web pages and from Lynne Kitei's 2010 book, which compares the video with her January 1997 Phoenix photographs. No contemporary press, official file or skeptic account was found.
 referenced_by:
   - doc-kitei-2010-phoenix-lights-revised
-members: {}
+members:
+  reports:
+    - rpt-1997-02-19-st-petersburg-lights
+  analyses:
+    - ana-syrchenko-1997-st-petersburg-no-match
+    - ana-kitei-2010-st-petersburg-resembles-her-photographs
+    - ana-richardson-st-petersburg-compared-to-phoenix
+  documents:
+    - doc-patrickgross-vidrus-russian-eastern-block-footages
+    - doc-ufocasebook-st-petersburg-1997
+    - doc-kitei-2010-phoenix-lights-revised
+  people:
+    - person:pavel-syrchenko
+    - anon:st-petersburg-1997-02-19-cameraman
+    - anon:st-petersburg-1997-02-19-controller
+    - person:lynne-kitei
 record_meta:
   created: '2026-12-07'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
+region: St. Petersburg, Russia
+case_types:
+  - lights
+  - photo_film
+witnesses_summary:
+  - role: civilian
+    note: A student cameraman; other witnesses at other locations are not counted.
+    source: rpt-1997-02-19-st-petersburg-lights
+  - role: official
+    note: Air traffic controllers.
+    source: rpt-1997-02-19-st-petersburg-lights
+  - role: pilot
+    note: A pilot on the runway.
+    source: rpt-1997-02-19-st-petersburg-lights
+duration:
+  as_written: about 20 minutes
+  approx_minutes: 20
+  source: rpt-1997-02-19-st-petersburg-lights
+objects_summary:
+  text: Orange lights in a formation that changed shape; one page says triangular formations.
+  source: rpt-1997-02-19-st-petersburg-lights
+timeline:
+  - when: Date not stated
+    start: "1997"
+    what: Capt. Pavel Syrchenko is quoted on at least three videos and on finding no match with planes or balloons.
+    records:
+      - ana-syrchenko-1997-st-petersburg-no-match
+    sources:
+      - ref: doc-patrickgross-vidrus-russian-eastern-block-footages
+        strength: secondary_only
+      - ref: doc-ufocasebook-st-petersburg-1997
+        strength: secondary_only
+  - when: 19 Feb 1997, about 19:00 to 19:20
+    start: '1997-02-19T19:00'
+    what: Lights seen and videotaped over St. Petersburg; controllers and a runway pilot are said to have seen lights, and a controller sketched the formations. Time zone not stated.
+    records:
+      - rpt-1997-02-19-st-petersburg-lights
+    sources:
+      - ref: doc-patrickgross-vidrus-russian-eastern-block-footages
+        strength: secondary_only
+      - ref: doc-ufocasebook-st-petersburg-1997
+        strength: secondary_only
+  - when: 30 Aug 2002
+    start: '2002-08-30'
+    what: The Patrick Gross page carrying the entry is last updated, as it states.
+    sources:
+      - ref: doc-patrickgross-vidrus-russian-eastern-block-footages
+        strength: secondary_only
+  - when: '2010'
+    start: '2010-01-01'
+    what: Kitei's revised book compares the video with her 23 January 1997 photographs.
+    records:
+      - ana-kitei-2010-st-petersburg-resembles-her-photographs
+    sources:
+      - ref: doc-kitei-2010-phoenix-lights-revised
+        strength: verified_primary
+conflicts:
+  - id: cf-time
+    record: rpt-1997-02-19-st-petersburg-lights
+    field: time of sighting
+    description: One page gives 7:15 pm (and a start at 7:00 pm); the other gives about 7:00 to 7:20 pm. The ranges overlap; nothing is picked.
+    status: open
+    candidates:
+      - value: 7:15 pm
+        refs:
+          - doc-patrickgross-vidrus-russian-eastern-block-footages
+      - value: about 7:00 to 7:20 pm
+        refs:
+          - doc-ufocasebook-st-petersburg-1997
+open_questions:
+  - id: oq-kitei-chapter
+    question: What does chapter 10 of Kitei's book say about who supplied the video and what she compared?
+    records:
+      - doc-kitei-2010-phoenix-lights-revised
+  - id: oq-original
+    question: What is the original source of the two web pages (the Why Files text is undated and not found), and where did Syrchenko's statements first appear?
+    records:
+      - doc-ufocasebook-st-petersburg-1997
+  - id: oq-contemporary
+    question: Do Russian press, Russian UFO-group reports or airport sources from February 1997 describe the event? None was found; a newspaper archive search is needed.
+  - id: oq-agency
+    question: For which body did Capt. Syrchenko speak, and is the time local time?
+    records:
+      - person:pavel-syrchenko
+  - id: oq-radar
+    question: Did the lights appear on radar? The Gross page says this is not known.
+    records:
+      - rpt-1997-02-19-st-petersburg-lights
+  - id: oq-skeptic
+    question: Is there any skeptic or identification discussion of the event? None was found.
+claims_ledger:
+  - claim: Lights in formation were seen and videotaped over St. Petersburg on 19 February 1997.
+    status_as_written: Second-hand; two overlapping web pages and a book
+    independent_sources: None established; the web pages appear to derive from each other
+    refs:
+      - doc-patrickgross-vidrus-russian-eastern-block-footages
+      - doc-ufocasebook-st-petersburg-1997
+      - doc-kitei-2010-phoenix-lights-revised
+  - claim: Air traffic controllers and a runway pilot saw the lights.
+    status_as_written: One web page, no source named
+    independent_sources: None
+    refs:
+      - doc-patrickgross-vidrus-russian-eastern-block-footages
+  - claim: The lights matched no military or civilian plane or balloon.
+    status_as_written: Attributed to Capt. Syrchenko on one web page
+    independent_sources: None
+    refs:
+      - doc-ufocasebook-st-petersburg-1997
+  - claim: The video resembles Kitei's 23 January 1997 Phoenix photographs.
+    status_as_written: Kitei's own comparison
+    independent_sources: None
+    refs:
+      - doc-kitei-2010-phoenix-lights-revised
+narrative_drift:
+  - topic: framing and comparison
+    earliest: 'Gross page (updated 30 Aug 2002): the event is a Russian video; it compares it to a German event at Greifswald and does not mention Phoenix.'
+    later: 'UFO Casebook / Why Files text (undated): triangular formations preceded by strange lights, compared to the Phoenix lights. Kitei, 2010: the video looks like her 23 January 1997 photographs.'
+    refs:
+      - doc-patrickgross-vidrus-russian-eastern-block-footages
+      - doc-ufocasebook-st-petersburg-1997
+      - doc-kitei-2010-phoenix-lights-revised
