@@ -1,24 +1,259 @@
 id: evt-raf-tornado-1990-11-05
 record_type: event
 event_kind: encounter
-record_status: stub
 title: RAF Tornado crew report of an overtaking lit shape, 5 November 1990
 category: uap
+region: North Sea / Dutch-controlled airspace
 period:
-  start:
-    value: '1990-11-05'
-    as_written: 5 Nov 1990
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
-description: 'A blog quotes an MoD telex and a later minute (DEFE 24/3127/1) on an RAF Tornado crew who reported,
-  at about 18:00 UT, a shape with white and blue lights and trails overtaking them at flight level 270. It may be
-  a view of the same evening''s re-entry; nothing here has compared them. Not compiled yet: these details come only
-  from the record that mentions it.'
+  start: '1990-11-05'
+  end: '1990-11-05'
+description: An RAF Tornado crew, flying east from the UK to Germany at flight level 270 under Dutch military radar
+  control, reported a large plane-shaped form with five or six steady white lights and one blue light overtaking
+  them on the right at about 18:00 UT on 5 November 1990. The sources are one blog post quoting an MoD telex and
+  minute, two unread press items and satellite-tracking posts. The same evening a rocket-stage re-entry was seen
+  over France; no source read has compared the two tracks.
 referenced_by:
   - doc-ufos-scientificresearch-2017-12-08-tornado-1990
-members: {}
+case_types:
+  - aircrew
+  - lights
+  - government_release
+duration:
+  as_written: not stated
+  source: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+  note: The telex and minute do not say how long it was in view.
+witnesses_summary:
+  - role: aircrew
+    note: The two-seat reporting Tornado; two other Tornado crews are said to have seen it.
+    source: rpt-1990-11-05-raf-tornado-crew
+objects_summary:
+  text: A large plane-shaped form with five or six steady white lights and one blue light, with trails from the
+    blue area, overtaking at the same level and then accelerating away.
+  source: rpt-1990-11-05-raf-tornado-crew
+explanation_families:
+  - id: reentry
+    label: Re-entry of a rocket stage
+  - id: stealth_aircraft
+    label: A then-secret military plane (the other crews' guess)
+  - id: unresolved
+    label: No identification given
+members:
+  reports:
+    - rpt-1990-11-05-raf-tornado-crew
+  documents:
+    - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+    - doc-tna-defe-24-3127-1
+    - doc-tna-defe-24-3128-1
+    - doc-tna-defe-31-180-1
+    - doc-clarke-2009-national-archives-ufo-files-3
+    - doc-dailymail-2009-ufo-sightings-stealth
+    - doc-telegraph-2011-ufo-files-tornado-north-sea
+    - doc-tna-2009-03-highlights-guide
+    - doc-seesat-2005-12-17-molczan-gorizont-21-decay
+    - doc-satobs-oberg-1990-11-05-french-wave
+    - doc-geipan-cas-1990-11-01225
+    - doc-geipan-pilot-forms-1990-11-05
+  people:
+    - anon:raf-tornado-1990-11-05-reporting-squadron-leader
+    - group:raf-tornado-1990-11-05-other-crews
+    - person:david-clarke
+    - person:keith-basterfield
+    - person:ted-molczan
+    - person:james-oberg
+  analyses:
+    - ana-tornado-crews-1990-stealth-aircraft
+    - ana-clarke-2009-tornado-rocket-body-debris
+    - ana-basterfield-2017-tornado-reentry-timing
+    - ana-mod-2000-tornado-minute
+timeline:
+  - when: 5 Nov 1990, about 18:00 UT
+    start: '1990-11-05T18:00:00Z'
+    what: Tornado crew at FL270 near the MC6 area reports a lit plane-shaped form overtaking on the right.
+    records:
+      - rpt-1990-11-05-raf-tornado-crew
+    sources:
+      - ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+        strength: secondary_only
+  - when: 5 Nov 1990, 18:00-18:06 UT
+    start: '1990-11-05T18:00:00Z'
+    what: Re-entry of the Gorizont 21 stage (1990-094C) seen over France and neighbouring countries; see the France
+      event.
+    sources:
+      - ref: doc-seesat-2005-12-17-molczan-gorizont-21-decay
+        strength: verified_ocr_or_transcription
+  - when: 6 Nov 1990
+    start: '1990-11-06'
+    what: RAF West Drayton telexes MODUK AIR under the subject "Aerial Phenomena" (file p. 182).
+    sources:
+      - ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+        strength: secondary_only
+  - when: 25 Sep 2000
+    start: '2000-09-25'
+    what: A query on air-defence matters (D/Sec(AS) 64/3/5) reaches the MoD air staff.
+    sources:
+      - ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+        strength: secondary_only
+  - when: 30 Oct 2000
+    start: '2000-10-30'
+    what: A loose minute answers it, with notes on this report (file pp. 171-174).
+    records:
+      - ana-mod-2000-tornado-minute
+    sources:
+      - ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+        strength: secondary_only
+  - when: 17 Dec 2005
+    start: '2005-12-17'
+    what: Ted Molczan posts that 1990-094C decayed at about 18 UT on 5 Nov 1990.
+    sources:
+      - ref: doc-seesat-2005-12-17-molczan-gorizont-21-decay
+        strength: verified_ocr_or_transcription
+  - when: Mar 2009
+    start: 2009-03
+    what: Third release of MoD UFO files; press items and a TNA guide are said to mention the report.
+    records:
+      - ana-clarke-2009-tornado-rocket-body-debris
+    sources:
+      - ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+        strength: secondary_only
+  - when: 22 Jun 2017
+    start: '2017-06-22'
+    what: DEFE 24/3127/1 opened to the public.
+    sources:
+      - ref: doc-tna-defe-24-3127-1
+        strength: located
+  - when: 8 Dec 2017
+    start: '2017-12-08'
+    what: A blog post quotes the telex and minute and compares the time with the re-entry.
+    records:
+      - ana-basterfield-2017-tornado-reentry-timing
+    sources:
+      - ref: doc-ufos-scientificresearch-2017-12-08-tornado-1990
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-rt90-location
+    record: rpt-1990-11-05-raf-tornado-crew
+    field: location
+    description: Where the Tornado was.
+    status: open
+    candidates:
+      - value: '"M.C. 6 area. Fl270 YPENBURG" (telex; Ypenburg is a Dutch airfield)'
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - value: leaving UK airspace in the MC6 area (minute)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - value: over the North Sea (blog post summary)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+  - id: cf-rt90-radar
+    record: rpt-1990-11-05-raf-tornado-crew
+    field: radar detection
+    description: What radar is said to have shown.
+    status: open
+    candidates:
+      - value: Under Dutch military radar control; no radar detail given (telex)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - value: No evidence UK air-defence radar did or did not detect it (minute)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - value: No Dutch military detection and none on the crew's radar (2009 and 2011 press, via the blog post)
+        refs:
+          - doc-dailymail-2009-ufo-sightings-stealth
+          - doc-telegraph-2011-ufo-files-tornado-north-sea
+  - id: cf-rt90-what-was-seen
+    record: rpt-1990-11-05-raf-tornado-crew
+    field: identification
+    description: What the form is said to have been.
+    status: open
+    candidates:
+      - value: possibly a stealth plane (other crews, telex)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - value: burning debris of a Soviet rocket body (Clarke, 2009)
+        refs:
+          - doc-clarke-2009-national-archives-ufo-files-3
+      - value: time matches the stage re-entry, with no UK observers (Basterfield, 2017)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - value: no identification (MoD minute, 2000)
+        refs:
+          - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+    related_analyses:
+      - ana-tornado-crews-1990-stealth-aircraft
+      - ana-clarke-2009-tornado-rocket-body-debris
+      - ana-basterfield-2017-tornado-reentry-timing
+      - ana-mod-2000-tornado-minute
+open_questions:
+  - id: oq-rt90-dutch
+    question: What did the 2005 Dutch re-investigation and the pilot and controller recording say? The link to them
+      is dead.
+    records:
+      - doc-clarke-2009-national-archives-ufo-files-3
+  - id: oq-rt90-pages
+    question: What do the telex and minute say on the file pages? Only the blog transcription was read.
+    records:
+      - doc-tna-defe-24-3127-1
+      - doc-tna-defe-24-3128-1
+  - id: oq-rt90-press
+    question: Do the 2009 Daily Mail and 2011 Telegraph items say what the blog post says? Neither was read.
+    records:
+      - doc-dailymail-2009-ufo-sightings-stealth
+      - doc-telegraph-2011-ufo-files-tornado-north-sea
+  - id: oq-rt90-track
+    question: Does the re-entry track, seen over France, Belgium and Italy, pass near where the Tornado was? No
+      source read compares them.
+    records:
+      - doc-seesat-2005-12-17-molczan-gorizont-21-decay
+      - evt-france-reentry-1990-11-05
+  - id: oq-rt90-dutch-press
+    question: Did Dutch or UK papers of 6-8 Nov 1990 report a fireball? No newspaper page was read.
+claims_ledger:
+  - claim: A large lit plane-shaped form overtook three Tornados at FL270.
+    status_as_written: Reported by the reporting crew; two other crews said to have seen it; seen only through a
+      blog's quotation of the telex
+    refs:
+      - rpt-1990-11-05-raf-tornado-crew
+      - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+  - claim: It was a stealth plane.
+    status_as_written: A guess recorded in the telex as the other crews' possible identification
+    refs:
+      - ana-tornado-crews-1990-stealth-aircraft
+  - claim: It was debris of a Soviet rocket body.
+    status_as_written: David Clarke, 2009, as quoted in 2017; the 1800z time agrees with the stage re-entry, but
+      no UK observers are listed
+    refs:
+      - ana-clarke-2009-tornado-rocket-body-debris
+      - ana-basterfield-2017-tornado-reentry-timing
+  - claim: Radar detected it.
+    status_as_written: No source read says so; press items cited say no detection
+    refs:
+      - doc-dailymail-2009-ufo-sightings-stealth
+      - doc-telegraph-2011-ufo-files-tornado-north-sea
+      - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+narrative_drift:
+  - topic: what it was
+    earliest: '6 Nov 1990 telex: "possible identified it as a stealth aircraft" by two other crews.'
+    later: '2000 minute: no identification, captain may have revised his view; 2009: crew "had actually seen" rocket
+      debris (Clarke); 2017: time matches the re-entry, no UK observers (Basterfield).'
+    refs:
+      - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - doc-clarke-2009-national-archives-ufo-files-3
+  - topic: radar
+    earliest: '1990 telex: under Dutch military radar control, no detail.'
+    later: '2009-2011 press, via the blog post: no Dutch military or crew radar detection.'
+    refs:
+      - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - doc-dailymail-2009-ufo-sightings-stealth
+      - doc-telegraph-2011-ufo-files-tornado-north-sea
+  - topic: where
+    earliest: '1990 telex: "M.C. 6 area" and "YPENBURG".'
+    later: '2009 TNA guide snippet: over Germany under Dutch radar control; 2017 blog: over the North Sea.'
+    refs:
+      - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+      - doc-tna-2009-03-highlights-guide
+write_up: docs/events/raf-tornado-netherlands-1990.md
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
