@@ -9,15 +9,15 @@ Reports say what was reported. The ground-light, Mercury, Venus and operated-obj
 <!-- xenograph:counts evt-newport-news-virginia-1952-07-14 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 14 | 6 verified, 4 located, 2 known_unlocated, 2 verified_ocr |
+| Reports | 5 | 1 Project Blue Book, 4 from other documents |
+| Documents | 16 | 9 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
 | People | 8 | 6 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -35,6 +35,8 @@ Times are as the sources print them: about 8:12 p.m., labelled EST by McDonald (
 - `cf-nn1952-weather`: reports of a clear night without haze or inversion, against an inversion Menzel and Boyd infer.
 
 ## 3. Open questions (6)
+
+Newspaper pages of 17 July 1952 were read on the page image (Newspapers.com, 16 Dec 2026): Daily Press p. 2 (a Hampton couple's 16 July report; the AP item on the Air Force's preliminary report: `doc-dailypress-1952-07-17-flying-saucers-reported-over-peninsula`, `doc-dailypress-1952-07-17-af-technical-body-gets-saucer-report`) and Norfolk Virginian-Pilot p. 38 (a Willoughby picnic group and the Langley rockets-or-tracers explanation: `doc-virginianpilot-1952-07-17-pan-am-pilots-saucers`; continuation on p. 30 not read). Small print was read at page scale only.
 
 The crew's True article text (`oq-nn1952-true`); the Blue Book file and whether the Norfolk entry is this case (`oq-nn1952-bluebook`); 15-17 July press (`oq-nn1952-press`); what the ground witnesses saw (`oq-nn1952-ground`); the planets and weather that evening (`oq-nn1952-sky`); whether the 16 July Hampton Roads lights (`evt-hampton-roads-virginia-1952-07-16`, a stub) are related (`oq-nn1952-hampton`).
 
