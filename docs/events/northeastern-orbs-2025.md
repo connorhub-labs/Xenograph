@@ -26,4 +26,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Related records
 
-`evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11` and `evt-northeastern-report-2024-12` are kept separate. A 1987 recollection in one form has its own placeholder, `evt-red-light-power-lines-1987`.
+`evt-northeastern-orbs-2024-10`, `evt-northeastern-orbs-2024-11` and `evt-northeastern-report-2024-12` are kept separate. A 1987 recollection in one form has its own record, `evt-red-light-power-lines-1987`.
