@@ -1,19 +1,138 @@
 id: evt-brandvlei-south-africa-1953-05-26
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Light reported by a driver near Brandvlei, South Africa, 26 May 1953
 category: uap
-period:
-  start: '1953-05-26'
-description: A doctor driving toward Upington before sunrise reported a very bright greenish-yellow light for about an hour that he
-  felt was following him. The Outspan (January 1954) and a CIA summary of a Die Landstem item (28 November 1953) both carry it, with
-  different start times. Not compiled yet.
+region: Near Brandvlei, Northern Cape (between Kenhardt and Calvinia), South Africa
+period: {start: '1953-05-26', end: '1953-05-26', note: 'Start about 04:50 (The Outspan) or 05:10 (CIA summary); still visible about 06:00. See cf-brandvlei-start-time.'}
+description: "A doctor of Upington, driving from Cape Town before sunrise, reported a very bright greenish-yellow light with three streaks that he watched for 50 to 70 minutes and felt was following him. The Outspan (1 January 1954) and a CIA summary of a Die Landstem item (28 November 1953) give different start times. No official record has been read, and no analysis of it was found."
 referenced_by:
   - doc-outspan-1954-01-01-marais-are-we-being-watched
   - doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings
+write_up: docs/events/brandvlei-south-africa-1953-05-26.md
+case_types: [lights]
+duration:
+  as_written: an hour and ten minutes (The Outspan); 0510 to 0600 (CIA summary)
+  approx_minutes: 60
+  source: doc-outspan-1954-01-01-marais-are-we-being-watched
+  note: The two sources differ; see cf-brandvlei-duration.
+witnesses_summary:
+- role: civilian
+  count: 1
+  note: A doctor; a road worker was woken and shown the light.
+  source: rpt-1953-05-26-brandvlei-beyers-light
+objects_summary:
+  text: One very bright greenish-yellow light with an aureole and three fixed streaks, moving up and down and sideways, which rose when the observer stopped his car.
+  source: rpt-1953-05-26-brandvlei-beyers-light
+explanation_families:
+- id: not_identified
+  label: Not identified
 members:
-  documents: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings]
+  reports: [rpt-1953-05-26-brandvlei-beyers-light]
+  documents: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, doc-die-landstem-1953-11-28-flying-saucer-follows-man, doc-fawcett-greenwood-1984-clear-intent]
+  people: ['person:d-beyers-upington', 'person:gilroy-king-north-west-cape-command', 'anon:brandvlei-1953-road-worker']
+timeline:
+  - when: Late May 1953 or later (date not stated)
+    start: '1953-05'
+    what: The report is made to Commandant Gilroy King (The Outspan) or to the Department of Defence in Pretoria (CIA summary).
+    sources: [{ref: doc-outspan-1954-01-01-marais-are-we-being-watched, strength: verified_ocr_or_transcription}, {ref: doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, strength: verified_ocr_or_transcription}]
+  - when: 26 May 1953, about 04:50 or 05:10
+    start: '1953-05-26T04:50'
+    what: The doctor sees a light in the clouds ahead (The Outspan) or behind them (CIA summary) and then a very bright light; he watches it as he drives and stops.
+    records: [rpt-1953-05-26-brandvlei-beyers-light]
+    sources: [{ref: doc-outspan-1954-01-01-marais-are-we-being-watched, strength: verified_ocr_or_transcription}, {ref: doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, strength: verified_ocr_or_transcription}]
+  - when: 26 May 1953, about 06:00
+    start: '1953-05-26T06:00'
+    what: The light is still visible (The Outspan) or the observation ends (CIA summary); rain falls, he sleeps in his car and sees no light at daylight.
+    records: [rpt-1953-05-26-brandvlei-beyers-light]
+    sources: [{ref: doc-outspan-1954-01-01-marais-are-we-being-watched, strength: verified_ocr_or_transcription}, {ref: doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, strength: verified_ocr_or_transcription}]
+  - when: 28 November 1953
+    start: '1953-11-28'
+    what: Die Landstem prints the full story, as described in the CIA summary; the paper is not seen.
+    sources: [{ref: doc-die-landstem-1953-11-28-flying-saucer-follows-man, strength: located}]
+  - when: 1 January 1954
+    start: '1954-01-01'
+    what: The Outspan prints the account with the observer's name and the report to the Cape command.
+    sources: [{ref: doc-outspan-1954-01-01-marais-are-we-being-watched, strength: verified_ocr_or_transcription}]
+  - when: 30 April 1954
+    start: '1954-04-30'
+    what: A CIA information report summarising foreign press items, with no evaluation, is distributed.
+    sources: [{ref: doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, strength: verified_ocr_or_transcription}]
+  - when: '1984'
+    start: '1984'
+    what: Clear Intent reprints the CIA item.
+    sources: [{ref: doc-fawcett-greenwood-1984-clear-intent, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-brandvlei-start-time
+    record: rpt-1953-05-26-brandvlei-beyers-light
+    field: observed.start
+    description: When the light was first seen.
+    status: open
+    candidates:
+      - {value: about 04:50, refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: about 05:10, refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings]}
+  - id: cf-brandvlei-duration
+    record: rpt-1953-05-26-brandvlei-beyers-light
+    field: observed.duration
+    description: How long it was watched.
+    status: open
+    candidates:
+      - {value: 1 hour 10 minutes, refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: 0510 to 0600 (50 minutes), refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings]}
+  - id: cf-brandvlei-glow-position
+    record: rpt-1953-05-26-brandvlei-beyers-light
+    field: features.light
+    description: Where the first glow was in relation to the clouds.
+    status: open
+    candidates:
+      - {value: light in the clouds ahead of him, refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: light illuminating the clouds from behind (translated from Afrikaans), refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings]}
+  - id: cf-brandvlei-behaviour
+    record: rpt-1953-05-26-brandvlei-beyers-light
+    field: features.motion
+    description: What the light did as he stopped and drove on.
+    status: open
+    candidates:
+      - {value: rose when he stopped; came lower and moved ahead of the car when he drove on, refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]}
+      - {value: increased its altitude each time he stopped, refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings]}
+open_questions:
+  - id: oq-brandvlei-landstem
+    question: What does the original Afrikaans Die Landstem text of 28 November 1953 say, and did it come before The Outspan article?
+    records: [doc-die-landstem-1953-11-28-flying-saucer-follows-man]
+  - id: oq-brandvlei-file
+    question: Is the report in a South African defence file or the British file the Outspan mentions?
+    records: [rpt-1953-05-26-brandvlei-beyers-light]
+  - id: oq-brandvlei-sky
+    question: Where were the Moon, Venus and the sunrise glow at the site on 26 May 1953 at the reported times? No computation or discussion was found.
+    records: [rpt-1953-05-26-brandvlei-beyers-light]
+  - id: oq-brandvlei-time
+    question: Why do the two sources give 04:50 and 05:10, and did the observer sleep before 6 a.m.?
+    records: [rpt-1953-05-26-brandvlei-beyers-light]
+claims_ledger:
+  - claim: A doctor saw a very bright light near Brandvlei before sunrise on 26 May 1953
+    status_as_written: A magazine account naming the observer and a newspaper item known only through a CIA summary; no official record read.
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched, doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings]
+  - claim: The military called it one of the most reliable reports made to them
+    status_as_written: Stated by The Outspan; not checked against any file.
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]
+  - claim: The report is in a Whitehall file
+    status_as_written: Stated by The Outspan; no file seen.
+    refs: [doc-outspan-1954-01-01-marais-are-we-being-watched]
+narrative_drift:
+  - topic: Time and duration
+    earliest: About 05:10 until 06:00 (Die Landstem, 28 November 1953, as summarised by the CIA).
+    later: About 04:50, in sight an hour and ten minutes (The Outspan, 1 January 1954).
+    refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, doc-outspan-1954-01-01-marais-are-we-being-watched]
+  - topic: Where the report went
+    earliest: The Department of Defence in Pretoria, acknowledged but not made public (Die Landstem via CIA).
+    later: Commandant Gilroy King, North-west Cape Command, said to be in the file and in a Whitehall file (The Outspan).
+    refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, doc-outspan-1954-01-01-marais-are-we-being-watched]
+  - topic: Wording of the CIA item
+    earliest: CIA summary distributed 30 April 1954, unevaluated.
+    later: Reprinted in Clear Intent (1984) in the CIA Involvement chapter.
+    refs: [doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings, doc-fawcett-greenwood-1984-clear-intent]
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
