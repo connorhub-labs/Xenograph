@@ -28,15 +28,21 @@ location:
 witnesses:
   count:
     status: known
-    value: 2
-    precision: lower_bound
+    value: 3
+    precision: exact
     origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-10
+    extractor: claude-sonnet-5-5@2026-12-16
     ref: doc-arx-0003
+    pages: PDF p. 1
     verification: verified_ocr
-    note: The dossier describes several observers; the number is not given.
+    note: The statement is signed by the commander, co-pilot and radio operator.
   kind:
-  - not_stated
+    - pilot
+    - other
+  people:
+    - ref: group:varig-1954-crew
+      role: witness
+      origin: extracted
 summary: Strong light, at times yellowish, changing in brightness, height and speed; it rose vertically, moved back, reappeared
   lower ahead of the plane about 3000 m away, then was lost when the plane went below an altostratus layer near 2400 m and
   was lost.
@@ -49,20 +55,20 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-10
   derived_from: tools/brazil/generate.py from a transcription of the dossier scans
 details:
-- text: 'Dossier entry: report, Airline crew written statement of a night flight, signed by commander, co-pilot and radio
-    operator; stamped "DIA 6-8-54".'
-  origin: extracted
-  ref: doc-arx-0003
-  pages: PDF p. 1
-  verification: verified_ocr
-- text: 'Duration as written: not_stated (about 18:18 until after 18:55).'
-  origin: extracted
-  ref: doc-arx-0003
-  pages: PDF p. 1
-  verification: verified_ocr
-- text: Date comes only from the stamp; the text has no date. Crew compared the light to a runway light and at one point to
-    a balloon shape (crew's own remark, not an official view). Three crew members; ages not stated.
-  origin: extracted
-  ref: doc-arx-0003
-  pages: PDF p. 1
-  verification: verified_ocr
+  - text: 'Dossier entry: report, Airline crew written statement of a night flight, signed by commander, co-pilot and radio
+      operator; stamped "DIA 6-8-54".'
+    origin: extracted
+    ref: doc-arx-0003
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: 'Duration as written: not_stated (about 18:18 until after 18:55).'
+    origin: extracted
+    ref: doc-arx-0003
+    pages: PDF p. 1
+    verification: verified_ocr
+  - text: Date comes only from the stamp; the text has no date. Crew compared the light to a runway light and at one point
+      to a balloon shape (crew's own remark, not an official view). Three crew members; ages not stated.
+    origin: extracted
+    ref: doc-arx-0003
+    pages: PDF p. 1
+    verification: verified_ocr
