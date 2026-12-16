@@ -61,3 +61,22 @@
 {% macro sec_other(groups) -%}
 <p class="intro">Private people appear only by role and pseudonymous ID. Context facts say what else was present; they do not say what anything was.</p>{% for g in groups %}<h3>{{ g.label }} ({{ g.ids|length }})</h3><ul class="plain-list">{% for x in g.ids %}<li>{{ py.rec_link(x, title=True) }}</li>{% endfor %}</ul>{% endfor %}
 {%- endmacro %}
+
+{# Pictures (data/pictures/, docs/HOWTO_add_picture.md). The rights label, linking the licence or rights page when known. #}
+{% macro rights_label(label, href) -%}
+{% if href %}<a href="{{ href }}" rel="nofollow noopener">{{ label }}</a>{% else %}{{ label }}{% endif %}
+{%- endmacro %}
+
+{# One hosted picture: f = {id, src, width, height, alt, caption, credit, rights, rights_href, source_href, record_href}.
+   with_record: link the picture's own record page (not on that page itself). #}
+{% macro figure(f, with_record=True) -%}
+<figure class="pic card"{% if with_record %} id="{{ f.id }}"{% endif %}><a class="pic-img" href="{{ f.src }}"><img src="{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" alt="{{ f.alt }}" loading="lazy" decoding="async"></a>
+<figcaption><p>{{ f.caption }}</p><p class="small pic-credit">{{ f.credit }}</p><p class="small muted">{{ rights_label(f.rights, f.rights_href) }}{% if f.source_href and f.source_href != f.rights_href %}{{ DOT }}<a href="{{ f.source_href }}" rel="nofollow noopener">Source</a>{% endif %}{% if with_record %}{{ DOT }}<a href="{{ f.record_href }}">About this picture</a>{% endif %}</p></figcaption></figure>
+{%- endmacro %}
+
+{# figs: hosted pictures (figure above); links: pictures held elsewhere, shown as credited links, never copied. #}
+{% macro sec_pictures(figs, links) -%}
+<p class="intro">Drawings and photographs from the sources, each with its credit and why it may be shown. A picture shows what was drawn or photographed; it does not say what anything was. Pictures in copyright are linked, not copied.</p>
+{% if figs %}<div class="pic-grid">{% for f in figs %}{{ figure(f) }}{% endfor %}</div>{% endif %}
+{% if links %}<h3>Held elsewhere (linked, not copied)</h3><ul class="pic-links">{% for l in links %}<li id="{{ l.id }}"><a href="{{ l.source_href }}" rel="nofollow noopener">{{ l.title }}</a><p class="small">{{ l.caption }}</p><p class="small pic-credit">{{ l.credit }}</p><p class="small muted">{{ rights_label(l.rights, l.rights_href) }}{{ DOT }}<a href="{{ l.record_href }}">About this picture</a></p></li>{% endfor %}</ul>{% endif %}
+{%- endmacro %}

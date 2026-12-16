@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:xenograph:schema:picture",
+  "title": "Picture",
+  "description": "A picture shown on an event page: a photograph, drawing or page image, with where it lives, who made it, its rights basis and the credit line shown under it. display: hosted means the archive serves a copy (allowed only for public-domain and openly licensed pictures; the file lives under media/pictures/); display: link means the page shows a credited link to where the picture lives, never a copy. A picture says what it shows, not what anything in it was.",
+  "type": "object",
+  "required": ["id", "record_type", "title", "kind", "events", "display", "alt", "caption", "credit", "source", "rights", "record_meta"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^pic-[a-z0-9][a-z0-9-]*$"},
+    "record_type": {"const": "picture"},
+    "title": {"type": "string", "minLength": 1, "description": "Our short descriptive label."},
+    "kind": {"enum": ["photograph", "drawing", "document_page", "film_frame", "map", "diagram", "reconstruction", "other"]},
+    "provenance": {"enum": ["original", "composite_from_testimony", "witness_sketch", "reprint", "recreation", "context", "unknown"],
+                   "description": "Same terms as a document's media.provenance: recreation = drawn or modelled later by someone else."},
+    "events": {"type": "array", "minItems": 1, "items": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+               "description": "Events whose page shows this picture."},
+    "document": {"$ref": "urn:xenograph:schema:common#/$defs/recordId", "description": "The document record the picture is, or is part of."},
+    "page": {"type": "string", "description": "Page or frame within that document, as the document record numbers it."},
+    "creator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["known", "unknown", "not_stated"]},
+        "type": {"enum": ["person", "organization"]},
+        "name": {"type": "string", "description": "Only for public people and organizations; never for a person with public: false."},
+        "ref": {"$ref": "urn:xenograph:schema:common#/$defs/recordId"},
+        "note": {"type": "string"}
+      }
+    },
+    "date": {"$ref": "urn:xenograph:schema:common#/$defs/dateOrValue"},
+    "display": {"enum": ["hosted", "link"]},
+    "alt": {"type": "string", "minLength": 10, "description": "Alt text: what is visible, plainly, for a reader who cannot see it."},
+    "caption": {"type": "string", "minLength": 1, "description": "Shown under the picture: what it is and where it comes from, in our words."},
+    "credit": {"type": "string", "minLength": 1, "description": "The credit line shown under the picture (creator, holder, rights)."},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "properties": {
+        "url": {"type": "string", "pattern": "^https?://", "description": "The page where the picture lives (a file description page, archive item or catalogue entry). Link-only pictures link here."},
+        "title": {"type": "string"},
+        "holder": {"type": "string"},
+        "file_url": {"type": "string", "pattern": "^https?://", "description": "The file the hosted copy was made from, when it differs from url."},
+        "retrieved": {"$ref": "urn:xenograph:schema:common#/$defs/date"}
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["basis", "statement", "checked_on"],
+      "properties": {
+        "basis": {"enum": ["public_domain", "open_licence", "copyrighted", "unknown"]},
+        "pd_reason": {"enum": ["us_federal_government_work", "us_government_record", "published_before_1930", "cc0",
+                               "public_domain_mark", "no_copyright_notice", "copyright_not_renewed", "other"],
+                      "description": "For public_domain. A hosted copy may rest only on us_federal_government_work, us_government_record (a public record in a released federal file, treated as public in this archive), published_before_1930, cc0 or public_domain_mark; the others are recorded but need an editorial decision first."},
+        "licence": {"type": "string", "description": "For open_licence: the licence name as the licence page gives it (CC BY 4.0, CC BY-SA 3.0, CC0 1.0 ...)."},
+        "licence_url": {"type": "string", "pattern": "^https?://"},
+        "rights_page": {"type": "string", "pattern": "^https?://", "description": "The page whose rights or licence statement was checked."},
+        "statement": {"type": "string", "minLength": 1, "description": "In our words: why this basis applies, and what the rights page says."},
+        "checked_by": {"type": "string"},
+        "checked_on": {"$ref": "urn:xenograph:schema:common#/$defs/date"}
+      }
+    },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "width", "height", "bytes", "sha256"],
+      "description": "Hosted pictures only: the copy the site serves. At most 1600 px on the long side and about 300 KB.",
+      "properties": {
+        "path": {"type": "string", "pattern": "^media/pictures/[a-z0-9][a-z0-9-]*\\.(jpg|png|webp)$"},
+        "width": {"type": "integer", "minimum": 1, "maximum": 1600},
+        "height": {"type": "integer", "minimum": 1, "maximum": 1600},
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "derived_from": {"type": "string", "description": "What was done to the source file: cropped, resized, converted, page rendered."}
+      }
+    },
+    "internal_notes": {"$ref": "urn:xenograph:schema:common#/$defs/internalNotes"},
+    "record_meta": {"$ref": "urn:xenograph:schema:common#/$defs/recordMeta"}
+  },
+  "allOf": [
+    {"if": {"properties": {"display": {"const": "hosted"}}, "required": ["display"]},
+     "then": {"required": ["file"],
+              "properties": {"rights": {"properties": {"basis": {"enum": ["public_domain", "open_licence"]}}}}},
+     "else": {"not": {"required": ["file"]}}},
+    {"if": {"properties": {"rights": {"properties": {"basis": {"const": "public_domain"}}, "required": ["basis"]}}, "required": ["rights"]},
+     "then": {"properties": {"rights": {"required": ["pd_reason"]}}}},
+    {"if": {"properties": {"rights": {"properties": {"basis": {"const": "open_licence"}}, "required": ["basis"]}}, "required": ["rights"]},
+     "then": {"properties": {"rights": {"required": ["licence", "licence_url"]}}}}
+  ]
+}

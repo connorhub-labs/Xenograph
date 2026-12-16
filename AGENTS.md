@@ -31,6 +31,10 @@ source refs. Setup: [docs/HOWTO_mcp.md](docs/HOWTO_mcp.md).
 - A **topic** (`data/topics/`) is a hub for a big subject as UFO literature uses it (Area 51, Roswell, abductions):
   a neutral summary, a scope note, its members (events, claims, people, documents, collections, analyses) and its
   `gaps` (what it touches that the archive does not have yet). A topic summarizes; its records hold the detail.
+- A **picture** (`data/pictures/`) is a drawing, photograph or page image shown on an event page, with its source,
+  creator, date, rights basis and credit line. It shows what was drawn or photographed, never what anything was.
+  Public-domain and openly licensed pictures are hosted (`display: hosted`); every other picture is a credited link
+  (`display: link`), never a copy.
 - When you answer, say which kind of record each statement comes from. Do not merge an analysis's conclusion into a description of the sighting.
 - Analyses that point in opposite directions have the same structure and weight. Do not rank them, and do not present one as the answer. `bearing` on a point is relative to that analysis's own hypothesis.
 
@@ -116,6 +120,9 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 - A compiled encounter can carry the fact-box fields (`case_types`, `duration`, `witnesses_summary`, `objects_summary`,
   `explanation_families`, and `family` on its analyses): fill them from the event's own records only, following
   [docs/how-to/fact-box-fields.md](docs/how-to/fact-box-fields.md).
+- To put a picture on an event page, follow [docs/HOWTO_add_picture.md](docs/HOWTO_add_picture.md): check the rights
+  on the picture's own rights page; host a copy only for U.S. government works and records, works published before
+  1930 and CC0 / CC BY / CC BY-SA / public-domain-mark pictures; link everything else with a credit. No fair-use copies.
 - When a record mentions an event that has no record yet, add a stub (`record_status: stub`, with `referenced_by`) rather than leaving the mention unlinked ([HOWTO_add_event.md](docs/HOWTO_add_event.md) section 5).
 - Run `python build/tidy.py` (sorts timelines, refreshes write-up counts), then `python validate/validate.py` (must say 0 errors) before proposing changes.
 - People acting in an official role get an `agency` value object (status `not_stated` when no source names it).
@@ -147,6 +154,7 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 | claim | schema/claim.schema.json | data/claims/<slug>.yaml (id `clm-<slug>`) |
 | topic | schema/topic.schema.json | data/topics/<slug>.yaml (id `top-<slug>`) |
 | source datasheet | schema/source.schema.json | data/sources/ |
+| picture | schema/picture.schema.json | data/pictures/<yyyy>/ (id `pic-<slug>`; hosted files in media/pictures/) |
 
 ## 8. Glossary
 
@@ -215,7 +223,8 @@ Main tables: `reports`, `report_features`, `value_candidates`, `analyses`, `anal
 `claims`, `claim_versions`, `claim_people` (originators), `claim_analyses` (`side`: proponent / critic / other),
 `claim_links` (`relation`: relies_on, topic, or a related-claim relation), `claim_status_notes`, `claim_conflicts`,
 `claim_open_questions`, `claim_drift`, `topics`, `topic_members` (`topic_id`, `member_type`, `member_id`), `topic_gaps`,
-`topic_timeline`, the fact-box tables `event_case_types`, `event_witnesses` and `event_families` (with `analyses.family`), the view
+`topic_timeline`, the fact-box tables `event_case_types`, `event_witnesses` and `event_families` (with `analyses.family`),
+`pictures` (display, rights basis, credit, source URL, file path; `events` as a JSON list), the view
 `analysis_disagreements`, and `citations` (one row per place
 any record mentions another record's ID: `from_id`, `field`, `to_id`, `to_type`, `via`). Every record table
 (`reports`, `documents`, `people`, `analyses`, `context`, `links`, `events`, `collections`) has a `json` column with the full record

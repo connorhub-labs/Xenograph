@@ -114,7 +114,7 @@ MON = CFG["formats"]["months"]
 # Record types in reader words (eyebrows, badges, search). Database words never reach the main view.
 TYPE_LABEL = {"report": "Witness report", "document": "Document", "person": "Person", "link": "Link",
               "analysis": "Explanation", "context": "Context fact", "source": "Source datasheet", "event": "Case",
-              "collection": "File collection", "claim": "Claim", "topic": "Topic"}
+              "collection": "File collection", "claim": "Claim", "topic": "Topic", "picture": "Picture"}
 CLAIM_KIND = {"theory": "Theory", "allegation": "Allegation", "testimony_claim": "Testimony claim", "legend": "Legend",
               "identification": "Identification", "other": "Other claim"}
 CLAIM_SIDE = {"proponents": ("Argues for the claim", ""), "critics": ("Argues against the claim", ""),
@@ -126,7 +126,17 @@ TRACES_LABEL = {"single_book": "a single book", "single_tv_episode": "a single T
 COLLECTION_KIND = {"government_release": "Government release", "archive": "Archive", "database": "Database",
                    "compilation": "Compilation", "other": "Other"}
 TYPE_PLURAL = {"report": "Witness reports", "document": "Documents", "person": "People", "link": "Links",
-               "analysis": "Explanations", "context": "Context facts", "source": "Source datasheets"}
+               "analysis": "Explanations", "context": "Context facts", "source": "Source datasheets",
+               "picture": "Pictures"}
+# Picture rights in reader words (docs/HOWTO_add_picture.md). Hosted copies only for public domain and open licences.
+PD_REASON_LABEL = {"us_federal_government_work": "Public domain (U.S. government work)",
+                   "us_government_record": "Public domain (released U.S. government record)",
+                   "published_before_1930": "Public domain (published before 1930)",
+                   "cc0": "Public domain (CC0)", "public_domain_mark": "Public domain (marked)",
+                   "no_copyright_notice": "Marked public domain at the source (no copyright notice); not checked here",
+                   "copyright_not_renewed": "Marked public domain at the source (copyright not renewed); not checked here",
+                   "other": "Marked public domain at the source; not checked here"}
+PICTURE_URL = "/assets/pictures/"
 AVAIL_ORDER = ["verified", "verified_ocr", "located", "known_unlocated", "sought", "secondary_only"]
 # ---- Wording table: archive terms -> the words readers see. Later site jobs extend these, never bypass them.
 AVAIL_LABEL = {"verified": "Read in full", "verified_ocr": "Read from a scan (OCR)", "located": "Found, not read",
@@ -412,6 +422,10 @@ class Site(BR.BrowsePages):
             if self.is_proceeding(ev):
                 for e in self.events_discussed(ev):
                     self.discussed_in[e].append(ev["id"])
+        self.pictures_for = defaultdict(list)    # event id -> [picture records], hosted first, then by id
+        for pic in sorted(self.recs.get("picture") or [], key=lambda x: (x.get("display") != "hosted", x["id"])):
+            for e in dict.fromkeys(pic.get("events") or []):
+                self.pictures_for[e].append(pic)
         self.collections = sorted(self.recs.get("collection") or [],
                                   key=lambda c: (str((c.get("period") or {}).get("start") or "9999"), c["id"]))
         self.collection_of = defaultdict(list)   # record id (event, document, ...) -> [collection ids]
@@ -603,7 +617,7 @@ class Site(BR.BrowsePages):
 
     def title_of(self, rid):
         t, r = self.by_id[rid]
-        if t in ("document", "analysis", "event", "collection", "claim", "topic"):
+        if t in ("document", "analysis", "event", "collection", "claim", "topic", "picture"):
             return r.get("title") or rid
         if t == "person":
             return self.person_name(r)
@@ -1992,6 +2006,9 @@ class Site(BR.BrowsePages):
 
         sections = []
         sections += self.proceeding_sections(ev) if proc else []
+        pics = self.pictures_html(ev["id"])
+        if pics:
+            sections.append(("pictures", "Pictures", pics))
 
         # explanations first: camps (when the event names explanation families), then the dated cards
         sections.append(("analyses", "Explanations",
@@ -2042,7 +2059,7 @@ class Site(BR.BrowsePages):
         related = self.related_html(ev)
         if related:
             sections.append(("related", "Related", related))
-        chip_lbl = {"analyses": "Explanations", "reports": "Reports", "timeline": "Timeline",
+        chip_lbl = {"pictures": "Pictures", "analyses": "Explanations", "reports": "Reports", "timeline": "Timeline",
                     "conflicts": "Where sources disagree", "questions": "Open questions", "sources": "Sources"}
         toc = [(k, chip_lbl.get(k, h)) for k, h, _c in sections if k not in ("other", "related", "drift")]
         glance = [plural(s["people"], "person"), plural(s["context"], "context fact"), plural(s["links"], "link"),
@@ -2055,7 +2072,8 @@ class Site(BR.BrowsePages):
         # the sidebar is one sticky table of contents that also carries the at-a-glance counts
         counts = {"reports": s["reports"], "timeline": s["timeline"], "analyses": s["analyses"],
                   "conflicts": f'{s["open"]} open, {s["settled"]} settled', "questions": s["questions"],
-                  "sources": s["documents"], "other": f'{s["people"]} / {s["context"]} / {s["links"]}'}
+                  "sources": s["documents"], "other": f'{s["people"]} / {s["context"]} / {s["links"]}',
+                  "pictures": len(self.pictures_for.get(ev["id"], []))}
         if proc:
             pr = ev.get("proceeding") or {}
             counts.update({"participants": len(pr.get("participants") or []),
@@ -2118,7 +2136,45 @@ class Site(BR.BrowsePages):
                    "event": clean(ev), "members": members}
         if self.collection_of.get(ev["id"]):
             payload["in_collections"] = list(self.collection_of[ev["id"]])
+        if self.pictures_for.get(ev["id"]):
+            payload["pictures"] = [dict(clean(p), **({"file_url": self.picture_src(p)} if self.picture_src(p) else {}))
+                                   for p in self.pictures_for[ev["id"]]]
         self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+
+    # ---- pictures (data/pictures/): hosted figures and credited links
+    @staticmethod
+    def picture_src(p):
+        """Root-relative URL of a hosted picture's copy (/assets/pictures/<file>), or None for a link-only picture."""
+        f = (p.get("file") or {}).get("path")
+        return PICTURE_URL + f.rsplit("/", 1)[-1] if p.get("display") == "hosted" and f else None
+
+    @staticmethod
+    def picture_rights(p):
+        """(label, href or None): the rights basis in reader words, linking the licence when there is one."""
+        rt = p.get("rights") or {}
+        if rt.get("basis") == "open_licence":
+            return f'Licence: {rt.get("licence")}', rt.get("licence_url")
+        if rt.get("basis") == "public_domain":
+            return PD_REASON_LABEL.get(rt.get("pd_reason"), "Public domain"), rt.get("rights_page")
+        if rt.get("basis") == "copyrighted":
+            return "In copyright: linked, not copied", None
+        return "Rights not established: linked, not copied", None
+
+    def picture_ctx(self, p):
+        rl, rh = self.picture_rights(p)
+        f = p.get("file") or {}
+        return {"id": p["id"], "src": self.picture_src(p), "width": f.get("width"), "height": f.get("height"),
+                "alt": p.get("alt") or "", "title": p.get("title") or p["id"], "caption": p.get("caption") or "",
+                "credit": p.get("credit") or "", "rights": rl, "rights_href": rh,
+                "source_href": (p.get("source") or {}).get("url"), "record_href": self.rec_url(p["id"])}
+
+    def pictures_html(self, eid):
+        pics = self.pictures_for.get(eid) or []
+        if not pics:
+            return ""
+        figs = [self.picture_ctx(p) for p in pics if self.picture_src(p)]
+        links = [self.picture_ctx(p) for p in pics if not self.picture_src(p)]
+        return self.macro("event", "sec_pictures", figs, links)
 
     def related_html(self, ev):
         """Other events in the same topics, the same year, the same place, and with the same people (compiled first)."""
@@ -2893,6 +2949,26 @@ class Site(BR.BrowsePages):
                     {"link": self.rec_link(a), "author": self.author_name(self.by_id[a][1]),
                      "verdict": self.verdict_badge(a, small=True)}
                     for a in list(dict.fromkeys(others))[:self.CITED_CAP]]))
+        elif t == "picture":
+            cr = r.get("creator") or {}
+            who = cr.get("name") if cr.get("type") == "organization" else \
+                (self.rec_link(cr["ref"]) if cr.get("ref") in self.by_id else "")
+            ctx = self.picture_ctx(r)
+            facts = [("Kind", humanize(r.get("kind") or "picture")
+                      + (f' ({humanize(r["provenance"])})' if r.get("provenance") else "")),
+                     ("Made by", who or self.macro("record", "muted", "Not stated")),
+                     ("Date", human_date(r.get("date")) or self.macro("record", "muted", "Not stated")),
+                     ("Shown on", self.macro("record", "join", [self.rec_link(e, n=80) for e in r.get("events") or []
+                                                                if e in self.by_id])),
+                     ("From", self.macro("record", "link_pages", self.rec_link(r["document"]), r.get("page"))
+                      if r.get("document") in self.by_id else (r.get("page") or "")),
+                     ("Rights", self.macro("event", "rights_label", ctx["rights"], ctx["rights_href"])),
+                     ("Why", (r.get("rights") or {}).get("statement") or ""),
+                     ("Credit", ctx["credit"])] + facts
+            if ctx["source_href"]:
+                btns.append({"href": ctx["source_href"], "text": "Where the picture lives", "rel": True})
+            if ctx["src"]:
+                extra.append(self.macro("event", "figure", ctx, False))
         elif t == "person":
             ag = r.get("agency") if isinstance(r.get("agency"), dict) else {}
             facts = [("Role", r.get("role") or ""),
@@ -2908,8 +2984,12 @@ class Site(BR.BrowsePages):
     def build_record(self, rid):
         t, r = self.by_id[rid]
         title = self.title_of(rid)
-        lead = r.get("summary") or r.get("fact") or r.get("description") or ""
+        lead = r.get("summary") or r.get("fact") or r.get("description") or r.get("caption") or ""
         notes = []
+        if t == "picture":
+            notes.append("A picture shows what was drawn or photographed. It does not say what anything in it was."
+                         + ("" if self.picture_src(r) else " This one is in copyright or its rights are not settled, so"
+                            " the archive links to it instead of keeping a copy."))
         if t == "person" and r.get("public") is not True:
             notes.append("A private individual or group: shown only by role and pseudonymous ID. "
                          "Do not try to identify them from linked documents.")
@@ -3002,7 +3082,7 @@ class Site(BR.BrowsePages):
 
     def build_records_index(self):
         sections = []
-        for t in ("report", "analysis", "document", "person", "context", "link", "source"):
+        for t in ("report", "analysis", "document", "picture", "person", "context", "link", "source"):
             lst = self.recs.get(t) or []
             if not lst:
                 continue
@@ -3172,6 +3252,13 @@ class Site(BR.BrowsePages):
         os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
         for fn in ("site.css", "search.js", "browse.js"):
             shutil.copyfile(os.path.join(HERE, fn), os.path.join(self.out, "assets", fn))
+        # hosted pictures (public domain / open licence; the validator checks rights, size and checksum)
+        for pic in self.recs.get("picture") or []:
+            src = self.picture_src(pic)
+            if src:
+                os.makedirs(os.path.join(self.out, "assets", "pictures"), exist_ok=True)
+                shutil.copyfile(os.path.join(REPO, *pic["file"]["path"].split("/")),
+                                os.path.join(self.out, *src.strip("/").split("/")))
         domain = re.sub(r"^https?://", "", self.base).split("/")[0]
         OGI.draw(os.path.join(self.out, *OG_IMAGE.strip("/").split("/")), domain)
 
