@@ -1,24 +1,80 @@
 id: evt-brenham-texas-1957-11-02
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Brenham, Texas, bright object near Burton, 2 November 1957
 category: uap
 period:
-  start:
-    as_written: Saturday, about 5:50 p.m.
-    value: '1957-11-02'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-lubbockjournal-1957-11-04-fiery-object-mystery
-    pages: '10'
-description: 'Two residents told the Brenham Banner-Press of a large, very bright object low in the western sky near
-  Burton, watched for three or four minutes until clouds hid it (UP). Not compiled yet: nothing beyond this press account
-  has been checked.'
+  start: '1957-11-02'
+  end: '1957-11-02'
+description: "Two Brenham-area residents told the Brenham Banner-Press that about 5:50 p.m. on Saturday 2 November 1957 they saw a large, very bright object low in the western sky near Burton, and watched it for three or four minutes until clouds hid it. The only source read is a short UP item as printed in the Lubbock Evening Journal of 4 November; the Banner-Press itself, any official file, any UFO-research log and any skeptic comment have not been found. It happened about five hours before the Levelland reports of the same night, some 400 miles away, and no source links the two."
 referenced_by:
   - doc-lubbockjournal-1957-11-04-fiery-object-mystery
-members: {}
+members:
+  reports:
+    - rpt-1957-11-02-brenham-burton
+  documents:
+    - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+    - doc-brenhambannerpress-1957-11-04
+  people:
+    - witness:brenham-two-residents-1957
+write_up: docs/events/brenham-texas-1957-11-02.md
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+conflicts: []
+region: Brenham and Burton, Washington County, Texas
+case_types:
+  - lights
+duration:
+  as_written: three or four minutes
+  source: rpt-1957-11-02-brenham-burton
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: Two residents, not named in the item read.
+    source: rpt-1957-11-02-brenham-burton
+objects_summary:
+  text: A large, very bright object low in the western sky; no shape, colour, motion or sound stated.
+  source: rpt-1957-11-02-brenham-burton
+timeline:
+  - start: '1957-11-02T17:50:00-06:00'
+    when: Saturday 2 Nov 1957, about 5:50 p.m.
+    what: Two residents see a large, very bright object low in the west near Burton for three or four minutes until clouds hide it.
+    records:
+      - rpt-1957-11-02-brenham-burton
+      - witness:brenham-two-residents-1957
+    sources:
+      - ref: doc-lubbockjournal-1957-11-04-fiery-object-mystery
+        strength: verified_primary
+  - start: '1957-11-04'
+    when: Mon 4 Nov 1957
+    what: The Lubbock Evening Journal prints the UP item on page 10, citing the Brenham Banner-Press. Whether and when the Banner-Press itself printed it is not known; its 4 November issue is a lead only.
+    records:
+      - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+      - doc-brenhambannerpress-1957-11-04
+    sources:
+      - ref: doc-lubbockjournal-1957-11-04-fiery-object-mystery
+        strength: verified_primary
+open_questions:
+  - id: oq-brenham57-banner
+    question: Does the Banner-Press issue of 4 November (or another) carry the item, and does it give names, direction, colour or motion that the wire paragraph leaves out?
+    next_sources:
+      - doc-brenhambannerpress-1957-11-04
+    records:
+      - doc-brenhambannerpress-1957-11-04
+  - id: oq-brenham57-research
+    question: Did NICAP, APRO, Blue Book or other research groups log a Brenham or Burton report for 2 November 1957? None was found in the sources checked, and the Gross volume for 3-5 November was not searched for it.
+    records: []
+  - id: oq-brenham57-twilight
+    question: What was in the sky at Brenham at 5:50 p.m. on 2 November 1957 (sunset, Moon, planets, satellites)? No sourced ephemeris has been added, so no context fact is recorded.
+    records:
+      - rpt-1957-11-02-brenham-burton
+claims_ledger: []
+narrative_drift:
+  - topic: The Brenham item
+    earliest: '4 Nov 1957 (Lubbock Evening Journal, UP): two residents, large very bright object low in the west near Burton, three or four minutes, clouds hid it'
+    later: 'No later retelling found in the sources checked.'
+    refs:
+      - doc-lubbockjournal-1957-11-04-fiery-object-mystery
