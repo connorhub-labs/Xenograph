@@ -1,24 +1,187 @@
 id: evt-sts-61-1993
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: STS-61 Musgrave elongated object account, 1993
 category: uap
 period:
-  start:
-    as_written: December 1993
-    value: 1993-12
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
-    verification: verified
-    pages: section 18
-description: 'A 2026 article quotes Story Musgrave describing an eel-like elongated object seen outside on two Shuttle
-  flights, and places one with this mission. Not compiled yet: nothing beyond this mention has been checked.'
+  start: '1993-12-02'
+  end: '1993-12-13'
+  note: The approximate mission dates (from search results, not yet checked in the press kit); no source gives the day of the sighting.
+description: "Story Musgrave, payload commander on the December 1993 Hubble servicing flight (STS-61, Endeavour), has described an eel- or snake-like object about seven feet long that seemed to swim beside the Shuttle; he says he saw it on two flights. No date within the mission and no NASA record of it was found. Musgrave offered debris, such as a rubber engine seal, as a guess, and later said he had no answer."
 referenced_by:
   - doc-everitt-2026-08-26-astronaut-ufo-sightings
-members: {}
+region: Low-Earth orbit
+case_types: [aircrew, other]
+witnesses_summary:
+  - role: official
+    note: The Shuttle payload commander; other crew are not reported to have seen it.
+    source: rpt-1993-12-sts-61-musgrave-elongated-object
+objects_summary:
+  text: An eel- or snake-like elongated object, about six to eight feet long, that seemed to swim beside the Shuttle.
+  source: rpt-1993-12-sts-61-musgrave-elongated-object
+  note: Reported second-hand; the primary interviews were not read.
+explanation_families:
+  - id: debris
+    label: Debris or material shed near the Shuttle
+  - id: no_answer
+    label: No identification offered
+members:
+  reports:
+    - rpt-1993-12-sts-61-musgrave-elongated-object
+  documents:
+    - doc-everitt-2026-08-26-astronaut-ufo-sightings
+    - doc-omni-1994-08-musgrave-interview
+    - doc-sightings-1995-04-09-musgrave
+    - doc-cox-2000-06-02-new-nasa-tapes-ufos
+    - doc-unilad-2024-09-02-musgrave-snakes-in-space
+    - doc-nasa-1993-sts-61-press-kit
+  people:
+    - person:story-musgrave
+    - person:ladd-everitt
+  analyses:
+    - ana-musgrave-1994-engine-seal-or-debris
+    - ana-musgrave-1995-no-explanation
+    - ana-everitt-2026-sts61-snake-account
+timeline:
+  - when: Dec 1993, day not stated
+    start: 1993-12
+    what: The elongated object is reported seen outside the Shuttle; no source gives the day.
+    records:
+      - rpt-1993-12-sts-61-musgrave-elongated-object
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+  - when: 1 Dec 1993
+    start: '1993-12-01'
+    what: NASA's press kit for the Hubble servicing flight is dated.
+    sources:
+      - ref: doc-nasa-1993-sts-61-press-kit
+        strength: located
+  - when: 2 Dec 1993
+    start: '1993-12-02'
+    what: Endeavour launches on STS-61 (date from search results, not yet checked in the press kit).
+    sources:
+      - ref: doc-nasa-1993-sts-61-press-kit
+        strength: located
+  - when: about 13 Dec 1993
+    start: '1993-12-13'
+    what: Endeavour lands (about; from search results, to be checked).
+    sources:
+      - ref: doc-nasa-1993-sts-61-press-kit
+        strength: located
+  - when: Aug 1994
+    start: 1994-08
+    what: Omni publishes an interview in which Musgrave is reported to describe a seven-foot eel and guess at a rubber seal.
+    records:
+      - rpt-1993-12-sts-61-musgrave-elongated-object
+    sources:
+      - ref: doc-omni-1994-08-musgrave-interview
+        strength: located
+  - when: 9 Apr 1995
+    start: '1995-04-09'
+    what: On the television series Sightings Musgrave is reported to give six to eight feet and say he has no answer.
+    sources:
+      - ref: doc-sightings-1995-04-09-musgrave
+        strength: located
+  - when: 2 Jun 2000
+    start: '2000-06-02'
+    what: Florida Today prints Billy Cox's article, reported to quote a little snake swimming along and to say NASA had no missing hardware.
+    sources:
+      - ref: doc-cox-2000-06-02-new-nasa-tapes-ufos
+        strength: located
+  - when: 2 Sep 2024
+    start: '2024-09-02'
+    what: UNILAD Tech retells the account, with swimming, waves and a long pursuit.
+    sources:
+      - ref: doc-unilad-2024-09-02-musgrave-snakes-in-space
+        strength: secondary_only
+  - when: 26 Aug 2026
+    start: '2026-08-26'
+    what: Everitt lists the account, with STS-61 as one of two flights.
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+conflicts:
+  - id: cf-sts61-flights
+    record: rpt-1993-12-sts-61-musgrave-elongated-object
+    field: which flights
+    description: Which flights the object was seen on, and the day within STS-61.
+    status: open
+    candidates:
+      - value: STS-61 and one other flight
+        refs:
+          - doc-everitt-2026-08-26-astronaut-ufo-sightings
+      - value: two flights, not named
+        refs:
+          - doc-unilad-2024-09-02-musgrave-snakes-in-space
+    next_step: Read the Omni interview and the Sightings transcript; no source read gives a day.
+  - id: cf-sts61-length
+    record: rpt-1993-12-sts-61-musgrave-elongated-object
+    field: length
+    description: How long Musgrave says the object was.
+    status: open
+    candidates:
+      - value: about seven feet
+        refs:
+          - doc-omni-1994-08-musgrave-interview
+      - value: six, seven or eight feet
+        refs:
+          - doc-sightings-1995-04-09-musgrave
+    related_analyses:
+      - ana-musgrave-1995-no-explanation
+open_questions:
+  - id: oq-sts61-second-flight
+    question: 'Which was the second flight, and was the STS-61 placement given by Musgrave or added by Everitt? Next places to look: the Omni interview, the Sightings transcript.'
+  - id: oq-sts61-time
+    question: 'On what day and at what mission-elapsed time was it seen? Next places to look: crew debrief, mission report, press kit.'
+  - id: oq-sts61-photo
+    question: 'Was it photographed, and is there NASA film or video? Next places to look: NASA photo and film logs for STS-61.'
+  - id: oq-sts61-primary
+    question: 'What do the Omni interview, the Sightings broadcast and Cox article actually say? None was read.'
+  - id: oq-sts61-nasa
+    question: 'Does the press kit or any mission report mention it? Does any skeptic address it? Next places to look: NTRS full text, James Oberg writings.'
+claims_ledger:
+  - claim: Musgrave saw an eel- or snake-like object outside the Shuttle on two flights, one of them STS-61.
+    status_as_written: Everitt (2026), second-hand
+    independent_sources: one witness; primary interviews unread
+    refs:
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+      - doc-unilad-2024-09-02-musgrave-snakes-in-space
+  - claim: He photographed it.
+    status_as_written: Stated by Everitt; no photograph found
+    refs:
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - claim: NASA ground staff reported no missing hardware.
+    status_as_written: Attributed to Cox (2000) by Everitt
+    refs:
+      - doc-cox-2000-06-02-new-nasa-tapes-ufos
+narrative_drift:
+  - topic: Length
+    earliest: 'Aug 1994: about seven feet (as reported).'
+    later: 'Apr 1995: six, seven or eight feet (as reported).'
+    refs:
+      - doc-omni-1994-08-musgrave-interview
+      - doc-sightings-1995-04-09-musgrave
+  - topic: Identification
+    earliest: 'Aug 1994: possibly a rubber engine seal or debris.'
+    later: 'Apr 1995: still no answer.'
+    refs:
+      - doc-omni-1994-08-musgrave-interview
+      - doc-sightings-1995-04-09-musgrave
+  - topic: Behaviour
+    earliest: 'Jun 2000: a little snake swimming along (as quoted).'
+    later: 'Sep 2024: swimming with internal waves, followed the Shuttle for a long time.'
+    refs:
+      - doc-cox-2000-06-02-new-nasa-tapes-ufos
+      - doc-unilad-2024-09-02-musgrave-snakes-in-space
+  - topic: Which flight
+    earliest: 'Sep 2024: two flights, none named.'
+    later: 'Aug 2026: one of the two is STS-61.'
+    refs:
+      - doc-unilad-2024-09-02-musgrave-snakes-in-space
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
