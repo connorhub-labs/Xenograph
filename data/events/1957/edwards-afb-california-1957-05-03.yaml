@@ -1,24 +1,279 @@
 id: evt-edwards-afb-california-1957-05-03
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Edwards AFB, California, 3 May 1957
+record_status: in_progress
+title: Edwards AFB, California, 2 or 3 May 1957 (Askania film of a domed object)
 category: uap
 period:
-  start:
-    as_written: May 3, 1957
-    value: '1957-05-03'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 75.
-description: 'Case 41 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 75). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1957-05-02'
+  end: '1957-05-03'
+  note: 'The date is conflicting: 2 May (Blue Book listing, NICAP) or 3 May (McDonald); see cf-edwards57-date.'
+description: Early on 2 or 3 May 1957, two civilian phototheodolite operators at Edwards AFB, California, are reported to
+  have photographed a golden, domed, plate-like object that moved away and was lost at about five miles. By James McDonald's
+  1968 account, the film was developed on the base the same morning, the prints were taken by base authorities, and the men
+  were told they had filmed a weather balloon distorted by desert effects, which they did not accept. Blue Book's case listing
+  has a 2 May Edwards entry evaluated "Balloon (PHOTO)"; a researcher says the file itself reads "unknown". No press text
+  has been read, and the Blue Book file and film were not seen; the account rests on McDonald's partly garbled hearing text
+  and summaries of NICAP pages. Linking the 2 May listing line to this case rests on place and the photo note.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1957-05-edwards-afb-askania-photographs
+    - bluebook-1957-05-02-edwards-afb-california
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nicap-edwards-1957-05-02-case-directory
+    - doc-nicap-edwards-1957-mcdonald-case-notes
+    - doc-nicap-edwards-1957-bluebook-file-note
+    - doc-nicap-edwards-1957-sparks-comments
+    - doc-nicap-edwards-1957-askania-photos
+    - doc-latimes-1957-05-09-edwards
+    - doc-ins-1957-05-edwards-wire
+    - doc-nyja-1957-05-10-edwards
+    - doc-bluebook-bbu-4715-edwards-1957-05-02
+  people:
+    - person:james-mcdonald
+    - person:james-d-bittick
+    - person:john-r-gettys-jr
+    - person:brad-sparks
+    - person:jan-aldrich
+  analyses:
+    - ana-bluebook-1957-05-02-edwards-afb-california-af-evaluation
+    - ana-bluebook-1957-edwards-file-probable-cause-unknown
+    - ana-edwards-1957-base-weather-balloon-statement
+    - ana-nicap-edwards-1957-listed-explanations
+    - ana-mcdonald-1968-case-41-edwards
+    - ana-sparks-edwards-1957-comments
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Edwards Air Force Base, Mojave Desert, California
+write_up: docs/events/edwards-afb-california-1957-05-03.md
+case_types:
+  - photo_film
+duration:
+  as_written: not stated
+  source: rpt-1957-05-edwards-afb-askania-photographs
+  note: Followed from about 500 yards to about five miles; no time span given.
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: Two civilian phototheodolite operators at the base; NICAP adds a supervisor.
+    source: rpt-1957-05-edwards-afb-askania-photographs
+objects_summary:
+  text: One golden, plate-like object with a dome and panels or holes around it, hazy at the rim, photographed on film and
+    lost at about five miles.
+  source: rpt-1957-05-edwards-afb-askania-photographs
+explanation_families:
+  - id: balloon
+    label: Weather balloon (Blue Book listing; base statement)
+  - id: not_identified
+    label: Unknown (file entries as reported; McDonald)
+timeline:
+  - start: '1957-05-02'
+    when: 2 May 1957
+    what: Blue Book's case listing has a 2 May entry at Edwards AFB, evaluated "Balloon (PHOTO)", observer a named private
+      person.
+    records:
+      - bluebook-1957-05-02-edwards-afb-california
+      - ana-bluebook-1957-05-02-edwards-afb-california-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - start: '1957-05-03'
+    when: Same day
+    what: At a session on the base two men are told it was a weather balloon distorted by desert effects; they do not accept
+      this.
+    records:
+      - ana-edwards-1957-base-weather-balloon-statement
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - start: 1957-05-03T07:00-07:00
+    when: 2 or 3 May 1957, about 6:55-7:20 a.m. (time per NICAP)
+    what: Two phototheodolite operators photograph the object; the film is developed on the base and the prints are taken
+      by base authorities.
+    records:
+      - rpt-1957-05-edwards-afb-askania-photographs
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-edwards-1957-05-02-case-directory
+        strength: secondary_only
+  - start: '1957-05-09'
+    when: 9 May 1957
+    what: The Los Angeles Times is cited as printing a base spokesman's remark (second-hand; page not found).
+    records: []
+    sources:
+      - ref: doc-latimes-1957-05-09-edwards
+        strength: located
+  - start: '1957-05-10'
+    when: 10 May 1957
+    what: The New York Journal-American is cited by NICAP (page not found).
+    records: []
+    sources:
+      - ref: doc-nyja-1957-05-10-edwards
+        strength: located
+  - start: '1968-07-29'
+    when: 29 Jul 1968
+    what: McDonald presents the case as case 41 to the House symposium.
+    records:
+      - ana-mcdonald-1968-case-41-edwards
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - start: '2012-07-13'
+    when: 13 Jul 2012
+    what: 'A researcher posts a note on the Blue Book file: statement and probable cause "unknown".'
+    records:
+      - ana-bluebook-1957-edwards-file-probable-cause-unknown
+    sources:
+      - ref: doc-nicap-edwards-1957-bluebook-file-note
+        strength: secondary_only
+conflicts:
+  - id: cf-edwards57-date
+    record: rpt-1957-05-edwards-afb-askania-photographs
+    field: date
+    status: open
+    description: Blue Book's listing and NICAP's page title give 2 May; McDonald's heading gives 3 May, and NICAP says McDonald's
+      letters and one other researcher also give 3 May. Nothing is picked.
+    candidates:
+      - value: 2 May 1957
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-edwards-1957-05-02-case-directory
+      - value: 3 May 1957
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-edwards57-evaluation
+    record: bluebook-1957-05-02-edwards-afb-california
+    field: Air Force evaluation
+    status: open
+    description: The case listing says "Balloon (PHOTO)"; a researcher says the file's statement and probable-cause items
+      say "unknown"; the base told the witnesses it was a distorted weather balloon, which they rejected. The file was not
+      read.
+    candidates:
+      - value: '"Balloon (PHOTO)" (case listing)'
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nara-1976-t1206-roll-1-index
+      - value: '"unknown" (file items 57 and 64, second-hand)'
+        refs:
+          - doc-nicap-edwards-1957-bluebook-file-note
+      - value: weather balloon distorted by desert effects (base session)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-edwards57-witnesses
+    record: rpt-1957-05-edwards-afb-askania-photographs
+    field: who photographed and who saw the prints
+    status: open
+    description: McDonald's saved page text names three people in partly scrambled lines; NICAP names two operators and a
+      supervisor. Roles were not confirmed against a clean copy.
+    candidates:
+      - value: three names in the symposium text (garbled)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: two operators plus a supervisor (NICAP, summarised)
+        refs:
+          - doc-nicap-edwards-1957-05-02-case-directory
+  - id: cf-edwards57-frames
+    record: rpt-1957-05-edwards-afb-askania-photographs
+    field: number of frames
+    status: open
+    description: One witness thought about 30 shots; NICAP's summary also says about 30 frames; four frames survive.
+    candidates:
+      - value: perhaps 30 (witness, via McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: about 30 (NICAP, summarised)
+        refs:
+          - doc-nicap-edwards-1957-mcdonald-case-notes
+open_questions:
+  - id: oq-edwards57-date
+    question: Which date is right, 2 or 3 May, and where does "3 May" first appear?
+    records:
+      - rpt-1957-05-edwards-afb-askania-photographs
+  - id: oq-edwards57-file
+    question: What do the Blue Book file items say, and did the "balloon" evaluation come from the file or only the listing?
+    records:
+      - bluebook-1957-05-02-edwards-afb-california
+    next_sources:
+      - doc-bluebook-bbu-4715-edwards-1957-05-02
+  - id: oq-edwards57-press
+    question: What did the press print on 3 to 10 May 1957 (INS, AP, UPI, Los Angeles Times, Journal-American)?
+    records:
+      - rpt-1957-05-edwards-afb-askania-photographs
+    next_sources:
+      - doc-latimes-1957-05-09-edwards
+      - doc-ins-1957-05-edwards-wire
+      - doc-nyja-1957-05-10-edwards
+  - id: oq-edwards57-film
+    question: Where are the original film and the prints taken by the base? Four frames survive.
+    records:
+      - rpt-1957-05-edwards-afb-askania-photographs
+    next_sources:
+      - doc-nicap-edwards-1957-askania-photos
+  - id: oq-edwards57-text
+    question: What does a clean copy of McDonald's p. 75 say about the three people named, the time of day and the press references?
+    records:
+      - rpt-1957-05-edwards-afb-askania-photographs
+    next_sources:
+      - doc-hssa-1968-07-29-symposium
+  - id: oq-edwards57-skeptics
+    question: Do skeptic or academic works (Condon report, Klass, Menzel) discuss the case? None was found.
+    records: []
+  - id: oq-edwards57-cooper
+    question: Where does the story that Gordon Cooper filmed a landing at Edwards first appear, and how does it relate to
+      this case? Not read.
+    records: []
+    next_sources:
+      - doc-nicap-edwards-1957-sparks-comments
+claims_ledger:
+  - claim: Two phototheodolite operators photographed a golden domed object at Edwards.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-edwards-1957-05-02-case-directory
+    status_as_written: McDonald (1968) from interviews; NICAP. No contemporary text read.
+  - claim: The prints were taken by the base and never seen again by the operators.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: McDonald, from the witnesses; four frames later surfaced via Jan Aldrich.
+  - claim: The object was a weather balloon distorted by desert effects.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: Told to the men on the base; the case listing says "Balloon (PHOTO)"; the men rejected it.
+  - claim: The file records the cause as unknown.
+    refs:
+      - doc-nicap-edwards-1957-bluebook-file-note
+    status_as_written: Second-hand via a researcher's 2012 email; the file was not read.
+  - claim: Gordon Cooper filmed a landing at Edwards in 1957.
+    refs:
+      - doc-nicap-edwards-1957-sparks-comments
+    status_as_written: Sparks calls it an exaggeration of this case; the story itself was not read.
+narrative_drift:
+  - topic: The official verdict
+    earliest: '1957 (base session, via McDonald 1968): a weather balloon distorted by desert effects'
+    later: 'Case listing: "Balloon (PHOTO)"; 2012 note on the file: "unknown"'
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-edwards-1957-bluebook-file-note
+  - topic: What was filmed
+    earliest: '1968 (McDonald): a golden plate-like object with a dome, photographs taken by the base'
+    later: Later story (Cooper) of a filmed landing, which Sparks calls an exaggeration; not read
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-edwards-1957-sparks-comments
+  - topic: Date
+    earliest: 'Case listing: 2 May'
+    later: '1968 (McDonald): 3 May; NICAP title: 2 May with a note of 3 May'
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-edwards-1957-05-02-case-directory
