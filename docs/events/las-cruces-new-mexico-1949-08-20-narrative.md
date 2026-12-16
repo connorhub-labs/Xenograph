@@ -24,7 +24,7 @@ NARA's microfilm index of Blue Book lists a 20 August 1949 Las Cruces entry amon
 
 - **Menzel and Boyd, 1963** (`ana-menzel-boyd-1963-tombaugh-rectangles-inversion`): of the explanations weighed, a reflection of house windows or lights from an inversion or haze layer is the most probable. Menzel had used Tombaugh's sighting by analogy in 1953 to read the Lubbock lights (`ana-menzel-1953-haze-reflection`, `doc-menzel-1953-flying-saucers`). A letter from Menzel of 20 December 1961 and Tombaugh's reply of 9 January 1962 are listed in a forum bibliography; neither was seen (`oq-las-cruces-letters`).
 - **Tombaugh, as reported in 1963** (`ana-tombaugh-1957-own-considered-explanations`): he considered insects or birds lit from below, or a reflection from a thin inversion. The 1957 text as read only compares the lights with the Lubbock lights. The analysis is tentative and its bearing complicates the single-answer reading.
-- **McDonald, 1968** (`ana-mcdonald-1968-las-cruces`): responds to Menzel and Boyd and disagrees; he calls the inversion explanation incredible on refractive-index grounds. Menzel's own paper in the same symposium was not read for this case (`oq-las-cruces-menzel-1968`).
+- **McDonald, 1968** (`ana-mcdonald-1968-las-cruces`): responds to Menzel and Boyd and disagrees; he calls the inversion explanation implausible on refractive-index grounds. Menzel's own paper in the same symposium was not read for this case (`oq-las-cruces-menzel-1968`).
 - **Sparks via NICAP** (`ana-sparks-nicap-490820-blue-book-unknown`): not identified; listed as a Blue Book unknown.
 
 These carry equal weight in the archive and none is a finding about the sighting.
