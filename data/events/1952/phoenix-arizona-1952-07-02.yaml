@@ -1,25 +1,214 @@
 id: evt-phoenix-arizona-1952-07-02
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Phoenix, Arizona, 2 July 1952 (pre-dawn ball of flame)
+title: Phoenix, Arizona, 2 July 1952 (pre-dawn ball of fire)
 category: uap
 period:
-  start:
-    as_written: 0420 ON 2 JULY 1952
-    value: 1952-07-02T04:20-07:00
-    precision: approx_minute
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d102
-    note: TWX from Luke AFB, D102 p. 3.
-description: 'A Luke AFB teletype filed in the Tremonton file reports a woman in Phoenix who saw a seven-inch ball of flame
-  with an eight-foot trail, silent, for 3 to 4 minutes, moving in an arc from north-west to south-west; the base presumed
-  it came down south-west of the city and asked for a search; crop dusters were suggested. Not compiled yet: only the teletype
-  has been read.'
+  start: 1952-07-02T04:20-07:00
+  end: '1952-07-02'
+  note: From the Luke AFB teletype (D102 p. 3) and report (p. 3). The Blue Book card and case listing give 1 July (cf-phx52-date);
+    time zone not stated in the text.
+description: Shortly after 0420 on 2 July 1952 a woman in Phoenix, standing outside her home, saw a yellow ball of fire with
+  a flame trail cross the sky in a shallow arc from north-west to south-west for 3 to 4 minutes, with no sound, before it
+  passed behind a house. She telephoned Luke AFB; the base intelligence office interviewed her, found no military or commercial
+  traffic or balloon releases, noted a crop-dusting plane that took off about then, presumed the object had touched the ground
+  south-west of the city and asked for a search. Luke called the significance of the report undetermined; Project Blue Book's
+  record card and case listing give an astronomical evaluation (meteor) and date it 1 July. The sources are official only;
+  no press or UFO-research account was found.
 referenced_by:
   - doc-pursue-dow-uap-d102
-members: {}
+members:
+  reports:
+    - phoenix-1952-07-02-luke-flyobrpt
+    - bluebook-1952-07-01-phoenix-arizona
+  analyses:
+    - ana-luke-afb-1952-07-10-undetermined
+    - ana-bluebook-1952-07-01-phoenix-arizona-af-evaluation
+  documents:
+    - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+    - doc-pursue-dow-uap-d102
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-10
+    - doc-nicap-1952-chronology
+  people:
+    - witness:phoenix-1952-woman
+    - person:stephen-d-rockstroh
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Phoenix, Arizona, USA
+write_up: docs/events/phoenix-arizona-1952-07-02.md
+case_types:
+  - lights
+duration:
+  as_written: 3 to 4 minutes, including a burning trail seen after the object had gone
+  approx_minutes: 3.5
+  source: phoenix-1952-07-02-luke-flyobrpt
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A woman at her home in Phoenix.
+    source: phoenix-1952-07-02-luke-flyobrpt
+objects_summary:
+  text: One yellow ball of fire with a flame trail, silent, crossing the sky in a shallow arc from north-west to south-west.
+  source: phoenix-1952-07-02-luke-flyobrpt
+explanation_families:
+  - id: undetermined
+    label: Undetermined (Luke AFB intelligence)
+  - id: astronomical
+    label: Astronomical (meteor), Blue Book
+timeline:
+  - when: undated
+    start: "1952"
+    what: Project Blue Book's record card for the case is marked Astronomical, METEOR, and dated 1 Jul 52; the case listing
+      enters it as Astro (METEOR), file 1376. The date of the evaluation is not known.
+    records:
+      - bluebook-1952-07-01-phoenix-arizona
+      - ana-bluebook-1952-07-01-phoenix-arizona-af-evaluation
+    sources:
+      - ref: doc-luke-afb-1952-07-10-flyobrpt-phoenix
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 2 Jul 1952
+    start: '1952-07-02'
+    what: She telephones Lt. Duane K. Miller, Assistant Base Operations Officer at Luke AFB, after earlier attempts to reach
+      her had failed; the intelligence office follows up and base Operations is asked to search the overlay areas south-west
+      of the city.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    sources:
+      - ref: doc-luke-afb-1952-07-10-flyobrpt-phoenix
+        strength: verified_primary
+  - when: 2 Jul 1952 (date-time group unclear)
+    start: '1952-07-02'
+    what: Luke AFB sends a teletype to HQ USAF, ATIC, Air Training Command and Crew Training Air Force; its date-time group
+      is garbled in the copy read and is not taken as a date.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    sources:
+      - ref: doc-pursue-dow-uap-d102
+        strength: verified_ocr_or_transcription
+  - when: 2 Jul 1952, about 04:20
+    start: 1952-07-02T04:20-07:00
+    what: 'A woman outside her home in Phoenix sees a yellow ball of fire with a flame trail cross the sky from north-west
+      to south-west over 3 to 4 minutes. Weather at 0330 and 0430: clear, wind 4 knots from the north.'
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    sources:
+      - ref: doc-luke-afb-1952-07-10-flyobrpt-phoenix
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-d102
+        strength: verified_ocr_or_transcription
+  - when: 10 Jul 1952
+    start: '1952-07-10'
+    what: Capt. Stephen D. Rockstroh, Intelligence Officer, 127th Pilot Training Wing, signs report IR-5-52; the transmittal
+      calls the significance undetermined.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+      - ana-luke-afb-1952-07-10-undetermined
+    sources:
+      - ref: doc-luke-afb-1952-07-10-flyobrpt-phoenix
+        strength: verified_primary
+conflicts:
+  - id: cf-phx52-date
+    record: phoenix-1952-07-02-luke-flyobrpt
+    field: observed.start
+    description: 'The day of the sighting: 2 July in the Luke report and teletype, 1 July on the Blue Book record card and
+      case listing.'
+    status: open
+    candidates:
+      - value: 2 July 1952, about 0420
+        refs:
+          - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+          - doc-pursue-dow-uap-d102
+      - value: '1 July 1952 (card: 01/0420 MDT, 01/1020 Z)'
+        refs:
+          - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: June 30 [July 1?] 1952, Phoenix (NICAP chronology entry, as read in an earlier pass; page not re-checked)
+        refs:
+          - doc-nicap-1952-chronology
+    next_step: Case file 1376 (NARA T1206 roll 10) and the NICAP chronology page itself have not been checked. Whether the
+      card is a keying error, or the entries are two cases, is not known.
+open_questions:
+  - id: oq-phx52-date
+    question: Why does the Blue Book card give 1 July while the Luke papers give 2 July?
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+      - bluebook-1952-07-01-phoenix-arizona
+    next_sources:
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+      - doc-nara-t1206-roll-10
+  - id: oq-phx52-zone
+    question: Which time zone is 0420? Arizona kept standard time through the year; the card writes MDT with 1020 Z.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    next_sources:
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+  - id: oq-phx52-search
+    question: What did the ground search south-west of Phoenix find? None had been reported by 10 July.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    next_sources:
+      - doc-nara-t1206-roll-10
+  - id: oq-phx52-meteor
+    question: Who marked the card METEOR, when, and on what reasoning?
+    records:
+      - ana-bluebook-1952-07-01-phoenix-arizona-af-evaluation
+    next_sources:
+      - doc-nara-t1206-roll-10
+  - id: oq-phx52-press
+    question: Did Phoenix papers (Arizona Republic, Phoenix Gazette, 2-3 July 1952) or wire services carry a fireball or flying-object
+      story? None found.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    next_sources: []
+  - id: oq-phx52-others
+    question: Did anyone else in Arizona see a bright meteor that morning? No meteor-society record was found.
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    next_sources: []
+  - id: oq-phx52-file
+    question: Why is a Phoenix teletype filed in the Tremonton folder (D102 p. 3)?
+    records:
+      - phoenix-1952-07-02-luke-flyobrpt
+    next_sources:
+      - doc-pursue-dow-uap-d102
+claims_ledger:
+  - claim: The object was a meteor.
+    status_as_written: Blue Book record card (Astronomical, METEOR) and case listing (Astro (METEOR)); no reasoning is given
+      in what was read.
+    refs:
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The object touched the ground south-west of Phoenix.
+    status_as_written: Presumed by Luke AFB from the flight angle; a search was requested and nothing had been reported by
+      10 July.
+    refs:
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+      - doc-pursue-dow-uap-d102
+  - claim: A crop-dusting plane explains the sighting.
+    status_as_written: The teletype mentions possible crop dusters; the report describes a Cessna 170 or Navion with lights
+      and a blue exhaust flame and does not say it was the cause.
+    refs:
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+      - doc-pursue-dow-uap-d102
+narrative_drift:
+  - topic: Appearance
+    earliest: 'Teletype of 2 July 1952: a seven-inch ball of flame with an eight-foot trail (D102 p. 3)'
+    later: 'Report of 10 July 1952: a flattened grapefruit with a platter across its diameter, yellow like a candle flame,
+      trail 6 to 8 feet; Blue Book card: ball of fire, shallow arc'
+    refs:
+      - doc-pursue-dow-uap-d102
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+  - topic: Date
+    earliest: 2 July 1952 in the Luke papers (teletype and report)
+    later: 1 July 1952 on the Blue Book card and listing; "June 30 [July 1?]" in the NICAP chronology (as read in an earlier
+      pass)
+    refs:
+      - doc-luke-afb-1952-07-10-flyobrpt-phoenix
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-chronology
