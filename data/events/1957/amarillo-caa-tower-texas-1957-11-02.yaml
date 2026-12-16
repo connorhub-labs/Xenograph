@@ -1,25 +1,233 @@
 id: evt-amarillo-caa-tower-1957-11-02
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Amarillo, Texas, blue gaseous object seen by CAA tower workers, 2 November 1957
+record_status: in_progress
+title: Amarillo, Texas, blue gaseous object seen by CAA tower workers and a couple's account to police, 2 November 1957
 category: uap
 period:
-  start:
-    as_written: Saturday night
-    value: '1957-11-02'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
-    pages: '1'
-description: 'Two CAA control tower workers at the Amarillo airport reported a blue gaseous object that moved swiftly
-  and left an amber trail southeast of the city. Not compiled yet: nothing beyond this press account has been checked.'
-referenced_by:
-  - doc-ap-1957-11-04-many-west-texans-see-mystery-object
-  - doc-lubbockjournal-1957-11-04-fiery-object-mystery
-  - doc-lubbockjournal-1957-11-05-sky-phantom-stalls-cars
-members: {}
+  start: '1957-11-02'
+  end: '1957-11-02'
+  note: Saturday night per the AP. Blue Book lists a clipping under 3 November (cf-amarillo-date).
+description: On Saturday night, 2 November 1957, the night of the Levelland reports, the Associated Press said two Civil Aeronautics
+  Administration control-tower workers at the Amarillo airport had seen a blue gaseous object that moved swiftly and left
+  an amber trail southeast of the city, and that a couple driving into Amarillo from the south had told a police officer of
+  something like the Levelland motorist's account. Loren Gross later adds a fog, a stalled motor and about 8 p.m. for a young
+  couple. The archive has two newspaper items and one index line from Blue Book; no hour, no duration, no local Amarillo paper
+  and no explanation by any official body has been found.
+members:
+  reports:
+    - rpt-1957-11-02-amarillo-caa-tower
+    - rpt-1957-11-02-amarillo-couple
+    - bluebook-1957-11-03-amarillo-texas
+  documents:
+    - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+    - doc-nicap-1957-11-02-levelland-ap-transcription
+    - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+    - doc-lubbockjournal-1957-11-05-sky-phantom-stalls-cars
+    - doc-gross-1957-ufos-history-nov-3-5
+    - doc-usaf-bb-case-listing-1947-1958
+  people:
+    - group:amarillo-1957-11-02-caa-tower-workers
+    - group:amarillo-1957-11-02-couple
+    - person:j-r-poole-amarillo-police
+    - person:james-a-lee-isp
+  analyses:
+    - ana-lee-1957-11-04-levelland-another-planet-amarillo
+  links:
+    - lnk-amarillo-1957-11-02-levelland-night
+    - lnk-amarillo-1957-11-03-bluebook-listing
+write_up: docs/events/amarillo-caa-tower-1957.md
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+case_types:
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: not stated in the sources read
+  source: rpt-1957-11-02-amarillo-caa-tower
+witnesses_summary:
+  - role: official
+    count: 2
+    note: Two CAA control-tower workers at the Amarillo airport.
+    source: rpt-1957-11-02-amarillo-caa-tower
+  - role: civilian
+    count: 2
+    note: A couple driving into Amarillo from the south, not named.
+    source: rpt-1957-11-02-amarillo-couple
+objects_summary:
+  text: A blue gaseous object that moved swiftly with an amber trail, southeast of the city (tower workers); something like
+    the Levelland object, with a fog and a stalled motor in Gross's version (couple).
+  source: rpt-1957-11-02-amarillo-caa-tower
+explanation_families:
+  - id: extraterrestrial
+    label: Object from another planet (as argued by a NICAP member)
+timeline:
+  - when: Sat 2 Nov, night (hour not stated)
+    start: '1957-11-02'
+    what: Two CAA control-tower workers at the Amarillo airport see a blue gaseous object with an amber trail southeast of
+      the city; a couple tells an Amarillo policeman of something like Saucedo's account.
+    records:
+      - rpt-1957-11-02-amarillo-caa-tower
+      - rpt-1957-11-02-amarillo-couple
+    sources:
+      - ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        strength: verified_primary
+      - ref: doc-nicap-1957-11-02-levelland-ap-transcription
+        strength: verified_ocr_or_transcription
+  - when: Sat 2 - Sun 3 Nov
+    start: '1957-11-02'
+    what: The Levelland reports of the same night, about 120 miles to the south-southwest; context only.
+    records:
+      - evt-levelland-texas-1957-11-02
+    sources:
+      - ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        strength: verified_primary
+  - when: Sat 2 Nov, about 20:00
+    start: 1957-11-02T20:00-06:00
+    what: A young couple's account of an object in a fog that stalled their car, per Gross; the hour is his, and the AP gives
+      only Saturday night.
+    records:
+      - rpt-1957-11-02-amarillo-couple
+    sources:
+      - ref: doc-gross-1957-ufos-history-nov-3-5
+        strength: verified_ocr_or_transcription
+  - when: Sun 3 Nov
+    start: '1957-11-03'
+    what: James A. Lee drives to Levelland; Blue Book's listing dates a newspaper clipping from Amarillo on this day.
+    records:
+      - bluebook-1957-11-03-amarillo-texas
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-lubbockjournal-1957-11-04-fiery-object-mystery
+        strength: verified_primary
+  - when: Mon 4 Nov
+    start: '1957-11-04'
+    what: The AP story appears on page 1 of the Abilene Reporter-News; the Lubbock Evening Journal prints Lee's list of witnesses.
+    records:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+    sources:
+      - ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        strength: verified_primary
+      - ref: doc-lubbockjournal-1957-11-04-fiery-object-mystery
+        strength: verified_primary
+  - when: Tue 5 Nov
+    start: '1957-11-05'
+    what: The Lubbock Evening Journal lists two Amarillo CAA tower workers among those reporting flashes.
+    records:
+      - doc-lubbockjournal-1957-11-05-sky-phantom-stalls-cars
+    sources:
+      - ref: doc-lubbockjournal-1957-11-05-sky-phantom-stalls-cars
+        strength: verified_primary
+  - when: '2000'
+    start: '2000'
+    what: Gross's volume for 3-5 November 1957 gives the couple's account with fog, a stalled motor and about 8 p.m.
+    records:
+      - doc-gross-1957-ufos-history-nov-3-5
+    sources:
+      - ref: doc-gross-1957-ufos-history-nov-3-5
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-amarillo-date
+    record: evt-amarillo-caa-tower-1957-11-02
+    field: period.start
+    description: The date of the Amarillo item.
+    status: open
+    candidates:
+      - value: Saturday night, 2 November 1957 (AP, printed 4 November)
+        refs:
+          - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+          - doc-nicap-1957-11-02-levelland-ap-transcription
+      - value: 3 November 1957 (Blue Book listing entry "Newsclipping"; probably the date of a clipping, and not shown to
+          be this event)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    next_step: 'Lean: 2 November, as the AP says. Next: the Blue Book file for the clipping, and the Amarillo papers of 3-4
+      November.'
+  - id: cf-amarillo-couple-time
+    record: rpt-1957-11-02-amarillo-couple
+    field: observed.start
+    description: When the couple's account happened.
+    status: open
+    candidates:
+      - value: Saturday night, no hour (AP)
+        refs:
+          - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+          - doc-nicap-1957-11-02-levelland-ap-transcription
+      - value: about 8 p.m. (Gross)
+        refs:
+          - doc-gross-1957-ufos-history-nov-3-5
+    next_step: 'Next: the Amarillo papers of 3-4 November; they may name the hour and the patrolman.'
+  - id: cf-amarillo-couple-account
+    record: rpt-1957-11-02-amarillo-couple
+    field: details
+    description: What the couple said.
+    status: open
+    candidates:
+      - value: something similar to the Saucedo account, no further detail; the officer did not take names (AP)
+        refs:
+          - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+          - doc-nicap-1957-11-02-levelland-ap-transcription
+      - value: an object in a fog blocked the road; motor and battery died; a highway patrolman checked the spot (Gross)
+        refs:
+          - doc-gross-1957-ufos-history-nov-3-5
+    next_step: 'Whether these are one account is not known. Next: the Amarillo papers.'
+open_questions:
+  - id: oq-amarillo-newspaper
+    question: Which newspaper and date is the AP text on the NICAP page from, and do the Amarillo papers of 3-4 November carry
+      the tower story with an hour and a CAA comment?
+    next_sources:
+      - doc-nicap-1957-11-02-levelland-ap-transcription
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+  - id: oq-amarillo-couple-same
+    question: Are the couple in the AP item and the couple with the fog and stalled motor in Gross the same?
+    next_sources:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-gross-1957-ufos-history-nov-3-5
+  - id: oq-amarillo-bb-clipping
+    question: Which story is the Blue Book "Newsclipping" listed for 3 November at Amarillo, and does the Levelland case file
+      mention the tower workers?
+    next_sources:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-bb-casefile-1957-levelland
+  - id: oq-amarillo-tower-time
+    question: At what hour did the tower workers see the object, and did the tower or a radar record anything? A search snippet
+      gave 11:20 p.m. and a question about a meteor, but its source page was not found and nothing is recorded from it.
+    next_sources:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+  - id: oq-amarillo-tower-names
+    question: How are the tower workers' names spelled? A typed copy reads "Calvin Harris" and "Sandy McKean" on a garbled
+      line, and a search snippet of another clipping read differently; neither is confirmed.
+    next_sources:
+      - doc-nicap-1957-11-02-levelland-ap-transcription
+claims_ledger:
+  - claim: Tower workers at Amarillo saw the Levelland object.
+    status_as_written: Lee lists them among at least 14 witnesses; the AP item reports a blue gaseous object with an amber
+      trail southeast of Amarillo, with no link to Levelland stated.
+    refs:
+      - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+  - claim: A couple's car was stalled by an object in a fog near Amarillo.
+    status_as_written: Appears in Gross's volume; the AP item says only that they described something similar to Saucedo's
+      account.
+    refs:
+      - doc-gross-1957-ufos-history-nov-3-5
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+narrative_drift:
+  - topic: What the tower workers saw
+    earliest: a blue gaseous object that moved swiftly with an amber trail, southeast of Amarillo (AP, 4 Nov 1957)
+    later: one of at least 14 witnesses of the Levelland object (Lee, 4 Nov 1957, Lubbock Evening Journal)
+    refs:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-lubbockjournal-1957-11-04-fiery-object-mystery
+  - topic: The couple's account
+    earliest: something similar to the Saucedo account, told to a policeman who took no names (AP, 4 Nov 1957)
+    later: an object in a fog blocked the road, the motor and battery died, a highway patrolman checked the spot, about 8
+      p.m. (Gross, 2000)
+    refs:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-nicap-1957-11-02-levelland-ap-transcription
+      - doc-gross-1957-ufos-history-nov-3-5
