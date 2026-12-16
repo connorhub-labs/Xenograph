@@ -10,7 +10,7 @@ Reports say what was reported. The crew's own reading (`ana-statesman-1947-07-05
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 26 | 10 secondary_only, 7 known_unlocated, 6 verified, 2 verified_ocr, 1 located |
+| Documents | 27 | 10 secondary_only, 7 verified, 7 known_unlocated, 2 verified_ocr, 1 located |
 | People | 7 | 5 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |

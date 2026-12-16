@@ -4,13 +4,13 @@ From December 1948 to 1950 the Air Force's 17th District Office of Special Inves
 
 Reports say what was reported. The OSI's three classes, LaPaz's non-meteor and guided-missile readings, Teller's electro-optical reading, the Fourth Army's flare idea, the Project Twinkle finding and Blue Book's meteor and balloon evaluations are attributed analyses, not facts about the sightings.
 
-**Source mix.** Official: strong (the Sandia file, read in full; Blue Book's case listing, index only). Press: none read. UFO-research and proponent: thin (Ruppelt's 1956 book, via a web text; a 2018 popular article, summarised). Skeptic and academic: one Air Force science review (Twinkle, summary of a transcription only) and the scientists' own letters in the file. Gaps are listed in the open questions.
+**Source mix.** Official: strong (the Sandia file, read in full; Blue Book's case listing, index only). Press: two newspaper pages of 31 January 1949 on the 30 January fireball only. UFO-research and proponent: thin (Ruppelt's 1956 book, via a web text; a 2018 popular article, summarised). Skeptic and academic: one Air Force science review (Twinkle, summary of a transcription only) and the scientists' own letters in the file. Gaps are listed in the open questions.
 
 <!-- xenograph:counts evt-sandia-base-1948 -->
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 34 | 7 Project Blue Book, 27 from other documents |
-| Documents | 20 | 14 verified_ocr, 3 verified, 2 secondary_only, 1 located |
+| Documents | 22 | 14 verified_ocr, 5 verified, 2 secondary_only, 1 located |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 15 | 8 different authors |
 | Links | 0 |  |
@@ -55,7 +55,8 @@ The stub described only "Sandia correspondence on objects reported at the base".
 
 - **The Sandia file** (`doc-pursue-dow-uap-d017`, PURSUE release 2): read in full from the PDF text layer (poor OCR) and, for the 38-page tabulation and several letters, from page images. Parts of it are filed as their own records: the OSI summary and tabulation (`doc-osi-1950-05-25-new-mexico-aerial-phenomena-summary`), LaPaz's letters of December 1948, February, August 1949 and May 1950, Crozier's copper-dust report, Mandelkorn's trip report, the Sandia transmittal of March 1949, the OSI summary of April 1949, a physical-security memo, and the Fourth Army Camp Hood summaries. Pages 1-2 and 14-19 (a security inspection reply and a special-weapons facilities exchange) are not about aerial phenomena.
 - **Not read in full:** Ruppelt (1956), chapter 4 only, through a web text (`doc-ruppelt-1956-report-on-ufos`); Twinkle's final report (`doc-twinkle-1951-11-27-final-report`) and a 2018 popular article (`doc-history-2018-king-green-fireballs`) as machine summaries; the Los Alamos conference transcript (`doc-pursue-doe-uap-d004`) and Blue Book's case files not opened.
-- **Not found:** any contemporary newspaper page. Press leads are listed with the open questions.
+- **Press, read on page images (Newspapers.com):** two New Mexico papers of 31 January 1949 on the fireball of the evening of 30 January: a United Press item on the front page of the Santa Fe New Mexican (`doc-up-1949-01-31-santa-fe-new-mexican-p1-outer-space-sends-envoy`) and the page 2 continuation in the Albuquerque Journal (`doc-abqjournal-1949-01-31-p2-meteor-blazes-across-skies-of-albuquerque`; the page 1 start was not seen). Both call it a meteor; neither mentions Sandia Base or the Air Force's wider collection of reports. They differ on where it came down (southern half of the state; near Albuquerque; toward Tijeras pass) and on whether it split into three pieces or exploded. The record is the stub `evt-green-fireball-1949-01-30`, with report `rpt-1949-01-30-new-mexico-meteor-evening-press`.
+- **Not found:** any contemporary newspaper page for the other dates. Press leads are listed with the open questions.
 
 ## 4. Analyses
 
