@@ -1,26 +1,125 @@
 id: evt-washington-radar-1947
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Washington National Airport / Bolling radar-visual sighting, recalled as 1947
 category: uap
 period:
-  start:
-    as_written: back it seems to me in 1947
-    value: '1947'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-hasc-1966-04-05-hearing
-    note: 1966 hearing record p. 6075.
-description: 'Rep. Samuel Stratton recalled a radar and visual sighting at National Airport or Bolling, ''back it
-  seems to me in 1947'' (1966 hearing record p. 6075); possibly the July 1952 Washington sightings misremembered,
-  which the record does not say. Not compiled yet: these details come only from the records that mention it.'
+  start: '1947'
+  end: '1968-03-12'
+  note: Start is Stratton's recalled year, written as 'back it seems to me in 1947' (hearing record p. 6075, doc-hasc-1966-04-05-hearing);
+    the end is McDonald's paper reading it as July 1952. No incident dated 1947 has been found.
+description: The only record of this event is a question. On 5 April 1966, at the end of the morning session of the House
+  Armed Services Committee hearing on UFOs, Rep. Samuel Stratton asked Blue Book chief Maj. Hector Quintanilla whether there
+  had not been a sighting, 'back it seems to me in 1947', in which an object was seen on radar at National Airport or Bolling,
+  both coming in and going out, with a visual sighting alongside it. Quintanilla answered that a sighting reported to the
+  Air Force would be on record but he was not aware of this one. Stratton added that, as he remembered, the radar and visual
+  reports were in fair agreement. No source read names a 1947 Washington radar case. In 1968 James McDonald wrote that Stratton,
+  confused about details, was asking about the Washington National sightings of July 1952 (evt-washington-dc-1952-07). The
+  archive keeps the 1947 date as written and does not decide which incident, if any, Stratton had in mind.
 referenced_by:
   - evt-hasc-ufo-hearing-1966-04-05
   - doc-hasc-1966-04-05-hearing
-members: {}
+members:
+  documents:
+    - doc-hasc-1966-04-05-hearing
+    - doc-mcdonald-1968-03-12-casi-ufos-international-problem
+  people:
+    - person:samuel-stratton
+    - person:maj-quintanilla
+    - person:j-allen-hynek
+    - person:james-mcdonald
+  analyses:
+    - ana-mcdonald-1968-stratton-recalled-1952
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-16'
+write_up: docs/events/washington-radar-1947.md
+explanation_families:
+  - id: recalled_as_1952
+    label: Recollection of the July 1952 Washington sightings
+timeline:
+  - when: 1947 (as recalled; no event found)
+    start: '1947'
+    what: Date given by Stratton for a radar-visual sighting at National Airport or Bolling; no source read confirms an incident.
+    sources:
+      - ref: doc-hasc-1966-04-05-hearing
+        strength: verified_primary
+  - when: 19-20 and 26-27 Jul 1952
+    start: '1952-07-19'
+    what: Washington National Airport radar and visual sightings (evt-washington-dc-1952-07), the incident McDonald proposes
+      Stratton meant.
+    records:
+      - evt-washington-dc-1952-07
+    sources:
+      - ref: doc-mcdonald-1968-03-12-casi-ufos-international-problem
+        strength: verified_ocr_or_transcription
+  - when: 5 Apr 1966
+    start: '1966-04-05'
+    what: Stratton asks Quintanilla about the sighting at the close of the morning session; Quintanilla says he is not aware
+      of it.
+    records:
+      - evt-hasc-ufo-hearing-1966-04-05
+    sources:
+      - ref: doc-hasc-1966-04-05-hearing
+        strength: verified_primary
+  - when: 12 Mar 1968
+    start: '1968-03-12'
+    what: McDonald's Montreal paper quotes the exchange and reads it as a reference to July 1952.
+    sources:
+      - ref: doc-mcdonald-1968-03-12-casi-ufos-international-problem
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-washradar-year
+    record: evt-washington-radar-1947
+    field: period.start
+    description: Year of the radar-visual sighting Stratton recalled.
+    status: open
+    candidates:
+      - value: 1947 (Stratton's wording, hedged)
+        refs:
+          - doc-hasc-1966-04-05-hearing
+      - value: July 1952 (McDonald's reading; Washington National sightings of 19 and 26 July)
+        refs:
+          - doc-mcdonald-1968-03-12-casi-ufos-international-problem
+    next_step: No source read gives a 1947 Washington radar case. Press of July-December 1947 and Bolling records are not
+      yet read; nothing is picked.
+claims_ledger:
+  - claim: A radar target and a matching visual sighting were reported at Washington National Airport or Bolling in 1947.
+    status_as_written: Stratton's recollection, hedged; the Blue Book officer was not aware of it and no other source read
+      mentions it.
+    independent_sources: one (the 1966 hearing question)
+    refs:
+      - doc-hasc-1966-04-05-hearing
+  - claim: The recollection is a muddled memory of the July 1952 Washington sightings.
+    status_as_written: McDonald's opinion (1968); Stratton did not say so in the printed record.
+    independent_sources: one (McDonald)
+    refs:
+      - doc-mcdonald-1968-03-12-casi-ufos-international-problem
+narrative_drift:
+  - topic: Date and setting of the recalled sighting
+    earliest: '''back it seems to me in 1947'', radar at National Airport or Bolling, plus a visual sighting (hearing, 5 April
+      1966)'
+    later: McDonald (12 March 1968) quotes it and identifies it as the July 1952 Washington National sightings; he drops Bolling
+      and the hedge.
+    refs:
+      - doc-hasc-1966-04-05-hearing
+      - doc-mcdonald-1968-03-12-casi-ufos-international-problem
+open_questions:
+  - id: oq-washradar-incident
+    question: Did a radar-visual sighting at Washington National Airport or Bolling occur in 1947, or was Stratton recalling
+      July 1952 or another case?
+    next_sources:
+      - doc-hasc-1966-04-05-hearing
+      - doc-mcdonald-1968-03-12-casi-ufos-international-problem
+  - id: oq-washradar-press
+    question: Do Washington newspapers of July-December 1947 (Evening Star, Washington Post) report any such case? Not yet
+      searched.
+    next_sources:
+      - doc-hasc-1966-04-05-hearing
+  - id: oq-washradar-bluebook
+    question: Do Project Blue Book or Bolling records list a 1947 Washington radar case? No match found among the archive's
+      reports.
+    next_sources:
+      - doc-hasc-1966-04-05-hearing
