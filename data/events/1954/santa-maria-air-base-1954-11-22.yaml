@@ -1,14 +1,81 @@
 id: evt-santa-maria-air-base-1954-11-22
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: "Santa Maria air base object, Rio Grande do Sul, 22 November 1954"
 category: uap
-period:
-  start: {as_written: "November 22, 1954", value: "1954-11-22", precision: day, status: known, origin: secondary, ref: doc-apro-1957-07-bulletin-we-have-visitors, pages: '7', verification: verified_ocr}
+period: {start: '1954-11-22T21:45', end: '1954-11-23T00:15'}
+region: "Santa Maria, Rio Grande do Sul, Brazil"
+write_up: docs/events/santa-maria-air-base-1954-11-22.md
 description: >-
-  A 1957 bulletin account says a radio operator at the base weather station, and others, watched a large dark object low near the station on the night of 22 November. Not compiled or checked.
+  A 1957 APRO Bulletin article by Olavo Fontes says that at 9:45 p.m. on 22 November 1954 a radio-operator at the Santa Maria Air Force Base weather station saw a large dark object, about 165 feet long, over trees behind the instrument shelter. It was said to oscillate slowly, sink among the trees and rise again, with a small light on top. About midnight a hotel guest and an airline radio-operator reported a luminous object over the base. The article says newspapers carried the story and that the Air Force files list it as unexplained. The only source read is that one article; no press copy or Air Force file has been seen.
 referenced_by: [doc-apro-1957-07-bulletin-we-have-visitors]
+case_types: [multiple_witness_wave, lights]
+witnesses_summary:
+  - {role: military, note: "A base weather-station radio-operator who gave the first account.", source: rpt-1954-11-22-santa-maria-weather-station-dark-object}
+  - {role: civilian, note: "A hotel guest described as a radio-operator, and an airline radio-operator, each reporting a luminous object near midnight.", source: rpt-1954-11-22-santa-maria-hotel-luminous-object}
+objects_summary:
+  text: A large dark object about 165 feet long over trees, then luminous objects over the base near midnight, leaving toward the north.
+  source: rpt-1954-11-22-santa-maria-weather-station-dark-object
 members:
-  documents: [doc-apro-1957-07-bulletin-we-have-visitors]
+  reports: [rpt-1954-11-22-santa-maria-weather-station-dark-object, rpt-1954-11-22-santa-maria-hotel-luminous-object, rpt-1954-11-22-santa-maria-airline-radio-operator-object]
+  documents: [doc-apro-1957-07-bulletin-we-have-visitors, doc-shg-fontes-papers-inventory, doc-project1947-fontes-papers-inventory]
+  people: [person:olavo-fontes, witness:santa-maria-1954-weather-station-radio-operator, witness:santa-maria-1954-hotel-radio-operator, witness:santa-maria-1954-airline-radio-operator]
+  analyses: [ana-fab-1954-santa-maria-unexplained]
+timeline:
+  - when: Nov 22, 1954, about 9:45 p.m.
+    start: '1954-11-22T21:45'
+    what: The weather-station radio-operator walks to the instrument shelter and sees a dark object over trees behind it.
+    records: [rpt-1954-11-22-santa-maria-weather-station-dark-object]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Nov 22, 1954, minutes later (no times given)
+    start: '1954-11-22T22:00'
+    what: From a station window he watches the object sink among the trees, rise and drop back, then calls Porto Alegre by radio, then Flight Control and the Security Service.
+    records: [rpt-1954-11-22-santa-maria-weather-station-dark-object]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Nov 23, 1954
+    start: '1954-11-23'
+    what: Newspapers are said to have printed the story across the country; no copy has been seen.
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: secondary_only}]
+  - when: Nov 22-23, 1954, about midnight
+    start: '1954-11-23T00:00'
+    what: A hotel radio-operator and an airline radio-operator each report an object over the base, which goes north.
+    records: [rpt-1954-11-22-santa-maria-hotel-luminous-object, rpt-1954-11-22-santa-maria-airline-radio-operator-object]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Nov 23, 1954, 0:15 a.m.
+    start: '1954-11-23T00:15'
+    what: The weather-station operator's relief arrives.
+    records: [rpt-1954-11-22-santa-maria-weather-station-dark-object]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Jul 1957
+    start: '1957-07'
+    what: Fontes publishes the account in the APRO Bulletin, the earliest telling found.
+    records: [ana-fab-1954-santa-maria-unexplained]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+conflicts: []
+open_questions:
+  - id: oq-santamaria54-press
+    question: 'What did Brazilian newspapers print on 23 November 1954? Next to check: the Hemeroteca Digital Brasileira and Rio Grande do Sul papers.'
+    records: [doc-apro-1957-07-bulletin-we-have-visitors]
+  - id: oq-santamaria54-fab
+    question: 'Is there a Brazilian Air Force file on the incident, and does it say "unexplained"? Next to check: the UFO files at the Arquivo Nacional.'
+    records: [ana-fab-1954-santa-maria-unexplained]
+  - id: oq-santamaria54-one-object
+    question: 'Were the dark object at 9:45 p.m. and the luminous objects near midnight one object? The article treats them together but gives no link beyond the same base and the same night; the first was dark and thin, the later ones luminous.'
+    records: [rpt-1954-11-22-santa-maria-weather-station-dark-object, rpt-1954-11-22-santa-maria-hotel-luminous-object, rpt-1954-11-22-santa-maria-airline-radio-operator-object]
+  - id: oq-santamaria54-fontes-item
+    question: 'Is the item "Santa Marie Air Force Base ... M-773" in the inventory of Fontes''s papers the same piece, and what does the number mean? Next to check: the inventory holder.'
+    records: [doc-project1947-fontes-papers-inventory]
+claims_ledger:
+  - claim: Newspapers across the country printed the story the next day.
+    status_as_written: Stated by Fontes in 1957; no newspaper copy seen.
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors]
+  - claim: The Air Force files list the incident as unexplained.
+    status_as_written: Stated by Fontes in 1957; no Air Force file seen.
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors, ana-fab-1954-santa-maria-unexplained]
+narrative_drift:
+  - topic: The account
+    earliest: 'APRO Bulletin, July 1957 (Fontes): the only telling found, with the first witness statement given as transcribed in full.'
+    later: 'No later retelling found in the sources read.'
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors]
 record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
