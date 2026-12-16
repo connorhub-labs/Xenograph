@@ -1,26 +1,408 @@
 id: evt-fargo-gorman-1948-10-01
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Fargo, North Dakota, Gorman light chase, 1 October 1948
 category: uap
 period:
-  start:
-    as_written: 1 October 1948, at 9:00 p.m.
-    value: '1948-10-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-condon-1968-scientific-study-ufos
-    pages: Sec. V ch. 2 (pp. 847-848)
-description: 'Lt. George F. Gorman of the North Dakota National Guard, in an F-51 approaching Fargo, chased a light for
-  some minutes; the Condon Report''s history chapter retells it, with the Air Weather Service''s January 1949 lighted-balloon
-  analysis and Keyhoe''s objection. Not compiled yet: nothing beyond that chapter has been checked.'
+  start: 1948-10-01T21:00-06:00
+  end: 1948-10-01T21:27-06:00
+  note: Start is the 9:00 p.m. of the Condon Report; end is 21:27 from the interrogation report. Follow-up documents run from
+    4 Oct 1948 (interrogations) to the Air Weather Service indorsement of 24 Jan 1949; retellings run to the present.
+description: 'On the evening of 1 October 1948 Lt. George F. Gorman of the North Dakota Air National Guard, landing an F-51
+  at Fargo, saw a light that he took for a tail lamp and chased it for about 27 minutes by the tower''s timing. By his account
+  it blinked, then burned steadily, circled and climbed away faster than his plane; the tower controllers saw one light and
+  not the manoeuvres, and a doctor in a light plane saw a light too. Project Sign took interrogation statements and a field
+  report in October 1948. The Air Weather Service''s January 1949 analysis said a lighted balloon could have been there; Blue
+  Book''s case listing reads ''Balloon'' and ''Astro (JUPITER)''; Keyhoe objected to the balloon finding; Menzel and Boyd
+  (1963) offered a balloon, then a Jupiter mirage. Sources are thin on the press side: only the Project Sign file (read in
+  part), later retellings and the Condon Report were consulted.'
 referenced_by:
-- evt-condon-study-1966-1969
-- doc-condon-1968-scientific-study-ufos
-- doc-keyhoe-1950-01-true-flying-saucers-are-real
-members: {}
+  - evt-condon-study-1966-1969
+  - doc-condon-1968-scientific-study-ufos
+  - doc-keyhoe-1950-01-true-flying-saucers-are-real
+members:
+  reports:
+    - rpt-1948-10-01-fargo-gorman-pilot
+    - rpt-1948-10-01-fargo-jensen-tower
+    - rpt-1948-10-01-fargo-johnson-tower
+    - rpt-1948-10-01-fargo-cannon-cub
+    - bluebook-1948-10-01-fargo-north-dakota
+  documents:
+    - doc-usaf-sign3-1948-fargo-gorman-case-file
+    - doc-amc-1949-01-07-mccoy-gorman-reinterview
+    - doc-aws-1949-01-24-first-indorsement-gorman-balloon
+    - doc-press-1948-10-fargo-gorman-clippings
+    - doc-fargoforum-1948-10-03-ap-pilot-battle-over-fargo
+    - doc-ruppelt-1956-ch3-fargo-gorman
+    - doc-condon-1968-scientific-study-ufos
+    - doc-keyhoe-1950-01-true-flying-saucers-are-real
+    - doc-ruppelt-1956-report-on-unidentified-flying-objects
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-liminalrecord-twenty-seven-minutes-over-fargo
+    - doc-hall-nicap-gorman-dogfight-page
+    - doc-wikipedia-gorman-dogfight
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-03
+  people:
+    - person:george-f-gorman
+    - person:lloyd-d-jensen
+    - person:manuel-e-johnson
+    - person:a-e-cannon
+    - witness:fargo-1948-10-01-cannon-passenger
+    - person:kubala-sign-1948
+    - person:robert-sneider
+    - person:edward-ruppelt
+    - person:donald-keyhoe
+    - person:donald-menzel
+    - person:lyle-boyd
+  analyses:
+    - ana-bluebook-1948-10-01-fargo-north-dakota-af-evaluation
+    - ana-aws-1949-01-24-fargo-lighted-balloon
+    - ana-sneider-1948-10-29-fargo-field-report
+    - ana-ruppelt-1956-fargo-lighted-balloon
+    - ana-keyhoe-1953-fargo-balloon-objection
+    - ana-menzel-boyd-1963-fargo-jupiter-mirage
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Fargo, North Dakota, United States
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: 27 minutes
+  approx_minutes: 27
+  source: doc-usaf-sign3-1948-fargo-gorman-case-file
+  note: Check-list, PDF p. 2 (read from the page image); Menzel and Boyd (1963) keep 27 minutes; the Ruppelt chapter gives
+    no duration.
+witnesses_summary:
+  - role: pilot
+    count: 1
+    note: The F-51 pilot, a National Guard second lieutenant.
+    source: rpt-1948-10-01-fargo-gorman-pilot
+  - role: official
+    count: 2
+    note: Two Civil Aeronautics Administration tower controllers at Hector Airport.
+    source: rpt-1948-10-01-fargo-jensen-tower
+  - role: civilian
+    count: 2
+    note: A doctor flying a light plane and one passenger.
+    source: rpt-1948-10-01-fargo-cannon-cub
+objects_summary:
+  text: A light that blinked, then burned steadily, reported to climb and manoeuvre around an F-51; no body was seen.
+  source: rpt-1948-10-01-fargo-gorman-pilot
+explanation_families:
+  - id: balloon
+    label: A lighted weather balloon
+  - id: jupiter_mirage
+    label: The planet Jupiter, seen as a mirage
+  - id: as_witnessed
+    label: The pilot's account taken as given
+write_up: docs/events/fargo-gorman-1948-10-01.md
+timeline:
+  - when: 1 Oct 1948, about 20:30 CST
+    start: 1948-10-01T20:30-06:00
+    what: Gorman's flight reaches the Fargo area (as read in a secondary account; the file's own time not read).
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+    sources:
+      - ref: doc-liminalrecord-twenty-seven-minutes-over-fargo
+        strength: secondary_only
+  - when: 1 Oct 1948, about 20:50 CST
+    start: 1948-10-01T20:50-06:00
+    what: A lighted balloon is released from the Fargo weather station at about this time by Menzel and Boyd and a web essay;
+      the tower controller puts it about ten minutes before the pilot's call (see cf-fargo-balloon-release).
+    records:
+      - rpt-1948-10-01-fargo-jensen-tower
+    sources:
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: verified_ocr_or_transcription
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: verified_primary
+      - ref: doc-liminalrecord-twenty-seven-minutes-over-fargo
+        strength: secondary_only
+  - when: 1 Oct 1948, about 21:00 CST
+    start: 1948-10-01T21:00-06:00
+    what: Gorman sees a light passing on his right as he prepares to land; the tower says no other plane is near (Condon).
+      A light plane is below him.
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+    sources:
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_primary
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: verified_ocr_or_transcription
+  - when: 1 Oct 1948, 21:07 CST
+    start: 1948-10-01T21:07-06:00
+    what: Call to the tower about the light; the senior controller watches it through binoculars for several seconds.
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+      - rpt-1948-10-01-fargo-jensen-tower
+    sources:
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: verified_ocr_or_transcription
+  - when: 1 Oct 1948, 21:27 CST
+    start: 1948-10-01T21:27-06:00
+    what: The light is out of the pilot's sight after about 27 minutes.
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+    sources:
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: verified_ocr_or_transcription
+  - when: 2-3 Oct 1948
+    start: '1948-10-03'
+    what: 'Press stories: an AP story in the Fargo Forum of 3 Oct is cited second-hand; three clipping headlines sit in the
+      Sign file (papers and dates not legible).'
+    records: []
+    sources:
+      - ref: doc-press-1948-10-fargo-gorman-clippings
+        strength: located
+      - ref: doc-fargoforum-1948-10-03-ap-pilot-battle-over-fargo
+        strength: located
+  - when: 4 Oct 1948
+    start: '1948-10-04'
+    what: Project Sign interrogation reports are taken from the pilot and the senior controller.
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+      - rpt-1948-10-01-fargo-jensen-tower
+    sources:
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: verified_ocr_or_transcription
+  - when: 6 Oct 1948
+    start: '1948-10-06'
+    what: A Project Sign officer's memo transmits the case (index only seen).
+    records: []
+    sources:
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: located
+  - when: 29 Oct 1948
+    start: '1948-10-29'
+    what: 'Project Sign field investigation report: the light''s speed put at 650-700 mph and the pilot''s statements to be
+      accepted until shown wrong.'
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+    sources:
+      - ref: doc-usaf-sign3-1948-fargo-gorman-case-file
+        strength: verified_ocr_or_transcription
+  - when: 7 Jan 1949
+    start: '1949-01-07'
+    what: A memo asks the North Dakota Guard for a second interview of the pilot on shape, size and range, and luminosity.
+    records: []
+    sources:
+      - ref: doc-amc-1949-01-07-mccoy-gorman-reinterview
+        strength: located
+  - when: 24 Jan 1949
+    start: '1949-01-24'
+    what: 'Air Weather Service indorsement: a lighted balloon could have been in the area (second-hand).'
+    records: []
+    sources:
+      - ref: doc-aws-1949-01-24-first-indorsement-gorman-balloon
+        strength: secondary_only
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_primary
+  - when: Jan 1950
+    start: 1950-01
+    what: Keyhoe's True article retells the chase as a 'dogfight' with a light at about 250 mph.
+    records: []
+    sources:
+      - ref: doc-keyhoe-1950-01-true-flying-saucers-are-real
+        strength: verified_ocr_or_transcription
+  - when: '1956'
+    start: '1956'
+    what: Ruppelt retells the case and reports the lighted-balloon finding.
+    records: []
+    sources:
+      - ref: doc-ruppelt-1956-ch3-fargo-gorman
+        strength: verified_ocr_or_transcription
+  - when: '1963'
+    start: '1963'
+    what: 'Menzel and Boyd: a balloon, then a Jupiter mirage.'
+    records: []
+    sources:
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: verified_primary
+  - when: '1968'
+    start: '1968'
+    what: Condon Report history chapter retells the case with the Air Weather Service finding and Keyhoe's objection.
+    records: []
+    sources:
+      - ref: doc-condon-1968-scientific-study-ufos
+        strength: verified_primary
+conflicts:
+  - id: cf-fargo-speed
+    record: rpt-1948-10-01-fargo-gorman-pilot
+    field: features.motion
+    description: How fast the light moved.
+    status: open
+    candidates:
+      - value: about 250 mph (Keyhoe, 1950)
+        refs:
+          - doc-keyhoe-1950-01-true-flying-saucers-are-real
+      - value: 650-700 mph (field investigation report, 29 Oct 1948)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - value: the pilot's own speed 300-400 mph, light 'much faster' (check-list); Keyhoe gives his speed as 350-400
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+          - doc-keyhoe-1950-01-true-flying-saucers-are-real
+      - value: the pilot overestimated it (Menzel and Boyd 1963)
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+    next_step: Read the unread Sign pages (11-28) for the pilot's handwritten statement.
+  - id: cf-fargo-balloon-release
+    record: rpt-1948-10-01-fargo-jensen-tower
+    field: observed.start
+    description: When the lighted balloon was released.
+    status: open
+    candidates:
+      - value: about ten minutes before the 9:07 p.m. call (tower controller)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - value: about 8:50 p.m. (Menzel and Boyd; web essay)
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+          - doc-liminalrecord-twenty-seven-minutes-over-fargo
+    next_step: Find the weather station's release log.
+  - id: cf-fargo-distance
+    record: rpt-1948-10-01-fargo-gorman-pilot
+    field: location
+    description: How far from the observer the light was.
+    status: open
+    candidates:
+      - value: 1,000-1,400 ft (pilot, check-list)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - value: about half a mile (senior controller)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - value: 1-2 miles, 2,000-2,500 ft (assistant controller)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - value: 5,000-6,000 ft (light-plane doctor, check-list)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+    next_step: Compare handwritten statements on the unread pages.
+  - id: cf-fargo-explanation
+    record: rpt-1948-10-01-fargo-gorman-pilot
+    field: analyses
+    description: What the light was.
+    status: open
+    candidates:
+      - value: a lighted balloon (Air Weather Service, Jan 1949; Ruppelt)
+        refs:
+          - doc-aws-1949-01-24-first-indorsement-gorman-balloon
+          - doc-ruppelt-1956-ch3-fargo-gorman
+      - value: 'a lighted balloon, then a Jupiter mirage (Menzel and Boyd; Blue Book listing: Balloon, Astro (JUPITER))'
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: balloon rejected (Keyhoe, 1953, per Condon)
+        refs:
+          - doc-condon-1968-scientific-study-ufos
+      - value: pilot's statements to be accepted (field investigation report)
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+    next_step: Date and author of the Jupiter entry in the listing.
+  - id: cf-fargo-statement-sworn
+    record: rpt-1948-10-01-fargo-gorman-pilot
+    field: witnesses
+    description: Whether the pilot's written statement was sworn.
+    status: open
+    candidates:
+      - value: sworn (online encyclopaedia)
+        refs:
+          - doc-wikipedia-gorman-dogfight
+      - value: a certificate of 23 Oct 1948; whether sworn is not settled (essay)
+        refs:
+          - doc-liminalrecord-twenty-seven-minutes-over-fargo
+    next_step: Read the statement in the Sign file.
+  - id: cf-fargo-passenger-name
+    record: rpt-1948-10-01-fargo-cannon-cub
+    field: witnesses
+    description: The passenger's surname in the doctor's plane.
+    status: open
+    candidates:
+      - value: a spelling in the file, not repeated here
+        refs:
+          - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - value: a different name in Keyhoe's article, not repeated here
+        refs:
+          - doc-keyhoe-1950-01-true-flying-saucers-are-real
+    next_step: 'None: the passenger stays unnamed.'
+open_questions:
+  - id: oq-fargo-unread-pages
+    question: What do Sign file pp. 11-28 (handwritten statements by the tower staff, the doctor and the pilot) and pp. 38-126
+      hold, and where does the Air Weather Service indorsement sit?
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+  - id: oq-fargo-jupiter-entry
+    question: Who wrote the 'Astro (JUPITER)' entry in Blue Book's listing, and when? The earliest dated Jupiter text found
+      is Menzel and Boyd (1963).
+    records:
+      - ana-bluebook-1948-10-01-fargo-north-dakota-af-evaluation
+      - ana-menzel-boyd-1963-fargo-jupiter-mirage
+  - id: oq-fargo-press
+    question: What did the 2-3 Oct 1948 press (Fargo Forum, Minneapolis papers) report?
+    records:
+      - rpt-1948-10-01-fargo-gorman-pilot
+  - id: oq-fargo-balloon-track
+    question: Was a theodolite track of the released balloon made, and which way did it go (Keyhoe says it went a different
+      way)?
+    records:
+      - ana-aws-1949-01-24-fargo-lighted-balloon
+      - ana-keyhoe-1953-fargo-balloon-objection
+claims_ledger:
+  - claim: The pilot chased a light for 27 minutes.
+    status_as_written: From the check-list (read from the page image) and the interrogation report; Menzel and Boyd repeat
+      it.
+    refs:
+      - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - claim: A lighted balloon explains the sighting.
+    status_as_written: Air Weather Service, Jan 1949, as reported by Condon; Keyhoe rejects it.
+    refs:
+      - doc-condon-1968-scientific-study-ufos
+      - doc-aws-1949-01-24-first-indorsement-gorman-balloon
+  - claim: The tower had no plane in the area besides the light plane.
+    status_as_written: Condon says the tower assured the pilot no other plane was near; the tower staff say they saw one light.
+    refs:
+      - doc-condon-1968-scientific-study-ufos
+      - doc-usaf-sign3-1948-fargo-gorman-case-file
+  - claim: The pilot's statements should be accepted.
+    status_as_written: 'Field investigation report, 29 Oct 1948: ''until any part thereof is proven wrong''.'
+    refs:
+      - doc-usaf-sign3-1948-fargo-gorman-case-file
+narrative_drift:
+  - topic: The light's speed
+    earliest: Pilot's own speed 300-400 mph, light 'much faster'; field report 650-700 mph (Oct 1948)
+    later: About 250 mph (Keyhoe 1950); overestimated (Menzel and Boyd 1963); about 400 mph (NICAP page, undated)
+    refs:
+      - doc-usaf-sign3-1948-fargo-gorman-case-file
+      - doc-keyhoe-1950-01-true-flying-saucers-are-real
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-hall-nicap-gorman-dogfight-page
+  - topic: What the light was
+    earliest: 'Air Weather Service: a lighted balloon (24 Jan 1949)'
+    later: Balloon (Ruppelt 1956); balloon then Jupiter mirage (Menzel and Boyd 1963); Balloon and Astro (JUPITER) (Blue Book
+      listing, undated)
+    refs:
+      - doc-condon-1968-scientific-study-ufos
+      - doc-ruppelt-1956-ch3-fargo-gorman
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-usaf-bb-case-listing-1947-1958
+  - topic: Name for the encounter
+    earliest: 'Interrogation reports and headlines of October 1948: a battle with a ''Flying Saucer'''
+    later: '''Dogfight'' (Keyhoe 1950, Ruppelt 1956, later web pages)'
+    refs:
+      - doc-press-1948-10-fargo-gorman-clippings
+      - doc-keyhoe-1950-01-true-flying-saucers-are-real
+      - doc-ruppelt-1956-ch3-fargo-gorman
+  - topic: Whether the statement was sworn
+    earliest: A certificate dated 23 Oct 1948 (per a web essay)
+    later: '''Sworn'' (online encyclopaedia)'
+    refs:
+      - doc-liminalrecord-twenty-seven-minutes-over-fargo
+      - doc-wikipedia-gorman-dogfight
