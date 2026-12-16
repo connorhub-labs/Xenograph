@@ -1,15 +1,106 @@
 id: evt-western-north-america-light-1990-01-25
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Slow bright light over western North America, 25 January 1990
+title: Slow bright light over Minnesota and the western United States, 25 January 1990
 category: uap
 period:
-  start: {as_written: 'January 25, 1990', value: '1990-01-25', precision: day, status: known, origin: secondary, ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors}
-description: 'Science Frontiers quotes the Minneapolis Star-Tribune on a bright, slow-moving greenish light reported across the
-  western half of the country over many hours. Not compiled yet: nothing beyond that quotation has been checked.'
-referenced_by: [doc-sciencefrontiers-1990-05-trio-of-strange-meteors]
-members: {}
+  start: '1990-01-25'
+  end: '1990-01-25'
+  note: Thursday 25 January 1990; reports ran about 12 hours (Star-Tribune, 26 January, via Science Frontiers).
+description: A bright, slow-moving light, mostly called greenish, was reported on Thursday 25 January 1990 by callers to Minnesota
+  radio stations in the pre-dawn sky and by people across the western half of the country over about 12 hours. The only account
+  is two passages from a Minneapolis Star-Tribune story, quoted by Science Frontiers. The story's headline asks whether it
+  was junk; its text and any identification have not been seen. This is a short record.
+referenced_by:
+  - doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+members:
+  reports:
+    - rpt-1990-01-25-minnesota-light
+    - rpt-1990-01-25-western-us-light
+  documents:
+    - doc-startribune-1990-01-26-was-it-junk
+    - doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+  analyses:
+    - ana-corliss-1990-sf69-western-light
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
+region: Minnesota and the western half of the United States
+write_up: docs/events/western-north-america-light-1990-01-25.md
+case_types:
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: reported over a 12-hour period
+  approx_minutes: 720
+  source: rpt-1990-01-25-western-us-light
+  note: The span of the reports, not the length of one sighting.
+witnesses_summary:
+  - role: civilian
+    note: Callers to radio stations in Minnesota and people elsewhere in the western half of the country.
+    source: rpt-1990-01-25-minnesota-light
+objects_summary:
+  text: A bright, slow-moving light in the pre-dawn sky, mostly described as greenish; some said turquoise or white, or reported
+    an orange tail.
+  source: rpt-1990-01-25-minnesota-light
+explanation_families:
+  - id: meteor
+    label: Meteor
+timeline:
+  - when: Thu 25 January 1990, pre-dawn (time not stated)
+    start: '1990-01-25'
+    what: Minnesota callers, from the Anoka area to Mankato, phone radio stations about a bright, slow-moving light.
+    records:
+      - rpt-1990-01-25-minnesota-light
+    sources:
+      - ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+        strength: secondary_only
+  - when: Thu 25 January 1990, over about 12 hours
+    start: '1990-01-25'
+    what: People across the western half of the country report a similar light from a number of places.
+    records:
+      - rpt-1990-01-25-western-us-light
+    sources:
+      - ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+        strength: secondary_only
+  - when: 26 January 1990
+    start: '1990-01-26'
+    what: The Minneapolis Star-Tribune prints a story headed as a question about space junk (not seen).
+    sources:
+      - ref: doc-startribune-1990-01-26-was-it-junk
+        strength: located
+  - when: May-June 1990
+    start: 1990-05
+    what: Science Frontiers 69 quotes the story among three strange meteors.
+    records:
+      - ana-corliss-1990-sf69-western-light
+    sources:
+      - ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+        strength: verified_primary
+open_questions:
+  - id: oq-wnal-article
+    question: What did the Star-Tribune story say, and did it give an identification? Only its headline and two passages are
+      known.
+  - id: oq-wnal-same
+    question: Were the western reports the same light, at the same time, as the pre-dawn Minnesota calls? The quoted text
+      says "the same" without times or places.
+  - id: oq-wnal-sources
+    question: Is there a wire story, radio log, amateur-astronomer note or Space Command statement for that day? None was
+      found; the archive has no UFO-group or skeptic account of it.
+claims_ledger:
+  - claim: A bright, slow-moving, mostly greenish light was reported by many people in Minnesota and the western states on
+      25 January 1990.
+    status_as_written: Newspaper story quoted at second hand; no count, times or places beyond Minnesota.
+    independent_sources: One newspaper story, via one digest.
+    refs:
+      - doc-startribune-1990-01-26-was-it-junk
+      - doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+narrative_drift:
+  - topic: Where and how long
+    earliest: '26 January 1990: Minnesota callers pre-dawn; western half of the country; reports over 12 hours.'
+    later: 'May-June 1990: Science Frontiers heads it "Western North America" and calls it a slow meteor in its comment.'
+    refs:
+      - doc-startribune-1990-01-26-was-it-junk
+      - doc-sciencefrontiers-1990-05-trio-of-strange-meteors
+conflicts: []
