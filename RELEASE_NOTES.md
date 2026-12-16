@@ -1,7 +1,9 @@
-# v0.131.0
+# v0.132.0
 
-1 build branch merged. New write-ups: 1.
+3 build branches merged. New write-ups: 3.
 
-- **`p-santamariaairbase19541122`.** New write-up: Santa Maria air base object, Rio Grande do Sul, 22 November 1954 (`evt-santa-maria-air-base-1954-11-22`): 3 reports, 3 documents, 4 people (3 pseudonymous witnesses by role), 1 analysis (the Air Force listing "unexplained", known only through Fontes), 0 conflicts, 4 open questions. Record files: 8 added, 3 changed (the event, the APRO Bulletin July 1957 document record, and the write-up pages). The account rests on one source, Olavo Fontes's APRO Bulletin article of July 1957, read as a web transcription of p. 7 only (page image not seen). Not done yet: no newspaper copy and no Air Force file has been seen, and no skeptic or official source was found.
+- **`p-brandvleisouthafrica19530526`.** New write-up: Light reported by a driver near Brandvlei, South Africa, 26 May 1953 (`evt-brandvlei-south-africa-1953-05-26`): 1 report, 4 documents, 3 people, 0 analyses, 4 conflicts (4 open), 4 open questions. Record files: 5 added, 2 changed. Commits: Brandvlei 1953: compile event records (report, Landstem document, people, Clear Intent page note); Brandvlei 1953: write-up and narrative.
+- **`p-washingtondc19520813`.** New write-up: Washington radar targets watched by CAA engineers, 13-14 August 1952 (`evt-washington-dc-1952-08-13`): 1 report, 3 documents, 0 people, 3 analyses, 2 conflicts (2 open), 3 open questions. Record files: 3 added, 1 changed. Commits: Expand Washington radar targets watched by CAA engineers, 13-14 August 1952; Write-ups for Washington radar targets watched by CAA engineers, 13-14 August 1952.
+- **`p-southernafricareports19501953`.** New write-up: Southern African reports of 1950 to 1953, as listed by The Outspan (`evt-southern-africa-reports-1950-1953`): 9 reports, 5 documents, 14 people, 3 analyses, 4 conflicts (4 open), 6 open questions. Record files: 30 added, 1 changed. Commits: Expand southern Africa reports 1950-1953 event: nine reports, three analyses, sources, people, Salisbury stub; Write-ups for southern Africa reports 1950-1953: event page and narrative.
 
-These notes were assembled from the merged changes; the sources behind them were not re-read for the release.
+These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
