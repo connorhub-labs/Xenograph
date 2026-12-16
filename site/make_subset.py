@@ -21,7 +21,8 @@ for e in full:
     cats.setdefault(e.get("category"), []).append(e)
 for c, l in cats.items():
     pick += random.sample(l, min(2, len(l)))
-for fid in ("evt-roswell-1947", "evt-socorro-new-mexico-1964-04-24", "evt-dexter-hillsdale-1966", "evt-phoenix-lights-1997"):
+for fid in ("evt-roswell-1947", "evt-socorro-new-mexico-1964-04-24", "evt-dexter-hillsdale-1966", "evt-phoenix-lights-1997",
+            "evt-arnold-mount-rainier-1947-06", "evt-mcminnville-oregon-1950-05-11"):
     if fid in by_id and by_id[fid][1] not in pick:
         pick.append(by_id[fid][1])
 keep = set()
@@ -33,6 +34,12 @@ for e in pick:
 for t in ("collection", "claim", "topic", "source", "context", "link"):
     for r in recs.get(t) or []:
         keep.add(r["id"])
+# pictures of the kept events (hosted figures and credited links), with the documents they come from
+for r in recs.get("picture") or []:
+    if any(e in keep for e in r.get("events") or []):
+        keep.add(r["id"])
+        if r.get("document"):
+            keep.add(r["document"])
 # extra reports for the browse pages, including Blue Book ones
 reps = recs["report"]
 bb = [r for r in reps if r.get("source") == "bluebook"]

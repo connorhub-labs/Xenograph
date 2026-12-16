@@ -28,7 +28,12 @@ cross-record checks that a schema cannot express:
   * privacy lint: no name fields on non-public people; minors never public
   * private details (validate/privacy.py, privacy_patterns.yaml): no people or machines behind the project, local
     paths, workflow words, emails or phone numbers in records or public text; no name from the XENO_PRIVATE_NAMES file
-  * media lint: no images/PDFs/ephemeris/raw orbit element sets in the repo
+  * pictures (data/pictures/, docs/HOWTO_add_picture.md): events / document / creator point at the right record
+    types; a hosted picture rests on public domain (an allowed reason) or an open licence (CC0, CC BY, CC BY-SA,
+    public domain mark) with a licence URL, carries a credit line, and its file exists under media/pictures/ with
+    the recorded size, dimensions (at most 1600 px) and sha256, under 350 KB; a link-only picture has no file
+  * media lint: no images/PDFs/ephemeris/raw orbit element sets in the repo, except the files of hosted pictures
+    under media/pictures/
 
 Usage:
   python validate/validate.py                       # validate data/
@@ -76,6 +81,7 @@ FOLDER_TYPES = {
     "claims": "claim",
     "topics": "topic",
     "sources": "source",
+    "pictures": "picture",
 }
 # Record types whose file name is the id without its prefix (data/collections/<slug>.yaml for col-<slug>).
 SLUG_FILES = {"collection": "col-", "claim": "clm-", "topic": "top-"}
@@ -424,6 +430,145 @@ def check_claim_topic(rep, rel, rtype, doc, records):
 
 
 # --------------------------------------------------------------------------- main checks
+# ---- pictures: hosted copies only for public-domain and openly licensed pictures (docs/HOWTO_add_picture.md)
+PICTURE_DIR = "media/pictures"
+PICTURE_MAX_PX = 1600
+PICTURE_MAX_BYTES = 350_000       # "about 300 KB": over 300 KB is a warning, over 350 KB an error
+PICTURE_WARN_BYTES = 300_000
+# public-domain reasons a hosted copy may rest on; the others (no notice, not renewed, other) need a decision first
+HOSTABLE_PD = {"us_federal_government_work", "us_government_record", "published_before_1930", "cc0",
+               "public_domain_mark"}
+# open licences that allow a hosted copy: CC0, CC BY, CC BY-SA (any version, ported or not) and the PD mark
+OPEN_LICENCE = re.compile(r"^(CC0( 1\.0)?|CC BY(-SA)? \d\.\d( [A-Za-z-]+)?|Public Domain Mark( 1\.0)?|PDM( 1\.0)?)$")
+OPEN_LICENCE_URL = re.compile(r"^https?://creativecommons\.org/(licenses/(by|by-sa)/\d\.\d(/[a-z-]+)?|"
+                              r"publicdomain/(zero|mark)/1\.0)/?(deed\.[a-z-]+)?$")
+
+
+def image_size(path):
+    """(width, height) of a JPEG, PNG or WebP file, read from its header (no imaging library); None if unreadable."""
+    import struct
+    with open(path, "rb") as fh:
+        head = fh.read(32)
+        if head[:8] == b"\x89PNG\r\n\x1a\n":
+            return struct.unpack(">II", head[16:24])
+        if head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+            if head[12:16] == b"VP8X":
+                return (1 + int.from_bytes(head[24:27], "little"), 1 + int.from_bytes(head[27:30], "little"))
+            if head[12:16] == b"VP8L":
+                b = int.from_bytes(head[21:25], "little")
+                return ((b & 0x3FFF) + 1, ((b >> 14) & 0x3FFF) + 1)
+            if head[12:16] == b"VP8 ":
+                w, h = struct.unpack("<HH", head[26:30])
+                return (w & 0x3FFF, h & 0x3FFF)
+            return None
+        if head[:2] != b"\xff\xd8":
+            return None
+        fh.seek(2)
+        while True:
+            b = fh.read(1)
+            while b and b != b"\xff":
+                b = fh.read(1)
+            while b == b"\xff":
+                b = fh.read(1)
+            if not b:
+                return None
+            marker = b[0]
+            if marker in (0xD8, 0xD9, 0x01) or 0xD0 <= marker <= 0xD7:
+                continue
+            seg = fh.read(2)
+            if len(seg) < 2:
+                return None
+            n = struct.unpack(">H", seg)[0]
+            if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                d = fh.read(5)
+                h, w = struct.unpack(">HH", d[1:5])
+                return (w, h)
+            fh.seek(n - 2, 1)
+
+
+def check_picture(rep, rel, doc, records, repo_root):
+    """Cross-record and file checks for one picture record (the schema covers required fields and shapes)."""
+    for i, e in enumerate(doc.get("events") or []):
+        if e in records and records[e][1] != "event":
+            rep.err(rel, f"events/{i}: '{e}' is a {records[e][1]}, not an event")
+        elif e not in records:
+            rep.err(rel, f"events/{i}: unknown id '{e}'")
+    d = doc.get("document")
+    if d in records and records[d][1] != "document":
+        rep.err(rel, f"document: '{d}' is a {records[d][1]}, not a document")
+    cr = doc.get("creator") or {}
+    if cr.get("ref") in records:
+        ptype, pdoc = records[cr["ref"]][1], records[cr["ref"]][2]
+        if ptype != "person":
+            rep.err(rel, f"creator/ref: '{cr['ref']}' is a {ptype}, not a person")
+        elif pdoc.get("public") is not True and (cr.get("name") or "").strip():
+            rep.err(rel, "privacy: creator/name given for a person who is not public (use the ref only)")
+    rights = doc.get("rights") or {}
+    basis = rights.get("basis")
+    if not str(doc.get("credit") or "").strip():
+        rep.err(rel, "picture needs a credit line (credit)")
+    if doc.get("display") != "hosted":
+        if doc.get("file"):
+            rep.err(rel, "a link-only picture must not have a file (display: link shows a credited link, no copy)")
+        return
+    # hosted: the rights must allow a copy
+    if basis == "public_domain":
+        if rights.get("pd_reason") not in HOSTABLE_PD:
+            rep.err(rel, f"rights/pd_reason '{rights.get('pd_reason')}' does not allow a hosted copy (allowed: "
+                         f"{', '.join(sorted(HOSTABLE_PD))}); use display: link until an editor decides")
+    elif basis == "open_licence":
+        lic = str(rights.get("licence") or "")
+        if not OPEN_LICENCE.match(lic):
+            rep.err(rel, f"rights/licence '{lic}' is not an open licence that allows a hosted copy "
+                         "(CC0, CC BY, CC BY-SA, Public Domain Mark; no NC or ND)")
+        if not OPEN_LICENCE_URL.match(str(rights.get("licence_url") or "")):
+            rep.err(rel, f"rights/licence_url '{rights.get('licence_url')}' is not a Creative Commons licence or "
+                         "public-domain page for an allowed licence")
+    else:
+        rep.err(rel, f"rights/basis '{basis}': a hosted picture must be public_domain or open_licence")
+    if not rights.get("rights_page") and basis == "open_licence":
+        rep.err(rel, "rights/rights_page: name the page whose licence statement was checked")
+    f = doc.get("file") or {}
+    p = f.get("path")
+    if not p:
+        rep.err(rel, "a hosted picture needs a file (path, width, height, bytes, sha256)")
+        return
+    full = os.path.join(repo_root, *p.split("/"))
+    if not os.path.isfile(full):
+        rep.err(rel, f"file/path: {p} does not exist")
+        return
+    import hashlib
+    with open(full, "rb") as fh:
+        data = fh.read()
+    if f.get("bytes") != len(data):
+        rep.err(rel, f"file/bytes: recorded {f.get('bytes')}, the file has {len(data)}")
+    if len(data) > PICTURE_MAX_BYTES:
+        rep.err(rel, f"file: {p} is {len(data) // 1000} KB; hosted pictures stay under {PICTURE_MAX_BYTES // 1000} KB")
+    elif len(data) > PICTURE_WARN_BYTES:
+        rep.warn(rel, f"file: {p} is {len(data) // 1000} KB; aim for about {PICTURE_WARN_BYTES // 1000} KB or less")
+    if f.get("sha256") != hashlib.sha256(data).hexdigest():
+        rep.err(rel, f"file/sha256 does not match {p}")
+    size = image_size(full)
+    if size is None:
+        rep.err(rel, f"file: {p} is not a readable JPEG, PNG or WebP image")
+    else:
+        if (f.get("width"), f.get("height")) != size:
+            rep.err(rel, f"file: recorded {f.get('width')}x{f.get('height')}, the image is {size[0]}x{size[1]}")
+        if max(size) > PICTURE_MAX_PX:
+            rep.err(rel, f"file: {p} is {size[0]}x{size[1]}; hosted pictures are at most {PICTURE_MAX_PX} px on the long side")
+
+
+def hosted_picture_files(records):
+    """Repo-relative paths (with os.sep) of the files hosted picture records point at."""
+    out = set()
+    for _rel, rtype, doc in records.values():
+        if rtype == "picture" and doc.get("display") == "hosted":
+            p = (doc.get("file") or {}).get("path")
+            if isinstance(p, str):
+                out.add(os.path.normpath(p))
+    return out
+
+
 def collect_files(data_root):
     files = []
     for dirpath, _dirs, fnames in os.walk(data_root):
@@ -438,7 +583,9 @@ PART_TITLE = re.compile(r"\bchapter\b|\bch\.\s*\d|\bepisode\b|\bsegment\b|\bpass
 PART_PAGES = re.compile(r"\s*(?:ch\.|chapter\b)", re.I)
 
 
-def media_lint(rep, scan_root):
+def media_lint(rep, scan_root, allowed=frozenset()):
+    """allowed: repo-relative paths of hosted picture files (under media/pictures/); every other media file is an error."""
+    pic_dir = os.path.normpath(PICTURE_DIR)
     for dirpath, dirs, fnames in os.walk(scan_root):
         dirs[:] = [d for d in dirs if d not in {".git", ".venv", "venv", "__pycache__", "node_modules"}]
         rel_dir = os.path.relpath(dirpath, scan_root)
@@ -447,6 +594,11 @@ def media_lint(rep, scan_root):
         for fn in fnames:
             ext = os.path.splitext(fn)[1].lower()
             p = os.path.relpath(os.path.join(dirpath, fn), scan_root)
+            if os.path.dirname(p) == pic_dir and ext in (".jpg", ".png", ".webp"):
+                if os.path.normpath(p) not in allowed:
+                    rep.err(p, "picture file is not the file of any hosted picture record (data/pictures/): "
+                               "remove it or add the record")
+                continue
             if ext in MEDIA_EXT:
                 rep.err(p, f"media/binary file type {ext} must not be committed (store a pointer instead)")
 
@@ -723,6 +875,8 @@ def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
         if rtype == "event":
             check_event_kinds(rep, rel, doc, records, vocab)
             check_fact_box(rep, rel, doc, records, vocab)
+        if rtype == "picture":
+            check_picture(rep, rel, doc, records, REPO)
         if rtype == "document":
             if "medium" in doc and doc["medium"] not in vocab["medium"]:
                 rep.err(rel, f"medium '{doc['medium']}' not in schema/vocab/medium.yaml")
@@ -848,7 +1002,9 @@ def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
     for rel, (rtype, doc) in sorted(by_path.items()):
         if not act(rel):
             continue
-        if rtype not in ("event", "source", "collection", "claim", "topic") and doc.get("id") and doc["id"] not in in_group:
+        # pictures name their events themselves (events, required); the event page gathers them
+        if rtype not in ("event", "source", "collection", "claim", "topic", "picture") and doc.get("id") \
+                and doc["id"] not in in_group:
             rep.warn(rel, f"{doc['id']} is not a member of any event; add it to the event's members")
     # claims and topics: a claim belongs to at least one topic, and the claim/topic link goes both ways
     for rel, (rtype, doc) in sorted(by_path.items()):
@@ -927,7 +1083,13 @@ def validate(data_root, scan_media=True, only=None, only_public=None, jobs=1):
             rep.err(f, m)
 
     if scan_media:
-        media_lint(rep, REPO)
+        if own:
+            allowed = hosted_picture_files(records)
+        else:   # another data root (templates): the repo's media files belong to the repo's own picture records
+            pic_root = os.path.join(REPO, "data", "pictures")
+            allowed = hosted_picture_files({p: (p, "picture", load_yaml(p)) for p in collect_files(pic_root)}
+                                           if os.path.isdir(pic_root) else {})
+        media_lint(rep, REPO, allowed)
         # ---------------------------------------------------------- tidiness (timeline order, write-up counts, dead IDs)
         if tidy_fut is not None:
             tidy_res = tidy_fut.result()

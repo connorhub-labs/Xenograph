@@ -15,7 +15,11 @@ Tables (DESIGN section 9, "AI access"):
   proceeding_participants, proceeding_statements, proceeding_topics,
   claims, claim_versions, claim_people, claim_analyses, claim_links, claim_status_notes, claim_conflicts,
   claim_open_questions, claim_drift, topics, topic_members, topic_gaps, topic_timeline,
-  event_case_types, event_witnesses, event_families, report_people, citations
+  event_case_types, event_witnesses, event_families, report_people, pictures, citations
+
+`pictures` holds one row per picture shown on an event page (docs/HOWTO_add_picture.md): display (hosted or link),
+the rights basis, public-domain reason or licence, credit line, source URL and, for hosted copies, the file path
+(media/pictures/ in the repository). `events` is a JSON list of the events whose page shows it.
 
 The event fact box (docs/how-to/fact-box-fields.md): `events` has case_types, duration and objects_summary
 columns; `event_case_types`, `event_witnesses` (by role, never names) and `event_families` (explanation families)
@@ -62,7 +66,8 @@ PRIVATE_FIELDS = ("internal_notes",)
 
 FOLDER_TYPES = {"reports": "report", "documents": "document", "people": "person", "links": "link",
                 "analyses": "analysis", "context": "context", "events": "event", "collections": "collection",
-                "claims": "claim", "topics": "topic", "sources": "source"}
+                "claims": "claim", "topics": "topic", "sources": "source",
+                "pictures": "picture"}
 
 # Columns for tables that may have no rows yet, so their SQLite / Parquet schema is stable.
 EMPTY_COLUMNS = {
@@ -101,6 +106,10 @@ EMPTY_COLUMNS = {
     "event_case_types": ["event_id", "case_type"],
     "event_witnesses": ["event_id", "idx", "role", "count", "note", "source"],
     "event_families": ["event_id", "idx", "family_id", "label", "note"],
+    "pictures": ["id", "title", "kind", "provenance", "events", "document", "page", "creator_type", "creator_ref",
+                 "creator_name", "date", "display", "alt", "caption", "credit", "source_url", "source_holder",
+                 "rights_basis", "pd_reason", "licence", "licence_url", "rights_page", "rights_checked_on",
+                 "file_path", "width", "height", "bytes", "sha256", "path", "json"],
 }
 
 
@@ -289,7 +298,7 @@ def build_tables(recs):
                                "claim_status_notes", "claim_conflicts", "claim_open_questions", "claim_drift", "topics",
                                "topic_members", "topic_gaps", "topic_timeline",
                                "event_case_types", "event_witnesses", "event_families",
-                               "report_people", "citations"]}
+                               "report_people", "pictures", "citations"]}
     PEOPLE.clear()
     PEOPLE.update({r["id"]: r.get("display") for r in recs["person"] if r.get("public") and r.get("display")})
 
@@ -439,6 +448,21 @@ def build_tables(recs):
                 "kind": it.get("kind"), "description": it.get("description"), "made_by": it.get("made_by"),
                 "made_by_ref": it.get("made_by_ref"), "provenance": it.get("provenance"),
                 "item_document": it.get("document"), "status": it.get("status")})
+
+    for r in recs.get("picture") or []:
+        cr, src, rt, fi, d = (r.get("creator") or {}), (r.get("source") or {}), (r.get("rights") or {}),             (r.get("file") or {}), r.get("date")
+        T["pictures"].append({
+            "id": r["id"], "title": r.get("title"), "kind": r.get("kind"), "provenance": r.get("provenance"),
+            "events": js(r.get("events")), "document": r.get("document"), "page": r.get("page"),
+            "creator_type": cr.get("type"), "creator_ref": cr.get("ref"),
+            "creator_name": cr.get("name") if (cr.get("type") == "organization" or cr.get("ref") in PEOPLE) else None,
+            "date": d.get("value") if isinstance(d, dict) else d, "display": r.get("display"), "alt": r.get("alt"),
+            "caption": r.get("caption"), "credit": r.get("credit"), "source_url": src.get("url"),
+            "source_holder": src.get("holder"), "rights_basis": rt.get("basis"), "pd_reason": rt.get("pd_reason"),
+            "licence": rt.get("licence"), "licence_url": rt.get("licence_url"), "rights_page": rt.get("rights_page"),
+            "rights_checked_on": rt.get("checked_on"), "file_path": fi.get("path"), "width": fi.get("width"),
+            "height": fi.get("height"), "bytes": fi.get("bytes"), "sha256": fi.get("sha256"),
+            "path": r["_path"], "json": full(r)})
 
     for r in recs["person"]:
         T["people"].append({
