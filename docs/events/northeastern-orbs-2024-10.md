@@ -37,4 +37,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Related
 
-`evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`. New stub from the interview: `evt-new-mexico-car-stall-light-1996`.
+`evt-northeastern-triangle-orbs-2021-11`, `evt-northeastern-red-orb-2022-03`, `evt-northeastern-orbs-2024-11`, `evt-northeastern-report-2024-12`. An earlier episode the resident described in the same interview: `evt-new-mexico-car-stall-light-1996`.

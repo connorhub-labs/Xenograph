@@ -1,16 +1,77 @@
 id: evt-new-mexico-car-stall-light-1996
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Light and car stall reported in New Mexico, 1996
 category: uap
-period:
-  start: {as_written: '1996', value: '1996', precision: year, status: known, origin: source_text, ref: doc-pursue-fbi-uap-d005}
-description: 'In a 2024 FBI interview a person recounted that in 1996, driving from Fort Bliss, Texas, to Fort Carson, Colorado,
-  the car shut down in New Mexico while a large light shone on its two occupants for about two minutes. Not compiled yet: nothing
-  beyond that passage has been checked.'
+region: New Mexico, on a drive from Fort Bliss, Texas, to Fort Carson, Colorado (place not stated)
+period: {start: '1996', end: '1996'}
+description: 'A person interviewed by the FBI in October 2024 said that in 1996, driving with an Army officer from Fort Bliss, Texas, to Fort Carson, Colorado, the car shut down in New Mexico while a large light shone on both occupants for about two minutes; the car''s electronics then came back on. The only source is one interviewer''s summary in a released FBI form: no date, place, shape or movement is given, and no earlier telling, press item or investigation has been found.'
 referenced_by: [doc-pursue-fbi-uap-d005]
-members: {}
+write_up: docs/events/new-mexico-car-stall-light-1996.md
+case_types:
+- lights
+- physiological_effects
+- government_release
+duration:
+  as_written: about two minutes
+  approx_minutes: 2
+  source: doc-pursue-fbi-uap-d005
+  note: Second-hand, from the interviewee's account in the form.
+witnesses_summary:
+- role: civilian
+  note: The interviewee, who told the FBI of the episode in 2024 (the form does not give the person's status in 1996).
+  source: rpt-1996-new-mexico-car-stall-light
+- role: military
+  note: A passenger described as an Army officer; not named.
+  source: rpt-1996-new-mexico-car-stall-light
+objects_summary:
+  text: One large light shone on a car and its two occupants; no shape, colour, movement or sound is stated.
+  source: rpt-1996-new-mexico-car-stall-light
+members:
+  reports: [rpt-1996-new-mexico-car-stall-light]
+  documents: [doc-pursue-fbi-uap-d005]
+  people: ['witness:northeastern-orbs-resident', 'anon:new-mexico-car-stall-1996-passenger']
+timeline:
+  - when: 1996 (date not stated)
+    start: '1996'
+    what: On a drive from Fort Bliss, Texas, to Fort Carson, Colorado, the car shuts down in New Mexico and a large light shines on its occupants for about two minutes; the electronics then come back on. This is the interviewee's account only.
+    records: [rpt-1996-new-mexico-car-stall-light]
+    sources: [{ref: doc-pursue-fbi-uap-d005, strength: verified_primary}]
+  - when: November 2021
+    start: 2021-11
+    what: By the interviewee's later account, the first sighting of lights at a northeastern property (a separate event).
+    sources: [{ref: doc-pursue-fbi-uap-d005, strength: verified_primary}]
+  - when: October 2024
+    start: 2024-10
+    what: Asked by a former colleague whether there had been an earlier experience, the interviewee describes the 1996 episode, and an FBI interviewer records it in a form.
+    sources: [{ref: doc-pursue-fbi-uap-d005, strength: verified_primary}]
+  - when: 12 June 2026
+    start: '2026-06-12'
+    what: The form is released in PURSUE Release 03.
+    sources: [{ref: doc-pursue-fbi-uap-d005, strength: verified_primary}]
+conflicts: []
+open_questions:
+- id: oq-nm-car-stall-when-where
+  question: In which month and on which road or town in New Mexico did it happen? The form gives neither.
+  records: [doc-pursue-fbi-uap-d005]
+- id: oq-nm-car-stall-engine-electronics
+  question: Did the engine stop, or only the electrics? The form says the car "shut down" and later that its electronics "turned back on", and does not say whether it restarted by itself.
+  records: [doc-pursue-fbi-uap-d005]
+- id: oq-nm-car-stall-contemporary
+  question: Was anything reported at the time to military or police, and is there any earlier telling than the 2024 interview? None has been found.
+- id: oq-nm-car-stall-redactions
+  question: Do the blacked-out parts of pages 1 and 2 add detail, for example the relationship of the interviewee to the passenger or to the two posts? They are not recoverable from the release.
+  records: [doc-pursue-fbi-uap-d005]
+claims_ledger:
+- claim: In 1996 a car carrying the interviewee and an Army officer shut down in New Mexico while a large light shone on them for about two minutes.
+  status_as_written: One interviewer's summary of what the interviewee said in October 2024 (the form says the person "claimed" it); no corroboration, earlier telling or analysis found.
+  refs: [doc-pursue-fbi-uap-d005]
+narrative_drift:
+- topic: Any earlier or later version of the account
+  earliest: 'October 2024: the only telling found, in the FBI form (released 12 June 2026).'
+  later: None found; the drift cannot be compared.
+  refs: [doc-pursue-fbi-uap-d005]
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
