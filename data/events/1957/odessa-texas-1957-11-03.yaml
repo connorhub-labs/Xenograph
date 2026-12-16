@@ -1,26 +1,162 @@
 id: evt-odessa-texas-1957-11-03
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Odessa, Texas, pulsing green flashes between clouds, 3 November 1957
 category: uap
 period:
-  start:
-    as_written: between 2 and 2:15 a.m. Sunday
-    value: '1957-11-03'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-fwst-1957-11-04-dolan-object-left-no-tracks
-    pages: '1'
-description: 'Two theatre executives reported pulsating greenish flashes in the clouds north-east of Odessa and said
-  it was not lightning; the Texas Electric Service Co. suggested a power failure from a sagging guy wire. Not compiled
-  yet: nothing beyond this press account has been checked.'
+  start: 1957-11-03T02:00-06:00
+  end: 1957-11-03T02:15-06:00
+  note: The Fort Worth Star-Telegram gives between 2 and 2:15 a.m. Sunday (p. 1); AP gives early Sunday for the power failure.
+description: Two theatre executives in Odessa, Texas, told a Fort Worth newspaper that they watched a greenish flash of light
+  through the clouds north-east of town between 2 and 2:15 a.m. on Sunday 3 November 1957, about an hour after the last Levelland
+  reports, and that they were convinced it was not lightning. The Associated Press described pulsating green flashes between
+  clouds near Odessa, and Texas Electric Service Co. suggested a power failure from a sagging guy wire. The record rests on
+  three press items of 4 November 1957; no Blue Book case, local Odessa paper or UFO-research account has been found.
 referenced_by:
   - doc-fwst-1957-11-04-dolan-object-left-no-tracks
   - doc-ap-1957-11-04-many-west-texans-see-mystery-object
   - doc-ap-1957-11-04-approaching-vehicles-stalled
-members: {}
+members:
+  reports:
+    - rpt-1957-11-03-odessa-theatre-executives
+  documents:
+    - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+    - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+    - doc-ap-1957-11-04-approaching-vehicles-stalled
+    - doc-nicap-1957-11-02-officials-public-puzzled-mysterious-flying-object
+  people:
+    - witness:odessa-1957-11-03-theatre-executives
+    - group:texas-electric-service-co-odessa-1957
+  analyses:
+    - ana-tesco-1957-11-odessa-guy-wire
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+write_up: docs/events/odessa-texas-1957-11-03.md
+case_types:
+  - lights
+duration:
+  as_written: not stated
+  source: rpt-1957-11-03-odessa-theatre-executives
+  note: No source gives how long the flash or flashes lasted; 2 to 2:15 a.m. is the window in which the two men said they
+    watched.
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: Two theatre executives, adults, named in the Fort Worth story; the archive uses their role only.
+    source: rpt-1957-11-03-odessa-theatre-executives
+objects_summary:
+  text: A greenish flash or pulsating green flashes in or between clouds north-east of Odessa; no shape, sound or movement
+    stated.
+  source: rpt-1957-11-03-odessa-theatre-executives
+explanation_families:
+  - id: power_line
+    label: Power-line fault (sagging guy wire)
+timeline:
+  - when: 3 Nov, early
+    start: 1957-11-03T00:00-06:00
+    what: Texas Electric Service Co. says a power failure early Sunday, when a guy wire sagged, may account for the green
+      lights (time of the statement not given).
+    records:
+      - ana-tesco-1957-11-odessa-guy-wire
+    sources:
+      - ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        strength: verified_primary
+  - when: 3 Nov, 2:00-2:15 a.m.
+    start: 1957-11-03T02:00-06:00
+    what: Two theatre executives watch a greenish flash of light through clouds north-east of Odessa and judge it not lightning.
+    records:
+      - rpt-1957-11-03-odessa-theatre-executives
+    sources:
+      - ref: doc-fwst-1957-11-04-dolan-object-left-no-tracks
+        strength: verified_primary
+  - when: 4 Nov
+    start: 1957-11-04T00:00-06:00
+    what: The Fort Worth Star-Telegram (p. 1) and the AP in the Abilene Reporter-News and the Fort Worth paper print the Odessa
+      items inside Levelland stories datelined 3 November.
+    records:
+      - rpt-1957-11-03-odessa-theatre-executives
+    sources:
+      - ref: doc-fwst-1957-11-04-dolan-object-left-no-tracks
+        strength: verified_primary
+      - ref: doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        strength: verified_primary
+      - ref: doc-ap-1957-11-04-approaching-vehicles-stalled
+        strength: verified_primary
+conflicts:
+  - id: cf-odessa-description
+    record: evt-odessa-texas-1957-11-03
+    field: description
+    status: open
+    description: 'How the flashes are worded: a single greenish light flash through clouds north-east of town (two named executives,
+      Fort Worth story) against pulsating green flashes streaking between clouds near Odessa (AP, no names or direction).'
+    candidates:
+      - refs:
+          - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+        value: a greenish light flash through the clouds north-east of town
+      - refs:
+          - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+          - doc-ap-1957-11-04-approaching-vehicles-stalled
+        value: pulsating green flashes streaking between clouds near Odessa
+    next_step: 'Lean: the AP and the Fort Worth story report the same two men in different words. Next: the Odessa American
+      and Midland Reporter-Telegram of 3-4 November 1957.'
+  - id: cf-odessa-date-label
+    record: evt-odessa-texas-1957-11-03
+    field: period.start
+    status: open
+    description: 'The day: the Fort Worth story and the AP say Sunday (3 November); a web transcription of the AP story, dated
+      2 November on its site, says the power failure was early yesterday.'
+    candidates:
+      - refs:
+          - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+          - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+        value: Sunday, 3 November 1957
+      - refs:
+          - doc-nicap-1957-11-02-officials-public-puzzled-mysterious-flying-object
+        value: transcription dated 2 November on its site; wording early yesterday (known from a summary only)
+    next_step: 'Lean: a date label on the transcription, not a different night. Next: read the transcription page and find
+      the paper it came from.'
+open_questions:
+  - id: oq-odessa-local-press
+    question: Did the Odessa American or the Midland Reporter-Telegram of 3-4 November 1957 print a local account (which theatres,
+      direction, what the executives saw)?
+    next_sources:
+      - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+  - id: oq-odessa-same-flashes
+    question: Was the Texas Electric Service Co. suggestion made about the executives' flashes, or did the AP print the two
+      items together? The Abilene text says the lights may have come from the failure.
+    next_sources:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-nicap-1957-11-02-officials-public-puzzled-mysterious-flying-object
+  - id: oq-odessa-research
+    question: Did NICAP, APRO or Gross's chronology list the Odessa report? None was found; the Blue Book listing has no Odessa
+      case for 3 November 1957.
+    next_sources:
+      - doc-gross-1957-ufos-history-nov-3-5
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-odessa-transcription
+    question: Which newspaper and date does the NICAP transcription of the AP story come from, and why is it dated 2 November?
+    next_sources:
+      - doc-nicap-1957-11-02-officials-public-puzzled-mysterious-flying-object
+claims_ledger:
+  - claim: The Odessa flashes were not lightning.
+    refs:
+      - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+    status_as_written: Stated as the two executives' conviction; no reason given and no check reported.
+  - claim: A sagging guy wire caused the green lights.
+    refs:
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-nicap-1957-11-02-officials-public-puzzled-mysterious-flying-object
+    status_as_written: A company suggestion (may have), printed in the AP story; no check of it is reported.
+narrative_drift:
+  - topic: The Odessa sighting
+    earliest: Two named theatre executives, a greenish light flash through clouds north-east of town, 2 to 2:15 a.m. Sunday,
+      not lightning (Fort Worth Star-Telegram, 4 Nov 1957)
+    later: Two unnamed men, pulsating green flashes streaking between clouds near Odessa, with the power-company explanation
+      (AP, same day)
+    refs:
+      - doc-fwst-1957-11-04-dolan-object-left-no-tracks
+      - doc-ap-1957-11-04-many-west-texans-see-mystery-object
+      - doc-ap-1957-11-04-approaching-vehicles-stalled
