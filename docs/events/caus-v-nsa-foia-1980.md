@@ -52,4 +52,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Related events and stubs
 
-`evt-gsw-v-cia-foia-1977` (the CIA suit that sent four documents to the NSA), `evt-caus-v-dia-foia-1980` and `evt-caus-v-faa-foia-1980` (companion suits, stubs), `evt-nsa-ufo-release-1996-03` and `evt-nsa-in-camera-affidavit-release-2005-11` (later releases, stubs).
+`evt-gsw-v-cia-foia-1977` (the CIA suit that sent four documents to the NSA), `evt-caus-v-dia-foia-1980` and `evt-caus-v-faa-foia-1980` (companion suits, stubs), `evt-nsa-ufo-release-1996-03` and `evt-nsa-in-camera-affidavit-release-2005-11` (later releases).
