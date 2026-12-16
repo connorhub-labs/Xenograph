@@ -16,7 +16,7 @@ The blog of 6 March 2009 describes a History Channel programme, "UFO Files: Blac
 
 ## What is not known
 
-No source gives a time of day, call sign, unit, crew name, aircraft serial, heading, duration, or radar information, or any Air Force or FAA statement. No investigator or skeptic has been found writing about it. The two-day disagreement of the NICAP page with the FAA file on Alaska Airlines 53 (31 January against 29 January) shows that its Alaskan dates cannot be taken as an independent check.
+No source gives a time of day, call sign, unit, crew name, plane serial number, heading, duration, or radar information, or any Air Force or FAA statement. No investigator or skeptic has been found writing about it. The two-day disagreement of the NICAP page with the FAA file on Alaska Airlines 53 (31 January against 29 January) shows that its Alaskan dates cannot be taken as an independent check.
 
 ## What changed between first report and retelling
 
