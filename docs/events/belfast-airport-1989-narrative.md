@@ -16,7 +16,7 @@ A Daily Mail list of items in the March 2009 release describes a recommendation 
 
 ## A separate report nearby
 
-The same 2008 coverage describes a report over Glenavy in December 1989, which the Ministry suggested was probably a helicopter at Aldergrove and the correspondent rejected. It is kept as its own stub (`evt-glenavy-1989-12`); nothing read ties it to the airport investigation.
+The same 2008 coverage describes a report over Glenavy in December 1989, which the Ministry suggested was probably a helicopter at Aldergrove and the correspondent rejected. It has its own record and [write-up](glenavy-1989-narrative.md) (`evt-glenavy-1989-12`); nothing read ties it to the airport investigation.
 
 ## What changed between first report and retelling
 
