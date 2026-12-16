@@ -1,25 +1,346 @@
 id: evt-lexington-massachusetts-1952-07-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Lexington, Massachusetts, 1 July 1952 (white oval object)
+record_status: in_progress
+title: Lexington (Hanscom Field), Massachusetts, 1 July 1952
 category: uap
 period:
-  start:
-    as_written: between 0730 and 0740 hours ... on 1 July 1952
-    value: 1952-07-01T07:30-04:00
-    precision: range
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d102
-    note: OSI report in the Tremonton file, D102 p. 151; time zone not stated, Eastern Daylight assumed.
-description: 'An OSI report filed in the Tremonton file: an Air Force captain and two others in Lexington saw one milky-white
-  object like an elongated oval, fatter than a cigar, about 100 ft long, silent, moving at about jet speed but seeming to
-  hang in the air twice. Not compiled yet: only the first page has been read.'
+  start: 1952-07-01T07:30-04:00
+  end: 1952-07-01T07:40-04:00
+description: Three Air Force members, a captain and two master sergeants, told the 1st District OSI that they watched one
+  white oval object for about ten minutes near Hanscom Field, Bedford, from 0730 to 0740 on 1 July 1952. The captain put it
+  at about 100 ft long and 40,000 ft up, moving at jet speed and seeming to hang twice; the sergeants gave 200 to 300 ft at
+  20,000 ft, and over 30,000 ft at about 130 mph. The OSI report, which sits in the Tremonton film file released in 2026,
+  found no activity or condition that accounts for it and records no interception. Blue Book's case listing has a 2 July Lexington
+  entry evaluated as a balloon, with its cards marked missing; NICAP files the case as a Distant Encounter and adds interceptors
+  and Lynn witnesses that the OSI report does not mention. No newspaper account, skeptic treatment or Blue Book case file
+  was read.
 referenced_by:
   - doc-pursue-dow-uap-d102
   - doc-ibtimes-2026-09-21-1952-flying-disc-seagulls
-members: {}
+members:
+  reports:
+    - rpt-1952-07-01-lexington-captain
+    - rpt-1952-07-01-lexington-msgt-a
+    - rpt-1952-07-01-lexington-msgt-b
+    - bluebook-1952-07-02-lexington-massachusetts
+  analyses:
+    - ana-osi-1952-07-03-lexington-no-cause-found
+    - ana-nicap-520701-lexington-distant-encounter
+    - ana-bluebook-1952-07-02-lexington-massachusetts-af-evaluation
+  documents:
+    - doc-pursue-dow-uap-d102
+    - doc-nicap-520701-lexington-bb-transcript
+    - doc-nicap-520701-lexington-case-page
+    - doc-uapdiscovery-520701-lexington-lynn-thread
+    - doc-osi-1952-07-03-24-0-256
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-11
+    - doc-ruppelt-1956-report-on-unidentified-flying-objects
+    - doc-nicap-1964-the-ufo-evidence
+    - doc-gross-1952-ufos-history-jun-jul20
+    - doc-feschino-2007-shoot-them-down
+    - doc-ibtimes-2026-09-21-1952-flying-disc-seagulls
+  people:
+    - witness:lexington-1952-07-01-captain
+    - witness:lexington-1952-07-01-msgt-a
+    - witness:lexington-1952-07-01-msgt-b
+    - anon:lexington-1952-07-01-osi-agent
+    - anon:lexington-1952-07-01-district-commander
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Middlesex County, Massachusetts (Hanscom Field, Bedford; the report is headed Lexington)
+write_up: docs/events/lexington-massachusetts-1952-07-01.md
+case_types:
+  - other
+duration:
+  as_written: about ten minutes (captain)
+  approx_minutes: 10
+  source: rpt-1952-07-01-lexington-captain
+witnesses_summary:
+  - role: military
+    note: 'Three Air Force members: a captain and two master sergeants, named in the report; roles only here.'
+    source: rpt-1952-07-01-lexington-captain
+objects_summary:
+  text: One white oval object, called cigar-like or blimp-like, silent, with no wings; sizes of 100 ft to 300 ft and altitudes
+    from 20,000 to 40,000 ft given.
+  source: rpt-1952-07-01-lexington-captain
+explanation_families:
+  - id: balloon
+    label: Balloon (Blue Book case listing)
+  - id: no_explanation_offered
+    label: No explanation offered (OSI synopsis; NICAP page)
+timeline:
+  - when: July 1952 (listing undated)
+    start: 1952-07
+    what: Blue Book's case listing enters a 2 July Lexington case, evaluation balloon, cards marked missing; the NARA copy
+      carries file number 1379.
+    records:
+      - bluebook-1952-07-02-lexington-massachusetts
+      - ana-bluebook-1952-07-02-lexington-massachusetts-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 1 July 1952, 0730-0740 (time zone not stated)
+    start: 1952-07-01T07:30-04:00
+    what: The captain and two master sergeants see one white oval object near Hangar B at Hanscom Field for about ten minutes,
+      according to the OSI report; a second observer is recorded as seeing a matching object 0731-0734 in a companion OSI
+      file not seen.
+    records:
+      - rpt-1952-07-01-lexington-captain
+      - rpt-1952-07-01-lexington-msgt-a
+      - rpt-1952-07-01-lexington-msgt-b
+    sources:
+      - ref: doc-pursue-dow-uap-d102
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-520701-lexington-bb-transcript
+        strength: verified_ocr_or_transcription
+  - when: 2 July 1952, about 2000
+    start: 1952-07-02T20:00-04:00
+    what: The captain reports the sighting to an OSI special agent.
+    records:
+      - rpt-1952-07-01-lexington-captain
+    sources:
+      - ref: doc-pursue-dow-uap-d102
+        strength: verified_ocr_or_transcription
+  - when: 3 July 1952
+    start: '1952-07-03'
+    what: OSI interviews the captain and the two sergeants separately; the 1st District Commander files the report (headed
+      2 July) with two copies to Air Materiel Command; no further action at district level.
+    records:
+      - ana-osi-1952-07-03-lexington-no-cause-found
+    sources:
+      - ref: doc-pursue-dow-uap-d102
+        strength: verified_ocr_or_transcription
+  - when: 18 September 2026
+    start: '2026-09-18'
+    what: The report is released as the last pages of the Tremonton film file in PURSUE release 06; an IBTimes UK article
+      of 21 September mentions it.
+    sources:
+      - ref: doc-pursue-dow-uap-d102
+        strength: verified_primary
+      - ref: doc-ibtimes-2026-09-21-1952-flying-disc-seagulls
+        strength: secondary_only
+conflicts:
+  - id: cf-lexington-date
+    record: bluebook-1952-07-02-lexington-massachusetts
+    field: observed.start
+    description: The OSI report and NICAP give the sighting as 1 July 1952; Blue Book's case listing dates the entry 2 July,
+      which is likely the date of the report, not of the sighting (no source says so).
+    status: open
+    candidates:
+      - value: 1 July 1952
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: 2 July 1952 (listing)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    next_step: Open Blue Book file 1379 and see how the listing dated it.
+  - id: cf-lexington-altitude
+    record: rpt-1952-07-01-lexington-captain
+    field: features.altitude
+    description: Three altitudes from three witnesses.
+    status: open
+    candidates:
+      - value: about 40,000 ft (captain)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: about 20,000 ft (master sergeant, 50)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: over 30,000 ft (master sergeant, 32)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+    next_step: None needed to report all three; no instrument measure exists.
+  - id: cf-lexington-size
+    record: rpt-1952-07-01-lexington-captain
+    field: features.size
+    description: Different size estimates.
+    status: open
+    candidates:
+      - value: about 100 ft (captain)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: 200 to 300 ft (master sergeant, 50)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: not estimated (master sergeant, 32)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+    next_step: None.
+  - id: cf-lexington-trails
+    record: rpt-1952-07-01-lexington-msgt-b
+    field: features.shape
+    description: The captain saw the vapor trails of two jets and the object crossing them, with no trail from the object;
+      the younger sergeant described two vapor trails with the object.
+    status: open
+    candidates:
+      - value: no trail from the object (captain)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: two distinct vapor trails with the object (master sergeant, 32)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+    next_step: Check page 153 on the page image.
+  - id: cf-lexington-speed
+    record: rpt-1952-07-01-lexington-captain
+    field: features.motion
+    description: Three descriptions of speed.
+    status: open
+    candidates:
+      - value: about the speed of a jet; hung twice (captain)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: barely moving, then about C-47 speed; irregular (master sergeant, 50)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: about 130 mph, no variation (master sergeant, 32)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+    next_step: None.
+  - id: cf-lexington-interception
+    record: rpt-1952-07-01-lexington-captain
+    field: details
+    description: The OSI report records no interception; NICAP's page says two F-94s were scrambled and found no radar contact.
+    status: open
+    candidates:
+      - value: no interception (OSI report)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: two F-94s scrambled, no radar contact (NICAP page)
+        refs:
+          - doc-nicap-520701-lexington-case-page
+    next_step: Find NICAP's source (Blue Book roll 11 p. 485 ff. or a UFO Investigator summary) and any base or unit record.
+  - id: cf-lexington-evaluation
+    record: bluebook-1952-07-02-lexington-massachusetts
+    field: evaluation
+    description: Three statements about how it was assessed.
+    status: open
+    candidates:
+      - value: BALLOON (Blue Book case listing, cards missing)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: no activity or condition accounts for it (OSI synopsis, not a Blue Book evaluation)
+        refs:
+          - doc-pursue-dow-uap-d102
+      - value: listed among Blue Book Unknowns (forum thread citing Sparks catalogue; second-hand)
+        refs:
+          - doc-uapdiscovery-520701-lexington-lynn-thread
+    next_step: Open Blue Book file 1379; check Sparks's catalogue entry.
+  - id: cf-lexington-time-place
+    record: rpt-1952-07-01-lexington-captain
+    field: observed.start
+    description: NICAP gives 7:25 to 7:40 with ground witnesses at Lynn; the OSI report gives 0730-0740 at Hanscom Field.
+      The report is headed Lexington, from the captain's home; the field is in Bedford.
+    status: open
+    candidates:
+      - value: 0730-0740, near Hangar B, Hanscom Field (OSI)
+        refs:
+          - doc-pursue-dow-uap-d102
+          - doc-nicap-520701-lexington-bb-transcript
+      - value: 7:25-7:40, Hanscom and Lynn (NICAP page)
+        refs:
+          - doc-nicap-520701-lexington-case-page
+    next_step: Find NICAP's basis for the earlier start and the Lynn witnesses.
+open_questions:
+  - id: oq-lexington-bb-file
+    question: What does Blue Book file 1379 (microfilm roll 11, p. 485 ff.) hold, and why does the listing say balloon with
+      the cards missing?
+    records:
+      - bluebook-1952-07-02-lexington-massachusetts
+      - ana-bluebook-1952-07-02-lexington-massachusetts-af-evaluation
+  - id: oq-lexington-companion
+    question: What does OSI file 24-0-256, the 0731-0734 sighting by another observer, say?
+    records: []
+  - id: oq-lexington-f94
+    question: What is the basis of NICAP's F-94 scramble and the Lynn witnesses, and did any unit record them?
+    records:
+      - rpt-1952-07-01-lexington-captain
+  - id: oq-lexington-balloon
+    question: Was any balloon launched near Boston on 1 July 1952? None was found in the sources read.
+    records:
+      - ana-bluebook-1952-07-02-lexington-massachusetts-af-evaluation
+  - id: oq-lexington-press
+    question: Did Boston or local papers (Globe, Herald, Lexington Minute-Man, Lynn Item) report it on 2 to 4 July 1952? No
+      newspaper page was found.
+    records: []
+  - id: oq-lexington-pages
+    question: Do pages 151-154 of the PURSUE file show more than the text layer and NICAP's transcription? The scanned pages
+      were not viewed.
+    records: []
+  - id: oq-lexington-skeptic
+    question: Has any skeptic or independent analysis of the case been published? None was found.
+    records: []
+  - id: oq-lexington-books
+    question: What do Hall, Ruppelt, Gross and Feschino say about it? The thread's page numbers were not checked, and Ruppelt's
+      may concern another case.
+    records: []
+claims_ledger:
+  - claim: Three Air Force members saw one white oval object near Hanscom Field for about ten minutes on 1 July 1952.
+    status_as_written: OSI report (scanned file and NICAP transcription); statements are the witnesses' own, taken by agents
+    refs:
+      - doc-pursue-dow-uap-d102
+      - doc-nicap-520701-lexington-bb-transcript
+  - claim: Blue Book evaluated the case as a balloon.
+    status_as_written: Case listing entry, "cards missing"; reasons not read
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: Two F-94s were scrambled and found nothing.
+    status_as_written: NICAP page only; source not seen; the OSI report records no interception
+    refs:
+      - doc-nicap-520701-lexington-case-page
+      - doc-pursue-dow-uap-d102
+  - claim: The case is a Blue Book Unknown.
+    status_as_written: Forum thread citing Sparks's catalogue; second-hand, not checked
+    refs:
+      - doc-uapdiscovery-520701-lexington-lynn-thread
+narrative_drift:
+  - topic: Date
+    earliest: 1 July 1952 (OSI report, headed 2 July)
+    later: 2 July 1952 (Blue Book listing, undated)
+    refs:
+      - doc-pursue-dow-uap-d102
+      - doc-usaf-bb-case-listing-1947-1958
+  - topic: Time
+    earliest: 0730 to 0740 (OSI report, July 1952)
+    later: 7:25 to 7:40 (NICAP page, undated)
+    refs:
+      - doc-pursue-dow-uap-d102
+      - doc-nicap-520701-lexington-case-page
+  - topic: Place
+    earliest: near Hangar B, Hanscom Field (OSI report); headed Lexington
+    later: Lynn and Hanscom witnesses (NICAP page); Lynn/Bedford (forum thread, undated)
+    refs:
+      - doc-pursue-dow-uap-d102
+      - doc-nicap-520701-lexington-case-page
+      - doc-uapdiscovery-520701-lexington-lynn-thread
+  - topic: Interception
+    earliest: no interception (OSI report, July 1952)
+    later: two F-94s scrambled, no radar contact (NICAP page, undated)
+    refs:
+      - doc-pursue-dow-uap-d102
+      - doc-nicap-520701-lexington-case-page
+  - topic: Evaluation
+    earliest: balloon with cards missing (Blue Book listing, undated)
+    later: Blue Book Unknown (forum thread citing Sparks, undated); released in 2026 as the last pages of the Tremonton file
+      (PURSUE, 18 September 2026)
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-uapdiscovery-520701-lexington-lynn-thread
+      - doc-pursue-dow-uap-d102
