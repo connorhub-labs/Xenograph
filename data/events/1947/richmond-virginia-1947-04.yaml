@@ -1,24 +1,346 @@
 id: evt-richmond-virginia-1947-04
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Richmond, Virginia, April 1947
+record_status: complete
+title: 'Richmond, Virginia, April 1947: a silvery object crossing a pibal theodolite field'
 category: uap
 period:
-  start:
-    as_written: April 1947
-    value: 1947-04
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 62.
-description: 'Case 26 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 62). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1947-04-01'
+  end: '1947-04-30'
+description: 'In April 1947, about two months before the first national publicity about flying discs, a Weather Bureau observer
+  at the Richmond, Virginia station (named in 1968 as Walter A. Minczewski) was tracking a pilot balloon through a theodolite
+  on a clear morning when a silvery object crossed the field. In his own account to James McDonald (1968) it had a flat bottom
+  and a slightly domed top, was not visible to the naked eye, lay north-north-east at about 45 degrees elevation and was lost
+  after about five or six seconds. A July 1947 letter from two Richmond meteorologists to Air Corps headquarters, known only
+  by quotation, gives fifteen seconds, the balloon at 15,000 ft, the object below it and larger, and says the observer had
+  seen such a disc on three occasions between November 1946 and April 1947. A Blue Book note (Incident #79) says there is
+  no astronomical explanation and that the case deserves attention; Bloecher (1967) says the official report lists it as Unidentified.
+  McDonald presented it as Case 26 of his 1968 House symposium statement. No 1947 newspaper item and no original Blue Book
+  page has been seen; the sources are thin and are mostly retellings.'
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+region: Richmond, Virginia (Weather Bureau station)
+write_up: docs/events/richmond-virginia-1947-04.md
+members:
+  reports:
+    - rpt-1947-04-richmond-minczewski-pibal
+  analyses:
+    - ana-bluebook-1947-richmond-incident-79-note
+    - ana-mcdonald-1968-richmond-case-26
+    - ana-bloecher-1967-richmond-pre-arnold-sighting
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-project1947-mcdonald-1968-statement
+    - doc-richmond-meteorologists-1947-letter-to-air-corps
+    - doc-gross-1947-ufos-a-history-vol1-p52-richmond-excerpt
+    - doc-bluebook-1947-incident-79-richmond
+    - doc-nicap-4704-richmond-incident-79-transcription
+    - doc-nicap-4704-richmond-directory
+    - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+    - doc-realtvufos-2016-07-richmond-posts
+    - doc-swords-powell-2012-ufos-and-government
+  people:
+    - person:walter-minczewski
+    - anon:richmond-1947-04-second-weather-observer
+    - person:james-mcdonald
+    - person:ted-bloecher
+    - person:loren-gross
+    - person:brad-sparks
+    - person:francis-ridge
+    - person:michael-swords
+case_types:
+  - other
+duration:
+  as_written: about five or six seconds (1968 recollection); fifteen seconds (1947 letter)
+  approx_minutes: 0.25
+  source: rpt-1947-04-richmond-minczewski-pibal
+  note: The two figures conflict; see cf-richmond-duration.
+witnesses_summary:
+  - count: 1
+    role: official
+    note: A Weather Bureau observer making a pilot-balloon observation; the 1947 letter counts a second Weather Bureau observer
+      for a separate, undated sighting.
+    source: rpt-1947-04-richmond-minczewski-pibal
+objects_summary:
+  text: One silvery object seen through a theodolite, flat below and domed above, seen only in the instrument, crossing quickly.
+  source: rpt-1947-04-richmond-minczewski-pibal
+explanation_families:
+  - id: not_identified
+    label: No conventional explanation offered
+timeline:
+  - start: 1946-11
+    when: November 1946 to April 1947
+    what: The 1947 letter says the first observer saw a strange metallic disc on three occasions in this period during pibal
+      observations; only the April one is described.
+    records:
+      - rpt-1947-04-richmond-minczewski-pibal
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+    sources:
+      - ref: doc-richmond-meteorologists-1947-letter-to-air-corps
+        strength: secondary_only
+  - start: '1947'
+    when: 1947, date not known
+    what: 'A Blue Book file page, Incident #79, records an analyst''s note on the case. Known only by a typed transcription.'
+    records:
+      - doc-bluebook-1947-incident-79-richmond
+      - ana-bluebook-1947-richmond-incident-79-note
+    sources:
+      - ref: doc-nicap-4704-richmond-incident-79-transcription
+        strength: secondary_only
+  - start: '1947-04-01'
+    when: April 1947 (1 April per a blog citing a book; mid-April per Bloecher), about 11 a.m. EST
+    what: The Richmond Weather Bureau observer tracks a pibal balloon (at 15,000 ft in the letter) and sees a silvery object
+      cross the theodolite field.
+    records:
+      - rpt-1947-04-richmond-minczewski-pibal
+      - person:walter-minczewski
+    sources:
+      - ref: doc-richmond-meteorologists-1947-letter-to-air-corps
+        strength: secondary_only
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+        strength: verified_ocr_or_transcription
+      - ref: doc-realtvufos-2016-07-richmond-posts
+        strength: verified_ocr_or_transcription
+  - start: '1947-06-24'
+    when: 24 June 1947
+    what: Kenneth Arnold's report begins the national publicity; McDonald places the Richmond sighting about two months earlier.
+    records:
+      - doc-hssa-1968-07-29-symposium
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - start: '1947-07-21'
+    when: 21 July 1947
+    what: A letter from two Virginia meteorologists describing the sightings arrives at Air Corps headquarters (as stated
+      in Gross, vol. 1, p. 52, via a NICAP page).
+    records:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - doc-gross-1947-ufos-a-history-vol1-p52-richmond-excerpt
+    sources:
+      - ref: doc-gross-1947-ufos-a-history-vol1-p52-richmond-excerpt
+        strength: verified_ocr_or_transcription
+  - start: '1967'
+    when: '1967'
+    what: Bloecher's Report on the UFO Wave of 1947 opens its survey with this case and says the official report lists it
+      as Unidentified.
+    records:
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - ana-bloecher-1967-richmond-pre-arnold-sighting
+    sources:
+      - ref: doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+        strength: verified_ocr_or_transcription
+  - start: '1968-07-29'
+    when: 29 Jul 1968
+    what: McDonald lists the case as Case 26 in his statement to the House symposium, after locating the observer at the same
+      office and receiving his account.
+    records:
+      - ana-mcdonald-1968-richmond-case-26
+      - evt-house-ufo-symposium-1968-07-29
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-project1947-mcdonald-1968-statement
+        strength: verified_ocr_or_transcription
+  - start: '2012-08-19'
+    when: 19 Aug 2012
+    what: 'Daniel Wilson posts the Incident #79 text to NICAP.'
+    records:
+      - doc-nicap-4704-richmond-incident-79-transcription
+    sources:
+      - ref: doc-nicap-4704-richmond-incident-79-transcription
+        strength: secondary_only
+  - start: '2015-02-13'
+    when: 13 Feb 2015
+    what: NICAP posts the Gross excerpt quoting the July 1947 letter.
+    records:
+      - doc-gross-1947-ufos-a-history-vol1-p52-richmond-excerpt
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+    sources:
+      - ref: doc-gross-1947-ufos-a-history-vol1-p52-richmond-excerpt
+        strength: verified_ocr_or_transcription
+  - start: '2016-07-28'
+    when: July 2016
+    what: A blog reproduces the NICAP pages and gives 1 April 1947, citing UFOs and Government.
+    records:
+      - doc-realtvufos-2016-07-richmond-posts
+      - doc-swords-powell-2012-ufos-and-government
+    sources:
+      - ref: doc-realtvufos-2016-07-richmond-posts
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-richmond-date
+    record: rpt-1947-04-richmond-minczewski-pibal
+    field: observed.start
+    description: The date of the sighting within April 1947.
+    status: open
+    candidates:
+      - value: April 1947 (McDonald 1968; the 1947 letter)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - value: the middle of April 1947 (Bloecher 1967)
+        refs:
+          - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - value: 1 April 1947 (a blog citing Swords and Powell; book not seen)
+        refs:
+          - doc-realtvufos-2016-07-richmond-posts
+          - doc-swords-powell-2012-ufos-and-government
+    next_step: Read UFOs and Government and the Blue Book scan.
+  - id: cf-richmond-duration
+    record: rpt-1947-04-richmond-minczewski-pibal
+    field: observed.duration
+    description: How long the object was followed.
+    status: open
+    candidates:
+      - value: about five or six seconds (observer, recalled in 1968)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: fifteen seconds (July 1947 letter; Bloecher 1967)
+        refs:
+          - doc-richmond-meteorologists-1947-letter-to-air-corps
+          - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+    next_step: The original letter would show whether the figure was written in 1947.
+  - id: cf-richmond-estimates
+    record: rpt-1947-04-richmond-minczewski-pibal
+    field: features.size
+    description: Whether altitude, size and speed could be estimated.
+    status: open
+    candidates:
+      - value: It was impossible to estimate height or speed, except that it moved very rapidly (July 1947 letter)
+        refs:
+          - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - value: 'The observers had a good estimate of altitude, relative size and speed (Blue Book Incident #79 text)'
+        refs:
+          - doc-nicap-4704-richmond-incident-79-transcription
+      - value: 'Sparks catalogue line: under 15,000 ft, larger than the balloon (as shown on the NICAP page)'
+        refs:
+          - doc-nicap-4704-richmond-directory
+    next_step: Open the Blue Book scan and compare the two wordings.
+  - id: cf-richmond-witnesses
+    record: rpt-1947-04-richmond-minczewski-pibal
+    field: witnesses
+    description: How many observers saw the April object.
+    status: open
+    candidates:
+      - value: one observer, tracking the balloon (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: the observer and his assistants (Bloecher)
+        refs:
+          - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - value: a second observer saw a disc on a different occasion (July 1947 letter)
+        refs:
+          - doc-richmond-meteorologists-1947-letter-to-air-corps
+    next_step: The letter and the Blue Book file.
+open_questions:
+  - id: oq-richmond-date
+    question: On what day in April 1947 did it happen, and where does the 1 April date come from?
+    records:
+      - rpt-1947-04-richmond-minczewski-pibal
+    next_sources:
+      - doc-swords-powell-2012-ufos-and-government
+  - id: oq-richmond-bluebook
+    question: 'What does the Blue Book Incident #79 page say in full, who wrote it, and is there a longer report or an evaluation
+      line?'
+    records:
+      - doc-bluebook-1947-incident-79-richmond
+      - ana-bluebook-1947-richmond-incident-79-note
+    next_sources:
+      - doc-bluebook-1947-incident-79-richmond
+  - id: oq-richmond-letter
+    question: Who wrote the July 1947 letter, who held it, and why did it reach Air Corps headquarters then? Are the other
+      two sightings described anywhere?
+    records:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+  - id: oq-richmond-press
+    question: Did a Richmond newspaper report the sighting in 1947? None has been found; the Richmond Times-Dispatch and News
+      Leader for April 1947 and July 1947 are leads.
+    records:
+      - rpt-1947-04-richmond-minczewski-pibal
+  - id: oq-richmond-explanation
+    question: Did Blue Book, the Weather Bureau or any skeptical writer offer a conventional explanation (for example a second
+      balloon, an instrument effect or a bird)? None has been found.
+    records:
+      - rpt-1947-04-richmond-minczewski-pibal
+      - ana-bluebook-1947-richmond-incident-79-note
+  - id: oq-richmond-duration
+    question: Is the 15-second figure the original, with 5-6 seconds a later memory, or did the observers mean different parts
+      of the pass?
+    records:
+      - rpt-1947-04-richmond-minczewski-pibal
+claims_ledger:
+  - claim: No astronomical explanation fits the incident.
+    refs:
+      - ana-bluebook-1947-richmond-incident-79-note
+      - doc-nicap-4704-richmond-incident-79-transcription
+    status_as_written: 'Blue Book Incident #79 note, as transcribed.'
+  - claim: The official report lists the sighting as Unidentified.
+    refs:
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - ana-bloecher-1967-richmond-pre-arnold-sighting
+    status_as_written: Bloecher 1967; the listing itself was not seen.
+  - claim: It was a pre-Arnold sighting never reported officially.
+    refs:
+      - doc-nicap-4704-richmond-directory
+    status_as_written: A passage attributed to McDonald on the NICAP page; undated and unsourced there. His 1968 statement
+      says a report is in the official files.
+  - claim: No obvious conventional explanation suggests itself.
+    refs:
+      - ana-mcdonald-1968-richmond-case-26
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: McDonald 1968; he also says it is unclear whether the theodolite inverted the image.
+  - claim: The incident occurred on 1 April 1947.
+    refs:
+      - doc-realtvufos-2016-07-richmond-posts
+      - doc-swords-powell-2012-ufos-and-government
+    status_as_written: Said by a blog to be the date given in UFOs and Government; not checked.
+narrative_drift:
+  - topic: Date
+    earliest: 'The July 1947 letter (as quoted): April 1947, the 1100 E pibal observation'
+    later: 'Bloecher (1967): the middle of April; McDonald (1968): April, about two months before the first publicity; blog
+      (2016): 1 April, citing a 2012 book'
+    refs:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - doc-hssa-1968-07-29-symposium
+      - doc-realtvufos-2016-07-richmond-posts
+  - topic: Duration
+    earliest: 'The July 1947 letter (as quoted): followed for 15 seconds'
+    later: 'Bloecher (1967): fifteen seconds; McDonald (1968): about five or six seconds, as the observer recalled'
+    refs:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - doc-hssa-1968-07-29-symposium
+  - topic: Geometry
+    earliest: 'The July 1947 letter (as quoted): below the balloon, much larger in the instrument, level flight east to west
+      to the far north'
+    later: 'McDonald (1968): crossed the theodolite field, NNE at about 45 degrees elevation, no mention of the balloon; Bloecher
+      (1967): below the balloon, larger, westerly course'
+    refs:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - doc-hssa-1968-07-29-symposium
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+  - topic: Observers
+    earliest: 'The July 1947 letter (as quoted): the observer, with a second observer on another occasion, and two letter
+      authors'
+    later: 'Bloecher (1967): the observer and his staff; McDonald (1968): one named observer'
+    refs:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - doc-hssa-1968-07-29-symposium
+  - topic: Wording for the object
+    earliest: 'The July 1947 letter (as quoted): a strange metallic disc, chrome-like ellipse with a dome'
+    later: 'McDonald (1968): a silvery object, flat bottom, slightly domed top; NICAP catalogue line: silvery disc; Bloecher:
+      silver ellipsoid'
+    refs:
+      - doc-richmond-meteorologists-1947-letter-to-air-corps
+      - doc-hssa-1968-07-29-symposium
+      - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+      - doc-nicap-4704-richmond-directory
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'

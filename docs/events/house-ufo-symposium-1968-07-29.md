@@ -99,7 +99,7 @@ Also: `ana-hynek-1968-hearing-remark` on the Dexter-Hillsdale event (Hynek's "sw
 | `evt-ogra-latvia-1965-07-26` | Ogre (Ogra), Latvia, 26 July 1965 | james-mcdonald | 60 |
 | `evt-kislovodsk-1967-08-08` | Kislovodsk, Caucasus, 8 August 1967 | james-mcdonald | 61 |
 | `evt-flagstaff-arizona-1950-05-20` | Flagstaff, Arizona, 20 May 1950 | james-mcdonald | 61 |
-| `evt-richmond-virginia-1947-04` | Richmond, Virginia, April 1947 | james-mcdonald | 62 |
+| `evt-richmond-virginia-1947-04` | Richmond, Virginia, April 1947 | james-mcdonald | 61 |
 | `evt-yuma-arizona-1953-02-04` | Yuma, Arizona, 4 February 1953 | james-mcdonald | 62 |
 | `evt-upington-south-africa-1954-12-07` | Upington, Cape Province, South Africa, 7 December 1954 | james-mcdonald | 63 |
 | `evt-arrey-new-mexico-1949-04-24` | Arrey, New Mexico, 24 April 1949 | james-mcdonald | 63 |
