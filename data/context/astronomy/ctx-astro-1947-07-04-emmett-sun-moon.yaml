@@ -1,0 +1,45 @@
+id: ctx-astro-1947-07-04-emmett-sun-moon
+record_type: context
+layer: astronomy
+about:
+  - rpt-1947-07-04-ual-crew-two-groups
+site:
+  name: Emmett, Idaho (the flight's approximate position about 8 minutes after leaving Boise)
+  lat: 43.85
+  lon: -116.5
+  uncertainty_mi: 25
+time_window:
+  start: 1947-07-04T19:04-07:00
+  end: 1947-07-04T21:12-07:00
+  timezone: Mountain Standard (UTC-7) reading; one-hour-ahead reading also shown
+fact: At Emmett on 4 July 1947 the Sun set at about 20:32 on a Mountain Standard clock (21:32 if the clocks ran one hour ahead).
+  Reading 9:04 p.m. as standard time puts take-off 32 minutes after sunset, with the Sun about 5.6 deg below the horizon (west-northwest,
+  azimuth about 309) and civil twilight ending near 21:08. Reading it as daylight time (20:04 standard) puts the Sun about
+  3.4 deg up at azimuth 299, near the horizon. Ruppelt's 8:04 p.m. reads as 3 deg-13 deg Sun altitude depending on the clock
+  zone (about 3.4 to 13.3 deg). The Moon was about 16 days old and about 98 per cent lit (approximate).
+values:
+  sunset_mst: '20:32'
+  sun_alt_2004_mst_deg: 3.4
+  sun_az_2004_mst_deg: 299
+  sun_alt_2104_mst_deg: -5.6
+  sun_az_2104_mst_deg: 309
+  sun_alt_1904_mst_deg: 13.3
+  civil_twilight_end_mst: '21:08'
+  moon_age_days: 16.0
+  moon_illuminated_fraction: 0.98
+method: NOAA low-precision solar position series in pure Python; Moon phase from the mean synodic month (accurate to a few
+  hours).
+inputs:
+  - Observer 43.85, -116.50 (set by hand on Emmett)
+  - 4 July 1947, clock times 19:04, 20:04, 20:12, 21:04 UTC-7
+  - New moon reference 2000-01-06 18:14 UTC
+generated_by:
+  script: context/sky_boise1947.py
+  script_status: in_repo
+  run_on: '2026-12-16'
+limitations: Whether the sources' clock times are standard or daylight time is not stated. Geometric altitudes (no refraction,
+  no height-of-aircraft dip; at 8,000 ft the Sun stays visible a little longer). The Moon figure is approximate and no Moon
+  altitude was computed.
+record_meta:
+  created: '2026-12-16'
+  created_by: xenograph (claude)
