@@ -1,22 +1,131 @@
 id: evt-glenavy-1989-12
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Fast object reported over Glenavy, County Antrim, December 1989
 category: uap
 period:
-  start:
-    as_written: December 1989
-    value: 1989-12
-    precision: month
-    status: known
-    origin: press
-    ref: doc-ulsterstar-2008-10-24-glenavy-ufo
-description: 'A correspondent reported to the MoD an object over Glenavy travelling at about 3,000 mph. The MoD suggested it was probably a helicopter arriving at or leaving Aldergrove (RAF Aldergrove reported a Gazelle leaving at 16:40 and a Wessex landing at 16:55); the correspondent rejected that (Ulster Star, 24 October 2008; BBC News, 20 October 2008). Not compiled yet: these details come only from the records that mention it.'
+  start: 1989-12
+  end: 1989-12
+description: A correspondent reported to the Ministry of Defence an object over Glenavy travelling at about 3,000 mph. The MoD replied that RAF Aldergrove had logged two helicopter movements within five minutes either side and no fixed-wing traffic, and suggested the observer probably saw a helicopter arriving or leaving; the correspondent rejected that. Known only from press accounts (BBC, 20 October 2008; Ulster Star, 24 October 2008; News Letter, 2018) of letters in the files released in October 2008. The file was not read.
 referenced_by:
   - doc-ulsterstar-2008-10-24-glenavy-ufo
   - doc-bbc-2008-10-20-ni-ufo-files-released
-members: {}
+members:
+  reports:
+    - rpt-1989-12-glenavy-correspondent
+  analyses:
+    - ana-mod-1989-glenavy-helicopter-traffic
+    - ana-glenavy-1989-correspondent-reply
+  documents:
+    - doc-ulsterstar-2008-10-24-glenavy-ufo
+    - doc-bbc-2008-10-20-ni-ufo-files-released
+    - doc-newsletter-2018-11-12-ufo-investigation-off-irish-coast
+    - doc-tna-defe-24-1949-1
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
+region: Glenavy, County Antrim, Northern Ireland
+case_types:
+  - government_release
+witnesses_summary:
+  - role: unknown
+    note: A private correspondent; number of witnesses and other details are not stated.
+    source: rpt-1989-12-glenavy-correspondent
+objects_summary:
+  text: An object over Glenavy reported at about 3,000 mph; no appearance, direction or duration stated.
+  source: rpt-1989-12-glenavy-correspondent
+explanation_families:
+  - id: helicopter
+    label: Helicopter movements at Aldergrove
+timeline:
+  - when: Dec 1989
+    start: 1989-12
+    what: A report of a fast object over Glenavy reaches the MoD, as the article words it; the day and time of the sighting are not stated.
+    records:
+      - rpt-1989-12-glenavy-correspondent
+    sources:
+      - ref: doc-ulsterstar-2008-10-24-glenavy-ufo
+        strength: verified_ocr_or_transcription
+  - when: Dec 1989 or later
+    start: 1989-12
+    what: RAF Aldergrove movements are checked and the MoD replies suggesting a helicopter; the correspondent answers. Dates of the letters are not stated.
+    records:
+      - ana-mod-1989-glenavy-helicopter-traffic
+      - ana-glenavy-1989-correspondent-reply
+    sources:
+      - ref: doc-ulsterstar-2008-10-24-glenavy-ufo
+        strength: verified_ocr_or_transcription
+      - ref: doc-bbc-2008-10-20-ni-ufo-files-released
+        strength: verified_primary
+  - when: 20 Oct 2008
+    start: '2008-10-20'
+    what: Nineteen MoD files covering 1986-1992 open at The National Archives; BBC News reports a sighting over Glenavy in 1989.
+    sources:
+      - ref: doc-bbc-2008-10-20-ni-ufo-files-released
+        strength: verified_primary
+  - when: 24 Oct 2008
+    start: '2008-10-24'
+    what: The Ulster Star prints extracts of the exchange, with the 3,000 mph figure and the helicopter times.
+    sources:
+      - ref: doc-ulsterstar-2008-10-24-glenavy-ufo
+        strength: verified_ocr_or_transcription
+  - when: 12 Nov 2018
+    start: '2018-11-12'
+    what: The News Letter recalls the case as an alleged sighting near Glenavy in 1989.
+    sources:
+      - ref: doc-newsletter-2018-11-12-ufo-investigation-off-irish-coast
+        strength: verified_primary
+conflicts:
+  - id: cf-glenavy-mod-wording
+    record: ana-mod-1989-glenavy-helicopter-traffic
+    field: conclusion wording
+    description: Two press quotations of the MoD conclusion are worded differently; they may be different parts of one letter. Neither was checked against the file.
+    status: open
+    candidates:
+      - value: Probably saw the arrival or departure of helicopters at Aldergrove, taking into account other points and the absence of other UK reports (BBC wording)
+        refs:
+          - doc-bbc-2008-10-20-ni-ufo-files-released
+      - value: Two rotary-wing movements within five minutes either side (Gazelle 16:40, Wessex 16:55), so probably a helicopter arriving or leaving (Ulster Star wording)
+        refs:
+          - doc-ulsterstar-2008-10-24-glenavy-ufo
+open_questions:
+  - id: oq-glenavy-file
+    question: Which file holds the Glenavy letters? DEFE 24/1949 (1 Dec 1989 to 31 Jul 1990) fits the dates but was not shown to mention Glenavy, and was not read.
+    records:
+      - doc-tna-defe-24-1949-1
+  - id: oq-glenavy-details
+    question: What were the day, time, direction, appearance and witness count, and how was the 3,000 mph figure reached?
+    records:
+      - rpt-1989-12-glenavy-correspondent
+  - id: oq-glenavy-time
+    question: Is the 16:40 to 16:55 window the time of the sighting? The press accounts give it as the time of the helicopter movements only.
+    records:
+      - ana-mod-1989-glenavy-helicopter-traffic
+  - id: oq-glenavy-belfast
+    question: Is the case linked to the report near Belfast International Airport in December 1989? Nothing read connects them; the Ulster Star printed both in one article.
+    records:
+      - doc-ulsterstar-2008-10-24-glenavy-ufo
+claims_ledger:
+  - claim: An object travelling at about 3,000 mph was reported over Glenavy.
+    status_as_written: Second-hand; letters not read
+    independent_sources: Ulster Star only for the figure; BBC and News Letter give no speed
+    refs:
+      - doc-ulsterstar-2008-10-24-glenavy-ufo
+      - doc-bbc-2008-10-20-ni-ufo-files-released
+      - doc-newsletter-2018-11-12-ufo-investigation-off-irish-coast
+  - claim: RAF Aldergrove logged a Gazelle at 16:40 and a Wessex at 16:55 and no fixed-wing traffic.
+    status_as_written: Second-hand; as quoted from an MoD letter
+    independent_sources: Ulster Star; BBC gives the five-minute window only
+    refs:
+      - doc-ulsterstar-2008-10-24-glenavy-ufo
+      - doc-bbc-2008-10-20-ni-ufo-files-released
+narrative_drift:
+  - topic: date and content
+    earliest: 'BBC, 20 Oct 2008: a sighting over Glenavy in 1989, two helicopter movements within five minutes, no fixed-wing traffic.'
+    later: 'Ulster Star, 24 Oct 2008: December 1989, 3,000 mph, times 16:40 and 16:55, and the correspondent''s reply. News Letter, 2018: an alleged sighting near Glenavy in 1989, helicopters at Aldergrove, no speed or times.'
+    refs:
+      - doc-bbc-2008-10-20-ni-ufo-files-released
+      - doc-ulsterstar-2008-10-24-glenavy-ufo
+      - doc-newsletter-2018-11-12-ufo-investigation-off-irish-coast
+write_up: docs/events/glenavy-1989.md
