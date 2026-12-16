@@ -1,24 +1,311 @@
 id: evt-sts-48-1991
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: STS-48 payload-bay video of moving lights, 1991
 category: uap
 period:
-  start:
-    as_written: September 15, 1991
-    value: '1991-09-15'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
-    verification: verified
-    pages: section 17
-description: 'A 2026 article says a payload-bay camera on Discovery recorded luminous objects moving against the Earth
-  and horizon. Not compiled yet: nothing beyond this mention has been checked.'
+  start: '1991-09-15'
+  end: '1991-09-15'
+  note: Date of the video events as given by proponents; the mission ran 12-18 September 1991.
+region: Low-Earth orbit
+write_up: docs/events/sts-48-1991.md
+description: Video from a payload-bay camera on Discovery on 15 September 1991 (STS-48) shows small objects near the Earth
+  limb, a bright flash and changes in the objects' motion. A tape recorded from NASA Select reached members of Congress and
+  NASA, and UFO researchers publicized it from 1992. Proponents (HUFON 1992, Kasher 1994) argue ice particles do not account
+  for it; others (Fleming 2003, Oberg 2015) read it as particles near the shuttle moved by thruster exhaust. No NASA statement
+  on the video was found.
 referenced_by:
   - doc-everitt-2026-08-26-astronaut-ufo-sightings
-members: {}
+case_types:
+  - photo_film
+duration:
+  as_written: 20:30-20:45 GMT (recording window)
+  approx_minutes: 15
+  source: doc-kasher-1994-scientific-analysis-sts-48
+  note: The window of the tape section, not of any single object; see cf-sts48-time.
+witnesses_summary:
+  - role: unknown
+    note: No one is recorded as watching the objects live; the tape was recorded from a NASA Select broadcast by an amateur
+      researcher.
+    source: rpt-sts-48-1991-09-15-payload-bay-video
+objects_summary:
+  text: Small bright objects drifting near the Earth limb, a bright flash, and changed motion afterwards; one object appears
+    to stop for about a second.
+  source: rpt-sts-48-1991-09-15-payload-bay-video
+explanation_families:
+  - id: ice_debris
+    label: Ice or propellant particles near the shuttle
+  - id: not_ordinary_debris
+    label: Not accounted for by nearby particles
+members:
+  reports:
+    - rpt-sts-48-1991-09-15-payload-bay-video
+  documents:
+    - doc-nasa-sts-48-mission-page
+    - doc-wikipedia-sts-48
+    - doc-nasa-tm-103826-sts-48-debris-ice
+    - doc-nasa-sts-48-mission-safety-evaluation
+    - doc-hufon-1992-09-sts-48
+    - doc-kasher-1994-scientific-analysis-sts-48
+    - doc-noufors-kasher-biography
+    - doc-johnson-2006-sts-48-15-years-on
+    - doc-fleming-2003-new-look-sts-48
+    - doc-fleming-rcs-repost-thelivingmoon
+    - doc-metabunk-2014-sts-48-footage
+    - doc-oberg-sts48-page
+    - doc-oberg-strange-shuttle-sights
+    - doc-plait-2002-bad-astronomy-sts-48
+    - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  people:
+    - person:jack-kasher
+    - person:vince-johnson-hufon
+    - person:don-ecker
+    - person:lan-fleming
+    - person:steve-johnson-mercuryrapids
+    - person:james-oberg
+    - person:phil-plait
+  analyses:
+    - ana-hufon-1992-ice-unlikely
+    - ana-kasher-1994-not-ice
+    - ana-fleming-2003-thruster-exhaust-prosaic
+    - ana-oberg-2015-rcs-plumes-ice
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+timeline:
+  - when: 12 Sep 1991, 23:11:04 UTC
+    start: '1991-09-12T23:11:04Z'
+    what: Discovery launches on STS-48.
+    records: []
+    sources:
+      - ref: doc-nasa-sts-48-mission-page
+        strength: verified_primary
+  - when: 15 Sep 1991
+    start: '1991-09-15'
+    what: The video events are dated here by proponents; timing candidates are in conflict cf-sts48-time.
+    records:
+      - rpt-sts-48-1991-09-15-payload-bay-video
+    sources:
+      - ref: doc-kasher-1994-scientific-analysis-sts-48
+        strength: verified_ocr_or_transcription
+  - when: 18 Sep 1991, 07:38:42 UTC
+    start: '1991-09-18T07:38:42Z'
+    what: Discovery lands at Edwards Air Force Base.
+    records: []
+    sources:
+      - ref: doc-nasa-sts-48-mission-page
+        strength: verified_primary
+  - when: 1 Nov 1991
+    start: '1991-11-01'
+    what: NASA Kennedy Space Center memorandum TM-103826 on launch ice and debris (abstract only read; does not address the
+      video).
+    records: []
+    sources:
+      - ref: doc-nasa-tm-103826-sts-48-debris-ice
+        strength: verified_primary
+  - when: 16 Dec 1991
+    start: '1991-12-16'
+    what: NASA mission safety evaluation report issued (abstract only read; no mention of the video).
+    records: []
+    sources:
+      - ref: doc-nasa-sts-48-mission-safety-evaluation
+        strength: verified_primary
+  - when: Sept 1992
+    start: 1992-09
+    what: HUFON report text lists six events on the tape and calls the ice explanation unlikely.
+    records:
+      - ana-hufon-1992-ice-unlikely
+    sources:
+      - ref: doc-hufon-1992-09-sts-48
+        strength: verified_ocr_or_transcription
+  - when: '1994'
+    start: '1994'
+    what: Kasher presents his analysis at the MUFON International UFO Symposium.
+    records:
+      - ana-kasher-1994-not-ice
+    sources:
+      - ref: doc-kasher-1994-scientific-analysis-sts-48
+        strength: verified_ocr_or_transcription
+  - when: Winter 2003
+    start: '2003'
+    what: Fleming publishes a paper supporting a prosaic explanation (original not read); a companion follows in the fall.
+    records:
+      - ana-fleming-2003-thruster-exhaust-prosaic
+    sources:
+      - ref: doc-fleming-2003-new-look-sts-48
+        strength: located
+  - when: '2006'
+    start: '2006'
+    what: Steve Johnson writes a 15-year retelling.
+    records: []
+    sources:
+      - ref: doc-johnson-2006-sts-48-15-years-on
+        strength: verified_ocr_or_transcription
+  - when: 11 Apr 2014
+    start: '2014-04-11'
+    what: Metabunk thread on the footage begins.
+    records: []
+    sources:
+      - ref: doc-metabunk-2014-sts-48-footage
+        strength: verified_ocr_or_transcription
+  - when: 20 Aug 2015
+    start: '2015-08-20'
+    what: Oberg replies in the thread that thruster plumes push nearby ice particles.
+    records:
+      - ana-oberg-2015-rcs-plumes-ice
+    sources:
+      - ref: doc-metabunk-2014-sts-48-footage
+        strength: verified_ocr_or_transcription
+  - when: 26 Aug 2026
+    start: '2026-08-26'
+    what: Everitt's article lists the video among astronaut sightings.
+    records: []
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+conflicts:
+  - id: cf-sts48-time
+    field: time of the footage
+    record: rpt-sts-48-1991-09-15-payload-bay-video
+    description: Sources give different clock readings for the flash and the objects; HUFON also lists a separate 19:00-19:10
+      GMT segment (Event 4).
+    status: open
+    candidates:
+      - refs:
+          - doc-kasher-1994-scientific-analysis-sts-48
+          - doc-hufon-1992-09-sts-48
+        value: 20:30-20:45 GMT, 15 Sep 1991
+      - refs:
+          - doc-fleming-rcs-repost-thelivingmoon
+        value: Video clock 20:39:23 (neither MET nor GMT, per the repost)
+      - refs:
+          - doc-fleming-rcs-repost-thelivingmoon
+        value: Flash at mission elapsed time Day 2 21:28:19.5
+      - refs:
+          - doc-hufon-1992-09-sts-48
+        value: Event 4 at 19:00-19:10 GMT, 15 Sep 1991 (a different segment)
+    next_step: Find the NASA Select log or the original tape clock.
+  - id: cf-sts48-thrusters
+    field: which thrusters were firing at the flash
+    record: rpt-sts-48-1991-09-15-payload-bay-video
+    description: Sources differ on what fired and whether it fits the flash timing.
+    status: open
+    candidates:
+      - refs:
+          - doc-johnson-2006-sts-48-15-years-on
+          - doc-kasher-1994-scientific-analysis-sts-48
+        value: Only the two downward-pointing vernier thrusters fired (Johnson; Kasher uses vernier exhaust velocity)
+      - refs:
+          - doc-metabunk-2014-sts-48-footage
+        value: Reaction-control plumes push nearby ice particles (Oberg)
+      - refs:
+          - doc-fleming-rcs-repost-thelivingmoon
+        value: Burn timing does not fit the 0.4 s gap between preflash and main flash (Fleming repost)
+    next_step: Obtain the STS-48 flight-day thruster log.
+  - id: cf-sts48-distance
+    field: distance of the objects
+    record: rpt-sts-48-1991-09-15-payload-bay-video
+    description: Distance estimates differ.
+    status: open
+    candidates:
+      - refs:
+          - doc-kasher-1994-scientific-analysis-sts-48
+        value: Could not be fixed; 15 and 22 miles appear in different places in the paper
+      - refs:
+          - doc-fleming-rcs-repost-thelivingmoon
+        value: More than 4 km, from an exhaust speed of about 3500 m/s
+    next_step: Read the appendices of the 1994 paper and the 2003 Fleming papers.
+  - id: cf-sts48-kasher-venue
+    field: where Kasher's analysis was published
+    record: rpt-sts-48-1991-09-15-payload-bay-video
+    description: The 1994 paper is in the MUFON symposium proceedings; a 2006 retelling places it in the Journal of UFO Studies.
+    status: open
+    candidates:
+      - refs:
+          - doc-kasher-1994-scientific-analysis-sts-48
+        value: MUFON 1994 International UFO Symposium Proceedings, pp. 108-136
+      - refs:
+          - doc-johnson-2006-sts-48-15-years-on
+        value: Journal of UFO Studies
+    next_step: Check the Journal of UFO Studies indexes.
+open_questions:
+  - id: oq-sts48-clock
+    question: What are the exact GMT and mission elapsed time of the clip, and what does the video clock measure?
+    records:
+      - rpt-sts-48-1991-09-15-payload-bay-video
+  - id: oq-sts48-nasa
+    question: Did NASA issue a statement on the tape (JSC press material, replies to the members of Congress who forwarded
+      it)?
+    records:
+      - rpt-sts-48-1991-09-15-payload-bay-video
+  - id: oq-sts48-ecker
+    question: When and on which programmes did Ecker show the tape? The 1992 HUFON text says only "in June".
+    records:
+      - rpt-sts-48-1991-09-15-payload-bay-video
+    next_sources:
+      - doc-hufon-1992-09-sts-48
+  - id: oq-sts48-gap
+    question: Is there any source for the claimed 14-minute gap in the archived tape?
+    records:
+      - rpt-sts-48-1991-09-15-payload-bay-video
+    next_sources:
+      - doc-hufon-1992-09-sts-48
+  - id: oq-sts48-unread
+    question: What do Oberg's own pages and Fleming's 2003 papers say? Neither original was read.
+    records:
+      - rpt-sts-48-1991-09-15-payload-bay-video
+    next_sources:
+      - doc-oberg-sts48-page
+      - doc-fleming-2003-new-look-sts-48
+claims_ledger:
+  - claim: The video objects are ice particles moved by thruster exhaust.
+    independent_sources: Oberg (forum, 2015) and Fleming (2003, repost read); Wikipedia says NASA reviewers said so, no NASA
+      document found.
+    refs:
+      - doc-metabunk-2014-sts-48-footage
+      - doc-fleming-rcs-repost-thelivingmoon
+      - doc-wikipedia-sts-48
+    status_as_written: Attributed; the NASA attribution is second-hand.
+  - claim: Ice particles do not account for the video.
+    independent_sources: HUFON (1992) and Kasher (1994); Johnson (2006) retells Kasher.
+    refs:
+      - doc-hufon-1992-09-sts-48
+      - doc-kasher-1994-scientific-analysis-sts-48
+      - doc-johnson-2006-sts-48-15-years-on
+    status_as_written: 'Kasher: ice suggestion was only qualitative; HUFON: unlikely.'
+  - claim: The archived tape has a 14-minute gap.
+    independent_sources: HUFON text only, itself repeating others.
+    refs:
+      - doc-hufon-1992-09-sts-48
+    status_as_written: Reported without a source.
+  - claim: The streaks could be missiles, or a staged dummy target.
+    independent_sources: Kasher (speculation, discussing Hoagland's idea).
+    refs:
+      - doc-kasher-1994-scientific-analysis-sts-48
+    status_as_written: Labeled speculation in the paper.
+narrative_drift:
+  - topic: What the objects are
+    earliest: Objects on a tape, ice unlikely (HUFON, Sept 1992)
+    later: Five arguments against ice (Kasher, 1994); prosaic reading (Fleming, 2003); thruster-plume ice (Oberg, 2015); luminous
+      objects against the Earth (Everitt, 2026)
+    refs:
+      - doc-hufon-1992-09-sts-48
+      - doc-kasher-1994-scientific-analysis-sts-48
+      - doc-fleming-2003-new-look-sts-48
+      - doc-metabunk-2014-sts-48-footage
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - topic: Where Kasher's analysis appeared
+    earliest: MUFON 1994 symposium proceedings
+    later: Journal of UFO Studies (Johnson, 2006)
+    refs:
+      - doc-kasher-1994-scientific-analysis-sts-48
+      - doc-johnson-2006-sts-48-15-years-on
+  - topic: Which thrusters fired
+    earliest: Vernier exhaust velocity (Kasher, 1994)
+    later: Only the two downward verniers (Johnson, 2006); reaction-control plumes (Oberg, 2015)
+    refs:
+      - doc-kasher-1994-scientific-analysis-sts-48
+      - doc-johnson-2006-sts-48-15-years-on
+      - doc-metabunk-2014-sts-48-footage
