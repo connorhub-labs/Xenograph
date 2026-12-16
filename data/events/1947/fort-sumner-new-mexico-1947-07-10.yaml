@@ -1,24 +1,251 @@
 id: evt-fort-sumner-new-mexico-1947-07-10
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Fort Sumner, New Mexico, 10 July 1947
+record_status: in_progress
+title: Fort Sumner, New Mexico, 10 July 1947 (La Paz family)
 category: uap
 period:
-  start:
-    as_written: July 10, 1947
-    value: '1947-07-10'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 60.
-description: 'Case 21 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 60). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1947-07-10'
+  end: '1947-07-10'
+description: On the afternoon of 10 July 1947 (4:47 p.m. MST in the sources that give a time), a University of New Mexico
+  meteoriticist, Lincoln LaPaz, his wife and their two teenage daughters reported a whitish ellipsoidal object almost motionless
+  low in the western sky near a cloudbank. It wobbled, moved up, went behind cloud and came out farther north, then vanished
+  among the clouds. LIFE (7 April 1952) summarised it without the name; McDonald (1968, Case 21) named him and quoted Menzel's
+  horizontal-mirage explanation, which he rejected; the Sparks catalogue (2026) lists it among Blue Book Unknowns. No 1947
+  press, Blue Book file or first-person account by the observer was found; the record rests on second-hand sources. Sources
+  differ on place (Fort Sumner / US 60 or between Clovis and Clines Corners), distance and length.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1947-07-10-lapaz-family-western-sky
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-life-1952-04-07-have-we-visitors-from-space
+    - doc-sparks-2026-bluebook-unknowns-catalog
+    - doc-nicap-fort-sumner-1947-07-10
+    - doc-nicap-life52-commentary
+    - doc-menzel-1953-flying-saucers
+    - doc-bloecher-1967-report-on-the-ufo-wave-of-1947
+    - doc-bluebook-file-1947-07-10-fort-sumner
+    - doc-lapaz-own-account-1947-07-10
+    - doc-albuquerque-press-1947-07-11-lapaz-sighting
+  analyses:
+    - ana-menzel-1953-fort-sumner-horizontal-mirage
+    - ana-mcdonald-1968-fort-sumner-case-21-mirage-not-accepted
+  people:
+    - person:lincoln-lapaz-meteoritics
+    - group:lapaz-family-observers
+    - person:james-mcdonald
+    - person:donald-menzel
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+write_up: docs/events/fort-sumner-new-mexico-1947-07-10.md
+region: Eastern New Mexico (Fort Sumner area)
+case_types:
+  - lights
+duration:
+  as_written: about 2.5 minutes in all, about 30 seconds in plain view (Sparks)
+  approx_minutes: 2.5
+  source: doc-sparks-2026-bluebook-unknowns-catalog
+  note: Sparks (2026); McDonald gives no duration.
+witnesses_summary:
+  - role: scientist
+    count: 1
+    note: A university meteoriticist, the director of an institute of meteoritics.
+    source: rpt-1947-07-10-lapaz-family-western-sky
+  - role: civilian
+    count: 3
+    note: His wife and two teenage daughters, not named.
+    source: rpt-1947-07-10-lapaz-family-western-sky
+objects_summary:
+  text: One whitish ellipsoidal object with sharply outlined edges, seen near a cloudbank low in the western sky; it hovered,
+    wobbled, moved up and behind cloud, and reappeared farther north.
+  source: rpt-1947-07-10-lapaz-family-western-sky
+explanation_families:
+  - id: atmospheric_optics
+    label: Horizontal mirage (Menzel)
+  - id: optical_inadequate
+    label: Optical phenomena judged inadequate (McDonald)
+  - id: official_unidentified
+    label: Listed unidentified (second-hand)
+timeline:
+  - when: 10 July 1947, 4:47 p.m. MST
+    start: '1947-07-10'
+    what: 'Four members of the family see the object low in the west: about 30 seconds nearly still, about 5 seconds behind
+      cloud, then about 2 minutes drifting north (the timings are Sparks).'
+    records:
+      - rpt-1947-07-10-lapaz-family-western-sky
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-sparks-2026-bluebook-unknowns-catalog
+        strength: verified_ocr_or_transcription
+  - when: 7 April 1952
+    start: '1952-04-07'
+    what: LIFE's survey of ten cases carries it as Incident 2, name withheld (known here from NICAP commentary).
+    sources:
+      - ref: doc-nicap-life52-commentary
+        strength: secondary_only
+      - ref: doc-life-1952-04-07-have-we-visitors-from-space
+        strength: secondary_only
+  - when: August 1952
+    start: 1952-08
+    what: Sparks cites a Hynek survey of astronomers for the case; the survey form was not seen.
+    sources:
+      - ref: doc-sparks-2026-bluebook-unknowns-catalog
+        strength: verified_ocr_or_transcription
+  - when: '1953'
+    start: '1953'
+    what: Menzel's book is cited by McDonald for a horizontal-mirage explanation (p. 29).
+    records:
+      - ana-menzel-1953-fort-sumner-horizontal-mirage
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: '1967'
+    start: '1967'
+    what: Bloecher's report is cited by McDonald as giving more detail and noting an official Unidentified; not read for this
+      case.
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents it as Case 21, names the observer, and disagrees with the mirage explanation.
+    records:
+      - ana-mcdonald-1968-fort-sumner-case-21-mirage-not-accepted
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 3 February 2026
+    start: '2026-02-03'
+    what: Sparks catalogue version 1.35 lists it as item 38, with the highway and triangulation details.
+    sources:
+      - ref: doc-sparks-2026-bluebook-unknowns-catalog
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-fortsumner47-location
+    record: rpt-1947-07-10-lapaz-family-western-sky
+    field: location
+    status: open
+    description: Where the sighting happened is given differently.
+    candidates:
+      - value: Ft. Sumner (case heading)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: Near Ft. Sumner, driving west on Hwy 60
+        refs:
+          - doc-sparks-2026-bluebook-unknowns-catalog
+          - doc-nicap-fort-sumner-1947-07-10
+      - value: Between Clovis and Clines Corners (LIFE, via NICAP commentary)
+        refs:
+          - doc-nicap-life52-commentary
+    next_step: The LIFE page itself; the observer's account; Blue Book file.
+  - id: cf-fortsumner47-distance
+    record: rpt-1947-07-10-lapaz-family-western-sky
+    field: details
+    status: open
+    description: Estimated distance to the object.
+    candidates:
+      - value: Perhaps 20 miles, judged from the clouds
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: About 25 miles, plus or minus 5, by triangulation of the cloudbank
+        refs:
+          - doc-sparks-2026-bluebook-unknowns-catalog
+      - value: 20-30 miles
+        refs:
+          - doc-nicap-life52-commentary
+    next_step: The observer's own account.
+  - id: cf-fortsumner47-length
+    record: rpt-1947-07-10-lapaz-family-western-sky
+    field: details
+    status: open
+    description: Estimated length of the object.
+    candidates:
+      - value: Perhaps 100-200 ft
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: 200 ft, plus or minus 40
+        refs:
+          - doc-sparks-2026-bluebook-unknowns-catalog
+      - value: 160-245 ft
+        refs:
+          - doc-nicap-life52-commentary
+    next_step: The observer's own account.
+open_questions:
+  - id: oq-fortsumner47-life
+    question: Does the LIFE page itself give Clovis to Clines Corners, and does it mention the 4:47 p.m. time?
+    records:
+      - rpt-1947-07-10-lapaz-family-western-sky
+  - id: oq-fortsumner47-place
+    question: Why does McDonald say Fort Sumner? Does Bloecher or the Blue Book file say so?
+    records:
+      - rpt-1947-07-10-lapaz-family-western-sky
+  - id: oq-fortsumner47-file
+    question: What does the Blue Book file say, and what is its evaluation?
+    records:
+      - rpt-1947-07-10-lapaz-family-western-sky
+  - id: oq-fortsumner47-own
+    question: Is there a first-person account by the observer (journal, letter, 1952 astronomers survey form)?
+    records:
+      - rpt-1947-07-10-lapaz-family-western-sky
+  - id: oq-fortsumner47-menzel
+    question: What is Menzel's exact wording on p. 29, and is there a treatment in Menzel and Boyd (1963)?
+    records:
+      - ana-menzel-1953-fort-sumner-horizontal-mirage
+  - id: oq-fortsumner47-press
+    question: Was there any 1947 press coverage?
+    records: []
+  - id: oq-fortsumner47-triang
+    question: Where does the Hwy 84 triangulation detail in the Sparks entry come from?
+    records:
+      - rpt-1947-07-10-lapaz-family-western-sky
+claims_ledger:
+  - claim: An ellipsoidal whitish object hovered, rose, passed behind cloud and reappeared farther north.
+    status_as_written: McDonald (1968), summarising the observer's account; second-hand
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The time behind cloud implies speed beyond conventional aircraft.
+    status_as_written: La Paz's estimate as reported by McDonald (1968)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The sighting was a horizontal mirage, perhaps of a bright cloud.
+    status_as_written: Menzel (1953) as quoted by McDonald; original not seen
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: Mirage refraction cannot account for the sighting.
+    status_as_written: McDonald's judgment (1968)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The case is officially Unidentified.
+    status_as_written: McDonald citing Bloecher (1968); Sparks catalogue (2026); file not seen
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-sparks-2026-bluebook-unknowns-catalog
+narrative_drift:
+  - topic: Place
+    earliest: Between Clovis and Clines Corners (LIFE 1952, via NICAP commentary)
+    later: Ft. Sumner (McDonald 1968); near Ft. Sumner on Hwy 60 (Sparks 2026)
+    refs:
+      - doc-nicap-life52-commentary
+      - doc-hssa-1968-07-29-symposium
+      - doc-sparks-2026-bluebook-unknowns-catalog
+  - topic: Who the observer was
+    earliest: Name withheld (LIFE 1952)
+    later: Named as La Paz, with his family (McDonald 1968); wife and two teenage daughters (Sparks 2026)
+    refs:
+      - doc-nicap-life52-commentary
+      - doc-hssa-1968-07-29-symposium
+      - doc-sparks-2026-bluebook-unknowns-catalog
+  - topic: Distance and size
+    earliest: 20-30 miles and 160-245 ft (LIFE 1952, via NICAP commentary)
+    later: Perhaps 20 miles and 100-200 ft (McDonald 1968); about 25 miles and 200 ft, with a triangulation (Sparks 2026)
+    refs:
+      - doc-nicap-life52-commentary
+      - doc-hssa-1968-07-29-symposium
+      - doc-sparks-2026-bluebook-unknowns-catalog
