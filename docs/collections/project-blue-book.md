@@ -18,7 +18,7 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 93 | 84 located, 5 verified_ocr, 3 verified, 1 secondary_only |
-| Events | 42 | 6 stubs, 36 compiled |
+| Events | 43 | 6 stubs, 37 compiled |
 | Analyses | 12124 | 3 different authors |
 | Reports | 14917 |  |
 | Conflicts | 0 |  |
@@ -181,8 +181,8 @@ Fairfield-Suisun.
   scan gives them; three smudged days in the scan are taken from NARA's copy and the records say so.
 - **Privacy.** Names in the observer column were not transcribed; 247 records say "a named private observer".
 
-Entries that match existing stubs, with the evaluation in the listing: Arroyo (typed "Arrey"), New Mexico, 24 April,
-unidentified (`evt-arrey-new-mexico-1949-04-24`); Catalina Island, 28 April, insufficient data
+Entries that match existing events or stubs, with the evaluation in the listing: Arroyo (the place is Arrey), New Mexico, 24 April,
+unidentified (`evt-arrey-new-mexico-1949-04-24`, now compiled); Catalina Island, 28 April, insufficient data
 (`evt-catalina-island-1949-04-28`); Glendale, California, 17 June, aircraft (`evt-california-1949-06-17`, matched by date
 and state only); Las Cruces, 20 August, a not-case line with no evaluation (`evt-las-cruces-new-mexico-1949-08-20`). The
 Longview, Washington stub is dated 8 July; the listing has Longview on 3 July (balloon), so the two are not linked.
