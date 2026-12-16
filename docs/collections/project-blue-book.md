@@ -18,7 +18,7 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 93 | 84 located, 5 verified_ocr, 3 verified, 1 secondary_only |
-| Events | 41 | 6 stubs, 35 compiled |
+| Events | 42 | 6 stubs, 36 compiled |
 | Analyses | 12124 | 3 different authors |
 | Reports | 14917 |  |
 | Conflicts | 0 |  |
@@ -624,8 +624,9 @@ October, "Other (CONTRAILS)" (`evt-iran-1957-10-23`); and a not-case line for Ub
 "Aircraft", is taken to belong to the RB-47 case (`evt-rb47-1957-07-17`) on date, place and observer category; its case
 file has not been compared.
 
-Close but not linked, because the date or detail differs: Edwards AFB, 2 May, "Balloon (PHOTO)" (the stub
-`evt-edwards-afb-california-1957-05-03` has 3 May); Scotia, Nebraska, 5 November (the stub has 3 November); and a
+Linked despite a one-day date difference: Edwards AFB, 2 May, "Balloon (PHOTO)", taken to belong to `evt-edwards-afb-california-1957-05-03` (McDonald dates it 3 May; see `cf-edwards57-date`).
+
+Close but not linked, because the date or detail differs: Scotia, Nebraska, 5 November (the stub has 3 November); and a
 not-case line for Amarillo on 3 November (the stub has 2 November).
 
 Entries without an event that stand out: the 14 unidentified above; radar and visual entries with two evaluations, such
