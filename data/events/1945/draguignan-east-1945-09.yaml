@@ -1,26 +1,115 @@
 id: evt-draguignan-east-1945-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'East of Draguignan: shepherd reports a hovering light, September 1945'
 category: uap
 period:
-  start:
-    as_written: entre le 20 et 27 septembre 1945
-    value: 1945-09
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
-    pages: 4-5
-    verification: verified
+  start: '1945-09-20'
+  end: '1945-09-27'
+  note: Range as written in the 1971 item (entre le 20 et 27 septembre 1945, verified, pp. 4-5); the 2020 retelling gives
+    only September 1945; a database snippet gives 24 September (not read).
 region: Var, France
-description: 'J. Chasseigne''s item in LDLN Contact Lecteurs no. 4 (1971): a shepherd who asked not to be named reported a
-  yellow light that came down and lit the ground about him before rising away. Not compiled yet: nothing beyond this item
-  has been checked.'
+description: A shepherd east of Draguignan (Var) reported a yellow light that came down, lit the ground around him and rose
+  away, on a night between 20 and 27 September 1945. The only account from near the time is a short item printed in Lumières
+  dans la nuit in November 1971 (J. Chasseigne), about 26 years later; a 2020 web article adds details (age, an hour before
+  dawn, scattered sheep, a humming) with no source. No official file, press report or analysis was found.
 referenced_by:
   - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
-members: {}
+members:
+  reports:
+    - rpt-1945-09-draguignan-east-shepherd-light
+  documents:
+    - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+    - doc-ufoinsight-2020-03-06-draguignan-disc-world-grid
+    - doc-baseovnifrance-draguignan-1945-09-24-entry
+  people:
+    - witness:draguignan-1945-09-shepherd
+    - person:j-chasseigne
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+conflicts: []
+write_up: docs/events/draguignan-east-1945-09.md
+case_types:
+  - lights
+witnesses_summary:
+  - role: civilian
+    note: One shepherd, who asked not to be named.
+    source: rpt-1945-09-draguignan-east-shepherd-light
+objects_summary:
+  text: A yellow light that came down, lit the ground and rose away.
+  source: rpt-1945-09-draguignan-east-shepherd-light
+timeline:
+  - when: 20-27 Sep 1945
+    start: '1945-09-20'
+    what: A shepherd east of Draguignan reports a yellow light that came down, lit the ground about him and rose away (date
+      as a range, written in 1971).
+    records:
+      - rpt-1945-09-draguignan-east-shepherd-light
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: 24 Sep 1945
+    start: '1945-09-24'
+    what: A database snippet gives this single day for a Draguignan case with physical effects; the entry was not read and
+      may be the same item.
+    records: []
+    sources:
+      - ref: doc-baseovnifrance-draguignan-1945-09-24-entry
+        strength: located
+  - when: Nov 1971
+    start: 1971-11
+    what: Lumières dans la nuit, Contact Lecteurs 4th series no. 4, prints the item on pp. 4-5 beside reports from 1966, 1968
+      and 1969 (evt-draguignan-n555-1966-07-18, evt-draguignan-1968-03, evt-bargemon-1969-08).
+    records: []
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: 6 Mar 2020
+    start: '2020-03-06'
+    what: ufoinsight.com publishes a retelling that adds age, time of night, sheep and sound.
+    records:
+      - rpt-1945-09-draguignan-east-shepherd-light
+    sources:
+      - ref: doc-ufoinsight-2020-03-06-draguignan-disc-world-grid
+        strength: secondary_only
+open_questions:
+  - id: oq-draguignan-east-1945-place
+    question: Where exactly east of Draguignan, at what hour and for how long, and who investigated? The 1971 item was not
+      re-read for these points.
+    records:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - id: oq-draguignan-east-1945-origin
+    question: Where do the 2020 details (age 62, an hour before dawn, scattered sheep, humming) come from?
+    records:
+      - doc-ufoinsight-2020-03-06-draguignan-disc-world-grid
+  - id: oq-draguignan-east-1945-date
+    question: What does Base OVNI France cite for 24 September 1945, and is it the same item?
+    records:
+      - doc-baseovnifrance-draguignan-1945-09-24-entry
+  - id: oq-draguignan-east-1945-press
+    question: Did Var-Matin, Nice-Matin or another 1945 paper print anything? Not searched.
+claims_ledger:
+  - claim: A light lit the ground around a shepherd east of Draguignan in September 1945.
+    status_as_written: Reported by the shepherd, name withheld; first printed 1971. No corroboration found.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - claim: The sheep scattered and the shepherd was dazed.
+    status_as_written: Appears only in a 2020 web article that names no source.
+    refs:
+      - doc-ufoinsight-2020-03-06-draguignan-disc-world-grid
+narrative_drift:
+  - topic: What the shepherd reported
+    earliest: 'Nov 1971: a yellow light came down, lit the ground and rose away; name withheld.'
+    later: '2020: a 62-year-old shepherd, an hour before dawn, scattered sheep, dazed, humming.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ufoinsight-2020-03-06-draguignan-disc-world-grid
+  - topic: The date
+    earliest: '1971: between 20 and 27 September 1945.'
+    later: '2020: "September 1945"; a database snippet: 24 September.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-ufoinsight-2020-03-06-draguignan-disc-world-grid
+      - doc-baseovnifrance-draguignan-1945-09-24-entry
