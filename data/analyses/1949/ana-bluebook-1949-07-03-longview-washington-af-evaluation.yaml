@@ -4,16 +4,22 @@ kind: identification_hypothesis
 title: 'Project Blue Book evaluation in its case listing: 3 July 1949 at Longview, Washington'
 about:
 - bluebook-1949-07-03-longview-washington
+- rpt-1949-07-03-longview-object-1
+- rpt-1949-07-03-longview-object-2
+- rpt-1949-07-03-longview-object-3
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's evaluation as entered in its case listing and in the conclusion box of the Project 10073 record card in
+  the case file. The card's brief summary says the objects were yellow, moved with a sculling or falling-leaf motion, and
+  that the observer said the first could have been a balloon and the other two were identical; no further reasoning was found
+  in the pages read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1947-1958
+- doc-ufoscans-bb-1949-07-longview-389
 evaluation_as_written: BALLOON
 points:
 - claim: Blue Book's case listing evaluates this entry as a balloon.
@@ -24,7 +30,24 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: The Project 10073 record card carries the conclusion BALLOON and a summary saying the first object could have been
+    a balloon and the others were identical to it.
+  as_written: BALLOON
+  evidence:
+  - ref: doc-ufoscans-bb-1949-07-longview-389
+    pages: record card
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+- claim: The same file holds Taylor's statement that the objects were definitely not balloons, and says another witness thought
+    only the first could have been one; the card does not say which witness it means.
+  evidence:
+  - ref: doc-ufoscans-bb-1949-07-longview-389
+    pages: record card; narrative
+    verification: verified_ocr
+  bearing: complicates
+  verification: verified_ocr
+limitations: The card is undated; the evaluation date is not read. The card was read from OCR of a scan.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
