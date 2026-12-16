@@ -10,7 +10,7 @@ SEPRA, the CNES office then responsible, put most observations at about 19:00, w
 
 Pilot forms on the case page give 18:03 to 18:06 UT (19:03-19:06 in France): a group of more than ten objects with coloured trails, something like twenty planes with lights on, three points then several beams (`rpt-1990-11-05-france-aircrews`, `doc-geipan-pilot-forms-1990-11-05`). The forms read note no radar echo. SEPRA wrote that most pilots took it for a formation using afterburners. The counts of pilot accounts differ (`cf-fr90-pilot-count`).
 
-Outside France, a CENAP retrospective collects German, Swiss and Austrian accounts, including a Lufthansa captain who saw a fireball break into about fifteen pieces (`doc-openpr-2015-11-05-cenap-reentry`). A British file quoted in 2017 holds an RAF Tornado crew's report the same evening, kept here as a stub (`evt-raf-tornado-1990-11-05`).
+Outside France, a CENAP retrospective collects German, Swiss and Austrian accounts, including a Lufthansa captain who saw a fireball break into about fifteen pieces (`doc-openpr-2015-11-05-cenap-reentry`). A British file quoted in 2017 holds an RAF Tornado crew's report the same evening, now compiled as its own event (`evt-raf-tornado-1990-11-05`).
 
 ## The first days
 
@@ -40,4 +40,4 @@ Joël Mesnard of *Lumières dans la nuit* accepts that many saw the re-entry but
 - What the gendarmerie reports say, read one by one.
 - The evidence behind Franck Marie's counts and sizes.
 - What the first-days press outside the few items read said.
-- Whether the Tornado report is the same re-entry.
+- Whether the Tornado report (`evt-raf-tornado-1990-11-05`) is the same re-entry; no source read compares the tracks.

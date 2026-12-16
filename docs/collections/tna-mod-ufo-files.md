@@ -9,7 +9,7 @@ Being in the collection is not a finding about a file. Views on the files and on
 |---|---|---|
 | Releases | 19 | 231 files in the publisher's counts |
 | Documents | 277 | 220 located, 51 verified, 5 verified_ocr, 1 secondary_only |
-| Events | 7 |  |
+| Events | 8 |  |
 | Analyses | 4 | 2 different authors |
 | People | 3 |  |
 | Conflicts | 6 | 6 open |
@@ -81,7 +81,7 @@ Seven files: DEFE 24/1938 and DEFE 31/176-181, 1987-1993. TNA's own media post o
 - A December 1989 report near Belfast Airport and its investigation. (`evt-belfast-airport-1989-12`, `doc-tna-2009-03-highlights-guide`)
 
 - **Records listed (files and documents about the release):** 11 (7 located, 4 verified)
-- **Events with files in this release (2):** `evt-lightning-f6-crash-1970-09-08`, `evt-belfast-airport-1989-12`
+- **Events with files in this release (3):** `evt-lightning-f6-crash-1970-09-08`, `evt-belfast-airport-1989-12`, `evt-raf-tornado-1990-11-05`
 - **Where sources disagree:** `cf-tna-r03-date`
 
 ### R04: Release 4 (August 2009), 2009-08-17 (14 files in the publisher's count)
@@ -165,6 +165,7 @@ Thirteen files open on this date in TNA's catalogue (air traffic control and air
 - Miscellaneous files left out of the original transfer: 13 in the catalogue on this date, 15 in June 2017 per Clarke's blog, 18 in 2017 per his guide. (`doc-clarke-2017-06-23-alien-art-70-years-of-ufo-sightings`, `doc-clarke-tna-ufo-research-guide`)
 
 - **Records listed (files and documents about the release):** 15 (13 located, 2 verified)
+- **Events with files in this release (1):** `evt-raf-tornado-1990-11-05`
 - **Coverage:** `doc-clarke-2017-06-23-alien-art-70-years-of-ufo-sightings`
 - **Where sources disagree:** `cf-tna-2017-count`
 
