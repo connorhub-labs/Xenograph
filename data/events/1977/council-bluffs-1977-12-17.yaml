@@ -11,7 +11,9 @@ description: At about 7:45 p.m. on Saturday 17 December 1977, a couple and a boy
   saw a flash and flames and found a mass of molten metal glowing on a levee. Two other sets of witnesses reported a red object,
   one hovering low, one descending. Ames Laboratory and Iowa State reported carbon steel and slag-like material; an Air Force
   colonel wrote that it was not space debris. Retellings from 1998 to 2025 differ on the witnesses, the weight and the cause,
-  and a 2024 claimant says charges were set off on the ground. Sources read are mostly later papers; 1977 press was not read.
+  and a 2024 claimant says charges were set off on the ground. Sources read are mostly later papers; two press pages of 18
+  December 1977 (Daily Nonpareil, Omaha World-Herald) and one of 21 January 1978 were read on the page image, and they differ
+  from the 1998 paper on the first witnesses and the time.
 referenced_by:
   - doc-nolan-vallee-2022-aerospace-forensics
 members:
@@ -19,7 +21,11 @@ members:
     - rpt-1977-12-17-council-bluffs-levee-fall
     - rpt-1977-12-17-council-bluffs-hovering-red-object
     - rpt-1977-12-17-council-bluffs-red-object-descent
+    - rpt-1977-12-17-council-bluffs-press-two-witnesses-red-fall
   documents:
+    - doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+    - doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+    - doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
     - doc-vallee-1998-physical-analyses-ten-cases
     - doc-nolan-vallee-2022-aerospace-forensics
     - doc-elizondo-2024-imminent
@@ -139,6 +145,18 @@ timeline:
     sources:
       - ref: doc-vallee-1998-physical-analyses-ten-cases
         strength: verified_ocr_or_transcription
+  - when: 1977-12-17 ~20:00 (call time)
+    start: 1977-12-17T20:00
+    what: 'Press (18 Dec): a call to the Fire Department about 8 p.m. takes the assistant fire chief to Big Lake Park, where
+      two witnesses say something red fell from the sky to the southeast and burst into flames; Eppley Airfield and Offutt
+      Air Force Base are told and have nothing to add.'
+    records:
+      - rpt-1977-12-17-council-bluffs-press-two-witnesses-red-fall
+    sources:
+      - ref: doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+        strength: verified_primary
+      - ref: doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+        strength: verified_primary
   - when: '1977-12-18'
     start: '1977-12-18'
     what: The astronomy columnist measures the impact, judges the direction of travel south-west to north-east and collects
@@ -148,6 +166,14 @@ timeline:
     sources:
       - ref: doc-vallee-1998-physical-analyses-ten-cases
         strength: verified_ocr_or_transcription
+  - when: '1977-12-18'
+    start: '1977-12-18'
+    what: The Daily Nonpareil (p. 10-B) and the Omaha World-Herald (p. 20-B) print the first reports of the molten metal.
+    sources:
+      - ref: doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+        strength: verified_primary
+      - ref: doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+        strength: verified_primary
   - when: '1977-12-20'
     start: '1977-12-20'
     what: The Omaha World-Herald prints a report on the object (not read; cited in the 1998 paper).
@@ -178,6 +204,17 @@ timeline:
     sources:
       - ref: doc-hansen-1978-01-06-letter-allen
         strength: secondary_only
+  - when: '1978-01-21'
+    start: '1978-01-21'
+    what: 'The World-Herald (p. 16) reports that the amateur astronomer will ask an Air Force laboratory to study the metal;
+      the first Iowa State finding of cast iron is said to have proved wrong, the final Ames tests to show a lower strength-to-weight
+      ratio than space metals, and a pipe-company test and an Iowa State metallurgist''s test to indicate carbon steel; he
+      gives the time as about 7:30 p.m. and the first witnesses as three young adults in a store parking lot.'
+    records:
+      - ana-allen-1977-space-debris
+    sources:
+      - ref: doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
+        strength: verified_primary
   - when: 1978-09
     start: 1978-09
     what: Vallee speaks by telephone with investigators (as given in a footnote).
@@ -280,8 +317,14 @@ conflicts:
           - doc-vallee-1998-physical-analyses-ten-cases
           - doc-nolan-vallee-2022-aerospace-forensics
         value: central portion warm for about two hours (1998 paper text; 2022 paper)
+      - refs:
+          - doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+        value: too hot to touch for about an hour after the firefighters arrived (World-Herald, 18 Dec 1977)
+      - refs:
+          - doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
+        value: still bubbling at 20 minutes and too hot to touch for another hour (investigator, 21 Jan 1978)
     related_analyses: []
-    next_step: 'Lean: both can be true if hot and warm are different thresholds. Next: read the World-Herald item.'
+    next_step: 'Lean: both can be true if hot and warm are different thresholds. Next: the 20 December World-Herald item.'
   - id: cf-cb77-area
     record: rpt-1977-12-17-council-bluffs-levee-fall
     field: details
@@ -299,6 +342,16 @@ conflicts:
           - doc-warner-hpspc-close-encounter-big-lake-park
           - doc-randle-2024-08-28-imminent-council-bluffs
         value: about 6 by 4 feet and 3-4 inches thick (local history, 2024 blog)
+      - refs:
+          - doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+        value: a mass about four feet across, half an inch thick, surrounded by a burned area, not embedded in the ground (World-Herald,
+          18 Dec 1977)
+      - refs:
+          - doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+        value: molten metal covering a grassy patch about four by six feet (Nonpareil, 18 Dec 1977)
+      - refs:
+          - doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
+        value: about four feet across and about three inches thick at the centre when cooled (investigator, 21 Jan 1978)
     related_analyses: []
     next_step: 'Lean: the figures measure different things (burn, molten mass, slab). Next: the police photographs.'
   - id: cf-cb77-initial-witnesses
@@ -316,8 +369,35 @@ conflicts:
       - refs:
           - doc-warner-hpspc-close-encounter-big-lake-park
         value: three young people (local history)
+      - refs:
+          - doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+          - doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+        value: two witnesses, one aged 17, who say they were driving to a store on 16th Street and saw a ball of fire (press,
+          18 Dec 1977)
+      - refs:
+          - doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
+        value: three young adults viewing a flaming trail from a store parking lot on North 16th Street, with two other couples
+          later (World-Herald, Jan 1978)
     related_analyses: []
-    next_step: 'Lean: the 1998 paper is closest to the investigators'' file. Next: contemporary press.'
+    next_step: 'Lean: none; the press says two witnesses seen near a store, the 1998 paper a couple and a boy at the pond. Next:
+      the police report and the 20 December World-Herald item.'
+  - id: cf-cb77-time
+    record: rpt-1977-12-17-council-bluffs-levee-fall
+    field: observed.start
+    description: Time of the fall.
+    status: open
+    candidates:
+      - refs:
+          - doc-vallee-1998-physical-analyses-ten-cases
+        value: about 7:45 p.m. (1998 paper)
+      - refs:
+          - doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
+        value: about 7:30 p.m. (investigator, World-Herald 21 Jan 1978)
+      - refs:
+          - doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+        value: call to the Fire Department about 8 p.m. (Nonpareil, 18 Dec 1977; no time of the fall printed)
+    related_analyses: []
+    next_step: 'Lean: the three can be consistent if the call came 15-30 minutes after the fall. Next: the emergency call log.'
   - id: cf-cb77-location
     record: rpt-1977-12-17-council-bluffs-levee-fall
     field: location
@@ -334,8 +414,8 @@ conflicts:
     next_step: 'Lean: spelling variants of one place are likely. Next: the Daily Nonpareil item.'
 open_questions:
   - id: oq-cb77-press
-    question: What did the Omaha World-Herald (20 December 1977), the Daily Nonpareil and wire papers print between 18 and
-      31 December 1977?
+    question: The 18 December Nonpareil and World-Herald pages and the 21 January 1978 World-Herald page are read. What did
+      the Omaha World-Herald of 20 December 1977, later Nonpareil items and wire papers print between 19 and 31 December 1977?
     next_sources:
       - doc-owh-1977-12-20-mystery-flaming-object
       - doc-nonpareil-1977-12-mystery-flaming-object
@@ -430,6 +510,16 @@ narrative_drift:
     refs:
       - doc-vallee-1998-physical-analyses-ten-cases
       - doc-offutt-2011-02-09-council-bluffs
+  - topic: What the first witnesses saw and where
+    earliest: Two witnesses see something red fall to the southeast and burst into flames, and one says he was driving to a
+      store on 16th Street (press, 18 Dec 1977)
+    later: Three young adults see a flaming trail from a store parking lot (World-Herald, 21 Jan 1978); a couple and a boy
+      beside a pond see a flash and flames (1998)
+    refs:
+      - doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky
+      - doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen
+      - doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object
+      - doc-vallee-1998-physical-analyses-ten-cases
   - topic: Place name
     earliest: Gilbert's Pond, Big Lake Park (1998)
     later: Gibson's Pond in some retellings; witnesses near the park (per a forum poster)

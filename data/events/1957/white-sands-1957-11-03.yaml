@@ -66,6 +66,7 @@ members:
     - doc-alamogordodailynews-1957-11-05-white-sands-patrols
     - doc-montanastandard-1957-11-05-oval-object
     - doc-detroitfreepress-1957-11-05-white-sands-patrols
+    - doc-ap-1957-11-05-two-white-sands-patrols-report-big-lighted-oval
     - doc-keyhoe-1960-flying-saucers-top-secret
     - doc-gross-1957-ufos-history-nov-3-5
     - doc-usaf-bb-case-listing-1947-1958
@@ -148,6 +149,8 @@ timeline:
         strength: verified_primary
       - ref: doc-nyherald-tribune-1957-11-05-white-sands-clipping
         strength: verified_primary
+      - ref: doc-ap-1957-11-05-two-white-sands-patrols-report-big-lighted-oval
+        strength: verified_primary
   - when: 6 Nov
     start: '1957-11-06'
     what: The Indianapolis Star prints the story; the 1006th AISS opens its investigation and interviews the soldiers.
@@ -229,7 +232,44 @@ conflicts:
       - value: 3 a.m., with an uncertain 1 p.m. reading (Air Force statement as transcribed by NICAP)
         refs:
           - doc-nicap-1957-11-03-white-sands-audio-history
-    next_step: 'Next: the original press statement of 4 November.'
+      - value: the evening sighting by the two-man patrol at around 8 p.m. Sunday (AP, Albuquerque Journal 5 Nov; the first
+          sighting's hour is on page two, not seen)
+        refs:
+          - doc-ap-1957-11-05-two-white-sands-patrols-report-big-lighted-oval
+    next_step: 'Next: the original press statement of 4 November and page two of the AP story.'
+  - id: cf-white-sands-levelland-awareness
+    record: evt-white-sands-1957-11-03
+    field: description
+    description: Whether the soldiers had heard of the Levelland and other sighting reports.
+    status: open
+    candidates:
+      - value: none of the men had heard radio reports or seen newspaper accounts of similar sightings (the MPs' commanding
+          officer, AP 5 Nov)
+        refs:
+          - doc-ap-1957-11-05-two-white-sands-patrols-report-big-lighted-oval
+      - value: some of the men had heard of the Texas reports (UPI, 4 Nov)
+        refs:
+          - doc-upi-1957-11-05-patrols-report-white-sands
+      - value: sightings influenced by Levelland (card comment)
+        refs:
+          - doc-bb-casefile-1957-11-03-white-sands
+    next_step: 'Next: the soldiers'' statements on whether they had heard of Levelland.'
+  - id: cf-white-sands-press-patrol-features
+    record: rpt-1957-11-03-white-sands-second-patrol
+    field: features.motion
+    description: Which sighting the 50-foot and 45-degree details belong to.
+    status: open
+    candidates:
+      - value: the two-man patrol of about 8 p.m. saw a light thought to hang about 50 feet over the bunker that took off at
+          45 degrees (AP, 5 Nov)
+        refs:
+          - doc-ap-1957-11-05-two-white-sands-patrols-report-big-lighted-oval
+      - value: first patrol, about 0230, a light that came down to about 50 yards; second patrol, about 2000, a pulsating light
+          that climbed to about 45 degrees (statements and Form 112 report)
+        refs:
+          - doc-bb-casefile-1957-11-03-white-sands
+          - doc-usaf-1957-11-13-afform112-ufob-389-57
+    next_step: 'Lean: none; the AP wording joins features the Air Force file keeps apart. Next: page two of the AP story.'
   - id: cf-white-sands-weather
     record: evt-white-sands-1957-11-03
     field: description
