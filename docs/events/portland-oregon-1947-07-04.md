@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope and time
 
-The record covers Portland and its surroundings on 4 July 1947 (a Friday), from about 1 p.m. into the evening. Time zone is assumed to be Pacific daylight. Same-day reports from Emmett, Idaho (an airliner crew), Seattle and elsewhere are separate events; the airliner crew is `evt-emmett-idaho-1947-07-04`. The 24 June 1947 Portland entry in Blue Book (`bluebook-1947-06-24-portland-oregon`) and the FBI memo of 17 September 1947 about discs at Portland concern a different day and are not members.
+The record covers Portland and its surroundings on 4 July 1947 (a Friday), from about 1 p.m. into the evening. Time zone is assumed to be Pacific daylight. Same-day reports from Emmett, Idaho (an airliner crew), Seattle and elsewhere are separate events; the airliner crew is `evt-boise-idaho-1947-07-04`. The 24 June 1947 Portland entry in Blue Book (`bluebook-1947-06-24-portland-oregon`) and the FBI memo of 17 September 1947 about discs at Portland concern a different day and are not members.
 
 ## 2. Reports
 

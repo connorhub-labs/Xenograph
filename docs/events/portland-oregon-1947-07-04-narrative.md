@@ -6,7 +6,7 @@
 
 ## 1. Setting
 
-Ten days earlier Arnold had described nine objects near Mount Rainier, and newspapers across the Pacific Northwest were printing "flying disc" stories. Independence Day crowds were outdoors, many people were on holiday, and the sun was high for most of the afternoon. These background points are general context; the sources read do not discuss them. The Blue Book listing (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 3) groups several places on 4 July in the same list: four at Portland, plus Emmett (Idaho), Mount Jefferson (Washington), Seattle and West Trenton (New Jersey). The Emmett airliner-crew report has its own record (`evt-emmett-idaho-1947-07-04`) and is not part of this one.
+Ten days earlier Arnold had described nine objects near Mount Rainier, and newspapers across the Pacific Northwest were printing "flying disc" stories. Independence Day crowds were outdoors, many people were on holiday, and the sun was high for most of the afternoon. These background points are general context; the sources read do not discuss them. The Blue Book listing (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 3) groups several places on 4 July in the same list: four at Portland, plus Emmett (Idaho), Mount Jefferson (Washington), Seattle and West Trenton (New Jersey). The Emmett airliner-crew report has its own record (`evt-boise-idaho-1947-07-04`) and is not part of this one.
 
 ## 2. The patrolman at Precinct 1
 
