@@ -1,24 +1,162 @@
 id: evt-harwood-island-sighting-1995-06-03
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Palmers Island and Harwood Island, 3 June 1995: object approaching two people fishing'
 category: uap
 period:
-  start:
-    as_written: June 3rd, 1995
-    value: '1995-06-03'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-chalker-1998-trace-review-nest-milieu
+  start: 1995-06-03
+  end: '1995-06-03'
 region: Clarence River, northern New South Wales, Australia
-description: 'Two holidaymakers fishing at about 8 p.m. reported a long white light and then a large oval object rising
-  on the Harwood Island side; they later found depressed cane. INUFOR investigators did not examine the site (Chalker, 1998).
-  Not compiled yet: these details come only from the records that mention it.'
+description: On the evening of 3 June 1995 (Chalker's date; a catalogue index gives 8 June) two holidaymakers fishing on the
+  Clarence River bank between Palmers Island and Harwood Island reported a long thin white light that shrank and zig-zagged
+  to an orange dot, then a large oval object that seemed to rise from the Harwood Island side, approached them and moved off
+  toward the hills. About two weeks later they found and photographed depressed sugar cane. An INUFOR investigator is the
+  source of the description in Bill Chalker's 1998 essay, the only account found; INUFOR did not examine the site. No official,
+  press or skeptical account was found.
 referenced_by:
   - doc-chalker-1998-trace-review-nest-milieu
-members: {}
+members:
+  reports:
+    - rpt-1995-06-03-harwood-island-fishers
+  documents:
+    - doc-chalker-1998-trace-review-nest-milieu
+    - doc-basterfield-chalker-1998-trace-catalogue-index
+  people:
+    - group:harwood-1995-fishing-pair
+    - person:bill-chalker
+  analyses:
+    - ana-chalker-1998-harwood-1995-weak-trace-link
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-15'
+case_types:
+  - close_encounter
+  - landing_trace
+duration:
+  as_written: about 80 minutes on the river bank
+  source: rpt-1995-06-03-harwood-island-fishers
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: Two holidaymakers, unnamed; ages not stated.
+    source: rpt-1995-06-03-harwood-island-fishers
+objects_summary:
+  text: A long thin white light that shrank and zig-zagged to an orange dot, then a large oval object, said to be caravan-sized,
+    with two circles of orange light on its underside.
+  source: rpt-1995-06-03-harwood-island-fishers
+timeline:
+  - when: 1995, date not stated
+    what: An INUFOR investigator describes the case; INUFOR receives copies of the photographs and does not examine the site.
+    start: '1995'
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: about two weeks later, mid to late June 1995
+    what: The two find a large area of depressed sugar cane where the object seemed to rise, and photograph it.
+    start: 1995-06
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: 3 June 1995, about 8 p.m.
+    what: Two holidaymakers go fishing on the Clarence River bank; they report a long thin white light that hangs about 15
+      minutes, then shrinks and zig-zags up to an orange dot, and later a large oval object that seems to rise on the Harwood
+      Island side.
+    start: 1995-06-03T20:00
+    records:
+      - rpt-1995-06-03-harwood-island-fishers
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: 3 June 1995, about 9:20 p.m.
+    what: The two are back at their Palmers Island caravan park.
+    start: 1995-06-03T21:20
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: 7 June 1995, four days later
+    what: Their dog, said to have vomited, is taken to a vet (day count as reported).
+    start: 1995-06-07
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: secondary_only
+  - when: February 1998
+    start: 1998-02
+    what: Chalker prints the account in his trace-case review (updated October 1997 and February 1998); a catalogue index
+      by Basterfield and Chalker lists a Harwood Island case dated 8 June 1995.
+    records:
+      - doc-chalker-1998-trace-review-nest-milieu
+    sources:
+      - ref: doc-chalker-1998-trace-review-nest-milieu
+        strength: verified_primary
+      - ref: doc-basterfield-chalker-1998-trace-catalogue-index
+        strength: secondary_only
+conflicts:
+  - id: cf-harwood95-date
+    record: evt-harwood-island-sighting-1995-06-03
+    field: period.start
+    description: 'The date of the event: Chalker gives 3 June 1995; the catalogue index lists a Harwood Island case on 8 June
+      1995. It is not known whether they are the same case with a differing date, or whether 8 June is an entry date or a
+      slip.'
+    status: open
+    candidates:
+      - value: 3 June 1995 (Chalker essay)
+        refs:
+          - doc-chalker-1998-trace-review-nest-milieu
+      - value: 8 June 1995 (catalogue index, Harwood Island)
+        refs:
+          - doc-basterfield-chalker-1998-trace-catalogue-index
+open_questions:
+  - id: oq-harwood95-date
+    question: Which date is right, 3 or 8 June 1995, and where did the catalogue take its entry from?
+    records:
+      - evt-harwood-island-sighting-1995-06-03
+  - id: oq-harwood95-inufor
+    question: Did INUFOR publish an investigation report, and do the photographs of the depressed cane survive?
+    records:
+      - evt-harwood-island-sighting-1995-06-03
+    next_sources:
+      - doc-chalker-1998-trace-review-nest-milieu
+  - id: oq-harwood95-press
+    question: Did any newspaper (for example the Grafton Daily Examiner, June 1995), police or official body note the events,
+      or did anyone else on the river report anything that night? None was read.
+    records:
+      - evt-harwood-island-sighting-1995-06-03
+  - id: oq-harwood95-cane
+    question: Is anything recorded about the state of the cane field beyond the witnesses' photographs, such as farm work
+      or weather? No source says.
+    records:
+      - evt-harwood-island-sighting-1995-06-03
+  - id: oq-harwood95-secondary
+    question: Does the Basterfield 1990s case catalogue (Zenodo 10287332, not read) list the case with a source?
+    records:
+      - evt-harwood-island-sighting-1995-06-03
+claims_ledger:
+  - claim: Two people fishing saw a long white light and then a large oval object rise on the Harwood Island side
+    status_as_written: known only from Chalker's 1998 essay, which attributes the description to an INUFOR investigator; no
+      independent source found
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+  - claim: A large area of sugar cane was found depressed where the object seemed to rise
+    status_as_written: as reported to INUFOR about two weeks later; the site was not examined and the witnesses' photographs
+      were not seen
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+  - claim: The dog was ill after the sighting
+    status_as_written: as reported by the witnesses; no veterinary record is cited
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+  - claim: The case fell exactly 20 years after the 3 June 1975 Palmers Island event
+    status_as_written: Chalker's framing; it rests on his 3 June date, and the catalogue index gives 8 June
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+      - doc-basterfield-chalker-1998-trace-catalogue-index
+      - evt-palmers-island-1975-06-03
+narrative_drift:
+  - topic: the account as a whole
+    earliest: Chalker's essay, February 1998 (sourced to an INUFOR investigator; no earlier print found)
+    later: a one-line catalogue index entry dated 8 June 1995; no other telling found, so there is nothing to compare
+    refs:
+      - doc-chalker-1998-trace-review-nest-milieu
+      - doc-basterfield-chalker-1998-trace-catalogue-index
