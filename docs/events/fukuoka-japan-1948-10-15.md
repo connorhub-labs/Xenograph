@@ -37,6 +37,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - `ana-grudge-1949-psychological-factors-remainder`: remaining cases explainable by human factors.
 - `ana-mcdonald-1968-case-35-fukuoka`: radar detection with visual support.
 
-## Stub created
+## Related event
 
-`evt-dayton-indianapolis-1948-10-14`.
+Two pages of Grudge incident 181 are filmed with this file; see [dayton-indianapolis-1948-10-14.md](dayton-indianapolis-1948-10-14.md) (`evt-dayton-indianapolis-1948-10-14`).
