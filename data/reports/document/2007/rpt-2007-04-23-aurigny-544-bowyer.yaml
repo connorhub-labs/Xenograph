@@ -1,0 +1,193 @@
+id: rpt-2007-04-23-aurigny-544-bowyer
+record_type: report
+source: document
+source_ref:
+  document: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+  pages: 6-10
+  also:
+    - ref: doc-cfi-2007-11-12-panelist-statements
+    - ref: doc-register-2007-04-27-mystery-object
+    - ref: doc-guernsey-press-2010-02-01-falla
+    - ref: doc-caa-2007-mor-200703486
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 2007-04-23T15:06+01:00
+        as_written: about 1406Z
+        origin: source_text
+        ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+        pages: 6-7
+        verification: verified_ocr
+        precision: approx_minute
+        note: 1406Z is 1506 BST.
+      - value: 2007-04-23T15:09+01:00
+        as_written: 1409Z
+        origin: source_text
+        ref: doc-caa-2007-mor-200703486
+        pages: 122 (as quoted in the report)
+        verification: secondary_only
+        precision: minute
+        note: CAA occurrence report, 1409Z-1418Z.
+      - value: 2007-04-23T15:00+01:00
+        as_written: around 3pm
+        origin: press
+        ref: doc-register-2007-04-27-mystery-object
+        verification: verified_ocr
+        precision: approx_hour
+        note: Time of day as printed by The Register.
+  duration:
+    status: conflicting
+    candidates:
+      - value: about 9 minutes
+        as_written: 1409Z-1418Z
+        origin: source_text
+        ref: doc-caa-2007-mor-200703486
+        pages: 122 (as quoted in the report)
+        verification: secondary_only
+      - value: about 12 minutes
+        as_written: 1406Z to about 1418Z (implied)
+        origin: computed
+        ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+        pages: 6-10
+        verification: verified_ocr
+        note: Computed from the report's start and end times.
+      - value: about 15 minutes
+        as_written: about 15 minutes
+        origin: source_text
+        ref: doc-cfi-2007-11-12-panelist-statements
+        verification: verified
+        note: Bowyer's own prepared statement, November 2007.
+      - value: about 15 minutes
+        as_written: about 15 minutes
+        origin: press
+        ref: doc-guernsey-press-2010-02-01-falla
+        verification: secondary_only
+  end:
+    status: known
+    value: 2007-04-23T15:18+01:00
+    as_written: both lost in haze about 1418Z
+    origin: source_text
+    ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+    pages: 7-10
+    verification: verified_ocr
+    precision: approx_minute
+location:
+  as_written: Airway R41 about 13 nmi north-north-east of ORTAC, on the Southampton to Alderney route (FL40, about 4,000 ft)
+  lat: 49.9
+  lon: -2.3
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+  note: Coordinates are a rough placement from the description (ORTAC position not looked up). Other sources put the objects
+    from 10 to about 40 miles from Alderney (cf-aurigny-place).
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+    pages: 7-10
+    verification: verified_ocr
+  kind:
+    - pilot
+  people:
+    - ref: person:ray-bowyer
+      role: witness
+      origin: source_text
+      source: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+      verification: verified_ocr
+features:
+  shape:
+    - term: elongated_cylinder
+      as_written: cigar-shaped, with sharp edges
+      origin: source_text
+      ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+      pages: 7-10
+      attributed_to: person:ray-bowyer
+      verification: verified_ocr
+    - term: football
+      as_written: two flattened yellow shapes
+      origin: source_text
+      ref: doc-cfi-2007-11-12-panelist-statements
+      attributed_to: person:ray-bowyer
+      verification: verified
+      detail: Wording of the 2007 prepared statement; term chosen as the nearest vocabulary term for "flattened shapes".
+  light:
+    - color: yellow
+      behavior: glint
+      as_written: sparkling yellow
+      origin: source_text
+      ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+      pages: 7-10
+      attributed_to: person:ray-bowyer
+      verification: verified_ocr
+  motion:
+    - term: transit
+      as_written: the two crossed laterally over about six minutes
+      origin: source_text
+      ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+      pages: 7-10
+      attributed_to: person:ray-bowyer
+      verification: verified_ocr
+  sound:
+    - term: not_stated
+      origin: source_text
+      ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+      pages: 7-10
+      verification: verified_ocr
+  size:
+    status: conflicting
+    candidates:
+      - value: about the size of a 737 or larger
+        as_written: estimated 737-sized or bigger
+        origin: source_text
+        ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+        pages: 7-10
+        verification: verified_ocr
+        note: Angular size about 0.5 degree; Bowyer's estimate in the report.
+      - value: up to a mile wide
+        as_written: thousands of feet across / a mile wide
+        origin: press
+        ref: doc-register-2007-04-27-mystery-object
+        verification: secondary_only
+        note: Press-level wording; the report says both passengers disputed the "thousands of feet" estimate (pp. 10-11) and
+          that mile-wide stories were speculation (p. 4).
+details:
+  - text: Aurigny flight 544, a BN-2A Trislander, G-XTOR, Southampton to Alderney, heading 207 degrees on airway R41 at FL40
+      and 130 kt indicated, about 13 nmi NNE of ORTAC.
+    origin: source_text
+    ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+    pages: 6-7
+    verification: verified_ocr
+  - text: The first object had a graphite-grey band about two-thirds along its length; a second, smaller, similar object appeared
+      at about 1412:30Z. The two crossed laterally over about six minutes and were lost in the haze at about 1418Z.
+    origin: source_text
+    ref: doc-baure-clarke-fuller-shough-2008-channel-islands-report
+    pages: 7-10
+    verification: verified_ocr
+  - text: Bowyer's November 2007 prepared statement recalls two flattened yellow shapes over about 15 minutes, seen also by
+      passengers and another pilot.
+    origin: source_text
+    ref: doc-cfi-2007-11-12-panelist-statements
+    verification: verified
+  - text: His first thought was glare from a greenhouse (second-hand; the source for this was not read).
+    origin: secondary
+    ref: doc-wikipedia-2007-alderney-ufo-sighting
+    verification: secondary_only
+  - text: His age is given as 50 with 18 years of flying (second-hand).
+    origin: secondary
+    ref: doc-wikipedia-2007-alderney-ufo-sighting
+    verification: secondary_only
+summary: Captain Bowyer, flying Aurigny 544 from Southampton to Alderney at about 4,000 ft, reported a sparkling yellow cigar-shaped
+  object with sharp edges and a grey band, then a second smaller one, that crossed laterally over several minutes before being
+  lost in haze. He estimated the first as the size of a 737 or larger. The start time (1406Z or 1409Z or "around 3pm") and
+  duration (9 to 15 minutes) differ between sources.
+privacy:
+  names_removed: false
+  note: Bowyer is publicly tied to the case (press, his own statement and book chapter).
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

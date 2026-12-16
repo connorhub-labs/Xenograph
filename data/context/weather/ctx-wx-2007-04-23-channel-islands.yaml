@@ -1,0 +1,32 @@
+id: ctx-wx-2007-04-23-channel-islands
+record_type: context
+layer: weather
+about:
+  - evt-channel-islands-aurigny-2007-04
+site:
+  name: Airway R41, about 13 nmi NNE of ORTAC, north of Alderney
+  lat: 49.9
+  lon: -2.3
+time_window:
+  start: 2007-04-23T15:00+01:00
+  end: 2007-04-23T15:30+01:00
+  timezone: BST (UTC+1)
+fact: 'As described in the investigators'' report (pp. 6-7): sky largely cloudy, a haze layer at about 2,000 ft, and visibility
+  of about 100 miles ahead of the plane at FL40 (about 4,000 ft).'
+values:
+  flight_level: FL40
+  haze_layer_ft: 2000
+  visibility_ahead_miles: 100
+method: Taken from the narrative of the investigators' report; no observation or chart data were re-read, and no sun position
+  was computed.
+limitations: Second-hand description of the weather. The report's meteorological appendix (C) and the Jersey weather radar
+  (D) were not read.
+inputs:
+  - Narrative description in the investigators' report, pp. 6-7
+generated_by:
+  script: null
+  script_status: manual
+  note: Transcribed by hand from the report text; nothing computed.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
