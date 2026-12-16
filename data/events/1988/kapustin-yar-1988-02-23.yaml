@@ -1,18 +1,86 @@
 id: evt-kapustin-yar-1988-02-23
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Radar object near Kapustin Yar, 23 February 1988
 category: uap
 period:
-  start: {as_written: "Feb. 23rd, 1988", value: "1988-02-23", precision: day, status: known, origin: secondary,
-          ref: doc-abc-1994-10-06-primetime-kgb-ufo-files}
-description: ABC's Prime Time Live (1994), in a partial transcript of a rebroadcast, says an unidentified object
-  appeared on the radar protecting the base at Kapustin Yar on Soviet Army and Navy Day, the missile-warning radar
-  grid went on alert as it moved toward central Russia, and fighter pilots ordered to fire reported it gone each time.
-  Not compiled yet; nothing beyond this mention has been checked.
-referenced_by: [doc-abc-1994-10-06-primetime-kgb-ufo-files]
-members: {}
+  start: '1988-02-23'
+  end: '1988-02-23'
+description: ABC's Prime Time Live (1994), in a partial transcript of a rebroadcast, says an object appeared on the radar
+  protecting the base at Kapustin Yar on Soviet Army and Navy Day, the missile-warning radar grid went on alert as it moved
+  toward central Russia, and fighter pilots ordered to fire reported it gone each time. No witness, unit or time is named.
+  No other source for the night has been found; a 2026 article dates the Kapustin Yar KGB-file incident to 1989.
+write_up: docs/events/kapustin-yar-1988.md
+referenced_by:
+  - doc-abc-1994-10-06-primetime-kgb-ufo-files
+members:
+  reports:
+    - rpt-1988-02-23-kapustin-yar-radar
+  documents:
+    - doc-abc-1994-10-06-primetime-kgb-ufo-files
+    - doc-sticco-2026-02-09-asirp-knapp-files-old-news
+  analyses:
+    - ana-sticco-2026-abc-segment-dates-kapustin-yar-to-1989
 record_meta:
-  created: "2026-12-07"
+  created: '2026-12-07'
   created_by: xenograph (claude)
+region: Kapustin Yar, Astrakhan region, Russia (then USSR)
+timeline:
+  - when: Feb 23, 1988
+    start: '1988-02-23'
+    what: An object is said to appear on the radar protecting the Kapustin Yar base; fighters ordered to fire report it gone.
+    records:
+      - rpt-1988-02-23-kapustin-yar-radar
+    sources:
+      - ref: doc-abc-1994-10-06-primetime-kgb-ufo-files
+        strength: secondary_only
+  - when: Oct 6, 1994
+    start: '1994-10-06'
+    what: ABC Prime Time Live segment on Soviet UFO files (the transcript read is of a rebroadcast).
+    sources:
+      - ref: doc-abc-1994-10-06-primetime-kgb-ufo-files
+        strength: verified_ocr_or_transcription
+  - when: Feb 9, 2026
+    start: '2026-02-09'
+    what: An article lists ABC's Kapustin Yar item among earlier publications and dates the Kapustin Yar KGB-file incident to 1989; it does not mention the 1988 radar details.
+    records:
+      - ana-sticco-2026-abc-segment-dates-kapustin-yar-to-1989
+    sources:
+      - ref: doc-sticco-2026-02-09-asirp-knapp-files-old-news
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-ky88-year
+    record: rpt-1988-02-23-kapustin-yar-radar
+    field: observed.start
+    status: open
+    description: The partial ABC transcript gives 23 February 1988; a 2026 article, which says ABC covered Kapustin Yar, dates the Kapustin Yar KGB-file incident
+      to 1989 (see evt-kapustin-yar-1989-07-28). No source says the two are the same night.
+    candidates:
+      - value: '1988-02-23'
+        refs:
+          - doc-abc-1994-10-06-primetime-kgb-ufo-files
+      - value: '1989'
+        refs:
+          - doc-sticco-2026-02-09-asirp-knapp-files-old-news
+open_questions:
+  - id: oq-ky88-reread
+    question: What exactly does the full ABC transcript say, and who speaks the radar and fighter lines?
+  - id: oq-ky88-identity
+    question: Is 23 February 1988 a separate night, or a different date given for the 1989 Kapustin Yar file or another Kapustin
+      Yar radar case?
+claims_ledger:
+  - claim: An object appeared on the radar protecting the Kapustin Yar base on 23 February 1988 and the missile-warning radar grid went on alert.
+    status_as_written: Stated as fact in the narration of a partial fan transcript of a rebroadcast; no unit, time or witness named.
+    refs: [doc-abc-1994-10-06-primetime-kgb-ufo-files]
+  - claim: Fighter pilots ordered to fire several times each reported the target gone as they prepared to fire.
+    status_as_written: Stated in the same narration; the transcript compiler's bracketed note says the segment also played radar-operator audio and interviewed eyewitnesses (not transcribed).
+    refs:
+      - doc-abc-1994-10-06-primetime-kgb-ufo-files
+narrative_drift:
+  - topic: What the object did
+    earliest: 'ABC narration, 1994: it appears on the radar, moves toward central Russia as the radar grid goes on alert, is not fired on because it vanishes each time, and finally moves away for good.'
+    later: No later retelling of the 1988 item was found. The only later text found (2026) treats Kapustin Yar as a 1989 KGB-file case.
+    refs:
+      - doc-abc-1994-10-06-primetime-kgb-ufo-files
+      - doc-sticco-2026-02-09-asirp-knapp-files-old-news
