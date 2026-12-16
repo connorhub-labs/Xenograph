@@ -10,12 +10,12 @@ About 6:15 a.m. on Wednesday 3 October 1973 a truck driver, Eddie Doyle Webb, 45
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 6 | 3 located, 2 verified, 1 known_unlocated |
+| Documents | 7 | 3 verified, 3 located, 1 known_unlocated |
 | People | 2 | 2 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 6 |  |
 | Timeline entries | 6 |  |
 
@@ -43,6 +43,7 @@ The driver is named because the press and a NICAP case title name him (`person:e
 ## 4. Documents and how they were read
 
 - **Read on the page image (verified):** the AP roundup, p. 1 (`doc-ap-1973-10-17-ufos-another-civilization-checking-us-out`).
+- **Read on the page image (verified; Newspapers.com, retrieved 16 Dec 2026):** the Cape Girardeau wire story of 5 October on the front page of the Poplar Bluff Daily American Republic, marked AP there (`doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball`). It puts the turnip shape, the red and yellow lights, the doctor's finding of no apparent eye damage and the physicist's Southeast Missouri State post in print on 5 October; `cf-webb-wire` notes the UPI/AP label difference with the Columbus Dispatch copy.
 - **Located, read in part:** the UPI story as printed in the Columbus Dispatch, read through a summary of a web copy (`doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates`); the NICAP 1973 chronology entry (`doc-nicap-1973-chronology-full-report`, cited unverified, since its checked pages cover another entry); the Southeast Missourian retrospective, search snippets only because the page was blocked (`doc-semissourian-1973-ufo-sightings-abound`).
 - **Pointers:** the Schuessler and O'Herin MUFON paper, pp. 60-84 (`doc-schuessler-oherin-1993-sympap93`, not located); Rutledge's *Project Identification* (`doc-rutledge-1981-project-identification`, about a fifth of the text searched, no passage on this case seen).
 

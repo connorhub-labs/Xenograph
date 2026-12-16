@@ -6,12 +6,12 @@ An encounter (`evt-slidell-louisiana-light-1973-10-08`): several residents of Sl
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 1 | 1 verified_ocr |
+| Documents | 2 | 1 verified_ocr, 1 verified |
 | People | 4 | 1 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 0 |  |
+| Conflicts | 1 | 1 open |
 | Open questions | 6 |  |
 | Timeline entries | 2 |  |
 
@@ -39,7 +39,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 3. Disagreements between sources
 
-None. The "about two hours" belongs to the residents and the editor's roughly 15 minutes is his own span; they are different observers' durations, not competing values.
+One, about the police remark: the Shreveport Journal printing of the UPI item (front page, 10 October, read on the page image through Newspapers.com on 16 Dec 2026, `doc-shreveport-journal-1973-10-10-residents-observe-ufo-over-slidell`) has no police remark in its Slidell part, while the Columbus Dispatch transcription does (`cf-slidell1973-police-remark`). The "about two hours" belongs to the residents and the editor's roughly 15 minutes is his own span; they are different observers' durations, not competing values.
 
 ## 4. Analyses
 

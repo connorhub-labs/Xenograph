@@ -21,6 +21,7 @@ members:
   reports:
   - rpt-1973-10-03-jackson-mo-webb
   documents:
+  - doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
   - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
   - doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
   - doc-nicap-1973-chronology-full-report
@@ -79,12 +80,13 @@ timeline:
       strength: located
   - when: 5 Oct 1973
     start: '1973-10-05'
-    what: 'UPI story, Cape Girardeau dateline, printed in the Columbus Dispatch: the driver is named, Rutledge says the glasses
-      appeared heated internally.'
+    what: 'Cape Girardeau wire story, front page of the Poplar Bluff Daily American Republic (an AP story as printed there): the driver is named, the object is described as turnip-shaped with red and yellow lights, the physicist (Southeast Missouri State University) says the glasses appeared heated internally, a doctor finds no apparent eye damage or burns, and the driver''s wife says nothing was seen. The Columbus Dispatch printing (UPI, transcription) carries the same event.'
     records:
     - rpt-1973-10-03-jackson-mo-webb
     - ana-rutledge-1973-webb-glasses-heated-internally
     sources:
+    - ref: doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
+      strength: verified_primary
     - ref: doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
       strength: located
   - when: 17 Oct 1973
@@ -138,6 +140,9 @@ conflicts:
   - value: A bright light or aluminum object; a large ball of fire struck the driver in the face (UPI, 5 Oct 1973).
     refs:
     - doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
+  - value: A light on a large aluminum object behind the truck, shaped like a turnip, covering both lanes, centre steady and top and bottom spinning with red and yellow lights (driver's words in the 5 Oct 1973 wire story, read on the page image; so 'turnip' and the lights are in print twelve days before the AP roundup).
+    refs:
+    - doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
   - value: Shaped somewhat like a turnip, with red and yellow lights (retrospective snippet, unverified).
     refs:
     - doc-semissourian-1973-ufo-sightings-abound
@@ -153,6 +158,22 @@ conflicts:
   - value: A Cape Girardeau doctor found no burns or blindness (retrospective snippet, unverified).
     refs:
     - doc-semissourian-1973-ufo-sightings-abound
+  - value: The doctor told a patrol sergeant the driver had no apparent eye damage or facial burns; the driver still said his vision was impaired and planned to see a St. Louis specialist (5 Oct 1973, page image read; this puts the doctor's finding in print on the first day).
+    refs:
+    - doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
+- id: cf-webb-wire
+  record: rpt-1973-10-03-jackson-mo-webb
+  field: source_ref
+  description: Which wire service the 5 October story is from. The Columbus Dispatch transcription is labelled UPI; the Poplar Bluff printing on the page image is marked AP and adds a line that the local paper itself learned the doctor's name. The two may be different stories from the same events, or one is mislabelled; the texts were not compared line by line.
+  status: open
+  candidates:
+  - value: UPI, Cape Girardeau dateline (transcription of the Columbus Dispatch).
+    refs:
+    - doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
+  - value: AP, Cape Girardeau dateline (Poplar Bluff page image).
+    refs:
+    - doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
+  next_step: Compare the two texts in full; check a third printing.
 - id: cf-webb-rutledge-institution
   record: ana-rutledge-1973-webb-glasses-heated-internally
   field: author
@@ -166,6 +187,9 @@ conflicts:
     refs:
     - doc-semissourian-1973-ufo-sightings-abound
     - doc-rutledge-1981-project-identification
+  - value: Southeast Missouri State University (the 5 Oct 1973 printing read on the page image; this settles the wording of the wire story, and the Southwest wording is likely the summarizer's).
+    refs:
+    - doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
 open_questions:
 - id: oq-webb-raw-text
   question: What do the raw UPI text and the Southeast Missourian retrospective say, in full?
@@ -214,7 +238,7 @@ claims_ledger:
   - doc-semissourian-1973-ufo-sightings-abound
 narrative_drift:
 - topic: The object
-  earliest: '5 Oct 1973 (UPI): a bright light or aluminum object; a ball of fire struck the driver.'
+  earliest: '5 Oct 1973 (Poplar Bluff page image): a light on a large aluminum object shaped like a turnip, with spinning red and yellow lights; a ball of fire struck the driver. Columbus Dispatch (UPI summary): a bright light or aluminum object.'
   later: '17 Oct 1973 (AP): turnip-shaped with a searing light; retrospective: somewhat like a turnip, red and yellow lights.'
   refs:
   - doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
@@ -227,8 +251,9 @@ narrative_drift:
   - doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
   - doc-ap-1973-10-17-ufos-another-civilization-checking-us-out
 - topic: The injury
-  earliest: '5 Oct 1973 (UPI): blinded for hours.'
+  earliest: '5 Oct 1973 (Poplar Bluff page image): a doctor found no apparent eye damage or burns while the driver still said his vision was impaired; Columbus Dispatch (UPI): blinded for hours.'
   later: 'Retrospective snippet: a doctor found no burns or blindness; psychic shock suggested.'
   refs:
+  - doc-daily-american-republic-1973-10-05-greenville-trucker-claims-ufo-fireball
   - doc-columbus-dispatch-1973-10-05-truck-driver-blinded-scientist-investigates
   - doc-semissourian-1973-ufo-sightings-abound
