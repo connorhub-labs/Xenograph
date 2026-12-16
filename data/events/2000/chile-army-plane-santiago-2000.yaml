@@ -1,23 +1,276 @@
 id: evt-chile-army-plane-santiago-2000
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Chilean Army plane crew sighting south of Santiago, 2000
 category: uap
 period:
-  start:
-    as_written: In 2000
-    value: '2000'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-cfi-2007-11-12-panelist-statements
-description: 'Bravo Garrido described a grey cigar-shaped object flying beside an Army plane for two minutes, reported
-  as also on Santiago control radar. Not compiled yet: only the speaker''s 2007 account has been read.'
+  start: 2000-03
+  end: 2000-03
+description: "A Chilean Army plane crew reported a long grey cigar-shaped object flying along the plane's right side for about two minutes, then leaving at high speed, south of Santiago in 2000. Press in February 2007 give Graneros and 27 or 18 March; the witness's own November 2007 statement gives only the year and adds a Santiago control-centre radar detection. No official file or contemporary 2000 press was found, so the account rests on the witness and later retellings."
+region: South of Santiago, Chile (Graneros area per press; place differs between sources)
+case_types:
+  - aircrew
+  - radar_visual
+duration:
+  as_written: about two minutes
+  source: rpt-2000-03-chile-army-plane-bravo
+  note: The witness's estimate in his 2007 statement.
+witnesses_summary:
+  - role: aircrew
+    note: The crew of an Army plane; number not stated. One later interview names a pilot.
+    source: rpt-2000-03-chile-army-plane-bravo
+objects_summary:
+  text: One long grey cigar-shaped object flying alongside the right side of an Army plane for about two minutes, then departing at high speed.
+  source: rpt-2000-03-chile-army-plane-bravo
+write_up: docs/events/chile-army-plane-santiago-2000.md
 referenced_by:
   - evt-npc-pilots-press-conference-2007-11-12
   - doc-cfi-2007-11-12-panelist-statements
-members: {}
+members:
+  reports:
+    - rpt-2000-03-chile-army-plane-bravo
+  documents:
+    - doc-cfi-2007-11-12-panelist-statements
+    - doc-cfi-2007-11-12-npc-conference-page
+    - doc-noufors-bravo-garrido
+    - doc-mercuryrapids-2007-npc-pilots-speak-out
+    - doc-emol-2007-02-07-militares-chilenos-ovnis
+    - doc-efe-2007-02-08-ejercito-chileno-ovnis
+    - doc-mundoapocrifo-2008-02-13
+    - doc-openminds-2010-11-09-chilean-army-officer-book
+    - doc-bravo-2010-ufologia-aeronautica
+    - doc-elojocritico-2013-11-07-bravo-interview
+    - doc-theclinic-2013-02-15-ovnis-maipu
+    - doc-meganoticias-cefaa
+  people:
+    - person:rodrigo-bravo-garrido
+    - person:francisco-salinas-cormatches
+  analyses:
+    - ana-bravo-2007-radar-visual-account
+timeline:
+  - when: "18 or 27 March 2000"
+    start: "2000-03"
+    what: "Army plane crew report an elongated grey object alongside the plane near Graneros, on approach to Rancagua per the press; the day differs between sources."
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    sources:
+      - ref: doc-emol-2007-02-07-militares-chilenos-ovnis
+        strength: located
+      - ref: doc-efe-2007-02-08-ejercito-chileno-ovnis
+        strength: located
+      - ref: doc-cfi-2007-11-12-panelist-statements
+        strength: verified_primary
+  - when: "2002"
+    start: "2002"
+    what: "Mundo Apócrifo says the case was published officially in 2002; no document found."
+    sources:
+      - ref: doc-mundoapocrifo-2008-02-13
+        strength: secondary_only
+  - when: "7-8 Feb 2007"
+    start: "2007-02-07"
+    what: "Emol and EFE report Army pilots' cases ahead of a UFO conference at Viña del Mar, giving Graneros and a March date; neither mentions radar."
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    sources:
+      - ref: doc-emol-2007-02-07-militares-chilenos-ovnis
+        strength: located
+      - ref: doc-efe-2007-02-08-ejercito-chileno-ovnis
+        strength: located
+  - when: "12 Nov 2007"
+    start: "2007-11-12"
+    what: "Bravo Garrido's statement at the National Press Club gives the year only and adds that Santiago control radar detected the object and alerted the crew."
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    sources:
+      - ref: doc-cfi-2007-11-12-panelist-statements
+        strength: verified_primary
+  - when: "13 Feb 2008"
+    start: "2008-02-13"
+    what: "Mundo Apócrifo gives 27 March 2000, a Cessna 550 Citation II and about 50 m."
+    sources:
+      - ref: doc-mundoapocrifo-2008-02-13
+        strength: secondary_only
+  - when: "2010"
+    start: "2010"
+    what: "Bravo Garrido's book Ufología Aeronáutica appears; this case is number 20 per a 2013 interview. Open Minds notes the book on 9 Nov 2010."
+    sources:
+      - ref: doc-bravo-2010-ufologia-aeronautica
+        strength: located
+      - ref: doc-openminds-2010-11-09-chilean-army-officer-book
+        strength: secondary_only
+  - when: "15 Feb 2013"
+    start: "2013-02-15"
+    what: "The Clinic mentions the case at Angostura de Paine (snippet only)."
+    sources:
+      - ref: doc-theclinic-2013-02-15-ovnis-maipu
+        strength: located
+  - when: "7 Nov 2013"
+    start: "2013-11-07"
+    what: "In an interview Bravo gives 27 March 2000, a Cessna 550 Citation II, and names the pilot; no radar mentioned."
+    sources:
+      - ref: doc-elojocritico-2013-11-07-bravo-interview
+        strength: secondary_only
+conflicts:
+  - id: cf-chile-army-date
+    record: rpt-2000-03-chile-army-plane-bravo
+    field: observed.start
+    description: "Which day in 2000."
+    status: open
+    candidates:
+      - value: "27 March 2000"
+        refs:
+          - doc-emol-2007-02-07-militares-chilenos-ovnis
+          - doc-mundoapocrifo-2008-02-13
+          - doc-elojocritico-2013-11-07-bravo-interview
+          - doc-theclinic-2013-02-15-ovnis-maipu
+      - value: "18 March 2000"
+        refs:
+          - doc-efe-2007-02-08-ejercito-chileno-ovnis
+      - value: "year 2000 only"
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+    next_step: 'Lean: none. Next: a CEFAA, DGAC or Army record, or El Mercurio / La Tercera for March 2000.'
+  - id: cf-chile-army-place
+    record: rpt-2000-03-chile-army-plane-bravo
+    field: location
+    description: "Where the sighting happened."
+    status: open
+    candidates:
+      - value: "Graneros"
+        refs:
+          - doc-emol-2007-02-07-militares-chilenos-ovnis
+          - doc-efe-2007-02-08-ejercito-chileno-ovnis
+          - doc-mundoapocrifo-2008-02-13
+      - value: "Angostura de Paine"
+        refs:
+          - doc-theclinic-2013-02-15-ovnis-maipu
+      - value: "near Santiago"
+        refs:
+          - doc-elojocritico-2013-11-07-bravo-interview
+      - value: "south of Santiago"
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+    next_step: 'Lean: none. Next: a CEFAA, DGAC or Army record, or El Mercurio / La Tercera for March 2000.'
+  - id: cf-chile-army-size
+    record: rpt-2000-03-chile-army-plane-bravo
+    field: features.size
+    description: "How large the object was said to be."
+    status: open
+    candidates:
+      - value: "about 40 m"
+        refs:
+          - doc-emol-2007-02-07-militares-chilenos-ovnis
+      - value: "about 50 m"
+        refs:
+          - doc-mundoapocrifo-2008-02-13
+    next_step: 'Lean: none. Next: a CEFAA, DGAC or Army record, or El Mercurio / La Tercera for March 2000.'
+  - id: cf-chile-army-plane-type
+    record: rpt-2000-03-chile-army-plane-bravo
+    field: description
+    description: "What kind of plane."
+    status: open
+    candidates:
+      - value: "Cessna 550 Citation II (Army Aviation)"
+        refs:
+          - doc-mundoapocrifo-2008-02-13
+          - doc-elojocritico-2013-11-07-bravo-interview
+          - doc-meganoticias-cefaa
+      - value: "Citation II"
+        refs:
+          - doc-emol-2007-02-07-militares-chilenos-ovnis
+      - value: "a military plane, type not given"
+        refs:
+          - doc-efe-2007-02-08-ejercito-chileno-ovnis
+      - value: "not named"
+        refs:
+          - doc-cfi-2007-11-12-panelist-statements
+    next_step: 'Lean: none. Next: a CEFAA, DGAC or Army record, or El Mercurio / La Tercera for March 2000.'
+open_questions:
+  - id: oq-chile-army-radar
+    question: "Who first stated the Santiago radar detection, and why do the 2007 to 2013 press and interview accounts read omit it? It appears only in Bravo Garrido's November 2007 statement and pages repeating it."
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    next_sources:
+      - doc-cfi-2007-11-12-panelist-statements
+  - id: oq-chile-army-cefaa-file
+    question: "Is there a CEFAA file? EFE says cases were certified by the CEFAA; the 2013 interview ties the CEFAA only to help with the book."
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    next_sources:
+      - doc-efe-2007-02-08-ejercito-chileno-ovnis
+  - id: oq-chile-army-official-record
+    question: "Is there a DGAC, Army or control-centre record, or the 2002 official publication Mundo Apócrifo mentions?"
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    next_sources:
+      - doc-mundoapocrifo-2008-02-13
+  - id: oq-chile-army-date
+    question: "Was it 18 or 27 March 2000, and was it at Graneros or Angostura de Paine?"
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    next_sources:
+      - doc-emol-2007-02-07-militares-chilenos-ovnis
+  - id: oq-chile-army-book
+    question: "What does case 20 of Ufología Aeronáutica say?"
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    next_sources:
+      - doc-bravo-2010-ufologia-aeronautica
+  - id: oq-chile-army-skeptic
+    question: "Has any skeptic or academic commentary on the case been published? None was found."
+    records:
+      - rpt-2000-03-chile-army-plane-bravo
+    next_sources:
+      - doc-meganoticias-cefaa
+claims_ledger:
+  - claim: "A grey cigar-shaped object flew beside an Army plane for about two minutes."
+    status_as_written: "Witness account in 2007; repeated in press and interviews with differing detail."
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-emol-2007-02-07-militares-chilenos-ovnis
+  - claim: "Santiago control-centre radar detected the object and warned the crew."
+    status_as_written: "Stated only in Bravo Garrido's 2007 statement; no radar record seen; omitted by the other accounts read."
+    refs:
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-noufors-bravo-garrido
+  - claim: "The CEFAA certified the case."
+    status_as_written: "EFE's wording in 2007; no CEFAA document located."
+    refs:
+      - doc-efe-2007-02-08-ejercito-chileno-ovnis
+  - claim: "The case was published officially in 2002."
+    status_as_written: "One blog's statement; no document located."
+    refs:
+      - doc-mundoapocrifo-2008-02-13
+narrative_drift:
+  - topic: "Date"
+    earliest: "27 March (Emol, 7 Feb 2007) and 18 March (EFE, 8 Feb 2007)"
+    later: "Year only in the witness's Nov 2007 statement; 27 March in 2008 and 2013 retellings"
+    refs:
+      - doc-emol-2007-02-07-militares-chilenos-ovnis
+      - doc-efe-2007-02-08-ejercito-chileno-ovnis
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-mundoapocrifo-2008-02-13
+  - topic: "Radar"
+    earliest: "Not mentioned in the 7-8 Feb 2007 press"
+    later: "First appears in the 12 Nov 2007 statement; absent again from the 2008 to 2013 accounts read"
+    refs:
+      - doc-emol-2007-02-07-militares-chilenos-ovnis
+      - doc-cfi-2007-11-12-panelist-statements
+      - doc-elojocritico-2013-11-07-bravo-interview
+  - topic: "Place"
+    earliest: "Graneros (press, Feb 2007)"
+    later: "Angostura de Paine (The Clinic, 2013); near Santiago (interview, 2013)"
+    refs:
+      - doc-emol-2007-02-07-militares-chilenos-ovnis
+      - doc-theclinic-2013-02-15-ovnis-maipu
+      - doc-elojocritico-2013-11-07-bravo-interview
+  - topic: "Size"
+    earliest: "about 40 m (Emol, 2007)"
+    later: "about 50 m (Mundo Apócrifo, 2008)"
+    refs:
+      - doc-emol-2007-02-07-militares-chilenos-ovnis
+      - doc-mundoapocrifo-2008-02-13
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
