@@ -46,7 +46,7 @@ The plant was new in 1952 (construction began in 1951 and it was run for the Com
 
 | Analysis | Author | About | Evaluation as written |
 |---|---|---|---|
-| `ana-mcdonald-1968-savannah-river-case-13` | James McDonald, 1968 | the July sighting | "may have gone unreported"; the watchers held it was not conventional aircraft; no identification offered |
+| `ana-mcdonald-1968-savannah-river-case-13` | James McDonald, 1968 | the July sighting | "may have gone unreported"; the watchers held it was not a conventional plane; no identification offered |
 | `ana-bluebook-1952-ellenton-unidentified` | Project Blue Book, as relayed by Gross and Sparks | the 10 May report | unidentified (file not read) |
 
 No skeptic or other identification hypothesis was found for any of the three (`oq-sr-identification`). Neither analysis has a response.
