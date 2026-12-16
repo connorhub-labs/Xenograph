@@ -57,4 +57,4 @@ One open conflict: `cf-nsa05-comint-period` (the COMINT reports span 1950 to 197
 
 ## Related events
 
-`evt-caus-v-nsa-foia-1980` (the suit) and `evt-nsa-ufo-release-1996-03` (an earlier release, a stub; a different release, not merged).
+`evt-caus-v-nsa-foia-1980` (the suit) and `evt-nsa-ufo-release-1996-03` (an earlier release; a different release, not merged).
