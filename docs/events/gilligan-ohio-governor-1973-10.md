@@ -38,7 +38,7 @@ None. No identification of this light was proposed in anything read, so none is 
 
 ## Stubs created
 
-Three other reports in the Ohio papers' pages got stubs: `evt-slidell-louisiana-light-1973-10-08`, `evt-eaton-indiana-police-1973-10-09` and `evt-beckley-west-virginia-airport-1973-10-15`.
+Three other reports in the Ohio papers' pages got stubs: `evt-slidell-louisiana-light-1973-10-08`, `evt-eaton-indiana-police-1973-10-09` and `evt-beckley-west-virginia-airport-1973-10-15` (since compiled as a short, thinly sourced record; see [its write-up](beckley-west-virginia-airport-1973-10-15.md)).
 
 ## Newspaper pages added (read on page images, December 2026)
 

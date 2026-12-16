@@ -1,16 +1,149 @@
 id: evt-beckley-west-virginia-airport-1973-10-15
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Raleigh County Airport sighting near Beckley, West Virginia, 15 October 1973
 category: uap
 period:
-  start: {as_written: Monday night, value: '1973-10-15', precision: day, status: known, origin: press, ref: doc-columbuscitizenjournal-1973-10-17-beckley}
-description: 'A United Press International item says several people at the airport, including a weather service specialist and
-  a pilot, saw an object of no definite shape for 30 to 40 minutes from about 8:45 p.m. Not compiled yet: nothing beyond that
-  item has been checked.'
-referenced_by: [doc-columbuscitizenjournal-1973-10-17-beckley]
-members: {}
+  start: '1973-10-15'
+  end: '1973-10-15'
+description: A United Press International item printed on 17 October 1973 says several people at Raleigh County Airport near Beckley, West Virginia, including a weather service specialist and a pilot, saw an object of no definite shape for 30 to 40 minutes from about 8:45 p.m. on Monday 15 October. A local-paper account, known here only through a 2022 blog, adds red, green and white lights changing colour together, a hover of about 15 minutes, a chase by an unnamed pilot in a Cessna 182 and a departure toward Bolt Mountain; it quotes a Piedmont Airlines supervisor as saying it was most likely a military helicopter. NICAP's 1973 chronology has a matching entry filed under Morgantown. Sources are thin; no official file, UFO-research case report or newspaper page was read.
+referenced_by:
+  - doc-columbuscitizenjournal-1973-10-17-beckley
+members:
+  reports: [rpt-1973-10-15-beckley-raleigh-county-airport]
+  documents: [doc-columbuscitizenjournal-1973-10-17-beckley, doc-raleighregister-1973-10-17-strange-lights, doc-nicap-1973-chronology-raleigh-county-airport-entry, doc-beckleypostherald-1973-10-raleigh-county-airport-lead]
+  analyses: [ana-1973-beckley-moore-military-helicopter]
+  people: [person:howard-moneypenny, person:darris-moore, witness:beckley-1973-pilot, group:beckley-1973-10-15-airport-observers]
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+case_types: [lights, aircrew]
+duration:
+  as_written: 30 to 40 minutes (UPI)
+  approx_minutes: 35
+  source: doc-columbuscitizenjournal-1973-10-17-beckley
+  note: The Raleigh Register, via a blog, gives about 15 minutes of hovering; the two may measure different things.
+witnesses_summary:
+  - role: official
+    count: 1
+    note: A weather service specialist named in the UPI item.
+    source: rpt-1973-10-15-beckley-raleigh-county-airport
+  - role: pilot
+    note: A pilot mentioned by UPI; an unnamed pilot in a Cessna 182 is said to have chased the lights (blog). Whether they are the same is not known.
+    source: rpt-1973-10-15-beckley-raleigh-county-airport
+  - role: civilian
+    note: Other people at the airport; number not given.
+    source: rpt-1973-10-15-beckley-raleigh-county-airport
+objects_summary:
+  text: An object of no definite shape (UPI); red, green and white lights changing colour together, hovering, then leaving toward Bolt Mountain (local paper via blog).
+  source: rpt-1973-10-15-beckley-raleigh-county-airport
+explanation_families:
+  - id: helicopter
+    label: Military helicopter
+timeline:
+  - when: Mon 15 Oct 1973, same evening (times not given)
+    start: '1973-10-15'
+    what: Lights change colour and hover at a bearing of 300 degrees for about 15 minutes; a pilot is said to chase them in a Cessna 182 without getting closer; they leave toward Bolt Mountain (blog account of the Raleigh Register; the NICAP entry also mentions a chase).
+    records: [rpt-1973-10-15-beckley-raleigh-county-airport]
+    sources: [{ref: doc-raleighregister-1973-10-17-strange-lights, strength: secondary_only}]
+  - when: Mon 15 Oct 1973, 30 to 40 minutes after first sighting
+    start: '1973-10-15'
+    what: The object is last seen, per the UPI item (the hour is not stated).
+    records: [rpt-1973-10-15-beckley-raleigh-county-airport]
+    sources: [{ref: doc-columbuscitizenjournal-1973-10-17-beckley, strength: verified_ocr_or_transcription}]
+  - when: Mon 15 Oct 1973, about 8:45 p.m.
+    start: '1973-10-15T20:45'
+    what: The object first appears over Raleigh County Airport, as the weather specialist tells UPI.
+    records: [rpt-1973-10-15-beckley-raleigh-county-airport]
+    sources: [{ref: doc-columbuscitizenjournal-1973-10-17-beckley, strength: verified_ocr_or_transcription}]
+  - when: 16 or 17 Oct 1973
+    start: '1973-10-16'
+    what: The Raleigh Register prints its account (the blog gives both dates; the page was not seen).
+    records: [doc-raleighregister-1973-10-17-strange-lights]
+    sources: [{ref: doc-raleighregister-1973-10-17-strange-lights, strength: secondary_only}]
+  - when: Following days
+    start: '1973-10-16'
+    what: At least 200 further calls are said to have come in (blog).
+    records: [doc-raleighregister-1973-10-17-strange-lights]
+    sources: [{ref: doc-raleighregister-1973-10-17-strange-lights, strength: secondary_only}]
+  - when: Wed 17 Oct 1973
+    start: '1973-10-17'
+    what: The UPI item runs in the Columbus Citizen-Journal under a Beckley dateline.
+    records: [doc-columbuscitizenjournal-1973-10-17-beckley]
+    sources: [{ref: doc-columbuscitizenjournal-1973-10-17-beckley, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-beckley1973-duration
+    record: rpt-1973-10-15-beckley-raleigh-county-airport
+    field: how long the object was seen
+    description: UPI gives 30 to 40 minutes in sight; the blog's Raleigh Register account gives about 15 minutes of hovering. They may measure different things.
+    status: open
+    candidates:
+      - value: 30 to 40 minutes
+        refs: [doc-columbuscitizenjournal-1973-10-17-beckley]
+      - value: about 15 minutes of hovering
+        refs: [doc-raleighregister-1973-10-17-strange-lights]
+  - id: cf-beckley1973-location-label
+    record: rpt-1973-10-15-beckley-raleigh-county-airport
+    field: place name
+    description: UPI says Raleigh County Airport near Beckley; NICAP files a matching entry under Morgantown, WV; the blog says Beaver, WV.
+    status: open
+    candidates:
+      - value: Beckley, W.Va.
+        refs: [doc-columbuscitizenjournal-1973-10-17-beckley]
+      - value: Morgantown, WV
+        refs: [doc-nicap-1973-chronology-raleigh-county-airport-entry]
+      - value: Beaver, WV
+        refs: [doc-raleighregister-1973-10-17-strange-lights]
+  - id: cf-beckley1973-register-date
+    record: doc-raleighregister-1973-10-17-strange-lights
+    field: date of the Raleigh Register account
+    description: The blog gives both 16 and 17 October 1973.
+    status: open
+    candidates:
+      - value: 16 October 1973
+        refs: [doc-raleighregister-1973-10-17-strange-lights]
+      - value: 17 October 1973
+        refs: [doc-raleighregister-1973-10-17-strange-lights]
+  - id: cf-beckley1973-appearance
+    record: rpt-1973-10-15-beckley-raleigh-county-airport
+    field: what the object looked like
+    description: UPI quotes no definite shape; the blog describes red, green and white lights changing colour. They may come from different witnesses or aspects.
+    status: open
+    candidates:
+      - value: no definite shape
+        refs: [doc-columbuscitizenjournal-1973-10-17-beckley]
+      - value: red, green and white lights changing colour together
+        refs: [doc-raleighregister-1973-10-17-strange-lights]
+open_questions:
+  - id: oq-beckley1973-papers
+    question: What did the Raleigh Register (16-17 October 1973) and the Beckley Post-Herald print? Page images have not been read.
+  - id: oq-beckley1973-nicap
+    question: Is NICAP's Morgantown entry the Raleigh County Airport event, and what does UFOE II, Section VIII, say?
+  - id: oq-beckley1973-pilot
+    question: Is the pilot in the UPI item the same as the Cessna 182 pilot, and who were the other witnesses?
+  - id: oq-beckley1973-airport
+    question: Which airport was it, and where is Bolt Mountain relative to it?
+  - id: oq-beckley1973-context
+    question: What were the moon, weather and local air traffic that night? None was found.
+  - id: oq-beckley1973-research
+    question: Do APRO, MUFON, CUFOS or NUFORC files hold the case? None was found.
+claims_ledger:
+  - claim: Several people at Raleigh County Airport, including a weather specialist and a pilot, saw an object for 30 to 40 minutes from about 8:45 p.m.
+    status_as_written: Stated by UPI in one wire item; no file or local page read.
+    refs: [doc-columbuscitizenjournal-1973-10-17-beckley]
+  - claim: The lights were red, green and white, changed colour together and hovered about 15 minutes.
+    status_as_written: Relayed by a blog from the Raleigh Register; the paper was not read.
+    refs: [doc-raleighregister-1973-10-17-strange-lights]
+  - claim: It was most likely a military helicopter about 20 miles away.
+    status_as_written: A supervisor's remark, second-hand through a blog.
+    refs: [doc-raleighregister-1973-10-17-strange-lights]
+narrative_drift:
+  - topic: What was seen
+    earliest: 'UPI, 17 Oct 1973: no definite shape, 30 to 40 minutes'
+    later: 'Blog, 2022 (from the Raleigh Register): red, green and white lights changing colour, hover about 15 minutes, chase, departure toward Bolt Mountain'
+    refs: [doc-columbuscitizenjournal-1973-10-17-beckley, doc-raleighregister-1973-10-17-strange-lights]
+  - topic: Where it is filed
+    earliest: 'UPI, 17 Oct 1973: Raleigh County Airport, Beckley'
+    later: 'NICAP chronology: filed under Morgantown, WV; blog: Beaver, WV'
+    refs: [doc-columbuscitizenjournal-1973-10-17-beckley, doc-nicap-1973-chronology-raleigh-county-airport-entry, doc-raleighregister-1973-10-17-strange-lights]

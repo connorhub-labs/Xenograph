@@ -1,0 +1,128 @@
+id: rpt-1973-10-15-beckley-raleigh-county-airport
+record_type: report
+source: document
+source_ref:
+  document: doc-columbuscitizenjournal-1973-10-17-beckley
+  also:
+    - ref: doc-raleighregister-1973-10-17-strange-lights
+    - ref: doc-nicap-1973-chronology-raleigh-county-airport-entry
+category: aerial
+observed:
+  start:
+    as_written: Monday night, about 8:45 p.m.
+    value: '1973-10-15T20:45'
+    precision: approx_quarter_hour
+    status: known
+    origin: press
+    ref: doc-columbuscitizenjournal-1973-10-17-beckley
+    verification: verified_ocr
+    note: Local time not stated by the source; date taken from the paper's date (Wednesday 17 October 1973) and "Monday night".
+  duration:
+    as_written: 30 to 40 minutes (UPI); about 15 minutes of hovering (Raleigh Register via blog)
+    status: conflicting
+    candidates:
+      - value: 30 to 40 minutes in sight
+        origin: press
+        ref: doc-columbuscitizenjournal-1973-10-17-beckley
+        verification: verified_ocr
+      - value: about 15 minutes of hovering
+        origin: secondary
+        ref: doc-raleighregister-1973-10-17-strange-lights
+        verification: secondary_only
+    note: These may measure different things (time in sight against time hovering). Nothing is picked.
+location:
+  as_written: Raleigh County Airport, Beckley, West Virginia
+  precision: site
+  status: conflicting
+  origin: press
+  ref: doc-columbuscitizenjournal-1973-10-17-beckley
+  note: The NICAP chronology files a matching entry under Morgantown, WV; the blog places the airport in Beaver, WV. Neither fits the UPI dateline of Beckley.
+  candidates:
+    - value: Raleigh County Airport, Beckley, W.Va.
+      origin: press
+      ref: doc-columbuscitizenjournal-1973-10-17-beckley
+      verification: verified_ocr
+    - value: Morgantown, WV (airport named as Raleigh County)
+      origin: secondary
+      ref: doc-nicap-1973-chronology-raleigh-county-airport-entry
+      verification: verified
+      pages: 15 Oct entry
+    - value: Beaver, WV
+      origin: secondary
+      ref: doc-raleighregister-1973-10-17-strange-lights
+      verification: secondary_only
+witnesses:
+  count:
+    as_written: several people
+    status: not_stated
+    origin: press
+    ref: doc-columbuscitizenjournal-1973-10-17-beckley
+  kind:
+    - civilian
+    - pilot
+    - official
+  people:
+    - ref: person:howard-moneypenny
+      role: witness
+      origin: press
+      source: doc-columbuscitizenjournal-1973-10-17-beckley
+    - ref: witness:beckley-1973-pilot
+      role: witness
+      origin: secondary
+      source: doc-raleighregister-1973-10-17-strange-lights
+    - ref: group:beckley-1973-10-15-airport-observers
+      role: witness
+      origin: press
+      source: doc-columbuscitizenjournal-1973-10-17-beckley
+features:
+  shape:
+    - term: not_stated
+      as_written: no definite shape
+      origin: press
+      ref: doc-columbuscitizenjournal-1973-10-17-beckley
+  light:
+    - color: red
+      as_written: red, green and white lights
+      origin: secondary
+      ref: doc-raleighregister-1973-10-17-strange-lights
+    - color: green
+      as_written: red, green and white lights
+      origin: secondary
+      ref: doc-raleighregister-1973-10-17-strange-lights
+    - color: white
+      as_written: red, green and white lights
+      origin: secondary
+      ref: doc-raleighregister-1973-10-17-strange-lights
+  motion:
+    - term: hovering
+      as_written: hovered about 15 minutes at a bearing of 300 degrees
+      origin: secondary
+      ref: doc-raleighregister-1973-10-17-strange-lights
+    - term: departure_reported
+      as_written: left toward Bolt Mountain
+      origin: secondary
+      ref: doc-raleighregister-1973-10-17-strange-lights
+sensors: []
+details:
+  - text: The lights are said to have changed colour together.
+    origin: secondary
+    ref: doc-raleighregister-1973-10-17-strange-lights
+    verification: secondary_only
+  - text: Howard Moneypenny, a weather service specialist, said he had no idea of the object's distance or size and that visibility was unlimited.
+    origin: press
+    ref: doc-columbuscitizenjournal-1973-10-17-beckley
+    verification: verified_ocr
+  - text: An unnamed pilot is said to have chased the lights in a Cessna 182 and never got closer (Raleigh Register via blog; the NICAP entry also mentions a chase by a local pilot).
+    origin: secondary
+    ref: doc-raleighregister-1973-10-17-strange-lights
+    verification: secondary_only
+  - text: The blog says at least 200 further calls came in over the following days.
+    origin: secondary
+    ref: doc-raleighregister-1973-10-17-strange-lights
+    verification: secondary_only
+summary: Several people at Raleigh County Airport, near Beckley, West Virginia, among them a weather specialist and a pilot, reported an object of no definite shape from about 8:45 p.m. on Monday 15 October 1973 for 30 to 40 minutes (UPI). A local-paper account relayed by a blog describes red, green and white lights changing colour together, a hover of about 15 minutes, a chase by a pilot in a Cessna 182 and a departure toward Bolt Mountain.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
