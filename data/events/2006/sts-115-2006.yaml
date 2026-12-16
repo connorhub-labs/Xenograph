@@ -1,24 +1,211 @@
 id: evt-sts-115-2006
 record_type: event
 event_kind: encounter
-record_status: stub
 title: STS-115 floating object reports and photographs, 2006
 category: uap
+region: Earth orbit (Space Shuttle Atlantis)
 period:
-  start:
-    as_written: September 19–20, 2006
-    value: '2006-09-19'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
-    verification: verified
-    pages: section 20
-description: 'A 2026 article says the Atlantis crew reported and photographed a small floating object, which NASA said
-  resembled a small clip. Not compiled yet: nothing beyond this mention has been checked.'
+  start: '2006-09-19'
+  end: '2006-09-20'
+description: During the Atlantis STS-115 mission to the International Space Station, flight controllers on 19 September 2006
+  noticed an object near the shuttle in television camera images, and the crew later saw and photographed a second, small
+  floating object. Three more pieces were seen on 20 September. NASA offered plastic filler, shim stock or a clip as best
+  guesses. Extra inspections found no damage and the shuttle was cleared to return. Most details come from one 2026 article
+  and press summaries; the NASA status reports and the photograph were not located.
 referenced_by:
   - doc-everitt-2026-08-26-astronaut-ufo-sightings
-members: {}
+case_types:
+  - photo_film
+witnesses_summary:
+  - role: official
+    count: 1
+    note: Astronaut crew (six aboard) and flight controllers; Jett and Burbank are named.
+    source: rpt-2006-09-19-sts115-second-object
+objects_summary:
+  text: A small object near the shuttle on 19 September, a second one photographed from a window, and three more pieces on
+    20 September.
+  source: rpt-2006-09-19-sts115-second-object
+explanation_families:
+  - id: ordinary_debris
+    label: Shim stock, filler, clip or bag from the shuttle or station
+  - id: unidentified
+    label: Described as unidentified in NASA records
+members:
+  reports:
+    - rpt-2006-09-19-sts115-first-object
+    - rpt-2006-09-19-sts115-second-object
+    - rpt-2006-09-20-sts115-three-more-objects
+  documents:
+    - doc-everitt-2026-08-26-astronaut-ufo-sightings
+    - doc-ap-2006-09-20-astronauts-find-3-more-objects
+    - doc-wapo-2006-09-20-kaufman-landing-delayed
+    - doc-nsf-2006-09-20-nasa-clear-atlantis-reentry
+    - doc-nsf-2006-09-ufo-likely-shim-stock
+    - doc-spacecom-2006-09-mystery-objects-third-inspection
+    - doc-spacecom-2006-09-additional-inspections
+    - doc-sfn-2006-09-19-waveoff-status
+    - doc-nasa-sts115-mission-status-reports-2006-09
+    - doc-nasa-sts115-photo-s115-e-07201
+    - doc-globalsecurity-2006-09-20-shuttle-exterior
+    - doc-gizmodo-2012-04-10-ufos-spotted-by-astronauts
+  people:
+    - person:brent-jett
+    - person:daniel-burbank
+    - person:paul-dye
+    - person:wayne-hale
+    - person:steve-stich
+    - person:hans-schlegel
+    - person:ladd-everitt
+  analyses:
+    - ana-hale-2006-09-first-object-shim-stock
+    - ana-jett-2006-09-second-object-clip-or-bag
+    - ana-stich-2006-09-20-inspections-no-damage
+    - ana-everitt-2026-sts115-unidentified-objects
+timeline:
+  - when: 19 September 2006 (Tue)
+    start: '2006-09-19'
+    what: An object is seen near Atlantis in television camera images; controllers worry something came off the shuttle. Landing
+      is put off a day.
+    records:
+      - rpt-2006-09-19-sts115-first-object
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+      - ref: doc-ap-2006-09-20-astronauts-find-3-more-objects
+        strength: located
+  - when: 19 September 2006, around midday
+    start: '2006-09-19'
+    what: A second object is seen from a window and photographed; Jett reports it to Mission Control.
+    records:
+      - rpt-2006-09-19-sts115-second-object
+    sources:
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+      - ref: doc-ap-2006-09-20-astronauts-find-3-more-objects
+        strength: located
+  - when: 20 September 2006 (Wed)
+    start: '2006-09-20'
+    what: Three more pieces are seen; NASA runs a robotic-arm camera survey and a boom-sensor check. Hale briefs the press.
+    records:
+      - rpt-2006-09-20-sts115-three-more-objects
+      - ana-hale-2006-09-first-object-shim-stock
+    sources:
+      - ref: doc-ap-2006-09-20-astronauts-find-3-more-objects
+        strength: located
+      - ref: doc-nsf-2006-09-ufo-likely-shim-stock
+        strength: located
+  - when: 20 September 2006
+    start: '2006-09-20'
+    what: After the inspections NASA finds no damage and clears Atlantis for re-entry.
+    records:
+      - ana-stich-2006-09-20-inspections-no-damage
+    sources:
+      - ref: doc-nsf-2006-09-20-nasa-clear-atlantis-reentry
+        strength: located
+      - ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
+        strength: secondary_only
+conflicts:
+  - id: cf-sts115-photographer
+    record: rpt-2006-09-19-sts115-second-object
+    field: details
+    description: Who took the pictures of the second object.
+    status: open
+    candidates:
+      - value: Burbank, at Window 1
+        refs:
+          - doc-everitt-2026-08-26-astronaut-ufo-sightings
+      - value: Credited to Burbank in AP; other press snippets credit Jett or the crew in general
+        refs:
+          - doc-ap-2006-09-20-astronauts-find-3-more-objects
+          - doc-sfn-2006-09-19-waveoff-status
+  - id: cf-sts115-second-object-look
+    record: rpt-2006-09-19-sts115-second-object
+    field: details
+    description: What the second object looked like.
+    status: open
+    candidates:
+      - value: A small C-shaped clip (NASA caption, as relayed by Everitt)
+        refs:
+          - doc-everitt-2026-08-26-astronaut-ufo-sightings
+      - value: A picture-hanging clip, perhaps a garbage bag (Jett, per AP)
+        refs:
+          - doc-ap-2006-09-20-astronauts-find-3-more-objects
+      - value: Some kind of a metal clip; probably a plastic bag (press snippets)
+        refs:
+          - doc-sfn-2006-09-19-waveoff-status
+  - id: cf-sts115-first-object-how
+    record: rpt-2006-09-19-sts115-first-object
+    field: details
+    description: How the first object came to be seen.
+    status: open
+    candidates:
+      - value: Seen in television camera images after reaction-control tests
+        refs:
+          - doc-everitt-2026-08-26-astronaut-ufo-sightings
+      - value: Drifted away during a landing-systems test
+        refs:
+          - doc-ap-2006-09-20-astronauts-find-3-more-objects
+open_questions:
+  - id: oq-sts115-identity
+    question: Was the second object ever identified? No source read gives a final identification.
+    records:
+      - rpt-2006-09-19-sts115-second-object
+  - id: oq-sts115-nasa-text
+    question: What do the NASA status reports for these flight days say, with times and decisions?
+    records:
+      - rpt-2006-09-19-sts115-first-object
+      - rpt-2006-09-20-sts115-three-more-objects
+  - id: oq-sts115-photo
+    question: What does frame S115-E-07201 show, and what exactly does its NASA caption say?
+    records:
+      - rpt-2006-09-19-sts115-second-object
+  - id: oq-sts115-gizmodo
+    question: Is the video of three metallic objects in the 2012 Gizmodo piece from STS-115 at all?
+    records: []
+  - id: oq-sts115-sides
+    question: Is there UFO-research or skeptic coverage of this episode? None was found.
+    records: []
+claims_ledger:
+  - claim: Two floating objects were seen on 19 September 2006 and three more on 20 September.
+    status_as_written: AP (summary read) and Everitt (2026).
+    refs:
+      - doc-ap-2006-09-20-astronauts-find-3-more-objects
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - claim: NASA's best guess for the first object was plastic filler between tiles.
+    status_as_written: AP; Hale remarks via a NASASpaceFlight snippet.
+    refs:
+      - doc-ap-2006-09-20-astronauts-find-3-more-objects
+      - doc-nsf-2006-09-ufo-likely-shim-stock
+  - claim: The photographed object resembled a small C-shaped clip.
+    status_as_written: Everitt's account of a NASA caption; the caption was not seen.
+    refs:
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - claim: No damage to the orbiter was found.
+    status_as_written: Space.com snippet; Everitt.
+    refs:
+      - doc-spacecom-2006-09-additional-inspections
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+narrative_drift:
+  - topic: How the first object was found
+    earliest: 'AP, 20 September 2006: it drifted away during a landing-systems test; NASA guessed plastic filler.'
+    later: 'Everitt, 2026: controllers noticed an unidentified object near the shuttle in television camera images after reaction-control
+      tests.'
+    refs:
+      - doc-ap-2006-09-20-astronauts-find-3-more-objects
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - topic: Who photographed the second object
+    earliest: 'AP, 2006: credited to Burbank.'
+    later: 'Everitt, 2026: Burbank at Window 1 with a digital still camera, frame S115-E-07201, "small C-shaped clip".'
+    refs:
+      - doc-ap-2006-09-20-astronauts-find-3-more-objects
+      - doc-everitt-2026-08-26-astronaut-ufo-sightings
+  - topic: Later retelling as UFO video
+    earliest: 'Press, September 2006: debris of uncertain identity.'
+    later: 'Gizmodo, 2012: video of three metallic objects said to be seen by astronauts; link to STS-115 unconfirmed.'
+    refs:
+      - doc-ap-2006-09-20-astronauts-find-3-more-objects
+      - doc-gizmodo-2012-04-10-ufos-spotted-by-astronauts
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
