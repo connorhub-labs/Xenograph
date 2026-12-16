@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 80 | 284 |
+| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 81 | 285 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 64 | 103 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 2 | 3 | 55 |
-| **All** | 2 | 6 | 142 | 115 | 46 | 154 | **465** |
+| **All** | 2 | 6 | 142 | 115 | 46 | 155 | **466** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -284,6 +284,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *In Plain Sight* (`doc-coulthart-2021-in-plain-sight`) | Ross Coulthart | 2021 | Pointer only | [Alien technology and reverse engineering](topics/alien-technology.md) |  |
 | *Levelland (Kevin Randle, 2021), pp. 23-31 on the White Sands patrols* (`doc-randle-2021-levelland`) | Kevin D. Randle | 2021 | Not located | [White Sands Proving Ground military police sightings, 3 November 1957 (air intelligence report of 13 November)](events/new-mexico-1957-11-13.md) |  |
 | *Search for the Unknown: Canada's UFO Files and the Rise of Conspiracy Theory* (`doc-hayes-2021-search-for-the-unknown`) | Matthew Hayes | 2021 | Not located | [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
+| *Skinwalkers at the Pentagon* (`doc-lacatski-2021-skinwalkers-pentagon`) | James T. Lacatski, Colm A. Kelleher and George Knapp | 2021 | Not located | Davis, California, road encounter (`evt-davis-california-2007-08`) |  |
 | *The Believer: Alien Encounters, Hard Science, and the Passion of John Mack* (`doc-blumenthal-2021-the-believer`) | Ralph Blumenthal | 2021 | Not located | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Trinity: The Best-Kept Secret* (`doc-vallee-harris-2021-trinity`) | Jacques Vallee and Paola Harris | 2021 | Not located | Reported crash and recovery near San Antonio, New Mexico (`evt-san-antonio-new-mexico-1945`); [Crash retrievals](topics/crash-retrievals.md); An object was recovered near San Antonio, New Mexico, in August 1945 (`clm-san-antonio-1945-recovery`) |  |
 | *UFOs Before Roswell: European Foo Fighters 1940-1945* (`doc-rendall-2021-ufos-before-roswell`) | Graeme Rendall | 2021 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
