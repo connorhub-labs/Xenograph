@@ -1,18 +1,159 @@
 id: evt-dayton-indianapolis-1948-10-14
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Pilot's report between Dayton, Ohio, and Indianapolis, 14 October 1948
 category: uap
 period:
   start: '1948-10-14'
-description: 'Project Grudge incident 181, near Dayton, Ohio: a comment page filmed with the Fukuoka file discusses what a
-  pilot flying at speed saw whizzing past, and NICAP''s chronology lists an Air Force major''s report between Dayton and Indianapolis.
-  Not compiled yet: these details come only from the records that mention it.'
-referenced_by:
-  - doc-bluebook-1948-10-15-fukuoka-case-file
-  - doc-nicap-1948-chronology-sighting-list
-members: {}
+  end: '1948-10-14'
+description: An Air Force pilot, described by NICAP as a major, reported a UFO between Dayton, Ohio, and Indianapolis on 14 October
+  1948 (Project Grudge incident 181). NICAP gives an up-and-down path; a comment page filmed with the Fukuoka file discusses objects
+  passing at speed and suggests balloons or birds. Blue Book's listing marks the case file missing and gives the evaluation "Other (REFLECTION)".
+  The pilot's name, the time and the aircraft are in no source read.
+members:
+  reports:
+    - bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+  analyses:
+    - ana-bluebook-1948-10-14-dayton-ohio-indianapolis-ind-af-evaluation
+    - ana-grudge-1948-incident-181-speed-comment
+  documents:
+    - doc-bluebook-1948-10-15-fukuoka-case-file
+    - doc-nicap-1948-chronology-sighting-list
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-03
+    - doc-fund-report-c-13-dayton-indianapolis-1948
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Between Dayton, Ohio, and Indianapolis, Indiana
+case_types:
+  - aircrew
+  - government_release
+witnesses_summary:
+  - count: 1
+    role: pilot
+    note: An Air Force pilot, a major per NICAP; unnamed in every source read.
+    source: bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+objects_summary:
+  source: bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+  text: One object moving in an up-and-down path (NICAP), or objects passing the plane at speed (Grudge comment page); the sources do
+    not say which fits the pilot's own words.
+explanation_families:
+  - id: reflection
+    label: Reflection (Blue Book listing)
+  - id: passing_objects
+    label: Balloons, birds or other stationary objects seen from a moving plane
+timeline:
+  - records:
+      - ana-grudge-1948-incident-181-speed-comment
+    sources:
+      - ref: doc-bluebook-1948-10-15-fukuoka-case-file
+        strength: verified_ocr_or_transcription
+    start: '1948'
+    what: A typed comment on incident 181 offers balloons, birds or other relatively stationary objects as an explanation and says no
+      astronomical explanation fits.
+    when: Grudge period (undated)
+  - records:
+      - ana-bluebook-1948-10-14-dayton-ohio-indianapolis-ind-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+    start: '1948'
+    what: Blue Book's case listing records the evaluation "Other (REFLECTION)" and marks the case file missing.
+    when: Undated
+  - records:
+      - bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+    sources:
+      - ref: doc-nicap-1948-chronology-sighting-list
+        strength: secondary_only
+      - ref: doc-bluebook-1948-10-15-fukuoka-case-file
+        strength: verified_ocr_or_transcription
+    start: '1948-10-14'
+    what: An Air Force pilot, a major, reports a UFO moving up and down on a flight between Dayton, Ohio, and Indianapolis (NICAP);
+      a Grudge form gives the source as "USAF Pilot".
+    when: 14 October 1948 (time not stated)
+  - sources:
+      - ref: doc-bluebook-1948-10-15-fukuoka-case-file
+        strength: verified_primary
+    start: '1948-11-09'
+    what: Requests about the Fukuoka file begin; two pages of incident 181 happen to be filmed with that file, for a reason not stated.
+    when: From 9 November 1948
+conflicts:
+  - id: cf-dayind-what-seen
+    record: bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+    field: features.motion
+    status: open
+    description: 'What the pilot saw: one object in an up-and-down path, or objects passing at speed.'
+    candidates:
+      - value: A UFO in an oscillatory path with up and down motions (NICAP)
+        refs:
+          - doc-nicap-1948-chronology-sighting-list
+      - value: Objects whizzing past a plane at about 160 mph, in the comment page's paraphrase of the pilot
+        refs:
+          - doc-bluebook-1948-10-15-fukuoka-case-file
+  - id: cf-dayind-location
+    record: bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+    field: location
+    status: open
+    description: Wording of the place; the three are compatible.
+    candidates:
+      - value: Dayton, Ohio-Indianapolis, Ind
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: Between Dayton, Ohio, and Indianapolis, Ind.
+        refs:
+          - doc-nicap-1948-chronology-sighting-list
+      - value: Near Dayton, Ohio
+        refs:
+          - doc-bluebook-1948-10-15-fukuoka-case-file
+open_questions:
+  - id: oq-dayind-pilot
+    question: Who was the pilot, what unit and aircraft, and what were the time, altitude and direction of flight? None are in any source
+      read.
+    records:
+      - bluebook-1948-10-14-dayton-ohio-indianapolis-ind
+  - id: oq-dayind-comment-author
+    question: Who wrote the typed comment on page 12 of the incident 181 copy, and when?
+    records:
+      - ana-grudge-1948-incident-181-speed-comment
+    next_sources:
+      - doc-bluebook-1948-10-15-fukuoka-case-file
+  - id: oq-dayind-reflection
+    question: What does the listing's evaluation "Other (REFLECTION)" rest on?
+    records:
+      - ana-bluebook-1948-10-14-dayton-ohio-indianapolis-ind-af-evaluation
+  - id: oq-dayind-fund
+    question: What does Fund report C-13 say beyond the NICAP line?
+    next_sources:
+      - doc-fund-report-c-13-dayton-indianapolis-1948
+  - id: oq-dayind-file
+    question: Does the case file exist on NARA microfilm T1206 roll 3 (file 217; not opened), and why were two incident 181 pages filmed
+      with the Fukuoka file?
+    next_sources:
+      - doc-nara-t1206-roll-03
+  - id: oq-dayind-press
+    question: Did Dayton or Indianapolis papers of 14-16 October 1948 report it? No local press was searched.
+claims_ledger:
+  - claim: The pilot saw an object moving up and down.
+    refs:
+      - doc-nicap-1948-chronology-sighting-list
+    status_as_written: NICAP chronology entry; secondary, credited to Fund report C-13 and Grudge case 181; the intelligence report
+      is stated to be missing.
+  - claim: The objects could not have been birds.
+    refs:
+      - doc-bluebook-1948-10-15-fukuoka-case-file
+    status_as_written: The pilot's view as paraphrased on the comment page, which gives it little credence.
+  - claim: The case is a reflection.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: Evaluation "Other (REFLECTION)" in the listing; reasons not read.
+narrative_drift:
+  - topic: What was seen
+    earliest: 'Grudge comment page (undated): objects passing a plane at speed.'
+    later: 'NICAP chronology (date of page not established): one object moving up and down. No other retellings found.'
+    refs:
+      - doc-bluebook-1948-10-15-fukuoka-case-file
+      - doc-nicap-1948-chronology-sighting-list
