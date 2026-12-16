@@ -1,14 +1,290 @@
 id: evt-varig-santa-catarina-1954-08-06
 record_type: event
 event_kind: encounter
-record_status: stub
-title: "Varig airliner red light off Santa Catarina, 6 August 1954"
+record_status: in_progress
+title: Varig DC-3 light on the Porto Alegre to Rio route, 5 or 6 August 1954
 category: uap
 period:
-  start: {as_written: "August 6, 1954", value: "1954-08-06", precision: day, status: known, origin: secondary, ref: doc-apro-1957-07-bulletin-we-have-visitors, pages: '8', verification: verified_ocr}
-description: >-
-  A 1957 bulletin account says the pilot of a Varig DC-3 flying from Porto Alegre to Rio saw a bright red light over the sea after passing Florianopolis. A list of the author's papers dates the case 5 August. Not compiled or checked.
-referenced_by: [doc-apro-1957-07-bulletin-we-have-visitors]
+  start: '1954-08-05'
+  end: '1954-08-06'
+  note: 'Flight date 5 or 6 August 1954: see conflict cf-varig54-date.'
+region: Air route from Porto Alegre, Rio Grande do Sul, to Rio de Janeiro, off Santa Catarina and Paraná, Brazil
+write_up: docs/events/varig-santa-catarina-1954-08-06.md
+description: A Varig DC-3 flew from Porto Alegre toward Rio de Janeiro on 5 or 6 August 1954, and its crew reported a light
+  that stayed near the plane for some time before the crew decided to land at São Paulo. Two accounts exist and they differ
+  in detail. A one-page typed crew statement in the Brazilian Air Force UFO dossier at the Arquivo Nacional (stamped 6-8-54)
+  gives clock times of about 17:17 to 18:55 and a strong light, at times yellowish, that changed in brightness, height and
+  speed. Olavo Fontes's APRO Bulletin article of July 1957 gives a bright red light and a large fireball, a chase of almost
+  two hours, an alert of Air Force services and the verdict "UNKNOWN". No newspaper copy, Air Force evaluation or skeptic
+  treatment has been found, so the account rests on one page and one article.
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: almost two hours (Fontes, 1957)
+  approx_minutes: 120
+  source: rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+  note: The crew statement gives clock times from a first light at 18:18 to a fix after 18:55 (about 40 minutes); see conflict
+    cf-varig54-times.
+witnesses_summary:
+  - role: aircrew
+    count: 3
+    note: Commander, co-pilot and radio operator signed the statement; Fontes names the same three roles and adds a second
+      airliner commander and two air force officers.
+    source: brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+objects_summary:
+  text: A strong light, at times yellowish (crew statement) or bright red (Fontes), that changed in brightness, height and
+    speed near the plane; Fontes adds a large fireball.
+  source: brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+explanation_families:
+  - id: not_identified
+    label: Not identified (as stated by Fontes)
+referenced_by:
+  - doc-apro-1957-07-bulletin-we-have-visitors
 members:
-  documents: [doc-apro-1957-07-bulletin-we-have-visitors]
-record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
+  reports:
+    - brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+    - rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+  documents:
+    - doc-arx-0003
+    - doc-apro-1957-07-bulletin-we-have-visitors
+    - doc-project1947-fontes-papers-inventory
+    - doc-shg-fontes-papers-inventory
+    - doc-revistaufo-2008-documentos-disponiveis-coreg
+  people:
+    - person:olavo-fontes
+    - group:varig-1954-crew
+    - group:varig-1954-second-airliner-crew
+  analyses:
+    - ana-fontes-1957-varig-unknown
+timeline:
+  - when: Aug 5 or 6, 1954
+    start: '1954-08-06'
+    what: 'The flight date is conflicting: the crew statement is stamped 6-8-54 and Fontes gives 6 August; an inventory entry
+      of his papers gives 5 August.'
+    records:
+      - brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+      - rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    sources:
+      - ref: doc-arx-0003
+        strength: verified_ocr_or_transcription
+      - ref: doc-apro-1957-07-bulletin-we-have-visitors
+        strength: verified_ocr_or_transcription
+      - ref: doc-project1947-fontes-papers-inventory
+        strength: secondary_only
+  - when: Aug 6, 1954, evening (no time agreed)
+    start: '1954-08-06'
+    what: The plane goes below an altostratus layer near 2,400 m and the light is lost (statement); the crew decides to land
+      at São Paulo, at Congonhas per Fontes, who says Air Force intelligence officers questioned the crew for three hours.
+    records:
+      - brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+      - rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    sources:
+      - ref: doc-arx-0003
+        strength: verified_ocr_or_transcription
+      - ref: doc-apro-1957-07-bulletin-we-have-visitors
+        strength: verified_ocr_or_transcription
+  - when: Aug 6, 1954, 17:17 (statement) or 5:00 p.m. (Fontes)
+    start: 1954-08-06T17:00
+    what: The DC-3 takes off from Porto Alegre for Rio de Janeiro (the statement calls it an extra cargo flight; Fontes a
+      scheduled non-stop trip).
+    records:
+      - brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+      - rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    sources:
+      - ref: doc-arx-0003
+        strength: verified_ocr_or_transcription
+      - ref: doc-apro-1957-07-bulletin-we-have-visitors
+        strength: verified_ocr_or_transcription
+  - when: Aug 6, 1954, 18:18 (statement)
+    start: 1954-08-06T18:18
+    what: After a position fix, the crew sees a strong light on the left; it is seen again near Guaratuba.
+    records:
+      - brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+    sources:
+      - ref: doc-arx-0003
+        strength: verified_ocr_or_transcription
+  - when: Aug 6, 1954, 18:55 (statement)
+    start: 1954-08-06T18:55
+    what: The statement notes the Paranaguá traverse at this time; the crew switches off all lights and asks another Varig
+      plane by radio, which does not see the light.
+    records:
+      - brazil-1954-08-06-air-route-porto-alegre-to-rio-arx-0003
+    sources:
+      - ref: doc-arx-0003
+        strength: verified_ocr_or_transcription
+  - when: Aug 6, 1954, 7:00 p.m. to about 10:00 p.m. (Fontes)
+    start: 1954-08-06T19:00
+    what: Fontes has the plane over Florianópolis at 7:00 p.m., a bright red light about 500 m above it over the sea, and
+      at about 10:00 p.m. a large fireball near Paranaguá Bay.
+    records:
+      - rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    sources:
+      - ref: doc-apro-1957-07-bulletin-we-have-visitors
+        strength: verified_ocr_or_transcription
+  - when: Jul 1957
+    start: 1957-07
+    what: Fontes prints the account as Incident 4 of "We Have Visitors" in the APRO Bulletin, pp. 8-9, the earliest printed
+      telling found.
+    records:
+      - ana-fontes-1957-varig-unknown
+    sources:
+      - ref: doc-apro-1957-07-bulletin-we-have-visitors
+        strength: verified_ocr_or_transcription
+  - when: Oct 31, 2008
+    start: '2008-10-31'
+    what: Nine Air Force UFO folders go to the Arquivo Nacional; a Revista UFO list mentions "a Varig captain's account and
+      summary of 1954" among them. Whether this is the one-page statement is not established.
+    sources:
+      - ref: doc-revistaufo-2008-documentos-disponiveis-coreg
+        strength: secondary_only
+conflicts:
+  - id: cf-varig54-date
+    record: rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    field: observed.start
+    status: open
+    description: 'Flight date: 6 August 1954 (Fontes in the bulletin; the stamp on the crew statement, which may be a filing
+      date) against 5 August 1954 (an inventory entry of his papers, with the same item code U-559).'
+    candidates:
+      - value: '1954-08-06'
+        refs:
+          - doc-apro-1957-07-bulletin-we-have-visitors
+          - doc-arx-0003
+      - value: '1954-08-05'
+        refs:
+          - doc-project1947-fontes-papers-inventory
+  - id: cf-varig54-times
+    record: rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    field: observed.duration
+    status: open
+    description: 'Clock times: the crew statement has takeoff 17:17, a first strong light at 18:18 and the Paranaguá traverse
+      at 18:55; Fontes has takeoff 5:00 p.m., Florianópolis 7:00 p.m. and the fireball near Paranaguá Bay at about 10:00 p.m.,
+      with a chase of almost two hours. Both cannot place Paranaguá correctly.'
+    candidates:
+      - value: Paranaguá traverse 18:55
+        refs:
+          - doc-arx-0003
+      - value: near Paranaguá Bay about 22:00
+        refs:
+          - doc-apro-1957-07-bulletin-we-have-visitors
+  - id: cf-varig54-colour
+    record: rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    field: features.light
+    status: open
+    description: 'Colour and form: the crew statement says a strong light, at times yellowish, compared to a runway light
+      and once to a balloon shape; Fontes says a bright red light, then a huge fireball.'
+    candidates:
+      - value: strong light, at times yellowish
+        refs:
+          - doc-arx-0003
+      - value: bright red light; huge fireball
+        refs:
+          - doc-apro-1957-07-bulletin-we-have-visitors
+  - id: cf-varig54-second-plane
+    record: rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    field: witnesses
+    status: open
+    description: 'Second plane: the statement says another Varig plane, asked by radio, did not see the light; Fontes says
+      the commander of an airliner flying Rio to Porto Alegre saw the object head out to sea a few minutes later (possibly
+      a different plane). Crew given names on the page also differ from the names Fontes prints; no identification is attempted.'
+    candidates:
+      - value: second plane did not see it
+        refs:
+          - doc-arx-0003
+      - value: second airliner saw it head out to sea
+        refs:
+          - doc-apro-1957-07-bulletin-we-have-visitors
+  - id: cf-varig54-outcome
+    record: rpt-1957-07-fontes-varig-dc3-porto-alegre-rio
+    field: summary
+    status: open
+    description: 'Outcome: the statement says the crew decided to land at São Paulo and has no verdict; Fontes adds Congonhas,
+      a three-hour Air Force interview, a press ban and the verdict "UNKNOWN".'
+    candidates:
+      - value: decision to land at São Paulo, no verdict
+        refs:
+          - doc-arx-0003
+      - value: landed at Congonhas; verdict UNKNOWN
+        refs:
+          - doc-apro-1957-07-bulletin-we-have-visitors
+open_questions:
+  - id: oq-varig54-date
+    question: 'Which day was the flight, 5 or 6 August 1954, and is the 6-8-54 stamp a filing date? Next to check: the Hemeroteca
+      Digital Brasileira, Rio and Porto Alegre papers, 6-10 August 1954.'
+    records:
+      - doc-arx-0003
+      - doc-project1947-fontes-papers-inventory
+  - id: oq-varig54-press
+    question: Did Brazilian newspapers print the case, and did the Air Force stop briefing the press, as Fontes says? No newspaper
+      page has been found.
+    records:
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - id: oq-varig54-fab
+    question: Did the Air Force record a verdict? Fontes's "UNKNOWN" is the only one; the dossier page has none. Is the "captain's
+      account and summary of 1954" in the 2008 transfer list a second document?
+    records:
+      - doc-arx-0003
+      - doc-revistaufo-2008-documentos-disponiveis-coreg
+  - id: oq-varig54-inventory
+    question: Why does the inventory list the case under two dates and spell the airline "VARGIS" in one entry? One entry
+      is an article in "The Brazilian Flying Saucer Review"; has that article been seen?
+    records:
+      - doc-project1947-fontes-papers-inventory
+  - id: oq-varig54-clock
+    question: How can 18:55 and about 22:00 both describe the Paranaguá area? No source read settles it.
+    records:
+      - doc-arx-0003
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - id: oq-varig54-other-treatments
+    question: What do Lorenzen, Hall, Vallée, Brazilian UFO-research periodicals or skeptics say about the case? None has
+      been read.
+claims_ledger:
+  - claim: The light was a large fireball that chased the plane for almost two hours.
+    status_as_written: Stated by Fontes in 1957; the crew statement gives a strong light over about 40 minutes and a balloon-shape
+      remark.
+    refs:
+      - doc-apro-1957-07-bulletin-we-have-visitors
+      - doc-arx-0003
+  - claim: A ground controller called it "an alien, unknown craft" and told the crew to switch off their lights.
+    status_as_written: Stated by Fontes in 1957, single source; the statement mentions no controller.
+    refs:
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - claim: Air Force security and Air Defence services were alerted, and two officers in an interceptor saw the object near
+      Santa Cruz.
+    status_as_written: Stated by Fontes in 1957; no Air Force record seen.
+    refs:
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - claim: The verdict was "UNKNOWN".
+    status_as_written: Stated by Fontes in 1957 without naming who gave it; not on the dossier page.
+    refs:
+      - doc-apro-1957-07-bulletin-we-have-visitors
+      - ana-fontes-1957-varig-unknown
+narrative_drift:
+  - topic: The light
+    earliest: 'Crew statement stamped 6-8-54: a strong light, at times yellowish, changing in brightness, height and speed,
+      compared to a runway light and once to a balloon shape.'
+    later: 'APRO Bulletin, July 1957 (Fontes): a bright red light about 500 m above the plane, then a huge fireball.'
+    refs:
+      - doc-arx-0003
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - topic: Duration
+    earliest: 'Crew statement: from about 18:18 to after 18:55.'
+    later: 'Fontes, 1957: a chase of almost two hours, to about 10:00 p.m.'
+    refs:
+      - doc-arx-0003
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - topic: Official response
+    earliest: 'Crew statement: no official comment.'
+    later: 'Fontes, 1957: Air Force alerts, a three-hour interview, a press ban and the verdict "UNKNOWN".'
+    refs:
+      - doc-arx-0003
+      - doc-apro-1957-07-bulletin-we-have-visitors
+  - topic: Second plane
+    earliest: 'Crew statement: a second Varig plane, asked by radio, did not see it.'
+    later: 'Fontes, 1957: a second airliner''s commander saw it head out to sea.'
+    refs:
+      - doc-arx-0003
+      - doc-apro-1957-07-bulletin-we-have-visitors
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
