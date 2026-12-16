@@ -1,17 +1,261 @@
 id: evt-france-wave-1954-autumn
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: French wave of reports, autumn 1954
 category: uap
 period:
-  start: '1954'
-description: 'A large body of reports in France in 1954, called the 1954 French flap on Patrick Gross''s site, which files the
-  Rouen photograph under it while saying the picture does not belong to it. Not compiled yet: nothing else has been checked.'
+  start: 1954-09
+  end: 1954-11
+description: 'A large body of UFO reports in France in 1954, called the 1954 French flap by Patrick Gross (2,492 files for
+  the year, by his count). The Quarouble railway-line report of 10 September drew national press from 12 September; Aimé Michel
+  later argued that reports lined up on straight lines, which Donald Menzel disputed; the Air Ministry issued a communique
+  on 15 October. Sources read for this record are thin: press and web summaries, none verified on the page, and the French
+  originals were not opened.'
 referenced_by:
   - doc-patrickgross-rouen-1954-03-case-page
   - evt-rouen-france-1954-03
-members: {}
+members:
+  reports: &id001
+    - bluebook-1954-08-30-paris-france
+    - bluebook-1954-09-07-france
+    - bluebook-1954-09-07-france-2
+    - bluebook-1954-09-30-lyon-france
+    - bluebook-1954-10-france
+  documents:
+    - doc-patrickgross-1954-french-flap-catalogue
+    - doc-francesoir-1954-09-14-quarouble
+    - doc-patrickgross-quarouble-1954-09-10
+    - doc-francesoir-1954-10-17-dossier
+    - doc-parisienlibere-1954-10-16-air-ministry
+    - doc-menzel-1965-orthoteny
+    - doc-michel-1958-mysterieux-objets-celestes
+    - doc-vallee-1966-challenge-to-science
+    - doc-patrickgross-rouen-1954-03-case-page
+  analyses:
+    - ana-michel-1958-orthoteny
+    - ana-menzel-1965-orthoteny-critique
+    - ana-airministry-1954-10-15-communique
+    - ana-french-press-1954-quarouble-hallucination
+  people:
+    - person:aime-michel
+    - person:marius-dewilde
+    - person:donald-menzel
+    - person:patrick-gross
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+region: France
+write_up: docs/events/france-wave-1954-autumn.md
+case_types:
+  - government_release
+explanation_families:
+  - id: orthoteny
+    label: Alignment (straight-line) argument and its critique
+  - id: hallucination
+    label: Waking hallucination suggested for one report
+timeline:
+  - when: Aug 30, 1954
+    start: '1954-08-30'
+    what: Blue Book lists a report at Paris (index entry only; the listing does not tie it to the wave).
+    records:
+      - bluebook-1954-08-30-paris-france
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Sep 7, 1954
+    start: '1954-09-07'
+    what: Blue Book lists two reports at France (index entries only).
+    records:
+      - bluebook-1954-09-07-france
+      - bluebook-1954-09-07-france-2
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Sep 10, 1954, about 22:30
+    start: 1954-09-10T22:30
+    what: 'Quarouble: Marius Dewilde reports two short figures near a dark mass on the rail line and a light that held him
+      still; the object rises.'
+    sources:
+      - ref: doc-francesoir-1954-09-14-quarouble
+        strength: located
+  - when: Sep 12-16, 1954
+    start: '1954-09-12'
+    what: Regional and Paris papers cover Quarouble; some compare it to films and raise a waking hallucination.
+    records:
+      - ana-french-press-1954-quarouble-hallucination
+    sources:
+      - ref: doc-patrickgross-quarouble-1954-09-10
+        strength: located
+  - when: Sep 14-15, 1954
+    start: '1954-09-14'
+    what: France-Soir prints the account (14th) and says Air Police inspectors found five indentations on a tie (15th).
+    sources:
+      - ref: doc-francesoir-1954-09-14-quarouble
+        strength: located
+  - when: Sep 24, 1954
+    start: '1954-09-24'
+    what: Alignment Bayonne-Vichy, later cited by Michel.
+    records:
+      - ana-michel-1958-orthoteny
+    sources:
+      - ref: doc-michel-1958-mysterieux-objets-celestes
+        strength: secondary_only
+  - when: Sep 26, 1954
+    start: '1954-09-26'
+    what: Challes-les-Eaux report, cited by Vallée p. 248 via Gross.
+    sources:
+      - ref: doc-vallee-1966-challenge-to-science
+        strength: secondary_only
+  - when: Sep 30, 1954
+    start: '1954-09-30'
+    what: Blue Book lists a report at Lyon (information only).
+    records:
+      - bluebook-1954-09-30-lyon-france
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Oct 2, 1954
+    start: '1954-10-02'
+    what: Bourg alignment, cited by Michel.
+    records:
+      - ana-michel-1958-orthoteny
+    sources:
+      - ref: doc-michel-1958-mysterieux-objets-celestes
+        strength: secondary_only
+  - when: Oct 7, 1954
+    start: '1954-10-07'
+    what: Saint-Savinien and Chalette alignment; Michel's map 10.
+    records:
+      - ana-michel-1958-orthoteny
+      - ana-menzel-1965-orthoteny-critique
+    sources:
+      - ref: doc-menzel-1965-orthoteny
+        strength: located
+  - when: Oct 15, 1954
+    start: '1954-10-15'
+    what: 'Air Ministry communique: two pilots saw no unidentified object.'
+    records:
+      - ana-airministry-1954-10-15-communique
+    sources:
+      - ref: doc-parisienlibere-1954-10-16-air-ministry
+        strength: located
+  - when: Oct 17, 1954
+    start: '1954-10-17'
+    what: France-Soir p. 7 reviews earlier saucer reports and dates the Marignane customs case to October 1952.
+    sources:
+      - ref: doc-francesoir-1954-10-17-dossier
+        strength: located
+  - when: Jul-Aug 1965
+    start: 1965-07
+    what: Menzel's critique of orthoteny appears in Flying Saucer Review.
+    records:
+      - ana-menzel-1965-orthoteny-critique
+    sources:
+      - ref: doc-menzel-1965-orthoteny
+        strength: located
+conflicts:
+  - id: cf-france54-marignane-date
+    record: evt-france-wave-1954-autumn
+    field: Marignane customs report date
+    description: Date of the Marignane customs-officer report.
+    status: open
+    candidates:
+      - value: 26-27 October 1952 (France-Soir, 17 October 1954)
+        refs:
+          - doc-francesoir-1954-10-17-dossier
+      - value: 27 September 1954 (widely cited; Gross says wrong; origin untraced)
+        refs:
+          - doc-patrickgross-1954-french-flap-catalogue
+  - id: cf-france54-extent
+    record: evt-france-wave-1954-autumn
+    field: period and scope
+    description: What counts as the wave.
+    status: open
+    candidates:
+      - value: autumn 1954, from the Quarouble report of 10 September (press)
+        refs:
+          - doc-patrickgross-quarouble-1954-09-10
+      - value: the whole year 1954, 2,492 files (Gross catalogue)
+        refs:
+          - doc-patrickgross-1954-french-flap-catalogue
+      - value: the Rouen photograph, filed under it by Gross though he says it does not belong; NICAP and Ballester-Olmos
+          place that photo in 1957
+        refs:
+          - doc-patrickgross-rouen-1954-03-case-page
+  - id: cf-france54-dewilde-marks
+    record: evt-france-wave-1954-autumn
+    field: Quarouble ground marks
+    description: How the marks at Quarouble were put in the press.
+    status: open
+    candidates:
+      - value: hammer-like marks on the sleepers and crumbled ballast (France-Soir, 14 September)
+        refs:
+          - doc-francesoir-1954-09-14-quarouble
+      - value: five indentations on a tie (France-Soir, 15 September, per Gross)
+        refs:
+          - doc-patrickgross-quarouble-1954-09-10
+    next_step: Read both France-Soir issues in French; the wording may differ only by translation.
+  - id: cf-france54-orthoteny-count
+    record: evt-france-wave-1954-autumn
+    field: lines on Michel's map 10
+    description: Number of straight lines on the map of 7 October.
+    status: open
+    candidates:
+      - value: 19 three-point, 3 four-point, 1 seven-point (Michel, as given by Menzel)
+        refs:
+          - doc-menzel-1965-orthoteny
+      - value: 42, 6 and 1 (Menzel)
+        refs:
+          - doc-menzel-1965-orthoteny
+open_questions:
+  - id: oq-france54-extent
+    question: 'How many reports, and when was the peak? Gross counts the year; no counted source found for the autumn. Next:
+      Gross case pages, Gallica press.'
+    records:
+      - doc-patrickgross-1954-french-flap-catalogue
+  - id: oq-france54-press
+    question: What do the French papers (France-Soir, Franc-Tireur, L'Aurore, L'Humanité, Nord-Eclair) say in French? Only
+      rendered or summarised pages were seen.
+    records:
+      - doc-patrickgross-quarouble-1954-09-10
+  - id: oq-france54-official
+    question: Do French Air Force, gendarmerie or DST files survive? Only the Air Ministry communique is known, second-hand.
+    records:
+      - doc-parisienlibere-1954-10-16-air-ministry
+  - id: oq-france54-bb
+    question: 'Blue Book case file 3202 and the other French index entries: do they relate to the wave?'
+    records: *id001
+  - id: oq-france54-michel
+    question: What does Michel's own text say? Not read.
+    records:
+      - doc-michel-1958-mysterieux-objets-celestes
+claims_ledger:
+  - claim: A witness at Quarouble reported two short figures beside a dark mass on 10 September 1954.
+    status_as_written: Press account, 14 September, read as an English rendering.
+    refs:
+      - doc-francesoir-1954-09-14-quarouble
+  - claim: The reports of autumn 1954 lie on straight lines.
+    status_as_written: Michel's claim, known through his critic; Menzel counted more lines on the same map.
+    refs:
+      - doc-menzel-1965-orthoteny
+  - claim: Two pilots saw no unidentified object.
+    status_as_written: Air Ministry communique of 15 October, as reported.
+    refs:
+      - doc-parisienlibere-1954-10-16-air-ministry
+  - claim: The wave peaked in October.
+    status_as_written: An unsourced secondary statement; not used.
+    refs:
+      - doc-patrickgross-1954-french-flap-catalogue
+narrative_drift:
+  - topic: Marignane date
+    earliest: 'France-Soir, 17 October 1954: 26-27 October 1952.'
+    later: A widely cited date of 27 September 1954, which Gross says was wrong.
+    refs:
+      - doc-francesoir-1954-10-17-dossier
+      - doc-patrickgross-1954-french-flap-catalogue
+  - topic: Lines on the 7 October map
+    earliest: 'Michel: 19 three-point lines.'
+    later: 'Menzel, 1965: 42 three-point lines on the same map.'
+    refs:
+      - doc-menzel-1965-orthoteny
