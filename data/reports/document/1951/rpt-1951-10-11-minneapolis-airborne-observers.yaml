@@ -1,0 +1,127 @@
+id: rpt-1951-10-11-minneapolis-airborne-observers
+record_type: report
+source: document
+source_ref:
+  document: doc-grudge-1951-11-30-status-report-1
+  pages: 21 (Appendix X)
+  also:
+    - ref: doc-grudge-1951-12-31-status-report-2
+      pages: 23 (Appendix VII)
+    - ref: doc-hssa-1968-07-29-symposium
+      pages: 43-44
+    - ref: doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+    - ref: doc-nicap-berliner-bluebook-unknowns-list
+category: aerial
+observed:
+  start:
+    as_written: '0630'
+    value: 1951-10-11T06:30-06:00
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-grudge-1951-11-30-status-report-1
+    pages: 21 (Appendix X table)
+    verification: secondary_only
+    note: Time zone not stated; Central Standard Time assumed (Minneapolis). The card summary gives 0630 too and
+      a "time period" of 10-11 October.
+  duration:
+    as_written: 5 min
+    value: about 5 min
+    status: known
+    origin: secondary
+    ref: doc-hssa-1968-07-29-symposium
+    pages: 43-44
+    verification: verified_ocr
+    note: 'Berliner: the first object was in view 5 minutes, about 2 minutes of it in slow circles; the card summary
+      also says 5 minutes.'
+location:
+  as_written: north of Minneapolis, Minnesota (aloft)
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-grudge-1951-12-31-status-report-2
+  lat: 45.0
+  lon: -93.25
+  uncertainty_mi: 25
+  note: Coordinates set by hand on the Minneapolis area; the flight track is not stated.
+witnesses:
+  count:
+    as_written: two in the air
+    value: 2
+    status: known
+    origin: secondary
+    ref: doc-nicap-berliner-bluebook-unknowns-list
+    verification: secondary_only
+    note: Berliner names an engineer, an aerologist and a pilot; the card entry reads "Multiple (3)". See cf-minneapolis-observer-count.
+  kind:
+    - other
+  people:
+    - ref: person:j-j-kaliszewski
+      role: witness
+      origin: secondary
+      source: doc-hssa-1968-07-29-symposium
+      verification: verified_ocr
+    - ref: witness:minneapolis-1951-10-11-pilot
+      role: witness
+      origin: source_text
+      source: doc-grudge-1951-12-31-status-report-2
+      verification: secondary_only
+features:
+  shape:
+    - term: round
+      as_written: round, silver
+      origin: source_text
+      ref: doc-grudge-1951-11-30-status-report-1
+      verification: secondary_only
+    - term: round
+      as_written: round, silver, with a halo and dark underside, smoke grey
+      origin: source_text
+      ref: doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+      verification: unverified
+  light:
+    - color: silver
+      as_written: silver
+      origin: source_text
+      ref: doc-grudge-1951-11-30-status-report-1
+      verification: secondary_only
+    - behavior: glow
+      as_written: a brightly glowing object with a halo
+      origin: secondary
+      ref: doc-nicap-berliner-bluebook-unknowns-list
+      verification: secondary_only
+  motion:
+    - term: fast_steady
+      as_written: arrived high and fast
+      origin: secondary
+      ref: doc-nicap-berliner-bluebook-unknowns-list
+      verification: secondary_only
+    - term: climbing_turn
+      as_written: slow climbing circles for about two minutes
+      origin: secondary
+      ref: doc-nicap-berliner-bluebook-unknowns-list
+      verification: secondary_only
+    - term: rapid_departure
+      as_written: sped away to the east
+      origin: secondary
+      ref: doc-nicap-berliner-bluebook-unknowns-list
+      verification: secondary_only
+  altitude:
+    as_written: 10,000 ft (the plane's level, per the Grudge report)
+    value: about 10,000 ft
+    status: known
+    origin: source_text
+    ref: doc-grudge-1951-12-31-status-report-2
+    pages: '23'
+    verification: secondary_only
+    note: The record card summary also gives 10,000 ft. McDonald's account gives no aircraft altitude.
+summary: Two General Mills balloon-project men flying north of Minneapolis at about 0630 on 11 October 1951, watching
+  a research balloon, reported a round, silver, glowing object with a halo and a dark underside. It came in fast,
+  slowed, and made slow climbing circles for about two minutes, then left to the east; the whole sighting lasted
+  about five minutes. A second object was seen soon after. The Grudge status reports and the Blue Book listing give
+  it as reported by experienced balloon observers.
+privacy:
+  names_removed: true
+  note: Two airborne observers are named in the sources; one is shown as a public witness, the pilot is kept pseudonymous.
+record_meta:
+  created: '2026-12-16'
+  created_by: xenograph (claude)

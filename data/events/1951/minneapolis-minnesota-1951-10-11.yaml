@@ -1,24 +1,286 @@
 id: evt-minneapolis-minnesota-1951-10-11
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Minneapolis, Minnesota, 11 October 1951
 category: uap
 period:
-  start:
-    as_written: October 11, 1951
-    value: '1951-10-11'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 44.
-description: 'Case 4 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 44). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: 1951-10-11T06:30-06:00
+  end: '1951-10-11'
+  note: Time as listed (0630); zone not stated, Central Standard Time assumed.
+description: About 0630 on 11 October 1951 two General Mills balloon-project men flying north of Minneapolis while
+  tracking a research balloon reported a round, silver, glowing object with a halo and a dark underside. By the
+  sources it came in fast, slowed, made slow climbing circles for about two minutes and left to the east, the whole
+  sighting taking about five minutes, and a second object followed. Theodolite operators at the ground tracking
+  station caught a blur of about two seconds. Project Grudge and Blue Book recorded it (file 989) and the Air Force
+  evaluation is Unidentified; James McDonald listed it as case 4 in his 1968 House statement together with the previous
+  day's sighting by the same airborne pair. No contemporary press account has been found; the sources are thin and
+  mostly second-hand.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1951-10-11-minneapolis-airborne-observers
+    - rpt-1951-10-11-minneapolis-ground-observers
+    - bluebook-1951-10-11-minneapolis-minnesota
+    - bluebook-1951-10-10-st-croix-falls-wisconsin
+  analyses:
+    - ana-bluebook-1951-10-11-minneapolis-minnesota-af-evaluation
+    - ana-bluebook-recordcard-1951-10-11-minneapolis
+    - ana-mcdonald-1968-minneapolis-case-4
+    - ana-bluebook-1951-10-10-st-croix-falls-wisconsin-af-evaluation
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-grudge-1951-12-31-status-report-2
+    - doc-grudge-1951-11-30-status-report-1
+    - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+    - doc-nicap-kaliszewski-sightings
+    - doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
+    - doc-nicap-berliner-bluebook-unknowns-list
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-08
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  people:
+    - person:j-j-kaliszewski
+    - person:james-mcdonald
+    - witness:minneapolis-1951-10-11-pilot
+    - group:minneapolis-1951-10-11-ground-observers
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Minneapolis, Minnesota; United States
+write_up: docs/events/minneapolis-minnesota-1951-10-11.md
+case_types:
+  - aircrew
+  - other
+duration:
+  as_written: about 5 minutes (airborne); about 2 seconds (ground blur)
+  source: rpt-1951-10-11-minneapolis-airborne-observers
+  note: The airborne watch lasted about five minutes; the ground crew's glimpse was about two seconds (a different
+    observer group).
+witnesses_summary:
+  - role: scientist
+    count: 4
+    note: Two General Mills balloon-project men in a plane north of Minneapolis (plus a pilot) and, on the ground,
+      theodolite operators at the balloon-tracking station.
+    source: rpt-1951-10-11-minneapolis-airborne-observers
+objects_summary:
+  text: A round, silver, glowing object with a halo and dark underside that slowed and circled upward, then left;
+    a second object crossed quickly; the ground crew saw a blur or glimpse of a grey, cigar-shaped object.
+  source: rpt-1951-10-11-minneapolis-airborne-observers
+explanation_families:
+  - id: not_identified
+    label: Not identified (Air Force evaluation and later lists)
+timeline:
+  - when: 1951-10-10, about 10:10
+    start: '1951-10-10'
+    what: The same airborne pair reports an object near St. Croix Falls, Wisconsin, the day before (listed as a
+      separate Blue Book case, file 987).
+    records:
+      - bluebook-1951-10-10-st-croix-falls-wisconsin
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 1951-10-11 (undated card)
+    start: '1951-10-11'
+    what: Blue Book lists the case as file 989, evaluation Unidentified.
+    records:
+      - bluebook-1951-10-11-minneapolis-minnesota
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+        strength: located
+  - when: 1951-10-11, about 0630
+    start: 1951-10-11T06:30
+    what: Two men aloft north of Minneapolis, watching a research balloon, see a glowing round object that circles
+      and leaves to the east; ground theodolite operators catch a blur.
+    records:
+      - rpt-1951-10-11-minneapolis-airborne-observers
+      - rpt-1951-10-11-minneapolis-ground-observers
+    sources:
+      - ref: doc-grudge-1951-11-30-status-report-1
+        strength: secondary_only
+      - ref: doc-grudge-1951-12-31-status-report-2
+        strength: secondary_only
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: '1951-11-30'
+    start: '1951-11-30'
+    what: Project Grudge Status Report No. 1 lists the case in its table (0630, round, silver, balloon observers)
+      and Appendix X.
+    records:
+      - rpt-1951-10-11-minneapolis-airborne-observers
+      - rpt-1951-10-11-minneapolis-ground-observers
+    sources:
+      - ref: doc-grudge-1951-11-30-status-report-1
+        strength: secondary_only
+  - when: '1951-12-31'
+    start: '1951-12-31'
+    what: Project Grudge Status Report No. 2, Appendix VII, describes the ground observer's two-second blur.
+    records:
+      - rpt-1951-10-11-minneapolis-ground-observers
+    sources:
+      - ref: doc-grudge-1951-12-31-status-report-2
+        strength: secondary_only
+  - when: '1968-07-29'
+    start: '1968-07-29'
+    what: McDonald presents the sightings of 10 and 11 October as case 4 to the House symposium.
+    records: []
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: '2025-10-10'
+    start: '2025-10-10'
+    what: A forum thread retells the case with the direction given as west to east.
+    records: []
+    sources:
+      - ref: doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
+        strength: secondary_only
+conflicts:
+  - id: cf-minneapolis-direction
+    record: rpt-1951-10-11-minneapolis-airborne-observers
+    field: features.motion
+    description: Direction of the first object.
+    status: open
+    candidates:
+      - refs:
+          - doc-grudge-1951-11-30-status-report-1
+          - doc-hssa-1968-07-29-symposium
+          - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+        value: east to west, then away to the east after circling (Grudge No. 1; McDonald; card summary)
+      - refs:
+          - doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
+        value: west to east (2025 forum thread)
+    next_step: 'Lean: the forum entry reads as a slip. Next: read the card scan.'
+  - id: cf-minneapolis-speed
+    record: rpt-1951-10-11-minneapolis-airborne-observers
+    field: features.motion
+    description: Angular speed.
+    status: open
+    candidates:
+      - refs:
+          - doc-hssa-1968-07-29-symposium
+        value: about 50 degrees per second (McDonald, as read in a transcription)
+      - refs:
+          - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+        value: about 5 degrees per second (card summary)
+    next_step: Check the printed hearing page (about p. 44) and the card scan.
+  - id: cf-minneapolis-observer-count
+    record: rpt-1951-10-11-minneapolis-airborne-observers
+    field: witnesses.count
+    description: How many observers.
+    status: open
+    candidates:
+      - refs:
+          - doc-usaf-bb-case-listing-1947-1958
+        value: '"Multiple" (case listing)'
+      - refs:
+          - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+        value: '"Multiple (3)" (card summary)'
+      - refs:
+          - doc-nicap-berliner-bluebook-unknowns-list
+          - doc-grudge-1951-12-31-status-report-2
+        value: 'four named in the sources: two or three aloft and two at the ground station'
+    next_step: Read the card scan for the observer block.
+  - id: cf-minneapolis-second-object
+    record: rpt-1951-10-11-minneapolis-ground-observers
+    field: features.motion
+    description: When and how the second object crossed.
+    status: open
+    candidates:
+      - refs:
+          - doc-hssa-1968-07-29-symposium
+        value: one crossed during the watch (McDonald)
+      - refs:
+          - doc-grudge-1951-11-30-status-report-1
+        value: the ground crew glimpsed "a number of" objects (Grudge No. 1)
+      - refs:
+          - doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
+        value: about two hours later (2025 forum thread)
+      - refs:
+          - doc-nicap-berliner-bluebook-unknowns-list
+        value: a second object soon after, confirmed on theodolite, a few seconds (Berliner)
+    next_step: Read the Grudge appendix text after "All observers were positive of the following facts".
+open_questions:
+  - id: oq-minneapolis-card
+    question: What do the record card and intelligence report in file 989 say on the images (observer block, evaluation
+      date, who evaluated)? Only a summary was read.
+    next_sources:
+      - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+      - doc-nara-t1206-roll-08
+  - id: oq-minneapolis-grudge-list
+    question: What is the list of facts after "All observers were positive of the following facts" in Grudge Status
+      Report No. 2, p. 23?
+    next_sources:
+      - doc-grudge-1951-12-31-status-report-2
+  - id: oq-minneapolis-wing
+    question: Were the airborne men reservists of the 133rd Fighter Interceptor Wing, as the card summary has it,
+      and what plane flew them? Not found.
+    next_sources:
+      - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+  - id: oq-minneapolis-press
+    question: Did the Minneapolis or St. Paul press, or the wire services, report the sightings in October 1951?
+      None found.
+    next_sources: []
+  - id: oq-minneapolis-two-days
+    question: Are the 10 October (St. Croix Falls) and 11 October (Minneapolis) sightings two cases or one in the
+      Air Force file? The card summary has a "time period" of 10-11 October; the listing has two entries.
+    next_sources:
+      - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-minneapolis-skeptic
+    question: Did any skeptic or the Air Force offer an identification (balloon, star, mirage)? None found in the
+      sources read; Ruppelt's book and Loren Gross's 1951 history were not searched in full.
+    next_sources: []
+claims_ledger:
+  - claim: Two experienced balloon observers saw a glowing round object with a halo near Minneapolis at about 0630
+      on 11 October 1951.
+    refs:
+      - doc-grudge-1951-11-30-status-report-1
+      - doc-grudge-1951-12-31-status-report-2
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-berliner-bluebook-unknowns-list
+    status_as_written: Stated in the Grudge reports and by McDonald and Berliner; the card summary agrees (not verified
+      on the scan).
+  - claim: The Air Force evaluated the case Unidentified.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+    status_as_written: Blue Book's own listing says UNIDENTIFIED (read on the page image); the card summary says
+      the same.
+  - claim: The wing executive officer of the 133rd Fighter Interceptor Wing submitted the report.
+    refs:
+      - doc-usaf-1951-10-11-minneapolis-bluebook-file-989
+    status_as_written: Only in the host site's summary of the card; unverified.
+  - claim: The airborne speed estimate was about 50 degrees per second.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: McDonald's statement as read in a transcription; the card summary says 5 (cf-minneapolis-speed).
+narrative_drift:
+  - topic: Direction and course of the first object
+    earliest: East to west, then away to the east (Grudge No. 1, 30 Nov 1951; the card)
+    later: Same in McDonald (1968) and Berliner; west to east in a 2025 forum thread
+    refs:
+      - doc-grudge-1951-11-30-status-report-1
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-berliner-bluebook-unknowns-list
+      - doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
+  - topic: Number and timing of further objects
+    earliest: '"A number of them" glimpsed by the ground crew (Grudge No. 1, 1951)'
+    later: A second object crossing during the watch (McDonald, 1968); about two hours later (2025 forum)
+    refs:
+      - doc-grudge-1951-11-30-status-report-1
+      - doc-hssa-1968-07-29-symposium
+      - doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
+  - topic: Framing of the case
+    earliest: A single Grudge appendix entry for 11 October (1951)
+    later: Joined to the 10 October sighting as one case (McDonald, 1968) and as "the Kaliszewski sightings" (NICAP,
+      forum)
+    refs:
+      - doc-grudge-1951-11-30-status-report-1
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-kaliszewski-sightings
+      - doc-uapdiscovery-2025-10-10-minneapolis-kaliszewski-cont
