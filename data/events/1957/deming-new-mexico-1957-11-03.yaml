@@ -1,22 +1,103 @@
 id: evt-deming-new-mexico-1957-11-03
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: 'Deming, New Mexico, lit object filmed, 3 November 1957'
 category: uap
 period:
-  start:
-    as_written: '3 November (7:30 p.m.)'
-    value: '1957-11-03'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-gross-1957-ufos-history-nov-3-5
-    pages: '16'
-description: 'A large, brightly lit object over Deming, seen by a radio station owner who was a Ground Observer Corps member and a CBS cameraman who filmed it (NICAP''s UFO Investigator, quoted by Gross). Not compiled yet: nothing beyond this mention has been checked.'
+  start: '1957-11-03'
+  end: '1957-11-03'
+description: "A large, brightly lit object was reported over Deming, New Mexico, on 3 November 1957 (7:30 p.m. in Gross's heading). A radio station owner who was a Ground Observer Corps observer and a CBS cameraman saw it under a clear sky, and the cameraman is said to have filmed its movements on 35 feet of film. The only source read is a NICAP newsletter passage as quoted by Gross; no official file, press item, film, skeptic analysis or later research has been found."
 referenced_by:
   - doc-gross-1957-ufos-history-nov-3-5
-members: {}
+members:
+  reports:
+    - rpt-1957-11-03-deming-toby-day
+  documents:
+    - doc-gross-1957-ufos-history-nov-3-5
+    - doc-nicap-ufo-investigator-1958-01-vol1-no3
+  people:
+    - person:robert-toby
+    - person:russell-b-day
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+conflicts: []
+region: Deming, Luna County, New Mexico
+write_up: docs/events/deming-new-mexico-1957-11-03.md
+case_types:
+  - lights
+  - photo_film
+witnesses_summary:
+  - count: 2
+    role: civilian
+    note: A radio station owner who was a Ground Observer Corps observer, and a CBS cameraman. Other witnesses not stated.
+    source: rpt-1957-11-03-deming-toby-day
+objects_summary:
+  text: A large, brightly lit object that swept in over the area under a clear sky; colour, shape and direction not stated.
+  source: rpt-1957-11-03-deming-toby-day
+timeline:
+  - start: '1957-11-03'
+    when: 3 Nov 1957, 7:30 p.m. (Gross's heading)
+    what: A large, brightly lit object is reported over Deming; a radio station owner and Ground Observer Corps observer and a CBS cameraman see it, and the cameraman is said to film it (35 feet of film).
+    records:
+      - rpt-1957-11-03-deming-toby-day
+      - person:robert-toby
+      - person:russell-b-day
+    sources:
+      - ref: doc-gross-1957-ufos-history-nov-3-5
+        strength: secondary_only
+  - start: '1958-01'
+    when: Jan 1958
+    what: NICAP's U.F.O. Investigator, vol. I no. 3, p. 3, prints the account (earliest print found; known only through Gross).
+    records:
+      - doc-nicap-ufo-investigator-1958-01-vol1-no3
+    sources:
+      - ref: doc-nicap-ufo-investigator-1958-01-vol1-no3
+        strength: secondary_only
+  - start: '2000'
+    when: '2000'
+    what: Gross includes the NICAP passage under a 3 November heading and remarks that a UFO appeared at Deming at the same time as an El Paso report (7:30 p.m.), about 80 miles away.
+    records:
+      - doc-gross-1957-ufos-history-nov-3-5
+    sources:
+      - ref: doc-gross-1957-ufos-history-nov-3-5
+        strength: verified_ocr_or_transcription
+open_questions:
+  - id: oq-deming57-station
+    question: Which radio station did the observer own, and what is the cameraman's relationship to CBS (staff, stringer or local affiliate)?
+    records:
+      - person:robert-toby
+      - person:russell-b-day
+  - id: oq-deming57-film
+    question: Was the 35 feet of film developed, shown, broadcast or analysed, and where is it now?
+    records:
+      - rpt-1957-11-03-deming-toby-day
+  - id: oq-deming57-date
+    question: Is 3 November right? The date and time are Gross's heading; the quoted NICAP wording carries neither. What do the original NICAP text, press and Ground Observer Corps logs say?
+    next_sources:
+      - doc-nicap-ufo-investigator-1958-01-vol1-no3
+    records:
+      - doc-nicap-ufo-investigator-1958-01-vol1-no3
+      - doc-gross-1957-ufos-history-nov-3-5
+  - id: oq-deming57-elpaso
+    question: How does this report relate to the El Paso report Gross cites at the same time (7:30 p.m., from a Hynek 1965 letter)? Gross notes only the timing and distance; no record of an El Paso report of 3 November was found in the archive.
+    records:
+      - doc-gross-1957-ufos-history-nov-3-5
+  - id: oq-deming57-official
+    question: Why is there no Blue Book file, and did any Air Force, Ground Observer Corps filter-centre or press record exist? None was found.
+    records: []
+claims_ledger:
+  - claim: A cameraman recorded the object's movements on 35 feet of film.
+    refs:
+      - doc-gross-1957-ufos-history-nov-3-5
+      - doc-nicap-ufo-investigator-1958-01-vol1-no3
+    status_as_written: Reported in NICAP's newsletter as quoted by Gross; no film, developer's report or analysis was located.
+narrative_drift:
+  - topic: The Deming account
+    earliest: 'Jan 1958 (NICAP, U.F.O. Investigator): large, brightly lit object over the area, clear sky, two named witnesses, 35 feet of film (as quoted by Gross)'
+    later: '2000 (Gross): sets the NICAP passage under 3 November, 7:30 p.m., and adds a remark about a simultaneous El Paso report'
+    refs:
+      - doc-nicap-ufo-investigator-1958-01-vol1-no3
+      - doc-gross-1957-ufos-history-nov-3-5
