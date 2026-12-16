@@ -1,14 +1,54 @@
 id: evt-gravatai-air-base-1954-10-24
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: "Gravatai air base sighting, Porto Alegre, 24 October 1954"
 category: uap
 period:
-  start: {as_written: "October 24, 1954", value: "1954-10-24", precision: day, status: known, origin: secondary, ref: doc-gross-ufos-history-1954-nov-dec-supplement, pages: '20', verification: verified_ocr}
+  start: '1954-10-24'
+  end: '1954-10-24'
 description: >-
-  A compilation quotes a research group's file saying the base commander released an official statement on 26 October about a sighting at Gravatai air base, and that the Air Defence Command later released summaries. Not compiled or checked.
+  Objects were reported over the Gravatai air base near Porto Alegre, Rio Grande do Sul, on 24 October 1954, by officers,
+  sergeants, soldiers and civilians. A release attributed to the base command, printed by Olavo Fontes in 1956,
+  describes roughly circular, silvery-dull objects and says the base commander barred disclosure to the press. Loren
+  Gross's compilation quotes a research group's file saying the base commander issued an official statement on 26
+  October and that the Air Defence Command later released summaries. Most details here come from summaries of web
+  pages that have not been read in the original; the event is only partly compiled.
 referenced_by: [doc-gross-ufos-history-1954-nov-dec-supplement]
 members:
-  documents: [doc-gross-ufos-history-1954-nov-dec-supplement]
+  reports: [rpt-1954-10-24-gravatai-air-base]
+  documents: [doc-gross-ufos-history-1954-nov-dec-supplement, doc-fontes-1956-05-fsr-flying-saucers-are-real, doc-fontes-brazilian-fsr-part-two, doc-ufoscans-1954-12-porto-alegre-air-attache]
+  people: [person:olavo-fontes, person:joao-adil-de-oliveira]
+timeline:
+  - when: Oct 24, 1954, about 1:00-3:00 pm
+    start: '1954-10-24'
+    what: Objects reported over the base; a release dated this day is attributed to the Air Force command at Gravatai (Fontes, as summarised, secondary only).
+    records: [rpt-1954-10-24-gravatai-air-base]
+    sources: [{ref: doc-fontes-1956-05-fsr-flying-saucers-are-real, strength: secondary_only}]
+  - when: Oct 26, 1954
+    start: '1954-10-26'
+    what: Gross quotes a research group's file that the base commander issued an official statement on this day; Fontes dates Air Force recognition here.
+    records: [doc-gross-ufos-history-1954-nov-dec-supplement]
+    sources: [{ref: doc-gross-ufos-history-1954-nov-dec-supplement, strength: verified_ocr_or_transcription}]
+  - when: Nov 16, 1954
+    start: '1954-11-16'
+    what: The Air Defense Command in Rio is said to have released five of sixteen Rio Grande do Sul October summaries, two concerning Gravatai (Fontes, secondary only).
+    records: [doc-fontes-brazilian-fsr-part-two]
+    sources: [{ref: doc-fontes-brazilian-fsr-part-two, strength: secondary_only}]
+conflicts:
+  - id: cf-gravatai-witness-count
+    record: rpt-1954-10-24-gravatai-air-base
+    field: witnesses.count
+    status: open
+    description: About 100 people present (Fontes, Brazilian FSR Part Two) against about 150 personnel (a web summary of a US Air Attache report). Both secondary and unread in the original.
+    candidates:
+      - {value: "about 100", refs: [doc-fontes-brazilian-fsr-part-two]}
+      - {value: "about 150", refs: [doc-ufoscans-1954-12-porto-alegre-air-attache]}
+open_questions:
+  - id: oq-gravatai-primary-text
+    question: What does Gross p. 20 say in full, and which source does it cite for the 26 October statement?
+  - id: oq-gravatai-release-date
+    question: Is the release dated 24 October (Fontes) the same text as the official statement of 26 October (Gross)?
+  - id: oq-gravatai-press
+    question: Did Brazilian newspapers (Correio do Povo, Diario de Noticias) cover the sighting? None has been found.
 record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
