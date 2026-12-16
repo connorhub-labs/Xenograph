@@ -1,25 +1,298 @@
 id: evt-montgomery-alabama-1948-07-24
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Montgomery, Alabama, 24 July 1948 (Chiles-Whitted)
 category: uap
 period:
-  start:
-    as_written: July 24, 1948
-    value: '1948-07-24'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 42.
-description: 'Case 2 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 42). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: 1948-07-24T02:45-06:00
+  end: '1948-08-04'
+  note: About 2:45 a.m. (Air Force summary form and McDonald 1968); zone not stated. Follow-up runs from 4 Aug 1948 (MATS
+    letter) to McDonald 1968 and later retellings.
+description: 'About 2:45 a.m. on 24 July 1948 the crew of an Eastern Air Lines DC-3 flying Houston to Atlanta, Capt. Clarence
+  S. Chiles and co-pilot John B. Whitted, reported an object that came toward them, passed off the right side and pulled up
+  sharply with a burst of flame. The Air Force summary form gives a cigar shape about 100 ft long, in view 10-15 seconds;
+  McDonald (1968), who re-interviewed both men, adds two rows of windows or openings and no wings. A passenger saw only a
+  flash of fire. A Military Air Transport Service letter of 4 Aug 1948 adds a Robbins AFB alert-crew sighting of a squash-shaped
+  object. Explanations on record: a mirage and a Delta Aquarid fireball (Menzel; Menzel and Boyd, as McDonald relays them),
+  a handwritten "meteor" note on the Air Force form, and McDonald''s view that the object stays unidentified. This record
+  rests on a partly read Air Force file (8 pages of 161), the 1968 House record and second-hand web summaries; the press and
+  UFO-research sides are thin.'
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
   - doc-keyhoe-1950-01-true-flying-saucers-are-real
-members: {}
+members:
+  reports:
+    - rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    - rpt-1948-07-24-montgomery-passenger-flash
+    - rpt-1948-07-24-montgomery-robbins-alert-crew
+    - bluebook-1948-07-24-alabama
+  documents:
+    - doc-usaf-sign-1948-chiles-whitted-case-file
+    - doc-hynek-1948-case-144-comments
+    - doc-atlantajournal-1948-07-25-chiles-whitted
+    - doc-atlantaconstitution-1948-07-25-chiles-whitted
+    - doc-history-com-chiles-whitted
+    - doc-project1947-chiles-whitted
+    - doc-ufocasebook-chiles-whitted
+    - doc-hssa-1968-07-29-symposium
+    - doc-keyhoe-1950-01-true-flying-saucers-are-real
+    - doc-menzel-1953-flying-saucers
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-ruppelt-1956-report-on-unidentified-flying-objects
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-02
+  people:
+    - person:clarence-s-chiles
+    - person:john-b-whitted
+    - witness:montgomery-1948-07-24-passenger
+    - witness:montgomery-1948-07-24-robbins-alert-crew
+    - person:james-mcdonald
+    - person:donald-menzel
+    - person:j-allen-hynek
+    - person:donald-keyhoe
+    - person:charles-p-cabell
+  analyses:
+    - ana-usaf-1948-07-24-montgomery-atic-form-annotation
+    - ana-menzel-1953-montgomery-chiles-whitted-mirage
+    - ana-menzel-boyd-1963-montgomery-chiles-whitted-delta-aquarid
+    - ana-mcdonald-1968-montgomery-chiles-whitted-unidentified
+    - ana-bluebook-1963-montgomery-chiles-whitted-relabel-meteor
+    - ana-keyhoe-1950-montgomery-chiles-whitted-retelling
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Montgomery, Alabama, United States
+case_types:
+  - aircrew
+duration:
+  as_written: 10-15 seconds
+  source: doc-usaf-sign-1948-chiles-whitted-case-file
+  note: ATIC summary form, PDF p. 1; Whitted put it at about 5 seconds per a secondary web summary, not verified.
+witnesses_summary:
+  - role: pilot
+    count: 2
+    note: Captain and co-pilot of an Eastern Air Lines DC-3.
+    source: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+  - role: civilian
+    count: 1
+    note: A passenger who reportedly saw only a flash of fire.
+    source: rpt-1948-07-24-montgomery-passenger-flash
+objects_summary:
+  text: A cigar-shaped object with two rows of windows or openings and a flame wake, reported to pass the DC-3 and climb away.
+  source: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+explanation_families:
+  - id: mirage
+    label: A mirage
+  - id: meteor
+    label: A meteor or fireball
+  - id: as_witnessed
+    label: The pilots' account taken as given
+write_up: docs/events/montgomery-alabama-1948-07-24.md
+timeline:
+  - when: 24 Jul 1948, about 02:45
+    start: 1948-07-24T02:45-06:00
+    what: The DC-3 crew sees the object about 20 miles south of Montgomery (ATIC form; McDonald 1968).
+    records:
+      - rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    sources:
+      - ref: doc-usaf-sign-1948-chiles-whitted-case-file
+        strength: verified_ocr_or_transcription
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 24 Jul 1948, 02:50 (zone not stated)
+    start: 1948-07-24T02:50-05:00
+    what: A civilian alert-crew member at Warner Robins reports a squash-shaped object heading south (MATS letter).
+    records:
+      - rpt-1948-07-24-montgomery-robbins-alert-crew
+    sources:
+      - ref: doc-usaf-sign-1948-chiles-whitted-case-file
+        strength: verified_ocr_or_transcription
+  - when: 24 Jul 1948, 03:15 (zone not stated)
+    start: 1948-07-24T03:15-05:00
+    what: The MATS letter says an Eastern Air Lines Houston-to-Atlanta flight reported a similar object near Lawson AFB and
+      altered course (see cf-montgomery-time).
+    records: []
+    sources:
+      - ref: doc-usaf-sign-1948-chiles-whitted-case-file
+        strength: verified_ocr_or_transcription
+  - when: 25 Jul 1948
+    start: '1948-07-25'
+    what: Atlanta Journal page-1 story with Air Force, airline and plane-maker denials that the object was of U.S. make (summary
+      in the Air Force file; the paper not seen).
+    records:
+      - rpt-1948-07-24-montgomery-passenger-flash
+    sources:
+      - ref: doc-atlantajournal-1948-07-25-chiles-whitted
+        strength: located
+  - when: 4 Aug 1948
+    start: '1948-08-04'
+    what: Military Air Transport Service intelligence forwards the Maxwell Flight Service Center report to Air Materiel Command.
+    records:
+      - rpt-1948-07-24-montgomery-robbins-alert-crew
+    sources:
+      - ref: doc-usaf-sign-1948-chiles-whitted-case-file
+        strength: verified_ocr_or_transcription
+  - when: Jan 1950
+    start: 1950-01
+    what: Keyhoe's True article retells the case.
+    records: []
+    sources:
+      - ref: doc-keyhoe-1950-01-true-flying-saucers-are-real
+        strength: verified_ocr_or_transcription
+  - when: '1953'
+    start: '1953'
+    what: Menzel's book proposes a mirage (per McDonald).
+    records: []
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: '1963'
+    start: '1963'
+    what: Menzel and Boyd propose a Delta Aquarid fireball (per McDonald).
+    records: []
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald presents the case as Case 2 to the House symposium.
+    records: []
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+conflicts:
+  - id: cf-montgomery-distance
+    record: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    field: location
+    description: How far off the object passed.
+    status: open
+    candidates:
+      - value: under 1,000 ft (one pilot)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: several times that (the other pilot)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Read the interrogation reports in the Air Force file.
+  - id: cf-montgomery-time
+    record: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    field: observed.start
+    description: When the airline flight saw the object.
+    status: open
+    candidates:
+      - value: 0245 (summary form; McDonald)
+        refs:
+          - doc-usaf-sign-1948-chiles-whitted-case-file
+          - doc-hssa-1968-07-29-symposium
+      - value: 0315 for an Eastern flight near Lawson AFB (MATS letter)
+        refs:
+          - doc-usaf-sign-1948-chiles-whitted-case-file
+    next_step: Check whether the MATS letter describes the same flight and what the E means.
+  - id: cf-montgomery-avoid
+    record: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    field: features.motion
+    description: Whether the DC-3 had to dodge the object.
+    status: open
+    candidates:
+      - value: forced to alter course to avoid collision (MATS letter)
+        refs:
+          - doc-usaf-sign-1948-chiles-whitted-case-file
+      - value: Chiles turned left; unclear if the plane was rocked (McDonald 1968)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-montgomery-end
+    record: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    field: features.motion
+    description: How the object left.
+    status: open
+    candidates:
+      - value: pulled up sharply with a burst of flame (summary form)
+        refs:
+          - doc-usaf-sign-1948-chiles-whitted-case-file
+      - value: a short fast vertical climb then instant disappearance, not into cloud (co-pilot to McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-montgomery-explanation
+    record: rpt-1948-07-24-montgomery-chiles-whitted-pilots
+    field: analyses
+    description: What the object was.
+    status: open
+    candidates:
+      - value: a mirage (Menzel 1953)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: a Delta Aquarid fireball (Menzel and Boyd 1963; Air Force listing changed to Meteor per McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: not a fireball; unidentified (McDonald 1968)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: handwritten "Prob. Meteor" on the form, uncertain reading
+        refs:
+          - doc-usaf-sign-1948-chiles-whitted-case-file
+open_questions:
+  - id: oq-montgomery-file
+    question: What do the interrogation reports, the Project Sign analysis and the other ~150 unread pages of the case file
+      say?
+    records:
+      - rpt-1948-07-24-montgomery-chiles-whitted-pilots
+  - id: oq-montgomery-press
+    question: What did the Atlanta Constitution, Atlanta Journal, Montgomery Advertiser and wire stories of 24-26 Jul 1948
+      say?
+    records:
+      - rpt-1948-07-24-montgomery-chiles-whitted-pilots
+  - id: oq-montgomery-moon
+    question: What were the Moon, sky and weather and the Delta Aquarid radiant at the site and time (no almanac check was
+      made)?
+    records:
+      - rpt-1948-07-24-montgomery-chiles-whitted-pilots
+  - id: oq-montgomery-listing
+    question: What does the Blue Book listing give as the evaluation of its Alabama entry for 24 July 1948, and when did it
+      change?
+    records:
+      - bluebook-1948-07-24-alabama
+  - id: oq-montgomery-research
+    question: What did NICAP, APRO and other UFO-research sources publish about the case? None was read.
+    records:
+      - rpt-1948-07-24-montgomery-chiles-whitted-pilots
+claims_ledger:
+  - claim: The object passed an airline DC-3 near Montgomery at about 2:45 a.m.
+    status_as_written: Air Force summary form and McDonald (1968), both from the pilots.
+    refs:
+      - doc-usaf-sign-1948-chiles-whitted-case-file
+      - doc-hssa-1968-07-29-symposium
+  - claim: The object was a meteor or fireball.
+    status_as_written: Menzel and Menzel-Boyd (as McDonald reports); a handwritten note on the Air Force form; McDonald disputes
+      it.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-usaf-sign-1948-chiles-whitted-case-file
+  - claim: A similar object was seen from Warner Robins and by an Eastern flight near Lawson AFB.
+    status_as_written: MATS letter quoting the Maxwell Flight Service Center; no further information in the letter.
+    refs:
+      - doc-usaf-sign-1948-chiles-whitted-case-file
+narrative_drift:
+  - topic: What the object looked like
+    earliest: Cigar shape, about 100 ft long, diameter twice a B-29 (Air Force summary form); squash-shaped, wingless, about
+      25 ft (Robbins observer, Aug 1948 letter)
+    later: Two rows of windows or openings, pointed nose, no wings or tail (McDonald, 1968, from interviews)
+    refs:
+      - doc-usaf-sign-1948-chiles-whitted-case-file
+      - doc-hssa-1968-07-29-symposium
+  - topic: How it ended
+    earliest: Pulled up sharply with a burst of flame (summary form)
+    later: Instant disappearance after a short vertical climb, not into cloud (co-pilot, 1968)
+    refs:
+      - doc-usaf-sign-1948-chiles-whitted-case-file
+      - doc-hssa-1968-07-29-symposium
+  - topic: What it was
+    earliest: Unidentified before 1963 (per McDonald); an undated handwritten "probable meteor" note on the summary form
+    later: Mirage (1953), Delta Aquarid fireball (1963), Air Force listing changed to Meteor (per McDonald); unidentified
+      (McDonald 1968)
+    refs:
+      - doc-usaf-sign-1948-chiles-whitted-case-file
+      - doc-hssa-1968-07-29-symposium
