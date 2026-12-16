@@ -1,14 +1,105 @@
 id: evt-catete-palace-rio-1954-12-18
 record_type: event
 event_kind: encounter
-record_status: stub
 title: "Catete Palace light, Rio de Janeiro, 18 December 1954"
 category: uap
 period:
-  start: {as_written: "18 December", value: "1954-12-18", precision: day, status: known, origin: secondary, ref: doc-gross-ufos-history-1954-nov-dec-supplement, pages: '60', verification: verified_ocr}
+  start: '1954-12-18'
+  end: '1954-12-18'
 description: >-
-  A compilation quotes an entry, citing an official report released in 1956, that marine sentries at the palace saw a round yellow light stop over Guanabara Bay and then climb away. Not compiled or checked.
+  Marine sentries and their guard commander at the Catete Palace in Rio de Janeiro reported, in the early hours of 18
+  December 1954, a round yellow glow that stopped over Guanabara Bay, hovered about twenty minutes and climbed away. The
+  account rests on an official report that Olavo Fontes printed in 1957 and that Loren Gross and NICAP later summarised;
+  they give 3:00 and 3:45 a.m. and differ on how many saw it. No 1954 press was found.
 referenced_by: [doc-gross-ufos-history-1954-nov-dec-supplement]
+case_types: [lights, government_release]
+duration:
+  as_written: "about twenty minutes"
+  approx_minutes: 20
+  source: rpt-1954-12-18-catete-palace-rio
+  note: Covers the hover over the bay; the approach took seconds and the departure four or five seconds (APRO Bulletin, July 1957).
+witnesses_summary:
+- role: military
+  note: Marine sentries of the palace guard and the guard commander, a captain, named in no source read.
+  source: rpt-1954-12-18-catete-palace-rio
+- role: civilian
+  note: Others said to be on Flamengo Beach; NICAP gives "several hundred people".
+  source: rpt-1954-12-18-catete-palace-rio
+objects_summary:
+  text: A round yellow glow that moved toward the palace, stopped over the bay, hovered, then climbed obliquely; two small luminous objects were reported at departure.
+  source: rpt-1954-12-18-catete-palace-rio
 members:
-  documents: [doc-gross-ufos-history-1954-nov-dec-supplement]
-record_meta: {created: '2026-12-08', created_by: xenograph (claude)}
+  reports: [rpt-1954-12-18-catete-palace-rio]
+  documents: [doc-apro-1957-07-bulletin-we-have-visitors, doc-gross-ufos-history-1954-nov-dec-supplement, doc-nicap-1954-chronology, doc-project1947-fontes-papers-inventory, doc-shg-fontes-papers-inventory]
+  people: [person:olavo-fontes, person:joao-adil-de-oliveira, person:loren-gross]
+  analyses: [ana-adil-de-oliveira-1956-catete-release]
+timeline:
+  - when: Dec 18, 1954, about 3:00-3:45 a.m.
+    start: '1954-12-18'
+    what: The guard commander's report places the sighting in the early hours; Gross gives 3:00 a.m., NICAP 3:45 a.m.
+    records: [rpt-1954-12-18-catete-palace-rio]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}, {ref: doc-gross-ufos-history-1954-nov-dec-supplement, strength: verified_ocr_or_transcription}, {ref: doc-nicap-1954-chronology, strength: verified_ocr_or_transcription}]
+  - when: Oct 1956
+    start: '1956-10'
+    what: Fontes says the Air Force had kept the incident secret until Col. Adil de Oliveira released the official report.
+    records: [ana-adil-de-oliveira-1956-catete-release]
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Jul 1957
+    start: '1957-07'
+    what: Fontes prints the transcribed report, as Incident 1, in the APRO Bulletin.
+    sources: [{ref: doc-apro-1957-07-bulletin-we-have-visitors, strength: verified_ocr_or_transcription}]
+  - when: Jul 22, 1986
+    start: '1986-07-22'
+    what: Gross's footnote says the data were entered into the UNICAT database; the case is UNICAT 557 in NICAP's entry.
+    sources: [{ref: doc-gross-ufos-history-1954-nov-dec-supplement, strength: verified_ocr_or_transcription}, {ref: doc-nicap-1954-chronology, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-catete54-time
+    record: rpt-1954-12-18-catete-palace-rio
+    field: observed.start
+    description: The time of the sighting.
+    status: open
+    candidates:
+      - {value: "3:00 a.m.", refs: [doc-gross-ufos-history-1954-nov-dec-supplement]}
+      - {value: "3:45 a.m.", refs: [doc-nicap-1954-chronology]}
+  - id: cf-catete54-witnesses
+    record: rpt-1954-12-18-catete-palace-rio
+    field: witnesses.count
+    description: How many people saw it.
+    status: open
+    candidates:
+      - {value: "sentries, the guard commander and others on Flamengo Beach, no number given", refs: [doc-gross-ufos-history-1954-nov-dec-supplement, doc-apro-1957-07-bulletin-we-have-visitors]}
+      - {value: "several hundred people, including the sentries", refs: [doc-nicap-1954-chronology]}
+open_questions:
+  - id: oq-catete54-original
+    question: 'Who signed the report, and where is the original? Next to check: Brazilian Air Force files at the Arquivo Nacional.'
+    records: [rpt-1954-12-18-catete-palace-rio]
+  - id: oq-catete54-press
+    question: 'Did Rio newspapers print the sighting on 18-21 December 1954 or the release in October 1956? Next to check: the Hemeroteca Digital Brasileira.'
+    records: [rpt-1954-12-18-catete-palace-rio]
+  - id: oq-catete54-p6
+    question: 'What does the opening of Incident 1 on p. 6 of the APRO Bulletin say (time, who raised the alarm, the beach witnesses)? Next to check: the page image or transcription.'
+    records: [doc-apro-1957-07-bulletin-we-have-visitors]
+  - id: oq-catete54-unit
+    question: 'Did Col. Adil de Oliveira head an Air Force UFO-research unit in 1956, as Fontes writes? Next to check: Brazilian Air Force sources.'
+    records: [ana-adil-de-oliveira-1956-catete-release]
+claims_ledger:
+  - claim: The Air Force kept the report secret until October 1956.
+    status_as_written: Fontes's statement (1957); Gross's footnote says the report was released in October 1956. No official document found.
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-gross-ufos-history-1954-nov-dec-supplement]
+  - claim: Several hundred people saw the object.
+    status_as_written: NICAP's chronology only; the 1957 and Gross texts name sentries, a commander and others on the beach without a number.
+    refs: [doc-nicap-1954-chronology, doc-apro-1957-07-bulletin-we-have-visitors, doc-gross-ufos-history-1954-nov-dec-supplement]
+narrative_drift:
+  - topic: Time
+    earliest: "Fontes, 1957 (as read): the commander's account, the time not on p. 7."
+    later: "Gross (1986 entry): 3:00 a.m.; NICAP: 3:45 a.m."
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-gross-ufos-history-1954-nov-dec-supplement, doc-nicap-1954-chronology]
+  - topic: The two small luminous objects
+    earliest: "Fontes, 1957: two small luminous objects flowing from the lower part."
+    later: "Gross: two small luminous jets; NICAP: two small jets of exhaust."
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-gross-ufos-history-1954-nov-dec-supplement, doc-nicap-1954-chronology]
+  - topic: Number of witnesses
+    earliest: "Fontes, 1957: sentries and the commander, with the witness names elided."
+    later: "Gross: other witnesses on Flamengo Beach; NICAP: several hundred people."
+    refs: [doc-apro-1957-07-bulletin-we-have-visitors, doc-gross-ufos-history-1954-nov-dec-supplement, doc-nicap-1954-chronology]
+record_meta: {created: '2026-12-08', updated: '2026-12-16', created_by: xenograph (claude)}
