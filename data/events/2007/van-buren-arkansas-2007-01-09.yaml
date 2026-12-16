@@ -1,23 +1,202 @@
 id: evt-van-buren-arkansas-2007-01-09
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Van Buren, Arkansas, 9 January 2007
+record_status: complete
+title: Lights over Van Buren, Arkansas, 9 January 2007
 category: uap
 period:
-  start:
-    as_written: 9 Jan 2007
-    value: '2007-01-09'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-kitei-2010-phoenix-lights-revised
-    note: Kitei 2010, afterword.
-description: 'Amber lights photographed by a retired Air Force colonel, cited by Kitei as comparable. Not compiled yet: these
-  details come only from the records that mention it.'
+  start: '2007-01-09'
+  end: '2007-01-09'
+description: 'At about 7 p.m. on 9 January 2007 a retired Air Force colonel and former F-16 pilot, Brian Fields, photographed
+  from his home in Van Buren, Arkansas, bright white, yellow and orange lights low in the south-east. He said they faded and
+  reappeared in groups of one to five and in triangle and stacked patterns. WorldNetDaily published the account on 17 January;
+  Wikinews and a Drudge Report link followed. On 24 January the Air Force Reserve and Air National Guard told the same outlet
+  that A-10 planes had dropped flares on the Fort Chaffee range that night; Fields said he had ruled out flares. Lynne Kitei
+  later cited the case beside her Phoenix photographs. Sources are thin: online press only, with no local newspaper, official
+  record or skeptic write-up found.'
 referenced_by:
   - doc-kitei-2010-phoenix-lights-revised
-members: {}
+members:
+  reports:
+    - rpt-2007-01-09-van-buren-fields
+  documents:
+    - doc-wnd-2007-01-17-fields-colonel-lights
+    - doc-wnd-2007-01-19-fields-reader-reports
+    - doc-wikinews-2007-01-19-colonel-arkansas
+    - doc-wnd-2007-01-24-arkansas-flares
+    - doc-livescience-2007-01-arkansas-lights-explained
+    - doc-uapglobe-arkansas-colonel-2007
+    - doc-filer-2007-filers-files-4-5
+    - doc-shreveport-times-2007-01-van-buren-flares
+    - doc-national-ledger-2007-01-arkansas-colonel
+    - doc-drudge-2007-01-17-arkansas-colonel
+    - doc-kitei-2010-phoenix-lights-revised
+  analyses:
+    - ana-usaf-2007-van-buren-a10-flares
+    - ana-fields-2007-not-flares
+    - ana-kirby-2007-photo-enhancement
+    - ana-kitei-2010-later-sightings-amber-lights
+  people:
+    - person:brian-fields
+    - person:jessica-d-aurizio
+    - person:pete-gauger
+    - person:mike-holloway
+    - person:mark-kirby
 record_meta:
-  created: '2026-12-07'
+  created: '2026-12-15'
   created_by: xenograph (claude)
+region: Van Buren, Crawford County, Arkansas
+write_up: docs/events/van-buren-arkansas-2007-01-09.md
+case_types:
+  - lights
+  - photo_film
+duration:
+  as_written: about 75 minutes (WND, 17 Jan); "10 minutes or more" (WND, 19 Jan)
+  source: rpt-2007-01-09-van-buren-fields
+witnesses_summary:
+  - role: pilot
+    note: A retired Air Force colonel and former F-16 pilot; his wife also watched.
+    source: rpt-2007-01-09-van-buren-fields
+objects_summary:
+  text: Two bright white, yellow and orange lights that faded and reappeared in groups of one to five, in triangle and stacked
+    formations, 5 to 10 degrees above the south-eastern horizon.
+  source: rpt-2007-01-09-van-buren-fields
+explanation_families:
+  - id: flares
+    label: Military flares (A-10 range drops, per Air Force statements)
+timeline:
+  - when: 9 Jan 2007, about 1900
+    start: '2007-01-09'
+    what: Fields watches and photographs the lights from his home, looking south-east.
+    records:
+      - rpt-2007-01-09-van-buren-fields
+    sources:
+      - ref: doc-wnd-2007-01-17-fields-colonel-lights
+        strength: secondary_only
+  - when: 9 Jan 2007, evening
+    start: '2007-01-09'
+    what: Per later Air Force statements, four A-10 planes drop LUU-2 flares over the Fort Chaffee range; no times are given.
+    sources:
+      - ref: doc-wnd-2007-01-24-arkansas-flares
+        strength: secondary_only
+  - when: 10 Jan 2007
+    start: '2007-01-10'
+    what: First reader report of lights, from Camden, Arkansas, a private reporter, is later relayed by WND.
+    sources:
+      - ref: doc-wnd-2007-01-19-fields-reader-reports
+        strength: secondary_only
+  - when: 17 Jan 2007
+    start: '2007-01-17'
+    what: WorldNetDaily publishes the first account; it finds no police, sheriff or Fort Chaffee report.
+    sources:
+      - ref: doc-wnd-2007-01-17-fields-colonel-lights
+        strength: secondary_only
+  - when: 19 Jan 2007
+    start: '2007-01-19'
+    what: WND follow-up with reader reports and an image-enhancement claim; Wikinews reports the story.
+    sources:
+      - ref: doc-wnd-2007-01-19-fields-reader-reports
+        strength: secondary_only
+      - ref: doc-wikinews-2007-01-19-colonel-arkansas
+        strength: secondary_only
+  - when: 24 Jan 2007
+    start: '2007-01-24'
+    what: WND relays Air Force statements that A-10 planes dropped flares; Fields replies that he had not known such flares
+      existed.
+    records:
+      - ana-usaf-2007-van-buren-a10-flares
+      - ana-fields-2007-not-flares
+    sources:
+      - ref: doc-wnd-2007-01-24-arkansas-flares
+        strength: secondary_only
+  - when: '2010'
+    start: '2010'
+    what: Lynne Kitei lists the case among sightings she compares with her Phoenix photographs.
+    records:
+      - ana-kitei-2010-later-sightings-amber-lights
+    sources:
+      - ref: doc-kitei-2010-phoenix-lights-revised
+        strength: secondary_only
+conflicts:
+  - id: cf-vanburen07-duration
+    record: rpt-2007-01-09-van-buren-fields
+    field: duration
+    description: How long the lights were visible.
+    status: open
+    candidates:
+      - value: about 75 minutes (WND, 17 Jan 2007)
+        refs:
+          - doc-wnd-2007-01-17-fields-colonel-lights
+      - value: '"10 minutes or more" (WND, 19 Jan 2007, same author)'
+        refs:
+          - doc-wnd-2007-01-19-fields-reader-reports
+    next_step: Fields' own statement or the photographs' time stamps.
+open_questions:
+  - id: oq-vanburen07-time
+    question: What were the exact time and duration of the sighting?
+    records:
+      - rpt-2007-01-09-van-buren-fields
+    next_sources:
+      - doc-wnd-2007-01-17-fields-colonel-lights
+      - doc-wnd-2007-01-19-fields-reader-reports
+  - id: oq-vanburen07-flares
+    question: Do the A-10 flare drops fit the time and the south-east bearing from Van Buren? The statements give no times
+      or positions, and the range location was not checked.
+    records:
+      - rpt-2007-01-09-van-buren-fields
+    next_sources:
+      - doc-wnd-2007-01-24-arkansas-flares
+  - id: oq-vanburen07-local
+    question: Did local newspapers (Southwest Times Record, Fort Smith Times Record, Arkansas Democrat-Gazette) or local television
+      cover it in January 2007? None was found.
+    records:
+      - rpt-2007-01-09-van-buren-fields
+    next_sources:
+      - doc-wnd-2007-01-17-fields-colonel-lights
+  - id: oq-vanburen07-units
+    question: 'Which unit dropped the flares: the 917th Wing and 188th Fighter Wing (WND) or the 47th Fighter Squadron (Shreveport
+      Times, unread)?'
+    records:
+      - rpt-2007-01-09-van-buren-fields
+    next_sources:
+      - doc-shreveport-times-2007-01-van-buren-flares
+      - doc-livescience-2007-01-arkansas-lights-explained
+  - id: oq-vanburen07-later
+    question: Did Fields comment later, and did MUFON or NUFORC log the case? None found.
+    records:
+      - rpt-2007-01-09-van-buren-fields
+    next_sources:
+      - doc-filer-2007-filers-files-4-5
+claims_ledger:
+  - claim: A retired colonel photographed unusual lights over Van Buren.
+    status_as_written: WND, 17 Jan 2007, from the witness; no second source.
+    refs:
+      - doc-wnd-2007-01-17-fields-colonel-lights
+  - claim: The lights were not flares.
+    status_as_written: The witness says he ruled out flares; the Air Force says A-10 planes dropped flares that night.
+    refs:
+      - doc-wnd-2007-01-19-fields-reader-reports
+      - doc-wnd-2007-01-24-arkansas-flares
+  - claim: Enhanced photographs show a console and a face.
+    status_as_written: Claimed by EIC Research via WND; no images or method seen.
+    refs:
+      - doc-wnd-2007-01-19-fields-reader-reports
+narrative_drift:
+  - topic: Duration
+    earliest: about 75 minutes (WND, 17 Jan 2007)
+    later: '"10 minutes or more" (WND, 19 Jan 2007)'
+    refs:
+      - doc-wnd-2007-01-17-fields-colonel-lights
+      - doc-wnd-2007-01-19-fields-reader-reports
+  - topic: Cause
+    earliest: unidentified, flares ruled out by the witness (WND, 17 Jan 2007)
+    later: A-10 flare drops (WND, 24 Jan 2007)
+    refs:
+      - doc-wnd-2007-01-17-fields-colonel-lights
+      - doc-wnd-2007-01-24-arkansas-flares
+  - topic: Comparison with Phoenix
+    earliest: compared with Phoenix 1997 (Wikinews, 19 Jan 2007)
+    later: listed beside the Phoenix photographs as a comparable sighting (Kitei, 2010)
+    refs:
+      - doc-wikinews-2007-01-19-colonel-arkansas
+      - doc-kitei-2010-phoenix-lights-revised
