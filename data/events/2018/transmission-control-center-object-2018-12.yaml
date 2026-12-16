@@ -1,23 +1,128 @@
 id: evt-transmission-control-center-object-2018-12
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Object reported over an electrical transmission control center, December 2018
 category: uap
 period:
-  start:
-    as_written: December 2018
-    value: 2018-12
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-uapregister-2025-01-16-pantex-image
-description: 'The UAP Register (January 2025) carries the account of an unnamed senior engineer: after a late shift, a
-  lens-shaped golden object stayed silent over a yard at the center for about 10 minutes, then went straight up. The
-  site is not named. Not compiled yet: no other source was read.'
+  start: 2018-12
+  end: 2018-12
+description: In December 2018, according to an unnamed senior engineer, a lens-shaped golden object hung silent over the storage
+  yard of an electrical transmission control center for about ten minutes, then shot straight up. The engineer says a security
+  officer saw it too and believes surveillance footage was destroyed. The only source is a January 2025 article in The UAP
+  Register, which withheld the engineer's name and the site; no official, press, researcher or skeptic source was found.
 referenced_by:
   - doc-uapregister-2025-01-16-pantex-image
-members: {}
+members:
+  reports:
+    - rpt-2018-12-transmission-control-center-object
+  documents:
+    - doc-uapregister-2025-01-16-pantex-image
+  people:
+    - witness:transmission-control-center-engineer-2018-12
+    - witness:transmission-control-center-security-officer-2018-12
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+region: An electrical transmission control center (site not stated)
+case_types:
+  - close_encounter
+duration:
+  as_written: about 10 minutes
+  source: rpt-2018-12-transmission-control-center-object
+  note: The engineer's estimate, as given by The UAP Register.
+witnesses_summary:
+  - role: civilian
+    note: One senior engineer, unnamed. A security officer is said, second-hand, to have seen it too.
+    source: rpt-2018-12-transmission-control-center-object
+objects_summary:
+  text: One lens-shaped object with a smooth golden surface, about twice the length of a pickup truck, silent and wobbling
+    over a yard for about 10 minutes, then gone straight up.
+  source: rpt-2018-12-transmission-control-center-object
+timeline:
+  - when: Dec 2018, late night (day not stated)
+    start: 2018-12
+    what: The engineer, leaving a late shift, sees the object over the center's lay-down yard for about 10 minutes; it then
+      goes straight up. The engineer tells the security officer.
+    records:
+      - rpt-2018-12-transmission-control-center-object
+    sources:
+      - ref: doc-uapregister-2025-01-16-pantex-image
+        strength: secondary_only
+  - when: 23 May 2024
+    start: '2024-05-23'
+    what: 'Context only, same article: a House Oversight hearing exchange about an LLNL report. It does not concern this event.'
+    sources:
+      - ref: doc-uapregister-2025-01-16-pantex-image
+        strength: secondary_only
+  - when: 16 Jan 2025
+    start: '2025-01-16'
+    what: The UAP Register publishes the account, about six years after the date, as the engineer's first public telling.
+    records:
+      - rpt-2018-12-transmission-control-center-object
+    sources:
+      - ref: doc-uapregister-2025-01-16-pantex-image
+        strength: verified_primary
+open_questions:
+  - id: oq-tccobj-site
+    question: Which facility, operator and night? The source states none of them.
+    records:
+      - rpt-2018-12-transmission-control-center-object
+    next_sources:
+      - doc-uapregister-2025-01-16-pantex-image
+  - id: oq-tccobj-earlier
+    question: Was the account told anywhere before January 2025?
+    records:
+      - rpt-2018-12-transmission-control-center-object
+    next_sources:
+      - doc-uapregister-2025-01-16-pantex-image
+  - id: oq-tccobj-guard
+    question: Did the security officer or anyone else comment, and was any footage kept or destroyed?
+    records:
+      - rpt-2018-12-transmission-control-center-object
+    next_sources:
+      - doc-uapregister-2025-01-16-pantex-image
+  - id: oq-tccobj-verify
+    question: Is The UAP Register's check of the engineer's employment documented anywhere? Nothing is published.
+    records:
+      - doc-uapregister-2025-01-16-pantex-image
+    next_sources:
+      - doc-uapregister-2025-01-16-pantex-image
+  - id: oq-tccobj-nuforc
+    question: Is there a NUFORC or utility-industry report for December 2018?
+    records:
+      - rpt-2018-12-transmission-control-center-object
+    next_sources:
+      - doc-uapregister-2025-01-16-pantex-image
+  - id: oq-tccobj-link
+    question: The article groups this with the 2015 Pantex incident as incidents at energy facilities; no source links them
+      further.
+    records:
+      - doc-uapregister-2025-01-16-pantex-image
+    next_sources:
+      - doc-uapregister-2025-01-16-pantex-image
+claims_ledger:
+  - claim: A lens-shaped golden object hovered over the yard for about 10 minutes.
+    status_as_written: One unnamed witness's account, published six years later; no corroboration found.
+    refs:
+      - doc-uapregister-2025-01-16-pantex-image
+  - claim: The security officer on duty also saw it.
+    status_as_written: The engineer's conclusion; the officer is not named or quoted.
+    refs:
+      - doc-uapregister-2025-01-16-pantex-image
+  - claim: The officer destroyed surveillance footage.
+    status_as_written: The engineer's belief only.
+    refs:
+      - doc-uapregister-2025-01-16-pantex-image
+  - claim: The engineer works at the place described.
+    status_as_written: The UAP Register says it verified this; the method is not published, and this archive has not checked
+      it.
+    refs:
+      - doc-uapregister-2025-01-16-pantex-image
+narrative_drift:
+  - topic: Single version
+    earliest: The account in The UAP Register (16 Jan 2025) is the only version found.
+    later: No later retelling found, so there is nothing to compare.
+    refs:
+      - doc-uapregister-2025-01-16-pantex-image
+write_up: docs/events/transmission-control-center-object-2018-12.md
+conflicts: []
