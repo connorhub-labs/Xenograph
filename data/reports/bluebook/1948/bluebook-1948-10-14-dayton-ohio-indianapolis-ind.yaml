@@ -5,17 +5,26 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 8, October 1948 list, entry 16
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 18
-    item: file 217
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-03
-    item: file 217
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 18
+      item: file 217
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's margin
+        by a model; not cross-checked, may be off by one entry.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-03
+      item: file 217
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read in NARA's
+        margin by a model; not cross-checked, may be off by one entry.
+    - ref: doc-bluebook-1948-10-15-fukuoka-case-file
+      pages: pp. 1 and 12 of the file (Grudge incident 181)
+      note: Two pages on this event are filmed with the Fukuoka case file; the incident number is 181, a different numbering from Blue
+        Book file 217.
+      verification: verified_ocr
+    - ref: doc-nicap-1948-chronology-sighting-list
+      note: NICAP chronology entry for 14 October 1948.
+      verification: verified_ocr
+  note: Index entry from Blue Book's case listing, supplemented by two pages of Grudge incident 181 filmed with the Fukuoka file and
+    by the NICAP chronology entry. The Blue Book case file itself was not opened.
 category: not_stated
 observed:
   start:
@@ -29,19 +38,34 @@ observed:
     pages: PDF p. 8, October 1948 list, entry 16
     verification: verified_ocr
 location:
+  status: conflicting
   as_written: Dayton, Ohio-Indianapolis, Ind
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 8, October 1948 list, entry 16).
+  candidates:
+    - value: Dayton, Ohio-Indianapolis, Ind (Blue Book listing)
+      origin: extracted
+      ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 8, October 1948 list, entry 16
+      verification: verified_ocr
+    - value: Between Dayton, Ohio, and Indianapolis, Ind. (NICAP chronology)
+      origin: secondary
+      ref: doc-nicap-1948-chronology-sighting-list
+      pages: 14 October entry
+      verification: verified_ocr
+    - value: Near Dayton, Ohio (heading of a comment page, Grudge incident 181)
+      origin: extracted
+      ref: doc-bluebook-1948-10-15-fukuoka-case-file
+      verification: verified_ocr
+  note: The three wordings are compatible; they are kept as written.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: One Air Force pilot, a major, is described; the listing gives only an observer category.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 14 October 1948 at Dayton, Ohio-Indianapolis, Ind, Blue
-  Book file 217. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - military
+summary: A pilot flying between Dayton, Ohio, and Indianapolis on 14 October 1948 reported objects. NICAP's chronology gives an Air
+  Force major seeing one object move in an up-and-down path; a Grudge comment page discusses objects passing the plane at speed. The
+  time, name, aircraft and altitude are not in any source read. Blue Book's listing marks the file missing and evaluates it "Other (REFLECTION)";
+  the Grudge comment separately suggests balloons, birds or other nearly stationary objects. Both are kept as separate analyses.
 privacy:
   names_removed: false
 record_meta:
@@ -50,15 +74,43 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
-- text: 'Observer column: Military Air.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 8, October 1948 list, entry 16
-  verification: verified_ocr
-  as_written: Military Air
-- text: The listing marks this entry 'CASE MISSING'.
-  as_written: CASE MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 8, October 1948 list, entry 16
-  verification: verified_ocr
+  - text: 'Observer column: Military Air.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 8, October 1948 list, entry 16
+    verification: verified_ocr
+    as_written: Military Air
+  - text: The listing marks this entry 'CASE MISSING'.
+    as_written: CASE MISSING
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 8, October 1948 list, entry 16
+    verification: verified_ocr
+  - text: NICAP's chronology says an Air Force pilot, a major, saw a UFO in an oscillatory path with up and down motions, and notes
+      the intelligence report is missing.
+    as_written: oscillatory path, up and down motions
+    origin: secondary
+    ref: doc-nicap-1948-chronology-sighting-list
+    pages: 14 October entry
+    verification: verified_ocr
+  - text: The source line of the Grudge form for incident 181 reads "USAF Pilot" (faded; the location line ends "...Indiana"); the date
+      field is illegible and the date comes from the heading of the comment page.
+    as_written: USAF Pilot
+    origin: extracted
+    ref: doc-bluebook-1948-10-15-fukuoka-case-file
+    pages: p. 1
+    verification: verified_ocr
+  - text: A typed comment page for incident 181 says the pilot's statement that the objects could not have been birds deserves little
+      credence, because there was no time to identify them from a plane going about 160 mph (digits partly illegible).
+    origin: extracted
+    ref: doc-bluebook-1948-10-15-fukuoka-case-file
+    pages: p. 12
+    verification: verified_ocr
+features:
+  motion:
+    - as_written: oscillatory path, up and down motions
+      term: erratic
+      origin: secondary
+      ref: doc-nicap-1948-chronology-sighting-list
+      pages: 14 October entry
+      verification: verified_ocr
