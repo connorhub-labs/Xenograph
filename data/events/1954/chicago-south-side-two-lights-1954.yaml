@@ -1,24 +1,99 @@
 id: evt-chicago-south-side-two-lights-1954
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Two cigar-shaped lights over Chicago''s South Side, recalled from about 1954'
+record_status: in_progress
+title: "Two cigar-shaped lights over Chicago's South Side, recalled from about 1954"
 category: uap
+region: South Side, Chicago, Illinois, United States
 period:
-  start:
-    as_written: 'when I was about 14 years old'
-    value: '1954'
-    precision: year
-    status: known
-    origin: press
-    ref: doc-tribune-2007-01-08-hilkevitch-readers
-    note: 'Computed from the writer''s stated age of 67 in 2007; no date is given.'
-description: 'A reader''s letter printed by the Chicago Tribune on 8 January 2007 recalls seeing two side-by-side
-  cigar-shaped lights in the eastern sky from Chicago''s South Side at about age 14. Not compiled yet: these
-  details come only from the records that mention it.'
+  start: '1954'
+  end: '1954'
+  note: Computed from the writer's stated ages (about 14 then, 67 when the letter ran in January 2007); no date is given, so the year may be a year or so either side.
+description: "A reader's letter printed by the Chicago Tribune on 8 January 2007, in a column about the O'Hare report of 7 November 2006, recalls a sighting from about 53 years earlier. The writer, then about 14 and walking her dog on Chicago's South Side, says she saw two side-by-side cigar-shaped lights in the eastern sky, and that she remembers it as clearly as two major news events. The letter gives no date, neighbourhood, time of day, duration, motion or other witnesses, and no other source has been found that mentions the sighting. It is an uncorroborated single recollection known only from that printed excerpt."
+case_types:
+  - lights
+witnesses_summary:
+  - role: civilian
+    note: One girl, about 14 at the time, walking a dog; she is the letter writer.
+    source: rpt-2007-chicago-south-side-two-lights-letter
+objects_summary:
+  text: Two side-by-side cigar-shaped lights in the eastern sky, as the writer describes them.
+  source: rpt-2007-chicago-south-side-two-lights-letter
 referenced_by:
   - doc-tribune-2007-01-08-hilkevitch-readers
-members: {}
+members:
+  reports:
+    - rpt-2007-chicago-south-side-two-lights-letter
+  documents:
+    - doc-tribune-2007-01-08-hilkevitch-readers
+    - doc-tribune-2007-01-01-hilkevitch-in-the-sky
+  people:
+    - witness:chicago-south-side-letter-writer-2007
+    - person:jon-hilkevitch
+timeline:
+  - when: about 1953-1955 (recalled)
+    start: '1954'
+    what: A girl of about 14, walking her dog on Chicago's South Side, saw two side-by-side cigar-shaped lights in the eastern sky, as the writer recalled it in 2007. The year is computed from her stated ages and is approximate.
+    records:
+      - rpt-2007-chicago-south-side-two-lights-letter
+    sources:
+      - ref: doc-tribune-2007-01-08-hilkevitch-readers
+        strength: secondary_only
+  - when: 7 Nov 2006
+    start: 2006-11-07T16:30-06:00
+    what: The O'Hare gate C17 report that prompted the reader e-mails (see the O'Hare event).
+    sources:
+      - ref: doc-tribune-2007-01-01-hilkevitch-in-the-sky
+        strength: verified_primary
+  - when: 1 Jan 2007
+    start: 2007-01-01
+    what: The Chicago Tribune column on the O'Hare report runs; readers' e-mails follow.
+    sources:
+      - ref: doc-tribune-2007-01-01-hilkevitch-in-the-sky
+        strength: verified_primary
+  - when: 8 Jan 2007
+    start: 2007-01-08
+    what: The Tribune prints the letter in a sample of reader e-mails, without comment on the writer's account.
+    records:
+      - rpt-2007-chicago-south-side-two-lights-letter
+    sources:
+      - ref: doc-tribune-2007-01-08-hilkevitch-readers
+        strength: verified_primary
+open_questions:
+  - id: oq-chicago-two-lights-year
+    question: In what year did it happen? The letter gives only an age, so about 1953-1955 is inferred.
+    records:
+      - rpt-2007-chicago-south-side-two-lights-letter
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+  - id: oq-chicago-two-lights-where-when
+    question: Which South Side neighbourhood, what season and time of day, and in which direction was she looking? The letter says only "the eastern sky".
+    records:
+      - rpt-2007-chicago-south-side-two-lights-letter
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+  - id: oq-chicago-two-lights-motion
+    question: How long were the lights seen, did they move, and did anyone else see them? None of this is stated.
+    records:
+      - rpt-2007-chicago-south-side-two-lights-letter
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+  - id: oq-chicago-two-lights-reported
+    question: Did she report it to anyone at the time, and is there any contemporary press or file about it? None found.
+    next_sources:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+conflicts: []
+claims_ledger:
+  - claim: As a girl of about 14 the writer saw two side-by-side cigar-shaped lights in the eastern sky from Chicago's South Side.
+    status_as_written: Uncorroborated; a single printed letter recalled after about 53 years. The Tribune printed it without checking it, and no other source mentions it.
+    refs:
+      - doc-tribune-2007-01-08-hilkevitch-readers
+narrative_drift:
+  - topic: Whether the account was retold
+    earliest: One telling only, the letter printed on 8 Jan 2007, recalled after about 53 years.
+    later: No later retelling and no earlier version found.
+    refs:
+      - doc-tribune-2007-01-08-hilkevitch-readers
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
