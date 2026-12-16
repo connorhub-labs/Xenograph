@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 101 | 63 | 38 | 85 | 290 |
+| [Books](#books) | 1 | 2 | 101 | 63 | 39 | 85 | 291 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 65 | 104 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 143 | 115 | 47 | 160 | **473** |
+| **All** | 2 | 6 | 143 | 115 | 48 | 160 | **474** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -230,6 +230,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Roswell: Inconvenient Facts and the Will to Believe* (`doc-pflock-2001-inconvenient-facts`) | Karl T. Pflock | 2001 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Alien technology and reverse engineering](topics/alien-technology.md); [Roswell](topics/roswell.md); Corso's account of Roswell technology seeded into U.S. industry (`clm-roswell-reverse-engineering-corso`) |  |
 | *The Disclosure Project Briefing Document (Greer and Loder, April 2001)* (`doc-disclosure-2001-04-briefing-document`) | The Disclosure Project (Steven M. Greer and Theodore C. Loder III) | 2001 | Pages or parts checked | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Disclosure Project press conference, National Press Club, Washington, 9 May 2001](events/disclosure-project-npc-2001-05-09.md) |  |
 | *William F. Hamilton, The Phoenix Lights Mystery (2001)* (`doc-hamilton-2001-phoenix-lights-mystery`) | William F. Hamilton | 2001 | Pointer only | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
+| *Bad Astronomy (Philip Plait), passage on the STS-48 video* (`doc-plait-2002-bad-astronomy-sts-48`) | Phil Plait | 2002 | Known second-hand | [STS-48 payload-bay video of moving lights, 1991](events/sts-48-1991.md) |  |
 | *Case MJ-12* (`doc-randle-2002-case-mj12`) | Kevin D. Randle | 2002 | Pointer only | [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |
 | *In the Devil's Snare: The Salem Witchcraft Crisis of 1692* (`doc-norton-2002-in-the-devils-snare`) | Mary Beth Norton | 2002 | Pointer only | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Out of the Shadows: UFOs, the Establishment and the Official Cover-Up* (`doc-clarke-roberts-2002-out-of-the-shadows`) | David Clarke and Andy Roberts | 2002 | Pointer only | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
