@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 82 | 286 |
+| [Books](#books) | 1 | 2 | 100 | 63 | 38 | 83 | 287 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 64 | 103 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 2 | 3 | 55 |
-| **All** | 2 | 6 | 142 | 115 | 46 | 156 | **467** |
+| **All** | 2 | 6 | 142 | 115 | 46 | 157 | **468** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -311,6 +311,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Richard H. Hall, The UFO Evidence: A Thirty Year Report (JAL 1628 entry)* (`doc-hall-ufo-evidence-vol2-jal1628`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md) |  |
 | *Salem Story* (`doc-rosenthal-salem-story`) | Bernard Rosenthal | n.d. | Not located | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *The Roush Hearings (dissertation chapter on James E. McDonald)* (`doc-mccarthy-dissertation-ch4-roush-hearings`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | n.d. | Pages or parts checked | [House Committee on Science and Astronautics Symposium on Unidentified Flying Objects, 29 July 1968](events/house-ufo-symposium-1968-07-29.md) |  |
+| *The Sun and Solar System Debris* (`doc-corliss-sun-and-solar-system-debris`) | William R. Corliss | n.d. | Not located | [Fireball with a reported loop over the northeastern United States, 18 February 1990](events/northeast-fireball-1990-02-18.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Damon, Texas, in 'Do Experienced Observers Still Report UFOs?')* (`doc-hall-ufo-evidence-vol2-damon`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Pascagoula entry)* (`doc-hall-ufo-evidence-vol2-pascagoula`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *UFOs and Government (Michael Swords et al.), entry 'July 17, over Louisiana and Texas'* (`doc-swords-ufos-and-government-rb47`)<br>Section of UFOs and Government (Swords et al.) | Michael Swords et al. | n.d. | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |

@@ -1,15 +1,98 @@
 id: evt-northeast-fireball-1990-02-18
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Fireball with a reported loop over the northeastern United States, 18 February 1990
 category: uap
-period:
-  start: {as_written: 'February 18, 1990', value: '1990-02-18', precision: day, status: known, origin: secondary, ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors}
-description: 'Science Frontiers quotes the Boston Globe on a colour-changing fireball seen from Nova Scotia to New Jersey about
-  7:30 p.m., said by observers to have made a loop. Not compiled yet: nothing beyond that quotation has been checked.'
+region: Northeastern United States and Nova Scotia
+period: {start: '1990-02-18', end: '1990-02-18', note: 'Sunday evening, given as 18 February by Science Frontiers; the time is about 7:30 p.m. in one source and 7:50 p.m. in another (cf-nef-time).'}
+description: A fireball seen on the evening of Sunday 18 February 1990 from Nova Scotia to New Jersey, said to have lasted more than ten seconds, changed colour and then, according to observers quoted in the Boston Globe, to have made a loop before it vanished. An astronomer collecting accounts suggested a body skipping off the air. The sources are one newspaper story known through a retyped copy and one anomaly compiler.
 referenced_by: [doc-sciencefrontiers-1990-05-trio-of-strange-meteors]
-members: {}
+write_up: docs/events/northeast-fireball-1990-02-18.md
+case_types: [lights, multiple_witness_wave]
+duration:
+  as_written: more than 10 seconds
+  approx_minutes: 0.17
+  source: rpt-1990-02-18-cape-cod-fireball
+  note: Lower bound as quoted by Science Frontiers.
+witnesses_summary:
+- role: civilian
+  note: A Cape Cod witness and at least a dozen people on Nantucket and Martha's Vineyard.
+  source: rpt-1990-02-18-islands-fireball
+- role: official
+  note: The Logan Airport control tower and the Coast Guard are said to have reported it.
+  source: rpt-1990-02-18-logan-coast-guard-fireball
+objects_summary:
+  text: A light in the southeastern sky that changed colour (white, green, orange in one account) and was said to have gone up and come down again in a closed loop.
+  source: rpt-1990-02-18-cape-cod-fireball
+explanation_families:
+- id: skip
+  label: A natural body skipping off the atmosphere
+- id: anomalous
+  label: Reported loop not accounted for
+members:
+  reports: [rpt-1990-02-18-cape-cod-fireball, rpt-1990-02-18-islands-fireball, rpt-1990-02-18-logan-coast-guard-fireball]
+  documents: [doc-sciencefrontiers-1990-05-trio-of-strange-meteors, doc-bostonglobe-1990-02-23-looping-fireball, doc-ufobbs-ufo1150-looping-fireball, doc-corliss-sun-and-solar-system-debris]
+  people: [person:walter-webb, anon:northeast-fireball-1990-cape-cod-witness, group:northeast-fireball-1990-islands-observers, group:northeast-fireball-1990-logan-tower-coast-guard]
+  analyses: [ana-webb-1990-fireball-skipping-explanation, ana-corliss-1990-northeast-fireball-loop]
+timeline:
+  - when: Sun 18 February 1990, evening (about 7:30 or 7:50 p.m.)
+    start: '1990-02-18'
+    what: A fireball is seen in the southeastern sky from Nova Scotia to New Jersey for more than ten seconds; accounts speak of changing colours and a loop before it vanished.
+    records: [rpt-1990-02-18-cape-cod-fireball, rpt-1990-02-18-islands-fireball, rpt-1990-02-18-logan-coast-guard-fireball]
+    sources: [{ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors, strength: verified_primary}, {ref: doc-ufobbs-ufo1150-looping-fireball, strength: secondary_only}]
+  - when: after 18 February 1990 (date not stated)
+    start: '1990-02-18'
+    what: Walter Webb collects accounts, describes the path as a closed loop, offers a skipping explanation and sends word to the Smithsonian's alert network.
+    records: [ana-webb-1990-fireball-skipping-explanation]
+    sources: [{ref: doc-ufobbs-ufo1150-looping-fireball, strength: secondary_only}]
+  - when: 23 February 1990
+    start: '1990-02-23'
+    what: The Boston Globe prints the story by Richard Saltus (page not seen; text known from a retyped copy).
+    sources: [{ref: doc-bostonglobe-1990-02-23-looping-fireball, strength: located}, {ref: doc-ufobbs-ufo1150-looping-fireball, strength: secondary_only}]
+  - when: May-June 1990
+    start: 1990-05
+    what: Science Frontiers no. 69 quotes the Globe and comments that fireballs do not normally loop.
+    records: [ana-corliss-1990-northeast-fireball-loop]
+    sources: [{ref: doc-sciencefrontiers-1990-05-trio-of-strange-meteors, strength: verified_primary}]
+conflicts:
+- id: cf-nef-time
+  record: evt-northeast-fireball-1990-02-18
+  field: period
+  description: The clock time of the fireball. Science Frontiers, quoting the Globe, says about 7:30 p.m.; the retyped copy of the Globe story says 7:50 p.m. Sunday. One may be a typing or transcription difference.
+  status: open
+  candidates:
+  - {value: about 7:30 p.m. on 18 February 1990, refs: [doc-sciencefrontiers-1990-05-trio-of-strange-meteors]}
+  - {value: 7:50 p.m. on the Sunday, refs: [doc-ufobbs-ufo1150-looping-fireball]}
+  next_step: Read the Boston Globe of 23 February 1990.
+open_questions:
+- id: oq-nef-time
+  question: Which time did the Globe print, and does it give the date as 18 February? The copy read says only Sunday; the date comes from Science Frontiers.
+- id: oq-nef-trajectory
+  question: Was there any trajectory, reentry check or photograph? None was found; the Smithsonian alert-network bulletins and astronomy-society reports for February 1990 were not searched.
+- id: oq-nef-text
+  question: Do Corliss's book or the Canadian press carry more accounts, in particular from Nova Scotia?
+claims_ledger:
+- claim: A fireball was seen on the evening of 18 February 1990 over a wide area of the Northeast and Nova Scotia.
+  status_as_written: One newspaper story as quoted by a compiler and as retyped; no second newspaper or official source found.
+  independent_sources: Science Frontiers (quoting the Globe) and a retyped copy of the Globe; not independent of each other.
+  refs: [doc-sciencefrontiers-1990-05-trio-of-strange-meteors, doc-ufobbs-ufo1150-looping-fireball]
+- claim: It made a loop.
+  status_as_written: Webb's description of the collected accounts, as printed; no drawing or measurement.
+  refs: [ana-webb-1990-fireball-skipping-explanation, rpt-1990-02-18-cape-cod-fireball]
+- claim: It was a body skipping off the atmosphere.
+  status_as_written: Offered tentatively by one astronomer in the story.
+  refs: [ana-webb-1990-fireball-skipping-explanation]
+narrative_drift:
+- topic: The path
+  earliest: '23 February 1990 (Globe copy): went up vertical and came down again in a closed loop, per Webb.'
+  later: 'May 1990 (Science Frontiers): a "fiery loop" and a remark that fireballs do not normally loop; the astronomer''s skipping suggestion is not in the part read.'
+  refs: [doc-ufobbs-ufo1150-looping-fireball, doc-sciencefrontiers-1990-05-trio-of-strange-meteors]
+- topic: The time
+  earliest: '23 February 1990, retyped copy: 7:50 p.m. Sunday.'
+  later: 'May 1990, Science Frontiers: about 7:30 p.m., with the date 18 February.'
+  refs: [doc-ufobbs-ufo1150-looping-fireball, doc-sciencefrontiers-1990-05-trio-of-strange-meteors]
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
