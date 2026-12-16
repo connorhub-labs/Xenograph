@@ -1,24 +1,221 @@
 id: evt-walker-afb-kc97-crash-1956-06-26
 record_type: event
 event_kind: encounter
-record_status: stub
 title: KC-97G crash south of Walker AFB, New Mexico, 26 June 1956
 category: other
 period:
-  start:
-    as_written: June 26, 1956
-    value: '1956-06-26'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-usaf-1997-case-closed
-description: 'A KC-97G of the 509th Aerial Refueling Squadron crashed 8.8 miles south of Walker AFB (formerly Roswell
-  Army Air Field) after a propeller failure, killing all 11 aboard. The 1997 Air Force report names it as one source
-  of the hospital ''bodies'' accounts. Not compiled yet: nothing beyond the records that mention it has been checked.'
+  start: '1956-06-26'
+  end: '1956-06-26'
+  note: An aircraft accident, not a sighting. It enters the Roswell literature through the 1997 Air Force report, which names it as one source of the hospital body accounts.
+region: south of Walker Air Force Base (formerly Roswell Army Air Field), Chaves County, New Mexico, USA
+description: >-
+  On the evening of 26 June 1956 a Boeing KC-97G tanker plane of the 509th Air Refueling Squadron, on a refuelling
+  training flight from Walker AFB, crashed south of the base and all 11 aboard died. The Air Force's 1997 report gives
+  8.8 statute miles south on state land, a propeller failure about four and a half minutes after take-off, a blade
+  believed to have punctured a fuel tank, and a cabin fire; the AP, as quoted by a later web page, says about ten miles
+  south, about 6:50 p.m. and a news release held back for over three and a half hours. The base hospital had no morgue,
+  so remains went to a refrigerated space at the base commissary, a Roswell pathologist did three autopsies on 27 June
+  and an Air Force specialist completed identifications on 28 June. The 1997 report proposes that this crash, with a
+  1959 balloon mishap and 1950s test dummies, lies behind the hospital stories placed in July 1947; Friedman disputed
+  the dating, and the proponent-side Roswell analyses on file predate the report. Sources are thin: one official
+  report (read in part), a second-hand AP quotation and database entries; no accident report and no contemporary page seen.
+write_up: docs/events/walker-afb-kc97-crash-1956.md
+case_types: [other]
+objects_summary:
+  text: Not a sighting. A four-engine tanker plane crashed after a reported propeller failure and fire; 11 crew died.
+  source: doc-usaf-1997-case-closed
+explanation_families:
+  - id: dummies
+    label: Accounts merge 1950s events into July 1947
+  - id: crash
+    label: Accounts belong to a 1947 recovery
 referenced_by:
   - evt-usaf-case-closed-briefing-1997-06-24
   - doc-usaf-1997-case-closed
-members: {}
+members:
+  reports:
+    - rpt-1989-dennis-mortuary-nurse
+  documents:
+    - doc-usaf-1997-case-closed
+    - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+    - doc-usdeadlyevents-kc97-1956-06-26
+    - doc-nfpa-1957-04-quarterly
+    - doc-asn-1956-06-26-kc97g-52-2700
+    - doc-baaa-1956-06-26-kc97-walker
+    - doc-skeptoid-2007-12-18-079-aliens-in-roswell
+    - doc-randle-2016-04-28-case-closed-maybe-not
+    - doc-randle-blog-2011-01-10-dennis-revisited
+    - doc-dennis-1991-08-07-affidavit
+    - doc-leiby-1997-06-25-dummies
+  people:
+    - person:james-mcandrew
+    - person:brian-dunning
+    - person:kevin-randle
+    - person:glenn-dennis
+    - person:stanton-friedman
+  analyses:
+    - ana-usaf-1997-dummies-and-accidents
+    - ana-dunning-2007-12-18-roswell-bodies-crash-and-dummies
+    - ana-friedman-1997-dummies-too-late
+    - ana-randle-schmitt-1994-impact-site
+    - ana-friedman-berliner-1992-two-crashes
+timeline:
+  - when: "26 June 1956, about 6:50 p.m."
+    start: "1956-06-26T18:50"
+    what: "A KC-97G of the 509th Air Refueling Squadron crashes south of Walker AFB after take-off for a refuelling training flight; all 11 aboard die (cf-wkc-location, cf-wkc-survivors)."
+    records:
+      - doc-usdeadlyevents-kc97-1956-06-26
+    sources:
+      - ref: doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+        strength: secondary_only
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+  - when: "26 June 1956, evening"
+    start: "1956-06-26T19:00"
+    what: "The AP says the release of the news was delayed for more than three and a half hours."
+    records:
+      - doc-usdeadlyevents-kc97-1956-06-26
+    sources:
+      - ref: doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+        strength: secondary_only
+  - when: "26-27 June 1956"
+    start: "1956-06-26T21:00"
+    what: "The 4036th USAF Hospital recovers the remains and takes them to the base hospital, which has no morgue; the smell of burned, fuel-soaked bodies moves identification work to a refrigerated space at the base commissary."
+    records:
+      - doc-usaf-1997-case-closed
+    sources:
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+  - when: "27 June 1956"
+    start: "1956-06-27"
+    what: "A Roswell pathologist does three autopsies at a funeral home; the AP story runs on page 1 of the Albuquerque Journal."
+    records:
+      - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+    sources:
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+      - ref: doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+        strength: secondary_only
+  - when: "28 June 1956"
+    start: "1956-06-28"
+    what: "An Air Force identification specialist completes the identifications."
+    records:
+      - doc-usaf-1997-case-closed
+    sources:
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+  - when: "April 1957"
+    start: "1957-04"
+    what: "The NFPA Quarterly carries a fire-protection account of the crash on p. 319 (pointer only, not located)."
+    records:
+      - doc-nfpa-1957-04-quarterly
+    sources:
+      - ref: doc-nfpa-1957-04-quarterly
+        strength: located
+  - when: "25 May 1995"
+    start: "1995-05-25"
+    what: "A statement by a later Walker AFB staff member (Appendix B of the 1997 report) mentions body bags kept after a KC-97 crash before his arrival in 1958."
+    records:
+      - doc-usaf-1997-case-closed
+    sources:
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+  - when: "24 June 1997"
+    start: "1997-06-24"
+    what: "The Air Force report names the crash as a probable source of hospital accounts of bodies, with a 1959 balloon mishap."
+    records:
+      - doc-usaf-1997-case-closed
+      - ana-usaf-1997-dummies-and-accidents
+    sources:
+      - ref: doc-usaf-1997-case-closed
+        strength: verified_primary
+  - when: "25 June 1997"
+    start: "1997-06-25"
+    what: "Stanton Friedman tells the press the dummy programmes came years after 1947."
+    records:
+      - ana-friedman-1997-dummies-too-late
+    sources:
+      - ref: doc-leiby-1997-06-25-dummies
+        strength: verified_primary
+  - when: "18 December 2007"
+    start: "2007-12-18"
+    what: "Skeptoid retells the report: 11 killed, commissary refrigeration, three autopsies."
+    records:
+      - doc-skeptoid-2007-12-18-079-aliens-in-roswell
+      - ana-dunning-2007-12-18-roswell-bodies-crash-and-dummies
+    sources:
+      - ref: doc-skeptoid-2007-12-18-079-aliens-in-roswell
+        strength: secondary_only
+conflicts:
+  - id: cf-wkc-location
+    record: doc-usdeadlyevents-kc97-1956-06-26
+    field: place
+    description: How far south of the base the plane came down.
+    status: open
+    candidates:
+      - value: 8.8 statute miles south of Walker AFB, on state-owned land (Air Force report, Section 2.2)
+        refs:
+          - doc-usaf-1997-case-closed
+      - value: about ten miles south of Roswell, in a field (AP, as quoted second-hand)
+        refs:
+          - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+          - doc-usdeadlyevents-kc97-1956-06-26
+    next_step: 'Next: the Air Force accident report and the Roswell Daily Record of 27 June 1956 (oq-wkc-accident-report).'
+  - id: cf-wkc-survivors
+    record: doc-baaa-1956-06-26-kc97-walker
+    field: details
+    description: Whether anyone survived, and the crew count.
+    status: open
+    candidates:
+      - value: all 11 aboard killed (Air Force report; AP, as quoted; ASN snippet)
+        refs:
+          - doc-usaf-1997-case-closed
+          - doc-usdeadlyevents-kc97-1956-06-26
+          - doc-asn-1956-06-26-kc97g-52-2700
+      - value: all 12 crew evacuated (BAAA snippet only; likely an outlier or a different accident)
+        refs:
+          - doc-baaa-1956-06-26-kc97-walker
+    next_step: 'Next: read the BAAA page and the accident report.'
+open_questions:
+  - id: oq-wkc-accident-report
+    question: What does the Air Force accident report for serial 52-2700 say about the place, cause and crew?
+    records:
+      - doc-asn-1956-06-26-kc97g-52-2700
+    next_sources:
+      - doc-usaf-1997-case-closed
+  - id: oq-wkc-local-press
+    question: What did the Roswell Daily Record and the Albuquerque papers of 27-28 June 1956 print?
+    records:
+      - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+    next_sources:
+      - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+  - id: oq-wkc-ufo-side
+    question: Does any UFO-research writer discuss this crash directly, as opposed to the dating argument?
+    records:
+      - rpt-1989-dennis-mortuary-nurse
+    next_sources:
+      - doc-randle-2016-04-28-case-closed-maybe-not
+claims_ledger:
+  - claim: The crash killed 11 people and supplied body bags, an odor, two doctors and small mangled bodies to the hospital accounts.
+    status_as_written: The deaths are in the Air Force report, the AP quotation and ASN. The link to the hospital accounts is the report's proposal, disputed on dating by Friedman; no witness account is tied to the crash by name in the sources read.
+    refs:
+      - doc-usaf-1997-case-closed
+      - ana-usaf-1997-dummies-and-accidents
+      - ana-friedman-1997-dummies-too-late
+narrative_drift:
+  - topic: Distance south of the base
+    earliest: About ten miles south, in a field (AP, 27 June 1956, second-hand)
+    later: 8.8 statute miles south, on state land (Air Force report, 1997)
+    refs:
+      - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+      - doc-usaf-1997-case-closed
+  - topic: Role of the crash
+    earliest: A fatal accident with 11 dead (AP, 1956)
+    later: One probable source of the hospital body accounts (Air Force report, 1997; Skeptoid, 2007)
+    refs:
+      - doc-albuquerque-journal-1956-06-27-eleven-die-tanker
+      - doc-usaf-1997-case-closed
+      - doc-skeptoid-2007-12-18-079-aliens-in-roswell
 record_meta:
-  created: '2026-12-06'
+  created: '2026-12-16'
   created_by: xenograph (claude)
