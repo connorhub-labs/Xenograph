@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 101 | 63 | 38 | 85 | 290 |
+| [Books](#books) | 1 | 2 | 101 | 63 | 40 | 85 | 292 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 65 | 104 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 143 | 115 | 47 | 160 | **473** |
+| **All** | 2 | 6 | 143 | 115 | 49 | 160 | **475** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -70,6 +70,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *The Report on Unidentified Flying Objects* (`doc-ruppelt-1956-report-on-unidentified-flying-objects`) | Edward J. Ruppelt | 1956 | Not located | [Portland, Oregon, 4 July 1947](events/portland-oregon-1947-07-04.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much`) | Gray Barker | 1956 | Pages or parts checked | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much-about-flying-saucers`) | Gray Barker | 1956 | Not located | [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md) |  |
+| *Aimé Michel, Mystérieux objets célestes (English: Flying Saucers and the Straight-Line Mystery)* (`doc-michel-1958-mysterieux-objets-celestes`) | Aimé Michel | 1958 | Known second-hand | French wave of reports (`evt-france-wave-1954-autumn`) |  |
 | *Donald E. Keyhoe, Flying Saucers: Top Secret (Putnam, 1960), pp. 104-106* (`doc-keyhoe-1960-flying-saucers-top-secret`) | Donald E. Keyhoe | 1960 | Known second-hand | [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md); [White Sands Proving Ground military police patrols, 3 November 1957](events/white-sands-1957.md) |  |
 | *The Report on Unidentified Flying Objects (revised edition, chapters 19-20)* (`doc-ruppelt-1960-report-on-ufos-revised`)<br>Section of The Report on Unidentified Flying Objects, revised edition (Ruppelt, 1960) | Edward J. Ruppelt | 1960 | Pages or parts checked | [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md); [Yaak, Montana, 1 September 1952: lights and radar echoes at an Air Force radar site](events/yaak-montana-1952-09-01.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md); The 1953 Robertson panel set the government's policy of playing down UFOs (`clm-robertson-panel-set-ufo-policy`) |  |
 | *"The Great Flying Saucer Hoax": The UFO Facts and Their Interpretation* (`doc-lorenzen-1962-great-flying-saucer-book`) | Coral Lorenzen | 1962 | Pointer only | [Ubatuba magnesium fragments, Brazil, 1957 (the 'Brazil magnesium')](events/brazil-magnesium-fragments-1957.md) |  |
@@ -79,6 +80,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Flying Saucers: The Startling Evidence of the Invasion from Outer Space* (`doc-lorenzen-1966-10-flying-saucers-startling-evidence`) | Coral E. Lorenzen | 1966 | Pages or parts checked | [Ubatuba magnesium fragments, Brazil, 1957 (the 'Brazil magnesium')](events/brazil-magnesium-fragments-1957.md); Governor Haydon Burns's sighting from a plane near Ocala, Florida, 28 April 1966 (`evt-florida-governor-burns-1966-04-28`); [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Flying Saucers—Serious Business* (`doc-edwards-1966-flying-saucers-serious-business`) | Frank Edwards | 1966 | Pages or parts checked | [Campinas "silver rain", Brazil](events/campinas-1954.md); [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
 | *Incident at Exeter: The Story of Unidentified Flying Objects Over America Today* (`doc-fuller-1966-incident-at-exeter`) | John G. Fuller | 1966 | Pointer only | [Exeter, New Hampshire, 3 September 1965](events/exeter-1965.md) |  |
+| *Jacques Vallée, Challenge to Science* (`doc-vallee-1966-challenge-to-science`) | Jacques Vallée | 1966 | Known second-hand | French wave of reports (`evt-france-wave-1954-autumn`) |  |
 | *The Interrupted Journey* (`doc-fuller-1966-interrupted-journey`) | John G. Fuller | 1966 | Pointer only | [Betty and Barney Hill, New Hampshire, 19-20 September 1961: the Route 3 sighting and its retellings](events/hill-1961.md) |  |
 | *My Encounter with the UFO* (`doc-michalak-1967-my-encounter-with-the-ufo`) | Stefan Michalak | 1967 | Pointer only | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
 | *Report on the UFO Wave of 1947* (`doc-bloecher-1967-report-on-the-ufo-wave-of-1947`) | Ted Bloecher | 1967 | Pages or parts checked | [Kenneth Arnold's sighting near Mount Rainier, Washington, 24 June 1947](events/arnold-mount-rainier-1947.md); [Portland, Oregon, 4 July 1947](events/portland-oregon-1947-07-04.md) |  |
