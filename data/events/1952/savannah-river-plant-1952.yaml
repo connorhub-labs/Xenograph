@@ -1,24 +1,261 @@
 id: evt-savannah-river-plant-1952
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Savannah River AEC plant, summer 1952
+title: Reports from the Savannah River Plant, South Carolina, 1952
 category: uap
 period:
-  start:
-    as_written: Summer, 1952
-    value: '1952'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 51.
-description: 'Case 13 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 51). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1952-05-10'
+  end: '1952-08-08'
+description: 'Three reports from workers at the Savannah River Plant, the Atomic Energy Commission site near Aiken and Ellenton,
+  South Carolina, in 1952: eight yellow discs seen by four du Pont employees on 10 May (FBI teletype, Blue Book case 1198
+  as catalogued later), a greenish glow seen by a crowd at a skit in late July (James McDonald''s Case 13, 1968), and a blue
+  light with an orange fringe on 8 August (FBI teletype). The sources are few and the three reports are separate observations;
+  E. J. Ruppelt also wrote that many September 1952 reports from the Southeast came from near the plant.'
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+  - col-pursue
+case_types:
+  - lights
+  - multiple_witness_wave
+witnesses_summary:
+  - role: civilian
+    count: 6
+    note: 'Du Pont employees: four on 10 May and two on 8 August.'
+    source: rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+  - role: scientist
+    count: 100
+    note: About a hundred engineers, scientists and technicians at a skit, late July (McDonald's estimate).
+    source: rpt-1952-07-19-savannah-river-plant-green-glow-skit
+objects_summary:
+  text: Yellow-to-gold discs about 15 inches across (10 May); a greenish shapeless glow darting at high speed (July); a saucer-shaped
+    blue light with an orange fringe (8 August).
+  source: rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+members:
+  reports:
+    - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+    - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+    - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+  documents:
+    - doc-pursue-fbi-62-hq-83894-section-006
+    - doc-pursue-fbi-62-hq-83894-section-007
+    - doc-hssa-1968-07-29-symposium
+    - doc-ruppelt-1956-report-on-ufos
+    - doc-sparks-2026-bluebook-unknowns-catalog
+    - doc-gross-bluebook-unknowns-1198-ellenton
+  people:
+    - person:james-mcdonald
+    - person:john-a-anderson
+    - person:edward-ruppelt
+    - group:savannah-river-dupont-employees-1952-05
+    - group:savannah-river-dupont-employees-1952-08
+    - group:savannah-river-plant-staff-1952-07
+  analyses:
+    - ana-mcdonald-1968-savannah-river-case-13
+    - ana-bluebook-1952-ellenton-unidentified
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: Aiken and Ellenton, South Carolina
+write_up: docs/events/savannah-river-plant-1952.md
+timeline:
+  - when: late May 1952
+    start: 1952-05
+    what: An FBI memorandum says the information went to the Air Force and to Army and Navy intelligence; the Bureau is not
+      investigating.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+    sources:
+      - ref: doc-pursue-fbi-62-hq-83894-section-006
+        strength: verified_ocr_or_transcription
+  - when: 10 May 1952, about 10:45 PM to 11:15 PM
+    start: 1952-05-10T22:45
+    what: Four du Pont employees report eight yellow-to-gold discs in four groups over the plant, mostly south to north.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+    sources:
+      - ref: doc-pursue-fbi-62-hq-83894-section-006
+        strength: verified_ocr_or_transcription
+  - when: 12 May 1952, 7:58 PM
+    start: 1952-05-12T19:58
+    what: The FBI office at Savannah teletypes the Director about the 10 May report and says it is not investigating.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+    sources:
+      - ref: doc-pursue-fbi-62-hq-83894-section-006
+        strength: verified_ocr_or_transcription
+  - when: late July 1952, probably 19 July, about 10:00 AM
+    start: 1952-07-19T10:00
+    what: Anderson and perhaps a hundred other staff, watching a skit, see a greenish glow dart about for two minutes.
+    records:
+      - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 8 Aug 1952, about 9:30 PM
+    start: 1952-08-08T21:30
+    what: Two du Pont employees report a saucer-shaped blue light with an orange fringe over the Four Hundred Area.
+    records:
+      - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+    sources:
+      - ref: doc-pursue-fbi-62-hq-83894-section-007
+        strength: verified_ocr_or_transcription
+  - when: 9 Aug 1952, 6:46 PM EST
+    start: 1952-08-09T18:46
+    what: The FBI at Savannah teletypes the Director that the AEC Security Office reported the sighting that day.
+    records:
+      - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+    sources:
+      - ref: doc-pursue-fbi-62-hq-83894-section-007
+        strength: verified_ocr_or_transcription
+  - when: Sep 1952
+    start: 1952-09
+    what: Ruppelt later writes that many reports from the Southeast came from near the new Savannah River site.
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: verified_primary
+  - when: '1956'
+    start: '1956'
+    what: Ruppelt's book is published.
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: verified_primary
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald presents Case 13 to the House Committee on Science and Astronautics.
+    records:
+      - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: The FBI file with the May and August teletypes is released in PURSUE release 1.
+    sources:
+      - ref: doc-pursue-fbi-62-hq-83894-section-006
+        strength: verified_ocr_or_transcription
+      - ref: doc-pursue-fbi-62-hq-83894-section-007
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-sr-may-time
+    record: rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+    field: observed.start
+    status: open
+    description: The FBI teletype gives 10:45 PM on 10 May; Sparks's catalogue puts a query on the hour and the date.
+    candidates:
+      - value: 10:45 PM, 10 May 1952
+        refs:
+          - doc-pursue-fbi-62-hq-83894-section-006
+      - value: 10:45 [11:45?] p.m., May 10 [12?]
+        refs:
+          - doc-sparks-2026-bluebook-unknowns-catalog
+  - id: cf-sr-mcdonald-date
+    record: rpt-1952-07-19-savannah-river-plant-green-glow-skit
+    field: observed.start
+    status: open
+    description: McDonald dates Anderson's sighting only as late July 1952, probably 19 July, after cross-checking; the case
+      title gives "summer 1952".
+    candidates:
+      - value: late July 1952, probably 19 July
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: summer 1952 (case title)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-sr-state
+    record: rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+    field: location
+    status: open
+    description: Ruppelt places the plant at "Savannah River, Georgia"; McDonald and the FBI place it near Aiken and Ellenton,
+      South Carolina. The plant is on the South Carolina bank of the river.
+    candidates:
+      - value: Savannah River, Georgia
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+      - value: near Aiken / Ellenton, South Carolina
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-pursue-fbi-62-hq-83894-section-006
+open_questions:
+  - id: oq-sr-july-report
+    question: Was the late-July sighting ever reported to the plant, the AEC or the Air Force? McDonald says Anderson knew
+      of none; the FBI files show reports for May and August went to the Bureau and the services, which are different events.
+    records:
+      - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+  - id: oq-sr-july-date
+    question: Which day was the skit? McDonald infers 19 July (a Saturday); the Washington radar nights were 19-20 July.
+    records:
+      - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+  - id: oq-sr-bb-file
+    question: What does Blue Book file 1198 contain, and on what basis was the May case left unidentified? The file was not
+      read.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+  - id: oq-sr-same-people
+    question: Were the May and August witnesses from the same group of employees? The files do not say.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+      - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+  - id: oq-sr-page-two
+    question: What direction of flight does page two of the August teletype give, and what are the legible stamp dates on
+      the late-May memorandum? Only part of each page was read.
+    records:
+      - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+  - id: oq-sr-press
+    question: Did the Aiken or Augusta papers carry any of the three reports in May-August 1952? Not located; needs a newspaper
+      archive.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+      - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+      - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+  - id: oq-sr-identification
+    question: No identification hypothesis, official or by a skeptic, was found for any of the three reports.
+    records:
+      - rpt-1952-05-10-savannah-river-plant-eight-yellow-discs
+      - rpt-1952-07-19-savannah-river-plant-green-glow-skit
+      - rpt-1952-08-08-savannah-river-plant-blue-light-orange-fringe
+claims_ledger:
+  - claim: Eight disc-shaped objects were seen over the plant on 10 May 1952.
+    status_as_written: Four employees' account relayed by a teletype and a memorandum; no interview in the pages read.
+    refs:
+      - doc-pursue-fbi-62-hq-83894-section-006
+  - claim: The Air Force listed the May case as unidentified.
+    status_as_written: Relayed through Gross's page and Sparks's catalogue; Blue Book file not read.
+    refs:
+      - doc-gross-bluebook-unknowns-1198-ellenton
+      - doc-sparks-2026-bluebook-unknowns-catalog
+  - claim: The July sighting went unreported.
+    status_as_written: McDonald's statement, from Anderson's own search of local papers; not independently checked.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: Many September 1952 reports from the Southeast came from near the plant.
+    status_as_written: Ruppelt's general statement in 1956, with no case named.
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+narrative_drift:
+  - topic: Time of the May sighting
+    earliest: 'FBI teletype, 12 May 1952: about 10:45 PM on 10 May, with groups to about 11:15 PM'
+    later: 'Sparks catalogue, 2026: "10:45 [11:45?]" and "May 10 [12?]"'
+    refs:
+      - doc-pursue-fbi-62-hq-83894-section-006
+      - doc-sparks-2026-bluebook-unknowns-catalog
+  - topic: Place of the plant
+    earliest: 'FBI, 1952: near Ellenton, South Carolina'
+    later: 'Ruppelt, 1956: "Savannah River, Georgia"'
+    refs:
+      - doc-pursue-fbi-62-hq-83894-section-006
+      - doc-ruppelt-1956-report-on-ufos
+  - topic: Date of the Anderson sighting
+    earliest: 'McDonald, 1968: late July 1952, probably 19 July'
+    later: Not retold elsewhere in the sources read
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - topic: Whether anything was reported
+    earliest: 'McDonald, 1968: the July event may have gone unreported'
+    later: FBI files released in 2026 show reports of the May and August events only
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-pursue-fbi-62-hq-83894-section-006
+      - doc-pursue-fbi-62-hq-83894-section-007
