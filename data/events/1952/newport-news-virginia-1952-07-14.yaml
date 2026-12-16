@@ -50,8 +50,12 @@ members:
   reports:
     - rpt-1952-07-14-pan-am-dc4-chesapeake-bay
     - rpt-1952-07-14-norfolk-area-ground-reports
+    - rpt-1952-07-14-willoughby-church-picnic-group
+    - rpt-1952-07-16-hampton-couple-yellow-orange-objects
     - bluebook-1952-07-14-norfolk-virginia
   documents:
+    - doc-dailypress-1952-07-17-flying-saucers-reported-over-peninsula
+    - doc-dailypress-1952-07-17-af-technical-body-gets-saucer-report
     - doc-hssa-1968-07-29-symposium
     - doc-project1947-mcdonald-symposium-1968-remarks
     - doc-menzel-boyd-1963-world-of-flying-saucers
@@ -121,6 +125,27 @@ timeline:
         strength: located
       - ref: doc-ruppelt-1956-report-on-ufos
         strength: verified_ocr_or_transcription
+  - when: 16 July 1952, about 8:35 p.m.
+    start: '1952-07-16T20:35:00-04:00'
+    what: A Hampton couple sees about eight glowing yellow-orange objects spinning down near the Salt Ponds Road area (Daily
+      Press, 17 July, p. 2).
+    records:
+      - rpt-1952-07-16-hampton-couple-yellow-orange-objects
+    sources:
+      - ref: doc-dailypress-1952-07-17-flying-saucers-reported-over-peninsula
+        strength: verified_primary
+  - when: 17 July 1952
+    start: '1952-07-17'
+    what: 'Local press: the Daily Press prints the AP item that the Air Force technical intelligence center at Dayton has a
+      preliminary report from the pilots and cannot yet evaluate it; the Norfolk Virginian-Pilot prints the Langley rockets-or-tracers
+      explanation for a Willoughby church-picnic group''s lights of 14 July.'
+    records:
+      - rpt-1952-07-14-willoughby-church-picnic-group
+    sources:
+      - ref: doc-dailypress-1952-07-17-af-technical-body-gets-saucer-report
+        strength: verified_primary
+      - ref: doc-virginianpilot-1952-07-17-pan-am-pilots-saucers
+        strength: verified_primary
   - when: October 1952
     start: 1952-10
     what: Nash and Fortenberry publish their own account in True (not read).
@@ -203,6 +228,21 @@ conflicts:
       - value: Norfolk (listing)
         refs:
           - doc-usaf-bb-case-listing-1947-1958
+  - id: cf-nn1952-picnic-explanation
+    record: rpt-1952-07-14-willoughby-church-picnic-group
+    field: what the lights were
+    description: A Willoughby picnic group saw lights on 14 July; the paper prints one witness's impression (rockets or tracers)
+      and Langley officials' statement that range lights ricocheting off the ground fit it, against the group's initial
+      recognition of them as the lights in the day's reports. The two were printed together; the paper gives no further
+      resolution.
+    status: open
+    candidates:
+      - value: recognised on first sight as the reported saucers
+        refs:
+          - doc-virginianpilot-1952-07-17-pan-am-pilots-saucers
+      - value: rockets or tracers from the Langley range (Air Force officials, per the paper)
+        refs:
+          - doc-virginianpilot-1952-07-17-pan-am-pilots-saucers
   - id: cf-nn1952-speed
     record: rpt-1952-07-14-pan-am-dc4-chesapeake-bay
     field: speed

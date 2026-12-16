@@ -10,14 +10,14 @@ A story told by two Tacoma men, Harold Dahl and Fred Crisman, as relayed by Kenn
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 25 | 10 verified, 4 secondary_only, 4 known_unlocated, 4 located, 3 verified_ocr |
+| Documents | 28 | 13 verified, 4 secondary_only, 4 known_unlocated, 4 located, 3 verified_ocr |
 | People | 11 | 11 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
-| Timeline entries | 19 |  |
+| Timeline entries | 21 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -47,6 +47,8 @@ The record covers three things that the sources tie together: the reported sight
 The families group analyses and do not rank them. Each analysis record lists what complicates it: Ruppelt gives substitute names and no report number; Crisman's own 7 August statement, as Klass describes it, complicates his later letter; Dunning dates the six-object detail to Barker's 1956 book, not to 1947.
 
 ## 3. Documents and how they were read
+
+**Newspaper pages read on the page image (Newspapers.com, 16 Dec 2026):** the Everett Daily Herald, 2 Aug 1947, p. 9 (`doc-everettherald-1947-08-02-wrecked-bomber-flying-disks`); the San Francisco News, 8 Aug, p. 26 (`doc-sfnews-1947-08-08-air-force-bows-out-on-a-disk`); the St. Louis Post-Dispatch, 9 Aug, p. 1 (`doc-stlouispd-1947-08-09-flying-disk-report-4th-air-force`). The 8-9 August items carry a Fourth Air Force statement that the evidence was insufficient and the inquiry closed; they sit beside, and do not settle, the FBI teletype's wording. The columns are small print and were read at page scale, so only the points summarised in the records are taken from them.
 
 **Read in full or in the part cited:** Ruppelt's chapter 2 (`doc-ruppelt-1956-report-on-ufos`, Gutenberg text, no page numbers); Klass's passage (`doc-klass-2003-sun74`, verified); the Blue Book case listing (`doc-usaf-bb-case-listing-1947-1958`, `verified_ocr`, PDF p. 2, entry 21).
 

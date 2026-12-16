@@ -9,15 +9,15 @@ Reports say what was reported. The Air Force's "chaff" evaluation (`ana-sign-194
 <!-- xenograph:counts evt-portland-oregon-1947-07-04 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 10 | 4 Project Blue Book, 6 from other documents |
-| Documents | 12 | 4 secondary_only, 3 known_unlocated, 2 verified, 2 verified_ocr, 1 located |
+| Reports | 11 | 4 Project Blue Book, 7 from other documents |
+| Documents | 13 | 4 secondary_only, 3 verified, 3 known_unlocated, 2 verified_ocr, 1 located |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 4 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -40,6 +40,8 @@ The record covers Portland and its surroundings on 4 July 1947 (a Friday), from 
 | `bluebook-1947-07-04-portland-oregon-area` | July 1947 listing | "Multiple" | Blue Book file 29, Other (Chaff) |
 
 ## 3. Documents and how they were read
+
+**Newspaper page read on the image (Newspapers.com, 16 Dec 2026):** the Newark Star-Ledger front page of 5 July 1947 carries an International News Service item on Portland (`doc-starledger-1947-07-05-portland-20-mystery-discs`, report `rpt-1947-07-04-portland-ins-wire-two-to-twenty-discs`): hundreds of witnesses, two to twenty discs, police verification. Headlines were clear; the body was read in part. The same page's East Orange item is a separate event stub (`evt-east-orange-new-jersey-1947-07-04`).
 
 - **Read as text, second-hand:** the Oregonian round-up (`doc-oregonian-1947-07-05-view-of-flying-saucers-ontario`, secondary_only; its headline concerns the Ontario airliner crew; the page number is unknown), the Project 1947 Sign/Grudge incident 5 page (`doc-project1947-sign-grudge-incident-5`), the Project 1947 transcription of McDonald's statement (`doc-project1947-mcdonald-1968-symposium-statement`; the passage on case 19 falls between that page's markers 57 and 58), and a forum compilation (`doc-uapdiscovery-july-4-1947-portland-thread`, a pointer list).
 - **Verified OCR, index only:** the Blue Book case listing (`doc-usaf-bb-case-listing-1947-1958`), PDF p. 3.
