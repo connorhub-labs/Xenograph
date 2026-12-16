@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 102 | 64 | 41 | 90 | 300 |
+| [Books](#books) | 1 | 2 | 102 | 65 | 41 | 90 | 301 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 67 | 106 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 144 | 116 | 50 | 167 | **485** |
+| **All** | 2 | 6 | 144 | 117 | 50 | 167 | **486** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -319,6 +319,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Intercept - But Don't Shoot (Intercettateli senza sparare)* (`doc-vesco-intercept-but-dont-shoot`) | Renato Vesco | n.d. | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Air France flight 3532: crew sighting and radar track near Paris, 28 January 1994](events/air-france-3532-1994-01-28.md); [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
+| *Meteorites Found in Pennsylvania (Bulletin G 2)* (`doc-stone-pa-geological-survey-bulletin-g2-meteorites`) | Ralph W. Stone | n.d. | Pointer only | [Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938](events/butler-county-pennsylvania-meteorite-1938.md) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
 | *Richard H. Hall, The UFO Evidence: A Thirty Year Report (JAL 1628 entry)* (`doc-hall-ufo-evidence-vol2-jal1628`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md) |  |
 | *Salem Story* (`doc-rosenthal-salem-story`) | Bernard Rosenthal | n.d. | Not located | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |

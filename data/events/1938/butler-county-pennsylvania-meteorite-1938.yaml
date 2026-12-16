@@ -1,26 +1,235 @@
 id: evt-butler-county-pennsylvania-meteorite-1938
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Fireball with shock wave and meteorite pieces found north of Butler, Pennsylvania, 1938
+record_status: complete
+write_up: docs/events/butler-county-pennsylvania-meteorite-1938.md
+title: Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938
 category: other
 period:
-  start:
-    as_written: in 1938
-    value: '1938'
-    precision: year
-    status: known
-    origin: press
-    ref: doc-leadertimes-1965-12-10-fireball-sighting-triggers
-    verification: verified
+  start: 1938-06-24T18:00
+  end: '1938-06-25'
 region: Butler County, Pennsylvania, United States
-description: In UPI's story of 10 December 1965, astronomer Nicholas Wagman recalls that the last such shock wave was in
-  1938 and that pieces of the meteorite were later found north of Butler, Pennsylvania. Not compiled yet; nothing beyond
-  the mention has been checked.
+description: On the evening of 24 June 1938 a fireball was seen in western Pennsylvania and a roar was heard at Butler and
+  north of Pittsburgh. Two small stones, 242 g and 61 g, were found next day near Chicora, Butler County, and went to the
+  U.S. National Museum, which published a study in 1941. In December 1965 Nicholas Wagman of Allegheny Observatory recalled
+  the 1938 shock wave and pieces "found north of Butler" in the Kecksburg coverage. No UFO-research or skeptic literature
+  on the 1938 fall was found, and the 1938 newspapers have not been read.
 referenced_by:
   - doc-leadertimes-1965-12-10-fireball-sighting-triggers
   - doc-newsherald-franklin-1965-12-10-meteor-hunted
-members: {}
+members:
+  reports:
+    - rpt-1938-06-24-chicora-fireball
+  analyses:
+    - ana-preston-1941-chicora-stony-meteorite
+    - ana-wagman-1965-geminid-meteor
+  documents:
+    - doc-preston-1941-chicora-meteorite
+    - doc-butler-eagle-1938-06-25
+    - doc-pittsburgh-post-gazette-1938-06-25
+    - doc-butler-eagle-1938-06-30
+    - doc-metbull-chicora
+    - doc-stone-pa-geological-survey-bulletin-g2-meteorites
+    - doc-observer-reporter-2013-02-15-russia-meteor-pa-strike
+    - doc-pittsburgh-magazine-625-ton-meteor-butler-county
+    - doc-butler-eagle-retrospective-1938-chicora-meteor-forgotten
+    - doc-myprogressnews-flash-back-chicora-meteorite-1938
+    - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+    - doc-newsherald-franklin-1965-12-10-meteor-hunted
+    - doc-pittsburgh-press-1965-12-10-fireball
+  people:
+    - person:adam-garing
+    - person:george-aderhold
+    - group:chicora-1938-06-24-sound-witnesses
+    - person:nicholas-wagman
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+case_types:
+  - other
+explanation_families:
+  - id: meteorite_fall
+    label: Meteorite fall (stony meteorite recovered)
+objects_summary:
+  text: A fireball and a roar about a minute later; two stones totalling 303 g recovered next day (per the 1941 museum paper,
+    as extracted).
+  source: rpt-1938-06-24-chicora-fireball
+timeline:
+  - when: 1938-06-24 ~18:00
+    start: 1938-06-24T18:00-05:00
+    what: Fireball and, about a minute later, a roar heard at Butler and north of Pittsburgh (as extracted from the 1941 paper).
+    records:
+      - rpt-1938-06-24-chicora-fireball
+    sources:
+      - ref: doc-preston-1941-chicora-meteorite
+        strength: located
+  - when: '1938-06-25'
+    start: '1938-06-25'
+    what: Two stones (242 g and 61 g) found by a Chicora farmer; Butler Eagle and Post-Gazette stories of this date are listed
+      in the paper's bibliography.
+    records:
+      - rpt-1938-06-24-chicora-fireball
+      - person:adam-garing
+    sources:
+      - ref: doc-preston-1941-chicora-meteorite
+        strength: located
+      - ref: doc-butler-eagle-1938-06-25
+        strength: located
+      - ref: doc-pittsburgh-post-gazette-1938-06-25
+        strength: located
+  - when: '1938-06-30'
+    start: '1938-06-30'
+    what: A Butler Eagle story said by a local blog to carry the finder's household account (not seen).
+    records:
+      - doc-butler-eagle-1938-06-30
+    sources:
+      - ref: doc-butler-eagle-1938-06-30
+        strength: located
+  - when: '1941'
+    start: '1941'
+    what: U.S. National Museum paper on the Chicora meteorite published.
+    records:
+      - ana-preston-1941-chicora-stony-meteorite
+    sources:
+      - ref: doc-preston-1941-chicora-meteorite
+        strength: located
+  - when: '1965-12-10'
+    start: '1965-12-10'
+    what: Wagman recalls the 1938 shock wave and pieces "found north of Butler" in the Kecksburg coverage (UPI and Pittsburgh
+      Press).
+    records:
+      - ana-wagman-1965-geminid-meteor
+    sources:
+      - ref: doc-leadertimes-1965-12-10-fireball-sighting-triggers
+        strength: verified_ocr_or_transcription
+      - ref: doc-newsherald-franklin-1965-12-10-meteor-hunted
+        strength: verified_ocr_or_transcription
+      - ref: doc-pittsburgh-press-1965-12-10-fireball
+        strength: verified_ocr_or_transcription
+  - when: '2013-02-15'
+    start: '2013-02-15'
+    what: AP retrospective after the Chelyabinsk meteor recalls the Pennsylvania strike (snippet only).
+    records:
+      - doc-observer-reporter-2013-02-15-russia-meteor-pa-strike
+    sources:
+      - ref: doc-observer-reporter-2013-02-15-russia-meteor-pa-strike
+        strength: located
+conflicts:
+  - id: cf-chicora-mass
+    record: rpt-1938-06-24-chicora-fireball
+    field: size of the original body
+    status: open
+    description: Later retellings give different masses for the body before it broke up; the 1941 paper as extracted gives
+      none.
+    candidates:
+      - value: 625 tons (title of a Pittsburgh Magazine piece)
+        refs:
+          - doc-pittsburgh-magazine-625-ton-meteor-butler-county
+      - value: 450 tonnes, 500 tons and 519 tons appear in other retellings; which source gives which figure was not recorded
+        refs:
+          - doc-observer-reporter-2013-02-15-russia-meteor-pa-strike
+          - doc-butler-eagle-retrospective-1938-chicora-meteor-forgotten
+          - doc-myprogressnews-flash-back-chicora-meteorite-1938
+        note: Units and basis unclear; none checked.
+    next_step: Read each retelling and the full 1941 paper.
+  - id: cf-chicora-later-finds
+    record: rpt-1938-06-24-chicora-fireball
+    field: pieces found
+    status: open
+    description: Whether more pieces were found later.
+    candidates:
+      - value: Two stones, 303 g in total, found 25 June 1938
+        refs:
+          - doc-preston-1941-chicora-meteorite
+          - doc-metbull-chicora
+      - value: Two more small pieces found in 1940 (a lead from an encyclopedia snippet, not citable)
+        refs:
+          - doc-observer-reporter-2013-02-15-russia-meteor-pa-strike
+        note: Unconfirmed; the ref is only the nearest retelling that may mention it.
+    next_step: Read the Meteoritical Bulletin entry and Stone, Bulletin G 2.
+  - id: cf-chicora-location
+    record: rpt-1938-06-24-chicora-fireball
+    field: location
+    status: open
+    description: How the place is described.
+    candidates:
+      - value: '"north of Butler" (Wagman, as reported in 1965)'
+        refs: &id001
+          - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+          - doc-newsherald-franklin-1965-12-10-meteor-hunted
+          - doc-pittsburgh-press-1965-12-10-fireball
+      - value: Chicora, Butler County (1941 paper, as extracted)
+        refs:
+          - doc-preston-1941-chicora-meteorite
+    next_step: Confirm that the 1965 remark refers to the Chicora fall and where Chicora lies relative to Butler.
+open_questions:
+  - id: oq-chicora-rawtext
+    question: Do the raw text and page images of the 1941 paper confirm the time, the 242 g and 61 g stones, the museum number
+      and the Oakmont reports?
+    records:
+      - doc-preston-1941-chicora-meteorite
+    next_sources:
+      - doc-preston-1941-chicora-meteorite
+  - id: oq-chicora-metbull
+    question: What do the Meteoritical Bulletin entry (class LL6, 303 g) and Stone's Pennsylvania bulletin say about the finds?
+    records:
+      - doc-metbull-chicora
+    next_sources:
+      - doc-metbull-chicora
+      - doc-stone-pa-geological-survey-bulletin-g2-meteorites
+  - id: oq-chicora-press
+    question: What did the Butler Eagle (25 and 30 June 1938) and the Pittsburgh papers (25-26 June 1938) report, including
+      the finder's household account?
+    records:
+      - doc-butler-eagle-1938-06-25
+      - doc-pittsburgh-post-gazette-1938-06-25
+      - doc-butler-eagle-1938-06-30
+    next_sources:
+      - doc-butler-eagle-1938-06-25
+  - id: oq-chicora-1965
+    question: Was Wagman's 1965 remark about the Chicora fall? This is assumed from the date and place, not shown.
+    records:
+      - ana-wagman-1965-geminid-meteor
+    next_sources: *id001
+  - id: oq-chicora-mass
+    question: Where do the 450 to 625 ton figures in later retellings come from?
+    records: &id002
+      - doc-observer-reporter-2013-02-15-russia-meteor-pa-strike
+      - doc-pittsburgh-magazine-625-ton-meteor-butler-county
+      - doc-butler-eagle-retrospective-1938-chicora-meteor-forgotten
+      - doc-myprogressnews-flash-back-chicora-meteorite-1938
+claims_ledger:
+  - claim: Two stones totalling 303 g were found the day after the fall.
+    status_as_written: Stated in the 1941 museum paper (as extracted) and in a database snippet.
+    refs:
+      - doc-preston-1941-chicora-meteorite
+      - doc-metbull-chicora
+    independent_sources: Two, neither read in full.
+  - claim: Pittsburgh windows were broken by the shock.
+    status_as_written: Flagged unverified in the 1941 paper (as extracted).
+    refs:
+      - doc-preston-1941-chicora-meteorite
+  - claim: The last shock wave of this kind in the area before 1965 was in 1938.
+    status_as_written: Wagman, as reported by UPI and the Pittsburgh Press.
+    refs: *id001
+narrative_drift:
+  - topic: Place
+    earliest: '1941 paper (as extracted): Chicora, Butler County'
+    later: '1965 (Wagman as reported): "north of Butler"'
+    refs:
+      - doc-preston-1941-chicora-meteorite
+      - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+      - doc-newsherald-franklin-1965-12-10-meteor-hunted
+      - doc-pittsburgh-press-1965-12-10-fireball
+  - topic: Size of the body
+    earliest: '1941 paper (as extracted): no mass for the original body noted'
+    later: '2013 and later retellings: 450 tonnes to 625 tons'
+    refs: *id002
+  - topic: Finds
+    earliest: '1938: two stones, 303 g'
+    later: '1965: "pieces ... later found"; a later source mentions two more in 1940 (unconfirmed)'
+    refs:
+      - doc-preston-1941-chicora-meteorite
+      - doc-leadertimes-1965-12-10-fireball-sighting-triggers
+      - doc-newsherald-franklin-1965-12-10-meteor-hunted
+      - doc-pittsburgh-press-1965-12-10-fireball
