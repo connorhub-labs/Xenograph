@@ -32,7 +32,7 @@ An FAA news release dated 6 February and revised 21 February described the sight
 
 ## Later accounts
 
-A NOUFORS page on the Japan Air Lines case includes the sighting among later Alaskan reports (`doc-noufors-captain-kenju-terauchi`). It follows the FAA file, works out 5 miles per second as 18,000 mph and sets it beside the radio figure of a mile a second. It also mentions a KC-135 sighting of 30 January, kept here as a stub (`evt-kc135-alaska-1987-01-30`). No skeptic or radar-specialist analysis of the return was found.
+A NOUFORS page on the Japan Air Lines case includes the sighting among later Alaskan reports (`doc-noufors-captain-kenju-terauchi`). It follows the FAA file, works out 5 miles per second as 18,000 mph and sets it beside the radio figure of a mile a second. It also mentions a KC-135 sighting of 30 January, described in its own short record (`evt-kc135-alaska-1987-01-30`). No skeptic or radar-specialist analysis of the return was found.
 
 ## What changed between first report and retelling
 

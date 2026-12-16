@@ -1,21 +1,119 @@
 id: evt-kc135-alaska-1987-01-30
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: US Air Force KC-135 sighting between Anchorage and Fairbanks, 30 January 1987
 category: uap
+region: Alaska, route from Anchorage to Fairbanks
 period:
-  start:
-    as_written: January 30, 1987
-    value: '1987-01-30'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-noufors-captain-kenju-terauchi
-description: 'A NOUFORS page says a US Air Force KC-135 flying from Anchorage to Fairbanks on 30 January 1987 observed a very large disc-shaped object close to the plane. No primary source for it has been found or checked. Not compiled yet: this comes only from the page that mentions it.'
+  start: '1987-01-30'
+  end: '1987-01-30'
+description: A US Air Force KC-135 flying from Anchorage to Fairbanks on 30 January 1987 is said to have met a very large
+  disc-shaped object, which came within about 40 ft of the plane and then disappeared out of sight. The account comes only
+  from a UFO-research group web page, a NICAP chronology entry and a blog description of a TV programme; none cites a contemporary
+  source, and no official file, press report or analysis has been found. It falls the day after the Alaska Airlines 53 radar
+  report and between the Japan Air Lines 1628 and 628 events.
+case_types:
+  - aircrew
+  - close_encounter
+witnesses_summary:
+  - role: aircrew
+    note: Military flight crew of a KC-135; the number is not stated. One source speaks of the pilot, another of the captain.
+    source: rpt-1987-01-30-alaska-kc135
+objects_summary:
+  text: One very large disc-shaped object, reported about 40 ft from the plane, said to have disappeared out of sight.
+  source: rpt-1987-01-30-alaska-kc135
 referenced_by:
   - doc-noufors-captain-kenju-terauchi
-members: {}
+members:
+  reports:
+    - rpt-1987-01-30-alaska-kc135
+  documents:
+    - doc-noufors-captain-kenju-terauchi
+    - doc-nicap-1987-chronology
+    - doc-realtvufos-2009-03-06-black-box-ufo-secrets
+    - doc-historychannel-ufo-files-black-box-ufo-secrets
+timeline:
+  - start: '1987-01-30'
+    when: 30 Jan 1987
+    what: A KC-135 flies from Anchorage (Elmendorf) to Fairbanks (Eielson); the crew report a very large disc-shaped object
+      about 40 ft away. Time of day not stated. Source wording is in secondary web pages only.
+    sources:
+      - ref: doc-noufors-captain-kenju-terauchi
+        strength: secondary_only
+      - ref: doc-nicap-1987-chronology
+        strength: secondary_only
+  - start: '1987-01-30'
+    when: After landing
+    what: An FAA message tells the captain to call the local FAA office in Anchorage after landing at Eielson, as told in
+      a TV programme and its blog summary; unchecked.
+    sources:
+      - ref: doc-realtvufos-2009-03-06-black-box-ufo-secrets
+        strength: secondary_only
+      - ref: doc-nicap-1987-chronology
+        strength: secondary_only
+conflicts:
+  - id: cf-kc135-distance
+    record: rpt-1987-01-30-alaska-kc135
+    field: features.distance
+    status: open
+    description: 'Distance of the object: 12 m in NOUFORS and 13 m in NICAP, both followed by 40 ft. 40 ft is 12.2 m, so the
+      two look like roundings of one figure.'
+    candidates:
+      - value: 12 m (40 ft)
+        refs:
+          - doc-noufors-captain-kenju-terauchi
+        note: NOUFORS.
+      - value: 13 m (40 ft)
+        refs:
+          - doc-nicap-1987-chronology
+        note: NICAP chronology.
+open_questions:
+  - id: oq-kc135-primary
+    question: Is there any FAA, Alaskan Air Command or Eielson or Elmendorf record of a KC-135 report on 30 January 1987?
+    records:
+      - rpt-1987-01-30-alaska-kc135
+  - id: oq-kc135-video
+    question: What is the video the NICAP entry mentions, is it the History Channel programme, and when was that broadcast?
+    records:
+      - rpt-1987-01-30-alaska-kc135
+  - id: oq-kc135-date
+    question: Is 30 January right? The same NICAP page dates Alaska Airlines 53 to 31 January, two days off the FAA file (29
+      January), so its Alaskan dates are not independent checks.
+    records:
+      - rpt-1987-01-30-alaska-kc135
+  - id: oq-kc135-time
+    question: At what time, on which part of the route and for how long was the object seen, and was any radar return recorded?
+      No source says.
+    records:
+      - rpt-1987-01-30-alaska-kc135
+claims_ledger:
+  - claim: A very large disc-shaped object came within about 40 ft of a USAF KC-135 between Anchorage and Fairbanks on 30
+      January 1987.
+    independent_sources: Unclear; the sources may share one origin (a TV programme or video)
+    refs:
+      - doc-noufors-captain-kenju-terauchi
+      - doc-nicap-1987-chronology
+      - doc-realtvufos-2009-03-06-black-box-ufo-secrets
+    status_as_written: Stated without a source in two web pages; told as part of a TV programme by a blog
+  - claim: An FAA message told the crew to call the Anchorage FAA office after landing.
+    independent_sources: One (a blog account of a programme); NICAP mentions the same message from a video
+    refs:
+      - doc-nicap-1987-chronology
+      - doc-realtvufos-2009-03-06-black-box-ufo-secrets
+    status_as_written: Told in a TV programme; unchecked
+narrative_drift:
+  - topic: wording of the account
+    earliest: 'Earliest found: an undated web page and chronology entry give the date, the route, the disc shape and the 40
+      ft distance, and mention a video; no contemporary account has been found.'
+    later: A blog of 6 March 2009 tells of the History Channel programme, adds the Elmendorf to Eielson route and the FAA
+      message.
+    refs:
+      - doc-noufors-captain-kenju-terauchi
+      - doc-nicap-1987-chronology
+      - doc-realtvufos-2009-03-06-black-box-ufo-secrets
+write_up: docs/events/kc135-alaska-1987-01-30.md
 record_meta:
   created: '2026-12-08'
+  updated: '2026-12-15'
   created_by: xenograph (claude)

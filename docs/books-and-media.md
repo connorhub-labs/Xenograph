@@ -33,9 +33,9 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 2 | 101 | 63 | 38 | 85 | 290 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 64 | 103 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 65 | 104 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 2 | 3 | 55 |
-| **All** | 2 | 6 | 143 | 115 | 46 | 159 | **471** |
+| **All** | 2 | 6 | 143 | 115 | 46 | 160 | **472** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -467,6 +467,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *KLAS-TV interview with Bob Lazar under his own name, 1989* (`doc-klas-1989-lazar-named-interview`) | KLAS-TV Channel 8, Las Vegas (George Knapp) | n.d. | Television | Not located | [Alien technology and reverse engineering](topics/alien-technology.md); [Area 51 (Groom Lake)](topics/area-51.md); Element 115 as the fuel of the discs Lazar describes (`clm-lazar-element-115`); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *KWRC radio, Pendleton: Kenneth Arnold interviewed by Ted Smith, 26 June 1947 (recording)* (`doc-kwrc-1947-06-26-ted-smith-interview`) | KWRC radio, Pendleton | n.d. | Radio | Pages or parts checked | [Kenneth Arnold's sighting near Mount Rainier, Washington, 24 June 1947](events/arnold-mount-rainier-1947.md) |  |
 | *Long John Nebel radio interview with Ivan Sanderson about Flatwoods (tape)* (`doc-nebel-sanderson-flatwoods-tape`) | Long John Nebel (host) | n.d. | Radio | Not located | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
+| *UFO Files: "Black Box UFO Secrets" (History Channel)* (`doc-historychannel-ufo-files-black-box-ufo-secrets`)<br>Episode of UFO Files | History Channel | n.d. | Television | Not located | [US Air Force KC-135 sighting between Anchorage and Fairbanks, 30 January 1987](events/kc135-alaska-1987-01-30.md) |  |
 | *Unsolved Mysteries segment on the Hudson Valley sightings* (`doc-unsolved-mysteries-hudson-valley`)<br>Segment of Unsolved Mysteries | Cosgrove/Meurer Productions (NBC) | n.d. | Television | Not located | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
 | *ZBC News report from Ariel School (presenter Jill Darke)* (`doc-zbc-1994-darke-ariel`) | Zimbabwe Broadcasting Corporation | n.d. | Television | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 
