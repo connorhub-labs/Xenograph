@@ -2154,6 +2154,8 @@ class Site(BR.BrowsePages):
         rt = p.get("rights") or {}
         if rt.get("basis") == "open_licence":
             return f'Licence: {rt.get("licence")}', rt.get("licence_url")
+        if rt.get("basis") == "commons_tag":
+            return f'Public domain (Wikimedia Commons tag {rt.get("commons_tag")})', rt.get("rights_page")
         if rt.get("basis") == "public_domain":
             return PD_REASON_LABEL.get(rt.get("pd_reason"), "Public domain"), rt.get("rights_page")
         if rt.get("basis") == "copyrighted":
