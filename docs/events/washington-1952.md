@@ -29,7 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The two nights, with the reports each source ties to them: the ARTC and tower radars, Andrews AFB, two Capital Airlines flights, the interceptors, and (because the Associated Press tied it to the first night in print) Saul Pett's sighting at River Edge, N.J. Aftermath is included as far as it bears on the two nights: the 29 July press conference (its own proceeding record, linked both ways), the CAA study of 1953 and the later analyses. Ruppelt's Langley AFB lights of 26-27 July and the CAA engineers' observations of 13-14 August are stubs (`evt-langley-virginia-1952-07-27`, `evt-washington-dc-1952-08-13`). The wider 1952 wave is context, not membership.
+The two nights, with the reports each source ties to them: the ARTC and tower radars, Andrews AFB, two Capital Airlines flights, the interceptors, and (because the Associated Press tied it to the first night in print) Saul Pett's sighting at River Edge, N.J. Aftermath is included as far as it bears on the two nights: the 29 July press conference (its own proceeding record, linked both ways), the CAA study of 1953 and the later analyses. Ruppelt's Langley AFB lights of 26-27 July have their own record (`evt-langley-virginia-1952-07-27`, write-up [langley-virginia-1952-07-27.md](langley-virginia-1952-07-27.md)); the CAA engineers' observations of 13-14 August are a stub (`evt-washington-dc-1952-08-13`). The wider 1952 wave is context, not membership.
 
 ## 2. Reports
 
