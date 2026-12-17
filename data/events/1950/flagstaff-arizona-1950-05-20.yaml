@@ -1,24 +1,245 @@
 id: evt-flagstaff-arizona-1950-05-20
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Flagstaff, Arizona, 20 May 1950
 category: uap
 period:
-  start:
-    as_written: May 20, 1950
-    value: '1950-05-20'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 61.
-description: 'Case 25 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 61). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: 1950-05-20T12:15-07:00
+  end: '1950-05-20'
+  note: Start is about 12:15 p.m. (Hess; the wire item); McDonald says near noon. The clock (standard or daylight) is not
+    stated. The sighting lasted about three minutes.
+description: 'On Saturday 20 May 1950, around midday, the meteorologist Seymour L. Hess, on leave at Lowell Observatory, saw
+  a small round gray body pass in front of a cumulus cloud from southeast to northwest, against the cloud drift, silently,
+  for about three minutes. He wrote an account within the hour, later printed by NICAP, and a United Press item of 23 May
+  carried it with a Williams Air Force Base statement that it knew of nothing in the air. James McDonald listed it as Case
+  25 in his 1968 House statement; Loren Gross retold it in 1990. No Air Force or Blue Book file was found. The record is thin:
+  one witness account, one quoted wire item and two retellings.'
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1950-05-20-flagstaff-lowell-hess
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-nicap-challenge-of-ufos-ch7-hess
+    - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+    - doc-gross-1990-ufos-history-vol6
+  people:
+    - person:seymour-hess
+    - person:james-mcdonald
+    - person:richard-hall
+    - person:loren-gross
+  analyses:
+    - ana-mcdonald-1968-flagstaff-case-25
+    - ana-hess-1950-self-propelled
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+write_up: docs/events/flagstaff-arizona-1950-05-20.md
+region: Flagstaff, Arizona, USA
+case_types:
+  - other
+witnesses_summary:
+  - role: scientist
+    count: 1
+    note: A meteorologist; his son was present but gave no account.
+    source: rpt-1950-05-20-flagstaff-lowell-hess
+objects_summary:
+  text: A small round gray body, somewhat disc-shaped or like a tipped parachute, with no wings, propeller or sound, moving
+    across the cloud drift.
+  source: rpt-1950-05-20-flagstaff-lowell-hess
+duration:
+  as_written: probably about 3 minutes
+  source: doc-hssa-1968-07-29-symposium
+  note: McDonald's wording of what Hess told him.
+explanation_families:
+  - id: not_identified
+    label: No obvious conventional explanation (McDonald)
+  - id: as_described
+    label: Self-propelled, as the witness inferred
+timeline:
+  - when: 20 May 1950, within the hour
+    start: '1950-05-20'
+    what: Hess writes his account of the sighting (per a note in the NICAP reproduction signed "R. H.").
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    sources:
+      - ref: doc-nicap-challenge-of-ufos-ch7-hess
+        strength: verified_ocr_or_transcription
+  - when: 20 May 1950, about 12:15 p.m.
+    start: 1950-05-20T12:15-07:00
+    what: Hess sees a small round gray body cross in front of a cumulus cloud from southeast to northwest, for about three
+      minutes, from the Lowell Observatory grounds.
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    sources:
+      - ref: doc-nicap-challenge-of-ufos-ch7-hess
+        strength: verified_ocr_or_transcription
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+      - ref: doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+        strength: secondary_only
+  - when: 23 May 1950
+    start: '1950-05-23'
+    what: A United Press item datelined Flagstaff, "Astronomer says disc he saw wasn't plane", carries the story; Williams
+      Air Force Base near Phoenix disclaims any knowledge.
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    sources:
+      - ref: doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+        strength: secondary_only
+      - ref: doc-gross-1990-ufos-history-vol6
+        strength: verified_ocr_or_transcription
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald lists the sighting as Case 25 among astronomers' sightings in his statement to the House symposium.
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: '1990'
+    start: '1990'
+    what: 'Gross retells the case in UFOs: A History, vol. 6 (printed p. 48).'
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    sources:
+      - ref: doc-gross-1990-ufos-history-vol6
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-flagstaff-size
+    record: rpt-1950-05-20-flagstaff-lowell-hess
+    field: objects_summary
+    description: How large the body was.
+    status: open
+    candidates:
+      - refs:
+          - doc-hssa-1968-07-29-symposium
+        value: 10-15 ft (McDonald, derived from a dime held at 50 ft and a slant range of 17,000 or 8,000 ft)
+      - refs:
+          - doc-nicap-challenge-of-ufos-ch7-hess
+        value: 3-5 ft, good to a factor of two (Hess)
+      - refs:
+          - doc-gross-1990-ufos-history-vol6
+        value: about 4 ft (Gross)
+    next_step: The accounts use different cloud heights (Weather Bureau 6,000 ft, Hess 12,000 ft), so the figures are not
+      independent measurements.
+  - id: cf-flagstaff-speed
+    record: rpt-1950-05-20-flagstaff-lowell-hess
+    field: objects_summary
+    description: How fast the body moved.
+    status: open
+    candidates:
+      - refs:
+          - doc-hssa-1968-07-29-symposium
+        value: 100-200 mph (McDonald)
+      - refs:
+          - doc-nicap-challenge-of-ufos-ch7-hess
+        value: about 100 mph, possibly 200 (Hess)
+      - refs:
+          - doc-gross-1990-ufos-history-vol6
+        value: 100 mph (Gross)
+    next_step: Same dependence on the assumed cloud height.
+  - id: cf-flagstaff-instrument
+    record: rpt-1950-05-20-flagstaff-lowell-hess
+    field: sensors
+    description: What he looked through.
+    status: open
+    candidates:
+      - refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-nicap-challenge-of-ufos-ch7-hess
+        value: binoculars fetched by his son
+      - refs:
+          - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+        value: four-power binoculars (wire item as quoted)
+      - refs:
+          - doc-gross-1990-ufos-history-vol6
+        value: a four-power telescope or spyglass (Gross)
+    next_step: Gross may paraphrase the wire item; the original wire text was not seen.
+  - id: cf-flagstaff-witness-field
+    record: rpt-1950-05-20-flagstaff-lowell-hess
+    field: witnesses
+    description: Whether the witness is called an astronomer or a meteorologist.
+    status: open
+    candidates:
+      - refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-nicap-challenge-of-ufos-ch7-hess
+        value: meteorologist (McDonald; NICAP credit as Head of Meteorology, Florida State University)
+      - refs:
+          - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+          - doc-gross-1990-ufos-history-vol6
+        value: astronomer (wire headline; Gross)
+    next_step: He was at an observatory working on planetary atmospheres, which may explain the press label.
+open_questions:
+  - id: oq-flagstaff-up-wire
+    question: What does the original UP wire of 23 May 1950 say, and which papers ran it? A search summary names a Flagstaff
+      clipping of 27 May that has not been verified.
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    next_sources:
+      - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+  - id: oq-flagstaff-nicap-date
+    question: Where did Hess's account first appear in print before NICAP, and when was the NICAP edition published?
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    next_sources:
+      - doc-nicap-challenge-of-ufos-ch7-hess
+  - id: oq-flagstaff-airforce
+    question: Do Blue Book or other Air Force files hold anything on the sighting or on the Williams Air Force Base inquiry?
+      None is in the archive.
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    next_sources:
+      - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+  - id: oq-flagstaff-skeptic
+    question: Have skeptical authors written about the case? Menzel and Boyd were checked in part only; other skeptic literature
+      was not checked.
+    records:
+      - rpt-1950-05-20-flagstaff-lowell-hess
+    next_sources:
+      - doc-hssa-1968-07-29-symposium
+claims_ledger:
+  - claim: The body was self-propelled.
+    refs:
+      - doc-nicap-challenge-of-ufos-ch7-hess
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: Hess inferred it from the cross-wind track; McDonald notes the same motion and finds no obvious conventional
+      explanation. No official evaluation was found.
+  - claim: The Air Force knew of nothing in the air.
+    refs:
+      - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+      - doc-gross-1990-ufos-history-vol6
+    status_as_written: A Williams Air Force Base spokesman said so in the wire item as quoted; it is not an evaluation of
+      the sighting.
+narrative_drift:
+  - topic: Size
+    earliest: 3-5 ft, within a factor of two (Hess, 1950 account)
+    later: 10-15 ft (McDonald 1968); about 4 ft (Gross 1990)
+    refs:
+      - doc-nicap-challenge-of-ufos-ch7-hess
+      - doc-hssa-1968-07-29-symposium
+      - doc-gross-1990-ufos-history-vol6
+  - topic: Instrument
+    earliest: Four-power binoculars (UP, 1950)
+    later: A four-power telescope or spyglass (Gross 1990)
+    refs:
+      - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+      - doc-gross-1990-ufos-history-vol6
+  - topic: The witness's field
+    earliest: An astronomer (UP headline, 1950)
+    later: A meteorologist on leave at the observatory (McDonald 1968)
+    refs:
+      - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+      - doc-hssa-1968-07-29-symposium
+  - topic: Time
+    earliest: 12:15-12:20 p.m. (Hess); around 12:15 (UP)
+    later: Near noon (McDonald 1968)
+    refs:
+      - doc-nicap-challenge-of-ufos-ch7-hess
+      - doc-up-1950-05-23-flagstaff-astronomer-says-disc-not-plane
+      - doc-hssa-1968-07-29-symposium
