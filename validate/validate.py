@@ -435,6 +435,11 @@ PICTURE_DIR = "media/pictures"
 PICTURE_MAX_PX = 1600
 PICTURE_MAX_BYTES = 350_000       # "about 300 KB": over 300 KB is a warning, over 350 KB an error
 PICTURE_WARN_BYTES = 300_000
+# hosted videos (docs/media-rules.md): small clips only; everything longer or larger is a credited link
+VIDEO_DIR = "media/videos"
+VIDEO_MAX_PX = 1280
+VIDEO_MAX_BYTES = 10_000_000
+VIDEO_MAX_SECONDS = 180
 # public-domain reasons a hosted copy may rest on; the others (no notice, not renewed, other) need a decision first
 HOSTABLE_PD = {"us_federal_government_work", "us_government_record", "published_before_1930", "cc0",
                "public_domain_mark"}
@@ -513,6 +518,11 @@ def check_picture(rep, rel, doc, records, repo_root):
             rep.err(rel, "privacy: creator/name given for a person who is not public (use the ref only)")
     rights = doc.get("rights") or {}
     basis = rights.get("basis")
+    is_video = doc.get("kind") == "video"
+    if is_video and not doc.get("duration_seconds"):
+        rep.err(rel, "a video record needs duration_seconds (and format, when known)")
+    if not is_video and (doc.get("duration_seconds") or doc.get("format")):
+        rep.err(rel, "duration_seconds and format belong to kind: video only")
     if not str(doc.get("credit") or "").strip():
         rep.err(rel, "picture needs a credit line (credit)")
     if doc.get("display") != "hosted":
@@ -567,6 +577,21 @@ def check_picture(rep, rel, doc, records, repo_root):
         rep.warn(rel, f"file: {p} is {len(data) // 1000} KB; aim for about {PICTURE_WARN_BYTES // 1000} KB or less")
     if f.get("sha256") != hashlib.sha256(data).hexdigest():
         rep.err(rel, f"file/sha256 does not match {p}")
+    if is_video:
+        if not p.startswith(VIDEO_DIR + "/"):
+            rep.err(rel, f"file/path: a hosted video lives under {VIDEO_DIR}/")
+        if len(data) > VIDEO_MAX_BYTES:
+            rep.err(rel, f"file: {p} is {len(data) // 1000} KB; hosted videos stay under {VIDEO_MAX_BYTES // 1000} KB")
+        if (doc.get("duration_seconds") or 0) > VIDEO_MAX_SECONDS:
+            rep.err(rel, f"duration_seconds: hosted videos are at most {VIDEO_MAX_SECONDS} s; link longer ones")
+        if max(f.get("width") or 0, f.get("height") or 0) > VIDEO_MAX_PX:
+            rep.err(rel, f"file: hosted videos are at most {VIDEO_MAX_PX} px on the long side")
+        mp4, webm = data[4:8] == b"ftyp", data[:4] == b"\x1a\x45\xdf\xa3"
+        if not (mp4 or webm) or (p.endswith(".mp4") and not mp4) or (p.endswith(".webm") and not webm):
+            rep.err(rel, f"file: {p} is not a readable MP4 or WebM file of that extension")
+        return
+    if p.startswith(VIDEO_DIR + "/"):
+        rep.err(rel, f"file/path: {VIDEO_DIR}/ is for kind: video only")
     size = image_size(full)
     if size is None:
         rep.err(rel, f"file: {p} is not a readable JPEG, PNG or WebP image")
@@ -613,6 +638,11 @@ def media_lint(rep, scan_root, allowed=frozenset()):
         for fn in fnames:
             ext = os.path.splitext(fn)[1].lower()
             p = os.path.relpath(os.path.join(dirpath, fn), scan_root)
+            if os.path.dirname(p) == os.path.normpath(VIDEO_DIR) and ext in (".mp4", ".webm"):
+                if os.path.normpath(p) not in allowed:
+                    rep.err(p, "video file is not the file of any hosted video record (data/pictures/): "
+                               "remove it or add the record")
+                continue
             if os.path.dirname(p) == pic_dir and ext in (".jpg", ".png", ".webp"):
                 if os.path.normpath(p) not in allowed:
                     rep.err(p, "picture file is not the file of any hosted picture record (data/pictures/): "

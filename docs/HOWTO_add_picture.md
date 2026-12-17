@@ -4,6 +4,9 @@ A **picture** record (`data/pictures/<yyyy>/pic-<slug>.yaml`, schema `schema/pic
 photograph or page image on one or more event pages, with a caption, a credit line and the reason it may be shown.
 `<yyyy>` is the year of the picture (the year of the event when the picture is undated).
 
+Videos use the same record (`kind: video`, with `duration_seconds`); their rules and size limits are in
+[media-rules.md](media-rules.md).
+
 ## 1. The rule: hosted copy or credited link
 
 | Rights | `display` | What the page shows |

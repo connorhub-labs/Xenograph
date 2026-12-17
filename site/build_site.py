@@ -2166,6 +2166,7 @@ class Site(BR.BrowsePages):
         rl, rh = self.picture_rights(p)
         f = p.get("file") or {}
         return {"id": p["id"], "src": self.picture_src(p), "width": f.get("width"), "height": f.get("height"),
+                "video": p.get("kind") == "video", "duration": p.get("duration_seconds"),
                 "alt": p.get("alt") or "", "title": p.get("title") or p["id"], "caption": p.get("caption") or "",
                 "credit": p.get("credit") or "", "rights": rl, "rights_href": rh,
                 "source_href": (p.get("source") or {}).get("url"), "record_href": self.rec_url(p["id"])}

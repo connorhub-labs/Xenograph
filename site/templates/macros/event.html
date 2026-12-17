@@ -70,7 +70,7 @@
 {# One hosted picture: f = {id, src, width, height, alt, caption, credit, rights, rights_href, source_href, record_href}.
    with_record: link the picture's own record page (not on that page itself). #}
 {% macro figure(f, with_record=True) -%}
-<figure class="pic card"{% if with_record %} id="{{ f.id }}"{% endif %}><a class="pic-img" href="{{ f.src }}"><img src="{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" alt="{{ f.alt }}" loading="lazy" decoding="async"></a>
+<figure class="pic card"{% if with_record %} id="{{ f.id }}"{% endif %}>{% if f.video %}<video class="pic-img" src="{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" controls preload="none" aria-label="{{ f.alt }}"></video>{% else %}<a class="pic-img" href="{{ f.src }}"><img src="{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" alt="{{ f.alt }}" loading="lazy" decoding="async"></a>{% endif %}
 <figcaption><p>{{ f.caption }}</p><p class="small pic-credit">{{ f.credit }}</p><p class="small muted">{{ rights_label(f.rights, f.rights_href) }}{% if f.source_href and f.source_href != f.rights_href %}{{ DOT }}<a href="{{ f.source_href }}" rel="nofollow noopener">Source</a>{% endif %}{% if with_record %}{{ DOT }}<a href="{{ f.record_href }}">About this picture</a>{% endif %}</p></figcaption></figure>
 {%- endmacro %}
 
