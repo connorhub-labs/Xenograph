@@ -9,15 +9,15 @@ Reports say what was reported. The Air Force's "chaff" evaluation (`ana-sign-194
 <!-- xenograph:counts evt-portland-oregon-1947-07-04 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 18 | |
-| Documents | 16 | |
+| Reports | 18 | 4 Project Blue Book, 14 from other documents |
+| Documents | 15 | 5 verified, 4 secondary_only, 3 known_unlocated, 2 verified_ocr, 1 located |
 | People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 4 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
