@@ -10,9 +10,9 @@ period:
 description: 'Two photographs of a saucer-shaped object over a bungalow in Roseville, Ohio, made by a Zanesville barber (named
   in the press as Ralph Ditter), shown in his shop window and distributed by the Associated Press in February 1967. The Condon
   Report''s Section II records a photogrammetric study that put the interval between the shots at over an hour, against his
-  estimate of under two minutes. Sources are thin: the Condon summary, one press caption seen second-hand and one unsourced
-  web page; no UFO-research or skeptic account was found. The date 13 November 1966 comes from one unsourced web page; the
-  Condon Report gives none.'
+  estimate of under two minutes. Sources are thin: the Condon summary, a UPI story and a feature read on the page images, one press caption seen second-hand
+  and one unsourced web page; no UFO-research or skeptic account was found. The date 13 November 1966 is given by the photographer
+  in the 7 February 1967 press; the Condon Report gives none.'
 referenced_by:
   - evt-condon-report-release-1969-01
   - doc-condon-1968-scientific-study-ufos
@@ -23,6 +23,8 @@ members:
     - doc-condon-1968-scientific-study-ufos
     - doc-gross-zanesville66
     - doc-edmonton-journal-1967-02-07
+    - doc-record-courier-1967-02-07-zanesville-barber
+    - doc-wichita-beacon-1967-02-07-ohio-barber
     - doc-cia-1967-05-08-condon-briefing
     - doc-usaf-bb-file-sandusky-1966-11-ufoscans
   people:
@@ -78,8 +80,14 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: Feb 7, 1967
     start: '1967-02-07'
-    what: Edmonton Journal prints a caption naming the barber as Ralph Ditter (seen only as a transcription).
+    what: UPI story (Record-Courier, p. 3) and a Wichita Beacon front-page feature give the barber's own account and the date 13 Nov; the Edmonton Journal prints a caption naming him as Ralph Ditter (seen only as a transcription). A Zanesville physician is said to have reported the pictures to NICAP.
+    records:
+      - rpt-1966-11-13-zanesville-roseville-photographs
     sources:
+      - ref: doc-record-courier-1967-02-07-zanesville-barber
+        strength: verified_primary
+      - ref: doc-wichita-beacon-1967-02-07-ohio-barber
+        strength: verified_primary
       - ref: doc-edmonton-journal-1967-02-07
         strength: secondary_only
   - when: May 5, 1967
@@ -134,36 +142,56 @@ conflicts:
   - id: cf-date
     field: date of the photographs
     status: open
-    description: One unsourced page gives a day; the Condon text gives none.
+    description: The photographer, in a UPI story of 7 Feb 1967, gives 13 Nov; Gross repeats the day without a source; the Condon text gives none.
     candidates:
-      - value: 13 Nov 1966
+      - value: 13 Nov 1966 (the photographer, "last Nov. 13")
+        refs:
+          - doc-record-courier-1967-02-07-zanesville-barber
+          - doc-wichita-beacon-1967-02-07-ohio-barber
+      - value: 13 Nov 1966 (no source)
         refs:
           - doc-gross-zanesville66
       - value: not stated
         refs:
           - doc-condon-1968-scientific-study-ufos
     record: rpt-1966-11-13-zanesville-roseville-photographs
+  - id: cf-object-height
+    field: height of the object above the ground
+    status: open
+    description: Two wire-service presentations of the photographer's account give different heights.
+    candidates:
+      - value: hovering 47 feet above the ground (UPI text, Record-Courier)
+        refs:
+          - doc-record-courier-1967-02-07-zanesville-barber
+      - value: hovering 20 feet above his house (Wichita Beacon blurb)
+        refs:
+          - doc-wichita-beacon-1967-02-07-ohio-barber
+    record: rpt-1966-11-13-zanesville-roseville-photographs
   - id: cf-origin-account
     field: how the photographs came about
     status: open
-    description: The photographer's account as the Condon Report records it, against a statement by Gross with no source.
+    description: The photographer's account as the Condon Report records it and as UPI printed it in 1967 (he saw the object as he walked to a relative's house and took three pictures), against a statement by Gross with no source.
     candidates:
       - value: he saw the object over his home and took two pictures
         refs:
           - doc-condon-1968-scientific-study-ufos
+      - value: saw it from his driveway on a Sunday afternoon, took three pictures (one underexposed), watched it drift away after about a minute and a half
+        refs:
+          - doc-record-courier-1967-02-07-zanesville-barber
       - value: made to please his daughter (Gross)
         refs:
           - doc-gross-zanesville66
     record: rpt-1966-11-13-zanesville-roseville-photographs
 open_questions:
   - id: oq-zan-date
-    question: 'What are the exact date and time? Next: Zanesville Times Recorder, Nov 1966 to Mar 1967.'
+    question: 'What are the exact time of day and any primary dated record? The day (13 Nov 1966, a Sunday afternoon) rests on the photographer''s own statement in the press. Next: Zanesville Times Recorder, Nov 1966 to Mar 1967.'
     records:
+      - doc-record-courier-1967-02-07-zanesville-barber
       - doc-gross-zanesville66
   - id: oq-zan-ditter-voice
-    question: Did the photographer speak publicly after the publicity, or retract or confirm anything? No first-hand statement
-      was found.
+    question: Did the photographer say anything after the first press round of 7 Feb 1967, or retract or confirm anything? His own account as printed by UPI is now recorded; nothing later was found. Also open - the press says Polaroid camera, the Condon text speaks of negatives.
     records:
+      - doc-record-courier-1967-02-07-zanesville-barber
       - doc-edmonton-journal-1967-02-07
   - id: oq-zan-merritt
     question: Is Merritt's full report available, and what role did NICAP play? Neither was found.
