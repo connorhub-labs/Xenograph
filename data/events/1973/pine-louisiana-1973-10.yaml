@@ -8,7 +8,7 @@ region: Washington Parish, Louisiana, USA
 period:
   start: '1973-10-15'
   end: '1973-10-16'
-description: Several Washington Parish sheriff's deputies reported chasing five orange-reddish objects about 12 miles through the woods near Pine, Louisiana, late on Monday 15 October 1973 into early Tuesday. One deputy, Michael Moore, said the objects came down toward the patrol car when red lights were used and vanished when they went off; one deputy tried to take pictures and none is reported. The account rests on one UPI wire story printed on 16 October and a later catalogue entry. No official file, follow-up, sheriff's statement or identification was found.
+description: Several Washington Parish sheriff's deputies reported chasing five orange-reddish objects about 12 miles through the woods near Pine, Louisiana, late on Monday 15 October 1973 into early Tuesday. One deputy, Michael Moore, said the objects came down toward the patrol car when red lights were used and vanished when they went off; one deputy tried to take pictures and none is reported. The wire account rests on one UPI story printed on 16 October and a later catalogue entry. The Bogalusa Daily News of the same day carries a different local account from three named deputies, who describe one silent pale-orange object about 8:30 p.m. that moved like a pendulum and vanished into a vapour, seen at three places near Pine. The two are kept as separate reports. No official file, follow-up, sheriff's statement or identification was found.
 referenced_by:
   - evt-pascagoula-mississippi-1973-10-11
   - doc-upi-1973-10-17-ufo-sightings-information-mounting
@@ -28,7 +28,11 @@ objects_summary:
 members:
   reports:
     - rpt-1973-10-15-pine-louisiana-deputies-chase
+    - rpt-1973-10-15-pine-louisiana-deputies-pendulum
   documents:
+    - doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
+    - doc-daily-news-bogalusa-1973-10-16-ap-hammond-golden-meadow
+    - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
     - doc-upi-1973-10-16-ufo-attacks-cruiser
     - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
     - doc-upi-1973-10-17-ufo-sightings-information-mounting
@@ -40,7 +44,19 @@ members:
   people:
     - person:moore-michael-washington-parish
     - group:pine-1973-10-washington-parish-deputies
+    - person:brumfield-jerry-washington-parish
+    - person:martin-ray-washington-parish
+    - person:thomas-allen-washington-parish
+    - group:pine-1973-10-residents-who-looked-up
 timeline:
+  - when: "Mon 15 Oct 1973, about 8:30 p.m."
+    start: "1973-10-15T20:30"
+    what: "Local account: three deputies see one pale-orange, silent object moving like a pendulum from Highway 38 near Pine, watch it about 30 minutes, then see it again at two later stops, once with two Pine residents. Whether this is the same occurrence as the UPI chase of five objects is not stated by either source (see cf-pine1973-account)."
+    records:
+      - rpt-1973-10-15-pine-louisiana-deputies-pendulum
+    sources:
+      - ref: doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
+        strength: verified_primary
   - when: "Mon 15 Oct 1973, late to early 16 Oct"
     start: "1973-10-15T23:00"
     what: "Deputies chase five orange-reddish objects about 12 miles through woods; Moore says they came down toward the patrol car when red lights were used and vanished when the lights went off. Clock times are not given; the start value is an approximate placeholder for 'late Monday'."
@@ -53,8 +69,10 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: "16 Oct 1973"
     start: "1973-10-16"
-    what: "UPI story datelined Pine, La., printed in the Crescent-News and the Cincinnati Post; the San Francisco Examiner, the Toronto Daily Star and others are cited by INTCAT."
+    what: "The Bogalusa Daily News prints the deputies' own account on its front page (headline '3 deputies sight UFO near Pine'), with AP items on the Mississippi cases and on Hammond and Golden Meadow beside it. UPI story datelined Pine, La., printed in the Crescent-News and the Cincinnati Post; the San Francisco Examiner, the Toronto Daily Star and others are cited by INTCAT."
     sources:
+      - ref: doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
+        strength: verified_primary
       - ref: doc-upi-1973-10-16-ufo-attacks-cruiser
         strength: verified_ocr_or_transcription
       - ref: doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
@@ -76,6 +94,19 @@ timeline:
       - ref: doc-ufo-investigator-1973-11-pine-item
         strength: located
 conflicts:
+  - id: cf-pine1973-account
+    record: rpt-1973-10-15-pine-louisiana-deputies-pendulum
+    field: features
+    description: The UPI story and the Bogalusa Daily News both describe Washington Parish deputies and the night of 15 October, but differ on who, how many objects, what they did and how far it went. They may describe one night's events from different tellings; neither source links to the other, and the archive keeps them as two reports.
+    status: open
+    candidates:
+      - value: several deputies including Deputy Michael Moore; five orange-reddish objects chased about 12 miles; objects came down toward the car when red lights were used and vanished when they went off
+        refs:
+          - doc-upi-1973-10-16-ufo-attacks-cruiser
+      - value: three deputies (Brumfield, Martin and Thomas); one pale-orange silent object, first seen about 8:30 p.m. on Highway 38, moved like a pendulum, brightened and dimmed, vanished into a vapour, watched about 30 minutes and seen at three places
+        refs:
+          - doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
+    next_step: Other Louisiana papers of 16 to 17 October and the sheriff's department's records.
   - id: cf-pine1973-date
     record: rpt-1973-10-15-pine-louisiana-deputies-chase
     field: observed.start
@@ -105,13 +136,17 @@ conflicts:
       - value: pulsating objects hovering, swinging like a pendulum, darting at high speed
         refs:
           - doc-nicap-1973-chronology-full-report
+      - value: moved as a pendulum on a clock, then fast to the north-east and back, brightening and dimming (the deputies' joint statement, Bogalusa, 16 Oct 1973; the earliest print found for the pendulum wording)
+        refs:
+          - doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
 open_questions:
   - id: oq-pine1973-press
-    question: What did Louisiana papers (Bogalusa, Franklinton, New Orleans, Baton Rouge) print, and does any name the sheriff or the other deputies? Next source, newspaper archives.
+    question: The Bogalusa Daily News of 16 October is now read (it names three deputies and not Moore). What did the Franklinton, New Orleans and Baton Rouge papers print, and does any name the sheriff or reconcile the two accounts? Next source, newspaper archives.
     next_sources:
+      - doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
       - doc-sfexaminer-1973-10-16-upi-pine-deputies-chase
   - id: oq-pine1973-periodicals
-    question: What do UFO Investigator (Nov 1973), Flying Saucers 83, Contact, Quest, UFO Magazine News Bulletin and UFO Register say, and where does the 'pulsating, pendulum' wording come from?
+    question: What do UFO Investigator (Nov 1973), Flying Saucers 83, Contact, Quest, UFO Magazine News Bulletin and UFO Register say? (The 'pendulum' wording is in the Bogalusa Daily News of 16 Oct 1973; whether the later catalogues drew on it is not established.)
     next_sources:
       - doc-ufo-investigator-1973-11-pine-item
       - doc-ufo-register-5-1-case-714-pine
@@ -132,6 +167,11 @@ claims_ledger:
     refs:
       - doc-upi-1973-10-16-ufo-attacks-cruiser
       - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+  - claim: Three deputies saw a silent pale-orange object that moved like a pendulum, near Pine at about 8:30 p.m. on 15 October.
+    status_as_written: Deputies' joint statement and interviews, Bogalusa Daily News, 16 Oct 1973
+    independent_sources: none
+    refs:
+      - doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
   - claim: Other witnesses saw the objects.
     status_as_written: Moore's statement as reported; no other witness named
     independent_sources: none
@@ -139,9 +179,10 @@ claims_ledger:
       - doc-upi-1973-10-16-ufo-attacks-cruiser
 narrative_drift:
   - topic: Movements of the objects
-    earliest: '16 Oct 1973 UPI: came down toward the car when red lights were used; vanished when the lights went off'
+    earliest: '16 Oct 1973 Bogalusa Daily News (deputies'' joint statement): one object moved as a pendulum on a clock, fast to the north-east and back, brightening and dimming; same day UPI: five objects came down toward the car when red lights were used; vanished when the lights went off'
     later: 'INTCAT (2012): dropped below treetops several times; NICAP chronology (citing UFOE II): pulsating, hovering, swinging like a pendulum, darting at high speed'
     refs:
+      - doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine
       - doc-upi-1973-10-16-ufo-attacks-cruiser
       - doc-intcat-1973-oct-dec
       - doc-nicap-1973-chronology-full-report

@@ -12,14 +12,14 @@ Reports say what was reported. The police remark is an attributed analysis (`ana
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 6 | 2 verified_ocr, 2 sought, 1 secondary_only, 1 known_unlocated |
-| People | 1 | 0 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 1 | 1 different authors |
+| Documents | 8 | 2 verified_ocr, 2 sought, 2 verified, 1 secondary_only, 1 known_unlocated |
+| People | 6 | 4 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
+| Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 6 |  |
+| Timeline entries | 7 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -37,6 +37,7 @@ The record covers one night, Tuesday 9 October 1973, in and around Eaton in Dela
 ## 3. Documents and how they were read
 
 - **Read in full (transcriptions, no page numbers):** `doc-columbusdispatch-1973-10-10-two-ufos` (UPI, Columbus Dispatch, 10 October 1973, `verified_ocr`) and `doc-cincinnatipost-1973-10-11-switchboard-ufo` (UPI, Cincinnati Post, 11 October 1973, `verified_ocr`).
+- **Read on the page image (verified; Newspapers.com, retrieved 16 Dec 2026):** `doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings`, the local front-page story of 10 October. It names the officers in their roles (a sheriff's sergeant, the Eaton marshal, a state trooper, an airport controller), gives 8:20 p.m. as the first sighting and the figures for calls, and carries the officers' lighted-balloon view (`ana-eaton-indiana-1973-10-10-sheriffs-sergeant-lighted-balloons`). It says the Baer Field radar track was unconfirmed and does not mention hovering near the ground (`cf-eaton-local-account`). The Shreveport Journal printing of the UPI item (`doc-shreveport-journal-1973-10-10-residents-observe-ufo-over-slidell`) was also read on the page image and matches the Columbus Dispatch wording on Eaton.
 - **Secondary only:** `doc-nicap-madar-years-chronology`, a chronology of 1973 events on NICAP's site with an Eaton entry for 9 October. The entry is known from a search summary; the page was not read and cites no source.
 - **Not read (pointers):** `doc-muncie-star-1973-10-10-eaton-lead` (Muncie newspaper coverage, `known_unlocated`), `doc-ipm-2026-04-27-muncie-ufo-mania-1973` (a 2026 public-radio retelling of the Muncie UFO mania of 1973, `sought`; not checked whether it covers Eaton), `doc-skylook-1973-11-mufon-monthly` (`sought`).
 - No Project Blue Book record exists for 1973, since the project closed in 1969. The Blue Book entries for "Eaton, Ohio" in other years concern a different place.

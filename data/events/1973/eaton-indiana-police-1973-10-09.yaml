@@ -26,10 +26,18 @@ members:
     - doc-ipm-2026-04-27-muncie-ufo-mania-1973
     - doc-skylook-1973-11-mufon-monthly
     - doc-muncie-star-1973-10-10-eaton-lead
+    - doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings
+    - doc-shreveport-journal-1973-10-10-residents-observe-ufo-over-slidell
   analyses:
     - ana-eaton-indiana-1973-10-11-police-balloon-mirage-star
+    - ana-eaton-indiana-1973-10-10-sheriffs-sergeant-lighted-balloons
   people:
     - group:eaton-indiana-1973-police
+    - person:cranor-richard-delaware-county
+    - person:dodds-william-eaton-marshal
+    - person:jarrett-jack-indiana-state-police
+    - person:porter-donald-delaware-county-airport
+    - witness:eaton-1973-10-muncie-telescope-caller
 record_meta:
   created: '2026-12-08'
   updated: '2026-12-15'
@@ -90,6 +98,14 @@ timeline:
     sources:
       - ref: doc-cincinnatipost-1973-10-11-switchboard-ufo
         strength: verified_ocr_or_transcription
+  - when: Tue 9 October 1973, 8:20 p.m.
+    start: '1973-10-09T20:20'
+    what: County police say an object was first seen over Eaton at 8:20 p.m.; the Eaton town marshal confirms it minutes later and, with a county policeman, takes pictures (Muncie Star, 10 Oct). Over the next two hours a sheriff's sergeant takes about 100 calls; state police see two lights through binoculars near Redkey. Reports stop by midnight.
+    records:
+      - rpt-1973-10-09-eaton-indiana-police-light
+    sources:
+      - ref: doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings
+        strength: verified_primary
   - when: Wed 10 October 1973
     start: '1973-10-10'
     what: UPI item in the Columbus Dispatch reports the Eaton object beside a Slidell, Louisiana, light.
@@ -117,6 +133,9 @@ conflicts:
       - value: calls from at least 700 citizens
         refs:
           - doc-cincinnatipost-1973-10-11-switchboard-ufo
+      - value: several hundred people saw it; about 100 calls to the sheriff's sergeant and 50 to 60 to Muncie police
+        refs:
+          - doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings
       - value: over 750 calls
         refs:
           - doc-nicap-madar-years-chronology
@@ -137,7 +156,24 @@ conflicts:
       - value: A radar track at Baer Field
         refs:
           - doc-nicap-madar-years-chronology
+      - value: One unconfirmed report that an object was tracked briefly on Baer Field radar; the airport controller and a pilot who went up saw nothing
+        refs:
+          - doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings
     next_step: No military or FAA statement was found.
+  - id: cf-eaton-local-account
+    record: rpt-1973-10-09-eaton-indiana-police-light
+    field: details
+    description: What police did and what the object looked like. The UPI items say police tracked a flashing red, white and blue object for hours, hovering near the ground. The local Muncie Star says an object was first seen at 8:20 p.m., describes slowly moving, pulsating lights and, from a telescope caller, stationary yellow and red rings, and gives officials' view that lighted balloons were the source; it does not say hovering near the ground or a several-hour police tracking.
+    status: open
+    candidates:
+      - value: Police followed flashing red, white and blue lights for several hours; hovering near the ground
+        refs:
+          - doc-columbusdispatch-1973-10-10-two-ufos
+          - doc-cincinnatipost-1973-10-11-switchboard-ufo
+      - value: First seen 8:20 p.m.; slow, pulsating lights in several colours; one caller saw stationary yellow and red rings; reports ended by midnight; marshal and county policeman took pictures
+        refs:
+          - doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings
+    next_step: The Muncie Evening Press and the Star of 11 October; any developed photographs.
 open_questions:
   - id: oq-eaton-time
     question: At what hours, in which direction and at what height was the object seen, and which officers followed it? The
@@ -145,12 +181,11 @@ open_questions:
   - id: oq-eaton-radar
     question: What did the Baer Field radar show, and did any Air Force or FAA statement follow?
   - id: oq-eaton-photos
-    question: Were the Ball State students' pictures developed, and what did they show?
+    question: Were the pictures developed, by the Ball State students or by the Eaton marshal and a county policeman (the Muncie Star says they took pictures), and what did they show?
     records:
       - rpt-1973-10-09-eaton-indiana-police-light
   - id: oq-eaton-local
-    question: Do Muncie, Fort Wayne and Indianapolis papers of 10 to 11 October 1973, or a 2026 public-radio retelling, add
-      names or details?
+    question: The Muncie Star of 10 October is read (it names officers). Do the Muncie Evening Press, Fort Wayne and Indianapolis papers of 10 to 11 October 1973, or a 2026 public-radio retelling, add details?
 claims_ledger:
   - claim: Police followed a light for hours on 9 October 1973 near Eaton, Indiana.
     status_as_written: Reported by UPI on 10 and 11 October; the police are unnamed.
@@ -175,6 +210,13 @@ narrative_drift:
       - doc-columbusdispatch-1973-10-10-two-ufos
       - doc-cincinnatipost-1973-10-11-switchboard-ufo
       - doc-nicap-madar-years-chronology
+  - topic: What police said about it
+    earliest: '10 Oct 1973, Muncie Star: officers named in role call the lights probably lighted weather balloons; an airport controller and a pilot see nothing; radar track an unconfirmed report'
+    later: '10-11 Oct 1973, UPI: police tracked it for several hours, could not identify it, said it hovered near the ground; the balloon, mirage or star remark is one line'
+    refs:
+      - doc-muncie-star-1973-10-10-balloons-may-have-caused-ufo-sightings
+      - doc-columbusdispatch-1973-10-10-two-ufos
+      - doc-cincinnatipost-1973-10-11-switchboard-ufo
   - topic: The radar result
     earliest: '10 October 1973: radar at Baer Field picked it up.'
     later: '11 October 1973: an unexplained blip, a light plane found nothing.'

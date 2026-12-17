@@ -21,6 +21,7 @@ members:
     - rpt-1973-10-08-slidell-light
   documents:
     - doc-columbusdispatch-1973-10-10-two-ufos
+    - doc-shreveport-journal-1973-10-10-residents-observe-ufo-over-slidell
   people:
     - witness:slidell-1973-10-penton-mrs
     - witness:slidell-1973-10-penton-kenvin
@@ -31,7 +32,20 @@ record_meta:
   created_by: xenograph (claude)
   updated: '2026-12-15'
 region: Slidell, Louisiana, USA
-conflicts: []
+conflicts:
+  - id: cf-slidell1973-police-remark
+    record: rpt-1973-10-08-slidell-light
+    field: details
+    description: The Columbus Dispatch printing (as transcribed) has Slidell police saying they had no other reports; the Shreveport Journal printing of the same UPI item, read on the page image, carries no police remark in its Slidell part. Probably an edit of the wire text for space; the full wire copy was not seen.
+    status: open
+    candidates:
+      - value: Police said they had no other reports
+        refs:
+          - doc-columbusdispatch-1973-10-10-two-ufos
+      - value: No police remark in the Slidell part of the item
+        refs:
+          - doc-shreveport-journal-1973-10-10-residents-observe-ufo-over-slidell
+    next_step: Another printing of the UPI item, or the wire copy.
 write_up: docs/events/slidell-louisiana-light-1973-10-08.md
 case_types:
   - lights
@@ -64,17 +78,19 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: 10 Oct 1973
     start: '1973-10-10'
-    what: UPI's item '2 UFOs Reported Over U.S.' is printed in the Columbus Dispatch, with the Eaton, Indiana, sighting.
+    what: UPI's item '2 UFOs Reported Over U.S.' is printed in the Columbus Dispatch, with the Eaton, Indiana, sighting. The Shreveport Journal prints it on its front page the same day as 'Residents Observe UFO Over Slidell'.
     sources:
       - ref: doc-columbusdispatch-1973-10-10-two-ufos
         strength: verified_ocr_or_transcription
+      - ref: doc-shreveport-journal-1973-10-10-residents-observe-ufo-over-slidell
+        strength: verified_primary
 open_questions:
   - id: oq-slidell1973-local
     question: 'What did the Slidell Daily Times print on 9-10 October 1973, and was there local follow-up? Next: newspaper
       archives.'
   - id: oq-slidell1973-reprints
     question: Which other papers printed the UPI item (Times-Picayune, States-Item, Baton Rouge Advocate), and on what pages?
-      The Columbus Dispatch page number is not shown in the transcription.
+      The Shreveport Journal printed it on page 1 on 10 October (page image read); the Columbus Dispatch page number is not shown in the transcription.
     next_sources:
       - doc-columbusdispatch-1973-10-10-two-ufos
   - id: oq-slidell1973-start
