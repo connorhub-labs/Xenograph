@@ -1,11 +1,10 @@
-# v0.142.0
+# v0.143.0
 
-3 build branches merged. New write-ups: 2.
+2 build branches merged. No new worked events.
 
-- **`p-mayherfilm19520729`.** New write-up: Ralph Mayher's 16 mm film, Miami, 29 July 1952 (`evt-mayher-film-1952-07-29`): 3 reports, 26 documents, 18 people, 7 analyses, 7 conflicts (7 open), 8 open questions. Record files: 40 added, 6 changed. Commits: Expand Mayher film 1952-07-29 event records: reports, analyses, documents, people, timeline, conflicts; Mayher film 1952-07-29: write-up and narrative.
-- **`npfoldc27`.** Record files: 11 added, 4 changed. Commits: Fold in newspaper pages (npread27): Maury Island, Portland 1947, Newport News 1952; East Orange stub.
-- **`p-lexingtonmassachusetts19520701`.** New write-up: Lexington (Hanscom Field), Massachusetts, 1 July 1952 (`evt-lexington-massachusetts-1952-07-01`): 4 reports, 13 documents, 5 people, 3 analyses, 8 conflicts (8 open), 8 open questions. Record files: 15 added, 3 changed. Commits: Lexington (Hanscom Field) 1 July 1952: compile event from the OSI report and NICAP; Lexington (Hanscom Field) 1 July 1952: event write-up and narrative.
+- **`npfoldc28`.** Record files: 6 added, 5 changed. Commits: Fold in newspaper pages: Kingman (Arizona Daily Star 1979), Council Bluffs (Nonpareil and World-Herald 1977-78), White Sands (Albuquerque Journal 1957).
+- **`npfoldc31`.** Record files: 20 added, 10 changed. Commits: Fold in four newspaper pages: Pine, Slidell, Eaton, Jackson (Mo.).
 
-Fold-in citation check (taken from the merged changes): `npfoldc27`: all 8 added or changed document records are cited by at least one other record under `data/`.
+Fold-in citation check (taken from the merged changes): `npfoldc28`: all 5 added or changed document records are cited by at least one other record under `data/`. `npfoldc31`: all 7 added or changed document records are cited by at least one other record under `data/`.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
