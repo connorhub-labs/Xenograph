@@ -444,6 +444,14 @@ OPEN_LICENCE_URL = re.compile(r"^https?://creativecommons\.org/(licenses/(by|by-
                               r"publicdomain/(zero|mark)/1\.0)/?(deed\.[a-z-]+)?$")
 
 
+# commons_tag basis (archive rule, 17 Dec 2026): hosting is allowed when the picture's Wikimedia Commons file page
+# carries a public-domain or open-licence tag; the tag is quoted exactly. Tags: PD-*, CC0 / Cc-zero, CC BY, CC BY-SA.
+COMMONS_FILE_PAGE = re.compile(r"^https://commons\.wikimedia\.org/wiki/File:\S+$")
+COMMONS_TAG = re.compile(r"^(PD-[A-Za-z0-9._ -]+|Cc-zero|CC0( 1\.0)?|(Cc-by|CC BY)(-sa|-SA)?[- ]\d\.\d([- ][A-Za-z-]+)?)$",
+                         re.IGNORECASE)
+COMMONS_TAG_BAD = re.compile(r"(^|[- ])(nc|nd)([- ]|$)", re.IGNORECASE)
+
+
 def image_size(path):
     """(width, height) of a JPEG, PNG or WebP file, read from its header (no imaging library); None if unreadable."""
     import struct
@@ -524,8 +532,19 @@ def check_picture(rep, rel, doc, records, repo_root):
         if not OPEN_LICENCE_URL.match(str(rights.get("licence_url") or "")):
             rep.err(rel, f"rights/licence_url '{rights.get('licence_url')}' is not a Creative Commons licence or "
                          "public-domain page for an allowed licence")
+    elif basis == "commons_tag":
+        # archive rule (17 Dec 2026): the Commons file page itself carries a PD or open-licence tag
+        if not COMMONS_FILE_PAGE.match(str(rights.get("rights_page") or "")):
+            rep.err(rel, "rights/rights_page: a commons_tag picture names its Wikimedia Commons file page "
+                         "(https://commons.wikimedia.org/wiki/File:...)")
+        tag = str(rights.get("commons_tag") or "").strip()
+        if not COMMONS_TAG.match(tag) or COMMONS_TAG_BAD.search(tag):
+            rep.err(rel, f"rights/commons_tag '{tag}' is not a public-domain or open-licence tag "
+                         "(PD-..., CC0 / Cc-zero, CC BY, CC BY-SA; no NC or ND)")
+        elif tag.lower() not in str(rights.get("statement") or "").lower():
+            rep.err(rel, "rights/statement: quote the exact Commons tag in the statement")
     else:
-        rep.err(rel, f"rights/basis '{basis}': a hosted picture must be public_domain or open_licence")
+        rep.err(rel, f"rights/basis '{basis}': a hosted picture must be public_domain, open_licence or commons_tag")
     if not rights.get("rights_page") and basis == "open_licence":
         rep.err(rel, "rights/rights_page: name the page whose licence statement was checked")
     f = doc.get("file") or {}

@@ -12,9 +12,18 @@ photograph or page image on one or more event pages, with a caption, a credit li
 | A public record in a released government file, already treated as public in the archive (a witness's sketch in a Blue Book case file) | `hosted` | the picture |
 | Published before 1930 | `hosted` | the picture |
 | Open licence where the licence page itself says so: CC0, CC BY, CC BY-SA, Public Domain Mark (Wikimedia Commons file pages, for example) | `hosted` | the picture |
-| Everything else: newspaper and wire photos, most famous UFO photos, book scans after 1929, pictures a source *marks* public domain for lack of a notice or renewal, NC or ND licences, unknown rights | `link` | a credited link to where the picture lives, never a copy |
+| The picture's Wikimedia Commons file page itself carries a public-domain or open-licence tag (PD-US-no-notice, PD-US-not-renewed, PD-USGov, PD-old ..., CC0, CC BY, CC BY-SA), including tags that rest on no notice or no renewal (`rights.basis: commons_tag`) | `hosted` | the picture |
+| Everything else: newspaper and wire photos, most famous UFO photos, book scans after 1929 with no Commons tag, NC or ND licences, unknown rights | `link` | a credited link to where the picture lives, never a copy |
 
-No fair-use copies. When in doubt, use `link` and say why in `rights.statement`; an editor can change it later.
+**Commons rule (editor decision of 17 December 2026).** A picture may be hosted when its Wikimedia Commons file page
+carries a public-domain or open-licence tag. The tag on the Commons file page is enough: no separate check of first
+printing, notice or renewal is needed. Set `rights.basis: commons_tag`, put the exact tag as the page shows it in
+`rights.commons_tag`, the Commons file page URL in `rights.rights_page` (it must be a
+`https://commons.wikimedia.org/wiki/File:...` URL), and quote the tag in `rights.statement`. If the page lists a
+conflicting copyright holder (in its metadata or description) or has no free tag, keep the picture as a credited `link`
+and say why in `rights.statement`. The existing bases (government work, record, pre-1930, open licence) stay as they were.
+
+No fair-use copies outside this rule. When in doubt, use `link` and say why in `rights.statement`; an editor can change it later.
 Check every picture on its rights page (the Commons file page, the archive's catalogue entry): never guess.
 
 ## 2. The record
@@ -36,7 +45,7 @@ caption: '...'               # what it is and where it comes from, in our words 
 credit: Lonnie Zamora, 1964. Project Blue Book case file, U.S. National Archives (...)
 source: {url: <the page where it lives>, title, holder, file_url, retrieved}
 rights:
-  basis: public_domain       # public_domain, open_licence, copyrighted, unknown
+  basis: public_domain       # public_domain, open_licence, commons_tag, copyrighted, unknown
   pd_reason: us_government_record   # for public_domain (see below)
   licence: CC BY-SA 4.0      # for open_licence, as the licence page gives it
   licence_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -53,6 +62,9 @@ file:                        # hosted only
   derived_from: What was done to the source file (page rendered, cropped, resized, greyscale).
 record_meta: {created: '2026-12-15', created_by: ...}
 ```
+
+For `basis: commons_tag` use `commons_tag: PD-US-no notice` (the tag as the page shows it) in place of `pd_reason` or
+`licence`.
 
 `pd_reason` values that allow a hosted copy: `us_federal_government_work`, `us_government_record`,
 `published_before_1930`, `cc0`, `public_domain_mark`. The others (`no_copyright_notice`, `copyright_not_renewed`,
@@ -78,7 +90,8 @@ photographed ("a dark flat oval shape in the sky"), never what it was. A creator
 
 `python validate/validate.py`: the schema (required alt, caption, credit, source URL, rights; `file` only on hosted
 pictures); `events` are events, `document` a document, `creator.ref` a person (no `name` for a non-public person);
-a hosted picture is `public_domain` with an allowed `pd_reason`, or `open_licence` with an allowed licence (CC0,
+a hosted picture is `commons_tag` (Commons file page URL, a PD or open-licence tag quoted in `commons_tag` and in the
+statement), `public_domain` with an allowed `pd_reason`, or `open_licence` with an allowed licence (CC0,
 CC BY, CC BY-SA, Public Domain Mark; no NC or ND) and its Creative Commons URL; its file exists with the recorded
 size, dimensions and checksum; and no image file sits in `media/pictures/` without a hosted record pointing at it
 (any image anywhere else is refused, as before). Bad examples: `validate/fixtures/bad/pictures/`.
