@@ -27,15 +27,15 @@ The reports record what the witnesses described. Every explanation is an attribu
 <!-- xenograph:counts evt-council-bluffs-1977-12-17 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 17 | 7 verified, 5 known_unlocated, 3 secondary_only, 1 verified_ocr, 1 sought |
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
+| Documents | 20 | 10 verified, 5 known_unlocated, 3 secondary_only, 1 verified_ocr, 1 sought |
 | People | 23 | 18 named (public role or publicly tied to the case), 2 groups, 3 pseudonymous individuals |
 | Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 1 | weather 1 |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
-| Timeline entries | 17 |  |
+| Timeline entries | 20 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -88,6 +88,9 @@ The 1998 paper counts eleven witnesses in all. Its detailed section gives the fi
 
 | Document | What | Read |
 |---|---|---|
+| `doc-nonpareil-1977-12-18-mystery-metal-falls-from-sky` | Daily Nonpareil, 18 Dec 1977, p. 10-B | verified; read on the page image |
+| `doc-owh-1977-12-18-bluffs-firemen-hot-metal-found-after-object-seen` | Omaha World-Herald, 18 Dec 1977, p. 20-B | verified; read on the page image |
+| `doc-owh-1978-01-21-more-study-planned-on-bluffs-sky-object` | Omaha World-Herald, 21 Jan 1978, p. 16 (Gary Newman) | verified; read on the page image |
 | `doc-owh-1977-12-20-mystery-flaming-object` | Omaha World-Herald, 20 Dec 1977 | known_unlocated; cited in the 1998 paper (note 14) |
 | `doc-nonpareil-1977-12-mystery-flaming-object` | Daily Nonpareil (Council Bluffs), Dec 1977 | known_unlocated; described by a forum poster |
 | `doc-cr-gazette-1977-12-cb-object` | Cedar Rapids Gazette item, about 17-18 Dec 1977 | known_unlocated; cited by Randle |
@@ -106,7 +109,9 @@ The 1998 paper counts eleven witnesses in all. Its detailed section gives the fi
 | `doc-netflix-2024-investigation-alien-s1e5` | Investigation Alien, season 1, episode 5, 2024 | known_unlocated; not watched |
 | `doc-cinemaholic-2024-11-darrell-livengood` | The Cinemaholic, Nov 2024 | verified, through a fetch summary |
 
-All were read as text. No image was examined: not the police photographs, not the sample photographs in the 2022 paper, and not the 1998 map.
+The three newspaper pages above were read on page images; the 18 December pages are the earliest account found. They give two first witnesses near a store (one aged 17, not named here), a call at about 8 p.m., a mass about four feet across and half an inch thick, and a January 1978 time of about 7:30 p.m. with three young adults in a parking lot, which differ from the 1998 paper (`cf-cb77-initial-witnesses`, `cf-cb77-time`, `cf-cb77-area`). Source mix: official letters (second-hand), press, investigator's own statements via the press, later UFO-research and academic papers, forum skeptic commentary; the witnesses' own words are only as the papers quote them.
+
+Everything else was read as text. No other image was examined: not the police photographs, not the sample photographs in the 2022 paper, and not the 1998 map.
 
 ## 5. Analyses
 

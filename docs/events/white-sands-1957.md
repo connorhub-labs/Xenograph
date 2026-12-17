@@ -12,12 +12,12 @@ On Sunday 3 November 1957, a few hours after the Levelland, Texas reports, two A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 19 | 9 verified, 4 secondary_only, 3 verified_ocr, 3 known_unlocated |
+| Documents | 20 | 10 verified, 4 secondary_only, 3 verified_ocr, 3 known_unlocated |
 | People | 7 | 5 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
-| Conflicts | 6 | 6 open |
+| Conflicts | 8 | 8 open |
 | Open questions | 7 |  |
 | Timeline entries | 13 |  |
 
@@ -43,6 +43,7 @@ The soldiers are two groups, `group:white-sands-1957-11-03-first-patrol` and `gr
 ## 4. Documents and how they were read
 
 - **Read on page images** (`verified_ocr`, poor text recognition, partly handwritten): the 34-page Blue Book folder (`doc-bb-casefile-1957-11-03-white-sands`) with the teletype (`doc-usaf-1957-11-10-twx-white-sands`), the Form 112 report (`doc-usaf-1957-11-13-afform112-ufob-389-57`) and the two clippings (`doc-indianapolisstar-1957-11-06-white-sands-clipping`, `doc-nyherald-tribune-1957-11-05-white-sands-clipping`).
+- **Read on a page image (page 1 only):** the AP story in the Albuquerque Journal of 5 November 1957 (`doc-ap-1957-11-05-two-white-sands-patrols-report-big-lighted-oval`; the jump to page two was not seen). It has the MPs' commanding officer saying none of the men had heard of other sightings (UPI says some had: `cf-white-sands-levelland-awareness`) and joins the 50-foot and 45-degree details in one evening sighting (`cf-white-sands-press-patrol-features`).
 - **Read as text:** the Washington Post wire (`doc-upi-1957-11-05-patrols-report-white-sands`) and the NICAP audio-history page (`doc-nicap-1957-11-03-white-sands-audio-history`).
 - **Located, not read in full:** D193 (`doc-pursue-dow-uap-d193`, parts 1-4 compared with the folder only); the Lubbock Journal continuation; NICAP 1964 pp. 167-169.
 - **Second-hand** (`secondary_only`): two forum compilations and Fabrice case 420.

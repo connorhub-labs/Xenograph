@@ -10,7 +10,7 @@ An engineer on loan to the Atomic Energy Commission for the 1953 Nevada tests sa
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 38 | 19 verified_ocr, 9 verified, 6 secondary_only, 2 sought, 1 known_unlocated, 1 located |
+| Documents | 39 | 19 verified_ocr, 10 verified, 6 secondary_only, 2 sought, 1 known_unlocated, 1 located |
 | People | 24 | 19 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
 | Analyses | 13 | 9 different authors |
 | Links | 0 |  |
@@ -46,7 +46,7 @@ Only the first two are first-hand. The engineer is named in the literature as Ar
 
 **Read in the source's own text (OCR or saved page):**
 - Stringfield: `doc-stringfield-1977-situation-red` (the Kingman chapter, pp. 208-214 by running heads; `oq-kingman-situation-red-pages`), `doc-stringfield-1978-status-report` (Abstracts VI-VII), `doc-stringfield-1979-fsr-retrievals-third-kind-pt1`, `doc-stringfield-1980-status-report-ii` (Part 3 and footnote), `doc-stringfield-1982-status-report-iii` (Part 14), `doc-stringfield-1989-02-status-report-v` (Part 2), `doc-stringfield-1994-status-report-vii` (Part 1).
-- Press: `doc-nyt-1979-01-01-cia-papers-ufo-surveillance` (the clipping marked 14 January 1979, p. 23).
+- Press: `doc-nyt-1979-01-01-cia-papers-ufo-surveillance` (the clipping marked 14 January 1979, p. 23) and `doc-azstar-1979-01-14-30-year-cover-up-ufo-findings-cia` (the Arizona Daily Star reprint, 14 January 1979, p. A5, read on the page image; it gives the other recovery as "Mexico in 1948" and the beings as having silverish complexions).
 - Critical: `doc-moore-1986-iur-klass-deceived` (p. 16), `doc-cenap-1987-03-report-133-moore-roswell` (Moore's 1982 paper in German, pp. 28-29).
 - Later compilations: `doc-vallee-1991-revelations` (pp. 23-24), `doc-blumenthal-1995-05-muj-progeria` (pp. 4-5), `doc-redfern-2005-crash-conference-kingman` (pp. 37-46), `doc-redfern-2009-crash-conference-kingman-update` (pp. 42-49), `doc-wood-redfern-2013-alien-viruses` (ch. 10).
 - Web: `doc-gross-kingman-1953`, `doc-etcetras-2007-12-22-another-report-kingman-crash`, Randle's posts `doc-randle-2010-05-14-kingman-ufo-crash`, `doc-randle-2010-06-04-kingman-ufo-crash-revisited`, `doc-randle-2011-05-kingman-ufo-crash-really`, `doc-randle-2021-03-03-kingman-rises-from-the-dead`, `doc-randle-2025-06-29-chasing-footnotes-kingman`, and `doc-rudiak-2024-roswellproof-kingman-pages`.
