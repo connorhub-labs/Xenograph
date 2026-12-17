@@ -20,7 +20,10 @@ members:
     - rpt-1962-05-24-ma-7-fireflies-first-orbit
     - rpt-1962-05-24-ma-7-particles-keeping-pace
     - rpt-1962-05-24-ma-7-hatch-rapping-and-sunrise-particles
+    - rpt-1962-05-24-ma-7-fireflies-seattle-press-accounts
   documents:
+    - doc-upi-1962-05-25-spi-p5-carpenter-also-observes-fireflies
+    - doc-spi-1962-05-25-p5-carpenter-safe-after-three-orbits
     - doc-nasa-1962-sp-6-results-second-manned-orbital-flight
     - doc-nasa-1963-sp-45-mercury-project-summary-fourth-orbital-flight
     - doc-pursue-nasa-uap-d013
@@ -51,6 +54,7 @@ members:
     - ana-mercuryrapids-2007-ma-7-photo-and-surveillance-quote
     - ana-dow-2026-ma-7-catalog-description
     - ana-everitt-2026-ma-7-particles-and-glenn-dispute
+    - ana-upi-1962-05-25-ma-7-paint-flecks-or-jet-gas-readings
 timeline:
   - when: '1962'
     start: '1962'
@@ -106,6 +110,17 @@ timeline:
     sources:
       - ref: doc-nasa-1962-sp-6-results-second-manned-orbital-flight
         strength: verified_ocr_or_transcription
+  - when: 25 May 1962
+    start: '1962-05-25'
+    what: The Seattle Post-Intelligencer prints a UPI item (Carpenter "also observes fireflies") and the continuation of the lead
+      story; both say he saw the lights Glenn saw, with different numbers, and the main story says he photographed them.
+    records:
+      - rpt-1962-05-24-ma-7-fireflies-seattle-press-accounts
+    sources:
+      - ref: doc-upi-1962-05-25-spi-p5-carpenter-also-observes-fireflies
+        strength: verified_primary
+      - ref: doc-spi-1962-05-25-p5-carpenter-safe-after-three-orbits
+        strength: verified_primary
   - when: 25 May 1962
     start: '1962-05-25'
     what: A Victoria, B.C. paper's wire coverage of the flight and landing overshoot has no mention of particles or objects.
@@ -239,6 +254,19 @@ conflicts:
       - ana-edge-of-reality-1975-ma-7-saucer-photo-list-entry
       - ana-oberg-1978-ma-7-saucer-photo-was-balloon
       - ana-mercuryrapids-2007-ma-7-photo-and-surveillance-quote
+  - id: cf-ma7-press-numbers
+    record: rpt-1962-05-24-ma-7-fireflies-seattle-press-accounts
+    field: object_count
+    description: How many of the "fireflies" Carpenter saw, when, and whether he photographed them, as one newspaper page prints it.
+    status: open
+    candidates:
+      - value: Myriad blobs of light on his first sunrise pass over the west coast; he hoped to get pictures (UPI item)
+        refs:
+          - doc-upi-1962-05-25-spi-p5-carpenter-also-observes-fireflies
+      - value: Saw and photographed them, but only a few, at the same spot Glenn saw them, at each of three dawns (lead story continuation)
+        refs:
+          - doc-spi-1962-05-25-p5-carpenter-safe-after-three-orbits
+    next_step: Compare with the flight transcript and pilot's report, which are the primary record.
 open_questions:
   - id: oq-ma7-audio
     question: Does the released audio excerpt match the printed transcript, and which minutes of the flight does it cover?
@@ -250,8 +278,9 @@ open_questions:
     question: Where does the quotation about the astronauts never being alone and constant surveillance come from? Only
       a fan site was found repeating it.
   - id: oq-ma7-press
-    question: Did national papers or UFO groups of 1962 pick up the particles? Chronicling America hits for Carpenter and
-      UFO in August and October 1962 were not opened.
+    question: Did national papers or UFO groups of 1962 pick up the particles beyond the Seattle Post-Intelligencer of 25 May
+      (one page read, UPI and lead-story text, no UFO wording)? Chronicling America hits for Carpenter and UFO in August
+      and October 1962 were not opened.
   - id: oq-ma7-postflight
     question: What did Carpenter say at the post-flight news conference and in NASA's own debriefing about the particles
       and the argument with Glenn? Those transcripts were not seen.
@@ -276,9 +305,20 @@ claims_ledger:
     status_as_written: Fan-site quotation, no source
     refs:
       - doc-mercuryrapids-2007-pioneer-astronauts-and-ufos
+  - claim: Carpenter photographed the fireflies.
+    status_as_written: 'Lead-story continuation (25 May 1962): "saw and photographed"; the UPI item on the same page says he hoped to get pictures'
+    refs:
+      - doc-spi-1962-05-25-p5-carpenter-safe-after-three-orbits
+      - doc-upi-1962-05-25-spi-p5-carpenter-also-observes-fireflies
 narrative_drift:
+  - topic: How many fireflies and when (first-day press)
+    earliest: 'Myriad blobs of light on the first sunrise pass (UPI, 24 May)'
+    later: 'Only a few, at each of the three dawns (same newspaper page, lead-story continuation)'
+    refs:
+      - doc-upi-1962-05-25-spi-p5-carpenter-also-observes-fireflies
+      - doc-spi-1962-05-25-p5-carpenter-safe-after-three-orbits
   - topic: The particles
-    earliest: '1962: snowflake-like particles, released by rapping the capsule, probably ice from the life-support steam.'
+    earliest: '1962: snowflake-like particles, released by rapping the capsule, probably ice from the life-support steam. In the first-day press (25 May) the same particles are "fireflies", with paint flecks or jet gas as the relayed readings.'
     later: '2007 and 2026: ''fireflies'', one of the ''UFOs Glenn saw'', in lists of astronaut sightings.'
     refs:
       - doc-nasa-1962-sp-6-results-second-manned-orbital-flight

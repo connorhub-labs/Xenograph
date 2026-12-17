@@ -13,8 +13,10 @@ description: Reports from Portland, Oregon, and its surroundings on 4 July 1947,
   of five discs about 1:05 p.m. McDonald's 1968 symposium statement adds a Harbor Patrol captain and two officers who saw
   objects moving south that wobbled or turned sharply. Blue Book's case listing has four entries dated 4 July at Portland
   (Insufficient Data three times, Other (Chaff) once); the Sign/Grudge list calls the patrolman's sighting chaff. Everything
-  here is second-hand (web transcriptions and listings); no newspaper page or case file was read. Same-day reports at Emmett,
-  Idaho (an airliner crew) and elsewhere are separate events.
+  here is second-hand (web transcriptions and listings) except the Oregonian front page of 5 July 1947, which was read on the
+  page image (it names the patrolmen and Harbor Patrol men, and adds state police, Clark County deputies, a morning sighting near
+  Beaverton, a newspaper search flight that saw nothing, and an Army jet flight over Portland). No Blue Book case file was read.
+  Same-day reports at Emmett, Idaho (an airliner crew) and elsewhere are separate events.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
@@ -32,7 +34,16 @@ members:
     - rpt-1947-07-04-portland-ins-staff-journal-building
     - rpt-1947-07-04-portland-paper-sheet-golf-course
     - rpt-1947-07-04-portland-ins-wire-two-to-twenty-discs
+    - rpt-1947-07-04-portland-harbor-patrol-hq-three-men
+    - rpt-1947-07-04-portland-patrolman-car-13-southwest
+    - rpt-1947-07-04-portland-patrolmen-car-82-oaks-park
+    - rpt-1947-07-04-portland-oaks-park-employee-first-sighting
+    - rpt-1947-07-04-portland-state-police-sergeant-toy-balloons
+    - rpt-1947-07-04-vancouver-clark-county-deputies-twenty-streaks
+    - rpt-1947-07-04-beaverton-newspaper-manager-shiny-object-morning
   documents:
+    - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+    - doc-oregonian-1947-07-05-p1-ewing-airborne-writer-disc-search
     - doc-starledger-1947-07-05-portland-20-mystery-discs
     - doc-oregonian-1947-07-05-view-of-flying-saucers-ontario
     - doc-oj-1947-07-05-p1-police-see-disks-sail
@@ -141,9 +152,46 @@ timeline:
     sources:
       - ref: doc-oregonian-1947-07-05-view-of-flying-saucers-ontario
         strength: secondary_only
+  - when: Morning, 4 July 1947
+    start: '1947-07-04'
+    what: A newspaper production manager driving toward Portland sees a shiny object west of Beaverton move swiftly south and
+      vanish (Oregonian front page, 5 July).
+    records:
+      - rpt-1947-07-04-beaverton-newspaper-manager-shiny-object-morning
+    sources:
+      - ref: doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+        strength: verified_primary
+  - when: 4 July 1947 (times not given)
+    start: '1947-07-04'
+    what: 'The paper''s front page lists the first "saucers" over Oaks amusement park; an all-car alert brings reports from patrolmen
+      in cars 13 and 82; Harbor Patrol men see discs south over the Globe mills; a state police sergeant sees two balloon-like
+      white objects; Clark County deputies see 20 objects streak in line over Vancouver.'
+    records:
+      - rpt-1947-07-04-portland-oaks-park-employee-first-sighting
+      - rpt-1947-07-04-portland-patrolman-car-13-southwest
+      - rpt-1947-07-04-portland-patrolmen-car-82-oaks-park
+      - rpt-1947-07-04-portland-harbor-patrol-hq-three-men
+      - rpt-1947-07-04-portland-state-police-sergeant-toy-balloons
+      - rpt-1947-07-04-vancouver-clark-county-deputies-twenty-streaks
+    sources:
+      - ref: doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+        strength: verified_primary
+  - when: 4 July 1947, afternoon (time not given)
+    start: '1947-07-04'
+    what: The Oregonian sends up a light-plane search flight to 10,600 feet; it sees no discs. A blank sheet of paper comes down
+      on the Rose City golf course and is reported by many as a hovering saucer; AP says an Army bomber and jet flight was over
+      Portland about the time of the first reports.
+    records:
+      - rpt-1947-07-04-portland-paper-sheet-golf-course
+    sources:
+      - ref: doc-oregonian-1947-07-05-p1-ewing-airborne-writer-disc-search
+        strength: verified_primary
+      - ref: doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+        strength: verified_primary
   - when: 5 July 1947
     start: '1947-07-05'
-    what: The Oregonian and the Oregon Journal carry the reports; the Journal story is headed about police seeing discs sail.
+    what: The Oregonian (front-page lead, City Edition) and the Oregon Journal carry the reports; the Journal story is headed
+      about police seeing discs sail.
     records:
       - doc-oj-1947-07-05-p1-police-see-disks-sail
     sources:
@@ -187,7 +235,37 @@ conflicts:
       - value: two to twenty, hundreds of witnesses (International News Service wire, 5 July)
         refs:
           - doc-starledger-1947-07-05-portland-20-mystery-discs
-    next_step: The Oregonian and Oregon Journal pages and Bloecher cases 228 and 230-236.
+      - value: three discs (two patrolmen, car 82); three or six, undecided (three Harbor Patrol men); two objects (state police sergeant); 20 in a line at Vancouver (three Clark County deputies)
+        refs:
+          - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+    next_step: The Oregon Journal page and Bloecher cases 228 and 230-236. The Oregonian front page does not mention the patrolman
+      at Precinct 1 (about 1:05 p.m., five discs) that the Sign/Grudge listing gives.
+  - id: cf-portland47-paper-retrievers
+    record: rpt-1947-07-04-portland-paper-sheet-golf-course
+    field: witnesses
+    description: Who recovered the paper sheet and how far it fell.
+    status: open
+    candidates:
+      - value: two men recovered it; estimated to have fallen from 4,000 feet or more (web transcription of a press item)
+        refs:
+          - doc-oregonian-1947-07-05-view-of-flying-saucers-ontario
+      - value: one man retrieved it (photograph caption); it fluttered down from a great height on Friday afternoon, 23.5 by 36 inches, blank
+        refs:
+          - doc-oregonian-1947-07-05-p1-ewing-airborne-writer-disc-search
+    next_step: Locate the page that carries the transcribed item (the front page points to page 11).
+  - id: cf-portland47-harbor-patrol-group
+    record: rpt-1947-07-04-portland-harbor-patrol-officers
+    field: witnesses
+    description: Who saw what, and how the group is described, differs between the 1947 paper and McDonald's 1968 statement.
+    status: open
+    candidates:
+      - value: A Harbor Patrol captain, a harbor pilot and a patrolman at Harbor Patrol headquarters saw discs going south, undecided between three and six; two city patrolmen in separate cars (13 and 82) saw other groups
+        refs:
+          - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+      - value: A Harbor Patrol captain called outside by another officer; two named officers (the same two city patrolmen names) recalled zig-zagging and sudden 90-degree turns
+        refs:
+          - doc-project1947-mcdonald-1968-symposium-statement
+    next_step: Find McDonald's 1947 source for case 19.
   - id: cf-portland47-eval
     record: bluebook-1947-07-04-portland-oregon-area
     field: evaluation
@@ -206,10 +284,12 @@ conflicts:
     next_step: Open Blue Book files 29-32 (NARA roll 1) to see which witness each covers.
 open_questions:
   - id: oq-portland47-pages
-    question: What do the Oregonian and Oregon Journal pages of 5 July 1947 actually say? Named patrolmen, Harbor Patrol and
-      Clark County items some lists attribute to them were not found in the transcription read.
+    question: What does the Oregon Journal page of 5 July 1947 say, and what is on page 11 of the Oregonian ("additional details
+      and other eyewitness accounts")? The Oregonian front page was read and carries the named patrolmen, Harbor Patrol, state
+      police and Clark County items; the transcription already in the archive is not matched to a page.
     records:
       - doc-oregonian-1947-07-05-view-of-flying-saucers-ontario
+      - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
   - id: oq-portland47-files
     question: Which Blue Book file (29-32) matches which witness?
     records: *id001
@@ -233,7 +313,21 @@ claims_ledger:
     status_as_written: Press (transcription); the newspaper gave no result of its examination
     refs:
       - doc-oregonian-1947-07-05-view-of-flying-saucers-ontario
+  - claim: Discs were seen going south over the Globe mills at about 10,000 feet, oscillating, weaving and turning, by three Harbor Patrol men.
+    status_as_written: Oregonian front page, 5 July 1947 (read on the page image); the witnesses themselves were undecided between three and six
+    refs:
+      - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+  - claim: An Army bomber and jet flight was over Portland about when the first discs were reported.
+    status_as_written: AP item from Fort Lewis in the Oregonian; the paper does not say the flight was the source of the reports
+    refs:
+      - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
 narrative_drift:
+  - topic: Who saw the objects and what group they belonged to
+    earliest: Two city patrolmen in separate cars (13 and 82) and three Harbor Patrol men at their headquarters, each group separate (Oregonian, 5 July 1947)
+    later: A Harbor Patrol captain and "officers" Lissy and Patterson in one account of objects moving south (McDonald, 1968)
+    refs:
+      - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
+      - doc-project1947-mcdonald-1968-symposium-statement
   - topic: Number of discs
     earliest: Five, two south and three east (Sign/Grudge list, 1947 incident)
     later: Unspecified "objects" that zig-zag (McDonald, 1968); Blue Book lists four entries
@@ -242,8 +336,9 @@ narrative_drift:
       - doc-project1947-mcdonald-1968-symposium-statement
       - doc-usaf-bb-case-listing-1947-1958
   - topic: Behaviour
-    earliest: Discs banking and heading south (press, 5 July 1947)
-    later: Sharp 90-degree turns and zig-zagging at "terrific speed" (McDonald, 1968, quoting officers)
+    earliest: Wobbling and weaving (car 13), "terrific speed" with sudden changes of direction (car 82), oscillating and turning (Harbor Patrol), banking and heading south (round-up) (press, 5 July 1947)
+    later: Sharp 90-degree turns and zig-zagging at high speed (McDonald, 1968, quoting officers); "90-degree" and "zig-zag" do not appear in the 5 July front page
     refs:
+      - doc-oregonian-1947-07-05-p1-air-liner-crew-confirms-flying-discs
       - doc-oregonian-1947-07-05-view-of-flying-saucers-ontario
       - doc-project1947-mcdonald-1968-symposium-statement
