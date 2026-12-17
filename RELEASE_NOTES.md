@@ -1,7 +1,9 @@
-# v0.146.0
+# v0.147.0
 
-1 build branch merged. New write-ups: 1.
+1 build branch merged. No new worked events.
 
-- **`longview-merge`.** New write-up: Longview, Washington, 3 July 1949: three disc-shaped objects seen from an air-show field (`evt-longview-washington-1949-07-08`): 4 reports, 14 documents, 5 people, 4 analyses, 10 conflicts (10 open), 7 open questions. Record files: 15 added, 5 changed. Commits: Longview, Washington, 3 July 1949: expand stub with Blue Book file, three reports, analyses, conflicts; Longview, Washington, 3 July 1949: write-ups (summary, narrative, drift table); Project Blue Book collection write-up: refresh counts after adding Longview 1949.
+- **`picture-rights`.** Record files: 0 added, 8 changed. Commits: Pictures: rights check of all seven picture records.
+
+Fold-in citation check (taken from the merged changes): `picture-rights`: all 1 added or changed document records are cited by at least one other record under `data/`.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
