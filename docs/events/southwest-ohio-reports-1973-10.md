@@ -12,14 +12,14 @@ On 16 and 17 October 1973, during the autumn wave of reports across Ohio and oth
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 13 | 10 verified, 2 located, 1 verified_ocr |
+| Documents | 15 | 12 verified, 2 located, 1 verified_ocr |
 | People | 13 | 5 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 4 | 4 open |
 | Open questions | 4 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -38,8 +38,14 @@ Seven new reports, each from one 17 October front page:
 
 Linked, not duplicated: `rpt-1973-10-16-greenfield-police-chase` and `rpt-1973-10-15-gilligan-ann-arbor` belong to the neighbouring events.
 
+## Sources added: Greenfield Daily Times, 17 October 1973
+
+The front page of the local Highland County paper (page image read) adds `doc-greenfielddailytimes-1973-10-17-strange-light-seen-by-several-local-people` (the Greenfield sighting from about 7:30 p.m., young people's account, the patrolman's chase south of town; continued on page 10, not read) and `doc-ap-1973-10-17-ross-county-women-see-strange-objects` (an AP roundup and a short item on the governor's sighting). They are folded into `rpt-1973-10-16-greenfield-police-chase`, `rpt-1973-10-16-chillicothe-motorist-three-lights` and `rpt-1973-10-15-gilligan-ann-arbor`.
+
 ## Conflicts
 
+- `cf-swohio1973-chillicothe-car` (open): "forced off a road" (Post) against "stopped the car and ran for help" (AP in the Greenfield paper).
+- `cf-swohio1973-gilligan-object` (open): a vertical beam above cloud cover (Post) against a vertical-shaped amber object (AP).
 - `cf-swohio1973-oyer-location` (open): 1973 papers place the Greenfield police chase at Greenfield, Highland County; UFO Casebook (2010) and the Columbus Free Press (2013) say "near Cincinnati". All values kept; the same question as `cf-ohio1973-greenfield-location`.
 - `cf-swohio1973-reading-outage` (open): UFO Casebook and CityBeat link Reading power outages to the wave and say equipment was blamed; neither 1973 front page read mentions them.
 
