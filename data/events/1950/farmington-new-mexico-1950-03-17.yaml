@@ -1,24 +1,316 @@
 id: evt-farmington-new-mexico-1950-03-17
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Farmington, New Mexico, 17 March 1950
 category: uap
 period:
-  start:
-    as_written: March 17, 1950
-    value: '1950-03-17'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 47.
-description: 'Case 9 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 47). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1950-03-17'
+  end: '1950-03-17'
+description: Residents of Farmington, New Mexico, reported many fast objects over the town on the morning of 17 March 1950;
+  estimates of how many people watched run from hundreds to thousands. Ruppelt (1956) and Menzel and Boyd (1963) give a balloon
+  explanation, Ruppelt as his own theory; McDonald (1968), after interviewing seven witnesses, says Holloman and Navy records
+  show no such balloon release. No contemporary newspaper page or Blue Book file was read; they are leads. The sources read
+  are books and a congressional statement written years later.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1950-03-17-farmington-mcdonald-interviews
+    - rpt-1950-03-17-farmington-mass-sighting-ruppelt
+  analyses:
+    - ana-ruppelt-1956-farmington-skyhook
+    - ana-menzel-boyd-1963-farmington-skyhook
+    - ana-mcdonald-1968-farmington-no-skyhook-release
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-ruppelt-1956-report-on-ufos
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-keyhoe-1950-flying-saucers-are-real
+    - doc-gross-1983-ufos-a-history-vol5-1950-jan-mar
+    - doc-nicap-1950-03-16-farmington-directory
+    - doc-uapdiscovery-farmington-invasion
+    - doc-usaf-1950-03-21-air-intelligence-report-kirtland
+    - doc-santafenewmexican-1950-03-17-farmington-discs
+    - doc-farmingtondailytimes-1950-03-18-farmington-discs
+    - doc-albuquerquejournal-1950-03-18-farmington-discs
+    - doc-albuquerquejournal-1950-03-19-farmington-discs
+    - doc-sparks-bluebook-unknown-files-case-345-farmington
+  people:
+    - person:james-mcdonald
+    - person:edward-ruppelt
+    - person:donald-menzel
+    - person:donald-keyhoe
+    - person:clayton-boddy
+    - witness:farmington-1950-realtor
+    - group:farmington-1950-residents
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-16'
+region: San Juan County, New Mexico
+write_up: docs/events/farmington-new-mexico-1950-03-17.md
+case_types:
+  - multiple_witness_wave
+duration:
+  as_written: about an hour (Ruppelt)
+  approx_minutes: 60
+  source: rpt-1950-03-17-farmington-mass-sighting-ruppelt
+witnesses_summary:
+  - role: civilian
+    note: Many residents, with a business figure and a realtor (a former Navy pilot) interviewed in 1967-68; Ruppelt adds
+      the mayor, newspaper staff, former pilots and the highway patrol among observers.
+    source: rpt-1950-03-17-farmington-mass-sighting-ruppelt
+objects_summary:
+  text: Many objects, called disc- or saucer-shaped, moving fast and darting; one red and larger, per one witness; counts
+    from about 12 to thousands.
+  source: rpt-1950-03-17-farmington-mcdonald-interviews
+explanation_families:
+  - id: balloon_skyhook
+    label: Balloon breakup (Ruppelt; Menzel and Boyd)
+  - id: no_explanation_offered
+    label: No explanation offered (McDonald; Air Force 18 March statement as reported)
+timeline:
+  - when: 15 to 16 March 1950
+    start: '1950-03-15'
+    what: Ruppelt says reports came in on these days over the Four Corners area; NICAP files a sighting at Farmington under
+      16 March.
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: secondary_only
+      - ref: doc-nicap-1950-03-16-farmington-directory
+        strength: located
+  - when: 17 March 1950
+    start: '1950-03-17'
+    what: A Holloman balloon release that day is claimed by Ruppelt and by Menzel and Boyd; McDonald says the records show
+      none.
+    records:
+      - ana-ruppelt-1956-farmington-skyhook
+      - ana-menzel-boyd-1963-farmington-skyhook
+      - ana-mcdonald-1968-farmington-no-skyhook-release
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: secondary_only
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 17 March 1950, from about 10:15 a.m.
+    start: 1950-03-17T10:15-07:00
+    what: Many residents watch objects over the town for about an hour, per Ruppelt; McDonald's witnesses place it in late
+      morning.
+    records:
+      - rpt-1950-03-17-farmington-mcdonald-interviews
+      - rpt-1950-03-17-farmington-mass-sighting-ruppelt
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: secondary_only
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: 18 March 1950
+    start: '1950-03-18'
+    what: The Air Force says there is nothing to it and offers no explanation (Ruppelt); Keyhoe says it denied they were secret
+      missiles.
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: secondary_only
+      - ref: doc-keyhoe-1950-flying-saucers-are-real
+        strength: secondary_only
+  - when: 21 March 1950
+    start: '1950-03-21'
+    what: An Air Intelligence Information Report from Kirtland AFB, said by a hosting site to name a balloon; not read.
+    sources:
+      - ref: doc-usaf-1950-03-21-air-intelligence-report-kirtland
+        strength: located
+  - when: 1956 to 1963
+    start: '1956'
+    what: Ruppelt (1956) and Menzel and Boyd (1963) publish the balloon account.
+    records:
+      - ana-ruppelt-1956-farmington-skyhook
+      - ana-menzel-boyd-1963-farmington-skyhook
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: verified_ocr_or_transcription
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents his Farmington interviews and release-record inquiry at the House symposium on UFOs.
+    records:
+      - rpt-1950-03-17-farmington-mcdonald-interviews
+      - ana-mcdonald-1968-farmington-no-skyhook-release
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+conflicts:
+  - id: cf-farmington-date
+    record: rpt-1950-03-17-farmington-mass-sighting-ruppelt
+    field: observed.start
+    description: Most sources give 17 March 1950; NICAP files the case under 16 March. Ruppelt also mentions reports on 15
+      and 16 March.
+    status: open
+    candidates:
+      - value: 17 March 1950
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-ruppelt-1956-report-on-ufos
+      - value: 16 March 1950
+        refs:
+          - doc-nicap-1950-03-16-farmington-directory
+    next_step: Read the contemporary papers.
+  - id: cf-farmington-start-time
+    record: rpt-1950-03-17-farmington-mass-sighting-ruppelt
+    field: observed.start
+    description: Different start times.
+    status: open
+    candidates:
+      - value: 10:15 a.m. (Ruppelt)
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+      - value: late morning (McDonald's witness)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: about 11 a.m. (NICAP page)
+        refs:
+          - doc-nicap-1950-03-16-farmington-directory
+      - value: 9:15, 10:30 or 11:15 (forum post, unchecked)
+        refs:
+          - doc-uapdiscovery-farmington-invasion
+    next_step: Find a time in a 1950 paper or the Blue Book file.
+  - id: cf-farmington-duration
+    record: rpt-1950-03-17-farmington-mass-sighting-ruppelt
+    field: duration
+    description: Different durations.
+    status: open
+    candidates:
+      - value: about an hour (Ruppelt)
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+      - value: 3 to 5 minutes (NICAP page)
+        refs:
+          - doc-nicap-1950-03-16-farmington-directory
+      - value: about 20 minutes (forum post, unchecked)
+        refs:
+          - doc-uapdiscovery-farmington-invasion
+    next_step: Same as above.
+  - id: cf-farmington-count
+    record: rpt-1950-03-17-farmington-mass-sighting-ruppelt
+    field: features.count
+    description: Counts of objects and of people differ widely.
+    status: open
+    candidates:
+      - value: 12 to 15 objects (NICAP page)
+        refs:
+          - doc-nicap-1950-03-16-farmington-directory
+      - value: 20 to 30 objects (a witness via McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: about 20 objects (McDonald, plasma passage)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: 50 to 100 objects (forum post, unchecked)
+        refs:
+          - doc-uapdiscovery-farmington-invasion
+      - value: 500 to thousands of watchers (Ruppelt)
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+      - value: hundreds to over a thousand watchers (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Nothing to pick; report all.
+  - id: cf-farmington-skyhook
+    record: ana-ruppelt-1956-farmington-skyhook
+    field: points
+    description: Whether a Skyhook balloon was released from Holloman that day. Neither side's underlying records were read.
+    status: open
+    candidates:
+      - value: A balloon was launched that morning and burst (Ruppelt; Menzel and Boyd)
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+      - value: No Skyhook or experimental balloon was released (McDonald, citing Holloman and ONR)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: Report page says a disintegrating balloon (hosting site summary, not read)
+        refs:
+          - doc-usaf-1950-03-21-air-intelligence-report-kirtland
+    next_step: Find the Holloman and ONR launch logs and the Air Intelligence report.
+  - id: cf-farmington-realtor-name
+    record: rpt-1950-03-17-farmington-mcdonald-interviews
+    field: witnesses.people
+    description: The read transcription of the symposium prints one witness name; a forum post prints a different surname.
+      The record uses a pseudonymous ID.
+    status: open
+    candidates:
+      - value: name as in the transcription (probable transcription error)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: name as in the forum post (unchecked)
+        refs:
+          - doc-uapdiscovery-farmington-invasion
+    next_step: Check the GovInfo PDF page 47.
+open_questions:
+  - id: oq-farmington-skyhook
+    question: Was a Skyhook or other balloon released from Holloman on or near 17 March 1950? Neither the launch records nor
+      the Air Intelligence report were read.
+    records:
+      - ana-ruppelt-1956-farmington-skyhook
+      - ana-mcdonald-1968-farmington-no-skyhook-release
+  - id: oq-farmington-bluebook
+    question: What does the Blue Book file say, and is it the Unknown Files case 345?
+    records: []
+  - id: oq-farmington-press
+    question: What did the Santa Fe, Farmington and Albuquerque papers print on 17 to 19 March 1950? No page was read.
+    records: []
+  - id: oq-farmington-count
+    question: How many people and objects were involved? The estimates range from about a dozen objects to thousands of watchers.
+    records:
+      - rpt-1950-03-17-farmington-mass-sighting-ruppelt
+  - id: oq-farmington-pdf
+    question: Does the GovInfo PDF page 47 confirm the transcription (a witness name and a date printed as 8/17/50)?
+    records:
+      - rpt-1950-03-17-farmington-mcdonald-interviews
+  - id: oq-farmington-skeptic
+    question: Is there skeptic or academic work beyond Ruppelt and Menzel and Boyd? None was found.
+    records: []
+claims_ledger:
+  - claim: Many residents saw fast objects over Farmington on 17 March 1950.
+    status_as_written: Ruppelt (1956) and McDonald (1968, witness interviews); no 1950 source read
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-hssa-1968-07-29-symposium
+  - claim: A Skyhook balloon burst near Farmington.
+    status_as_written: Ruppelt's own theory; stated as the explanation by Menzel and Boyd; no record cited
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - claim: No Skyhook or experimental balloon was released.
+    status_as_written: McDonald citing Holloman and ONR records; records not reproduced
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The Air Force said on 18 March there was nothing to it.
+    status_as_written: Ruppelt (1956); Keyhoe (1950) says it denied they were secret missiles
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-keyhoe-1950-flying-saucers-are-real
+narrative_drift:
+  - topic: Number of watchers
+    earliest: '"thousands of people" (Keyhoe, 1950)'
+    later: 500 to thousands, most of about 3,600 residents (Ruppelt, 1956); hundreds to over a thousand (McDonald, 1968)
+    refs:
+      - doc-keyhoe-1950-flying-saucers-are-real
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-hssa-1968-07-29-symposium
+  - topic: Number of objects
+    earliest: a large formation of disks (Keyhoe, 1950)
+    later: 20 to 30 (a witness via McDonald, 1968); 12 to 15 (NICAP page, undated)
+    refs:
+      - doc-keyhoe-1950-flying-saucers-are-real
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-1950-03-16-farmington-directory
+  - topic: Explanation
+    earliest: 'Air Force: nothing to it, no explanation (18 March 1950, as Ruppelt reports it)'
+    later: Ruppelt's own balloon theory (1956), stated flatly by Menzel and Boyd (1963), disputed by McDonald (1968)
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-hssa-1968-07-29-symposium
