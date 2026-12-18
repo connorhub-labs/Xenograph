@@ -571,7 +571,9 @@ def check_picture(rep, rel, doc, records, repo_root):
         data = fh.read()
     if f.get("bytes") != len(data):
         rep.err(rel, f"file/bytes: recorded {f.get('bytes')}, the file has {len(data)}")
-    if len(data) > PICTURE_MAX_BYTES:
+    if is_video:
+        pass  # videos have their own limits below
+    elif len(data) > PICTURE_MAX_BYTES:
         rep.err(rel, f"file: {p} is {len(data) // 1000} KB; hosted pictures stay under {PICTURE_MAX_BYTES // 1000} KB")
     elif len(data) > PICTURE_WARN_BYTES:
         rep.warn(rel, f"file: {p} is {len(data) // 1000} KB; aim for about {PICTURE_WARN_BYTES // 1000} KB or less")
