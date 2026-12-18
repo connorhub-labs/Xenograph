@@ -1,10 +1,9 @@
-# v0.148.0
+# v0.149.0
 
-2 build branches merged. No new worked events (no new event write-ups, so no README entries).
+1 build branch merged. No new worked events (no new event write-ups, so no README entry).
 
-- **`picture-commons`.** Adds a `commons_tag` rights basis for hosted pictures: the picture's Wikimedia Commons file page must carry a public-domain or open-licence tag, quoted exactly in the rights statement. Picture schema, validator, `docs/HOWTO_add_picture.md` and the site build are updated. Seven picture records were revised and three hosted JPEG files added (McMinnville 1950 photos 1 and 2, Lubbock 1951 Blue Book photos), plus one document record changed. Not done yet: pictures outside these seven records were not reviewed against the new basis.
-- **`media-plan`.** Adds `docs/media-rules.md` (rules for hosted pictures and short videos) and `media/media-queue.md`, a queue of 566 events in 19 batches for picture and video work. The validator gains a `kind: video` check (duration, format, size, `media/videos/` path, MP4 or WebM header) with two bad-record fixtures; schema and the event template macro were adjusted. Not done yet: no video records exist, and the queue has not been worked.
+- **`media-h1`.** First batch of the media queue (`media/media-queue.md`, batch 1, 30 events). It adds 37 picture records: 29 hosted (26 pictures and 3 short Navy videos: Nimitz 2004 FLIR1, Virginia Beach 2014 Gimbal, Go Fast 2015) and 8 credited links (video pages and one photograph). Hosted pictures cover Roswell, Kecksburg, Kaikoura, Dexter-Hillsdale, Tremonton, Magenta, the 1896-1897 airship wave, the 2019 Southern California Navy swarms, Flatwoods, Aztec, the 2023 shootdowns, JAL 1628 and the 2022 hearing, plus the links for Hudson Valley, Belgian wave, the 2026 Disclosure Forum and others. `media/media-done/batch-1.md` lists the status of each of the 30 events: 19 have at least one item, 11 have none found (searched, nothing with a free tag or stable holder page; leads are noted). The validator's picture size check is changed so a hosted video is judged by the video limits (size, duration, pixel size) instead of the picture size limit; all other checks are unchanged. Not done yet: batches 2 to 19 of the queue have not been worked.
 
-Fold-in citation check: neither branch is a source fold-in and neither names new sources, so there was nothing to check beyond the one changed document record (`doc-trent-1950-05-11-photographs`), an existing record.
+Fold-in citation check: `media-h1` is not a source fold-in and names no new sources to cite, so there was nothing to check.
 
-The validator diffs of both branches were read; they only add checks (one error message was reworded to also name `commons_tag`).
+The validator diff was read: one condition changed (the generic picture size error is skipped for `kind: video`, which has its own size, duration and pixel checks just below); no check was removed.
