@@ -95,6 +95,8 @@ The family names are labels only. "witness_account" is the account as its teller
 
 ## 7. Related records in the archive
 
+- **Source mix.** Official: the 1952 briefing-document entry (a transcription of a document of disputed standing, see `cf-delrio-same-event`) and a summary of the 1950 air-defense alert file. Press: a 1968 Pennsylvania item and a 1977-78 tabloid story, both not located. UFO-research and proponent: Stringfield, Zechel, Torres and Uriarte, Davis and Knapp, NICAP, NOUFORS. Skeptic and internal critics: Randle, Deuley, Pflock, Greenwood, CAUS. Academic: none found. The press side is thin, and no 1950 contemporary press account has been found.
+
 - The briefing document is `doc-mj12-1952-11-18-eisenhower-briefing`, which lists this event in `referenced_by`. This event record takes in the former El Indio-Guerrero stub, so the topic `top-mj-12` now points here.
 - Two stubs were opened from these sources: `evt-air-defense-alert-1950-12-06`, the northeastern U.S. alert that Maccabee and Randle bring into the story, and `evt-laredo-mexico-1948`, the "Tomato Man" photographs, a separate Laredo crash story whose tie to this one is open (`oq-delrio-tomato-man`).
 - Project Blue Book's index has two Del Rio, Texas entries in 1957: `bluebook-1957-07-10-del-rio-texas`, evaluated astronomical, and `bluebook-1957-11-24-del-rio-texas`, insufficient data. Nothing ties them to this account. Blue Book has no case near the border for 1948, 1950 or 1955.
