@@ -1,25 +1,159 @@
 id: evt-gemini-10-1966
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Gemini 10 crew object reports, 1966
 category: uap
 period:
-  start:
-    as_written: July 18, 1966
-    value: '1966-07-18'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-oberg-1978-astronaut-ufo-sightings
-    verification: verified_ocr
-    pages: list entry
-description: 'A 1970s list quoted by Oberg has John Young and Mike Collins seeing a large cylindrical object with two
-  smaller bright ones; Oberg says the crew reported two bright fragments soon after launch. Not compiled yet: nothing
-  beyond this mention has been checked.'
+  start: '1966-07-18'
+  end: '1966-07-21'
+  note: The flight, launch to splashdown (dates from general reference, not a document read here).
+region: Earth orbit
+write_up: docs/events/gemini-10-1966.md
+description: A list printed in 1975 says John Young and Michael Collins saw a large cylindrical object with two
+  smaller bright ones on the day of launch; Oberg, in 1978, says the crew reported two bright fragments soon after
+  launch and that no photos were taken. No NASA transcript, mission report or 1966 press account was read, so what
+  was said in orbit is not established here.
 referenced_by:
   - doc-oberg-1978-astronaut-ufo-sightings
-members: {}
+case_types:
+  - lights
+  - aircrew
+witnesses_summary:
+  - role: official
+    count: 2
+    note: The two astronauts of the flight.
+    source: rpt-1966-07-gemini-10-bright-objects
+objects_summary:
+  text: A large cylindrical object with two smaller bright ones (list entry), or two bright fragments (Oberg); neither
+    wording is from a primary source.
+  source: rpt-1966-07-gemini-10-bright-objects
+explanation_families:
+  - id: list_entry
+    label: Described in a list of astronaut sightings
+  - id: conventional_object
+    label: Booster or satellite fragments
+members:
+  reports:
+    - rpt-1966-07-gemini-10-bright-objects
+  documents:
+    - doc-oberg-1978-astronaut-ufo-sightings
+    - doc-hynek-vallee-1975-edge-of-reality
+    - doc-keel-searching-for-the-string
+    - doc-nasa-1966-gemini-x-air-to-ground-transcript
+    - doc-nasa-1966-gemini-x-mission-report
+    - doc-condon-1968-scientific-study-ufos
+  people:
+    - person:john-young
+    - person:michael-collins-astronaut
+    - person:george-fawcett
+    - person:james-oberg
+  analyses:
+    - ana-fawcett-1975-gemini-10-list-entry
+    - ana-oberg-1978-gemini-10-booster-fragments
+timeline:
+  - when: 18 Jul 1966
+    start: '1966-07-18'
+    what: Gemini 10 is launched with Young and Collins; the date is the one the list entry gives.
+    records:
+      - rpt-1966-07-gemini-10-bright-objects
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+  - when: 18 Jul 1966, soon after launch
+    start: '1966-07-18'
+    what: Per Oberg, the crew report two bright fragments near the capsule; no time is given and no voice record
+      was read.
+    records:
+      - rpt-1966-07-gemini-10-bright-objects
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+  - when: 21 Jul 1966
+    start: '1966-07-21'
+    what: End of the flight (splashdown), from general reference; not checked in a document read here.
+    sources:
+      - ref: doc-nasa-1966-gemini-x-mission-report
+        strength: located
+  - when: '1975'
+    start: '1975'
+    what: The Edge of Reality prints a list of astronaut sightings that, as Oberg quotes it, has a Gemini 10 entry.
+    sources:
+      - ref: doc-hynek-vallee-1975-edge-of-reality
+        strength: secondary_only
+  - when: Fall 1978
+    start: '1978'
+    what: Oberg answers the entry in The Skeptical Inquirer.
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-gemini10-what-seen
+    record: rpt-1966-07-gemini-10-bright-objects
+    field: what was seen
+    description: What the crew saw.
+    status: open
+    candidates:
+      - value: a large cylindrical object with two smaller bright objects
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+          - doc-hynek-vallee-1975-edge-of-reality
+      - value: two bright fragments near the capsule
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+    related_analyses:
+      - ana-fawcett-1975-gemini-10-list-entry
+      - ana-oberg-1978-gemini-10-booster-fragments
+    next_step: Read the NASA air-to-ground transcript for the first hours.
+  - id: cf-gemini10-photo
+    record: rpt-1966-07-gemini-10-bright-objects
+    field: photograph
+    description: Whether anything was photographed.
+    status: open
+    candidates:
+      - value: Young photographed the objects
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+          - doc-hynek-vallee-1975-edge-of-reality
+      - value: no photos were taken
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+    related_analyses:
+      - ana-fawcett-1975-gemini-10-list-entry
+      - ana-oberg-1978-gemini-10-booster-fragments
+    next_step: Check the mission report and the flight photograph indexes.
+open_questions:
+  - id: oq-gemini10-voice
+    question: 'What did the crew say on the radio after launch? Next place to look: the NASA air-to-ground transcript.'
+  - id: oq-gemini10-keel
+    question: Where and when did Keel give his version (Young radioing two bright objects, Houston asking a bearing)?
+      Only a summary of an excerpt was seen.
+  - id: oq-gemini10-source
+    question: What was the list entry based on? No source for the photograph or the screens is given.
+  - id: oq-gemini10-press
+    question: Did the press of 18-22 July 1966 carry any such report? None was read.
+claims_ledger:
+  - claim: The crew saw a large cylindrical object with two smaller bright ones.
+    status_as_written: Entry in a list, as quoted by Oberg; no primary source
+    independent_sources: one list entry
+    refs:
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-hynek-vallee-1975-edge-of-reality
+  - claim: The crew reported two bright fragments soon after launch.
+    status_as_written: Stated by Oberg without a cited source
+    refs:
+      - doc-oberg-1978-astronaut-ufo-sightings
+narrative_drift:
+  - topic: What was seen
+    earliest: '1966: nothing primary read; a version attributed to the crew radio (two bright objects) appears in
+      a Keel excerpt of unknown date.'
+    later: '1975: a large cylindrical object with two smaller bright ones, photographed. 1978: two bright fragments,
+      no photos.'
+    refs:
+      - doc-hynek-vallee-1975-edge-of-reality
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-keel-searching-for-the-string
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
