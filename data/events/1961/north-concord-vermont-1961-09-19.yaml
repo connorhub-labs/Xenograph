@@ -1,26 +1,225 @@
 id: evt-north-concord-vermont-1961-09-19
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: North Concord AFS, Vermont, radar return, 19 September 1961
 category: uap
 period:
-  start:
-    as_written: 19 Sept 61 ... 19 2122Z
-    value: '1961-09-19'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-acsc-1974-0450-74-reopen-blue-book
-    pages: 53-54
-description: 'A height-finder radar return at North Concord Air Force Station, Vermont (18 minutes, about 80 miles out at
-  62,000 ft), which Blue Book carried as probably a balloon; the 1974 Air Command and Staff College study mentions it beside
-  the Hill case. Not compiled yet: these details come only from that study.'
+  start: '1961-09-19'
+  end: '1961-09-19'
+  note: First contact 2122Z (17:22 EDT), contact lost 2140Z. The Blue Book teletype and comments run to 28 Sep 1961.
+description: 'A ground radar at North Concord Air Force Station, Vermont, held a return for about 18 minutes on 19 September
+  1961, roughly 80 to 84 miles to the south at about 62,000 ft, moving slowly and erratically. Blue Book evaluated it as probably
+  a weather balloon; the original teletype had called it a large plane. It came under seven hours before the Hill encounter
+  in New Hampshire, and the archive records it as a separate case. Sources are thin: the Blue Book listing, a web summary
+  of the five-page case file (the PDF was not opened) and a 1974 Air Command and Staff College study. No contemporary press
+  was found.'
 referenced_by:
-  - evt-hill-new-hampshire-1961-09-19
+- evt-hill-new-hampshire-1961-09-19
+- doc-acsc-1974-0450-74-reopen-blue-book
+- ana-acsc-1974-hill-follow-up
+members:
+  reports:
+  - bluebook-1961-09-19-north-concord-afs-vermont
+  analyses:
+  - ana-bluebook-1961-09-19-north-concord-afs-vermont-af-evaluation
+  - ana-bluebook-1961-09-19-north-concord-card-balloon
+  - ana-ftd-1961-09-28-north-concord-balloon
+  - ana-acsc-1974-north-concord-no-hill-link
+  - ana-dunning-skeptoid-124-north-concord
+  documents:
+  - doc-usaf-bb-case-listing-1959-1965
+  - doc-usaf-bb-1961-09-19-north-concord-afs-card
   - doc-acsc-1974-0450-74-reopen-blue-book
-  - ana-acsc-1974-hill-follow-up
-members: {}
+  - doc-nicap-ridge-610919-indianhead-dir
+  - doc-skeptoid-124-hill-dunning
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: North Concord Air Force Station (911th Radar Squadron), Vermont, USA
+write_up: docs/events/north-concord-vermont-1961.md
+case_types:
+- radar_visual
+duration:
+  approx_minutes: 18
+  as_written: 18 minutes
+  note: First contact 2122Z, contact lost 2140Z.
+  source: doc-acsc-1974-0450-74-reopen-blue-book
+witnesses_summary:
+- count: 4
+  role: military
+  note: Enlisted airmen of the radar squadron, per the case-file page summary; not named.
+  source: doc-usaf-bb-1961-09-19-north-concord-afs-card
+objects_summary:
+  source: bluebook-1961-09-19-north-concord-afs-vermont
+  text: A single radar return, about 80 miles out at about 62,000 ft, that moved northwest, then south, then drifted slowly;
+    no visual sighting is recorded.
+explanation_families:
+- id: balloon_identification
+  label: Probably a weather balloon
+- id: no_hill_link_drawn
+  label: No link to the Hill case
+timeline:
+  - when: 19 Sep 1961, 2122Z (17:22 EDT)
+    start: 1961-09-19T17:22-04:00
+    what: First radar contact at North Concord AFS, about 84 miles at 196 degrees.
+    records:
+    - bluebook-1961-09-19-north-concord-afs-vermont
+    sources:
+    - ref: doc-acsc-1974-0450-74-reopen-blue-book
+      strength: verified_ocr_or_transcription
+    - ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+      strength: located
+  - when: 19 Sep 1961, 2140Z (17:40 EDT)
+    start: 1961-09-19T17:40-04:00
+    what: Contact lost, about 80 miles at 199 degrees, after about 18 minutes.
+    records:
+    - bluebook-1961-09-19-north-concord-afs-vermont
+    sources:
+    - ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+      strength: located
+    - ref: doc-acsc-1974-0450-74-reopen-blue-book
+      strength: verified_ocr_or_transcription
+      text: Gives 18 minutes and the 80-mile loss range.
+  - when: 19-20 Sep 1961, under seven hours later
+    what: The Hill encounter in New Hampshire (a separate event; its own start time is conflicting). The 1974 study notes the
+      interval and draws no link.
+    sources:
+    - ref: doc-acsc-1974-0450-74-reopen-blue-book
+      strength: verified_ocr_or_transcription
+    start: '1961-09-20'
+  - when: 21-22 Sep 1961, 0234Z on 22 Sep (22:34 EDT on the 21st)
+    start: 1961-09-21T22:34-04:00
+    what: The teletype report is sent, calling the object a large plane; it reaches Blue Book nearly three days after the sighting.
+    records:
+    - bluebook-1961-09-19-north-concord-afs-vermont
+    sources:
+    - ref: doc-acsc-1974-0450-74-reopen-blue-book
+      strength: verified_ocr_or_transcription
+  - when: 28 Sep 1961
+    start: '1961-09-28'
+    what: Foreign Technology Division, Electronics Division comments, taking a similar view to the card and suggesting a check
+      of weather-balloon launches.
+    records:
+    - ana-ftd-1961-09-28-north-concord-balloon
+    sources:
+    - ref: doc-acsc-1974-0450-74-reopen-blue-book
+      strength: verified_ocr_or_transcription
+  - when: 2 Jan 1968
+    start: '1968-01-02'
+    what: The case file is marked unclassified under AFR 205-4.
+    sources:
+    - ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+      strength: located
+  - when: '1974'
+    start: '1974'
+    what: The Air Command and Staff College study reviews the case alongside the Hill file and notes Blue Book never checked
+      balloon launches.
+    records:
+    - ana-acsc-1974-north-concord-no-hill-link
+    sources:
+    - ref: doc-acsc-1974-0450-74-reopen-blue-book
+      strength: verified_ocr_or_transcription
+conflicts:
+- id: cf-radar-type
+  record: bluebook-1961-09-19-north-concord-afs-vermont
+  field: sensors
+  status: open
+  description: The 1974 study calls the radar a height-finder; the web summary of the case file does not state the radar type.
+  candidates:
+  - value: ground height-finder radar
+    refs:
+    - doc-acsc-1974-0450-74-reopen-blue-book
+  - value: radar type not stated (page summary of the card)
+    refs:
+    - doc-usaf-bb-1961-09-19-north-concord-afs-card
+  next_step: Read the five-page card PDF.
+- id: cf-object-description
+  record: bluebook-1961-09-19-north-concord-afs-vermont
+  field: summary
+  status: open
+  description: 'Successive characterisations at different stages: the 22 Sep 1961 teletype called the object a large plane;
+    the case file and the case listing evaluate it as a balloon. Not necessarily in conflict.'
+  candidates:
+  - value: a large plane (teletype of 22 Sep 1961, as relayed by the 1974 study)
+    refs:
+    - doc-acsc-1974-0450-74-reopen-blue-book
+  - value: probably a high-flying weather balloon (case file); Balloon (case listing)
+    refs:
+    - doc-usaf-bb-1961-09-19-north-concord-afs-card
+    - doc-usaf-bb-case-listing-1959-1965
+  related_analyses:
+  - ana-bluebook-1961-09-19-north-concord-card-balloon
+  - ana-bluebook-1961-09-19-north-concord-afs-vermont-af-evaluation
+open_questions:
+- id: oq-nc-card-pdf
+  question: 'What does the five-page case-file PDF itself say: radar type, evaluation date, remarks, teletype text?'
+  records:
+  - doc-usaf-bb-1961-09-19-north-concord-afs-card
+  next_sources:
+  - doc-usaf-bb-1961-09-19-north-concord-afs-card
+- id: oq-nc-acsc-text
+  question: What does the ACSC study say in its own words on pages 53-54 and in its footnotes (read here from a summary of
+    the web excerpt)?
+  records:
+  - doc-acsc-1974-0450-74-reopen-blue-book
+- id: oq-nc-second-radar
+  question: Is there a second radar report in the Hill literature, as Skeptoid says a Skeptical Inquirer column quotes? Hall's
+    "Hill Radar-UFO Connection Weak" is also unread.
+  records:
+  - doc-skeptoid-124-hill-dunning
+  - doc-nicap-ridge-610919-indianhead-dir
+- id: oq-nc-file-number
+  question: Is Blue Book file 7640 (case listing) the same file as archive file 8303350? Is it on NARA microfilm T1206 roll
+    43?
+  records:
+  - bluebook-1961-09-19-north-concord-afs-vermont
+  - doc-usaf-bb-case-listing-1959-1965
+- id: oq-nc-press
+  question: Did Vermont or New Hampshire newspapers report the return on or after 20 Sep 1961? None was found.
+- id: oq-nc-launches
+  question: Were weather balloons launched in the region that evening? The 1974 study says Blue Book never checked.
+  records:
+  - ana-acsc-1974-north-concord-no-hill-link
+claims_ledger:
+- claim: The return was a weather balloon.
+  status_as_written: The case file and the case listing evaluate it as a balloon ("probably" on the card); FTD took a similar
+    view. The 1974 study says Blue Book never checked launch data.
+  refs:
+  - doc-usaf-bb-1961-09-19-north-concord-afs-card
+  - doc-usaf-bb-case-listing-1959-1965
+  - doc-acsc-1974-0450-74-reopen-blue-book
+  - ana-bluebook-1961-09-19-north-concord-card-balloon
+  - ana-ftd-1961-09-28-north-concord-balloon
+  independent_sources: One (Blue Book); FTD commented on Blue Book's file.
+- claim: The return was related to the Hill encounter.
+  status_as_written: Not claimed in the Blue Book records or the 1974 study; Skeptoid says it does not corroborate the Hills'
+    account. The Hill event's own record keeps the question open.
+  refs:
+  - doc-acsc-1974-0450-74-reopen-blue-book
+  - doc-skeptoid-124-hill-dunning
+  - ana-acsc-1974-north-concord-no-hill-link
+  - ana-dunning-skeptoid-124-north-concord
+  note: Some popular retellings (not read here) are said to place the base in the Hill story; no source for that was read.
+- claim: The return was tracked for 18 minutes at about 62,000 ft.
+  status_as_written: Given by the 1974 study and, per its page summary, the case file.
+  refs:
+  - doc-acsc-1974-0450-74-reopen-blue-book
+  - doc-usaf-bb-1961-09-19-north-concord-afs-card
+narrative_drift:
+- topic: What the object was called
+  earliest: A large plane (teletype of 22 Sep 1961)
+  later: Probably a high-flying weather balloon (case file, evaluation date unknown); Balloon (case listing); probably balloon
+    (ACSC 1974)
+  refs:
+  - doc-acsc-1974-0450-74-reopen-blue-book
+  - doc-usaf-bb-1961-09-19-north-concord-afs-card
+  - doc-usaf-bb-case-listing-1959-1965
+- topic: Link to the Hill encounter
+  earliest: None drawn in the Blue Book records; the 1974 study notes the seven-hour interval only
+  later: Skeptoid says the report does not corroborate the Hills' account; the Yankee and podcast retellings that tie the
+    base to the Hill story were not read for this record
+  refs:
+  - doc-acsc-1974-0450-74-reopen-blue-book
+  - doc-skeptoid-124-hill-dunning
