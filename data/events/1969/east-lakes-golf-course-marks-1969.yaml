@@ -1,28 +1,146 @@
 id: evt-east-lakes-golf-course-marks-1969
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'East Lakes Golf Club, Sydney: ground marks reported on 27 and 30 June 1969'
 category: uap
 period:
-  start:
-    as_written: on the 27th June and 30th June
-    value: '1969-06-27'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-raaf-opcom-1969-07-04-unusual-ground-markings
-    verification: verified
-    pages: PDF p. 171
+  start: '1969-06-27'
+  end: '1969-06-30'
+  note: The two dates the covering letter gives for the East Lakes sightings. It is not stated whether one set of marks was
+    seen on both dates or two sets.
 region: Sydney, New South Wales, Australia
-description: 'The Department of Civil Aviation told the RAAF on 3 July 1969 of similar marks at the East Lakes Golf Club
-  on 27 and 30 June (RAAF covering letter of 4 July 1969). Not compiled yet: these details come only from the records that
-  mention it.'
+description: 'On 3 July 1969 the Department of Civil Aviation telephoned the RAAF to report sightings similar to the St Michaels
+  ground marks at the East Lakes Golf Club, Sydney, on 27 and 30 June 1969. The RAAF covering letter of 4 July is the only
+  primary source and describes nothing about them: no finder, time, appearance or object is stated. The letter said details,
+  it was hoped with photographs, would follow; none have been read. A civil aviation occurrence entry dated 2 July 1969, known
+  through a 2013 blog, reports burn marks on two golf courses as a possible landing, but names neither.'
 referenced_by:
   - doc-raaf-opcom-1969-07-04-unusual-ground-markings
   - doc-ufos-sr-2013-01-atsb-foi-occurrences
   - doc-ufos-sr-2013-05-car-pacing-landing-traces
-members: {}
+members:
+  reports:
+    - rpt-1969-06-27-east-lakes-golf-ground-marks
+  documents:
+    - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+    - doc-ufos-sr-2013-01-atsb-foi-occurrences
+    - doc-ufos-sr-2013-05-car-pacing-landing-traces
+  people:
+    - person:j-c-luker-raaf
+    - person:keith-basterfield
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-20'
+write_up: docs/events/east-lakes-golf-course-marks-1969.md
+case_types:
+  - landing_trace
+  - government_release
+objects_summary:
+  text: Not described in the sources; the RAAF letter calls the East Lakes sightings "similar" to the St Michaels marks.
+  source: rpt-1969-06-27-east-lakes-golf-ground-marks
+timeline:
+  - when: 27 June 1969
+    start: '1969-06-27'
+    what: East Lakes sightings, first date given by the RAAF letter (date of the marks or sighting, not of the report).
+    records:
+      - rpt-1969-06-27-east-lakes-golf-ground-marks
+    sources:
+      - ref: doc-raaf-opcom-1969-07-04-unusual-ground-markings
+        strength: verified_primary
+  - when: 30 June 1969
+    start: '1969-06-30'
+    what: East Lakes sightings, second date given by the RAAF letter.
+    records:
+      - rpt-1969-06-27-east-lakes-golf-ground-marks
+    sources:
+      - ref: doc-raaf-opcom-1969-07-04-unusual-ground-markings
+        strength: verified_primary
+  - when: 2 July 1969
+    start: '1969-07-02'
+    what: A civil aviation occurrence entry (no. 196901691) notes burn marks on two Sydney golf courses as a possible UFO
+      landing and that the RAAF was told. It names no course; linking it to East Lakes and St Michaels is an inference.
+    records:
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+    sources:
+      - ref: doc-ufos-sr-2013-01-atsb-foi-occurrences
+        strength: secondary_only
+  - when: 3 July 1969
+    start: '1969-07-03'
+    what: The Department of Civil Aviation telephones RAAF Headquarters Operational Command about the East Lakes sightings.
+    records:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+    sources:
+      - ref: doc-raaf-opcom-1969-07-04-unusual-ground-markings
+        strength: verified_primary
+  - when: 4 July 1969
+    start: '1969-07-04'
+    what: Operational Command writes to the Department of Air, passing on the call and saying details, it was hoped with photographs,
+      would follow.
+    records:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+    sources:
+      - ref: doc-raaf-opcom-1969-07-04-unusual-ground-markings
+        strength: verified_primary
+  - when: January 2013
+    start: 2013-01
+    what: A blog post lists the occurrence entry from a freedom-of-information release.
+    records:
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+    sources:
+      - ref: doc-ufos-sr-2013-01-atsb-foi-occurrences
+        strength: secondary_only
+  - when: 24 May 2013
+    start: '2013-05-24'
+    what: A blog post quotes the 4 July 1969 file note again.
+    records:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+    sources:
+      - ref: doc-ufos-sr-2013-05-car-pacing-landing-traces
+        strength: secondary_only
+conflicts: []
+open_questions:
+  - id: oq-eastlakes69-details
+    question: Were the promised details and photographs sent, and what did the East Lakes marks look like?
+    records:
+      - evt-east-lakes-golf-course-marks-1969
+      - rpt-1969-06-27-east-lakes-golf-ground-marks
+    next_sources:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+  - id: oq-eastlakes69-two-courses
+    question: Are the "2 golf courses" of the occurrence entry St Michaels and East Lakes? The entry names neither.
+    records:
+      - evt-east-lakes-golf-course-marks-1969
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+    next_sources:
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+  - id: oq-eastlakes69-who
+    question: Who found the marks at East Lakes, when, and was it one set of marks seen on both dates or two?
+    records:
+      - evt-east-lakes-golf-course-marks-1969
+    next_sources:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+  - id: oq-eastlakes69-press
+    question: Did Sydney newspapers or UFO-group journals of June and July 1969 mention East Lakes?
+    records:
+      - evt-east-lakes-golf-course-marks-1969
+    next_sources:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+claims_ledger:
+  - claim: Sightings similar to the St Michaels marks occurred at East Lakes on 27 and 30 June 1969
+    status_as_written: as relayed by a Department of Civil Aviation caller to the RAAF; no details given
+    refs:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+  - claim: Burn marks on two golf courses were reported as a possible UFO landing
+    status_as_written: civil aviation occurrence entry dated 2 July 1969, as listed on a 2013 blog; courses not named
+    refs:
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+narrative_drift:
+  - topic: what was reported
+    earliest: '"similar sightings" at East Lakes on two dates (RAAF letter, 4 July 1969)'
+    later: '"burn marks" on two golf courses (occurrence entry, listed 2013); no later retelling adds East Lakes detail'
+    refs:
+      - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+      - doc-ufos-sr-2013-01-atsb-foi-occurrences
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
