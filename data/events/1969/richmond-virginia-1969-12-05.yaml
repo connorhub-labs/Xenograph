@@ -1,24 +1,142 @@
 id: evt-richmond-virginia-1969-12-05
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Richmond, Virginia, police sighting, 5 December 1969
 category: uap
 period:
-  start:
-    as_written: Dec 5
-    value: '1969-12-05'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-nyt-1969-12-18-air-force-closes-study
-description: 'A group of Richmond policemen reported an object maneuvering over the city at 5:45 on 5 December 1969;
-  NICAP''s Stuart Nixon cited it the day Blue Book''s end was reported. Not compiled yet: these details come only
-  from the records that mention it.'
+  start: '1969-12-05'
+  end: '1969-12-05'
+  note: Date from the New York Times transcription; about 5:45 p.m. per a secondary source.
+description: 'Three Richmond, Virginia, police officers at different locations reported unfamiliar lights in the sky at about
+  5:45 p.m. on 5 December 1969, one saying it looked like a star but moved and stopped. The sighting is known only second-hand:
+  a podcast page paraphrasing a Richmond Times-Dispatch article of 6 December (not read), and a sentence in the New York Times
+  of 18 December, where NICAP''s Stuart Nixon cited it as evidence that sightings continued after Blue Book was closed. No
+  Blue Book file, official explanation or skeptic account has been found.'
 referenced_by:
   - evt-usaf-blue-book-termination-1969-12-17
   - doc-nyt-1969-12-18-air-force-closes-study
-members: {}
+members:
+  reports:
+    - rpt-1969-12-05-richmond-virginia-police
+  documents:
+    - doc-nyt-1969-12-18-air-force-closes-study
+    - doc-rtd-1969-12-06-ufo-sighting-cant-be-reported
+    - doc-podcastufo-ufos-after-project-blue-book
+  people:
+    - person:w-w-tanner
+    - person:w-e-shannon
+    - person:d-c-swank
+    - person:stuart-nixon
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Richmond, Virginia, USA
+case_types:
+  - lights
+duration:
+  as_written: not stated
+  source: rpt-1969-12-05-richmond-virginia-police
+  note: No source gives how long the lights were in view.
+witnesses_summary:
+  - role: police
+    note: Three Richmond police officers, in different locations (named in a secondary source).
+    source: rpt-1969-12-05-richmond-virginia-police
+objects_summary:
+  text: Unfamiliar lights; one officer said it looked like a star but moved and stopped (secondary source).
+  source: rpt-1969-12-05-richmond-virginia-police
+timeline:
+  - when: 5 December 1969, about 5:45 p.m.
+    start: 1969-12-05T17:45
+    what: Three Richmond police officers at different locations report lights in the sky (p.m. from the secondary source only).
+    records:
+      - rpt-1969-12-05-richmond-virginia-police
+    sources:
+      - ref: doc-podcastufo-ufos-after-project-blue-book
+        strength: secondary_only
+      - ref: doc-nyt-1969-12-18-air-force-closes-study
+        strength: located
+  - when: 6 December 1969
+    start: '1969-12-06'
+    what: The Richmond Times-Dispatch prints an article on p. 5 whose subject is that no agency would take the UFO report
+      (known only through the podcast page).
+    records:
+      - rpt-1969-12-05-richmond-virginia-police
+    sources:
+      - ref: doc-rtd-1969-12-06-ufo-sighting-cant-be-reported
+        strength: located
+      - ref: doc-podcastufo-ufos-after-project-blue-book
+        strength: secondary_only
+  - when: 17 December 1969
+    start: '1969-12-17'
+    what: The Air Force announces Project Blue Book will end.
+    sources:
+      - ref: doc-nyt-1969-12-18-air-force-closes-study
+        strength: located
+  - when: 18 December 1969
+    start: '1969-12-18'
+    what: The New York Times quotes NICAP's Stuart Nixon citing the Richmond police sighting as an example of near-weekly
+      sightings.
+    sources:
+      - ref: doc-nyt-1969-12-18-air-force-closes-study
+        strength: located
+conflicts:
+  - id: cf-richmond-time-of-day
+    record: rpt-1969-12-05-richmond-virginia-police
+    field: observed.start
+    status: open
+    description: 'Whether 5:45 means morning or evening: the NYT transcription gives "5:45" with no a.m./p.m.; the podcast
+      page says about 5:45 p.m.'
+    candidates:
+      - value: 5:45 (no a.m./p.m. given)
+        refs:
+          - doc-nyt-1969-12-18-air-force-closes-study
+      - value: about 5:45 p.m.
+        refs:
+          - doc-podcastufo-ufos-after-project-blue-book
+    next_step: Read the 6 December Richmond Times-Dispatch article.
+open_questions:
+  - id: oq-richmond-text
+    question: What does the Richmond Times-Dispatch article of 6 December actually say (time, ranks, number of objects, any
+      explanation)?
+    records:
+      - rpt-1969-12-05-richmond-virginia-police
+    next_sources:
+      - doc-rtd-1969-12-06-ufo-sighting-cant-be-reported
+  - id: oq-richmond-bluebook
+    question: Was a Blue Book report filed for it (the program ran until 17 December 1969)? None has been found.
+    records:
+      - rpt-1969-12-05-richmond-virginia-police
+    next_sources: []
+  - id: oq-richmond-same
+    question: Did the three officers see the same object, or one or several? Tanner speaks of a "first object".
+    records:
+      - rpt-1969-12-05-richmond-virginia-police
+    next_sources:
+      - doc-rtd-1969-12-06-ufo-sighting-cant-be-reported
+      - doc-podcastufo-ufos-after-project-blue-book
+  - id: oq-richmond-sky
+    question: What was in the sky over Richmond that evening (Moon, planets, aircraft, satellites)? Not checked.
+    records:
+      - rpt-1969-12-05-richmond-virginia-police
+    next_sources: []
+claims_ledger:
+  - claim: Three Richmond police officers reported lights in the sky on 5 December 1969.
+    status_as_written: Podcast page paraphrasing a newspaper article; the article not read.
+    refs:
+      - doc-podcastufo-ufos-after-project-blue-book
+      - doc-rtd-1969-12-06-ufo-sighting-cant-be-reported
+  - claim: Richmond policemen saw an object maneuvering over the city at 5:45 on 5 December.
+    status_as_written: Stuart Nixon of NICAP, as reported in the New York Times (transcription); a proponent-side statement.
+    refs:
+      - doc-nyt-1969-12-18-air-force-closes-study
+narrative_drift:
+  - topic: Description of the motion
+    earliest: '6 Dec 1969 (as paraphrased on the podcast page): lights; it looked like a star but moved and stopped; slowly
+      southeast to northwest, then south'
+    later: '18 Dec 1969 (Nixon in the NYT): an object "maneuvering" over the city'
+    refs:
+      - doc-rtd-1969-12-06-ufo-sighting-cant-be-reported
+      - doc-podcastufo-ufos-after-project-blue-book
+      - doc-nyt-1969-12-18-air-force-closes-study
+write_up: docs/events/richmond-virginia-1969-12-05.md
