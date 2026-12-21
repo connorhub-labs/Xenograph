@@ -1,36 +1,230 @@
-id: evt-gemini-11-1966
-record_type: event
-event_kind: encounter
-record_status: stub
-title: Gemini 11 crew object report and photographs, September 1966
-category: uap
+id: "evt-gemini-11-1966"
+record_type: "event"
+event_kind: "encounter"
+title: "Gemini 11 crew report of a tumbling object and photographs, September 1966"
+category: "uap"
 period:
-  start:
-    as_written: September 12, 1966 / September 13, 1966
-    status: conflicting
-    candidates:
-      - value: '1966-09-12'
-        origin: secondary
-        ref: doc-oberg-1978-astronaut-ufo-sightings
-        verification: verified_ocr
-        pages: list entry
-      - value: '1966-09-13'
-        origin: secondary
-        ref: doc-everitt-2026-08-26-astronaut-ufo-sightings
-        verification: verified
-        pages: section 9
-    origin: secondary
-    ref: doc-condon-1969-sec3-ch6-astronaut-observations
-    note: The Condon Report chapter on astronaut observations is also cited for the month (September 1966).
-description: 'A list quoted by Oberg dates to 12 September, and a 2026 article to 13 September, a report by Charles Conrad
-  and Richard Gordon of an object near the capsule, with photographs; Oberg reads the accounts as a satellite-looking
-  object. The Condon Report chapter on astronaut observations says NORAD identified a tumbling object reported by the
-  crew as the Soviet Proton III satellite. Not compiled yet.'
+  start: "1966-09-13"
+  end: "1966-09-13"
+  note: "Taken from the ground elapsed time of the transcript; one list gives 12 September (see cf-gem11-date)."
+region: "Low Earth orbit"
+description: "On the Gemini 11 flight the command pilot told the ground he saw a large object tumbling off his left side, and pictures were taken. NORAD told the program the next day that it was Proton III; later writers disagree about that, and about the day, the revolution and the object's distance."
 referenced_by:
-  - doc-condon-1969-sec3-ch6-astronaut-observations
-  - doc-oberg-1978-astronaut-ufo-sightings
-  - doc-everitt-2026-08-26-astronaut-ufo-sightings
-members: {}
+  - "doc-condon-1969-sec3-ch6-astronaut-observations"
+  - "doc-oberg-1978-astronaut-ufo-sightings"
+  - "doc-everitt-2026-08-26-astronaut-ufo-sightings"
+write_up: "docs/events/gemini-11-1966.md"
+case_types:
+  - "aircrew"
+  - "photo_film"
+witnesses_summary:
+  - role: "official"
+    count: 2
+    note: "The two astronauts of the flight; the transcript quotes the command pilot."
+    source: "rpt-1966-09-gemini-11-tumbling-object"
+objects_summary:
+  text: "A large object tumbling about once a second, and three photographs of it."
+  source: "rpt-1966-09-gemini-11-tumbling-object"
+explanation_families:
+  - id: "proton_3"
+    label: "Proton 3 satellite and its pieces"
+  - id: "other_object"
+    label: "Some other object"
+  - id: "not_identified"
+    label: "Not positively identified"
+members:
+  reports:
+    - "rpt-1966-09-gemini-11-tumbling-object"
+  documents:
+    - "doc-nasa-1966-gemini-11-technical-air-to-ground-voice-transcript"
+    - "doc-condon-1969-sec3-ch6-astronaut-observations"
+    - "doc-oberg-1978-astronaut-ufo-sightings"
+    - "doc-everitt-2026-08-26-astronaut-ufo-sightings"
+    - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+    - "doc-oberg-1996-04-07-usenet-gemini-11-ufo"
+    - "doc-nasa-1966-gemini-xi-mission-report"
+    - "doc-nasa-1966-gemini-xi-technical-debriefing"
+    - "doc-underwood-2000-10-17-jsc-oral-history-gemini-xi"
+    - "doc-fawcett-1975-edge-of-reality-astronaut-list"
+    - "doc-press-1966-09-gemini-11-tumbling-object-coverage"
+  people:
+    - "person:charles-conrad"
+    - "person:richard-gordon-astronaut"
+    - "person:franklin-roach"
+    - "person:bruce-maccabee"
+    - "person:james-oberg"
+    - "person:ladd-everitt"
+  analyses:
+    - "ana-norad-1966-gemini-11-proton-3"
+    - "ana-roach-1969-condon-gemini-11-proton-iii-four-objects"
+    - "ana-oberg-1978-gemini-11-some-other-object"
+    - "ana-maccabee-2000-gemini-11-photos-not-distant-point"
+    - "ana-oberg-1996-gemini-11-proton-3"
+    - "ana-everitt-2026-gemini-11-never-positively-identified"
+timeline:
+  - when: "12-13 Sep 1966, ground elapsed time 27:52:31"
+    start: "1966-09-13"
+    what: "Over Tananarive the command pilot reports a large object tumbling about once a second off his left side; pictures were taken. The day is 12 or 13 September depending on the source."
+    records:
+      - "rpt-1966-09-gemini-11-tumbling-object"
+    sources:
+      - ref: "doc-nasa-1966-gemini-11-technical-air-to-ground-voice-transcript"
+        strength: "verified_primary"
+      - ref: "doc-condon-1969-sec3-ch6-astronaut-observations"
+        strength: "verified_ocr_or_transcription"
+      - ref: "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+        strength: "secondary_only"
+  - when: "14 Sep 1966"
+    start: "1966-09-14"
+    what: "A NORAD message says the object sighted 'yesterday on the 18th revolution' was Proton III, more than 450 km from the capsule, as quoted by Roach."
+    sources:
+      - ref: "doc-condon-1969-sec3-ch6-astronaut-observations"
+        strength: "verified_ocr_or_transcription"
+  - when: "1969"
+    start: "1969"
+    what: "The University of Colorado report's chapter by Roach prints the tape quotation, the NORAD message and his reading of Plates 17-18."
+    sources:
+      - ref: "doc-condon-1969-sec3-ch6-astronaut-observations"
+        strength: "verified_ocr_or_transcription"
+  - when: "Fall 1978"
+    start: "1978-09"
+    what: "Oberg, in The Skeptical Inquirer, comments that NORAD's identification was later shown to be some other object."
+    sources:
+      - ref: "doc-oberg-1978-astronaut-ufo-sightings"
+        strength: "verified_ocr_or_transcription"
+  - when: "7 Apr 1996"
+    start: "1996-04-07"
+    what: "Oberg posts that he now favours Proton 3."
+    sources:
+      - ref: "doc-oberg-1996-04-07-usenet-gemini-11-ufo"
+        strength: "secondary_only"
+  - when: "Aug 2000"
+    start: "2000-08"
+    what: "Maccabee's analysis argues the photographs show too much detail for a distant point source."
+    sources:
+      - ref: "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+        strength: "secondary_only"
+  - when: "26 Aug 2026"
+    start: "2026-08-26"
+    what: "Everitt lists the sighting among those never positively identified."
+    sources:
+      - ref: "doc-everitt-2026-08-26-astronaut-ufo-sightings"
+        strength: "secondary_only"
+conflicts:
+  - id: "cf-gem11-date"
+    record: "rpt-1966-09-gemini-11-tumbling-object"
+    field: "date"
+    description: "Which day the object was reported."
+    status: "open"
+    candidates:
+      - value: "12 September 1966, in the list printed by Oberg"
+        refs:
+          - "doc-oberg-1978-astronaut-ufo-sightings"
+      - value: "13 September 1966, by the tape label, ground elapsed time, Maccabee and Everitt"
+        refs:
+          - "doc-nasa-1966-gemini-11-technical-air-to-ground-voice-transcript"
+          - "doc-condon-1969-sec3-ch6-astronaut-observations"
+          - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+          - "doc-everitt-2026-08-26-astronaut-ufo-sightings"
+    next_step: "Find the launch time in NASA mission records and compute the day from 27:52:31."
+  - id: "cf-gem11-revolution"
+    record: "rpt-1966-09-gemini-11-tumbling-object"
+    field: "revolution"
+    description: "The revolution of the sighting."
+    status: "open"
+    candidates:
+      - value: "revolution 16, per the NASA photo sheet as Maccabee gives it"
+        refs:
+          - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+      - value: "the 18th revolution, in the NORAD message as Roach quotes it"
+        refs:
+          - "doc-condon-1969-sec3-ch6-astronaut-observations"
+    related_analyses:
+      - "ana-norad-1966-gemini-11-proton-3"
+      - "ana-maccabee-2000-gemini-11-photos-not-distant-point"
+    next_step: "Read the photo sheet and the NORAD message."
+  - id: "cf-gem11-wording"
+    record: "rpt-1966-09-gemini-11-tumbling-object"
+    field: "crew wording"
+    description: "Whether the crew's words included a wingman and a sunset."
+    status: "open"
+    candidates:
+      - value: "wording with 'wingman flying wing on us going into sunset', as Condon and Maccabee quote tape 133"
+        refs:
+          - "doc-condon-1969-sec3-ch6-astronaut-observations"
+          - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+      - value: "the printed technical transcript, p. 106: a large tumbling object off the left side, pictures taken, no wingman or sunset"
+        refs:
+          - "doc-nasa-1966-gemini-11-technical-air-to-ground-voice-transcript"
+    next_step: "Compare tape 133 with the technical transcript and the debriefing."
+  - id: "cf-gem11-distance"
+    record: "rpt-1966-09-gemini-11-tumbling-object"
+    field: "distance and appearance"
+    description: "How far away it was and how it looked."
+    status: "open"
+    candidates:
+      - value: "a yellow-orange object about six miles away, in the Fawcett list as Oberg reprints it"
+        refs:
+          - "doc-oberg-1978-astronaut-ufo-sightings"
+      - value: "Proton III more than 450 km away, a point of light at most, per Roach"
+        refs:
+          - "doc-condon-1969-sec3-ch6-astronaut-observations"
+      - value: "within about 40 km if a satellite, images too detailed for a point, per Maccabee"
+        refs:
+          - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+    related_analyses:
+      - "ana-roach-1969-condon-gemini-11-proton-iii-four-objects"
+      - "ana-maccabee-2000-gemini-11-photos-not-distant-point"
+open_questions:
+  - id: "oq-gem11-launch"
+    question: "What were the launch and landing times? A NASA mission record is needed to settle the date (12 or 13 September)."
+  - id: "oq-gem11-tape"
+    question: "Which tape holds the wingman wording, and does it differ from the technical transcript?"
+  - id: "oq-gem11-press"
+    question: "What did the press of 13-16 September 1966 say? None was read."
+  - id: "oq-gem11-oberg"
+    question: "What was Oberg's source for 'some other object' (1978), and what was the 1975 NORAD slide he mentions in 1996?"
+  - id: "oq-gem11-rev"
+    question: "Why does the photo sheet give revolution 16 and NORAD revolution 18?"
+  - id: "oq-gem11-report"
+    question: "What do the Mission Report and the technical debriefing say about the object?"
+claims_ledger:
+  - claim: "The crew saw a large tumbling object and took pictures."
+    status_as_written: "Printed technical transcript, p. 106"
+    independent_sources: "NASA transcript; Condon/Roach quoting tape 133"
+    refs:
+      - "doc-nasa-1966-gemini-11-technical-air-to-ground-voice-transcript"
+      - "doc-condon-1969-sec3-ch6-astronaut-observations"
+  - claim: "NORAD identified the object as Proton III."
+    status_as_written: "Message quoted by Roach; original not seen"
+    refs:
+      - "doc-condon-1969-sec3-ch6-astronaut-observations"
+  - claim: "The images are too detailed for a distant point source."
+    status_as_written: "Maccabee's argument (2000)"
+    refs:
+      - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+  - claim: "The object was never positively identified."
+    status_as_written: "Everitt (2026), partly read"
+    refs:
+      - "doc-everitt-2026-08-26-astronaut-ufo-sightings"
+narrative_drift:
+  - topic: "Wording of the crew report"
+    earliest: "1966: a large object tumbling off the left side; pictures taken (technical transcript)."
+    later: "1969 and 2000: quoted with a wingman and a sunset."
+    refs:
+      - "doc-nasa-1966-gemini-11-technical-air-to-ground-voice-transcript"
+      - "doc-condon-1969-sec3-ch6-astronaut-observations"
+      - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+  - topic: "Identification"
+    earliest: "1966: NORAD says Proton III."
+    later: "1978: some other object (Oberg); 1996: Proton 3 again (Oberg); 2000: not a distant point (Maccabee); 2026: never positively identified (Everitt)."
+    refs:
+      - "doc-condon-1969-sec3-ch6-astronaut-observations"
+      - "doc-oberg-1978-astronaut-ufo-sightings"
+      - "doc-oberg-1996-04-07-usenet-gemini-11-ufo"
+      - "doc-maccabee-2000-08-gemini-11-ufo-sighting-and-photographic-analysis"
+      - "doc-everitt-2026-08-26-astronaut-ufo-sightings"
 record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude)
+  created: "2026-12-08"
+  created_by: "xenograph (claude)"
+  updated: "2026-12-20"
