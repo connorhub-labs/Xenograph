@@ -6,7 +6,7 @@ Near dawn on 4 July 1967 the proprietor of an all-night bowling alley in Corning
 
 **Source mix.** Official: none beyond the police log entry (second-hand). Press: a wire story and a Time essay (both second-hand), and a local newspaper lead not obtained. UFO-research and proponent: McDonald (an atmospheric physicist, speaking to Congress), the NICAP chronology, one correspondent's 1970 letter to J. Allen Hynek. Skeptic: missing. Academic: McDonald's statement only.
 
-> **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot `data/events/1967/corning-california-1967-07-04.yaml`, `evt-corning-california-1967-07-04`). Where the two disagree, the records win. Times are Pacific Daylight Time. The event was a stub referenced by the House symposium event and its transcript; it keeps its ID and those references. A different Corning case, 13 August 1960 (two patrol officers), is a separate stub (`evt-corning-california-1960-08-13`).
+> **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot `data/events/1967/corning-california-1967-07-04.yaml`, `evt-corning-california-1967-07-04`). Where the two disagree, the records win. Times are Pacific Daylight Time. The event was a stub referenced by the House symposium event and its transcript; it keeps its ID and those references. A different Corning case, 13 August 1960 (two patrol officers), is recorded as `evt-red-bluff-california-1960`.
 
 <!-- xenograph:counts evt-corning-california-1967-07-04 -->
 | Kind | Count | Breakdown |
