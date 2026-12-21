@@ -1,24 +1,270 @@
 id: evt-new-york-city-1966-11-22
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: New York City, 22 November 1966
 category: uap
 period:
-  start:
-    as_written: November 22, 1966
-    value: '1966-11-22'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 54.
-description: 'Case 16 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 54). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1966-11-22'
+  end: '1966-11-22'
+  note: Afternoon, about 4:20-4:30 p.m. Eastern; the clock time differs between sources (cf-nyc-time).
+description: On the afternoon of 22 November 1966 about eight staff of the American Newspaper Publishers Association (ANPA)
+  watched from a 17th-floor office and terrace on Third Avenue in Manhattan as a cushion-shaped object with a reflective surface
+  hovered, rocked or bobbed over the area of the United Nations building, then rose and left. The accounts are NICAP's UFO
+  Investigator (Jan-Feb 1967) and James McDonald's 1968 House symposium statement (Case 16), which adds a telephone interview
+  with one witness. McDonald says an Air Force office promised an officer who did not come and that no newspaper printed it.
+  No Blue Book record, newspaper page or skeptic analysis has been found; sources are thin.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1966-11-22-new-york-city-anpa-staff
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-ufoinvestigator-1967-01-colorado-project
+    - doc-nicap-1966-ny-anpa-questionnaires
+    - doc-ny-newspapers-1966-11-23
+  people:
+    - person:james-mcdonald
+    - person:william-leick
+    - person:donald-mcvay
+    - person:a-a-lasalle
+    - group:anpa-staff-1966-11-22-other-witnesses
+  analyses:
+    - ana-mcdonald-1968-new-york-city-1966-11-22
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Manhattan, New York City, USA
+write_up: docs/events/new-york-city-1966-11-22.md
+case_types:
+  - other
+duration:
+  as_written: several moments (narrative) or a number of minutes (Case 16)
+  source: rpt-1966-11-22-new-york-city-anpa-staff
+  note: See the report; no figure given.
+witnesses_summary:
+  - role: civilian
+    count: 8
+    note: Office staff of a trade association; eight or nine by McDonald, at least eight by NICAP.
+    source: rpt-1966-11-22-new-york-city-anpa-staff
+objects_summary:
+  text: One cushion-shaped or rectangular object with a bright reflective surface, hovering and rocking or bobbing, then rising
+    and leaving.
+  source: rpt-1966-11-22-new-york-city-anpa-staff
+explanation_families:
+  - id: not_identified
+    label: Object seen as reported
+timeline:
+  - when: 22 Nov, about 4:20-4:30 p.m.
+    start: 1966-11-22T16:20
+    what: Staff of the ANPA see the object from 17th-floor offices and a terrace in Manhattan. It hovers over the UN building
+      area, rocks or bobs, then rises and leaves.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+    sources:
+      - ref: doc-ufoinvestigator-1967-01-colorado-project
+        strength: secondary_only
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+  - when: 22 Nov, after
+    start: 1966-11-22T17:00
+    what: One witness telephones an Air Force office in New York and is told an officer will come next day; none comes. A
+      New York newspaper that is phoned is not interested (McDonald; clock time of the calls not given).
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+  - when: Nov 1966 - Jan 1967
+    start: '1966-12-01'
+    what: NICAP sends questionnaires; by Leick's account all the witnesses fill them out (dates not given; the forms have
+      not been found).
+    sources:
+      - ref: doc-nicap-1966-ny-anpa-questionnaires
+        strength: located
+  - when: Jan-Feb 1967
+    start: '1967-01-15'
+    what: NICAP's UFO Investigator prints a short item on the sighting.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+    sources:
+      - ref: doc-ufoinvestigator-1967-01-colorado-project
+        strength: verified_ocr_or_transcription
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald presents it as Case 16 in his statement to the House symposium, after a telephone call to Leick.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+      - ana-mcdonald-1968-new-york-city-1966-11-22
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-nyc-time
+    field: observed.start
+    record: rpt-1966-11-22-new-york-city-anpa-staff
+    description: When the object was seen.
+    status: open
+    candidates:
+      - value: about 4:20 p.m. (OCR; check the scan)
+        refs:
+          - doc-ufoinvestigator-1967-01-colorado-project
+      - value: about 4:30 p.m.
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: 'Lean: none. Next: check the scan of the NICAP item.'
+  - id: cf-nyc-departure
+    field: features.motion
+    record: rpt-1966-11-22-new-york-city-anpa-staff
+    description: How the object left.
+    status: open
+    candidates:
+      - value: rose slowly and moved south and west
+        refs:
+          - doc-ufoinvestigator-1967-01-colorado-project
+      - value: rose vertically, then took off at high speed
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: rose straight up rapidly, then headed east
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: 'Lean: none.'
+  - id: cf-nyc-witnesses
+    field: witnesses.count
+    record: rpt-1966-11-22-new-york-city-anpa-staff
+    description: How many witnesses.
+    status: open
+    candidates:
+      - value: at least eight
+        refs:
+          - doc-ufoinvestigator-1967-01-colorado-project
+      - value: eight
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: eight or nine on the terrace
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: 'Lean: none.'
+  - id: cf-nyc-leick-role
+    field: witnesses.people
+    record: rpt-1966-11-22-new-york-city-anpa-staff
+    description: Leick's position.
+    status: open
+    candidates:
+      - value: manager of the Publications Department
+        refs:
+          - doc-ufoinvestigator-1967-01-colorado-project
+      - value: manager of the office there
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: 'Lean: none.'
+  - id: cf-nyc-position
+    field: location
+    record: rpt-1966-11-22-new-york-city-anpa-staff
+    description: Where the object was.
+    status: open
+    candidates:
+      - value: over the UN building, as the witnesses placed it
+        refs:
+          - doc-ufoinvestigator-1967-01-colorado-project
+          - doc-hssa-1968-07-29-symposium
+      - value: slant-range estimate that McDonald says may be in error
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: 'Lean: none.'
+  - id: cf-nyc-colour
+    field: features.light
+    record: rpt-1966-11-22-new-york-city-anpa-staff
+    description: Surface or colour as described.
+    status: open
+    candidates:
+      - value: bright reflective skin
+        refs:
+          - doc-ufoinvestigator-1967-01-colorado-project
+      - value: orange glow
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: golden glint
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: 'Lean: none.'
+open_questions:
+  - id: oq-nyc-time
+    question: Was the time 4:20 or 4:30 p.m.? The NICAP text is poor OCR.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+  - id: oq-nyc-airforce
+    question: Did the Air Force ever log it? No Blue Book record for 22 Nov 1966 in New York City has been found; an index-only
+      entry for 20 Nov and entries for other places in New York State on 22 Nov are not shown to be the same.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+  - id: oq-nyc-press
+    question: Which New York newspaper was phoned, and did Editor & Publisher or an ANPA bulletin mention it?
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+    next_sources:
+      - doc-ny-newspapers-1966-11-23
+  - id: oq-nyc-questionnaires
+    question: What do the NICAP witness questionnaires say?
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+    next_sources:
+      - doc-nicap-1966-ny-anpa-questionnaires
+  - id: oq-nyc-surroundings
+    question: No sky, weather or local air-traffic data (helicopters, flight routes) is recorded for that afternoon, and none
+      was found.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+  - id: oq-nyc-explanations
+    question: No official or skeptic explanation of this case has been found.
+    records:
+      - rpt-1966-11-22-new-york-city-anpa-staff
+claims_ledger:
+  - claim: Reliable observers saw a real object whose description and manoeuvres rule out helicopters, planes and balloons.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: McDonald's assessment; he rests it on one telephone interview and the NICAP item.
+  - claim: No newspaper printed the story and no Air Force officer came.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-ufoinvestigator-1967-01-colorado-project
+    status_as_written: McDonald, from the witness; NICAP is said by him to have been reached almost by accident. No newspaper
+      page has been checked.
+  - claim: Few city sightings are reported because of a "ridicule lid" and little sky-scanning.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: McDonald's argument, used here to account for the lack of press and official notice.
+narrative_drift:
+  - topic: Time
+    earliest: About 4:20 p.m. (NICAP, Jan-Feb 1967, OCR)
+    later: About 4:30 in the afternoon (McDonald, 1968)
+    refs:
+      - doc-ufoinvestigator-1967-01-colorado-project
+      - doc-hssa-1968-07-29-symposium
+  - topic: How it left
+    earliest: Rose slowly and moved south and west (NICAP, 1967)
+    later: Rose vertically and left at high speed, or rose straight up then headed east (McDonald, 1968)
+    refs:
+      - doc-ufoinvestigator-1967-01-colorado-project
+      - doc-hssa-1968-07-29-symposium
+  - topic: Surface or colour
+    earliest: Bright reflective skin (NICAP, 1967)
+    later: Orange glow, golden glint in the afternoon sun (McDonald, 1968)
+    refs:
+      - doc-ufoinvestigator-1967-01-colorado-project
+      - doc-hssa-1968-07-29-symposium
+  - topic: Number of witnesses
+    earliest: At least eight (NICAP, 1967)
+    later: Eight; eight or nine on the terrace (McDonald, 1968)
+    refs:
+      - doc-ufoinvestigator-1967-01-colorado-project
+      - doc-hssa-1968-07-29-symposium
+  - topic: Approach
+    earliest: Came southward over the East River, then hovered (NICAP, 1967)
+    later: Leick first saw it already hovering over the UN building (McDonald's interview, 1968)
+    refs:
+      - doc-ufoinvestigator-1967-01-colorado-project
+      - doc-hssa-1968-07-29-symposium
