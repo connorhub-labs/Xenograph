@@ -24,7 +24,7 @@ The Condon project also spoke to him (`doc-condon-1968-scientific-study-ufos`, p
 
 The second is in the Chronicle-Herald of 7 October (`doc-chronicle-herald-1967-10-07-something-concrete`). A woman going home from work in the Halifax-Dartmouth area saw a bright round object with an orange halo moving north to south across the harbour. The paper puts this between 9 and 10 p.m., "about an hour earlier" than Shag Harbour. Through binoculars she saw it was not a star; she assumed it was a satellite. The Shearwater control tower said its radar was not being watched at the time (`rpt-1967-10-04-dartmouth-orange-object`). The same article mentions an earlier sighting over the Armdale Rotary in Halifax about a week before (`evt-armdale-rotary-halifax-1967-09-28`).
 
-Later accounts add more to that evening. Wikipedia and roswellproof.com, both drawing on Ledger and Styles, describe an Air Canada crew over south-eastern Quebec at about 7:15 p.m. (`evt-air-canada-305-quebec-1967-10-04`). In 2017 the Canadian Press reported a Pan Am cargo crew over the Gulf of Maine (`evt-pan-am-160-gulf-of-maine-1967-10-04`). Neither appears in any 1967 document seen here.
+Later accounts add more to that evening. Wikipedia and roswellproof.com, both drawing on Ledger and Styles, describe an Air Canada crew over south-eastern Quebec at about 7:15 p.m. (`evt-air-canada-305-quebec-1967-10-04`; see [its narrative](air-canada-305-quebec-1967-narrative.md)). In 2017 the Canadian Press reported a Pan Am cargo crew over the Gulf of Maine (`evt-pan-am-160-gulf-of-maine-1967-10-04`). Neither appears in any 1967 document seen here.
 
 ### The young drivers
 

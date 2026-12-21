@@ -28,7 +28,7 @@ Other events referenced by the sources have stubs:
 
 - `evt-government-point-shelburne-1967-10`: the claimed second search off Shelburne. This is a later claim, first collected from 1993.
 - `evt-bear-point-nova-scotia-1970-11-25`: a 1970 report near Shag Harbour, in the same NRC file series.
-- `evt-air-canada-305-quebec-1967-10-04`: an airliner crew over Quebec, known from later accounts only.
+- `evt-air-canada-305-quebec-1967-10-04`: an airliner crew over Quebec, known from later accounts only (write-up: [air-canada-305-quebec-1967.md](air-canada-305-quebec-1967.md)).
 - `evt-pan-am-160-gulf-of-maine-1967-10-04`: a claim made in 2017.
 - `evt-armdale-rotary-halifax-1967-09-28`: a Halifax sighting the Herald mentions.
 
