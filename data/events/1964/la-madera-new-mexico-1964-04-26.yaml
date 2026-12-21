@@ -1,28 +1,291 @@
 id: evt-la-madera-new-mexico-1964-04-26
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: La Madera, New Mexico, 26 April 1964
-category: uap
-period:
-  start:
-    as_written: ONE AM, FOUR TWENTYSIX LAST
-    value: '1964-04-26'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-fbi-1964-04-27-albuquerque-teletype
-description: 'A report at about 1 am on 26 April 1964 near La Madera, north of Santa Fe, two days after Socorro: a witness
-  saw a blue-white flame from an object; a state police captain found a scorched circle and an 8 x 12 inch V-shaped indentation;
-  a Kirtland major thought a can of paint at an old dump may have exploded. Known here only from the FBI teletype and
-  airtel and press items filed with the Socorro case; not compiled.'
 referenced_by:
   - doc-fbi-1964-04-27-albuquerque-teletype
   - doc-fbi-1964-04-28-albuquerque-airtel
   - doc-ap-1964-04-28-new-mexico-roundup
   - doc-tucson-citizen-1964-04-27-lorenzen
   - evt-socorro-new-mexico-1964-04-24
-members: {}
+description: 'A report at about 1 a.m. on 26 April 1964 near La Madera, New Mexico, two days after the Socorro report: one
+  witness saw a blue-white flame, apparently from an object, for about a minute. A state police captain found a scorched circle
+  and a V-shaped indentation; a Kirtland major thought rubbish at an old dump had burned. Project Blue Book lists the case.
+  The record rests on one FBI teletype, one airtel, one AP clipping and an index entry; secondary web pages give different
+  figures.'
+period:
+  start: '1964-04-26'
+  end: '1964-04-26'
+  note: One report; the timeline runs to 28 Apr 1964 and later retellings.
+region: La Madera, Rio Arriba County, New Mexico, USA
+category: uap
+case_types:
+  - landing_trace
+  - government_release
+duration:
+  as_written: about a minute (the flame)
+  approx_minutes: 1
+  source: rpt-1964-04-26-la-madera-gallegos
+  note: FBI teletype wording; secondary pages say the flames subsided in about a minute.
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: One witness, named in AP; no other witness to the object appears in the records read.
+    source: rpt-1964-04-26-la-madera-gallegos
+  - role: police
+    note: State police captain, sergeant and undersheriff inspected the ground.
+    source: rpt-1964-04-26-la-madera-gallegos
+objects_summary:
+  text: A blue-white flame reported to come from portholes of an object, for about a minute; no shape is given in the FBI
+    teletype.
+  source: rpt-1964-04-26-la-madera-gallegos
+explanation_families:
+  - id: not_identified
+    label: Object not identified
+  - id: dump_fire
+    label: Fire at a dump or burning rubbish
+members:
+  reports:
+    - rpt-1964-04-26-la-madera-gallegos
+    - bluebook-1964-04-26-lamadera-new-mexico
+  documents:
+    - doc-fbi-1964-04-27-albuquerque-teletype
+    - doc-fbi-1964-04-28-albuquerque-airtel
+    - doc-ap-1964-04-28-new-mexico-roundup
+    - doc-tucson-citizen-1964-04-27-lorenzen
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-pursue-fbi-62-hq-83894-section-009
+    - doc-lorenzen-1966-10-flying-saucers-startling-evidence
+    - doc-keyhoe-lore-1969-strange-effects-of-ufos
+    - doc-apro-1964-05-bulletin
+    - doc-uapdiscovery-la-madera-landing-thread
+    - doc-rrrgroup-2011-05-26-socorro-like-sighting
+    - doc-spookyvalley-la-madera-1964
+    - doc-albuquerque-tribune-1964-04-27-mystery-object-report
+    - doc-iur-1982-03-v7n2-la-madera-lead
+    - doc-sparks-bb-unknowns-catalogue-1561
+  people:
+    - person:orlando-gallegos
+    - person:martin-vigil
+  analyses:
+    - ana-1964-04-28-kirtland-la-madera-old-dump
+    - ana-bluebook-1964-04-26-lamadera-new-mexico-af-evaluation
+timeline:
+  - when: 26 Apr 1964
+    start: '1964-04-26'
+    what: A Kirtland AFB major goes to La Madera and finds smouldering rubbish at a possible old dump; state police see small
+      burning areas and indentations.
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+      - ana-1964-04-28-kirtland-la-madera-old-dump
+    sources:
+      - ref: doc-fbi-1964-04-28-albuquerque-airtel
+        strength: verified_ocr_or_transcription
+  - when: 26 Apr 1964
+    start: '1964-04-26'
+    what: Project Blue Book lists a La Madera case under April 1964 (file 8755 as read from NARA margin); only the index entry
+      was seen.
+    records:
+      - bluebook-1964-04-26-lamadera-new-mexico
+      - ana-bluebook-1964-04-26-lamadera-new-mexico-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: 26 Apr 1964, ~01:00 MST
+    start: 1964-04-26T01:00
+    what: 'A witness near La Madera sees a blue-white flame that seemed to come from portholes, for about a minute (time conflicts:
+      cf-lamadera64-time-date).'
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    sources:
+      - ref: doc-fbi-1964-04-27-albuquerque-teletype
+        strength: verified_ocr_or_transcription
+  - when: 26 Apr 1964, evening (computed)
+    start: 1964-04-26T21:00
+    what: AP says State Police Capt. Martin Vigil found the ground still smouldering 20 hours after the report; the hour is
+      computed from that phrase.
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    sources:
+      - ref: doc-ap-1964-04-28-new-mexico-roundup
+        strength: computed
+  - when: 27 Apr 1964
+    start: '1964-04-27'
+    what: FBI Albuquerque teletype to the Director gives the La Madera report with the scorch and the V-shaped mark; military
+      officers know of no exercise.
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    sources:
+      - ref: doc-fbi-1964-04-27-albuquerque-teletype
+        strength: verified_ocr_or_transcription
+  - when: 27 Apr 1964
+    start: '1964-04-27'
+    what: Coral Lorenzen mentions the La Madera report in a Tucson Citizen item.
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    sources:
+      - ref: doc-tucson-citizen-1964-04-27-lorenzen
+        strength: verified_ocr_or_transcription
+  - when: 28 Apr 1964
+    start: '1964-04-28'
+    what: FBI airtel records the Kirtland major's visit and views.
+    records:
+      - ana-1964-04-28-kirtland-la-madera-old-dump
+    sources:
+      - ref: doc-fbi-1964-04-28-albuquerque-airtel
+        strength: verified_ocr_or_transcription
+  - when: On or after 28 Apr 1964
+    start: '1964-04-28'
+    what: An AP roundup names Orlando Gallegos as reporting an object near La Madera.
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    sources:
+      - ref: doc-ap-1964-04-28-new-mexico-roundup
+        strength: verified_primary
+conflicts:
+  - id: cf-lamadera64-time-date
+    record: rpt-1964-04-26-la-madera-gallegos
+    field: observed.start
+    description: When the report occurred.
+    status: open
+    candidates:
+      - value: about 1 a.m., 26 April
+        refs:
+          - doc-fbi-1964-04-27-albuquerque-teletype
+          - doc-usaf-bb-case-listing-1959-1965
+          - doc-uapdiscovery-la-madera-landing-thread
+      - value: 12:30 (time only)
+        refs:
+          - doc-rrrgroup-2011-05-26-socorro-like-sighting
+      - value: 25 April (date only, one aggregator page)
+        refs:
+          - doc-spookyvalley-la-madera-1964
+    next_step: Lean on the teletype (earliest dated, 1964). Blue Book file 8755 would settle the record-card time.
+  - id: cf-lamadera64-marks
+    record: rpt-1964-04-26-la-madera-gallegos
+    field: details
+    description: Size and number of ground marks.
+    status: open
+    candidates:
+      - value: scorch 30-40 ft; one V-shaped indentation 8 x 12 in, 3-4 in deep; small circular prints
+        refs:
+          - doc-fbi-1964-04-27-albuquerque-teletype
+      - value: two overlapping circles about 20 ft across and four depressions, one 8 x 12 in
+        refs:
+          - doc-uapdiscovery-la-madera-landing-thread
+      - value: several small burning areas and indentations (sergeant and undersheriff)
+        refs:
+          - doc-fbi-1964-04-28-albuquerque-airtel
+    next_step: Find the state police report or the Albuquerque Tribune of 27 April.
+  - id: cf-lamadera64-object
+    record: rpt-1964-04-26-la-madera-gallegos
+    field: features
+    description: What was described.
+    status: open
+    candidates:
+      - value: a flame that seemed to come from portholes; no shape given
+        refs:
+          - doc-fbi-1964-04-27-albuquerque-teletype
+      - value: metallic, butane-tank-like object about 14 ft across with blue flames from side holes
+        refs:
+          - doc-uapdiscovery-la-madera-landing-thread
+      - value: egg-shaped object about 70 m away
+        refs:
+          - doc-rrrgroup-2011-05-26-socorro-like-sighting
+    next_step: The secondary figures rest on sources not read; the first two appear to derive from later compilations.
+  - id: cf-lamadera64-burning
+    record: rpt-1964-04-26-la-madera-gallegos
+    field: details
+    description: Nature of the burning on 26 April.
+    status: open
+    candidates:
+      - value: smouldering rubbish at a possible old dump; paint can may have exploded (Kirtland major)
+        refs:
+          - doc-fbi-1964-04-28-albuquerque-airtel
+      - value: ground still smouldering 20 hours later (AP)
+        refs:
+          - doc-ap-1964-04-28-new-mexico-roundup
+      - value: 'Blue Book list: Other (FIRE IN DUMP)'
+        refs:
+          - doc-usaf-bb-case-listing-1959-1965
+    next_step: Not strictly contradictory; kept as separate readings of the same ground.
+open_questions:
+  - id: oq-lamadera64-fbi-s9
+    question: Does FBI file 62-HQ-83894 section 9 (PURSUE R01) hold more on La Madera (witness distance, Byrnes and Connors
+      visit on 27 April as an aggregator claims)? Section 9 has not been read for this record.
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    next_sources:
+      - doc-pursue-fbi-62-hq-83894-section-009
+  - id: oq-lamadera64-bb-file
+    question: What does Blue Book file 8755 hold, and why was the case listed as a dump fire?
+    records:
+      - bluebook-1964-04-26-lamadera-new-mexico
+      - ana-bluebook-1964-04-26-lamadera-new-mexico-af-evaluation
+    next_sources:
+      - doc-nara-t1206-roll-50
+  - id: oq-lamadera64-press
+    question: What did the Albuquerque Tribune of 27 April 1964 p.1, the Albuquerque Journal and the Santa Fe New Mexican
+      print?
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    next_sources:
+      - doc-albuquerque-tribune-1964-04-27-mystery-object-report
+  - id: oq-lamadera64-lorenzen
+    question: What do Lorenzen (1966) and Keyhoe and Lore (1969) say about La Madera, and do they separate it from Socorro?
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+    next_sources:
+      - doc-lorenzen-1966-10-flying-saucers-startling-evidence
+      - doc-keyhoe-lore-1969-strange-effects-of-ufos
+  - id: oq-lamadera64-site
+    question: Was the Rio Vallecitos site the same place as the possible old dump?
+    records:
+      - rpt-1964-04-26-la-madera-gallegos
+      - ana-1964-04-28-kirtland-la-madera-old-dump
+    next_sources: []
+claims_ledger:
+  - claim: The marks at La Madera were made by a landed object.
+    status_as_written: Not stated in the 1964 documents read; the teletype reports flame and marks and says military officers
+      had no explanation. A Kirtland major offered a burning-rubbish reading.
+    refs:
+      - doc-fbi-1964-04-27-albuquerque-teletype
+      - doc-fbi-1964-04-28-albuquerque-airtel
+  - claim: The burning was a dump fire.
+    status_as_written: 'Kirtland major (airtel): smouldering rubbish at a possible old dump; Blue Book listing: Other (FIRE
+      IN DUMP). Reasons not read.'
+    refs:
+      - doc-fbi-1964-04-28-albuquerque-airtel
+      - ana-bluebook-1964-04-26-lamadera-new-mexico-af-evaluation
+  - claim: The La Madera marks are those sometimes attributed to Socorro.
+    status_as_written: The FBI teletype puts the 8 x 12 inch V-shaped mark at La Madera, in a message mainly about Socorro.
+    refs:
+      - doc-fbi-1964-04-27-albuquerque-teletype
+      - evt-socorro-new-mexico-1964-04-24
+narrative_drift:
+  - topic: Time of the report
+    earliest: About 1 a.m., 26 April (teletype, 27 April)
+    later: 12:30 (blog, 2011); 25 April (aggregator page)
+    refs:
+      - doc-fbi-1964-04-27-albuquerque-teletype
+      - doc-rrrgroup-2011-05-26-socorro-like-sighting
+      - doc-spookyvalley-la-madera-1964
+  - topic: The object
+    earliest: A blue-white flame that seemed to come from portholes (teletype)
+    later: A metallic butane-tank-like object about 14 ft across (forum); an egg-shaped object (blog, 2011)
+    refs:
+      - doc-fbi-1964-04-27-albuquerque-teletype
+      - doc-uapdiscovery-la-madera-landing-thread
+      - doc-rrrgroup-2011-05-26-socorro-like-sighting
+  - topic: The marks
+    earliest: One V-shaped indentation 8 x 12 in (teletype)
+    later: Four depressions, one 8 x 12 in (forum)
+    refs:
+      - doc-fbi-1964-04-27-albuquerque-teletype
+      - doc-uapdiscovery-la-madera-landing-thread
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
