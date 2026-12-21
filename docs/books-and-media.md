@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 69 | 41 | 97 | 313 |
+| [Books](#books) | 1 | 2 | 103 | 69 | 41 | 98 | 314 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 67 | 106 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 145 | 121 | 50 | 174 | **498** |
+| **All** | 2 | 6 | 145 | 121 | 50 | 175 | **499** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -139,6 +139,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *An In-depth Review of Australasian UFO Related Entity Reports* (`doc-basterfield-1980-australian-entity-reports`) | Keith Basterfield | 1980 | Not located | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md) |  |
 | *The Devil's Meridian* (`doc-killey-lester-1980-devils-meridian`) | Kevin Killey and Gary Lester | 1980 | Not located | [Frederick Valentich and Cessna VH-DSJ, Bass Strait, 21 October 1978](events/valentich-1978.md) |  |
 | *The Kaikoura UFOs* (`doc-startup-illingworth-1980-kaikoura-ufos`) | Bill Startup with Neil Illingworth | 1980 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
+| *The Navy in Vietnam (Fairfax, 1980)* (`doc-fairfax-1980-navy-in-vietnam`) | Fairfax (publisher) | 1980 | Not located | Near the Vietnam demilitarized zone: sightings, an air-sea engagement and an Australian destroyer hit, 1968 (`evt-vietnam-demilitarized-zone-1968`) |  |
 | *The Roswell Incident* (`doc-berlitz-moore-1980-roswell-incident`) | Charles Berlitz and William L. Moore | 1980 | Known second-hand | [Reported crash on the Texas-Mexico border near Del Rio (Willingham account; El Indio-Guerrero entry), 1948-1955](events/del-rio-texas-1950.md); [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md); [Roswell](topics/roswell.md); Bodies were recovered with the Roswell object (`clm-roswell-alien-bodies`); The balloon shown in Ramey's office was a cover (`clm-roswell-balloon-cover-story`); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *The UFO Encyclopedia* (`doc-sachs-1980-ufo-encyclopedia`) | Margaret Sachs | 1980 | Not located | [Charles Moody, New Mexico, disc report of 13 August 1975](events/moody-holloman-1975.md) |  |
 | *UFO in Italia, vol. II: L'ondata 1954* (`doc-tedeschi-1980-ufo-in-italia-vol2`)<br>Volume of UFO in Italia | AA. VV. (Boncompagni et al.) | 1980 | Known second-hand | [Florence, October 1954: objects over the Comunale stadium and the 'glass fluff'](events/florence-1954.md) |  |

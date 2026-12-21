@@ -1,27 +1,271 @@
 id: evt-vietnam-demilitarized-zone-1968
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Near the Vietnam demilitarized zone, sightings and an air-sea engagement, 1968
+record_status: in_progress
+title: 'Near the Vietnam demilitarized zone: sightings, an air-sea engagement and an Australian destroyer hit, 1968'
 category: uap
 period:
-  start:
-    as_written: early in the summer of 1968
-    value: '1968'
-    precision: year
-    status: known
-    origin: press
-    ref: doc-upi-1973-10-17-ufos-reported-during-viet-war
-    pages: '1'
-description: 'Gen. George S. Brown, U.S. Air Force chief of staff, was quoted in October 1973 as saying that a series
-  of sightings near the demilitarized zone in 1968 set off an air-sea battle in which an Australian destroyer was hit;
-  he gave a temperature inversion as the Air Force''s best explanation of the radar returns. Not compiled yet: nothing
-  beyond this press account has been checked.'
+  start: '1968'
+  end: '1968'
+  note: Brown, as quoted in 1973, says early in the summer of 1968; the navy history dates the Hobart hits to 17 June 1968
+    (see cf-dmz-date).
+description: 'In October 1973 UPI quoted Gen. George S. Brown, U.S. Air Force chief of staff, as saying that early in the
+  summer of 1968, near the demilitarized zone, a series of sightings led to an air-sea battle in which an Australian destroyer
+  was hit; he gave a temperature inversion (radar) and refraction (visual) as the Air Force''s best explanation and said he
+  thought it was nothing. Later writers tie this to the 17 June 1968 attack on HMAS Hobart near Tiger Island, which the Royal
+  Australian Navy''s history attributes to U.S. jets, and to a Marine intelligence summary of slow unidentified targets there.
+  The sources are thin and mostly second-hand: one verified 1973 press page, one located navy history, and web retellings
+  (2003 to 2020). No 1968 press item was seen, and no source seen from 1968 links the Hobart attack to unidentified objects.'
 referenced_by:
   - doc-upi-1973-10-17-ufos-reported-during-viet-war
 members:
+  reports:
+    - rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+    - rpt-1968-06-iii-maf-slow-unidentified-targets-tiger-island
   documents:
     - doc-upi-1973-10-17-ufos-reported-during-viet-war
+    - doc-ran-hmas-hobart-ii-history
+    - doc-iii-maf-1968-06-command-chronology
+    - doc-navhistsoc-au-1973-10-18
+    - doc-greenwood-2015-uhr14
+    - doc-project1947-hobart-page
+    - doc-wyatt-2003-auforn-sr34
+    - doc-filer-2020-filers-files-48
+    - doc-bastow-2018-mpnews
+    - doc-fairfax-1980-navy-in-vietnam
+    - doc-usn-1968-hobart-board-of-inquiry
+    - doc-dod-1973-10-16-brown-press-conference-transcript
+    - doc-smh-1968-06-19-hobart-attack
+    - doc-melbourne-sun-1968-06-24
+  people:
+    - person:george-s-brown-usaf
+  analyses:
+    - ana-brown-1973-inversion-refraction
+    - ana-ran-usn-hobart-friendly-fire
+    - ana-wyatt-2003-ufo-link-hobart
+    - ana-bastow-2018-ship-too-large-for-helicopter
+    - ana-naval-histories-atmospheric-effects-as-quoted-by-wyatt
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Off the coast of Vietnam near the demilitarized zone (Tiger Island), South China Sea
+write_up: docs/events/vietnam-demilitarized-zone-1968.md
+case_types:
+  - radar_visual
+duration:
+  as_written: not stated
+  source: rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+witnesses_summary:
+  - role: military
+    note: Unnamed U.S. and Australian service personnel; no first-hand account seen.
+    source: rpt-1968-06-iii-maf-slow-unidentified-targets-tiger-island
+objects_summary:
+  text: Slow unidentified radar and visual targets toward Tiger Island, said later to have been taken for enemy helicopters
+    (second-hand).
+  source: rpt-1968-06-iii-maf-slow-unidentified-targets-tiger-island
+explanation_families:
+  - id: friendly_fire
+    label: Attack by friendly aircraft (navy history and reported inquiry)
+  - id: atmospheric
+    label: Atmospheric effects (inversion, refraction, birds, insects)
+  - id: unidentified
+    label: Unidentified targets treated as a UFO encounter
+timeline:
+  - when: June 1968
+    start: 1968-06
+    what: A Marine command intelligence summary, as quoted later, notes numerous visual and radar sightings of slow unidentified
+      targets toward Tiger Island.
+    records:
+      - rpt-1968-06-iii-maf-slow-unidentified-targets-tiger-island
+    sources:
+      - ref: doc-iii-maf-1968-06-command-chronology
+        strength: secondary_only
+  - when: 17 June 1968
+    start: '1968-06-17'
+    what: HMAS Hobart is hit by three missiles near Tiger Island; two crew are killed and three wounded. The ship history
+      attributes the attack to U.S. 7th Air Force jets.
+    sources:
+      - ref: doc-ran-hmas-hobart-ii-history
+        strength: located
+  - when: 19 June 1968
+    start: '1968-06-19'
+    what: Hobart reaches Subic Bay. Wyatt cites front-page Australian press of this date (not checked).
+    sources:
+      - ref: doc-ran-hmas-hobart-ii-history
+        strength: located
+  - when: 24 June 1968
+    start: '1968-06-24'
+    what: Melbourne Sun, p. 2, cited by Wyatt (not seen).
+    sources:
+      - ref: doc-melbourne-sun-1968-06-24
+        strength: located
+  - when: 16 October 1973
+    start: '1973-10-16'
+    what: Gen. Brown speaks to the press; Greenwood places this in Illinois.
+    records:
+      - rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+    sources:
+      - ref: doc-greenwood-2015-uhr14
+        strength: secondary_only
+  - when: 17 October 1973
+    start: '1973-10-17'
+    what: UPI carries his remarks on the Vietnam sightings; the Cincinnati Post prints them on page 1.
+    records:
+      - rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+    sources:
+      - ref: doc-upi-1973-10-17-ufos-reported-during-viet-war
+        strength: verified_primary
+  - when: 18 October 1973
+    start: '1973-10-18'
+    what: A naval history calendar notes UPI and AP reports of Brown's remarks.
+    sources:
+      - ref: doc-navhistsoc-au-1973-10-18
+        strength: secondary_only
+  - when: April 2003
+    start: 2003-04
+    what: Wyatt (AUFORN) publishes the first UFO-research write-up found tying the Hobart attack to Brown's account.
+    sources:
+      - ref: doc-wyatt-2003-auforn-sr34
+        strength: secondary_only
+  - when: May 2015
+    start: 2015-05
+    what: 'Greenwood discusses the case in UFO Historical Revue #14.'
+    sources:
+      - ref: doc-greenwood-2015-uhr14
+        strength: secondary_only
+  - when: '2018'
+    start: '2018'
+    what: Bastow doubts a warship could be mistaken for a helicopter.
+    sources:
+      - ref: doc-bastow-2018-mpnews
+        strength: secondary_only
+  - when: 23 November 2020
+    start: '2020-11-23'
+    what: Filer retells it and reports a Navy inquiry finding of friendly fire.
+    sources:
+      - ref: doc-filer-2020-filers-files-48
+        strength: secondary_only
+conflicts:
+  - id: cf-dmz-cause
+    record: rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+    field: details
+    status: open
+    description: The navy history attributes the Hobart attack to U.S. jets (a reported inquiry found friendly fire); Brown,
+      as quoted, says sightings led to an air-sea battle; the Marine summary and Greenwood speak of unidentified slow targets
+      or enemy helicopters.
+    candidates:
+      - value: friendly fire by U.S. jets (navy history; inquiry per Filer)
+        refs:
+          - doc-ran-hmas-hobart-ii-history
+          - doc-filer-2020-filers-files-48
+      - value: sightings led to an air-sea battle (Brown, as quoted)
+        refs:
+          - doc-upi-1973-10-17-ufos-reported-during-viet-war
+      - value: slow unidentified targets, called enemy helicopters (Marine summary as quoted; Greenwood)
+        refs:
+          - doc-project1947-hobart-page
+          - doc-greenwood-2015-uhr14
+    next_step: Find the U.S. Navy inquiry and 1968 press.
+  - id: cf-dmz-explanation
+    record: rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+    field: details
+    status: open
+    description: 'Explanations offered differ: inversion and refraction (Brown), atmospheric effects, insects or birds (naval
+      histories per Wyatt), a warship mistaken on radar for a helicopter (Filer), and a doubt that a ship could be so mistaken
+      (Bastow).'
+    candidates:
+      - value: temperature inversion and refraction
+        refs:
+          - doc-upi-1973-10-17-ufos-reported-during-viet-war
+      - value: atmospheric effects, insects or birds
+        refs:
+          - doc-wyatt-2003-auforn-sr34
+      - value: radar misidentification of a warship
+        refs:
+          - doc-filer-2020-filers-files-48
+      - value: ship too large to be mistaken for a helicopter
+        refs:
+          - doc-bastow-2018-mpnews
+    next_step: Locate the DoD transcript of the 1973 press conference.
+  - id: cf-dmz-date
+    record: rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+    field: observed.start
+    status: open
+    description: Brown, as quoted, says early in the summer of 1968; the navy history dates the Hobart hits to 17 June 1968.
+      These may be consistent; later writers assume so, and the 1973 item does not name the ship or a date.
+    candidates:
+      - value: early in the summer of 1968
+        refs:
+          - doc-upi-1973-10-17-ufos-reported-during-viet-war
+      - value: 17 June 1968
+        refs:
+          - doc-ran-hmas-hobart-ii-history
+    next_step: Check the DoD transcript for a ship name or date.
+open_questions:
+  - id: oq-dmz-ship
+    question: Did Brown name the ship or HMAS Hobart? The Cincinnati Post text, as read, does not.
+    records:
+      - rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+  - id: oq-dmz-wire
+    question: What is the exact UPI and AP wording in other papers of 17 to 18 October 1973, and is "temperature inversion"
+      in any text but the Cincinnati Post?
+    records:
+      - rpt-1968-brown-1973-dmz-sightings-air-sea-battle
+  - id: oq-dmz-iiimaf
+    question: Does the III MAF June 1968 chronology say what the Project 1947 page quotes?
+    records:
+      - rpt-1968-06-iii-maf-slow-unidentified-targets-tiger-island
+  - id: oq-dmz-1968press
+    question: What did the 1968 press (Sydney Morning Herald, The Australian, Melbourne Sun) say, and does any 1968 source
+      tie Hobart to unidentified sightings?
+    records: []
+  - id: oq-dmz-inquiry
+    question: What does the U.S. Navy Board of Inquiry report actually say?
+    records: []
+  - id: oq-dmz-skeptic
+    question: Has any skeptical or academic treatment of the link between Brown's remarks and Hobart been published? None
+      was found.
+    records: []
+claims_ledger:
+  - claim: Sightings near the DMZ in 1968 led to an air-sea battle in which an Australian destroyer was hit.
+    status_as_written: Brown as quoted by UPI, 1973 (page image read)
+    refs:
+      - doc-upi-1973-10-17-ufos-reported-during-viet-war
+  - claim: The destroyer was HMAS Hobart, hit on 17 June 1968.
+    status_as_written: An inference by later writers (Greenwood, Wyatt, Filer); Brown naming the ship is unconfirmed
+    refs:
+      - doc-project1947-hobart-page
+      - doc-wyatt-2003-auforn-sr34
+      - doc-filer-2020-filers-files-48
+  - claim: The attack was friendly fire from U.S. jets.
+    status_as_written: Navy history (read only as reproduced online); inquiry known second-hand
+    refs:
+      - doc-ran-hmas-hobart-ii-history
+      - doc-filer-2020-filers-files-48
+  - claim: Numerous slow unidentified targets were reported toward Tiger Island in June 1968.
+    status_as_written: A quotation of the III MAF chronology on a web page; chronology not seen
+    refs:
+      - doc-project1947-hobart-page
+narrative_drift:
+  - topic: What the sightings were called
+    earliest: 'Brown, 1973 (UPI): a series of sightings, explained as inversion and refraction'
+    later: 'Greenwood, 2015: enemy helicopters seen at night; Wyatt, 2003 and Filer, 2020: a UFO encounter'
+    refs:
+      - doc-upi-1973-10-17-ufos-reported-during-viet-war
+      - doc-greenwood-2015-uhr14
+      - doc-wyatt-2003-auforn-sr34
+      - doc-filer-2020-filers-files-48
+  - topic: Which ship
+    earliest: 'Brown, 1973: an Australian destroyer (no name seen)'
+    later: 'Wyatt, 2003 onward: HMAS Hobart, 17 June 1968'
+    refs:
+      - doc-upi-1973-10-17-ufos-reported-during-viet-war
+      - doc-wyatt-2003-auforn-sr34
+  - topic: Cause of the hits
+    earliest: 'Brown, 1973: sightings led to a battle'
+    later: 'Navy history: U.S. jets; Filer, 2020: Board of Inquiry found friendly fire'
+    refs:
+      - doc-upi-1973-10-17-ufos-reported-during-viet-war
+      - doc-ran-hmas-hobart-ii-history
+      - doc-filer-2020-filers-files-48
