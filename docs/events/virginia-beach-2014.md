@@ -16,7 +16,7 @@ Super Hornet crews flying from Naval Air Station Oceana, Virginia, reported unid
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 11 | 0 Project Blue Book, 11 from other documents |
-| Documents | 26 | 19 verified, 5 located, 1 verified_ocr, 1 secondary_only |
+| Documents | 33 | 19 verified, 12 located, 1 verified_ocr, 1 secondary_only |
 | People | 11 | 8 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
 | Analyses | 12 | 10 different authors |
 | Links | 1 |  |

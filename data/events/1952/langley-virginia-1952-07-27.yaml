@@ -12,9 +12,11 @@ period:
 description: Ruppelt (1956) writes that, while the Washington targets were off the scopes on the night of 26-27 July 1952,
   people near Langley AFB phoned the tower about rotating, colour-changing lights. The tower saw a light and vectored an F-94
   to it; it went out, and the crew got three brief radar lock-ons. NICAP carries the same account. A Blue Book index entry
-  for Langley AFB dated 29 July 1952 (file 1732, evaluated UNIDENTIFIED) may or may not be the same episode. Press coverage
-  of PURSUE release 09 (11 December 2026) describes a 26 July 1952 Newport News / Langley file with two F-94s and four objects
-  in a V; that file was not read. No 1952 press item, Blue Book file or skeptic treatment was found, so the account rests
+  for Langley AFB dated 29 July 1952 (file 1732, evaluated UNIDENTIFIED) may or may not be the same episode. PURSUE release 09
+  (11 December 2026) holds three files on 26 July 1952 at Newport News and Langley (DOW-UAP-D250, D221, D222), covering by their
+  catalog descriptions a rotating, colour-changing light over the James River Bridge from 00:15, two F-94s with radar contact
+  on four objects in a V at 01:25, a bluish light seen from the Langley tower at 01:45 and two fast radar targets that afternoon;
+  the files themselves were not read here. No 1952 press item, Blue Book file or skeptic treatment was found, so the account rests
   on Ruppelt's retelling.
 referenced_by:
   - doc-ruppelt-1956-report-on-ufos
@@ -33,13 +35,15 @@ members:
     - doc-nara-1976-t1206-roll-1-index
     - doc-nara-t1206-roll-13
     - doc-patrickgross-2015-bluebook-unknowns-list
-    - doc-pursue-r09-newport-news-langley-1952-07-26
+    - doc-pursue-dow-uap-d250
+    - doc-pursue-dow-uap-d221
+    - doc-pursue-dow-uap-d222
     - doc-intereng-2026-12-11-pursue-r09-1952-sightings
     - doc-komonews-2026-12-11-pentagon-new-ufo-videos
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-16'
+  updated: '2026-12-21'
 write_up: docs/events/langley-virginia-1952-07-27.md
 region: Hampton Roads, Virginia (Langley AFB, Newport News)
 case_types:
@@ -114,8 +118,11 @@ timeline:
         strength: verified_primary
   - when: 11 December 2026
     start: '2026-12-11'
-    what: PURSUE release 09 includes a Newport News / Langley AFB item dated 26 July 1952, according to press summaries.
+    what: 'PURSUE release 09 includes three files on Newport News / Langley AFB, 26 July 1952: a Blue Book case file
+      (DOW-UAP-D250) and two Air Intelligence Information Reports (DOW-UAP-D221, D222), per the catalog.'
     sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
       - ref: doc-intereng-2026-12-11-pursue-r09-1952-sightings
         strength: secondary_only
       - ref: doc-komonews-2026-12-11-pentagon-new-ufo-videos
@@ -128,8 +135,11 @@ conflicts:
       by context) and 29 July (Blue Book listing, file 1732).'
     status: open
     candidates:
-      - value: 26 July 1952 (PURSUE item, press summary)
+      - value: 26 July 1952, from 00:15 to the afternoon (PURSUE catalog descriptions of D250, D221, D222; press summary)
         refs:
+          - doc-pursue-dow-uap-d250
+          - doc-pursue-dow-uap-d221
+          - doc-pursue-dow-uap-d222
           - doc-intereng-2026-12-11-pursue-r09-1952-sightings
           - doc-komonews-2026-12-11-pentagon-new-ufo-videos
       - value: night of 26-27 July 1952 (Ruppelt)
@@ -148,8 +158,11 @@ conflicts:
       - value: one F-94, three brief lock-ons that broke in seconds (Ruppelt)
         refs:
           - doc-ruppelt-1956-report-on-ufos
-      - value: two F-94s, four objects in a V at 10,000 ft, Langley radar target estimated at 2,600 mph (press on PURSUE item)
+      - value: two F-94s, four objects in a V at 10,000 ft for about two minutes; separately, Langley ground radar targets
+          that afternoon, one estimated at 2,600 mph (PURSUE catalog descriptions; press)
         refs:
+          - doc-pursue-dow-uap-d250
+          - doc-pursue-dow-uap-d222
           - doc-intereng-2026-12-11-pursue-r09-1952-sightings
           - doc-komonews-2026-12-11-pentagon-new-ufo-videos
     next_step: Read the PURSUE item.
@@ -162,8 +175,11 @@ conflicts:
       - value: rotating, alternating colours, went out abruptly (Ruppelt)
         refs:
           - doc-ruppelt-1956-report-on-ufos
-      - value: spun, silver/red/green, about 30 minutes, then moved east and ascended (press, file attribution unclear)
+      - value: spun, silver/red/green, about 30 minutes over the James River Bridge, then moved east and ascended (press;
+          the catalog descriptions of D250 and D221 put this light in the same files as the F-94 contacts)
         refs:
+          - doc-pursue-dow-uap-d250
+          - doc-pursue-dow-uap-d221
           - doc-intereng-2026-12-11-pursue-r09-1952-sightings
           - doc-komonews-2026-12-11-pentagon-new-ufo-videos
     next_step: Read the PURSUE item.
@@ -173,9 +189,13 @@ open_questions:
     records:
       - bluebook-1952-07-29-langley-afb-virginia
   - id: oq-lang52-pursue-file
-    question: What does the PURSUE release 09 Newport News / Langley item say (title, pages, evaluation), and which press
-      details belong to it?
+    question: What do the three PURSUE release 09 files (DOW-UAP-D250, D221, D222) say beyond their catalog descriptions
+      (pages, evaluation), and do they bear on Ruppelt's night of 26-27 July? They are downloaded but not yet read.
     records: []
+    next_sources:
+      - doc-pursue-dow-uap-d250
+      - doc-pursue-dow-uap-d221
+      - doc-pursue-dow-uap-d222
   - id: oq-lang52-local-press
     question: Did Newport News, Norfolk or Washington papers report it on 27 to 29 July 1952? No 1952 newspaper page was found.
     records: []
