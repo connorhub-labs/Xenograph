@@ -1,26 +1,303 @@
 id: evt-draguignan-n555-1966-07-18
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'N555 north-west of Draguignan: lighted object reported, July 1966'
 category: uap
 period:
-  start:
-    as_written: Le dimanche 17 juillet 1966 ... c'est déjà lundi
-    value: '1966-07-18'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
-    pages: 4-5
-    verification: verified
+  start: '1966-07-18'
+  end: '1966-07-18'
+  note: 'As written in the 1971 item (verified, pp. 4-5): le dimanche 17 juillet 1966, déjà lundi. Night of 17-18 July per
+    the 1971 item; sources differ on the date and hour (cf-n555-date, cf-n555-time).'
 region: Var, France
-description: 'An item in LDLN Contact Lecteurs no. 4 (1971), citing a 1967 gendarmerie review: young musicians driving back
-  to Draguignan after a village fête reported an oval object with dim windows and beams of light over the valley, about 03:45.
-  Not compiled yet: nothing beyond this item has been checked.'
+description: Six young musicians of Draguignan, driving home in two cars from a village dance at La Martre, reported in the
+  small hours of 18 July 1966, at about 03:45, two big lights pacing their car on the N555 and then an oval object with four
+  dim portholes that turned, came down to about 50 m and sent beams of light to the ground before leaving silently toward
+  Draguignan. A 65-year-old shepherd in the mountains to the north is listed as a seventh witness. The earliest account found
+  is a regional press article of 25 August 1966 (read only in English translation); the fullest is a 1971 periodical paraphrase
+  of a 1967 gendarmerie review. The press says the gendarmerie questioned the witnesses; no official finding, skeptic analysis
+  or independent corroboration was found.
 referenced_by:
   - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
-members: {}
+members:
+  reports:
+    - rpt-1966-07-18-draguignan-n555-musicians-object
+    - rpt-1966-07-18-draguignan-n555-shepherd-oval
+  documents:
+    - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+    - doc-varmatin-1966-08-25-nartuby-flying-saucer
+    - doc-intcat-1966-jul-dec
+    - doc-fsr-case-histories-ldln-1971-translation
+    - doc-muforg-1966-12-bulletin-draguignan
+    - doc-gepa-1966-09-phenomenes-spatiaux-draguignan
+    - doc-gendarmerie-1967-revue-etudes-information-draguignan
+  analyses:
+    - ana-ldln-1971-n555-shepherd-balloon-question
+  people:
+    - witness:draguignan-1966-07-musicians
+    - witness:draguignan-1966-07-shepherd
+case_types:
+  - close_encounter
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: At least 15 minutes (driver of the second car), per the 1966 press translation; not stated in 1971.
+  source: rpt-1966-07-18-draguignan-n555-musicians-object
+witnesses_summary:
+  - count: 7
+    role: civilian
+    note: Six young dance-band musicians in two cars (names withheld) and, as a separate sighting, a 65-year-old shepherd
+      in the mountains to the north.
+    source: rpt-1966-07-18-draguignan-n555-musicians-object
+objects_summary:
+  text: Two big diffuse lights, then an oval mass with four dim portholes that turned, came down to about 50 m and sent beams
+    to the ground; silent.
+  source: rpt-1966-07-18-draguignan-n555-musicians-object
+explanation_families:
+  - id: balloon
+    label: A sounding balloon (raised as a question about the shepherd only)
+  - id: not_identified
+    label: No explanation offered in the sources found
+timeline:
+  - when: 17 Jul 1966 evening
+    start: '1966-07-17'
+    what: A band of young Draguignan musicians plays at a village dance at La Martre (Haut-Var).
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: 18 Jul 1966, 03:45
+    start: 1966-07-18T03:45
+    what: 'On the N555 returning toward Draguignan, the party reports two big lights pacing the car, then an oval object with
+      four dim portholes that turns, descends to about 50 m, throws beams to the ground and leaves silently (press: about
+      4 a.m.).'
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: 25 Aug 1966
+    start: '1966-08-25'
+    what: Var-Matin - République prints its article, saying the gendarmerie opened an inquiry and that GEPA sent a questionnaire
+      (read in translation).
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+    sources:
+      - ref: doc-varmatin-1966-08-25-nartuby-flying-saucer
+        strength: secondary_only
+  - when: Sep 1966
+    start: 1966-09
+    what: GEPA's Phenomenes Spatiaux is cited as carrying an item (not read).
+    records: []
+    sources:
+      - ref: doc-gepa-1966-09-phenomenes-spatiaux-draguignan
+        strength: located
+  - when: Dec 1966
+    start: 1966-12
+    what: MUFORG Bulletin p. 9 is cited as carrying an item (not read).
+    records: []
+    sources:
+      - ref: doc-muforg-1966-12-bulletin-draguignan
+        strength: located
+  - when: '1967'
+    start: '1967'
+    what: The gendarmerie review is given as the source of the item later paraphrased by LDLN (not read).
+    records: []
+    sources:
+      - ref: doc-gendarmerie-1967-revue-etudes-information-draguignan
+        strength: located
+  - when: Nov 1971
+    start: 1971-11
+    what: Lumières dans la nuit, Contact Lecteurs 4th series no. 4, prints a free paraphrase on p. 4 and an editors' note
+      on the shepherd on p. 5.
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+      - rpt-1966-07-18-draguignan-n555-shepherd-oval
+      - ana-ldln-1971-n555-shepherd-balloon-question
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: '2012'
+    start: 2012-09
+    what: INTCAT 1966 July-December catalogues the case, citing the LDLN item, the gendarmerie review and MUFORG.
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+    sources:
+      - ref: doc-intcat-1966-jul-dec
+        strength: secondary_only
+conflicts:
+  - id: cf-n555-date
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: observed.start
+    status: open
+    description: 'The night: the 1971 item says Sunday 17 July and already Monday; the catalogue gives 17 July at 03:45; the
+      translation summary of the press article gives July 28. The 1971 editors'' note on p. 5 also lists a Draguignan observation
+      of "16 juillet 1966" whose link to this case is not known.'
+    candidates:
+      - value: Night of 17-18 July 1966
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: 17 July 1966, 03:45
+        refs:
+          - doc-intcat-1966-jul-dec
+      - value: '"July 28" (translation summary, likely a slip)'
+        refs:
+          - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - value: 16 July 1966 (listed on p. 5, link unchecked)
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+    next_step: Read the French original of the 25 August article and the 1967 gendarmerie review.
+  - id: cf-n555-time
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: observed.start
+    status: open
+    description: The hour.
+    candidates:
+      - value: 03:45
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+          - doc-intcat-1966-jul-dec
+      - value: about 4 a.m.
+        refs:
+          - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - id: cf-n555-shape
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: features.shape
+    status: open
+    description: The shape of the object.
+    candidates:
+      - value: ovoid mass with four portholes and beams
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: egg-shaped
+        refs:
+          - doc-intcat-1966-jul-dec
+      - value: a kind of sphere
+        refs:
+          - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - id: cf-n555-distance
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: features
+    status: open
+    description: How close the object came.
+    candidates:
+      - value: 200-300 m, then about 50 m away and 20-30 m above ground
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: about 200 m, then about 50 m
+        refs:
+          - doc-intcat-1966-jul-dec
+  - id: cf-n555-duration
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: observed.duration
+    status: open
+    description: How long it was watched.
+    candidates:
+      - value: not stated
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: at least 15 minutes (driver and two companions)
+        refs:
+          - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - id: cf-n555-shepherd
+    record: rpt-1966-07-18-draguignan-n555-shepherd-oval
+    field: witnesses.people
+    status: open
+    description: Where the shepherd was and whether the two accounts are one man.
+    candidates:
+      - value: aged 65, in the mountains about 8 km north at 1,000 m
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: a shepherd "from Ampus"
+        refs:
+          - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - id: cf-n555-radio
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: details
+    status: open
+    description: Whether the car radio stopped.
+    candidates:
+      - value: stopped when the object appeared
+        refs:
+          - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - value: not mentioned
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+          - doc-intcat-1966-jul-dec
+open_questions:
+  - id: oq-n555-date
+    question: What date does the French original of the 25 August 1966 article give, and is the "16 juillet 1966" listed on
+      p. 5 of the 1971 issue this case?
+    records:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - id: oq-n555-gendarmerie
+    question: What does the 1967 gendarmerie review say, and does it mention the radio, the second object or the shepherd?
+    records:
+      - doc-gendarmerie-1967-revue-etudes-information-draguignan
+  - id: oq-n555-shepherd
+    question: Is the shepherd of the 1971 item the shepherd "from Ampus" of the press, and when did he see his object?
+    records:
+      - rpt-1966-07-18-draguignan-n555-shepherd-oval
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - id: oq-n555-second-object
+    question: What exactly is the 'cheese-box' object seen last, and was it a second phase or the same object? The paraphrase
+      is hard to read at that point.
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+  - id: oq-n555-file
+    question: Is there a gendarmerie or GEIPAN file on the case? None was found.
+    records: []
+claims_ledger:
+  - claim: An oval object with four dim portholes turned and came down to about 50 m over the N555.
+    status_as_written: Reported by the six musicians; 1971 paraphrase of a 1967 gendarmerie review and a catalogue entry.
+      No other source seen.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-intcat-1966-jul-dec
+  - claim: The car radio stopped when the object appeared.
+    status_as_written: In the 1966 press (translation) only.
+    refs:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - claim: The gendarmerie opened an inquiry and questioned the witnesses.
+    status_as_written: Stated by the 1966 press; the result is not known.
+    refs:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+  - claim: The shepherd's sighting may be a balloon.
+    status_as_written: Raised as a question by the LDLN editors in 1971.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - ana-ldln-1971-n555-shepherd-balloon-question
+narrative_drift:
+  - topic: The shape
+    earliest: 'Aug 1966 (press, translation): a kind of sphere with lit portholes.'
+    later: 'Nov 1971 (LDLN paraphrase of 1967 text): an ovoid mass with four portholes; 2012 catalogue: egg-shaped.'
+    refs:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-intcat-1966-jul-dec
+  - topic: The radio
+    earliest: 'Aug 1966: the car radio stopped when the object appeared.'
+    later: 'Nov 1971 and 2012: not mentioned.'
+    refs:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-intcat-1966-jul-dec
+  - topic: The shepherd
+    earliest: 'Aug 1966: a shepherd from Ampus reportedly saw it too.'
+    later: 'Nov 1971: a 65-year-old shepherd about 8 km north; hour not stated, date uncertain.'
+    refs:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - topic: The date
+    earliest: 'Aug 1966 (translation summary): "July 28".'
+    later: 'Nov 1971: night of 17-18 July; 2012: 17 July.'
+    refs:
+      - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-intcat-1966-jul-dec
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-20'
