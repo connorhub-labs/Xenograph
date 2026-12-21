@@ -22,7 +22,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The event covers the encounter as the crew and the ground witnesses described it (about 22:00 to 23:15 EDT on 18 October 1973; Ohio kept daylight time until 28 October that year), the reports and interviews that followed, and the interpretations from 1974 to 2018. Coyne's 1978 UN statement belongs to the proceeding `evt-grenada-un-1978` and is used here as one of his accounts (`doc-un-a-spc-33-pv-35-1978-11-27`). Two stubs were added for events the sources mention: the 1969 St. Louis fireball Klass cited (`evt-st-louis-fireball-1969-06-05`) and Governor Gilligan's October 1973 sighting (`evt-gilligan-ohio-governor-1973-10`).
+The event covers the encounter as the crew and the ground witnesses described it (about 22:00 to 23:15 EDT on 18 October 1973; Ohio kept daylight time until 28 October that year), the reports and interviews that followed, and the interpretations from 1974 to 2018. Coyne's 1978 UN statement belongs to the proceeding `evt-grenada-un-1978` and is used here as one of his accounts (`doc-un-a-spc-33-pv-35-1978-11-27`). The sources also mention two other events: the 1969 St. Louis fireball Klass cited (`evt-st-louis-fireball-1969-06-05`, now its own record) and Governor Gilligan's October 1973 sighting (a stub, `evt-gilligan-ohio-governor-1973-10`).
 
 Newspapers.com was not used; copyrighted scans are not published; minors are never named, and private ground witnesses are recorded as groups.
 
