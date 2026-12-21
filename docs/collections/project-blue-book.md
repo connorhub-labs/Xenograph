@@ -1141,7 +1141,7 @@ noted), Cherry Creek, and the pair of 25 September; and the "Midwest Flap" folde
 
 Entries that match existing events: the "Michigan Flap" of 20-21 March, evaluated "Marsh Gas"
 (`evt-dexter-hillsdale-1966`; the light record is not yet linked to the event), and Willow Grove Naval Air Station, 21 May,
-an additional reported sighting with no evaluation (`evt-willow-grove-pennsylvania-1966-05-21`, not yet linked).
+an additional reported sighting with no evaluation (`evt-willow-grove-pennsylvania-1966-05-21`; linked as a member with the caveat that the entry's identity with that sighting is open).
 
 Entries without an event that stand out: Ravenna and Mantua, Ohio, 17 April (three numbered evaluations: a photo defect, a
 satellite and Venus); Temple, Oklahoma, 23 March, and Texahoma, Oklahoma, 26 March (both "unidentified"); Presque Isle
