@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 69 | 41 | 95 | 311 |
+| [Books](#books) | 1 | 2 | 103 | 69 | 41 | 96 | 312 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 67 | 106 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 145 | 121 | 50 | 172 | **496** |
+| **All** | 2 | 6 | 145 | 121 | 50 | 173 | **497** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -191,6 +191,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Vampiros Extraterrestres na Amazônia* (`doc-giese-1991-vampiros-extraterrestres`) | Daniel Rebisso Giese | 1991 | Not located | [Colares reports, Para, Brazil, 1977-1978](events/colares-1977.md) |  |
 | *Crash at Corona* (`doc-friedman-berliner-1992-crash-at-corona`) | Stanton T. Friedman and Don Berliner | 1992 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [KC-97G crash south of Walker AFB, New Mexico, 26 June 1956](events/walker-afb-kc97-crash-1956.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *La vague OVNI belge ou le triomphe de la desinformation* (`doc-hallet-1992-triomphe-desinformation`) | Marc Hallet | 1992 | Not located | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
+| *UFO Chronicles of the Soviet Union: A Cosmic Samizdat* (`doc-vallee-1992-ufo-chronicles-soviet-union`) | Jacques Vallee | 1992 | Not located | [Crescent reports in the southwestern USSR, 18 October 1967](events/ussr-crescents-1967-10-18.md) |  |
 | *Unexplained! 347 Strange Sightings (Jerome Clark), Kelly entry* (`doc-clark-1993-unexplained-kelly`)<br>Section of Unexplained! 347 Strange Sightings (Clark, 1993) | Jerome Clark | 1993 | Pointer only | [Kelly-Hopkinsville encounter, Christian County, Kentucky, 21-22 August 1955](events/kelly-hopkinsville-1955.md) |  |
 | *George Knapp, "What the Russians Know About UFOs" (MUFON 1994 Symposium Proceedings)* (`doc-knapp-1994-mufon-proceedings-what-the-russians-know`) | George Knapp | 1994 | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
 | *Loren E. Gross, UFOs: A History, 1956 November-December ('The Fifth Horseman of the Apocalypse'), 1994, pp. 52-58* (`doc-gross-1994-fifth-horseman-1956-nov-dec`) | Loren E. Gross | 1994 | Known second-hand | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md); [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md) |  |
