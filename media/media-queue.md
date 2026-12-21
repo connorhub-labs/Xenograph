@@ -566,7 +566,7 @@ link either). Update the status when a batch is finished. Events that already ha
 | 467 | `evt-salt-lake-city-utah-1961-10-03` | Salt Lake City, Utah, 3 October 1961 | 1961-10-03 | stub | todo |
 | 468 | `evt-santa-ana-california-1965-08-03` | Santa Ana, California, traffic investigator's photographs, 3 August 1965 | 1965-08-03 | stub | todo |
 | 469 | `evt-santiago-chile-1965` | Santiago, Chile incident, 1965 |  | stub | todo |
-| 470 | `evt-southeast-lights-1969-01-06` | Lights over South Carolina, Georgia and Florida, 6-7 January 1969 | 1969-01-06 | stub | todo |
+| 470 | `evt-southeast-lights-1969-01-06` | Lights over South Carolina, Georgia and Florida, 6-7 January 1969 | 1969-01-06 | stub | done |
 | 471 | `evt-southwest-wave-1965-08-01` | Reports over Texas, New Mexico, Oklahoma and Kansas, 1-2 August 1965 | 1965-08-01 | stub | todo |
 | 472 | `evt-trinidad-colorado-1966-03` | Trinidad, Colorado, March 1966 | 1966-03 | stub | todo |
 | 473 | `evt-vandenberg-big-sur-1964` | Missile-test film reported by Lt. Bob Jacobs at Vandenberg, 1964 | 1964 | stub | todo |

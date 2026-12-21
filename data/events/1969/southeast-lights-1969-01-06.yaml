@@ -1,29 +1,371 @@
 id: evt-southeast-lights-1969-01-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Lights over South Carolina, Georgia and Florida, 6-7 January 1969
 category: uap
 period:
-  start:
-    as_written: about 7 p.m. last night
-    value: '1969-01-06'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-indexjournal-1969-01-07-strange-lights-greenwood
+  start: '1969-01-06'
   end: '1969-01-07'
 description: 'Newspapers and the APRO Bulletin reported a bright, colour-changing light seen from Greenwood, Greenville-Spartanburg
-  and near Swansea, South Carolina, between about 6:30 and 7:15 p.m. on Monday 6 January 1969, and again over Greenwood
-  on the Tuesday; an AP item from Eglin the next day tied coloured clouds to Air Force upper-air rocket tests, and Oberg
-  (2020) lists further reports from Auburndale, Florida. Not compiled yet: only the clippings posted by Sheaffer (2020)
-  have been read.'
+  and near Swansea, South Carolina, between about 6:30 and 7:15 p.m. on Monday 6 January 1969, and a red Moon-sized object
+  over Greenwood again on Tuesday about 7 p.m. An FAA tower spokesman offered "amateur rocketeer" as the only explanation;
+  an AP item from Eglin on 8 January said the Air Force was firing two upper-air rockets a night, producing coloured clouds,
+  and an Atlanta item reported hundreds of calls and a barium release. Oberg (2020), citing an online UFO chronology, lists
+  further reports from Auburndale, Florida, and from Spartanburg and Greenwood at the same hour. Jere Justus, Robert Sheaffer
+  and Oberg later tied the lights to Eglin rocket releases, in connection with Jimmy Carter''s Georgia report (evt-carter-georgia-1969).
+  Sources are thin: three clippings and one second-hand item; Blue Book files held here record nothing for these nights.'
 referenced_by:
   - doc-indexjournal-1969-01-07-strange-lights-greenwood
   - doc-greenvillenews-1969-01-08-altitude-tests-clouds
   - doc-apro-1969-03-bulletin-south-carolina-object
   - doc-oberg-2020-08-29-barium-clouds-carter
-members: {}
+members:
+  reports:
+    - rpt-1969-01-06-leary-carter
+    - rpt-1969-01-06-greenwood-swansea-sc
+    - rpt-1969-01-06-greenville-spartanburg-faa-apro
+    - rpt-1969-01-07-greenwood-red-object
+    - rpt-1969-01-07-atlanta-calls
+  documents:
+    - doc-indexjournal-1969-01-07-strange-lights-greenwood
+    - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+    - doc-apro-1969-03-bulletin-south-carolina-object
+    - doc-atlanta-1969-01-08-ufo-no-its-just-us
+    - doc-oberg-2020-08-29-barium-clouds-carter
+    - doc-afcrl-1970-0691-eglin-chemical-releases
+    - doc-cospar-1970-us-space-science-program-report
+    - doc-justus-2020-what-jimmy-carter-saw
+    - doc-sgu-2016-04-06-episode-561
+    - doc-sheaffer-2020-08-30-widespread-sightings
+    - doc-sheaffer-1977-07-humanist-carter-venus
+    - doc-sheaffer-2017-01-17-carter-venus-or-space-cloud
+  people:
+    - person:james-oberg
+    - person:jere-justus
+    - person:robert-sheaffer
+  analyses:
+    - ana-usaf-1969-01-08-eglin-rocket-statement
+    - ana-faa-tower-1969-01-07-amateur-rocketeer
+    - ana-oberg-2020-barium-clouds
+    - ana-justus-2016-barium-ag7626
+    - ana-justus-2020-kay-barium
+    - ana-sheaffer-2017-01-carter-barium-possibility
+  context:
+    - ctx-astro-1969-leary-carter
 record_meta:
   created: '2026-12-07'
+  updated: '2026-12-20'
   created_by: xenograph (claude)
+region: Upstate South Carolina (Greenwood, Greenville-Spartanburg, Swansea); further reports from Georgia and Florida
+write_up: docs/events/southeast-lights-1969-01-06.md
+case_types:
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: 6:30 to 7:15
+  source: doc-indexjournal-1969-01-07-strange-lights-greenwood
+  note: The longest span given by one witness, a driver between Swansea and Pelion; other tellings are shorter or give no
+    span.
+witnesses_summary:
+  - role: civilian
+    note: Residents and drivers around Greenwood and Swansea, and hundreds of callers in Atlanta.
+    source: rpt-1969-01-06-greenwood-swansea-sc
+  - role: pilot
+    note: An Eastern Airlines captain, unnamed, per the APRO Bulletin.
+    source: rpt-1969-01-06-greenville-spartanburg-faa-apro
+  - role: official
+    note: FAA tower staff at Greenville-Spartanburg.
+    source: rpt-1969-01-06-greenville-spartanburg-faa-apro
+objects_summary:
+  text: A white or bluish Moon-sized light, in places with an orange ball that turned red, seen at dusk toward the west or
+    south-west for up to about 45 minutes; a red Moon-sized object the next evening.
+  source: rpt-1969-01-06-greenwood-swansea-sc
+explanation_families:
+  - id: barium_cloud
+    label: A rocket chemical-release cloud
+  - id: amateur_rocket
+    label: An amateur rocket
+timeline:
+  - when: 1969-01-06 17:49 EST
+    start: 1969-01-06T17:49-05:00
+    what: Sunset at Leary, Georgia (the context record is for Leary; South Carolina sunset is within minutes); Moon rises
+      20:36.
+    records:
+      - ctx-astro-1969-leary-carter
+    sources:
+      - ref: ctx-astro-1969-leary-carter
+        strength: computed
+  - when: 1969-01-06 c. 18:30-19:15 EST
+    start: 1969-01-06T18:30-05:00
+    what: Reports from Swansea, Pelion, Greenwood and Greenville-Spartanburg of a bright, colour-changing light.
+    records:
+      - rpt-1969-01-06-greenwood-swansea-sc
+      - rpt-1969-01-06-greenville-spartanburg-faa-apro
+    sources:
+      - ref: doc-indexjournal-1969-01-07-strange-lights-greenwood
+        strength: verified_primary
+      - ref: doc-apro-1969-03-bulletin-south-carolina-object
+        strength: verified_primary
+  - when: 1969-01-06 18:41 EST
+    start: 1969-01-06T18:41-05:00
+    what: Flight AH7.671 launched from Eglin (23:41 UT), barium, apogee 202 km, per the flight table quoted by Oberg.
+    sources:
+      - ref: doc-oberg-2020-08-29-barium-clouds-carter
+        strength: secondary_only
+  - when: 1969-01-06 19:35 EST
+    start: 1969-01-06T19:35-05:00
+    what: Flight AG7.626 launched from Eglin (7 Jan 00:35 UT), TMA, apogee 153 km, per the Oberg table; Justus (2016) called
+      it barium (cf-barium-flight in evt-carter-georgia-1969).
+    records:
+      - ana-oberg-2020-barium-clouds
+      - ana-justus-2016-barium-ag7626
+    sources:
+      - ref: doc-oberg-2020-08-29-barium-clouds-carter
+        strength: secondary_only
+      - ref: doc-sgu-2016-04-06-episode-561
+        strength: secondary_only
+  - when: '1969-01-07'
+    start: '1969-01-07'
+    what: The Index-Journal (Greenwood) prints the lights and the FAA tower remark.
+    records:
+      - ana-faa-tower-1969-01-07-amateur-rocketeer
+    sources:
+      - ref: doc-indexjournal-1969-01-07-strange-lights-greenwood
+        strength: verified_primary
+  - when: 1969-01-07 18:38 EST
+    start: 1969-01-07T18:38-05:00
+    what: Flight AH7.672 launched from Eglin (23:38 UT), barium, apogee 217 km, per the Oberg table.
+    sources:
+      - ref: doc-oberg-2020-08-29-barium-clouds-carter
+        strength: secondary_only
+  - when: 1969-01-07 c. 19:00 EST
+    start: 1969-01-07T19:00-05:00
+    what: A red Moon-sized object over Greenwood again (Greenville News).
+    records:
+      - rpt-1969-01-07-greenwood-red-object
+    sources:
+      - ref: doc-greenvillenews-1969-01-08-altitude-tests-clouds
+        strength: verified_primary
+  - when: 1969-01-07 evening
+    start: 1969-01-07T19:00-05:00
+    what: Hundreds of calls in Atlanta about green clouds and a "red moon".
+    records:
+      - rpt-1969-01-07-atlanta-calls
+    sources:
+      - ref: doc-atlanta-1969-01-08-ufo-no-its-just-us
+        strength: secondary_only
+  - when: '1969-01-08'
+    start: '1969-01-08'
+    what: 'AP from Eglin (Greenville News p. 1): the Air Force says two rockets a night, producing coloured clouds, through
+      Wednesday; an Atlanta item names barium.'
+    records:
+      - ana-usaf-1969-01-08-eglin-rocket-statement
+    sources:
+      - ref: doc-greenvillenews-1969-01-08-altitude-tests-clouds
+        strength: verified_primary
+      - ref: doc-atlanta-1969-01-08-ufo-no-its-just-us
+        strength: secondary_only
+  - when: 1969-03
+    start: 1969-03
+    what: APRO Bulletin (Mar-Apr 1969, p. 4) prints the Eastern Airlines captain and FAA controller account.
+    records:
+      - rpt-1969-01-06-greenville-spartanburg-faa-apro
+    sources:
+      - ref: doc-apro-1969-03-bulletin-south-carolina-object
+        strength: verified_primary
+  - when: '2016-04-06'
+    start: '2016-04-06'
+    what: Justus links the Carter-night light to an Eglin barium rocket (Skeptics' Guide episode 561).
+    records:
+      - ana-justus-2016-barium-ag7626
+    sources:
+      - ref: doc-sgu-2016-04-06-episode-561
+        strength: secondary_only
+  - when: '2017-01-17'
+    start: '2017-01-17'
+    what: Sheaffer discusses a space-cloud possibility on his blog, including a 30-minute persistence suggestion.
+    records:
+      - ana-sheaffer-2017-01-carter-barium-possibility
+    sources:
+      - ref: doc-sheaffer-2017-01-17-carter-venus-or-space-cloud
+        strength: secondary_only
+  - when: 2020-06
+    start: 2020-06
+    what: Sheaffer posts the Index-Journal, Greenville News and APRO clippings as evidence of widespread sightings.
+    sources:
+      - ref: doc-sheaffer-2020-08-30-widespread-sightings
+        strength: secondary_only
+  - when: '2020-08-29'
+    start: '2020-08-29'
+    what: Oberg presents slides with the clippings, the Atlanta item, maps, a flight table and the online-chronology entries.
+    records:
+      - ana-oberg-2020-barium-clouds
+    sources:
+      - ref: doc-oberg-2020-08-29-barium-clouds-carter
+        strength: secondary_only
+conflicts:
+  - id: cf-launch-times
+    record: ana-usaf-1969-01-08-eglin-rocket-statement
+    field: launch times
+    description: When the Eglin rockets were launched on the night of 6 January.
+    status: open
+    candidates:
+      - value: 5:38 and 6:30 p.m. (zone not stated; Eglin is on Central time, which would be 6:38 and 7:30 p.m. EST)
+        refs:
+          - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - value: 18:41 EST (flight AH7.671) and 19:35 EST (AG7.626) on 6 Jan; AH7.672 at 18:38 EST on 7 Jan
+        refs:
+          - doc-oberg-2020-08-29-barium-clouds-carter
+        note: Flight table quoted by Oberg; the table itself was not read.
+    related_analyses:
+      - ana-usaf-1969-01-08-eglin-rocket-statement
+    next_step: 'Next: the AFCRL report and the AFGL flight summary.'
+  - id: cf-sighting-time
+    record: rpt-1969-01-06-greenwood-swansea-sc
+    field: observed.start
+    description: The time of the sighting on 6 January.
+    status: open
+    candidates:
+      - value: about 7 p.m.; 7 to 7:15; 6:30 to 7:15
+        refs:
+          - doc-indexjournal-1969-01-07-strange-lights-greenwood
+      - value: 6:30 to 7 p.m.
+        refs:
+          - doc-apro-1969-03-bulletin-south-carolina-object
+      - value: 7:15 p.m. (Carter's form, a different place; see evt-carter-georgia-1969)
+        refs:
+          - doc-iufob-1973-09-carter-sighting-form
+  - id: cf-date-of-reports
+    record: evt-southeast-lights-1969-01-06
+    field: period
+    description: Whether the reports are of one night or two.
+    status: open
+    candidates:
+      - value: Monday 6 January only (Index-Journal, APRO Bulletin)
+        refs:
+          - doc-indexjournal-1969-01-07-strange-lights-greenwood
+          - doc-apro-1969-03-bulletin-south-carolina-object
+      - value: 'Monday and Tuesday evenings (Greenville News: second night running; AP: calls both nights)'
+        refs:
+          - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - value: Tuesday evening calls (Atlanta item)
+        refs:
+          - doc-atlanta-1969-01-08-ufo-no-its-just-us
+  - id: cf-explanations-offered
+    record: evt-southeast-lights-1969-01-06
+    field: explanation
+    description: What was said at the time about the cause.
+    status: open
+    candidates:
+      - value: An "amateur rocketeer" (FAA tower spokesman)
+        refs:
+          - doc-indexjournal-1969-01-07-strange-lights-greenwood
+      - value: Air Force upper-air rocket tests producing coloured clouds
+        refs:
+          - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - value: A barium release from an Eglin rocket (Atlanta item)
+        refs:
+          - doc-atlanta-1969-01-08-ufo-no-its-just-us
+    related_analyses:
+      - ana-faa-tower-1969-01-07-amateur-rocketeer
+      - ana-usaf-1969-01-08-eglin-rocket-statement
+    next_step: Recorded as separate statements; none is ranked.
+open_questions:
+  - id: oq-which-rocket
+    question: Which rocket produced the clouds seen on 6 January, and was its payload barium or TMA? Justus (2016) and the
+      Oberg flight table differ (cf-barium-flight in evt-carter-georgia-1969).
+    records:
+      - ana-oberg-2020-barium-clouds
+      - ana-justus-2016-barium-ag7626
+    next_sources:
+      - doc-afcrl-1970-0691-eglin-chemical-releases
+      - doc-cospar-1970-us-space-science-program-report
+  - id: oq-launch-zone
+    question: What time zone do the AP launch times (5:38 and 6:30 p.m.) use, and which sightings fit which launch?
+    records:
+      - ana-usaf-1969-01-08-eglin-rocket-statement
+    next_sources:
+      - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+  - id: oq-same-object
+    question: Were the Index-Journal and APRO "object" the same thing as the clouds the Air Force described? This is a hypothesis
+      of later writers, not shown by the 1969 items.
+    records:
+      - rpt-1969-01-06-greenwood-swansea-sc
+      - rpt-1969-01-06-greenville-spartanburg-faa-apro
+    next_sources:
+      - doc-oberg-2020-08-29-barium-clouds-carter
+  - id: oq-blue-book
+    question: Did Project Blue Book, NICAP or another group file anything on these nights? No South Carolina, Georgia or Florida
+      case for 6-7 January is in the Blue Book files held here.
+    records:
+      - evt-southeast-lights-1969-01-06
+  - id: oq-other-states
+    question: What other Georgia and Florida reports exist beyond the Atlanta item and the Auburndale entry Oberg cites from
+      an online chronology (not read here)?
+    records:
+      - rpt-1969-01-07-atlanta-calls
+    next_sources:
+      - doc-oberg-2020-08-29-barium-clouds-carter
+  - id: oq-eastern-captain
+    question: Who was the Eastern Airlines captain, which flight, and where was it? The Bulletin summary gives none of this.
+    records:
+      - rpt-1969-01-06-greenville-spartanburg-faa-apro
+    next_sources:
+      - doc-apro-1969-03-bulletin-south-carolina-object
+claims_ledger:
+  - claim: The lights were caused by Air Force rocket tests.
+    status_as_written: 'AP (8 Jan 1969): the Air Force said rocket tests were producing coloured clouds; the AP item does
+      not tie a given sighting to a launch.'
+    refs:
+      - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - doc-atlanta-1969-01-08-ufo-no-its-just-us
+  - claim: The lights were an amateur rocket.
+    status_as_written: One FAA tower spokesman, as quoted on 7 Jan 1969; no launch named.
+    refs:
+      - doc-indexjournal-1969-01-07-strange-lights-greenwood
+    independent_sources: none
+  - claim: Hundreds of people saw the clouds.
+    status_as_written: AP says hundreds of calls came in on Monday and Tuesday; the Atlanta item says hundreds of Atlantans
+      called.
+    refs:
+      - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - doc-atlanta-1969-01-08-ufo-no-its-just-us
+  - claim: An Eastern Airlines captain and an FAA controller saw a large changing object.
+    status_as_written: APRO Bulletin summary (Mar-Apr 1969); neither is named.
+    refs:
+      - doc-apro-1969-03-bulletin-south-carolina-object
+narrative_drift:
+  - topic: Cause
+    earliest: 'Unexplained light; FAA tower: "amateur rocketeer" (Index-Journal, 7 Jan 1969)'
+    later: Air Force upper-air rocket tests (AP, 8 Jan 1969); no rocket mentioned in the APRO Bulletin summary (Mar 1969);
+      barium cloud from a named Eglin flight, flight number disputed (2016-2020)
+    refs:
+      - doc-indexjournal-1969-01-07-strange-lights-greenwood
+      - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - doc-apro-1969-03-bulletin-south-carolina-object
+      - doc-sgu-2016-04-06-episode-561
+      - doc-oberg-2020-08-29-barium-clouds-carter
+  - topic: Appearance
+    earliest: White light bigger than the Moon with an orange ball turning red; bluish light with a white ray (Index-Journal)
+    later: As big as the Moon, changing colour and growing (APRO); red Moon-sized object (Greenville News, Tue); green clouds
+      and a "red moon" (Atlanta item)
+    refs:
+      - doc-indexjournal-1969-01-07-strange-lights-greenwood
+      - doc-apro-1969-03-bulletin-south-carolina-object
+      - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - doc-atlanta-1969-01-08-ufo-no-its-just-us
+  - topic: Witnesses
+    earliest: Residents and drivers around Greenwood and Swansea (Index-Journal; names not carried)
+    later: An Eastern Airlines captain and an FAA controller with binoculars (APRO); hundreds of callers (AP, Atlanta item)
+    refs:
+      - doc-indexjournal-1969-01-07-strange-lights-greenwood
+      - doc-apro-1969-03-bulletin-south-carolina-object
+      - doc-greenvillenews-1969-01-08-altitude-tests-clouds
+      - doc-atlanta-1969-01-08-ufo-no-its-just-us
+  - topic: Place
+    earliest: Greenwood, Swansea, Pelion, Greenville-Spartanburg (press)
+    later: Spartanburg, Greenwood, Leary, Georgia and Auburndale, Florida mapped together (Oberg 2020)
+    refs:
+      - doc-indexjournal-1969-01-07-strange-lights-greenwood
+      - doc-oberg-2020-08-29-barium-clouds-carter
