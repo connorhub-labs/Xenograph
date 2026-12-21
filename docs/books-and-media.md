@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 71 | 42 | 110 | 329 |
+| [Books](#books) | 1 | 2 | 103 | 71 | 42 | 111 | 330 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 124 | 52 | 188 | **517** |
+| **All** | 2 | 6 | 145 | 124 | 52 | 189 | **518** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -116,6 +116,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Physical Traces Associated with UFO Sightings: A Preliminary Catalogue* (`doc-phillips-1975-physical-traces-catalogue`) | Ted Phillips | 1975 | Not located | [South Johnstone, Queensland: sugar-mill locomotive crew and a bright light, 5 November 1971](events/south-johnstone-1971-11-05.md) |  |
 | *Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study, chapter 3: The Condon Study* (`doc-mccarthy-dissertation-ch3-condon-study`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | 1975 | Chapter read in full (not the whole dissertation) | [Condon Report and National Academy of Sciences review made public](events/condon-report-release-1969-01.md); [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md) |  |
 | *The Edge of Reality* (`doc-hynek-vallee-1975-edge-of-reality`) | J. Allen Hynek and Jacques Vallee | 1975 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md); [Apollo 8 'bogie' story, 1968](events/apollo-8-1968.md); [Gemini 10 crew object reports, 1966](events/gemini-10-1966.md); [Gemini 7 'bogey' and particle reports, 1965](events/gemini-7-1965.md); [Mercury-Atlas 7 (Aurora 7) white particles and fireflies, 1962](events/mercury-atlas-7-1962.md); [Mercury-Atlas 8 (Sigma 7) particles, light and glow reports, 1962](events/mercury-atlas-8-1962.md); [Mercury-Atlas 9 (Faith 7) fireflies, reddish glow and beacon, 1963](events/mercury-atlas-9-1963.md); [Voskhod 1 'disc formation' story, 1964](events/voskhod-1-1964.md); [Voskhod 2 'object at reentry' story, 1965](events/voskhod-2-1965.md) |  |
+| *The Edge of Reality (Hynek and Vallee, 1975), astronaut sightings list compiled by George Fawcett* (`doc-fawcett-1975-edge-of-reality-astronaut-list`) | not stated | 1975 | Not located | Gemini 11 crew report of a tumbling object and photographs (`evt-gemini-11-1966`) |  |
 | *The UFO Controversy in America* (`doc-jacobs-1975-ufo-controversy-in-america`) | David M. Jacobs | 1975 | Pointer only | [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md); The 1953 Robertson panel set the government's policy of playing down UFOs (`clm-robertson-panel-set-ufo-policy`) |  |
 | *The Unidentified: Notes Toward Solving the UFO Mystery* (`doc-clark-coleman-1975-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs, An Air Force Dilemma* (`doc-quintanilla-1975-air-force-dilemma`) | Hector Quintanilla, Jr. | 1975 | Pages or parts checked | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
