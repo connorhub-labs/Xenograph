@@ -18,7 +18,7 @@ that deserve more get a full event, which then lists the light record among its 
 |---|---|---|
 | Releases | 0 |  |
 | Documents | 93 | 84 located, 5 verified_ocr, 3 verified, 1 secondary_only |
-| Events | 48 | 6 stubs, 42 compiled |
+| Events | 49 | 6 stubs, 43 compiled |
 | Analyses | 12124 | 3 different authors |
 | Reports | 14917 |  |
 | Conflicts | 0 |  |
@@ -626,7 +626,9 @@ file has not been compared.
 
 Linked despite a one-day date difference: Edwards AFB, 2 May, "Balloon (PHOTO)", taken to belong to `evt-edwards-afb-california-1957-05-03` (McDonald dates it 3 May; see `cf-edwards57-date`).
 
-Close but not linked, because the date or detail differs: Scotia, Nebraska, 5 November (the stub has 3 November); and a
+Linked despite a two-day date difference: Scotia, Nebraska, 5 November, evaluated "Other (UNRELIABLE REPORT)", taken to belong to `evt-scotia-nebraska-1957-11-03` (see `cf-scotia57-date`).
+
+Close but not linked, because the date or detail differs: a
 not-case line for Amarillo on 3 November (the stub has 2 November).
 
 Entries without an event that stand out: the 14 unidentified above; radar and visual entries with two evaluations, such
