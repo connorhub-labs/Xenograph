@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 71 | 42 | 111 | 330 |
+| [Books](#books) | 1 | 2 | 103 | 71 | 42 | 112 | 331 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 124 | 52 | 189 | **518** |
+| **All** | 2 | 6 | 145 | 124 | 52 | 190 | **519** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -306,6 +306,7 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *Dreamland: An Autobiography* (`doc-lazar-2019-dreamland`) | Bob Lazar | 2019 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Pascagoula - The Story Continues: New Evidence & New Witnesses* (`doc-parker-2019-story-continues`) | Calvin Parker | 2019 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Magyar ufó-akták (László Miskolci; title as given second-hand)* (`doc-miskolci-magyar-ufo-akta-book`) | Miskolci László | 2020 | Not located | [Hungary, June 1947: silvery balls reported](events/hungary-silver-balls-1947-06.md) |  |
+| *Marilyn Hudson, Sooner Saucers (2020)* (`doc-hudson-2020-sooner-saucers`) | Marilyn Hudson | 2020 | Not located | [Reports over Oklahoma, Texas, Kansas and New Mexico, 31 July - 5 August 1965](events/southwest-wave-1965-08-01.md) |  |
 | *Roswell: The Ultimate Cold Case* (`doc-carey-schmitt-2020-ultimate-cold-case`) | Thomas J. Carey and Donald R. Schmitt | 2020 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
 | *A Noite Oficial dos UFOs no Brasil* (`doc-camargo-2021-noite-oficial`) | Jackson Luiz Camargo | 2021 | Known second-hand | [Brazil's 'official UFO night' (Noite Oficial dos OVNIs), 19-20 May 1986](events/brazil-official-ufo-night-1986.md) |  |
 | *In Plain Sight* (`doc-coulthart-2021-in-plain-sight`) | Ross Coulthart | 2021 | Pointer only | [Alien technology and reverse engineering](topics/alien-technology.md) |  |
