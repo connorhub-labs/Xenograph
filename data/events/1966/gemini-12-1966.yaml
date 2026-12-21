@@ -1,28 +1,217 @@
 id: evt-gemini-12-1966
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Gemini 12 crew report of four objects or lights in a row, November 1966
 category: uap
 period:
-  start:
-    as_written: November 11, 1966
-    value: '1966-11-11'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-oberg-1978-astronaut-ufo-sightings
-    verification: verified_ocr
-    pages: list entry
-    note: The Condon Report chapter on astronaut observations is also cited for the month (November 1966).
-description: 'A list quoted by Oberg has Jim Lovell and Edwin Aldrin seeing four objects in a row; Oberg says these were
-  four bags the crew had thrown overboard. The Condon Report chapter on astronaut observations describes four star-like
-  objects in a row, takes them to be items the crew had discarded, and records that John Keel questioned this. Not
-  compiled yet.'
+  start: '1966-11-11'
+  end: '1966-11-15'
+  note: 'The flight (launch day per Oberg). The sighting''s own day is not given: Oberg''s entry dates it to launch day, Condon''s
+    chapter gives the month, and the discard of the ELSS is at about 66 hours elapsed.'
+description: 'In November 1966 Jim Lovell and Edwin Aldrin, on Gemini 12, saw four objects lined up in a row at sunrise that
+  Lovell said were not stars. He told the crew debriefing they must have been items the crew had tossed overboard. The Condon
+  Report prints his words and counts the discards as the extravehicular life support system plus three bags, against John
+  Keel, who as quoted counted three bags and called the four objects unidentifiable; James Oberg later said four trash bags.
+  Little is available beyond these retellings: no contemporary press and no time of the sighting were found.'
 referenced_by:
   - doc-oberg-1978-astronaut-ufo-sightings
   - doc-condon-1969-sec3-ch6-astronaut-observations
-members: {}
+members:
+  reports:
+    - rpt-1966-11-gemini-12-four-objects-in-a-row
+  documents:
+    - doc-condon-1969-sec3-ch6-astronaut-observations
+    - doc-oberg-1978-astronaut-ufo-sightings
+    - doc-keel-1967-astronauts-report-ufos-in-outer-space
+    - doc-nasa-1966-gt12-air-to-ground-and-onboard-transcript
+    - doc-nasa-1966-gt12-pao-transcript
+    - doc-nasa-1966-gemini-12-technical-debriefing
+  people:
+    - person:james-a-lovell
+    - person:buzz-aldrin
+    - person:franklin-roach
+    - person:james-oberg
+    - person:george-fawcett
+  analyses:
+    - ana-roach-1969-gemini-12-four-discards-elss-plus-three-bags
+    - ana-keel-1967-gemini-12-four-unidentifiable-objects
+    - ana-oberg-1978-gemini-12-four-trash-bags
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Low Earth orbit
+write_up: docs/events/gemini-12-1966.md
+case_types:
+  - aircrew
+  - lights
+witnesses_summary:
+  - role: official
+    count: 2
+    note: The two-man Gemini 12 crew.
+    source: rpt-1966-11-gemini-12-four-objects-in-a-row
+objects_summary:
+  text: Four objects lined up in a row at sunrise, which Lovell said were not stars and must have been items the crew had
+    discarded.
+  source: rpt-1966-11-gemini-12-four-objects-in-a-row
+explanation_families:
+  - id: discarded_equipment
+    label: Equipment and bags the crew had discarded
+  - id: not_identified
+    label: Reported as unidentifiable
+timeline:
+  - when: 11-15 Nov 1966
+    start: '1966-11-11'
+    what: Gemini 12 flight (launch day per Oberg). Dates other than the launch day were not read in the sources used.
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+  - when: about 66 h 9 min into the flight
+    start: '1966-11-14'
+    what: During the last standup EVA the ELSS is thrown away; two minutes later Aldrin remarks that the discarded items are
+      straight above the capsule. The calendar day is inferred from the elapsed time and is not stated in the transcript.
+    records:
+      - rpt-1966-11-gemini-12-four-objects-in-a-row
+    sources:
+      - ref: doc-nasa-1966-gt12-air-to-ground-and-onboard-transcript
+        strength: verified_ocr_or_transcription
+  - when: 2, 3 or 4 orbits later, at sunrise (time not stated)
+    start: '1966-11-14'
+    what: Per Lovell in the debriefing, the crew see four objects lined up in a row. The day is inferred from the discard
+      time and is not stated.
+    records:
+      - rpt-1966-11-gemini-12-four-objects-in-a-row
+    sources:
+      - ref: doc-condon-1969-sec3-ch6-astronaut-observations
+        strength: verified_primary
+  - when: 23 Nov 1966
+    start: '1966-11-23'
+    what: Date of a press conference at which, per Keel's article, Lovell spoke of the four objects. Not checked against any
+      press.
+    sources:
+      - ref: doc-condon-1969-sec3-ch6-astronaut-observations
+        strength: secondary_only
+  - when: '1967'
+    start: '1967'
+    what: Keel's article in a Dell magazine, quoted by Condon.
+    sources:
+      - ref: doc-condon-1969-sec3-ch6-astronaut-observations
+        strength: secondary_only
+      - ref: doc-keel-1967-astronauts-report-ufos-in-outer-space
+        strength: secondary_only
+  - when: '1969'
+    start: '1969'
+    what: The Condon Report prints Lovell's debriefing words and the reply to Keel.
+    sources:
+      - ref: doc-condon-1969-sec3-ch6-astronaut-observations
+        strength: verified_primary
+  - when: Fall 1978
+    start: '1978'
+    what: Oberg's article reads the entry as four trash bags.
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-gem12-identity
+    record: rpt-1966-11-gemini-12-four-objects-in-a-row
+    field: what the four items were
+    description: What the four discarded items are said to have been.
+    status: open
+    candidates:
+      - value: four bags of trash
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+      - value: the ELSS plus three bags
+        refs:
+          - doc-condon-1969-sec3-ch6-astronaut-observations
+      - value: three small plastic garbage bags (as Keel is quoted)
+        refs:
+          - doc-condon-1969-sec3-ch6-astronaut-observations
+    related_analyses:
+      - ana-oberg-1978-gemini-12-four-trash-bags
+      - ana-roach-1969-gemini-12-four-discards-elss-plus-three-bags
+      - ana-keel-1967-gemini-12-four-unidentifiable-objects
+    next_step: Read the Gemini 12 astronaut debriefing and the post-flight press conference.
+  - id: cf-gem12-date
+    record: evt-gemini-12-1966
+    field: date
+    description: The day of the sighting.
+    status: open
+    candidates:
+      - value: 11 November 1966 (launch day)
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+      - value: later in the flight; discard about 66 h elapsed
+        refs:
+          - doc-nasa-1966-gt12-air-to-ground-and-onboard-transcript
+          - doc-condon-1969-sec3-ch6-astronaut-observations
+    next_step: Find the elapsed time of the sunrise sighting.
+  - id: cf-gem12-interval
+    record: rpt-1966-11-gemini-12-four-objects-in-a-row
+    field: interval since the discard
+    description: How long after the discard the objects were seen.
+    status: open
+    candidates:
+      - value: about an hour earlier
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+      - value: 2, 3 or possibly 4 orbits later
+        refs:
+          - doc-condon-1969-sec3-ch6-astronaut-observations
+    related_analyses:
+      - ana-oberg-1978-gemini-12-four-trash-bags
+open_questions:
+  - id: oq-gem12-time
+    question: At what elapsed time was the row of four objects seen, and was it said on air or only in the debriefing? The
+      transcript search found no such call.
+  - id: oq-gem12-debrief
+    question: What does the original GT-12 astronaut debriefing say around page K/3-4 beyond the lines Condon quotes?
+  - id: oq-gem12-keel
+    question: What is Keel's full wording, and where did he get the 23 November press conference?
+  - id: oq-gem12-press
+    question: Did any November 1966 newspaper report the sighting?
+  - id: oq-gem12-oberg
+    question: On what does Oberg base 'four bags' and 'an hour earlier'?
+claims_ledger:
+  - claim: Lovell and Aldrin saw four objects lined up in a row that were not stars.
+    status_as_written: Quoted from Lovell's debriefing
+    independent_sources: one debriefing, quoted in the Condon Report
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-oberg-1978-astronaut-ufo-sightings
+  - claim: The four objects were items the crew had discarded.
+    status_as_written: Lovell's own supposition; Roach and Oberg agree on the type, not the count
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-oberg-1978-astronaut-ufo-sightings
+  - claim: The crew reported four unidentifiable objects.
+    status_as_written: Keel, as quoted by Condon
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-keel-1967-astronauts-report-ufos-in-outer-space
+  - claim: The crew threw out three bags.
+    status_as_written: Lovell's debriefing; the ELSS made a fourth item
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-nasa-1966-gt12-air-to-ground-and-onboard-transcript
+narrative_drift:
+  - topic: What was thrown out
+    earliest: 'Debriefing, 1966: the ELSS and three bags.'
+    later: '1967 Keel: three small plastic bags of garbage; 1978 Oberg: four bags of trash.'
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-keel-1967-astronauts-report-ufos-in-outer-space
+      - doc-oberg-1978-astronaut-ufo-sightings
+  - topic: Status of the objects
+    earliest: '1966 debriefing: not stars, and must have been the discarded items.'
+    later: '1967 Keel: four unidentifiable objects; 1978 Oberg: a deliberate misquotation by a UFO-book author.'
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-oberg-1978-astronaut-ufo-sightings
+  - topic: Interval
+    earliest: 'Debriefing: 2 to 4 orbits after the discard.'
+    later: '1978 Oberg: an hour earlier.'
+    refs:
+      - doc-condon-1969-sec3-ch6-astronaut-observations
+      - doc-oberg-1978-astronaut-ufo-sightings
