@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 69 | 41 | 97 | 313 |
+| [Books](#books) | 1 | 2 | 103 | 69 | 41 | 98 | 314 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 67 | 106 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 145 | 121 | 50 | 174 | **498** |
+| **All** | 2 | 6 | 145 | 121 | 50 | 175 | **499** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
