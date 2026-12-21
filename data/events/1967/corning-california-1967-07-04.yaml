@@ -1,24 +1,279 @@
 id: evt-corning-california-1967-07-04
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Corning, California, 4 July 1967
 category: uap
 period:
-  start:
-    as_written: July 4, 1967
-    value: '1967-07-04'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 74.
-description: 'Case 40 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 74). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1967-07-04'
+  end: '1967-07-04'
+  note: Near dawn; the police log entry is timed 5:10 a.m. (symposium record p. 74).
+description: At about dawn on 4 July 1967 three men at an all-night bowling alley in Corning, Tehama County, California (the
+  proprietor and two police officers) saw a silent flattened-sphere or football-shaped object with a bright light on top,
+  hovering at a few hundred feet near Highway 5; it drifted south, then accelerated away within seconds. Two other witnesses
+  on the highway saw it from a second place. The main account is James McDonald's interviews, printed in his 1968 House symposium
+  statement as Case 40; a police log entry, a wire story and a NICAP chronology give brief versions that differ in time, shape
+  and duration. No Project Blue Book entry or official evaluation has been found. Sources are thin.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - rpt-1967-07-04-corning-mcdonald-interviews
+    - rpt-1967-07-04-corning-police-log-and-press
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-time-1967-08-04-fresh-look-flying-saucers
+    - doc-ap-1967-corning-police-see-ufo
+    - doc-corning-pd-1967-07-04-complaint-log
+    - doc-nicap-1967-ufo-chronology
+    - doc-corning-daily-observer-1967-07-06
+    - doc-redding-writer-1970-01-14-letter-hynek
+    - doc-vaughan-1995-ufo-book-corning
+  people:
+    - person:james-mcdonald
+    - person:j-allen-hynek
+    - person:frank-rakes
+    - person:james-overton
+    - person:jay-munger
+    - witness:corning-1967-07-04-highway-pair
+    - witness:corning-1967-07-04-redding-writer
+  analyses:
+    - ana-mcdonald-1968-corning-photo-question
+    - ana-redding-writer-1970-fireworks-icbm
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Corning, Tehama County, California, USA
+write_up: docs/events/corning-california-1967-07-04.md
+case_types:
+  - other
+  - lights
+duration:
+  as_written: about 1.5-2 minutes plus 10-20 seconds (McDonald); 3-4 minutes (wire story)
+  approx_minutes: 3
+  source: rpt-1967-07-04-corning-mcdonald-interviews
+  note: Sources differ; see cf-corning-duration.
+witnesses_summary:
+  - role: police
+    count: 2
+    note: Two police officers on duty.
+    source: rpt-1967-07-04-corning-mcdonald-interviews
+  - role: civilian
+    count: 3
+    note: The proprietor of an all-night bowling alley and two independent witnesses on the highway, unnamed (NICAP says at
+      least five witnesses in all).
+    source: rpt-1967-07-04-corning-mcdonald-interviews
+objects_summary:
+  text: One flattened-sphere or football-shaped object with a bright light shining up from its top and a dimmer one down from
+    beneath, silent, hovering at a few hundred feet, then drifting south and accelerating away.
+  source: rpt-1967-07-04-corning-mcdonald-interviews
+explanation_families:
+  - id: not_identified
+    label: Object seen as reported
+  - id: fireworks_or_launch
+    label: Fireworks or a missile launch (proposed and set aside by one correspondent)
+timeline:
+  - when: 4 Jul, ~5:10
+    start: 1967-07-04T05:10
+    what: 'A police complaint log entry (Complaint 29) records an unidentified flying object: round, about 500 ft up, two
+      white lights, moving south, no sound.'
+    records:
+      - rpt-1967-07-04-corning-police-log-and-press
+    sources:
+      - ref: doc-corning-pd-1967-07-04-complaint-log
+        strength: secondary_only
+  - when: 4 Jul, near dawn
+    start: 1967-07-04T05:15
+    what: Munger sees the object through his window while having coffee with two officers; the three go to the parking lot
+      and watch it hover at a few hundred feet. Two other witnesses see it from the highway. NICAP gives 5:15 a.m. PDT.
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-1967-ufo-chronology
+        strength: secondary_only
+  - when: 4 Jul, near dawn
+    start: 1967-07-04T05:16
+    what: Munger goes in to phone his wife (1.5-2 minutes by his later estimate); when he returns the object has moved about
+      a quarter mile south, then accelerates and is out of sight to the south in 10-20 seconds.
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 6 Jul
+    start: '1967-07-06'
+    what: The Corning Daily Observer prints a local account (cited by NICAP; text not seen).
+    sources:
+      - ref: doc-corning-daily-observer-1967-07-06
+        strength: located
+  - when: 4 Aug
+    start: '1967-08-04'
+    what: Time prints an essay on the UFO debate that, as read second-hand, mentions the Corning officers and calls the object
+      cigar-shaped.
+    sources:
+      - ref: doc-time-1967-08-04-fresh-look-flying-saucers
+        strength: located
+  - when: 29 Jul
+    start: '1968-07-29'
+    what: McDonald presents the case as Case 40 in his statement to the House symposium (printed pp. 74-75).
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 14 Jan
+    start: '1970-01-14'
+    what: A Redding writer sends Hynek a letter that sets aside fireworks and a Vandenberg launch.
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+    sources:
+      - ref: doc-redding-writer-1970-01-14-letter-hynek
+        strength: secondary_only
+conflicts:
+  - id: cf-corning-time
+    field: observed.start
+    record: rpt-1967-07-04-corning-mcdonald-interviews
+    description: When the object was seen.
+    status: open
+    candidates:
+      - value: near dawn
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: about daybreak
+        refs:
+          - doc-ap-1967-corning-police-see-ufo
+      - value: 5:10 a.m. (log entry time)
+        refs:
+          - doc-corning-pd-1967-07-04-complaint-log
+      - value: 5:15 a.m. PDT
+        refs:
+          - doc-nicap-1967-ufo-chronology
+    next_step: 'Lean: none. Next: the Corning Daily Observer of 6 Jul 1967.'
+  - id: cf-corning-shape
+    field: features.shape
+    record: rpt-1967-07-04-corning-mcdonald-interviews
+    description: What shape the object had.
+    status: open
+    candidates:
+      - value: large flattened sphere or possibly football-shaped, lights above and below
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: round with two white lights
+        refs:
+          - doc-corning-pd-1967-07-04-complaint-log
+      - value: cigar-shaped (Time essay, as read second-hand)
+        refs:
+          - doc-time-1967-08-04-fresh-look-flying-saucers
+    next_step: 'Lean: none. Next: re-read the Time essay.'
+  - id: cf-corning-size-distance
+    field: features.altitude
+    record: rpt-1967-07-04-corning-mcdonald-interviews
+    description: Size and height.
+    status: open
+    candidates:
+      - value: 50-100 ft across, hovering a few hundred feet up
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: 300-500 ft up, a quarter mile off
+        refs:
+          - doc-ap-1967-corning-police-see-ufo
+      - value: about 500 ft up
+        refs:
+          - doc-corning-pd-1967-07-04-complaint-log
+    next_step: 'Lean: none.'
+  - id: cf-corning-duration
+    field: observed.duration
+    record: rpt-1967-07-04-corning-mcdonald-interviews
+    description: How long the object was in view.
+    status: open
+    candidates:
+      - value: about 1.5-2 minutes while Munger phoned, plus 10-20 seconds after it accelerated
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: 3-4 minutes
+        refs:
+          - doc-ap-1967-corning-police-see-ufo
+    next_step: 'Lean: none.'
+  - id: cf-corning-witnesses
+    field: witnesses.count
+    record: rpt-1967-07-04-corning-mcdonald-interviews
+    description: How many witnesses.
+    status: open
+    candidates:
+      - value: four interviewed by McDonald, at two locations
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: at least five, at two locations (NICAP)
+        refs:
+          - doc-nicap-1967-ufo-chronology
+    next_step: 'Lean: none.'
+open_questions:
+  - id: oq-corning-bluebook
+    question: Was the sighting reported to Project Blue Book? No entry for Corning in July 1967 was found among the saved
+      records.
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+  - id: oq-corning-observer
+    question: What did the Corning Daily Observer of 6 July 1967 and nearby papers (Red Bluff, Chico, Sacramento) print?
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+      - rpt-1967-07-04-corning-police-log-and-press
+    next_sources:
+      - doc-corning-daily-observer-1967-07-06
+  - id: oq-corning-ap-date
+    question: What is the date, headline and full text of the wire story that the transcription reproduces?
+    records:
+      - rpt-1967-07-04-corning-police-log-and-press
+    next_sources:
+      - doc-ap-1967-corning-police-see-ufo
+  - id: oq-corning-radar
+    question: Did any radar record the object? The only mention is one officer's belief, as reported in a 1970 letter.
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+    next_sources:
+      - doc-redding-writer-1970-01-14-letter-hynek
+  - id: oq-corning-investigators
+    question: Which officials questioned an officer, as the 1970 letter says, and what did they record?
+    records:
+      - rpt-1967-07-04-corning-mcdonald-interviews
+    next_sources:
+      - doc-redding-writer-1970-01-14-letter-hynek
+claims_ledger:
+  - claim: The object was seen from two places whose lines of sight crossed over Highway 5 just west of Corning.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+    status_as_written: McDonald says the interviews confirm the location; he gives no map or notes.
+  - claim: The object was not shown on radar at Red Bluff.
+    refs:
+      - doc-redding-writer-1970-01-14-letter-hynek
+    status_as_written: A single correspondent in 1970 gives this as an officer's belief; no radar record has been found.
+  - claim: The sighting was caused by fireworks or a missile launch from Vandenberg.
+    refs:
+      - doc-redding-writer-1970-01-14-letter-hynek
+    status_as_written: The same correspondent set both aside by bearing; no one in the records found here argues for either.
+narrative_drift:
+  - topic: Shape and lights
+    earliest: Round, two white lights (police log, 4 Jul 1967); a huge white light on the top (wire story)
+    later: Large flattened sphere or football-shaped, brilliant light up and dimmer light down (McDonald, 1968); cigar-shaped
+      (Time, 4 Aug 1967, second-hand)
+    refs:
+      - doc-corning-pd-1967-07-04-complaint-log
+      - doc-ap-1967-corning-police-see-ufo
+      - doc-time-1967-08-04-fresh-look-flying-saucers
+      - doc-hssa-1968-07-29-symposium
+  - topic: Time in view
+    earliest: 3-4 minutes (wire story)
+    later: About 1.5-2 minutes plus 10-20 seconds (McDonald, 1968)
+    refs:
+      - doc-ap-1967-corning-police-see-ufo
+      - doc-hssa-1968-07-29-symposium
+  - topic: Number of witnesses
+    earliest: Three men named in the wire story
+    later: Four interviewed by McDonald (1968); at least five (NICAP chronology)
+    refs:
+      - doc-ap-1967-corning-police-see-ufo
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-1967-ufo-chronology
