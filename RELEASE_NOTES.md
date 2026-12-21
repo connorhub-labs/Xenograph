@@ -1,4 +1,4 @@
-# v0.155.0
+# v0.156.0
 
 10 build branches merged. New write-ups: 10. Fold-in branches: 0.
 
@@ -16,3 +16,5 @@
 Merge notes: the Cloverdale branch conflicted with main on the Chalker 2020 "Great UFO Daze of Oz" document record (two URL variants for the same blog post; the main-side entry was kept) and on the generated books-and-media list; five more branches conflicted only on that generated list. It was regenerated. No branch changed `validate/` or `schema/`. No fold-in branches were in this set, so no fold-in citation check applied.
 
 Wording fix made after the merge, so the site check passes: in the Redlands event record one conflict description now says "rescue unit" in place of a banned word (the source wording is kept in the witness-group record).
+
+This release was rebuilt on top of main after v0.155.0 (La Madera, Wolfeboro, Tulsa, Cedar City) was published; the merge conflicted on the README, these notes and the generated books-and-media list, and all three were regenerated or recombined.
