@@ -1,24 +1,89 @@
 id: evt-wolfeboro-new-hampshire-1962-05-14
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Wolfeboro, New Hampshire, 14 May 1962
 category: uap
 period:
-  start:
-    as_written: May 14, 1962
-    value: '1962-05-14'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-webb-1965-08-30-hill-case
-    pages: '18'
-description: 'A case Walter Webb investigated and cites in his 1965 Hill report: two young people who said they blacked
-  out during a UFO encounter and saw psychiatrists. Not compiled yet: these details come only from that mention.'
+  start: '1962-05-14'
+  end: '1962-05-14'
+  note: Date as written in the title of the Webb report, May 14, 1962 (cited on p.18 of his 1965 report).
+description: 'On 14 May 1962, according to the title of a report by Walter Webb of NICAP, two young students at Wolfeboro,
+  New Hampshire, apparently blacked out during a UFO encounter and later asked for psychiatric help. Webb mentions the case
+  once, on p.18 of his 1965 Hill report, as a parallel to the doctors'' approach there. His separate report was not found,
+  and no press, official or skeptic source was found: everything here rests on that one second-hand passage.'
 referenced_by:
   - evt-hill-new-hampshire-1961-09-19
   - doc-webb-1965-08-30-hill-case
-members: {}
+members:
+  reports:
+    - rpt-1962-05-14-wolfeboro-students
+  documents:
+    - doc-webb-1965-08-30-hill-case
+    - doc-webb-1962-wolfeboro-incident
+  people:
+    - person:walter-webb
+    - group:wolfeboro-1962-students
+    - group:wolfeboro-1962-psychiatrists
+  analyses:
+    - ana-webb-1965-wolfeboro-parallel
+    - ana-wolfeboro-1962-psychiatrists-as-reported
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+conflicts: []
+region: Wolfeboro, New Hampshire
+write_up: docs/events/wolfeboro-new-hampshire-1962.md
+case_types:
+  - close_encounter
+  - physiological_effects
+witnesses_summary:
+  - role: civilian
+    note: Two young students, probably minors, not named.
+    source: rpt-1962-05-14-wolfeboro-students
+objects_summary:
+  text: No object is described in the passage read.
+  source: rpt-1962-05-14-wolfeboro-students
+explanation_families:
+  - id: account_as_given
+    label: Account taken as reported (Webb)
+  - id: conventional_explanations
+    label: Conventional explanations (the two psychiatrists, as reported by Webb)
+timeline:
+  - when: 14 May 1962
+    start: '1962-05-14'
+    what: Date of the incident as given in the title of Webb's report; hour and place within the town not stated.
+    records:
+      - rpt-1962-05-14-wolfeboro-students
+    sources:
+      - ref: doc-webb-1962-wolfeboro-incident
+        strength: secondary_only
+  - when: 30 Aug 1965
+    start: '1965-08-30'
+    what: Webb's revised Hill report mentions the Wolfeboro case on p.18, citing his separate report and the two psychiatrists.
+    sources:
+      - ref: doc-webb-1965-08-30-hill-case
+        strength: verified_ocr_or_transcription
+open_questions:
+  - id: oq-wolfeboro-report
+    question: Where is Webb's separate report, and what does it say about the object, the time, the place and the students?
+  - id: oq-wolfeboro-minors
+    question: How old were the students? Webb's wording suggests minors but gives no ages.
+  - id: oq-wolfeboro-contemporary
+    question: Did any New Hampshire or Boston paper, NICAP, APRO or Air Force file note the case in May 1962? None was found.
+claims_ledger:
+  - claim: Two students apparently blacked out during a UFO encounter at Wolfeboro and asked for psychiatric help.
+    status_as_written: Webb 1965, one passage; separate report not seen
+    refs:
+      - doc-webb-1965-08-30-hill-case
+  - claim: Both psychiatrists used the conventional explanations; one boy told the same story under narcosynthesis.
+    status_as_written: Webb 1965 (second-hand paraphrase of the doctors)
+    refs:
+      - doc-webb-1965-08-30-hill-case
+narrative_drift:
+  - topic: The account
+    earliest: 'Earliest found: Webb 1965, a short summary beside the report title'
+    later: No later retelling found
+    refs:
+      - doc-webb-1965-08-30-hill-case
