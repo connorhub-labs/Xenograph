@@ -1,24 +1,251 @@
 id: evt-hollywood-california-1960-02-05
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Hollywood, California, 5-6 February 1960
 category: uap
 period:
-  start:
-    as_written: February 5-6, 1960
-    value: '1960-02-05'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 54.
-description: 'Case 17 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 54). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1960-02-05'
+  end: '1960-02-06'
+description: Over two successive nights, Friday 5 and Saturday 6 February 1960, a bright cherry-red circular light was reported hovering in the sky above the Sunset Boulevard and La Brea Avenue intersection in central Hollywood, first seen at about 11:15 p.m. each night. On the Saturday, witnesses described a loud explosion, a bluish-white flash and a tubular object rising, after which the red light reappeared about a block west, hovered, drifted east, and climbed away to the north-northeast. The account comes from McDonald's Case 17 in his 1968 statement to the House committee, drawn from a 21-page report by the Los Angeles NICAP Subcommittee (LANS), which summarised eight witnesses for Friday and eighteen for Saturday, several of them police officers. The LANS report itself, the 1960 press coverage and the Blue Book microfilm frames were not read. Blue Book's own listing carries the sighting only as an additional report from NICAP, not as a case; the NICAP page marks it Form 97 BB. No skeptic or official analysis was found.
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+members:
+  reports:
+    - lans-1960-02-05-hollywood
+    - lans-1960-02-06-hollywood
+    - bluebook-1960-02-05-hollywood-california
+  analyses:
+    - ana-mcdonald-1968-hollywood-1960-unusual-phenomena
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-project1947-mcdonald-1968-statement
+    - doc-lans-1960-hollywood-report
+    - doc-nicap-chronology-1960-hollywood-entry
+    - doc-nicap-hollywood-600205-page
+    - doc-bluebookarchive-misc-pbb2-roll2-frames-30-59
+    - doc-ufo-investigator-1961-04-vol1-no12
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+  people:
+    - person:james-mcdonald
+    - person:harold-sherman
+    - person:idabel-epperson
+    - group:hollywood-1960-02-05-night1-witnesses
+    - group:hollywood-1960-02-06-night2-witnesses
+    - group:hollywood-1960-02-06-lapd-officers
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Hollywood, Los Angeles, California (Sunset Boulevard and La Brea Avenue)
+case_types:
+  - lights
+duration:
+  as_written: hovered for periods of about 10 minutes on each night; hover times differ by witness
+  approx_minutes: 10
+  source: lans-1960-02-05-hollywood
+witnesses_summary:
+  - role: civilian
+    note: Eight witnesses summarised for Friday and eighteen for Saturday in the LANS report, among them service-station staff, residents, a contractor and a published author; many others were said to be watching from cars and rooftops.
+    source: lans-1960-02-05-hollywood
+  - role: police
+    note: Two LAPD officers at the intersection on Saturday, and several police officers among the Saturday witnesses.
+    source: lans-1960-02-06-hollywood
+objects_summary:
+  text: A cherry-red circular light that hovered and drifted slowly each night; on Saturday it was reported to emit an explosion and flash with a tubular object rising, then to reappear a block west and climb away.
+  source: lans-1960-02-06-hollywood
+explanation_families:
+  - id: no_ordinary_explanation_found
+    label: No ordinary explanation found (McDonald, drawing on the LANS investigators)
+timeline:
+  - when: '1960'
+    start: '1960'
+    what: The LANS investigators interview the witnesses and write a 21-page mimeographed report, and correspond with official agencies; the report is not located.
+    sources:
+      - ref: doc-lans-1960-hollywood-report
+        strength: located
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: February 1960 (Blue Book listing)
+    start: '1960-02'
+    what: Blue Book's case listing records a 5-6 February 1960 Hollywood sighting among additional reported sightings, observer column NICAP Report, no evaluation, not counted as a case.
+    records:
+      - bluebook-1960-02-05-hollywood-california
+    sources:
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: 5 February 1960, about 11:15 p.m.
+    start: '1960-02-05'
+    what: The red light is first seen overhead at Sunset and La Brea, hovers motionless for about 10 minutes (at least five minutes by two attendants at the intersection), then moves very slowly east for a block or two and veers southeast out of sight. No sound over the street noise.
+    records:
+      - lans-1960-02-05-hollywood
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-chronology-1960-hollywood-entry
+        strength: verified_ocr_or_transcription
+  - when: 6 February 1960, about 11:15 p.m.
+    start: '1960-02-06'
+    what: The red light appears about a block farther east than on Friday, triangulated by LANS at 500-600 feet over Sunset and Sycamore, and hovers about 10 minutes.
+    records:
+      - lans-1960-02-06-hollywood
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 6 February 1960, about 11:30 p.m.
+    start: '1960-02-06'
+    what: A loud explosion and bluish-white flash; a mushroom-shaped cloud and a long tubular object rising; the red light reappears 4-5 seconds later about a block west and higher, hovers (inferred eight minutes), drifts east, then turns north-northeast and climbs steeply. Two LAPD officers at the corner watch the light overhead.
+    records:
+      - lans-1960-02-06-hollywood
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: April 1961
+    start: '1961-04'
+    what: The NICAP UFO Investigator, Vol. 1 No. 12, is cited by McDonald for press accounts; the issue is not located.
+    sources:
+      - ref: doc-ufo-investigator-1961-04-vol1-no12
+        strength: located
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents the events as Case 17 of his House symposium statement, the earliest account found in this archive in print.
+    records:
+      - ana-mcdonald-1968-hollywood-1960-unusual-phenomena
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-project1947-mcdonald-1968-statement
+        strength: verified_ocr_or_transcription
+  - when: 13 September 2006
+    start: '2006-09-13'
+    what: A NICAP web page carries an email that summarises the case, marks it Form 97 BB, Cat 1, and points to Blue Book Archive microfilm frames.
+    sources:
+      - ref: doc-nicap-hollywood-600205-page
+        strength: verified_ocr_or_transcription
+      - ref: doc-bluebookarchive-misc-pbb2-roll2-frames-30-59
+        strength: located
+conflicts:
+  - id: cf-hollywood-bluebook-status
+    record: bluebook-1960-02-05-hollywood-california
+    field: sources
+    description: Whether Blue Book treated the sighting as a case with a file.
+    status: open
+    candidates:
+      - value: Listed among additional reported sightings that were not counted as cases, observer NICAP Report, no evaluation
+        refs:
+          - doc-usaf-bb-case-listing-1959-1965
+      - value: Marked Form 97 BB, Cat 1, with Blue Book microfilm frames named (the NICAP page's own labels)
+        refs:
+          - doc-nicap-hollywood-600205-page
+          - doc-bluebookarchive-misc-pbb2-roll2-frames-30-59
+    next_step: Open the microfilm frames (MISC-PBB2-30) and the NARA roll entry.
+  - id: cf-hollywood-time
+    record: lans-1960-02-06-hollywood
+    field: observed.start
+    description: When the Saturday events happened.
+    status: open
+    candidates:
+      - value: Just after 11:00 p.m., the red object first appearing at about 11:15 p.m. (McDonald; NICAP chronology)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-nicap-chronology-1960-hollywood-entry
+      - value: The explosion at about 11:30 p.m., from a contractor's alarm clock and TV commercials (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Read the LANS report's time-fixes. The two figures may mark different stages (first sight and the explosion).
+  - id: cf-hollywood-hover-duration
+    record: lans-1960-02-05-hollywood
+    field: observed.duration
+    description: How long the light hovered on Friday.
+    status: open
+    candidates:
+      - value: At least five minutes (two service-station attendants at the intersection)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: About 10 minutes (another attendant; McDonald's summary for both nights)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Nothing to pick; the figures are per witness.
+  - id: cf-hollywood-height
+    record: lans-1960-02-06-hollywood
+    field: features.altitude
+    description: LANS height estimates change by stage on Saturday night.
+    status: open
+    candidates:
+      - value: 500-600 ft at first sight and before the explosion
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: About 1,000 ft after reappearing
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: Over 25,000 ft at the end, "extremely rough" (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Read the LANS triangulation tables.
+  - id: cf-hollywood-tubular
+    record: lans-1960-02-06-hollywood
+    field: features.shape
+    description: What witnesses saw at the explosion.
+    status: open
+    candidates:
+      - value: A long tubular object shot upward (most witnesses)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: Only something that spiralled downward beneath the explosion (some witnesses followed one object, others the other)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Read the LANS witness summaries.
+open_questions:
+  - id: oq-hollywood-lans
+    question: Where is the LANS report, and what do its witness summaries, time-fixes and triangulation say?
+    records:
+      - lans-1960-02-05-hollywood
+      - lans-1960-02-06-hollywood
+  - id: oq-hollywood-press
+    question: What did the Los Angeles press print on 6-8 February 1960? McDonald calls the accounts he saw very superficial; none was read here.
+    records: []
+  - id: oq-hollywood-bluebook
+    question: What do Blue Book microfilm frames MISC-PBB2-30 hold, and which Air Force office was told?
+    records:
+      - bluebook-1960-02-05-hollywood-california
+  - id: oq-hollywood-official
+    question: What did the official agencies LANS corresponded with answer? McDonald mentions the correspondence but does not describe the replies.
+    records: []
+  - id: oq-hollywood-skeptic
+    question: Has any skeptic or academic analysis of the Hollywood case been published? None was found.
+    records: []
+claims_ledger:
+  - claim: An unusual red light hovered over Sunset and La Brea on 5 and 6 February 1960 and many people watched it.
+    status_as_written: McDonald (1968), summarising LANS interviews; NICAP chronology (one line). No press page or LANS report read.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-chronology-1960-hollywood-entry
+  - claim: On 6 February there was a loud explosion and flash, a tubular object rose, and the light reappeared a block west.
+    status_as_written: McDonald (1968), from LANS summaries of eighteen witnesses; not independently checked
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: No meteorological, astronomical, aircraft or balloon explanation fits.
+    status_as_written: McDonald's judgment (an analysis), not a finding of the Air Force or of LANS as read here
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: Blue Book filed the sighting.
+    status_as_written: Listing says additional sighting, not a case; the NICAP page says Form 97 BB, Cat 1 on microfilm; frames not opened
+    refs:
+      - doc-usaf-bb-case-listing-1959-1965
+      - doc-nicap-hollywood-600205-page
+narrative_drift:
+  - topic: What was seen
+    earliest: Cherry-red circular light; on Saturday an explosion, flash and tubular object (McDonald, 1968, the earliest account found)
+    later: A distinct round object that hovered and manoeuvred slowly, with no mention of the explosion (NICAP chronology, undated; NICAP page, 2006)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-chronology-1960-hollywood-entry
+      - doc-nicap-hollywood-600205-page
+  - topic: Time seen
+    earliest: At least five to about 10 minutes on Friday, about 10 minutes on Saturday (McDonald, 1968)
+    later: 11:15 p.m. each night, hovered slowly (NICAP chronology, undated)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-nicap-chronology-1960-hollywood-entry
