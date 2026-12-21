@@ -1,24 +1,158 @@
 id: evt-pan-am-160-gulf-of-maine-1967-10-04
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Pan Am flight 160 crew sighting over the Gulf of Maine, 4 October 1967 (claim made in 2017)
+record_status: in_progress
+title: "Pan Am flight 160 crew sighting near Yarmouth and the Gulf of Maine, 3 or 4 October 1967 (accounts of 2012 and 2017)"
+description: "A copilot of a Pan Am Boeing 707 cargo flight from New York to London said that near Yarmouth, Nova Scotia, at about 33,000 feet, the crew saw lights that looked like a large transport with all its lights on, banking as if to cross their path. No report was filed. The earliest print version found is a 2012 first-person account that gives 3 October 1967; a 2017 Canadian Press piece places it the night of the Shag Harbour sighting (4 October) and says a researcher found the crew about 2011. No 1967 record of the sighting was found. Sources are thin: one first-person account and one press retelling."
 category: uap
+write_up: docs/events/pan-am-160-gulf-of-maine-1967.md
+case_types: [aircrew, lights]
+duration:
+  as_written: not stated
+  source: doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+  note: Neither source gives how long the lights were in view.
+witnesses_summary:
+  - role: pilot
+    note: The copilot (named in the archive) and a captain, both of whom took the controls.
+    source: rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
+  - role: aircrew
+    note: A flight engineer, named only in the 2012 piece.
+    source: rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
+objects_summary:
+  text: Lights that looked like a large transport with all its lights on (2012), or a row of flashing lights (2017), on an apparent crossing course.
+  source: rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
 period:
-  start:
-    as_written: that same night
-    value: '1967-10-04'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-cp-2017-09-21-best-documented-ufo-sighting
-description: 'A pilot of Pan Am flight 160, a Boeing 707 cargo flight at 33,000 feet, said in 2017 that his crew
-  saw a row of flashing lights over the Gulf of Maine that night and never reported it; Styles found the crew about
-  2011 (Canadian Press, 2017). Not compiled yet: these details come only from the records that mention it.'
+  start: '1967-10-03'
+  end: '1967-10-04'
+  note: The night is 3 October in the 2012 account and 4 October in the 2017 article (see cf-pan-am-160-date); time of night not stated.
+region: Gulf of Maine and the approaches to Yarmouth, Nova Scotia (at altitude, on the New York to London route)
 referenced_by:
   - evt-shag-harbour-nova-scotia-1967-10-04
   - doc-cp-2017-09-21-best-documented-ufo-sighting
-members: {}
+members:
+  reports:
+    - rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
+  documents:
+    - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+    - doc-cp-2017-09-21-best-documented-ufo-sighting
+  people:
+    - person:ralph-loewinger
+timeline:
+  - when: 3 or 4 Oct 1967, time not stated
+    start: '1967-10-03'
+    what: The crew of a Pan Am cargo flight sees lights near Yarmouth at about 33,000 ft; no report filed. The date is 3 October in the 2012 account and the night of Shag Harbour (4 October) in the 2017 article.
+    records:
+      - rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
+    sources:
+      - ref: doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+        strength: located
+      - ref: doc-cp-2017-09-21-best-documented-ufo-sighting
+        strength: verified_primary
+  - when: Days later
+    start: '1967-10-07'
+    what: The copilot hears a Canadian radio report that an RCMP search near Yarmouth has ended (his account, 2012).
+    records:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+    sources:
+      - ref: doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+        strength: located
+  - when: '2006'
+    start: '2006'
+    what: A History Channel programme that the 2012 piece mentions; its content was not read.
+    records:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+    sources:
+      - ref: doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+        strength: located
+  - when: About 2011
+    start: '2011'
+    what: Chris Styles tracks the crew down, according to the 2017 Canadian Press article.
+    records:
+      - doc-cp-2017-09-21-best-documented-ufo-sighting
+    sources:
+      - ref: doc-cp-2017-09-21-best-documented-ufo-sighting
+        strength: verified_primary
+  - when: 20 Jan 2012
+    start: '2012-01-20'
+    what: HuffPost publishes the copilot's account, the earliest print version found.
+    records:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+    sources:
+      - ref: doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+        strength: located
+  - when: 21 Sep 2017
+    start: '2017-09-21'
+    what: Canadian Press 50th-anniversary piece mentions the crew's sighting.
+    records:
+      - doc-cp-2017-09-21-best-documented-ufo-sighting
+    sources:
+      - ref: doc-cp-2017-09-21-best-documented-ufo-sighting
+        strength: verified_primary
+conflicts:
+  - id: cf-pan-am-160-date
+    record: rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
+    field: observed.start
+    description: Which night the crew saw the lights.
+    status: open
+    candidates:
+      - value: 3 October 1967 (copilot's account)
+        refs:
+          - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+      - value: that same night, 4 October (Canadian Press frame)
+        refs:
+          - doc-cp-2017-09-21-best-documented-ufo-sighting
+    next_step: Pan Am flight records or the Boston centre log for 3-4 October 1967, if any survive; blog reprints that give 2 or 3 October were not opened.
+  - id: cf-pan-am-160-appearance
+    record: rpt-1967-10-03-pan-am-160-gulf-of-maine-crew
+    field: features.light
+    description: What the lights looked like.
+    status: open
+    candidates:
+      - value: one large transport with all its lights on, banking across the bow
+        refs:
+          - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+      - value: a row of flashing lights
+        refs:
+          - doc-cp-2017-09-21-best-documented-ufo-sighting
+    next_step: The wording of the 2012 piece should be re-read verbatim; the 2017 line is a one-sentence summary.
+open_questions:
+  - id: oq-pan-am-160-date
+    question: Was it 3 or 4 October 1967, and at what time?
+  - id: oq-pan-am-160-flight
+    question: Did Pan Am run a flight 160 from New York to London in October 1967? (The number was also a 707 cargo flight that crashed at Boston on 3 November 1973, a different flight.)
+  - id: oq-pan-am-160-first-print
+    question: Which of Chris Styles's own sources first names the flight, and when? Does the 2006 History Channel programme include it?
+  - id: oq-pan-am-160-appearance
+    question: Why a single lit transport shape in 2012 and a row of flashing lights in 2017?
+claims_ledger:
+  - claim: A Pan Am crew saw the same lights as the Shag Harbour witnesses.
+    status_as_written: The 2012 account links the sighting to Shag Harbour only through a radio report days later; the 2017 article frames it as the same night. No contemporary record of the sighting was found, and the crew did not report it.
+    refs:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+      - doc-cp-2017-09-21-best-documented-ufo-sighting
+  - claim: The crew saw an airliner-like pattern of lights on a crossing course.
+    status_as_written: Copilot's description in 2012; Boston centre said no traffic was nearby.
+    refs:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+narrative_drift:
+  - topic: Date
+    earliest: 3 October 1967 (2012)
+    later: that same night as Shag Harbour, 4 October (2017)
+    refs:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+      - doc-cp-2017-09-21-best-documented-ufo-sighting
+  - topic: Appearance
+    earliest: a large transport with all its lights on, banking across the bow (2012)
+    later: a row of flashing lights over the Gulf of Maine (2017)
+    refs:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+      - doc-cp-2017-09-21-best-documented-ufo-sighting
+  - topic: Link to Shag Harbour
+    earliest: a radio report of an RCMP search near Yarmouth, heard days later (2012)
+    later: the same night, found by Chris Styles about 2011 (2017)
+    refs:
+      - doc-holzer-2012-01-20-huffpost-ufo-dances-with-airplane
+      - doc-cp-2017-09-21-best-documented-ufo-sighting
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
