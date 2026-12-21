@@ -1,18 +1,241 @@
 id: evt-minot-missile-launch-signals-1966
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Minot AFB missile field, launch-signal indications reported, 1966
+record_status: in_progress
+title: 'Minot AFB missile field: launch-signal indications reported by a launch officer, 1966 or 1967'
 category: uap
 period:
-  start: {as_written: "in 1966", value: "1966", precision: year, status: known, origin: secondary,
-          ref: doc-hastings-2010-06-21-life-article-nukes}
-description: Robert Hastings (2010), quoting his interview with former launch officer David Schuur, says that in 1966
-  (the mid-1960s elsewhere in the same text) guards at Minot reported a large bright object moving from missile to
-  missile while Schuur's panel showed each missile receiving a launch signal, which he countered with inhibit
-  commands. Not compiled yet; nothing beyond this mention has been checked.
-referenced_by: [doc-hastings-2010-06-21-life-article-nukes]
-members: {}
+  start: '1966'
+  end: '1967'
+  note: Year uncertain; Schuur was at Minot from 1963 or 1965 to 1967 depending on the source.
+description: 'A launch officer at Minot AFB, David Schuur, told Robert Hastings (2007 onward; printed 2008, 2010 and 2013)
+  that on one early morning, while guards reported a big bright object moving from missile to missile over about an hour,
+  his Echo capsule panel showed spurious indications and then ''Launch in Progress'', and the crew used the Inhibit switch.
+  The night is dated 1966, ''mid-1960s'', ''in 1966 or ''67'' (Schuur) and, by the blogger Tim Hebert, inferred as 5 March
+  1967; the number of missiles moves from ''most'' to ''maybe six to eight''. Hebert suggests a ''Standby'' indication was
+  misremembered. The sources found are thin and run through Hastings alone: no 1960s log, press item or debrief was located,
+  and no source links the account to the two August 1966 Blue Book Minot-area records, which describe other things.'
+write_up: docs/events/minot-missile-launch-signals-1966.md
+referenced_by:
+  - doc-hastings-2010-06-21-life-article-nukes
+members:
+  documents:
+    - doc-hastings-2010-06-21-life-article-nukes
+    - doc-hastings-2013-06-04-usaf-captain-david-schuur
+    - doc-hastings-2008-07-15-launch-in-progress
+    - doc-hebert-2010-12-03-did-ufo-attempt-to-launch-minot
+  reports:
+    - rpt-1966-minot-schuur-echo-capsule
+    - rpt-1966-minot-schuur-guards-object
+  analyses:
+    - ana-hastings-2013-minot-schuur
+    - ana-hebert-2010-minot-standby-misread
+  people:
+    - person:david-h-schuur
+    - person:robert-hastings
+    - person:tim-hebert
+    - group:minot-schuur-guards
+    - anon:minot-schuur-commander
 record_meta:
-  created: "2026-12-07"
+  created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Minot AFB missile field (91st Strategic Missile Wing), North Dakota; the Echo flight capsule
+case_types:
+  - lights
+duration:
+  as_written: about an hour (guards' reports)
+  source: rpt-1966-minot-schuur-guards-object
+witnesses_summary:
+  - note: A launch officer; the guards and crew commander are unnamed.
+    role: military
+    source: rpt-1966-minot-schuur-echo-capsule
+objects_summary:
+  text: A big, bright object reported by guards moving between missiles, seen two to four miles east at Echo; Schuur did not
+    see it himself.
+  source: rpt-1966-minot-schuur-guards-object
+explanation_families:
+  - id: launch_circuits_affected
+    label: An object coincided with, or affected, the launch indications
+  - id: indication_misread
+    label: A different indication misremembered (Hebert)
+  - id: not_identified
+    label: No explanation offered by any source; nothing located to test
+timeline:
+  - when: Dec 1963
+    start: 1963-12
+    what: Schuur assigned to the missile wing at Minot, per Hastings.
+    sources:
+      - ref: doc-hastings-2013-06-04-usaf-captain-david-schuur
+        strength: secondary_only
+  - when: Jul 1965
+    start: 1965-07
+    what: Start of the posting window Schuur gives himself (to July 1967).
+    sources:
+      - ref: doc-hastings-2008-07-15-launch-in-progress
+        strength: secondary_only
+  - when: 1966 (or 1967)
+    start: '1966'
+    what: The night of the indications and guards' reports, undated; sources give 1966, mid-1960s or 1966 or '67.
+    records:
+      - rpt-1966-minot-schuur-echo-capsule
+      - rpt-1966-minot-schuur-guards-object
+    sources:
+      - ref: doc-hastings-2010-06-21-life-article-nukes
+        strength: secondary_only
+  - when: Nov 1967
+    start: 1967-11
+    what: Schuur leaves Minot, per Hastings.
+    sources:
+      - ref: doc-hastings-2013-06-04-usaf-captain-david-schuur
+        strength: secondary_only
+  - when: Aug 2007
+    start: 2007-08
+    what: Schuur first writes to Hastings.
+    sources:
+      - ref: doc-hastings-2013-06-04-usaf-captain-david-schuur
+        strength: secondary_only
+  - when: 15 Jul 2008
+    start: '2008-07-15'
+    what: '''Launch in Progress!'' posted, with Schuur''s own account and his ''foggy'' caveat.'
+    records:
+      - rpt-1966-minot-schuur-echo-capsule
+    sources:
+      - ref: doc-hastings-2008-07-15-launch-in-progress
+        strength: secondary_only
+  - when: 21 Jun 2010
+    start: '2010-06-21'
+    what: Hastings's page on the Soviet article mentions the Schuur account as "a very similar event".
+    sources:
+      - ref: doc-hastings-2010-06-21-life-article-nukes
+        strength: verified_primary
+  - when: 3 Dec 2010
+    start: '2010-12-03'
+    what: 'Hebert posts his reading: Standby misremembered; date inferred as 5 March 1967.'
+    sources:
+      - ref: doc-hebert-2010-12-03-did-ufo-attempt-to-launch-minot
+        strength: secondary_only
+  - when: 31 May 2013
+    start: '2013-05-31'
+    what: Schuur dies, per Hastings.
+    sources:
+      - ref: doc-hastings-2013-06-04-usaf-captain-david-schuur
+        strength: secondary_only
+  - when: 4 Jun 2013
+    start: '2013-06-04'
+    what: Hastings posts the page "USAF Captain David H. Schuur" with the book excerpt.
+    sources:
+      - ref: doc-hastings-2013-06-04-usaf-captain-david-schuur
+        strength: secondary_only
+conflicts:
+  - id: cf-minot66-date
+    record: rpt-1966-minot-schuur-echo-capsule
+    field: observed.start
+    description: The year of the night is given differently by each telling, and Hebert infers a day.
+    status: open
+    candidates:
+      - refs:
+          - doc-hastings-2010-06-21-life-article-nukes
+        value: 1966 (quoted block) / mid-1960s (introduction)
+      - refs:
+          - doc-hastings-2008-07-15-launch-in-progress
+        value: 1966 or '67, posted July 1965 to July 1967 (Schuur)
+      - refs:
+          - doc-hebert-2010-12-03-did-ufo-attempt-to-launch-minot
+        value: 5 March 1967 (Hebert, inference)
+    related_analyses:
+      - ana-hebert-2010-minot-standby-misread
+    next_step: 'Next: 91st SMW logs or the Minot Daily News for a night of reported lights near the missile field.'
+  - id: cf-minot66-missile-count
+    record: rpt-1966-minot-schuur-echo-capsule
+    field: number of missiles showing the indication
+    description: How many missiles showed it.
+    status: open
+    candidates:
+      - refs:
+          - doc-hastings-2010-06-21-life-article-nukes
+        value: most of the missiles
+      - refs:
+          - doc-hastings-2008-07-15-launch-in-progress
+        value: maybe six to eight
+    next_step: 'Next: the 2008 book chapter.'
+  - id: cf-minot66-rank
+    record: rpt-1966-minot-schuur-echo-capsule
+    field: Schuur's rank
+    description: Rank as printed.
+    status: open
+    candidates:
+      - refs:
+          - doc-hastings-2013-06-04-usaf-captain-david-schuur
+        value: 1st Lieutenant (text); "Captain" (page title)
+      - refs:
+          - doc-hastings-2010-06-21-life-article-nukes
+          - doc-hastings-2008-07-15-launch-in-progress
+        value: Lieutenant
+    next_step: 'Next: a USAF officer record or the 2008 book chapter; no source says which rank he held that night.'
+open_questions:
+  - id: oq-minot66-date
+    question: On what night, if any, did this happen, and does any Minot record of lights near the field match it?
+    records:
+      - rpt-1966-minot-schuur-echo-capsule
+      - rpt-1966-minot-schuur-guards-object
+    next_sources:
+      - doc-hastings-2013-06-04-usaf-captain-david-schuur
+  - id: oq-minot66-bluebook
+    question: Does Blue Book file 10847 (Minot, 12 Aug 1966, evaluated meteor) or the Carpio/Grano case (Aug 1966) concern
+      the same night? No source links them, and neither mentions launch indications.
+    records:
+      - bluebook-1966-08-12-minot-north-dakota
+      - bluebook-1966-08-24-carpio-grano-north-dakota
+    next_sources:
+      - bluebook-1966-08-12-minot-north-dakota
+  - id: oq-minot66-book
+    question: What does the Schuur chapter of Hastings's 2008 book say, in full?
+    records:
+      - doc-hastings-2008-ufos-and-nukes
+    next_sources:
+      - doc-hastings-2008-ufos-and-nukes
+  - id: oq-minot66-pages
+    question: What do the Hastings pages on UFOs near Minot launch control (not read) and the Dakota Datebook and Minot Daily
+      News pieces say?
+    records:
+      - rpt-1966-minot-schuur-echo-capsule
+    next_sources:
+      - doc-hastings-2013-06-04-usaf-captain-david-schuur
+claims_ledger:
+  - claim: A launch officer's panel at Minot showed 'Launch in Progress' while a bright object was reported by guards.
+    refs:
+      - doc-hastings-2013-06-04-usaf-captain-david-schuur
+      - doc-hastings-2008-07-15-launch-in-progress
+      - doc-hastings-2010-06-21-life-article-nukes
+    status_as_written: One person's recollection told through Hastings; Schuur dates it 1966 or 1967 and calls his memory
+      foggy. No contemporary record located.
+  - claim: The indication may have been Standby, not Launch in Progress.
+    refs:
+      - doc-hebert-2010-12-03-did-ufo-attempt-to-launch-minot
+    status_as_written: Hebert's suggestion; he did not interview Schuur.
+  - claim: The Blue Book 1966 Minot records relate to the account.
+    refs:
+      - bluebook-1966-08-12-minot-north-dakota
+    status_as_written: No source makes this claim; Blue Book evaluated the 12 August 1966 case as a meteor (index only) and
+      the Carpio/Grano case concerns other reports.
+narrative_drift:
+  - topic: Date
+    earliest: '''1966 or ''67'' (Schuur, Hastings page of 15 Jul 2008)'
+    later: '''in 1966'' (Zhizn quote, 2010); ''mid-1960s'' (Hastings 2010 intro); 5 March 1967 (Hebert, 2010)'
+    refs:
+      - doc-hastings-2008-07-15-launch-in-progress
+      - doc-hastings-2010-06-21-life-article-nukes
+      - doc-hebert-2010-12-03-did-ufo-attempt-to-launch-minot
+  - topic: Missiles affected
+    earliest: '''maybe six to eight'' (Schuur, 2008)'
+    later: '''most'' of the missiles (Hastings 2010 intro)'
+    refs:
+      - doc-hastings-2008-07-15-launch-in-progress
+      - doc-hastings-2010-06-21-life-article-nukes
+  - topic: Rank
+    earliest: Lieutenant (2008, 2010)
+    later: '"Captain" in the title of the 2013 page'
+    refs:
+      - doc-hastings-2008-07-15-launch-in-progress
+      - doc-hastings-2013-06-04-usaf-captain-david-schuur
