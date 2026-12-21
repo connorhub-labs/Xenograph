@@ -1,0 +1,157 @@
+id: evt-voskhod-2
+record_type: event
+event_kind: encounter
+record_status: in_progress
+write_up: docs/events/voskhod-2-1965.md
+title: Voskhod 2 'object at reentry' story, 1965
+category: uap
+period:
+  start: '1965-03-18'
+  end: '1965-03-19'
+region: Low Earth orbit
+description: "A story, not an observation with a named witness: a list of astronaut sightings printed in The Edge of Reality (1975, as Oberg reprints it) has an entry headed 'March 8, 1964 -- Voskhod 2' saying cosmonauts reported an unidentified object as they entered the atmosphere and, hours before return, a cylinder-shaped object they assumed was another satellite. Voskhod 2 flew on 18-19 March 1965 with Belyayev and Leonov, so the heading date does not match. Oberg (1978) thinks the cylinder was probably a satellite and names no Soviet source. No crew statement, no official document and no press report of an object was found; sources are thin."
+referenced_by:
+  - doc-oberg-1978-astronaut-ufo-sightings
+members:
+  documents:
+    - doc-oberg-1978-astronaut-ufo-sightings
+    - doc-hynek-vallee-1975-edge-of-reality
+    - doc-russianspaceweb-voskhod-2
+    - doc-wikipedia-voskhod-2
+    - doc-wikipedia-ufo-sightings-in-outer-space
+    - doc-upi-1965-03-18-soviets-blast-2-men-into-space
+    - doc-oberg-1976-search-astronauts-and-ufos
+    - doc-leonov-2005-air-space-nightmare-of-voskhod-2
+  people:
+    - person:pavel-belyayev
+    - person:alexei-leonov
+    - person:james-oberg
+    - person:george-fawcett
+    - person:anatoly-zak
+  analyses:
+    - ana-fawcett-1975-voskhod-2-list-entry
+    - ana-oberg-1978-voskhod-2-satellite-reading
+explanation_families:
+  - id: story_in_print
+    label: A story that began in print, not with the crew
+  - id: satellite_reading
+    label: Read as another man-made satellite
+timeline:
+  - when: "18 Mar 1965"
+    start: "1965-03-18"
+    what: "Voskhod 2 launches with Belyayev and Leonov at 07:00 UTC (secondary summary). Leonov leaves the spacecraft on the second orbit; the spacewalk runs 08:34:51-08:47:00 GMT, 12 min 9 s. No source read mentions an object."
+    records: []
+    sources:
+      - ref: doc-wikipedia-voskhod-2
+        strength: secondary_only
+  - when: "18 Mar 1965"
+    start: "1965-03-18"
+    what: "UPI, Moscow: a spokesman of the Bochum institute says radio monitoring suggests a second Soviet spacecraft might be in orbit. Ground-station speculation, seen as a summary only; not a sighting by the crew."
+    records: []
+    sources:
+      - ref: doc-upi-1965-03-18-soviets-blast-2-men-into-space
+        strength: located
+  - when: "19 Mar 1965"
+    start: "1965-03-19"
+    what: "Automatic landing fails; manual deorbit; landing in the Perm region about 386 km off target at about 09:02 UTC (09:02:17 in the article text, 09:02:18 in its infobox field)."
+    records: []
+    sources:
+      - ref: doc-wikipedia-voskhod-2
+        strength: secondary_only
+  - when: "1975"
+    start: "1975"
+    what: "The Edge of Reality carries the astronaut sightings list with the Voskhod 2 entry, known only through Oberg."
+    records: []
+    sources:
+      - ref: doc-hynek-vallee-1975-edge-of-reality
+        strength: secondary_only
+  - when: "Winter 1976"
+    start: "1976"
+    what: "Oberg writes on astronaut UFO stories in SEARCH; not located, known only as a citation."
+    records: []
+    sources:
+      - ref: doc-oberg-1976-search-astronauts-and-ufos
+        strength: located
+  - when: "Fall 1978"
+    start: "1978"
+    what: "Oberg reprints the Voskhod 2 entry in the Skeptical Inquirer and reads the cylinder as probably a satellite."
+    records: []
+    sources:
+      - ref: doc-oberg-1978-astronaut-ufo-sightings
+        strength: verified_ocr_or_transcription
+  - when: "2026"
+    start: "2026"
+    what: "An encyclopedia entry calls the object story rumors and treats the 1964 date as an error."
+    records: []
+    sources:
+      - ref: doc-wikipedia-ufo-sightings-in-outer-space
+        strength: secondary_only
+conflicts:
+  - id: cf-voskhod2-date
+    record: doc-oberg-1978-astronaut-ufo-sightings
+    field: date of the flight
+    description: The list entry is headed March 8, 1964; the flight dates come from secondary flight summaries.
+    status: open
+    candidates:
+      - value: March 8, 1964 (list heading)
+        refs:
+          - doc-oberg-1978-astronaut-ufo-sightings
+      - value: 18-19 March 1965 (launch and landing)
+        refs:
+          - doc-wikipedia-voskhod-2
+          - doc-russianspaceweb-voskhod-2
+    related_analyses:
+      - ana-fawcett-1975-voskhod-2-list-entry
+    next_step: Find the Edge of Reality page and any earlier printing of the entry.
+open_questions:
+  - id: oq-voskhod2-origin
+    question: "Where did the list get the Voskhod 2 entry (Soviet press, a Western rumour, another list)? No source is named in the entry as Oberg reprints it."
+  - id: oq-voskhod2-date
+    question: "Why is the entry headed March 8, 1964? No Soviet flight is known to the archive for that date."
+  - id: oq-voskhod2-page
+    question: "What exactly does the Edge of Reality entry say, and on which page? The book was not read."
+  - id: oq-voskhod2-search
+    question: "Does Oberg give sources in SEARCH (Winter 1976)? The article was not located."
+  - id: oq-voskhod2-crew
+    question: "Do Leonov (2004, 2005) or Belyayev, or the Kamanin diaries, mention any object? None was read."
+  - id: oq-voskhod2-press
+    question: "Did Soviet or Western papers of 18-20 March 1965 report an object? Only one UPI item was seen, as a summary."
+  - id: oq-voskhod2-bochum
+    question: "Is the Bochum monitoring item related to the list entry? Nothing read suggests so."
+claims_ledger:
+  - claim: Cosmonauts reported an unidentified object as they entered the atmosphere.
+    status_as_written: 'List entry headed March 8, 1964; Oberg gives no source for it'
+    independent_sources: none found; known only through Oberg's reprint
+    refs:
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-hynek-vallee-1975-edge-of-reality
+  - claim: Hours before return the cosmonauts saw a cylinder-shaped object they assumed was another man-made satellite.
+    status_as_written: 'List entry; Oberg: probably correctly assumed to be a satellite; a later encyclopedia entry calls the story rumors'
+    independent_sources: none found
+    refs:
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-wikipedia-ufo-sightings-in-outer-space
+narrative_drift:
+  - topic: What the crew saw
+    earliest: 'Flight summaries read (secondary): a spacewalk, mishaps, a manual reentry and a landing off target; no object.'
+    later: '1975 list (via Oberg): an unidentified object at reentry and a cylinder-shaped object hours before return.'
+    refs:
+      - doc-wikipedia-voskhod-2
+      - doc-russianspaceweb-voskhod-2
+      - doc-oberg-1978-astronaut-ufo-sightings
+  - topic: Date of the item
+    earliest: '1975 list (via Oberg): March 8, 1964.'
+    later: '2026 encyclopedia entry: treats the 1964 date as an error; the flight was in March 1965.'
+    refs:
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-wikipedia-ufo-sightings-in-outer-space
+  - topic: Standing of the story
+    earliest: '1975: an entry in a list of astronaut sightings, with no source known.'
+    later: '1978: Oberg reads the cylinder as probably a satellite; 2026: an encyclopedia entry calls it rumors.'
+    refs:
+      - doc-oberg-1978-astronaut-ufo-sightings
+      - doc-wikipedia-ufo-sightings-in-outer-space
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude)
+  updated: '2026-12-20'
