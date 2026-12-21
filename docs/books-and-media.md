@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 1 | 2 | 103 | 69 | 41 | 97 | 313 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 67 | 106 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 3 | 3 | 56 |
-| **All** | 2 | 6 | 145 | 121 | 50 | 174 | **498** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 14 | 4 | 3 | 57 |
+| **All** | 2 | 6 | 145 | 121 | 51 | 174 | **499** |
 
 Not listed: 192 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -556,5 +556,6 @@ Not listed: 192 footage and recording documents (medium `recording`: sensor vide
 | *UFO Disclosure Forum 2026: Full Livestream \| Experts, Lawmakers & Scientists* (`doc-newsnation-2026-06-25-forum-livestream`) | NewsNation | 2026 | Online video | Pages or parts checked | [Disclosure Forum 2026, Kennedy Caucus Room, Washington, 25 June 2026](events/disclosure-forum-2026-06-25.md) |  |
 | *Washington talks UFO's at UAP Disclosure Forum* (`doc-hill-2026-06-25-forum-livestream`) | The Hill | 2026 | Online video | Pages or parts checked | [Disclosure Forum 2026, Kennedy Caucus Room, Washington, 25 June 2026](events/disclosure-forum-2026-06-25.md) |  |
 | *Joe Rogan Experience #1315 - Bob Lazar & Jeremy Corbell* (`doc-jre-2019-06-20-episode-1315`)<br>Episode of The Joe Rogan Experience | The Joe Rogan Experience | n.d. | Podcast | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); The 2017 search of Lazar's business as an attempt to seize element 115 (`clm-lazar-2017-search-element-115`); Element 115 as the fuel of the discs Lazar describes (`clm-lazar-element-115`); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
+| *UFOs After Project Blue Book* (`doc-podcastufo-ufos-after-project-blue-book`) | podcastufo.com (author not stated) | n.d. | Podcast | Known second-hand | Richmond, Virginia, police sighting, 5 December 1969 (`evt-richmond-virginia-1969-12-05`) |  |
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:media -->
