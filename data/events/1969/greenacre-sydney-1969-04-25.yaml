@@ -1,24 +1,184 @@
 id: evt-greenacre-sydney-1969-04-25
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: 'Greenacre, Sydney, 25 April 1969: object with figures seen from a taxi'
 category: uap
 period:
-  start:
-    as_written: April 25th, 1969
-    value: '1969-04-25'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  start: '1969-04-25'
+  end: '1969-04-25'
+  note: The date Chalker gives. The AUFORN list gives 24 April 1969 (snippet only); see cf-greenacre-date.
 region: Greenacre, Sydney, New South Wales, Australia
-description: 'A woman and her daughter, 11, travelling by taxi past a park at about 7.30 p.m. reported a rocking disc-like
-  object with a lit window and figures inside; investigated in 1971 and 1979 (Chalker, 2020). Not compiled yet: these details
-  come only from the records that mention it.'
+description: On the evening of 25 April 1969 (24 April in one list) a woman and her daughter, 11, riding in a taxi past a
+  park at Greenacre, Sydney, saw a light and then a metallic disc-like object about 10 m across, 30 to 40 m away, rocking
+  silently with a red light on top and a blue glow in a large upper window; three silhouetted figures were reported inside.
+  The sighting lasted 15 seconds or less and the driver left without the fare. The account is known from Bill Chalker's 2020
+  retelling, which cites a 1971 UFOIC newsletter, a 1979 UFOIC investigation by David Reneke and a Channel 7 documentary;
+  none of those has been seen. No official file, press report or skeptic account has been found, and only one source was read.
 referenced_by:
   - doc-chalker-2020-09-19-great-ufo-daze-of-oz
-members: {}
+members:
+  reports:
+    - rpt-1969-04-25-greenacre-taxi
+  documents:
+    - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    - doc-ufoic-newsletter-1971-no-31
+    - doc-reneke-1979-greenacre-investigation
+    - doc-climpson-1972-ufos-fact-or-fiction
+    - doc-auforn-1969-case-list
+    - doc-ufoic-australia-blog
+    - doc-basterfield-humcat-a1112
+  people:
+    - witness:greenacre-1969-mother
+    - witness:greenacre-1969-girl
+    - witness:greenacre-1969-taxi-driver
+    - person:bill-chalker
+    - person:martin-drawbridge
+    - person:barry-french
+    - person:david-reneke
+    - person:roger-climpson
+    - person:keith-basterfield
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-20'
+case_types:
+  - close_encounter
+duration:
+  as_written: 15 seconds or less
+  approx_minutes: 0.25
+  source: rpt-1969-04-25-greenacre-taxi
+  note: Chalker's figure for the observation.
+witnesses_summary:
+  - role: civilian
+    count: 3
+    note: A woman, her daughter and the taxi driver; names left out.
+    source: rpt-1969-04-25-greenacre-taxi
+objects_summary:
+  text: A metallic disc-like object about 10 m across, rocking silently, with a red light on top, a blue glow in a large upper
+    window and three figures reported inside.
+  source: rpt-1969-04-25-greenacre-taxi
+timeline:
+  - when: 25 April 1969, about 7.30 p.m.
+    start: 1969-04-25T19:30
+    what: A woman and her daughter in a taxi at Greenacre see a light, then a rocking disc-like object with a lit window and
+      figures, for 15 seconds or less; the driver leaves without the fare.
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+      - ref: doc-auforn-1969-case-list
+        strength: secondary_only
+  - when: 25 April 1969, about 8 p.m.
+    start: 1969-04-25T20:00
+    what: The party returns to the place; the object is gone.
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+  - when: June/July 1971
+    start: 1971-06
+    what: UFOIC Newsletter No. 31 is cited for the case; Martin Drawbridge and Barry French investigate (Chalker's account;
+      the newsletter is not seen).
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+    sources:
+      - ref: doc-ufoic-newsletter-1971-no-31
+        strength: located
+  - when: About 1972
+    start: '1972'
+    what: The witnesses are interviewed for a Channel 7 documentary presented by Roger Climpson; a drawing from it is reproduced
+      by Chalker (year is Chalker's wording; documentary not seen).
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+    sources:
+      - ref: doc-climpson-1972-ufos-fact-or-fiction
+        strength: located
+  - when: '1979'
+    start: '1979'
+    what: David Reneke of UFOIC investigates the case in detail (Chalker's account; the report is not seen).
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+    sources:
+      - ref: doc-reneke-1979-greenacre-investigation
+        strength: located
+  - when: 19 September 2020
+    start: '2020-09-19'
+    what: Bill Chalker retells the case in his theozfiles post on 1969.
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+conflicts:
+  - id: cf-greenacre-date
+    record: rpt-1969-04-25-greenacre-taxi
+    field: observed.start
+    description: Chalker gives 25 April 1969, about 7.30 p.m. A search snippet of the AUFORN 1969 list gives 24 April 1969,
+      19:30. The time agrees; the day differs. Another snippet (unidentified) carried a 1971 year, probably the year of the
+      investigation or an error.
+    status: open
+    candidates:
+      - refs:
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        value: 25 April 1969, about 19:30
+      - refs:
+          - doc-auforn-1969-case-list
+        value: 24 April 1969, 19:30 (snippet only)
+    next_step: 'Lean: not settled. Next: read the AUFORN entry and the 1971 newsletter.'
+open_questions:
+  - id: oq-greenacre-press
+    question: Did a Sydney paper (Sydney Morning Herald, Sun, Daily or Sunday Telegraph) report the case in late April or
+      May 1969, or only after 1971? No press item was found.
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+  - id: oq-greenacre-newsletter
+    question: What did UFOIC Newsletter No. 31 (1971) print, and did it give the witnesses' own account or a summary?
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+  - id: oq-greenacre-age
+    question: Chalker gives the daughter's age as 11. Some search summaries (unidentified) give a different age; which source
+      says so is unknown. The same post once refers to "the couple" while describing a woman and her daughter.
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+  - id: oq-greenacre-driver
+    question: Chalker has the driver speeding off without the fare. Other summaries (unidentified) have him taking the party
+      home or to a taxi rank. Which account comes from the witnesses?
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+  - id: oq-greenacre-explanation
+    question: Did the 1971 or 1979 investigators, or any later writer, offer an identification (lights from the park, a reflection,
+      an aircraft)? None was found in what was read.
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+  - id: oq-greenacre-official
+    question: Is there an RAAF or National Archives of Australia file on the report?
+    records:
+      - rpt-1969-04-25-greenacre-taxi
+claims_ledger:
+  - claim: A disc-like object with a lit window and three figures was seen from a taxi at Greenacre.
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    status_as_written: Chalker's retelling of the witnesses' account; he cites 1971 and 1979 investigations that were not
+      seen. No independent account found.
+  - claim: The case was investigated in 1971 and again in detail in 1979.
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-auforn-1969-case-list
+    status_as_written: Chalker; the AUFORN snippet names David Reneke and a newsletter. The reports themselves are not seen.
+narrative_drift:
+  - topic: The date
+    earliest: 'AUFORN list (undated page, snippet): 24 April 1969, 19:30'
+    later: 'Chalker (2020): 25 April 1969, about 7.30 p.m.'
+    refs:
+      - doc-auforn-1969-case-list
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - topic: The investigations
+    earliest: 'Newsletter No. 31 (1971), as cited by Chalker: Drawbridge and French investigate'
+    later: 'Chalker (2020): adds the 1979 Reneke investigation and the documentary interviews'
+    refs:
+      - doc-ufoic-newsletter-1971-no-31
+      - doc-reneke-1979-greenacre-investigation
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
