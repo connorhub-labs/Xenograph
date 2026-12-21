@@ -16,7 +16,7 @@ Wyatt cites the Sydney Morning Herald and The Australian of 19 June 1968 (p. 1) 
 
 ## 2. October 1973: Brown's remarks
 
-Greenwood places Brown's remarks at a press conference in Illinois on 16 October 1973 (`doc-greenwood-2015-uhr14`). The Cincinnati Post carried UPI's report on page 1 on 17 October. On the page image, Brown, formerly commander of the 7th Air Force, said UFOs were reported during the Vietnam war. Early in the summer of 1968, near the DMZ, a series of sightings led to an air-sea battle in which an Australian destroyer was hit. The best Air Force explanation was a temperature inversion for the radar returns and refraction for the visual sightings, and he thought nothing of it (`rpt-1968-brown-1973-dmz-sightings-air-sea-battle`). The item does not name the vessel (`oq-dmz-ship`). An Australian naval-history calendar notes that UPI and AP quoted him on 18 October and that the sightings "set off quite a battle" (`doc-navhistsoc-au-1973-10-18`). The DoD transcript of the press conference was not found (`doc-dod-1973-10-16-brown-press-conference-transcript`).
+Greenwood places Brown's remarks at a press conference in Illinois on 16 October 1973 (`doc-greenwood-2015-uhr14`). The Cincinnati Post carried UPI's report on page 1 on 17 October. On the page image, Brown, formerly commander of the 7th Air Force, said UFOs were reported during the Vietnam war. Early in the summer of 1968, near the DMZ, a series of sightings led to an air-sea battle in which an Australian destroyer was hit. The best Air Force explanation was a temperature inversion for the radar returns and refraction for the visual sightings, and he thought nothing of it (`rpt-1968-brown-1973-dmz-sightings-air-sea-battle`). The item does not name the vessel (`oq-dmz-vessel`). An Australian naval-history calendar notes that UPI and AP quoted him on 18 October and that the sightings "set off quite a battle" (`doc-navhistsoc-au-1973-10-18`). The DoD transcript of the press conference was not found (`doc-dod-1973-10-16-brown-press-conference-transcript`).
 
 His explanation is an attributed analysis (`ana-brown-1973-inversion-refraction`), kept apart from the Hobart account.
 
@@ -24,7 +24,7 @@ His explanation is an attributed analysis (`ana-brown-1973-inversion-refraction`
 
 - **2003.** Jon Wyatt's AUFORN report presents the Hobart attack as the engagement Brown described, cites the press and a DoD transcript, and notes that Australian naval histories suggested atmospheric effects, insects or birds and that no physical evidence of enemy helicopters was found (`doc-wyatt-2003-auforn-sr34`, `ana-wyatt-2003-ufo-link-hobart`, `ana-naval-histories-atmospheric-effects-as-quoted-by-wyatt`).
 - **2015.** Greenwood describes the sightings as enemy helicopters seen at night (`doc-greenwood-2015-uhr14`).
-- **2018.** Wayne Bastow says a vessel was too large to be mistaken for a helicopter. This is a doubt about one explanation, not a UFO claim (`doc-bastow-2018-mpnews`, page not seen; `ana-bastow-2018-ship-too-large-for-helicopter`).
+- **2018.** Wayne Bastow says a vessel was too large to be mistaken for a helicopter. This is a doubt about one explanation, not a UFO claim (`doc-bastow-2018-mpnews`, page not seen; `ana-bastow-2018-vessel-too-large-for-helicopter`).
 - **2020.** George Filer retells it as a UFO attack and reports a U.S. Navy Board of Inquiry finding of friendly fire, with F-4 radar limits that could make a naval vessel look like a slow helicopter (`doc-filer-2020-filers-files-48`). The inquiry was not seen (`doc-usn-1968-hobart-board-of-inquiry`, `ana-ran-usn-hobart-friendly-fire`).
 
 ## 4. Where the sources disagree
@@ -43,7 +43,7 @@ His explanation is an attributed analysis (`ana-brown-1973-inversion-refraction`
 
 ## 6. Still open
 
-1. Did Brown name the vessel? (`oq-dmz-ship`)
+1. Did Brown name the vessel? (`oq-dmz-vessel`)
 2. What is the exact UPI and AP wording in other papers, and is "inversion" in any text but the Cincinnati Post? (`oq-dmz-wire`)
 3. Does the III MAF chronology say what is quoted? (`oq-dmz-iiimaf`)
 4. What did the 1968 press say, and does any 1968 source tie Hobart to unidentified sightings? (`oq-dmz-1968press`)

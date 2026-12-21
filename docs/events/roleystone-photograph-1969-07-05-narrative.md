@@ -28,7 +28,7 @@ The digest quotes a RAAF investigation officer, who saw the original Polaroid an
 
 ## 4. The scientists' letters, November 1969
 
-On 3 November 1969 Dr Mike Duggin reported to Harry Turner (recipient of the report; his 1969 role is not confirmed, `oq-roleystone-turner`) that his feeling was that it was not a "hoax". He judged Mr Spackman sincere and noted the same size in all three photographs, and Chalker says he later called the case inconclusive (`ana-duggin-roleystone-1969-not-a-hoax`). On 15 November Vallee wrote to Duggin that the blur suggested a physical object, but that the scene resembled the Paul Villa photographs, which made him "a bit uncomfortable"; he asked for more witness details (`ana-vallee-roleystone-1969-physical-blur-villa-resemblance`).
+On 3 November 1969 Dr Mike Duggin reported to Harry Turner (recipient of the report; his 1969 role is not confirmed, `oq-roleystone-turner`) that his feeling was that it was not a "hoax". He judged Mr Spackman sincere and noted the same size in all three photographs, and Chalker says he later called the case inconclusive (`ana-duggin-roleystone-1969-not-faked`). On 15 November Vallee wrote to Duggin that the blur suggested a physical object, but that the scene resembled the Paul Villa photographs, which made him "a bit uncomfortable"; he asked for more witness details (`ana-vallee-roleystone-1969-physical-blur-villa-resemblance`).
 
 ## 5. After 1969
 

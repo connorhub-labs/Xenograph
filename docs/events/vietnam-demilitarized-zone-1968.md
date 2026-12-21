@@ -58,7 +58,7 @@ No saved newspaper pages and no Blue Book records in the archive touch this even
 | `ana-ran-usn-hobart-friendly-fire` | Royal Australian Navy history; U.S. Navy inquiry as reported | Attack by U.S. 7th Air Force jets | |
 | `ana-naval-histories-atmospheric-effects-as-quoted-by-wyatt` | Australian naval histories, as quoted by Wyatt | Atmospheric effects, insects or birds | |
 | `ana-wyatt-2003-ufo-link-hobart` | Wyatt, 2003 | Presents the Hobart attack as a UFO encounter | disagrees with the friendly-fire account; partly agrees with Brown |
-| `ana-bastow-2018-ship-too-large-for-helicopter` | Bastow, 2018 | A destroyer is too large to be mistaken for a helicopter | partly agrees with the friendly-fire account |
+| `ana-bastow-2018-vessel-too-large-for-helicopter` | Bastow, 2018 | A destroyer is too large to be mistaken for a helicopter | partly agrees with the friendly-fire account |
 
 Every analysis lists what complicates it. None is ranked.
 

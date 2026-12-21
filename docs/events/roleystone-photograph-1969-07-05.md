@@ -50,7 +50,7 @@ The photographer's wife is not named here. The man near the road is not recorded
 |---|---|---|---|
 | `ana-raaf-roleystone-1969-photograph-shows-what-seen` | RAAF investigation officer | no apparent doubt the photograph shows what the observer saw | |
 | `ana-gardiner-roleystone-1969-hoax-possible-but-large` | Flying Officer B. J. Gardiner | may have been a "hoax", but one of great size and complexity | RAAF officer (partly agrees) |
-| `ana-duggin-roleystone-1969-not-a-hoax` | Dr Mike Duggin, 3 Nov 1969 | his feeling is that it is not a "hoax"; later "inconclusive" | RAAF officer (agrees) |
+| `ana-duggin-roleystone-1969-not-faked` | Dr Mike Duggin, 3 Nov 1969 | his feeling is that it is not a "hoax"; later "inconclusive" | RAAF officer (agrees) |
 | `ana-vallee-roleystone-1969-physical-blur-villa-resemblance` | Jacques Vallee, 15 Nov 1969 | blur suggests a physical object; resembles the Paul Villa photographs | Duggin (partly agrees) |
 | `ana-chalker-roleystone-burn-mark-suspicion` | Bill Chalker, 2017 and 2020 | puzzled by the burn; somewhat suspicious of its position | Duggin, Vallee (partly agrees) |
 
