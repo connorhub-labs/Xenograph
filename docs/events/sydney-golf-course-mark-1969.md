@@ -42,7 +42,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 4. Related
 
-`evt-east-lakes-golf-course-marks-1969` (new stub): similar marks reported on 27 and 30 June.
+`evt-east-lakes-golf-course-marks-1969` ([write-up](east-lakes-golf-course-marks-1969.md)): sightings similar to these marks were reported to the RAAF at East Lakes Golf Club on 27 and 30 June; no details are stated.
 
 ## 5. Sources not reached
 
