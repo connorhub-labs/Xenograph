@@ -1,24 +1,424 @@
 id: evt-redlands-california-1968-02-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Redlands, California, 4 February 1968
 category: uap
+region: Redlands, San Bernardino County, southern California, USA
 period:
-  start:
-    as_written: February 4, 1968
-    value: '1968-02-04'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 52.
-description: 'Case 15 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 52). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1968-02-04'
+  end: '1968-02-04'
+description: On Sunday evening, 4 February 1968, residents of Redlands, California, reported a round object with a row of
+  lights around its top and jet-like lights below, moving slowly at about 300 feet, hovering and then leaving fast, with a
+  high-pitched modulated whine. APRO printed that about 200 residents saw or heard it; McDonald told the 1968 House symposium
+  of an estimated hundred or more witnesses. Four University of Redlands professors investigated and classified it as unidentified,
+  while attributing the sound recorded on a minister's church tape to a passing emergency rescue unit. The Air Force's Norton
+  AFB officer, after one witness interview, proposed the siren of a search and rescue team plus the path of a light plane
+  landing at Tri-City airport, and Blue Book's listing says AIRCRAFT. A 2016 sonic study agrees the tape sound matches the
+  siren but reports patterns on the tape that a simple siren route does not explain. Local press from 6 and 7 February 1968
+  is known only from the Air Force file.
+case_types:
+  - lights
+  - multiple_witness_wave
+  - physiological_effects
+duration:
+  as_written: under five minutes (Seff); 6 to 7 minutes (one witness on the Air Force worksheet)
+  source: rpt-1968-02-04-redlands-residents-seff-investigation
+witnesses_summary:
+  - role: civilian
+    note: Residents of Redlands; estimates range from a hundred or more to about 200. Four University of Redlands professors
+      acted as investigators.
+    source: rpt-1968-02-04-redlands-residents-seff-investigation
+objects_summary:
+  text: One round object, at least 50 feet across by the team's estimate, with a row of 8 to 10 lights on top and seven jet-like
+    lights below, in view under five minutes, making a high-pitched whine.
+  source: rpt-1968-02-04-redlands-residents-seff-investigation
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+explanation_families:
+  - id: unidentified_per_investigators
+    label: Not identified as a known plane or natural event
+  - id: siren_and_light_plane
+    label: A rescue siren plus the path of a light plane
+  - id: rescue_siren_sound_source
+    label: Tape sound matches the rescue siren, with open anomalies
+members:
+  reports:
+    - bluebook-1968-02-04-redlands-california
+    - rpt-1968-02-04-redlands-residents-seff-investigation
+    - rpt-1968-02-04-redlands-pd-employee-blue-book-file
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-apro-1968-01-bulletin-disc-over-redlands
+    - doc-apro-1968-05-bulletin-redlands-case
+    - doc-ufoscans-bluebook-1968-02-redlands-case-file
+    - doc-redlands-facts-1968-02-06-ufo-article
+    - doc-redlands-facts-1968-02-07-ufo-article
+    - doc-krupke-2016-jse-redlands-sonic-analysis
+    - doc-story-1980-encyclopedia-redlands
+    - doc-nicap-ar-680204-redlands
+    - doc-nicap-1968-chronology-redlands-entry
+    - doc-hynek-1972-ufo-experience
+    - doc-unexplored-earth-2014-redlands-blog-repost
+    - doc-usaf-bb-case-listing-1966-1969
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-77
+  people:
+    - person:philip-seff
+    - person:judson-sanderson
+    - person:reinhold-krantz
+    - person:john-brownfield
+    - person:eugene-j-sacco
+    - person:jerry-pettis
+    - person:james-mcdonald
+    - person:william-krupke
+    - witness:redlands-1968-02-04-pd-employee
+    - witness:redlands-1968-02-04-minister
+    - group:redlands-1968-02-04-residents
+    - group:redlands-1968-02-04-rescue-unit
+  analyses:
+    - ana-bluebook-1968-02-04-redlands-california-af-evaluation
+    - ana-seff-1968-redlands-unidentified-sound-rescue-unit
+    - ana-sacco-1968-redlands-siren-and-light-plane
+    - ana-mcdonald-1968-redlands-case-15
+    - ana-krupke-2016-redlands-tape-matches-siren-with-anomalies
+timeline:
+  - when: January-February 1968 issue
+    start: 1968-02
+    what: The APRO Bulletin prints a short note, "Disc Over Redlands, Calif.", with the whine, the minister's tape and Seff
+      as investigator. The issue is dated before the event was finished, so it must have gone out after 4 February.
+    sources:
+      - ref: doc-apro-1968-01-bulletin-disc-over-redlands
+        strength: verified_ocr_or_transcription
+  - when: 4 February 1968, about 7:15 p.m. PST
+    start: 1968-02-04T19:15-08:00
+    what: A light plane lands at Tri-City airport, per the Air Force letter, which later ties its traffic pattern to the path
+      of the lights.
+    records:
+      - rpt-1968-02-04-redlands-pd-employee-blue-book-file
+    sources:
+      - ref: doc-ufoscans-bluebook-1968-02-redlands-case-file
+        strength: verified_ocr_or_transcription
+  - when: 4 February 1968, 7:17 p.m.
+    start: 1968-02-04T19:17-08:00
+    what: A warbling sound begins on the tape of a minister's evening church service; it stays audible about 80 seconds, in
+      Krupke's analysis.
+    records:
+      - rpt-1968-02-04-redlands-residents-seff-investigation
+    sources:
+      - ref: doc-krupke-2016-jse-redlands-sonic-analysis
+        strength: verified_ocr_or_transcription
+  - when: 4 February 1968, about 7:20 p.m.
+    start: 1968-02-04T19:20-08:00
+    what: Residents see and hear the object; it moves slowly northeast at about 300 feet, stops, hovers, jerks forward and
+      leaves. The emergency rescue unit leaves its garage and drives along Lugonia Avenue with its siren at the same time
+      (Seff).
+    records:
+      - rpt-1968-02-04-redlands-residents-seff-investigation
+      - rpt-1968-02-04-redlands-pd-employee-blue-book-file
+    sources:
+      - ref: doc-apro-1968-05-bulletin-redlands-case
+        strength: verified_ocr_or_transcription
+      - ref: doc-apro-1968-01-bulletin-disc-over-redlands
+        strength: verified_ocr_or_transcription
+      - ref: doc-ufoscans-bluebook-1968-02-redlands-case-file
+        strength: verified_ocr_or_transcription
+  - when: 4 February 1968, about 7:30 p.m. PST
+    start: 1968-02-04T19:30-08:00
+    what: A woman phones the dispatch section at Norton AFB about a UFO, in an incoherent call, and will not give an address
+      or number; the UFO officer is not told.
+    sources:
+      - ref: doc-ufoscans-bluebook-1968-02-redlands-case-file
+        strength: verified_ocr_or_transcription
+  - when: 6 and 7 February 1968
+    start: '1968-02-06'
+    what: The Redlands Facts prints two items on the sighting that the Air Force file later attaches; the wording is not known.
+    sources:
+      - ref: doc-redlands-facts-1968-02-06-ufo-article
+        strength: located
+      - ref: doc-redlands-facts-1968-02-07-ufo-article
+        strength: located
+  - when: 9 February 1968
+    start: '1968-02-09'
+    what: A University of Colorado contact tells the Norton AFB UFO officer that Seff has told him of the sighting; the officer
+      phones Seff and starts a belated inquiry.
+    sources:
+      - ref: doc-ufoscans-bluebook-1968-02-redlands-case-file
+        strength: verified_ocr_or_transcription
+  - when: 13 February 1968
+    start: '1968-02-13'
+    what: The Norton AFB officer sends the Foreign Technology Division his letter and worksheet suggesting the siren and a
+      light plane.
+    records:
+      - rpt-1968-02-04-redlands-pd-employee-blue-book-file
+    sources:
+      - ref: doc-ufoscans-bluebook-1968-02-redlands-case-file
+        strength: verified_ocr_or_transcription
+  - when: May-June 1968
+    start: 1968-05
+    what: APRO prints Seff's condensed report, "The Redlands Case", classifying it "UFO".
+    sources:
+      - ref: doc-apro-1968-05-bulletin-redlands-case
+        strength: verified_ocr_or_transcription
+  - when: 29 July 1968
+    start: '1968-07-29'
+    what: McDonald presents the case as Case 15 to the House symposium; Rep. Pettis, whose home town is Redlands, says he
+      was not there that night and thinks the committee should look into it.
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 12 July 1969
+    start: '1969-07-12'
+    what: The rescue unit's run is repeated and recorded for the sonic analysis later published by Krupke.
+    sources:
+      - ref: doc-krupke-2016-jse-redlands-sonic-analysis
+        strength: verified_ocr_or_transcription
+  - when: 15 June 2016
+    start: '2016-06-15'
+    what: The Journal of Scientific Exploration publishes Krupke's sonic analysis.
+    sources:
+      - ref: doc-krupke-2016-jse-redlands-sonic-analysis
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-redlands-time
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: observed.start
+    description: APRO and McDonald give about 7:20 p.m. (the worksheet gives 1920 PST); Krupke gives just before 7:30 p.m.
+      and also puts a warble on the tape at 7:17 p.m.; the Air Force letter puts a light plane landing at 7:15 p.m. and a
+      phone call at about 7:30 p.m.
+    status: open
+    candidates:
+      - value: about 7:20 p.m.
+        refs:
+          - doc-apro-1968-01-bulletin-disc-over-redlands
+          - doc-hssa-1968-07-29-symposium
+          - doc-ufoscans-bluebook-1968-02-redlands-case-file
+      - value: just before 7:30 p.m.
+        refs:
+          - doc-krupke-2016-jse-redlands-sonic-analysis
+    next_step: Find the Redlands Facts items of 6 and 7 February 1968 and the recording's own clock.
+  - id: cf-redlands-duration
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: observed.duration
+    description: Seff gives under five minutes in all; the worksheet gives 6 to 7 minutes for one witness.
+    status: open
+    candidates:
+      - value: under five minutes
+        refs:
+          - doc-apro-1968-05-bulletin-redlands-case
+      - value: 6 to 7 minutes
+        refs:
+          - doc-ufoscans-bluebook-1968-02-redlands-case-file
+    next_step: Read the witness testimony Seff collected.
+  - id: cf-redlands-witness-count
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: witnesses.count
+    description: APRO says about 200 residents; McDonald an estimated hundred or more, with 20 interviewed; Krupke more than
+      one hundred; a blog gives about 30 interviewed (not used).
+    status: open
+    candidates:
+      - value: about 200
+        refs:
+          - doc-apro-1968-01-bulletin-disc-over-redlands
+      - value: hundred or more, 20 interviewed
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: more than one hundred
+        refs:
+          - doc-krupke-2016-jse-redlands-sonic-analysis
+    next_step: Find the full Seff report and the interview list.
+  - id: cf-redlands-size
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: features.size
+    description: Seff gives at least 50 feet; McDonald perhaps 50 to 60 feet.
+    status: open
+    candidates:
+      - value: at least 50 feet
+        refs:
+          - doc-apro-1968-05-bulletin-redlands-case
+      - value: perhaps 50 to 60 feet
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Find the full report.
+  - id: cf-redlands-direction
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: features.motion
+    description: Seff has the object moving northeast and then shooting off; McDonald has it moving east-northeast, rising,
+      then accelerating northwest; Krupke and the Story entry as he quotes it say the path ran northwest and ended with a
+      rise or a burst; the worksheet gives first seen northeast, last seen northwest.
+    status: open
+    candidates:
+      - value: northeast, then off with a burst of speed
+        refs:
+          - doc-apro-1968-05-bulletin-redlands-case
+      - value: east-northeast, then northwest
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: northwest path, then straight up (Story as quoted by Krupke)
+        refs:
+          - doc-krupke-2016-jse-redlands-sonic-analysis
+    next_step: Read the Story entry and Seff's fuller report.
+  - id: cf-redlands-sound-source
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: features.sound
+    description: APRO's first note presents the whine as the object's; Seff and the Air Force letter attribute it to the rescue
+      siren; Seff notes a loudness discrepancy and Krupke finds patterns on the tape that the unit's known route does not
+      explain.
+    status: open
+    candidates:
+      - value: the object's sound
+        refs:
+          - doc-apro-1968-01-bulletin-disc-over-redlands
+      - value: the rescue unit's siren
+        refs:
+          - doc-apro-1968-05-bulletin-redlands-case
+          - doc-ufoscans-bluebook-1968-02-redlands-case-file
+          - doc-krupke-2016-jse-redlands-sonic-analysis
+    next_step: Retrieve the remaining information on the tape (Krupke says overtone data was not read).
+  - id: cf-redlands-rescue-unit-name
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: details
+    description: Seff calls it the Redlands emergency rescue vehicle; the Air Force letter says San Gorgonio Search and Rescue
+      Team; Krupke says only that a rescue unit was called to an accident north of Redlands.
+    status: open
+    candidates:
+      - value: Redlands emergency rescue unit
+        refs:
+          - doc-apro-1968-05-bulletin-redlands-case
+      - value: San Gorgonio Search and Rescue Team
+        refs:
+          - doc-ufoscans-bluebook-1968-02-redlands-case-file
+    next_step: Check the local press items.
+  - id: cf-redlands-top-lights
+    record: rpt-1968-02-04-redlands-residents-seff-investigation
+    field: features.light
+    description: The row of lights on top is 8 to 10 alternating in colour (Seff), red and green (Krupke), glowing ports (McDonald)
+      or 6 to 10 red and orange lights (worksheet).
+    status: open
+    candidates:
+      - value: 8 to 10, alternating colours
+        refs:
+          - doc-apro-1968-05-bulletin-redlands-case
+      - value: red and green
+        refs:
+          - doc-krupke-2016-jse-redlands-sonic-analysis
+      - value: 6 to 10 red and orange
+        refs:
+          - doc-ufoscans-bluebook-1968-02-redlands-case-file
+    next_step: Compare with the witness drawings.
+open_questions:
+  - id: oq-redlands-bb-file-clippings
+    question: What do the Redlands Facts items of 6 and 7 February 1968 say, and was one of them dated differently from the
+      Air Force letter's reference to an article on the siren team?
+    records:
+      - bluebook-1968-02-04-redlands-california
+  - id: oq-redlands-seff-full
+    question: Was Seff's fuller report, promised by APRO, or the book Krupke says was in preparation, ever published or archived?
+    records:
+      - rpt-1968-02-04-redlands-residents-seff-investigation
+  - id: oq-redlands-harder
+    question: McDonald said Harder would report on the case; no Redlands passage by Harder was found in the symposium text
+      read. Did he?
+    records:
+      - rpt-1968-02-04-redlands-residents-seff-investigation
+  - id: oq-redlands-listing-vs-file
+    question: The listing and file summary say AIRCRAFT while the letter's own wording is "possibility exists" for the siren
+      and light plane. How was the evaluation reached at the Foreign Technology Division?
+    records:
+      - bluebook-1968-02-04-redlands-california
+  - id: oq-redlands-apro-date
+    question: When did the January-February 1968 APRO Bulletin actually go to press, given that it covers an event of 4 February?
+    records: []
+  - id: oq-redlands-condon
+    question: Does the Condon Report mention the case? McDonald and Krupke say it did not take it up; the report was not searched
+      here.
+    records: []
+  - id: oq-redlands-skeptic
+    question: Has any skeptical writer other than the Air Force officer treated the case? None was found.
+    records: []
+  - id: oq-redlands-tape
+    question: Where is the original tape, and could the information Krupke says was not retrieved be read now?
+    records:
+      - rpt-1968-02-04-redlands-residents-seff-investigation
+claims_ledger:
+  - claim: About 200 residents saw or heard a low-flying disc at about 7:20 p.m. on 4 February 1968.
+    status_as_written: APRO note, Jan-Feb 1968; McDonald says an estimated hundred or more
+    refs:
+      - doc-apro-1968-01-bulletin-disc-over-redlands
+      - doc-hssa-1968-07-29-symposium
+  - claim: No known aircraft or natural phenomenon explains the object.
+    status_as_written: University of Redlands team, as printed by APRO; repeated by McDonald and Krupke
+    refs:
+      - doc-apro-1968-05-bulletin-redlands-case
+      - doc-hssa-1968-07-29-symposium
+      - doc-krupke-2016-jse-redlands-sonic-analysis
+  - claim: The sound on the church tape and heard by witnesses came from the emergency rescue unit's siren.
+    status_as_written: Seff (1968), Air Force letter (1968), Krupke (2016, with unexplained tape patterns)
+    refs:
+      - doc-apro-1968-05-bulletin-redlands-case
+      - doc-ufoscans-bluebook-1968-02-redlands-case-file
+      - doc-krupke-2016-jse-redlands-sonic-analysis
+  - claim: A light plane's flight path together with the siren caused the report.
+    status_as_written: Air Force letter, "possibility exists"; not made by anyone else
+    refs:
+      - doc-ufoscans-bluebook-1968-02-redlands-case-file
+  - claim: Witnesses had odd physiological effects (tingling, hair standing on end) and dogs barked.
+    status_as_written: McDonald; Air Force worksheet for one witness; Seff suggested an electromagnetic force (as the letter
+      reports him)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-ufoscans-bluebook-1968-02-redlands-case-file
+narrative_drift:
+  - topic: Number of witnesses
+    earliest: 'APRO, Jan-Feb 1968: about 200 residents'
+    later: 'McDonald, July 1968: an estimated hundred or more, 20 interviewed; Krupke 2016: more than one hundred; a 2014
+      blog repost: about 30 interviewed (second-hand)'
+    refs:
+      - doc-apro-1968-01-bulletin-disc-over-redlands
+      - doc-hssa-1968-07-29-symposium
+      - doc-krupke-2016-jse-redlands-sonic-analysis
+      - doc-unexplored-earth-2014-redlands-blog-repost
+  - topic: The sound
+    earliest: 'APRO, Jan-Feb 1968: the object''s whine, like The Invaders'
+    later: 'Air Force letter, 13 Feb 1968, and Seff, May-June 1968: the rescue siren; Krupke 2016: siren, with unexplained
+      patterns on the tape'
+    refs:
+      - doc-apro-1968-01-bulletin-disc-over-redlands
+      - doc-ufoscans-bluebook-1968-02-redlands-case-file
+      - doc-apro-1968-05-bulletin-redlands-case
+      - doc-krupke-2016-jse-redlands-sonic-analysis
+  - topic: Path and departure
+    earliest: 'Seff, May-June 1968: northeast, then a burst of speed'
+    later: 'McDonald, July 1968: east-northeast, rising, then northwest; Story 1980 and Krupke 2016: northwest, then up'
+    refs:
+      - doc-apro-1968-05-bulletin-redlands-case
+      - doc-hssa-1968-07-29-symposium
+      - doc-story-1980-encyclopedia-redlands
+      - doc-krupke-2016-jse-redlands-sonic-analysis
+  - topic: Physiological effects
+    earliest: 'Air Force letter, Feb 1968: hair on end, one witness'
+    later: 'McDonald, July 1968: "odd physiological effects" generally, and animal reactions'
+    refs:
+      - doc-ufoscans-bluebook-1968-02-redlands-case-file
+      - doc-hssa-1968-07-29-symposium
+  - topic: Time
+    earliest: 'APRO, Jan-Feb 1968: about 7:20 p.m.'
+    later: 'NICAP: 7:20 to 7:25 p.m. (second-hand); Krupke 2016: just before 7:30 p.m.'
+    refs:
+      - doc-apro-1968-01-bulletin-disc-over-redlands
+      - doc-nicap-ar-680204-redlands
+      - doc-krupke-2016-jse-redlands-sonic-analysis
+  - topic: Lights
+    earliest: 'Air Force worksheet, Feb 1968: 6 to 10 red and orange lights'
+    later: 'Seff: seven below and 8 to 10 alternating on top; NICAP chronology repeats seven and 8 to 10; Krupke: red and
+      green on top'
+    refs:
+      - doc-ufoscans-bluebook-1968-02-redlands-case-file
+      - doc-apro-1968-05-bulletin-redlands-case
+      - doc-nicap-1968-chronology-redlands-entry
+      - doc-krupke-2016-jse-redlands-sonic-analysis
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
