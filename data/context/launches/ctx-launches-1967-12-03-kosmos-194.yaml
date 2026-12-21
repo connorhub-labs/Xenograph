@@ -1,0 +1,41 @@
+id: ctx-launches-1967-12-03-kosmos-194
+record_type: context
+layer: launches
+about:
+  - rpt-1967-12-03-cape-kamenny-il18
+site:
+  name: Plesetsk, USSR
+  note: Launch site as given by a satellite database snippet; no coordinates taken.
+time_window:
+  start: '1967-12-03'
+  end: '1967-12-11'
+  timezone: Moscow time (launch time); date only (re-entry)
+fact: Satellite databases seen as snippets give Kosmos-194 (NORAD 3055) as launched from Plesetsk on 3 December 1967, with
+  a launch time of 1200 GMT (15:00 Moscow) per Astronautix as cited on a blog, and a re-entry date of 11 December 1967. Oberg
+  puts the sighting at about 3:04 p.m., zone not stated.
+method: Read search snippets of three web pages; none was opened in full.
+inputs:
+  - keeptrack.space satellite page (snippet)
+  - orbitalradar.com register (snippet)
+  - hjkc.de blog post citing Astronautix (snippet)
+data_source:
+  - name: KeepTrack
+    url: https://keeptrack.space/satellite/03055
+    retrieved: '2026-12-20'
+    ref: doc-keeptrack-kosmos-194
+  - name: Orbital Radar
+    url: https://orbitalradar.com/register/1967-0320
+    retrieved: '2026-12-20'
+    ref: doc-orbitalradar-1967-032a
+  - name: Blog citing Astronautix
+    url: https://hjkc.de/_blog/18816-ufo-forschung-weeding-out-the-weinstein-catalogue-december-3-1967-kamenny-cape-ussr
+    retrieved: '2026-12-20'
+    ref: doc-hjkc-blog-weinstein-1967-12-03
+generated_by:
+  script: null
+  script_status: manual
+limitations: Secondary snippets only. Launch time, launcher class and ground track were not checked in a launch catalogue;
+  says nothing about what the crew saw.
+record_meta:
+  created: '2026-12-20'
+  created_by: xenograph (claude)

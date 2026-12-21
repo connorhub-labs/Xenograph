@@ -1,25 +1,181 @@
 id: evt-cape-kamenny-1967-12-03
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Cape Kamenny airliner crew sighting, 3 December 1967
+title: Cape Kamenny IL-18 plane sighting, 3 December 1967
 category: uap
 period:
-  start:
-    as_written: December 3
-    value: '1967-12-03'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-oberg-1982-great-soviet-ufo-coverup
-    pages: Cape Kamennyy passage
-    verification: verified
-description: A bright object reported by people on an IL-18 plane in the Soviet Arctic; Oberg identifies it as the ascent
-  of Kosmos-194. Not compiled yet.
+  start: '1967-12-03'
+  end: '1967-12-03'
+  note: Date as given in Oberg 1982; time about 3:04 p.m. local, zone not stated.
+description: 'On 3 December 1967 people on an IL-18 on a test flight reported a very bright light near Cape Kamennyy in the
+  Soviet Arctic that seemed to follow the plane, with cones of light reaching toward the ground, then went out. The account
+  reached the West through Feliks Zigel''s case files and William L. Moore (1980), described as unexplained; James Oberg (1982)
+  matched it to the launch of Kosmos-194 from Plesetsk. Every source for the report is second-hand: no original, press or
+  witness text was found.'
 referenced_by:
   - doc-oberg-1982-great-soviet-ufo-coverup
   - doc-oberg-1994-04-soviet-saucers
-members: {}
+members:
+  reports:
+    - rpt-1967-12-03-cape-kamenny-il18
+  documents:
+    - doc-oberg-1982-great-soviet-ufo-coverup
+    - doc-oberg-1994-04-soviet-saucers
+    - doc-moore-1980-06-red-skies-ufo-report
+    - doc-zigel-casebooks-cape-kamenny
+    - doc-gindilis-1979-anomalous-atmospheric-phenomena-ussr
+    - doc-weinstein-catalogue-1967-12-03
+    - doc-hjkc-blog-weinstein-1967-12-03
+    - doc-keeptrack-kosmos-194
+    - doc-orbitalradar-1967-032a
+  people:
+    - person:james-oberg
+    - person:feliks-zigel
+    - person:william-l-moore
+    - group:cape-kamenny-1967-12-03-il18-occupants
+    - group:cape-kamenny-1967-12-03-radio-dispatchers
+  analyses:
+    - ana-oberg-1982-cape-kamenny-kosmos-194
+  context:
+    - ctx-launches-1967-12-03-kosmos-194
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Soviet Arctic (near Cape Kamennyy and Vorkuta)
+write_up: docs/events/cape-kamenny-1967-12-03.md
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: main light out in about three seconds; radio contact about ten minutes
+  approx_minutes: 10
+  source: rpt-1967-12-03-cape-kamenny-il18
+witnesses_summary:
+  - role: aircrew
+    note: Crew and passengers of an IL-18 on a test flight; radio dispatchers also in contact.
+    source: rpt-1967-12-03-cape-kamenny-il18
+objects_summary:
+  text: An intensely bright light that seemed to approach and follow the plane, with beams lighting the horizon and cones
+    of light seeming to reach the ground; main light out in about three seconds.
+  source: rpt-1967-12-03-cape-kamenny-il18
+explanation_families:
+  - id: rocket_reentry
+    label: Launch of a Soviet satellite (booster stages)
+  - id: not_identified
+    label: Not explained in conventional terms (as described by Oberg)
+timeline:
+  - when: Nov 1967
+    start: 1967-11
+    what: A study group (Gindilis) begins collecting Soviet sighting reports; Oberg mentions it, and its list includes this
+      case. Dates unconfirmed.
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: 3 Dec 1967, about 3:00 p.m. Moscow
+    start: '1967-12-03'
+    what: Kosmos-194 is launched from Plesetsk (launch time from Astronautix as cited on a blog).
+    sources:
+      - ref: doc-hjkc-blog-weinstein-1967-12-03
+        strength: secondary_only
+      - ref: doc-keeptrack-kosmos-194
+        strength: secondary_only
+  - when: 3 Dec 1967, about 3:04 p.m.
+    start: '1967-12-03'
+    what: People on the IL-18 report the bright light near Cape Kamennyy (local time, zone not stated).
+    records:
+      - rpt-1967-12-03-cape-kamenny-il18
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: 11 Dec 1967
+    start: '1967-12-11'
+    what: Kosmos-194 re-enters (register snippet).
+    sources:
+      - ref: doc-orbitalradar-1967-032a
+        strength: secondary_only
+  - when: Jun 1980
+    start: 1980-06
+    what: Moore's article "Red Skies" in UFO Report, named by Oberg as the source of the account (not read).
+    sources:
+      - ref: doc-moore-1980-06-red-skies-ufo-report
+        strength: located
+  - when: Oct 1982
+    start: 1982-10
+    what: Oberg publishes the Kosmos-194 identification.
+    records:
+      - rpt-1967-12-03-cape-kamenny-il18
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: Apr 1994
+    start: 1994-04
+    what: Oberg's later article is listed as mentioning the event; the passage was not found in the parts read.
+    sources:
+      - ref: doc-oberg-1994-04-soviet-saucers
+        strength: located
+conflicts:
+  - id: cf-cape-identification
+    record: rpt-1967-12-03-cape-kamenny-il18
+    field: identification
+    description: What the light was.
+    status: open
+    candidates:
+      - value: unexplained (Moore and Zigel casebook framing, as described by Oberg)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+      - value: launch of Kosmos-194 from Plesetsk (Oberg)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+    related_analyses:
+      - ana-oberg-1982-cape-kamenny-kosmos-194
+    next_step: Read Moore 1980 and the Zigel files; fix the launch time and ground track from a launch catalogue.
+  - id: cf-cape-dispatchers
+    record: rpt-1967-12-03-cape-kamenny-il18
+    field: witnesses
+    description: Whether radio dispatchers saw the light, and who says so.
+    status: open
+    candidates:
+      - value: dispatchers saw it (attributed to Moore, as relayed by Oberg)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+      - value: dispatchers saw it (attributed to Oberg's own text)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+    next_step: Recheck the passage word for word.
+open_questions:
+  - id: oq-cape-time
+    question: What time zone is the 3:04 p.m. in, and how does it compare with a 15:00 Moscow launch? Neither time was checked
+      in a primary catalogue.
+  - id: oq-cape-original
+    question: What do Moore (UFO Report, June 1980) and Zigel's files say? No Soviet press item, Isaac Koi archive entry or
+      Flying Saucer Review item was searched or found.
+  - id: oq-cape-booster
+    question: Does the launcher class of Kosmos-194 match the four strap-on boosters Oberg describes? Not checked.
+  - id: oq-cape-1994
+    question: Does Oberg's 1994 article contain the case? The stub listed it, but the page was not reached.
+claims_ledger:
+  - claim: People on an IL-18 saw a very bright light that seemed to follow the plane.
+    status_as_written: Moore 1980 via Oberg 1982; no original read
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+  - claim: The light cannot be explained conventionally.
+    status_as_written: Framing of Moore and Zigel as Oberg describes it
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+  - claim: The light was the ascent of Kosmos-194.
+    status_as_written: Argued by Oberg from launch data
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+narrative_drift:
+  - topic: Reading of the case
+    earliest: 'Moore 1980: reported as an unexplained multi-witness case (as Oberg describes it)'
+    later: 'Oberg 1982: launch of Kosmos-194'
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+      - doc-moore-1980-06-red-skies-ufo-report
+  - topic: Witnesses
+    earliest: 'Moore (via Oberg): crew, passengers and radio dispatchers'
+    later: 'Oberg 1982 text, in one reading: dispatchers named by Oberg'
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
