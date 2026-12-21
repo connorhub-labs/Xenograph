@@ -1,27 +1,210 @@
 id: evt-air-canada-305-quebec-1967-10-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Air Canada flight 305 crew sighting near Sherbrooke, Quebec, 4 October 1967 (later accounts)
 category: uap
+region: South-eastern Quebec (near Sherbrooke and Saint-Jean), Canada
+write_up: docs/events/air-canada-305-quebec-1967.md
 period:
-  start:
-    as_written: 4 October 1967, about 7:15 p.m.
-    value: '1967-10-04'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-wikipedia-2026-12-shag-harbour-ufo-incident
-description: 'Later accounts (Wikipedia, roswellproof.com and The Coast, from Ledger and Styles) say an airliner
-  crew over south-eastern Quebec saw a large lit rectangular or orange object followed by smaller lights early that
-  evening. Not in any 1967 document seen here. Not compiled yet: these details come only from the records that mention
-  it.'
+  start: '1967-10-04'
+  end: '1967-10-04'
+description: "Later accounts say the crew of an Air Canada Halifax to Toronto flight (flight 305), at about 12,000 feet over south-eastern Quebec, saw a large lit rectangular object followed by smaller lights on the evening of 4 October 1967, about the hour of the Shag Harbour sightings in Nova Scotia. Wikipedia (citing Ledger, 1998) names the captain and first officer and adds two silent explosions and a blue cloud; The Coast (2008) and a roswellproof.com snippet say orange. Every account found is a later retelling: no 1967 press item, Project Blue Book record, NICAP or APRO item, or skeptic treatment of this sighting was found, and the one official file cited (an NRC file) was not seen."
+case_types: [aircrew, lights]
+duration:
+  as_written: not stated
+  source: rpt-1967-10-04-air-canada-305-quebec-crew
+witnesses_summary:
+  - role: aircrew
+    note: Two airline pilots (captain and first officer), named in Wikipedia only.
+    source: rpt-1967-10-04-air-canada-305-quebec-crew
+objects_summary:
+  text: A large brightly lit rectangular object, said to be orange in two retellings, with a string of smaller lights, on a parallel course a few miles away.
+  source: rpt-1967-10-04-air-canada-305-quebec-crew
 referenced_by:
   - evt-shag-harbour-nova-scotia-1967-10-04
   - doc-wikipedia-2026-12-shag-harbour-ufo-incident
   - doc-roswellproof-2024-shag-harbour-pages
   - doc-coast-2008-09-otherworldly-media-coverage
-members: {}
+members:
+  reports:
+    - rpt-1967-10-04-air-canada-305-quebec-crew
+  documents:
+    - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+    - doc-handwiki-unsolved-shag-harbour
+    - doc-ledger-1998-maritime-ufo-files
+    - doc-ledger-styles-2001-dark-object
+    - doc-coast-2008-09-25-otherworldly-media-upfront
+    - doc-coast-2008-09-otherworldly-media-coverage
+    - doc-roswellproof-2024-shag-harbour-pages
+    - doc-skeptoid-2017-04-04-shag-harbour-ufo
+    - doc-nrc-n67-403-ufo-file
+    - doc-chronicle-herald-1967-10-06-strange-lights-halifax-harbour
+  people:
+    - person:don-ledger
+    - person:chris-styles
+timeline:
+  - when: 4 October 1967, about 7:15 p.m.
+    start: 1967-10-04T19:15-04:00
+    what: The crew of an Air Canada Halifax to Toronto flight is said to see a lit rectangular object and a string of smaller lights near Sherbrooke and Saint-Jean, Quebec, at about 12,000 feet (Wikipedia, citing Ledger 1998 p. 72).
+    records:
+      - rpt-1967-10-04-air-canada-305-quebec-crew
+    sources:
+      - ref: doc-wikipedia-2026-12-shag-harbour-ufo-incident
+        strength: secondary_only
+  - when: 4 October 1967, 7:19 p.m. and about two minutes later
+    start: 1967-10-04T19:19-04:00
+    what: Wikipedia reports a large silent explosion near the object, then a second about two minutes later that faded to a blue cloud.
+    records:
+      - rpt-1967-10-04-air-canada-305-quebec-crew
+    sources:
+      - ref: doc-wikipedia-2026-12-shag-harbour-ufo-incident
+        strength: secondary_only
+  - when: 6 October 1967
+    start: '1967-10-06'
+    what: The Chronicle-Herald prints its Shag Harbour story; it is not shown to mention the crew, and the page was not seen.
+    sources:
+      - ref: doc-chronicle-herald-1967-10-06-strange-lights-halifax-harbour
+        strength: located
+  - when: '1998'
+    start: '1998'
+    what: Don Ledger's book is the earliest print found for the crew account (cited at p. 72 by Wikipedia; not read).
+    sources:
+      - ref: doc-ledger-1998-maritime-ufo-files
+        strength: secondary_only
+  - when: '2001'
+    start: '2001'
+    what: Ledger and Styles publish Dark Object; whether it tells this story was not checked.
+    sources:
+      - ref: doc-ledger-styles-2001-dark-object
+        strength: located
+  - when: 25 September 2008
+    start: '2008-09-25'
+    what: The Coast says two airline pilots over south-eastern Quebec saw a huge orange rectangular object.
+    sources:
+      - ref: doc-coast-2008-09-25-otherworldly-media-upfront
+        strength: verified_ocr_or_transcription
+  - when: '2024'
+    start: '2024'
+    what: A roswellproof.com page (search snippet only) names the captain and gives an orange rectangular object followed by smaller lights.
+    sources:
+      - ref: doc-roswellproof-2024-shag-harbour-pages
+        strength: located
+  - when: December 2026
+    start: 2026-12
+    what: The Wikipedia article carries the fullest account, with names, time and explosions.
+    sources:
+      - ref: doc-wikipedia-2026-12-shag-harbour-ufo-incident
+        strength: secondary_only
+conflicts:
+  - id: cf-ac305-time
+    record: rpt-1967-10-04-air-canada-305-quebec-crew
+    field: observed.start
+    description: Wikipedia gives about 7:15 p.m.; a web-page snippet (not read at its page) gives about 7:20 p.m.; Wikipedia gives 7:19 p.m. for the first explosion.
+    status: open
+    candidates:
+      - value: about 7:15 p.m. (Wikipedia)
+        refs:
+          - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+      - value: about 7:20 p.m. (search snippet, unverified)
+        refs:
+          - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+    next_step: Find the page that gave the 7:20 figure, and any contemporary record.
+  - id: cf-ac305-colour
+    record: rpt-1967-10-04-air-canada-305-quebec-crew
+    field: features.light
+    description: Wikipedia calls the object brilliantly lit and gives no colour; The Coast and a roswellproof snippet call it orange.
+    status: open
+    candidates:
+      - value: lit, no colour given (Wikipedia)
+        refs:
+          - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+      - value: orange (The Coast)
+        refs:
+          - doc-coast-2008-09-25-otherworldly-media-upfront
+      - value: orange (roswellproof snippet)
+        refs:
+          - doc-roswellproof-2024-shag-harbour-pages
+    next_step: Read Ledger (1998) p. 72 and Dark Object for the original wording.
+  - id: cf-ac305-witnesses
+    record: rpt-1967-10-04-air-canada-305-quebec-crew
+    field: witnesses
+    description: Wikipedia names a captain and a first officer on Air Canada 305; The Coast says only two airline pilots, with no airline or flight number; a search snippet of a further page names a different person, which may be a mix-up with the separate Pan Am 160 claim.
+    status: open
+    candidates:
+      - value: captain and first officer, Air Canada 305 (Wikipedia)
+        refs:
+          - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+      - value: two airline pilots, no names (The Coast)
+        refs:
+          - doc-coast-2008-09-25-otherworldly-media-upfront
+    next_step: Check a 1967 timetable or crew record for flight 305, and the Pan Am 160 stub.
+  - id: cf-ac305-plane-type
+    record: rpt-1967-10-04-air-canada-305-quebec-crew
+    field: details
+    description: Search snippets of web pages (not read) disagree on whether the plane was a DC-8 or a DC-9; Wikipedia gives no type.
+    status: open
+    candidates:
+      - value: DC-8 (snippet, unverified)
+        refs:
+          - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+      - value: DC-9 (snippet, unverified)
+        refs:
+          - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+    next_step: Check an Air Canada fleet and timetable record for October 1967.
+open_questions:
+  - id: oq-ac305-nrc
+    question: Does the NRC file cited by Wikipedia (N67-403) actually mention an Air Canada crew report, and when was it filed?
+    records:
+      - rpt-1967-10-04-air-canada-305-quebec-crew
+  - id: oq-ac305-ledger
+    question: What do Ledger (1998, p. 72) and Dark Object give as the source of the story (an interview, a file or a press item)?
+    records:
+      - rpt-1967-10-04-air-canada-305-quebec-crew
+  - id: oq-ac305-press
+    question: Was there a 1967 item in the Montreal Gazette, La Presse, La Tribune (Sherbrooke), the Canadian Press or the Chronicle-Herald (5 to 6 October)?
+    records: []
+  - id: oq-ac305-flight
+    question: Was there an Air Canada flight 305 from Halifax to Toronto on 4 October 1967, and with what type of plane?
+    records:
+      - rpt-1967-10-04-air-canada-305-quebec-crew
+  - id: oq-ac305-atmos
+    question: Is the object connected with any other event in the sky over Quebec that evening? No source ties it to one.
+    records: []
+  - id: oq-ac305-skeptic
+    question: Has any skeptic or official treatment of this specific report been published? None was found.
+    records: []
+claims_ledger:
+  - claim: An Air Canada crew saw a lit rectangular object with a string of smaller lights near Sherbrooke on 4 October 1967.
+    status_as_written: Wikipedia, citing Ledger 1998 p. 72 and an NRC file (neither seen); The Coast 2008 without airline or names
+    refs:
+      - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+      - doc-coast-2008-09-25-otherworldly-media-upfront
+  - claim: Two silent explosions occurred near the object at about 7:19 p.m. and two minutes later.
+    status_as_written: Wikipedia only
+    refs:
+      - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+narrative_drift:
+  - topic: Who saw it
+    earliest: Ledger, 1998 (as cited by Wikipedia; not read)
+    later: The Coast, 2008, says two airline pilots with no names; Wikipedia, 2026, names a captain and first officer
+    refs:
+      - doc-ledger-1998-maritime-ufo-files
+      - doc-coast-2008-09-25-otherworldly-media-upfront
+      - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+  - topic: Colour
+    earliest: The Coast, 2008 (orange)
+    later: Wikipedia, 2026 gives lit, no colour; roswellproof, 2024 snippet gives orange
+    refs:
+      - doc-coast-2008-09-25-otherworldly-media-upfront
+      - doc-wikipedia-2026-12-shag-harbour-ufo-incident
+      - doc-roswellproof-2024-shag-harbour-pages
+  - topic: Explosions
+    earliest: Not in The Coast (2008) or the roswellproof snippet
+    later: Wikipedia, 2026 adds two silent explosions and a blue cloud
+    refs:
+      - doc-wikipedia-2026-12-shag-harbour-ufo-incident
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
