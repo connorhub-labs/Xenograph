@@ -1,23 +1,192 @@
 id: evt-ussr-crescents-1967-10-18
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Crescent reports in the southwestern USSR, 18 October 1967
 category: uap
 period:
-  start:
-    as_written: October 18
-    value: '1967-10-18'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-oberg-1982-great-soviet-ufo-coverup
-    pages: passage on the three mass-sighting evenings
-    verification: verified
-description: Mass reports of a crescent-shaped object, which Oberg matches to the re-entry of Cosmos-183. Not compiled yet.
+  start: '1967-10-18'
+  end: '1967-10-18'
+  note: Date as given in Oberg 1982 (doc-oberg-1982-great-soviet-ufo-coverup), passage on the three mass-sighting evenings.
+description: On the evening of 18 October 1967 a crescent-shaped object was reported in the southwestern USSR. James Oberg
+  names it as one of three mass-sighting evenings of 1967 and matches it to the Cosmos-183 orbital weapon test; the only dated
+  witness account found is an astronomer's at Pyatigorsk, as given in a NICAP chronology citing Jacques Vallee's 1992 book.
+  Sources are thin.
 referenced_by:
   - doc-oberg-1982-great-soviet-ufo-coverup
-members: {}
+members:
+  reports:
+    - rpt-1967-10-18-pyatigorsk-kadikov-crescent
+  documents:
+    - doc-oberg-1982-great-soviet-ufo-coverup
+    - doc-nicap-1967-ufo-chronology
+    - doc-oberg-2017-09-airspace-great-soviet-crescent
+    - doc-oberg-1994-04-soviet-saucers
+    - doc-zigel-1968-02-soviet-life-ufos
+    - doc-time-1967-12-22-communists-sickles-in-the-sky
+    - doc-vallee-1992-ufo-chronicles-soviet-union
+    - doc-nextspaceflight-cosmos-183-launch
+    - doc-inthesky-cosmos-183-spacecraft
+    - doc-orbitalradar-1967-0263-cosmos-183
+  people:
+    - person:james-oberg
+    - person:z-kadikov
+    - person:feliks-zigel
+  analyses:
+    - ana-oberg-1982-ussr-crescents-cosmos-183
+    - ana-oberg-2017-ussr-crescents-oct-18
+  context:
+    - ctx-launches-1967-10-18-cosmos-183
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Southwestern USSR (Ukraine, Black Sea, Volga, Caucasus); Pyatigorsk, North Caucasus
+write_up: docs/events/ussr-crescents-1967-10-18.md
+case_types:
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: not stated
+  source: doc-nicap-1967-ufo-chronology
+witnesses_summary:
+  - role: scientist
+    note: An astronomer of the Kazan observatory, with other witnesses, at Pyatigorsk.
+    source: rpt-1967-10-18-pyatigorsk-kadikov-crescent
+objects_summary:
+  text: A bright yellow crescent with sharp pointed horns and a pale bluish tail, seen in the northwest, moving about 1.5
+    degrees per second and shrinking to a point.
+  source: rpt-1967-10-18-pyatigorsk-kadikov-crescent
+explanation_families:
+  - id: rocket_reentry
+    label: Re-entry of an orbital weapon test (retro-rocket exhaust)
+timeline:
+  - when: 18 Oct 1967
+    start: '1967-10-18'
+    what: Cosmos-183 is launched from Baikonur, one catalogue giving 13:30:01 UTC; another gives 17 October.
+    sources:
+      - ref: doc-nextspaceflight-cosmos-183-launch
+        strength: secondary_only
+      - ref: doc-inthesky-cosmos-183-spacecraft
+        strength: secondary_only
+  - when: 18 Oct 1967, about 6:00 p.m. (local time as given)
+    start: '1967-10-18'
+    what: An astronomer of the Kazan observatory and other witnesses see a crescent in the northwest at Pyatigorsk.
+    records:
+      - rpt-1967-10-18-pyatigorsk-kadikov-crescent
+    sources:
+      - ref: doc-nicap-1967-ufo-chronology
+        strength: secondary_only
+  - when: 18 Oct 1967, 6:10 p.m. (local time as given)
+    start: '1967-10-18'
+    what: Oberg lists the Cosmos-183 overflight at this time (zone not stated).
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: 28 Oct 1967
+    start: '1967-10-28'
+    what: Cosmos-187, the last flight of Oberg's series.
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: secondary_only
+  - when: 22 Dec 1967
+    start: '1967-12-22'
+    what: Time prints a piece on Zigel's remarks about a flaming sickle over the Ukraine; no date given.
+    sources:
+      - ref: doc-time-1967-12-22-communists-sickles-in-the-sky
+        strength: located
+  - when: Oct 1982
+    start: 1982-10
+    what: Oberg publishes the Cosmos-183 match and names 18 October as a mass-sighting evening.
+    sources:
+      - ref: doc-oberg-1982-great-soviet-ufo-coverup
+        strength: verified_primary
+  - when: '1992'
+    start: '1992'
+    what: Vallee's book, the source NICAP cites for the Pyatigorsk entry, is published.
+    sources:
+      - ref: doc-vallee-1992-ufo-chronicles-soviet-union
+        strength: located
+  - when: Sep 2017
+    start: 2017-09
+    what: Oberg describes the crescents as retro-rocket exhaust.
+    sources:
+      - ref: doc-oberg-2017-09-airspace-great-soviet-crescent
+        strength: verified_primary
+conflicts:
+  - id: cf-cres18-launch-date
+    record: evt-ussr-crescents-1967-10-18
+    field: Cosmos-183 launch date
+    description: Catalogues disagree on the launch date.
+    status: open
+    candidates:
+      - value: 17 October 1967
+        refs:
+          - doc-inthesky-cosmos-183-spacecraft
+      - value: 18 October 1967, 13:30:01 UTC
+        refs:
+          - doc-nextspaceflight-cosmos-183-launch
+    next_step: Find a Soviet or independent launch record.
+  - id: cf-cres18-time
+    record: rpt-1967-10-18-pyatigorsk-kadikov-crescent
+    field: observed
+    description: Observation time against the overflight time.
+    status: open
+    candidates:
+      - value: 6:00 p.m. observation at Pyatigorsk
+        refs:
+          - doc-nicap-1967-ufo-chronology
+      - value: 6:10 p.m. Cosmos-183 overflight (zone and place not stated)
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+    next_step: Fix the time zone and the descent track from launch records.
+  - id: cf-cres18-scope
+    record: rpt-1967-10-18-pyatigorsk-kadikov-crescent
+    field: evening
+    description: Whether the Kazan astronomer's account belongs to this evening.
+    status: open
+    candidates:
+      - value: 18 October 1967 at Pyatigorsk (NICAP entry)
+        refs:
+          - doc-nicap-1967-ufo-chronology
+      - value: Oberg ties the Kislovodsk astronomers' crescent to 8 August and a Kazan crescent in a 1973 book to July
+        refs:
+          - doc-oberg-1982-great-soviet-ufo-coverup
+    next_step: Read Vallee's 1992 passage and any Soviet press of October 1967.
+open_questions:
+  - id: oq-cres18-witnesses
+    question: Were there other witnesses or places on 18 October? Only Pyatigorsk was found.
+  - id: oq-cres18-gindilis
+    question: Does the Gindilis, Menkov and Petrovskaya table list 18 October?
+  - id: oq-cres18-vallee-source
+    question: What is the source of the Kadikov account in Vallee's 1992 book?
+  - id: oq-cres18-time
+    question: What time zone is Oberg's 6:10 p.m., and how does it relate to the launch time?
+  - id: oq-cres18-soviet-flight
+    question: What do Soviet sources say about the Cosmos-183 flight? None was located.
+claims_ledger:
+  - claim: 18 October 1967 was one of three mass-sighting evenings.
+    status_as_written: Oberg, 1982
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+  - claim: An astronomer and others at Pyatigorsk saw a crescent and triangulated it at about fifty miles.
+    status_as_written: NICAP chronology, citing Vallee (1992)
+    refs:
+      - doc-nicap-1967-ufo-chronology
+      - doc-vallee-1992-ufo-chronicles-soviet-union
+  - claim: The evening matches the Cosmos-183 orbital weapon test.
+    status_as_written: Argued by Oberg from a flight list
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+narrative_drift:
+  - topic: Account of the evening
+    earliest: '1982: a named mass-sighting evening with a Cosmos-183 match, no witness detail (Oberg)'
+    later: 'NICAP chronology page: one astronomer''s observation at Pyatigorsk with a triangulation'
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+      - doc-nicap-1967-ufo-chronology
+  - topic: Mechanism
+    earliest: '1982: orbital weapon test re-entry'
+    later: '2017: retro-rocket exhaust'
+    refs:
+      - doc-oberg-1982-great-soviet-ufo-coverup
+      - doc-oberg-2017-09-airspace-great-soviet-crescent

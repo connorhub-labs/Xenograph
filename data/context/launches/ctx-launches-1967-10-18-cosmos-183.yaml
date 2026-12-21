@@ -1,0 +1,52 @@
+id: ctx-launches-1967-10-18-cosmos-183
+record_type: context
+layer: launches
+about:
+- evt-ussr-crescents-1967-10-18
+- rpt-1967-10-18-pyatigorsk-kadikov-crescent
+site:
+  name: Baikonur (launch site)
+  note: Launch site only; no ground track was computed.
+time_window:
+  start: 1967-10-17T00:00Z
+  end: 1967-10-18T23:59Z
+  timezone: UTC
+fact: 'Catalogues list Cosmos-183 as a test of an orbital-warhead system launched from Baikonur on an R-36 rocket. One catalogue
+  gives 18 October 1967 at 13:30:01 UTC and another gives 17 October; a third gives a controlled re-entry on 18 October. Orbital
+  elements quoted by a tracking site: apogee about 323 km, perigee about 137 km, inclination about 49.6 degrees.'
+values:
+  launch_date_candidates:
+  - '1967-10-17'
+  - '1967-10-18'
+  launch_utc_one_catalogue: '13:30:01'
+  apogee_km: 323
+  perigee_km: 137
+  inclination_deg: 49.63
+method: Transcription of catalogue entries; nothing computed.
+inputs:
+- doc-nextspaceflight-cosmos-183-launch
+- doc-inthesky-cosmos-183-spacecraft
+- doc-orbitalradar-1967-0263-cosmos-183
+data_source:
+- name: Next Spaceflight
+  url: https://nextspaceflight.com/launches/details/1650
+  retrieved: '2026-12-20'
+  ref: doc-nextspaceflight-cosmos-183-launch
+- name: In-The-Sky.org
+  url: https://in-the-sky.org/spacecraft.php?id=3001
+  retrieved: '2026-12-20'
+  ref: doc-inthesky-cosmos-183-spacecraft
+- name: Orbital Radar
+  url: https://orbitalradar.com/register/1967-0263
+  retrieved: '2026-12-20'
+  ref: doc-orbitalradar-1967-0263-cosmos-183
+limitations: Catalogues disagree on the launch date and none is a Soviet primary record. States launch and orbit data only;
+  it does not say what any witness saw.
+record_meta:
+  created: '2026-12-20'
+  created_by: xenograph (claude)
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-20'
+  note: Catalogue entries transcribed by hand.
