@@ -1,24 +1,213 @@
 id: evt-trinidad-colorado-1966-03
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Trinidad, Colorado, March 1966
-category: uap
+record_status: in_progress
+title: 'Trinidad, Colorado, 23 March 1966: domed objects over the ridge near Fisher''s Peak'
+description: About 5 p.m. on 23 March 1966, at least a dozen people in different parts of Trinidad, Colorado, saw two or three
+  metallic-looking, domed, flat-bottomed objects moving slowly west along the ridge near Fisher's Peak, bobbing and occasionally
+  tilting. The one detailed account the archive has read is James McDonald's Case 14 in his statement to the 1968 House symposium
+  on UFOs; he says he followed an APRO Bulletin report and interviewed ten witnesses, and judged that their shared features
+  ruled out known types of plane and natural explanations. NICAP's 1966 newsletter lists the case in one line. No Blue Book
+  file, local newspaper item or skeptic treatment has been found. McDonald's case heading says March 28 and his text March
+  23; his count of ten interviews does not match his breakdown into twelve people.
 period:
-  start:
-    as_written: March 28, 1966 (case heading); 3/23/66 (text)
-    value: 1966-03
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 51.
-description: 'Case 14 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 51). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: 1966-03-23T17:00-07:00
+  end: '1966-03-23'
+  note: Near 5 p.m. Mountain Standard Time on 23 March 1966 (text of Case 14; NICAP); McDonald's case heading says March 28
+    (see cf-trinidad-date). No end time or duration is given.
+region: Trinidad, Colorado, United States
+category: uap
+write_up: docs/events/trinidad-colorado-1966-03.md
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+case_types:
+  - other
+duration:
+  as_written: not stated
+  source: rpt-1966-03-23-trinidad-colorado-mcdonald
+  note: No source gives a duration.
+witnesses_summary:
+  - role: civilian
+    count: 12
+    note: At least a dozen people in several parts of town, adults and children; McDonald interviewed ten.
+    source: rpt-1966-03-23-trinidad-colorado-mcdonald
+objects_summary:
+  text: Two (some say three) metallic-looking objects, domed on top and flat beneath, moving slowly west along a ridge, bobbing
+    and tilting.
+  source: rpt-1966-03-23-trinidad-colorado-mcdonald
+explanation_families:
+  - id: not_known_types
+    label: Not known types of plane or natural phenomena (McDonald)
+members:
+  reports:
+    - rpt-1966-03-23-trinidad-colorado-mcdonald
+  analyses:
+    - ana-mcdonald-1968-07-29-trinidad-colorado-not-known-types
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-nicap-1966-03-ufo-investigator-vol3-no7
+    - doc-apro-1966-spring-bulletin-trinidad-colorado
+    - doc-trinidadchronicle-1966-03-sought
+    - doc-project1947-mcdonald-1968-symposium-statement
+  people:
+    - group:trinidad-colorado-1966-03-23-witnesses
+    - person:james-mcdonald
+timeline:
+  - when: 1966, issue not identified
+    start: '1966'
+    what: An APRO Bulletin account, which McDonald says he followed up (not found).
+    records: []
+    sources:
+      - ref: doc-apro-1966-spring-bulletin-trinidad-colorado
+        strength: located
+  - when: a few days before 23 Mar 1966
+    start: 1966-03
+    what: The Michigan "swamp gas" reports (see the Dexter-Hillsdale event) make headline news across the country; McDonald
+      says the Trinidad case came just after them.
+    records: []
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 23 Mar 1966, near 5 p.m.
+    start: 1966-03-23T17:00-07:00
+    what: At least a dozen people in several parts of Trinidad see domed, flat-bottomed objects move slowly west along the
+      ridge near Fisher's Peak; the objects bob and tilt, glinting in the late sun. One woman who saw them earlier puts them
+      farther east, circling near the peak.
+    records:
+      - rpt-1966-03-23-trinidad-colorado-mcdonald
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-1966-03-ufo-investigator-vol3-no7
+        strength: verified_ocr_or_transcription
+  - when: March-April 1966
+    start: 1966-04
+    what: NICAP's newsletter lists the case, dated 23 March, among typical reports.
+    records:
+      - rpt-1966-03-23-trinidad-colorado-mcdonald
+    sources:
+      - ref: doc-nicap-1966-03-ufo-investigator-vol3-no7
+        strength: verified_ocr_or_transcription
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald presents the case as Case 14 in his statement to the House symposium, after interviewing ten witnesses.
+    records:
+      - ana-mcdonald-1968-07-29-trinidad-colorado-not-known-types
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-trinidad-date
+    record: rpt-1966-03-23-trinidad-colorado-mcdonald
+    field: observed.start
+    description: The day of the sighting.
+    status: open
+    candidates:
+      - value: 23 March 1966 (text of Case 14; NICAP list)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-nicap-1966-03-ufo-investigator-vol3-no7
+      - value: 28 March 1966 (heading of Case 14)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: Local press of 24-31 March 1966 and the APRO item.
+  - id: cf-trinidad-witness-count
+    record: rpt-1966-03-23-trinidad-colorado-mcdonald
+    field: witnesses.count
+    description: How many witnesses McDonald interviewed.
+    status: open
+    candidates:
+      - value: ten witnesses interviewed (McDonald)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: seven children and five adults, which is twelve (McDonald, same sentence)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+    next_step: No other source on McDonald's interviews has been found.
+  - id: cf-trinidad-object-count
+    record: rpt-1966-03-23-trinidad-colorado-mcdonald
+    field: features.object_count
+    description: How many objects were seen.
+    status: open
+    candidates:
+      - value: two (most witnesses; NICAP)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-nicap-1966-03-ufo-investigator-vol3-no7
+      - value: three (a boy, 10, and a postal worker)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+  - id: cf-trinidad-size
+    record: rpt-1966-03-23-trinidad-colorado-mcdonald
+    field: features.size
+    description: Angular size of the objects.
+    status: open
+    candidates:
+      - value: about a degree, of order 100 ft (McDonald, from a photo of the ridge)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: a witness's earlier estimates, said to differ (values not given)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+open_questions:
+  - id: oq-trinidad-apro
+    question: What did the APRO Bulletin item say, and in which issue did it appear?
+    records:
+      - rpt-1966-03-23-trinidad-colorado-mcdonald
+    next_sources:
+      - doc-apro-1966-spring-bulletin-trinidad-colorado
+  - id: oq-trinidad-press
+    question: What did local and Colorado papers print in late March 1966, and does that settle the date?
+    records:
+      - rpt-1966-03-23-trinidad-colorado-mcdonald
+    next_sources:
+      - doc-trinidadchronicle-1966-03-sought
+  - id: oq-trinidad-bluebook
+    question: Did the Air Force receive a report? Blue Book listings for nearby Colorado dates in late March 1966 have not
+      been checked against this case.
+    records:
+      - rpt-1966-03-23-trinidad-colorado-mcdonald
+    next_sources: []
+  - id: oq-trinidad-photo
+    question: Whose photo of the ridge did McDonald use for the angular size, and where is it held?
+    records:
+      - ana-mcdonald-1968-07-29-trinidad-colorado-not-known-types
+    next_sources:
+      - doc-hssa-1968-07-29-symposium
+  - id: oq-trinidad-skeptic
+    question: Has any skeptic or investigator other than McDonald written on the case?
+    records:
+      - rpt-1966-03-23-trinidad-colorado-mcdonald
+    next_sources: []
+claims_ledger:
+  - claim: The shared features of the witnesses' accounts rule out known types of plane and natural explanations.
+    status_as_written: McDonald's discussion of Case 14 ("would seem to rule out"); no other analysis found.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The Trinidad case was a better case than the Michigan "swamp gas" reports but went unnoted outside Trinidad.
+    status_as_written: McDonald, citing APRO's own comment.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+  - claim: The objects were about 100 ft across.
+    status_as_written: McDonald's estimate from a scaled sketch on a photo of the ridge ("of order 100 ft"); at odds with
+      one witness's estimates.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+narrative_drift:
+  - topic: Date
+    earliest: 23 March (NICAP typical reports, March-April 1966)
+    later: 3/23/66 in the text but March 28 in the heading (McDonald, 1968)
+    refs:
+      - doc-nicap-1966-03-ufo-investigator-vol3-no7
+      - doc-hssa-1968-07-29-symposium
+  - topic: Number of objects
+    earliest: Two (NICAP, 1966)
+    later: Two for most witnesses, three for a boy and a postal worker (McDonald, 1968)
+    refs:
+      - doc-nicap-1966-03-ufo-investigator-vol3-no7
+      - doc-hssa-1968-07-29-symposium
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
