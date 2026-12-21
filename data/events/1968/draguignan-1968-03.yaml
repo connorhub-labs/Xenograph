@@ -1,26 +1,153 @@
 id: evt-draguignan-1968-03
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Draguignan: cigar-shaped glow over the town reported, March 1968'
 category: uap
 period:
-  start:
-    as_written: à la mi-mars 1968
-    value: 1968-03
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
-    pages: 4-5
-    verification: verified
+  start: 1968-03
+  end: 1968-03
+  note: Mid-March 1968; the source gives no day, only about 23:30 that night.
 region: Var, France
-description: 'Chasseigne and Moll''s item in LDLN Contact Lecteurs no. 4 (1971): a 16-year-old reported an orange, cigar-shaped
-  glow that moved over the town, dropped, rotated and left westward about 23:30. Not compiled yet: nothing beyond this item
-  has been checked.'
+description: Chasseigne and Moll's item in LDLN Contact Lecteurs no. 4 (November 1971) reports that about 23:30 one night
+  in mid-March 1968 a 16-year-old walking home saw an orange, cigar-shaped glow come toward the centre of Draguignan, turn
+  lens-like, rotate, drop about 1,000 m by his estimate, rise, change colour and leave fast to the west. The only account
+  read is that item, printed about three and a half years later; no press, official or sceptical item was found.
 referenced_by:
   - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
-members: {}
+  - doc-noufors-draguignan-1971-nourradons
+members:
+  reports:
+    - rpt-1968-03-draguignan-glow-cigar-lens
+  documents:
+    - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+    - doc-noufors-draguignan-1971-nourradons
+    - doc-fsr-1971-04-supplement-14-chasseigne-moll-draguignan
+    - doc-garreau-soucoupes-volantes-20-ans-d-enquetes
+  people:
+    - witness:draguignan-1968-03-youth
+    - person:j-chasseigne
+    - person:francois-moll
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-20'
+write_up: docs/events/draguignan-1968-03.md
+case_types:
+  - close_encounter
+  - lights
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A boy, 16, walking home at night.
+    source: rpt-1968-03-draguignan-glow-cigar-lens
+objects_summary:
+  text: An orange glow, cigar-shaped then lens-like, changed colour between orange, red and pale green, rotated, dropped and
+    rose, and left westward.
+  source: rpt-1968-03-draguignan-glow-cigar-lens
+timeline:
+  - when: Mid-Mar 1968, about 23:30
+    start: 1968-03
+    what: A 16-year-old reports an orange glow over Draguignan that moves, drops, rises and leaves westward.
+    records:
+      - rpt-1968-03-draguignan-glow-cigar-lens
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: 29 Mar 1971
+    start: '1971-03-29'
+    what: 'Background: two musicians report a red object near Les Nourradons; same investigators and same issue (evt-les-nourradons-1971).'
+    records: []
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+  - when: Apr 1971
+    start: 1971-04
+    what: Flying Saucer Review Case Histories Supplement 14, as cited by NOUFORS, is given as the English source of an item
+      on Draguignan; not read.
+    records: []
+    sources:
+      - ref: doc-noufors-draguignan-1971-nourradons
+        strength: secondary_only
+  - when: Nov 1971
+    start: 1971-11
+    what: LDLN Contact Lecteurs no. 4 prints the item "A Draguignan en mars 1968" by Chasseigne and Moll.
+    records: []
+    sources:
+      - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+        strength: verified_primary
+conflicts:
+  - id: cf-draguignan-1968-witness-identity
+    record: rpt-1968-03-draguignan-glow-cigar-lens
+    field: witnesses.people
+    description: Whether the 1968 witness is the same person as a 1971 Nourradons witness.
+    status: open
+    candidates:
+      - value: The translator's note on the NOUFORS page ties the 1968 case to the young witness of the 1971 case.
+        refs:
+          - doc-noufors-draguignan-1971-nourradons
+      - value: The 1971 item gives the Nourradons witnesses as 23 and 25; a 16-year-old in 1968 would be about 19 in 1971.
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+open_questions:
+  - id: oq-draguignan-1968-day
+    question: On which night in mid-March 1968 did it happen? The item gives no day.
+    records:
+      - rpt-1968-03-draguignan-glow-cigar-lens
+  - id: oq-draguignan-1968-moon
+    question: The investigators say the Moon was full on 17 March 1968. This has not been checked against an ephemeris; a
+      rough mean-phase calculation put full Moon nearer 14 March, which is not a finding.
+    records:
+      - rpt-1968-03-draguignan-glow-cigar-lens
+  - id: oq-draguignan-1968-inquiry
+    question: How and when did the investigators find the witness, and why was it printed 3.5 years later?
+    records:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - id: oq-draguignan-1968-fsr
+    question: Does Flying Saucer Review Case Histories Supplement 14 (cited as April 1971) carry the 1968 case and the November
+      1965 sighting?
+    records:
+      - doc-fsr-1971-04-supplement-14-chasseigne-moll-draguignan
+  - id: oq-draguignan-1968-press
+    question: Did Var-Matin or Nice-Matin print anything in March 1968? None was found.
+    records:
+      - rpt-1968-03-draguignan-glow-cigar-lens
+  - id: oq-draguignan-1968-earlier
+    question: Did LDLN issues of 1968-1970 carry an earlier note?
+    records:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - id: oq-draguignan-1968-sceptic
+    question: No identification hypothesis or sceptical discussion was found in the sources read.
+    records:
+      - rpt-1968-03-draguignan-glow-cigar-lens
+claims_ledger:
+  - claim: An object moved over Draguignan, dropped about 1,000 m, rose and left westward.
+    status_as_written: One witness; the drop distance is his estimate; no second observer is reported.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+  - claim: Three Draguignan sightings (16 July 1966, 29 March 1971 and this one) ended with departures to the west or north-west
+      toward Valensole, and a published alignment passes near the town.
+    status_as_written: The investigators' comment, citing Garreau's book, which was not read.
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-garreau-soucoupes-volantes-20-ans-d-enquetes
+  - claim: The 1968 witness is the same man as the 1971 Nourradons witness.
+    status_as_written: Stated in the NOUFORS translator's note; the 1971 item gives different ages.
+    refs:
+      - doc-noufors-draguignan-1971-nourradons
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+narrative_drift:
+  - topic: Content of the account
+    earliest: 'November 1971 (LDLN): timed about 23:30, cigar then lens shape, rotation, drop and rise, colours orange, red
+      and pale green, westward departure.'
+    later: 'NOUFORS note (undated): a glowing cigar-shaped object dropping over the town centre, with a young man; shape change,
+      time, rotation, rise and direction are not given.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-noufors-draguignan-1971-nourradons
+  - topic: The witness
+    earliest: '1971: a 16-year-old, not tied to the Nourradons witnesses.'
+    later: 'NOUFORS note (undated): linked to the Nourradons witness.'
+    refs:
+      - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - doc-noufors-draguignan-1971-nourradons
