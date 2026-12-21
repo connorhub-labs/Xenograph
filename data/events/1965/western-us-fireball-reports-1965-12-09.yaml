@@ -1,29 +1,141 @@
 id: evt-western-us-fireball-reports-1965-12-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Fireball reports in Humboldt County, California, and Idaho Falls, Idaho, 9-10 December 1965
 category: uap
 period:
-  start:
-    as_written: 12:02 a.m. (California); about 9:30 (Idaho Falls)
-    value: '1965-12-09'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-indianagazette-1965-12-10-sighted-across-nation
-    note: The paper of 10 December gives clock times without saying which day; the date here is approximate.
-description: 'The Indiana Evening Gazette (10 December 1965) reports that four California Highway Patrolmen saw a large
-  greenish meteor seeming to explode over southern Humboldt County at 12:02 a.m., and that Idaho Falls police had about
-  20 calls in 15 minutes about 9:30 on a bright orange ball moving east to west. An AP roundup of 11 December also gives
-  the California patrolmen''s account (a greenish glow and a tail, apparently exploding and falling in Humboldt County),
-  apparently apart from the meteor seen over the Great Lakes. Not compiled yet: these details come only from the records
-  that mention it.'
+  start: '1965-12-09'
+  end: '1965-12-10'
+  note: Neither paper says which day or time zone each clock time belongs to. By inference from the print dates,
+    Idaho Falls about 9:30 p.m. on 9 Dec and California 12:02 a.m. on 10 Dec; the day here is approximate.
+description: 'Two brief press items from 10-11 December 1965 about objects seen in the western United States around
+  the time of the Great Lakes fireball. The Indiana Evening Gazette (10 Dec, p. 4) says four California Highway
+  Patrolmen saw a large greenish meteor seeming to explode over southern Humboldt County at 12:02 a.m., and that
+  Idaho Falls police had about 20 calls in 15 minutes, about 9:30, about a bright orange ball moving east to west.
+  An AP roundup (The Patriot, Harrisburg, 11 Dec, p. 2) repeats the California account with a greenish glow and
+  a tail and calls it apparently a separate meteor. Neither paper gives a day or time zone for either report, and
+  no source was found that ties them to the Kecksburg fireball or to each other. No analysis of these two reports
+  was found. The sources are very thin: two newspaper pages.'
 referenced_by:
   - doc-indianagazette-1965-12-10-sighted-across-nation
   - doc-patriotnews-1965-12-11-fiery-object-a-meteor
   - evt-kecksburg-pennsylvania-1965-12-09
-members: {}
+members:
+  reports:
+    - rpt-1965-12-10-humboldt-county-chp-fireball
+    - rpt-1965-12-09-idaho-falls-orange-ball
+  documents:
+    - doc-indianagazette-1965-12-10-sighted-across-nation
+    - doc-patriotnews-1965-12-11-fiery-object-a-meteor
+  people:
+    - group:humboldt-county-1965-12-10-chp-patrolmen
+    - group:idaho-falls-1965-12-09-callers
+    - group:idaho-falls-police-1965-12-09
 record_meta:
   created: '2026-12-07'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+write_up: docs/events/western-us-fireball-reports-1965-12-09.md
+case_types:
+  - lights
+duration:
+  as_written: not stated
+  note: Neither paper gives how long either object was seen (the Idaho Falls calls came over about 15 minutes).
+  source: rpt-1965-12-09-idaho-falls-orange-ball
+witnesses_summary:
+  - role: police
+    note: Four California Highway Patrolmen (Humboldt County).
+    source: rpt-1965-12-10-humboldt-county-chp-fireball
+  - role: civilian
+    note: Callers to Idaho Falls police, about 20 calls in 15 minutes.
+    source: rpt-1965-12-09-idaho-falls-orange-ball
+objects_summary:
+  text: A greenish object with a glow and a tail seeming to explode (California) and a bright orange ball moving
+    east to west (Idaho Falls), as the papers relayed them.
+  source: rpt-1965-12-10-humboldt-county-chp-fireball
+timeline:
+  - start: 1965-12-09T21:30-07:00
+    when: About 9:30 (day and a.m./p.m. not stated; evening of 9 Dec inferred)
+    what: Idaho Falls police take about 20 calls in 15 minutes about a bright orange ball moving east to west.
+    records:
+      - rpt-1965-12-09-idaho-falls-orange-ball
+    sources:
+      - ref: doc-indianagazette-1965-12-10-sighted-across-nation
+        strength: verified_primary
+  - start: '1965-12-10'
+    when: 10 Dec 1965
+    what: The Indiana Evening Gazette prints both reports on page 4.
+    records:
+      - doc-indianagazette-1965-12-10-sighted-across-nation
+    sources:
+      - ref: doc-indianagazette-1965-12-10-sighted-across-nation
+        strength: verified_primary
+  - start: 1965-12-10T00:02-08:00
+    when: 12:02 a.m. (day and time zone inferred)
+    what: Four California Highway Patrolmen report a large greenish object that seemed to explode over southern
+      Humboldt County.
+    records:
+      - rpt-1965-12-10-humboldt-county-chp-fireball
+    sources:
+      - ref: doc-indianagazette-1965-12-10-sighted-across-nation
+        strength: verified_primary
+      - ref: doc-patriotnews-1965-12-11-fiery-object-a-meteor
+        strength: verified_primary
+  - start: '1965-12-11'
+    when: 11 Dec 1965
+    what: An AP roundup in The Patriot (Harrisburg) repeats the California report only, adding a glow and a tail
+      and calling it apparently a separate meteor.
+    records:
+      - doc-patriotnews-1965-12-11-fiery-object-a-meteor
+    sources:
+      - ref: doc-patriotnews-1965-12-11-fiery-object-a-meteor
+        strength: verified_primary
+open_questions:
+  - id: oq-western-which-day
+    question: Which day and time zone does each clock time belong to, and was the Idaho Falls "9:30" in the evening?
+      The papers do not say; the day and zone in the records are inferred from the print dates and places.
+  - id: oq-western-local-press
+    question: 'What did the Humboldt County, Idaho Falls and other western papers print on 10 December 1965, and
+      what was the wire story the Indiana Gazette continues from page 1? Not read. Leads: Humboldt Times and Humboldt
+      Standard (Eureka); Idaho Falls Post-Register; Utah Digital Newspapers and Google News Archive titles for 10
+      Dec 1965.'
+  - id: oq-western-burbank
+    question: Project Blue Book lists an additional reported sighting at Burbank, California on 9 Dec 1965 (index
+      entry only, no description or evaluation). Burbank is in southern California, far from Humboldt County, and
+      nothing read links the two; is it related to either report?
+    next_sources:
+      - bluebook-1965-12-09-burbank-california
+  - id: oq-western-link
+    question: Were these reports tied to the Great Lakes fireball in any record? The AP roundup calls the California
+      object apparently separate; no source read ties either report to the Kecksburg fireball, which was about 4:43
+      p.m. Eastern (about 1:43 p.m. Pacific), hours earlier than both western times on any reading. Meteor-network
+      or American Meteor Society lists for December 1965 were not checked.
+claims_ledger:
+  - claim: Four California Highway Patrolmen saw a large greenish meteor seem to explode over southern Humboldt
+      County at 12:02 a.m.
+    refs:
+      - doc-indianagazette-1965-12-10-sighted-across-nation
+      - doc-patriotnews-1965-12-11-fiery-object-a-meteor
+    status_as_written: Reported by the Indiana Evening Gazette; AP gives a greenish glow, a tail and a possible
+      fall in Humboldt County. Single-origin press relay; no other account found.
+  - claim: Idaho Falls police had about 20 calls in 15 minutes about a bright orange ball moving east to west.
+    refs:
+      - doc-indianagazette-1965-12-10-sighted-across-nation
+    status_as_written: Reported by the Indiana Evening Gazette only; not in the AP roundup.
+  - claim: The California object was a separate meteor from the Great Lakes object.
+    refs:
+      - doc-patriotnews-1965-12-11-fiery-object-a-meteor
+    status_as_written: AP says "apparently a separate meteor"; the Gazette says "separately". Press attribution,
+      not an analysis or a finding.
+narrative_drift:
+  - topic: The California report
+    earliest: A large greenish meteor seeming to explode over southern Humboldt County at 12:02 a.m., seen by four
+      California Highway Patrolmen (Indiana Evening Gazette, 10 Dec 1965).
+    later: A greenish glow and a tail, apparently exploding and falling in Humboldt County, called apparently a
+      separate meteor seen later than the Great Lakes object; the Idaho Falls report is dropped (AP in The Patriot,
+      11 Dec 1965).
+    refs:
+      - doc-indianagazette-1965-12-10-sighted-across-nation
+      - doc-patriotnews-1965-12-11-fiery-object-a-meteor
+conflicts: []
