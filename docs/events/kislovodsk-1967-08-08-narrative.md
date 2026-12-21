@@ -34,7 +34,7 @@ No published reply to Oberg's identification of this case was found or searched 
 
 ## Related events
 
-- 17 July 1967: another reddish crescent in the area (`evt-south-russia-crescent-1967-07-17`, stub). Oberg matches that evening's reports to Cosmos-169.
+- 17 July 1967: another reddish crescent in the area (`evt-south-russia-crescent-1967-07-17`). Oberg matches that evening's reports to Cosmos-169.
 - 3 December 1967: the Cape Kamenny sighting from a plane, which Oberg identifies as a satellite launch (`evt-cape-kamenny-1967-12-03`, stub).
 
 ## Retellings in American newspapers, 1968
