@@ -1,26 +1,102 @@
 id: evt-tulsa-oklahoma-silver-object-1958-02-25
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Tulsa, Oklahoma, silver object identified as a weather balloon, February 1958
 category: uap
 period:
-  start:
-    as_written: Tuesday (paper of Wednesday 26 February)
-    value: '1958-02-25'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-up-1958-02-26-saucer-pictures-brazil-navy-office-tulsa
-    pages: '1'
-description: 'The Tulsa Daily World reported that many people had called about a silver object in the sky north-east
-  of Tulsa and that weather staff identified it as a weather balloon. Not compiled yet: nothing beyond this press account
-  has been checked.'
+  start: '1958-02-25'
+  end: '1958-02-25'
+description: The Tulsa Daily World of Wednesday 26 February 1958 printed, at the end of a weather story on its front page,
+  that weather men had calls from many people about a silver object in the sky northeast of Tulsa and identified it as a weather
+  balloon. The item gives no time, names, count of callers or duration. No Blue Book file, NICAP chronology entry or second
+  press item has been found. This is a short record built on one sentence read on a reduced page image.
 referenced_by:
   - doc-up-1958-02-26-saucer-pictures-brazil-navy-office-tulsa
 members:
+  reports:
+    - rpt-1958-02-25-tulsa-silver-object
   documents:
+    - doc-tulsa-world-1958-02-26-weather-column-silver-object
     - doc-up-1958-02-26-saucer-pictures-brazil-navy-office-tulsa
+  analyses:
+    - ana-tulsa-world-1958-weather-staff-balloon
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+  updated: '2026-12-20'
+region: Tulsa, Oklahoma
+write_up: docs/events/tulsa-oklahoma-silver-object-1958-02-25.md
+case_types:
+  - lights
+duration:
+  as_written: Not stated.
+  source: rpt-1958-02-25-tulsa-silver-object
+witnesses_summary:
+  - role: civilian
+    note: Many callers, unnamed; no number printed.
+    source: rpt-1958-02-25-tulsa-silver-object
+objects_summary:
+  text: A silver object in the sky northeast of Tulsa; weather men called it a weather balloon.
+  source: rpt-1958-02-25-tulsa-silver-object
+explanation_families:
+  - id: balloon
+    label: Weather balloon (identification reported by weather staff)
+timeline:
+  - when: 25 February 1958 (inferred, Tuesday)
+    start: '1958-02-25'
+    what: Callers report a silver object northeast of Tulsa; weather staff identify it as a weather balloon. The day is computed
+      from the issue date, not printed.
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+      - ana-tulsa-world-1958-weather-staff-balloon
+    sources:
+      - ref: doc-tulsa-world-1958-02-26-weather-column-silver-object
+        strength: computed
+  - when: 26 February 1958
+    start: '1958-02-26'
+    what: The Tulsa Daily World prints the item on page 1, in the last paragraph of its weather story.
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+    sources:
+      - ref: doc-tulsa-world-1958-02-26-weather-column-silver-object
+        strength: located
+open_questions:
+  - id: oq-tulsa-1958-date
+    question: 'On which night or day was the object seen: the 24th, the 25th or the morning of the 26th?'
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+  - id: oq-tulsa-1958-fullsize
+    question: Does the full-size page image confirm "many persons", "Tuesday" and whether the Weather Bureau is named?
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+  - id: oq-tulsa-1958-other-press
+    question: Did the Tulsa Tribune, other Tulsa World editions (25 and 27 February) or Oklahoma City papers carry a fuller
+      account with times, callers or the balloon release?
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+  - id: oq-tulsa-1958-bb
+    question: Does Project Blue Book hold any file? Searches of the Blue Book case listing in the archive, the NICAP 1958
+      chronology and a published Blue Book unknowns list found no February 1958 Tulsa entry. A different Tulsa case of 17-18
+      January 1958 (bluebook-1958-01-17-tulsa-oklahoma) is a separate event.
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+  - id: oq-tulsa-1958-ufo-side
+    question: Do UFO-research periodicals (APRO Bulletin, NICAP, a 1958 chronology) mention the Tulsa callers? None was found;
+      the UFO-research side is missing.
+    records:
+      - rpt-1958-02-25-tulsa-silver-object
+claims_ledger:
+  - claim: The silver object seen northeast of Tulsa was a weather balloon.
+    status_as_written: One sentence in a newspaper weather story, attributed to unnamed weather men; no release record or
+      data.
+    refs:
+      - doc-tulsa-world-1958-02-26-weather-column-silver-object
+narrative_drift:
+  - topic: What was reported
+    earliest: 'Tulsa Daily World, 26 Feb 1958: calls from many people about a silver object northeast of Tulsa; weather men
+      said weather balloon'
+    later: No later retelling found
+    refs:
+      - doc-tulsa-world-1958-02-26-weather-column-silver-object
+conflicts: []
