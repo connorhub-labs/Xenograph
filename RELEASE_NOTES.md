@@ -1,9 +1,12 @@
-# v0.160.0
+# v0.161.0
 
-3 build branches merged. New write-ups: 3.
+4 build branches merged (picture and media records only). New write-ups: 0.
 
-- **`p-baytowntexas19660718`.** New write-up: Baytown, Texas, 18 July 1966: white object over a service station, as told to McDonald (`evt-baytown-texas-1966-07-18`): 1 report, 4 documents, 4 people, 1 analysis, 2 conflicts (2 open), 4 open questions. Record files: 6 added, 4 changed. Commits: Baytown, Texas, 18 July 1966: promote stub to encounter (McDonald Case 18); Baytown, Texas, 18 July 1966: write-up and narrative.
-- **`p-westernusfireballreports19651209`.** New write-up: Fireball reports in Humboldt County, California, and Idaho Falls, Idaho, 9-10 December 1965 (`evt-western-us-fireball-reports-1965-12-09`): 2 reports, 2 documents, 3 people, 0 analyses, 0 conflicts (0 open), 4 open questions. Record files: 5 added, 1 changed. Commits: Compile western US fireball reports 9-10 Dec 1965 (Humboldt County, Idaho Falls): two reports, three groups, event records; Write-ups for western US fireball reports 9-10 Dec 1965. Summary: Outcome. Stub promoted to a short in-progress encounter (id kept). The sources are very thin: two already-read newspaper pages. No other source was found.
-- **`p-southwestwave19650801`.** New write-up: Reports over Oklahoma, Texas, Kansas and New Mexico, 31 July - 5 August 1965 (`evt-southwest-wave-1965-08-01`): 20 reports, 24 documents, 9 people, 16 analyses, 7 conflicts (7 open), 9 open questions. Record files: 31 added, 1 changed. Commits: Southwest wave 1965: records for the 31 July-5 August 1965 reports (reports, documents, analyses, event data); Southwest wave 1965: event write-up and narrative.
+- **`media-h10`.** Pictures for batch 10 of the media queue (events 271-300): 21 picture records and their hosted image files; the batch status table marks 20 events done and 10 with nothing usable found.
+- **`media-h12`.** Pictures for batch 12 (events 331-347): 11 picture records with image files; 9 events done, 8 with nothing usable found.
+- **`media-h13`.** Pictures for batch 13: 7 picture records with image files; 6 events done, 21 with nothing usable found.
+- **`media-h15`.** Pictures for batch 15: 9 picture records with image files; 9 events done, 18 with nothing usable found.
 
-These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
+No encounter write-ups, reports or analyses were added by these branches. The events marked "none found" still have no picture; the batch tables (`media/media-done/batch-NN.md`) list the leads. Each picture record gives its own source, rights basis and credit line; hosted copies are limited to the rights bases in the picture guide.
+
+These notes were assembled from the merged changes; the sources behind them were not re-read for the release.
