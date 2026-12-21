@@ -15,18 +15,51 @@ source_ref:
     item: file 7640
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+    note: Five-page case file (archive file 8303350); read only as the holder's page summary, PDF not opened.
+    verification: unverified
+  note: Index entry from Blue Book's case listing, with the case-file details added from a web summary of the case file and
+    a 1974 study. The case file PDF itself was not opened.
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for September 1961)
-    value: '1961-09-19'
-    precision: day
+    as_written: 19 Sept 61 ... 19 2122Z
+    value: 1961-09-19T17:22-04:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 52, September 1961 list, entry 7
+    origin: computed
+    ref: doc-acsc-1974-0450-74-reopen-blue-book
+    pages: 53-54
+    verification: verified_ocr
+    note: 2122Z converted to Eastern Daylight Time. The card, the 1974 study and the Skeptoid episode (5:22 p.m.) agree on
+      the time.
+    attestations:
+    - as_written: 2122Z
+      origin: secondary
+      ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+      verification: unverified
+    - as_written: 5:22 p.m.
+      origin: secondary
+      ref: doc-skeptoid-124-hill-dunning
+      verification: unverified
+  end:
+    as_written: 2140Z (contact lost)
+    value: 1961-09-19T17:40-04:00
+    precision: minute
+    status: known
+    origin: computed
+    ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+    verification: unverified
+    note: Per the holder's page summary of the card; the 1974 study gives 18 minutes of tracking.
+  duration:
+    as_written: 18 minutes
+    value: 18
+    unit: minutes
+    precision: exact
+    status: known
+    origin: secondary
+    ref: doc-acsc-1974-0450-74-reopen-blue-book
+    pages: 53-54
     verification: verified_ocr
 location:
   as_written: North Concord AFS, Vermont
@@ -36,12 +69,21 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 52, September 1961 list, entry 7).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: known
+    value: 4
+    origin: secondary
+    ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+    verification: unverified
+    note: Four enlisted airmen of the radar squadron, per the holder's page summary; not named here.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 19 September 1961 at North Concord AFS, Vermont, Blue
-  Book file 7640. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: A radar return tracked at North Concord AFS, Vermont, by the 911th Radar Squadron on 19 September 1961, from 2122Z
+  to 2140Z (about 18 minutes). Per the 1974 Air Command and Staff College study and a web summary of the Blue Book case file,
+  it was about 84 miles away at 196 degrees at first contact and about 80 miles at 199 degrees at loss, at about 62,000 ft,
+  moving northwest, then south, then drifting slowly south ("erratic and hovering" on the card). Weather was clear. Four airmen
+  are listed as observers. Blue Book evaluated it as a balloon; the original teletype of 22 Sep 1961 called it a large plane.
+  The return came about seven hours before the Hill encounter in New Hampshire; the Blue Book listing and the 1974 study draw
+  no link.
 privacy:
   names_removed: false
 record_meta:
@@ -56,3 +98,39 @@ details:
   pages: PDF p. 52, September 1961 list, entry 7
   verification: verified_ocr
   as_written: Military
+- text: 'Track samples: about 84 miles at 196 degrees, then about 78 miles at 199 degrees, then about 80 miles at 199 degrees;
+    about 62,000 ft (card page summary). The 1974 study gives 84 miles at first contact and 80 at loss.'
+  origin: secondary
+  ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+  verification: unverified
+- text: 'Movement: northwest, then south, then a slow drift south (1974 study); "relative low speed", "erratic and hovering"
+    (card page summary). No speed figure is given.'
+  origin: secondary
+  ref: doc-acsc-1974-0450-74-reopen-blue-book
+  pages: 53-54
+  verification: verified_ocr
+- text: Clear weather; the card notes Hurricane Esther in the Atlantic (page summary only).
+  origin: secondary
+  ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+  verification: unverified
+- text: 'Reporting: the teletype went 22 Sep 1961 at 0234Z and called the object a large plane; Foreign Technology Division,
+    Electronics Division commented on 28 Sep 1961 (1974 study).'
+  origin: secondary
+  ref: doc-acsc-1974-0450-74-reopen-blue-book
+  pages: 53-54
+  verification: verified_ocr
+sensors:
+- kind: radar
+  status: conflicting
+  detail: Ground radar of the 911th Radar Squadron. The 1974 study says height-finder; the card page summary does not state
+    the type.
+  candidates:
+  - value: height-finder
+    origin: secondary
+    ref: doc-acsc-1974-0450-74-reopen-blue-book
+    pages: 53-54
+    verification: verified_ocr
+  - value: type not stated
+    origin: secondary
+    ref: doc-usaf-bb-1961-09-19-north-concord-afs-card
+    verification: unverified
