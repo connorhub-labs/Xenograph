@@ -9,7 +9,7 @@ have their own write-up, [af1994-gao1995-roswell-reports.md](../events/af1994-ga
 <!-- xenograph:counts top-roswell -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 10 | 5 encounters, 5 proceedings, 1 stubs |
+| Events | 10 | 5 encounters, 5 proceedings |
 | Claims | 11 | 3 testimony_claim, 3 identification, 2 allegation, 2 other, 1 theory |
 | Documents | 96 | 42 verified, 16 located, 14 verified_ocr, 13 secondary_only, 11 known_unlocated |
 | People | 59 |  |
