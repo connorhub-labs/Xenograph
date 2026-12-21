@@ -1,25 +1,312 @@
 id: evt-roleystone-photograph-1969-07-05
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Roleystone, Western Australia, 5 July 1969: oval object reported and photographed'
 category: uap
 period:
-  start:
-    as_written: On 5 Jul 1969
-    value: '1969-07-05'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-ufos-sr-2013-05-car-pacing-landing-traces
+  start: '1969-07-05'
+  end: '1969-11-15'
+  note: From the day of the reports to Vallee's letter of 15 Nov 1969, the last dated paper in the sources.
 region: Roleystone, Western Australia
-description: 'A driver reported a silver oval object near Roleystone, and a photographer reported seeing and photographing
-  a solid object there (notes from a RAAF file; Chalker''s 2020 post calls them the Spackman photographs). Not compiled
-  yet: these details come only from the records that mention it.'
+description: A Cottesloe woman driving near Roleystone, in the Darling Ranges east of Perth, reported at about 5 pm on 5 July
+  1969 a silver oval object above the trees; a Cloverdale man, Peter Spackman, said that from about 4:40 pm he watched a solid,
+  silent object for about 40 minutes and took three Polaroid photographs, one burned by a dropped cigarette. A RAAF investigation
+  officer saw the original; Flying Officer B. J. Gardiner, Dr Mike Duggin and Jacques Vallee commented, and Bill Chalker later
+  wrote about the burn. Everything here is second-hand from three blog posts; the photographs, the RAAF papers and any press
+  coverage have not been seen.
 referenced_by:
   - doc-ufos-sr-2013-05-car-pacing-landing-traces
   - doc-chalker-2020-09-19-great-ufo-daze-of-oz
-members: {}
+members:
+  reports:
+    - rpt-1969-07-05-roleystone-driver-sighting
+    - rpt-1969-07-05-roleystone-spackman-photographs
+  documents:
+    - doc-ufos-sr-2013-05-car-pacing-landing-traces
+    - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+    - doc-chalker-2017-01-30-duggin-tribute
+    - doc-naa-a703-580-1-1-pt12
+    - doc-auforn-basterfield-case-list
+    - doc-raaf-opcom-1969-07-04-unusual-ground-markings
+  people:
+    - person:peter-spackman
+    - person:mrs-martin-cottesloe
+    - witness:roleystone-1969-spackman-spouse
+    - person:mike-duggin
+    - person:harry-turner-wa-1969
+    - person:b-j-gardiner
+    - person:jacques-vallee
+    - person:bill-chalker
+    - person:keith-basterfield
+  analyses:
+    - ana-raaf-roleystone-1969-photograph-shows-what-seen
+    - ana-gardiner-roleystone-1969-hoax-possible-but-large
+    - ana-duggin-roleystone-1969-not-a-hoax
+    - ana-vallee-roleystone-1969-physical-blur-villa-resemblance
+    - ana-chalker-roleystone-burn-mark-suspicion
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-20'
+write_up: docs/events/roleystone-photograph-1969-07-05.md
+case_types:
+  - photo_film
+duration:
+  as_written: 40 minutes
+  approx_minutes: 40
+  source: rpt-1969-07-05-roleystone-spackman-photographs
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A driver, and a photographer who is also said to have been joined by his wife.
+    source: rpt-1969-07-05-roleystone-spackman-photographs
+objects_summary:
+  text: A silver, metallic oval object above trees that banked, slowly tumbled, entered cloud and sped off, silent; three
+    Polaroids were taken.
+  source: rpt-1969-07-05-roleystone-spackman-photographs
+explanation_families:
+  - id: photograph_of_observed_object
+    label: The photograph records what the observer saw
+  - id: staged_photograph
+    label: A staged or contrived photograph
+timeline:
+  - when: After 5 Jul 1969, date unknown
+    start: '1969-07-05'
+    what: The photographer comes forward after the driver's report; a RAAF investigation officer sees the original Polaroid
+      and writes a file note.
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+      - ana-raaf-roleystone-1969-photograph-shows-what-seen
+    sources:
+      - ref: doc-ufos-sr-2013-05-car-pacing-landing-traces
+        strength: secondary_only
+  - when: Sat 5 Jul 1969, about 4:40 pm
+    start: 1969-07-05T16:40+08:00
+    what: The photographer reports watching the object for about 40 minutes and takes three Polaroid photographs.
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+    sources:
+      - ref: doc-ufos-sr-2013-05-car-pacing-landing-traces
+        strength: secondary_only
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+  - when: Sat 5 Jul 1969, about 5 pm
+    start: 1969-07-05T17:00+08:00
+    what: A driver near Roleystone sees an oval object above the tree line.
+    records:
+      - rpt-1969-07-05-roleystone-driver-sighting
+    sources:
+      - ref: doc-ufos-sr-2013-05-car-pacing-landing-traces
+        strength: secondary_only
+  - when: 3 Nov 1969
+    start: '1969-11-03'
+    what: Duggin reports to Harry Turner that his feeling is that it is not a "hoax".
+    records:
+      - ana-duggin-roleystone-1969-not-a-hoax
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+      - ref: doc-chalker-2017-01-30-duggin-tribute
+        strength: secondary_only
+  - when: 15 Nov 1969
+    start: '1969-11-15'
+    what: Vallee writes to Duggin about the photographs and asks for more witness details.
+    records:
+      - ana-vallee-roleystone-1969-physical-blur-villa-resemblance
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+      - ref: doc-chalker-2017-01-30-duggin-tribute
+        strength: secondary_only
+  - when: 1980s, dates unknown
+    start: '1980'
+    what: Chalker tries without success to trace the Spackmans and the driver.
+    records:
+      - ana-chalker-roleystone-burn-mark-suspicion
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: secondary_only
+  - when: 24 May 2013
+    start: '2013-05-24'
+    what: Basterfield's blog digest of the RAAF file note.
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+    sources:
+      - ref: doc-ufos-sr-2013-05-car-pacing-landing-traces
+        strength: verified_primary
+  - when: 30 Jan 2017
+    start: '2017-01-30'
+    what: Chalker's tribute to Duggin describes the case and the burn mark.
+    records:
+      - ana-duggin-roleystone-1969-not-a-hoax
+    sources:
+      - ref: doc-chalker-2017-01-30-duggin-tribute
+        strength: verified_primary
+  - when: 19 Sep 2020
+    start: '2020-09-19'
+    what: Chalker's post on 1969 reproduces his account of the Spackman photographs.
+    records:
+      - ana-chalker-roleystone-burn-mark-suspicion
+    sources:
+      - ref: doc-chalker-2020-09-19-great-ufo-daze-of-oz
+        strength: verified_primary
+conflicts:
+  - id: cf-roleystone-photo-copy
+    record: rpt-1969-07-05-roleystone-spackman-photographs
+    field: details
+    status: open
+    description: Whether a copy of the photograph exists.
+    candidates:
+      - value: No copy of the photograph is on the RAAF file (2013 digest).
+        refs:
+          - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - value: Copies went to Jacques Vallee (Chalker 2017, 2020).
+        refs:
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+          - doc-chalker-2017-01-30-duggin-tribute
+    next_step: Different holders, so the two may not contradict; find where the originals and copies are.
+  - id: cf-roleystone-shape
+    record: rpt-1969-07-05-roleystone-driver-sighting
+    field: features.shape
+    status: open
+    description: How the driver described the object.
+    candidates:
+      - value: A metal or silver oval object (2013 digest).
+        refs:
+          - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - value: Mushroom shaped with a short cubic stem (Chalker 2020).
+        refs:
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - id: cf-roleystone-man
+    record: rpt-1969-07-05-roleystone-driver-sighting
+    field: details
+    status: open
+    description: The man near the road.
+    candidates:
+      - value: A man with a camera ran from the bushes (2013 digest).
+        refs:
+          - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - value: She nearly hit a man coming out of scrub and later found black Polaroid backing material (Chalker 2017, 2020).
+        refs:
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+          - doc-chalker-2017-01-30-duggin-tribute
+  - id: cf-roleystone-cloud
+    record: rpt-1969-07-05-roleystone-spackman-photographs
+    field: features.motion
+    status: open
+    description: How often the object entered cloud.
+    candidates:
+      - value: Once, to the west (2013 digest).
+        refs:
+          - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - value: Twice, then stood still and sped off (Chalker 2020).
+        refs:
+          - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - id: cf-roleystone-time
+    record: rpt-1969-07-05-roleystone-spackman-photographs
+    field: observed.start
+    status: open
+    description: The two witnesses' times.
+    candidates:
+      - value: About 4:40 pm (photographer).
+        refs:
+          - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - value: About 5 pm (driver).
+        refs:
+          - doc-ufos-sr-2013-05-car-pacing-landing-traces
+    next_step: Probably different moments of one afternoon; no source links the two accounts beyond the photographer coming
+      forward after the driver's report.
+open_questions:
+  - id: oq-roleystone-naa
+    question: Which pages of NAA A703, 580/1/1 Part 12 (barcode 646560) hold the Roleystone papers, and when was the RAAF
+      interview held?
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+    next_sources:
+      - doc-naa-a703-580-1-1-pt12
+  - id: oq-roleystone-press
+    question: Did Perth newspapers or television cover the case in July 1969? Chalker mentions a television programme; its
+      name and date are not known.
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+    next_sources:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - id: oq-roleystone-originals
+    question: Where did the original Polaroids and the copies go?
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+    next_sources:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - id: oq-roleystone-spelling
+    question: Is "Roylstone" in one source the same place as Roleystone?
+    records:
+      - rpt-1969-07-05-roleystone-driver-sighting
+    next_sources:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+  - id: oq-roleystone-turner
+    question: What was Harry Turner's role in 1969 (recipient of Duggin's report, and author of the Cloverdale and Kalamunda
+      report)?
+    records:
+      - ana-duggin-roleystone-1969-not-a-hoax
+    next_sources:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - id: oq-roleystone-waufo
+    question: What does the waufo.info page on the Kalamunda and Cloverdale 1969 reports say, and does it mention this case?
+    records:
+      - rpt-1969-07-05-roleystone-spackman-photographs
+    next_sources:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+claims_ledger:
+  - claim: The photograph shows what the observer saw.
+    status_as_written: A RAAF investigation officer's file note, as quoted by a blog.
+    refs:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+  - claim: The photographs may have been a "hoax", but a large and complex one.
+    status_as_written: Flying Officer Gardiner, as quoted by Chalker.
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - claim: It is not a "hoax" and the photographer is sincere.
+    status_as_written: Duggin's feeling in his report of 3 Nov 1969; he later called the case inconclusive.
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-chalker-2017-01-30-duggin-tribute
+  - claim: The blur suggests a physical object, but the scene resembles the Villa photographs.
+    status_as_written: Vallee's letter of 15 Nov 1969, as quoted by Chalker.
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-chalker-2017-01-30-duggin-tribute
+  - claim: The burn mark lies where the object appears and invites suspicion.
+    status_as_written: Chalker, 2017 and 2020.
+    refs:
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+      - doc-chalker-2017-01-30-duggin-tribute
+narrative_drift:
+  - topic: The driver's object
+    earliest: A metal or silver oval object, seen gliding and slowly gyrating (2013 digest of the RAAF note)
+    later: '"Mushroom shaped" with a short cubic stem (Chalker 2020)'
+    refs:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - topic: The man near the road
+    earliest: A man with a camera ran from the bushes (2013 digest)
+    later: A man she nearly hit as he came out of scrub, with black Polaroid backing material found afterwards (Chalker 2017,
+      2020)
+    refs:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - doc-chalker-2017-01-30-duggin-tribute
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - topic: Cloud entries
+    earliest: The object went into cloud once (2013 digest)
+    later: Twice, then stood still and sped off (Chalker 2020)
+    refs:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
+  - topic: Witnesses
+    earliest: The photographer alone (2013 digest)
+    later: The photographer and his wife (Chalker 2017, 2020)
+    refs:
+      - doc-ufos-sr-2013-05-car-pacing-landing-traces
+      - doc-chalker-2017-01-30-duggin-tribute
+      - doc-chalker-2020-09-19-great-ufo-daze-of-oz
