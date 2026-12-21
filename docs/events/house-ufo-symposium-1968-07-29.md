@@ -88,7 +88,7 @@ Also: `ana-hynek-1968-hearing-remark` on the Dexter-Hillsdale event (Hynek's "sw
 | `evt-moses-lake-washington-1953-01-08` | Larson AFB, Moses Lake, Washington, 8 January 1953 | james-mcdonald | 50 |
 | `evt-savannah-river-plant-1952` | Savannah River AEC plant, summer 1952 | james-mcdonald | 51 |
 | `evt-trinidad-colorado-1966-03` | Trinidad, Colorado, March 1966 | james-mcdonald | 51 |
-| `evt-redlands-california-1968-02-04` | Redlands, California, 4 February 1968 | james-mcdonald | 52 |
+| `evt-redlands-california-1968-02-04` | [Redlands, California, 4 February 1968](redlands-california-1968-02-04.md) | james-mcdonald | 52 |
 | `evt-new-york-city-1966-11-22` | New York City, 22 November 1966 | james-mcdonald | 54 |
 | `evt-hollywood-california-1960-02-05` | Hollywood, California, 5-6 February 1960 | james-mcdonald | 54 |
 | `evt-baytown-texas-1966-07-18` | Baytown, Texas, 18 July 1966 | james-mcdonald | 57 |
