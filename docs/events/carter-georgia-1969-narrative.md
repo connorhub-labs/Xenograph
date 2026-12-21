@@ -115,4 +115,4 @@ Two things stay steady in every version Carter gave: the place (Leary, outside a
 - Whether any man at the meeting other than the club president ever gave an account (`oq-other-witnesses`).
 - Carter's exact words in the 2007 interview (`oq-2007-interview`).
 - Where Carter first told the story in public in September 1973: Dublin or Statesboro (`cf-carter-first-telling`).
-- The same-night reports from South Carolina and Florida are a stub awaiting compilation (`evt-southeast-lights-1969-01-06`).
+- The same-night reports from South Carolina and Florida are compiled in `evt-southeast-lights-1969-01-06`.

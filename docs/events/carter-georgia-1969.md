@@ -29,7 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The core is one observation at Leary and Carter's account of it: the September 1973 newspaper story and the International UFO Bureau (IUFOB) form, then his later tellings (a 1973 tape issued in 1978, GQ 2005, a 2007 podcast interview, a family retelling recalled in 2016, a Carter Center email). The analyses (1973-2020) are members because they argue about this one light. The same-night reports from South Carolina are a separate encounter, recorded as the stub `evt-southeast-lights-1969-01-06`; their clippings are members here because two analyses rely on them. No other man at Leary has given an account, so there is one report.
+The core is one observation at Leary and Carter's account of it: the September 1973 newspaper story and the International UFO Bureau (IUFOB) form, then his later tellings (a 1973 tape issued in 1978, GQ 2005, a 2007 podcast interview, a family retelling recalled in 2016, a Carter Center email). The analyses (1973-2020) are members because they argue about this one light. The same-night reports from South Carolina are a separate encounter, recorded as `evt-southeast-lights-1969-01-06`; their clippings are members here because two analyses rely on them. No other man at Leary has given an account, so there is one report.
 
 ## 2. Reports
 
@@ -158,7 +158,7 @@ The timeline in the event file runs from sunset at Leary on 6 January 1969 to th
 
 ## 12. What this adds
 
-A sighting by a later President, documented in his own hand, with a date that only an outside record fixes, and two identification hypotheses whose authors both revised themselves. The new stub `evt-southeast-lights-1969-01-06` holds the same-night South Carolina reports for a later compilation.
+A sighting by a later President, documented in his own hand, with a date that only an outside record fixes, and two identification hypotheses whose authors both revised themselves. `evt-southeast-lights-1969-01-06` holds the same-night South Carolina reports.
 
 ## Newspaper pages added, December 2026
 
