@@ -1,25 +1,136 @@
 id: evt-vermont-sightings-1966-03
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Vermont sightings, late March 1966
 category: uap
 period:
-  start:
-    as_written: last week
-    value: 1966-03
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-hasc-1966-04-05-hearing
-    note: 1966 hearing record p. 6067.
-description: 'Sightings in Vermont ''last week'' (before 5 April 1966), mentioned by Rep. Robert Stafford at the
-  1966 hearing (p. 6067). Not compiled yet: these details come only from the records that mention it.'
+  start: 1966-03
+  end: 1966-04
+  note: 'Month precision only: the source says ''last week'' before 5 April 1966 (about 28 March-3 April), and the one later
+    retelling says ''late March''. As written: last week (hearing, p. 6067 or 6068).'
+description: On 5 April 1966 Rep. Robert Stafford of Vermont told the House Armed Services Committee that Vermont, 'not to
+  be outdone', had had sightings 'last week', some within 16 miles of his hometown, and that reputable people had seen something
+  they could not understand. He gave no place, date, time, witness number or description, and no Air Force reply about Vermont
+  is printed in the hearing text. A 2013 Times Argus retrospective mentions a farm family at Castleton who reported three
+  round objects hovering over their dairy farm in late March 1966; whether that is the activity Stafford meant is not established.
+  No contemporary press, UFO-group or Blue Book record for a March 1966 Vermont case was found. This record is thin and says
+  so.
 referenced_by:
   - evt-hasc-ufo-hearing-1966-04-05
   - doc-hasc-1966-04-05-hearing
-members: {}
+members:
+  reports:
+    - rpt-1966-03-castleton-vermont-farm
+  documents:
+    - doc-hasc-1966-04-05-hearing
+    - doc-timesargus-2013-09-03-heller-march-1966-central-vermont
+    - doc-nicap-1966-chronology
+    - doc-usaf-bb-case-listing-1966-1969
+    - doc-ufoscans-1966-04-barre-vermont-transcription
+    - doc-ufoscans-1966-04-middlebury-vermont-transcription
+    - doc-ufoscans-1966-04-bristol-vermont-transcription
+  people:
+    - person:robert-stafford
+    - person:l-mendel-rivers
+    - person:j-allen-hynek
+    - group:castleton-vermont-1966-03-farm-family
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
-  updated: '2026-12-06'
+  updated: '2026-12-20'
+region: Vermont, United States
+write_up: docs/events/vermont-sightings-1966-03.md
+timeline:
+  - when: Late Mar 1966, day not stated
+    start: 1966-03
+    what: A farm family at Castleton reports three round objects hovering over their dairy farm, then speeding off (as summarized
+      from a 2013 retrospective).
+    records:
+      - rpt-1966-03-castleton-vermont-farm
+    sources:
+      - ref: doc-timesargus-2013-09-03-heller-march-1966-central-vermont
+        strength: secondary_only
+  - when: Week before 5 Apr 1966 (about 28 Mar-3 Apr)
+    start: 1966-03
+    what: Vermont sightings 'last week', per Rep. Stafford; no place, date or description given.
+    sources:
+      - ref: doc-hasc-1966-04-05-hearing
+        strength: verified_ocr_or_transcription
+  - when: 20-22 Mar 1966
+    start: '1966-03-20'
+    what: 'Context only: the Michigan reports of these days, which the Times Argus retrospective sets beside the Vermont items
+      as part of a wider wave; it does not link them to Vermont.'
+    sources:
+      - ref: doc-timesargus-2013-09-03-heller-march-1966-central-vermont
+        strength: secondary_only
+  - when: Apr 1966 (after the hearing)
+    start: 1966-04
+    what: 'Context only, outside this event: Blue Book lists Vermont reports at Bristol (1 Apr, Moon), Barre (20 Apr, balloon)
+      and Middlebury (22 Apr); the Times Argus retrospective also describes items near Barre and Montpelier around 18-19 Apr.'
+    sources:
+      - ref: doc-usaf-bb-case-listing-1966-1969
+        strength: verified_ocr_or_transcription
+      - ref: doc-timesargus-2013-09-03-heller-march-1966-central-vermont
+        strength: secondary_only
+  - when: 5 Apr 1966
+    start: '1966-04-05'
+    what: Rep. Stafford raises the Vermont sightings at the House Armed Services Committee hearing; Chairman Rivers remarks
+      that it is 'getting awfully close'.
+    sources:
+      - ref: doc-hasc-1966-04-05-hearing
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-vermont66-stafford-page
+    record: doc-hasc-1966-04-05-hearing
+    field: page of Stafford remarks
+    description: The existing records cite p. 6067 for Stafford's remarks. In the OCR text the 6067 page marker comes before
+      the line thanking the speaker for a statement, and the Vermont remarks follow it, so they may be on p. 6068. Not checked
+      on the page image.
+    status: open
+    candidates:
+      - value: p. 6067 (existing event and hearing records)
+        refs:
+          - doc-hasc-1966-04-05-hearing
+      - value: possibly p. 6068 (position of the page marker in the OCR text)
+        refs:
+          - doc-hasc-1966-04-05-hearing
+open_questions:
+  - id: oq-vermont66-what
+    question: What was seen in Vermont in the week before 5 April 1966, and where and when? Stafford named no place or date.
+    records:
+      - rpt-1966-03-castleton-vermont-farm
+    next_sources:
+      - doc-timesargus-2013-09-03-heller-march-1966-central-vermont
+  - id: oq-vermont66-castleton
+    question: Is the Castleton farm-family report the activity Stafford meant? The 2013 article gives only 'late March'; Stafford's
+      hometown and the 16-mile reference are unsourced.
+    records:
+      - rpt-1966-03-castleton-vermont-farm
+  - id: oq-vermont66-af
+    question: Did the Air Force evaluate or answer Stafford about Vermont? No reply is printed in the hearing text, and no
+      March 1966 Vermont file is in the Blue Book listing read.
+    records: []
+  - id: oq-vermont66-press
+    question: What did Vermont papers print in late March and early April 1966 (the editorial comment Stafford mentioned)?
+      Rutland Herald, Burlington Free Press, Times Argus, Brattleboro Reformer and wire items are not yet read.
+    records: []
+claims_ledger:
+  - claim: There were sightings in Vermont in the week before 5 April 1966.
+    status_as_written: Stated by Rep. Stafford at the hearing in general terms ('reputable people'); no place, date or description;
+      no Air Force reply printed.
+    refs:
+      - doc-hasc-1966-04-05-hearing
+  - claim: A Castleton farm family saw three round objects hover over a dairy farm and speed off.
+    status_as_written: Known only from a 2013 retrospective read as a summary; day unstated; link to Stafford's remarks not
+      established.
+    refs:
+      - doc-timesargus-2013-09-03-heller-march-1966-central-vermont
+narrative_drift:
+  - topic: What the Vermont sightings were
+    earliest: 'Stafford, 5 Apr 1966: sightings ''last week'', some within 16 miles of his hometown; no place, date or description
+      (hearing record)'
+    later: 'Times Argus, 3 Sep 2013: a Castleton farm family, three round objects hovering then speeding off, ''late March'''
+    refs:
+      - doc-hasc-1966-04-05-hearing
+      - doc-timesargus-2013-09-03-heller-march-1966-central-vermont
