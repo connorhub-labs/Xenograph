@@ -2,9 +2,13 @@ id: bluebook-1952-07-24-travis-afb-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 36
+  document: doc-bb-1952-07-24-travis-afb-file-1588
+  pages: frames 0757-0762 (card, report IR-538-52 in three pages, teletype, sketch)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 36
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1588
@@ -13,50 +17,126 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1588
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this microfilm roll (frames 0757-0762), read on the page images. The pages carry no file number;
+      the match rests on date, place and position between neighbouring cases.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1588 Travis AFB, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images.
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for July 1952)
-    value: '1952-07-24'
-    precision: day
+    as_written: approximately 2215 hours, 24 July (PDST)
+    value: 1952-07-24T22:15-07:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 36
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frame 0759, frame 0761
+    verification: verified
+    note: Given as 2215 by the civilian witness and by one sergeant, and in the teletype ("2215 PDST" written in by hand). The
+      hour on the faint record card cannot be read.
+  duration:
+    as_written: entire length of time of observation approximately six minutes
+    value: 6 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frame 0761, frame 0757
+    verification: verified
+    note: The individual accounts vary (about 30 seconds before others were called, 3-4 minutes hovering, 2-3 minutes stationary,
+      about one minute after the turn).
 location:
-  as_written: Travis AFB, California
+  as_written: Travis Air Force Base, California (object about 10 miles south-south-west of the base)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 36).
+  origin: source_text
+  ref: doc-bb-1952-07-24-travis-afb-file-1588
+  note: Read on the page images (frame 0761, frame 0758).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 13
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frame 0761
+    verification: verified
+    note: The teletype says thirteen personnel of the 1501st Maintenance Squadron; the report gives the statements of four
+      observers (three servicemen and one civilian electrician) and says about the others only that all agreed.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 July 1952 at Travis AFB, California, Blue Book file
-  1588. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frame 0757, frame 0761
+    verification: verified
+  shape:
+  - term: round
+    as_written: reddish orange, circular body with a glow
+    detail: Reddish centre with a halo estimated at three times the size of the core; one witness described lateral rays extending
+      to each side. The enclosed sketch shows a dark disc with parallel rays above and below, marked "3 or 4 times the size of
+      center section".
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frames 0759-0762
+    verification: verified
+  light:
+  - color: orange
+    as_written: very bright light ... almost orange; reddish orange
+    detail: Compared by one man to an Aldis lamp seen from about a mile; by another to a large star, reddish; sizes compared with
+      a grapefruit and a nickel against a star taken as a pin-point.
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frames 0759-0760
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: apparently just stationary ... then moved off to the right (West)
+    detail: Stationary or moving slowly away for about 2-4 minutes at 5 to 20 degrees above the horizon, then a turn to the
+      west and a very fast departure out of sight. One witness did not judge the speed very fast and said the size did not
+      change after the turn; others said it decreased rapidly.
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frames 0759-0761
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound was heard
+    origin: source_text
+    ref: doc-bb-1952-07-24-travis-afb-file-1588
+    pages: frames 0759-0761
+    verification: verified
+details:
+- text: All four named observers said the object was unlike an aircraft identification light, flare, star or planet or anything
+    seen before. The first man to see it at first took it for a plane landing or taking off from Travis. Weather clear with
+    no cloud layers.
+  origin: source_text
+  ref: doc-bb-1952-07-24-travis-afb-file-1588
+  pages: frames 0759-0761
+  verification: verified
+- text: 'The report form (IR-538-52, Hq Pacific Division MATS, 30 July 1952) forwards the spot report "verbatim" from the 1501st
+    Air Transport Group; its evaluation box reads F-6 and a faint handwritten entry beside it cannot be read with confidence.
+    The record card''s conclusion boxes cannot be read.'
+  as_written: F-6
+  origin: source_text
+  ref: doc-bb-1952-07-24-travis-afb-file-1588
+  pages: frame 0758, frame 0757
+  verification: verified
+summary: 'At about 2215 PDST on 24 July 1952 thirteen men of the 1501st Maintenance Squadron at Travis AFB, California, saw a
+  reddish-orange glowing round object with a halo, about 10 miles south-south-west of the base at 5 to 20 degrees above the horizon.
+  It was stationary or drifting slowly away for roughly 2-4 minutes, then turned west and went out of sight at very high speed;
+  total time about six minutes, no sound, clear sky. Three servicemen and a civilian electrician gave statements, each saying
+  it was unlike anything seen before. Blue Book file 1588; the form carries the entry F-6 in its evaluation box.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Servicemen are named with service numbers and the civilian is named on the report; all names are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 36
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

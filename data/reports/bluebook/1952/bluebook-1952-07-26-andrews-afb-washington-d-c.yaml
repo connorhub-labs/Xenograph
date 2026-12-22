@@ -2,45 +2,141 @@ id: bluebook-1952-07-26-andrews-afb-washington-d-c
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 57, July 1952 list, entry 34
+  document: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  pages: frames 1232-1233 of roll 12 (Air Intelligence Information Report, Andrews AFB, in two parts)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 57, July 1952 list, entry 34
+    note: Blue Book's case listing entry "Andrews AFB, Washington, D.C. (FOLDER)", dated 26 July, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 66
     item: file number not read
-    note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin.
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Matched by place to an Andrews AFB report found in the Washington folder on roll 12. That report's text dates the sightings
+    to the morning of 20 July (see the start-date candidates), so it may not be the 26 July entry's own file; the match is
+    by place only. The rest of the folder was not read.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for July 1952)
-    value: '1952-07-26'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 57, July 1952 list, entry 34
-    verification: verified_ocr
+    status: conflicting
+    as_written: 26 July (listing); morning of [2]0 July 1952, 0005-0530 (report page)
+    candidates:
+    - as_written: 26 (under the heading for July 1952)
+      value: '1952-07-26'
+      precision: day
+      origin: extracted
+      ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 57, July 1952 list, entry 34
+      verification: verified_ocr
+    - as_written: On the morning of 20 July 1952 between the hours of 0005 and 0530
+      value: '1952-07-20'
+      precision: day
+      origin: source_text
+      ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+      pages: frame 1233 (para 2); frame 1232
+      verification: verified
+      note: Poor copy; the day digit reads as 0 in "20" and is underlined on the page, and the date of information on
+        the cover form is partly lost.
 location:
-  as_written: Andrews AFB, Washington, D.C. (FOLDER)
+  as_written: Andrews AFB, Washington 25, D.C. (area reported on); vicinity of Andrews AFB
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 57, July 1952 list, entry 34).
+  origin: source_text
+  ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  note: Read on the page images (frame 1232, frame 1233).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 7
+    status: known
+    origin: source_text
+    ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+    pages: frame 1233 (para 3)
+    verification: verified
+    note: 'Seven persons are tabled by duty and reliability (three control tower operators rated excellent, a radio repairman
+      good, a radar officer excellent, two aircraft mechanics good); the cover form lists nine enclosures, including statements
+      by these people, the airdrome officer''s report and an extract of the tower log.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 July 1952 at Andrews AFB, Washington, D.C. (FOLDER).
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - official
+  - civilian
+features:
+  object_count:
+    as_written: one to six
+    value: 6
+    precision: upper_bound
+    status: known
+    origin: source_text
+    ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+    pages: frame 1233 (para 5)
+    verification: verified
+    note: The number varied from one to six with no apparent set formation.
+  light:
+  - color: red
+    behavior: color_change
+    as_written: changing from red to orange to green and back to red
+    origin: source_text
+    ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+    pages: frame 1233 (para 5)
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: appeared to move from west to east, very erratic
+    detail: Three were reported to have left trails; three reportedly started from the same point and travelled much the same
+      path. When seen on radar the targets remained stationary.
+    origin: source_text
+    ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+    pages: frame 1233 (para 5)
+    verification: verified
+  size:
+    as_written: The size of the objects is undetermined
+    status: not_stated
+    origin: source_text
+    ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+    pages: frame 1233
+    verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: The report says observation was both visual and electronic (a radar set at Andrews, type read as CPN-18). A phone
+    call from the Washington air route traffic control centre said it had unidentified targets on its scopes, some near Andrews;
+    the only sighting on the Andrews radar lasted 25 to 30 seconds. Field glasses did not help identify the objects.
+  note: 'Source: frame 1233, paras 3, 6 and 7 of doc-nara-rg341-bluebook-washington-dc-area-1952-07 (page image, verified).'
+details:
+- text: 'The cover form of the report says the visual sightings are not consistent, several reports stating that objects were
+    believed to be stars, and that the only positive report is the targets on the radar scope. Part II says some visual observers
+    agreed the objects could have been shooting stars except for the colour, and that no known meteorological condition or activity
+    could be related. These are the reporting wing''s own remarks.'
+  origin: source_text
+  ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  pages: frame 1232, frame 1233 (para 9)
+  verification: verified
+- text: 'Weather at the time: 20,000 ft scattered, visibility 10 miles, temperature 76, dew point 72, wind light; one C-47-type plane
+    arrived at Andrews at 0124 and no other Andrews traffic was in the area; no physical evidence. A fighter control entry (item
+    11) is cut off at the foot of the page.'
+  origin: source_text
+  ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  pages: frame 1233
+  verification: verified
+- text: 'Handwritten notes on the cover form, added later, say the report was passed to another section from Air Force headquarters
+    in October 1954. The evaluation box of the form is blank on this copy. The listing''s evaluation is kept as a separate
+    analysis.'
+  origin: source_text
+  ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  pages: frame 1232
+  verification: verified
+summary: 'An Air Intelligence Information Report from the Andrews AFB wing intelligence section, found in the Washington folder
+  of the Blue Book microfilm, describes sightings near Andrews between 0005 and 0530 on the morning of [20] July 1952, which
+  the listing dates 26 July: one to six objects changing from red through orange to green and back to red, moving erratically
+  west to east, three leaving trails, seen by control tower operators, a radio repairman, a radar officer and mechanics, and
+  a brief target on the Andrews radar, while Washington traffic control reported targets on its own scopes. The wing report
+  itself notes that several observers took the lights for stars. The listing entry is marked FOLDER; the date discrepancy is
+  not settled.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The witnesses are named on the report with duty titles; the names are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the Washington folder page images on 2026-12-22

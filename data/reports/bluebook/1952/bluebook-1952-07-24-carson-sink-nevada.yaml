@@ -2,9 +2,13 @@ id: bluebook-1952-07-24-carson-sink-nevada
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 32
+  document: doc-bb-1952-07-24-carson-sink-file-1584
+  pages: frames 0725-0731 (card, summary page, memorandum page, report in two parts, chart)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 32
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1584
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1584
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this microfilm roll (frames 0725-0731), read on the page images. The pages carry no file number;
+      the match rests on date, place and position between neighbouring cases.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1584 Carson Sink, Nevada
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images.
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for July 1952)
-    value: '1952-07-24'
-    precision: day
+    as_written: 1540 PST, 24 July 1952
+    value: 1952-07-24T15:40-08:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0725, frame 0726, frame 0729 (item 2a)
+    verification: verified
+    note: The card gives 24/1540 PST and 24/2340 Z; the report says PST.
+  duration:
+    as_written: 3 to 4 seconds
+    value: 3-4 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0725, frame 0729
+    verification: verified
 location:
-  as_written: Carson Sink, Nevada
+  as_written: Along Green 3 Airway slightly east of Carson Sink, Nevada
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1952-07-24-carson-sink-file-1584
+  note: Read on the page images (frame 0729 (item 4)).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frames 0725, 0728-0730
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 July 1952 at Carson Sink, Nevada, Blue Book file
-  1584. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0725, frame 0729
+    verification: verified
+  shape:
+  - term: chevron
+    as_written: arrow-head
+    detail: Described as somewhat similar to a delta-wing plane; the objects appeared to have a ridge along the top, with
+      definite lines, "definitely not fuzzy".
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0729
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver white
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0729
+    verification: verified
+  motion:
+  - term: formation
+    as_written: three in perfect formation; in bank and turn
+    detail: Very fast; the manner of disappearance was given as the result of speed and distance. First seen at one o'clock
+      relative to the aircraft's heading, passing to the left in a continuous bank at about the same altitude, 400 to 800 yards
+      away.
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0729
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0729 (item 1j)
+    verification: verified
+  size:
+    as_written: slightly larger than an F-86
+    value: appeared slightly larger than an F-86 plane
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0726, frame 0729
+    verification: verified
+    note: A comparison with a known plane, not a measurement.
+  altitude:
+    as_written: B-25 at 11,000 ft indicated altitude
+    value: observers at 11,000 ft; objects at about the same level, perhaps slightly higher
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-24-carson-sink-file-1584
+    pages: frame 0729
+    verification: verified
+details:
+- text: The observers were two lieutenant colonels assigned to Headquarters USAF, flying a B-25 from Hamilton AFB, California;
+    both senior pilots in the Air Force since 1940. No turbulence was felt as the objects crossed the B-25's path. Weather
+    CAVU, 50-mile visibility, light scattered broken cloud about 15,000 ft above the plane.
+  origin: source_text
+  ref: doc-bb-1952-07-24-carson-sink-file-1584
+  pages: frame 0728, frames 0729-0730
+  verification: verified
+- text: About 15 minutes later the observers saw a DC-4 airliner on the reciprocal heading about 30 nautical miles south-west
+    of Battle Mountain, Nevada, along the same airway.
+  origin: source_text
+  ref: doc-bb-1952-07-24-carson-sink-file-1584
+  pages: frame 0730 (item 10)
+  verification: verified
+- text: One of the two officers said he knew the latest US experimental planes and that the objects did not conform to any of them;
+    drawings of US experimental planes were shown to both and none was picked out as possibly being the objects.
+  origin: source_text
+  ref: doc-bb-1952-07-24-carson-sink-file-1584
+  pages: frame 0728
+  verification: verified
+- text: 'The typed summary page ends: "The sighting is carried in Air Force files as unidentified." A later memorandum to
+    the Blue Book chief (page 5 only) says, in view of two qualified witnesses, the case "must be carried as unidentified
+    (limited data)". The report form''s evaluation box holds a faint entry that cannot be read. These are Air Force statements,
+    kept as analyses of the case, not facts about the sighting.'
+  as_written: unidentified
+  origin: source_text
+  ref: doc-bb-1952-07-24-carson-sink-file-1584
+  pages: frame 0726, frame 0727, frame 0728
+  verification: verified
+summary: 'At 1540 PST on 24 July 1952 two Air Force lieutenant colonels, senior pilots, flying a B-25 at 11,000 ft along the
+  Green 3 airway slightly east of Carson Sink, Nevada, saw three silver-white arrowhead-shaped objects in perfect formation
+  pass to the left in a bank, at about the plane''s altitude, 400-800 yards away, very fast and silent, for 3-4 seconds. The
+  objects appeared slightly larger than an F-86 and seemed to have a ridge along the top. Weather CAVU. Blue Book file 1584.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The two officers are named in the report with home addresses; names and addresses are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 32
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

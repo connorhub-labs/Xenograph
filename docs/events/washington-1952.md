@@ -15,7 +15,7 @@ The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 38 | 12 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought, 1 known_unlocated |
+| Documents | 38 | 13 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
 | People | 24 | 21 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 14 different authors |
 | Links | 0 |  |
