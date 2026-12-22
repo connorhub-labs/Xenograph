@@ -2,9 +2,13 @@ id: bluebook-1962-05-27-palmer-alaska
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 63, May 1962 list, entry 16
+  document: doc-bb-1962-05-27-palmer-file-7931
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 63, May 1962 list, entry 16
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 270
     item: file 7931
@@ -13,58 +17,144 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7931
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7931); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7931 Palmer, Alaska
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and four-page teletype report).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for May 1962)
-    value: '1962-05-27'
-    precision: day
+    as_written: 27 May 1962, local 1840 (GMT 28/0440)
+    value: 1962-05-27T18:40-10:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 63, May 1962 list, entry 16
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 1, p. 3
+    verification: verified
+    note: Alaska time (UTC-10) assumed; the card's local entry and GMT entry agree on that. The message's item D(2) says 'day'.
+  duration:
+    as_written: 2 TO 4 SECONDS
+    value: 2-4 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Palmer, Alaska
+  as_written: 61-31 N 149-15 W; six miles west of Palmer, Alaska, on Neklason Lake
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 63, May 1962 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1962-05-27-palmer-file-7931
+  note: Cited at p. 3, p. 4 of the case file.
 witnesses:
   count:
-    as_written: Multi
     value: 2
-    precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 63, May 1962 list, entry 16
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 1, p. 4
+    verification: verified
+    note: Two men, aged 27 (a highway engineer) and 48 (a city street superintendent with six years of military service);
+      names blacked out.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 May 1962 at Palmer, Alaska, Blue Book file 7931.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 6:40 p.m. on 27 May 1962 two men, a 27-year-old highway engineer and a 48-year-old street superintendent, six
+  miles west of Palmer, Alaska, saw two gray-brown objects, triangular or cone-shaped with a flat bottom and 3 to 5 ft long,
+  fly in echelon about 3-4 ft apart from east to west at about 800 ft for 2 to 4 seconds with a whooshing sound. They weaved
+  slightly, dipped toward Neklason Lake, climbed at about 20 degrees while appearing to make two or three half rolls, and
+  went behind trees. The Air Force card lists the case as Unidentified (entered as 'Poss. Birds') and its comments say it
+  is classed so only because native Alaskans must be assumed to know birds; the intelligence technician checked air traffic
+  and model clubs with negative results. Blue Book file 7931.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Witness names are blacked out on the copy; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multi.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 63, May 1962 list, entry 16
-  verification: verified_ocr
-  as_written: Multi
+- text: 'Record card: source Civilian, ground-visual, no photographs, two objects, course E-W. The conclusion is entered as
+    ''Unidentified as Poss. Birds'' (faint typing) under Other.'
+  origin: source_text
+  ref: doc-bb-1962-05-27-palmer-file-7931
+  pages: p. 1
+  verification: verified
+  as_written: Unidentified as Poss. Birds
+- text: The card's comments say the case is classed unidentified only because it must be assumed that native Alaskans are
+    familiar with birds in their area, that the objects' performance and the witnesses' description indicate they were probably
+    birds, and that the card finds no evidence of a threat
+    to national security.
+  origin: source_text
+  ref: doc-bb-1962-05-27-palmer-file-7931
+  pages: p. 1
+  verification: verified
+  as_written: classed unidentified only because
+- text: 'The Alaskan Air Command intelligence technician''s entry: Air Force and air defense facilities and the FAA were checked
+    and there was no known air activity in the sighting area; the possibility of two remote-controlled jet models flying in
+    formation is raised, but a check with all known model airplane clubs and knowledgeable persons gave negative results for
+    the time of the sighting.'
+  origin: source_text
+  ref: doc-bb-1962-05-27-palmer-file-7931
+  pages: p. 5
+  verification: verified
+- text: 'Weather: overcast with a light breeze, temperature 28 to 40 degrees [sic], 90 broken with high cirrus, visibility
+    15 miles, shower activity in the sighting area, surface temperature 46 and dewpoint 36.'
+  origin: source_text
+  ref: doc-bb-1962-05-27-palmer-file-7931
+  pages: p. 4
+  verification: verified
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: triangle
+    as_written: triangular; miniature plane or small bomb with swept wings; cone shaped with flat bottom
+    detail: 3 to 5 ft long and 18 in to 3 ft wide, gray / brown-black.
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 1, p. 2
+    verification: verified
+  light: []
+  motion:
+  - term: formation
+    as_written: echelon 60 degrees right to side by side
+    detail: About 3 to 4 feet apart.
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 1, p. 2
+    verification: verified
+  - term: transit
+    as_written: east to west at 800 ft in a straight path
+    detail: Weaving a little, dipped over the lake to 200-300 ft, then lifted in a 20 degree climb, appearing to make 2 to
+      3 rapid half rolls, and went behind trees in straight flight to the west.
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: other
+    as_written: WHOOSHING SOUND
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: 800 FT.
+    value: about 800 ft (200-300 ft over the lake)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-05-27-palmer-file-7931
+    pages: p. 3
+    verification: verified

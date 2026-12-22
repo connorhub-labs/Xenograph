@@ -2,9 +2,13 @@ id: bluebook-1962-03-26-ramstein-afb-germany
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 59, March 1962 list, entry 18
+  document: doc-bb-1962-03-26-ramstein-file-7840
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 59, March 1962 list, entry 18
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 266
     item: file 7840
@@ -13,50 +17,137 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7840
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7840); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7840 Ramstein AFB, Germany
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the three-page teletype report).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for March 1962)
-    value: '1962-03-26'
-    precision: day
+    as_written: 26 March 1962, local 1335 (GMT 1235)
+    value: 1962-03-26T13:35+01:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 59, March 1962 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 3
+    verification: verified
+    note: The card gives local 26/1335 and GMT 26/1235; the message gives 1235Z. Central European time assumed for the local
+      value.
+  duration:
+    as_written: 5-8 sec.
+    value: 5-8 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Ramstein AFB, Germany
+  as_written: vicinity Ramstein AB, approx 4942N 00750E
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 59, March 1962 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1962-03-26-ramstein-file-7840
+  note: Observer's plane was in the air near the base; coordinates as given in the message (spelled out). Cited at p. 3 of
+    the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 3
+    verification: verified
+    note: One pilot reported; the message gives his rank and unit (a Captain of the 36th Tactical Fighter Wing); name not
+      repeated here.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 26 March 1962 at Ramstein AFB, Germany, Blue Book file
-  7840. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: On 26 March 1962 at about 1335 local time a Captain of the 36th Tactical Fighter Wing, flying near Ramstein AB, Germany,
+  at about 35,000 ft, saw one silver object for 5-8 seconds. It first looked like a very fast plane with sun flashes on a
+  vertical fin or a small delta-wing fighter, then more like a Sidewinder missile with a dark snout, then (as he put it) like
+  a dart target; it flew straight and level at an estimated Mach 2-2.7 toward the east with no visible exhaust or other sign
+  of what drove it. The Air Force card lists the case as Unidentified and notes that a dart-type target was thought quite
+  possible but had not been checked. Blue Book file 7840.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The message names the pilot and the unit officers; names are left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 59, March 1962 list, entry 18
-  verification: verified_ocr
-  as_written: Military
+- text: The record card gives the course as WNW to ESE, the object count as 1 and the length of observation as 5-8 sec; the
+    source is Military and the type of observation air-visual.
+  origin: source_text
+  ref: doc-bb-1962-03-26-ramstein-file-7840
+  pages: p. 1
+  verification: verified
+- text: 'Message item G: clear at flight altitude (CAVU, no contrails observed); an overcast with average base 8,000 ft and
+    tops 25,000 ft is listed for the area.'
+  origin: source_text
+  ref: doc-bb-1962-03-26-ramstein-file-7840
+  pages: p. 3
+  verification: verified
+- text: The card's comments say a missile was ruled out because a radar-controlled or heat-seeking missile near enough to
+    change the plane's course would have hit; the pilot's familiarity with plane rules this out and he should know the drone
+    configurations in use; it was quite possible the object was a dart-type target, which should have been checked at the
+    base submitting the report; no conclusion was reached and the case is listed as Unidentified.
+  origin: source_text
+  ref: doc-bb-1962-03-26-ramstein-file-7840
+  pages: p. 1
+  verification: verified
+  as_written: No conclusion reached and case is listed as Unidentified.
+- text: The message ends with the unit's intelligence officer's entry 'No comment' (item K) and 'None' (item L); the reporting
+    pilot is called 'reliable'.
+  origin: source_text
+  ref: doc-bb-1962-03-26-ramstein-file-7840
+  pages: p. 4
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: wing_shaped
+    as_written: small delta wing fighter
+    detail: At one o'clock it looked like a very fast plane with two sun flashes on a vertical fin and like a small delta-wing
+      fighter; at three o'clock it looked more like a Sidewinder missile with a dark snout over one third and aerodynamic
+      surfaces over two thirds; the pilot had an impression of it changing to a dart target.
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: silver
+    as_written: Silver
+    detail: Two sun flashes on the vertical fin were what first drew attention.
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight and level, no maneuvers
+    detail: Approached on a reciprocal bearing, passed down-sun and went quickly to the east; estimated about Mach 2.7 (the
+      card says Mach 2). The observer's plane was at about 35,000 ft on 290 degrees at Mach 0.93, as read in the message.
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No visible sign of propulsion
+    detail: The card and message say there was no visible sign of what drove it; no sound item is given.
+    origin: source_text
+    ref: doc-bb-1962-03-26-ramstein-file-7840
+    pages: p. 1
+    verification: verified

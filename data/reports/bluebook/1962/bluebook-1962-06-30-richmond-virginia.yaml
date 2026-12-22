@@ -2,9 +2,13 @@ id: bluebook-1962-06-30-richmond-virginia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 64, June 1962 list, entry 31
+  document: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 1, p. 12, p. 23, p. 34, p. 45, p. 56, p. 66-67
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 64, June 1962 list, entry 31
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 271
     item: file 7968
@@ -13,51 +17,181 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7968
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7968); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7968 Jul 1 Richmond, Virginia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (card, letter, summaries and remarks read; weather and chart sheets seen only at
+    reduced size).
+category: aerial
 observed:
   start:
-    as_written: 30-1Jul (under the heading for June 1962)
-    value: '1962-06-30'
+    as_written: '9:00 PM EDT, 30 June 1962 (0100Z 1 July) in the summary; card: local 0900, GMT 01/0200Z'
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: 9:00 PM EDT, 30 June 1962 0100 Z 1 July 1962
+      value: 1962-06-30T21:00-04:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1962-06-30-richmond-file-7968
+      pages: p. 34
+      verification: verified
+    - as_written: Local 0900; GMT 01/0200Z Jul (record card)
+      value: 1962-07-01T02:00Z
+      precision: approx_hour
+      origin: source_text
+      ref: doc-bb-1962-06-30-richmond-file-7968
+      pages: p. 1
+      verification: verified
+    note: The squadron's summary gives 9:00 p.m. EDT (0100Z); the record card's GMT entry is 0200Z. Both are evening; the
+      card's 'local 0900' has no zone or a.m./p.m.
+  duration:
+    as_written: at least ten minutes but not more than twenty minutes
+    value: 10-20 min
     precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 64, June 1962 list, entry 31
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 34, p. 1
+    verification: verified
+    note: Estimated by the observer; no elapsed-time check was made.
 location:
-  as_written: Richmond, Virginia
+  as_written: Richmond, Virginia (37 32 1/2 N, 77 24 1/2 W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 64, June 1962 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  note: Observer on a porch of his residence; street address blacked out. The weather station at Byrd Field is 4 nautical
+    miles on 120 degrees from the observer. Cited at p. 45 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 12, p. 45
+    verification: verified
+    note: 'One observer for the 30 June report: a civilian whose name and age line are blacked out (the line mentions his
+      father, and part of an age figure is visible, so he may be a minor). A second, adult observer of the same family reported
+      the 1 July light that the squadron says was Echo I.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 June 1962 at Richmond, Virginia, Blue Book file 7968.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 9 p.m. EDT on 30 June 1962 a civilian in Richmond, Virginia, sitting on a porch looking at stars, noticed
+  a circular object with a red part and a white part, much smaller than the fifty-cent-piece size he gave Echo I, at 20 degrees
+  elevation and bearing 169; it descended steadily and silently over 10-20 minutes to 13.5 degrees at bearing 132 and went
+  behind a tree. The squadron's intelligence officer interviewed him for about 90 minutes, checked weather, air traffic, flares,
+  balloons and NASA satellite information and could not identify it. A second sighting by an adult in the family on 1 July
+  was identified by the squadron as Echo I. The Air Force card lists the 30 June object as Unidentified. Blue Book file 7968.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out on the copy; the 30 June observer may be a minor and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 64, June 1962 list, entry 31
-  verification: verified_ocr
+- text: 'Record card: two reports; the second report (1 July) was identified as Echo I; the first object ''remains as unidentified'';
+    conclusion entered under Other as UNIDENTIFIED; source Civilian; course east, descending.'
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 1
+  verification: verified
+  as_written: 1st obj remains as unidentified
+- text: The covering letter of 20 July 1962 from the squadron intelligence officer to ATIC says two local residents of the
+    same family reported sightings on 30 June and 1 July; the family was on vacation when notified on 6 July and was contacted
+    on 9 July; the 30 June sighting was not resolved as to its identity; the 1 July sighting was 'obviously an observation
+    of ECHO I' when compared with NASA information.
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 12
+  verification: verified
+- text: The observer first saw it with the naked eye and then with inexpensive binoculars of about three-power; he wears glasses
+    for distance and had them on. The elevation was set with a navigation plotter and plumb bob and the bearings from a city
+    map and a pocket compass; the two methods differed by 9.5 degrees on average.
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 34
+  verification: verified
+- text: The investigating officer found the observer sincere and consistent after an interview of about an hour and a half;
+    the weather bureau's reported sky cover possibly conflicts with his report (he saw no clouds), but the officer says conditions
+    could have permitted the sighting; a check with the employer of the observer's father found no reputation of exaggeration.
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 45
+  verification: verified
+- text: NASA was asked about artificial satellites fitting the description and knew of none; the weather bureau had no meteorological
+    explanation; no weather balloons were released; air traffic approaching Byrd Field could account for the path but not
+    the duration; Byrd Field tower operators reported nothing unusual; parachute flares from Camp Pickett were considered
+    but judged not possible; the officer 'has not been able to identify the sighting'.
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 56, p. 66
+  verification: verified
+  as_written: has not been able to identify the sighting
+- text: 'Summary of the 1 July sighting: an adult observer (age 44, name blacked out) of the same family saw a steady light
+    for about ten minutes from about 2300 EDT, first on a magnetic bearing near 190 and out of sight at 065; NASA''s check
+    coincided with the passage of Echo I and the squadron treats it as resolved. That sighting is part of the same file but
+    is not a separate Blue Book unidentified case.'
+  origin: source_text
+  ref: doc-bb-1962-06-30-richmond-file-7968
+  pages: p. 67
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23, p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: Shape - Circular
+    detail: The sketch shows a circle with a red part and a white part, the ratio of the two diameters about 2 to 3; 'two
+      solid circular areas of white and red light source'.
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23
+    verification: verified
+  light:
+  - color: red
+    as_written: Red / White
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23
+    verification: verified
+  - color: white
+    as_written: White
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23
+    verification: verified
+  motion:
+  - term: descending
+    as_written: straight and at constant speed
+    detail: From 20 degrees elevation at true bearing 169 to 13.5 degrees at 132 degrees, where a tree blocked the view; flight
+      steady, speed constant (about 10-20 minutes).
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23, p. 34
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound was heard in connection with the object
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23
+    verification: verified
+  size:
+    as_written: a dime or slightly smaller (if Echo I is taken as a fifty-cent piece)
+    value: relative to Echo I as seen the next night
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-30-richmond-file-7968
+    pages: p. 23
+    verification: verified
+    note: The observer compared it with Echo I, which he saw the following night.

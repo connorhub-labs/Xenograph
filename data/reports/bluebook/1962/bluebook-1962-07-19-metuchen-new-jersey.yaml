@@ -2,9 +2,13 @@ id: bluebook-1962-07-19-metuchen-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 66, July 1962 list, entry 10
+  document: doc-bb-1962-07-19-metuchen-file-8020
+  pages: frames 0361-0370
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 66, July 1962 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 273
     item: file 8020
@@ -13,50 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-46
     item: file 8020
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 8020), frames 0361-0370; read on the NARA page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8020 Metuchen, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the NARA page images (record card, forwarding letter and questionnaire read; the handwritten letter
+    is largely illegible).
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for July 1962)
-    value: '1962-07-19'
-    precision: day
+    as_written: 19 July 1962, local 2130 (GMT 20/0230Z); 'approximately 9:30 P.M.'
+    value: 1962-07-19T21:30-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 66, July 1962 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0361, frame 0370
+    verification: verified
+    note: Eastern Daylight time assumed for the local value. The card's GMT entry (0230Z) would correspond to Eastern Standard
+      time, one hour off from 2130 EDT.
+  duration:
+    as_written: 7-10 minutes
+    value: 7-10 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0361, frame 0370
+    verification: verified
 location:
-  as_written: Metuchen, New Jersey
+  as_written: at the beach (surf fishing); witness's home is Metuchen, N.J.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 66, July 1962 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1962-07-19-metuchen-file-8020
+  note: The questionnaire says the objects were sighted at the beach over the ocean; the card lists Metuchen. Cited at frame
+    0370 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0369, frame 0370
+    verification: verified
+    note: The questionnaire writer and his brother-in-law (named, private) both saw the objects.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 July 1962 at Metuchen, New Jersey, Blue Book file
-  8020. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 9:30 p.m. on 19 July 1962, on a hazy night about 40 minutes before moonrise, two men surf fishing at a New
+  Jersey beach saw four or more star-like lights over the ocean for 7 to 10 minutes. The lights came from different directions,
+  moved quickly in straight lines or in a darting zigzag, stopped almost completely, faded to invisibility and brightened
+  again as they sped up; no sound was noticed. The Air Force card lists the case as Unidentified for lack of detail, with
+  a letter and questionnaire as the only data. Blue Book file 8020.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out on the copy; the second witness is a private person and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 66, July 1962 list, entry 10
-  verification: verified_ocr
+- text: 'Record card: source Civilian, ground-visual, no photographs, 4-5 objects, course zig-zag; conclusion Other ''UNIDENTIFIED''
+    (the Unknown box is marked). The comments say there is very little detail, that the data are in a letter and questionnaire,
+    and that there is no conclusion and the case is listed as unidentified.'
+  origin: source_text
+  ref: doc-bb-1962-07-19-metuchen-file-8020
+  pages: frame 0361
+  verification: verified
+  as_written: No conclusion case listed as unidentified.
+- text: 'Sky conditions on the questionnaire: a slightly hazy night over the ocean with stars visible, about a three-quarter
+    moon, the objects sighted roughly 40 minutes before moonrise; no binoculars or telescope used.'
+  origin: source_text
+  ref: doc-bb-1962-07-19-metuchen-file-8020
+  pages: frame 0370
+  verification: verified
+- text: 'What first drew the witness''s attention: a plane coming from the south and another that appeared further south and
+    higher, which he says moved much faster than any jet he has seen; he lost interest in the plane and started watching the
+    object, then others appeared from different directions.'
+  origin: source_text
+  ref: doc-bb-1962-07-19-metuchen-file-8020
+  pages: frame 0369
+  verification: verified
+- text: The handwritten letter was mailed on 28 July and received on 30 July; the Air Force information office replied on
+    2 August sending a questionnaire and the 1611th Air Transport Wing, McGuire AFB, forwarded the letter, reply and questionnaire
+    to ATIC on 10 August 1962 under AFR 200-2.
+  origin: source_text
+  ref: doc-bb-1962-07-19-metuchen-file-8020
+  pages: frame 0367, frame 0368
+  verification: verified
+features:
+  object_count:
+    as_written: 4-5 (card); '4 or possibly more'
+    value: 4-5
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0361, frame 0369
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: LIKE ANY STAR IN THE SKY
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0369
+    verification: verified
+  light:
+  - as_written: THE LIGHT WOULD FADE UNTIL IT DISAPPEARED
+    detail: Each object looked like a star until it slowed; the glow faded to invisibility and became brilliant again as speed
+      increased.
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0369
+    verification: verified
+    behavior: glow
+  motion:
+  - term: erratic
+    as_written: zig-zag
+    detail: The card says random zig-zag movement with complete stops and then darting; the witness says objects came from
+      four different directions, one zigzagged in a darting motion on a northerly course and another seemed about to fall
+      into the sea but rose again.
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0361, frame 0369
+    verification: verified
+  - term: rapid_departure
+    as_written: DART VERY QUICKLY FOR WHAT SEEMED A GREAT DISTANCE
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0369
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NOT ANY SOUND NOTICEABLE
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0369
+    verification: verified
