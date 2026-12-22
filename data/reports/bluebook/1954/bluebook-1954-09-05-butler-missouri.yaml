@@ -2,9 +2,13 @@ id: bluebook-1954-09-05-butler-missouri
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 6
+  document: doc-bb-1954-09-05-butler-missouri
+  pages: pp. 2-4, 11-12
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 108, September 1954 list, entry 6
+    note: Blue Book's case listing; the evaluation is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 116
     item: file number not read
@@ -15,44 +19,119 @@ source_ref:
     note: Listed among the cases Blue Book left unexplained (cross-check). The list gives two Butler entries dated 5 September
       (3196 and 3198); by the order of the listing's 4 and 5 September lines, 3198 is taken to be this one.
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the teletype or report pages of the archive.org copy of the NARA
+    microfilm).
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for September 1954)
-    value: '1954-09-05'
-    precision: day
+    as_written: 05/0623Z (date-time group on the record card)
+    value: 1954-09-05T06:23Z
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 108, September 1954 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    pages: p. 11
+    verification: verified
+    note: 'Zulu time, described as night: 0623Z is about 0123 Central daylight time. A handwritten note on the teletype header
+      also reads 05/0623Z.'
+  duration:
+    as_written: 25 to 30 seconds
+    value: 25-30 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    pages: p. 11, p. 2
+    verification: verified
 location:
   as_written: Butler, Missouri
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 108, September 1954 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1954-09-05-butler-missouri
+  note: Observer at the Butler airways station; elevations and azimuths given from the observer's position.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '1'
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    verification: verified
+    value: 1
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 September 1954 at Butler, Missouri. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 0623Z on 5 September 1954 (night) the civil airways communications specialist who had reported the 4 September
+  lights saw one silver-to-white object, thin with a slightly swept-back leading edge and a faint light, with an appearance
+  of exhaust following it, pass overhead and head south-west, veering south, for 25 to 30 seconds. A B-47 was in the area
+  at 34,000-39,000 ft heading north-east; GCI radar sites reported no contact. The record card gives the conclusion as Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out on the copy and is not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 6
-  verification: verified_ocr
+- text: The observer described an appearance of exhaust following the object.
+  origin: source_text
+  ref: doc-bb-1954-09-05-butler-missouri
+  pages: p. 2, p. 11
+  verification: verified
+- text: Ground-visual, naked eye; taking a weather observation at the time. Sky clear, visibility 12 miles.
+  origin: source_text
+  ref: doc-bb-1954-09-05-butler-missouri
+  pages: p. 2, p. 3
+  verification: verified
+- text: GCI sites PICNIC and MASTIFF were alerted and reported one B-47 about 20 miles west of Butler heading north-east at
+    34,000 ft; Kansas City ARTC reported one B-47 eastbound in an airspace block of 34,000-39,000 ft at the time. The record
+    card notes the B-47.
+  origin: source_text
+  ref: doc-bb-1954-09-05-butler-missouri
+  pages: p. 3, p. 11
+  verification: verified
+- text: The observer had reported seeing a different object the previous night (the 4 September case); the operations officer's
+    note says it differed in shape and in the number of lights.
+  origin: source_text
+  ref: doc-bb-1954-09-05-butler-missouri
+  pages: p. 3
+  verification: verified
+- text: The message is stamped as received at ATIC on 7 September 1954. The record card lists no photos and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1954-09-05-butler-missouri
+  pages: p. 12, p. 11
+  verification: verified
+features:
+  object_count:
+    as_written: one object
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    pages: p. 11, p. 2
+    verification: verified
+    value: 1
+  shape:
+  - term: wing_shaped
+    as_written: slight sweep back line
+    detail: Thin, with the leading edge having a slight sweep-back line; about the length of a finger held at arm's length
+      (the shape wording is partly unreadable on the copy).
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    pages: p. 11, p. 2
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver to white in color
+    detail: One light (faint).
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    pages: p. 2, p. 11
+    verification: verified
+  motion:
+  - term: transit
+    as_written: straight and level heading SW
+    detail: Overhead (elevation 90 degrees, azimuth 300), then straight and level heading about 240 degrees (south-west),
+      veering to the south, then disappeared.
+    origin: source_text
+    ref: doc-bb-1954-09-05-butler-missouri
+    pages: p. 2
+    verification: verified

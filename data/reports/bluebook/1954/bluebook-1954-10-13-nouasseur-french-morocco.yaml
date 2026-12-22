@@ -2,9 +2,13 @@ id: bluebook-1954-10-13-nouasseur-french-morocco
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 110, October 1954 list, entry 20
+  document: doc-bb-1954-10-13-nouasseur-french-morocco
+  pages: pp. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 110, October 1954 list, entry 20
+    note: Blue Book's case listing; the evaluation is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 117
     item: file 3260
@@ -13,50 +17,130 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3260
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was read through
+      the archive.org copy (see the case-file document). File number read in NARA's margin and confirmed by counting case
+      entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3260 Nouasseur, French Morocco
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the teletype or report pages of the archive.org copy of the NARA
+    microfilm).
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for October 1954)
-    value: '1954-10-13'
-    precision: day
+    as_written: 13 OCT 54, 13/1005Z
+    value: 1954-10-13T10:05Z
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 110, October 1954 list, entry 20
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  duration:
+    as_written: 30 seconds
+    value: 30 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: Nouasseur, French Morocco
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 110, October 1954 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1954-10-13-nouasseur-french-morocco
+  note: Nouasseur Air Base near Casablanca, French Morocco; position given on the teletype as about 33 degrees 22 minutes
+    N, 7 degrees 35 minutes W (as read).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 2 weather-detachment observers
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    verification: verified
+    value: 2
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 13 October 1954 at Nouasseur, French Morocco, Blue Book
-  file 3260. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 1005Z on 13 October 1954 two weather-detachment airmen at Nouasseur Air Base, French Morocco, tracking a
+  pilot balloon with a theodolite, saw one silver, round, flat-looking object the size of a pin head at arm's length move
+  on a straight path without manoeuvring for about 30 seconds from about 64 degrees elevation towards the horizon. The record
+  card gives the conclusion as Unidentified; the card notes the sighting was made while following a weather balloon through
+  the theodolite.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The two observers are blacked out on the copy and are not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 110, October 1954 list, entry 20
-  verification: verified_ocr
-  as_written: Military
+- text: The object was seen by two airmen of a weather detachment while following the flight of a weather (pilot) balloon
+    through a theodolite; the teletype describes them as reliable observers.
+  origin: source_text
+  ref: doc-bb-1954-10-13-nouasseur-french-morocco
+  pages: p. 1, p. 3
+  verification: verified
+- text: Weather clear, visibility 15 miles, no ceiling; the teletype notes no GCI sites and gives no comment.
+  origin: source_text
+  ref: doc-bb-1954-10-13-nouasseur-french-morocco
+  pages: p. 3
+  verification: verified
+- text: The message is stamped as received at ATIC on 14 October; it was addressed to CINCUSAFE with copies to ATIC, the Director
+    of Intelligence at USAF headquarters and the 17th Air Force.
+  origin: source_text
+  ref: doc-bb-1954-10-13-nouasseur-french-morocco
+  pages: p. 2, p. 3
+  verification: verified
+features:
+  object_count:
+    as_written: ONE
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 3
+    verification: verified
+    value: 1
+  shape:
+  - term: round
+    as_written: round
+    detail: Appeared flat.
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: transit
+    as_written: one straight path - no maneuver
+    detail: Followed a straight path with no manoeuvre, moving from about 64 degrees elevation and 243 degrees azimuth towards
+      about 40 degrees elevation and 30 degrees azimuth (the card figures; the teletype figures are partly unreadable); course
+      east.
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1
+    verification: verified
+  size:
+    as_written: head of a pin
+    value: apparent size of a pin head at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-13-nouasseur-french-morocco
+    pages: p. 1, p. 3
+    verification: verified
+    note: Apparent size, not a measured size.

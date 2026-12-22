@@ -2,9 +2,13 @@ id: bluebook-1954-09-18-kimpo-ab-korea
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 21
+  document: doc-bb-1954-09-18-kimpo-ab-korea
+  pages: pp. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 108, September 1954 list, entry 21
+    note: Blue Book's case listing; the evaluation is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 116
     item: file 3213
@@ -13,50 +17,145 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3213
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was read through
+      the archive.org copy (see the case-file document). File number counted from two numbered cases in the Gross list (the
+      NARA margin was read differently or not at all; check the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3213 Kimpo AB, Korea
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the teletype or report pages of the archive.org copy of the NARA
+    microfilm).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for September 1954)
-    value: '1954-09-18'
-    precision: day
+    as_written: 0555I-0608I 19 September 1954 (= 2055Z-2108Z 18 September 1954)
+    value: 1954-09-18T20:55Z
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 108, September 1954 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 2, p. 3, p. 4
+    verification: verified
+    note: The record card gives 'GMT 17/2055-2108' and 'Local 0555I-0608I' with the date 18 September; the Air Intelligence
+      Information Report says 2055Z-2108Z on 18 September, that is 0555-0608 local time on 19 September (Korea is nine hours
+      ahead). The card's day number conflicts with the report's by one day; neither is picked here.
+  duration:
+    as_written: approximately eleven (11) to thirteen (13) minutes
+    value: 11-13 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 3
+    verification: verified
 location:
   as_written: Kimpo AB, Korea
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 108, September 1954 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1954-09-18-kimpo-ab-korea
+  note: K-14 (Kimpo Air Base), Korea; the observers were on duty at the base. Object first about 50 degrees elevation at azimuth
+    175, last about 50 degrees at azimuth 180 (report); the statements put it south.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 5 observers named in the report; the two tower controllers watched it through 7x50 binoculars
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    verification: verified
+    value: 5
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 18 September 1954 at Kimpo AB, Korea, Blue Book file
-  3213. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 0555-0608 local time on 19 September 1954 (card date 18 September), five men on duty at Kimpo Air Base,
+  Korea (a dispatcher, weather staff and two tower controllers) saw one round, very bright object, the colour of strong sunlight
+  on polished aluminium, at about 50 degrees elevation due south for 11 to 13 minutes until cloud covered it. Accounts differ
+  on whether it moved westward or stayed nearly still. A weather balloon was released at about 0600; the Air Force intelligence
+  office said the balloon track did not fit. The Far East Air Forces comment named the star Sirius or a high-flying plane
+  as likely; the record card gives the conclusion as Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observers' names appear on the copy; they are airmen acting in duty roles and are not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 21
-  verification: verified_ocr
-  as_written: Military
+- text: The first sighting was by the duty dispatcher of base operations, outside the building, who noticed it because of
+    its brightness and 'definite movement'; weather station staff and the tower were then called.
+  origin: source_text
+  ref: doc-bb-1954-09-18-kimpo-ab-korea
+  pages: p. 3, p. 6
+  verification: verified
+- text: 'Weather at K-14: surface calm, cloud seven-tenths broken at 12,000 ft; the object was obscured by cloud at about
+    0608 local time; sunrise was 0618 local time.'
+  origin: source_text
+  ref: doc-bb-1954-09-18-kimpo-ab-korea
+  pages: p. 3, p. 4
+  verification: verified
+- text: The base weather station released a weather balloon at about 0600 local time during the sighting; the annex says it
+    was white with no lights and was never in a southerly position. The intelligence office of the 4th Fighter-Interceptor
+    Group wrote that the balloon moved against the westerly wind direction the object was reported to follow, and that the
+    nearby radar station had no plots in the K-14 area during the sighting.
+  origin: source_text
+  ref: doc-bb-1954-09-18-kimpo-ab-korea
+  pages: p. 5, p. 8
+  verification: verified
+- text: The Far East Air Forces deputy for intelligence commented that the object was believed to be the star Sirius or a
+    high-flying plane (a plane above 45,000 ft would have been lit by the sun before sunrise at the surface); the observers'
+    elevation estimates were put 10 to 15 degrees high. This comment is on the cover of the report, page 2.
+  origin: source_text
+  ref: doc-bb-1954-09-18-kimpo-ab-korea
+  pages: p. 2
+  verification: verified
+- text: 'The record card comments: apparently too bright for a star at dawn, although Rigel was at 50 degrees elevation and
+    180 degrees azimuth; a balloon was considered possible and ruled out because the object was described as stationary on
+    the card while the balloon track indicates motion.'
+  origin: source_text
+  ref: doc-bb-1954-09-18-kimpo-ab-korea
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: One object was sighted
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 3
+    verification: verified
+    value: 1
+  shape:
+  - term: round
+    as_written: round
+    detail: Three of the five observers estimated the object round; two could not determine the shape because of its brightness.
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: glare of strong sunlight on polished aluminum
+    detail: Described as much brighter than a star; one observer said it flickered at times as sunlight on a tilted mirror.
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 3, p. 6
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moved in a westerly direction
+    detail: The report says it moved westerly from azimuth about 175 to about 180 with no apparent change in elevation, and
+      it was last seen disappearing behind cloud at a southerly heading; the tower statements disagree on movement (one says
+      it moved westward, another that it appeared to stand still for a minute and a half while cloud moved).
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 2, p. 3, p. 7
+    verification: verified
+  size:
+    as_written: size of a pin head / a pea at arm's length
+    value: apparent size about a pin head to a pea at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-18-kimpo-ab-korea
+    pages: p. 3, p. 6, p. 7
+    verification: verified
+    note: Apparent sizes by different observers, not measured sizes.
