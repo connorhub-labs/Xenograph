@@ -2,9 +2,13 @@ id: bluebook-1952-04-18-japan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 13
+  document: doc-bb-1952-04-18-japan-file-1130
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1130
@@ -13,58 +17,129 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1130
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1130 Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, electronics opinion, Air Intelligence Information Report IR-20-52, plot sheet and scope drawing).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for April 1952)
-    value: '1952-04-18'
-    precision: day
+    as_written: first appeared at 1207-I, faded at 1209-I, 18 April 1952
+    value: 1952-04-18T12:07+09:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4, p. 6
+    verification: verified
+    note: The "I" suffix is taken as the +9 hours zone used in Japan (assumed). The record card lists 1207 in its GMT line
+      without converting it.
+  duration:
+    as_written: appeared for only two minutes on the scope
+    value: 2 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4
+    verification: verified
 location:
-  as_written: Japan
+  as_written: Detachment 21, 618th Aircraft Control and Warning Squadron, Japan (radar site near 34 deg 19 min N, 129 deg 51 min E)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1952-04-18-japan-file-1130
+  note: The air defense center plot lists the track as reported through Itazuke, site 21.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4
+    verification: verified
+    note: One radar operator, described as reliable with six months in the post.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 18 April 1952 at Japan, Blue Book file 1130. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 13
-  verification: verified_ocr
-  as_written: Military (RADAR)
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 1, p. 6
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: estimated speed of the object was 2700 miles per hour
+    detail: 'Heading about 002 degrees at first, then about 310 degrees, then about 280 degrees until it faded; the track on
+      the scope drawing runs from about 55-60 miles range near 95-100 degrees azimuth, round the edge of the 60-mile sweep
+      to about 355 degrees. The corner coordinates and some georef digits on the plot sheet are faint.'
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4, p. 6, p. 7
+    verification: verified
+  size:
+    as_written: approximately 5 to 8 degrees in length and 1/2 to 1 mile in width (the blip on the Plan 12 indicator)
+    value: blip about 5-8 degrees by 0.5-1 mile
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4
+    verification: verified
+    note: The size of the radar echo, not of an object. The first figure is faint; read as 5 to 8.
+  altitude:
+    as_written: No information can accurately be given in regard to the altitude
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4
+    verification: verified
+    note: The set had never been calibrated; coverage in that direction was believed to be at high altitudes only.
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: TPS-1B type radar, L band, 1273.5 megacycles, about 203 pulses per second, 4 microsecond pulse; Plan 12 indicator
+    set for a 60-mile sweep with no delay; sea and ground return normal; brightness of the blip normal.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 13
-    verification: verified_ocr
+  - ref: doc-bb-1952-04-18-japan-file-1130
+    pages: p. 4
+    verification: verified
+details:
+- text: 'The report says maintenance men could not check the set for malfunction during the two minutes, but the size, shape
+    and location of the echo made set trouble seem very remote, and the set worked normally before and after. Weather fair,
+    sea calm, visibility about 5 miles with haze. The area is not heavy traffic, though jets had been plotted there before;
+    none of the aircraft sighted had travelled at an irregular speed. No unusual conditions, physical evidence or intercept.'
+  origin: source_text
+  ref: doc-bb-1952-04-18-japan-file-1130
+  pages: p. 4, p. 5
+  verification: verified
+- text: 'The file holds a typed "Electronic''s opinion" signed by a captain: "Due to the short duration of this target, an
+    acceptable explanation of the target is impossible." The record card is typed "Electronic" and "Radar", comments "Radar
+    blip", and its conclusion box is not clearly ticked.'
+  as_written: an acceptable explanation of the target is impossible
+  origin: source_text
+  ref: doc-bb-1952-04-18-japan-file-1130
+  pages: p. 1, p. 2
+  verification: verified
+- text: 'Paper trail: Air Intelligence Information Report IR-20-52 of Far East Air Forces (information of 18 April, report
+    of 14 June 1952, prepared under AFL 200-5 of 29 April 1952) with a scope drawing; a handwritten note says the report was
+    passed to Air Force headquarters on 1 October 1954. Its evaluation entry is faint (read as C-6).'
+  origin: source_text
+  ref: doc-bb-1952-04-18-japan-file-1130
+  pages: p. 3
+  verification: verified
+summary: 'At 12:07 p.m. on 18 April 1952 (Japan time, as written 1207-I) a radar operator at Detachment 21 of the 618th Aircraft
+  Control and Warning Squadron, Japan Air Defense Force, tracked one blip for about two minutes on a TPS-1B radar, moving
+  at an estimated 2,700 mph on headings of about 002, 310 and 280 degrees before it faded. Maintenance could not check the
+  set in that time but thought a fault unlikely. Altitude unknown. An officer''s note in the file says an acceptable explanation
+  is impossible because of the short duration. Blue Book file 1130.'
+privacy:
+  names_removed: false
+  note: Only officers acting in their role are named in the file and none is named here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

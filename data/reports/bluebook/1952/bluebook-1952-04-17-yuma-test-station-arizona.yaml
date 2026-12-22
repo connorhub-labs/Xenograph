@@ -2,9 +2,13 @@ id: bluebook-1952-04-17-yuma-test-station-arizona
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 10
+  document: doc-bb-1952-04-17-yuma-test-station-file-1127
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 10
+    note: Blue Book's case listing (dated 17-18), evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1127
@@ -13,51 +17,160 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1127
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1127 Yuma Test Station, Arizona
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (two record cards, a data sheet, a status-report extract, ATIC and Sixth Army messages
+    and letters, the station's spot report and the group leader's statement).
+category: aerial
 observed:
   start:
-    as_written: 17-18 (under the heading for April 1952)
-    value: '1952-04-17'
-    precision: range
+    as_written: 1505 or 1510 hours, 17 April 1952 (MST); a second sighting the next day
+    value: 1952-04-17T15:05-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 10
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 1, p. 3, p. 8, p. 9
+    verification: verified
+    note: 'Record card local 1505 MST, GMT 2205. The spot report says 1505 or 1510; the statement says between 1505 and 1510.
+      The 18 April sighting has no time on its record card (p. 4).'
+  duration:
+    as_written: 7 seconds (17 April); 5 to 10 seconds (18 April)
+    value: 7 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 1, p. 4, p. 9
+    verification: verified
+    note: The 7 seconds is the 17 April sighting, from zenith to the horizon.
 location:
-  as_written: Yuma Test Station, Arizona
+  as_written: on a hike along the Colorado River, three miles south of Yuma Test Station, Arizona
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+  note: Group seated in the shade of a tree between the canal bank and the river, on the Arizona side. The 18 April sighting
+    was seen while practising with a theodolite (place not stated beyond the test station).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 12
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 2, p. 6, p. 11
+    verification: verified
+    note: Twelve men on the 17 April hike, listed by rank (an officer, a master sergeant, a sergeant, corporals and privates
+      first class); two of them (a corporal and a private first class, per the statement) made the 18 April sighting. The
+      record card for 18 April says 2 enlisted meteorologists.
   kind:
-  - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 17 April 1952 at Yuma Test Station, Arizona, Blue Book
-  file 1127. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 2, p. 6
+    verification: verified
+    note: One object on each date (the record card for 17 April says "2 observations").
+  shape:
+  - term: round
+    as_written: circular in shape, flat white
+    detail: The record card says circular with a short tail; apparent size a quarter inch across at arm's length.
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 1, p. 2, p. 9
+    verification: verified
+  light:
+  - color: white
+    as_written: flat-white, with no sheen
+    detail: The 18 April card says dull white.
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 4, p. 8, p. 9
+    verification: verified
+  motion:
+  - term: transit
+    as_written: from zenith to horizon (90 degrees) in 7 seconds
+    detail: 'First seen almost overhead above 80 degrees elevation, course about 60 degrees azimuth, "not completely smooth",
+      gone over the horizon within seven seconds. On 18 April: "very erratic", generally easterly, too fast and too erratic
+      to take a theodolite reading even with the gears disengaged.'
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 2, p. 6, p. 9, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound reported
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 2, p. 6
+    verification: verified
+  size:
+    as_written: subtended a circle of approximately 1/4 inch at arm's length
+    value: apparent size about 1/4 in at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 9
+    verification: verified
+    note: An apparent size as judged from the ground, not a measured one.
+  altitude:
+    as_written: Altitude unknown
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+    pages: p. 2, p. 6
+    verification: verified
+    note: The status-report extract gives an "altitude" of about 80 degrees (faint), which is the elevation angle at first
+      sighting, not a height.
+details:
+- text: 'An intermittent, thin, non-persistent vapor trail or tail, no longer than one or two object diameters, accompanied
+    the 17 April object; none was seen on 18 April.'
+  origin: source_text
+  ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+  pages: p. 2, p. 9, p. 4
+  verification: verified
+- text: Weather believed clear (CAVU). No photographs. The sky horizon to the east was blocked to six or eight degrees elevation
+    by the canal bank.
+  origin: source_text
+  ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+  pages: p. 2, p. 9
+  verification: verified
+- text: The leader's statement says all the men were training as weather observers with some experience tracking balloons
+    with optical equipment; three had engineering or university backgrounds; all said the object was unlike any natural
+    object or phenomenon they had seen and that they did not think it a weather balloon. The group was told not to discuss
+    it. The officer wrote he had eleven years in meteorology and had never seen anything to compare it with.
+  origin: source_text
+  ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+  pages: p. 9, p. 10
+  verification: verified
+- text: 'Paper trail: the station''s spot report is dated 25 April 1952, the Sixth Army forwarded it to ATIC with a cover
+    letter dated 9 May 1952, and ATIC had asked for a full written report with bearings, elevations and times.'
+  origin: source_text
+  ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+  pages: p. 5, p. 7, p. 8
+  verification: verified
+- text: 'Record cards: 17 April has the conclusion box "Unknown" ticked; the separate 18 April card has "Insufficient Data
+    for Evaluation" ticked.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+  pages: p. 1, p. 4
+  verification: verified
+summary: 'At about 3:05 p.m. on 17 April 1952 twelve enlisted weather observers and an officer, resting on a hike three miles
+  south of Yuma Test Station, Arizona, saw one flat-white round object cross from nearly overhead to the horizon in about
+  seven seconds, on a course of about 60 degrees azimuth that was not quite smooth, with an intermittent thin trail one or
+  two diameters long and no sound. The next day two of the men saw a similar object for 5-10 seconds and could not follow
+  it with a theodolite. The case listing (17-18 April) has it as Unidentified; the 17 April record card says Unknown.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The file names the men; the names are blacked out on the copy and are left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 10
-  verification: verified_ocr
-  as_written: Civilian
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

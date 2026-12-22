@@ -2,9 +2,13 @@ id: bluebook-1952-04-24-bellevue-hill-vermont
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 30
+  document: doc-bb-1952-04-24-bellevue-hill-file-1147
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1147
@@ -13,50 +17,164 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1147
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1147 Bellevue Hill, Vermont
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletypes, Air Intelligence Information Report 9234 and the radar-site enquiry with its indorsements).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for April 1952)
-    value: '1952-04-24'
-    precision: day
+    as_written: "0500 hours EST, 24 April 1952 (record card: local 0500 EST, GMT 24/1000)"
+    value: 1952-04-24T05:00-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 30
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 1, p. 4, p. 5, p. 8
+    verification: verified
+  duration:
+    as_written: 2-3 minutes (card); 3-4 min (status report extract)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 1, p. 4, p. 8
+    verification: verified
+    candidates:
+    - value: 2-3 min, then reappeared for about 1 min
+      as_written: 2-3 minutes; later in sight approximately 1 minute (record card, teletype, report)
+      origin: source_text
+      ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+      pages: p. 1, p. 5, p. 8
+    - value: 3-4 min
+      as_written: 3-4 min (status report extract)
+      origin: source_text
+      ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+      pages: p. 4
 location:
-  as_written: Bellevue Hill, Vermont
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 30).
+  as_written: overflying Vermont, near Bellevue Hill (position given as 40 or 44 deg 30 min N, 72 deg 15 min W), at 11,000 ft
+  status: conflicting
+  origin: source_text
+  ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+  candidates:
+  - value: 40 deg 30 min N, 72 deg 15 min W
+    as_written: 40 degrees 30 minutes North, 72 degrees 15 minutes West (Air Intelligence Information Report)
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 8
+  - value: 44 deg 30 min N, 72 deg 15 min W
+    as_written: 44 degrees 30 minutes (teletype, faint)
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 5
+  note: The sighting was made from a C-124 in flight; Bellevue Hill appears only in a handwritten note and the record card. The
+    teletype and report are faint and the two latitudes differ.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 5
+    verification: verified
+    note: The teletype says the crew consisted of four (a pilot, a navigator, a crew member and, by count, one more); the report
+      names three (two captains and a staff sergeant).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 April 1952 at Bellevue Hill, Vermont, Blue Book file
-  1147. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 1, p. 5, p. 8
+    verification: verified
+  shape:
+  - term: round
+    as_written: round and blue in appearance
+    detail: The teletype says general configuration and identity cannot be established. Estimated at 50 miles distance, with
+      the size proportions of a C-124.
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 5, p. 8
+    verification: verified
+  light:
+  - color: blue
+    as_written: bluish color
+    detail: No lights, vapor trail or exhaust observed.
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 1, p. 5, p. 8
+    verification: verified
+  motion:
+  - term: formation
+    as_written: three objects in loose fingertip formation
+    detail: About 20 degrees to the right of the plane's heading (73 degrees magnetic) and just above the horizon.
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 4, p. 5, p. 8
+    verification: verified
+  - term: pacing_reported
+    as_written: paralleled the aircraft's course for two or three minutes, then disappeared
+    detail: About five seconds later they reappeared about 20 degrees to the left of the course and stayed in sight about a
+      minute, at high speed, then faded from sight very rapidly. The card says straight and level maneuvers.
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 1, p. 8
+    verification: verified
+  altitude:
+    as_written: 11,000 feet (the observing plane's altitude)
+    value: 11,000 ft (plane)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 5, p. 8
+    verification: verified
+    note: The altitude of the objects is unknown (status extract p. 4).
+sensors:
+- kind: radar
+  status: known
+  detail: A later request asked whether the Air Defense Command radar station Site 14 had unusual returns on 24 April 1952. The
+    squadron answered that it had reported jamming from 0704Z to 1035Z that day and noted no other unusual or unidentified
+    returns. This is a negative check, not a radar observation of the objects.
+  refs:
+  - ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+    pages: p. 9, p. 10, p. 12
+    verification: verified
+details:
+- text: 'Weather clear, visibility unlimited (card: CAVU), winds from 290 degrees at 45 knots. The report says the objects
+    were round and blue; the card adds "Sunrise or near sunrise might cause phenomena" without saying who wrote it. The crew
+    were flying for a Strategic Air Command support squadron on a mission supporting a B-36 wing deployment to Limestone AFB, Maine.'
+  origin: source_text
+  ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+  pages: p. 1, p. 5, p. 8
+  verification: verified
+- text: 'The crew made its first report about 48 hours after the sighting, by a line from Maine to the wing at Carswell AFB; the
+    wing''s intelligence officer had no contact with the crew. The report evaluation entry reads A-3 and a hand-written "Unk"
+    appears. ATIC answered the Strategic Air Command that no identification or explanation had been made and the investigation
+    was in progress; the file carries the radar-site enquiry and its indorsements (May-July 1952).'
+  as_written: A-3
+  origin: source_text
+  ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+  pages: p. 7, p. 8, p. 9, p. 10, p. 11, p. 12
+  verification: verified
+- text: The record card has the conclusion box "Unknown" ticked.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-24-bellevue-hill-file-1147
+  pages: p. 1
+  verification: verified
+summary: 'At 5 a.m. EST on 24 April 1952 the crew of a C-124 flying at 11,000 ft over Vermont (heading 73 degrees magnetic)
+  saw three round, blue objects in loose fingertip formation about 20 degrees right of the plane, just above the horizon, which
+  paced the plane for 2-3 minutes at high speed, vanished, and reappeared about five seconds later 20 degrees left of the course
+  for about a minute. No lights, trail or exhaust. Clear weather. A check of a nearby radar site found only jamming. The record
+  card marks it Unknown. Blue Book file 1147.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The crew are named in the file; the names are blacked out in part and are left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 30
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
