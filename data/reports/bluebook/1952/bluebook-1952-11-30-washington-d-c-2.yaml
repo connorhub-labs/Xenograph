@@ -2,9 +2,13 @@ id: bluebook-1952-11-30-washington-d-c-2
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 78, November 1952 list, entry 29
+  document: doc-bb-1952-11-30-washington-radar-file-2253
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 78, November 1952 list, entry 29
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 87
     item: file 2253
@@ -13,50 +17,138 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2253
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (frames 0857-0862), matched by date, place and content; the case pages carry no file
+      number.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2253 Washington, D.C.
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (record card, two teletypes, worksheet pages and weather sheet). The listing has
+    a second Washington, D.C. entry of the same date (bluebook-1952-11-30-washington-d-c, file 2254); the two frames before
+    this file hold that other case, a report of two stationary lights, and are not part of this one.'
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for November 1952)
-    value: '1952-11-30'
-    precision: day
+    as_written: 30/0030 EST (record card; Greenwich 30/0530Z)
+    value: 1952-11-30T00:30-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 78, November 1952 list, entry 29
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-11-30-washington-radar-file-2253
+    pages: p. 1, p. 4
+    verification: verified
+    note: The first teletype speaks of the blips seen "last night" at about 0?53Z (the first digits cannot be read) and
+      "continuing", and refers to the nights of 29-30 November; the observation was repeated on the following night.
+  duration:
+    as_written: Indefinite
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-11-30-washington-radar-file-2253
+    pages: p. 1
+    verification: verified
 location:
-  as_written: Washington, D. C.
+  as_written: Metropolitan Wash. Andrews AFB and Shadyside
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 78, November 1952 list, entry 29).
+  origin: source_text
+  ref: doc-bb-1952-11-30-washington-radar-file-2253
+  note: Record card, teletype and worksheet, p. 1, p. 2 and p. 4 (verified on the page image).
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The card gives the source as radar operators; the teletype names a senior airways specialist at the air traffic
+      control center, Hangar 6, National Airport, and refers to the control staff; no number is given.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 30 November 1952 at Washington, D. C., Blue Book file
-  2253. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    as_written: Numerous
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-11-30-washington-radar-file-2253
+    pages: p. 1
+    verification: verified
+    note: The card says "Numerous"; no count is given.
+  motion:
+  - term: disappearing_reappearing_reported
+    as_written: sporadic appearance and disappearance
+    detail: The card says the blips had normal plane characteristics except for sporadic appearance and disappearance; the
+      first teletype says speed and manoeuvres were identical with normal planes except for sporadic appearances and disappearances
+      (the speed figures cannot be read), with the same behaviour and general pattern as previously reported and at the
+      same place and time as the night before.
+    origin: source_text
+    ref: doc-bb-1952-11-30-washington-radar-file-2253
+    pages: p. 1, p. 2
+    verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: Radar at the Washington National Airport air traffic control center, one set; blips seen on the scope on the nights
+    of 29-30 November, said to be very similar to the Washington radar sightings of 19 and 26 July 1952. Visual attempts
+    found nothing (see details).
+  refs:
+  - ref: doc-bb-1952-11-30-washington-radar-file-2253
+    pages: p. 1, p. 2, p. 3, p. 4
+    verification: verified
 details:
-- text: 'Observer column: Military.'
+- text: 'The first teletype adds that a pilot at 6,000 ft reported a negative sighting at the time, that the watch supervisor
+    at Andrews Air Force Base could not see the blips apparently over Andrews when queried by staff, and that the staff
+    stated all air traffic in the vicinity was accounted for and distinguished from the blips. Weather the previous night:
+    clear with a bright moon, cold, no temperature inversion; that night light snow, ground temperature 31 F, dew point
+    30. Handwritten questions at the foot ask how long the sightings lasted, whether lights were seen, and at what time
+    they occurred on the second day.'
+  origin: source_text
+  ref: doc-bb-1952-11-30-washington-radar-file-2253
+  pages: p. 2
+  verification: verified
+- text: 'The second teletype quotes a former senior controller of the Washington National air route traffic control center
+    on the night of 26-27 July 1952, who states that the blips of the 29-30 November sightings were identical with those
+    of normal planes, that actual plane traffic was routed around the blips, and that pilots then reported they could not
+    see the traffic reported to them. It also says Civil Aeronautics Administration staff had sketched the scope patterns
+    of the nights of 29-30 November and the sketches would be forwarded; none is in the file.'
+  origin: source_text
+  ref: doc-bb-1952-11-30-washington-radar-file-2253
+  pages: p. 3
+  verification: verified
+- text: 'The worksheet notes one radar set, a violent direction change ("unknown" written beside it), night, more than one
+    plane in the area, and no balloon release in the area, listing two possible launch sites (Anacostia and National Airport).
+    Evaluation of source Excellent; details of report Good; final evaluation boxes: "Unknown" ticked. Comments: Major Fournet
+    obtaining radiosonde (adiabatic) charts; attempted visual sightings showed nothing. The weather sheet adds CAVU weather
+    with a bright moon, no inversion, and that radiosonde and adiabatic charts for 30 November are awaited before any
+    analysis.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-11-30-washington-radar-file-2253
+  pages: p. 4, p. 5, p. 6
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box and a handwritten note
+    "No case files" above it; its comments say no temperature inversions were present and adiabatic charts were coming from
+    Major Fournet, and that the source stated the blips were very similar to the Washington radar sightings of 19 and 26
+    July 1952. The case listing gives the evaluation as Unidentified.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-11-30-washington-radar-file-2253
+  pages: p. 1
+  verification: verified
+- text: 'Observer column of the case listing: Military.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 78, November 1952 list, entry 29
   verification: verified_ocr
   as_written: Military
+summary: 'In the early hours of 30 November 1952 (the nights of 29-30 November) radar operators at the Washington National
+  Airport air traffic control center saw numerous blips on the scope in the metropolitan Washington area, including over
+  Andrews Air Force Base. They behaved like normal planes except for sporadic appearances and disappearances, much as in
+  the Washington radar reports of 19 and 26 July 1952; a pilot at 6,000 ft and the Andrews watch supervisor saw nothing
+  at the position, and the staff said all plane traffic was accounted for. The record card and the worksheet have "Unknown"
+  ticked, with weather charts still awaited.'
+privacy:
+  names_removed: false
+  note: The controllers are named in role only; names on the teletypes are blacked out. Major Fournet, who prepared the
+    staff teletypes, is an official acting in role.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
