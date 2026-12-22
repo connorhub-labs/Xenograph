@@ -2,52 +2,178 @@ id: bluebook-1967-10-18-lake-charles-louisiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 80, October 1967 list, entry 16
+  document: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 1, p. 14, p. 15, p. 26
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 80, October 1967 list, entry 16
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 438
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the letter to England AFB, the sheriff's offense report and one
+    witness narrative). Most questionnaires only looked through.
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for October 1967)
-    value: '1967-10-18'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 80, October 1967 list, entry 16
-    verification: verified_ocr
+    as_written: Approximately 9:15 pm 10-18-67 (sheriff's report); record card 18 Oct 67 19/0300Z
+    value: 1967-10-18T21:15-05:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 1, p. 15, p. 26
+    verification: verified
+    candidates:
+    - value: '1967-10-18'
+      as_written: 18 Oct 67 (record card; sheriff's report 10-18-67; FTD letter, "information stating that the date was 18 October")
+      origin: source_text
+      ref: doc-bb-1967-10-18-lake-charles-file
+    - value: '1967-10-13'
+      as_written: The original letter stated that the sighting took place on 13 Oct
+      origin: source_text
+      ref: doc-bb-1967-10-18-lake-charles-file
+    - value: '1967-10-11'
+      as_written: One witness stated that it occurred on 11 October
+      origin: source_text
+      ref: doc-bb-1967-10-18-lake-charles-file
+    note: The card and the FTD letter (p. 15) say papers first gave 11 or 13 October and later information gave 18 October.
+      The sheriff's report puts it at about 9:15 pm on the 18th. The card's 19/0300Z group does not match 9:15 pm Central
+      daylight time, which would be 0215Z on the 19th; not resolved.
+  duration:
+    as_written: 1 minutes (card); 20 to 25 minutes (sheriff's report, over the whole evening)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 1, p. 26
+    verification: verified
+    candidates:
+    - value: 1 min
+      as_written: 1 minutes
+      origin: source_text
+      ref: doc-bb-1967-10-18-lake-charles-file
+    - value: 20-25 min
+      as_written: for a period of 20 to 25 minutes
+      origin: source_text
+      ref: doc-bb-1967-10-18-lake-charles-file
 location:
-  as_written: Lake Charles, Louisiana
+  as_written: North and NW of Iowa, La.; north of Highway 90 and west of Iowa, Louisiana; flashes seen toward the area west of Kinder
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 80, October 1967 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  note: The case listing and card give Lake Charles. The sheriff's report places the roadblock at an interstate-highway
+    intersection and the flashes moving from north-west of Iowa to north-west of Kinder, following the Calcasieu River
+    toward the Oberlin area.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: Several deputies (Calcasieu Parish and Allen Parish) and city police officers are named in the sheriff's report as
+      having seen the flashes, and other witnesses are listed with the names blacked out; no total is given. The card says
+      "see case".
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 October 1967 at Lake Charles, Louisiana. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - law_enforcement
+  - civilian
+features:
+  object_count:
+    status: unknown
+    note: The card says "see case". The sheriff's report speaks of a series of 4 or 5 flashes; the card quotes a witness
+      as saying it flashed 4 different times.
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 1, p. 26
+  light:
+  - color: red
+    as_written: a series of bright red flashes in the northern sky
+    detail: The sheriff's report calls them flashing lights; the officers first took them for dynamite flashes.
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 1, p. 26
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moving in an easterly direction barely over tree top high (card); north-easterly, following the river (sheriff's report)
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 1, p. 26
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no noise or tremor was felt
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 15, p. 26
+    verification: verified
+  size:
+    as_written: the flash or object appeared to be 40 to 50 feet in diameter
+    value: apparent size 40-50 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 26
+    verification: verified
+    note: An estimate by the deputies, as written in the sheriff's report.
+  altitude:
+    as_written: just above tree top level
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-10-18-lake-charles-file
+    pages: p. 26
+    verification: verified
+details:
+- text: One witness narrative says the light flashed on 3 more times in about a minute.
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 14
+  verification: verified
+- text: The card gives the course as "see case", ground-visual observation, no photographs and no physical evidence, and
+    the source as civilian.
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 1
+  verification: verified
+- text: The sheriff's report says deputies on a roadblock saw flashes near a barn, radioed another deputy about a mile east,
+    and later officers from the Kinder police and the neighbouring parish sheriff's office also saw them; the last sighting
+    was by a deputy at about 9:50 pm. They felt no explosion or tremor.
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 26
+  verification: verified
+- text: A witness narrative says a deputy radioed him that the phenomenon had been sighted; he and two officers drove west
+    of Kinder High School, stopped, and saw the object flash on again about half a mile on, then flash three more times
+    in about a minute before it disappeared.
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 14
+  verification: verified
+- text: The Foreign Technology Division asked England AFB (letter of January 1968) whether flares were dropped on 18 October
+    between 2000 and 2200 hours; the 1st Air Commando Wing replied that it had no aircraft dropping flares on 18 October
+    1967. Barksdale AFB had earlier reported no activity on the evening of 11 October.
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 15
+  verification: verified
+- text: A handwritten note on the sheriff's report, partly legible, mentions high-altitude B-52 bombing but no flare drops
+    and the original letter placing the sighting on the 13th.
+  origin: source_text
+  ref: doc-bb-1967-10-18-lake-charles-file
+  pages: p. 26
+  verification: verified
+summary: 'On the evening of 18 October 1967 (about 9:15 pm by the sheriff''s report) a series of bright red flashes, four or
+  five at a time, was seen by deputies and police officers and civilians in the area north-west of Iowa and Kinder, Louisiana,
+  moving north-east to east just above tree-top height, apparently 40 to 50 feet across, without sound or tremor. Earlier
+  papers gave 11 or 13 October. The card states the Air Force view that the sighting is felt to be of flares but carries
+  it as Unidentified, noting England AFB did not answer the first inquiry and the 1st Air Commando Wing later reported no
+  flare-dropping aircraft that night.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The forms name private observers, and the officers are named in the file; the names are left out and officers are
+    referred to by role.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 80, October 1967 list, entry 16
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
