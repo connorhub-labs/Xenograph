@@ -2,9 +2,13 @@ id: bluebook-1965-01-23-williamsburg-virginia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 121, January 1965 list, entry 28
+  document: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 1-17
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 121, January 1965 list, entry 28
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 327
     item: file 9242
@@ -13,50 +17,214 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-53
     item: file 9242
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 9242); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9242 Williamsburg, Virginia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Langley investigation report, correspondence, summary, press and periodical
+    copies).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for January 1965)
-    value: '1965-01-23'
-    precision: day
+    as_written: 0840 Local (1340 Zulu), 23 January 1965
+    value: 1965-01-23T08:40-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 121, January 1965 list, entry 28
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 2, p. 11
+    verification: verified
+    note: Eastern standard time. Daytime; the card's time group reads 23/1340Z.
+  duration:
+    as_written: 25 Seconds
+    value: 25 s
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 2, p. 11
+    verification: verified
+    note: The Air Force asked how 25 seconds fits a car stalling and an object hovering and wanted a time-motion account (p.
+      5); the witness later guessed his car was stopped about 30 seconds before he saw the object (p. 6).
 location:
-  as_written: Williamsburg, Virginia
+  as_written: Driving northwest on U.S. Highway 60 at the intersection of State Route 614, approximately five miles northwest
+    of Williamsburg, Virginia
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 121, January 1965 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  note: Report page 2 (p. 2). The summary puts the object 500 ft southwest of the highway and 125 ft north-west of the route
+    614 intersection (p. 11).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: the observer and a second man in a following car
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 3, p. 11
+    verification: verified
+    note: The second man said his car stalled too and that he saw the object; the investigating officer could not get a good
+      description of him from the observer.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 January 1965 at Williamsburg, Virginia, Blue Book
-  file 9242. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'At 08:40 on 23 January 1965 a man driving north-west on U.S. 60 about five miles from Williamsburg, Virginia, reported
+  that his car stalled and that he saw an object hovering about 4 ft above a field for about 25 seconds: shaped like a mushroom
+  or light bulb, 75-80 ft tall, metallic grey with a red-orange glow on one side and a blue glow on the other, with a sound
+  like a vacuum cleaner. It then moved horizontally west and vanished. A second man in a following car said his car also stalled
+  and he saw it. Air Force investigators from Langley AFB searched the field and found nothing.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person (he asked that his name be withheld); his name and address are blacked out on the
+    copy and he stays unnamed. A second man is described only as an elderly driver.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 121, January 1965 list, entry 28
-  verification: verified_ocr
+- text: The observer said his car stalled; he then looked to his left and saw the object. He got out afterward and asked the
+    driver of the car behind him whether his car had stalled and whether he had seen it; the second man said yes (an elderly
+    man in an old black car).
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 3, p. 6, p. 11
+  verification: verified
+- text: On 3 March 1965 the investigating officer told the project the observer was sure his car had stopped completely before
+    he saw the object, guessed it had been stopped about 30 seconds, and thought the object was solid and something the Air
+    Force itself has.
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 6
+  verification: verified
+- text: 'Weather: partly cloudy (half the sky), no wind, about 40 F by the observer; the Weather Bureau at Byrd Field, Richmond,
+    recorded a low-altitude temperature inversion; a deputy sheriff said low clouds had briefly moved in from east to west
+    about the time. No known research balloons were in the area, though balloons launched from other states are sometimes
+    found in Virginia.'
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 2, p. 3, p. 11
+  verification: verified
+- text: The observer reported to the Virginia State Highway Patrol about 20 minutes later; a trooper searched the field and
+    called Langley AFB; a Langley officer was flown to Williamsburg airport and searched the stubbled cornfield at 1615 local,
+    finding no physical evidence. The FAA's Richmond facility reported no air traffic. The Virginia State Police later wrote
+    that the trooper filed no report and had heard of no other incidents.
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 3, p. 8
+  verification: verified
+- text: The observer first agreed to an interview on 26 January 1965 and said he had been prompted to report by hearing of
+    other sightings in Virginia. His report to the Williamsburg police was passed to the press, which prompted other reports,
+    mostly from the Richmond area and passed to press and radio rather than the Air Force.
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 3, p. 4, p. 6
+  verification: verified
+- text: 'Air Force comments in the case summary (attributed to the Air Force): the observer''s low-cloud, inversion and sun-reflection
+    combination ''could have resulted in the unusual phenomenon'' and a descending weather balloon is another possibility,
+    but ''nothing'' accounts for the car stalling and the possibility is not ''conclusive evidence''; the case is carried
+    as unidentified. The card''s own comment says a distant cloud might assume a mushroom shape but would not account for
+    the stalling.'
+  as_written: carried as unidentified
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 1, p. 11
+  verification: verified
+- text: A memo of 2 April 1965 to Air Force headquarters says the investigation to date failed to indicate a plausible explanation
+    and the sighting was 'currently being carried as Unidentified'.
+  as_written: currently being carried as Unidentified
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 10
+  verification: verified
+- text: A Richmond Times-Dispatch item of 24 January 1965, as typed into the file, calls it a tall aluminum-coloured cylinder-shaped
+    object 75 ft above the ground that stopped the motors of the men's car, with green and yellow lights on its side, and
+    adds a separate report from five students of a university. A bulletin copy and Saucer News (March 1965) call it an upside-down
+    ice-cream-cone shape. The press accounts differ from the file in shape, height and lights.
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 12, p. 13, p. 14
+  verification: verified
+- text: The Newport News Daily Press of 26 January 1965 (page 3) reported that a Langley team was investigating and that Blue
+    Book's office said it was the only unidentified report from the Peninsula in several months.
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 15, p. 16
+  verification: verified
+- text: The record card's conclusion is marked UNIDENTIFIED.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1965-01-23-williamsburg-file-9242
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 11
+    verification: verified
+  shape:
+  - term: mushroom_shaped
+    as_written: shaped like a mushroom or light bulb
+    detail: 'Reported as 75-80 ft high (card: 70-80 ft), 25 ft across at the top and 10 ft across at the bottom, hovering
+      with its bottom 4 ft off the ground about 500 ft from the road. Typed press copies call it cylinder-shaped or like an
+      upside-down ice-cream cone (p. 12-14).'
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 11
+    verification: verified
+  light:
+  - color: gray
+    as_written: Metallic grey color with red-orange glow on close side and blue glow on far side
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 11
+    verification: verified
+  - color: orange
+    as_written: red-orange color or glow on close side
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 11
+    verification: verified
+  - color: blue
+    as_written: blue glow on far side
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 11
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: steady hover except for the rapid vanishing maneuver
+    detail: 'It then moved horizontally to the west and vanished (card: course ''Up & West'').'
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 4, p. 11
+    verification: verified
+  sound:
+  - term: other
+    as_written: sound similar to vacuum cleaner
+    detail: The card says it was heard as the object departed; the case summary says it was heard while the object hovered.
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 1, p. 11
+    verification: verified
+  size:
+    as_written: 75 to 80 feet in height; 25 feet diameter at top, ten feet diameter at the bottom
+    value: 75-80 ft high; 25 ft and 10 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 11
+    verification: verified
+    note: Estimates by the observer; the card says 70-80 ft.
+  altitude:
+    as_written: hovering with its bottom four feet off the ground
+    value: about 4 ft off the ground
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-01-23-williamsburg-file-9242
+    pages: p. 11
+    verification: verified

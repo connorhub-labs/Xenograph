@@ -2,9 +2,13 @@ id: bluebook-1965-03-08-mt-airy-maryland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 125, March 1965 list, entry 10
+  document: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frames 1415-1426
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 125, March 1965 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 330
     item: file 9305
@@ -13,50 +17,165 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-53
     item: file 9305
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 9305); read through NARA's page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9305 Mount Airy, Maryland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on NARA's page images (record card, consultant's letter, questionnaire).
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for March 1965)
-    value: '1965-03-08'
-    precision: day
+    as_written: 7:40 +- 5 min PM
+    value: 1965-03-08T19:40-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 125, March 1965 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1418
+    verification: verified
+    note: Eastern, standard time circled on the questionnaire; the card's time group, 09/0040Z, is the same moment.
+  duration:
+    as_written: 3 Minutes
+    value: 3 min
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1418
+    verification: verified
+    note: Estimated, 'fairly certain'; the consultant says neither the father nor his sons would shorten it (frame 1416).
 location:
-  as_written: Mt. Airy, Maryland
+  as_written: Mt Airy, MD, Frederick Co
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 125, March 1965 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  note: Questionnaire item 4 (frame 1418); the observer was outdoors on his farm, in open country, between a house and a barn.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: the father and two sons
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1416, frame 1424
+    verification: verified
+    note: The father and a younger son saw it first outside the barn; the younger son ran to the house and called an older
+      brother, who joined them.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 March 1965 at Mt. Airy, Maryland, Blue Book file 9305.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 19:40 on 8 March 1965 a man and his younger son, coming out of a barn on a farm near Mt Airy, Maryland,
+  saw six red lights in a symmetrical pattern pass just overhead, silently and about as slowly as a balloon, toward a ring
+  of hills about two miles away. They called an older brother out; all three watched it for about three minutes until it was
+  out of sight. The witness saw no shape. The Air Force's civilian consultant telephoned the witness and reported on 26 May
+  1965 that the case remained unknown.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The father and his two sons are private persons; names, addresses and the telephone number are blacked out on the
+    copy. The sons' ages are given as the sources state them; the younger is a minor and unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 125, March 1965 list, entry 10
-  verification: verified_ocr
+- text: Dark night, no stars, cloudy sky, windy; the observer came out of the barn; the card says the object was believed
+    very close to the house.
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frame 1415, frame 1418, frame 1424
+  verification: verified
+- text: 'The sons'' ages differ in the file: the card gives 14, the witness''s narrative 16 and the consultant''s letter 17
+    for the younger son; the older son is given as 28 in the consultant''s letter.'
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frame 1415, frame 1416, frame 1424
+  verification: verified
+- text: 'The civilian consultant to the Air Force wrote on 26 May 1965 after a long telephone call: the father ''sounded steady
+    and reliable''; the case ''still remains unknown''; there was ''some possibility'' of a tie to Camp David, about twenty
+    miles away in the direction the lights went; the lights paralleled U.S. 40 about a quarter mile off; a large glider headed
+    for that site would explain it but no green or white lights were seen and the speed seems too slow; he suggested establishing
+    the wind direction and that a scientific balloon from the southwest was possible but unlikely (his letter, attributed).'
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frame 1416, frame 1417
+  verification: verified
+- text: A handwritten sheet at the end of the frames read has a column of figures (apparently winds aloft) and the words 'wind
+    out of NW' (partly legible).
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frame 1426
+  verification: verified
+- text: Questionnaire item 33 says the witness reported the sighting on 8 March 1965 to the Air Force Office of Information;
+    the questionnaire is dated 11 March 1965 and its envelope is addressed to the Office of the Secretary of the Air Force,
+    Office of Information, Washington.
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frame 1423, frame 1424, frame 1425
+  verification: verified
+- text: The record card's conclusion is marked UNIDENTIFIED (partly unreadable on the copy).
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1965-03-08-mt-airy-file-9305
+  pages: frame 1415
+  verification: verified
+features:
+  object_count:
+    as_written: Six Lights
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1420
+    verification: verified
+    note: Seen as three pairs of red lights; no shape was seen.
+  shape:
+  - term: row_of_lights
+    as_written: I saw no shape but from the symetrical pattern of red lights
+    detail: 'In a sketch: three pairs of red lights across a span, labelled ''No shape''. The witness said it might have been
+      a long winged glider at balloon speed; the consultant says the witness described a flying wing and a blimp-like sideways
+      form with three pairs of lights.'
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1420, frame 1421, frame 1416
+    verification: verified
+  light:
+  - color: red
+    as_written: red lights
+    detail: All lights of the same intensity, diffused but bright; no green or white lights.
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1416, frame 1422
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: Speed about that of a balloon
+    detail: Estimated 20 mph at about 1,200 ft (questionnaire; the card's speed figure is partly unreadable). It came just
+      past overhead and went in a straight line toward a ring of hills about two miles away, appearing about to crash into
+      the hills or the house, and went over them; watched until out of sight.
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1420, frame 1421, frame 1424
+    verification: verified
+  - term: passing_over_observer_reported
+    as_written: just past overhead
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1424
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No noise
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1420
+    verification: verified
+  altitude:
+    as_written: Thought to be 100 ft but could have been 500
+    value: 100-500 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-03-08-mt-airy-file-9305
+    pages: frame 1415, frame 1425
+    verification: verified
+    note: The witness's estimate.

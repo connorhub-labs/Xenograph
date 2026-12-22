@@ -2,9 +2,13 @@ id: bluebook-1964-11-14-menomonee-falls-wiscon-sin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 118, November 1964 list, entry 22
+  document: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 118, November 1964 list, entry 22
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 324
     item: file 9170
@@ -14,51 +18,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-53
     item: file 9170
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number only partly
-      legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible
-      digits agree with.
+    note: The case file is on this roll (file 9170); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9170 Menomonee Falls, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, witness's letter, routing slip, letters, consultant's letter).
+category: aerial
 observed:
   start:
-    as_written: 14 (under the heading for November 1964)
-    value: '1964-11-14'
-    precision: day
+    as_written: On the evening of 14 Nov 64 @ approx. 21:40 hrs.
+    value: 1964-11-14T21:40-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 118, November 1964 list, entry 22
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 2
+    verification: verified
+    note: Wisconsin local time assumed Central standard; the card's time group, 15/0340Z, is the same moment.
+  duration:
+    as_written: 5-6 Seconds
+    value: 5-6 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 1, p. 3
+    verification: verified
+    note: Card and letter. The consultant's later letter says a re-enactment by the witness took about ten seconds (p. 9).
 location:
-  as_written: Menomonee Falls, Wiscon sin
+  as_written: Menomonee Fall, Wisc.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 118, November 1964 list, entry 22).
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  note: Observed from behind a residence; the consultant's letter says an alley behind the house (p. 9). The street address
+    is not recorded here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Three witnesses
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 1, p. 9
+    verification: verified
+    note: An adult and two girls aged ten saw the objects; a second adult with them never located them (consultant's letter).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 November 1964 at Menomonee Falls, Wiscon sin, Blue
-  Book file 9170. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 21:40 on 14 November 1964 an adult and two ten-year-old girls looking at the stars behind a house in Menomonee
+  Falls saw three dim reddish lights in a line cross the sky from east to west in about 5-6 seconds, with no sound. The two
+  nearest the north star drew together and ran parallel. The witness wrote to the Air Force on 16 November; the project's
+  civilian consultant telephoned and interviewed the witnesses and reported on 27 May 1965 that the case remained unknown,
+  adding that birds could not be ruled out.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The adult witnesses and two girls aged ten are private persons; they stay unnamed. The witness's letterhead is a professional
+    one and is not described.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 118, November 1964 list, entry 22
-  verification: verified_ocr
+- text: The witness compared it with meteor trails he had seen and said the faint luminosity did not linger or last in that
+    manner; the luminosity of the objects did not vary.
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 3
+  verification: verified
+- text: 'The record card carries a remark under the conclusion: similarity to observations of birds, however a light source
+    strong enough to reflect from birds not evident; case regarded as UNIDENTIFIED.'
+  as_written: Case regarded as UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 1
+  verification: verified
+- text: The witness wrote on 16 November 1964 to the head of the project after seeing his name in a local newspaper. The Foreign
+    Technology Division referred the report to the project's civilian consultant on 2-3 December 1964 and the Public Information
+    Division told the witness so on 9 December 1964.
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 2, p. 3, p. 5, p. 6, p. 7, p. 8
+  verification: verified
+- text: 'The civilian consultant''s letter of 27 May 1965 (his own words): ''This remains an unknown.'' He added that birds
+    are always a possibility but he could not find a source of reflected light; that the witness''s account was unchanged;
+    and that the objects travelled about 160 degrees in about ten seconds in a re-enactment, with one light moving abruptly
+    closer to the one above it midway.'
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 9
+  verification: verified
+- text: 'In that letter the two girls'' descriptions differ: one said ''like a sandwich plate but smaller than the moon'',
+    the other said round balls like tennis balls reflecting light that got smaller but stayed equally bright. Conditions given:
+    no sound, the moon was shining, observation from an alley with only occasional street lights. The consultant also wrote
+    that birds 50-100 ft up could have caused this, and that planes were ruled out by speed (his reasoning, attributed).'
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 9
+  verification: verified
+- text: The card gives 'Three witnesses'; the two ten-year-old girls are mentioned in both the witness's letter and the consultant's
+    letter. Their names are blacked out in the second.
+  origin: source_text
+  ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+  pages: p. 1, p. 2, p. 9
+  verification: verified
+features:
+  object_count:
+    as_written: Three
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: no stellar configuration
+    detail: The witness saw no shape; the girls' descriptions differ (see details).
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 3, p. 9
+    verification: verified
+  light:
+  - color: red
+    as_written: three reddish-hued objects
+    detail: Estimated magnitude 2-3 with apparent size; no pinpoint scintillation; a possible faint luminosity at the trailing
+      edge.
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 1, p. 2, p. 3, p. 9
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: rapidly traveled westward, passing near the north star
+    detail: 'Three in a straight line on a north-south axis, evenly spaced 3-5 degrees apart, appearing in the eastern sky
+      between Auriga and the Hyades; the two nearest Polaris converged and then ran parallel but closer together; vanished
+      in the west near Lyra. Card: course south, 160 degrees of arc.'
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  - term: formation
+    as_written: Three objects in flight from North to South. Changed relative position.
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 1
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: There did not appear to be any sound
+    origin: source_text
+    ref: doc-bb-1964-11-14-menomonee-falls-file-9170
+    pages: p. 3, p. 9
+    verification: verified
