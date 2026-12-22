@@ -2,61 +2,180 @@ id: bluebook-1966-05-07-goodfellow-afb-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 16, May 1966 list, entry 34
+  document: doc-bb-1966-05-07-goodfellow-file-10535
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 16, May 1966 list, entry 34
+    note: Blue Book's case listing.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 375
     item: file 10535
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. The file number agrees with
+      the case file's position on the roll.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-62
     item: file 10535
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll, frames 599-609.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10535 Goodfellow AFB, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, base message, Air Force letter and the witness's questionnaire).
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for May 1966)
-    value: '1966-05-07'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 16, May 1966 list, entry 34
-    verification: verified_ocr
+    status: conflicting
+    as_written: Card "7 May 1966 08/0355Z"; message "approximately 2155 hrs, 07 May 66"; questionnaire "9:00" p.m., Central Standard
+    precision: approx_quarter_hour
+    origin: source_text
+    candidates:
+    - as_written: approximately 2155 hrs, 07 May 66 (message); 0355Z, 08 May 66 (message and card)
+      value: 1966-05-07T21:55-06:00
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 1, p. 3, p. 4
+      verification: verified
+    - as_written: '9 : 00 P.M., Central, Standard (questionnaire of 4 October 1966; the hour and its annotation are partly
+        legible)'
+      value: 1966-05-07T21:00-06:00
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 5
+      verification: verified
+  duration:
+    status: conflicting
+    as_written: 35 seconds (card and message); 45 seconds (questionnaire)
+    origin: source_text
+    candidates:
+    - as_written: 35 seconds
+      value: 35 s
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 1, p. 4
+      verification: verified
+    - as_written: 45 seconds, fairly certain, "my own judgment"
+      value: 45 s
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 5
+      verification: verified
 location:
-  as_written: Goodfellow AFB, Texas
+  as_written: Goodfellow AFB, near San Angelo, Texas; north-west corner of building 227 (fire station)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 16, May 1966 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1966-05-07-goodfellow-file-10535
+  note: (File p. 1, p. 4, p. 5.) The questionnaire says on the base, near the barracks.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-05-07-goodfellow-file-10535
+    pages: p. 3, p. 4
+    verification: verified
+    note: The message names one observer. The card's witness-count entry is partly illegible on the film.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 7 May 1966 at Goodfellow AFB, Texas, Blue Book file
-  10535. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    status: conflicting
+    as_written: One (card); appeared to be one but possibly two (message); two lights that became two objects (questionnaire)
+    origin: source_text
+    candidates:
+    - as_written: One
+      value: 1
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 1
+      verification: verified
+    - as_written: Appeared to be one, but possibly two
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 3
+      verification: verified
+    - as_written: Became two objects about five seconds after a "pivot"
+      value: 2
+      origin: source_text
+      ref: doc-bb-1966-05-07-goodfellow-file-10535
+      pages: p. 11
+      verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: short, cylindrical, bullet pointed on both ends
+    detail: Comparable in size to a Piper Cub airplane, with two lights the size of softballs held at arm's length. A dark,
+      wide, vertical line divided the object. The questionnaire sketches show two lens-like bodies, blue and yellow, and the
+      witness likens it to two saucers one on top of the other or a cigar tapered at the ends.
+    origin: source_text
+    ref: doc-bb-1966-05-07-goodfellow-file-10535
+    pages: p. 1, p. 3, p. 7, p. 8
+    verification: verified
+  light:
+  - color: orange
+    as_written: yellow light, hazy at the edge, bright inner portion
+    detail: Yellow at one end (the message); the questionnaire says blue at the front and yellow at the rear.
+    origin: source_text
+    ref: doc-bb-1966-05-07-goodfellow-file-10535
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight path SSW, trailing end appeared to switch to the leading end, reversing to NNW
+    detail: First seen at about 35 degrees angle, 1100 to 1500 ft elevation and 270 degrees azimuth, travelling parallel to
+      the ground with a small change in altitude. It disappeared behind a building at about the same speed. The questionnaire
+      has it moving slowly north to south over the wing headquarters, the blue light stopping while the yellow moved round
+      to face north-west, then both speeding up, separating and disappearing; speed given as about that of a fighter at full
+      speed, distance 1000 to 1500 ft.
+    origin: source_text
+    ref: doc-bb-1966-05-07-goodfellow-file-10535
+    pages: p. 3, p. 4, p. 6, p. 7, p. 8, p. 11
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1966-05-07-goodfellow-file-10535
+    pages: p. 3, p. 7
+    verification: verified
+details:
+- text: 'The base message states the weather at 2200 local: clear, unlimited visibility, no cloud, surface wind 180 degrees
+    at 4-5 knots. It records that the observer was unsure of the object''s distance but sure it was not an aircraft, that
+    a check with the local airport (Mathis Field) found no flying activity, and that no interception was attempted.'
+  origin: source_text
+  ref: doc-bb-1966-05-07-goodfellow-file-10535
+  pages: p. 4, p. 5
+  verification: verified
+- text: 'The message also records a radiosonde balloon (type ML-537) released by a weather detachment at 1805 local, on the
+    ground at 2020 local, with the burst at 105,000 ft. The card repeats that it was on the ground at the time of the sighting.'
+  origin: source_text
+  ref: doc-bb-1966-05-07-goodfellow-file-10535
+  pages: p. 1, p. 4
+  verification: verified
+- text: 'Air Force evaluation as stated on the record card: conclusion "Unidentified"; the summary ends that there is no definite
+    explanation and the case is carried as unidentified. The card carries the handwritten note "Copy for Hynek".'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-05-07-goodfellow-file-10535
+  pages: p. 1
+  verification: verified
+- text: On 22 August 1966 the Foreign Technology Division wrote to the observer's squadron that the information was not enough
+    to evaluate and asked for a completed questionnaire. The witness completed it on 4 October 1966, adding that he had lived
+    on a Strategic Air Command base and had never seen any form of aircraft like it.
+  origin: source_text
+  ref: doc-bb-1966-05-07-goodfellow-file-10535
+  pages: p. 2, p. 11
+  verification: verified
+summary: 'At about 9:55 p.m. (message) or 9:00 p.m. (questionnaire) on 7 May 1966 an airman on Goodfellow AFB, Texas, saw
+  a short, cylindrical object, pointed at both ends, with a yellow light at one end and a blue light at the other, move
+  silently on a straight course, reverse direction, and disappear behind buildings in 35 to 45 seconds. The questionnaire
+  adds that the two lights separated into two objects. A local airport had no aircraft record and a radiosonde balloon
+  was already on the ground. Blue Book card: one witness, military, evaluation Unidentified.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer is a military trainee and a private person; the name appears in the file but is not given here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 16, May 1966 list, entry 34
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

@@ -2,9 +2,13 @@ id: bluebook-1966-06-27-19n-172-e
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 23, June 1966 list, entry 1
+  document: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  pages: p. 1-37
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 23, June 1966 list, entry 1
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 382
     item: file 10693
@@ -13,50 +17,174 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-63
     item: file 10693
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, frames 601-637, found by counting record cards from the file before it.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10693 19' N 172" E (Pacific)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read in part on the page images (record card, the witness's letters, the 19-page questionnaire, Blue Book
+    correspondence and a letter of 14 December 1966 sent with comments from the Dearborn Observatory). Some pages were
+    not read.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for June 1966)
-    value: '1966-06-27'
-    precision: day
+    as_written: 27 June 66; 4 AM (questionnaire); about 0400 this morning (letter)
+    value: 1966-06-27T04:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 23, June 1966 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 1, p. 19, p. 28
+    verification: verified
+    note: Local time on the vessel, just west of the international date line; no offset is given in the file and none is assumed.
+  duration:
+    as_written: 20 Minutes
+    value: 20 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 1, p. 19
+    verification: verified
+    note: The card says several minutes; the questionnaire says 20 minutes and that the exact time could be obtained from
+      the watch officer.
 location:
-  as_written: 19N 172 E (Pacific)
+  as_written: Aboard S/S Mount Vernon Victory, great circle Guam-Hawaii, roughly 19N 172E
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 23, June 1966 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  note: (File p. 1, p. 19, p. 28.) The card's location line is cut off on the film (it begins "19N 172"). The questionnaire puts the vessel in the mid-Pacific
+    heading about due east at about 18 knots.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 1
+      as_written: 'Observer (card: one object, civilian)'
+      origin: source_text
+      ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+      pages: p. 1
+      verification: verified
+      note: The card summary speaks of a single observer.
+    - value: 2
+      as_written: awakened by the watch officer, who had seen it earlier
+      origin: source_text
+      ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+      pages: p. 19, p. 28, p. 29
+      verification: verified
+      note: The vessel's radio officer wrote the report; a watch officer first saw it and called him to the bridge. The
+        radio officer says the watch officer would probably write to NICAP himself.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 June 1966 at 19N 172 E (Pacific), Blue Book file
-  10693. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: perfect roundness of this sharply defined line; a cloud
+    detail: 'The witness describes an expanding luminous cloud with a flashing white light at its centre. He compares the
+      edge of the cloud with a shock wave radiating from a point source and an X-ray picture of a 6-inch hollow sphere
+      with a thin surface (his own comparison). The questionnaire says: a pinpoint light surrounded by a sharply defined
+      line and an expanding "cloud".'
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 1, p. 20, p. 28, p. 29
+    verification: verified
+  light:
+  - color: white
+    as_written: flashing white light at its centre; luminous cloud
+    detail: At first thought to be Venus, though the brightness seemed unusual; compared with a carbon arc lamp at a distance.
+      Stars could be seen through the thinned cloud.
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 1, p. 20, p. 28
+    verification: verified
+  motion:
+  - term: departure_reported
+    as_written: the flashing light accelerated southward from the cloud and was lost from view
+    detail: Seen first nearly dead ahead (vessel heading about east) at about 10 degrees elevation, rising to about 40 degrees
+      and 20 degrees to starboard; passed behind a real cloud for two or three minutes; the cloud expanded from golf-ball
+      size at arm's length to about a six-inch ball and thinned. The questionnaire estimates no speed or distance.
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 1, p. 21, p. 22, p. 28, p. 29
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound heard
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 21
+    verification: verified
+  size:
+    as_written: golf ball at arm's length at 10 minutes; 6-inch ball at 20 minutes (the witness's later comparisons)
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+    pages: p. 21, p. 28
+    verification: verified
+    note: Apparent sizes the witness gave; he had first thought of a tennis ball and a basketball and revised downward, then
+      learned that the watch officer's estimate was close to his first, larger impression.
+details:
+- text: 'Weather and conditions on the questionnaire: scattered clouds with stars "beautifully clear", many stars, dull moonlight,
+    dry weather, recent rain having ended. The witness used 8 x 30 binoculars. The vessel was at sea, heading east at about
+    18 knots.'
+  origin: source_text
+  ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  pages: p. 19, p. 20, p. 22
+  verification: verified
+- text: The witness, the vessel's radio officer, had re-read about five hours earlier a UFO periodical's account of a sighting
+    from the British S/S Carl Schmedeman on 16 December 1965; he wrote that this may have led him to notice a similar
+    characteristic of the cloud. He wrote to NICAP from the vessel on 27 June and again on 28 June 1966, offering ideas about
+    the sighting and about the earlier one.
+  origin: source_text
+  ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  pages: p. 28, p. 29, p. 30, p. 31
+  verification: verified
+- text: 'A letter of 14 December 1966 to the witness (the copy in the file) reports that Major Quintanilla
+    forwarded the correspondence to the Dearborn Observatory. It says the writer could give no positive identification and
+    could not say the sighting was an unknown object, and offers an interpretation: rocket-launch exhaust, or a shock-wave-limited
+    expansion of gas in space, noting that the Pacific area is used for rocket experiments and that a rocket had been launched
+    near the time; it adds that a flashing white light in the centre could not be accounted for. The copy on film shows no
+    letterhead or signature; the Air Force''s proposed reply of January 1967 says Dr. Hynek, a consultant to Project Blue
+    Book, studied the case and could offer no conclusive explanation. This is an attributed interpretation, kept apart
+    from the sighting.'
+  origin: source_text
+  ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  pages: p. 2, p. 10, p. 11, p. 12
+  verification: verified
+- text: Blue Book's letter of 24 August 1966 told the witness his information had been sent to meteorological experts and
+    then, if they could not determine the cause, to an upper-air physicist. In November 1966 the witness wrote that he had
+    read thousands of pages of UFO literature since and thought the sighting unusual as to type, and asked under what
+    reliability category it was filed. The proposed reply of 19 January 1967 says it was a most extraordinary sighting, that
+    no definite explanation had been reached, and that the case is carried as unidentified.
+  origin: source_text
+  ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  pages: p. 2, p. 3, p. 13, p. 16
+  verification: verified
+- text: The record card says the observer watched a cloud grow to the size of a golf ball at arm's length, with a flashing
+    light at its centre that accelerated southward and was lost; it is marked "Unidentified" and says the case is being
+    carried as unidentified by the Air Force since a study of the information did not reveal a logical explanation.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-06-27-pacific-19n-172e-file-10693
+  pages: p. 1
+  verification: verified
+summary: 'About 4 am on 27 June 1966 the radio officer of the U.S. merchant vessel S/S Mount Vernon Victory, in the mid-Pacific
+  at about 19N 172E, was called to the bridge by a watch officer to see an expanding luminous cloud with a flashing white
+  light at its centre, which grew from golf-ball to larger apparent size over about 20 minutes, thinned until stars showed
+  through, and then the light accelerated southward and was lost. No sound. Blue Book card: one object, ground-visual,
+  basically stationary.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness and the watch officer are private persons and stay unnamed; the file names both, and the names are left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 23, June 1966 list, entry 1
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
