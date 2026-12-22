@@ -65,7 +65,7 @@ Five, all open:
 
 ## 7. Open questions
 
-Six: `oq-portland-ruppelt` (unchecked parts of the book), `oq-portland-haines` (the "Haines II p.146" work the Project 1947 draft cites), `oq-portland-docdates` (authorship and dates of the draft and the repost page), `oq-portland-press`, `oq-portland-kc97` and `oq-portland-nicap` (summary read only).
+Six: `oq-portland-ruppelt` (unchecked parts of the book), `oq-portland-haines` (the "Haines II p.146" work the Project 1947 draft cites), `oq-portland-docdates` (who wrote, and when,  the draft and the repost page), `oq-portland-press`, `oq-portland-kc97` and `oq-portland-nicap` (summary read only).
 
 ## 8. Timeline
 
