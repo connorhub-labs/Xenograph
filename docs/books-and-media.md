@@ -31,19 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-<<<<<<< HEAD
-| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 116 | 336 |
+| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 117 | 337 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 125 | 52 | 194 | **524** |
-=======
-| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 113 | 333 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 125 | 52 | 191 | **521** |
->>>>>>> origin/build/e-salemcoastguard19520716
+| **All** | 2 | 6 | 145 | 125 | 52 | 195 | **525** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
