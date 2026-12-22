@@ -2,9 +2,17 @@ id: bluebook-1953-11-18-maitowoc-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 96, November 1953 list, entry 24
+  document: doc-bb-1953-11-18-manitowoc-file-2795
+  pages: frames 0023-0032 of roll 20
   also:
+  - ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frames 0023-0032 of roll 20
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 96, November 1953 list, entry 24
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 105
     item: file 2795
@@ -13,46 +21,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2795
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll, frames 0023-0032 of roll 20. Found by place, date and content, because the page images
+      do not show the file number; read through NARA page images.
+  note: Case file read on the page images of NARA microfilm T1206 roll 20 (record card, letter, questionnaire and statement);
+    the latter pages in part.
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for November 1953)
-    value: '1953-11-18'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 96, November 1953 list, entry 24
-    verification: verified_ocr
+    status: conflicting
+    as_written: 18 November 53 (card); 12:45 CST (letter); 11:45 AM (questionnaire and statement)
+    precision: minute
+    note: The observer's letter gives the first sighting as 12:45 Central Standard time; his questionnaire and later statement
+      give 11:45 AM, which the statement says was checked on his watch. The card's time group (18/1?45Z) has a faint digit.
+      Nothing is picked.
+    candidates:
+    - value: 1953-11-18T12:45-06:00
+      as_written: First sighting was at 12:45 Central Standard time Nov. 18th
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1953-11-18-manitowoc-file-2795
+      pages: frame 0024
+      verification: verified
+    - value: 1953-11-18T11:45-06:00
+      as_written: at 11:45 A.M.
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1953-11-18-manitowoc-file-2795
+      pages: frame 0025, frame 0031
+      verification: verified
+      note: Questionnaire (A.M. circled) and the 6 December statement.
+  duration:
+    status: conflicting
+    as_written: 45 Minutes (card block 5); same position for 4 hours (card block 10)
+    precision: approx
+    note: The card gives two lengths; the observer's letter records four observations from about midday to 4:40 p.m., when
+      the object was no longer visible.
+    candidates:
+    - value: 45 min
+      as_written: 45 Minutes
+      origin: source_text
+      ref: doc-bb-1953-11-18-manitowoc-file-2795
+      pages: frame 0023
+      verification: verified
+      note: Block 5 of the card.
+    - value: about 4 h
+      as_written: Object in same position for 4 hours
+      origin: source_text
+      ref: doc-bb-1953-11-18-manitowoc-file-2795
+      pages: frame 0023, frame 0031
+      verification: verified
+      note: Block 10 of the card; the statement says four hours and fifteen minutes.
 location:
-  as_written: Maitowoc, Wisconsin
+  as_written: Manitowoc, Wisc.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 96, November 1953 list, entry 24).
+  origin: source_text
+  ref: doc-bb-1953-11-18-manitowoc-file-2795
+  note: The first observation was in the country about ten miles south of Manitowoc (statement, frame 0031); later ones were
+    from a hill and from the lakeshore in Manitowoc.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    note: The questionnaire says no one else was with him.
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0023, frame 0029
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 November 1953 at Maitowoc, Wisconsin, Blue Book file
-  2795. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0023
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: shape of a sphere or disc
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0023, frame 0024
+    verification: verified
+  - term: disc
+    as_written: shape of a sphere or disc
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0023, frame 0024
+    verification: verified
+  light:
+  - color: silver
+    as_written: Silver in color
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0023, frame 0024
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: No movement
+    detail: Hovering at about 25 degrees above the northern horizon, in the same position at 12:45, 3:15 and 4:15 p.m. according
+      to the letter.
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0023, frame 0024
+    verification: verified
+  size:
+    as_written: size of a lead pencil eraser
+    value: apparent size of a pencil eraser held at the top of a pencil
+    status: known
+    note: The questionnaire says it looked the size of a pea.
+    origin: source_text
+    ref: doc-bb-1953-11-18-manitowoc-file-2795
+    pages: frame 0024, frame 0031
+    verification: verified
+details:
+- text: The observer wrote that he had flown since 1917, held a pilot licence since 1922, and was an amateur astronomer; he
+    took the object to be neither Vega nor Capella and ruled out a star or balloon because it stayed in one position for hours.
+    He said it looked like the planet Venus seen in daylight and that he had seen a similar object over Lake Michigan in August
+    1941.
+  origin: source_text
+  ref: doc-bb-1953-11-18-manitowoc-file-2795
+  pages: frame 0027, frame 0029, frame 0031
+  verification: verified
+- text: He used the naked eye and later borrowed binoculars of poor quality; the sky was clear, the wind a slight breeze,
+    the weather cool and dry; on the following day the object was no longer visible.
+  origin: source_text
+  ref: doc-bb-1953-11-18-manitowoc-file-2795
+  pages: frame 0026, frame 0029, frame 0032
+  verification: verified
+- text: The card's block 10 adds, in a partly illegible line, that the position of Venus at a stated time (digits not legible)
+    was checked, that the object stayed in the same position for four hours and was seen by day, and that it was evaluated
+    as unidentified.
+  as_written: Object in same position for 4 hours. Sighting during day.
+  origin: source_text
+  ref: doc-bb-1953-11-18-manitowoc-file-2795
+  pages: frame 0023
+  verification: verified
+summary: On 18 November 1953, at about 11:45 or 12:45 (the observer's papers differ), a Wisconsin pilot and amateur astronomer
+  about ten miles south of Manitowoc saw in the northern sky, about 25 degrees above the horizon, one silver sphere or disc
+  the apparent size of a pencil eraser. It did not move; he checked it again from a hill and the lakeshore until about 4:40
+  p.m., when it could no longer be seen, and said it looked like Venus in daylight but that it stayed in the same place for
+  hours. Blue Book's card records the case as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person; his name is blacked out on the copy and he stays unnamed (no age, address or occupation
+    given).
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 96, November 1953 list, entry 24
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

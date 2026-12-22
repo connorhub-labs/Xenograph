@@ -2,9 +2,17 @@ id: bluebook-1953-10-19-bolling-afb-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 95, October 1953 list, entry 28
+  document: doc-bb-1953-10-19-bolling-afb-file-2754
+  pages: frames 1265-1268 of roll 19
   also:
+  - ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frames 1265-1268 of roll 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 95, October 1953 list, entry 28
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 104
     item: file 2754
@@ -13,46 +21,161 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2754
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll, frames 1265-1268 of roll 19. Found by place, date and content, because the page images
+      do not show the file number; read through NARA page images.
+  note: Case file read on the page images of NARA microfilm T1206 roll 19 (record card, transmittal and the Air Intelligence
+    Information Report).
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for October 1953)
-    value: '1953-10-19'
-    precision: day
+    status: conflicting
+    as_written: 19 October 53, 20/0035Z (card); 2135 hours, 19 October (report)
+    precision: minute
+    note: 'The card''s time group does not match the 2135 hours of the report at local time: 0035Z on the 20th is 19:35 EST,
+      while 2135 on the 19th is 0235Z in EST. Nothing is picked.'
+    candidates:
+    - value: 1953-10-19T19:35-05:00
+      as_written: 19 October 53 20/0035Z
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1953-10-19-bolling-afb-file-2754
+      pages: frame 1265
+      verification: verified
+      note: Converted from the Zulu time group on the card.
+    - value: 1953-10-19T21:35-05:00
+      as_written: 19 October at 2135 hours
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1953-10-19-bolling-afb-file-2754
+      pages: frame 1268
+      verification: verified
+      note: Stated in the report; time zone not stated (Washington local time assumed).
+  duration:
+    as_written: 50 seconds
+    value: 50 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 95, October 1953 list, entry 28
-    verification: verified_ocr
+    note: About 25 seconds before the loop and about 25 after it.
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265, frame 1268
+    verification: verified
 location:
-  as_written: Bolling AFB, Washington
+  as_written: Bolling AFB, Washington (card); the yard of a grade school in south-east Washington, D.C. (report)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 95, October 1953 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1953-10-19-bolling-afb-file-2754
+  note: The card and the case listing give Bolling AFB, where three of the observers were stationed; the report places the
+    observers in a grade-school yard in south-east Washington, D.C.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    note: Three USAF Band members stationed at Bolling AFB and one civilian woman who saw the object first.
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 October 1953 at Bolling AFB, Washington, Blue Book
-  file 2754. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: sphereoid white illuminated object
+    detail: Also described as oblong in shape because of an orange-red exhaust or tail.
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
+  light:
+  - color: white
+    as_written: white illuminated
+    behavior: glow
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
+  - color: orange
+    as_written: orange red exhaust or tail
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: traveling on a steady course
+    detail: First seen at 35-40 degrees elevation, coming out of the south and going eastward in line with the planet Jupiter.
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265, frame 1268
+    verification: verified
+  - term: loop_reported
+    as_written: then looped and came back in the direction it had come from
+    detail: It rose slightly at about 20 degrees for about 25 seconds, then looped and returned for about 25 seconds before
+      disappearing.
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound heard
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
+  size:
+    as_written: approximately the size of a pea
+    value: apparent size of a pea
+    status: known
+    note: Apparent size, as judged by the observer.
+    origin: source_text
+    ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1268
+    verification: verified
+details:
+- text: The preparing officer, a second lieutenant in the Director of Intelligence office of Headquarters Command, found that
+    the first sergeant who spoke was an amateur astronomer of many years, a mature person of sound judgment; he and an airman
+    said they had seen shooting stars before and that this object was unlike anything they had seen. The sergeant saw the
+    object briefly through a "6 power finder", most of the sighting being by naked eye because it moved too fast to follow.
+  origin: source_text
+  ref: doc-bb-1953-10-19-bolling-afb-file-2754
+  pages: frame 1268
+  verification: verified
+- text: Weather was very good, clear, with a high ceiling and almost no wind; some sparse air traffic was in the vicinity.
+  origin: source_text
+  ref: doc-bb-1953-10-19-bolling-afb-file-2754
+  pages: frame 1268
+  verification: verified
+- text: The card says the witness is an amateur astronomer who had witnessed various meteors; that there was little plane
+    activity in the area; and, in a line partly faint, that the investigation regarded it as a meteor and that a plane "more
+    likely (with after burner)"; it ends "Case UNIDENTIFIED".
+  as_written: Case UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1953-10-19-bolling-afb-file-2754
+  pages: frame 1265
+  verification: verified
+summary: At about 2135 on 19 October 1953 four people, three of them Air Force band members from Bolling AFB and one a civilian
+  woman, looking at the sky for study from a school yard in south-east Washington saw for about 50 seconds a small white glowing
+  object, "the size of a pea", with an orange-red tail, come out of the south in the light of the moon, move east in line
+  with Jupiter at 35-40 degrees elevation, rise slightly, loop and return the way it had come before vanishing. No sound was
+  heard. The preparing officer concluded that it was some sort of meteor or astronomical disturbance as there was not enough
+  evidence to believe otherwise; Blue Book carried the case as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The civilian is a private person and the three servicemen are private persons not tied to the case in public; the
+    report names them and this record does not.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer & Others.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 95, October 1953 list, entry 28
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

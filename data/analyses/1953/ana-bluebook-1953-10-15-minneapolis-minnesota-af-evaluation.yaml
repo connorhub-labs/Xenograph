@@ -9,11 +9,12 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The record card carries no evaluation date.
+method: Blue Book's evaluation as written in its typed case listing and on the project record card in the case file (conclusion
+  block and the reasons typed under it).
 evidence_docs:
 - doc-usaf-bb-case-listing-1947-1958
+- doc-bb-1953-10-15-minneapolis-file-2745
 evaluation_as_written: UNIDENTIFIED
 points:
 - claim: Blue Book's case listing evaluates this entry as unidentified.
@@ -24,10 +25,76 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+- claim: The card enters the conclusion "UNIDENTIFIED".
+  as_written: UNIDENTIFIED
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card comments that one observer is a meteorological engineer considered completely reliable, the other two also
+    reliable, and that the nearest air control and warning facility was inoperative.
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card says two F-86 planes were in the area south-east (as read) of Minneapolis at the time but that this does
+    not correlate with the observation, and that it "sounds like" a plane except for its duration.
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: complicates
+  verification: verified
+- claim: The last words of the card record that "Dr Hynek" (the project's astronomer consultant) regards it as a fireball.
+  as_written: regards as fireball
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: complicates
+  verification: verified
+- claim: The card enters the conclusion "UNIDENTIFIED".
+  as_written: UNIDENTIFIED
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card comments that one observer is a meteorological engineer considered completely reliable, the other two also
+    reliable, and that the nearest air control and warning facility was inoperative.
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card says two F-86 planes were in the area south-east (as read) of Minneapolis at the time but that this does
+    not correlate with the observation, and that it "sounds like" a plane except for its duration.
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: complicates
+  verification: verified
+- claim: The last words of the card record that "Dr Hynek" (the project's astronomer consultant) regards it as a fireball.
+  as_written: regards as fireball
+  evidence:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  bearing: complicates
+  verification: verified
+limitations: The card is partly faint; the word before "Minneapolis" in the F-86 sentence and a few words in the comments
+  cannot be read with certainty.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'

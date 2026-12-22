@@ -2,9 +2,17 @@ id: bluebook-1953-10-15-minneapolis-minnesota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 95, October 1953 list, entry 19
+  document: doc-bb-1953-10-15-minneapolis-file-2745
+  pages: frames 1173-1182 of roll 19
   also:
+  - ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frames 1173-1182 of roll 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 95, October 1953 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 104
     item: file 2745
@@ -13,46 +21,150 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2745
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll, frames 1173-1212 of roll 19. Found by place, date and content, because the page images
+      do not show the file number; read through NARA page images.
+  note: 'Case file read on the page images of NARA microfilm T1206 roll 19: record card, teletype, cover letter and the Air
+    Intelligence Information Report. The observers'' questionnaires were only looked at.'
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for October 1953)
-    value: '1953-10-15'
-    precision: day
+    as_written: between 1010 and 1015 CST on 15 October 1953 (card 15/1610Z)
+    value: 1953-10-15T10:10-06:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 95, October 1953 list, entry 19
-    verification: verified_ocr
+    note: Central Standard Time; the card's 15/1610Z equals 10:10 at UTC-6.
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173, frame 1175
+    verification: verified
+  duration:
+    as_written: 40 seconds
+    value: 40 s
+    precision: approx
+    status: known
+    note: About 30 seconds of horizontal flight, then a dive of 10-15 seconds.
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173, frame 1175
+    verification: verified
 location:
   as_written: Minneapolis, Minnesota
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 95, October 1953 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1953-10-15-minneapolis-file-2745
+  note: Seen from the roof of a research laboratory in Minneapolis while tracking a balloon over St. Paul; the teletype places
+    the object over Fort Snelling, about 12 miles south, heading south-east. The Air Intelligence Information Report is headed
+    Fort Snelling, Minnesota.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173, frame 1179
+    verification: verified
   kind:
-  - pilot
-summary: Index-only record. Blue Book's case listing has a case dated 15 October 1953 at Minneapolis, Minnesota, Blue Book
-  file 2745. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  shape:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+    detail: What the observers saw was a white smoke or vapor trail; in the theodolite the object was of the same magnitude
+      as the balloon.
+  light:
+  - color: white
+    as_written: white smoke or vapor trail
+    behavior: glow
+    detail: The object was visible several times during the dive, appearing to glow.
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173
+    verification: verified
+  motion:
+  - term: transit
+    as_written: horizontal flight
+    detail: About 30 seconds at 10 degrees per 9 seconds, an estimated 900 mph, heading south-east (card) or south (report).
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173, frame 1179
+    verification: verified
+  - term: descending
+    as_written: vertical dive
+    detail: A vertical dive lasting 10-15 seconds, after which the trail ceased as the object levelled off.
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173, frame 1179
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound was detected
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1175, frame 1182
+    verification: verified
+  altitude:
+    as_written: 40-50,000 ft
+    value: 40,000-50,000 ft
+    precision: range
+    status: known
+    note: The report says about 40,000 ft; the observers said it could have been as high as 60,000 ft because they could not
+      determine the altitude or the depth of field accurately.
+    origin: source_text
+    ref: doc-bb-1953-10-15-minneapolis-file-2745
+    pages: frame 1173, frame 1179, frame 1180
+    verification: verified
+details:
+- text: Three research engineers (one a meteorological engineer, a former bomber pilot) were tracking a 79 ft balloon at about
+    73,000 ft with a theodolite from the laboratory roof when they saw a white comet-like trail pass below the sun; the trail
+    persisted for miles and did not form a cloud. The object itself was not visible to the eye, and during the horizontal
+    part of the flight it was detectable by its trail.
+  origin: source_text
+  ref: doc-bb-1953-10-15-minneapolis-file-2745
+  pages: frame 1173, frame 1179, frame 1182
+  verification: verified
+- text: The 21 October description says that after the dive the trail stopped and, for a second or two, the object was seen
+    through the theodolite as a grey mass at the same apparent size as the balloon, which meant it was nearer and so not that
+    large; the observers thought a jet plane most likely but listed unusual features (higher speed than normal, a steep dive,
+    a trail in vertical motion).
+  origin: source_text
+  ref: doc-bb-1953-10-15-minneapolis-file-2745
+  pages: frame 1182
+  verification: verified
+- text: The 31st Air Division reported on 23 October that no unidentified objects were reported by its radar sites and that
+    the balloon was the only known air traffic. The nearest air control and warning facility was inoperative at the time;
+    on 30 October the division reported that flight service logs showed two F-86 planes south and west of Minneapolis, which
+    "does not in itself" satisfy or correlate with the observation.
+  origin: source_text
+  ref: doc-bb-1953-10-15-minneapolis-file-2745
+  pages: frame 1175, frame 1177, frame 1180
+  verification: verified
+- text: An observer's note adds that the trail was comet-like, remaining constant in length and dissipating at its rear end.
+  origin: source_text
+  ref: doc-bb-1953-10-15-minneapolis-file-2745
+  pages: frame 1192
+  verification: verified
+summary: Between 10:10 and 10:15 on 15 October 1953 three research engineers on a laboratory roof in Minneapolis, tracking
+  a balloon at about 73,000 ft with a theodolite, saw a white smoke or vapor trail at an estimated 40,000-50,000 ft move horizontally
+  south-east for about 30 seconds (estimated 900 mph) and then dive vertically for 10-15 seconds, glowing several times; the
+  trail stopped when it levelled off. No sound was heard. Two F-86 planes were logged south and west of Minneapolis, which
+  the division said did not correlate with the observation. Blue Book evaluated the case as unidentified; its card also records
+  an astronomer consultant's view that it was a fireball.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The three observers are private persons; their names are blacked out on the copy and they stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: General Mills Crew.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 95, October 1953 list, entry 19
-  verification: verified_ocr
-  as_written: General Mills Crew
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
