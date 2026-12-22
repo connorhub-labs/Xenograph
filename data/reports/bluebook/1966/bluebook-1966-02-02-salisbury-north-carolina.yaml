@@ -2,9 +2,13 @@ id: bluebook-1966-02-02-salisbury-north-carolina
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 3, February 1966 list, entry 3
+  document: doc-bb-casefile-1966-salisbury
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 3, February 1966 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 362
     item: file 10193
@@ -13,50 +17,148 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-59
     item: file 10193
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10193 Salisbury, North Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witness's own account and covering letter, weather data, and a
+    1968 letter listing the case).
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for February 1966)
-    value: '1966-02-02'
-    precision: day
+    as_written: 2 Feb 66 3/0415Z (card); 11:15 P.M. she went to bed, a couple of minutes later the dog barked (witness)
+    value: '1966-02-02T23:17-05:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 3, February 1966 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 1, p. 6
+    verification: verified
+    note: 0415Z on 3 February is 11:15 p.m. Eastern Standard Time on 2 February; the witness puts the first sight a couple of
+      minutes after 11:15.
+  duration:
+    as_written: one hour (card); watched until 1 A.M. (witness)
+    value: about 1 h 45 min
+    precision: approx_quarter_hour
+    status: conflicting
+    candidates:
+    - value: 1 h
+      as_written: one hour
+      origin: source_text
+      ref: doc-bb-casefile-1966-salisbury
+      pages: p. 1
+      verification: verified
+    - value: about 1 h 45 min
+      as_written: We watched the object until 1 A.M.
+      origin: source_text
+      ref: doc-bb-casefile-1966-salisbury
+      pages: p. 6, p. 7
+      verification: verified
+    note: From about 11:17 p.m. to 1 a.m. is about 1 h 45 min if the witness's times are taken together; the husband saw
+      it only from about 11:50 p.m.
 location:
   as_written: Salisbury, North Carolina
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 3, February 1966 list, entry 3).
+  origin: source_text
+  ref: doc-bb-casefile-1966-salisbury
+  note: Over trees in the yard of a house behind the witness's home, about 300 feet from the bedroom window. A 300-foot
+    microwave tower stands directly behind the house, and a mill building and a company with large excavations are nearby
+    (witness's letter, p. 4). Address not recorded.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 1, p. 4
+    verification: verified
+    note: A married couple. The wife saw it from the start; the husband came home from work about 11:50 p.m., used binoculars
+      and saw the lights and explosions but too late to see the shape.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 February 1966 at Salisbury, North Carolina, Blue Book
-  file 10193. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: one main object with about a dozen small round ones around it
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 1, p. 6
+    verification: verified
+  shape:
+  - term: diamond
+    as_written: The main object seemed to be of a diamond shape
+    detail: Silver-coloured; about a dozen small ball-shaped objects circled it, each on its own path; the witness's sketch
+      shows a diamond with small circles around it.
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 1, p. 6
+    verification: verified
+  light:
+  - color: red
+    as_written: predominant colors were red, green, and white
+    detail: A mixture, constantly flashing, changing about five times as quickly as an ordinary light can be switched on and
+      off; the colours seemed to come from the circling objects; little explosions of light and colour shot out from the
+      object.
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 1, p. 6
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovered in the same position for approximately three or four minutes
+    detail: Never absolutely still; it kept moving gently back and forth in the same spot.
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 6
+    verification: verified
+  - term: rapid_departure
+    as_written: suddenly it moved in the direction away from me (to the northeast); the speed was so rapid that I could not begin to estimate it
+    detail: Card course reads eastward. The witness says it then grew farther away, swerved to the east in a large sweeping
+      curve and was watched until about 1 a.m.
+    origin: source_text
+    ref: doc-bb-casefile-1966-salisbury
+    pages: p. 1, p. 6, p. 7
+    verification: verified
+details:
+- text: 'The witness wrote to J. Allen Hynek on 24 March 1966, enclosing her record made the next day, after reading about
+    the Michigan sightings; she said she had not believed in "flying saucers", that her husband had asked her not to report it,
+    and that she wanted no names used because of her plans to teach and a child who would face teasing. She wrote that she
+    swears she saw the object as described. A pencilled "Confirmed" and date 2-3-66 stand beside her signature block (names
+    blacked out) on the account.'
+  origin: source_text
+  ref: doc-bb-casefile-1966-salisbury
+  pages: p. 4, p. 5, p. 7
+  verification: verified
+- text: 'The card summary (p. 1) restates the account and ends, in the last line, with a statement that with the information
+    submitted a logical explanation is not possible and the case is unidentified; the end of the line is cut off on the copy.
+    Card conclusion: Unidentified; source civilian; two witnesses; photos and physical evidence none.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-casefile-1966-salisbury
+  pages: p. 1
+  verification: verified
+- text: 'The file holds Salisbury surface and upper-air data for 3 February 1966, 0000Z (sounding with winds from 340-350 degrees
+    at low levels, p. 3) and a surface-observation sheet. A letter of 7 October 1968 from the Blue Book chief lists Salisbury
+    (2 February 1966, Unidentified) among ten cases sent to an enquirer for a study of sightings that might involve plasmas
+    and similar weather conditions (p. 8).'
+  origin: source_text
+  ref: doc-bb-casefile-1966-salisbury
+  pages: p. 2, p. 3, p. 8
+  verification: verified
+summary: 'About 11:17 p.m. on 2 February 1966 a woman at home in Salisbury, North Carolina, woke by a barking dog, saw a
+  silver-coloured diamond-shaped object hovering over trees about 300 feet from her window, with about a dozen small
+  balls circling it fast and flashing red, green and white light with small bursts of light. After three or four minutes
+  it moved off rapidly to the north-east, then curved east and was watched, with her husband (from about 11:50 p.m.,
+  with binoculars), until about 1 a.m. The Air Force card reads Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are private persons and stay unnamed; the Air Force copy blacks out the names and the letter asks that
+    they not be used. No address is recorded.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 3, February 1966 list, entry 3
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
