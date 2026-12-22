@@ -2,9 +2,13 @@ id: bluebook-1952-05-25-walnut-lake-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 30
+  document: doc-bb-1952-05-25-walnut-lake-michigan-file
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 42, May 1952 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 52
     item: file 1227
@@ -13,50 +17,139 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1227
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy. File number counted
       from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1227 Walnut Lake, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the case-file document for which pages).
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for May 1952)
-    value: '1952-05-25'
-    precision: day
+    as_written: 25 May 1952, 2115 hours (local 2115 EST, GMT 0315Z on the card)
+    value: 1952-05-25T21:15-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 42, May 1952 list, entry 30
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 1, p. 4
+    verification: verified
+    note: The Part I summary says between 2115 and 2145, with a handwritten change above the 2115 that cannot be read; the report was made to the officer of the day at 2200.
+  duration:
+    as_written: approximately 20 minutes before it entered the cloud, and 10 minutes after it reappeared
+    value: about 30 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 1, p. 4
+    verification: verified
 location:
   as_written: Walnut Lake, Michigan
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 42, May 1952 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+  note: (Case file p. 4.) Seen from the backyard of a home on Walnut Lake (42°34' N, 83°20' W), then from Pine Lake, 2 miles north, after a car chase. Part I gives the area as Pontiac, Michigan and says the object went from the vicinity of Pontiac toward Flint.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 7
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 1
+    verification: verified
+    note: The record card says civilians (7). The narrative names (blacked out) a man, his wife, another couple and three children, but the blacked-out lines do not let the count be checked.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 May 1952 at Walnut Lake, Michigan, Blue Book file
-  1227. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: round
+    as_written: Shape "Moon" (card); initially thought to be the moon
+    detail: The observers estimated it at 200 feet across and 20 feet thick, with lighter and darker areas around the edge that suggested windows and looked like "the side of an accordion".
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: yellow
+    as_written: white to yellow orange in color
+    detail: Larger than the moon. One witness saw a red glow inside the cloud; the others did not.
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: It moved slowly at all times
+    detail: Drifted slowly west, then changed direction and headed north; entered a large cloud, did not come out the far side, and was seen again suddenly below the cloud about halfway between earth and cloud.
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 4
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: showed up suddenly at a point beneath the cloud
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: noiseless, with no trail of any kind following it
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 4
+    verification: verified
+  altitude:
+    as_written: They estimated it to be 4000 feet high
+    value: about 4,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+    pages: p. 4
+    verification: verified
+    note: An observers' estimate.
+details:
+- text: The party first took the object for the moon, then saw it drift. They followed it by car for about half a mile, stopped on a promontory and took a photograph, drove to Pine Lake to watch it reach a cloud, took a second photograph when it reappeared, and lost it while driving to US highway 24.
+  origin: source_text
+  ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+  pages: p. 4
+  verification: verified
+- text: The main witness told the wing's intelligence officer on 27 May that the photographs, developed with care by a friend who is a photographic technician, were of no value; he said the camera was inadequate and no time exposures were made. The card has neither photograph box marked.
+  origin: source_text
+  ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+  pages: p. 1, p. 4
+  verification: verified
+- text: 'The report says the same man had reported a similar object on 27 April 1952 (AF Form 112 sent 1 May 1952), and gives the two men''s employment (an advertising manager at a paint company; an employee at a tank arsenal). Neither is named here.'
+  origin: source_text
+  ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+  pages: p. 4
+  verification: verified
+- text: 'Checks recorded in the report: the base''s air control and warning unit reported nothing unusual; a rescue amphibian from the base over the area at about 2100 at 6,000 ft reported nothing unusual and bad weather; the weather was described as hazy with stars dimly visible. Northern lights were reported visible in the general area on the nights of 26 and 27 May.'
+  origin: source_text
+  ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+  pages: p. 4
+  verification: verified
+- text: 'The record card carries a comment that the report is good and mentions a balloon launched at 0300 from Selfridge that would be difficult to see over open country, and that weather in the area was bad; its conclusion box "Unknown" is marked. Part I of the report has the evaluation entry F-0, 28 May 1952, from the 4708th Defense Wing at Selfridge AFB.'
+  as_written: F-0
+  origin: source_text
+  ref: doc-bb-1952-05-25-walnut-lake-michigan-file
+  pages: p. 1, p. 3
+  verification: verified
+summary: 'About 2115 on 25 May 1952 a man, his wife, another couple and three children at a lake home near Pontiac, Michigan, watched one object they first took for the moon: larger than the moon, white to yellow-orange, silent, drifting slowly west and then north, which they put at about 4,000 ft and 200 ft across. They followed it by car for about half a mile and then to a second lake, saw it enter a cloud and reappear below it, and lost it after about 30 minutes. Two photographs were reported to be of no value. The record card marks the conclusion "Unknown".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses' names, address and telephone number are blacked out on the copy and not recorded; the children are not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 30
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
