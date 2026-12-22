@@ -2,9 +2,13 @@ id: bluebook-1960-11-29-s-of-kyushu-japan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 32, November 1960 list, entry 30
+  document: doc-bb-1960-11-29-s-of-kyushu-file-7134
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 32, November 1960 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 239
     item: file 7134
@@ -13,50 +17,148 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-41
     item: file 7134
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7134 South of Kyushu, Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the Kadena report message and the ATIC evaluation memorandum).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for November 1960)
-    value: '1960-11-29'
-    precision: day
+    as_written: '0938Z to 0948Z, 29 Nov 60 (record card: local 1838)'
+    value: 1960-11-29T18:38+09:00
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 32, November 1960 list, entry 30
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 3
+    verification: verified
+    note: The window 0938-0948 GMT is 1838-1848 Japan time; night.
+  duration:
+    as_written: ten minutes
+    value: 10 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: S of Kyushu, Japan
+  as_written: South of Kyushu Island, Japan (from a plane flying north of Amami Oshima and west to southwest of Yaku-shima)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 32, November 1960 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+  note: Read on the page image (p. 1, p. 3). The message gives the observers' position in minutes south of a named point; the figures and the point's name
+    are partly illegible on the copy.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 2, p. 3
+    verification: verified
+    note: Two Air Force officers (a lieutenant colonel and a major of the 313th Air Division) flying in a T-33 trainer
+      jet at 21,000 ft on a heading of about 015 degrees. The message rates their reliability B-2 and B-3.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 29 November 1960 at S of Kyushu, Japan, Blue Book file
-  7134. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: No shape; features none
+    detail: Size described as equivalent to the North Star seen from 21,000 feet. No trail.
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: white
+    as_written: white, similar to second to fourth magnitude star in color
+    detail: An unusual movement of a white light against a star background.
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  motion:
+  - term: transit
+    as_written: Flight path 090 degrees to east to start with, then followed a straight path. No maneuvering
+    detail: Seen about 45 degrees above the horizon at the observers' two o'clock position (azimuth from 350 to 30 degrees
+      on the card) and then a sudden disappearance. It appeared to follow a trajectory parallel to the plane's course and
+      to slow down on a parallel course at about 030 degrees; the observers said it appeared to be in an orbital path although
+      they had never seen satellite tracks before.
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: equivalent to North Star from 21,000 feet
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+    pages: p. 1, p. 2
+    verification: verified
 details:
-- text: 'Observer column: Military Air.'
+- text: 'Observer column of the case listing: Military Air.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 32, November 1960 list, entry 30
   verification: verified_ocr
   as_written: Military Air
+- text: 'Conditions as given in the message: night, visibility unlimited with an overcast deck whose tops were about 14,000
+    feet; the nearest weather station reported clear sky, ten miles visibility, cumulus to the east and alto cumulus to the
+    west, surface wind from the southeast at 8 knots, 58 F with a 56 F dew point, and a table of winds aloft whose digits
+    are partly illegible.'
+  origin: source_text
+  ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'Reporting unit''s statement: the message says the possibility of a balloon sighting was obviated by the difference
+    between the time of the report and a balloon release (the release hour is unclear on the copy, the sighting 0938Z), that
+    the colonel checked with the Navy and other units in the area for planes with a negative result, that conclusions by the
+    reporting officer would be speculation so no factual opinion could be offered, and that ATIC was asked for a possible
+    explanation because a similar report had been submitted in October 1960.'
+  origin: source_text
+  ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+  pages: p. 4, p. 5
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card is marked Unknown. Its comments say the duration suggests an artificial
+    satellite but a check with Spacetrack rules that out, that a balloon was launched after the sighting, that no known plane
+    was in the area, that a balloon launched from Communist territory is possible since balloons are known to be launched
+    from an area northeast of Japan, and that because the object could not be correlated with a known object the report is
+    evaluated as unidentified. The ATIC memorandum of December 1960 to the 313th Air Division says a Space Track check for
+    an earth satellite had negative results, the object cannot be correlated with any known object and the sighting is carried
+    as "unidentified".'
+  as_written: unidentified
+  origin: source_text
+  ref: doc-bb-1960-11-29-s-of-kyushu-file-7134
+  pages: p. 1, p. 6
+  verification: verified
+summary: 'At about 6:38 p.m. Japan time (0938 GMT) on 29 November 1960 two Air Force officers in a T-33 trainer jet at 21,000
+  ft south of Kyushu, Japan, reported for about ten minutes one white light, about the size of the North Star, with no shape,
+  trail or sound, at about 45 degrees elevation off their right front; it seemed to follow a course parallel to theirs, slowed,
+  and disappeared suddenly. The Air Force card says the duration suggests an artificial satellite but a Spacetrack check
+  ruled that out, mentions a possible balloon, and evaluates the report as unidentified.'
+privacy:
+  names_removed: true
+  note: The two observing officers and the reporting officer are named in the message by rank and role; only their roles
+    are given here.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

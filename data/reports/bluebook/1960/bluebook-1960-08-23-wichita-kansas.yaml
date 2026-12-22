@@ -2,9 +2,13 @@ id: bluebook-1960-08-23-wichita-kansas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 26, August 1960 list, entry 5
+  document: doc-bb-1960-08-23-wichita-file-6914
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 26, August 1960 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 233
     item: file 6914
@@ -13,50 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-39
     item: file 6914
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6914 Wichita, Kansas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, analysis sheet, the McConnell AFB teletype and AF Form 112 report
+    with supplement, and ATIC's request for more information).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for August 1960)
-    value: '1960-08-23'
-    precision: day
+    as_written: 0324 hours to 0326 hours 23 August 1960
+    value: 1960-08-23T03:24-06:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 26, August 1960 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 3, p. 8
+    verification: verified
+    note: The record card gives GMT as 23/0924Z, so local time is six hours behind Greenwich.
+  duration:
+    as_written: Two minutes
+    value: 120 s
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 7, p. 8
+    verification: verified
 location:
-  as_written: Wichita, Kansas
+  as_written: The front lawn of the observer's home, Wichita, Kansas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 26, August 1960 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1960-08-23-wichita-file-6914
+  note: Read on the page image (p. 7). The street address is blacked out on the copy.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 7, p. 8
+    verification: verified
+    note: A man of 37 (an aeronautical design engineer), his wife of 34 and two daughters aged 12 and 10. The report names
+      only the man as the source, and the interviewing unit wrote that reliability cannot be judged.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 August 1960 at Wichita, Kansas, Blue Book file 6914.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 8
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: Large sphere - three triangular lights
+    detail: The sphere looked about the size of a golf ball held at arm's length. Three triangular lights, each about a
+      tenth the size of the sphere, were set on it (called windows in the teletype) and made an aurora in their direction.
+      The rest of the sphere was dark. A sketch of the three triangles is on p. 7. Appearance similar to a Japanese lantern.
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 3, p. 7, p. 8
+    verification: verified
+  light:
+  - color: yellow
+    as_written: Yellow lights from three light sources
+    detail: The three lights were yellow; together they gave the sphere an overall effect of dull orange.
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 7, p. 8
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: Turned slowly in a large radius
+    detail: Came from about a northerly direction at 40 degrees elevation, turned slowly in a large radius and vanished about
+      5 degrees north of the satellite Echo at 45 degrees elevation. The Air Force card says it flew "a pursuit curve on
+      Echo". The course was smooth with no accelerations or power spurts.
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound - None
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 8
+    verification: verified
+  size:
+    as_written: Golf ball held at arm's length
+    value: apparent size of a golf ball at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-23-wichita-file-6914
+    pages: p. 1, p. 7, p. 8
+    verification: verified
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'Observer column of the case listing: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 26, August 1960 list, entry 5
   verification: verified_ocr
+- text: The family were on the front lawn watching for the satellite Echo when they noticed the object. No optical aids
+    were used. Sky clear, ceiling unlimited, visibility 15 nautical miles, surface wind south-east 6 to 7 knots, temperature
+    78 F; winds aloft are tabulated up to 60,000 feet (p. 4, p. 9). The report lists no air traffic or balloon releases
+    that could account for it, and no photographs or other physical evidence.
+  origin: source_text
+  ref: doc-bb-1960-08-23-wichita-file-6914
+  pages: p. 4, p. 8, p. 9
+  verification: verified
+- text: 'McConnell AFB first sent a teletype on 23 August 1960. ATIC replied on 24 August that the information was limited
+    and asked for further investigation and a check for other witnesses. The follow-up (30 August 1960) says it found no
+    other sightings or witnesses; the first inquiry had included questioning B-47 crew members airborne at the time and
+    a check with the ground radar site in the Hutchinson-Wichita area.'
+  origin: source_text
+  ref: doc-bb-1960-08-23-wichita-file-6914
+  pages: p. 5, p. 6, p. 7
+  verification: verified
+- text: 'Interviewing unit''s opinion, as stated: the preparing officer (Major, 4347th Combat Crew Training Wing) wrote that
+    the object was another satellite other than Echo; the AF Form 112 evaluation box reads F-6.'
+  as_written: another satellite other than satellite Echo
+  origin: source_text
+  ref: doc-bb-1960-08-23-wichita-file-6914
+  pages: p. 7, p. 9
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card is marked Unknown (box ticked) and says the object "was probably
+    an a/c ie tanker with its special lights on" while the crew tried for a better view of Echo; "in view of fact that this
+    witness should have been familiar with such an object, this case classed Unidentified". The analysis sheet rates source
+    reliability possibly good, says the witness was very close or the object very large, and ends with the same classification.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1960-08-23-wichita-file-6914
+  pages: p. 1, p. 2, p. 10
+  verification: verified
+summary: 'At about 3:24 a.m. on 23 August 1960 a Wichita aeronautical engineer, his wife and two daughters, watching for
+  the satellite Echo from their front lawn, saw for two minutes a golf-ball-sized (at arm''s length) dark sphere with three
+  yellow triangular lights that made it look dull orange, like a Japanese lantern. It came from the north at 40 degrees
+  elevation, turned slowly in a large curve and vanished a little north of Echo at 45 degrees, with no sound or trail. The
+  unit that took the report suggested another satellite; the Air Force card suggests a tanker with its lights on but classes
+  the case Unidentified.'
+privacy:
+  names_removed: true
+  note: The observer's name, street address and the family members' names are blacked out on the copy; they are private
+    persons. Two of the four witnesses are children and stay unnamed.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

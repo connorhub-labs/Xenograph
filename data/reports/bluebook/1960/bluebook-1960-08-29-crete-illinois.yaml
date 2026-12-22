@@ -2,9 +2,13 @@ id: bluebook-1960-08-29-crete-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 26, August 1960 list, entry 20
+  document: doc-bb-1960-08-29-crete-file-6929
+  pages: p. 1-14
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 26, August 1960 list, entry 20
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 233
     item: file 6929
@@ -13,50 +17,174 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-39
     item: file 6929
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6929 Crete, Illinois
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, a third party's letter, the observer's completed questionnaire and
+    the Air Force correspondence).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for August 1960)
-    value: '1960-08-29'
-    precision: day
+    as_written: 4:05 P.M. Central daylight time, 29 August 1960 (card 1605 local; the letter says about 4:00 P.M.)
+    value: 1960-08-29T16:05-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 26, August 1960 list, entry 20
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 1, p. 8, p. 10
+    verification: verified
+    note: The record card's GMT entry, 29/2205Z, is six hours after local time rather than the five that daylight time
+      would give; both entries are recorded as written.
+  duration:
+    as_written: 18 seconds
+    value: 18 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 1, p. 10
+    verification: verified
+    note: Timed by the observer from driving about 15 mph over a distance of about 20 rods; the letter says less than
+      a minute.
 location:
-  as_written: Crete, Illinois
+  as_written: On Illinois Route One near the north edge of the Crete city limits
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 26, August 1960 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1960-08-29-crete-file-6929
+  note: Read on the page image (p. 10). The letter puts the observer between Crete and Steger, driving north; the card says about 20 miles south of Chicago.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 3, p. 8
+    verification: verified
+    note: One observer, a farmer aged 67, driving alone; the third party's letter expected others had seen it but names none.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 August 1960 at Crete, Illinois, Blue Book file 6929.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 1, p. 12
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: Shaped like a sphere
+    detail: In the questionnaire the light was so intense that the exact shape was hard to judge though it appeared spherical;
+      the third party's letter, written the next day, says football-shaped and chrome-like. The card says round.
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 1, p. 8, p. 12, p. 13
+    verification: verified
+  light:
+  - color: silver
+    as_written: Silvery shiny
+    detail: Shiny like chrome or the sun's reflection in a good mirror, seen in bright daylight with the sun to the left (west).
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 9, p. 11, p. 12, p. 13
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: Appear to stand still at any time? Yes
+    detail: 'Letter, written by a third party: hovering over the ground. First noticed straight ahead and about 600 feet up.'
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 8, p. 11, p. 14
+    verification: verified
+  - term: ascending
+    as_written: Only motion was vertical, straight up
+    detail: Rose straight up, rapidly, and went out of sight overhead (90 degrees); the questionnaire marks a sudden speed-up,
+      and the letter says it accelerated until out of sight.
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 8, p. 11, p. 13
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 12
+    verification: verified
+  size:
+    as_written: Bushel basket or larger; 7 or 8 times the angle of a paper match head at arm's length
+    value: apparent size 7-8 match heads at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 13
+    verification: verified
+  altitude:
+    as_written: About 600 feet in the air (when first noticed)
+    value: about 600 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-08-29-crete-file-6929
+    pages: p. 14
+    verification: verified
+    note: The observer put the distance at about an eighth to a quarter of a mile (p. 4).
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'Observer column of the case listing: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 26, August 1960 list, entry 20
   verification: verified_ocr
+- text: The observer was driving a pick-up truck north at about 15 mph and did not stop. First direction looked was north (0
+    degrees, 15 degrees up), last overhead. Weather marked clear sky. He wore eyeglasses and used no other aid.
+  origin: source_text
+  ref: doc-bb-1960-08-29-crete-file-6929
+  pages: p. 3, p. 11, p. 14
+  verification: verified
+- text: How the object was viewed differs between the papers. The record card says it was observed through the windshield
+    of a moving car; the third party's letter says through an open window; the questionnaire marks no windshield and no
+    window glass.
+  origin: source_text
+  ref: doc-bb-1960-08-29-crete-file-6929
+  pages: p. 1, p. 8, p. 11
+  verification: verified
+- text: The first report reached ATIC as a letter of 30 August 1960 from a naval reserve lieutenant, who wrote that the observer
+    was a farmer in his sixties, not given to hallucinations, and not well read on the subject. The letter was forwarded
+    by the Office of Special Investigations on 14 September; the Air Force Office of Information asked the observer on 28
+    September to complete a questionnaire, which he finished on 6 October 1960. The observer wrote that he had been a farmer
+    most of his life, had always watched the sky, had never seen anything like it and had no idea what it was.
+  origin: source_text
+  ref: doc-bb-1960-08-29-crete-file-6929
+  pages: p. 3, p. 4, p. 6, p. 7, p. 8
+  verification: verified
+- text: The questionnaire's answer to when he reported the sighting reads 29 October 1960, to his wife, which is later than
+    the date he completed the form; the entry is recorded as written.
+  as_written: 29 Oct 1960
+  origin: source_text
+  ref: doc-bb-1960-08-29-crete-file-6929
+  pages: p. 3
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card is marked Unknown with "UNIDENTIFIED" typed beside it. Its comments
+    say the observation does not fit any known pattern, that the motion was not consistent with a plane, and that a balloon
+    rises at about 1,000 ft per minute while this object rose much faster; the case is listed as unidentified.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1960-08-29-crete-file-6929
+  pages: p. 1
+  verification: verified
+summary: 'At about 4:05 p.m. on 29 August 1960 a 67-year-old farmer driving north in a pick-up truck on Illinois Route One at
+  Crete saw one silvery, shiny sphere (a third party''s letter says football-shaped) in bright sunshine, first about 600 feet
+  up straight ahead. By his account it hung still, then rose straight up, accelerating, and went out of sight overhead in
+  about 18 seconds, with no sound; he judged it bushel-basket size or larger. The Air Force card says the motion fitted
+  neither a plane nor a balloon and lists the case as Unidentified.'
+privacy:
+  names_removed: true
+  note: The observer's name, street address and telephone number are blacked out on the questionnaire. The third party who
+    wrote the first letter is a private person and is not named.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
