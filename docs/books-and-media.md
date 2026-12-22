@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 113 | 333 |
+| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 114 | 334 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 125 | 52 | 191 | **521** |
+| **All** | 2 | 6 | 145 | 125 | 52 | 192 | **522** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -344,6 +344,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Air France flight 3532: crew sighting and radar track near Paris, 28 January 1994](events/air-france-3532-1994-01-28.md); [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *Loren E. Gross, UFOs: A History, 1960 July-December, pp. 42-55, 72-76* (`doc-gross-1960-jul-dec-red-bluff`) | Loren E. Gross | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
+| *Loren Gross, UFOs: A History, 1952 July 21-31 (chapter PDF)* (`doc-gross-ufos-a-history-1952-07-21-31`) | Loren E. Gross | n.d. | Not located | Patrick AFB, Florida, 18 July 1952 (amber lights over the airfield, a balloon release in the same hour) (`evt-patrick-afb-florida-1952-07-18`) |  |
 | *Meteorites Found in Pennsylvania (Bulletin G 2)* (`doc-stone-pa-geological-survey-bulletin-g2-meteorites`) | Ralph W. Stone | n.d. | Pointer only | [Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938](events/butler-county-pennsylvania-meteorite-1938.md) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
 | *Richard H. Hall, The UFO Evidence: A Thirty Year Report (JAL 1628 entry)* (`doc-hall-ufo-evidence-vol2-jal1628`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md) |  |
