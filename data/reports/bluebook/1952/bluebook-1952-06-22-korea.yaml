@@ -2,9 +2,13 @@ id: bluebook-1952-06-22-korea
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 40
+  document: doc-bb-1952-06-22-korea-file-1323
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 44, June 1952 list, entry 40
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
     item: file 1323
@@ -13,50 +17,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1323
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (card frame 1049, report frames 974-978), read through NARA's catalog images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1323 Korea
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Intelligence Information Report in three parts, two statements).
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for June 1952)
-    value: '1952-06-22'
-    precision: day
+    as_written: 2245/I, 22 June 1952
+    value: 1952-06-22T22:45+09:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 40
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: The "I" zone letter is read as Korean standard time (+9); the report does not spell it out.
+  duration:
+    as_written: 45 to 60 seconds in the turn (whole sequence not given)
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3
+    verification: verified
+    note: The report gives only the length of the 180-degree turn; the record card leaves the length of observation blank.
 location:
-  as_written: Korea
+  as_written: just above the K-6 airstrip (Pyongtaek), Korea, grid CR 2490
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 40).
+  origin: source_text
+  ref: doc-bb-1952-06-22-korea-file-1323
+  note: The report says the strip is south of Seoul; the card's location line is faint. Case file p. 2, p. 3, p. 4.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3, p. 5, p. 6
+    verification: verified
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 22 June 1952 at Korea, Blue Book file 1323. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: orange
+    as_written: orange in color; a strange light about four feet in diameter; bright flashes
+    detail: A trail of bright red flame 2 to 5 ft long was seen during the dive (the sergeants speak of sparks and a flame
+      of fire attached to it); two bright flashes ended the sighting.
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3, p. 5
+    verification: verified
+  motion:
+  - term: descending
+    as_written: went into a vertical dive and suddenly leveled off about 1000 feet above the airstrip
+    detail: 'Then, as the report puts it, it headed west about a quarter mile in two to three seconds, hovered briefly over
+      hills, turned 180 degrees to the right over 45-60 seconds, flashed, went east about half a mile, flashed again and
+      all went dark. The two statements differ in direction: the staff sergeant says it went west then turned back; the
+      other sergeant says it came from the north and turned back toward the north.'
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3, p. 5, p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound was heard from the object
+    detail: They stopped the jeep and switched off the engine to listen.
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3, p. 5
+    verification: verified
+  size:
+    as_written: four (4) feet in diameter
+    value: apparent size about 4 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3, p. 5
+    verification: verified
+    note: The witnesses' estimate.
+  altitude:
+    as_written: first spotted at 8,000 feet; leveled off about 1,000 feet
+    value: 8,000 ft at first sighting, 1,000 ft at level-off
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-22-korea-file-1323
+    pages: p. 3, p. 5
+    verification: verified
+details:
+- text: The observers were two Marine sergeants (a staff sergeant and a sergeant) working in the operations office of a Marine
+    attack squadron, returning by jeep from the mess hall to work. The intelligence officer of the Marine air group who prepared
+    the original wrote that there was little doubt they saw some sort of flaming object, that the men held responsible jobs,
+    were on duty, had not been drinking and knew of no other similar sightings; his weather check gave no wind activity, no
+    moon and no clouds at the sighting levels (the report's table lists 6/10 cirrus at 20,000 ft, surface calm, temperature
+    74, dew point 61, and one line of it cannot be read).
+  origin: source_text
+  ref: doc-bb-1952-06-22-korea-file-1323
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The Part I summary is dated 16 July 1952, carries the Far East Air Forces evaluation B-2 (source and information
+    ratings) with the handwritten word "Unk", and was approved by the FEAF Director of Intelligence. The record card''s
+    comment line says no moon, clouds or unusual astro activity at the time, both observers of the best type and sober, and
+    that the preparing officer had no explanation; the card''s conclusion ticks "Unknown" on the copy, but the copy is faint.'
+  origin: source_text
+  ref: doc-bb-1952-06-22-korea-file-1323
+  pages: p. 1, p. 2
+  verification: verified
+summary: 'At 2245 on 22 June 1952 two Marine sergeants in a jeep at the K-6 airstrip, Korea, saw a light about 4 ft across
+  and orange, with sparks and a red flame trail, come down from about 8,000 ft, level off near 1,000 ft, move off west, turn
+  180 degrees, flash twice and go dark. No sound. Report IR-32-52 of 16 July 1952 forwards their statements.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The two sergeants are named on the report; they are private persons and stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 40
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
