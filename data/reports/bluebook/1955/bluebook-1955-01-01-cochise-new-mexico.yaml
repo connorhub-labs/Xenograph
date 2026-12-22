@@ -2,57 +2,112 @@ id: bluebook-1955-01-01-cochise-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 113, January 1955 list, entry 2
+  document: doc-bb-1955-01-01-cochise-file-3382
+  pages: p. 1 (record card), p. 1 of second item (UFOB index card)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 113, January 1955 list, entry 2
+    note: Blue Book's case listing (entry for this case), evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 121
     item: file 3382
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
       margin by a model; not cross-checked, may be off by one entry.
     verification: verified_ocr
-  - ref: doc-nara-t1206-roll-22
-    item: file 3382
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3382 Cochise, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-nara-t1206-roll-22
+    item: file 3382
+    note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
+  note: 'Case file read on the page images: two cards only (record card and UFOB index card) with the same summary; both say
+    no report was in the file. The listing marks the entry CASE MISSING; the archive.org copy holds these two cards.'
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for January 1955)
-    value: '1955-01-01'
-    precision: day
+    as_written: GMT 01/1344Z
+    value: '1955-01-01T13:44:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 113, January 1955 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+    note: Record card time group. The blurred index card reads 011355 Jan 55 (hard to read); local time is blank on both.
+      Under the listing the date is 1 January.
+  duration:
+    as_written: 5-7 minutes
+    value: 5-7 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+    note: Both cards; the summary says the object disappeared after approximately 7 minutes.
 location:
-  as_written: Cochise, New Mexico
+  as_written: 30 Mi E Cochise, New Mexico
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 113, January 1955 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1955-01-01-cochise-file-3382
+  note: Record card; the index card reads 30 miles East, Cochise, N.M. Observed from the air (Air-Visual box marked). Read
+    on p. 1 of the case file.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The cards name a military pilot instructor; a student is mentioned as the person he turned to.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 1 January 1955 at Cochise, New Mexico, Blue Book file
-  3382. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - pilot
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: disc
+    as_written: disc shape, looked like two pie tins placed together at their rims
+    detail: Described as metallic and large.
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+  size:
+    as_written: large (120-130 feet across)
+    value: 120-130 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+    note: The pilot's estimate.
+  motion:
+  - term: pacing_reported
+    as_written: paralleled aircraft
+    detail: Course given as ESE to WNW.
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+  - term: tilting_reported
+    as_written: changed its position to both face observer's a/c with both its edge forward, and w/its curcular surface exposed
+      to view
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1955-01-01-cochise-file-3382
+    pages: p. 1
+    verification: verified
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -66,3 +121,35 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 113, January 1955 list, entry 2
   verification: verified_ocr
+- text: The observer was a military pilot instructor flying in a B-25 type plane; he turned to his student and first saw the
+    object. Observation was from the air and no photographs were taken.
+  origin: source_text
+  ref: doc-bb-1955-01-01-cochise-file-3382
+  pages: p. 1
+  verification: verified
+- text: 'Comment on the record card: ATIC Form 164 was sent to the observer but no further investigation was directed; ''No
+    Report in File''. The index card adds that no further investigation was directed by the sending headquarters.'
+  origin: source_text
+  ref: doc-bb-1955-01-01-cochise-file-3382
+  pages: p. 1
+  verification: verified
+- text: 'Conclusion boxes: the record card has the Unknown box marked and the word UNIDENTIFIED typed after ''Other''. The
+    index card''s Unknown box also looks marked on the blurred copy.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1955-01-01-cochise-file-3382
+  pages: p. 1
+  verification: verified
+summary: A military pilot instructor flying a B-25 type plane about 30 miles east of Cochise, New Mexico, on 1 January 1955
+  (time group 1344Z) turned to his student and saw one large metallic object, described as disc-shaped, like two pie tins
+  rim to rim and 120-130 ft across. During 5-7 minutes it changed position to show its edge and then its curved surface, paralleled
+  the plane on an ESE to WNW course and disappeared. The two cards in the file say no further investigation was directed.
+privacy:
+  names_removed: true
+  note: The cards name no one.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
