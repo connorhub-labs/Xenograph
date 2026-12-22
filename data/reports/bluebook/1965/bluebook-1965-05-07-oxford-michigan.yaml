@@ -2,56 +2,185 @@ id: bluebook-1965-05-07-oxford-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 127, May 1965 list, entry 14
+  document: doc-bb-1965-05-07-oxford-michigan-case-file
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 127, May 1965 list, entry 14
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 333
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
+  - ref: doc-nara-t1206-roll-54
+    item: file 9389 (number taken from the Gross list below)
+    note: Case file on this microfilm roll, by sighting date (roll table in the 1976 index); read through the archive.org
+      copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9389 Oxford, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, telephone-conversation note, FTD and 1st Fighter Wing letters, the
+    witness's own letter with a sketch, and the typed summary).
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for May 1965)
-    value: '1965-05-07'
-    precision: day
+    status: conflicting
+    as_written: 7 May 1965, evening
+    precision: approx_quarter_hour
+    origin: source_text
+    note: The record card gives 08/0030Z, which is 8:30 p.m. Eastern Daylight Time on 7 May. The witness's letter says about
+      7:30 to 7:40 p.m. on Friday 7 May, and the typed summary says 1930 to 1940. Nothing is picked here; the sun was below
+      the horizon in the witness's account, and the telephone note says it had been broad daylight a few minutes earlier.
+    candidates:
+    - value: 1965-05-07T19:30-04:00
+      as_written: approximately 7:30 to 7:40 P.M. on Friday the 7th day of May, 1965
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-05-07-oxford-michigan-case-file
+      pages: p. 8
+      verification: verified
+      note: The witness's own letter; the typed summary on p. 9 gives 1930 to 1940.
+    - value: 1965-05-08T00:30Z
+      as_written: 7 May 65 08/0030Z
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-05-07-oxford-michigan-case-file
+      pages: p. 1
+      verification: verified
+      note: The record card's date-time group; 0030Z is 8:30 p.m. Eastern Daylight Time.
+  duration:
+    as_written: ONE MIN (handwritten over a struck-through 10 minutes)
+    value: about 1 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 127, May 1965 list, entry 14
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 1, p. 3, p. 9
+    verification: verified
 location:
   as_written: Oxford, Michigan
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 127, May 1965 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1965-05-07-oxford-michigan-case-file
+  note: (p. 1, p. 8) Seen from near the witness's home, after a walk through their woods. The Selfridge AFB letter says near Oxford.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 8, p. 9
+    verification: verified
+    note: A man and his two children. The children saw the two larger objects with the naked eye but not the smaller ones;
+      the father used 6 x 30 binoculars.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 May 1965 at Oxford, Michigan. The listing gives no
-  description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 1, p. 8
+    verification: verified
+  light:
+  - color: silver
+    as_written: bright shiny object ... as bright as a car headlight
+    detail: The main object was much brighter than a star and, said the boy, did not twinkle.
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 3, p. 8
+    verification: verified
+  - color: orange
+    as_written: copper or red tinged in coloration
+    detail: A second object that separated from the first; also called bronze-coloured and copperish or reddish.
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 1, p. 3, p. 8
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Stationary Prob.
+    detail: Fairly stationary in the binoculars, on the record card and typed summary; the boy indicated it had moved from
+      about 40 degrees zenith distance to the zenith in under a minute, coming from the west-southwest in a half circle.
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 1, p. 2, p. 9
+    verification: verified
+  - term: splitting_reported
+    as_written: the bright shiny object gave off three other shiny but smaller objects
+    detail: Through the binoculars the bright object first became two, the second copper-coloured; shortly after, three
+      smaller objects separated from the bright one and a fourth was seen farther out and above the rest.
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 3, p. 8
+    verification: verified
+  - term: tumbling
+    as_written: looked like it was tumbling ... like a maple seed
+    detail: The copper-coloured object; the witness said it went away from the earth rather than falling.
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 1, p. 3, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No noise
+    origin: source_text
+    ref: doc-bb-1965-05-07-oxford-michigan-case-file
+    pages: p. 1, p. 8
+    verification: verified
+details:
+- text: The man first judged it a satellite-like object because it looked very high and made no noise. In the later telephone
+    conversation he said he had since read of spring-released satellites fired from Vandenberg and thought he might have seen
+    such a separation.
+  origin: source_text
+  ref: doc-bb-1965-05-07-oxford-michigan-case-file
+  pages: p. 2, p. 8
+  verification: verified
+- text: 'The witness''s letter gives a small sketch of the arrangement seen from below: the first-seen object, the red-tinged
+    second one, and the third-seen small one, with the fourth farther away. A finger at arm''s length covered all the objects.'
+  origin: source_text
+  ref: doc-bb-1965-05-07-oxford-michigan-case-file
+  pages: p. 3, p. 8
+  verification: verified
+- text: Weather as given in the letter. Visibility unlimited, no haze, sun below the horizon, the moon visible but no stars;
+    a scanty cumulus cover came from the west-northwest and covered the area after the objects were lost. The letter asks
+    whether radar had shown anything unaccounted for.
+  origin: source_text
+  ref: doc-bb-1965-05-07-oxford-michigan-case-file
+  pages: p. 8
+  verification: verified
+- text: The man wrote to the Air Force on 9 May 1965. The 1st Fighter Wing at Selfridge AFB replied on 14 May that it could
+    give no opinion and forwarded the letter to the Foreign Technology Division. FTD asked the consultant astronomer on
+    27 May to investigate and evaluate, and on 25 August asked again, noting that the witness had not returned the FTD
+    form 164 sent to him and that there was enough information to keep the case out of the insufficient-data category.
+  origin: source_text
+  ref: doc-bb-1965-05-07-oxford-michigan-case-file
+  pages: p. 4, p. 5, p. 6, p. 7
+  verification: verified
+- text: 'The typed comments say the Vandenberg and Kennedy launch sites do not release half-stage separations over the United
+    States, that the object was stationary or nearly so, and that its description "tends to rule out astronomical bodies";
+    a definite explanation was not possible and the case is carried as unidentified by the Air Force. The record card adds
+    that further data was requested on form 164 and not returned.'
+  as_written: carried as unidentified by the Air Force
+  origin: source_text
+  ref: doc-bb-1965-05-07-oxford-michigan-case-file
+  pages: p. 1, p. 9
+  verification: verified
+summary: 'On the evening of 7 May 1965 a man and his two children, near Oxford, Michigan, saw a bright shiny object directly
+  overhead. Through 6 x 30 binoculars it became two, the second copper or red tinged and tumbling; three smaller shiny objects
+  then separated from the bright one and a fourth appeared farther out. Six objects in all faded over about a minute, the
+  two larger ones staying together, and cloud then covered the area. The children could see only the two larger objects without
+  binoculars. No sound. Blue Book evaluation: Unidentified. The two sources give different clock times.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person and the children are minors; none is named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 127, May 1965 list, entry 14
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

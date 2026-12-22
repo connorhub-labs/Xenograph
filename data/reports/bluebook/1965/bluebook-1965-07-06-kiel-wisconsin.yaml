@@ -2,56 +2,178 @@ id: bluebook-1965-07-06-kiel-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 130, July 1965 list, entry 26
+  document: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 130, July 1965 list, entry 26
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 335
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
+  - ref: doc-nara-t1206-roll-55
+    item: file 9474 (number taken from the Gross list below)
+    note: Case file on this microfilm roll, by sighting date (roll table in the 1976 index); read through the archive.org
+      copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9474 Kiel, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witness's letter and envelope, FTD letter, the astronomer's notes
+    of a telephone call and his follow-up letter, and the typed summary).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for July 1965)
-    value: '1965-07-06'
-    precision: day
+    status: conflicting
+    as_written: 6 July 1965 (card, summary); 7 July (letter); about 9:30 p.m.
+    precision: approx_quarter_hour
+    origin: source_text
+    note: The record card gives 6 July 1965, 07/0330Z (10:30 p.m. Central Daylight Time on 6 July); the typed summary gives
+      about 2130 on 6 July. The witness's letter of 8 July says the sighting was on 7 July at about 9:30 p.m. ("last night").
+      In the astronomer's telephone note of 18 October she consulted her diary and said it was 6 July, remembering a frost
+      that night. Nothing is picked here.
+    candidates:
+    - value: 1965-07-06T21:30-05:00
+      as_written: approximately 2130
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+      pages: p. 7
+      verification: verified
+      note: Typed summary dated 6 July 1965; the telephone note (p. 5) gives the same date from the witness's diary and about
+        9:30 p.m.
+    - value: 1965-07-07T21:30-05:00
+      as_written: Last night I believe it was about 9:30 (letter dated July 8)
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+      pages: p. 2
+      verification: verified
+      note: The witness's own letter, which also says "on July 7, 1965".
+    - value: 1965-07-07T03:30Z
+      as_written: 6 July 1965 07/0330Z
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+      pages: p. 1
+      verification: verified
+      note: The record card's date-time group; 0330Z is 10:30 p.m. Central Daylight Time on 6 July, an hour after the typed
+        time.
+  duration:
+    as_written: Less than One Minute
+    value: under 1 min
+    precision: upper_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 130, July 1965 list, entry 26
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 1, p. 7
+    verification: verified
 location:
   as_written: Kiel, Wisconsin
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 130, July 1965 list, entry 26).
+  origin: source_text
+  ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  note: (p. 1) The witness lives outside the town and said she had a clear view of the sky.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 2, p. 5
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 July 1965 at Kiel, Wisconsin. The listing gives no
-  description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 1, p. 7
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: same size as a star
+    detail: At first looked like a shooting star; about the brightness of Echo I or a little brighter.
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 1, p. 2, p. 5, p. 7
+    verification: verified
+  light:
+  - behavior: flashing
+    as_written: pulsating as though somebody was turning a flashlight on and off
+    detail: About one flash per second or somewhat less; no other coloured lights seen.
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 5, p. 7, p. 8
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moved in orbit across the sky passing ECHO as it crossed the zenith
+    detail: From the western horizon across the whole sky to low in the east, about 150 degrees in under a minute. The witness
+      stressed that it followed "the circle of the heavens" and did not cross in a straight line; she said it passed close
+      to Echo I.
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 2, p. 5, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound whatever
+    origin: source_text
+    ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+    pages: p. 5, p. 7
+    verification: verified
+details:
+- text: The witness had watched the Echo satellite for five or six years and was looking at it when the light appeared. She
+    said she knows propeller planes and jets at night and that this was not a plane; planes fly straight across the sky.
+  origin: source_text
+  ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  pages: p. 2, p. 5
+  verification: verified
+- text: 'Sky: very clear, winds calm. The witness was positive there was no moon, and did not remember stars; the typed comments
+    note that at 2130 the moon, at first quarter, should have been in the southwest.'
+  origin: source_text
+  ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  pages: p. 5, p. 7
+  verification: verified
+- text: The witness wrote to NASA on 8 July 1965 on a teacher's advice; NASA's reply, she said, was that the letter was referred
+    to Wright Field. The Foreign Technology Division asked the consultant astronomer on 27 July to evaluate it together with
+    a McKeesport, Pennsylvania, sighting of 6 July. He telephoned her on 18 October and wrote on 26 October asking how
+    close to the zenith the light and Echo had passed; no reply is in the file.
+  origin: source_text
+  ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  pages: p. 2, p. 3, p. 4, p. 5, p. 6
+  verification: verified
+- text: The astronomer's note says he could not identify it, that meteors do not flash on and off, and that the case resembles
+    the McKeesport sighting of the previous night except that those lights moved slowly.
+  origin: source_text
+  ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  pages: p. 8
+  verification: verified
+- text: 'The typed comments say a meteor and a balloon are ruled out, the observer was sure it was not a plane, and "the
+    case is carried as unidentified by the Air Force"; they add that a satellite is a logical explanation but that the available
+    data does not warrant it. The record card is marked Unidentified.'
+  as_written: carried as unidentified by the Air Force
+  origin: source_text
+  ref: doc-bb-1965-07-06-kiel-wisconsin-case-file
+  pages: p. 1, p. 7
+  verification: verified
+summary: 'At about 9:30 p.m. (card: 10:30 p.m.) on 6 July 1965 (the witness''s letter says 7 July), a woman outside her home
+  near Kiel, Wisconsin, who was watching the Echo satellite, saw a star-sized light flashing on and off about once a second
+  cross the whole sky from west to east in under a minute, passing near Echo at the zenith. It made no sound. She said it
+  was not a plane. The file includes her letter to NASA, the astronomer''s telephone notes and a summary. Blue Book evaluation:
+  Unidentified; the summary adds that a satellite is a logical explanation but not warranted by the data.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person and stays unnamed; her name and address are blacked out in the file.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 130, July 1965 list, entry 26
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
