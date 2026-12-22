@@ -2,9 +2,13 @@ id: bluebook-1948-07-marion-virginia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 7, July 1948 list, entry 28
+  document: doc-bb-1948-07-marion-file-191
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 7, July 1948 list, entry 28
+    note: Blue Book's case listing, evaluation UNIDENTIFIED.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 17
     item: file 191
@@ -13,46 +17,172 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-03
     item: file 191
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+  note: Case file read on the page images (record card, two Air Force covering letters and the observer's own two-page letter
+    of 25 June 1949). The file number was read from NARA's margin by a model, and the archive.org item title spells the
+    place "Marian"; the case is matched by place and month, and the card says Marion, Va.
+category: aerial
 observed:
   start:
-    as_written: no day printed (entry under the heading for July 1948)
-    value: 1948-07
+    as_written: July or August 1948
+    status: conflicting
     precision: month
-    status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 7, July 1948 list, entry 28
-    verification: verified_ocr
+    candidates:
+    - value: 1948-07
+      as_written: July 1948 (no day printed)
+      origin: source_text
+      ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 7, July 1948 list, entry 28
+      verification: verified_ocr
+    - value: 1948-08
+      as_written: July struck out, Aug 1948 written in
+      origin: source_text
+      ref: doc-bb-1948-07-marion-file-191
+      pages: p. 1
+      verification: verified
+      note: Record card; the strike-through and the handwritten "Aug" are read on the image.
+    - value: 1948-07/1948-08
+      as_written: July or August 1948
+      origin: source_text
+      ref: doc-bb-1948-07-marion-file-191
+      pages: p. 4
+      verification: verified
+      note: The observer's own letter, written about a year later and not sure of the month.
 location:
-  as_written: Marion, Virginia
+  as_written: 'between Wytheville and Marion, Virginia (card: Marion, Va.)'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 7, July 1948 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1948-07-marion-file-191
+  note: Pages 1 and 4 of the file. Seen from a light plane flying from Roanoke towards Chilhowie, slightly right of the Pulaski radio beam, with a ridge
+    on the observer's right and a valley carrying highway 11 on the left.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 1, p. 4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated July 1948 (no day printed) at Marion, Virginia, Blue
-  Book file 191. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: 'Light of locomotive (card); "I saw no shape" (letter)'
+    detail: The observer says the light looked like a locomotive headlight seen almost head on, and that it had no visible
+      shape, no exhaust and no orange or red lights.
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 1, p. 4, p. 5
+    verification: verified
+  light:
+  - behavior: steady
+    as_written: The light did not flash on and off
+    detail: The letter gives no colour. It says the light was brighter than a commercial airliner's tail light would be, and
+      the source looked several times the size of one.
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: moving at a speed slightly slower than mine and in my direction
+    detail: At first the light kept alongside the plane, on the left, moving the same way a little slower; the observer rocked
+      his wings and it did not rock with him; he dived until the light was nearer his level and his indicated speed rose
+      to about 165, and the light seemed to gain slightly.
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 4
+    verification: verified
+  - term: fast_steady
+    as_written: its speed at well over 300
+    detail: The card says "Over 300 MPH". The letter says that when it "appeared to take off" the observer, at about 165,
+      estimated it at well over 300 and that it lost some altitude.
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 1, p. 4
+    verification: verified
+  - term: course_change_reported
+    as_written: appeared to make a turn up this other valley
+    detail: At a break in the ridge near Marion the light appeared to turn up another valley, on a turn whose radius did not
+      seem out of proportion to its apparent speed. The observer saw no more of it.
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 5
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound is mentioned
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 4, p. 5
+    verification: verified
+  altitude:
+    as_written: about 1500' above the ridge; a guess at 6500'
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-marion-file-191
+    pages: p. 4
+    verification: verified
+    note: These are the observer's own figures for the plane's height. He gives no height for the light.
+details:
+- text: 'The record card (Temporary ATIC Form 329) gives the source as "Private Pilot", speed "Over 300 MPH", one in the group,
+    type of observation "Aerial", the object as "Light of locomotive", and carries a handwritten word that reads "Unidentified".
+    Most other fields are dashes. Two stamps on the card are partly covered and were not read.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1948-07-marion-file-191
+  pages: p. 1
+  verification: verified
+- text: The observer flew alone in a Bellanca Cruisair from Roanoke to Chilhowie, shortly after sunset (his wording; no clock
+    time is given), indicating about 145 mph. He wrote that
+    he first thought it was a locomotive headlight, saw no flying lights, turned off his cabin lights and wiped his glasses,
+    and that the light was still there.
+  origin: source_text
+  ref: doc-bb-1948-07-marion-file-191
+  pages: p. 4
+  verification: verified
+- text: The observer wondered whether it had been a plane with its lights turned off after the turn, heading for Bristol. He
+    asked at Chilhowie whether anyone there had seen such a light or a plane; they had not. He wrote that he did not press
+    the matter because he found it slightly embarrassing.
+  origin: source_text
+  ref: doc-bb-1948-07-marion-file-191
+  pages: p. 5
+  verification: verified
+- text: The report reached the Air Force a year later. The observer wrote on 25 June 1949 to the Air Force at the Pentagon
+    after an article in "the Post" said the Air Force wanted reports; the Directorate of Public Relations forwarded the letter to Air Materiel
+    Command on 1 July 1949, and Air Materiel Command acknowledged it as incorporated "into our present study of unidentified
+    aerial phenomena". The letter's date, not the sighting, is the date of the file's papers.
+  origin: source_text
+  ref: doc-bb-1948-07-marion-file-191
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: 'The observer''s own comments: it did not look like a disc or saucer; it did not startle him; he had no reasonable
+    explanation for a light behaving in that way, and he saw no cause for alarm.'
+  origin: source_text
+  ref: doc-bb-1948-07-marion-file-191
+  pages: p. 5
+  verification: verified
+summary: 'In July or August 1948, shortly after sunset, a private pilot flying alone in a light plane between Wytheville and
+  Marion, Virginia saw one light off to his left that looked like a locomotive headlight seen head on, was steady, and kept
+  alongside him moving slightly slower. When he rocked his wings it did not rock; when he dived and gained speed to about
+  165 mph it seemed to gain on him, then appeared to speed off at an estimated over 300 mph and to turn up a side valley
+  near Marion. He reported it in a letter of 25 June 1949, after an article in "the Post" said the Air Force wanted reports. The record card is
+  marked by hand "Unidentified" (Blue Book listing: UNIDENTIFIED).'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The letter writer's name, employer's address and the acknowledgment's address block are blacked out on the copy; the
+    writer is a private person and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 7, July 1948 list, entry 28
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

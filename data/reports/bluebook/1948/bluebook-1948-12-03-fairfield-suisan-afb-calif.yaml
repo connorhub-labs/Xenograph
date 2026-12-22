@@ -2,9 +2,13 @@ id: bluebook-1948-12-03-fairfield-suisan-afb-calif
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 9, December 1948 list, entry 24
+  document: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 1-30
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 9, December 1948 list, entry 24
+    note: Blue Book's case listing, evaluation UNIDENTIFIED.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 19
     item: file 257
@@ -13,50 +17,198 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-03
     item: file 257
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy,
+      where the incident number printed in the file is 215.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 257 Fairfield-Suisan AFB, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, the base's Project Sign check-list and statement, Grudge
+    summary and opinion, astronomer's note, Air Weather Service comment). The file is matched to the listing by date and place;
+    the file's own incident number is 215.
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for December 1948)
-    value: '1948-12-03'
-    precision: day
+    as_written: 3 December 1948, 2015 hours Pacific Standard Time
+    value: 1948-12-03T20:15-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 9, December 1948 list, entry 24
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 6, p. 19, p. 30
+    verification: verified
+  duration:
+    as_written: 25 seconds
+    value: 25 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 7, p. 30
+    verification: verified
 location:
-  as_written: Fairfield-Suisan AFB, Calif
+  as_written: Fairfield-Suisun Air Force Base control tower, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 9, December 1948 list, entry 24).
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  note: 'Seen from the base control tower (50 ft above ground, 5.5 miles east of the town of Fairfield, given as 38 deg 16 min
+    N, 121 deg 56 min W), check-list p. 6.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 2, p. 13, p. 15
+    verification: verified
+    note: Two control tower operators on duty (a private first class and a sergeant, the sergeant discharged on 6 December
+      1948). The file says no other witnesses could be found. Only one signed statement is in the file, by the operator who
+      left the window to telephone; what the second operator saw of the last climb is given second-hand in that statement.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 December 1948 at Fairfield-Suisan AFB, Calif, Blue
-  Book file 257. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 7, p. 30
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round light 30 inches in diameter
+    detail: Seen through 8-power binoculars as a circular light one to two feet across that blanked out any silhouette; the
+      check-list compares it to a 30-inch searchlight and to a high-intensity runway light.
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 2, p. 8, p. 30
+    verification: verified
+  light:
+  - color: white
+    as_written: colorless white light
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 8
+    verification: verified
+  - behavior: steady
+    as_written: Object was a steady light
+    detail: Brilliant but not blinding to the naked eye, with the brightness of a high-intensity runway light.
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 10
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: proceeded toward the observer and passed within 500-800 yards of the tower
+    detail: First seen about two miles north of the tower at 500 to 1,000 ft, heading from north-north-west to south-south-east
+      and climbing on a low trajectory at an estimated 400 mph or more.
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 2, p. 7, p. 9, p. 19
+    verification: verified
+  - term: course_change_reported
+    as_written: slowed to approximately 200 mph
+    detail: At about 1,500 ft, opposite the tower, it slowed for several seconds to about 200 mph with a slight undulating or
+      bouncing motion.
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 2, p. 9, p. 11, p. 19
+    verification: verified
+  - term: ascending
+    as_written: almost vertical rise or climb to about 3,000 ft
+    detail: It then levelled off briefly, climbed again, and went out of sight towards the south-south-east at an estimated
+      20,000 ft at 400-500 mph. The card and the summary sheet call this a "Rapid but erratic climb".
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 1, p. 2, p. 11, p. 19, p. 30
+    verification: verified
+  - term: erratic
+    as_written: Rapid but erratic climb - like change to pace
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 30
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound of any kind was heard
+    detail: No exhaust, trail or odour was observed.
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 11, p. 14
+    verification: verified
+  size:
+    as_written: About the size of a 30" diameter searchlight
+    value: apparent size about 30 in
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 8, p. 30
+    verification: verified
+    note: An apparent size as judged from the tower, not a measured one.
+  altitude:
+    as_written: 500 to 1,000 ft when first sighted to approx 20,000 ft
+    value: 500-20,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+    pages: p. 7, p. 30
+    verification: verified
+details:
+- text: The check-list says no radar sightings of the object were made or could be obtained.
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 15
+  verification: verified
+- text: 'The record card (very faint) gives the source as a tower operator, the observation as visual and from the ground, and
+    carries handwritten "U/I" and "UNIDENTIFIED". Several of its fields cannot be read.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 1
+  verification: verified
+- text: 'The observers: a private first class and a sergeant of the 1901st Airways and Air Communications Service squadron on
+    tower duty. The check-list says both were considered fully reliable, competent and psychologically stable by their officer
+    and fellow non-commissioned officers, with no police or FBI record; one was a radio announcer before service; one has
+    a stated General Classification Test score of 143.'
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 2, p. 13, p. 14, p. 15
+  verification: verified
+- text: 'Weather and surroundings as the base gave them: night clear, wind south-west 10 mph on the tower instruments (statement
+    and p. 2); at 2030 PST ceiling 3,000 ft scattered, visibility 15 miles, wind 10 mph from the west (check-list p. 9).
+    No flying was scheduled or observed near the base. A winds-aloft balloon was released 35-45 minutes before the sighting
+    and lost from view ten minutes after release.'
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 2, p. 15, p. 16, p. 19, p. 30
+  verification: verified
+- text: The base's intelligence chief wrote on 14 January 1949 that an investigation had been made at the base using the Sign
+    check-list, that interested personnel had been told to avoid publicity, and that the report was classified Confidential.
+    The tower operator's signed statement is dated 12 January 1949.
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 5, p. 19
+  verification: verified
+- text: 'A teletype report of the sighting reached Air Materiel Command; the copy is faint and partly blacked out and gives the
+    time as 2015 PST on 3 December, the object first seen one to two thousand feet north of the field heading south-east,
+    starting a rapid climb at about 400 to 500 mph to 20,000 ft. Other words could not be read.'
+  origin: source_text
+  ref: doc-bb-1948-12-03-fairfield-suisun-incident-215
+  pages: p. 3, p. 29
+  verification: verified
+summary: 'At 2015 PST on 3 December 1948 two control tower operators at Fairfield-Suisun Air Force Base, California saw one
+  white light, with the apparent size of a 30-inch searchlight, come in from the north-north-west at 500-1,000 ft and an estimated
+  400 mph, slow to about 200 mph opposite the tower with a slight bouncing motion, rise almost vertically to about 3,000 ft
+  and then climb quickly out of sight to the south-south-east at an estimated 20,000 ft, in about 25 seconds. No sound, trail
+  or exhaust was observed and no radar observation was made. The record card is marked by hand "UNIDENTIFIED" and the Air Materiel
+  Command opinion in the Grudge summary says no logical explanation fits the evidence. Incident 215.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers' names and the home town of one are blacked out on the copy; both are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 9, December 1948 list, entry 24
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
