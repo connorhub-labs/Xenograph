@@ -2,9 +2,13 @@ id: bluebook-1964-05-09-chicago-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 100, May 1964 list, entry 21
+  document: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 1-14
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 100, May 1964 list, entry 21
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 306
     item: file 8788
@@ -13,25 +17,43 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-50
     item: file 8788
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number counted from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check
+      the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8788 Chicago, Illinois
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; part of the correspondence read at contact-sheet size and partly illegible (see
+    the document's availability notes).
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for May 1964)
-    value: '1964-05-09'
-    precision: day
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 1, p. 7
+    verification: verified
+    as_written: 'May 9, 1964; Time: 11:23 p.m. Central Daylight Saving Time (card: 9 May 64, 10/0423Z)'
+    value: 1964-05-09T23:23-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 100, May 1964 list, entry 21
-    verification: verified_ocr
+    note: The card's 0423Z on 10 May is the same instant.
+  duration:
+    status: conflicting
+    candidates:
+    - value: about 3 s
+      as_written: 3 Seconds (card); approx. 3 seconds (letter)
+      origin: source_text
+      ref: doc-bb-1964-05-09-chicago-illinois-file
+      pages: p. 1, p. 7
+      verification: verified
+    - value: 3-5 s
+      as_written: three to five seconds
+      origin: source_text
+      ref: doc-bb-1964-05-09-chicago-illinois-file
+      pages: p. 2
+      verification: verified
+      note: As re-enacted by the witness with his watch on the telephone, per J. Allen Hynek's letter of 16 November 1964.
 location:
   as_written: Chicago, Illinois
   status: known
@@ -40,23 +62,119 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 100, May 1964 list, entry 21).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 1, p. 2
+    verification: verified
+    value: 1
+    status: known
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 May 1964 at Chicago, Illinois, Blue Book file 8788.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 11:23 p.m. on 9 May 1964 a man in south-west Chicago saw three large, light-green, slightly nebulous crescents,
+  each about half the moon's diameter, in tight formation, cross about a quarter of the south-western sky from east to west
+  in about 3 seconds, oscillating in size and colour, and vanish abruptly. The card marks the case Unidentified (a struck-out
+  line mentions an after-image evaluation by JAH); Hynek's letter proposes after-images, which the witness rejects.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness's name, address and letterhead are blacked out on the copy and are not recorded.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 100, May 1964 list, entry 21
-  verification: verified_ocr
+- text: 'Record card (form 0-329): ground-visual, civilian, three objects, 3 seconds, course West, no photos or physical evidence;
+    the conclusion UNIDENTIFIED, with a struck-out line beneath it that appears to read ''Evaluated as an after-image effect
+    by'' followed by the initials JAH (the strike-out leaves it only partly legible). Summary: ''See Case File''.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 1
+  verification: verified
+- text: 'The witness''s letter of 11 May 1964, sent to the Air Force and copied to a planetarium, a newspaper and a magazine,
+    lists the customary explanations he considers eliminated: aurora, Venus, searchlights on clouds, planes, helicopters,
+    advertising blimps and stray-light effects.'
+  origin: source_text
+  ref: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 7, p. 8
+  verification: verified
+- text: J. Allen Hynek, in a letter of 16 November 1964 to the Foreign Technology Division, says it is quite likely the witness
+    saw after-images. After a long telephone talk he reports that the witness was most impressed by the oscillating motion
+    of the crescents, trembled and perspired afterwards, put the duration at three to five seconds on re-enactment, said the
+    night was exceptionally clear, and was convinced they were objects. Hynek recalls that the original report said about
+    twenty seconds; that figure is not in the pages read.
+  origin: source_text
+  ref: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 2
+  verification: verified
+- text: 'The witness replied on 18 November 1964 that the after-image hypothesis fails in several particulars: the appearance
+    came almost a minute after he turned off a red flashlight, his telescope setting circles are ten inches across, the crescents
+    were seen with his gaze fixed southwest and came in from the corner of his eye. The page is partly legible on the scan.'
+  origin: source_text
+  ref: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 5, p. 6
+  verification: verified
+- text: Hynek's two later letters to the witness (14 November 1964 and 10 December 1964; pages faint and partly illegible)
+    set out the after-image working hypothesis, ask for the witness's comments, and the later one adds as a possible factor
+    birds lit from below by street lamps; Hynek writes that he sees no present need to introduce extra-terrestrial visitors.
+  origin: source_text
+  ref: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 4, p. 13, p. 14
+  verification: verified
+- text: A Foreign Technology Division letter of 17 June 1964 says the report is being forwarded to Hynek because of its astronomical
+    nature and that at present the Air Force is unable to determine what was observed; a letter of 22 July 1964 from a major
+    in the Public Information Division tells the witness the report went to Hynek for evaluation; a note of 24 June 1964 from
+    a technical sergeant to Hynek says the Air Force has no evaluation yet.
+  origin: source_text
+  ref: doc-bb-1964-05-09-chicago-illinois-file
+  pages: p. 9, p. 11, p. 12
+  verification: verified
+features:
+  object_count:
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 1, p. 7
+    verification: verified
+    value: 3
+    status: known
+  shape:
+  - term: crescent
+    as_written: 3 large, light-green crescents
+    detail: Slightly nebulous; the witness's sketch shows three crescents in a tight line beside an outline of Leo.
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 7, p. 10
+    verification: verified
+  light:
+  - color: green
+    as_written: light-green
+    detail: Oscillating in size and colour; about third magnitude (dim but large).
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 7
+    verification: verified
+  motion:
+  - term: formation
+    as_written: Objects held peculiar tight formation
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 7
+    verification: verified
+  - term: transit
+    as_written: traveling at high speed from east to west south of star constellation Leo
+    detail: About 40 degrees above the horizon, disappearing abruptly after crossing about a quarter of the south-western
+      sky.
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 7
+    verification: verified
+  size:
+    origin: source_text
+    ref: doc-bb-1964-05-09-chicago-illinois-file
+    pages: p. 7
+    verification: verified
+    as_written: Each object approx. 1/2 diameter of moon
+    value: about half the moon's apparent diameter each
+    status: known
+    note: An apparent size as judged by the witness.

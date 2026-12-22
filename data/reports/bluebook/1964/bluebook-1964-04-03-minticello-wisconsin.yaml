@@ -2,9 +2,13 @@ id: bluebook-1964-04-03-minticello-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 98, April 1964 list, entry 4
+  document: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 1-27
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 98, April 1964 list, entry 4
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 304
     item: file 8729
@@ -13,25 +17,46 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-50
     item: file 8729
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8729 Monticello, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file opened on the page images; some pages read only at contact-sheet size (see the document's availability notes).
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for April 1964)
-    value: '1964-04-03'
-    precision: day
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 4, p. 22
+    verification: verified
+    as_written: '3 April 1964, about 2100 (card: GMT 04/0300Z; questionnaire: 8:45 approx p.m. central standard)'
+    value: 1964-04-03T21:00-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 98, April 1964 list, entry 4
-    verification: verified_ocr
+    note: The card's 0300Z and the typed account's 'about 2100' agree; the questionnaire writes 8:45 approx.
+  duration:
+    status: conflicting
+    candidates:
+    - value: 3-4 min
+      as_written: 3 - 4 minutes
+      origin: source_text
+      ref: doc-bb-1964-04-03-monticello-wisconsin-file
+      pages: p. 1, p. 22
+      verification: verified
+    - value: 10 min
+      as_written: 10 minutes ('just a guess' circled)
+      origin: source_text
+      ref: doc-bb-1964-04-03-monticello-wisconsin-file
+      pages: p. 4
+      verification: verified
+    - value: 5-15 min
+      as_written: somewhere between five and fifteen minutes
+      origin: source_text
+      ref: doc-bb-1964-04-03-monticello-wisconsin-file
+      pages: p. 27
+      verification: verified
 location:
   as_written: Minticello, Wisconsin
   status: known
@@ -40,23 +65,148 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 98, April 1964 list, entry 4).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 22
+    verification: verified
+    value: 4
+    status: known
+    note: 'Record card and staff message: four witnesses, in a car; one of them a young girl.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 April 1964 at Minticello, Wisconsin, Blue Book file
-  8729. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 9 p.m. on 3 April 1964 four people in a car on a county road west of Monticello, Wisconsin, saw red and
+  other lights low over the ground, first thought a plane crash or police cars, and said the light group came close to the
+  car, hovered, then veered off toward the town. The Air Force card gives 3-4 minutes, the questionnaire 10, the typed account
+  5-15. No sound was reported. Blue Book marks the case Unidentified; the Chicago Air Defense Sector wrote that no explanation
+  can be made.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witnesses, their cities and addresses are blacked out on the copy; the questionnaire's author is a 21-year-old and
+    one other witness is a child; none is named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 98, April 1964 list, entry 4
-  verification: verified_ocr
+- text: 'Record card summary: an object with four wheels like a small Ferris wheel, only lights visible, four huge red lights
+    with others of white and green; seen near the ground, then it took off at a canted attitude (a query mark follows), hovered,
+    and passed a car on a parallel course about 300 ft away before veering off; night, four witnesses, reported four days
+    after the sighting. The Other box reads UNIDENTIFIED. The card''s day entry reads ''3 Apr''.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 1
+  verification: verified
+- text: The questionnaire (completed 5 May 1964 by a 21-year-old man, a witness; the form says it had been mislaid) puts the
+    observers in a car moving about 40 mph on a county road in open country, with a very dark, thick-clouded sky and no moon
+    or stars; he puts it at about 100 yards at closest, saw it through glasses, windshield and an open window, could see no
+    surface except a small metallic-looking area lit greenish-white, and offers no common object that matches ('possibly a
+    vertical take-off' plane without wings, 'a hall tree with an exaggerated base').
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 4-9
+  verification: verified
+- text: An Air Defense report of 7 April 1964 (read on a contact sheet) records a telephone call from a man in Argyle who
+    gave a rank and service, who said the party first saw red lights from a road, drove toward them and saw four lights at
+    an object 300 ft or less away.
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 21
+  verification: verified
+- text: The staff message of 9 April 1964 from the Chicago Air Defense Sector (prepared by a first lieutenant, staff intelligence
+    officer) gives the same description, says the report was received four days after the sighting, the sources seemed reliable,
+    but no information at that headquarters could confirm it, and no explanation of the sighting can be made.
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 22-24
+  verification: verified
+- text: 'A typed account of the sighting ends with comments: no noise even with a window down rules out a plane; a helicopter
+    is excluded by the angular size, the hover distance and the lack of landing lights; balloons do not take off and rise
+    rapidly; the sky was cloudy per the local weather bureau; ''a conclusive explanation is lacking'', so the case is unidentified.
+    The author of the comments is not given on the page.'
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 27
+  verification: verified
+- text: J. Allen Hynek (Dearborn Observatory, 16 October 1964) wrote to the Foreign Technology Division after interviewing
+    two of the witnesses in Madison on 10 October 1964, with two colleagues. The first page says the record card date was
+    written incorrectly as 2 April; the scanned card reads 3 April. The argument pages of the letter were not read line by
+    line.
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 14-20
+  verification: verified
+- text: Air Force letters of 30 April 1964 to two witnesses ask them to complete the questionnaire; a note of 2 November 1964
+    requests surface weather data for Monticello on 2 April 1964 (and wind data for the Mount Vernon, Virginia, case of 18
+    May 1964).
+  origin: source_text
+  ref: doc-bb-1964-04-03-monticello-wisconsin-file
+  pages: p. 2, p. 25, p. 26
+  verification: verified
+features:
+  object_count:
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 21
+    verification: verified
+    value: 1
+    status: known
+  shape:
+  - term: not_stated
+    as_written: four (4) main sections connected together. Looked like Tinker toys
+    detail: Only lights were seen; the message says no superstructure and a size like a small Ferris wheel; the witness's
+      own note says the lights remained in a consistent relationship as if connected.
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 22, p. 8
+    verification: verified
+  light:
+  - color: red
+    as_written: FOUR (4) HUGE RED LIGHTS
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 23
+    verification: verified
+  - color: white
+    as_written: other lights of white and green
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 23
+    verification: verified
+  - color: green
+    as_written: tiny green lights 'like Italian Christmas-tree lights' (sketch legend)
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: HOVERED ABOVE GROUND
+    detail: First observed near the ground; the questionnaire says it stayed stationary for some time.
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 6, p. 23
+    verification: verified
+  - term: pacing_reported
+    as_written: object and auto approached each other on parallel course at approx 300 ft apart
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 23
+    verification: verified
+  - term: departure_reported
+    as_written: VEERED AWAY FROM MONTICELLO AND DISAPPEARED
+    detail: The questionnaire says it gained speed and went off toward Monticello, veering around the town.
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 6, p. 7, p. 23
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    detail: The questionnaire says none that could be heard above an idling engine.
+    origin: source_text
+    ref: doc-bb-1964-04-03-monticello-wisconsin-file
+    pages: p. 1, p. 6
+    verification: verified

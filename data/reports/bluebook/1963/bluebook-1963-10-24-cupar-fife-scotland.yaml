@@ -2,9 +2,13 @@ id: bluebook-1963-10-24-cupar-fife-scotland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 91, October 1963 list, entry 31
+  document: doc-bb-1963-10-24-cupar-fife-file-8604
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 91, October 1963 list, entry 31
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 298
     item: file 8604
@@ -13,26 +17,35 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-49
     item: file 8604
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8604 Cupar Fife, Scotland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witnesses' letter with sketch, the Foreign Technology Division
+    letter and the Air Force reply).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for October 1963)
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 1, p. 2
+    verification: verified
+    as_written: 24 October 1963
     value: '1963-10-24'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 298
-    verification: verified_ocr
-    note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+    note: No time of day appears on the record card or in the letter.
+  duration:
+    status: not_stated
+    as_written: Not Reported
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 1
+    verification: verified
+    note: The Foreign Technology Division letter lists the duration and the manner of disappearance among essential factors
+      that were omitted.
 location:
   as_written: Cupar Fife, Scotland
   status: known
@@ -41,23 +54,91 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 91, October 1963 list, entry 31).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 1, p. 2
+    verification: verified
+    value: 2
+    status: known
+    note: 'Record card: Civilian (2); the letter is signed by a brother and sister, both children.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 October 1963 at Cupar Fife, Scotland, Blue Book file
-  8604. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On 24 October 1963 two children, a brother and sister, out for a walk near Cupar, Fife, Scotland, heard engines and
+  saw a light they took for an aeroplane; the light kept moving until it reached the star Procyon, where a sketch shows it
+  looping, and disappeared. No time of day or duration is given. The Blue Book record card marks the case Unidentified (Blue
+  Book file 8604); the Air Force used it as an example in its public brochure.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The letter, the Air Force letters and the card name two child witnesses and give an address; all are blacked out on
+    the copy and are not recorded. The witnesses are children and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 91, October 1963 list, entry 31
-  verification: verified_ocr
+- text: The letter, written by the two children, says they were out for a walk, heard engines and took the light for an aeroplane,
+    then saw a light in the sky that kept moving until it reached Procyon and disappeared. A sketch marks the starting place,
+    the path and very bright stars.
+  origin: source_text
+  ref: doc-bb-1963-10-24-cupar-fife-file-8604
+  pages: p. 2
+  verification: verified
+- text: 'Record card summary: the witness assumed a plane from the sound, but a plane was also seen and the sound was then
+    judged not to belong to the object. The card comment reads UNIDENTIFIED and says the description and manoeuvres were sufficiently
+    complete although the duration was not included; speed was assumed to be that associated with a plane.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-10-24-cupar-fife-file-8604
+  pages: p. 1
+  verification: verified
+- text: A Foreign Technology Division letter (stamped 1964, day partly illegible) to the Air Force Office of Information says
+    the sighting is carried as unidentified, was used to illustrate a report of this kind in the public brochure, and was
+    included for the quality of the presentation; it notes that duration and manner of disappearance were omitted. Signed
+    for the commander by a colonel, Deputy for Technology and Subsystems.
+  origin: source_text
+  ref: doc-bb-1963-10-24-cupar-fife-file-8604
+  pages: p. 3
+  verification: verified
+- text: A letter of 28 February 1964 from a major in the Air Force Public Information Division thanks the witness, says the
+    Air Force was unable to identify the object and that the report was one of the most complete of the unidentified reports
+    of 1963.
+  origin: source_text
+  ref: doc-bb-1963-10-24-cupar-fife-file-8604
+  pages: p. 4
+  verification: verified
+features:
+  object_count:
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 1
+    verification: verified
+    value: 1
+    status: known
+  shape:
+  - term: not_stated
+    as_written: something in the sky
+    detail: The letter describes the light the object showed, not its form.
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: loop_reported
+    as_written: Object made (word struck out) circle in vicinity of star procyon
+    detail: The letter says the object kept moving until it reached the star Procyon, then disappeared; the sketch shows a
+      dotted path ending in a loop beside Procyon.
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: other
+    as_written: sound of engines
+    detail: Heard at first and taken for an aeroplane; the record card says a plane was also observed and the sound was then
+      not associated with the object.
+    origin: source_text
+    ref: doc-bb-1963-10-24-cupar-fife-file-8604
+    pages: p. 1, p. 2
+    verification: verified

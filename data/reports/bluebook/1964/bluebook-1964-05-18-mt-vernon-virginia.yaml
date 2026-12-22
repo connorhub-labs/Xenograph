@@ -2,9 +2,13 @@ id: bluebook-1964-05-18-mt-vernon-virginia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 101, May 1964 list, entry 14
+  document: doc-bb-1964-05-18-mount-vernon-virginia-file
+  pages: p. 1-16
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 101, May 1964 list, entry 14
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 307
     item: file 8811
@@ -13,25 +17,42 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-50
     item: file 8811
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8811 Mount Vernon, Virginia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the Andrews Air Force Base teletype report); the weather sheets
+    were not read.
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for May 1964)
-    value: '1964-05-18'
-    precision: day
+    status: conflicting
+    candidates:
+    - value: 1964-05-18T19:15-04:00
+      as_written: 18 May 64   GMT 18/2315Z (card); handwritten '1915 Local' on the message
+      origin: source_text
+      ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+      pages: p. 1, p. 10
+      verification: verified
+    - value: 1964-05-18T20:15-04:00
+      as_written: 19/0015Z, MAY 64 (message item D(1))
+      origin: source_text
+      ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+      pages: p. 9
+      verification: verified
+    note: The card's group time and the handwritten local time agree; the message's own group time is an hour later. Both
+      are at dusk with the sun setting.
+  duration:
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 9
+    verification: verified
+    as_written: 17 minutes (card); APPROXIMATELY 17 MINUTES (message)
+    value: 17 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 101, May 1964 list, entry 14
-    verification: verified_ocr
 location:
   as_written: Mt Vernon, Virginia
   status: known
@@ -40,23 +61,110 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 101, May 1964 list, entry 14).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 9
+    verification: verified
+    value: 1
+    status: known
+    note: One named observer in item F of the message; the card gives the source as civilian.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 May 1964 at Mt Vernon, Virginia, Blue Book file 8811.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'At dusk on 18 May 1964 a civil engineer about a mile west of Mount Vernon Estates, Virginia, watched a small oval
+  white glow, brighter than the brightest star, beside the Moon for 17 minutes: it moved around the Moon over 15 minutes,
+  then west, dimmed, split in two with a yellowish-gray cloud, and split again before fading. The card suggests a research
+  balloon with a package breaking was not supported by the data and marks the case Unidentified; the Andrews teletype notes
+  a missile-stage separation as a possibility without a contrail.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name and street address are blacked out or not recorded; the name printed in the message is not carried
+    here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 101, May 1964 list, entry 14
-  verification: verified_ocr
+- text: 'Record card (form 329): ground-visual, civilian, no photos, 17 minutes, one or two objects, course West. The comments
+    read ''Possibility of research balloon with pkg breaking. Data not sufficient to support this evaluation. Case regarded
+    as UNIDENTIFIED.'' A handwritten bracketed note beside it is only partly legible. Boxes: Other UNIDENTIFIED, and Unknown
+    marked.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+  pages: p. 1
+  verification: verified
+- text: 'Teletype report (priority) from the 1001st Air Base Wing, Andrews Air Force Base, to the 26th Air Division, the Foreign
+    Technology Division, and the Chief and Office of Staff of the Air Force: visual and binocular sighting at dusk, one mile
+    west of Mount Vernon Estates, Virginia, by a civil engineer at a Fort Belvoir organisation who ''sounded reliable''; pilot-balloon
+    winds aloft are listed; strong subsidence at about 7,000 ft; the report says no unusual meteorological conditions existed.'
+  origin: source_text
+  ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+  pages: p. 9, p. 10, p. 11
+  verification: verified
+- text: Item K of the message, by a captain, assistant base operations officer at Andrews, says information indicates it might
+    have been a missile sighting with separation of various stages, but no contrail was evidenced and the observer was specifically
+    asked that question.
+  origin: source_text
+  ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+  pages: p. 11
+  verification: verified
+- text: A request of 2 November 1964 from the Foreign Technology Division asks for surface and wind data for Mount Vernon
+    on 18 May 1964; it is filed in the Monticello, Wisconsin, case file, and the weather sheets in this file appear, on a
+    contact-sheet look, to be winds-aloft and surface data for the Washington, D.C., area on that date.
+  origin: source_text
+  ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+  pages: p. 2-8, p. 12-16
+  verification: verified
+features:
+  object_count:
+    status: known
+    value: 1
+    as_written: one/two (card); ONE (message item A(4))
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 10
+    verification: verified
+    note: The object split into two and then split again.
+  shape:
+  - term: oval
+    as_written: OVAL
+    detail: Size 'head of a pin' (message item A(2)).
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 10
+    verification: verified
+  light:
+  - color: white
+    behavior: glow
+    as_written: WHITE GLOW, BRIGHTER THAN THE BRIGHTEST STAR
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 10
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: gradually moved around moon to 12 oclock position
+    detail: Observed beside the Moon at its 3 o'clock position, about 50 degrees up; this took about 15 minutes. Then it moved
+      toward the west, 12 to 15 moon diameters in about a minute.
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 9
+    verification: verified
+  - term: splitting_reported
+    as_written: split in two, a yellowish-gray cloud formed
+    detail: Binoculars were then needed; one object was followed, split in two again and faded out of sight.
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 1, p. 9
+    verification: verified
+  size:
+    origin: source_text
+    ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+    pages: p. 10
+    verification: verified
+    as_written: HEAD OF A PIN
+    value: apparent size of a pin head
+    status: known
+    note: An apparent size as given in the message.
