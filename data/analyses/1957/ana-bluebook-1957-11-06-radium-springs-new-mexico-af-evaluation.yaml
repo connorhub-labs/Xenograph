@@ -10,9 +10,10 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing and, in the case file, on the project record card
+  and in the file's own comments; the file's pages were read on the page images (see the document record).
 evidence_docs:
+- doc-bb-1957-11-06-radium-springs-file-5227
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
@@ -25,6 +26,17 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
+- claim: 'The case file''s record card gives the evaluation as: Unknown ticked, ''Unidentified'' typed (project record card,
+    item 1 p. 1); Air Force intelligence index card AISS-UFOB-391-57: astronomical box marked, ''concur with reporting officer
+    that this sighting was caused by star'' (item 2 p. 1). The cards disagree on the file: the project record card says Unidentified,
+    the AISS index card concurs with the squadron''s ''star'' conclusion, and a handwritten note on the teletype reads ''Other
+    (Optical Illusion)''.'
+  evidence:
+  - ref: doc-bb-1957-11-06-radium-springs-file-5227
+    pages: item 1 p. 1, item 2 p. 1, p. 6
+    verification: verified
+  bearing: complicates
+  verification: verified
 - claim: A later list of the cases Blue Book left unexplained includes this file.
   evidence:
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
@@ -32,10 +44,12 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: The listing gives the evaluation without reasons; the reasons in this file are those on the pages cited. The
+  evaluations and notes were made by different people at different dates and are listed here without being ranked.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'
