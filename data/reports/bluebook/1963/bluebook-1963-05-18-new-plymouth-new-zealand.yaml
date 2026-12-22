@@ -2,9 +2,13 @@ id: bluebook-1963-05-18-new-plymouth-new-zealand
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 80, May 1963 list, entry 14
+  document: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 80, May 1963 list, entry 14
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 287
     item: file 8360
@@ -19,45 +23,142 @@ source_ref:
     item: 8360 New Plymouth, New Zealand
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record for which pages carry case text).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for May 1963)
-    value: '1963-05-18'
-    precision: day
+    as_written: 2230 local, 18/1030Z (card); 10:30 P.M. (form)
+    value: '1963-05-18T22:30:00+12:00'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 287
-    verification: verified_ocr
-    note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1, p. 2
+    verification: verified
+    note: New Zealand standard time assumed; the card gives local 2230 and GMT 18/1030Z.
+  duration:
+    as_written: 4 minutes
+    value: 4 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1, p. 2
+    verification: verified
+    note: Marked "certain" on the form.
 location:
-  as_written: New Plymouth, New Zealand
+  as_written: New Plymouth, New Zealand (camping, open countryside; observed between camp and mountain side)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 80, May 1963 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  note: 'Pages: p. 1, p. 2-3, p. 6.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Was anyone else with you? No
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 8
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 May 1963 at New Plymouth, New Zealand, Blue Book
-  file 8360. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 10:30 pm on 18 May 1963, a boy, 15, camping near New Plymouth, New Zealand, heard an animal on a hillside,
+  looked up and saw one extremely bright, fuzzy object that stood still, sped up suddenly, flickered and changed colour from
+  white to red to blue, moving west to south between the camp and the mountain side for about four minutes, without sound.
+  He estimated 60 ft across and the size of a basketball at arm's length. The Air Force card comment reads Unidentified. Blue
+  Book file 8360.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 80, May 1963 list, entry 14
-  verification: verified_ocr
+- text: 'Witnesses: A boy, 15 (a student); name and address blacked out.'
+  origin: source_text
+  ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  pages: p. 1-9
+  verification: verified
+- text: First looking west, last looking south; disappeared as it moved away, becoming dark blue until it finally disappeared.
+    He noticed it after hearing an animal on a hillside and looking up.
+  origin: source_text
+  ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  pages: p. 5-6
+  verification: verified
+- text: 'Sky: clear, a few stars, dull moonlight, slight breeze, dry, warm; no trace of daylight.'
+  origin: source_text
+  ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  pages: p. 3, p. 8
+  verification: verified
+- text: He answered "UFO" to the question of what he thought it was, said it was the first time he had seen such an object,
+    and completed the form on 27 June 1963.
+  origin: source_text
+  ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  pages: p. 8-9
+  verification: verified
+- text: The record card comment reads "UNIDENTIFIED"; no conclusion box is ticked on the card.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1, p. 5
+    verification: verified
+  light:
+  - color: white
+    as_written: WHITE TO RED TO BLUE
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1, p. 4
+    verification: verified
+    detail: Colours changing; extremely bright, edges fuzzy or blurred; brightness like an automobile headlight several yards
+      away; flickered or pulsated.
+  - color: red
+    as_written: white, red and blue colors, changing
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Stationary, sudden speeds
+    detail: 'Form: appeared to stand still, suddenly sped up and rushed away, changed brightness, flickered; moved in front
+      of something (between the camp and the mountain side).'
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1, p. 3
+    verification: verified
+  - term: erratic
+    as_written: maneuvered
+    detail: 'Course on the card: maneuvered; the sketches show an arc, A to B, then a westward line.'
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 1
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NONE
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 4
+    verification: verified
+  size:
+    as_written: 60 FT; appeared as large as a basketball at arm's length
+    value: 60 ft (estimated); basketball at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-05-18-new-plymouth-new-zealand-file-8360
+    pages: p. 5
+    verification: verified
+    note: The boy marked "fairly certain" for the comparison and left speed and distance unestimated.

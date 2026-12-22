@@ -2,9 +2,13 @@ id: bluebook-1962-10-23-farmington-utah-duck-hunter-case
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 73, October 1962 list, entry 13
+  document: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 73, October 1962 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 280
     item: file 8182
@@ -19,44 +23,148 @@ source_ref:
     item: 8182 Farmington, Utah
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record for which pages carry case text).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for October 1962)
-    value: '1962-10-23'
-    precision: day
+    as_written: 2300Z 23 Oct 1962 (card GMT 23/2300Z)
+    value: '1962-10-23T23:00:00Z'
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 73, October 1962 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1
+    verification: verified
+    note: About 5 pm local. The FBI received the report at 0336Z on 25 October and the interview was at 1400Z on 25 October.
+  duration:
+    as_written: 20 seconds (card); about 20 s (report)
+    value: 20 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
 location:
-  as_written: Farmington, Utah "DUCK HUNTER CASE"
+  as_written: about 1/2 mile west of US 91, Farmington, Utah (112 00 W, 40 59 N)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 73, October 1962 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  note: 'A hunting blind on the Farmington Bay side, as the report places it; the observer was looking west. Pages: p. 4.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one man
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 3-5
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 October 1962 at Farmington, Utah DUCK HUNTER CASE,
-  Blue Book file 8182. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 2300Z on 23 October 1962 (about 5 pm local), a duck hunter at a blind near Farmington, Utah, heard a sound
+  like a flock of ducks and saw one gray and silver round ball, about 3 ft across, trailing silver cobweb-like strands with
+  two knots, come from the west at jet speed 2,000-3,000 ft up, pass overhead, swerve south-east, climb and vanish within
+  20 seconds. The account reached Hill AFB through the FBI two days later. The Air Force card is marked Unidentified. Blue
+  Book file 8182.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 73, October 1962 list, entry 13
-  verification: verified_ocr
+- text: 'Witnesses: A Salt Lake City cab driver, 52, described by the preparing officer as mature and stable; unnamed here.'
+  origin: source_text
+  ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  pages: p. 1-10
+  verification: verified
+- text: No exhaust or heat waves were seen; naked-eye observation; the account reached the Air Force through the Salt Lake
+    City FBI office and the OSI detachment at Hill AFB (evaluation B-2 on the intelligence report form).
+  origin: source_text
+  ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  pages: p. 3-6
+  verification: verified
+- text: Weather clear, ceiling unlimited, visibility 30 miles; Weather Bureau balloons released at 1700Z and 2300Z were tracked
+    south and west; no air traffic or missile firings in the area were found.
+  origin: source_text
+  ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  pages: p. 3-5
+  verification: verified
+- text: The preparing security specialist wrote that the observer was logical and mature and convinced he had seen a tangible
+    object not identifiable as a conventional plane, and that no explanation had been developed.
+  origin: source_text
+  ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  pages: p. 3-5
+  verification: verified
+- text: The form is signed by the preparing officer and the chief of the security and law enforcement division at Hill AFB.
+  origin: source_text
+  ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+  pages: p. 10
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: round ball, 3 ft diameter
+    detail: Gray and silver; trailing silver wire or cobwebbing with two knots.
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: silver
+    as_written: gray and silver
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: passing_over_observer_reported
+    as_written: passed overhead
+    detail: Approached from the west at about 2,000-3,000 ft at jet speed, passed over the blind, swerved to the south-east
+      (110 degrees), climbed about 45 degrees and vanished in 1-2 seconds.
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
+  - term: course_change_reported
+    as_written: swerved SE, accelerated
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1
+    verification: verified
+  sound:
+  - term: other
+    as_written: sound like a flock of ducks / rushing air like ducks' wings
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
+  size:
+    as_written: 3 ft diameter
+    value: 3 ft across (estimated)
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 1, p. 4
+    verification: verified
+  altitude:
+    as_written: 2000-3000 ft
+    value: 2,000-3,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+    pages: p. 4
+    verification: verified

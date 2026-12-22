@@ -2,9 +2,13 @@ id: bluebook-1962-11-17-tampa-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 74, November 1962 list, entry 22
+  document: doc-bb-1962-11-17-tampa-florida-file-8215
+  pages: p. 1-14
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 74, November 1962 list, entry 22
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 281
     item: file 8215
@@ -19,44 +23,152 @@ source_ref:
     item: 8215 Tampa, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record for which pages carry case text).
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for November 1962)
-    value: '1962-11-17'
-    precision: day
+    as_written: 18/0200Z (card); this past Saturday evening at approximately 9:00 P.M. (letter)
+    value: '1962-11-18T02:00:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 74, November 1962 list, entry 22
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 1, p. 7, p. 8-11
+    verification: verified
+    note: 9 pm Eastern standard time on Saturday 17 November 1962.
+  duration:
+    as_written: 11 to 15 minutes
+    value: 11-15 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 1, p. 9
+    verification: verified
+    note: Approach 3-4 minutes, hover 3-5 minutes, departure 3-5 minutes.
 location:
   as_written: Tampa, Florida
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 74, November 1962 list, entry 22).
+  origin: source_text
+  ref: doc-bb-1962-11-17-tampa-florida-file-8215
+  note: 'The card and the listing give Tampa, the observer''s home town; the report places the farm in Pasco County, about
+    20 miles north of Tampa International Airport. Full wording on the page: front porch of a ranch home, 28 26 N 82 22 W,
+    Pasco County, Florida (letter: between Brooksville and Dade City); card: Tampa, Florida Pages: p. 1, p. 7, p. 8-9.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: observer and his wife
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 7, p. 8-9
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 November 1962 at Tampa, Florida, Blue Book file 8215.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 9 pm on Saturday 17 November 1962 (0200Z on the 18th), a man and his wife on the porch of their ranch home
+  in Pasco County, Florida, watched a cluster of three second-magnitude star-like lights approach from the north-east, hover
+  for 3-5 minutes about 45 degrees up, turn about 90 degrees and leave to the south-east in an irregular "bouncing" formation,
+  over 11-15 minutes in all, without sound. The MacDill base report found no explanation; the Air Force card says Unidentified
+  at this time. The observer wrote again in April 1963 after seeing two similar lights. Blue Book file 8215.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 74, November 1962 list, entry 22
-  verification: verified_ocr
+- text: 'Witnesses: A wholesale furniture firm official, a college graduate and former Marine Corps captain, in the preparing
+    officer''s words; unnamed here.'
+  origin: source_text
+  ref: doc-bb-1962-11-17-tampa-florida-file-8215
+  pages: p. 1-14
+  verification: verified
+- text: 'The card and report describe a clear night (MacDill weather: surface wind 160 at 4, visibility over 15 miles, no
+    clouds); the Tampa radiosonde released at 17/2400Z.'
+  origin: source_text
+  ref: doc-bb-1962-11-17-tampa-florida-file-8215
+  pages: p. 1, p. 10
+  verification: verified
+- text: The preparing officer (an assistant base operations officer) wrote that the observer was completely believable, had
+    sighted some unusual phenomenon beyond the base's capability to explain, and that consultation with the FAA, RAPCON, AC&W,
+    weather and navigation agencies gave no explanation; the letter was signed by the base director of operations, with copies
+    to Eglin AFB and Gunter AFB.
+  origin: source_text
+  ref: doc-bb-1962-11-17-tampa-florida-file-8215
+  pages: p. 10-11
+  verification: verified
+- text: The observer's letter of 17 April 1963 to the Dearborn Observatory director (answering a letter of 7 January 1963
+    that is not in the scan) says that he and his wife saw the same "stars" again in the same part of the sky on Saturday
+    13 April 1963, only two this time instead of three, and wishes a trained observer could see them.
+  origin: source_text
+  ref: doc-bb-1962-11-17-tampa-florida-file-8215
+  pages: p. 12-13
+  verification: verified
+- text: The record card comment reads "UNIDENTIFIED at this time. No indication that the objs presented a threat to the security
+    of the U.S." (the card summary also records an impression of the observer about how the lights moved; that is his, not
+    a finding).
+  as_written: UNIDENTIFIED at this time.
+  origin: source_text
+  ref: doc-bb-1962-11-17-tampa-florida-file-8215
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: three
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 1, p. 8
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: three distinct star-like lights forming a cluster
+    detail: No shape could be established; the letter says two extreme wing-lights and one in the centre, first taken for
+      a plane.
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 8
+    verification: verified
+  light:
+  - color: white
+    as_written: second magnitude star-like lights
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 8
+    verification: verified
+    detail: Size from a pin head to a match head at arm's length; no tail, trail or exhaust.
+  motion:
+  - term: hovering
+    as_written: hovered 3-5 min
+    detail: Approached from the north-east (1-2 o'clock) from 20 to 45 degrees, hovered about 3-5 minutes, turned about 90
+      degrees left, then moved south-east, shrinking and fading to the sky background; relative positions "bounced" on departure.
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 1, p. 8
+    verification: verified
+  - term: rapid_departure
+    as_written: extremely high speed
+    detail: Letter wording; the report speaks of an irregularly controlled departure.
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound or noise audible
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 8
+    verification: verified
+  size:
+    as_written: pin head to the head of a match (at arm's length)
+    value: apparent size, pin head to match head
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-11-17-tampa-florida-file-8215
+    pages: p. 8
+    verification: verified

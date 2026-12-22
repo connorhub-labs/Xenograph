@@ -2,9 +2,13 @@ id: bluebook-1962-08-18-bermuda
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 68, August 1962 list, entry 3
+  document: doc-bb-1962-08-18-bermuda-file-8064
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 68, August 1962 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 275
     item: file 8064
@@ -13,50 +17,160 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-46
     item: file 8064
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 8064); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8064 Bermuda
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record for which pages carry case text).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for August 1962)
-    value: '1962-08-18'
-    precision: day
+    as_written: 18/2100Z
+    value: '1962-08-18T21:00:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 68, August 1962 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 1, p. 2-4
+    verification: verified
+    note: Bright daylight in Bermuda at that hour.
+  duration:
+    as_written: 20 minutes
+    value: 20 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 1
+    verification: verified
+    note: The message says the object was stationary 10-15 minutes and vanished 15-20 seconds after moving off.
 location:
-  as_written: Bermuda
+  as_written: west end of Bermuda (Kindley AFB reporting)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 68, August 1962 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1962-08-18-bermuda-file-8064
+  note: 'Pages: p. 1, p. 2-4.'
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The message names a radio chief announcer and a station owner who saw one object, and a second man from a broadcasting
+      company who saw three; it says more than one witness. Whether the owner and the second man are the same person is not
+      stated.
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 2-4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 August 1962 at Bermuda, Blue Book file 8064. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 2100Z on 18 August 1962, in bright daylight at the west end of Bermuda, a radio chief announcer and a station
+  owner looking at a radio tower under construction saw one bright white, egg-shaped object about 70 degrees up, which stood
+  still for 10-15 minutes and then moved east and vanished in 15-20 seconds; a second man saw three egg-shaped white objects
+  going west. The first account said football size; a follow-up said aspirin size. The Air Force card is marked Unidentified.
+  Blue Book file 8064.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 68, August 1962 list, entry 3
-  verification: verified_ocr
+- text: The preparing officer, a major in the base plans and intelligence office, reported weather clear, wind 220 at 10 kt,
+    visibility 9 miles, scattered cloud at 1,500 and 10,000 ft; investigation found no balloons or other trajectories in the
+    area that could explain it.
+  origin: source_text
+  ref: doc-bb-1962-08-18-bermuda-file-8064
+  pages: p. 2-4
+  verification: verified
+- text: 'Addendum: a second man saw three egg-shaped, not brilliant, white objects going west, not in formation, lower, vanishing
+    over the horizon in 10-15 seconds with wavering movement; the other men did not see them, and he did not see the single
+    object east.'
+  origin: source_text
+  ref: doc-bb-1962-08-18-bermuda-file-8064
+  pages: p. 2-4
+  verification: verified
+- text: The Foreign Technology Division asked follow-up questions (direction, outlines, disappearance, azimuth, size against
+    the sun or moon); the reply says the objects were much smaller than first reported, like an aspirin, and that the three
+    objects were comparable to an F-86 at altitude where trails are common, slightly larger and closer.
+  origin: source_text
+  ref: doc-bb-1962-08-18-bermuda-file-8064
+  pages: p. 5-7
+  verification: verified
+- text: The record card comment reads "Unidentified. Follow up revealed objects were size of aspirin, not football."
+  as_written: Unidentified. Follow up revealed objects were size of aspirin, not football.
+  origin: source_text
+  ref: doc-bb-1962-08-18-bermuda-file-8064
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: three & one
+    status: conflicting
+    candidates:
+    - value: 1
+      as_written: 1 object
+      origin: source_text
+      ref: doc-bb-1962-08-18-bermuda-file-8064
+      pages: p. 2-4
+      verification: verified
+      note: Seen by the announcer and the station owner; moved east.
+    - value: 3
+      as_written: 3 objects
+      origin: source_text
+      ref: doc-bb-1962-08-18-bermuda-file-8064
+      pages: p. 2-4, p. 6-7
+      verification: verified
+      note: Seen by a second man; egg-shaped, going west, not in formation. The card says "three & one".
+  shape:
+  - term: egg
+    as_written: out of round, egg-shaped; football size
+    detail: Sharp outlines while moving; outline not sharp when stationary and very bright.
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 2-4
+    verification: verified
+  light:
+  - color: white
+    as_written: very very bright white glow
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 1, p. 2-4
+    verification: verified
+    detail: The three objects seen by the second man were dull white without reflection.
+  motion:
+  - term: stationary
+    as_written: stationary 10-15 min
+    detail: First seen above the top of a 150-ft radio tower then under construction, about 70 degrees elevation, azimuth
+      280.
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 2-4
+    verification: verified
+  - term: rapid_departure
+    as_written: tremendous speed
+    detail: Moved directly east and vanished in 15-20 seconds; not behind cloud or horizon (no clouds).
+    origin: source_text
+    ref: doc-bb-1962-08-18-bermuda-file-8064
+    pages: p. 2-4
+    verification: verified
+  size:
+    as_written: football size
+    status: conflicting
+    candidates:
+    - value: football size
+      as_written: football size
+      origin: source_text
+      ref: doc-bb-1962-08-18-bermuda-file-8064
+      pages: p. 2-4
+      verification: verified
+      note: First message.
+    - value: aspirin size
+      as_written: size of aspirin, not football
+      origin: source_text
+      ref: doc-bb-1962-08-18-bermuda-file-8064
+      pages: p. 1, p. 6-7
+      verification: verified
+      note: Follow-up answer of 29 August 1962; the card comment records the correction.
