@@ -1,0 +1,205 @@
+id: evt-shaw-afb-south-carolina-1952-10-01
+record_type: event
+event_kind: encounter
+title: 'Shaw AFB, South Carolina, 1 October 1952: bright white light reversing course, RF-80 pilot'
+category: uap
+period:
+  start: '1952-10-01'
+  end: '1952-10-01'
+description: 'On the evening of 1 October 1952 a pilot of an RF-80 flying north-east at 22,000 ft near Shaw AFB, South Carolina,
+  reported one brilliant white light, about an inch across held against the sky, for about 23 minutes. It passed across his
+  nose, stopped, reversed and stopped again, and he could not close on it at full power. The Blue Book file (seven pages,
+  read as page images) holds a record card marked "Unknown", a unit report, a weather extract and a worksheet. The start time
+  is given as 1657 or 1857 EST. Sources are thin: one file, index entries, and a NICAP chronology line that follows the file.
+  No press, skeptic or independent UFO-research account was found.'
+region: Shaw AFB, South Carolina
+members:
+  reports:
+    - bluebook-1952-10-01-shaw-afb-s-c
+  documents:
+    - doc-bb-1952-10-01-shaw-afb-file-2142
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-15
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1952-chronology
+  analyses:
+    - ana-bluebook-1952-10-01-shaw-afb-s-c-af-evaluation
+    - ana-shaw-afb-1952-10-01-bluebook-file-evaluation
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-22'
+write_up: docs/events/shaw-afb-south-carolina-1952-10-01.md
+case_types:
+  - lights
+  - aircrew
+duration:
+  as_written: 23 min (card); 25 minutes (worksheet)
+  approx_minutes: 23
+  source: bluebook-1952-10-01-shaw-afb-s-c
+  note: The worksheet gives 25 minutes and the letter gives a span to about 1920 EST; see cf-shaw-duration.
+witnesses_summary:
+  - role: pilot
+    note: One RF-80 pilot, unnamed here; the report says there were no other known witnesses.
+    source: bluebook-1952-10-01-shaw-afb-s-c
+objects_summary:
+  text: One round, steady brilliant white light, apparent size about an inch, no halo, trail or sound, crossing in front of
+    the plane, stopping and reversing.
+  source: bluebook-1952-10-01-shaw-afb-s-c
+explanation_families:
+  - id: not_identified
+    label: Not identified in the file
+timeline:
+  - when: 1952 (page date not read)
+    start: '1952-10-01'
+    what: NICAP chronology lists the sighting with the Blue Book file number 2142 and 6:57 p.m.
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+    sources:
+      - ref: doc-nicap-1952-chronology
+        strength: located
+  - when: 1 Oct 1952, evening (1657 or 1857 EST; 2357Z)
+    start: 1952-10-01T18:57-05:00
+    what: An RF-80 pilot near Shaw AFB sees a brilliant white light, heading 060 at 22,000 ft, later 16,000 ft; the time is
+      conflicting.
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+    sources:
+      - ref: doc-bb-1952-10-01-shaw-afb-file-2142
+        strength: verified_primary
+  - when: 1 Oct 1952, 1900 local
+    start: 1952-10-01T19:00-05:00
+    what: 'Base weather observation used for the forecaster extract: clear sky, visibility 8 miles.'
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+    sources:
+      - ref: doc-bb-1952-10-01-shaw-afb-file-2142
+        strength: verified_primary
+  - when: 2 Oct 1952
+    start: '1952-10-02'
+    what: Forecaster certifies the weather extract.
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+    sources:
+      - ref: doc-bb-1952-10-01-shaw-afb-file-2142
+        strength: verified_primary
+  - when: 3 Oct 1952
+    start: '1952-10-03'
+    what: Unit report on the sighting is sent to Air Materiel Command.
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+    sources:
+      - ref: doc-bb-1952-10-01-shaw-afb-file-2142
+        strength: verified_primary
+conflicts:
+  - id: cf-shaw-time
+    record: bluebook-1952-10-01-shaw-afb-s-c
+    field: start time
+    status: open
+    description: The card gives 1657 EST and the worksheet 1857 EST (2357Z). The card own GMT line fits 1857, not 1657. The
+      NICAP chronology gives 6:57 p.m.
+    candidates:
+      - value: 1657 EST
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+      - value: 1857 EST (2357Z); NICAP 6:57 p.m.
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+          - doc-nicap-1952-chronology
+  - id: cf-shaw-duration
+    record: bluebook-1952-10-01-shaw-afb-s-c
+    field: duration
+    status: open
+    description: The card and NICAP give 23 minutes, the worksheet 25 minutes, and the letter ends contact about 1920 EST.
+    candidates:
+      - value: 23 min
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+          - doc-nicap-1952-chronology
+      - value: 25 min
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+      - value: start to about 1920 EST (letter)
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+  - id: cf-shaw-radar
+    record: bluebook-1952-10-01-shaw-afb-s-c
+    field: ground radar contact
+    status: open
+    description: The worksheet ticks both "No" and "By Three Sets" for ground radar; the report text says the pilot tried
+      to alert a radar unit without success.
+    candidates:
+      - value: No ground radar contact (worksheet tick; report text)
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+      - value: '"By Three Sets" (worksheet tick)'
+        refs:
+          - doc-bb-1952-10-01-shaw-afb-file-2142
+open_questions:
+  - id: oq-shaw-time
+    question: Which local time is right, 1657 or 1857 EST?
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+  - id: oq-shaw-plane
+    question: Who was the other plane the pilot avoided, and what does enclosure 1 (the teletype sequence) say? It is not
+      in the scan.
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+  - id: oq-shaw-radar
+    question: Was a ground radar unit reached?
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+  - id: oq-shaw-balloon
+    question: What does the lighted-balloon entry with a question mark on the worksheet mean?
+    records:
+      - ana-shaw-afb-1952-10-01-bluebook-file-evaluation
+  - id: oq-shaw-press
+    question: Did any newspaper report the sighting? None was found; South Carolina papers of 2-4 October 1952 need a newspaper-archive
+      search.
+    records:
+      - bluebook-1952-10-01-shaw-afb-s-c
+  - id: oq-shaw-berliner
+    question: Which work by Berliner does the NICAP entry cite?
+    records:
+      - ana-shaw-afb-1952-10-01-bluebook-file-evaluation
+  - id: oq-shaw-date
+    question: When was the card conclusion entered?
+    records:
+      - ana-shaw-afb-1952-10-01-bluebook-file-evaluation
+claims_ledger:
+  - claim: The light crossed in front of the plane, stopped, reversed and stopped again.
+    status_as_written: One pilot account in the unit report and worksheet; no other witness known.
+    refs:
+      - doc-bb-1952-10-01-shaw-afb-file-2142
+  - claim: No balloons were released in the area.
+    status_as_written: Worksheet entry; a lighted-balloon entry with "?" is on the next page.
+    refs:
+      - doc-bb-1952-10-01-shaw-afb-file-2142
+  - claim: The sighting is unidentified.
+    status_as_written: Card "Unknown"; listing UNIDENTIFIED; NICAP and a secondary list repeat it.
+    refs:
+      - doc-bb-1952-10-01-shaw-afb-file-2142
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-chronology
+      - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+  - topic: Time of the sighting
+    earliest: 'Oct 1952 file: 1657 EST on the card, 1857 EST on the worksheet'
+    later: 'NICAP chronology: 6:57 p.m.'
+    refs:
+      - doc-bb-1952-10-01-shaw-afb-file-2142
+      - doc-nicap-1952-chronology
+  - topic: Duration and motion
+    earliest: 'Oct 1952 file: 23 or 25 minutes; crossed in front, stopped, reversed, abrupt turns and a dive'
+    later: 'NICAP chronology: 23 minutes; flew straight, then vertically, hovered, turned abruptly'
+    refs:
+      - doc-bb-1952-10-01-shaw-afb-file-2142
+      - doc-nicap-1952-chronology
+  - topic: Evaluation
+    earliest: 'Oct 1952 file: card "Unknown"'
+    later: 'Case listing: UNIDENTIFIED; NICAP tag BBU 2142'
+    refs:
+      - doc-bb-1952-10-01-shaw-afb-file-2142
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-chronology
