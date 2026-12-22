@@ -2,9 +2,13 @@ id: bluebook-1952-07-30-albuquerque-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 61, July 1952 list, entry 2
+  document: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+  pages: frames 0819-0829
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 61, July 1952 list, entry 2
+    note: Blue Book's case listing, evaluation Unidentified; the entry carries the note CARDS MISSING.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 71
     item: file 1755
@@ -13,49 +17,131 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1755
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The pages at frames 0819-0829
+      are assigned to this entry by inference (see the document record), not by a file number printed on them.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1755 Albuquerque, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Pages read on the page images. They are matched to this entry because a typed Blue Book sheet of 30-31 July 1952
+    sightings (frame 0798 of the same roll) shows Albuquerque as CARD MISSING and Kirtland AFB as Insufficient Data, and
+    the packet just before these pages (30 July, 2315 MST, a 16-year-old observer) carries a record card naming Kirtland
+    AFB. If that reading is wrong, the details below belong to another entry.
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for July 1952)
-    value: '1952-07-30'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 61, July 1952 list, entry 2
-    verification: verified_ocr
+    as_written: 29 July 1952, 2302 MST (first light); about 0015 MST 30 July 1952 (radar squadron)
+    status: conflicting
+    origin: source_text
+    precision: approx_quarter_hour
+    candidates:
+    - value: '1952-07-29T23:02-07:00'
+      as_written: On 29 July 1952 at 2302 MST ... observed a strange light in the western sky
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+      pages: frame 0819
+      verification: verified
+      note: A duty controller at Kirtland AFB with several airmen; a separate Part II sheet gives 2300 MST 29 July for a
+        yellow-orange light, and another about 2150 MST 29 July for oval lights.
+    - value: '1952-07-30T00:15-07:00'
+      as_written: At approximately 0015 MST 30 July 1952, the 769th AC&W Squadron ... was notified
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+      pages: frames 0819-0820
+      verification: verified
+      note: Observed visually and on radar for about 40 minutes per one sheet; the listing's date, 30 July, matches this.
+    note: The packet joins observations at different times; the case listing dates the entry 30 July.
+  duration:
+    as_written: observed for approximately 40 minutes (radar squadron); 10 minutes (observers in the building)
+    status: conflicting
+    origin: source_text
+    precision: approx
+    candidates:
+    - value: about 40 min
+      as_written: Was observed for approximately 40 minutes
+      origin: source_text
+      ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+      pages: frame 0820
+      verification: verified
+    - value: about 10 min
+      as_written: approximately ten (10) minutes
+      origin: source_text
+      ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+      pages: frame 0819
+      verification: verified
+    note: Other sheets give 45 minutes (frame 0826) and 10 minutes (frame 0822).
 location:
   as_written: Albuquerque, New Mexico
   status: known
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 61, July 1952 list, entry 2).
+  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 61, July 1952 list, entry 2). The report says
+    Albuquerque, New Mexico; the observers were at Kirtland AFB and at a radar squadron (the 769th Aircraft Control and
+    Warning Squadron, Continental Divide, New Mexico, about 107 deg 55 min W, 35 deg 21 min N), with the object judged about
+    25 miles from that squadron (frame 0819).
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: Several observers sign separate sheets (about six named on the Part II sheets plus several airmen); the pages do
+      not give one count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 July 1952 at Albuquerque, New Mexico, Blue Book file
-  1755. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - military
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+    pages: frames 0819-0820
+    verification: verified
+    note: Several sheets for the same night give one object; one sheet reports two, and one oval lights in numbers of about
+      ten or more.
+  shape:
+  - term: round
+    as_written: Glowing orb ... 3200 degrees Kelvin
+    detail: The report text says the light traveled slowly in a flat circle and resembled a large light.
+    origin: source_text
+    ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+    pages: frames 0819-0820
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: Yellow-Orange (2300 MST sheet); 3200 degrees Kelvin (0015 sheet)
+    origin: source_text
+    ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+    pages: frames 0820-0821
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: It hovered nearly motionless for a few minutes, and then, it traveled slowly in a flat circle
+    detail: Speed given as 0 to 200 knots; at about 200 knots the light went out and the object disappeared toward the north
+      (frame 0819); one sheet says it flew north after orbiting several times.
+    origin: source_text
+    ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+    pages: frames 0819-0820
+    verification: verified
+  sound:
+  - term: other
+    as_written: Like turbo prop unit (one sheet only)
+    origin: source_text
+    ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+    pages: frame 0820
+    verification: verified
+  altitude:
+    as_written: This object was below 1200 feet overcast
+    value: below about 1,200 ft (overcast level)
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+    pages: frame 0820
+    verification: verified
+    note: Elevation about 14 degrees above the horizon per the same sheet.
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'Observer column: a named private observer, a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 61, July 1952 list, entry 2
@@ -66,3 +152,67 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 61, July 1952 list, entry 2
   verification: verified_ocr
+- text: 'Part I (6 August 1952, prepared by the division''s intelligence officer; "date of information" 5 August, an apparent
+    slip; evaluation box left blank) says the 769th Aircraft Control and Warning Squadron was told by a Kirtland controller
+    at about 0015 MST on 30 July that an unconventional object had been sighted; the squadron made electronic contact and
+    people went outside; the object was seen hovering under a cloud to the east, then moved slowly in a flat circle, and
+    at about 200 knots the light went out and it disappeared to the north; a fighter from the 93rd Fighter Interceptor Squadron
+    was scrambled and saw nothing. Reliability of the observers is called good.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+  pages: frame 0819
+  verification: verified
+- text: 'Further Part II sheets (frames 0822, 0823, 0826-0828) give, for the same night near 0015 MST, observers of the radar
+    squadron who describe one or two lights: faded out of sight, a light with a floating effect that at times seemed to bounce
+    like a rubber ball and at one time with seven or eight smaller lights, and a light that seemed to be spinning around;
+    one of them says it was picked up on radar. Reliability is given as good.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+  pages: frames 0822, 0823, 0826, 0827, 0828
+  verification: verified
+- text: 'A sheet attributed to a captain, with a drawing (frames 0820, 0825): a glowing orb of about 3200 degrees Kelvin
+    seen through 7x50 binoculars, hovering about four minutes, then orbiting a circle about four miles across and heading
+    north at about 200 knots; faint light reflected from the overcast above it and small lights beneath, drawn as reflected
+    from within the object or from something underneath.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+  pages: frames 0820, 0825
+  verification: verified
+- text: 'Separate sheet, 29 July 1952, 2300 MST: one circular yellow-orange light with almost no movement, watched about three
+    minutes with the naked eye and a transit, 240 degrees from Kirtland AFB at an apparent altitude of about 3,000 feet;
+    the light went out; reliability excellent; two aircraft in the base area. Another sheet, 29 July about 2150 MST: about
+    ten or more oval lights, light as bright as stars, maneuvered into a V formation, very rapid, seen about seven seconds
+    at Albuquerque; reliability unknown. The time on the last sheet is faint.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+  pages: frames 0821, 0829
+  verification: verified
+- text: 'The weather is given as scattered clouds on some sheets. The covering letter (frame 0824) is dated 7 August 1952 from
+    the division''s adjutant general, with four enclosures: the report, sworn statements, a drawing and a map. No project
+    record card was among these pages.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-albuquerque-new-mexico-file-1755
+  pages: frames 0821, 0824
+  verification: verified
+- text: 'A typed Blue Book sheet of 30-31 July 1952 sightings (frame 0798 of the same roll, in the file for the San Antonio
+    case) lists Albuquerque, New Mexico (CARD MISSING) with the evaluation Unidentified by row position on the page.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frame 0798
+  verification: verified
+summary: 'About midnight on 29-30 July 1952 military observers at Kirtland AFB and at a radar squadron on the Continental
+  Divide, New Mexico reported a light: one man saw a light in the western sky at 2302 MST on 29 July for about three minutes
+  before it faded; at about 0015 MST on 30 July the radar squadron saw and tracked a glowing round light that hovered under
+  a cloud, then moved in a slow circle at up to about 200 knots and went out, observed for 10 to 45 minutes depending on
+  the sheet. A fighter scrambled saw nothing. The packet also holds sheets for a yellow-orange light and a V of about ten
+  oval lights on 29 July. Blue Book''s case listing evaluates the entry as unidentified. Matching these pages to the entry
+  is an inference (see the source note).'
+privacy:
+  names_removed: true
+  note: The listing and the file name private observers and officers acting in role; private persons stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
