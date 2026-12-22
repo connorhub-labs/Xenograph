@@ -2,9 +2,13 @@ id: bluebook-1950-09-20-kit-carson-colorado
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, September 1950 list, entry 16
+  document: doc-bb-1950-09-20-kit-carson-colorado-case-file
+  pages: p. 1-2
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 28, September 1950 list, entry 16
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 38
     item: file 807
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 807
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (1950-09-9616696-KitCarson-Colo).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 807 Kit Carson, Colorado
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 20 (under the heading for September 1950)
-    value: '1950-09-20'
-    precision: day
+    as_written: '1049 hrs on 20 Sept 1950 (card: 20/1049 LOCAL; hand-written 20/1741Z)'
+    value: 1950-09-20T10:49-07:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 28, September 1950 list, entry 16
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: Mountain Standard Time assumed; the hand-written 1741Z on the card fits that.
+  duration:
+    as_written: over one min
+    value: over 1 min
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1
+    verification: verified
 location:
-  as_written: Kit Carson, Colorado
+  as_written: between Kit Carson and Cheyenne Wells, Colorado (on the road)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 28, September 1950 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+  note: p. 1, p. 2 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 2
+    verification: verified
+    note: The source, driving, and a truck driver who stopped; the source was reported to the Army on 22 September.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 September 1950 at Kit Carson, Colorado, Blue Book
-  file 807. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: five objects (two larger, then three smaller)
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: Spherical; saucer shaped or spherical
+    detail: Described as masses of glowing molten metal, 3 to 7 ft in diameter for the two larger ones.
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - behavior: glow
+    as_written: glowing molten metal ... also internally illuminated
+    detail: The three smaller objects were also internally illuminated.
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: appeared hovering at about 500 ft below cloud ceiling
+    detail: The two larger objects hovered about a minute.
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - term: fast_steady
+    as_written: crossed road at about 200 mph est
+    detail: Three smaller objects came from behind and aligned with the first two.
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - term: ascending
+    as_written: changed to vertical course at high speed ... about 2,000 mph est
+    detail: The five turned away from the earth; the source could not tell whether they moved out of sight or went dark.
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  size:
+    as_written: 3 to 7 ft diameter (the two larger objects)
+    value: about 3-7 ft across (estimate)
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  altitude:
+    as_written: about 500 ft below cloud ceiling
+    value: about 500 ft below the cloud ceiling
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+    pages: p. 2
+    verification: verified
+    note: Height above the ground is not given; the card's altitude entry cannot be read with certainty.
+details:
+- text: The card is hand-marked UNIDENTIFIED. Its date of information is hand-corrected to 20 September (typed 22); the report
+    date entry is not clearly legible.
+  origin: source_text
+  ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+  pages: p. 1
+  verification: verified
+- text: The Fifth Army letter says its regional office in Denver was told on 22 September by a source it calls reliable; it
+    sends the report under the March 1948 Department of the Army letter on such reports and states that no further investigation
+    is contemplated. It is signed by the colonel who was acting assistant chief of staff, G-2 (name blacked out).
+  origin: source_text
+  ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+  pages: p. 2
+  verification: verified
+- text: A hand-written note on the letter refers to page 4 of a news magazine of 29 September 1950 and says the source is
+    a trained observer; the initials are illegible.
+  origin: source_text
+  ref: doc-bb-1950-09-20-kit-carson-colorado-case-file
+  pages: p. 2
+  verification: verified
+summary: 'At 10:49 a.m. on 20 September 1950 a driver between Kit Carson and Cheyenne Wells, Colorado, saw five glowing spherical
+  objects: two larger ones, 3 to 7 ft across, hovered about 500 ft below the cloud ceiling for about a minute, then crossed
+  the road at about 200 mph, joined by three smaller internally lit ones from behind; all five aligned and turned vertical
+  at an estimated 2,000 mph. A truck driver who stopped also saw them. Fifth Army reported it to the Air Materiel Command
+  on 26 September. The project card is hand-marked UNIDENTIFIED.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The source is not named in the copy; the signing officer's name is blacked out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, September 1950 list, entry 16
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

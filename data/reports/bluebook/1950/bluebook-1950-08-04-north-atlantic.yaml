@@ -2,9 +2,13 @@ id: bluebook-1950-08-04-north-atlantic
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 27, August 1950 list, entry 31
+  document: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  pages: frames 0819-0820
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 27, August 1950 list, entry 31
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 37
     item: file 773
@@ -13,50 +17,200 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 773
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the NARA page images (frames 0819-0820).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 773 North Atlantic
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for August 1950)
-    value: '1950-08-04'
-    precision: day
+    as_written: 10:00 am EDT on 4 Aug 50
+    value: 1950-08-04T10:00-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 27, August 1950 list, entry 31
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819
+    verification: verified
+    note: All three statements give 10 a.m.
+  duration:
+    as_written: approximately a minute and a half (master); 15 seconds (chief mate and third mate)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+    candidates:
+    - value: 90 s
+      as_written: approximately a minute and a half
+      origin: source_text
+      ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+      pages: frame 0819
+      verification: verified
+      note: The master, watching through binoculars.
+    - value: 15 s
+      as_written: 15 seconds elapsed
+      origin: source_text
+      ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+      pages: frame 0819, frame 0820
+      verification: verified
+      note: The chief mate's time from first alert to disappearance; the collector's note says it was timed on re-enactment.
 location:
-  as_written: North Atlantic
+  as_written: 39 deg 35' North, 72 deg 24 1/2' West (at sea, North Atlantic)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 27, August 1950 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  note: Position given by the source for the vessel, which was underway from Walton, Nova Scotia, to a U.S. east coast port
+    on a heading of 245 degrees true. frame 0819 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+    note: The master, the chief mate and the third mate each gave a statement.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 August 1950 at North Atlantic, Blue Book file 773.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: a flying object
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+  shape:
+  - term: oval
+    as_written: ovular, cylindrical shaped object
+    detail: Master's wording.
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819
+    verification: verified
+  - term: ellipsoid
+    as_written: an object of elliptic shape looking like half an egg cut lengthwise
+    detail: 'Chief mate: three-dimensional; length about six times the breadth, belly depth possibly 5 ft.'
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819
+    verification: verified
+  - term: ellipsoid
+    as_written: elliptical, not unlike a Japanese diamond box kite in shape
+    detail: 'Third mate: length about six times the breadth, depth two to five feet. One word between ''not'' and ''unlike''
+      is cut or struck on the copy.'
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0820
+    verification: verified
+  light:
+  - color: silver
+    as_written: shiny aluminum color and sparkled in the sunlight
+    detail: The chief mate said metallic white.
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: traveling on a reciprocal course to ours
+    detail: All three gave a course reciprocal to the vessel's and a disappearance into the horizon to the north-east. Speed
+      estimates differ (see details).
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+  - term: wobbling
+    as_written: It wobbled in the air
+    detail: 'Master: a churning or rotary motion; third mate: a spinning or wobbly motion.'
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+  - term: ascending
+    as_written: it seemed to be increasing its speed and ascending
+    detail: The third mate said it reappeared after vanishing at the horizon, ascending faster.
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: The object made no noise
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+  size:
+    as_written: approximately 10 feet in diameter (master); length six times the breadth (chief mate, third mate)
+    value: about 10 ft (master's estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
+    note: The third mate gave no size.
+  altitude:
+    as_written: 50 or 100 feet above the water (master); approximately 70 feet off the water (chief mate)
+    value: 50-100 ft above the water
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819
+    verification: verified
+    note: 'The third mate gave about 70 ft above the horizon at 12 miles. Distances differ: closest approach 1,000 ft (master),
+      10 miles (chief mate), 12 miles (third mate).'
+details:
+- text: The Information Report is graded F-6 (source and content 'cannot be judged') and marked 'unevaluated information'.
+    It names the source as the officers of a motor vessel owned by a Jacksonville, Florida, steamship company (hand-noted
+    as a converted LST), and was distributed on 18 August 1950. Hand-written marks read 'File Grudge' and 'Unid'.
+  origin: source_text
+  ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  pages: frame 0819
+  verification: verified
+- text: 'Weather as given by the master: smooth sea, clear, visibility 14 miles, barometer 30.03.'
+  origin: source_text
+  ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  pages: frame 0819
+  verification: verified
+- text: 'Speed estimates differ: over 25 mph (master), possibly faster than 500 mph (chief mate), about 28 miles in 15 seconds
+    (third mate). The collector''s note records the difference as a ''tremendous discrepancy'' that could not be accounted
+    for, and gives its own figure of 400 to 500 mph from a chart plot that assumes a distance of ten miles.'
+  origin: source_text
+  ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  pages: frame 0819, frame 0820
+  verification: verified
+- text: The chief mate and the third mate each said they saw the object's shadow on the water; the third mate called the sighting
+    one of the most frightening experiences he had had.
+  origin: source_text
+  ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  pages: frame 0819, frame 0820
+  verification: verified
+- text: 'Collector''s note: the chief mate and the third mate were interviewed on 8 August by two intelligence officers and
+    the master (absent then) on 9 August by one of them; the mates re-enacted their positions. The note states that the officers
+    who interviewed the men found them upset and that the men had certainly seen ''some very unusual object which they could
+    not identify''. That is the collector''s own wording, underlined by hand in the file, and an interpretation by the interviewers,
+    not a finding of the project.'
+  origin: source_text
+  ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+  pages: frame 0820
+  verification: verified
+summary: 'At about 10 a.m. on 4 August 1950 the master, chief mate and third mate of a motor vessel on a heading of 245 degrees
+  true, at 39 deg 35'' N, 72 deg 24 1/2'' W, each saw one object off the starboard bow in clear weather: oval or elliptical,
+  silvery or metallic white, 50 to 100 ft above the water, no sound, on a course reciprocal to the vessel''s, vanishing to
+  the north-east, with a wobbling or spinning motion. Estimates of speed ranged from over 25 mph to over 500 mph. The Information
+  Report is dated 18 August; two intelligence officers interviewed the officers on 8 and 9 August.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The three officers are named on the copy, partly blacked out; they are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a source named in the listing (as written).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 27, August 1950 list, entry 31
-  verification: verified_ocr
-  as_written: Ship Marcala
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

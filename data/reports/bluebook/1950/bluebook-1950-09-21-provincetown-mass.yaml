@@ -2,9 +2,13 @@ id: bluebook-1950-09-21-provincetown-mass
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, September 1950 list, entry 18
+  document: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 28, September 1950 list, entry 18
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 38
     item: file 809
@@ -13,58 +17,194 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 809
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (1950-09-9616795-Provincetown-Mass).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 809 Provincetown, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for September 1950)
-    value: '1950-09-21'
-    precision: day
+    as_written: about 0945 hrs, 21 September 1950 (spot report); 0952 EST (OSI sheet); 0950 E (MIT plot); card 21/1450Z
+    status: conflicting
+    precision: approx_quarter_hour
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 1, p. 5, p. 9, p. 10-14
+    verification: verified
+    note: Four times for the same event; the card's 1450Z is 0950 Eastern Standard Time. Nothing is picked.
+    candidates:
+    - value: 1950-09-21T09:45-05:00
+      as_written: about 0945 hrs
+      origin: source_text
+      ref: doc-bb-1950-09-21-provincetown-case-file
+      pages: p. 9, p. 15
+      verification: verified
+      note: OSI spot report; also hand-written on the winds-aloft chart.
+    - value: 1950-09-21T09:50-05:00
+      as_written: 0950 E
+      origin: source_text
+      ref: doc-bb-1950-09-21-provincetown-case-file
+      pages: p. 2, p. 5
+      verification: verified
+      note: MIT plot, and the map listed in the Signal Corps transmittal.
+    - value: 1950-09-21T09:52-05:00
+      as_written: 0952 Eastern Standard Time
+      origin: source_text
+      ref: doc-bb-1950-09-21-provincetown-case-file
+      pages: p. 10-14
+      verification: verified
+      note: OSI record sheet of the interview.
+    - value: 1950-09-21T14:50+00:00
+      as_written: 21/1450Z
+      origin: source_text
+      ref: doc-bb-1950-09-21-provincetown-case-file
+      pages: p. 1
+      verification: verified
+      note: Record card.
+  duration:
+    as_written: 9 Minutes
+    value: 9 min
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 28, September 1950 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: The card's figure; the 1952 letter says the operators lost the target while plotting the jets to 9 minutes, and
+      about one minute of the target's track was used for its speed.
 location:
-  as_written: Provincetown, Mass
+  as_written: between Provincetown, Mass., and the Isle of Shoals; tracked on radar at MIT, Cambridge, Mass.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 28, September 1950 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  note: The card gives Provincetown. The jets flew from Provincetown toward the Isle of Shoals; the first radar contact was
+    at 45 miles, azimuth 285 degrees, in the 1952 letter. p. 9, p. 10-14 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 9, p. 10-14
+    verification: verified
+    note: Three people at the radar scopes (a research associate and two MIT staff). Two jet pilots were on radio and saw
+      nothing.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 September 1950 at Provincetown, Mass, Blue Book file
-  809. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - other
+  - civilian
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 1
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: another plane (?) in the radar beam ... on a converging course
+    detail: Picked up about three minutes after the jets were first plotted, heading about due north, converging on them.
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 3, p. 10-14
+    verification: verified
+  - term: fast_steady
+    as_written: very rapid ... conservatively about 1200 mph
+    detail: Speed estimates differ (see details).
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 10-14
+    verification: verified
+  - term: course_change_reported
+    as_written: a very tight turn to the right ... perfect interceptor pass
+    detail: It overtook and crossed the jets' track about two and a half miles ahead, turned right, passed over or under the
+      flight and headed toward Boston; the 1952 letter says a turn of nearly 270 degrees.
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 10-14
+    verification: verified
+  altitude:
+    as_written: estimated between 25,000-30,000 and 35,000 feet
+    value: about 25,000-35,000 ft (estimate)
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 10-14
+    verification: verified
+    note: Not determined whether above or below the jets, which flew at 30,000 ft (OSI sheet) or 35,000 ft (1952 letter).
+sensors:
+- kind: radar
+  status: known
+  detail: SCR-615-B radar, with the target seen on the R scope and the PPI scope; echo called steady and solid, of moderate
+    strength in the 1950 papers and saturated in the 1952 letter; the echoes merged with the jets' on both scopes.
+  refs:
+  - ref: doc-bb-1950-09-21-provincetown-case-file
+    pages: p. 3, p. 10-14
+    verification: verified
+details:
+- text: The card gives the source as civilian, type Ground-Radar, course varied, photographs no, physical evidence no, the
+    conclusion UNIDENTIFIED with the note that the case is carried as Unidentified, and the summary 'See Case File'.
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 1
+  verification: verified
+- text: The 1950 papers say the jets were two F-86 planes on a wind-measurement run as a favour to the staff weather officer
+    of a fighter wing at Otis AFB, tracked from the MIT campus; the 1952 MIT letter says the jets were F-84s at 35,000 ft,
+    indicated airspeed 250 mph, heading 333 degrees. Nothing in the file settles which.
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 3, p. 10-14
+  verification: verified
+- text: 'Speed: about 1,200 mph and over five g (the associate''s letter of 27 September 1950), about 1,320 mph (OSI record
+    sheet), 22 miles per minute with 11 or 12 g in the turn (MIT letter of 6 October 1952, ''as well as we can figure it'').
+    The associate called the echo excellent and not to be mistaken for anything else, and the turn ''utterly fantastic'';
+    he said the pilots told him later they had seen nothing.'
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 3, p. 4, p. 10-14
+  verification: verified
+- text: The associate said he was asked by the Otis weather officer to keep the matter confidential and that two men from
+    the Boston office of special investigations visited the next day; the OSI record sheet adds that he is also a major and
+    staff weather officer in the Massachusetts Air National Guard, interviewed on 2 October 1950, and that two other MIT staff
+    confirmed seeing the target on the scopes.
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 4, p. 10-14
+  verification: verified
+- text: The OSI spot report of 5 October 1950 gives the evaluation code F-2 and says no further investigation would be made
+    by that district office under AFCSI letter 85 of 8 February 1950.
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 9
+  verification: verified
+- text: The Signal Corps laboratory forwarded the MIT letter in November 1952 as the 'first formal report' on the occurrence,
+    asking that it be handled as restricted; the Signal Corps Intelligence Agency passed it to the Air Technical Intelligence
+    Center on 17 December 1952 asking for advice.
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 2, p. 6, p. 7
+  verification: verified
+- text: The last page is a winds-aloft computation chart with a hand-drawn track and points A, B and C, hand-dated 21 Sept
+    1950, 0945; some handwriting on it is not legible.
+  origin: source_text
+  ref: doc-bb-1950-09-21-provincetown-case-file
+  pages: p. 15
+  verification: verified
+summary: At about 9:50 a.m. on 21 September 1950 the radar operators of an MIT weather radar group, tracking two jets about
+  45 miles out between Provincetown and the Isle of Shoals, picked up one more echo on a converging course. It crossed the
+  jets' track a few miles ahead, made a very sharp turn, passed over or under the flight and headed for Boston. The associate
+  estimated 1,200 to 1,320 mph and several g; the jet pilots saw nothing. The Air Force special-investigations office interviewed
+  him in October 1950; the Signal Corps sent MIT's full letter to the Air Force in 1952. The project card says UNIDENTIFIED.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The MIT research associate and the two staff who confirmed the scope reading are named in the 1950 papers, partly
+    blacked out; they are private persons here and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Ground (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, September 1950 list, entry 18
-  verification: verified_ocr
-  as_written: Ground (RADAR)
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 28, September 1950 list, entry 18
-    verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

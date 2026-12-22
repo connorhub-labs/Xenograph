@@ -9,12 +9,13 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
+  note: The case listing is undated; the stamp on the record card is undated.
 method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
   read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
+- doc-bb-1950-08-04-north-atlantic-marcala-case-file
 evaluation_as_written: UNIDENTIFIED
 points:
 - claim: Blue Book's case listing evaluates this entry as unidentified.
@@ -23,6 +24,9 @@ points:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 27, August 1950 list, entry 31
     verification: verified_ocr
+  - ref: doc-bb-1950-08-04-north-atlantic-marcala-case-file
+    pages: frame 0819, frame 0820
+    verification: verified
   bearing: supports
   verification: verified_ocr
 - claim: A later list of the cases Blue Book left unexplained includes this file.
@@ -32,10 +36,13 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: The listing gives the evaluation without reasons. The record card for this case was not found among the frames;
+  the evaluation rests on the listing. The Information Report carries the hand marks 'File Grudge' and 'Unid' (frame 0819)
+  and a collector's note (frame 0820).
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-21'

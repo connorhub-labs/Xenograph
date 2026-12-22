@@ -2,9 +2,13 @@ id: bluebook-1950-08-24-bermuda
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 27, August 1950 list, entry 46
+  document: doc-bb-1950-08-24-bermuda-case-file
+  pages: frames 0875-0877
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 27, August 1950 list, entry 46
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 37
     item: file 787
@@ -13,58 +17,158 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 787
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read on the NARA page images (frames 0875-0877).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 787 Air radar, Bermuda
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for August 1950)
-    value: '1950-08-24'
-    precision: day
+    as_written: '0004Z (heading: 25 August 1950; the B-29 left Bermuda 1306Z on 24 August)'
+    value: 1950-08-25T00:04+00:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 27, August 1950 list, entry 46
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+    note: The listing and the card date the case 24 August; the report's own heading says 25 August. 0004Z on the 25th is
+      the evening of 24 August at Bermuda local time (an offset of about four hours is assumed, not stated in the file).
+  duration:
+    as_written: about 20 minutes on the scope (0004Z to 0024Z)
+    value: 20 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+    note: Computed from the two times given in the report.
 location:
-  as_written: Bermuda
+  as_written: near Bermuda; 29 deg 40' N, 67 deg 28' W at first contact, 30 deg 15' N, 67 deg 12' W at last contact
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 27, August 1950 list, entry 46).
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  note: frame 0876 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+    note: The radar operator and two officers of the crew watched the scope; a fourth crew member (left scanner) reported
+      a streak of light after the contact was lost.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 August 1950 at Bermuda, Blue Book file 787. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    as_written: a distinct and bright target
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: remained in the same relative position for several minutes ... assume a position in-trail of the B-29
+    detail: 'Reported from radar only: about 1,000 ft below and 1.5 miles ahead at first, same heading and speed; it dropped
+      back, was passed on the left at about 1/4 mile, trailed about five minutes, then overtook the B-29 on the right within
+      1/4 mile.'
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+  - term: course_change_reported
+    as_written: gradual turn to the right and then accelerated rapidly
+    detail: The pilot turned 20 degrees left to see whether it would follow; it did not, and left the scope at 0024Z, estimated
+      400 knots.
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+  altitude:
+    as_written: approximately 1,000 feet below [the B-29] at 10,000 feet
+    value: about 9,000 ft (relative to the B-29)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+    note: Relative to the weather plane, as read from the radar scope; no visual sighting was made.
+sensors:
+- kind: radar
+  status: known
+  detail: Airborne radar APQ-13A in a B-29 weather reconnaissance plane; target confirmed on the scope by the operator and
+    two officers, who said it was a true target and not an echo or false reading.
+  refs:
+  - ref: doc-bb-1950-08-24-bermuda-case-file
+    pages: frame 0876
+    verification: verified
+details:
+- text: The B-29 (373rd Reconnaissance Squadron (VLR) Weather, Bermuda Base Command) left Kindley Air Force Base at 1306Z
+    on 24 August 1950 on a special weather mission and was at 10,000 ft, 192 knots, heading 027 when the operator switched
+    on the radar.
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0876
+  verification: verified
+- text: No visual sighting was made during the time the target was on the scope; visibility was reduced by dusk and the sky
+    was 4/8 covered with towering cumulus, tops about 13,000 ft.
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0876
+  verification: verified
+- text: About three minutes after the target left the scope the left scanner reported a bluish streak passing the left wing
+    from head-on about 1,000 ft below, less brilliant than lightning and, in the report's words, similar in appearance to
+    a meteor's light. The report does not link it to the radar target.
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0876
+  verification: verified
+- text: Radio reception was normal. The operator said he had had some difficulty with the radar before the target appeared
+    but that the set seemed to be working perfectly at the time; the report calls him well qualified (more than three years
+    on this radar type).
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0876, frame 0877
+  verification: verified
+- text: 'A separate item on the last page: on 22 August 1950 eight residents of Bermuda reported an unidentified object over
+    the south-west end of the island, which an investigation is said to have shown to be a weather balloon released by the
+    U.S. weather station. The page does not tie it to this radar contact.'
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0877
+  verification: verified
+- text: The 'HQ MATS comment' says the report rests on the Bermuda Base Command intelligence officer's investigation of the
+    25 August incident in IR-244-50 and that where the two reports conflict this one is correct. The reports were signed by
+    a captain of the MATS intelligence division.
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0877
+  verification: verified
+- text: The record card (frame 0875) is hand-marked UNIDENTIFIED; its typed lines cannot be read.
+  origin: source_text
+  ref: doc-bb-1950-08-24-bermuda-case-file
+  pages: frame 0875
+  verification: verified
+summary: On the evening of 24 August 1950 (0004Z to 0024Z on the 25th) the radar operator of a B-29 weather plane near Bermuda,
+  at 10,000 ft and 192 knots, picked up one bright target about 1,000 ft below and 1.5 miles ahead on the same heading and
+  speed. Over about 20 minutes it dropped back, was passed on the left, trailed the B-29 about five minutes, overtook it on
+  the right, turned right and left the scope at an estimated 400 knots. Two officers confirmed the target on the scope; nothing
+  was seen by eye. About three minutes later a crew member saw a bluish streak pass the left wing. The record card is hand-marked
+  UNIDENTIFIED.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The crew are named on the copy; they are private persons here and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Air (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 27, August 1950 list, entry 46
-  verification: verified_ocr
-  as_written: Air (RADAR)
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 27, August 1950 list, entry 46
-    verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
