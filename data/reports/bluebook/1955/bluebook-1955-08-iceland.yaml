@@ -2,9 +2,13 @@ id: bluebook-1955-08-iceland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 124, August 1955 list, entry 19
+  document: doc-bb-1955-08-11-iceland-file-3699
+  pages: pp. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 124, August 1955 list, entry 19
+    note: Blue Book's case listing; the entry gives place, date and the evaluation.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 131
     item: file 3699
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-23
     item: file 3699
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file belongs on this roll by file number (roll table in the 1976 index). Read through the archive.org copy;
+      frames on the roll were not located.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3699 Iceland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images of an archive.org copy (page numbers below are scan pages).
+category: aerial
 observed:
   start:
-    as_written: '? (entry under the heading for August 1955)'
-    value: 1955-08
-    precision: month
+    as_written: 11/1245Z (card); 11 1245Z (teletype)
+    value: 1955-08-11T12:45Z
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 124, August 1955 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 3
+    verification: verified
+    note: Daytime sighting; the teletype says day.
+  duration:
+    as_written: THREE TO FOUR MIN
+    value: 3-4 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: Iceland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 124, August 1955 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1955-08-11-iceland-file-3699
+  note: The teletype gives a position of 63 deg 58 min 45 sec north, 22 deg 37 min 52 sec west, close to Keflavik; the observer
+    was an officer of the Air Force unit there. (p. 1)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 Witness
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 2
+    verification: verified
+    note: Handwritten on the teletype; the report is by one lieutenant.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated August 1955 (no day printed) at Iceland, Blue Book file
-  3699. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    as_written: approximately twelve
+    value: 12
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 2
+    verification: verified
+    note: Card number field is garbled (p. 1).
+  shape:
+  - term: elongated_cylinder
+    as_written: cigar dash like
+    detail: Shape changed from cigar- or dash-like to egg shape.
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 2
+    verification: verified
+  - term: egg
+    as_written: egg shape
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: gray
+    as_written: appeared to be gray
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: formation
+    as_written: elliptical changing to a wavy line to scattered and back to straight line
+    detail: Objects were first in trail form; speed estimates run from almost hovering to over 1,000 mph.
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 3
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: disappeared into overcast
+    detail: Went out of sight into overcast; the teletype gives this as the end of the sighting.
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: about the radius of a dime
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 2
+    verification: verified
+    note: An apparent size.
+sensors:
+- kind: radar
+  status: known
+  detail: The radar site was out of operation during the sighting.
+  refs:
+  - ref: doc-bb-1955-08-11-iceland-file-3699
+    pages: p. 1, p. 4
+    verification: verified
+details:
+- text: The officer said he just happened to look up; first sighted at about 25 degrees elevation and 330 degrees, then 35
+    to 45 degrees at 150 degrees; observed with no optical aid; weather cloudy, 2,000 ft overcast, 7 miles visibility.
+  origin: source_text
+  ref: doc-bb-1955-08-11-iceland-file-3699
+  pages: p. 3
+  verification: verified
+- text: 'The squadron''s intelligence officer checked: three Navy P2V-7 planes airborne were patrolling northeast and southeast
+    of Iceland; one local C-47 was not in the area; GCA was not monitoring that area; Reykjavik and Keflavik control towers
+    and the Icelandic civil aviation authority had nothing.'
+  origin: source_text
+  ref: doc-bb-1955-08-11-iceland-file-3699
+  pages: p. 4
+  verification: verified
+- text: A typed card comment says the description sounds like birds, however the case was evaluated as UNIDENTIFIED in 1955.
+    The comment is undated and its author is not stated.
+  as_written: Sounds like birds
+  origin: source_text
+  ref: doc-bb-1955-08-11-iceland-file-3699
+  pages: p. 1
+  verification: verified
+summary: At about 12:45Z on 11 August 1955 a lieutenant, an intelligence officer of a fighter interceptor squadron at Keflavik,
+  Iceland, reported about twelve gray objects, changing from cigar-like to egg-shaped and from a trail to a wavy line to scattered
+  and back to a straight line, at speeds from almost hovering to over 1,000 mph, for three to four minutes before they went
+  into overcast. The radar site was out of operation. The record card carries the evaluation UNIDENTIFIED, with a later undated
+  comment that it sounds like birds. Blue Book file 3699.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observers named in the file are private persons and are left out, with their addresses.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 124, August 1955 list, entry 19
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

@@ -2,9 +2,13 @@ id: bluebook-1955-10-11-point-lookout-maryland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 128, October 1955 list, entry 21
+  document: doc-bb-1955-10-11-point-lookout-file-3810
+  pages: pp. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 128, October 1955 list, entry 21
+    note: Blue Book's case listing; the entry gives place, date and the evaluation.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 134
     item: file 3810
@@ -13,50 +17,155 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-24
     item: file 3810
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file belongs on this roll by file number (roll table in the 1976 index). Read through the archive.org copy;
+      frames on the roll were not located.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3810 Point Lookout, Maryland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images of an archive.org copy (page numbers below are scan pages).
+category: aerial
 observed:
   start:
-    as_written: 11 (under the heading for October 1955)
-    value: '1955-10-11'
-    precision: day
+    as_written: 2100Z to 2330Z on 11 October 1955
+    value: 1955-10-11T21:00Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 128, October 1955 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 1, p. 2
+    verification: verified
+    note: Start of a window running to 2330Z; dusk is given as the time of day. The window is 2100Z-2330Z, about 5:00-7:30
+      p.m. in Eastern Daylight Time (zone assumed).
+  duration:
+    as_written: 2 1/2 hours
+    value: 150 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 1, p. 2
+    verification: verified
+    note: The report says the object did not disappear for the period, staying overhead.
 location:
-  as_written: Point Lookout, Maryland
+  as_written: Cornfield Harbor, near Point Lookout, Maryland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 128, October 1955 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1955-10-11-point-lookout-file-3810
+  note: (p. 2, p. 4)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two observers
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+    note: A clerk of Hyattsville and a second man of West Hyattsville, ages unknown; one reported to the Air Force on the
+      advice of friends and co-workers.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 11 October 1955 at Point Lookout, Maryland, Blue Book
-  file 3810. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round
+    detail: Compared to a baseball in apparent size.
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+  light:
+  - color: white
+    as_written: White turning red after sunset
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+  - color: red
+    as_written: turned red in color and emitted sparks
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+  - behavior: color_change
+    as_written: white turning red after sunset
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: disappearing_reappearing_reported
+    as_written: the object itself disappeared and then reappeared
+    detail: As the sparks appeared the object disappeared and reappeared when they dissipated.
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+  sound:
+  - term: roar
+    as_written: Deep roaring sound
+    detail: The report adds that it was not like the sound of a plane.
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 1, p. 2
+    verification: verified
+  size:
+    as_written: Baseball
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-10-11-point-lookout-file-3810
+    pages: p. 2
+    verification: verified
+    note: An apparent size.
+details:
+- text: The course is given as unknown, directly overhead, a circle in the sky directly overhead; the object did not disappear
+    for the period.
+  origin: source_text
+  ref: doc-bb-1955-10-11-point-lookout-file-3810
+  pages: p. 2
+  verification: verified
+- text: After dark the object left a trail of sparks and disappeared; the sparks then dissipated and the ball reappeared.
+  origin: source_text
+  ref: doc-bb-1955-10-11-point-lookout-file-3810
+  pages: p. 1, p. 2
+  verification: verified
+- text: 'Weather very good: no cloud, no thunderstorms, unrestricted visibility; winds aloft are listed (surface 315 degrees
+    6 knots to 45,000 ft 320 degrees 25 knots).'
+  origin: source_text
+  ref: doc-bb-1955-10-11-point-lookout-file-3810
+  pages: p. 2, p. 3
+  verification: verified
+- text: The preparing officer wrote that the observer was curious, told friends and co-workers, who advised that the Air Force
+    would be interested, and hesitated before reporting. In the officer's opinion he was not seeking publicity or recognition,
+    had no aviation experience and made no other observations.
+  origin: source_text
+  ref: doc-bb-1955-10-11-point-lookout-file-3810
+  pages: p. 3
+  verification: verified
+- text: The report cover gives the evaluation as Unevaluated; the record card carries Unknown and UNIDENTIFIED.
+  as_written: Unevaluated
+  origin: source_text
+  ref: doc-bb-1955-10-11-point-lookout-file-3810
+  pages: p. 4
+  verification: verified
+summary: Between 2100Z and 2330Z on 11 October 1955 two men at Cornfield Harbor near Point Lookout, Maryland, reported one
+  round object, baseball-sized in appearance and white turning red after sunset, overhead for two and a half hours. After
+  dark it was said to emit sparks, disappear in a trail of sparks and reappear, with a deep roaring sound. The Air Force report
+  cover says Unevaluated; the record card carries the evaluation UNIDENTIFIED. Blue Book file 3810.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observers named in the file are private persons and are left out, with their addresses.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 128, October 1955 list, entry 21
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

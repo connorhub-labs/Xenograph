@@ -10,13 +10,22 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing and on the project record card; the case file was
+  read on page images. Where the file's officers gave reasons, they are in separate analyses.
 evidence_docs:
+- doc-bb-1955-09-03-bellingham-file-3743
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
+- claim: Unknown box ticked and UNIDENTIFIED typed on the record card; the investigating flight forwarded it as unknown.
+  as_written: unknown
+  evidence:
+  - ref: doc-bb-1955-09-03-bellingham-file-3743
+    pages: p. 1, p. 5
+    verification: verified
+  bearing: supports
+  verification: verified
 - claim: Blue Book's case listing evaluates this entry as unidentified.
   as_written: UNIDENTIFIED
   evidence:
@@ -32,10 +41,12 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+limitations: The listing gives the evaluation without reasons; the reasons, where stated, are in the case file and in the
+  analyses of it. Evaluation date is not shown on the card.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
