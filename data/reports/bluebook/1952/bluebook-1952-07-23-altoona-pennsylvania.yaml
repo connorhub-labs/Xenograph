@@ -2,9 +2,13 @@ id: bluebook-1952-07-23-altoona-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 16
+  document: doc-bb-1952-07-23-altoona-file-1567
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 16
+    note: Blue Book's own case listing (the original index entry).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1567
@@ -13,50 +17,133 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1567
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1567 Altoona, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (report form Part I and Part II, teletype). No record card was seen: the frame
+    where it would stand did not load.'
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for July 1952)
-    value: '1952-07-23'
-    precision: day
+    as_written: approximately 1250 Eastern Daylight Time, 23 July 1952
+    value: 1952-07-23T12:50-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 16
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 1, p. 3
+    verification: verified
+    note: Part II gives the time as 1250 EDT with 1550Z in brackets; 1250 EDT is 1650Z, and the Part II sketch page says 1650.
+      The Zulu figure in brackets is an internal inconsistency in the report.
+  duration:
+    as_written: approximately 20 minutes
+    value: ~20 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Altoona Pennsylvania
+  as_written: above the general area of Altoona, Pa., seen from two F-94B planes at 35,000 to 46,500 ft
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1952-07-23-altoona-file-1567
+  note: 'The controller placed the observing planes at two grid references; the objects were put at 5,000 to 30,000 ft above
+    them (summary: 50,000-80,000 ft). Case file p. 1, p. 3.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 2, p. 3
+    verification: verified
+    note: Two pilots and two radar observers in two F-94B planes, with flying experience of 5 years, 1.5 years, 1 year and
+      9 years.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 July 1952 at Altoona Pennsylvania, Blue Book file
-  1567. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: About 1250 EDT on 23 July 1952 two pilots and two radar observers in two F-94B planes at 35,000-46,500 ft saw for
+  about 20 minutes three silver, shiny objects stacked one above another above the Altoona, Pennsylvania, area, estimated
+  5,000-30,000 ft above them. The top one looked cylindrical and the lower two flat; the observers sketched them differently.
+  They stayed roughly in place; one pilot saw the middle one shift sideways about 30 ft for 45 seconds and return. The squadron's
+  report form carries the evaluation A-1.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out or private persons and are left out; officers are named only by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 16
-  verification: verified_ocr
+- text: The Part I form is from a fighter-interceptor squadron in Delaware, dated 28 July 1952, evaluation A-1, approved by
+    the wing intelligence officer. Weather was clear except for a squall line near the objects that did not limit the sighting;
+    the observers believed no meteorological or other condition could account for it. No photographs could be taken at 46,500
+    ft since the nose could not be raised enough; other fighters and a bomber were in the area; the area controller was told
+    by voice. Statements by the four observers were not prepared.
+  as_written: A-1
+  origin: source_text
+  ref: doc-bb-1952-07-23-altoona-file-1567
+  pages: p. 1, p. 3
+  verification: verified
+- text: A routine teletype from the squadron (the file is stamped as the August follow-up) says no balloon releases were made
+    from the base. A hand note on it reads 'Wilmington, Del 6 Aug 52'.
+  origin: source_text
+  ref: doc-bb-1952-07-23-altoona-file-1567
+  pages: p. 4
+  verification: verified
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: cylindrical and oblong (top object); flat and oblong, egg-shaped but flat, rectangular or almost square (lower
+      two)
+    detail: The four observers agreed on the top object but differed on the two lower ones; each sketched them.
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 2, p. 1
+    verification: verified
+  light:
+  - color: silver
+    as_written: shiny and reflected light as would bright metallic or silver finished surfaces
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: appeared to hover in the same area and hold the same relative position
+    detail: Stacked vertically one above another; one pilot reported the middle object moving out about 30 ft on a horizontal
+      plane for about 45 seconds and back. No sound or exhaust noted.
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no indication of ... sound
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: diameter ... 80 feet with a distance of 40 feet between
+    value: about 80 ft each, if 5,000 ft away
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-altoona-file-1567
+    pages: p. 2
+    verification: verified
+    note: The observers' estimate on the assumption of a 5,000 ft range, based on their experience judging planes at that
+      distance.

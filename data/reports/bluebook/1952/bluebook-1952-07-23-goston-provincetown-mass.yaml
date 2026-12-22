@@ -2,9 +2,13 @@ id: bluebook-1952-07-23-goston-provincetown-mass
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 5
+  document: doc-bb-1952-07-23-boston-provincetown-file-1556
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 5
+    note: Blue Book's own case listing (the original index entry).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1556
@@ -13,50 +17,164 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1556
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1556 Boston-Provincetown, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (teletypes only). The listing''s ''Goston'' is Boston: the file concerns F-94 interceptors
+    over the water between Boston and Provincetown.'
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for July 1952)
-    value: '1952-07-23'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 5
-    verification: verified_ocr
+    as_written: about 0325Z (first teletype), about 0347Z (second and third), 23 July 1952
+    status: conflicting
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 1, p. 2, p. 3, p. 6
+    verification: verified
+    candidates:
+    - as_written: 0325Z 23 July
+      value: 1952-07-23T03:25Z
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: 'Squadron teletype, first page (p. 1): light observed about 15 seconds.'
+    - as_written: 0347Z 23 July
+      value: 1952-07-23T03:47Z
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: Squadron follow-up of 25 July (p. 3) and the Air Defense Command message (230347Z radar contact, p. 2).
+    note: Zulu times; 0347Z on 23 July is 2347 Eastern Daylight Time on 22 July. The listing dates the case 23 July.
+  duration:
+    as_written: visually about 15 seconds; or about 30 seconds visually and about 4 minutes on radar; radar contact about
+      1 minute (ADC message)
+    status: conflicting
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    candidates:
+    - value: ~15 s visual
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: First squadron teletype.
+    - value: ~30 s visual, ~4 min radar
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: Squadron follow-up of 25 July.
+    - value: ~1 min radar contact
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: Air Defense Command message.
 location:
-  as_written: Goston-Provincetown, Mass
+  as_written: over water between Boston and Provincetown, Massachusetts; about 71 W, 42 deg 10 min N (the F-94 at 35,000 ft)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+  note: Case file p. 1, p. 2.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 2
+    verification: verified
+    note: The Air Defense Command message says all five men in three F-94s saw the objects; naval personnel at Squantum (about
+      5 plus 6 callers) and a weather station in Rhode Island reported lights in the same hours.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 July 1952 at Goston-Provincetown, Mass, Blue Book
-  file 1556. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: 'Late on 22 July 1952 (about 0325-0347 Greenwich time on 23 July) F-94 crews of a fighter squadron flying over water
+  between Boston and Provincetown reported a light or lights passing them heading east: white, flashing, or flickering, with
+  a circling blue light, at 26,000 ft by Air Defense Command''s estimate. One crew chased in afterburner and held it on airborne
+  radar for up to a minute before it broke away; another described a round spinning object throwing off blue light that passed
+  over their plane. The teletypes also record bluish-green lights over Squantum naval air station and a white light in Rhode
+  Island. The file''s pages contain only teletypes; no evaluation is on them.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out or private persons and are left out; officers are named only by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 5
-  verification: verified_ocr
+- text: 'Radar: the observer of the first crew picked the object up on the scope at 10-12,000 yards; lock and re-lock were
+    obtained, the pilot closed to 3,000 yards, and the return, about the size of an F-94''s, broke away with a hard break.
+    Another crew''s observer could not make contact on the APG-33. A ground controller at the air defense station could not
+    paint the object.'
+  origin: source_text
+  ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+  pages: p. 6, p. 8
+  verification: verified
+- text: 'Other reports in the same teletype: at Squantum naval air station about 0347Z a man with 4 or 5 others saw two unidentified
+    objects emitting bluish-green light moving north-west across the base for 7-8 minutes at an estimated 40,000-50,000 ft
+    and 800-900 mph, one following the other, both vanishing at the same point; six others phoned in. A Rhode Island weather
+    station at 0120Z saw a white light heading north faster than jet speed. Quonset Point had no planes up and no radar contact;
+    a naval radar was inoperative.'
+  origin: source_text
+  ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+  pages: p. 5
+  verification: verified
+- text: 'Weather: 6,000 ft scattered, visibility 15+ miles, winds aloft 290 degrees 50 knots. Crews'' experience stated: about
+    1,000 hours as observer and 9 years; 1,600 flying hours and 10 years; 250 hours and 1 year. The crew of the second teletype
+    is said to have had this as its second sighting on the same mission.'
+  origin: source_text
+  ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+  pages: p. 4, p. 6, p. 8
+  verification: verified
+- text: A hand note on the squadron teletype, apparently saying 'in another report', and the Air Defense Command message's
+    wording that pilots were to be interrogated on landing suggest further papers; none is in these frames. The Air Force
+    evaluation is not on these pages.
+  origin: source_text
+  ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+  pages: p. 2, p. 5
+  verification: verified
+features:
+  object_count:
+    value: 2
+    status: conflicting
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    candidates:
+    - value: 2
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: 'Air Defense Command message: two objects passed the three F-94s heading east; Squantum saw two.'
+    - value: 1
+      origin: source_text
+      ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+      note: The squadron teletypes describe one light.
+  shape:
+  - term: round
+    as_written: a large round object, spinning (similar to a large pinwheel) and throwing off a blue light
+    detail: Second crew's account (p. 7-8). The first crew saw only a light, possibly like a green navigation light, white
+      and flashing about every two seconds.
+    origin: source_text
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 1, p. 3, p. 8
+    verification: verified
+  light:
+  - color: blue
+    as_written: swishing, circling blue light
+    behavior: flashing
+    detail: Also described as a flickering white light; at Squantum, bluish-green.
+    origin: source_text
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 2, p. 5
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: like a bat out of hell
+    detail: Objects passed the F-94s heading east; one pilot made a 180-degree turn in afterburner and the object also turned
+      and passed over him, then climbed and turned out of sight. Radar lock was gained at 10-12,000 yards, closed to 3,000
+      yards and broke with a hard break right and down.
+    origin: source_text
+    ref: doc-bb-1952-07-23-boston-provincetown-file-1556
+    pages: p. 2, p. 6, p. 8
+    verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: 'Airborne radar on one F-94: lock at 10-12,000 yards, broken at about 3,000 yards.'

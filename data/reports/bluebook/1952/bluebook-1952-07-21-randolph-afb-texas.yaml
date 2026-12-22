@@ -2,9 +2,13 @@ id: bluebook-1952-07-21-randolph-afb-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 19
+  document: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 53, July 1952 list, entry 19
+    note: Blue Book's own case listing (the original index entry).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 62
     item: file 1522
@@ -13,50 +17,123 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1522
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1522 Randolph AFB, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, Air Intelligence Information Report, sketch). The listing's
+    'Randolph AFB' is the reporting unit; the sighting was from Converse, Texas.
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for July 1952)
-    value: '1952-07-21'
-    precision: day
+    as_written: 1630 CST 21 Jul 1952
+    value: 1952-07-21T16:30-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 2, p. 4
+    verification: verified
+    note: Central Standard Time as written on the teletype.
+  duration:
+    as_written: at least 3, not more than 5 seconds
+    value: 3-5 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 5
+    verification: verified
 location:
-  as_written: Randolph AFB, Texas
+  as_written: in front of her home at Converse, Texas, observer facing about north-east
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 53, July 1952 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+  note: Teletype position 29/31N 98/19W with hand corrections to the digits; the object was about 3-4 miles away, slightly
+    above landing B-29s at about 1,500 ft. Case file p. 2, p. 5.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 4, p. 6
+    verification: verified
+    note: A civilian woman, wife of a student officer. Her husband, a bombardier crew member, reported a similar object a
+      week earlier (see details).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 July 1952 at Randolph AFB, Texas, Blue Book file
-  1522. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: About 1630 on 21 July 1952 a civilian woman at Converse, Texas, saw for 3-5 seconds a shiny silver fuselage-shaped
+  object with a pointed nose, no wings and a box-like tail unit, travelling north-west to south-east much faster than B-29s
+  landing at Randolph Air Force Base; it made an abrupt square turn and climbed vertically out of sight, without sound. The
+  wing's report (IR-19-52, evaluation F-3) adds her husband's account of a similar object on 14 July.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out or private persons and are left out; officers are named only by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 19
-  verification: verified_ocr
+- text: The Air Intelligence Information Report (IR-19-52, from the Randolph wing's intelligence officer, dated 23 July 1952)
+    carries the evaluation F-3 and notes this was the fourth report in the San Antonio area in two months; it says the resemblance
+    to the earlier ones was slight.
+  origin: source_text
+  ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+  pages: p. 4
+  verification: verified
+- text: 'Weather: 5,000 ft scattered clouds, 15 miles visibility, wind at 5,000 ft from 150 degrees at 21 knots. No fragments,
+    photographs or interception. Traffic was four B-29s in the local pattern.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+  pages: p. 3, p. 5
+  verification: verified
+- text: 'The report says the woman had been around planes and airfields over three years and that her husband firmly supported
+    her. It also records his own sighting on 14 July 1952 at about 1800 from the nose of a B-29 in the pattern: a silver fuselage-shaped
+    object without wings or tail, level flight in the opposite direction, then a turn and vertical climb of at least 5 seconds,
+    speed estimated well over 1,500 mph; an instructor pilot with him is said to have confirmed it. A margin note reads ''reported
+    in another folder''.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+  pages: p. 6
+  verification: verified
+- text: A hand note 'unk' appears beside the teletype; the record card's conclusion boxes cannot be read.
+  origin: source_text
+  ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+  pages: p. 1, p. 2
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 5
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: elongated fuselage, no wings, protruding box-like empennage, no vertical stabilizer, pointed nose
+    detail: Shiny silver; no trail or exhaust. Sketched on p. 8 with a box-like rear member.
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 2, p. 5, p. 8
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: straight line then violent square corner then straight up
+    detail: North-west to south-east at heading about 140 degrees, same direction as the landing B-29s, much faster than they
+      were; then an abrupt turn up and a vertical climb.
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 2, p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound other than conventional planes (paraphrase)
+    origin: source_text
+    ref: doc-bb-1952-07-21-randolph-afb-converse-file-1522
+    pages: p. 5
+    verification: verified

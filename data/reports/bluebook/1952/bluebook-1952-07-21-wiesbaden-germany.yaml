@@ -2,9 +2,13 @@ id: bluebook-1952-07-21-wiesbaden-germany
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 11
+  document: doc-bb-1952-07-21-wiesbaden-file-1514
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 53, July 1952 list, entry 11
+    note: Blue Book's own case listing (the original index entry).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 62
     item: file 1514
@@ -13,50 +17,135 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1514
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1514 Wiesbaden, Germany
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, report form, two statements, teletype).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for July 1952)
-    value: '1952-07-21'
-    precision: day
+    as_written: 'about 1930 Zebra 21 Jul 1952 (statements: about 1925-1940)'
+    value: 1952-07-21T19:30Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 11
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 2, p. 3, p. 5
+    verification: verified
+    note: Zebra is Greenwich time.
+  duration:
+    as_written: 10 and 15 minutes (two observers)
+    value: 10-15 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 1, p. 5
+    verification: verified
 location:
-  as_written: Wiesbaden, Germany
+  as_written: Wiesbaden, West Zone of Germany (two observers at different places in the town)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 53, July 1952 list, entry 11).
+  origin: source_text
+  ref: doc-bb-1952-07-21-wiesbaden-file-1514
+  note: Case file p. 2, p. 4.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 2, p. 5
+    verification: verified
+    note: A captain (not on flying status) and a woman lieutenant of the Women in the Air Force, seeing it independently from
+      two places.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 21 July 1952 at Wiesbaden, Germany, Blue Book file 1514.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'About 1930 Greenwich time on 21 July 1952 two Air Force officers in Wiesbaden, a captain and a woman lieutenant,
+  independently saw yellowish-white (the lieutenant: reddish) lights. The captain saw four, which burst apart into two pairs;
+  the lieutenant saw two moving east and west. They were in view 10-15 minutes, silent, and vanished behind hills, a building
+  or cloud. The report form carries the evaluation A-2 with a hand note ''unk''; the preparing officer called both observers
+  absolutely reliable.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Witness names are blacked out or private persons and are left out; officers are named only by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 11
-  verification: verified_ocr
-  as_written: Military
+- text: The preparing officer wrote that he considered both observers absolutely reliable and the observations similar from
+    two locations. The Part I form's evaluation box reads A-2 with a hand note 'unk'.
+  as_written: A-2
+  origin: source_text
+  ref: doc-bb-1952-07-21-wiesbaden-file-1514
+  pages: p. 2
+  verification: verified
+- text: 'The captain gave clear sky with visibility over 15 miles and winds aloft 5,000 ft 140/5, 10,000 ft 290/4, 20,000
+    ft 300/15, 30,000 ft 300/20; no photographs or interception. C-47s were flying locally and he was certain it was not a
+    plane; the lieutenant, who has no flying experience, compared the light to about four fuselage lengths of a C-47 she saw
+    soon after. The two accounts differ on the sky: the captain says clear, the lieutenant says the west light vanished into
+    clouds.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-wiesbaden-file-1514
+  pages: p. 3, p. 4
+  verification: verified
+- text: A teletype from the command's headquarters (received 25 July) says the two officers independently sighted 2 and 4
+    objects for 10 and 15 minutes about 1930Z, calls it the same incident, and says speed was slow but the estimate questionable;
+    8 C-47s were flying locally.
+  origin: source_text
+  ref: doc-bb-1952-07-21-wiesbaden-file-1514
+  pages: p. 5
+  verification: verified
+features:
+  object_count:
+    value: 4
+    status: conflicting
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 3, p. 4, p. 5
+    verification: verified
+    candidates:
+    - value: 4
+      origin: source_text
+      ref: doc-bb-1952-07-21-wiesbaden-file-1514
+      note: The captain saw four, which burst apart into two pairs.
+    - value: 2
+      origin: source_text
+      ref: doc-bb-1952-07-21-wiesbaden-file-1514
+      note: The lieutenant saw two reddish lights going east and west.
+  shape:
+  - term: point_light
+    as_written: bright yellowish-white light of indefinite size; light of long slender shape
+    detail: No outline seen, only the light; the teletype says long slender.
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 3, p. 5
+    verification: verified
+  light:
+  - color: yellow
+    as_written: yellowish-white (captain); reddish (lieutenant)
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 3, p. 4
+    verification: verified
+  motion:
+  - term: splitting_reported
+    as_written: burst apart
+    detail: 'Captain: four lights travelling north-north-west to south-south-east and climbing burst apart, two climbing,
+      two levelling off east and west; the east one went behind a hill in about a minute, the other was in sight about 15
+      minutes and dimmed out behind hills. Lieutenant: two lights moved off east and west; the east one vanished behind a
+      building in about 2 minutes, the west one went on about 10 minutes, nose-diving into cloud.'
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 3, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound
+    origin: source_text
+    ref: doc-bb-1952-07-21-wiesbaden-file-1514
+    pages: p. 3, p. 4
+    verification: verified
