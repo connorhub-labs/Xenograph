@@ -2,9 +2,13 @@ id: bluebook-1952-05-01-moses-lake-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 41, May 1952 list, entry 1
+  document: doc-bb-1952-05-01-moses-lake-file-1174
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 41, May 1952 list, entry 1
+    note: Blue Book's case listing; observer column gives two private observers (names left out here).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 51
     item: file 1174
@@ -13,50 +17,157 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1174
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1174 Moses Lake, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, transmittal, intelligence information report, extract from a status
+    report). The intelligence report is faint in places.
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for May 1952)
-    value: '1952-05-01'
-    precision: day
+    as_written: 0532 PST, 1 May 52 (GMT 01/1332Z)
+    value: 1952-05-01T05:32-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 41, May 1952 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 4
+    verification: verified
+    note: Pacific Standard Time as written; the Greenwich time on the card agrees.
+  duration:
+    as_written: 1 1/2 minutes
+    value: 1.5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 3, p. 4
+    verification: verified
 location:
-  as_written: Moses Lake, Washington
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 41, May 1952 list, entry 1).
+  as_written: Moses Lake, Washington (card, overwriting Hanford, Washington); Hanford area (Atomic Energy Commission), Washington
+    (report and status extract)
+  status: conflicting
+  origin: source_text
+  ref: doc-bb-1952-05-01-moses-lake-file-1174
+  note: The card's location line shows Moses Lake written over a crossed-out Hanford. The intelligence report names the area
+    as the Hanford area and gives the weather for Moses Lake; the status extract says Hanford area. The observers' own position
+    is not given in the pages read.
+  candidates:
+  - as_written: Moses Lake, Washington
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 3
+    verification: verified
+  - as_written: Hanford area (AEC), Washington
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 3, p. 4
+    verification: verified
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 3
+    verification: verified
+    note: The card gives the source as employees of the Atomic Energy Commission; the report says two (the number is faint)
+      adult males of unknown reliability who telephoned the report.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 May 1952 at Moses Lake, Washington, Blue Book file
-  1174. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: Shape unknown, but it did not have wings
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: Silver color
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: Straight and level; fairly slow air speed
+    detail: Flew in a straight line away from the observers, heading north-west, according to the report.
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no noise was heard at any time
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: 5,000 ft
+    value: 5,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-01-moses-lake-file-1174
+    pages: p. 3, p. 4
+    verification: verified
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
+- text: 'Observer column of the case listing: two private observers, names left out.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 41, May 1952 list, entry 1
   verification: verified_ocr
+- text: No trail or exhaust was seen. The observers also saw a patrol plane south-west of the object at the same time; the
+    report lists a Hanford patrol plane in the vicinity. No photographs, no radar contacts, no interception.
+  origin: source_text
+  ref: doc-bb-1952-05-01-moses-lake-file-1174
+  pages: p. 3
+  verification: verified
+- text: Weather as stated - clear, 50-mile visibility, light wind from the south at 5 knots (temperature and dew point digits
+    faint). The report lists a white weather balloon released at Yakima, Washington at 0115 PST; the record card says it was
+    doubtful that it was this balloon and that a plane was in the area and was seen by the observers during the sighting
+    (as read, partly faint). The status extract comments that it could have been a plane since early-morning haze would
+    prevent clear observation.
+  origin: source_text
+  ref: doc-bb-1952-05-01-moses-lake-file-1174
+  pages: p. 1, p. 3, p. 4
+  verification: verified
+- text: The information was passed on to a duty controller at an air defense control centre at Hamilton Air Force Base on
+    the day of the report. The 25th Air Division forwarded the report to the Air Technical Intelligence Center on 13 May 1952.
+  origin: source_text
+  ref: doc-bb-1952-05-01-moses-lake-file-1174
+  pages: p. 2, p. 3
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box and "No conclusions" in
+    the summary; the case listing gives the evaluation as Unidentified. The evaluation box of the intelligence report cannot
+    be read.'
+  as_written: No conclusions
+  origin: source_text
+  ref: doc-bb-1952-05-01-moses-lake-file-1174
+  pages: p. 1
+  verification: verified
+summary: 'At 0532 on 1 May 1952 two Atomic Energy Commission employees reported by telephone a silver object, shape not
+  seen but without wings, at about 5,000 ft in the Hanford area, Washington (the card says Moses Lake). It flew in a straight
+  line away from them toward the north-west for 1.5 minutes at fairly slow speed, with no sound or trail; a patrol plane
+  was seen to the south-west. A weather balloon had been released at Yakima four hours earlier. The record card has "Unknown"
+  ticked and "No conclusions".'
+privacy:
+  names_removed: true
+  note: The witnesses' names are blacked out on the copy and the listing names are left out; they stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

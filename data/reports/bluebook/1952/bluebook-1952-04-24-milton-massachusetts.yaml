@@ -2,9 +2,13 @@ id: bluebook-1952-04-24-milton-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 31
+  document: doc-bb-1952-04-24-milton-file-1148
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 31
+    note: Blue Book's case listing; observer column gives three private observers (names left out here).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1148
@@ -13,50 +17,168 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1148
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1148 Milton, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, routing sheet, Office of Special Investigations report with three
+    separate interviews, extract from a status report). The routing sheet is too faint to read.
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for April 1952)
-    value: '1952-04-24'
-    precision: day
+    as_written: between 1430 and 1445 hours, 24 April 1952
+    value: 1952-04-24T14:30-05:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 1, p. 3, p. 4, p. 5, p. 6, p. 8
+    verification: verified
+    note: Eastern Standard Time assumed. The record card gives 1430 local (GMT 1930, which implies EST). The first two witnesses
+      say about 1430; the third says about 1445; the report's synopsis says between 1430 and 1445.
+    candidates:
+    - value: 1952-04-24T14:30-05:00
+      as_written: about 1430 hours
+      origin: source_text
+      ref: doc-bb-1952-04-24-milton-file-1148
+      pages: p. 1, p. 4, p. 5
+      verification: verified
+    - value: 1952-04-24T14:45-05:00
+      as_written: about 1445 hours
+      origin: source_text
+      ref: doc-bb-1952-04-24-milton-file-1148
+      pages: p. 6
+      verification: verified
+  duration:
+    as_written: 1.5 minutes (card); one and one-half to two minutes (interviews)
+    value: 1.5-2 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 31
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 1, p. 4, p. 5, p. 8
+    verification: verified
+    note: The third witness says not more than two minutes.
 location:
-  as_written: Milton, Massachusetts
+  as_written: top of the observation tower on Great Blue Hill, Milton, Massachusetts (about 785 ft above sea level)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1952-04-24-milton-file-1148
+  note: The objects were first seen to the north-west, about two miles from the observer, and moved toward the north-east
+    or east.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 3, p. 6
+    verification: verified
+    note: Three staff members of a radar laboratory, interviewed separately by an Air Force special agent on 29 April 1952.
+      The record card says 2 electronic engineers; the status report says a civilian research technician.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 April 1952 at Milton, Massachusetts, Blue Book file
-  1148. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 1, p. 3, p. 8
+    verification: verified
+    note: One witness did not notice there were two until the first was well into its climb.
+  shape:
+  - term: oval
+    as_written: ovals pulled in at the waist; flat, flexible, square-like; diamond to oval
+    detail: 'The three accounts differ: the first witness described flat, flexible, square-like objects about 10 ft across;
+      the second very thin objects 10-15 ft across with a lip round the edge and no corners; the third a diamond shape
+      when rising and oval after turning, about 20 ft by not more than 3 ft thick.'
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 3, p. 5, p. 6
+    verification: verified
+  light:
+  - color: orange
+    as_written: dark orange or red; dull reddish orange; brick orange, dull
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 1, p. 3, p. 5, p. 6
+    verification: verified
+  motion:
+  - term: wobbling
+    as_written: wobbly, undulating motion
+    detail: Rising rapidly, then travelling on a roughly level path for 4-6 miles, then climbing again at an angle until
+      lost to view. Speed estimates 150, about 200 and 200 mph (the card and status report give a speed of 240 mph, the
+      status-report figure being faint).
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 1, p. 4, p. 5, p. 6, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: producing no sound
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 3, p. 5, p. 6
+    verification: verified
+  altitude:
+    as_written: about 1500 to 2000 ft, then higher
+    value: 1,000-3,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-milton-file-1148
+    pages: p. 4, p. 5, p. 6, p. 8
+    verification: verified
+    note: Estimates differ by witness (first 1500 ft rising to 2000 ft; second about 2000 ft; third 1000 ft rising to about
+      3000 ft).
 details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer.'
+- text: 'Observer column of the case listing: three private observers, names left out.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 40, April 1952 list, entry 31
   verification: verified_ocr
+- text: Seen by eye and then followed through the 6-power telescope. The first witness said the radar on the tower was not
+    working at the time. Each said the objects were not birds, kites or large pieces of paper and resembled no plane
+    known to them; the first said the wobbling motion could not in his view be what drove them.
+  origin: source_text
+  ref: doc-bb-1952-04-24-milton-file-1148
+  pages: p. 4, p. 5, p. 6
+  verification: verified
+- text: Weather as stated - clear, visibility about 70 miles, sun hidden behind high overcast on the opposite side of the
+    sky, wind at the Blue Hill weather station light and variable at 4 mph.
+  origin: source_text
+  ref: doc-bb-1952-04-24-milton-file-1148
+  pages: p. 6
+  verification: verified
+- text: The investigating report says no activity or condition known could account for the sighting, there was no physical
+    evidence, no interception and no identification action. Two copies were forwarded to Air Materiel Command; the district
+    took no further action. Interviews were conducted by an Air Force special agent on 29 April 1952; the sighting was
+    reported to the base Air Provost Marshal on 28 April.
+  origin: source_text
+  ref: doc-bb-1952-04-24-milton-file-1148
+  pages: p. 3, p. 7
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box; the case listing gives
+    the evaluation as Unidentified. The status-report extract says "No conclusions".'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-24-milton-file-1148
+  pages: p. 1, p. 8
+  verification: verified
+summary: 'Between 1430 and 1445 on 24 April 1952 three radar-laboratory staff members on the Great Blue Hill tower, Milton,
+  Massachusetts, saw two dull orange-red flat objects, 10 to 20 ft across by their estimates, rise to the north-west at about
+  2 miles, wobble and undulate on a level path for 4 to 6 miles toward the north-east and climb out of sight, in 1.5 to 2
+  minutes through a 6-power telescope. No sound or trail was reported. The three separate accounts differ on shape and size.
+  The record card has "Unknown" ticked.'
+privacy:
+  names_removed: true
+  note: The witnesses' names are blacked out on the copy and the listing names are left out; one is described as a student
+    and co-operative employee. All stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
