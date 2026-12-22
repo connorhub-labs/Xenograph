@@ -2,57 +2,68 @@ id: bluebook-1952-06-05-albuquerque-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 15
+  document: doc-bb-1952-06-05-albuquerque-file-1256
+  pages: frames 00564-00566
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 15
+    note: Blue Book's case listing; the evaluation is kept as a separate analysis.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1256
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
+      margin by a model; the case file was found on the roll in listing order.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1256
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read on the roll's page images
+      (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1256 Albuquerque, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a very faint record card, a teletype from Kirtland Air Force
+    Base and a one-page Air Intelligence Information Report.'
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for June 1952)
-    value: '1952-06-05'
-    precision: day
+    as_written: 1845 MST, 5 June 1952
+    value: 1952-06-05T18:45-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 15
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frames 00565, 00566
+    verification: verified
+    note: Typed as MST on the teletype; the report gives 1845 without a zone. The report's date of information is 6 June 1952,
+      but its text and the teletype say 5 June.
+  duration:
+    as_written: approximately six seconds
+    value: 6 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frame 00566
+    verification: verified
 location:
-  as_written: Albuquerque, New Mexico
+  as_written: the observer's home near the centre of Albuquerque, New Mexico
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1952-06-05-albuquerque-file-1256
+  note: Frames 00565 and 00566. The report says the address is approximately in the centre of the city; the object was in the southeast quadrant
+    when first seen according to the teletype. The street address is left out.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frame 00566
+    verification: verified
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 5 June 1952 at Albuquerque, New Mexico, Blue Book file
-  1256. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +71,83 @@ details:
   pages: PDF p. 43, June 1952 list, entry 15
   verification: verified_ocr
   as_written: Military
+- text: 'The observer was a staff sergeant of the 4925th Test Group (Atomic), Kirtland Air Force Base, whose work is in the
+    engineering field; the report says his observations from the mechanical viewpoint should be credited as fairly reliable
+    and that he has experience judging altitude and speed by watching F-86s of known speed and altitude. Weather: no clouds,
+    visibility 60 miles (the teletype digit is partly unreadable), easterly winds aloft of 20 mph. No photographs, physical
+    evidence or interception are recorded on the pages read.'
+  origin: source_text
+  ref: doc-bb-1952-06-05-albuquerque-file-1256
+  pages: frames 00565, 00566
+  verification: verified
+- text: 'The report is from the 4901st Support Wing (Atomic) at Kirtland Air Force Base, dated 9 June 1952 and carries evaluation
+    C-3; it was prepared by a major and approved by the wing operations and training officer, and distributed to the Air
+    Technical Intelligence Center. The teletype went to the Director of Intelligence at Air Force headquarters, the Air Technical
+    Intelligence Center and other commands. The record card (frame 00564) is very faint: the place, one object, "Shiny. Round."
+    and part of a comment mentioning 10,000 feet can be read; the conclusion boxes cannot.'
+  as_written: C-3
+  origin: source_text
+  ref: doc-bb-1952-06-05-albuquerque-file-1256
+  pages: frames 00564, 00565, 00566
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frames 00564, 00565, 00566
+    verification: verified
+  shape:
+  - term: round
+    as_written: round in shape, but of indeterminable size
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frame 00566
+    verification: verified
+  light:
+  - behavior: glow
+    as_written: a very shiny luster
+    detail: The teletype calls it a shiny object; no colour is given.
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frames 00565, 00566
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: first sighted at an angle of 80 degrees on its north course which involved no apparent maneuvers or change of altitude
+    detail: Speed given as about five or six times that of an F-86; it crossed above a B-29 or B-50 flying east at about
+      10,000 feet, which the observer took to mean the object was much higher.
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frames 00565, 00566
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: neither made noise nor left a trail
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frame 00566
+    verification: verified
+  altitude:
+    as_written: much greater altitude than the bomber (about 10,000 feet)
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-05-albuquerque-file-1256
+    pages: frames 00565, 00566
+    verification: verified
+    note: No figure for the object; the figure 10,000 feet is the bomber's.
+summary: 'At 1845 on 5 June 1952 a staff sergeant of the 4925th Test Group (Atomic) at his home in Albuquerque, New Mexico,
+  saw for about six seconds one round, very shiny object, without noise or trail, travelling north at about five or six
+  times the speed of an F-86. It crossed above a B-29 or B-50 flying east at about 10,000 feet, and he thought it much higher.
+  The wing at Kirtland Air Force Base reported it on 9 June 1952 (evaluation C-3) and called his observations fairly
+  reliable; the case listing evaluates the case as Unidentified (separate analysis).'
+privacy:
+  names_removed: true
+  note: The sergeant's name and street address are typed on the report and left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

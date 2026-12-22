@@ -2,61 +2,158 @@ id: bluebook-1952-06-01-soap-lake-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 5
+  document: doc-bb-1952-06-01-soap-lake-file-1246
+  pages: frames 00512-00517
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 5
+    note: Blue Book's case listing; the evaluation is kept as a separate analysis.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1246
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
-      two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+      two numbered cases in the Gross list (the NARA margin was read differently or not at all); the case file was found on
+      the roll in listing order.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1246
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read on the roll's page images
+      (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1246 Soap Lake, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a two-page Air Intelligence Information Report from the Military
+    Air Transport Service flight service and two copies of the McChord flight service center teletype. The record card would
+    precede the report; its frame (00511) is not available on the roll copy.'
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for June 1952)
-    value: '1952-06-01'
-    precision: day
+    as_written: 1545 PST, 1 June 1952
+    value: 1952-06-01T15:45-08:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00512, 00513, 00514
+    verification: verified
+    note: Typed as PST on the report and the teletype; Pacific time as typed.
+  duration:
+    as_written: approximately ten minutes
+    value: 10 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00512, 00513
+    verification: verified
 location:
-  as_written: Soap Lake, Washington
+  as_written: Soap Lake, Washington (the observer lived at Ephrata)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1952-06-01-soap-lake-file-1246
+  note: Frame 00513. The report says the observer of Ephrata saw the objects at Soap Lake. The preparing officer notes that Soap Lake is
+    about 5.5 miles from Ephrata on a true bearing of about 35 degrees, and that it is indefinite whether the observer was
+    in Soap Lake or in Ephrata and noted the objects near Soap Lake.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00512, 00513
+    verification: verified
+    note: The first page calls him a civilian observer; a further blacked-out line on frame 00513 follows his name and its
+      content cannot be read.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 June 1952 at Soap Lake, Washington, Blue Book file
-  1246. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'The observer said he had recently seen similar objects in French Morocco; the report says his reliability cannot
+    be judged. The witness was not contacted or interrogated, and the preparing officer thought more information could probably
+    be had by correspondence or interrogation. The report reached the McChord flight service center from the Seattle air
+    route traffic control center at 1956 PST on 1 June; the routing from the observer was not reported but was probably
+    through the Civil Aeronautics Administration communications station at Ephrata.'
+  origin: source_text
+  ref: doc-bb-1952-06-01-soap-lake-file-1246
+  pages: frames 00512, 00513
+  verification: verified
+- text: 'Weather: Ephrata, thin scattered clouds at 25,000 feet, visibility 15 miles; Moses Lake, the same cloud, visibility
+    30 miles, cumulus in all quadrants. One jet plane was reported in the general area at the time. No photographs, no physical
+    evidence and no interception are recorded.'
+  origin: source_text
+  ref: doc-bb-1952-06-01-soap-lake-file-1246
+  pages: frames 00513, 00515
+  verification: verified
+- text: 'The report form is numbered IR-276-52, dated 13 June 1952, and carries evaluation F-3; the McChord teletype is dated
+    4 June 1952 (group FSC 04-F-3). The routed copy carries the stamps of the technical intelligence center and hand notes of
+    its distribution. The record card was not seen (frame 00511 not available).'
+  as_written: F-3
+  origin: source_text
+  ref: doc-bb-1952-06-01-soap-lake-file-1246
+  pages: frames 00512, 00514, 00516
+  verification: verified
+- text: 'Observer column in the case listing: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 43, June 1952 list, entry 5
   verification: verified_ocr
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00512, 00513, 00514
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: three objects, shape and size unknown
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00514, 00516
+    verification: verified
+  light:
+  - behavior: glow
+    as_written: glimmering color
+    detail: No exhaust, contrail or means of motion observed; the teletype says the formation of the objects was unknown.
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00513, 00514
+    verification: verified
+  motion:
+  - term: transit
+    as_written: flying toward the East (azimuth 90) and disappeared in that direction
+    detail: Elevation angle about 60 degrees; no manoeuvres observed; speed and sound unknown.
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00513, 00514
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: sound unknown
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frame 00514
+    verification: verified
+  altitude:
+    as_written: altitude and distance unknown (elevation angle about 60 degrees)
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-01-soap-lake-file-1246
+    pages: frames 00513, 00514
+    verification: verified
+summary: 'At 1545 PST on 1 June 1952 a civilian observer from Ephrata, Washington, saw three objects with a glimmering colour
+  near Soap Lake, flying toward the east at about 60 degrees elevation for approximately ten minutes, with no exhaust or
+  contrail seen. He said he had recently seen similar objects in French Morocco. The Air Force report,
+  numbered IR-276-52 and rated F-3, says his reliability cannot be judged and that he was not interrogated; the case listing
+  evaluates the case as Unidentified (separate analysis).'
+privacy:
+  names_removed: true
+  note: The observer's name is blacked out on the copy and is left out; he is a private person.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

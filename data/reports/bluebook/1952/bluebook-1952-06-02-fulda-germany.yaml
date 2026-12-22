@@ -2,57 +2,66 @@ id: bluebook-1952-06-02-fulda-germany
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 9
+  document: doc-bb-1952-06-02-fulda-file-1250
+  pages: frames 00538-00540
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 9
+    note: Blue Book's case listing; the evaluation is kept as a separate analysis.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1250
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
+      margin by a model; the case file was found on the roll in listing order.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1250
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read on the roll's page images
+      (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1250 Fulda, Germany
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a one-page Air Intelligence Information Report from the 112th
+    Tactical Reconnaissance Squadron and two copies of a map sheet. There is no record card, which agrees with the listing''s
+    note CARDS MISSING.'
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for June 1952)
+    as_written: 2 June 1952 (typed 2-6-52)
     value: '1952-06-02'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+    note: The report gives the date of information and no clock time for the sighting.
+  duration:
+    as_written: not stated
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
 location:
-  as_written: Fulda, Germany
+  as_written: Fulda area, north-east sector of the US Zone of Germany (see map)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1952-06-02-fulda-file-1250
+  note: Frames 00538-00540. Seen from a plane flying at 12,500 feet on a heading of 200 degrees; the map sheets mark the point of observation.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+    note: The photo-navigator; the source box reads flight crew, but the text names only the navigator as having sighted it.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 2 June 1952 at Fulda, Germany, Blue Book file 1250.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -66,3 +75,84 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 43, June 1952 list, entry 9
   verification: verified_ocr
+- text: 'The sighting was made during a joint Air Force and Army photo mission by a photo-navigator of the 112th Tactical
+    Reconnaissance Squadron flying in an RB-26C. The report says the rate of closure with the object was like that in a head-on
+    attack by an F-84. Weather was clear with scattered cumulus at 6,000 feet, temperature minus 5 degrees Celsius at 12,500
+    feet, wind from 240 degrees at 40 knots. The report says the suddenness of the sighting and the crew''s concentration
+    on completing the photo run account for no attempt to photograph the object. It was signed by the squadron commander
+    and lists one enclosure, a map. The report is dated 10 June 1952 (typed 10-6-52), the evaluation box is blank, and a
+    handwritten "Unk" and the word Germany were added by hand.'
+  origin: source_text
+  ref: doc-bb-1952-06-02-fulda-file-1250
+  pages: frame 00538
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: circular or spherical
+    detail: The report says its porcelain-white colour gave no indication of what it was made of.
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+  light:
+  - color: white
+    as_written: porcelain white
+    detail: No exhaust or vapour trails seen.
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moving at a high rate of speed in a northerly direction on what appeared to be a non-deviating heading of about 15 degrees
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: not mentioned in the report
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+  size:
+    as_written: 6 to 8 feet in diameter
+    value: 6-8 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+    note: The report says this may be unreliable, since it assumes the object was at 7,000 feet.
+  altitude:
+    as_written: assumed 7000 feet
+    value: 7,000 ft (assumed)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-02-fulda-file-1250
+    pages: frame 00538
+    verification: verified
+    note: An assumption in the report, not a measurement.
+summary: 'During a joint Air Force and Army photo mission on 2 June 1952, a photo-navigator in an RB-26C at 12,500 feet in the
+  Fulda area of the US Zone of Germany saw a circular or spherical porcelain-white object, estimated at 6 to 8 feet across
+  at an assumed 7,000 feet, moving fast and steadily north on a heading of about 15 degrees with no exhaust or vapour trail;
+  the closure rate was like a head-on F-84 attack. No photograph was attempted. The 112th Tactical Reconnaissance Squadron
+  reported it on 10 June 1952; the case listing evaluates it as Unidentified (separate analysis).'
+privacy:
+  names_removed: true
+  note: The navigator's name is blacked out on the copy; the squadron commander and report preparer are officials in role and are not named here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

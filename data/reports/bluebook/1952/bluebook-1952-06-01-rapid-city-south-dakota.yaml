@@ -2,57 +2,70 @@ id: bluebook-1952-06-01-rapid-city-south-dakota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 1
+  document: doc-bb-1952-06-01-rapid-city-file-1243
+  pages: frames 00495-00499
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 1
+    note: Blue Book's case listing; the evaluation is kept as a separate analysis.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1243
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+      margin by a model; the case file was found on the roll in the order of the listing (the June 1952 summary list, then this case).
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1243
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read on the roll's page images
+      (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1243 Rapid City, South Dakota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a faint record card, a one-page Air Intelligence Information Report
+    from the wing intelligence office at Rapid City Air Force Base, the teletype that sent the report on, and a Strategic Air
+    Command transmittal letter.'
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for June 1952)
-    value: '1952-06-01'
-    precision: day
+    as_written: about 1200 hours, 1 June 1952
+    value: 1952-06-01T12:00-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frame 00496
+    verification: verified
+    note: Mountain time assumed; the offset is a working assumption. The time is typed on the Air Intelligence Information Report (frame 00496). The teletype gives the time as "1" followed
+      by "5" or "3" and two blurred digits (frame 00499), so it may differ; those digits cannot be read.
+  duration:
+    as_written: 15 to 20 seconds
+    value: 15-20 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frames 00496, 00499
+    verification: verified
 location:
-  as_written: Rapid City, South Dakota
+  as_written: on the West Boulevard bridge over Rapid Creek, Rapid City, South Dakota
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1952-06-01-rapid-city-file-1243
+  note: Frames 00496 and 00499. The observer was walking south on the boulevard and had entered the bridge; the objects were east of him.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frame 00496
+    verification: verified
+    note: One airman gave the account. He saw two civilians looking and pointing east and heard them say the objects were
+      probably "flying saucers"; he did not speak with them and they are not otherwise identified.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 1 June 1952 at Rapid City, South Dakota, Blue Book file
-  1243. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +73,93 @@ details:
   pages: PDF p. 43, June 1952 list, entry 1
   verification: verified_ocr
   as_written: Military
+- text: 'The observer was an airman first class with nine years of military service (six in the Air Force), chief teletype
+    operator at the base communications center. His supervisor called him reliable, serious, dependable and highly trustworthy.
+    The report says he could recognise practically all types of Air Force planes, was at first reluctant to talk because he
+    thought people would call him crazy, and stood by his statement that they were not conventional planes. The teletype
+    gives him the same service record and calls him stable, knowledgeable and reliable.'
+  origin: source_text
+  ref: doc-bb-1952-06-01-rapid-city-file-1243
+  pages: frames 00496, 00499
+  verification: verified
+- text: 'Sky partly cloudy, four to five tenths broken; slight wind. The altitude could not be given beyond the remark that
+    the objects were "rather high" (the teletype: "very high"); direction of travel southerly; elevation from the observer
+    about 50 degrees. Small civilian planes were at lower altitude north and east of the city at about the same time.'
+  origin: source_text
+  ref: doc-bb-1952-06-01-rapid-city-file-1243
+  pages: frames 00496, 00499
+  verification: verified
+- text: 'The report is dated 12 June 1952 and carries the evaluation code B-2 in its evaluation box and a handwritten "Unk"
+    beside the title. The teletype was sent on 12 June 1952 from Rapid City Air Force Base (the sender line is partly garbled) to the
+    Director of Intelligence at Air Force headquarters, the Air Technical Intelligence Center and Ent Air Force Base, Colorado,
+    with an information copy to Strategic Air Command; Strategic Air Command sent its copy of the report to the Air Technical Intelligence Center by a letter whose
+    June date is partly unreadable (frame 00498). The record card (frame 00495) is very faint; its conclusion boxes cannot
+    be read. No photographs, physical evidence or interception are recorded on the pages read.'
+  as_written: B-2
+  origin: source_text
+  ref: doc-bb-1952-06-01-rapid-city-file-1243
+  pages: frames 00495, 00496, 00497, 00498, 00499
+  verification: verified
+features:
+  object_count:
+    as_written: five (5) or more
+    value: 5
+    status: known
+    precision: lower_bound
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frames 00496, 00499
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: long and trim, silver colored; "long, sharp and trim, not conventional in design"
+    detail: The teletype gives the length as that of a C-47; the report says the observer did not take them for airplanes.
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frames 00496, 00499
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver colored; light colour, silver
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frames 00496, 00499
+    verification: verified
+  motion:
+  - term: formation
+    as_written: in a sort of box-like formation with a leader in front
+    detail: Neat in appearance; a high rate of speed; no manoeuvres; they disappeared rapidly while moving south, kept in view
+      15 to 20 seconds.
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frames 00496, 00499
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound or exhaust was visible
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frame 00496
+    verification: verified
+  altitude:
+    as_written: they were rather high
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-01-rapid-city-file-1243
+    pages: frames 00496, 00499
+    verification: verified
+    note: The observer gave no figure.
+summary: 'At about 1200 hours on 1 June 1952 an airman crossing a bridge over Rapid Creek in Rapid City, South Dakota, saw
+  five or more long, trim, silver-coloured objects in a box-like formation with a leader, moving south at high speed at
+  an elevation of about 50 degrees. There was no sound or visible exhaust. He kept them in view for 15 to 20 seconds before
+  they disappeared. Two civilians nearby were pointing at them. The wing intelligence office interviewed him on 12 June 1952
+  and its report calls him reliable; the case listing evaluates the case as Unidentified (separate analysis).'
+privacy:
+  names_removed: true
+  note: The airman's name is typed on the report and is left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

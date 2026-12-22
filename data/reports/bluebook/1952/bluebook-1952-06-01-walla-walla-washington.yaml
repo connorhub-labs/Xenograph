@@ -2,61 +2,155 @@ id: bluebook-1952-06-01-walla-walla-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 4
+  document: doc-bb-1952-06-01-walla-walla-file-1245
+  pages: frames 00504-00510
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 4
+    note: Blue Book's case listing; the evaluation is kept as a separate analysis.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1245
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
-      two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+      two numbered cases in the Gross list (the NARA margin was read differently or not at all); the case file was found on
+      the roll in listing order.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1245
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read on the roll's page images
+      (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1245 Walla Walla, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a faint record card, a two-page Air Intelligence Information Report
+    from the Military Air Transport Service flight service, and two copies of the McChord flight service center teletype.'
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for June 1952)
-    value: '1952-06-01'
-    precision: day
+    as_written: 1300 PST, 1 June 1952
+    value: 1952-06-01T13:00-08:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frames 00505, 00506, 00507
+    verification: verified
+    note: Typed as PST on the report and the teletype; Pacific time as typed.
+  duration:
+    as_written: seven seconds
+    value: 7 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frames 00505, 00506
+    verification: verified
 location:
-  as_written: Walla Walla, Washington
+  as_written: the observer's home east-northeast of Walla Walla, Washington
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1952-06-01-walla-walla-file-1245
+  note: Frames 00506 and 00507. The teletype gives the home as east-northeast of Walla Walla; the report's second paragraph says the same.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frames 00505, 00506
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 June 1952 at Walla Walla, Washington, Blue Book file
-  1245. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - military
+  - pilot
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'The observer was a major in the Air Force Reserve; the preparing officer judged from his rank and serial number that
+    he had probably been a rated pilot on active duty from 1942 to 1945 and so should be qualified to recognise movement of planes.
+    The report says the reliability of the witness cannot be judged. He telephoned a Civil Aeronautics Administration station
+    at the Walla Walla city-county airport; it relayed the report by interphone to the Seattle air route traffic control
+    center, which passed it to the McChord flight service center at 2136 PST on 1 June.'
+  origin: source_text
+  ref: doc-bb-1952-06-01-walla-walla-file-1245
+  pages: frames 00505, 00506
+  verification: verified
+- text: 'The preparing officer commented that without a better statement of size or distance the altitude estimate is unreliable
+    and no colour was reported, that "definite airfoil" shows a clear impression of shape the report does not convey, and
+    that movement from south to east in seven seconds, at an assumed 20,000 feet and average elevation angle, would mean a
+    speed above 1,800 miles an hour. Walla Walla weather was clear, visibility 30 miles, cumulus to the east; no plane was
+    reported in the general area; no photographs, no interception. The witness could not be interrogated and the report calls
+    the information incomplete.'
+  origin: source_text
+  ref: doc-bb-1952-06-01-walla-walla-file-1245
+  pages: frames 00505, 00506, 00508
+  verification: verified
+- text: 'The report form carries evaluation F-3, is dated 10 June 1952 and has a handwritten "Unk" beside the title. The
+    teletype (McChord flight service center, 4 June 1952, group FSC 04-F-4) went to the Director of Intelligence at Air Force
+    headquarters, the Air Technical Intelligence Center and other commands. The record card (frame 00504) is faint; it shows
+    one object, a seven-second duration and part of a comment ending "climbing rapidly and disappearing to the east"; its
+    conclusion boxes cannot be read.'
+  as_written: F-3
+  origin: source_text
+  ref: doc-bb-1952-06-01-walla-walla-file-1245
+  pages: frames 00504, 00505, 00507
+  verification: verified
+- text: 'Observer column in the case listing: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 43, June 1952 list, entry 4
   verification: verified_ocr
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frames 00505, 00506
+    verification: verified
+  shape:
+  - term: oval
+    as_written: one small, oval object, with a "definite airfoil"
+    detail: No visible exhaust or contrail, and no visible means of motion.
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frame 00506
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: moved rapidly from Southeast of viewpoint to easterly, climbing rapidly, and disappeared in the east
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frame 00506
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: not mentioned in the report
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frames 00505, 00506
+    verification: verified
+  altitude:
+    as_written: between 10,000 and 15,000 feet
+    value: 10,000-15,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-01-walla-walla-file-1245
+    pages: frames 00506, 00507
+    verification: verified
+    note: The report itself calls this estimate unreliable.
+summary: 'At 1300 PST on 1 June 1952 a major of the Air Force Reserve at his home east-northeast of Walla Walla, Washington,
+  saw one small oval object with what he called a "definite airfoil" and no visible exhaust or contrail. It
+  moved rapidly from the southeast toward the east, climbing, and was lost to view in about seven seconds. He put it at
+  10,000 to 15,000 feet. He reported by telephone to a Civil Aeronautics Administration station and, the report says, could
+  not be interrogated; the report form carries the evaluation F-3 and says his reliability cannot be judged. The case listing evaluates the
+  case as Unidentified (separate analysis).'
+privacy:
+  names_removed: true
+  note: The observer's name, rank detail and telephone number are blacked out or left out; he is a private person.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

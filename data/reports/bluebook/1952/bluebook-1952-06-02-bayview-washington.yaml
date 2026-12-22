@@ -2,61 +2,148 @@ id: bluebook-1952-06-02-bayview-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 8
+  document: doc-bb-1952-06-02-bayview-file-1249
+  pages: frames 00530-00537
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 8
+    note: Blue Book's case listing; the evaluation is kept as a separate analysis.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1249
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
+      margin by a model; the case file was found on the roll in listing order.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1249
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read on the roll's page images
+      (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1249 Bayview, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a faint record card, a cover letter from an Air Force control and
+    warning squadron, three "Report of Unconventional Aircraft" forms, two weather forecasts and a sketch. Only the first
+    form is about Bayview; the second and third concern other observers on the same evening.'
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for June 1952)
+    as_written: report received at 1702 hours PST, 2 June 1952
     value: '1952-06-02'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-02-bayview-file-1249
+    pages: frame 00532
+    verification: verified
+    note: The form gives the time the report reached the station (1702 PST), not the time of the sighting; the time of
+      the sighting is not stated.
 location:
-  as_written: Bayview, Washington
+  as_written: Bayview, Washington (latitude 46 degrees 41 minutes N, longitude 123 degrees 45 minutes W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1952-06-02-bayview-file-1249
+  note: Frame 00532. The report was relayed through a person at Raymond, Washington, to the control and warning station.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-02-bayview-file-1249
+    pages: frame 00532
+    verification: verified
+    note: One man of Bayview, whose name is blacked out. The second and third forms in the file name other observers (see details).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 June 1952 at Bayview, Washington, Blue Book file 1249.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'Observer column in the case listing: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 43, June 1952 list, entry 8
   verification: verified_ocr
+- text: 'The form says the first report described the object at a high altitude with no direction or speed, the only physical
+    observation being a purple colour; it was seen from the ground without optical or electronic aid; the degree of credibility
+    of the observation is "unknown". The form records that no activity or conditions, meteorological or otherwise, were
+    evidenced that might account for the sighting, no physical evidence, no intercept or identification action, and that local
+    planes were airborne. A teletype sequence was listed as an enclosure.'
+  origin: source_text
+  ref: doc-bb-1952-06-02-bayview-file-1249
+  pages: frame 00532
+  verification: verified
+- text: 'The cover letter (4 June 1952, a control and warning squadron at Naselle, Washington, to Air Materiel Command, Air
+    Defense Command and the 25th Air Division) sends one report as an enclosure and has a handwritten "Unk" near the subject.
+    The record card (frame 00530) is very faint: the colour purple, one object and part of a summary and a comment can be
+    seen; the conclusion boxes cannot be read.'
+  as_written: Unk
+  origin: source_text
+  ref: doc-bb-1952-06-02-bayview-file-1249
+  pages: frames 00530, 00531
+  verification: verified
+- text: 'The second form in the file (frame 00533) reports an object seen from Tongue Point Naval Station, Oregon (46 degrees
+    11 minutes N, 123 degrees 52 minutes W) by a naval officer from 2020 PST on 2 June 1952: elongated or sausage shaped
+    at first and later somewhat spherical, white or incandescent, moving westward at an estimated 10 to 20 knots, with magnetic
+    azimuths 320 to 330 degrees, altitude 8,000 to 12,000 feet and range 10 to 15 miles. The form says the observer''s rank
+    and position give his observation "a strong degree of credibility", raises the possibility of an early star, and says
+    he took the object at 2245 PST to be at the position of the star Capella. A fighter was directed toward it and made a
+    "Tally-Ho" at 2129 PST at 25,000 feet, level with the object but at about 50 miles; it returned for lack of fuel and
+    on orders. These details belong to that observer, not to the Bayview report.'
+  origin: source_text
+  ref: doc-bb-1952-06-02-bayview-file-1249
+  pages: frame 00533
+  verification: verified
+- text: 'The third form (frame 00534) reports a spherical object, somewhat larger than a star, white or incandescent, very
+    luminous without scintillating, seen from 2025 PST on 2 June to 0200 PST on 3 June from a station at 2,000 feet elevation
+    (46 degrees 25 minutes N, 123 degrees 47 minutes W) at a magnetic azimuth of about 160 degrees moving to about 190, elevation
+    20 degrees rising to 30; electronic equipment did not track it; a controller observed it periodically; it vanished when
+    weather hid it. The same fighter passage appears. These details belong to that observer, not to the Bayview report.'
+  origin: source_text
+  ref: doc-bb-1952-06-02-bayview-file-1249
+  pages: frame 00534
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-02-bayview-file-1249
+    pages: frame 00530
+    verification: verified
+    note: Read from the faint record card; the Bayview form does not give a number.
+  shape:
+  - term: not_stated
+    as_written: not described
+    origin: source_text
+    ref: doc-bb-1952-06-02-bayview-file-1249
+    pages: frame 00532
+    verification: verified
+  light:
+  - color: violet
+    as_written: the color was purple
+    origin: source_text
+    ref: doc-bb-1952-06-02-bayview-file-1249
+    pages: frames 00530, 00532
+    verification: verified
+  altitude:
+    as_written: at a high altitude
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-02-bayview-file-1249
+    pages: frame 00532
+    verification: verified
+    note: No figure given.
+summary: 'On 2 June 1952 a man at Bayview, Washington, reported an object at high altitude that looked purple; no direction
+  or speed was given, and the report reached an Air Force control and warning station at 1702 PST by way of a person at
+  Raymond. The station''s form says the degree of credibility of the observation is unknown and that nothing was evidenced
+  that might account for it. The same file carries forms for two other observers that evening (a naval officer at Tongue Point,
+  Oregon, and a controller at a station at 46 degrees 25 minutes N), who described a white or incandescent object and a fighter interception.
+  The case listing evaluates the Bayview case as Unidentified (separate analysis).'
+privacy:
+  names_removed: true
+  note: Names are blacked out on the copy; all observers are left unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
