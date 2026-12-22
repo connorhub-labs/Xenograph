@@ -2,61 +2,180 @@ id: bluebook-1963-07-01-glen-ellyn-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 84, July 1963 list, entry 1
+  document: doc-bb-1963-07-01-glen-ellyn-file-8434
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 84, July 1963 list, entry 1
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 291
     item: file 8434
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. Margin file number read by
+      a model; the case file was then found on its roll.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-48
     item: file 8434
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8434 Glen Ellyn, Illinois
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (archive.org scans of NARA microfilm T1206).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for July 1963)
-    value: '1963-07-01'
-    precision: day
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    candidates:
+    - as_written: local 2000 DST, 1 July 1963
+      time_as_written: '2000'
+      value: 1963-07-01T20:00-05:00
+      precision: approx_hour
+      note: Record card (GMT 02/0100Z, consistent with 2000 local daylight time).
+      origin: source_text
+      ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+      pages: p. 1
+      verification: verified
+    - as_written: 10 PM
+      time_as_written: 10 PM
+      value: 1963-07-01T22:00-05:00
+      precision: approx_hour
+      note: FTD Form 164, item 2; Central, daylight saving.
+      origin: source_text
+      ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+      pages: p. 9
+      verification: verified
+    note: A handwritten letter on p. 5 gives "10:00 to 11:00" (partly faint). Nothing is picked.
+  duration:
+    as_written: 1 hr 30 min
+    value: 90 min
+    precision: approx
+    note: 'Card and form both say 1.5 hours; form: fairly certain, by clock, continuous.'
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 84, July 1963 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 1, p. 9
+    verification: verified
 location:
   as_written: Glen Ellyn, Illinois
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 84, July 1963 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+  note: Place name as on the record card; the case listing gives the same.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 3
+    verification: verified
+    as_written: three saw it through a telescope, two without aid
+    note: Form item 31 (others present). Whether the observer is included in these five cannot be told from the form.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 July 1963 at Glen Ellyn, Illinois, Blue Book file
-  8434. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    note: 'Card: one object. Through the telescope the form describes three joined bodies.'
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: row_of_lights
+    as_written: three solid flashing bodies joined together in a straight line
+    detail: 'Through the telescope: three bodies tied by lines of the same colour; the form compares it to "three small bulbs
+      hung together with a cord".'
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 10, p. 12
+    verification: verified
+  light:
+  - color: yellow
+    behavior: flashing
+    count: 3
+    as_written: yellow with reddish tint; reddish aura
+    detail: About the brightness of Venus (card and form); flashes at equal intervals; two flash and then the whole body moves,
+      per the sketch notes.
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 10, p. 11
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moving from 140 deg azimuth to the west over the horizon
+    detail: Steady course; seen again in November and 13 December 1963 (form).
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 1
+    verification: verified
+  - term: stationary
+    as_written: 'stood still: yes'
+    detail: 'Form item 13: stood still yes; suddenly sped up yes; did not disappear while watched with the telescope, then
+      followed unaided until it went below the horizon.'
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 10
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound
+    origin: source_text
+    ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 11
+    verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: Sketches of the track (questionnaire p. 5) and of the three bodies through the telescope and unaided (form item
+    19).
+  refs:
+  - ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+    pages: p. 2, p. 11
+    verification: verified
+details:
+- text: The record card is marked UNIDENTIFIED (Other). Its comments say the speed and duration are too great for a star or
+    planet if the data are correct, the course is wrong for an upper-air balloon, two comets were visible at that season but
+    fainter than magnitude 6, and the nearest celestial object was Saturn. The card carries a struck-out note about a report
+    from an 11-year-old.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+  pages: p. 1
+  verification: verified
+- text: The observer is a boy aged 11 who had studied astronomy for three years and used a 3.4-inch refractor; his father
+    (36) and brother (17) were named as able to confirm. He reported it on 3 July 1963 to NASA at Houston, which passed it
+    to Goddard and the Smithsonian and on to the Air Force. The questionnaire was completed 15 December 1963.
+  origin: source_text
+  ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+  pages: p. 3, p. 4
+  verification: verified
+- text: The case reached the Air Force through a letter postmarked 12 November 1963; the Foreign Technology Division forwarded
+    it on 9 December 1963 and the Office of Information sent Form FTD 164 on 11 December 1963.
+  origin: source_text
+  ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+  pages: p. 5, p. 6, p. 7, p. 8
+  verification: verified
+- text: The letter gives the altitude measured with a theodolite and an azimuth of 140; the first digit of the altitude is
+    overstamped and cannot be read.
+  verification: verified
+  origin: source_text
+  ref: doc-bb-1963-07-01-glen-ellyn-file-8434
+  pages: p. 5
+summary: On 1 July 1963 a boy aged 11 watching with a 3.4-inch telescope in Glen Ellyn, Illinois, reported an object about
+  as bright as Venus that moved from azimuth 140 degrees steadily west over the horizon during about 1.5 hours; through the
+  telescope it looked like three yellow-reddish bodies in a line, flashing. He and others saw it again in November and on
+  13 December 1963. The record card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  minor_involved: true
+  note: The observer is a boy aged 11; his name, family names and address are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 84, July 1963 list, entry 1
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

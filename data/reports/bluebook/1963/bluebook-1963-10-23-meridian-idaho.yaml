@@ -2,62 +2,245 @@ id: bluebook-1963-10-23-meridian-idaho
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 91, October 1963 list, entry 30
+  document: doc-bb-1963-10-23-meridian-file-8603
+  pages: p. 1-16
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 91, October 1963 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 298
     item: file 8603
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. Margin file number read by
+      a model; the case file was then found on its roll.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-49
     item: file 8603
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8603 Meridian, Idaho
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (archive.org scans of NARA microfilm T1206).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for October 1963)
-    value: '1963-10-23'
-    precision: day
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    candidates:
+    - as_written: 23 Oct 1963 (GMT 24/0335Z)
+      value: '1963-10-23'
+      precision: day
+      note: Record card and listing; the teletype gives the observation as "24 Oct 0335Z", night.
+      origin: source_text
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 1, p. 10
+      verification: verified
+    - as_written: the evening of October 24th, 8:45 p.m.
+      value: 1963-10-24T20:45
+      precision: approx_quarter_hour
+      origin: secondary
+      verification: secondary_only
+      note: A periodical clipping in the file (Saucer News, March 1964).
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 12
+    - as_written: The 26 October 1963 Meridian, Idaho sighting
+      value: '1963-10-26'
+      precision: day
+      note: Foreign Technology Division memo of 15 December 1965 (a digit is overwritten).
+      origin: source_text
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 8
+      verification: verified
+    note: The card's GMT 0335Z on 24 October is consistent with the evening of 23 October in Idaho; the other dates are the
+      clipping's and the memo's. Nothing is picked.
+  duration:
+    as_written: 6 Minutes
+    value: 6 min
+    precision: approx
+    note: 'Card and teletype: 4.5 minutes hovering, 1 minute south, 0.5 minute southwest. The clipping says about five minutes.'
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 298
-    verification: verified_ocr
-    note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 8
+    verification: verified
 location:
   as_written: Meridian, Idaho
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 91, October 1963 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1963-10-23-meridian-file-8603
+  note: Place name as on the record card; the case listing gives the same.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    candidates:
+    - as_written: Witness 2 youths and one adult
+      value: 3
+      precision: exact
+      note: Record card.
+      origin: source_text
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 1
+      verification: verified
+    - as_written: At least four people
+      value: 4
+      precision: lower_bound
+      origin: secondary
+      verification: secondary_only
+      note: Periodical clipping.
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 12
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 October 1963 at Meridian, Idaho, Blue Book file 8603.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1
+    verification: verified
+  size:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    candidates:
+    - as_written: GRAPEFRUIT
+      value: grapefruit (apparent size)
+      note: Teletype item A.2 (size); read from a faint copy.
+      origin: source_text
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 10
+      verification: verified
+    - as_written: about 35 feet in diameter
+      value: 35 ft
+      precision: approx
+      origin: secondary
+      verification: secondary_only
+      note: A son's account in the clipping.
+      ref: doc-bb-1963-10-23-meridian-file-8603
+      pages: p. 12
+  altitude:
+    as_written: about eight feet above our willow tree
+    value: ~8 ft above a tree
+    precision: approx
+    origin: secondary
+    verification: secondary_only
+    note: Clipping only; the card gives disappearance at 35 degrees elevation.
+    status: known
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 12
+  shape:
+  - term: football
+    as_written: circular from directly below and football shaped when viewed from the side
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 10
+    verification: verified
+  - term: round
+    origin: secondary
+    verification: secondary_only
+    as_written: perfectly round
+    detail: Clipping, seen in the dark.
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 12
+  light:
+  - color: red
+    behavior: flashing
+    count: 1
+    as_written: one small quick red flash from the side of the object
+    detail: Shiny metallic body (card).
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 10
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovered four and one half minutes over observers
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 8
+    verification: verified
+  - term: ascending
+    as_written: gained altitude (amount not determined)
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 8
+    verification: verified
+  - term: course_change_reported
+    as_written: flew south for one minute, changed heading to southwest, flew southwest one half minute
+    detail: Disappeared behind houses and trees at about 35 degrees elevation; approached from the southeast.
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 8
+    verification: verified
+  sound:
+  - term: other
+    as_written: deep, pulsating, loud, extremely irritating sound
+    origin: source_text
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 1, p. 8, p. 10
+    verification: verified
+  - term: hum
+    origin: secondary
+    verification: secondary_only
+    as_written: a very deep humming noise
+    detail: Clipping.
+    ref: doc-bb-1963-10-23-meridian-file-8603
+    pages: p. 12
+details:
+- text: 'The record card is marked Other: UNIDENTIFIED (faint). Its comments say the description indicates a helicopter, but
+    checks with the FAA and military units show no helicopter flights consistent with the date and time.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-10-23-meridian-file-8603
+  pages: p. 1
+  verification: verified
+- text: The teletype says the flight characteristics and noise indicate a helicopter, but the observers are sure it was not
+    one; a check with the FAA and military and civilian helicopter units found no flights consistent with time, date and area;
+    the sighting was not due to weather phenomena. It was observed from the ground at night, reported by the 9th SAW and received
+    30 October 1963.
+  origin: source_text
+  ref: doc-bb-1963-10-23-meridian-file-8603
+  pages: p. 10, p. 11
+  verification: verified
+- text: The 15 December 1965 memo says the sighting is carried in Air Force files as "unidentified" and has the normal characteristics
+    of a helicopter observation; the observer gave no size or speed estimate and the information came through teletype channels,
+    so Form FTD 164 was not used.
+  origin: source_text
+  ref: doc-bb-1963-10-23-meridian-file-8603
+  pages: p. 8
+  verification: verified
+- text: A clipping from a UFO periodical (March 1964) says a family (a woman and her two sons) saw the object hover about
+    eight feet above a willow tree and that the family and the FAA discounted a helicopter; a red light on its side flashed
+    once.
+  origin: secondary
+  verification: secondary_only
+  ref: doc-bb-1963-10-23-meridian-file-8603
+  pages: p. 12
+- text: The 1967 correspondence between the Foreign Technology Division, Strategic Air Command, the 67th Tactical Reconnaissance
+    Wing and the 9th Strategic Reconnaissance Wing concerns declassifying the teletype; the records of the 9th SAW were reported
+    destroyed or retired and the message was declassified on 27 December 1967.
+  origin: source_text
+  ref: doc-bb-1963-10-23-meridian-file-8603
+  pages: p. 2, p. 3, p. 4, p. 5, p. 6, p. 7, p. 9, p. 13, p. 14, p. 15, p. 16
+  verification: verified
+summary: On the evening of 23 October 1963 (24 October by the clock used on the card) several people at Meridian, Idaho, saw
+  a shiny metallic object, circular from below and football-shaped from the side, hover over them for 4.5 minutes making a
+  deep, loud, pulsating sound, show one red flash from its side, then climb, go south for a minute and southwest for half
+  a minute and vanish behind houses and trees; in all six minutes. The card counts two youths and an adult; a clipping says
+  at least four. The card is marked Unidentified; the file notes a helicopter was suspected but no flight was found.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  minor_involved: true
+  note: Two of the witnesses are youths and are not named; the adults' names, addresses and the teletype's name field are
+    blacked out and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 91, October 1963 list, entry 30
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

@@ -2,62 +2,137 @@ id: bluebook-1963-08-13-st-galen-switzerland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 88, August 1963 list, entry 10
+  document: doc-bb-1963-08-13-st-gallen-file-8514
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 88, August 1963 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 295
     item: file 8514
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. Margin file number read by
+      a model; the case file was then found on its roll.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-49
     item: file 8514
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8514 St. Calen, Switzerland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (archive.org scans of NARA microfilm T1206).
+category: aerial
 observed:
   start:
-    as_written: 13-14 (under the heading for August 1963)
-    value: '1963-08-13'
-    precision: range
+    as_written: 13-14 Aug 1963, GMT 14/1904Z
+    value: 1963-08-14T19:04Z
+    precision: approx_hour
+    note: Card; the letter puts the burst at about 20.04 local time on the second evening and says the same object was seen
+      the evening before.
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 88, August 1963 list, entry 10
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1, p. 2
+    verification: verified
+  duration:
+    as_written: 6 min
+    value: 6 min
+    precision: approx
+    note: 'Card: 6 minutes. The letter''s second-evening account adds up to about 5.5 minutes (4 + 1 + 0.5).'
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1, p. 2
+    verification: verified
 location:
   as_written: St. Galen, Switzerland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 88, August 1963 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1963-08-13-st-gallen-file-8514
+  note: Place name as on the record card; the case listing gives the same.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The letter is written in the plural ("we") but gives no number; the signatures are blacked out.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 August 1963 at St. Galen, Switzerland, Blue Book
-  file 8514. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    note: One object seen on each of two evenings.
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1
+    verification: verified
+  altitude:
+    as_written: 15,000-18,000 ft (13 Aug); 7,500-10,000 ft (14 Aug)
+    value: 15000-18000 ft (13 Aug); 7500-10000 ft (14 Aug)
+    precision: range
+    note: Witness estimates for each evening.
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - behavior: glow
+    as_written: glowing like a small fireball
+    detail: 'Second evening: stopped glowing after about 4 minutes; a dark flying object seen with binoculars; glowed again
+      after about a minute; after about 30 seconds the glow grew to a fireball about five times as large.'
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: transit
+    as_written: rose over the mountains
+    detail: Constant speed and height on the first evening; the second evening rose at the same point, a little lower, the
+      same direction.
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1, p. 2
+    verification: verified
+  - term: explosion_reported
+    as_written: fell apart like a festival firework
+    detail: Burst at about 20.04; the writers estimated glowing parts fell near Toggenburg.
+    origin: source_text
+    ref: doc-bb-1963-08-13-st-gallen-file-8514
+    pages: p. 1, p. 2
+    verification: verified
+details:
+- text: 'The card is marked Other: UNIDENTIFIED (typed). Its summary says "missile or satellite" at an estimated 15-18,000
+    ft and describes an identical sighting the following night.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-08-13-st-gallen-file-8514
+  pages: p. 1
+  verification: verified
+- text: The letter went to NASA in Washington on a firm's letterhead (name blacked out); the writers ask whether a low-flying
+    satellite could be responsible and mention "silly talk" in the newspapers; nothing was seen on the Thursday.
+  origin: source_text
+  ref: doc-bb-1963-08-13-st-gallen-file-8514
+  pages: p. 2
+  verification: verified
+- text: The mail section stamped it 19 August 1963 and a handwritten routing note passes it on; the Air Force information
+    sheet of 25 February 1964 says the Air Force was unable to evaluate the sighting and carried it as unidentified.
+  origin: source_text
+  ref: doc-bb-1963-08-13-st-gallen-file-8514
+  pages: p. 3
+  verification: verified
+summary: On the evenings of 13 and 14 August 1963 observers at St. Gallen, Switzerland, saw an object glowing like a small
+  fireball cross the sky above the mountains at constant speed; on the second evening it stopped glowing for about a minute,
+  glowed again, grew to a larger fireball and burst "like a festival firework" at about 20.04. They estimated 15,000-18,000
+  ft the first evening and 7,500-10,000 ft the second. The card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  minor_involved: false
+  note: The writers' names and the firm are blacked out; they stay unnamed. The information sheet names a recipient, who is
+    not recorded here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 88, August 1963 list, entry 10
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

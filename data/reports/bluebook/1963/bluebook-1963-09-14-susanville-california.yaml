@@ -2,61 +2,197 @@ id: bluebook-1963-09-14-susanville-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 89, September 1963 list, entry 18
+  document: doc-bb-1963-09-14-susanville-file-8548
+  pages: p. 1-16
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 89, September 1963 list, entry 18
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 296
     item: file 8548
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. Margin file number read by
+      a model; the case file was then found on its roll.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-49
     item: file 8548
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8548 Susanville, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (archive.org scans of NARA microfilm T1206).
+category: aerial
 observed:
   start:
-    as_written: 14 (under the heading for September 1963)
-    value: '1963-09-14'
-    precision: day
+    as_written: 14 Sept 1963, 3:15-3:30 PM, Pacific, daylight saving
+    value: 1963-09-14T15:15-07:00
+    precision: approx_quarter_hour
+    note: 'Card: local 1515 (GMT 14/2315Z, which fits standard rather than daylight time by an hour). The witness checked
+      his watch after the objects disappeared: 1535.'
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 89, September 1963 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1, p. 14
+    verification: verified
+  duration:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    candidates:
+    - as_written: 10 minutes
+      value: 10 min
+      precision: approx
+      note: Card; form item 5 ("Appr. 10", fairly certain, estimated).
+      origin: source_text
+      ref: doc-bb-1963-09-14-susanville-file-8548
+      pages: p. 1, p. 14
+      verification: verified
+    - as_written: approximately four minutes
+      value: 4 min
+      precision: approx
+      note: Teletype report, faint line; read with some doubt.
+      origin: source_text
+      ref: doc-bb-1963-09-14-susanville-file-8548
+      pages: p. 8
+      verification: verified
 location:
   as_written: Susanville, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 89, September 1963 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1963-09-14-susanville-file-8548
+  note: Place name as on the record card; the case listing gives the same.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    note: A man aged 58 and his foster son (a boy); the form says the boy saw the same objects.
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 3, p. 4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 September 1963 at Susanville, California, Blue Book
-  file 8548. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    note: One round object and one long, cigar-shaped object.
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: round object
+    detail: Perfect sphere with no appendage; about the size of a nickel at arm's length (teletype).
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1, p. 8, p. 15
+    verification: verified
+  - term: elongated_cylinder
+    as_written: cigar shaped
+    detail: About the size of a dime and four inches long at arm's length (teletype); tapered nose, wider near the back, small
+      "fins" along each side (form sketch).
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1, p. 8, p. 15
+    verification: verified
+  light:
+  - color: silver
+    behavior: steady
+    as_written: silvery, lighter than polished aluminum
+    detail: Both objects translucent but not transparent; edges sharply outlined.
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 14, p. 15
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: erratic
+    detail: Round object moved slowly on a rambling course with stops, first overhead, southwest.
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1, p. 8, p. 15
+    verification: verified
+  - term: course_change_reported
+    as_written: 90 degree turn to the left and accelerated
+    detail: Left a yellowish-brown trail (form) / brownish trail (teletype).
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 8, p. 15
+    verification: verified
+  - term: joining_reported
+    as_written: appeared to become part of long object
+    detail: The round object did not pass the long one; the card says it either attached itself or disappeared.
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1, p. 15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: absolutely no audible sound from either object
+    origin: source_text
+    ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 1, p. 15
+    verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: Sketches of both objects and of the path (questionnaire p. 5-6 of the form; form item 19).
+  refs:
+  - ref: doc-bb-1963-09-14-susanville-file-8548
+    pages: p. 3, p. 15
+    verification: verified
+details:
+- text: 'The record card is marked Other: UNIDENTIFIED. Its comments say the long object is probably a plane and the round
+    object is carried as unidentified because no known object or phenomenon has the reported characteristics (the card text
+    is partly faint).'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-09-14-susanville-file-8548
+  pages: p. 1
+  verification: verified
+- text: The witness is a man aged 58 with 37 years in the U.S. Forest Service training fire lookouts, wartime aircraft-observation
+    work and seven years as a Forest liaison officer to Stead AFB; he chose to keep watching rather than fetch binoculars.
+  origin: source_text
+  ref: doc-bb-1963-09-14-susanville-file-8548
+  pages: p. 4
+  verification: verified
+- text: He asked his foster son, a boy, to look; the boy saw both objects. The form also says the round object "disappeared
+    to reappear to foster son at 1755 Hrs", which the witness did not see.
+  origin: source_text
+  ref: doc-bb-1963-09-14-susanville-file-8548
+  pages: p. 5, p. 14
+  verification: verified
+- text: Stead AFB's flying safety officer's paragraphs say local police and the sheriff could not find another witness, the
+    provost marshal at the Sierra Army Depot had no reports, air defense sectors at Reno and Portland and a radar squadron
+    reported no sighting or exercise, and the aerospace research office at Chico had released no balloons; the officer felt
+    sure the witness saw something but the investigation found no possible cause. A handwritten margin note and a slip read
+    "No balloon", and a Foreign Technology Division letter says it could not identify a balloon launch in the Susanville area
+    for that date.
+  origin: source_text
+  ref: doc-bb-1963-09-14-susanville-file-8548
+  pages: p. 9, p. 10, p. 11
+  verification: verified
+- text: The completed Form 164 was returned by Stead AFB on 24 October 1963 after a request dated 15 October 1963.
+  origin: source_text
+  ref: doc-bb-1963-09-14-susanville-file-8548
+  pages: p. 12, p. 13
+  verification: verified
+summary: On the afternoon of 14 September 1963 a Forest Service man aged 58 near Susanville, California, and his foster son
+  saw a round, silvery, translucent object move slowly overhead with stops, then make a 90-degree turn and accelerate, leaving
+  a brownish trail, to meet a long cigar-shaped object coming from the north; the round object appeared to join it and both
+  faded out of sight, silent. He estimated 10 minutes (the teletype says about four). Stead AFB found no other witness and
+  no balloon. The card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  minor_involved: true
+  note: The witness is a private person and stays unnamed; his foster son is a boy and is not named. Names and addresses are
+    blacked out on the copy.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 89, September 1963 list, entry 18
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
