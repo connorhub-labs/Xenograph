@@ -2,69 +2,182 @@ id: bluebook-1953-02-17-port-austin-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 5
+  document: doc-bb-1953-02-17-port-austin-file-2419
+  pages: scans n000-n037
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 84, February 1953 list, entry 5
+    note: Blue Book's case listing; two observer lines, evaluations Astro (Venus) and Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 93
     item: file 2419
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+      margin by a model; not cross-checked, may be off by one entry. The file opened under this number is the Port Austin case.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-17
     item: file 2419
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 2419); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2419 Port Austin, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, squadron report, two statements, Electronics Data Sheet, Air Technical
+    Intelligence Center summary and correspondence). The log extract, track overlay and most teletypes were seen only on a
+    contact sheet.
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for February 1953)
-    value: '1953-02-17'
-    precision: day
+    as_written: 17 Feb 53 18/0304Z; 2204 EST
+    value: 1953-02-17T22:04-05:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 84, February 1953 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n000, n004, n005, n011, n030
+    verification: verified
+    note: The visual sighting began at 2204 EST (0304Z on 18 February); the radar contact began at 2208 EST. The card gives
+      the date-time group as 18/0304Z.
+  duration:
+    as_written: Radar - 17 Min., Visual - 5 Min.
+    value: visual 5 min (2204-2209 EST); radar 17 min (2208-2225 EST)
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n000, n011, n030
+    verification: verified
+    note: The report form gives the radar end as 2224 EST, the controller's statement and the Center's summary as 2225 EST.
 location:
-  as_written: Port Austin, Michigan
+  as_written: Port Austin, Michigan (754th AC&W Squadron station); object 8 to 10 miles west-northwest, radar track about 9 miles at 300 degrees
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 84, February 1953 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1953-02-17-port-austin-file-2419
+  note: Station at 44 deg 02 min 22 sec N, 83 deg W, elevation 646.75 ft. The record card and the summary say northwest; the
+    report form says west-northwest.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n011
+    verification: verified
+    note: The Center's summary says both the visual and the radar sightings were made by the same personnel, two officers and
+      three airmen. Written statements are from one airman (guard duty) and one lieutenant (controller). A further, unidentified
+      airman at another base was said to have seen it too, but was never found (see details).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 February 1953 at Port Austin, Michigan, Blue Book
-  file 2419. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Visual | Ground (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 5
-  verification: verified_ocr
-  as_written: Visual | Ground (RADAR)
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n000
+    verification: verified
+  light:
+  - color: red
+    as_written: glow a bright red, then changed to pale white, and then red again, repeating this change over and over
+    detail: The controller's statement and the report form list the sequence as red, pink, pale white, white and back to red.
+      Larger and brighter than a star, in a part of the sky where no stars were visible.
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n004, n005, n030
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: appeared to hover at approximately 100 feet above the horizon
+    detail: The controller's statement uses "hover" for its elevation; the report form says it moved south at a very slow rate
+      of speed.
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n005
+    verification: verified
+  - term: slow_steady
+    as_written: moving south at a very slow rate of speed
+    detail: Eventually it faded out completely after becoming smaller and much less bright. The airman wrote that it seemed to
+      move from north to south.
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n004, n030
+    verification: verified
+  altitude:
+    as_written: estimated altitude approximately 1,000 feet (radar, from calibration data)
+    value: about 1,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n011, n030
+    verification: verified
+    note: No height-finding equipment was available; the visual elevation was estimated at 100 ft above the horizon.
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: AN/FPS-3 search radar, upper beam (1297 Mc) only; contact at grid GQ 4904 at 2208 EST, heading 180 deg at 55 kt, lost
+    in station ground clutter at GP 5249 about 2225 EST; no height finder; scope camera installed but not operating. The data
+      sheet describes the return as a clear, steady paint of about the size of a light plane, consistent in size, speed and
+      track, with no ducting effect reported and no interference found by maintenance personnel.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 84, February 1953 list, entry 5
-    verification: verified_ocr
+  - ref: doc-bb-1953-02-17-port-austin-file-2419
+    pages: n005, n010, n030
+    verification: verified
+details:
+- text: The airman on guard duty noticed the light almost due west of the station and called the controller; the controller
+    watched it for about a minute, returned to operations and then picked up a radar target.
+  origin: source_text
+  ref: doc-bb-1953-02-17-port-austin-file-2419
+  pages: n004, n005
+  verification: verified
+- text: The squadron commander's report says the observers were considered reliable and experienced (the controller about seven
+    months in that job, the airman three years as a control and warning operator), that investigation disclosed no falsified
+    or imaginative information, and that no interception was attempted (a reader's handwritten "why not?" is in the margin).
+    The Air Defense Control Center was notified and flight-plan sources checked without an identification. The intelligence
+    director of the 30th Air Division added "Value of report questioned" when forwarding it.
+  origin: source_text
+  ref: doc-bb-1953-02-17-port-austin-file-2419
+  pages: n001, n030
+  verification: verified
+- text: 'Air Technical Intelligence Center summary (17 February 1953 heading): the balloon check found the nearest launch station
+    at Waukegan, Michigan, about 140 miles away, with a balloon released at 0300Z, so it was thought unlikely to have caused the
+    sighting; no known planes were in the area; the planet Venus was low on the northwest horizon and "might explain the visual
+    sighting, but Venus will not show on a radar scope". The report was carried as unknown pending weather charts (temperature
+    and dew point against altitude, winds aloft, inversions) and further study by electronics specialists, according to a handwritten
+    note.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1953-02-17-port-austin-file-2419
+  pages: n011
+  verification: verified
+- text: 'The record card (visual and radar) carries two entries in its conclusion box: "Astro (VENUS) Visual. Unidentified-Radar",
+    and its summary says the object was a combination of radar and Venus, radar track 180 deg and visual bearing 270 deg.'
+  as_written: Astro (VENUS) Visual. Unidentified-Radar
+  origin: source_text
+  ref: doc-bb-1953-02-17-port-austin-file-2419
+  pages: n000
+  verification: verified
+- text: 'Follow-up: on 5 March 1953 the Center asked for the report form and data sheet and suggested a further check of local
+    air traffic as "a possible cause of sighting"; on 27 March it asked another base to find an airman said to have reported
+    a simultaneous sighting through the Air Defense Control Center (the base replied on 3 April that it could not find him);
+    in April the Center asked about helicopter activity, and a handwritten note of 4 May 1953 records the squadron''s intelligence
+    staff saying no helicopters operated in the area.'
+  origin: source_text
+  ref: doc-bb-1953-02-17-port-austin-file-2419
+  pages: n013, n016, n035
+  verification: verified
+summary: 'At 2204 EST on 17 February 1953 an airman on guard at the 754th AC&W Squadron station, Port
+  Austin, Michigan, saw a light almost due west, larger and brighter than a star, changing from red to pale white and back
+  repeatedly. A controller who watched it described it about 100 ft above the horizon, 8 to 10 miles west-northwest, drifting
+  slowly south until it faded. At 2208 the controller picked up a radar target on the AN/FPS-3 on a 180 degree heading at about
+  55 knots, followed for 17 minutes until it was lost in ground clutter. The record card lists Venus for the visual sighting and Unidentified for the radar
+  track; the Air Technical Intelligence Center summary concludes Unknown.'
+privacy:
+  names_removed: true
+  note: The statements and report name the two observers; they are junior service members and stay unnamed here (an airman and
+    a lieutenant).
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

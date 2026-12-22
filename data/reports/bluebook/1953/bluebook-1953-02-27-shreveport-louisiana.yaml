@@ -2,9 +2,13 @@ id: bluebook-1953-02-27-shreveport-louisiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 40
+  document: doc-bb-1953-02-27-shreveport-file-2453
+  pages: scans n000-n003
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 84, February 1953 list, entry 40
+    note: Blue Book's case listing, observer category military.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 93
     item: file 2453
@@ -13,50 +17,143 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-17
     item: file 2453
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 2453); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 2543 Shreveport, Louisiana
+    item: 2543 Shreveport, Louisiana (as printed; the file number in NARA's margin and the file itself are 2453)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, base teletype report, a Blue Book letter that mentions the case). No Form 112 or questionnaire is in the scan.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for February 1953)
-    value: '1953-02-27'
-    precision: day
+    as_written: 27 Feb 53 27/1758Z; time of sighting 1158 CST
+    value: 1953-02-27T11:58-06:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 84, February 1953 list, entry 40
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n000, n002
+    verification: verified
+    note: The record card gives 27/1758Z and the teletype 1158 CST (a handwritten margin note repeats 27/1158 CST). The
+      teletype's own sentence giving the date of sighting is faint and seems to read 26 or 25 February; the card and the
+      handwriting say 27.
+  duration:
+    as_written: approximately 4 minutes
+    value: about 4 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n000, n002
+    verification: verified
 location:
-  as_written: Shreveport, Louisiana
+  as_written: 'Downtown Shreveport, La. (observer''s position); objects at about 32 deg 30 min N, 93 deg 45 min W'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 84, February 1953 list, entry 40).
+  origin: source_text
+  ref: doc-bb-1953-02-27-shreveport-file-2453
+  note: Coordinates are partly faint on the teletype. Objects seen at a 45 degree angle, finally north-west of the city.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n002
+    verification: verified
+    note: A handwritten margin note on the teletype reads "1 witness".
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 February 1953 at Shreveport, Louisiana, Blue Book
-  file 2453. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n000, n002
+    verification: verified
+  shape:
+  - term: disc
+    as_written: circular discs, approximately one-half inch in diameter
+    detail: Half an inch is the apparent size at arm's length as given on the teletype, not a real size; distance unknown.
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n002
+    verification: verified
+  light:
+  - color: yellow
+    as_written: of a yellowish hue
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n000, n002
+    verification: verified
+  motion:
+  - term: formation
+    as_written: moving in a circular turn from west to east in trail formation
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n000, n002
+    verification: verified
+  - term: erratic
+    as_written: erratic maneuvers such as square, angular turns, rapid up and down movements and fluttering motions
+    detail: Three of the five vanished suddenly; the other two stayed north-west of the city at the same angle and altitude;
+      after about half a minute one more vanished, and the last continued about two minutes and vanished to the north-west.
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n000, n002
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No con-trail, sound or exhaust noticed
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n002
+    verification: verified
+  altitude:
+    as_written: estimated altitude above 10,000 ft (the leading digits are faint)
+    value: above about 10,000 ft
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-27-shreveport-file-2453
+    pages: n002
+    verification: verified
+    note: The figure is faint on the copy and could be 10,000 or a similar number.
+details:
+- text: The observer was an airman of 27 with ten years' experience on planes and a private pilot's licence (the flying
+    hours figure is not legible); the teletype from his base calls his reliability and experience average. Interception and
+    identification action were not taken. The report went from the base to Air Force headquarters, the Air Technical Intelligence
+    Center and three commands, received 2 March 1953; the Form 112 was to follow.
+  origin: source_text
+  ref: doc-bb-1953-02-27-shreveport-file-2453
+  pages: n002
+  verification: verified
+- text: 'The record card lists the conclusion as Unidentified and adds a comment: a possibility of cluster balloons having caused
+    the sighting, with the observer appearing well qualified, data to support the balloon-cluster idea not investigated, and
+    the case regarded as unidentified. This is the card''s own wording and is kept as an Air Force comment in the analysis record.'
+  as_written: Possibility of cluster balloons having caused this sighting
+  origin: source_text
+  ref: doc-bb-1953-02-27-shreveport-file-2453
+  pages: n000
+  verification: verified
+- text: A Blue Book letter of 26 March 1953 to the project's astronomer consultant lists this sighting, with one at Sherman,
+    Texas, as being followed up with the standard questionnaires. No questionnaire is in this scan.
+  origin: source_text
+  ref: doc-bb-1953-02-27-shreveport-file-2453
+  pages: n003
+  verification: verified
+summary: 'At about 1158 CST on 27 February 1953 an airman who was a private pilot, standing in downtown Shreveport, Louisiana,
+  saw five yellowish circular objects, about half an inch across at arm''s length, in trail formation making a circular
+  turn from west to east high up, at about a 45 degree angle. Three vanished suddenly; the other two made square turns, rapid up and down movements and fluttering motions in
+  the north-west of the city; one vanished after about half a minute and the last after about two minutes, to the north-west,
+  about four minutes in all. No contrail, sound or exhaust. The record card gives the conclusion as Unidentified, with
+  a comment that cluster balloons were a possibility that had not been investigated.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The base teletype omits the observer's name (a bar covers it); he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 40
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
