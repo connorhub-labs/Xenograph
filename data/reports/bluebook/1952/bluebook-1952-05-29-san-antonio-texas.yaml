@@ -2,9 +2,13 @@ id: bluebook-1952-05-29-san-antonio-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 39
+  document: doc-bb-1952-05-29-san-antonio-texas-file-1236
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 42, May 1952 list, entry 39
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 52
     item: file 1236
@@ -13,50 +17,174 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1236
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number counted from two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1236 San Antonio, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, Air Intelligence Information Report, the observer's statement
+    and the line-of-sight overlay).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for May 1952)
-    value: '1952-05-29'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 42, May 1952 list, entry 39
-    verification: verified_ocr
+    as_written: 1900 hrs CST (record card, teletype and report); 1930 hrs (observer's statement)
+    status: conflicting
+    candidates:
+    - value: 1952-05-29T19:00-06:00
+      origin: source_text
+      ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+      pages: p. 1, p. 3, p. 5, p. 6
+      verification: verified
+    - value: 1952-05-29T19:30-06:00
+      origin: source_text
+      ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+      pages: p. 7
+      verification: verified
+    note: The card, teletype and the intelligence report all say 1900 to 1914 CST; the statement begins "At 1930 hrs". Nothing
+      is picked. The record card's Greenwich time (0100) is partly struck and is not used.
+  duration:
+    as_written: fourteen (14) minutes; 8 Minutes on the record card
+    status: conflicting
+    candidates:
+    - value: 14 min
+      origin: source_text
+      ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+      pages: p. 3, p. 5, p. 6
+      verification: verified
+    - value: 8 min
+      origin: source_text
+      ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+      pages: p. 1
+      verification: verified
+    note: The report counts 1900 to 1914. The card's 8 minutes matches the time the object is said to have stood upright, not
+      the whole observation.
 location:
-  as_written: San Antonio, Texas
+  as_written: San Antonio, Texas area, from the observer's front porch, 29 deg 29 min N, 98 deg 27 min E
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 42, May 1952 list, entry 39).
+  origin: source_text
+  ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+  note: Pages p. 5, p. 6 and p. 8. The longitude is typed as east on the form; the overlay's labels read 98 and 99 east and the coordinates are taken
+    as written. The street address is blacked out. The line of sight points north-west (bearing 300 to 325 degrees).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 7
+    verification: verified
+    note: The observer, his wife, a civilian salesman and a neighbour; the other three saw it except for the first few minutes.
+      The teletype says the observer's wife and two friends. Names are blacked out.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 29 May 1952 at San Antonio, Texas, Blue Book file 1236.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: long tubular shaped (teletype); small, flat, intensely bright, thin object (report); either tubular or flat
+    detail: The shape is given differently in the file. The observer's statement first calls it a small flat intensely bright
+      cloud; the teletype and the record card say tubular.
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 1, p. 3, p. 5, p. 6
+    verification: verified
+  light:
+  - color: silver
+    as_written: intense silvery glow, changing to a mild red or orange
+    detail: Colour change during the final upward acceleration, when the object also lengthened.
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 6, p. 7
+    verification: verified
+  - color: red
+    as_written: mild red or orange
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 6, p. 7
+    verification: verified
+  motion:
+  - term: tilting_reported
+    as_written: turned to a vertical position, remaining upright for eight minutes, then slowly tilting to the near horizontal
+    detail: It moved left to right in a horizontal position for several minutes, stood upright about eight minutes, tilted
+      toward horizontal, descended slowly for a few seconds, curved upward to about 60 degrees, then lengthened and went
+      out of sight in about four seconds.
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 6, p. 7
+    verification: verified
+  - term: ascending
+    as_written: rising to a point beyond visible sight
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 6, p. 7
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound mentioned in the pages read
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 3, p. 6, p. 7
+    verification: verified
+  altitude:
+    as_written: 25 to 30 degrees above the horizon (more than 45 for the last few seconds); altitude unknown
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+    pages: p. 3, p. 6, p. 7
+    verification: verified
+    note: Only an angle of elevation is given. The teletype says the altitude was unknown.
+details:
+- text: 'The observer is described in the report as a USAF officer assigned to Headquarters CTAF at Randolph, a pilot on flying
+    status with 3,100 hours of flying time. The report evaluates the source as A and the information as 3 (the evaluation
+    block reads A-3). The name is blacked out.'
+  origin: source_text
+  ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+  pages: p. 5, p. 6
+  verification: verified
+- text: 'The observer believed the visible object was a flame trail rather than a material object; the teletype says he was
+    positive it was not a conventional plane and that what he saw may have been the exhaust flame and not the object itself.
+    This is the observer''s own view as stated in the file.'
+  origin: source_text
+  ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+  pages: p. 3, p. 6, p. 7
+  verification: verified
+- text: 'Weather in the report: high thin scattered cirrus, visibility 15 miles, 82 F, surface wind ESE 9 knots, 18 knots
+    from 340 at 10,000 ft and 24 knots from 290 at 20,000 ft. No physical evidence, no interception or radar action, and no
+    information on air traffic; any meteorological influence unknown. The teletype adds that the object moved from an area of
+    a few cirrus to clear sky before the final vertical position.'
+  origin: source_text
+  ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+  pages: p. 3, p. 6
+  verification: verified
+- text: 'On the record card, an Air Force staff note in the summary box says the object would have been near the sun, mentions
+    stratus clouds, and "could be some type of reflection in the clouds"; the comments box says "Good report" and "very similar
+    to one reported from Alaska". The "Was Astronomical" box is ticked and then struck through with a handwritten mark, and
+    Unknown is ticked.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-05-29-san-antonio-texas-file-1236
+  pages: p. 1
+  verification: verified
+summary: 'At 1900 on 29 May 1952 (1930 in the observer''s own statement) an Air Force officer and pilot with his wife, a salesman
+  and a neighbour saw one intensely bright thin object low in the north-west from a porch in San Antonio. It moved slowly
+  left to right, stood upright for eight minutes, tilted back toward horizontal, stood upright again and rose out of sight
+  in about four seconds, lengthening and turning red or orange as it went; it was in view for about fourteen minutes. He
+  thought it a flame trail rather than a solid object. The Air Force report evaluated source A, information 3; the record
+  card has Unknown ticked.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer, his wife, the salesman and the neighbour are unnamed; their names are blacked out on the copy.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 39
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
