@@ -2,9 +2,13 @@ id: bluebook-1951-07-24-portsmouth-new-hampshire
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 31, July 1951 list, entry 41
+  document: doc-bb-1951-07-24-portsmouth-file-943
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 31, July 1951 list, entry 41
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 41
     item: file 943
@@ -19,44 +23,171 @@ source_ref:
     item: 943 Portsmouth, New Hampshire
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, investigation report, cover letters, sighting report, statement and weather sequence).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for July 1951)
-    value: '1951-07-24'
-    precision: day
+    as_written: 24 July 1951, 1910 EST
+    value: 1951-07-24T19:10-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 31, July 1951 list, entry 41
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1, p. 3, p. 7, p. 8
+    verification: verified
+    note: The record card, the OSI report, the sighting report and the corporal's statement all give 1910 (the card adds 25/0010Z
+      in GMT). The OSI report and the corporal's statement say EST; the date was in summer.
+  duration:
+    status: conflicting
+    candidates:
+    - value: about 20 seconds
+      as_written: approximately twenty seconds
+      origin: source_text
+      ref: doc-bb-1951-07-24-portsmouth-file-943
+      pages: p. 3, p. 7
+      verification: verified
+    - value: 5-10 s
+      as_written: between five and ten seconds
+      origin: source_text
+      ref: doc-bb-1951-07-24-portsmouth-file-943
+      pages: p. 8
+      verification: verified
+    note: The captain's report gives about 20 seconds; the corporal's statement says 5-10 seconds. The record card lists both
+      ("1 - 20 Secons", "2 - 5 - 10 seconds").
 location:
-  as_written: Portsmouth, New Hampshire
+  as_written: Portsmouth, N.H.; the observers were on U.S. Route 1 heading north about two miles short of the toll bridge
+    into Portsmouth
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 31, July 1951 list, entry 41).
+  origin: source_text
+  ref: doc-bb-1951-07-24-portsmouth-file-943
+  note: The object passed over the toll bridge from east to west, according to the captain.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 3, p. 7, p. 8
+    verification: verified
+    note: A captain (base operations officer) and a corporal, both from Hanscom Field, travelling together by car.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 July 1951 at Portsmouth, New Hampshire, Blue Book
-  file 943. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: long tube with fin construction on rear end of tube
+    detail: 'The captain gives 100-200 ft long, thickness one fifth of the length, black spots dotted along the entire length,
+      almost colourless like fused glass, greyish to almost transparent. The corporal, who had a poor view, describes a shape
+      like a large hot-dog, tapering slightly toward the rear and perhaps four or five times as long as it was high.'
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1, p. 3, p. 7, p. 8
+    verification: verified
+  light:
+  - color: gray
+    as_written: grayish to invisible in color
+    detail: 'The record card says "grayish to invisible"; the report calls it "almost colorless resembling fused glass". The
+      captain says a swath like a very weak rainbow trailed it, which lay between the observers and the sun, so a reflection
+      was impossible.'
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1, p. 7
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: in level flight, travelling from east to west, no maneuvers
+    detail: The captain estimates very roughly 800-1,000 mph; the corporal makes no speed estimate and says only that it was
+      much faster than any aircraft he had seen. The OSI report notes that the corporal said he relied on the captain's judgment
+      on height and speed and describes the corporal's experience of military aircraft as negligible.
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 3, p. 7, p. 8
+    verification: verified
+  - term: rapid_departure
+    as_written: disappeared very quickly as though it had gone into a cloud bank
+    detail: Both statements say there were no clouds in the area at the time.
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1, p. 7
+    verification: verified
+  size:
+    as_written: 100-200 ft. long
+    value: apparent length 100-200 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-07-24-portsmouth-file-943
+    pages: p. 1, p. 7
+    verification: verified
+    note: The object could have been 2-4 miles away, per the captain; the length is an estimate.
+  altitude:
+    status: conflicting
+    candidates:
+    - value: 1,000-2,000 ft
+      as_written: approximately 1000-2000 ft
+      origin: source_text
+      ref: doc-bb-1951-07-24-portsmouth-file-943
+      pages: p. 3, p. 7
+      verification: verified
+    - value: 500-1,000 ft
+      as_written: between 500 and 1000 feet
+      origin: source_text
+      ref: doc-bb-1951-07-24-portsmouth-file-943
+      pages: p. 8
+      verification: verified
+    note: The captain's account against the corporal's statement; the OSI report says the corporal relied on the captain's
+      figure.
+details:
+- text: 'Weather and traffic: the captain says it was clear with no clouds visible and no meteorological conditions present.
+    The file carries teletype sequence reports for 1930 EST at Portland, Manchester and Boston (thin scattered cloud reported at 20,000-27,000 ft (as read from the coded entries),
+    visibility 15 miles or more at two stations and 25 at Manchester). Two F-47 aircraft were flying south at 1900 about 10-15 miles from the
+    object, with miscellaneous small aircraft in the same area.'
+  origin: source_text
+  ref: doc-bb-1951-07-24-portsmouth-file-943
+  pages: p. 7, p. 9
+  verification: verified
+- text: 'The Office of Special Investigations took the captain''s verbal report on 13-14 August 1951 at Hanscom Field; the captain
+    said he would prepare the standard AF Form 112 and the OSI closed its file (24-119, report dated 21 August 1951, sent
+    to ATIC on 24 August, stamped as received in October 1951). The Hanscom air base group sent the report, statement and
+    weather sequence to the Air Materiel Command on 13 September 1951.'
+  origin: source_text
+  ref: doc-bb-1951-07-24-portsmouth-file-943
+  pages: p. 2, p. 3, p. 4, p. 5, p. 6
+  verification: verified
+- text: The record card gives the source as military, ground-visual observation, one object, course W, no photographs, and
+    has the "Other" box in the conclusions checked and written in as UNIDENTIFIED with the comment "UNIDENTIFIED."
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-07-24-portsmouth-file-943
+  pages: p. 1
+  verification: verified
+summary: 'At 1910 EST on 24 July 1951 a captain and a corporal from Hanscom Field, driving north on U.S. Route 1 about two
+  miles short of the Portsmouth, New Hampshire toll bridge, saw one long tube-shaped object with a fin structure at the rear,
+  estimated at 100-200 ft long, greyish and almost transparent like fused glass, dotted with black spots, moving level from
+  east to west over the bridge without sound. The captain estimated 1,000-2,000 ft and 800-1,000 mph over about 20 seconds;
+  the corporal gave 500-1,000 ft, no speed and 5-10 seconds. It vanished as if into a cloud bank though the sky was clear. The
+  record card is marked UNIDENTIFIED.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The captain, the corporal and the special agent are named or partly blacked out in the file; the observers are left
+    unnamed here, and officers' names on the forwarding papers are not repeated.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 31, July 1951 list, entry 41
-  verification: verified_ocr
+  updated: '2026-12-21'
+  extractor: claude-sonnet-5-5@2026-12-09
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images
+    on 2026-12-21

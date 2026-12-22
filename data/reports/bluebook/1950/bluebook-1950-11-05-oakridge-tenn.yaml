@@ -2,9 +2,13 @@ id: bluebook-1950-11-05-oakridge-tenn
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 29, November 1950 list, entry 3
+  document: doc-bb-1950-11-05-oakridge-file-829
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 29, November 1950 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 39
     item: file 829
@@ -13,50 +17,157 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 829
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 829 Oak Ridge, Tennessee
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Spot Intelligence Report of two pages, and the enclosed sketch).
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for November 1950)
-    value: '1950-11-05'
-    precision: day
+    as_written: 5 Nov 50, 1155
+    value: 1950-11-05T11:55-06:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 29, November 1950 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 1, p. 2
+    verification: verified
+    note: Central Standard Time assumed; the report gives 1155 hours without a zone.
+  duration:
+    as_written: 5-10 Minutes
+    value: 5-10 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Oakridge, Tenn
+  as_written: Oak Ridge, Tenn (northwest corner of the Oak Ridge area)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 29, November 1950 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1950-11-05-oakridge-file-829
+  note: The observer stood at a street corner in Oak Ridge (street names blacked out) and looked toward a mountain ridge on a
+    compass bearing of 305 degrees, about six miles away.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 2
+    verification: verified
+    note: The report says he tried to find a second witness and the object had gone before he did.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 November 1950 at Oakridge, Tenn, Blue Book file 829.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 2
+    verification: verified
+    note: The report's enclosure list says "sketch of objects (3)"; the sketch page shows one object near the ridge and a column
+      of six drawn shapes, which are the observer's drawings of the changing outline.
+  shape:
+  - term: not_stated
+    as_written: Pear to Bean (changing)
+    detail: 'The report says the object changed shape rapidly from a pear shape to a bean shape and to other shapes shown
+      on the enclosed drawing, while its mass stayed constant and its edges stayed sharply outlined. The darker core was
+      said to take the shape of the whole object, lengthening when it lengthened. Light gray with a much darker gray core;
+      it seemed translucent.'
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  light:
+  - color: gray
+    as_written: Gray
+    detail: 'Gray, cool in contrast with the warm pinkish gray of the clouds, with no spectral reflection of light and no bright
+      highlights (observer''s on-the-spot notes, quoted in the report).'
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: rapid and darting
+    detail: 'The record card gives the speed as "Radio and Darting" (read as written); the report says speed could not be
+      estimated but was described as "rapid and darting", within a small circular area, in all directions, seeming to move
+      in and out of cloud. The observer thought the movements did not seem to be the result of wind.'
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound could be heard
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: comparable to a three (3) story building a half block long
+    value: apparent size like a three-storey building half a block long, at about six miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 3
+    verification: verified
+    note: The observer's own calculation, in a note in the report, of what the size would be if the object were as large as he
+      described and six miles away; the record card leaves the size line blank.
+  altitude:
+    as_written: remained within a short distance above or below the ridge of the mountain
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1950-11-05-oakridge-file-829
+    pages: p. 3
+    verification: verified
+    note: No altitude figure is given; the card's altitude line is blank.
+details:
+- text: 'The observer''s first impression, in his notes quoted by the report, was a balloon, but he judged it too rapid and random
+    in its movement and too extreme in its changes of shape; he wrote "must be some phenomena of light on clouds" and "very
+    weird". These are his own remarks as recorded by the investigator.'
+  origin: source_text
+  ref: doc-bb-1950-11-05-oakridge-file-829
+  pages: p. 2
+  verification: verified
+- text: 'Conditions given by the report from the Weather Bureau at Oak Ridge: temperature 51 degrees, west wind 9-12 miles an
+    hour, visibility unlimited. The report lists an activity or condition that might account for the sighting as "Unknown",
+    physical evidence as none, and interception or identification action as none.'
+  origin: source_text
+  ref: doc-bb-1950-11-05-oakridge-file-829
+  pages: p. 3
+  verification: verified
+- text: 'The report describes the observer as a married civilian of 26, an employee with a good record who was highly regarded
+    by the security officials of his employer. His name, employer and street are left out here. Action stated: no investigation
+    being made at this time.'
+  origin: source_text
+  ref: doc-bb-1950-11-05-oakridge-file-829
+  pages: p. 3
+  verification: verified
+- text: The record card gives the source as a civilian, the type of observation as ground, the maneuvers as "Within the area
+    of a circle of definite radius", one sketch, and is marked "UNIDENTIFIED" by hand.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1950-11-05-oakridge-file-829
+  pages: p. 1
+  verification: verified
+summary: 'At 1155 on 5 November 1950 a civilian at Oak Ridge, Tennessee, watched for 5-10 minutes an object that seemed to be
+  near a mountain ridge about six miles away on a bearing of 305 degrees. It was light gray with a darker core, seemed translucent,
+  kept constant mass and sharp edges while changing outline from pear-shaped to bean-shaped and other shapes, darted rapidly
+  within a small circular area, made no sound, and was gone when he tried to find a second witness. An Office of Special Investigations
+  spot report gives his notes and a sketch; the record card is marked UNIDENTIFIED.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The spot report names the observer and gives his employer and street (blacked out on the copy); all are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 29, November 1950 list, entry 3
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images
+    on 2026-12-21
