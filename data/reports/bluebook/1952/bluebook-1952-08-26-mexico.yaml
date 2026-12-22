@@ -2,9 +2,13 @@ id: bluebook-1952-08-26-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 70, August 1952 list, entry 5
+  document: doc-bb-1952-08-26-mexico-file-1994
+  pages: scan n0-n6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 70, August 1952 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 79
     item: file 1994
@@ -13,51 +17,143 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1994
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1994 Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, air attache's covering report, three U.S. consular letters). The press
+    clippings the letters enclosed are not in the scan; the file holds the attache's and consuls' summaries of them.
+category: aerial
 observed:
   start:
-    as_written: 26,27,30 (under the heading for August 1952)
+    as_written: 26,27,30 Aug 52
     value: '1952-08-26'
     precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 70, August 1952 list, entry 5
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n0, n1
+    verification: verified
+    note: The record card and cover sheet give three days, 26, 27 and 30 August 1952, for what are several separate press-reported
+      sightings in Veracruz, Poza Rica, Ciudad Madero and Tampico; the first day is used.
 location:
-  as_written: Mexico
+  as_written: Mexico (Veracruz, Poza Rica, Ciudad Madero and Tampico, per the consular letters)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 70, August 1952 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1952-08-26-mexico-file-1994
+  note: The record card gives only "Mexico".
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: several persons; numerous persons; various persons
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2, n3
+    verification: verified
+    note: Each press item speaks of unnamed groups of people; no figure is given. One item names an oil-field night watchman
+      (a private person, left unnamed here).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 August 1952 at Mexico, Blue Book file 1994. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  shape:
+  - term: oval
+    as_written: luminous object, oval in shape, with two small wings (Poza Rica); concave oval rather than round (Tampico)
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2
+    verification: verified
+  - term: sphere
+    as_written: In the shape of a sphere, bright (Ciudad Madero)
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2
+    verification: verified
+  light:
+  - color: blue_green
+    as_written: blue-green in color; light of soft intensity like a neon gas tube, with a bluish-green aura behind
+    detail: Veracruz press item, as translated in the consul's letter.
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n3, n4
+    verification: verified
+  - color: silver
+    as_written: silver in color (Tampico)
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: passed over Veracruz in eight seconds before losing itself in the sea
+    detail: From north-west to south-west at Veracruz; the press item calls it supersonic.
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n3, n4
+    verification: verified
+  - term: rapid_departure
+    as_written: disappeared at a dazzling speed towards the north (Tampico)
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2
+    verification: verified
+  sound:
+  - term: hum
+    as_written: buzzing sound, very similar to a high voltage transformer under full load
+    detail: At Poza Rica a buzzing was also reported in power lines and a transformer as the object stopped over the oil field.
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2, n3
+    verification: verified
+  size:
+    as_written: 6 to 8 meters in diameter, perhaps much larger (Tampico); size of the moon in its fourth phase (Veracruz)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-26-mexico-file-1994
+    pages: n2, n3
+    verification: verified
+    note: Apparent sizes as stated by the press witnesses.
+summary: 'A record-card case of three days (26, 27 and 30 August 1952) built from press clippings that U.S. consuls at Veracruz
+  and Tampico sent to the Air Attache in Mexico City, who forwarded them to the Air Technical Intelligence Center on 10 September
+  1952 (IR-254-52). The clippings, as the consuls and attache summarize them, describe: an oval luminous object with two small
+  wings crossing the sky over Poza Rica oil field about 0350 hours and stopping briefly, with a loud buzzing in power lines;
+  a blue-green elongated body over Veracruz at about 2:10-2:15 a.m. on 27 August, moon-sized, humming, crossing in about eight
+  seconds toward the sea; a bright sphere circling over the Panuco river breakwaters at Ciudad Madero early on 27 August; and
+  a silver concave oval seen by many people over Tampico about 1500 on 30 August for about five minutes. The Veracruz consul
+  wrote that his office staff saw nothing and that the informants were unknown to it. The record card marks the case Unknown.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: One press item names an oil-field watchman; he is a private person and is left unnamed. Officials writing the letters
+    are not needed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 70, August 1952 list, entry 5
-  verification: verified_ocr
+- text: 'The record card ticks Ground-Visual, leaves photos and source blank, and carries the comment "From American consulate."
+    Conclusion box: Unknown.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-26-mexico-file-1994
+  pages: n0
+  verification: verified
+- text: 'The air attache''s report gives the source as "Press" and carries the evaluation mark D-3; it forwards copies of letters
+    from the U.S. consuls at Veracruz and Tampico with newspaper clippings (El Dictamen 28 Aug, a Poza Rica clipping 27 Aug,
+    El Mundo 28 Aug and 31 Aug).'
+  origin: source_text
+  ref: doc-bb-1952-08-26-mexico-file-1994
+  pages: n1
+  verification: verified
+- text: 'The Veracruz consul adds that the informants are unknown to his office and that the staff heard or saw nothing; he reports
+    the matter "for what it is worth". The informants also mentioned an intense storm with constant lightning at the horizon.'
+  origin: source_text
+  ref: doc-bb-1952-08-26-mexico-file-1994
+  pages: n4
+  verification: verified
+- text: The day of the Poza Rica watchman's sighting is hard to read on the typed summary (it looks like 20 or 26 August); it
+    is not given here.
+  origin: source_text
+  ref: doc-bb-1952-08-26-mexico-file-1994
+  pages: n2
+  verification: verified

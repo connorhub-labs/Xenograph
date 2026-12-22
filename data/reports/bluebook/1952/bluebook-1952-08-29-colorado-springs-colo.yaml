@@ -2,9 +2,13 @@ id: bluebook-1952-08-29-colorado-springs-colo
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 71, August 1952 list, entry 19
+  document: doc-bb-1952-08-29-colorado-springs-file-2013
+  pages: frames 1203-1208
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 71, August 1952 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 80
     item: file 2013
@@ -13,50 +17,137 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2013
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read on the roll-15 page images
+      (frames 1203-1208, catalogued as "Colorado Springs, Colo., [ILLEGIBLE]").
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2013 Colorado Springs, Colorado
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read in full on the page images (record card, two-page teletype, worksheet, balloon data, weather sheet).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for August 1952)
-    value: '1952-08-29'
-    precision: day
+    as_written: 29/0335Z for 4-5 seconds (teletype); GMT 0335 (record card)
+    value: 1952-08-29T03:35:00Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 71, August 1952 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1203, frame 1204
+    verification: verified
+    note: Greenwich time. The date boxes on the card and worksheet are faint; the worksheet's local time could not be read with
+      certainty, so the local evening of 28 August is an inference, not a reading.
+  duration:
+    as_written: 4-5 seconds
+    value: 4-5 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1203, frame 1204
+    verification: verified
 location:
-  as_written: Colorado Springs, Colo.
+  as_written: Colorado Springs, Colo.; objects sighted 2 miles south at 5000 ft traveling SE
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 71, August 1952 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1952-08-29-colorado-springs-file-2013
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1203, frame 1205
+    verification: verified
+    note: One observer, given on the card as a Civil Air Patrol pilot and in the teletype as a former Civil Air Patrol squadron
+      commander with 1,500 hours flying time, reliability unknown.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 29 August 1952 at Colorado Springs, Colo., Blue Book
-  file 2013. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+  - civilian
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1203, frame 1204
+    verification: verified
+  shape:
+  - term: round
+    as_written: THREE ROUND OBJECTS, 50 FT IN DIAMETER BY 10 FT HIGH
+    detail: Dimensions as given in the teletype; how they were judged is not stated.
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1204
+    verification: verified
+  light:
+  - color: silver
+    as_written: ALUMINUM IN COLOR WITH REDDISH YELLOW EXHAUST
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1204
+    verification: verified
+  motion:
+  - term: formation
+    as_written: FLYING IN TRAIL FORMATION
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1204
+    verification: verified
+  - term: ascending
+    as_written: PASSED IN FRONT OF MOON ON A SOUTH EASTERLY COURSE, THEN WENT STRAIGHT UP AND DISAPPEARED
+    detail: Speed estimated at 1500 mph by the observer.
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1203, frame 1204
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO SOUND HEARD
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1204
+    verification: verified
+  altitude:
+    as_written: 2 MILES SOUTH AT 5000 FT
+    value: 5,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-29-colorado-springs-file-2013
+    pages: frame 1204
+    verification: verified
+    note: As stated by the observer.
+summary: 'At about 0335 GMT on 29 August 1952 (the evening of the 28th by local time) a Civil Air Patrol pilot at Colorado Springs
+  saw three round, aluminum-coloured objects in trail formation, which he put at 50 ft across and 10 ft high, pass in front of
+  the Moon on a south-easterly course 2 miles south at 5,000 ft, with a reddish-yellow exhaust and no sound, then go straight
+  up and vanish after 4-5 seconds; he estimated 1,500 mph. The Air Defense Command teletype adds weather of 5,000 broken,
+  visibility 15, a thunderstorm to the east, and one C-47 on a local flight plan. The record card is marked Unknown.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer is named in the file but blacked out on the copy; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 71, August 1952 list, entry 19
-  verification: verified_ocr
-  as_written: Military
+- text: 'Record card: Ground-Visual, no photos, source "CAP pilot", 4-5 seconds, 3 objects, course SE; "Aluminum color. Round.
+    1500 mph. Straight up." Conclusion box: Unknown.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-29-colorado-springs-file-2013
+  pages: frame 1203
+  verification: verified
+- text: 'The second teletype page gives weather as 5,000 broken with visibility 15, a thunderstorm to the east moving north-east,
+    temperature 59 and dew point 55, wind east at 4; no radar, interception or other reports (items 7-9 none); air traffic
+    one C-47 on a local flight plan. The page is faint in places.'
+  origin: source_text
+  ref: doc-bb-1952-08-29-colorado-springs-file-2013
+  pages: frame 1205
+  verification: verified
+- text: The balloon data page is blank apart from the evaluations (source Good, details Fair, final evaluation Unknown); the
+    weather sheet gives a surface wind of 4 knots from 90 degrees, visibility 15 miles and broken cloud.
+  origin: source_text
+  ref: doc-bb-1952-08-29-colorado-springs-file-2013
+  pages: frame 1207, frame 1208
+  verification: verified
