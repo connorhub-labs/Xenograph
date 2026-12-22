@@ -2,9 +2,13 @@ id: bluebook-1954-07-18-normandy-missouri
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 106, July 1954 list, entry 35
+  document: doc-bb-1954-07-18-normandy-case-file-3116
+  pages: p. 1-2 (p. 3 is the East St. Louis part of the same message)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 106, July 1954 list, entry 35
+    note: 'Blue Book''s own case listing: evaluation Unidentified.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 113
     item: file 3116
@@ -13,50 +17,146 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3116
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (by file number in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3116 Normandy, Missouri
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
   note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for July 1954)
-    value: '1954-07-18'
-    precision: day
+    as_written: GMT 19/0240Z (card); 0240Z to 0310Z 19 Jul 54, night
+    value: 1954-07-18T21:40-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 106, July 1954 list, entry 35
-    verification: verified_ocr
+    origin: computed
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 1, p. 2
+    verification: verified
+    note: Computed from the GMT group; the card has no local time. Central daylight time assumed.
+  duration:
+    as_written: 30 Minutes
+    value: 30 min
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Normandy, Missouri
+  as_written: Normandy, Missouri (38 deg 42 min N, 90 deg 13 min W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 106, July 1954 list, entry 35).
+  origin: source_text
+  ref: doc-bb-1954-07-18-normandy-case-file-3116
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one (the observer in part two of the message)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 2
+    verification: verified
+    note: The same message also reports a second observer at East St. Louis, Illinois, a separate case.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 July 1954 at Normandy, Missouri, Blue Book file 3116.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 2140 local time (0240Z) on 18 July 1954 a civilian at Normandy, Missouri, saw one greenish-white disc-shaped
+  object, about golf-ball size, at 30 degrees elevation, move west and fade out to the north-west over about 30 minutes, with
+  occasional lightning and two F-86s in the area. The message was sent by Scott AFB together with a separate East St. Louis
+  report; the pages with its closing items are not in the scan. Blue Book listed it as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person; his name is blacked out and he stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 106, July 1954 list, entry 35
-  verification: verified_ocr
+- text: The observer was a 28-year-old civilian from Normandy, formerly an Army private; his name is blacked out.
+  origin: source_text
+  ref: doc-bb-1954-07-18-normandy-case-file-3116
+  pages: p. 2
+  verification: verified
+- text: 'Weather as sent: light clouds, surface wind east to north-east at 5 knots, winds aloft listed by level, ceiling and
+    visibility unlimited (10 miles), scattered clouds at 9,000 ft, occasional lightning in clouds to the south-east.'
+  origin: source_text
+  ref: doc-bb-1954-07-18-normandy-case-file-3116
+  pages: p. 2
+  verification: verified
+- text: The card notes two F-86s in the area at the time and occasional lightning. The teletype says the interrogating officer,
+    a major, gave as possible cause of the sightings "reflection" on a plane from the St. Louis area (this line closes part
+    one of the message, which covers the East St. Louis observer, and the scan does not show whether it was meant for both).
+  origin: source_text
+  ref: doc-bb-1954-07-18-normandy-case-file-3116
+  pages: p. 1, p. 2
+  verification: verified
+- text: This scan holds one message from Scott AFB covering two observers; the pages after the weather lines of part two (items
+    8-12 for Normandy) are not in the scan.
+  origin: source_text
+  ref: doc-bb-1954-07-18-normandy-case-file-3116
+  pages: p. 2, p. 3
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" under Other; the Unknown box is also marked.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1954-07-18-normandy-case-file-3116
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: disc
+    as_written: shaped like disc
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 2
+    verification: verified
+  light:
+  - color: white
+    as_written: greenish white
+    detail: Brilliance caught the observer's eye.
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: moving W ... disappear to NW in 30 minutes by fading from view
+    detail: 'Card comment: "Moving into wind". Elevation 30 degrees, azimuth 30 degrees at first, later 15 degrees elevation.'
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound item on the pages seen
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: size of golfball
+    value: apparent size of a golf ball
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 2
+    verification: verified
+    note: Apparent size only.
+  altitude:
+    as_written: first sighted travelling W at approx 20,000 ft (digits partly illegible)
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1954-07-18-normandy-case-file-3116
+    pages: p. 2
+    verification: verified_ocr
+    note: The altitude is an estimate; the digits are clipped in the teletype copy.

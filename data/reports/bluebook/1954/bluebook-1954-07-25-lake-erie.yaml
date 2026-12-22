@@ -2,9 +2,13 @@ id: bluebook-1954-07-25-lake-erie
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 105, July 1954 list, entry 2
+  document: doc-bb-1954-07-25-lake-erie-case-file-3130
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 105, July 1954 list, entry 2
+    note: 'Blue Book''s own case listing: evaluation Unidentified.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 114
     item: file 3130
@@ -13,46 +17,139 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3130
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (by file number in the 1976 index); read through the archive.org copy.
   note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+category: water
 observed:
   start:
-    as_written: 25 (under the heading for July 1954)
-    value: '1954-07-25'
-    precision: day
+    as_written: 1912; GMT 26/0012Z
+    value: 1954-07-25T19:12-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 105, July 1954 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1, p. 4
+    verification: verified
+    note: Offset follows the card GMT group; the witness told the FBI it was about seven o'clock at night.
+  duration:
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1
+    verification: verified
+    note: The card leaves length of observation blank.
 location:
-  as_written: Lake Erie
+  as_written: Lake Erie, about 1.5 miles east of Middle Sister Island (Canadian waters)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 105, July 1954 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+  note: The Erie Ordnance Depot placed the boat 20.5 miles from the depot, in Canadian waters; the witness was on a course
+    of 145 degrees.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 July 1954 at Lake Erie, Blue Book file 3130. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 1912 on 25 July 1954 a civilian in a motor launch on Lake Erie, about 1.5 miles east of Middle Sister Island,
+  saw one black cylindrical object about 20 ft long and 20 in across moving fast on the water surface; it appeared 300 ft
+  ahead, curved around and passed about 50 ft astern. Erie Ordnance Depot and the Coast Guard could not identify it; depot
+  officials said it was not one of their targets. Known through an FBI report forwarded to the Air Force in January 1955.
+  Blue Book listed it as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; his name is blacked out in most places and typed in a few, and he stays unnamed.
+    Named depot and Coast Guard officers are not repeated here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 105, July 1954 list, entry 2
-  verification: verified_ocr
+- text: The object was black. The witness was cruising in his motor launch; he telephoned the Erie Ordnance Depot on 26 July
+    because the area is used as a danger area for artillery firing. He was a lawyer with an office in Huron, Ohio; he confirmed
+    his account when interviewed on 21 September 1954 and had talked to fishermen who had no suggestion.
+  origin: source_text
+  ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+  pages: p. 4, p. 6
+  verification: verified
+- text: The record reached the Air Force as an FBI report (Cleveland field office, file 62-1204, dated 4 November 1954) forwarded
+    by the Air Force Office of Special Investigations at Wright-Patterson on 10 January 1955. The FBI report names a confidential
+    informant "T-1", another government agency, as the source of the first notice.
+  origin: source_text
+  ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: Depot officials said it was not one of their radio-controlled targets (12-foot, red, propeller-driven, parachute-landed,
+    about 220 mph, unable to move on water); no firing or aerial activity was scheduled; the boat was 20.5 miles away and
+    the depot's targets do not go beyond ten miles under control. The range operations officer said a small tidal wave in
+    the lake might resemble a dark object moving on the surface, but he did not see the object and could not classify it.
+  origin: source_text
+  ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+  pages: p. 3, p. 5, p. 6
+  verification: verified
+- text: 'The Coast Guard station at Marblehead, Ohio, had never heard of such an object and gave the 25 July weather: clear
+    blue sky, visibility eight miles, wind under three miles per hour.'
+  origin: source_text
+  ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+  pages: p. 6
+  verification: verified
+- text: 'The record card comment reads "Investigation proved negative"; the card marks Other: UNIDENTIFIED.'
+  as_written: Investigation proved negative.
+  origin: source_text
+  ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: cylindrical in shape, 20 feet long and 20 inches in diameter
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+  motion:
+  - term: transit
+    as_written: travelling at a high rate of speed on the surface of the water
+    detail: Sighted about 300 ft ahead of the boat; it travelled in an arc and passed about 50 ft astern.
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+  - term: passing_over_observer_reported
+    as_written: passed approximately fifty feet to the stern
+    detail: Passed close to the boat, not over it.
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 4
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound mentioned
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1, p. 4
+    verification: verified
+  size:
+    as_written: twenty feet in length and twenty inches in diameter
+    value: 20 ft long, 20 in diameter
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-07-25-lake-erie-case-file-3130
+    pages: p. 1, p. 4
+    verification: verified
+    note: As estimated by the witness.
