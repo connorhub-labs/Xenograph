@@ -2,9 +2,13 @@ id: bluebook-1961-07-11-springfield-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 46, July 1961 list, entry 23
+  document: doc-bb-1961-07-11-springfield-ohio-file-7499
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 46, July 1961 list, entry 23
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 253
     item: file 7499
@@ -13,50 +17,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-42
     item: file 7499
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. NARA's margin writes
-      this number with the suffix a (a second entry has it with b).
+    note: The case file is on this roll (file 7499); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7499 Springfield, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card on a contrast-boosted full-size image, and the questionnaire pages
+    that carry the description; the questionnaire handwriting is very faint and partly unreadable).
+category: aerial
 observed:
   start:
-    as_written: 11 (under the heading for July 1961)
-    value: '1961-07-11'
-    precision: day
+    as_written: 11 Jul 61, local 1945 (GMT 120045Z)
+    value: 1961-07-11T19:45-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 46, July 1961 list, entry 23
-    verification: verified_ocr
+    pages: p. 1
+    note: The card gives 1945 local and 0045 GMT on 12 July, which agree with a zone five hours behind GMT.
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
+  duration:
+    as_written: 20 min
+    value: 20 min
+    precision: approx_minute
+    status: known
+    pages: p. 1, p. 2
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
 location:
-  as_written: Springfield, Ohio
+  as_written: 4 mi NW of Springfield, Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 46, July 1961 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+  note: Card p. 1; the questionnaire address is blacked out.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    pages: p. 1-9
+    note: The card gives the source as civilian; the question on whether anyone else saw it is answered in handwriting that
+      cannot be read.
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 11 July 1961 at Springfield, Ohio, Blue Book file 7499.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 1945 local on 11 July 1961 a civilian observer 4 miles north-west of Springfield, Ohio, watched one round,
+  aluminum-coloured object, shining like a reflection of the sun, for about 20 minutes. It was about twice the size of Echo
+  and slightly larger than Vega, and passed directly overhead from east to west, appearing and disappearing at about 80 degrees
+  elevation. The observer lost sight of it after looking away. The card says the description is characteristic of an aircraft
+  but the duration is excessive, and carries the evaluation as "Unidentified".
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name and address are blacked out on the copy; the observer is a private person and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 46, July 1961 list, entry 23
-  verification: verified_ocr
+- text: The card's comment says the description is characteristic of an aircraft, but that the duration is excessive for an
+    aircraft passing overhead, and that the report is categorized as unidentified until more information indicates the identity
+    of the object. "UNIDENTIFIED" is handwritten in the Other box.
+  as_written: UNIDENTIFIED
+  pages: p. 1
+  origin: source_text
+  ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+  verification: verified
+- text: The questionnaire (ATIC Form 164, February 1960 edition) is largely unfilled or filled in very faint pencil; the observer's
+    name and address are blacked out. A final page of faint handwritten weather figures headed 1830, 11 July 61, is not readable.
+  pages: p. 2-9
+  origin: source_text
+  ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    pages: p. 1
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round in shape
+    pages: p. 1
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
+  light:
+  - color: silver
+    as_written: Color was like aluminum--shining as reflection of sun
+    detail: The questionnaire answer on colour reads like aluminum, shining as a reflection of the sun (p. 4).
+    pages: p. 1, p. 4
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
+  motion:
+  - term: transit
+    as_written: Passed directly overhead
+    detail: The card gives the course as east to west; the observer's sketch notes show E and W with the words "passed directly
+      overhead" (p. 5). It appeared and disappeared at 80 degrees elevation (card). The observer wrote that it did not vanish
+      suddenly; she or he looked away for a moment and could not find it again (p. 5).
+    pages: p. 1, p. 5
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: sound answer not readable
+    detail: The questionnaire has an answer to the sound question (p. 4) that cannot be read.
+    pages: p. 4
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified
+  size:
+    as_written: 2 times size of Echo; slightly larger than Vega
+    value: apparent size compared with a satellite and a star
+    status: known
+    pages: p. 1, p. 5
+    note: 'Apparent size as the observer compared it: about twice the size of Echo (card; the questionnaire says "2 x size
+      of Echo I") and slightly larger than Vega.'
+    origin: source_text
+    ref: doc-bb-1961-07-11-springfield-ohio-file-7499
+    verification: verified

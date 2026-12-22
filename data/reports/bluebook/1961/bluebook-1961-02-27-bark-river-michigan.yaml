@@ -2,9 +2,13 @@ id: bluebook-1961-02-27-bark-river-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 38, February 1961 list, entry 26
+  document: doc-bb-1961-02-27-bark-river-file-7284
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 38, February 1961 list, entry 26
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 245
     item: file 7284
@@ -13,50 +17,152 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-41
     item: file 7284
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin on an enlarged page image by a model, in sequence with its neighbours.
+    note: The case file is on this roll (file 7284); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7284 Bark River, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and a four-page Air Force message with the observation report, weather
+    and a note on checks with aircraft units).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for February 1961)
-    value: '1961-02-27'
-    precision: day
+    as_written: 27 Feb 61, 2215 local (GMT 280315Z)
+    value: 1961-02-27T22:15-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 38, February 1961 list, entry 26
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 1, p. 4
+    verification: verified
+    note: The card gives 2215 local and 0315 GMT on 28 February; Central Standard Time (GMT minus 6) is implied by the two
+      figures.
+  duration:
+    as_written: 10 min / about ten minutes
+    value: 10 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Bark River, Michigan
+  as_written: Bark River, Michigan (4440 N 8720 W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 38, February 1961 list, entry 26).
+  origin: source_text
+  ref: doc-bb-1961-02-27-bark-river-file-7284
+  note: Card p. 1 and message p. 4. One observer's address, given on p. 4 as an Escanaba rural route, is a private detail
+    and is not recorded here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 3, p. 4
+    verification: verified
+    note: A housewife and her daughter, a high-school student. The message gives the daughter's age as sixteen in the
+      narrative (p. 3) and as 15 in the witness list (p. 4); both are on the page.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 February 1961 at Bark River, Michigan, Blue Book
-  file 7284. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: round
+    as_written: ROUND
+    detail: About the size of a grapefruit, as the message and the card put it.
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: red
+    as_written: FIREY RED
+    detail: Explained as similar to flames. Light rays appeared to be projected ahead of the object.
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 2, p. 3
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: moving very slowly ... northward
+    detail: Thought stationary at first; after a few minutes the observers saw it move very slowly. First seen in the west
+      at about 20 degrees elevation, it moved north and went out of sight behind trees. The card says it moved north-east
+      in its comments.
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO SOUND HEARD, OBSERVATION WAS MADE FROM INSIDE OF HOUSE
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: ABOUT THE SIZE OF A GRAPEFRUIT
+    value: apparent size, grapefruit
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-02-27-bark-river-file-7284
+    pages: p. 2
+    verification: verified
+    note: An apparent size as judged by the observers.
+details:
+- text: Observed with the naked eye.
+  as_written: NAKED EYE
+  origin: source_text
+  ref: doc-bb-1961-02-27-bark-river-file-7284
+  pages: p. 3
+  verification: verified
+- text: The message says the family dog began to bark and howl, which led the housewife to go to the window, where she saw
+    the object and called her daughter to confirm it.
+  origin: source_text
+  ref: doc-bb-1961-02-27-bark-river-file-7284
+  pages: p. 3
+  verification: verified
+- text: Sky blue with stars visible, visibility 15 miles plus, clear; no tail or exhaust; both observers listed as of
+    reliability unknown.
+  origin: source_text
+  ref: doc-bb-1961-02-27-bark-river-file-7284
+  pages: p. 2, p. 4
+  verification: verified
+- text: The squadron commander's message says local fighter squadrons and a radar bombing site at Ironwood, Michigan, were
+    asked about aircraft aloft; it appears none were in the area. The message adds that jet exhaust is visible only from
+    short distances and that noise would have been heard, and closes "Possible identity is unknown." The card comments
+    that the description is like a fireball except for the light rays and the duration, and that the report is evaluated
+    "Unidentified" until further information is received. No air intercept was attempted.
+  as_written: Possible identity is unknown.
+  origin: source_text
+  ref: doc-bb-1961-02-27-bark-river-file-7284
+  pages: p. 1, p. 5
+  verification: verified
+- text: 'The card is hand-marked "UNIDENTIFIED" in the Other box. Message reference: AF IN 33167 (1 March 1961), from the
+    commander of an air defense squadron at K. I. Sawyer AFB, Michigan, with report number 03-U-61-001.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1961-02-27-bark-river-file-7284
+  pages: p. 1, p. 2
+  verification: verified
+summary: At 2215 local on 27 February 1961 a housewife and her daughter, a high-school student, at Bark River, Michigan,
+  watched through a window for about ten minutes one round, fiery red object about the size of a grapefruit with light
+  rays projected ahead of it. First seen in the west at about 20 degrees elevation and apparently stationary, it then
+  moved very slowly north and went out of sight behind trees. No sound, tail or exhaust; the family dog barked and howled.
+  The card is marked "Unidentified" pending further information.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The names of both observers are blacked out on the copy; both are private persons and stay unnamed. The daughter
+    is a minor.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 38, February 1961 list, entry 26
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
