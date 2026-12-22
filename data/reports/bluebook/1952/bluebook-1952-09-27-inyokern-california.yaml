@@ -2,9 +2,13 @@ id: bluebook-1952-09-27-inyokern-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 26
+  document: doc-bb-1952-09-27-inyokern-california-file-2128
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 74, September 1952 list, entry 26
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 83
     item: file 2128
@@ -13,58 +17,158 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2128
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2128 Inyokern, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (card, interview, covering letter; one ghosted page not read).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for September 1952)
-    value: '1952-09-27'
-    precision: day
+    as_written: 27 September 1952, 2200-2230 hours (local 27/2200 PST, GMT 28/0600 Z)
+    value: 1952-09-27T22:00-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 74, September 1952 list, entry 26
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 1, p. 5
+    verification: verified
+    note: The interview gives "between 10:00 and 10:30 p.m." and the interviewing officer's question gives Saturday 27 Sept 52. The card writes local time as 2200 PST.
+  duration:
+    as_written: 15 min (card); about one hour of travelling and watching (interview)
+    status: conflicting
+    origin: source_text
+    precision: approx
+    candidates:
+    - value: 15 min
+      as_written: 15 min
+      origin: source_text
+      ref: doc-bb-1952-09-27-inyokern-california-file-2128
+      pages: p. 1
+      verification: verified
+      note: Record card, length of observation.
+    - value: about 60 min
+      as_written: we kept looking at it for about one hour
+      origin: source_text
+      ref: doc-bb-1952-09-27-inyokern-california-file-2128
+      pages: p. 2
+      verification: verified
+      note: The observer's answer in the interview. In the same interview he says he looked at it for 10 or 15 minutes before telling the others, and then stopped the car to use a telescope.
+    note: The file does not reconcile the two.
 location:
-  as_written: Inyokern, California
+  as_written: near Inyokern, California (Mojave Desert)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 74, September 1952 list, entry 26).
+  origin: source_text
+  ref: doc-bb-1952-09-27-inyokern-california-file-2128
+  note: Seen from a car travelling north-east from Los Angeles toward Reno by way of Bishop. The interviewer's question puts the place where it went down in Death Valley, possibly near Daylight Pass; the observer said it came down "by Las Vegas, on the Nevada side".
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 4
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 74, September 1952 list, entry 26
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 1, p. 4
+    verification: verified
+    note: The observer, his wife and another couple from Los Angeles. Only the observer was interviewed; the others are not named in the file, and the observer's name is blacked out.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 September 1952 at Inyokern, California, Blue Book
-  file 2128. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: perfectly round and it had a glow
+    detail: Seen through a telescope of about five-power as a perfectly round disc, "like a silver dollar with a shine on the outside"; no wings or other parts could be seen. It looked like a half-dollar through the telescope and, at last sight, about as big as a dime to the eye.
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 2, p. 3, p. 4
+    verification: verified
+  light:
+  - behavior: color_change
+    as_written: it kept turning from a light silver through gold and bright red and then a lavender shade and it did that about every two seconds
+    detail: Other passages in the interview give blue through orange to red, silver through orange, red and dark purple and back to silver, and green and silver. The record card says the object changed colour rapidly.
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: It was not going too fast
+    detail: Moved north-east past the stars and kept rising; at one point it stopped and went a little to the north-west.
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 3, p. 4
+    verification: verified
+  - term: descending
+    as_written: it shot straight down and left a vapor behind it
+    detail: The observer says it went straight down, not at an angle, "with a flame following ... a small flame" in a later answer; "left a vapor behind it" in the first. The card says it moved across the sky and then shot straight down.
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1952-09-27-inyokern-california-file-2128
+    pages: p. 2, p. 3, p. 4
+    verification: verified
+  altitude:
+    as_written: 40-50 miles altitude (card); about a mile high (interview, first estimate); 30 or 40 miles up when last seen (interview)
+    status: conflicting
+    origin: source_text
+    precision: approx
+    candidates:
+    - value: 40-50 miles
+      as_written: Source claims object was 40-50 miles altitude
+      origin: source_text
+      ref: doc-bb-1952-09-27-inyokern-california-file-2128
+      pages: p. 1
+      verification: verified
+      note: Record card summary.
+    - value: about 1 mile
+      as_written: I would say about maybe one mile high
+      origin: source_text
+      ref: doc-bb-1952-09-27-inyokern-california-file-2128
+      pages: p. 2
+      verification: verified
+      note: The observer's first estimate, when it appeared "quite large".
+    - value: 30-40 miles
+      as_written: It must have been 30 or 40 miles up when I last saw it
+      origin: source_text
+      ref: doc-bb-1952-09-27-inyokern-california-file-2128
+      pages: p. 3
+      verification: verified
+      note: The observer's later answer. He also said it first looked about five miles away and about 40 miles away at the end.
+    note: All three are witness estimates; none is a measurement.
+details:
+- text: The observer said he had a telescope in the car because the party had sighted in rifles on Labor Day; they stopped the car and put it on the roof. He said he first saw the object right above the car, after looking at it for 10 or 15 minutes before speaking. The night was very clear with no clouds. He had three years in the Navy and said he could tell planes and had never seen anything like it. He said landing lights on a plane would not account for it. He said he had told no one else, "people seem to think you are out of your head".
+  origin: source_text
+  ref: doc-bb-1952-09-27-inyokern-california-file-2128
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: 'The interview was taken on 6 October 1952 at Stead Air Force Base, Reno, Nevada, by the Chief of the 3904th Composite Wing, at the request of an Army officer at the University of Nevada who had heard of the sighting. The covering letter (subject "Report of Mysterious Object Seen in the Sky") sends the transcript to the Sixth Army at the Presidio of San Francisco and says the observer told his story to the wing''s A-2 section. A handwritten "Unk" is at the top right of the letter; the record card has the "Unknown" conclusion box marked.'
+  as_written: Unk
+  origin: source_text
+  ref: doc-bb-1952-09-27-inyokern-california-file-2128
+  pages: p. 1, p. 5
+  verification: verified
+- text: Page 6 of the item is a faint copy with eleven hand-drawn circles in rows, a handwritten "1" and "Encl (1)", and a ghosted printed form behind it that cannot be read. It is not described in the interview; whether it is a witness's drawing for this case or a stray page cannot be told from the scan.
+  origin: source_text
+  ref: doc-bb-1952-09-27-inyokern-california-file-2128
+  pages: p. 6
+  verification: verified
+summary: 'Between 2200 and 2230 on 27 September 1952 four civilians in a car near Inyokern, California, saw one round object that kept changing colour (silver, gold, red, lavender, blue, orange, green) about every two seconds. Looked at through a five-power telescope it appeared a perfectly round disc with a glow. It moved north-east against the stars while rising, stopped, then shot straight down with a vapor or small flame behind it. The observer, interviewed a week later at an Air Force base in Nevada, gave altitude estimates from about a mile to 40 miles. The card marks the conclusion "Unknown".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer, his wife and the other couple are private persons and stay unnamed (names are blacked out on the copy).
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 26
-  verification: verified_ocr
-  as_written: Multiple
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

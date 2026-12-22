@@ -2,9 +2,13 @@ id: bluebook-1952-09-29-england
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 34
+  document: doc-bb-1952-09-29-england-file-2136
+  pages: p. 1-2
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 74, September 1952 list, entry 34
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 83
     item: file 2136
@@ -13,50 +17,119 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2136
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2136 England
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and teletype).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for September 1952)
-    value: '1952-09-29'
+    as_written: 29 Sep 52 (card), 29 OCT 52 (teletype); 1555 hours
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+    - value: '1952-09-29'
+      as_written: 29 Sep 52, local 29/1555 Z, GMT 29/1555 Z
+      origin: source_text
+      ref: doc-bb-1952-09-29-england-file-2136
+      pages: p. 1
+      verification: verified
+      note: Record card. Both the local and the GMT lines are written with a Z, so the time zone is not clear.
+    - value: '1952-10-29'
+      as_written: 29 OCT 52, 1555 HRS
+      origin: source_text
+      ref: doc-bb-1952-09-29-england-file-2136
+      pages: p. 2
+      verification: verified
+      note: Teletype text. The message group is dated 2 October, and a handwritten line says it was received at the Air Technical Intelligence Center on 6 October, so the printed month cannot be the month of the message.
+    note: The file does not say which was intended; the time of day (1555) is the same in both.
+  duration:
+    as_written: 3 min
+    value: 3 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 74, September 1952 list, entry 34
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: England
+  as_written: England (the teletype comes from Manston; the observer's account reached it by police telephone from Rochester)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 74, September 1952 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1952-09-29-england-file-2136
+  note: 'The teletype says the report was forwarded by Rochester police headquarters by telephone to the RAF intelligence office at Manston, with a written report to follow from the police. The position group is partly blacked out. It adds that 10 minutes earlier a British fighter towing a target was seen over or near Sheerness.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 2
+    verification: verified
+    note: The teletype refers to "the observer" and gives no number; the record card gives the observation as ground-visual with the source blank.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 29 September 1952 at England, Blue Book file 2136. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: disc
+    as_written: circular plates, 5 in diameter / flat in shape
+    detail: The 5 inches is an apparent size as the card and teletype give it, not a measured one. The teletype adds a phrase that cannot be read.
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary overhead
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 1, p. 2
+    verification: verified
+  - term: rapid_departure
+    as_written: moved off at high speed and disappeared in clouds
+    detail: Course south-east on the card; the teletype says the speed was above Mach 1 and that they disappeared in cumulus cloud. The teletype notes the observer had seen the Farnborough air show and had seen planes fly at the speed of sound.
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO EXHAUST
+    detail: The teletype says "no exhaust" and does not mention sound.
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: 25,000 to 30,000 feet (digits partly blacked out)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-29-england-file-2136
+    pages: p. 2
+    verification: verified
+    note: Read from the teletype; some of the digits are masked, so the figures are the best reading.
+details:
+- text: 'Conditions given in the teletype: very clear visibility, cumulus cloud 2/10, no aerial activity at the time apart from the tow-target fighter about 10 minutes earlier. The card repeats the tow-target remark under comments. The teletype is stamped for action and marked "Received at ATIC on 6 Oct 52"; the record card has the "Unknown" conclusion box marked.'
+  origin: source_text
+  ref: doc-bb-1952-09-29-england-file-2136
+  pages: p. 1, p. 2
+  verification: verified
+summary: 'At 1555 on 29 September 1952 (the teletype text says 29 October) an observer in south-east England, whose account was passed to the RAF at Manston by police, saw two flat circular plates, apparent size about 5 inches, stationary overhead for about 3 minutes, then moving off to the south-east at what he put above the speed of sound and disappearing in 2/10 cumulus. There was no exhaust. A British fighter towing a target had been over the area about 10 minutes earlier. The card marks the conclusion "Unknown".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer is not named in the file.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 34
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

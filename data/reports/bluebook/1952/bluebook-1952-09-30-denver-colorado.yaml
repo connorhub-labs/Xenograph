@@ -2,9 +2,13 @@ id: bluebook-1952-09-30-denver-colorado
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 36
+  document: doc-bb-1952-09-30-denver-colorado-file-2138
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 74, September 1952 list, entry 36
+    note: Blue Book's case listing, evaluation Unidentified. The listing date (30 September) is the date on the record card, not the date of the sighting given in the file.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 83
     item: file 2138
@@ -13,46 +17,143 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2138
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+  - ref: doc-patrickgross-2015-bluebook-unknowns-list
+    item: 2138 Denver, Colorado
+    note: Listed among the cases Blue Book left unexplained (cross-check).
+    verification: secondary_only
+  note: Case file read on the page images (all nine pages).
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for September 1952)
-    value: '1952-09-30'
+    as_written: 30 Sept 52 (record card); 24 September 1952, 1525 (observer's account) or 2215 Zulu (teletype, worksheet)
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+    - value: '1952-09-30'
+      as_written: 30 Sept 52
+      precision: day
+      origin: source_text
+      ref: doc-bb-1952-09-30-denver-colorado-file-2138
+      pages: p. 1, p. 2
+      verification: verified
+      note: Record card date, and a handwritten date on the report cover. This is also the date of the Lowry AFB teletype message.
+    - value: '1952-09-24T15:25-06:00'
+      as_written: on 24 September 1952 ... the time was 1525
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-09-30-denver-colorado-file-2138
+      pages: p. 3
+      verification: verified
+      note: The observer's account in the intelligence report; he read the time from a drugstore wall clock. Mountain daylight time assumed.
+    - value: '1952-09-24T16:15-06:00'
+      as_written: Time 2215 Zulu 24 Sep 52
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-09-30-denver-colorado-file-2138
+      pages: p. 2, p. 5, p. 7
+      verification: verified
+      note: Report cover, teletype and worksheet (the worksheet local time is faint and reads about 1615). 2215 Z is 1615 Mountain daylight time, which does not match the 1525 in the account.
+    note: The file does not reconcile the date or the hour.
+  duration:
+    as_written: five to six minutes
+    value: 5-6 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 74, September 1952 list, entry 36
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 2, p. 5
+    verification: verified
+    note: The worksheet has "1-5 minutes" ticked and the card says length not stated.
 location:
-  as_written: Denver, Colorado
+  as_written: Aurora, Colorado, about eight miles east of Denver; the objects were just north of Stapleton Airport
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 74, September 1952 list, entry 36).
+  origin: source_text
+  ref: doc-bb-1952-09-30-denver-colorado-file-2138
+  note: The observer stood outside a drugstore in the business district of Aurora. The case listing and card say Denver.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 3
+    verification: verified
+    note: The account says he looked for someone else to confirm what he saw and found no one.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 September 1952 at Denver, Colorado, Blue Book file
-  2138. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 5-6
+    status: known
+    as_written: five or six
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: The observer was not sure whether he saw five or six.
+  shape:
+  - term: round
+    as_written: circular
+    detail: The account says all the objects looked circular and the one that dipped was definitely circular in shape. Seen at about 30 degrees up, a little north of Stapleton Airport.
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 2, p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: very bright and white
+    detail: The account says each object appeared fairly bright and white and that he saw no change in colour and no metallic glint.
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 2, p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: circling in trail in a circle approximately five or six times greater than the diameter of each single object
+    detail: Described as wheeling in a circle, in single file; the angle of the flank estimated at about 60 degrees (figure uncertain on the sideways page).
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 2, p. 3, p. 6
+    verification: verified
+  - term: descending
+    as_written: one object broke formation and dove until it disappeared from line of vision behind a building
+    detail: One object dipped so that it looked about four times as large as the others, moved west-southwest and was lost behind a building; the observer followed it through an arc he put at about 55 degrees. He compared the speed with that of a jet passing 800 feet overhead. He could not find the other objects afterwards.
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 2, p. 3, p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sounds audible
+    origin: source_text
+    ref: doc-bb-1952-09-30-denver-colorado-file-2138
+    pages: p. 2, p. 3
+    verification: verified
+details:
+- text: No trails or exhaust and no vapor trail were seen. The observer made no estimate of altitude but said the objects were much higher than a C-47 he put at about 2,500 ft; two C-47 planes passed through his line of sight during the observation.
+  origin: source_text
+  ref: doc-bb-1952-09-30-denver-colorado-file-2138
+  pages: p. 2, p. 3, p. 5
+  verification: verified
+- text: 'Weather in the report: clear at 1430, one tenth cloud at 6,000 ft at 1530 and 1630, surface wind 7 to 10 knots from the north; the winds-aloft table is from 1400. The teletype says there was no unusual activity or condition that might account for the sighting, no photographs or fragments, negative intercept action, and that the headquarters had no opinion as to what the objects were. The worksheet records a balloon release from Lowry 75 minutes earlier (a rawinsonde balloon with a white light, according to the entry) and has the comment "5 to 6 objects seen - one arched downward"; it rates the source "Good" and the details "Fair".'
+  origin: source_text
+  ref: doc-bb-1952-09-30-denver-colorado-file-2138
+  pages: p. 4, p. 5, p. 8, p. 9
+  verification: verified
+- text: 'The report was made by the observer to the Office of Special Investigations on 29 September 1952 and passed to the wing intelligence office the same day. Evaluation entry on the report cover: "None". The worksheet marks the final evaluation "Unknown" and the record card marks the conclusion "UNKNOWN". A handwritten "Unk" is at the top right of the report cover.'
+  as_written: Unk
+  origin: source_text
+  ref: doc-bb-1952-09-30-denver-colorado-file-2138
+  pages: p. 1, p. 2, p. 3, p. 8
+  verification: verified
+summary: 'At about 1525 on 24 September 1952 (the teletype and worksheet give 2215 Zulu, which is 1615 local), a technical sergeant who had stepped out of a drugstore in Aurora, Colorado, saw five or six circular, bright white objects wheeling in single file in a circle several times their own diameter, a little north of Stapleton Airport, for five to six minutes. One dipped to appear about four times larger, moved west-southwest at roughly the speed of a jet and was lost behind a building; the rest could not be found. There was no sound or trail. Two C-47 planes crossed his line of sight; a weather balloon had been released from the base 75 minutes earlier. The record card, dated 30 September, marks the conclusion "Unknown".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The report names the sergeant and gives his service number; neither is recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 36
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
