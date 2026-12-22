@@ -2,9 +2,13 @@ id: bluebook-1952-05-28-albuquerque-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 36
+  document: doc-bb-1952-05-28-albuquerque-file
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 42, May 1952 list, entry 36
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 52
     item: file 1233
@@ -13,50 +17,126 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1233
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy. File number counted
       from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1233 Albuquerque, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the case-file document for which pages).
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for May 1952)
-    value: '1952-05-28'
-    precision: day
+    as_written: 1345 MST (first sighting); 1400 and 1440 MST for the others
+    value: 1952-05-28T13:45-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 42, May 1952 list, entry 36
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 1, p. 2, p. 3, p. 4
+    verification: verified
+    note: Three sightings are described in the intelligence report (1345, 1400 and 1440 MST); the value is the first. The teletype and the status extract give one time, 1345 MST.
 location:
-  as_written: Albuquerque, New Mexico
+  as_written: northeast quadrant of Albuquerque, New Mexico; objects over the mountains northeast of the city
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 42, May 1952 list, entry 36).
+  origin: source_text
+  ref: doc-bb-1952-05-28-albuquerque-file
+  note: (Case file p. 2, p. 3.) The status extract places the report at Kirtland AFB, the reporting unit.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 3
+    verification: verified
+    note: Two city fire department employees (the teletype says of a fire station in Albuquerque); names are blacked out. The card says "City Firemen".
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 28 May 1952 at Albuquerque, New Mexico, Blue Book file
-  1233. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: One object at 1345, two at 1400, one at 1440 on the intelligence report (card counts 1, 1, 2). The teletype gives three objects in trail formation seen together.
+  shape:
+  - term: round
+    as_written: circular shape
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: a shinning silver color
+    detail: The first and third objects; the second pair were orange or light brown. The teletype and status extract say pinkish.
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 1, p. 3
+    verification: verified
+  - color: orange
+    as_written: an orange or light brown color
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: at a high altitude and an extremely high speed
+    detail: First object came from the northeast toward the observers, to about four miles away, then rose in a sharp clockwise circle and was lost at altitude. The pair, estimated at about 15,000 ft, moved in a straight line, turned abruptly at about 40 degrees elevation to a northwest course and flew on in close formation until lost.
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 3
+    verification: verified
+  - term: course_change_reported
+    as_written: turned abruptly
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound could be heard
+    detail: Stated for the first object.
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: thirty (30) to forty (40) feet in diameter at this point
+    value: apparent size 30-40 ft across at closest approach (second pair)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-28-albuquerque-file
+    pages: p. 3
+    verification: verified
+    note: An estimate by the observers; no distance is given.
+details:
+- text: 'The accounts differ. The teletype (sent the same day) and the status-report extract describe three pinkish objects in trail formation seen about 1345 MST, flying west, low and then high. The intelligence report of 9 June describes three separate sightings (1345, 1400, 1440), silver for two and orange or light brown for the pair. The card heading says three reports, same date and place.'
+  origin: source_text
+  ref: doc-bb-1952-05-28-albuquerque-file
+  pages: p. 1, p. 2, p. 3, p. 4
+  verification: verified
+- text: 'Conditions stated: clear sky with a few scattered cumulus over the mountains north and east of the city; visibility 60 miles, wind west-northwest 10 mph (teletype).'
+  origin: source_text
+  ref: doc-bb-1952-05-28-albuquerque-file
+  pages: p. 2, p. 3
+  verification: verified
+- text: The intelligence report (IR-1-52, Kirtland AFB, 9 June 1952) says the objects were unfamiliar to the observers and unlike the planes they saw in the area. Its evaluation entry reads C-3. The record card marks the conclusion "Unknown". No photographs were taken (card).
+  as_written: C-3
+  origin: source_text
+  ref: doc-bb-1952-05-28-albuquerque-file
+  pages: p. 1, p. 3
+  verification: verified
+summary: 'On 28 May 1952 two Albuquerque fire department employees reported three sightings over the mountains northeast of the city: a circular silver object about 1345 that came toward them at very high speed and rose in a sharp circle out of sight, a pair of orange or light brown ones about 1400 that turned abruptly to the northwest, and a silver one about 1440. A same-day teletype instead describes three pinkish objects in trail formation flying west. No sound was reported and no photographs taken. The record card marks the conclusion "Unknown".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers' names are blacked out on the copy and are not recorded.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 36
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
