@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 12 February 1956 at Goose Bay, Labrador'
 about:
-- bluebook-1956-02-12-goose-bay-labrador
+  - bluebook-1956-02-12-goose-bay-labrador
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,35 +13,35 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing and on the project record card in the case file.
   Any reasoning is in the case file pages cited.
 evidence_docs:
-- doc-bb-1956-02-12-goose-bay-file-3969
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1956-02-12-goose-bay-file-3969
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: The project record card in the case file evaluates the case as unidentified and notes that no follow-up information
-    was received.
-  as_written: No additional info on follow-up report. UNIDENTIFIED.
-  evidence:
-  - ref: doc-bb-1956-02-12-goose-bay-file-3969
-    pages: p. 1
+  - claim: The project record card in the case file evaluates the case as unidentified and notes that no follow-up information
+      was received.
+    as_written: No additional info on follow-up report. UNIDENTIFIED.
+    evidence:
+      - ref: doc-bb-1956-02-12-goose-bay-file-3969
+        pages: p. 1
+        verification: verified
+    bearing: supports
     verification: verified
-  bearing: supports
-  verification: verified
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 133, February 1956 list, entry 20
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 133, February 1956 list, entry 20
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '3969'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '3969'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
 limitations: The card evaluation is a bare label. Page images of the case file were read; the reasoning behind a label, where
   the file gives one, is recorded as a separate point or analysis.
 verification: verified
@@ -51,3 +51,4 @@ record_meta:
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
   updated: '2026-12-22'
+family: blue_book_unidentified
