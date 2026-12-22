@@ -2,9 +2,13 @@ id: bluebook-1950-03-27-motubu-okinawa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 25, March 1950 list, entry 32
+  document: doc-bb-1950-03-27-motobu-okinawa-case-file
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 25, March 1950 list, entry 32
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 35
     item: file 678
@@ -13,58 +17,124 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 678
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (1950-03-9614443-MotobuPeninsula-Island-Okinawa).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 678 Motobu, Okinawa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for March 1950)
-    value: '1950-03-27'
-    precision: day
+    as_written: 27 March 50 27/0130Z; object sighted at approximately 1030 hours, 27 March 1950
+    value: 1950-03-27T10:30+09:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 25, March 1950 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: The form gives 0130 Zulu, which is 1030 at plus nine hours; the report gives about 1030 local time.
 location:
-  as_written: Motubu, Okinawa
+  as_written: Motobu Peninsula, Island, Okinawa
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 25, March 1950 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+  note: Report gives 26 37 N, 127 57 E; the sighting station was in a gun park at a place read as Kawasake, about 18 miles
+    from the first point of pickup. Page 1, 3 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 3
+    verification: verified
+    note: The radar operator, a corporal of a gun battalion; the observation is described as ground-visual and ground-radar.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 March 1950 at Motubu, Okinawa, Blue Book file 678.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Initial pickup object remained stationary for 10 minutes prior to moving to SW
+    detail: When first sighted the object was stationary, then it moved on a heading of 220 degrees at about 507 mph (the
+      speed as given in the report, derived from 16.9 miles in 2 minutes); additional radar in the area did not pick it up.
+    origin: source_text
+    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  - term: fast_steady
+    as_written: heading of 220 deg for 2 minutes covering 16.9 miles
+    origin: source_text
+    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  altitude:
+    as_written: 'Altitude at time of first sighting: 13,000 feet'
+    value: 13,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: As reported from the gun radar.
+sensors:
+- kind: radar
+  status: known
+  detail: A gun-laying radar (SCR 584 B, serial 754) picked up the object at 13,000 ft, 18 miles from the station; it was
+    tracked for about 2 minutes. The radar on Motobu Peninsula did not pick it up and the radar on Yontan Mountain was inoperative.
+  refs:
+  - ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+    pages: p. 1, p. 3
+    verification: verified
+details:
+- text: The record form says 'Not submitted to Radar Analysts at time of receipt in 1950' and 'Track not consistent with A/C';
+    the following words about weather and other causes are partly blurred and are not quoted.
+  origin: source_text
+  ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+  pages: p. 1
+  verification: verified
+- text: 'Weather: 8/10 stratocumulus, bases 3,000 ft, tops 4,500 ft, visibility 20 miles; no clouds at or near 13,000 ft.'
+  origin: source_text
+  ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+  pages: p. 3
+  verification: verified
+- text: The radar operator's commanding officer is quoted as finding him a superior soldier and radar mechanic, outstanding,
+    reliable and trustworthy; he was 36, with about 15 years of service and about 2 1/2 months as a radar technician.
+  origin: source_text
+  ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+  pages: p. 3
+  verification: verified
+- text: The report states that one F-80C and four F-80s were flying and could have been picked up by the radar at the time
+    the object was detected (this line is underlined on the copy).
+  origin: source_text
+  ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+  pages: p. 3
+  verification: verified
+- text: The form is marked UNIDENTIFIED as its conclusion and says the sighting was 'considered reliable' as to the operator.
+  origin: source_text
+  ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+  pages: p. 1
+  verification: verified
+summary: At about 10:30 a.m. on 27 March 1950 a gun-laying radar on Okinawa picked up one object at about 13,000 ft, 18 miles
+  from the station. It was stationary for about 10 minutes, then moved on a heading of 220 degrees for 2 minutes over 16.9
+  miles (about 507 mph by the report's own arithmetic), and was also watched by eye for about 10 minutes. Other radars in
+  the area did not pick it up. The record form gives the conclusion UNIDENTIFIED; the Air Intelligence Information Report
+  notes that five F-80 jets were flying at the time.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The operator's name is blacked out on the copy and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military RADAR.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 25, March 1950 list, entry 32
-  verification: verified_ocr
-  as_written: Military RADAR
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 25, March 1950 list, entry 32
-    verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
