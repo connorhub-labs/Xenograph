@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 117 | 337 |
+| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 118 | 338 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 125 | 52 | 195 | **525** |
+| **All** | 2 | 6 | 145 | 125 | 52 | 196 | **526** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -319,6 +319,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Believer: Alien Encounters, Hard Science, and the Passion of John Mack* (`doc-blumenthal-2021-the-believer`) | Ralph Blumenthal | 2021 | Not located | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Trinity: The Best-Kept Secret* (`doc-vallee-harris-2021-trinity`) | Jacques Vallee and Paola Harris | 2021 | Not located | Reported crash and recovery near San Antonio, New Mexico (`evt-san-antonio-new-mexico-1945`); [Crash retrievals](topics/crash-retrievals.md); An object was recovered near San Antonio, New Mexico, in August 1945 (`clm-san-antonio-1945-recovery`) |  |
 | *UFOs Before Roswell: European Foo Fighters 1940-1945* (`doc-rendall-2021-ufos-before-roswell`) | Graeme Rendall | 2021 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
+| *Chris Rutkowski, Canada's UFOs: Declassified (2022), p. 262* (`doc-rutkowski-2022-canadas-ufos-declassified`) | Chris Rutkowski | 2022 | Not located | [Goose AFB, Labrador, 1-2 May 1953: F-94 crew report a white light for about 30 minutes](events/goose-afb-labrador-1953-05-01.md) |  |
 | *Loose Threads (compilation, 241 pages)* (`doc-anomalyarchives-loose-threads`) | not stated | 2022 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md) |  |
 | *Beyond Reasonable Doubt: The Pascagoula Alien Abduction* (`doc-mantle-scott-2023-beyond-reasonable-doubt`) | Philip Mantle and Irena Scott | 2023 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Calibrating the Instrument: How Reliable Is Eyewitness Testimony?* (`doc-bullard-2023-witness-reliability`)<br>Chapter of The Reliability of UFO Witness Testimony (UPIAR, 2023) | Thomas E. Bullard | 2023 | Pages or parts checked | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
