@@ -2,9 +2,17 @@ id: bluebook-1954-05-10-elsinore-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 102, May 1954 list, entry 9
+  document: doc-bb-1954-05-10-elsinore-file-2994
+  pages: p. 1-7
   also:
+  - ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1-7
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 102, May 1954 list, entry 9
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 111
     item: file 2994
@@ -13,50 +21,184 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2994
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (frames 1166-1172 in the NARA catalog); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2994 Elsinore, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, covering letter, spot report, two statements, sketch).
+category: aerial
 observed:
   start:
-    as_written: 10 (under the heading for May 1954)
-    value: '1954-05-10'
-    precision: day
+    as_written: 10 May 54 1240 (PST); 18 May 1954 about 1240
+    status: conflicting
+    candidates:
+    - as_written: 10 May 54 1240 (PST)
+      value: 1954-05-10T12:40-08:00
+      origin: source_text
+      ref: doc-bb-1954-05-10-elsinore-file-2994
+      pages: p. 1
+      verification: verified
+      note: Record card (and the Blue Book case listing).
+    - as_written: Tuesday 18 May 1954, approximately 1240
+      value: 1954-05-18T12:40-08:00
+      origin: source_text
+      ref: doc-bb-1954-05-10-elsinore-file-2994
+      pages: p. 3, p. 4, p. 5, p. 2
+      verification: verified
+      note: Spot report, pilot statement and radar observer statement all say 18 May; the zone is not stated on those pages
+        and is taken from the card.
+    precision: approx_quarter_hour
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1, p. 3-5
+    verification: verified
+  duration:
+    as_written: several seconds
+    value: a few seconds
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 102, May 1954 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1
+    verification: verified
 location:
-  as_written: Elsinore, California
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 102, May 1954 list, entry 9).
+  as_written: Elsinore, California; Oceanside, California; 10 to 15 miles SE of Lake Elsinore
+  status: conflicting
+  candidates:
+  - as_written: Elsinore, California
+    value: Elsinore, California
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1
+    verification: verified
+    note: Record card.
+  - as_written: over Oceanside, California
+    value: Oceanside, California
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 2, p. 3
+    verification: verified
+    note: Subject line of the covering letter and spot report; the exercise took place in the Oceanside area.
+  - as_written: 10 to 15 miles Southeast of Lake Elsinore
+    value: 10-15 miles southeast of Lake Elsinore
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 4, p. 5
+    verification: verified
+    note: Position at the time of the sighting; the radar observer gives approximately 117 deg 20 min W, 33 deg 36 min N (as
+      read).
+  origin: source_text
+  ref: doc-bb-1954-05-10-elsinore-file-2994
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one (a pilot); three other airmen in the formation did not see it
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1, p. 4, p. 5
+    verification: verified
+    note: Only the pilot of the second fighter saw the object. His radar observer, the lead pilot and the lead radar observer
+      did not; his radar observer was looking out to starboard and down at the lake.
   kind:
+  - pilot
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 10 May 1954 at Elsinore, California, Blue Book file
-  2994. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: wing_shaped
+    as_written: delta winged
+    detail: About half the length of the F3D (about 22 ft; the sketch gives about 23 ft long and 20 ft wide), with a third
+      fin visible on the upper half; the pilot drew three fins of equal size and shape.
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+  light:
+  - color: gray
+    as_written: dark gun metal hue
+    detail: No visible markings; the "gun metal glint" was most noticeable; the sketch note says body and fin appeared blued
+      or gun-metal tint, quite dark, almost black.
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+  motion:
+  - term: passing_over_observer_reported
+    as_written: passed just over/under the lead plane and between the two aircraft
+    detail: Course about 030 degrees, descending at 24 to 30 degrees; speed "very high", at least that of the F3D and probably
+      much higher; the card estimates in excess of 240 knots. The two accounts differ on whether it passed over or under the
+      lead plane.
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 3, p. 4
+    verification: verified
+  - term: fast_steady
+    as_written: speed of object estimated in excess of 240 knots
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1
+    verification: verified
+  altitude:
+    as_written: 22,000 ft exercise altitude; about 15,000-16,000 ft at the time
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-10-elsinore-file-2994
+    pages: p. 1, p. 3, p. 4, p. 5
+    verification: verified
+    note: 'The card gives 22,000 ft for the exercise; the descent was under way at the sighting. Altitude of the three aircraft:
+      16,000 in the spot report, 15,000 in the radar observer statement and the pilot statement (as read).'
+details:
+- text: The pilot, a Royal Air Force squadron leader on duty with a U.S. Marine all-weather fighter squadron, was flying F3D
+    night fighters on an air-intercept exercise with a Marine major; he took the right wing position at about 1240 and began
+    a descent on heading 240 at 300 knots indicated, saw an aircraft-like object at 11 o'clock just visible over the lead
+    plane's cockpit, expected a head-on collision, and before he could transmit the object passed between the two planes.
+    He thought the lead plane had been struck and checked by radio. The spot report and both statements say the others did
+    not see it.
+  origin: source_text
+  ref: doc-bb-1954-05-10-elsinore-file-2994
+  pages: p. 3, p. 4
+  verification: verified
+- text: The radar observer in the pilot's plane (also an RAF officer) signed a statement that at about 1248, heading 240 magnetic
+    at 15,000 ft, the pilot said "did you see that", that he had not, and that the plane landed at 1258.
+  as_written: did you see that
+  origin: source_text
+  ref: doc-bb-1954-05-10-elsinore-file-2994
+  pages: p. 5
+  verification: verified
+- text: 'Handling: the Office of Special Investigations district forwarded the spot report to the Air Technical Intelligence
+    Center on 28 June 1954 after a 27 May letter from the Eleventh Naval District intelligence officer; action taken by the
+    district: none.'
+  origin: source_text
+  ref: doc-bb-1954-05-10-elsinore-file-2994
+  pages: p. 2, p. 3
+  verification: verified
+- text: 'The Air Force evaluation on the record card is Unidentified, with the reasoning: "Pos Lenticular cloud, however,
+    cloud would probably persist and remain visible, also 22,000 ft rather high for Lenticular cloud therefore, UNIDENTIFIED."'
+  as_written: Pos Lenticular cloud, however, cloud would probably persist and remain visible
+  origin: source_text
+  ref: doc-bb-1954-05-10-elsinore-file-2994
+  pages: p. 1
+  verification: verified
+summary: A Royal Air Force squadron leader on duty with a Marine night-fighter squadron reported that, descending in loose
+  formation from an exercise at about 1240-1248 (the card says 10 May; his statement and the investigators say 18 May 1954)
+  about 10-15 miles southeast of Lake Elsinore, California, a dark gun-metal, delta-winged object with three equal fins, about
+  22 ft long, crossed between his plane and the lead plane head-on, descending on a course near 030 degrees at very high speed.
+  His radar observer and the other crew did not see it. The record card is marked Unidentified, with a note that a lenticular
+  cloud is a possibility but unlikely.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The airmen are named in the copy as officers acting in their role; they are described by role here and not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 102, May 1954 list, entry 9
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

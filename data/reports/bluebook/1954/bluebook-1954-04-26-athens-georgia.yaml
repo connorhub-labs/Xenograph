@@ -2,9 +2,17 @@ id: bluebook-1954-04-26-athens-georgia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 101, April 1954 list, entry 33
+  document: doc-bb-1954-04-26-athens-file-2983
+  pages: p. 1-7
   also:
+  - ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 1-7
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 101, April 1954 list, entry 33
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 110
     item: file 2983
@@ -13,50 +21,143 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2983
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (frames 1107-1113 in the NARA catalog); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2983 Athens, Georgia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, detachment report, two statements, weather certificate).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for April 1954)
-    value: '1954-04-26'
-    precision: day
+    as_written: 2035 hours, 26 April 1954 (270035Z)
+    value: 1954-04-26T20:35-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 101, April 1954 list, entry 33
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: The report gives 270035Z; the commander's statement gives 2035 hours. Eastern Standard Time assumed.
+  duration:
+    as_written: approximately ten seconds
+    value: 10 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: Athens, Georgia
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 101, April 1954 list, entry 33).
+  origin: source_text
+  ref: doc-bb-1954-04-26-athens-file-2983
+  note: The observers were on a porch; the street address is blacked out and not recorded.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: four observers listed
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 3
+    verification: verified
+    note: 'Item 6 lists four observers: a man of 37 (a post office clerk), another adult man, an adult woman and a 16-year-old.
+      Each is described as reliable. The statement on p. 6 says the observer could not call the others'' attention to the
+      second object in time.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 April 1954 at Athens, Georgia, Blue Book file 2983.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: 15 to 20
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 1, p. 2
+    verification: verified
+    note: The card number is partly smudged (read 15-20); the report says approximately 15 to 20.
+  shape:
+  - term: round
+    as_written: roundish
+    detail: About the size and colour of a grapefruit; the group appeared like a check mark or V pointing at the witness,
+      trailing off to the right.
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 2
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: Practically the same color as a grapefruit
+    detail: A second object seen a few seconds later was a brilliant white light about the size of a baseball.
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 2, p. 6
+    verification: verified
+  motion:
+  - term: formation
+    as_written: V formation
+    detail: Came from the south and flew due north under a 6,000 ft cloud base, straight and level, about ten seconds.
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  - term: fast_steady
+    as_written: Rapid flight, remarkable smoothness
+    detail: Speed not estimated by the observer ("tremendous rate of speed").
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 1, p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1954-04-26-athens-file-2983
+    pages: p. 2, p. 6
+    verification: verified
+details:
+- text: 'One observer added a statement: this "was not a mirage"; a few seconds after the formation went north a white object
+    about the size of a baseball went southwest at great speed, through scattered clouds, at tremendous height, as a brilliant
+    white light. It was gone before he could call the others'' attention to it.'
+  origin: source_text
+  ref: doc-bb-1954-04-26-athens-file-2983
+  pages: p. 6
+  verification: verified
+- text: The reporting officer, a colonel and senior pilot (about 4,000 military flying hours), states he was flying a C-46
+    from Robins AFB to Dobbins AFB that evening, landing about 2100; at 2035 he estimated clouds covered the area toward Athens;
+    he heard no local traffic on his radio; any traffic at 6,500 ft or above would have been hidden by cloud; no flight was
+    scheduled in or out of Athens and Athens is not on an airway. In his belief any aircraft, especially a jet, below cloud
+    would have been easily heard in the normally quiet area.
+  origin: source_text
+  ref: doc-bb-1954-04-26-athens-file-2983
+  pages: p. 4, p. 5
+  verification: verified
+- text: 'The Weather Bureau certificate (28 April 1954) gives for Athens Municipal Airport on 26 April: 0.4 sky cover, scattered
+    cloud at 5,000 ft with scattered cloud at 12,000, visibility 15 miles, temperature 72, dew point 61, surface wind southeast
+    8 mph, cumulonimbus west and northwest of the station. The time label is not clearly readable.'
+  origin: source_text
+  ref: doc-bb-1954-04-26-athens-file-2983
+  pages: p. 7
+  verification: verified
+- text: The Air Force evaluation on the record card is Unidentified; the card adds "Clouds at 6000' - objects under clouds.
+    Very reliable report."
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1954-04-26-athens-file-2983
+  pages: p. 1
+  verification: verified
+summary: At 2035 on 26 April 1954 four people on a porch at Athens, Georgia (including a 16-year-old), saw for about ten seconds
+  a formation of 15 to 20 round objects, each about the size and colour of a grapefruit, in a V or check-mark pattern, flying
+  straight, level and silent from south to due north below a 6,000 ft cloud base; one observer then saw a brilliant white
+  baseball-sized object go southwest at high speed. The reporting ROTC colonel, a pilot, added his belief that aircraft below
+  cloud would have been audible, and a Weather Bureau certificate. The card is marked Unidentified and "Very reliable report".
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers are private persons; names and addresses are blacked out on the copy and are not recorded. One observer
+    is a minor and is not described beyond age.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 101, April 1954 list, entry 33
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

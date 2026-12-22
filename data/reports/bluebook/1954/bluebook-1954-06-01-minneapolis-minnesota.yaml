@@ -2,9 +2,17 @@ id: bluebook-1954-06-01-minneapolis-minnesota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 104, June 1954 list, entry 5
+  document: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+  pages: p. 1-2
   also:
+  - ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1-2
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 104, June 1954 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 112
     item: file 3029
@@ -13,50 +21,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3029
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on roll 21 (frames 00077-00078 in the NARA catalog); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3029 Minneapolis, Minnesota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and CIRVIS teletype).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for June 1954)
-    value: '1954-06-01'
-    precision: day
+    as_written: 2100C, 1 June 1954 (02/0300Z)
+    value: 1954-06-01T21:00-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 104, June 1954 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1, p. 2
+    verification: verified
+    note: Central time on the card, zone given as C; 0300Z on 2 June is the same instant.
+  duration:
+    as_written: approximately 400 nautical miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1, p. 2
+    verification: verified
+    note: Given as a distance, not a time; the aircraft passed Minneapolis at 2205C.
 location:
-  as_written: Minneapolis, Minnesota
+  as_written: 400 miles south of Minneapolis, Minnesota (about 400 nautical miles south, on the Barksdale-Minneapolis track)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 104, June 1954 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
 witnesses:
   count:
+    as_written: not stated (the crew of one Air Force aircraft)
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 2
+    verification: verified
+    note: The crew of the aircraft designated 6597 saw it; the crew of the B-47 designated 6559 reported seeing no object
+      ahead.
   kind:
+  - pilot
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 1 June 1954 at Minneapolis, Minnesota, Blue Book file
-  3029. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: an object with what appeared to be running lights
+    detail: No shape is described, only lights that looked like running lights.
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: transit
+    as_written: appeared to be following
+    detail: Appeared to follow the Air Force aircraft from about 400 nautical miles south of Minneapolis to shortly after
+      its turn at Minneapolis; estimated altitude varied from 24,000 to 44,000 ft; no radar contact.
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: (not mentioned)
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1, p. 2
+    verification: verified
+  altitude:
+    as_written: 24,000 to 44,000 feet (varying)
+    value: 24,000-44,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+    pages: p. 1, p. 2
+    verification: verified
+    note: Estimated altitude of the object against the aircraft at about 34,000 ft.
+details:
+- text: 'The two Air Force aircraft: AF 6597 on an instrument flight plan at 34,000 ft (500 ft on top) from Barksdale, Louisiana,
+    to Minneapolis and return, reported over Minneapolis at 2205C and estimating Des Moines at 2240C; AF 6559, a B-47 on a
+    Barksdale-Dallas-Minneapolis flight, estimating Minneapolis at 2220C at 35,000 ft, did not see any object or aircraft
+    ahead of 6597. 6597 asked 6559 to turn off his running lights for possible identification; he did, and the object was
+    still visible to 6597. The card calls 6597 the B-47 where the message calls 6559 the B-47.'
+  origin: source_text
+  ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+  pages: p. 1, p. 2
+  verification: verified
+- text: 'Air Defense Command radar sites in the vicinity of Minneapolis were unable to verify the object by radar. Minneapolis
+    weather at 2130C: overcast, visibility more than 15 miles, wind north 8; at 2230C broken cloud, visibility more than 15
+    miles (heights garbled, as read). Both Air Force aircraft reported on top in the clear at about 34 to 35 thousand feet.'
+  origin: source_text
+  ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+  pages: p. 2
+  verification: verified
+- text: The record card is marked Unidentified in the Other and Comments boxes; the box beside "Possibly Astronomical" appears
+    marked on the faint copy, and the card gives no reasoning.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1954-06-01-minneapolis-cirvis-file-3029
+  pages: p. 1
+  verification: verified
+summary: At 2100 Central time on 1 June 1954 the crew of an Air Force aircraft (6597, flying Barksdale to Minneapolis and
+  back at about 34,000 ft) reported an object with what looked like running lights following them from about 400 nautical
+  miles south of Minneapolis to shortly after their turn at Minneapolis, its estimated altitude varying from 24,000 to 44,000
+  ft. A B-47 behind them reported nothing ahead, and turning its own lights off did not change what 6597 saw; radar sites
+  near Minneapolis could not confirm it. The card is marked Unidentified, with a box beside "Possibly Astronomical" that appears
+  ticked on a faint copy.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: No individual is named in the case pages.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 104, June 1954 list, entry 5
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

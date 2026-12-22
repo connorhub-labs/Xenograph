@@ -2,9 +2,17 @@ id: bluebook-1954-05-31-concord-new-hampshire
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 102, May 1954 list, entry 37
+  document: doc-bb-1954-05-31-concord-new-hampshire-letter
+  pages: p. 1-3
   also:
+  - ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1-3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 102, May 1954 list, entry 37
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 111
     item: file number not read
@@ -14,44 +22,112 @@ source_ref:
     item: 3020 Concord, New Hampshire
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the witness's letter).
+category: aerial
 observed:
   start:
-    as_written: 31 (under the heading for May 1954)
-    value: '1954-05-31'
-    precision: day
+    as_written: 31/1515Z on the card; about 10:15 A.M., Monday 31 May, in the letter
+    value: 1954-05-31T10:15-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 102, May 1954 list, entry 37
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1, p. 2
+    verification: verified
+    note: The card gives 1515Z, the letter 10:15 A.M.; they agree if Eastern Standard Time applied, which is assumed.
+  duration:
+    as_written: 8 - 10 seconds
+    value: 8-10 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Concord, New Hampshire
+  as_written: 'between Concord and Lochmere, N.H. (card: Concord, New Hampshire)'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 102, May 1954 list, entry 37).
+  origin: source_text
+  ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+  note: The writer was travelling by road; her husband was with her.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one (her husband did not see it)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: She exclaimed to her husband but before he could look up it had gone; the file annotation reads "1 Witness".
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 31 May 1954 at Concord, New Hampshire. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: very white elongated object
+    detail: '"Very long and narrow."'
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: a strange whiteness about it
+    behavior: steady
+    detail: The sky was dark grayish blue, which made it stand out plainly.
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 2, p. 3
+    verification: verified
+  motion:
+  - term: descending
+    as_written: looked as though it was falling straight down
+    detail: Overhead, at an unbelievable speed, in a perfectly straight line ahead of the car, for 8 to 10 seconds; it then
+      disappeared at once, while still large, without shrinking or fading.
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: (not mentioned)
+    origin: source_text
+    ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+details:
+- text: The witness wrote after reading a New York Times article of 2 June about flying saucers saying information was welcome;
+    her letter is dated 4 June 1954.
+  origin: source_text
+  ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+  pages: p. 2
+  verification: verified
+- text: 'The record card describes the report as a "Letter report - not complete" and the evaluation as Unidentified: "Data
+    for evaluation as complete as possible. For brief sighting no conclusion on this information, therefore, UNIDENTIFIED."'
+  as_written: Letter report - not complete
+  origin: source_text
+  ref: doc-bb-1954-05-31-concord-new-hampshire-letter
+  pages: p. 1
+  verification: verified
+summary: At about 10:15 a.m. on 31 May 1954 a woman travelling between Concord and Lochmere, New Hampshire, saw for 8 to 10
+  seconds a very white, long and narrow object overhead, moving at what she called an unbelievable speed, apparently falling
+  straight down, before it disappeared all at once while still large. Her husband did not see it. She reported it by letter
+  on 4 June 1954. The card calls it a letter report, incomplete, and marks it Unidentified because there was no conclusion
+  on that information.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The letter writer is a private person; her name is blacked out on the copy and is not recorded.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 102, May 1954 list, entry 37
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

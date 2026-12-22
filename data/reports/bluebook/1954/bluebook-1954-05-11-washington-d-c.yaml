@@ -2,9 +2,17 @@ id: bluebook-1954-05-11-washington-d-c
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 102, May 1954 list, entry 12
+  document: doc-bb-1954-05-11-washington-national-airport-file-2997
+  pages: p. 1-6
   also:
+  - ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 1-6
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 102, May 1954 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 111
     item: file 2997
@@ -13,50 +21,135 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2997
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (frames 1183-1188 in the NARA catalog); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2997 Washington, D.C.
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, report IR-115-54, supplement IR-121-54).
+category: aerial
 observed:
   start:
-    as_written: 11 (under the heading for May 1954)
-    value: '1954-05-11'
-    precision: day
+    as_written: '12/0445Z (card heading: 11 May 54)'
+    value: 1954-05-12T04:45+00:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 102, May 1954 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 1, p. 3
+    verification: verified
+    note: First of three sightings, at 0445Z, 0515Z and 0610Z on 12 May 1954 per the reports; the card heading says 11 May.
+  duration:
+    as_written: a maximum of forty-five seconds for each sighting
+    value: 45 s per sighting
+    precision: upper_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Washington, D.C.
+  as_written: East side of hangar, Washington National Airport, Washington, D.C.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 102, May 1954 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1954-05-11-washington-national-airport-file-2997
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: three airmen first class of an air police squadron
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 3, p. 6
+    verification: verified
+    note: Names, service numbers and unit are printed in item 6b of the report; not recorded here.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 11 May 1954 at Washington, D.C., Blue Book file 2997.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    as_written: two at each sighting
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round; street light about one foot in diameter
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: White (bright); a very bright white light over the horizon
+    behavior: steady
+    detail: Seen first at 0445Z, again (two more objects) at 0515Z and at 0610Z; each time disappeared by gradually fading.
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: Flew in formation of two's
+    detail: A straight path, then turns at ninety degree angles; first just over the horizon northeast of the airport, disappearing
+      to the south.
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 3
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: Observed to disappear and reappear three times
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: Not reported
+    origin: source_text
+    ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+    pages: p. 3
+    verification: verified
+details:
+- text: 'Weather in the supplement: surface wind west-southwest 9, wind at 10,000 ft 280 degrees at 53 knots, 2/10 cloud cover
+    at 10,000 ft, visibility fifteen miles; night, clear.'
+  origin: source_text
+  ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+  pages: p. 3, p. 6
+  verification: verified
+- text: The group intelligence officer, a major, interviewed the three men later the same day; he understood they had been
+    discussing meteors and "flying saucers" just before, "so they were probably in the proper frame of mind to see something
+    along these lines", but they were experienced at the duty and, given three men saw the objects at three different times,
+    "a certain amount of reliability must be attached".
+  origin: source_text
+  ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+  pages: p. 6
+  verification: verified
+- text: The first report notes that the 1254th Air Transport Group (Special Missions) was asked to complete the outline required
+    in paragraph 6b of AFR 200-2; items 7 to 12 were "Not reported".
+  origin: source_text
+  ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+  pages: p. 4
+  verification: verified
+- text: The Air Force evaluation on the record card is Unidentified, with the added note "Stars thru cloud (2/10 @ 10,000)";
+    the card also cites form 112 report IR-115-54.
+  as_written: Stars thru cloud (2/10 @ 10,000)
+  origin: source_text
+  ref: doc-bb-1954-05-11-washington-national-airport-file-2997
+  pages: p. 1
+  verification: verified
+summary: Between 0445Z and 0610Z on 12 May 1954 (the card says 11 May) three air police airmen on the east side of a hangar
+  at Washington National Airport saw, at three separate times, two round, bright white lights, about a foot across like a
+  street light, flying in pairs over the horizon northeast of the airport on a straight path with right-angle turns, each
+  lasting up to 45 seconds and fading out to the south. The group intelligence officer found the men reliable. The card is
+  marked Unidentified with the note "Stars thru cloud".
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The report prints the three airmen's names and service numbers; they are private persons and are not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 102, May 1954 list, entry 12
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
