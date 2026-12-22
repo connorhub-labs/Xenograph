@@ -2,9 +2,13 @@ id: bluebook-1952-06-25-tokyo-japan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 17
+  document: doc-bb-1952-06-25-tokyo-japan-file-1340
+  pages: roll 10 frame 1169
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified; marked CARDS MISSING.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 55
     item: file 1340
@@ -13,56 +17,114 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1340
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll. One page was read through the NARA catalog frame image (frame 1169), a wire from
+      Tokyo with a 25 June date group. It is assigned to this entry by origin and date, with no file number on the page;
+      treat the match as probable.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1340 Tokyo, Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: One page read (a wire reporting two sightings in Korea, sent from Tokyo). The listing's date of 25 June is the wire's
+    date; the sightings themselves are dated 6 and 23 June.
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for June 1952)
-    value: '1952-06-25'
-    precision: day
+    as_written: 061123I June 1952 (first sighting); 230608I June 1952 (second sighting); wire 250315Z June 1952
+    value: 1952-06-06T11:23+09:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 17
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+    pages: roll 10 frame 1169
+    verification: verified
+    note: Start of the first of two sightings (the "I" zone letter is read here as Korean local time, an assumption). The
+      second, by a pilot, is 23 June 1952 at 0608 local. The listing's 25 June is the date of the wire, not of either sighting.
 location:
-  as_written: Tokyo, Japan
+  as_written: K-14 (air base, Korea) for the first sighting; over map grid CV4359 for the second; wire from Tokyo, Japan
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+  note: Roll 10 frame 1169. The listing places the case at Tokyo, where the wire originated.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: A ground observer and a second person at the same point for the first sighting, and a fighter-bomber pilot for the
+      second; no totals are given.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 25 June 1952 at Tokyo, Japan, Blue Book file 1340. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - pilot
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+    pages: roll 10 frame 1169
+    verification: verified
+    note: One object in each of two sightings on different days.
+  shape:
+  - term: disc
+    as_written: appearance of a coin, size seven times as long as it was thick
+    detail: First sighting. The second object is described as generally similar except in colour and flight.
+    origin: source_text
+    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+    pages: roll 10 frame 1169
+    verification: verified
+  light:
+  - color: silver
+    as_written: dull silver, edges dark blue (first); black (second)
+    origin: source_text
+    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+    pages: roll 10 frame 1169
+    verification: verified
+  motion:
+  - term: rotating_reported
+    as_written: spinning in a clockwise direction, revolving 360 degrees in seven seconds
+    detail: 'First sighting: estimated 300 knots on a spinning course for about 12 seconds; approached K-14 from the north,
+      paused, rose straight up for 10 seconds and disappeared; a second person then saw it moving south to north at about
+      45 degrees, pausing and returning, passing in front of the sun. Second sighting: seen at 12,000 ft, descending irregularly
+      to 6,000 ft, level for six or seven seconds, within 1,500 ft of the pilot, then into cloud.'
+    origin: source_text
+    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+    pages: roll 10 frame 1169
+    verification: verified
+  size:
+    as_written: 15 to 20 ft in diameter (second sighting)
+    value: 15-20 ft (estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+    pages: roll 10 frame 1169
+    verification: verified
+    note: Estimated by the pilot; the first object's size is given only as a ratio.
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 17
-  verification: verified_ocr
-  as_written: Military
-- text: The listing marks this entry 'CARDS MISSING'.
+- text: 'The wire carries two comments, both attributed to the Far East Air Forces intelligence director''s office: no additional
+    information had been obtained, so positive identification could not be made; and no logical explanation could definitely
+    be given. The comment suggests, as possibilities, refracted images of the sun through haze layers for the first sighting
+    (overhead, about noon) and light reflections on clouds for the second, and says a detachment of the 6004th Air Intelligence
+    Service Squadron was assembling information on all such sightings.'
+  origin: source_text
+  ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+  pages: roll 10 frame 1169
+  verification: verified
+- text: Hand-written on the page are the number 101, "Unk" and "File", plus other numbers and a margin note that is hard to
+    read; no record card for this case was seen. The listing marks the entry CARDS MISSING.
   as_written: CARDS MISSING
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 46, June 1952 list, entry 17
   verification: verified_ocr
+summary: 'A wire from Far East Air Forces headquarters in Tokyo (date group 25 June 1952) reports two sightings in Korea:
+  at the K-14 base on 6 June 1952 a ground observer saw a coin-like, dull silver object with dark blue edges spin, approach
+  from the north, pause and rise straight up, and a second person then saw it move south to north and back; on 23 June 1952
+  a fighter-bomber pilot saw a black object, 15-20 ft across by his estimate, descend from 12,000 to 6,000 ft and vanish
+  into cloud. The attached comments say no explanation could be definitely given. The case listing gives the Air Force evaluation
+  as Unidentified. Blue Book file 1340 (match probable).'
+privacy:
+  names_removed: true
+  note: The wire names no witnesses.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from one case file page image on 2026-12-21

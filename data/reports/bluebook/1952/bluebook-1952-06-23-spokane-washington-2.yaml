@@ -2,9 +2,13 @@ id: bluebook-1952-06-23-spokane-washington-2
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 6
+  document: doc-bb-1952-06-23-spokane-washington-2-file-1331
+  pages: roll 10 frames 1125-1126 (report), 1127-1129 (maps)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified; marked CARDS MISSING.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 55
     item: file 1331
@@ -13,56 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1331
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll; read through the NARA catalog frame images (frames 1125-1129). The pages carry
+      date, place and the observer's description, so they match the listing's second Spokane entry for 23 June (single
+      observer with his wife), not the first (many witnesses, evening).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1331 Spokane, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (report with check-list answers and remarks, and three map pages). The file has
+    no record card or evaluation page in these frames.
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for June 1952)
-    value: '1952-06-23'
-    precision: day
+    as_written: 23 June 1952, 1605 PST
+    value: 1952-06-23T16:05-08:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frames 1125, 1129
+    verification: verified
+  duration:
+    as_written: 5-7 minutes
+    value: 5-7 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frame 1125
+    verification: verified
 location:
-  as_written: Spokane, Washington
+  as_written: Spokane, Washington (observer in the yard of a home in north Spokane)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+  note: Report page, roll 10 frame 1125.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frame 1126
+    verification: verified
+    note: The observer and his wife; the report says she also saw it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 June 1952 at Spokane, Washington, Blue Book file
-  1331. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - official
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frame 1125
+    verification: verified
+  shape:
+  - term: round
+    as_written: round object, flat on one axis
+    detail: It looked like a flipped coin in movement; the observer did not guess its size.
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frame 1125
+    verification: verified
+  light:
+  - color: silver
+    as_written: no colour, metallic shine
+    detail: It flashed off and on, fluttering and gyrating.
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frame 1125
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: flashed off and on, fluttering, gyrating
+    detail: Course arcing horizontally, then straightening toward the north; apparently constant altitude; it disappeared
+      gradually.
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frames 1125, 1126
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No trail, exhaust or sound reported
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frames 1125, 1126
+    verification: verified
+  altitude:
+    as_written: observer guessed 40,000 ft
+    value: ~40,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+    pages: roll 10 frame 1125
+    verification: verified
+    note: The observer put it higher than the cirrus layer; it was first seen above and behind a C-47 he estimated at 2,500 ft.
+      An estimate, not a measurement.
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 6
-  verification: verified_ocr
-- text: The listing marks this entry 'CARDS MISSING'.
+- text: The course covered about 100 degrees of the 180-degree horizon, from about 10 degrees south of due east to 5-10 degrees
+    short of due north, at about 65 degrees elevation. The map legend says the arrows show direction only and the 100-degree
+    arc is the sweep of sky covered, not an azimuth.
+  origin: source_text
+  ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+  pages: roll 10 frames 1125, 1129
+  verification: verified
+- text: 'The observer was a weather observer at the Geiger weather station, Spokane municipal airport; the report calls him
+    serious and factual, a former Army weather man with later civilian weather experience and an aviation hobbyist. He was
+    outside his home watching a C-47 travelling east when he saw the object above and behind it, moving toward him. The report
+    records his wife as also seeing it.'
+  origin: source_text
+  ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+  pages: roll 10 frames 1125, 1126
+  verification: verified
+- text: 'Weather at Geiger, 24 June 0030Z: visibility 40 miles, 5,000 ft and 20,000 ft scattered, temperature 70, wind west 5
+    knots. The report lists no meteorological condition to account for the sighting, no physical evidence and no interception
+    (reported too late).'
+  origin: source_text
+  ref: doc-bb-1952-06-23-spokane-washington-2-file-1331
+  pages: roll 10 frame 1126
+  verification: verified
+- text: The listing marks this entry CARDS MISSING; the frames hold no record card, so the card's evaluation was not seen.
   as_written: CARDS MISSING
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 46, June 1952 list, entry 6
   verification: verified_ocr
+summary: 'At 1605 PST on 23 June 1952 a weather observer at Spokane, Washington, standing in the yard of his home with his
+  wife, saw one round, coin-like object with a metallic shine, which he put at about 40,000 ft, flash off and on and gyrate
+  for 5-7 minutes along an arc across the eastern to northern sky before fading gradually. No sound or trail was reported.
+  Blue Book file 1331; the case listing gives the Air Force evaluation as Unidentified.'
+privacy:
+  names_removed: true
+  note: The observer's name and address are blacked out on the copy and left out here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
