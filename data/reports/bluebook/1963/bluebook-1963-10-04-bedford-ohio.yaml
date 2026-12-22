@@ -2,61 +2,203 @@ id: bluebook-1963-10-04-bedford-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 91, October 1963 list, entry 8
+  document: doc-bb-1963-10-04-bedford-file-8581
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 91, October 1963 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 298
     item: file 8581
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. Margin file number read by
+      a model; the case file was then found on its roll.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-49
     item: file 8581
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8581 Bedford, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (archive.org scans of NARA microfilm T1206).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for October 1963)
-    value: '1963-10-04'
-    precision: day
+    as_written: 4 Oct 1963, 3:32 P.M., Eastern daylight
+    value: 1963-10-04T15:32-04:00
+    precision: minute
+    note: 'Card: local 1532, GMT 04/2032Z (that offset fits standard rather than daylight time).'
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 91, October 1963 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1, p. 5, p. 9
+    verification: verified
+  duration:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    candidates:
+    - as_written: 15 seconds
+      value: 15 s
+      precision: approx
+      note: Card; form item 5 (fairly certain, by watch, continuous).
+      origin: source_text
+      ref: doc-bb-1963-10-04-bedford-file-8581
+      pages: p. 1, p. 9
+      verification: verified
+    - as_written: about 20 seconds
+      value: 20 s
+      precision: approx
+      note: The witness's letter of 4 October 1963.
+      origin: source_text
+      ref: doc-bb-1963-10-04-bedford-file-8581
+      pages: p. 5
+      verification: verified
 location:
   as_written: Bedford, Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 91, October 1963 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1963-10-04-bedford-file-8581
+  note: Place name as on the record card; the case listing gives the same.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    precision: lower_bound
+    note: The form says someone else was with the witness and saw it too; the other's name is blacked out.
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 3
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 October 1963 at Bedford, Ohio, Blue Book file 8581.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1
+    verification: verified
+  altitude:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    candidates:
+    - as_written: at least 32,000 feet above the ground
+      value: 32000 ft
+      precision: lower_bound
+      note: Letter.
+      origin: source_text
+      ref: doc-bb-1963-10-04-bedford-file-8581
+      pages: p. 5
+      verification: verified
+    - as_written: 22000-25000 ft (faint)
+      value: 22000-25000 ft
+      precision: range
+      note: Form item 21; the digits are faint.
+      origin: source_text
+      ref: doc-bb-1963-10-04-bedford-file-8581
+      pages: p. 12
+      verification: verified
+  shape:
+  - term: cone
+    as_written: shaped like truncated cone
+    detail: 'Form: an inverted cone viewed horizontally; the letter sketch shows a trapezoid inside a haze outline. About
+      two and a quarter times the match head at arm''s length.'
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1, p. 5, p. 11
+    verification: verified
+  light:
+  - color: silver
+    behavior: flashing
+    as_written: bright metallic with an aqua haze
+    detail: Smaller than the sun but brighter (card); sharply outlined, surrounded by a slight pulsating aqua haze; "an odd
+      whiteness" (narrative).
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1, p. 5, p. 11
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Stationary
+    detail: Card summary.
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1
+    verification: verified
+  - term: approaching_reported
+    as_written: traveling in an arch, toward me and then away
+    detail: 'Card: movement from NW to NNE, course easterly; letter: NNW to NE; the form sketch puts A at about 45 degrees
+      and B at about 60 degrees.'
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  - term: rapid_departure
+    as_written: it rushed away
+    detail: The narrative says it left at a greater speed than it came and then "simply ceased to be"; no smoke, break-up
+      or trail.
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 1, p. 4, p. 10
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: there was no sound
+    origin: source_text
+    ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 11
+    verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: A sketch in the witness's letter and sketches on the form (items 19, 27 and 28).
+  refs:
+  - ref: doc-bb-1963-10-04-bedford-file-8581
+    pages: p. 2, p. 5, p. 11
+    verification: verified
+details:
+- text: The record card comments read "Additional data requested", with typed lines about a form not returned and the case
+    carried as insufficient data struck out; a handwritten line reads "Committe Recs as Unidentified" (as written) and the
+    Other line is marked UNIDENTIFIED.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-10-04-bedford-file-8581
+  pages: p. 1
+  verification: verified
+- text: The card gives an estimated speed of 2,500 mph; the form's speed entry (faint) reads like 2500 mph.
+  origin: source_text
+  ref: doc-bb-1963-10-04-bedford-file-8581
+  pages: p. 1
+  verification: verified
+- text: The Foreign Technology Division wrote on 14 October 1963 that the letter contained insufficient data for evaluation
+    and asked that Form 164 be sent; the Air Force Office of Information wrote on 16 October that it could not tell what was
+    sighted and enclosed the form. The witness completed it on 19 October 1963.
+  origin: source_text
+  ref: doc-bb-1963-10-04-bedford-file-8581
+  pages: p. 7, p. 8
+  verification: verified
+- text: The witness is a boy aged 15, who reported it by letter on 4 October 1963 to the Department of the Air Force. He faced
+    north, saw a light in the north-northwest, and watched it vanish while still looking.
+  origin: source_text
+  ref: doc-bb-1963-10-04-bedford-file-8581
+  pages: p. 4, p. 5
+  verification: verified
+summary: At 3:32 p.m. on 4 October 1963 a boy aged 15 at Bedford, Ohio, and another person saw an object smaller than the
+  sun but brighter, shaped like a truncated or inverted cone, bright metallic with a slight pulsating aqua haze, travel in
+  an arc from the northwest toward them and away to the northeast; it then vanished while he watched, after 15-20 seconds,
+  without sound. He estimated 2,500 mph and a height of at least 32,000 ft (letter). The card first called the case insufficient
+  data and was changed to Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  minor_involved: true
+  note: The witness is a boy aged 15 and is not named; names, address and telephone number are blacked out on the copy.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 91, October 1963 list, entry 8
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
