@@ -2,9 +2,13 @@ id: bluebook-1949-05-05-fort-bliss-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 15, May 1949 list, entry 9
+  document: doc-bb-1949-05-05-fort-bliss-incident-316
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 15, May 1949 list, entry 9
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 025
     item: file 376
@@ -13,50 +17,159 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-05
     item: file 376
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (Sign Incident 316); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 376 Fort Bliss, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, check-list, the Antiaircraft Artillery and Guided Missile Center letter
+    of 6 May 1949 with the Fourth Army and Biggs Air Force Base covering letters, the sketches and the map). The record card
+    is faint; its entries are read where legible.
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for May 1949)
-    value: '1949-05-05'
-    precision: day
+    as_written: 5 May 1949, 1140 hours MST
+    value: 1949-05-05T11:40-07:00
+    precision: approx_quarter_hour
+    origin: source_text
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 15, May 1949 list, entry 9
-    verification: verified_ocr
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 1, p. 5, p. 10
+    verification: verified
+  duration:
+    as_written: 30 to 50 seconds
+    value: 30-50 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 1, p. 5, p. 11
+    verification: verified
 location:
-  as_written: Fort Bliss, Texas
+  as_written: Waco No. 4 firing range, Fort Bliss, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 15, May 1949 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1949-05-05-fort-bliss-incident-316
+  note: 'Pages p. 5 and p. 10. Map coordinates 553.5 : 372.6 on a 1:25,000 sheet. The object was seen to the north to north-east
+    at about 1,000 yards.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 11
+    verification: verified
+    note: Two majors and a captain, all in the military service, named on p. 11 (names blacked out on the copy).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 May 1949 at Fort Bliss, Texas, Blue Book file 376.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    status: conflicting
+    note: The record card gives 1; the check-list says two; the letter refers to sketches of the object or objects and does
+      not give a number.
+    candidates:
+    - as_written: '1'
+      value: 1
+      origin: source_text
+      ref: doc-bb-1949-05-05-fort-bliss-incident-316
+      pages: p. 1
+      verification: verified
+    - as_written: two
+      value: 2
+      origin: source_text
+      ref: doc-bb-1949-05-05-fort-bliss-incident-316
+      pages: p. 5
+      verification: verified
+  shape:
+  - term: not_stated
+    as_written: oblong
+    detail: One sketch is a circle and the other an oval.
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 3, p. 4, p. 5, p. 10
+    verification: verified
+  light:
+  - color: white
+    as_written: white, highly reflective
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 5, p. 11
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: Level Flight
+    detail: West to east at 200-250 mph; no maneuvers; went out of sight on a straight and level course (the check-list says
+      faded in the distance). It passed through the field of fire of the range, which is what drew the observers' attention.
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 5, p. 10, p. 11
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: none
+    detail: No trail.
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 5, p. 11
+    verification: verified
+  size:
+    as_written: three inch disc at one arms length
+    value: apparent size of a 3-inch disc at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 5, p. 10
+    verification: verified
+  altitude:
+    as_written: 1000 feet above ground (approximately 400 mils in elevation)
+    value: 1,000 ft above ground
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-05-fort-bliss-incident-316
+    pages: p. 5, p. 10
+    verification: verified
+details:
+- text: The sighting was made by Army officers of the Antiaircraft and Guided Missile Branch of the Artillery School at the
+    Waco No. 4 range, on the ground. The interview note says officers of the Gunnery Department found the observers reliable
+    and their character above reproach; one captain was wearing sunglasses at the time.
+  origin: source_text
+  ref: doc-bb-1949-05-05-fort-bliss-incident-316
+  pages: p. 6, p. 11
+  verification: verified
+- text: 'Weather: clear, light blue sky, no clouds, a light gust of wind; scattered to broken cloud with bases at 15,000 ft
+    aloft, winds aloft from the north-west to north at 10 mph. No local flights in the area; White Sands Proving Ground and
+    Biggs Air Force Base were asked and reported no releases of test devices. The object did not touch the ground and no fragments
+    were obtained. Signed statements were taken and kept at Fort Bliss.'
+  origin: source_text
+  ref: doc-bb-1949-05-05-fort-bliss-incident-316
+  pages: p. 11, p. 12
+  verification: verified
+- text: The Biggs Air Force Base covering letter of 10 May 1949 says the location of the object is approximately the same
+    as that in similar reports dated 15 April and 28 April 1949. The Fourth Army forwarded the report to Air Materiel Command
+    on 12 May 1949.
+  origin: source_text
+  ref: doc-bb-1949-05-05-fort-bliss-incident-316
+  pages: p. 7, p. 9
+  verification: verified
+- text: The record card and the check-list are marked 'Unidentified' by hand. The file has no Grudge summary, Air Materiel
+    Command opinion or astronomer's note.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1949-05-05-fort-bliss-incident-316
+  pages: p. 1, p. 5
+  verification: verified
+summary: At 1140 on 5 May 1949 three Army officers at the Waco No. 4 firing range, Fort Bliss, Texas, saw one or two white,
+  highly reflective oblong objects pass through the field of fire at about 1,000 ft above ground and 1,000 yards to the north
+  to north-east. They moved west to east on a level course at 200-250 mph for 30-50 seconds, with no sound or trail, and faded
+  in the distance. Each looked about the size of a 3-inch disc at arm's length. The card gives one object, the check-list
+  two. Sign Incident 316.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The letter names the three officers; names are blacked out on the copy and left out here as private persons.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 15, May 1949 list, entry 9
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

@@ -2,9 +2,13 @@ id: bluebook-1949-04-04-merced-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 13, April 1949 list, entry 2
+  document: doc-bb-1949-04-04-merced-incident-286
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 13, April 1949 list, entry 2
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 023
     item: file 329
@@ -13,46 +17,148 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-04
     item: file 329
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll (Sign Incident 286); read through the archive.org copy.
+  note: Case file read on the page images (record card, check-list and the second page of a 'report of possible intelligence
+    interest' quoting the observer's statement). Pages 3-8 of the filmed file concern a separate Colorado investigation and
+    were not used for this record.
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for April 1949)
-    value: '1949-04-04'
-    precision: day
+    as_written: 4 April 49, 2220 (local)
+    value: 1949-04-04T22:20-08:00
+    precision: minute
+    origin: source_text
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 13, April 1949 list, entry 2
-    verification: verified_ocr
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 1, p. 2
+    verification: verified
+    note: Pacific time assumed for Merced; the card gives 2220 without a zone.
+  duration:
+    as_written: estimated 35 seconds
+    value: 35 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 1, p. 2, p. 9
+    verification: verified
+    note: The observer says he heard the sound for about ten seconds before he located the object.
 location:
-  as_written: Merced, California
+  as_written: Merced, California (1 mile West)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 13, April 1949 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1949-04-04-merced-incident-286
+  note: Pages p. 1 and p. 2. The observer stood on the ground by his house, in sight of a row of street lights about half
+    a block away.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 2, p. 9
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 April 1949 at Merced, California, Blue Book file 329.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: Appeared to be solid mass, but under surface believed to have been curved
+    detail: The record card says 'solid-curved underside'. The object was seen only by reflected light from the ground lights.
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 1, p. 2, p. 9
+    verification: verified
+  light:
+  - color: silver
+    as_written: dull surfaced light metal (seen by reflection of ground lights only)
+    detail: No lights or flame were seen apart from two reflections.
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 2, p. 9
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: Maneuvered through an arc of turn to the left of about 90 degrees
+    detail: First moving very slowly to the west or north-west, it passed beyond the house, turned left about 90 degrees and
+      went off south or south-west; the sound returned, grew louder and stopped when overhead.
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 2, p. 9
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: Suddenly disappeared when clicking noise stopped
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 2, p. 9
+    verification: verified
+  sound:
+  - term: other
+    as_written: Clicking noise like home mixer improperly meshed
+    detail: Same pitch and speed throughout with varying intensity; no whistle or roar; no exhaust trail.
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 2, p. 9
+    verification: verified
+  size:
+    as_written: 4 or 5 foot in diameter
+    value: apparent diameter 4-5 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 1, p. 2
+    verification: verified
+    note: An estimate from the ground; no distance is stated.
+  altitude:
+    as_written: 40 degrees (appeared to be less than 1,000 ft.)
+    value: elevation 40 degrees; under 1,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-04-merced-incident-286
+    pages: p. 1, p. 2
+    verification: verified
+details:
+- text: The card names the source as an ex-major, U.S. Air Force pilot. What drew his attention was a clicking noise of considerable
+    intensity heard about ten seconds before he found the object. His dog, which had been playing with him, stopped and turned
+    toward the object's course without being called; he wrote that the dog may have heard sounds he could not.
+  origin: source_text
+  ref: doc-bb-1949-04-04-merced-incident-286
+  pages: p. 1, p. 2, p. 9
+  verification: verified
+- text: 'Weather given with the check-list: 20,000 ft thin broken cloud, visibility 12 miles, surface wind north at 9 mph.
+    The record card is marked ''Unidentified'' by hand. The file has no Grudge summary, Air Materiel Command opinion or astronomer''s
+    note.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1949-04-04-merced-incident-286
+  pages: p. 1, p. 2
+  verification: verified
+- text: The statement is quoted on page 2 of a report of 'possible intelligence interest' copied to the 15th Air Force and
+    Strategic Air Command; page 1 of that report is not in the filmed file, so the name of the reporting unit and the date
+    of the statement are not known from this copy.
+  origin: source_text
+  ref: doc-bb-1949-04-04-merced-incident-286
+  pages: p. 9
+  verification: verified
+summary: At 2220 on 4 April 1949 a former Air Force major and pilot, standing outside his house about a mile west of Merced,
+  California, heard a loud clicking noise (he compared it to badly meshed home-mixer beaters) and then saw one object about
+  4-5 ft across, apparently under 1,000 ft up, moving slowly north-west or west. Seen only by reflected street light, it turned
+  left through about 90 degrees and went south or south-west; the sound grew, stopped overhead and the object was no longer
+  seen. About 35 seconds in view. Sign Incident 286.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The statement is unsigned on the copy and the observer is a private person; he stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 13, April 1949 list, entry 2
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

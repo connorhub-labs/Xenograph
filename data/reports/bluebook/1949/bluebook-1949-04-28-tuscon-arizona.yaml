@@ -2,9 +2,13 @@ id: bluebook-1949-04-28-tuscon-arizona
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 14, April 1949 list, entry 10
+  document: doc-bb-1949-04-28-tucson-incident-332
+  pages: p. 1-27
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 14, April 1949 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 024
     item: file 361
@@ -13,50 +17,190 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-05
     item: file 361
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: The case file is on this roll (Sign Incident 332); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 361 Tucson, Arizona
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (project record, three signed statements, check-lists, the 10 May 1949 Office of
+    Special Investigations report and its outline pages, covering letters, local-flights and balloon-release notes). Pages
+    17-20 and 22-26 were read in outline only.
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for April 1949)
-    value: '1949-04-28'
-    precision: day
+    as_written: 28 April 1949, 1745 hours MST
+    value: 1949-04-28T17:45-07:00
+    precision: approx_quarter_hour
+    origin: source_text
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 14, April 1949 list, entry 10
-    verification: verified_ocr
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 13, p. 21
+    verification: verified
+    note: The statements say about 5:45 p.m. (two) and about 5:30 p.m. (one). The project record's date-time group reads 28
+      April 49 29/0145Z, which is a UTC figure that would be 1845 on 28 April in Arizona; the file does not reconcile it.
+      The outline page (p. 21) gives the day digit faintly (28 or 26), the check-list and statements give 28.
+  duration:
+    status: conflicting
+    note: 'The observers'' times in sight differ: 12 minutes (first statement and the project record), about 40 minutes (second
+      statement and the check-list), at least half an hour (third statement).'
+    candidates:
+    - as_written: approximately 12 minutes
+      value: 12 min
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 1, p. 3
+      verification: verified
+    - as_written: about 40 minutes
+      value: 40 min
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 5, p. 13
+      verification: verified
+    - as_written: at least a half hour
+      value: 30 min or more
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 6
+      verification: verified
 location:
-  as_written: Tuscon, Arizona
+  as_written: Tucson, Arizona (object seen 10-300 miles NE; observers near Campbell Avenue and East Hedrick Drive)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 14, April 1949 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1949-04-28-tucson-incident-332
+  note: 'Pages p. 3, p. 5, p. 13. Observer position given as latitude 32 degrees 15 minutes north, longitude 110 degrees 57
+    minutes west. The listing spells the city ''Tuscon''. The distance to the object is not known: the statements and check-list
+    give 300 miles and 10 to 300 miles.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 3, p. 5, p. 6
+    verification: verified
+    note: Three signed statements; each writer says he was with two companions, and the file does not say how many of those
+      companions also gave statements.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 28 April 1949 at Tuscon, Arizona, Blue Book file 361.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 1, p. 13, p. 21
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: cigar or sausage shape (cylindrical)
+    detail: 'The first statement: sausage-like with no fins, wings or protrusions or visible openings. The second: cigar shaped
+      with rounded ends, no tail or wings, and two circular holes toward the front that looked ''just like eyes'' (the outline
+      page says they looked like portholes or eyes). The third: oval.'
+    origin: source_text
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 3, p. 5, p. 6, p. 13, p. 23
+    verification: verified
+  light:
+  - color: silver
+    as_written: brilliant silvery color
+    detail: Seen by reflected sunlight; it could still be seen, less brightly, when no reflection reached the observer.
+    origin: source_text
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 3, p. 5, p. 6, p. 13
+    verification: verified
+  motion:
+  - term: rotating_reported
+    as_written: Appeared to be rotating
+    detail: All three had it moving from the north-east towards the south-east, then curving to the south-west and fading
+      from view; one thought its path was really a straight line that looked curved; the third said it seemed to turn over,
+      vanished and was seen again minutes later farther south. Speed estimates ranged from 300 to 600 mph (one gave over 500
+      mph).
+    origin: source_text
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 3, p. 5, p. 6, p. 13, p. 23
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None noticed
+    detail: No exhaust or vapor trail noticed by any of the three.
+    origin: source_text
+    ref: doc-bb-1949-04-28-tucson-incident-332
+    pages: p. 3, p. 5, p. 6, p. 13
+    verification: verified
+  size:
+    status: conflicting
+    note: Size was judged from the object's apparent altitude, not measured.
+    candidates:
+    - as_written: the size of a city block
+      value: city-block size if on the ground
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 1, p. 3
+    - as_written: as large as a B-29
+      value: B-29 size
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 5, p. 13
+    - as_written: 20 to 25 feet long if it was on the ground
+      value: 20-25 ft long if on the ground
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 6
+  altitude:
+    status: conflicting
+    note: Estimates from three observers.
+    candidates:
+    - as_written: from 5 to 10 miles up
+      value: 5-10 miles
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 3
+    - as_written: 25,000 to 30,000 feet
+      value: 25,000-30,000 ft
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 5
+    - as_written: from 4 to 5 miles high
+      value: 4-5 miles
+      origin: source_text
+      ref: doc-bb-1949-04-28-tucson-incident-332
+      pages: p. 6
+details:
+- text: The matter reached the Office of Special Investigations at Kirtland Air Force Base through a civilian's call to the
+    staff officer of the day at Davis-Monthan Air Force Base; its district office took statements on 3, 5 and 6 May 1949 and
+    reported on 10 May 1949, status pending, using the outline of Project Sign. The report was forwarded to the Air Force
+    Director of Intelligence and Air Materiel Command in June 1949.
+  origin: source_text
+  ref: doc-bb-1949-04-28-tucson-incident-332
+  pages: p. 5, p. 12, p. 16
+  verification: verified
+- text: The outline page lists local flights that afternoon (an airliner, four private light planes, and Air Force trainers,
+    a B-26, a C-47 and a B-50), says no balloons or test devices had been released by the Weather Bureau at Tucson immediately
+    before or during the time, and that the object did not touch the ground and was not near other planes. A winds-aloft table
+    for 28 April is attached. The outline page records the observers' reliability as checked in part (one employer considered
+    reliable; police, neighbours and FBI records not all checked; one observer's ability to judge speed 'not very good').
+  origin: source_text
+  ref: doc-bb-1949-04-28-tucson-incident-332
+  pages: p. 23, p. 26, p. 27
+  verification: verified
+- text: The project record is marked UNIDENTIFIED in its Conclusion box. No Grudge summary, Air Materiel Command opinion or
+    astronomer's note was found in the file.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1949-04-28-tucson-incident-332
+  pages: p. 1
+  verification: verified
+summary: On the afternoon of 28 April 1949 (about 1745 local) three men in Tucson, Arizona, each gave a signed statement about
+  one silver, cigar-, sausage- or oval-shaped object seen to the north-east, rotating, moving south-east and then curving
+  south-west for between 12 and 40 minutes, with no sound or trail. Estimates of its size ran from B-29 size to a city block
+  and of its height from 4 to 10 miles; one saw two round marks near the front like portholes. The Office of Special Investigations
+  at Kirtland took statements in May. Sign Incident 332.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The statements and check-lists name the observers and their companions; all are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 14, April 1949 list, entry 10
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
