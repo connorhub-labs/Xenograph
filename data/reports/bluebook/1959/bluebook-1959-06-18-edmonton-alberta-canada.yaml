@@ -2,9 +2,13 @@ id: bluebook-1959-06-18-edmonton-alberta-canada
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 7, June 1959 list, entry 25
+  document: doc-bb-1959-06-18-edmonton-file-6400
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 7, June 1959 list, entry 25
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 214
     item: file 6400
@@ -13,50 +17,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-36
     item: file 6400
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 6400); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6400 Edmonton, Alberta, Canada
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the notes on the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for June 1959)
-    value: '1959-06-18'
-    precision: day
+    as_written: 18 Jun 59; GMT 19/0430Z
+    value: '1959-06-19T04:30:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 7, June 1959 list, entry 25
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified
+    note: Daylight, per the message. The record card date is 18 Jun 59 and the GMT group 19/0430Z; the message gives 0430Z
+      19 Jun 59 (that is, the evening of 18 June in local time at the station's longitude).
+  duration:
+    as_written: 4 mins
+    value: 4 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Edmonton, Alberta, Canada
+  as_written: Edmonton, Alberta, Canada (card); 69 23N 113 48W (message)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 7, June 1959 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1959-06-18-edmonton-file-6400
+  note: The record card and the case listing give Edmonton. The radio message (p. 3) gives position 69 23N 113 48W, a DEW
+    Line area far to the north, and says the two observers had an Edmonton address. The two places are not reconciled in the
+    file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 June 1959 at Edmonton, Alberta, Canada, Blue Book
-  file 6400. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On 18 June 1959 (0430Z on 19 June) two civilian observers, aged 33 and 21, reported through the 4601st Support Group
+  a single elongated, cigar-shaped, reddish brown body about the size of a small flock of ducks, seen for 4 minutes through
+  7x binoculars. It rose vertically from just below the horizon, against sea ice, into alto-stratus cloud and vanished at
+  40-50 degrees elevation. The message gives a position of 69 23N 113 48W; the card gives Edmonton, Alberta. Daylight, 6 miles
+  visibility. The record card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Both observers are private persons; names are blacked out on the copy and are not given here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 7, June 1959 list, entry 25
-  verification: verified_ocr
+- text: The record card is marked UNIDENTIFIED (typed in the Other box) with the comment 'No logical conclusion reached &
+    case considered unidentified'.
+  origin: source_text
+  ref: doc-bb-1959-06-18-edmonton-file-6400
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: 'Weather per the message: small fog bank 5-6 miles offshore to the north, about 7,000 ft scattered cloud, visibility
+    6 miles, one tenth cover; the first sighting was below the horizon against sea ice.'
+  origin: source_text
+  ref: doc-bb-1959-06-18-edmonton-file-6400
+  pages: p. 1, p. 3
+  verification: verified
+- text: The two observers were aged 33 and 21 and shared an Edmonton address (names blacked out); the reporting officer, a
+    flight lieutenant (duty operations officer), wrote that he had no plausible explanation as to cause.
+  origin: source_text
+  ref: doc-bb-1959-06-18-edmonton-file-6400
+  pages: p. 3, p. 4
+  verification: verified
+- text: The report was delayed because it was improperly addressed, per the Air Defense Command forwarding letter of 30 June
+    1959.
+  origin: source_text
+  ref: doc-bb-1959-06-18-edmonton-file-6400
+  pages: p. 2
+  verification: verified
+features:
+  shape:
+  - origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified
+    term: elongated_cylinder
+    as_written: elongated cigar shaped
+    detail: Edges blurred through 7x binoculars.
+  light:
+  - origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified
+    color: red
+    as_written: brownish / reddish brown
+    detail: Colour of the body, not a light as such; the message says most striking feature was the reddish brown colour.
+  motion:
+  - origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified
+    term: ascending
+    as_written: rose vertically
+    detail: Rose from just below the horizon against sea ice into alto-stratus cloud, disappearing at 40-50 degrees elevation.
+  sound:
+  - origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 3
+    verification: verified
+    term: not_stated
+  size:
+    as_written: about size of small flock of ducks
+    value: apparent size compared with a small flock of ducks
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-18-edmonton-file-6400
+    pages: p. 1, p. 3
+    verification: verified

@@ -2,9 +2,13 @@ id: bluebook-1959-09-13-bunker-hill-afb-indiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 10, September 1959 list, entry 15
+  document: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 10, September 1959 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 217
     item: file 6507
@@ -13,50 +17,171 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-36
     item: file 6507
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 6507); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6507 Bunker Hill AFB, Indiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the notes on the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for September 1959)
-    value: '1959-09-13'
-    precision: day
+    as_written: '13 Sep 59, GMT 1500Z; first seen by base personnel about 1500Z-1900Z (message); ATIC letter: about 1600 EST'
+    precision: approx_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1, p. 7
+    verification: verified
+    candidates:
+    - value: '1959-09-13T15:00:00Z'
+      origin: source_text
+      ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+      pages: p. 1, p. 7
+      verification: verified
+    - value: '1959-09-13T16:00:00-05:00'
+      origin: source_text
+      ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+      pages: p. 5
+      verification: verified
+  duration:
+    as_written: approx 9 1/2 hrs
+    value: about 9.5 h
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 10, September 1959 list, entry 15
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1, p. 6
+    verification: verified
 location:
-  as_written: Bunker Hill AFB, Indiana
+  as_written: Bunker Hill AFB, Ind.; also seen from Burrows, Kokomo and Logansport, Indiana
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 10, September 1959 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  note: 'Pages: p. 7.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: a great many people, both military and civilian
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 11
+    verification: verified
+    note: '''A great many people, both military and civilian'' (investigating officer); named observers on p. 7-8 include
+      control tower operators, two weather airmen and civilians.'
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 13 September 1959 at Bunker Hill AFB, Indiana, Blue
-  Book file 6507. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+summary: On 13 September 1959 a pear-shaped object, between the size of a dime and an orange at arm's length and varying in
+  colour from white to cream and metallic, was watched at Bunker Hill AFB, Indiana, and from other points in the area for
+  about nine and a half hours until dusk. Control tower staff, weather airmen and civilians saw it; a T-33 climbed to 37,000
+  ft and a Mooney to 16,000 ft and their pilots said it was still well above them. The investigating officer thought it a
+  balloon of unknown type, but no launch was found; the record card is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The message names police, airmen and private observers; names are not given here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 10, September 1959 list, entry 15
-  verification: verified_ocr
-  as_written: Military
+- text: The record card is marked UNIDENTIFIED. Its comments say the object has all the characteristics of a high-altitude
+    balloon, that a check with General Mills found the balloon was not theirs, that possibly Raven Industries, Goodyear or
+    another research organisation launched it, and that since there is no confirmation the sighting is classified as unidentified.
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: The investigating officer of the 305th Bomb Wing wrote that after study his opinion was that the object was a balloon
+    of unknown type; one student pilot in a Cessna 172 over Kokomo said he first thought it an aircraft coming at him, then
+    a balloon. Weather stations within 100-300 miles gave a negative reply to a query about balloon launches.
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 2, p. 11
+  verification: verified
+- text: A handwritten note says Lowry AFB had a record of General Mills launches on 11 and 14 September but not on 13 September;
+    another note says that from 1700 until dark the object travelled approximately 20 miles (figure faint).
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 3, p. 4
+  verification: verified
+- text: The ATIC duty officer's letter (Capt Marvin H. Franzen) reports that SAC told the Pentagon Command Post of the sighting
+    by control tower personnel for about three hours, and that fighters sent up to 38,000 ft could not reach it.
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 5
+  verification: verified
+- text: A handwritten telephone note of 18 September 1959 records a Bunker Hill sergeant asking which organisation investigates
+    UFOs and discussing the AFR 200-2 reporting format; he said the object was reported seen from 1000 and stationary until
+    1700.
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 12
+  verification: verified
+- text: 'Weather: clear, visibility 15 miles or more; Peoria winds aloft at 1700Z were 20 kt at 10,000 ft, 15 kt at 30,000
+    ft and 25 kt at 50,000 ft. Observation by ground and air; tower operators used 7x50 binoculars.'
+  origin: source_text
+  ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+  pages: p. 7, p. 9
+  verification: verified
+features:
+  shape:
+  - origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1, p. 6
+    verification: verified
+    term: pear_shaped
+    as_written: pear shape
+    detail: Between the size of a dime and an orange at arm's length; something trailing under it, seen by the T-33 pilot.
+  light:
+  - origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1, p. 6
+    verification: verified
+    color: white
+    as_written: white, cream and metallic
+    detail: Colours varied among white, cream and metallic.
+  motion:
+  - origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1, p. 7
+    verification: verified
+    term: stationary
+    as_written: stationary
+    detail: The card gives the course as stationary; the message says the general opinion was that it moved from north to
+      south-west, rising slightly, and it became indistinguishable at dusk.
+  - origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 8
+    verification: verified
+    term: ascending
+    as_written: object still well above the aircraft
+    detail: A T-33 went up to 37,000 ft and a Mooney from 8,000 to 16,000 ft; their pilots said the object was still well
+      above them.
+  sound:
+  - origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1
+    verification: verified
+    term: not_stated
+  altitude:
+    as_written: estimated altitude 55 to 60,000 ft
+    value: 55,000-60,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 5
+    verification: verified
+    note: Estimate in the ATIC duty officer's letter of the Pentagon report; the message gives no altitude of its own.
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-09-13-bunker-hill-afb-file-6507
+    pages: p. 1
+    verification: verified

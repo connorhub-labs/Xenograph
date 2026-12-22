@@ -2,9 +2,13 @@ id: bluebook-1959-06-30-patuxent-river-maryland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 7, June 1959 list, entry 34
+  document: doc-bb-1959-06-30-patuxent-river-file-6409
+  pages: p. 1, p. 10-12 of the archive.org item
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 7, June 1959 list, entry 34
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 214
     item: file 6409
@@ -13,50 +17,132 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-36
     item: file 6409
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 6409); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6409 Patuxent River, Maryland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the notes on the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for June 1959)
-    value: '1959-06-30'
-    precision: day
+    as_written: 2023 EDST 30 Jun 59; GMT 01/0?3Z Jul 59
+    value: '1959-06-30T20:23:00-04:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 7, June 1959 list, entry 34
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 10
+    verification: verified
+    note: The message gives 2023 EDST. The GMT group on the record card is faint and its middle digit cannot be read.
+  duration:
+    as_written: 20 to 30 seconds
+    value: 20-30 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 1, p. 10
+    verification: verified
 location:
-  as_written: Patuxent River, Maryland
+  as_written: Patuxent River NAS, Md. (observer near building 924, about 38-16N 76-27W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 7, June 1959 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1959-06-30-patuxent-river-file-6409
+  note: Message p. 11; the object was sighted to the north about one mile away.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 10
+    verification: verified
+    note: A Navy man on active duty and a girl aged 9, per the message. The message also says '17 years' after the man's rank;
+      whether that is his age or his years of service cannot be told from the text.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 30 June 1959 at Patuxent River, Maryland, Blue Book
-  file 6409. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 2023 EDST on 30 June 1959 a Navy man on active duty and a girl, 9, at Patuxent River Naval Air Station,
+  Maryland, saw one oblate, uniformly brilliant gold, metallic object with sharp edges, about nine times longer than deep,
+  about a mile to the north. It flew straight and level at an estimated 4,000 ft for 20 to 30 seconds without trail or sound
+  and disappeared suddenly. The Navy message was sent on 2 July 1959; the record card is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The message names the observer; the name is left out. A child is not named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 7, June 1959 list, entry 34
-  verification: verified_ocr
-  as_written: Military
+- text: The record card is marked UNIDENTIFIED. Its comments say information for proper evaluation was limited and the cause
+    was not determined; the short duration and sudden disappearance indicate a possible mirage or reflection, however the
+    description indicates the object was solid; the case is listed as unidentified.
+  origin: source_text
+  ref: doc-bb-1959-06-30-patuxent-river-file-6409
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: 'The observer stated it was definitely not an evening star, falling star, balloon, afterburner or the pink disc of
+    the setting sun lower on the horizon to the west. Local traffic at the time: one each R6D, P2V, WV and WF aircraft; the
+    observer said it was not the WF.'
+  origin: source_text
+  ref: doc-bb-1959-06-30-patuxent-river-file-6409
+  pages: p. 11, p. 12
+  verification: verified
+- text: 'Weather per the message: 16,000 ft scattered, high scattered, visibility 6 with light haze, three tenths obscuration,
+    temperature 87, dew point 77, winds aloft at 4,000 ft 250 degrees 17 knots.'
+  origin: source_text
+  ref: doc-bb-1959-06-30-patuxent-river-file-6409
+  pages: p. 11
+  verification: verified
+features:
+  shape:
+  - origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 1, p. 10
+    verification: verified
+    term: oval
+    as_written: shape generally oblate
+    detail: Length to depth ratio about 9 to 1; sharp edges.
+  light:
+  - origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 1, p. 10
+    verification: verified
+    color: golden
+    as_written: uniform brilliant gold
+    detail: Metallic appearance.
+  motion:
+  - origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 1, p. 10
+    verification: verified
+    term: fast_steady
+    as_written: straight and level flight
+    detail: Speed given as not in excess of about 120 knots (a digit is unclear); disappearance was sudden.
+  sound:
+  - origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 10
+    verification: verified
+    term: none_reported
+    as_written: no trail, exhaust or sound
+  altitude:
+    as_written: estimated 4000 ft
+    value: about 4,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 10
+    verification: verified
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-06-30-patuxent-river-file-6409
+    pages: p. 10
+    verification: verified
