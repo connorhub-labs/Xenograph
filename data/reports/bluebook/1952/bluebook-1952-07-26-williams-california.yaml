@@ -2,9 +2,13 @@ id: bluebook-1952-07-26-williams-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 57, July 1952 list, entry 43
+  document: doc-bb-1952-07-26-williams-california
+  pages: p. 1 (page two of a teletype)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 57, July 1952 list, entry 43
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 66
     item: file 1638
@@ -13,43 +17,114 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1638
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file would be on this roll (file number from the 1976 index). It was not found in its place; a stray page
+      that appears to belong to it was read on roll 13 (frame 0300).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 0000 Williams, California (Case missing)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Only one page, page two of an Air Force teletype, was read, on roll 13 among the 28 July material. Its identification
+    with this case rests on its content (Williams, California; 26 July 1952) and is not confirmed by a card or a page one.
+    The Blue Book unknowns list calls the case missing.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for July 1952)
-    value: '1952-07-26'
-    precision: day
+    as_written: 0200 PDT, 26 July 1952 (first radar contact); 0153 PDT (radar lock)
+    value: 1952-07-26T02:00-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 57, July 1952 list, entry 43
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-26-williams-california
+    pages: p. 1
+    verification: verified
+    note: Read from a teletype page with a time group of 27/0547Z; two times on the page differ by seven minutes (the lock
+      at 0153, the "first contact" at 0200).
+  duration:
+    status: not_stated
+    note: Page one of the teletype was not found; the radar-contact times on page two are partly illegible.
 location:
-  as_written: Williams, California
+  as_written: north-west of Williams, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 57, July 1952 list, entry 43).
+  origin: source_text
+  ref: doc-bb-1952-07-26-williams-california
+  note: Case file p. 1.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: unknown
+    note: Page two lists ground observers (a captain, two staff sergeants, an airman first class and an airman second class
+      of the 776th Aircraft Control and Warning Squadron at Point Arena, California), one aerial observer (a lieutenant of
+      the 82nd Fighter Squadron) and the F-94 crew.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 July 1952 at Williams, California, Blue Book file
-  1638. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-26-williams-california
+    pages: p. 1
+    verification: verified
+  light:
+  - color: blue
+    as_written: flashing blue-white and red color
+    detail: As described by the pilot of an F-94 that was making an interception.
+    origin: source_text
+    ref: doc-bb-1952-07-26-williams-california
+    pages: p. 1
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moving north from Williams, Calif. at a high rate of speed
+    origin: source_text
+    ref: doc-bb-1952-07-26-williams-california
+    pages: p. 1
+    verification: verified
+  altitude:
+    as_written: F-94 at 25,000 ft; radar lock at 22,000 yds
+    value: F-94 at 25,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-26-williams-california
+    pages: p. 1
+    verification: verified
+    note: The page gives the plane's altitude, not the object's.
+sensors:
+- kind: radar
+  status: known
+  value: F-94 airborne radar, three lock-ons
+  detail: 'One F-94 was vectored to intercept; it made three radar contacts: the first at 22,000 yds, held until the object
+    faded at about 5,000 yds, 20 degrees to port, 5 o''clock high; the second and third in the same area, locked at about
+    16,000 yds and held to 5,000 yds, 20 degrees to starboard, 5 o''clock high, and to port 5 o''clock low. Some range figures
+    on the page are partly illegible.'
+  refs:
+  - ref: doc-bb-1952-07-26-williams-california
+    pages: p. 1
+    verification: verified
+details:
+- text: 'Weather on the page: generally clear with high thin scattered clouds; winds at 15,000 ft from the north at 6 miles
+    (as read) and at 20,000 ft from the south-west at 8. Items 7, 8 and 10 read none; hand marks "aerial", "ground", "weather"
+    label the sections. Page one of the teletype and the project record card were not found.'
+  origin: source_text
+  ref: doc-bb-1952-07-26-williams-california
+  pages: p. 1
+  verification: verified
+- text: The Air Force case listing evaluates this entry as Unidentified (the Blue Book unknowns list says the file is missing).
+  origin: source_text
+  ref: doc-bb-1952-07-26-williams-california
+  pages: p. 1
+  verification: verified
+summary: A single teletype page found in the Blue Book roll says that on 26 July 1952, north-west of Williams, California,
+  an F-94 pilot on an intercept saw an object that looked like a flashing blue-white and red light moving north at high speed,
+  and that the plane's airborne radar locked on to it three times, at up to 22,000 yds and fading out near 5,000 yds, while
+  radar and ground observers at Point Arena and McChord AFB also appear in the message. The rest of the file was not found.
+  Blue Book's listing evaluates the case as Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observers listed on the page are Air Force personnel in their roles and are left unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

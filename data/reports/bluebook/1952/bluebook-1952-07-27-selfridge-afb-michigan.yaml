@@ -2,9 +2,13 @@ id: bluebook-1952-07-27-selfridge-afb-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 58, July 1952 list, entry 7
+  document: doc-bb-1952-07-27-selfridge-afb-michigan
+  pages: pp. 1-27
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 58, July 1952 list, entry 7
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 68
     item: file 1680
@@ -13,50 +17,187 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1680
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the NARA catalog page images (frames 0149-0175).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1680 Selfridge AFB, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: record card, three observer questionnaires, and the base teletype.'
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for July 1952)
-    value: '1952-07-27'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 58, July 1952 list, entry 7
-    verification: verified_ocr
+    as_written: 27 July 1952; 1005 EST (teletype, two questionnaires), 11:10 (third questionnaire), 1045 EST (an AFROTC member)
+    status: conflicting
+    origin: source_text
+    precision: approx_quarter_hour
+    candidates:
+    - value: 1952-07-27T10:05-05:00
+      as_written: 1005 EST to 1012 EST
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-07-27-selfridge-afb-michigan
+      pages: pp. 2, 18, 26
+      verification: verified
+      note: Teletype, and two of the three questionnaires ("10 h 5 min A.M. Eastern Standard"). Zulu 1505 on the card.
+    - value: 1952-07-27T11:10
+      as_written: 11 h 10 min A.M., Central and Standard circled
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-07-27-selfridge-afb-michigan
+      pages: p. 10
+      verification: verified
+      note: One questionnaire, with the time zone circled as Central; no offset is given in the value because the form is
+        inconsistent.
+    note: Nothing in the file reconciles the third questionnaire with the other two.
+  duration:
+    as_written: 7 Min. (record card); 30 seconds (one observer)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 1, p. 2
+    verification: verified
+    candidates:
+    - value: 7 min
+      as_written: 7 Min.
+      origin: source_text
+      ref: doc-bb-1952-07-27-selfridge-afb-michigan
+      pages: p. 1
+      verification: verified
+      note: Record card, for the whole sighting.
+    - value: 30 s
+      as_written: 30 seconds
+      origin: source_text
+      ref: doc-bb-1952-07-27-selfridge-afb-michigan
+      pages: p. 9
+      verification: verified
+      note: One observer, for the objects he watched.
 location:
-  as_written: Selfridge AFB, Michigan
+  as_written: Selfridge AFB, Michigan; centre of the aircraft parking ramp
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 58, July 1952 list, entry 7).
+  origin: source_text
+  ref: doc-bb-1952-07-27-selfridge-afb-michigan
+  note: The teletype puts the observers on the ramp, next to a B-29 on which they were working. Case file p. 1, p. 26.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 26, p. 27
+    verification: verified
+    note: Three members of a B-29 crew (a captain, a first lieutenant and a staff sergeant) are the source; the teletype says
+      other crew members made the same observation. A fourth person, a 20-year-old Air Force ROTC member, reported one object
+      separately at 1045 EST.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 July 1952 at Selfridge AFB, Michigan, Blue Book file
-  1680. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 1, p. 26, p. 25
+    verification: verified
+    note: Five objects in all; no. 1 and 2 together, then single objects; one observer missed the fourth.
+  shape:
+  - term: sphere
+    as_written: just round like a ball; size of a ping pong ball
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 2, p. 18
+    verification: verified
+  light:
+  - color: silver
+    as_written: silvery white, more white than silver
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 26
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: traveled at high speed in trail formation
+    detail: First two in trail, the others following the same path at unequal intervals; speed estimated at six times that
+      of an F-94; the fifth was a third lower than the rest and climbing. One account has them crossing from south to north,
+      the teletype from north to south.
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 1, p. 26
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no exhaust or contrail
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 26
+    verification: verified
+  size:
+    as_written: size of a ping pong ball; slightly larger than an F-94 at its altitude would appear
+    value: apparent size of a ping pong ball
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 2, p. 18, p. 26
+    verification: verified
+    note: An apparent size, not a measured one.
+  altitude:
+    as_written: 30,000 (faint)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-selfridge-afb-michigan
+    pages: p. 18
+    verification: verified
+    note: One questionnaire only; partly legible. The teletype gives no altitude.
+details:
+- text: The record card names the source as three B-29 airmen on the ramp and says the objects were silver-white, at high
+    speed, in trail formation. Its comment line says numerous planes were in the area. The conclusion boxes are faint; an
+    X appears to sit against the unknown box.
+  origin: source_text
+  ref: doc-bb-1952-07-27-selfridge-afb-michigan
+  pages: p. 1
+  verification: verified
+- text: The base teletype (27 July, ATIC stamp 28 July, marked "suspected duplicate" by hand) says an F-94 passed over about
+    20 minutes after the sighting at 40,000 ft on an intercept mission in connection with "Operation Signpost", and that eight
+    F-94s under ground-control were climbing to meet a B-36 entering from the north-east. Local radar and ground-control stations
+    made no contact with the five objects. Winds at 40,000 ft were from 310 degrees at about 57 knots. The sky was clear.
+  origin: source_text
+  ref: doc-bb-1952-07-27-selfridge-afb-michigan
+  pages: p. 26
+  verification: verified
+- text: 'One observer, lying on his back in the shade of a B-29 wing during a pre-flight check, wrote that the objects were
+    "not of earth" in his opinion; another wrote that he did not know what they were. A handwritten note on the last page
+    of his questionnaire gives the count: he saw the first two together, the third and the fifth singly, and missed the fourth,
+    which a staff sergeant saw.'
+  origin: source_text
+  ref: doc-bb-1952-07-27-selfridge-afb-michigan
+  pages: p. 18, p. 25
+  verification: verified
+  as_written: not of earth
+- text: The teletype adds a separate observer, a 20-year-old Air Force ROTC member from Ferndale, Michigan (unnamed), who
+    at 1045 EST saw one object like those described over a B-36 formation, travelling south to north.
+  origin: source_text
+  ref: doc-bb-1952-07-27-selfridge-afb-michigan
+  pages: p. 26
+  verification: verified
+- text: The Air Force case listing evaluates this entry as Unidentified. The Air Force day list of 27 July sightings, a page
+    in this roll, reads "UNIDENTIFIED", observer "Military".
+  origin: source_text
+  ref: doc-bb-1952-07-27-selfridge-afb-michigan
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+summary: On the morning of 27 July 1952 three members of a B-29 crew working on the parking ramp at Selfridge AFB, Michigan,
+  reported five silver-white round objects (each about the size of a ping pong ball at arm's length), the first two together
+  and the rest following the same path, crossing at high speed in about 7 minutes; the times given are 1005 EST on two questionnaires
+  and the teletype and 11:10 on a third. Radar did not pick them up. Blue Book's case listing evaluates the case as Unidentified;
+  the file's card boxes are too faint to confirm. The case listing evaluates this entry as Unidentified (see the separate
+  analysis record).
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The crew members, a staff sergeant named in the teletype and the ROTC member are unnamed; the file blacks out some
+    names.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 58, July 1952 list, entry 7
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

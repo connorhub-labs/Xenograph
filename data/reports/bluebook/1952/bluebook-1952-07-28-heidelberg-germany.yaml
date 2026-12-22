@@ -2,9 +2,13 @@ id: bluebook-1952-07-28-heidelberg-germany
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 59, July 1952 list, entry 2
+  document: doc-bb-1952-07-28-heidelberg-germany
+  pages: pp. 1-2
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 59, July 1952 list, entry 2
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 69
     item: file 1700
@@ -13,50 +17,124 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1700
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the NARA catalog page images (frames 0271-0272).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1700 Heidelberg, Germany
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: the record card and one teletype from U.S. Air Forces in Europe.'
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for July 1952)
-    value: '1952-07-28'
-    precision: day
+    as_written: Monday, 28 July 1952, 2220 hours local
+    value: 1952-07-28T22:20+02:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 59, July 1952 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 2
+    verification: verified
+    note: The +02:00 offset is an assumption for German summer time; the teletype gives only "local".
+  duration:
+    as_written: 4 to 5 minutes
+    value: 4-5 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Heidelberg, Germany
+  as_written: Patton Barracks, Heidelberg, Germany (4925N/0825E as read)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 59, July 1952 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1952-07-28-heidelberg-germany
+  note: Case file p. 2.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 2
+    verification: verified
+    note: An army sergeant (Company C, 7888th Special Troops, headquarters of U.S. Army Europe) and a private first class
+      of a signal battalion; both unnamed here.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 28 July 1952 at Heidelberg, Germany, Blue Book file
-  1700. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: disc
+    as_written: saucer shaped object
+    detail: Appeared to the observers to be constructed of light metal.
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 2
+    verification: verified
+  light:
+  - color: white
+    as_written: shafts of white light emanating from it
+    detail: At various times during the observation.
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: moved slowly until ascent
+    detail: First sighted about 25 degrees up in an easterly direction, climbing to about 45 degrees; made a 90-degree turn;
+      disappeared in ascent.
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 2
+    verification: verified
+  - term: hovering
+    as_written: appeared to stop and remained stationary until the overflying plane had passed
+    detail: The card says it appeared "to avoid a/c in area"; the teletype says it stopped while a plane of unknown type flew
+      overhead.
+    origin: source_text
+    ref: doc-bb-1952-07-28-heidelberg-germany
+    pages: p. 1, p. 2
+    verification: verified
+details:
+- text: The teletype (sent from Wiesbaden, ATIC stamp August 1952) gives weather as clear and visibility unlimited, no radar
+    and no other planes or objects noted, distance unknown, reliability and experience of the observers unknown; it carries
+    an estimated evaluation of F-6 and a handwritten "Unk" at top right.
+  origin: source_text
+  ref: doc-bb-1952-07-28-heidelberg-germany
+  pages: p. 2
+  verification: verified
+  as_written: F-6
+- text: The record card says "saucer-shaped object seen over Heidelberg" by a sergeant and a private first class and that
+    it "appeared to avoid" planes in the area; some characters of the card are lost.
+  origin: source_text
+  ref: doc-bb-1952-07-28-heidelberg-germany
+  pages: p. 1
+  verification: verified
+- text: The Air Force day list of 28 July sightings reads UNIDENTIFIED for this entry, observer "Military".
+  origin: source_text
+  ref: doc-bb-1952-07-28-heidelberg-germany
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+summary: At 2220 local time on Monday 28 July 1952 an army sergeant and a private first class at Patton Barracks, Heidelberg,
+  Germany, watched for 4 to 5 minutes one saucer-shaped object that looked to them like light metal, climbed from about 25
+  to 45 degrees in the east, made a 90-degree turn, showed white shafts of light, stopped while a plane flew over, and left
+  in an ascent. The report reached the Air Technical Intelligence Center as a teletype graded F-6 by the sender. The Air Force
+  listing evaluates the case as Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Both soldiers are blacked out on the copy and left unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 59, July 1952 list, entry 2
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

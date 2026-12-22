@@ -2,9 +2,13 @@ id: bluebook-1952-07-27-wichita-falls-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 58, July 1952 list, entry 11
+  document: doc-bb-1952-07-27-wichita-falls-texas
+  pages: frames 0186-0192 (roll 13)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 58, July 1952 list, entry 11
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 68
     item: file 1684
@@ -13,50 +17,148 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1684
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the NARA catalog page images (frames 0186-0192).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1684 Witchita Falls, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: record card, teletype, Air Force Form 112 and a locality sketch. The record card
+    and the first frames were read at reduced size.'
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for July 1952)
-    value: '1952-07-27'
-    precision: day
+    as_written: 2030 hrs 27 Jul 52
+    value: 1952-07-27T20:30-05:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 58, July 1952 list, entry 11
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frames 0186, 0190
+    verification: verified
+    note: Central Daylight Time assumed (offset is an assumption); the file gives "2030 hrs" without a zone.
+  duration:
+    as_written: 15 sec
+    value: 15 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frames 0187, 0190
+    verification: verified
 location:
   as_written: Wichita Falls, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 58, July 1952 list, entry 11).
+  origin: source_text
+  ref: doc-bb-1952-07-27-wichita-falls-texas
+  note: A locality sketch is in the file (frame 0191). Case file frame 0187, 0190.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+    note: A man and his wife, interviewed by the Sheppard AFB intelligence officer.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 July 1952 at Wichita Falls, Texas, Blue Book file
-  1684. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0187, 0190
+    verification: verified
+  shape:
+  - term: round
+    as_written: two circular, disc-like objects
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+  light:
+  - color: white
+    as_written: illuminated by a phosphorus light
+    detail: No colour is named; the glow is described as phosphorescent.
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: first seen moving, came to a complete stop, made a half circle
+    detail: Then moved off in a straight line to the south-east.
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+  - term: erratic
+    as_written: maneuvered erratically
+    detail: Record card wording.
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0187
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no exhaust or trail, no noise
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+  altitude:
+    as_written: approximately 2,000 ft
+    value: about 2,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+    note: Estimate by the witnesses.
+  size:
+    as_written: about 1 1/2 miles distant
+    value: distance about 1.5 miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wichita-falls-texas
+    pages: frame 0190
+    verification: verified
+    note: Distance, not size; no size is given in the pages read.
+details:
+- text: The witnesses estimated a speed of about 1,000 mph. The husband, born 1919, had served in the Navy and received a
+    medical discharge; the intelligence officer did not know either witness. At 2028 the weather was clear, visibility over
+    15 miles, temperature 94 F, wind south-east 10 mph. The municipal airport and Sheppard AFB reported no planes in the air
+    at 2030.
+  origin: source_text
+  ref: doc-bb-1952-07-27-wichita-falls-texas
+  pages: frame 0190
+  verification: verified
+- text: 'The Air Force Form 112 from the Sheppard AFB intelligence office (dated 1 August 1952, as read) grades the report
+    B-3 as written on the form and lists three enclosures: a witness statement, a sketch of the locality and a clipping from
+    the Wichita Falls Record News. The clipping page is not legible on the frame read.'
+  origin: source_text
+  ref: doc-bb-1952-07-27-wichita-falls-texas
+  pages: frame 0189
+  verification: verified
+  as_written: B-3
+- text: On the record card the conclusion boxes are faint; a mark seems to sit in the unknown column but this could not be
+    confirmed. The Air Force day list of 27 July sightings reads "UNIDENTIFIED" for this entry with the observer blacked out.
+  origin: source_text
+  ref: doc-bb-1952-07-27-wichita-falls-texas
+  pages: frame 0187
+  verification: verified
+  as_written: UNIDENTIFIED
+summary: At about 2030 on 27 July 1952 a man and his wife at Wichita Falls, Texas, saw two round, disc-like objects, lit by
+  a phosphorescent glow, move south-east at an estimated 2,000 ft and 1,000 mph, stopping and half-circling once, over about
+  15 seconds, with no sound or trail. Sheppard AFB intelligence took their statements; the base and the municipal airport
+  reported no planes aloft. The Air Force listing evaluates the case as Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The couple are private persons; names are blacked out on the copy and not recorded.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 58, July 1952 list, entry 11
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

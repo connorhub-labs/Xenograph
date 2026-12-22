@@ -2,9 +2,13 @@ id: bluebook-1952-07-28-mcguire-afb-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 59, July 1952 list, entry 9
+  document: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: pp. 1-14
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 59, July 1952 list, entry 9
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 69
     item: file 1707
@@ -13,58 +17,180 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1707
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the NARA catalog page images (frames 0311-0324).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1707 McGuire AFB, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: record card, Air Force Form 112 Part I, statements, five radar-scope drawings
+    and a request for weather data.'
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for July 1952)
-    value: '1952-07-28'
-    precision: day
+    as_written: 0600 hours 28 July 1952 (radar contacts); about 0610 DST (tower sighting)
+    value: 1952-07-28T06:00-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 59, July 1952 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 1, p. 2
+    verification: verified
+    note: Zulu 28/1000 on the card, which fits daylight time (-04:00).
+  duration:
+    as_written: objects within GCA radar range for approximately 25(?) minutes
+    value: about 25 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 2
+    verification: verified
+    note: The number is read from a smudged line; the observer statement runs to about 0655, so the radar part of the report
+      may be longer.
 location:
-  as_written: McGuire AFB, New Jersey
+  as_written: McGuire AFB, New Jersey, and within a 30-mile radius; tower sighting about 5-6 miles from the field
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 59, July 1952 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  note: Case file p. 2, p. 4.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 2
+    verification: verified
+    note: The Form 112 source is "3 Airmen"; a radar observer (master sergeant) and two control-tower operators (a staff sergeant
+      and an airman). Other radar observers are mentioned.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 28 July 1952 at McGuire AFB, New Jersey, Blue Book file
-  1707. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    as_written: numerous targets; four and eight abreast
+    value: several
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 1, p. 12
+    verification: verified
+    note: Radar targets; the tower saw one object, and then two more bright reflections after its turn.
+  shape:
+  - term: oval
+    as_written: oblong, no visible tail or wing sections
+    detail: Tower sighting; "sort of oblong".
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 4
+    verification: verified
+  light:
+  - color: yellow
+    as_written: two bright yellow-orange reflections
+    detail: 'After its turn: one light on either side and one at the rear; the tower operators first thought sun reflection,
+      then decided it was not.'
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: sharp 180 degree turn to the right at 5 or 6 miles
+    detail: Inbound at conventional speed at 8,000 or 9,000 ft, then a steep turn with no noticeable increase in speed, then
+      north-east out of sight.
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 4
+    verification: verified
+  - term: formation
+    as_written: lined up in perfect line of echelon
+    detail: Radar returns, 260-310 degrees at first, then a line bearing 060 degrees from 12 to 14 miles.
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 12
+    verification: verified
+  sound:
+  - term: whistle
+    as_written: sound similar to a fog horn or a boat whistle
+    detail: Heard at the same time as the sighting of the second object.
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 4
+    verification: verified
+  altitude:
+    as_written: altitude of 8000 or 9000 feet
+    value: 8,000-9,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 4
+    verification: verified
+    note: Tower estimate.
+sensors:
+- kind: radar
+  status: known
+  value: ground control approach radar; five scope drawings in the file
+  detail: Radar operators picked up numerous targets within 30 miles, some in formation four and eight abreast; the operator
+    told the ground-control-intercept station and the tower. One scope drawing is annotated "more like weather" beside a cluster,
+    and "well defined targets" beside others. The file says it cannot be determined whether the tower object was one of the
+    radar targets.
+  refs:
+  - ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+    pages: p. 1, p. 2, pp. 6-10, p. 12
+    verification: verified
+details:
+- text: 'Air Force Form 112 IR-54-52B (as read) of the 568th Air Base Group is dated 6 August 1952, date of information 28
+    July, source reliability grade "C-3" as written on the form, signed for the base chief of intelligence; hand-marked "Unk".
+    It lists seven enclosures: three statements and drawings of the scope.'
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: p. 2
+  verification: verified
+  as_written: C-3
+- text: The investigating staff sergeant judged the witnesses fairly reliable and the report possibly true; the radar observer
+    was not reachable at the time and the report relied on his written statement and drawings.
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: p. 3
+  verification: verified
+- text: The control-tower operators wrote that at 0600 the approach-control radar told them of targets to the south-east;
+    one left the group, went north and turned west, and they saw a plane (B-25 or B-26) seven or eight miles north on heading
+    270. About ten minutes later they saw a second object north-east, inbound; the tower statement says the sun was low in
+    the east and a row of cirro-stratus lay to the north-east, behind and above the object.
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: p. 4, p. 11
+  verification: verified
+- text: The radar observer wrote that at 0600 he turned the scopes on, and that in about ten sweeps the blips moved and changed
+    pattern, reaching a line at 0620 and, at 0652 and 0655, a line of echelon; by his account all returns were clearly defined
+    targets; about eight were in a perfectly spaced row bearing 060 degrees. The statement continues past what the frame shows.
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: p. 12
+  verification: verified
+- text: A typed page dated 18 September 1952 (signed by an Air Force captain) asks for weather data (temperature, moisture
+    and cloud versus height) and aerial photographs of the areas where the targets were detected.
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: p. 14
+  verification: verified
+- text: The Air Force day list of 28 July sightings reads UNIDENTIFIED, observer "Military (RADAR)".
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcguire-afb-new-jersey
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+summary: At about 0600 on 28 July 1952 radar operators at the ground-control-approach station of McGuire AFB, New Jersey,
+  reported numerous targets within 30 miles, some in formation four and eight abreast, and about ten minutes later two control-tower
+  airmen watching an oblong object through binoculars saw it turn sharply, show yellow-orange reflections and leave to the
+  north-east; a fog-horn-like sound was heard. The base intelligence report (6 August) grades the source C-3 and says there
+  is no way to tell whether the tower object was among the radar targets. The Air Force listing evaluates the case as Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The Air Force personnel who gave statements are not named here; the file names them.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 59, July 1952 list, entry 9
-  verification: verified_ocr
-  as_written: Military (RADAR)
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 59, July 1952 list, entry 9
-    verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

@@ -2,9 +2,13 @@ id: bluebook-1952-07-28-mcchord-afb-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 59, July 1952 list, entry 10
+  document: doc-bb-1952-07-28-mcchord-afb-washington
+  pages: pp. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 59, July 1952 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 69
     item: file 1708
@@ -13,50 +17,136 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1708
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the NARA catalog page images (frames 0325-0327;
+      frames 0328-0339 are a separate questionnaire and photographs, not used).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1708 McChord AFB, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: record card and a two-page teletype carrying two reports.'
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for July 1952)
-    value: '1952-07-28'
-    precision: day
+    as_written: 0915Z 28 July (record card, teletype); local time on the card faint (read as 02?5 PDT)
+    value: 1952-07-28T09:15Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 59, July 1952 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 1, p. 2
+    verification: verified
+    note: The Zulu time is what the card and teletype give; local time would be 0215 PDT. The local entry on the card is faint.
+  duration:
+    status: not_stated
+    note: The card duration box is not legible and the teletype gives none.
 location:
   as_written: McChord AFB, Washington
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 59, July 1952 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcchord-afb-washington
+  note: Case file p. 1, p. 2.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 1, p. 2
+    verification: verified
+    note: Two airmen (a technical sergeant and a staff sergeant, 635th Aircraft Control and Warning Squadron), both unnamed
+      here. A separate sighting in the same teletype, by a woman at a Ground Observer Corps post near Tacoma, is a different
+      observation.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 28 July 1952 at McChord AFB, Washington, Blue Book file
-  1708. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: a dull, bluish green, glowing ball of light
+    detail: About half as big as a 12-cent coin held at arm's length.
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 2
+    verification: verified
+  light:
+  - color: blue_green
+    as_written: dull bluish green, glowing
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: very fast; four times as fast as any jet; about half the speed of a shooting star
+    detail: First seen directly overhead; no change of course.
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no trail, no sound
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: est at 20,000 ft
+    value: about 20,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 1, p. 2
+    verification: verified
+    note: Estimate by the observers.
+sensors:
+- kind: radar
+  status: known
+  value: none
+  detail: The teletype says there was no radar contact and the sighting was visual without aids.
+  refs:
+  - ref: doc-bb-1952-07-28-mcchord-afb-washington
+    pages: p. 3
+    verification: verified
+details:
+- text: The observers said they had seen jet planes with afterburners but never anything as fast other than shooting stars,
+    and that it did not look like a shooting star. Stars were visible; winds at 20,000 ft were 30 knots from 340 degrees.
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcchord-afb-washington
+  pages: p. 2, p. 3
+  verification: verified
+- text: 'The same teletype carries a second sighting for the same night: a woman on Ground Observer Corps duty near Auburn,
+    Washington, saw a metallic-white object at about 10,000 ft that moved back and forth, generally southward, and at 0940Z
+    was straight overhead; no sound or trail; weather clear. That sighting is not part of this report and the Air Force day
+    list does not list it separately.'
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcchord-afb-washington
+  pages: p. 3
+  verification: verified
+- text: The card comment mentions an incident "under" a separate heading for Tacoma, Washington (partly illegible). Its conclusion
+    boxes could not be read. The Air Force day list of 28 July sightings reads UNIDENTIFIED for this entry, observer "Military".
+  origin: source_text
+  ref: doc-bb-1952-07-28-mcchord-afb-washington
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+summary: Two airmen of the 635th Aircraft Control and Warning Squadron at McChord AFB, Washington, reported at 0915Z on 28
+  July 1952 a dull bluish-green glowing ball of light, first overhead, at an estimated 20,000 ft and travelling very fast
+  on a steady course, with no sound or trail and no radar contact. The same teletype carries a second report from a Ground
+  Observer Corps observer near Tacoma. The Air Force listing evaluates the McChord case as Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The airmen and the Ground Observer Corps observer (whose name and phone number appear on the teletype) are not named
+    here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 59, July 1952 list, entry 10
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
