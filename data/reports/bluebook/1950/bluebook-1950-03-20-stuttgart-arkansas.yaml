@@ -2,9 +2,13 @@ id: bluebook-1950-03-20-stuttgart-arkansas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 25, March 1950 list, entry 25
+  document: doc-bb-1950-03-20-stuttgart-case-file
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 25, March 1950 list, entry 25
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 35
     item: file 671
@@ -13,50 +17,139 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 671
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (1950-03-9614373-15Mi-NStuttgart-Ark).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 671 Stuttgart, Arkansas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 20 (under the heading for March 1950)
-    value: '1950-03-20'
-    precision: day
+    as_written: 'At 21:26 on 20 March 1950 (card: 2126, 20 Mar. 50)'
+    value: 1950-03-20T21:26-06:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 25, March 1950 list, entry 25
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: Central time, as the flight times in the letter are given in CST.
 location:
-  as_written: Stuttgart, Arkansas
+  as_written: 15 Mi. N Stuttgart, Ark. (over U.S. Highway 70, about 15 miles north of Stuttgart)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 25, March 1950 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1950-03-20-stuttgart-case-file
+  note: Page 1, 2 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 2
+    verification: verified
+    note: The airline captain and the co-pilot both observed it; the card gives one in the group. Only the co-pilot was questioned.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 March 1950 at Stuttgart, Arkansas, Blue Book file
-  671. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 2
+    verification: verified
+  shape:
+  - term: disc
+    as_written: Circular; approximately 100 feet in diameter horizontally, considerably less in height, 'a disk like shape'
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: white
+    behavior: flashing
+    as_written: Bright light Blinking; blinking at an estimated 3 flashes per second
+    detail: Visible only while the object approached and after it passed. The underside showed 9 to 12 oval or circular portholes
+      in a circle, with a soft purple light, a shade of colour like the fluorescent lights used in planes (the letter's comparison).
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: Traveling in a straight horizontal line of flight; at least 1000 miles per hour
+    detail: The co-pilot called 1000 mph a very conservative figure; it passed in front of the airliner from the south on
+      a north heading, not more than half a mile away and about 1000 ft higher, and was in sight 25 to 35 seconds. It was
+      not revolving or spinning.
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  size:
+    as_written: approximately 100 feet
+    value: about 100 ft across (estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: An estimate by the witness.
+  altitude:
+    as_written: 3,000' Approx.
+    value: about 3,000 ft (card); the letter says about 1,000 ft above an airliner flying at 2,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 2
+    verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: A rough sketch by the co-pilot is attached to the original letter; the card says sketches 'yes (but not in file)'.
+  refs:
+  - ref: doc-bb-1950-03-20-stuttgart-case-file
+    pages: p. 1, p. 3
+    verification: verified
+details:
+- text: Chicago and Southern Airlines flight 53 left Memphis at 20:55 CST on 20 March 1950 for Little Rock; the weather was
+    clear (CAVU), visibility 30 or more, flying VFR at 2,000 feet.
+  origin: source_text
+  ref: doc-bb-1950-03-20-stuttgart-case-file
+  pages: p. 2
+  verification: verified
+- text: The airline captain directed the co-pilot's attention to the object approaching from the south; the co-pilot had experience
+    observing various planes, including the F-86.
+  origin: source_text
+  ref: doc-bb-1950-03-20-stuttgart-case-file
+  pages: p. 2, p. 3
+  verification: verified
+- text: The letter is signed for the commanding officer by the wing ground training officer and the wing intelligence officer,
+    both Air Force Reserve majors.
+  origin: source_text
+  ref: doc-bb-1950-03-20-stuttgart-case-file
+  pages: p. 3
+  verification: verified
+- text: The card gives the source as airline pilots and crew, 25 to 35 seconds observed, aerial observation, and is hand-stamped
+    UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1950-03-20-stuttgart-case-file
+  pages: p. 1
+  verification: verified
+summary: At 9:26 p.m. on 20 March 1950 the crew of a Chicago and Southern Airlines flight at 2,000 ft over Highway 70 about
+  15 miles north of Stuttgart, Arkansas, saw one object come from the south on a north heading and pass in front of them,
+  about half a mile away and some 1,000 ft higher, in 25 to 35 seconds. The co-pilot, questioned by Air Force Reserve officers,
+  described a disc-like body about 100 ft across with a bright light flashing about three times a second on top and 9 to 12
+  soft purple portholes on the underside, flying straight and level at no less than 1,000 mph with no exhaust flame. The project
+  card is stamped UNIDENTIFIED.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The airline crew's names are blacked out on the copy and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 25, March 1950 list, entry 25
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

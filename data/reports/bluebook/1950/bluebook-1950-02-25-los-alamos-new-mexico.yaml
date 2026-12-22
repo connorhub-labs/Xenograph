@@ -2,9 +2,13 @@ id: bluebook-1950-02-25-los-alamos-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 24, February 1950 list, entry 32
+  document: doc-bb-1950-02-25-los-alamos-case-file
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 24, February 1950 list, entry 32
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 34
     item: file 645
@@ -13,50 +17,131 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 645
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (1950-02-9613814-LosAlamos-N-M).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 645 Los Alamos, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for February 1950)
-    value: '1950-02-25'
-    precision: day
+    as_written: 1545 - 1555 hours, 25 February 1950
+    value: 1950-02-25T15:55-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 24, February 1950 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+    note: The card gives 1555; the report gives the sighting as between 1545 and 1555. Mountain Standard Time assumed.
 location:
-  as_written: Los Alamos, New Mexico
+  as_written: Los Alamos, N.M. (Tech area, 340 West Road, Section II)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 24, February 1950 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1950-02-25-los-alamos-case-file
+  note: Page 1, 4 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    note: The card gives one in the group; the report synopsis names several inspectors, the number of whom cannot be read
+      through the redaction.
+    candidates:
+    - value: 1
+      as_written: NO. IN GROUP 1
+      origin: source_text
+      ref: doc-bb-1950-02-25-los-alamos-case-file
+      pages: p. 1
+      verification: verified
+    - as_written: Atomic Energy Security Service Inspectors (names blacked out), all of Los Alamos
+      origin: source_text
+      ref: doc-bb-1950-02-25-los-alamos-case-file
+      pages: p. 3
+      verification: verified
+      note: Several lines of names, count not readable.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 February 1950 at Los Alamos, New Mexico, Blue Book
-  file 645. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - official
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 4
+    verification: verified
+  shape:
+  - term: round
+    as_written: Circular; or like a plane fuselage - tapered fore and aft
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: silver
+    behavior: flashing
+    as_written: Silver and flashing; bright and glaring
+    detail: What drew attention was blinking or reflection of light.
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: wobbling
+    as_written: Fluttering, wobbling or oscillating motion
+    detail: 'Speed from very slow to very fast; it came out of clouds heading toward the ground; observers'' remark: it seemed
+      able to change course, slow down and accelerate.'
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  - term: descending
+    as_written: Came out of clouds heading toward ground
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 4
+    verification: verified
+  size:
+    as_written: Varied from 'Unknown' to 'That of a small airplane'
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-02-25-los-alamos-case-file
+    pages: p. 1, p. 4
+    verification: verified
+    note: Apparent size as stated by the observers.
+details:
+- text: Distance of the object from the observers varied from 4 to 20 miles; angle of elevation 30 to 35 degrees; direction
+    varied from north to south, north-east to south-west, east to west. It faded from view. No sound, odour, trail or effect
+    on clouds.
+  origin: source_text
+  ref: doc-bb-1950-02-25-los-alamos-case-file
+  pages: p. 4
+  verification: verified
+- text: 'The information came from the Chief Inspector of the Atomic Energy Security Service at Los Alamos (a lieutenant colonel,
+    named in the document), who passed it to the Kirtland district office on 27 February 1950. The report is marked CLOSED:
+    ''All logical leads have been concluded''.'
+  origin: source_text
+  ref: doc-bb-1950-02-25-los-alamos-case-file
+  pages: p. 3, p. 4
+  verification: verified
+- text: The card says 'Aess Inspectors' as source, report number 'OSI Report', date of report 7 March 1950, and is hand-stamped
+    UNIDENTIFIED. The transmittal letter calls it a fireball sighted at 1555 hours.
+  origin: source_text
+  ref: doc-bb-1950-02-25-los-alamos-case-file
+  pages: p. 1, p. 2
+  verification: verified
+summary: Between 1545 and 1555 on 25 February 1950, inspectors of the Atomic Energy Security Service at Los Alamos, New Mexico,
+  saw one silver, flashing object 30 to 35 degrees up, circular or shaped like a plane fuselage, at a distance they gave as
+  4 to 20 miles. It came out of clouds heading toward the ground, moved with a fluttering or wobbling motion at speeds from
+  very slow to very fast, and faded from view after 3 seconds to 2 minutes. The Office of Special Investigations at Kirtland
+  Air Force Base took the account on 27 February and closed the case; the project card is stamped UNIDENTIFIED.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The inspectors' names are blacked out on the copy and stay unnamed; the chief inspector is named in the document in
+    an official role only.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: AESS Personnel.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 24, February 1950 list, entry 32
-  verification: verified_ocr
-  as_written: AESS Personnel
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
