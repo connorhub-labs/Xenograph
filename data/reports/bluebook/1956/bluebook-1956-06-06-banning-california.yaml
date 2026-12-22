@@ -2,9 +2,13 @@ id: bluebook-1956-06-06-banning-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 139, June 1956 list, entry 7
+  document: doc-bb-1956-06-06-banning-file-4127
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 139, June 1956 list, entry 7
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 146
     item: file 4127
@@ -13,50 +17,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-25
     item: file 4127
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (by file number); read through the archive.org copy, which the case file document
+      records.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4127 Banning, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the four-page typed report).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for June 1956)
-    value: '1956-06-06'
-    precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 139, June 1956 list, entry 7
-    verification: verified_ocr
+    as_written: 6 June 1956, GMT 06/1330Z
+    value: '1956-06-06T13:30:00Z'
+    precision: minute
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 1
+    verification: verified
+    note: Local time is blank on the card; the report says daylight and gives a time in a faint line that cannot be read.
+  duration:
+    status: known
+    as_written: 8-10 seconds
+    value: 8-10 s
+    precision: range
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 1
+    verification: verified
 location:
   as_written: Banning, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 139, June 1956 list, entry 7).
+  origin: source_text
+  ref: doc-bb-1956-06-06-banning-file-4127
+  note: Three to five miles out of Banning, California, on the highway from a town (name unclear) to Banning, where the road
+    turns right around a small hill.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: known
+    value: 1
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2, p. 3
+    verification: verified
+    note: One observer, alone in his car; no witnesses and no photographs.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 June 1956 at Banning, California, Blue Book file 4127.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On 6 June 1956 (card time 1330Z, daylight), a lone driver three to five miles out of Banning, California, saw a shimmering
+  silver, smooth thin oval about 100 yards away and low over the ground, with a small bubble canopy visible when it banked.
+  It circled his car counter-clockwise in 8 to 10 seconds, silently, then shot upward to the west-north-west in under half
+  a second. The card is marked Unidentified; a Navy officer took his statement a week later.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person; his name is blacked out on the copy.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 139, June 1956 list, entry 7
-  verification: verified_ocr
+- text: The observer was alone in his car with the windows closed, no optical aids, no glasses, and braked to a halt when
+    he saw it through the right-hand window.
+  origin: source_text
+  ref: doc-bb-1956-06-06-banning-file-4127
+  pages: p. 3
+  verification: verified
+- text: 'Weather as given: beautiful day, no clouds, visibility unlimited, fairly cool, little or no wind; a Point Mugu weather
+    report is listed but its figures are not legible.'
+  origin: source_text
+  ref: doc-bb-1956-06-06-banning-file-4127
+  pages: p. 4
+  verification: verified
+- text: The statement was taken on 13 June 1956 by a US Navy lieutenant, assistant officer in charge of a guided missile unit
+    at Port Hueneme, after the observer told a security officer at the Construction Battalion Center when making a delivery.
+    The observer had waited about a week to report; the report doubts that any interception action was taken.
+  origin: source_text
+  ref: doc-bb-1956-06-06-banning-file-4127
+  pages: p. 5
+  verification: verified
+- text: No other planes were known in the vicinity; no physical evidence exists to corroborate the sighting.
+  origin: source_text
+  ref: doc-bb-1956-06-06-banning-file-4127
+  pages: p. 5
+  verification: verified
+- text: The officer's own impressions of the observer and the weather-effect remark are recorded as a separate analysis.
+  origin: source_text
+  ref: doc-bb-1956-06-06-banning-file-4127
+  pages: p. 5
+  verification: verified
+features:
+  object_count:
+    status: known
+    as_written: one
+    value: 1
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: lens
+    as_written: thin oval, tapered on either end (edge-on)
+    detail: Later, banked, it showed an oval with a small circle in the centre; a small bubble-type canopy on top in the centre;
+      absolutely smooth, no panel lines, hatches or exhaust ports, no tail or protuberance.
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2
+    verification: verified
+  light:
+  - color: silver
+    as_written: shimmering silver
+    detail: Taking on a bluish hue as it moved up-sun.
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering or moving very slowly
+    detail: Then moved slowly across the highway in front of him in a counter-clockwise circle around his car (8 or 9 seconds),
+      banking left and right.
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 1, p. 3
+    verification: verified
+  - term: tilting_reported
+    as_written: banked left
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2, p. 3
+    verification: verified
+  - term: rapid_departure
+    as_written: zoomed upward at a tremendous speed
+    detail: Toward the west-north-west at about 20 degrees elevation; out of sight in less than half a second.
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no noise
+    detail: No exhaust, flame or smoke; no dust or wind from its passing.
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2
+    verification: verified
+  size:
+    status: known
+    as_written: size of a present day jet fighter; a silver dollar held at arm's length
+    value: apparent size of a silver dollar at arm's length
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2
+    verification: verified
+  altitude:
+    status: known
+    as_written: about 100 (feet) off the ground; about 100 yards away
+    value: low, about 100 yards from the observer
+    origin: source_text
+    ref: doc-bb-1956-06-06-banning-file-4127
+    pages: p. 2, p. 3
+    verification: verified
+    note: The line giving the height is split across two pages; the observer was sure the range was never more than about
+      100 yards.

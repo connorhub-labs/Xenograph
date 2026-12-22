@@ -2,9 +2,13 @@ id: bluebook-1955-11-17-st-louis-missouri
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 129, November 1955 list, entry 18
+  document: doc-bb-1955-11-17-st-louis-file-3860
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 129, November 1955 list, entry 18
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 135
     item: file 3860
@@ -13,50 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-24
     item: file 3860
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number); read through the archive.org copy, which the case file document
+      records.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3860 St. Louis, Missouri
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the teletype report).
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for November 1955)
-    value: '1955-11-17'
-    precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 129, November 1955 list, entry 18
-    verification: verified_ocr
+    as_written: 17 Nov 55, GMT 17/1210Z
+    value: '1955-11-17T12:10:00Z'
+    precision: minute
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 1, p. 3
+    verification: verified
+    note: Local time is blank on the card; the teletype says day, sun shining. No time-zone conversion is made here.
+  duration:
+    status: known
+    as_written: 45 seconds
+    value: 45 s
+    precision: exact
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: St Louis, Missouri
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 129, November 1955 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1955-11-17-st-louis-file-3860
+  note: 'Card and teletype: St Louis, Missouri; both observers are given as St. Louis residents.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: known
+    value: 2
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 3, p. 4
+    verification: verified
+    note: 'Two observers: a man aged 64 (semi-retired) and a woman aged 60 (housewife); names blacked out.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 November 1955 at St Louis, Missouri, Blue Book file
-  3860. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On 17 November 1955 (card time 1210Z) two private observers in St. Louis, Missouri, a man of 64 and a woman of 60,
+  reported twelve round, flat objects flying in a formation of three abreast and four deep. The objects were dark on the underside
+  and silver on top, about the size of a baseball at arm's length, silent, and tipped from horizontal to vertical as they
+  went out of sight over the north-eastern horizon after 45 seconds. The card is marked Unidentified with the comment "Birds??".
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; private observers stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 129, November 1955 list, entry 18
-  verification: verified_ocr
+- text: First seen at about 75 degrees elevation in the north-east; disappeared over the horizon in the north-east; 45 seconds.
+  origin: source_text
+  ref: doc-bb-1955-11-17-st-louis-file-3860
+  pages: p. 1, p. 3
+  verification: verified
+- text: 'Weather as reported: clear, sun shining; surface wind west-north-west 15 knots; winds aloft listed up to 30,000 ft
+    (272 degrees, 110 knots); visibility and ceiling unrestricted; scattered cloud at 30,000 ft.'
+  origin: source_text
+  ref: doc-bb-1955-11-17-st-louis-file-3860
+  pages: p. 4
+  verification: verified
+- text: The reporting wing intelligence officer gave as possible cause a new type of aircraft in formation (see the separate
+    analysis).
+  origin: source_text
+  ref: doc-bb-1955-11-17-st-louis-file-3860
+  pages: p. 4
+  verification: verified
+- text: The latitude and longitude in the teletype are partly illegible and do not read as St. Louis (the longitude figure
+    as read is 90 degrees 22 minutes west; the latitude digits are unclear).
+  origin: source_text
+  ref: doc-bb-1955-11-17-st-louis-file-3860
+  pages: p. 3
+  verification: verified
+features:
+  object_count:
+    status: known
+    as_written: twelve
+    value: 12
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 1, p. 3
+    verification: verified
+    note: The teletype says twelve (three abreast, four deep); the card box reads "1 2", which is probably the same figure.
+  shape:
+  - term: disc
+    as_written: round and flat
+    detail: Dark on the bottom side, silver coloured on top.
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver colored on top side
+    detail: Brightness of one side caught the observers' eye; underside dark.
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: three abreast, four deep
+    detail: Objects appeared to fly in formation.
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 3
+    verification: verified
+  - term: tilting_reported
+    as_written: tipped from horizontal to vertical and from left to right
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    detail: No vibration or sign of power units observed.
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    status: known
+    as_written: baseball
+    value: apparent size of a baseball
+    origin: source_text
+    ref: doc-bb-1955-11-17-st-louis-file-3860
+    pages: p. 3
+    verification: verified
+    note: Apparent size as stated in the teletype; no distance is given.
