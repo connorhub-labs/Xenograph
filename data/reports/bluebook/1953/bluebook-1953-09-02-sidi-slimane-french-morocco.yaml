@@ -2,55 +2,202 @@ id: bluebook-1953-09-02-sidi-slimane-french-morocco
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 94, September 1953 list, entry 4
+  document: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: pp. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 94, September 1953 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 103
     item: file 2703
-    note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA''s margin on the page image (claude-sonnet-5-5@2026-12-10); not cross-checked against a numbered list.'
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+      margin on the page image (claude-sonnet-5-5@2026-12-10); not cross-checked against a numbered list.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2703
-    note: "Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in NARA's margin on the page image (claude-sonnet-5-5@2026-12-10); not cross-checked against a numbered list."
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
+  note: Case file read on the page images (record card, teletype, ATIC exchange, Air Intelligence Information Report and sketches).
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for September 1953)
-    value: '1953-09-02'
-    precision: day
+    as_written: 2 September 53 2/2114Z
+    value: '1953-09-02T21:14:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 94, September 1953 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 1, p. 2, p. 6
+    verification: verified
+    note: Card time group is 2/2114Z; the reports say 2114 hours without naming a time zone.
+  duration:
+    as_written: about three minutes
+    value: 3 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 1, p. 6
+    verification: verified
+    note: The crew flew a 360 degree circle to keep it in view.
 location:
-  as_written: Sidi Slimane, French Morocco
+  as_written: Sidi Slimane AB, French Morocco
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 94, September 1953 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  note: The report gives the base as 34 deg 16 min N, 5 deg 56 min W; the object was seen from a C-47 at 6,000 ft.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+    note: The pilot (a lieutenant colonel, 3,000 flying hours) and the co-pilot (a first lieutenant, 900 hours), who first
+      saw it.
   kind:
+  - pilot
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 2 September 1953 at Sidi Slimane, French Morocco, Blue Book file 2703. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At 2114 on 2 September 1953 the pilot and co-pilot of a USAF C-47 on a night training flight, at 6,000 ft near Sidi
+  Slimane Air Base, French Morocco, saw an unusually bright white light, larger than an ordinary navigation light, first about
+  4,000 ft above them. It came on a near collision course very fast, turned 180 degrees descending twice to 700 ft or below,
+  slowed, turned 90 degrees toward the highway beside the base and appeared stationary, then disappeared. They circled and
+  kept it in view for about 3 minutes. The tower and air traffic control reported no planes except two naval planes about
+  25 miles away. The card's conclusion is Unidentified; ATIC wrote that the manoeuvres indicated the possibility of a plane
+  in a practice dogfight.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The crew are named in the file; they stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military Air.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 94, September 1953 list, entry 4
-  verification: verified_ocr
-  as_written: Military Air
+- text: The co-pilot first saw the light at 2114 and called it to the pilot. The crew flew a full circle at 140 mph and 6,000
+    ft and could see the light throughout; maximum distance of observation was about 8 miles, visibility 20 miles plus, sky
+    clear with no moon, wind calm.
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: p. 6
+  verification: verified
+- text: Sidi Slimane control tower reported no planes in the vicinity; Casablanca air traffic control reported none except
+    two naval planes near Port Lyautey, about 25 miles away, which the crew had seen earlier on the flight.
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: p. 2, p. 6
+  verification: verified
+- text: The 5th Air Division teletype also reports a similar object at Nouasseur AB on 25 March and an unconfirmed report
+    from the Naval Station at Port Lyautey of an object closing rapidly at 2010 hours; the Air Intelligence Information Report
+    later calls the Port Lyautey report definitely established as erroneous, and says the 549th AC&W Group's radar and the
+    Naval Station's radar were inoperative during the sighting (the word is faint).
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: p. 2, p. 6
+  verification: verified
+- text: ATIC's message to the 5th Air Division (September 1953) asks that ATIC be told the findings of the investigation under
+    way and says the manoeuvres of the object "indicate the possibility of an aircraft in a practice dogfight"; the division
+    replied on 19 September that its investigation was complete and its findings were forwarded on Form 112.
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: p. 3, p. 4
+  verification: verified
+- text: The card (partly legible) records the control tower report, the naval planes at Port Lyautey, and that the local AC&W
+    squadron's radar was not operating; its conclusion is Unidentified.
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: p. 1
+  verification: verified
+- text: A letter of 23 November 1953 from a Blue Book consultant to a captain (signature blacked out; filed in the Portland,
+    Oregon case scan) says the Sidi Slimane sighting "is definitely puzzling and will probably have to remain on the books
+    as unexplained".
+  origin: source_text
+  ref: doc-bb-1953-09-03-portland-oregon
+  pages: p. 2
+  verification: verified
+- text: The crew are named in the file; they are officers acting in role and are not named here.
+  origin: source_text
+  ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+  pages: p. 6
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: shape of the object could not be determined
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+  light:
+  - color: white
+    as_written: unusually bright white light which appeared to be larger than an ordinary plane navigation light
+    detail: The original says "aircraft navigation light".
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: rate of closure was very fast and followed a near collision course
+    detail: First seen about 4,000 ft above the C-47; its nearest point was between a quarter and half a mile.
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 2, p. 6
+    verification: verified
+  - term: descending
+    as_written: executed a 180 degree descending turn
+    detail: A second 180 degree turn took it to 700 ft or below, with a definite decrease in speed.
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+  - term: course_change_reported
+    as_written: made a 90 degree turn toward the main highway
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+  - term: stationary
+    as_written: it appeared stationary
+    detail: At the highway that parallels the base, before the light disappeared.
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound was audible
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 6
+    verification: verified
+  altitude:
+    as_written: about 4,000 feet above the C-47
+    value: about 10,000 ft at first sight (C-47 at 6,000 ft), later 700 ft or below
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 2, p. 6
+    verification: verified
+    note: The report gives the C-47 as 6,000 ft and the light as about 4,000 ft above it when first seen.
+sensors:
+- kind: radar
+  status: known
+  value: not operating
+  detail: The intelligence report says the radar of the 549th AC&W Group and of the Naval Station at Port Lyautey was inoperative
+    during the sighting (faint on the copy).
+  refs:
+  - ref: doc-bb-1953-09-02-sidi-slimane-french-morocco
+    pages: p. 1, p. 6
+    verification: verified

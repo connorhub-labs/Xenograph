@@ -2,9 +2,13 @@ id: bluebook-1953-08-20-california-area
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 93, August 1953 list, entry 31
+  document: doc-bb-1953-08-20-california-area
+  pages: pp. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 93, August 1953 list, entry 31
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 102
     item: file 2686
@@ -13,50 +17,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2686
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2686 California Area
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two teletype copies, the amplifying message, report IR-442-53).
+category: aerial
 observed:
   start:
-    as_written: 20 (under the heading for August 1953)
-    value: '1953-08-20'
-    precision: day
+    as_written: 20 August 53 20/2105Z
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 1, p. 2, p. 4
+    candidates:
+    - value: '1953-08-20T21:05:00Z'
+      as_written: 20 August 53 20/2105Z
+      origin: source_text
+      ref: doc-bb-1953-08-20-california-area
+      pages: p. 1
+      verification: verified
+      note: Record card; the last digits are faint.
+    - value: '1953-08-20T21:35:00Z'
+      as_written: 1335P / at 2135
+      origin: source_text
+      ref: doc-bb-1953-08-20-california-area
+      pages: pp. 2, 4, 5
+      verification: verified
+      note: Original message gives 1335P; the amplifying message gives left scanner observed it at 2135; the report says 1335P.
+        P is read as Pacific local time, which would be 2135Z.
+  duration:
+    as_written: Total period 2-3 Mins.
+    value: 2-3 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 93, August 1953 list, entry 31
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 1, p. 4
+    verification: verified
+    note: Whole sighting, four passes.
 location:
   as_written: California Area
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 93, August 1953 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1953-08-20-california-area
+  note: Report IR-442-53 gives the vicinity of Castle AFB, California; the bomber flew from about 37 deg 50 min N, 119 deg
+    57 min W to 37 deg 47 min N, 118 deg 40 min W (digits partly faint).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 4
+    verification: verified
+    note: The left scanner saw all passes and the right scanner saw the third pass; crew size is not stated.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 20 August 1953 at California Area, Blue Book file 2686.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'On 20 August 1953 about 1335 Pacific time (the card gives 2105Z, the message 2135Z) the crew of a B-29 near Castle
+  AFB, California, saw an object make four passes at the plane on reciprocal tracks at 10-20 miles in 2-3 minutes: grayish,
+  from shapeless to oval, at about the plane''s altitude, with a light trail on one pass; at the last pass it seemed to divide
+  in two. An earlier message that said the objects circled the plane with fire in the rear was later corrected. The card''s
+  conclusion is Unidentified.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Crew members are not named in the pages read.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military Air.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 93, August 1953 list, entry 31
-  verification: verified_ocr
-  as_written: Military Air
+- text: The first message (from Hamilton AFB flight service, 1335P) said unidentified objects on a true course of 096 degrees
+    appeared to be in formation then broke up and flew in circles around the plane, appearing to have a mass of fire in the
+    rear; a handwritten note on the copy says "in error - see amplifying report".
+  origin: source_text
+  ref: doc-bb-1953-08-20-california-area
+  pages: p. 2, p. 3
+  verification: verified
+- text: The amplifying message says the object did not circle the plane and had no fire in the rear as first reported; it
+    blames the error on the original CIRVIS report having been relayed several times by voice before being put on teletype.
+  origin: source_text
+  ref: doc-bb-1953-08-20-california-area
+  pages: p. 4
+  verification: verified
+- text: The B-29's left scanner (over 2,000 flying hours) saw the object; the message says the positive blister was not responsible,
+    the objects were at about the same altitude as the plane, and speed could not be estimated. Weather was clear with haze
+    and at least 60 miles visibility.
+  origin: source_text
+  ref: doc-bb-1953-08-20-california-area
+  pages: p. 4
+  verification: verified
+- text: The card's conclusion remarks (partly legible, one typed line struck through) say it was possible the object was a
+    plane but it was unlikely a plane would not be identified in four passes in daylight.
+  origin: source_text
+  ref: doc-bb-1953-08-20-california-area
+  pages: p. 1
+  verification: verified
+- text: Report IR-442-53 of 25 August 1953 from Flight Service, MATS, is graded D-2; the preparing officer comments that a
+    total lack of investigative capabilities at the flight service center or at headquarters prohibits any valid conclusion
+    from the report.
+  origin: source_text
+  ref: doc-bb-1953-08-20-california-area
+  pages: p. 5, p. 6
+  verification: verified
+features:
+  object_count:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 1, p. 4
+    verification: verified
+    candidates:
+    - value: 1 or 2
+      as_written: One or Two
+      origin: source_text
+      ref: doc-bb-1953-08-20-california-area
+      pages: p. 1
+      verification: verified
+      note: Record card.
+    - value: '2'
+      as_written: sighting consisted of two objects in formation
+      origin: source_text
+      ref: doc-bb-1953-08-20-california-area
+      pages: p. 4
+      verification: verified
+      note: 'Amplifying message: the last pass appeared to divide vertically.'
+  shape:
+  - term: oval
+    as_written: shapeless to oval-shaped
+    detail: 'Card: shapeless although slightly oval shaped.'
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: gray
+    as_written: grayish in color
+    detail: A light trail was noted only on the pass toward the plane.
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: apparently making pass at A/C
+    detail: Four passes on reciprocal tracks at 10-20 miles, seen from about 10 o'clock to 7 o'clock, rapidly disappearing
+      while still in visual range.
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 1, p. 4
+    verification: verified
+  - term: splitting_reported
+    as_written: appeared to divide vertically
+    detail: At the last pass, seen at 7 o'clock.
+    origin: source_text
+    ref: doc-bb-1953-08-20-california-area
+    pages: p. 4
+    verification: verified
+sensors: []

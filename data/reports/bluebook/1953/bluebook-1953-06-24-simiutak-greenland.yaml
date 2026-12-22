@@ -2,9 +2,13 @@ id: bluebook-1953-06-24-simiutak-greenland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 90, June 1953 list, entry 27
+  document: doc-bb-1953-06-24-simiutak-greenland
+  pages: pp. 1-18
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 90, June 1953 list, entry 27
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 99
     item: file 2606
@@ -13,50 +17,229 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2606
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2606 Simiutak, Greenland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, sworn statement, two intelligence reports, ATIC questions and teletypes).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for June 1953)
-    value: '1953-06-24'
-    precision: day
+    as_written: 24 June 53 24/1430Z
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 1, p. 3, p. 7
+    candidates:
+    - value: '1953-06-24T14:30:00Z'
+      as_written: 24 June 53 24/1430Z
+      origin: source_text
+      ref: doc-bb-1953-06-24-simiutak-greenland
+      pages: p. 1, p. 3
+      verification: verified
+      note: Record card; the sworn statement says "241430Z".
+    - value: '1953-06-24T14:45:00Z'
+      as_written: 24 June 1953 at 1445Z
+      origin: source_text
+      ref: doc-bb-1953-06-24-simiutak-greenland
+      pages: p. 7
+      verification: verified
+      note: Air Intelligence Information Report IR-36-53 (Northeast Air Command).
+  duration:
+    as_written: 5 Minutes
+    value: 5 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 90, June 1953 list, entry 27
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+    note: The object itself held position about 15 seconds before moving off.
 location:
   as_written: Simiutak, Greenland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 90, June 1953 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  note: IR-36-53 says the object was seen about 3 miles from Simiutak (BW-3), with a position that is only partly legible.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 7
+    verification: verified
+    note: The report notes the object was observed by one person only, through a theodolite.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 June 1953 at Simiutak, Greenland, Blue Book file
-  2606. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 1430Z on 24 June 1953 (1445Z in one report) a weather observer at Simiutak (BW-3), Greenland, tracking a
+  pilot balloon through a theodolite at about 18,000 ft and about 3 miles away, saw the balloon burst and a red, somewhat
+  triangular object appear in its place. He said it held position for about 15 seconds with slow circular movements, then
+  moved north-west, gaining speed and altitude, and was gone after five minutes. The preparing officer notes one witness,
+  an instrument sighting, and that the object appeared immediately after the burst; the weather detachment commander gives
+  optical illusion or parallax in the theodolite as the only possibility. The card's conclusion is Unidentified, and so is
+  the Northeast Air Command's.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is named in the file; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer (Military).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 90, June 1953 list, entry 27
-  verification: verified_ocr
+- text: A weather observer, an airman second class with three and a half years of experience, was following a pilot balloon
+    through a theodolite when the balloon burst; a red object appeared in its place and held the same position for about 15
+    seconds.
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 3, p. 7
+  verification: verified
+- text: The sworn statement says it then moved toward the north-west, picking up speed rapidly, left no trail, and disappeared
+    after five minutes.
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 3
+  verification: verified
+- text: 'The weather detachment at Narsarsuak gave winds at the time: 120 degrees at 14 knots at 10,000 ft, 120/13 at 12,000,
+    180/4 at 14,000, 200/7 at 16,000, with a marked wind shift between 16,000 and 18,000 ft; the 500 mb chart gave 280 degrees
+    at 12 knots at 18,000 ft. Cloud: 3/10 cirrus at 20,000 ft and 1/10 altocumulus at 8,000 ft.'
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 7
+  verification: verified
+- text: The card comments that the observer's integrity was considered excellent but that it was believed he exaggerated the
+    object's manoeuvres; it records the weather station commander's opinion that the only possibility would be an optical
+    illusion or parallax in the theodolite lens, and that this type of balloon was not expected to burst below 30,000 ft.
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 1
+  verification: verified
+- text: IR-36-53 lists as factors for a preliminary evaluation that one person saw the object, that it was seen through an
+    instrument, and that it appeared instantly after the burst in the same position; it says the possibility that the burst
+    caused it is strengthened by this, and that the direction of travel cannot be concluded without continuous altitude measurements.
+    It leaves the complete analysis to ATIC.
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 7
+  verification: verified
+- text: 'IR-1-53 (2 July 1953, 6611th Air Base Group intelligence) records the weather detachment commander''s answers to
+    ATIC: the collision of object and balloon was seen through the theodolite; neither could be seen with the naked eye; a
+    100 g balloon would not be expected to burst below 30,000 ft and possibly not until 40,000 ft; the balloon carried no
+    instruments; the commander''s opinion was that the only possibility was an optical illusion or parallax in the theodolite
+    lens.'
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 9
+  verification: verified
+- text: A teletype from the Northeast Air Command commander to the Director of Intelligence, USAF, states that the Director
+    of Intelligence of that command "evaluates this incident as an unidentified aerial object".
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 16
+  verification: verified
+- text: The observer is named in the file; he is a private person and is not named here.
+  origin: source_text
+  ref: doc-bb-1953-06-24-simiutak-greenland
+  pages: p. 3
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: triangle
+    as_written: somewhat triangular
+    detail: Later described as a red ball-shaped dot once moving.
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 3, p. 7
+    verification: verified
+  light:
+  - color: red
+    as_written: a red object
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 3, p. 7
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: held approximately the same position for 15 seconds
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 3, p. 7
+    verification: verified
+  - term: loop_reported
+    as_written: slow circular movements such as a loop
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 3
+    verification: verified
+  - term: rotating_reported
+    as_written: rotating while in a hovering position
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 7
+    verification: verified
+  - term: ascending
+    as_written: gaining altitude at a tremendous rate of speed
+    detail: Moved toward the north-west; theodolite readings of 301 degrees for five minutes.
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 3, p. 7
+    verification: verified
+  size:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+    precision: approx
+    candidates:
+    - value: about twice a 100 g balloon (about 4 ft)
+      as_written: twice as large as a 100 gram balloon which is about 4 feet in diameter
+      origin: source_text
+      ref: doc-bb-1953-06-24-simiutak-greenland
+      pages: p. 3
+      verification: verified
+      note: The observer's sworn statement.
+    - value: about 3 times the balloon
+      as_written: approx 3 times size of balloon
+      origin: source_text
+      ref: doc-bb-1953-06-24-simiutak-greenland
+      pages: p. 1
+      verification: verified
+      note: Record card.
+    - value: about twice the pilot balloon (about 15 ft across at 18,000 ft)
+      as_written: twice that of the pilot balloon
+      origin: source_text
+      ref: doc-bb-1953-06-24-simiutak-greenland
+      pages: p. 7
+      verification: verified
+      note: IR-36-53.
+  altitude:
+    as_written: 18,000 feet
+    value: 18,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 3, p. 7
+    verification: verified
+    note: Altitude of the balloon at the time it burst, from the theodolite; the object was first seen in the same position.
+sensors:
+- kind: other
+  status: known
+  detail: Theodolite; readings of 301 degrees were taken for five minutes. Neither the balloon nor the object could be seen
+    with the naked eye.
+  refs:
+  - ref: doc-bb-1953-06-24-simiutak-greenland
+    pages: p. 7, p. 9
+    verification: verified

@@ -2,9 +2,13 @@ id: bluebook-1953-06-22-goose-afb-labrador
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 90, June 1953 list, entry 22
+  document: doc-bb-1953-06-22-goose-afb-labrador
+  pages: pp. 4, 14-17
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 90, June 1953 list, entry 22
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 99
     item: file 2601
@@ -13,58 +17,175 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2601
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2601 Goose AFB, Labrador
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the squadron's message, ATIC's request for Form 112 with answers,
+    and a letter from the Ohio State astronomer).
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for June 1953)
-    value: '1953-06-22'
-    precision: day
+    as_written: 22 June 53 22/0540Z
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 4, p. 15, p. 16
+    candidates:
+    - value: '1953-06-22T05:40:00Z'
+      as_written: 22 June 53 22/0540Z
+      origin: source_text
+      ref: doc-bb-1953-06-22-goose-afb-labrador
+      pages: p. 15
+      verification: verified
+      note: Time group on the record card; also written in by hand on ATIC's message (p. 4) as the exact time of sighting.
+    - value: '1953-06-22T05:30:00Z'
+      as_written: zero five three zero zulu
+      origin: source_text
+      ref: doc-bb-1953-06-22-goose-afb-labrador
+      pages: p. 16
+      verification: verified
+      note: The squadron message says the pilot was released to combat air patrol at 0530Z; a handwritten note marks 0530Z
+        as the approximate time of sighting.
+  duration:
+    as_written: 5 Minutes
+    value: 5 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 90, June 1953 list, entry 22
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 4, p. 15
+    verification: verified
+    note: Card and handwritten answer on ATIC's message.
 location:
   as_written: Goose AFB, Labrador
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 90, June 1953 list, entry 22).
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  note: A handwritten answer on ATIC's message (p. 4) gives the area of the sighting as 52 degrees 30 minutes N, 59 degrees
+    10 minutes W.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 16
+    verification: verified
+    note: The pilot and the radar observer of one F-94 sighted the light; only the pilot was interviewed.
   kind:
   - pilot
-summary: Index-only record. Blue Book's case listing has a case dated 22 June 1953 at Goose AFB, Labrador, Blue Book file
-  2601. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: At about 0540Z on 22 June 1953 (0530Z in another entry) the pilot and radar observer of an F-94 from the 107th AC&W
+  Squadron at Goose AFB, Labrador, sighted a red ball of light while on combat air patrol and began a visual intercept. They
+  put it at 1,000-2,000 yards, a little above their altitude of about 10,000 ft, and said it looked like a jet engine with
+  afterburner. After a chase of a few minutes it accelerated, climbing in a left turn, and the F-94 could not follow because
+  of fuel. The card gives 5 minutes, no radar contact and no friendly planes in the area. The card's conclusion is Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilot is named in the file; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Pilot & Radar Observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 90, June 1953 list, entry 22
-  verification: verified_ocr
-  as_written: Pilot & Radar Observer
+- text: The pilot, a second lieutenant, was scrambled at 0000Z and released to combat air patrol at 0530Z. He and his radar
+    observer sighted the light and he started a visual intercept.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 16
+  verification: verified
+- text: The pilot believed the light was 1,000 to 2,000 yards from his plane (typed "one zero zero zero zero to two zero zero
+    zero zero", with 1000-2000 written in) and that he was gaining on it.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 16
+  verification: verified
+- text: He did not know the shape or size of the light because of the distance, and could not follow it further because of
+    his fuel.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 17
+  verification: verified
+- text: The card states that no friendly plane was in the area and that there was no radar contact.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 15
+  verification: verified
+- text: The squadron message ends with the evaluation "Bravo dash two"; the interview was by a technical sergeant, intelligence
+    technician of the 107th squadron.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 17
+  verification: verified
+- text: ATIC wrote to the squadron for a completed AF Form 112 with the exact time, radar contact, coordinates and friendly
+    jets; the handwritten answers are 22/0540Z, 5 minutes, no radar contact, 52 30 N 59 10 W, and no friendly jets.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 4
+  verification: verified
+- text: On 21 July 1953 J. Allen Hynek wrote to ATIC that this case and a 21 June Okinawa case were the only two possible
+    "pinchbottle" cases in a batch, asked for a complete report and follow-up on both, and said this one needed follow-up
+    with attention to the nine questions on his observatory's form.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 14
+  verification: verified
+- text: The pilot is named in the squadron message; he is a private individual and is not named here.
+  origin: source_text
+  ref: doc-bb-1953-06-22-goose-afb-labrador
+  pages: p. 16
+  verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  value: no radar contact
+  detail: The card and the handwritten answers to ATIC say there was no airborne or ground radar contact with the light.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 90, June 1953 list, entry 22
-    verification: verified_ocr
+  - ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 4, p. 15
+    verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 15
+    verification: verified
+  light:
+  - color: red
+    as_written: red ball of light
+    detail: The pilot said it looked like a jet engine with the afterburner on.
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 15, pp. 16-17
+    verification: verified
+  motion:
+  - term: climbing_turn
+    as_written: picked up speed at a terrific rate, climbing in a left turn
+    detail: After the F-94 had chased it for a few minutes.
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 17
+    verification: verified
+  - term: rapid_departure
+    as_written: disappeared in a burst of speed
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 15
+    verification: verified
+  altitude:
+    as_written: one zero zero zero zero ft
+    value: 10,000 ft (F-94); the light a little above it
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-22-goose-afb-labrador
+    pages: p. 17
+    verification: verified
+    note: Handwritten correction on the message reads 10000 ft; the light was a little above the F-94.

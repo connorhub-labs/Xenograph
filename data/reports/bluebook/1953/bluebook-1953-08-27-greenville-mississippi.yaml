@@ -2,9 +2,13 @@ id: bluebook-1953-08-27-greenville-mississippi
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 93, August 1953 list, entry 37
+  document: doc-bb-1953-08-27-greenville-mississippi
+  pages: pp. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 93, August 1953 list, entry 37
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 102
     item: file 2692
@@ -13,50 +17,178 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2692
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2692 Greenville, Mississippi
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, statements, intelligence reports, teletypes and sketches).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for August 1953)
-    value: '1953-08-27'
-    precision: day
+    as_written: 2145 hours Central Standard Time
+    value: '1953-08-27T21:45:00-06:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 93, August 1953 list, entry 37
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 1, p. 13, p. 14
+    verification: verified
+    note: The card's time group is 28/0345Z, the same moment. The first source saw it from 2145; the second from 2230 to 2330.
+  duration:
+    as_written: 2145 to 2330 hours
+    value: 1 h 45 min (two sources, 2145-2235 and 2230-2330)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13, p. 14
+    verification: verified
+    note: The card's length-of-observation entry is partly illegible and is not used.
 location:
   as_written: Greenville, Mississippi
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 93, August 1953 list, entry 37).
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  note: The first source saw it from home; the second and third from the Greenville AFB control tower, to the south-west of
+    the tower.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 14
+    verification: verified
+    note: A master sergeant, an Air Force captain on flying status and a control tower operator. The sergeant's statement
+      says his wife also saw it.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 August 1953 at Greenville, Mississippi, Blue Book
-  file 2692. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: From 2145 CST on 27 August 1953 three Air Force sources at or near Greenville AFB, Mississippi (a master sergeant
+  at home, a captain and a tower operator in the control tower with 7x50 binoculars) saw a circular, star-like object that
+  gave out alternating red, green and white flashes for 3-4 seconds and then a steady red light that dwindled as if receding.
+  It seemed to rotate, moved slowly downward toward the horizon (south-west of the tower, at an estimated 5,000-6,000 ft)
+  and was lost behind clouds at about 2330. Checks found no planes or balloons in the area. The card's conclusion is Unidentified,
+  with a note that Antares was setting in the west and a handwritten "Antares?".
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The witnesses are named in the file; they are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 93, August 1953 list, entry 37
-  verification: verified_ocr
-  as_written: Military
+- text: The object was obscured by clouds and lost from sight. Base weather during 2145-2235 was broken clouds at 5,000 ft,
+    8 miles visibility, wind 4 mph from 140 degrees.
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 13
+  verification: verified
+- text: Memphis Control was told at 2310 and called back at 2312 that Memphis flight service reported no transit planes in
+    the Greenville area; base operations reported no planes of its own flying and the weather detachment no balloons. No interception
+    or identification action was taken.
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 13
+  verification: verified
+- text: The report finds no meteorological or other conditions that might account for the sighting and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 13
+  verification: verified
+- text: The record card's remarks (partly legible) give broken clouds at 5,000 ft with 8 miles visibility, say checks showed
+    no planes in the vicinity, say there was no major astronomical body in the south-west, that Antares was setting on the
+    western horizon and was not bright enough to cause the sighting, and end "Case Unidentified". A handwritten line at the
+    foot reads "Antares?".
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 1
+  verification: verified
+- text: Report ATRC-IR-33-53 is dated 3 September 1953 and graded B; Flight Service report IR-444-53 is graded D-2 and its
+    preparing officer comments on a total lack of investigative capabilities at the flight service center or at headquarters.
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 14, p. 11
+  verification: verified
+- text: ATIC asked the base on 31 August 1953 for an investigation under Air Force Letter 200-5; the wing operations officer
+    replied that no electrical report had been made but Memphis Flight Service had been told by telephone.
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 6, p. 10
+  verification: verified
+- text: The witnesses are named in the file; they are private persons and are not named here.
+  origin: source_text
+  ref: doc-bb-1953-08-27-greenville-mississippi
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular shape, and similar to a large star
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  light:
+  - color: red
+    as_written: red, green, and white alternate flashes of light
+    detail: For about 3 or 4 seconds, then a steady red flash diminishing as if the distance were increasing.
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  - color: green
+    as_written: red, green, and white alternate flashes of light
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  - color: white
+    as_written: red, green, and white alternate flashes of light
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: moving slowly downward on the horizon
+    detail: The first source saw it moving north; the tower sources saw it south-west of the tower moving west.
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13, p. 14
+    verification: verified
+  - term: rotating_reported
+    as_written: it did seem to be rotating
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no exhaust
+    detail: The report says the object did not appear to have any exhaust; no sound is mentioned.
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+  altitude:
+    as_written: approximately 5,000 or 6,000 feet
+    value: 5,000-6,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-27-greenville-mississippi
+    pages: p. 13
+    verification: verified
+    note: The second and third sources' estimate; the first source did not know the altitude.
+sensors: []
