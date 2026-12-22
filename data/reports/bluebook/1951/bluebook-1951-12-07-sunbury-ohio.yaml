@@ -2,9 +2,13 @@ id: bluebook-1951-12-07-sunbury-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, December 1951 list, entry 21
+  document: doc-bb-1951-12-07-sunbury-ohio
+  pages: pp. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 34, December 1951 list, entry 21
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 44
     item: file 1023
@@ -13,50 +17,155 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1023
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1023 Sunbury, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, newspaper clipping in two copies, status-report extract). The account
+    is a newspaper report; the file shows no interview by the Air Force.
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for December 1951)
-    value: '1951-12-07'
-    precision: day
+    as_written: 1630 local, 7 December 1951 (the clipping says about 4:30 p.m.)
+    value: 1951-12-07T16:30-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 34, December 1951 list, entry 21
-    verification: verified_ocr
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: Eastern Standard Time assumed. The second copy of the clipping is blurred at the hour and looks like 1:30 p.m.;
+      the first copy, the record card and the status extract all say 4:30 p.m.
+  duration:
+    as_written: Half an hour
+    value: 30 min
+    precision: approx
+    status: known
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 1, p. 3, p. 4
+    verification: verified
 location:
-  as_written: Sunbury, Ohio
+  as_written: Sunbury, Ohio (a farm outside the town, per the clipping)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 34, December 1951 list, entry 21).
+  origin: press
+  ref: doc-bb-1951-12-07-sunbury-ohio
+  note: Pages 1 and 2 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 2, p. 3
+    verification: verified
+    note: The farmer used the telescope; his wife is said to have seen the sphere faintly without it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 December 1951 at Sunbury, Ohio, Blue Book file 1023.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: Multiple
+    value: one sphere with at least 100 specks of light
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: a shining, silvery sphere
+    detail: Seen through a telescope; the record card calls the objects "weird shining objects". Two tiny particles of light
+      appeared on either side of it.
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 2, p. 3, p. 4
+    verification: verified
+  light:
+  - color: silver
+    as_written: shining, silvery
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: It first appeared to be stationary
+    detail: Then moved from the north to a point overhead, then west until hidden by a cloud bank.
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 3
+    verification: verified
+  - term: explosion_reported
+    as_written: a kind of explosion, although there was no flash
+    detail: After it, other bright specks appeared near the sphere; a dark cloud was produced and the sphere moved rapidly
+      away from it.
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 3
+    verification: verified
+  - term: dispersing_reported
+    as_written: More specks of light kept coming into view until, the farmer estimates, there were at least 100 in the group
+    origin: press
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: 'SOUND: None'
+    origin: source_text
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 4
+    verification: verified
+    detail: From the status-report extract; the clipping gives no sound for the sphere (it mentions a passing jet earlier).
+  altitude:
+    as_written: High; "tremendous altitudes"
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-sunbury-ohio
+    pages: p. 1, p. 4
+    verification: verified
+details:
+- text: The farmer, 49 and a professional musician, first saw a faint glinting speck high in the sky after a jet plane passed
+    over, fetched a powerful telescope from the house and watched through it. He tried to telephone an observatory in Delaware,
+    Ohio, but no astronomer was in. He is quoted as estimating the sphere to be of enormous size and travelling at a fantastic
+    speed. The farmer is unnamed here.
+  origin: press
+  ref: doc-bb-1951-12-07-sunbury-ohio
+  pages: p. 2, p. 3
+  verification: verified
+- text: The article says the farmer wrote to a national magazine, which replied asking for full information, and that he suggested
+    the sphere might have come from outer space; neighbours laughed at the account and he was reluctant to tell newsmen.
+  origin: press
+  ref: doc-bb-1951-12-07-sunbury-ohio
+  pages: p. 2, p. 3
+  verification: verified
+- text: The status-report extract gives speed high, altitude high, heading north to west, source civilian, and the action line
+    "No investigation. No conclusions."
+  as_written: No investigation. No conclusions.
+  origin: source_text
+  ref: doc-bb-1951-12-07-sunbury-ohio
+  pages: p. 4
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" in the conclusions and comments boxes, with a handwritten remark telling
+    the reader to see another folder for a possible explanation of the observation. The name of that folder could not be
+    read with certainty, so the remark's meaning is left open.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-12-07-sunbury-ohio
+  pages: p. 1
+  verification: verified
+summary: 'At about 4:30 p.m. on 7 December 1951 a farmer near Sunbury, Ohio, told a newspaper he had watched through a telescope
+  for about half an hour a shining silvery sphere, first in the north and apparently still, then overhead and then westward
+  into a cloud bank. He said two particles of light appeared beside it, there was an explosion without a flash, and at least
+  100 specks of light then appeared; a dark cloud formed and the sphere moved off. His wife saw the sphere faintly. The Blue
+  Book file holds a record card built from the clipping, the article and a status extract saying no investigation was made.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The clipping names the farmer and gives his road address; both are left out. His wife is unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, December 1951 list, entry 21
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

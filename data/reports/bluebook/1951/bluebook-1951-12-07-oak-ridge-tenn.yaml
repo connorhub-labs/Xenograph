@@ -2,9 +2,13 @@ id: bluebook-1951-12-07-oak-ridge-tenn
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, December 1951 list, entry 19
+  document: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: pp. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 34, December 1951 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 44
     item: file 1021
@@ -13,50 +17,160 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1021
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1021 Oak Ridge, Tennessee
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, three-part Air Intelligence Information Report, status-report extract).
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for December 1951)
-    value: '1951-12-07'
-    precision: day
+    as_written: 0815 EST, 7 December 1951
+    value: 1951-12-07T08:15-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 34, December 1951 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  duration:
+    as_written: about two minutes total; 30 to 40 seconds each time the object came out of clouds
+    value: 2 min in four periods of 30-40 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Oak Ridge, Tenn
+  as_written: Observer in a guard tower west of the K-25 gaseous diffusion plant, Oak Ridge, Tennessee; object about one mile
+    north-north-west, near a ridge north of the plant
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 34, December 1951 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  note: Page 3 of the case file. The record card and the case listing give "Oak Ridge, Tenn".
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 3
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 December 1951 at Oak Ridge, Tenn, Blue Book file 1021.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - official
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: box
+    as_written: square and approximately twenty feet wide, resembled a square piece of canvas
+    detail: Smooth, not shiny, no markings or protrusions; kept broadside to the observer.
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: rising straight up into the air and went to the base of the cloud layer
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 4
+    verification: verified
+  - term: descending
+    as_written: started back down (straight) until it was approximately 300 feet from the ridge again
+    detail: Rose and descended in all about three times, then made a slowly rising circle and climbed into cloud at about 20
+      degrees; no further sighting.
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 4
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: Observed to come out of clouds for 30-40 seconds and reenter clouds
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 1
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound, smoke or noise was noticed
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: approximately twenty feet wide
+    value: about 20 ft across (estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: approximating 300 feet from top of a ridge to cloud level (6,000 ft cloud base)
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-12-07-oak-ridge-tenn
+    pages: p. 3
+    verification: verified
+    note: The report says the altitude was not given; the object moved between about 300 ft above the ridge and cloud base.
+details:
+- text: The object was grey-white, between white and grey, and its speed was described as constant and about that of conventional
+    planes; it went both with and against the prevailing winds.
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: p. 3
+  verification: verified
+- text: The observer was a contractor guard in a security tower, seven years in the job, with stated eyesight of 20/70. The
+    report calls him respected by his superiors, honest and conscientious. His name, age and address are blacked out.
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: p. 3
+  verification: verified
+- text: The guard first reported the sighting at 0815 without saying the object was airborne, so the security section took
+    it for ground activity and sent patrols. At about 1000 it learned the object had been airborne; at 1002 ground control
+    intercept was notified and two F-47 planes on patrol were sent over the area. The object was gone and no interception
+    was made.
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: p. 4
+  verification: verified
+- text: A status-report extract says neither radar nor fighter planes could make contact.
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: p. 5
+  verification: verified
+- text: The reporting officer calculated the object's travel at about 10,000 to 14,000 ft a minute if the account was exact,
+    and wrote that the observer saw something as stated but was in error about the amount and speed of travel. That is
+    the unit's own comment, not a finding of the Blue Book evaluation.
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: p. 2
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" in the conclusions and comments boxes; the report form gives an evaluation
+    "F-5 (EADF)".
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-12-07-oak-ridge-tenn
+  pages: p. 1, p. 2
+  verification: verified
+summary: 'At about 0815 on 7 December 1951 a contractor guard in a tower west of the K-25 plant at Oak Ridge, Tennessee, reported
+  one smooth grey-white square object, about 20 ft across, about a mile away near a ridge. Over about two minutes, in four
+  periods of 30-40 seconds, it rose to cloud base, came back down to about 300 ft above the ridge, circled and went into cloud;
+  no sound or trail. Two F-47 planes sent over about 1002 saw nothing. Report IR-64-51E of the 30th Air Division.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The guard's name, age and address are blacked out on the copy; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, December 1951 list, entry 19
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

@@ -2,9 +2,13 @@ id: bluebook-1952-02-23-sinuiju-north-korea
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 36, February 1952 list, entry 15
+  document: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: pp. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 36, February 1952 list, entry 15
+    note: Blue Book's case listing, observer column "Military".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 46
     item: file 1061
@@ -13,50 +17,198 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1061
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1061 Sinuiju, North Korea
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (9 pages, no pages of another case).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for February 1952)
-    value: '1952-02-23'
+    as_written: night of 23 February 1952 (record card, intelligence report IR-1-52); night of 24 February 1952 (status-report
+      appendix, Far East Air Forces cable, Air Technical Intelligence Center letter); 2315 local time
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+    - value: '1952-02-23T23:15+09:00'
+      as_written: 23 Feb 52, 2315 I
+      precision: day
+      origin: source_text
+      ref: doc-bb-1952-02-23-sinuiju-north-korea
+      pages: p. 1, p. 7, p. 8
+      verification: verified
+      note: Record card and Air Force Form 112 IR-1-52 (date of information 23 February). The +09:00 offset is an assumption
+        for Korean local time; the file gives only "2315 I".
+    - value: '1952-02-24T23:15+09:00'
+      as_written: night of 24 February 1952, 2315 local
+      precision: day
+      origin: source_text
+      ref: doc-bb-1952-02-23-sinuiju-north-korea
+      pages: p. 2, p. 3, p. 6, p. 9
+      verification: verified
+      note: Status-report appendix (heading reads "24" and a handwritten "23" is written over it), the Far East Air Forces
+        cable of 26 February, the Air Technical Intelligence Center letter of 29 February and the internal teletype of 28
+        February. The same offset assumption applies.
+    note: The Form 112 report is dated 27 February and says the mission was on the night of 23 February; the cable of 26 February
+      says the night of 24 February. Nothing in the file reconciles them.
+  duration:
+    as_written: observed about 45 seconds
+    value: 45 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 36, February 1952 list, entry 15
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 1, p. 8
+    verification: verified
+    note: The Form 112 account separately gives about 15 seconds of level flight during the approach and about 4 minutes
+      of searchlight illumination of the plane.
 location:
-  as_written: Sinuiju, North Korea
+  as_written: southeast of Sinuiju, North Korea, from a B-29 at about 22,000 ft heading 030 degrees on a leaflet-drop mission
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 36, February 1952 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  note: Pages 2 and 8 of the case file. The plane's position is given as grid reference XE 2838 and the object's estimated ground origin as XE 2342. The
+    status extract says the object was estimated to be over Antung, across the river in China.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 8
+    verification: verified
+    note: The report says the navigator was the only crew member to report anything unusual.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 23 February 1952 at Sinuiju, North Korea, Blue Book
-  file 1061. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 1, p. 8
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: cylindrical shaped bluish object with a tail; round and bright blue at first, then cylindrical
+    detail: The tail is described as about three times the length of the forward mass, of the same colour.
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 1, p. 2, p. 8
+    verification: verified
+  light:
+  - color: blue
+    as_written: bright blue; rapidly pulsating gaseous blast
+    detail: The tail diminished rapidly and became brighter as the object broke off and went down and underneath.
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 2, p. 8
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: approached from about 30 degrees left rear; closed on the plane as though intercepting
+    detail: First seen climbing at about 45 degrees from horizontal at high velocity, levelled off about 4,000 ft away,
+      turned left, flew level about 15 seconds, then broke off head down and under the plane. Estimated closest approach
+      about 3,000 ft; size "of an automobile".
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 2, p. 8
+    verification: verified
+  - term: rapid_departure
+    as_written: travels at high altitude at high speed; made various turns then levelled off, disappearing by fading out
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 1
+    verification: verified
+    detail: Wording of the record card summary, which differs in detail from the longer account.
+  sound:
+  - term: not_stated
+    as_written: no launching blast seen
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 8
+    verification: verified
+    detail: The account mentions no sound.
+  altitude:
+    as_written: began at 45 degrees climb; levelled at about 4,000 ft away; the plane was at 22,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-23-sinuiju-north-korea
+    pages: p. 2, p. 8
+    verification: verified
+    note: The object's altitude is not given as a figure; the status extract says it levelled about 4,000 ft from the plane.
+details:
+- text: 'A B-29 of the 98th Bomb Wing was on a night leaflet-drop mission over North Korea at 22,000 ft and 200 knots indicated
+    when two searchlights picked it up; searchlights in multiples of two and four followed it for about four minutes, with
+    meagre, inaccurate flak and weak signals picked up by the electronic countermeasures operator. The pilot made "S" turns
+    and a shallow dive, after which the searchlights and flak stopped. Weather was clear with unlimited visibility.'
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 2, p. 8
+  verification: verified
+- text: 'The navigator is described in the intelligence report as an experienced captain with 15 combat missions over North
+    Korea who had not seen such an object before, who was of the opinion that he saw a rocket, and who was positive it was
+    not a searchlight reflection or another plane; the report calls him extremely reliable and rational. He is an officer
+    reporting in his role and is not named here.'
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 8
+  verification: verified
+- text: 'The interrogating officer''s comment on Form 112: the bright blue flame suggests alcohol and liquid oxygen fuel and
+    the changes in course suggest a possible electronic guiding device. The record card comment reads "Possible rocket with
+    electronic guiding device, however the exact identity is unknown."'
+  as_written: Possible rocket with electronic guiding device, however the exact identity is unknown.
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 1, p. 8
+  verification: verified
+- text: 'Reliability grading on the Form 112 report: evaluation "B-3" (the grade is the Far East Air Forces report''s own source
+    and information grading). Subject line: "Ground to Air Missile, Possibly Guided".'
+  as_written: B-3
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 7
+  verification: verified
+- text: 'The status-report extract says more details were requested from Far East Air Forces, that the description resembles
+    a surface-to-air guided missile, and that the case was referred to the Air Technical Intelligence Center guided-missiles
+    group. The Joint Messageform of 28 February asks for the results of re-interrogation and says a preliminary analysis
+    suggests a subsonic surface-to-air missile possibly like the German Schmetterling. A handwritten note says the Form 112
+    report of 27 February had been prepared but had not reached the Center.'
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 2, p. 5
+  verification: verified
+- text: 'The Air Technical Intelligence Center letter of 29 February 1952 states that, from the performance deduced from the
+    reported information, the object "appears to be" a subsonic surface-to-air guided missile, possibly of the German Schmetterling
+    type, that current estimates credit the Soviets with the capability, and that a fuller evaluation would follow when the
+    Far East Air Forces material arrived. No later evaluation is in the file. An internal teletype of 28 February says the
+    Korean incident was turned over to the guided-missiles group and that no evaluation had yet been made.'
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 6, p. 9
+  verification: verified
+- text: 'The case listing evaluates this entry as Unidentified (see the separate analysis record). On the record card the
+    conclusions boxes are too faint to read. The last page also mentions a separate incident in Iran of 10 February 1952,
+    which is not part of this case.'
+  origin: source_text
+  ref: doc-bb-1952-02-23-sinuiju-north-korea
+  pages: p. 1, p. 9
+  verification: verified
+summary: 'On the night of 23 or 24 February 1952 (the file gives both), at about 2315 local time, a B-29 navigator on a leaflet-drop
+  mission southeast of Sinuiju, North Korea, with the plane held in searchlights at 22,000 ft, watched for about 45 seconds
+  one bright blue cylindrical object with a pulsating tail that climbed, levelled off, turned toward the plane and then
+  went down and under it at an estimated 3,000 ft. He was the only crew member to report it. Air Technical Intelligence
+  Center letters of 26-29 February say it appears to be a subsonic surface-to-air guided missile, pending more information
+  from Far East Air Forces; no later evaluation is in the file.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The navigator and the officers who prepared the papers are Air Force personnel reporting in their roles and are
+    left unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 36, February 1952 list, entry 15
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

@@ -2,9 +2,13 @@ id: bluebook-1952-02-11-pittsburg-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 36, February 1952 list, entry 6
+  document: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: pp. 1-12, 15-21
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 36, February 1952 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified, observer column "Military".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 46
     item: file 1052
@@ -13,50 +17,167 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1052
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1052 Pittsburgh, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (21 pages; pages 13-14 belong to another sighting, of 12 February 1952 near Washington).
+category: aerial
 observed:
   start:
-    as_written: 11 (under the heading for February 1952)
-    value: '1952-02-11'
-    precision: day
+    as_written: between 0300 and 0315 EST, 11 February 1952
+    value: 1952-02-11T03:00-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 36, February 1952 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 4, p. 11, p. 15
+    verification: verified
+  duration:
+    as_written: approximately one minute
+    value: 60 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 1, p. 3, p. 15
+    verification: verified
 location:
-  as_written: Pittsburg, Pennsylvania
+  as_written: about five miles south of Pittsburgh, Pennsylvania, seen from a T-11 flying from Cleveland to Langley AFB that diverted to Greater Pittsburgh Airport
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 36, February 1952 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  note: Pages 10 and 15 of the case file. The observers' own position was south of Pittsburgh at about 5,000 ft, heading about 350 degrees; the object was said
+    to be more than five miles from them.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 1, p. 7
+    verification: verified
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 11 February 1952 at Pittsburg, Pennsylvania, Blue Book
-  file 1052. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 4
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: brilliant light yellow to orange; yellow to orange flame coloration
+    detail: At first thought to be a plane on fire; comet-like in appearance with a flame-like trail.
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 4, p. 15
+    verification: verified
+  - color: orange_yellow
+    as_written: pulsations of the flame; regular, one to two second intervals
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 5, p. 15
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight and level; jet-like speed (assumed, on a distance of about five miles)
+    detail: Appeared at the pilots' one o'clock high and was followed to five o'clock high on a course roughly opposite to
+      theirs, then went out of sight above and beyond a cloud build-up on their right. One said south to south-south-east,
+      the other south-south-east to east-south-east.
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 1, p. 4, p. 5, p. 15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound - None
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 6
+    verification: verified
+    detail: The questionnaire says none; the status-report extract gives "unknown". The observers were in a plane.
+  altitude:
+    as_written: estimated over 12,000 feet, based on the cloud build-up over which it flew
+    value: over 12,000 ft (estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+    pages: p. 4
+    verification: verified
+    note: Elevation about 5 degrees above the horizon.
+details:
+- text: Two USAF pilots, a major and a captain, flying a T-11 from Cleveland, Ohio, met a cold-front cloud build-up south-east
+    of Pittsburgh that could not be topped, and diverted to Greater Pittsburgh Airport. Sky above the clouds was clear with
+    a bright moon. They landed at about 0330. The major wrote the account on 23 February 1952; the captain, on leave, did
+    not sign it. Both are named in the file; they are officers reporting in their role and are not named here.
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 15, p. 16
+  verification: verified
+- text: 'The pilots'' account: both first took it for a plane on fire; both thought it a jet from its speed but had never
+    seen a pulsating flame from a jet at night; the one who wrote the account was reminded of the German flying bombs he had
+    seen in Belgium in the war, though their flame was smaller and continuous.'
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 15
+  verification: verified
+- text: 'The questionnaire the pilots completed for the Air Force Office of Special Investigations records no trail of smoke
+    or vapour, no wings, fuselage, fins or ducts seen, the light as a single pulsating brilliant illumination, and the observers
+    as senior pilots (about 3,400 and 5,100 flying hours); the major had slept four hours before the flight and had been
+    airborne about an hour and a quarter.'
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 4-7
+  verification: verified
+- text: 'The status-report extract (report 5) carries the Air Technical Intelligence Center''s action line "Description similar
+    to meteor." The record card says the sources stated that the object was not an astronomical body.'
+  as_written: Description similar to meteor.
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 1, p. 11
+  verification: verified
+- text: 'Tactical Air Command''s intelligence office wrote to USAF on 6 May 1952 that the "meteor" comment was in error: the
+    major had watched meteors before and said the course was a straight line, not a meteor path, and a sighting of about
+    a minute would tend to rule out conventional planes. The office added that it had asked him whether he had seen an experimental
+    high-intensity rotating plane marker light, which it understood Capital Air Lines was trying, and offered that conjecture
+    as a possible explanation, while saying the duration argued against it unless it was being tried on a jet. It described
+    the major as a fairly competent witness, serious-minded and not given to fancy or exaggeration, with no doubt in his own
+    mind that it was not a meteor.'
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 2, p. 3
+  verification: verified
+- text: In June 1952 (the day is unreadable) the Air Technical Intelligence Center wrote to an airline asking whether a flight
+    equipped with the new marker light could have been near Pittsburgh at about 0300 on 11 February and, if so, when it arrived
+    and left; the letter mentions a particular company flight number. No answer is in the file.
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 3, p. 10
+  verification: verified
+- text: 'The case listing evaluates this entry as Unidentified (see the separate analysis record). On the record card the
+    conclusions boxes and the course figure are too faint to read.'
+  origin: source_text
+  ref: doc-bb-1952-02-11-pittsburg-pennsylvania
+  pages: p. 1
+  verification: verified
+summary: 'At about 0300-0315 on 11 February 1952 two Air Force pilots in a T-11, diverting to Pittsburgh around a cold front
+  and flying at about 5,000 ft, watched for about a minute one brilliant yellow-to-orange comet-like light with a pulsating
+  flame, passing on a roughly opposite course at jet-like speed and going out of sight over a cloud build-up more than
+  five miles away. The Air Technical Intelligence Center''s extract notes a description similar to a meteor; Tactical Air
+  Command replied that this was in error and raised a possible airline marker light, which the ATIC then asked an airline
+  about. No reply is in the file.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The two pilots are Air Force officers reporting in their role and are left unnamed; the airline's name is kept out
+    of the structured fields.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 36, February 1952 list, entry 6
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

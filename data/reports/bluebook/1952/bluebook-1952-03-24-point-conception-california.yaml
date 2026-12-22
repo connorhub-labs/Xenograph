@@ -2,9 +2,13 @@ id: bluebook-1952-03-24-point-conception-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 14
+  document: doc-bb-1952-03-24-point-conception-california
+  pages: pp. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 37, March 1952 list, entry 14
+    note: Blue Book's case listing, observer column "Military (RADAR)".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 47
     item: file 1077
@@ -13,58 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1077
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1077 Point Conception, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (5 pages, no pages of another case).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for March 1952)
-    value: '1952-03-24'
+    as_written: 24 March 1952 (record card, intelligence report); 25 March 1952 (teletype item 2, status-report extract); 0845
+      PST, 1645 Z
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+    - value: '1952-03-24T08:45-08:00'
+      as_written: 24 March 1952, 0845 PST (1645 Z)
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-03-24-point-conception-california
+      pages: p. 1, p. 4
+      verification: verified
+      note: Record card and the intelligence report (date of information 24 March; the observer's statement says the return
+        appeared at 1645 Z). 1645 Z on 24 March is 0845 PST on the same day.
+    - value: '1952-03-25T08:45-08:00'
+      as_written: 25 March 1952, 0845
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-03-24-point-conception-california
+      pages: p. 3, p. 5
+      verification: verified
+      note: Teletype item 2 (the date digits are faint) and the status-report extract. The intelligence report says the observer's
+        statement was submitted on 25 March, which may account for the later date.
+    note: The file does not say which date was intended.
+  duration:
+    as_written: 20-30 seconds
+    value: 20-30 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 37, March 1952 list, entry 14
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 1, p. 3, p. 4, p. 5
+    verification: verified
 location:
-  as_written: Point Conception, California
+  as_written: 60 miles west of Point Conception, California (34 degrees 30 minutes N, 121 degrees 30 minutes W), seen from a B-29
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 37, March 1952 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1952-03-24-point-conception-california
+  note: Pages 3 and 4 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 3, p. 4
+    verification: verified
+    note: A radar observer and the navigator of a B-29 crew, both officers with combat experience.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 March 1952 at Point Conception, California, Blue
-  Book file 1077. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 14
-  verification: verified_ocr
-  as_written: Military (RADAR)
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: unidentified object moving at estimated speed of 3000 mph (3,000 knots in the status extract) in a northwesterly
+      direction; first appeared due south of the plane
+    detail: Heading 315 degrees in the status extract. The first digits of the teletype speed are partly lost.
+    origin: source_text
+    ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 3, p. 4, p. 5
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: Sound - Unknown
+    origin: source_text
+    ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 5
+    verification: verified
+    detail: This was a radar return; no visual appearance is described.
+  altitude:
+    as_written: less than 25,000 ft (the plane was at a pressure altitude of 25,000 ft)
+    value: below 25,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 4
+    verification: verified
+    note: The status extract gives 25,000 ft.
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: A clear and distinct return on the plane's APQ-13 radar scope, observed by the radar observer and confirmed by the
+    navigator; radar conditions good. The return was timed over 20-30 seconds.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 37, March 1952 list, entry 14
-    verification: verified_ocr
+  - ref: doc-bb-1952-03-24-point-conception-california
+    pages: p. 3, p. 4
+    verification: verified
+details:
+- text: 'The B-29, of the 102nd Bomb Squadron, was on a routine mission at about 200 mph and 25,000 ft pressure altitude on
+    course 270 degrees. The weather was clear (CAVU). No visual sighting or shape is reported; the intelligence report says
+    "no shape could be reported". No physical evidence is available.'
+  origin: source_text
+  ref: doc-bb-1952-03-24-point-conception-california
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The teletype says machine guns were fired intermittently (training) during the sightings. The intelligence report
+    comment (106th Bomb Wing, report dated 19 April 1952) says that either a definite sighting of a rapidly moving unidentified
+    object or possible electronic activity brought about by gun firing, which would give a trace on the radar scope, is indicated.
+    It grades the report A-2 (the report''s own source and information grading) and calls both officers highly reliable.'
+  origin: source_text
+  ref: doc-bb-1952-03-24-point-conception-california
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The status-report extract (report 6) carries the action line "Similar phenomena due to interference of parts of a/c"
+    (the abbreviation is the extract''s own). The record card conclusions box is marked "Other: UNIDENTIFIED" and the Unknown
+    box is ticked; its summary and comments boxes are blank. The case listing evaluates this entry as Unidentified (see
+    the separate analysis record).'
+  as_written: Similar phenomena due to interference of parts of a/c.
+  origin: source_text
+  ref: doc-bb-1952-03-24-point-conception-california
+  pages: p. 1, p. 5
+  verification: verified
+- text: 'The intelligence report carries the handwritten words "FLYING SAUCER" across its lower margin and a routing stamp
+    dated 30 April - 1 May 1952; other marginal notes could not be read. The teletype, from a headquarters at March AFB,
+    was received on 16 April 1952 and routed to the Air Technical Intelligence Center.'
+  origin: source_text
+  ref: doc-bb-1952-03-24-point-conception-california
+  pages: p. 2, p. 4
+  verification: verified
+summary: 'On 24 March 1952 (25 March in two papers), at about 0845 PST, the radar observer and navigator of a B-29 flying
+  at 25,000 ft about 60 miles west of Point Conception, California, saw on the plane''s APQ-13 scope a clear return, first
+  due south and moving northwest, timed at 20-30 seconds and calculated at about 3,000 mph. No visual sighting is reported.
+  Machine guns were being fired for training at the time; the intelligence report says either a rapidly moving object or
+  electronic activity from the gun firing is indicated, and the status extract carries a comment attributing similar phenomena
+  to interference of parts of the plane. The record card is marked unidentified.'
+privacy:
+  names_removed: true
+  note: The two crew members and the intelligence officer are Air Force officers reporting in their roles and are left unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
