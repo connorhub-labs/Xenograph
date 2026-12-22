@@ -2,9 +2,13 @@ id: bluebook-1967-03-22-wapello-iowa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 56, March 1967 list, entry 33
+  document: doc-bb-1967-03-22-wapello-iowa
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 56, March 1967 list, entry 33
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 414
     item: file 11541
@@ -13,50 +17,172 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-70
     item: file 11541
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy (it carries the Wapello card, so the file number
+      is confirmed).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11541 Wapello, Iowa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the observer's own sketch and account, a Foreign Technology Division
+    letter and a completed FTD Form 164). No Air Force message page is in the file.
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for March 1967)
-    value: '1967-03-22'
-    precision: day
+    as_written: 22 Mar 67 23/0320Z (record card); 10:20 PM on March 22, 1967 (observer's account and questionnaire)
+    value: 1967-03-22T22:20-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    candidates:
+    - as_written: 22 Mar 67 23/0320Z, which is 9:20 p.m. Central Standard
+      value: 1967-03-22T21:20-06:00
+      origin: source_text
+      ref: doc-bb-1967-03-22-wapello-iowa
+      pages: p. 1
+    - as_written: 10:20 PM Central Standard, 22 March 1967
+      value: 1967-03-22T22:20-06:00
+      origin: source_text
+      ref: doc-bb-1967-03-22-wapello-iowa
+      pages: p. 3, p. 6
+    note: The card's time group is an hour earlier than the observer's own time; the card's date group (23/) also falls on
+      the 23rd in Zulu. Not resolved.
+  duration:
+    as_written: approx 1 minute (questionnaire, card); approx. 30-45 sec (observer's account)
+    value: 30-60 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 56, March 1967 list, entry 33
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 1, p. 4, p. 6
+    verification: verified
+    note: Time was estimated, not measured.
 location:
-  as_written: Wapello, Iowa
+  as_written: Wapello, Iowa (Louisa County)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 56, March 1967 list, entry 33).
+  origin: source_text
+  ref: doc-bb-1967-03-22-wapello-iowa
+  note: The observer was outdoors in the residential part of the town and put the object 1 to 2 blocks away.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 1, p. 11
+    verification: verified
+    note: The card says 1 witness and the questionnaire says no one was with him. The observer was a boy, 15; the account
+      says it was not reported locally and the questionnaire says only a family member was told.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 22 March 1967 at Wapello, Iowa, Blue Book file 11541.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: cup_and_saucer_shaped
+    as_written: handleless coffee cup inverted over large saucer
+    detail: The sketch shows a dome with three small round marks on a wider disc with an underside band, standing on short
+      legs; the account notes the real object was more streamlined than the sketch. A bottom section is labelled as the revolving
+      part, and "tubular projections about 4 ft long, possibly 1 ft in diameter" are drawn out of it.
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 2, p. 3, p. 8, p. 9
+    verification: verified
+  light:
+  - color: green
+    as_written: green lite
+    detail: A green light and a blue light are marked on the upper body, and a pair of panels "similar to headlites" one on
+      each side; "multi-colored lites" on top in the questionnaire sketch.
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 3, p. 8
+    verification: verified
+  - color: blue
+    as_written: blue lite
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: rapid_departure
+    as_written: left at high rate of speed to south-southwest; leaving at high speed in a westerly direction
+    detail: The questionnaire says the object stood still except for the revolving section, then went off in a straight line
+      to the south-south-west. The account says westerly; the record card gives the course as "South West-North".
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 1, p. 3, p. 4, p. 8, p. 10
+    verification: verified
+  - term: rotating_reported
+    as_written: stationary except for the revolving section
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 8, p. 10
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: none
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 8
+    verification: verified
+  size:
+    as_written: approx. 20 ft across (sketch); about 1/8 to 1/4 of a match head at arm's length
+    value: 20 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 8, p. 3
+    verification: verified
+    note: A scale of 10 ft and 20 ft is drawn on the sketches.
+  altitude:
+    as_written: A at near 75 degrees, up; B near 15 degrees
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-22-wapello-iowa
+    pages: p. 10
+    verification: verified
+    note: Elevation marks on the questionnaire sketch; the object was 1 to 2 blocks away.
+details:
+- text: 'The observer''s sketch note says "entire object had a phosphorescent glow", and the questionnaire gives the colour
+    as "phosphorescent".'
+  as_written: entire object had a phosphorescent glow
+  origin: source_text
+  ref: doc-bb-1967-03-22-wapello-iowa
+  pages: p. 2, p. 8
+  verification: verified
+- text: The questionnaire gives a clear, dry sky with a dull moon; he could not recall the stars, and he did not look through
+    any optical aid. He answered yes to the object appearing to stand still and to suddenly speeding up and rushing away. He added only "a very
+    weird feeling at seeing this object".
+  origin: source_text
+  ref: doc-bb-1967-03-22-wapello-iowa
+  pages: p. 7, p. 8, p. 9, p. 12
+  verification: verified
+- text: The Foreign Technology Division letter has a printed date of 6 March 1967, before the sighting, and a handwritten "unidentified"
+    and "22 Mar 67". The completed form is dated 9 April 1967.
+  origin: source_text
+  ref: doc-bb-1967-03-22-wapello-iowa
+  pages: p. 5, p. 12
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" and the summary box says "SEE CASE FILE".
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1967-03-22-wapello-iowa
+  pages: p. 1
+  verification: verified
+summary: At about 10:20 p.m. on 22 March 1967 a boy of 15 in Wapello, Iowa, standing outdoors, saw one object 1 to 2 blocks
+  away that he drew as a dome on a disc, with a phosphorescent glow, green and blue lights, headlight-like panels and tubular
+  projections from a revolving lower section. It was stationary apart from that section, then left at high speed to the south-south-west
+  or west within 30 to 60 seconds. He heard no sound. The record card gives the conclusion Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out in places and written on the copy elsewhere; he was a minor and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 56, March 1967 list, entry 33
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

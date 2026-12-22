@@ -2,9 +2,13 @@ id: bluebook-1967-02-27-grand-haven-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 50, February 1967 list, entry 30
+  document: doc-bb-1967-02-27-grand-haven-michigan
+  pages: p. 1-20
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 50, February 1967 list, entry 30
+    note: Blue Book's case listing, evaluation 1. Unidentified, 2. Astro (Venus).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 408
     item: file 11419
@@ -13,58 +17,190 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-69
     item: file 11419
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11419 Grand Haven, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and a typed investigator's report of a one-day investigation on 3 March
+    1967, with timetable, map and sketches).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for February 1967)
-    value: '1967-02-27'
-    precision: day
+    as_written: 27 Feb 67 28/0119Z (record card); just after 8:19 p.m. EST (investigator's report)
+    value: 1967-02-27T20:19-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 50, February 1967 list, entry 30
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 1, p. 14, p. 15
+    verification: verified
+    note: The first sighting followed a radio call to a patrol car; the investigator's timetable puts it at 8:19.
+  duration:
+    as_written: 1 hour 11 minutes
+    value: 71 min
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 1
+    verification: verified
+    note: The record card's figure for the whole episode; the timetable runs from 8:19 to 9:30 p.m. and individual views were
+      shorter.
 location:
-  as_written: Grand Haven, Michigan
+  as_written: Grand Haven, Holland, Michigan (record card); Ottawa County, between Holland and Grand Haven, over or beyond
+    the Lake Michigan shore
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 50, February 1967 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1967-02-27-grand-haven-michigan
+  note: The investigator located the first light about three miles north of Holland and three to four miles out over the
+    lake, from crossing lines of sight, and stresses the uncertainty.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 3
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 50, February 1967 list, entry 30
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 1, p. 12
+    verification: verified
+    note: The three law-enforcement officers interviewed. The report says other witnesses reported an object that night and
+      were not interviewed, and two deputies phoned in a sighting at about 9:30 p.m.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 February 1967 at Grand Haven, Michigan, Blue Book
-  file 11419. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - law_enforcement
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 1, p. 19
+    verification: verified
+    note: The record card says 2. The report describes a first object, a second one to the north-west, and two similar objects
+      seen to the south-east at about 9:00 p.m.
+  shape:
+  - term: round
+    as_written: a round white light flanked by red and green patches
+    detail: The sketches show a roundish white disc with a blue-green patch at lower left and a red patch at lower right. The
+      investigator notes that any bright light on a black background looks round.
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 6, p. 10, p. 11, p. 13, p. 20
+    verification: verified
+  light:
+  - color: white
+    as_written: off-white light (sketch labels)
+    detail: Described as a blinding light, much brighter than Venus; one witness compared it to a cluster of lights on a pole
+      over a railroad yard, which the investigator put at magnitude -8 to -10.
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 10, p. 14, p. 20
+    verification: verified
+  - color: blue_green
+    as_written: blue-green patch on the lower left
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 2, p. 11
+    verification: verified
+  - color: red
+    as_written: red patch on the lower right
+    detail: Two witnesses saw both patches; one saw only a green patch at lower left. The patches were said to rise and fall
+      in brightness.
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 2, p. 10, p. 11
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: jumped right and left by about eight degrees; shot to the left through 90 degrees; came streaking in from the
+      left and stopped over the road
+    detail: Reported by different witnesses at different moments (about 8:22 to 8:37). One reported the light dimming and
+      brightening several times and then disappearing; another that it went straight down behind trees. At about 9:00 two
+      similar, dimmer objects moved on parallel courses to the south-east, stopped, one dropped behind trees and the other
+      jumped about five degrees right and back several times.
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 6, p. 14-19
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound is mentioned in the pages read
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    verification: verified
+  size:
+    as_written: one-twelfth to one-quarter of the Moon's diameter (witness estimates); 75 ft or 30 ft by the investigator's
+      calculation at ten miles and 3.7 miles
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 2, p. 20
+    verification: verified
+    candidates:
+    - as_written: 1/6, 1/6 and 1/4 the size of the Moon
+      origin: source_text
+      ref: doc-bb-1967-02-27-grand-haven-michigan
+      pages: p. 20
+    - as_written: about two degrees by thumb-to-forefinger indications; 1/12 to three degrees across witnesses
+      origin: source_text
+      ref: doc-bb-1967-02-27-grand-haven-michigan
+      pages: p. 6, p. 20
+  altitude:
+    as_written: no more than four degrees above the horizon (one view); eight to ten degrees at bearing 315 (another); the
+      investigator's estimate under 1,000 ft for the first light
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 3, p. 12, p. 15, p. 16
+    verification: verified
+details:
+- text: 'Sequence in the investigator''s timetable: 8:19 a patrol officer, called by his dispatcher, sees an object to the south-west
+    (bearing about 210 degrees); 8:20 a second officer overhearing the call sees one to the west; 8:22 a first sighting
+    to the north-west; 8:27 the second object appears and another witness sees an object move suddenly to a position over
+    the road; 8:35-8:37 objects lost behind dunes or trees; 8:40 nothing visible at the lakeshore; 9:00 two objects seen
+    to the south; 9:30 two deputies about 12 miles apart phone in an object between them, and two men watch it through binoculars
+    from a lakefront hill.'
+  origin: source_text
+  ref: doc-bb-1967-02-27-grand-haven-michigan
+  pages: p. 5, p. 15-19
+  verification: verified
+- text: Planet Venus, by the investigator's ephemeris table, set at 8:43 p.m. EST that evening, 4.3 degrees above the geometric
+    horizon at 8:20 and 1.3 degrees at 8:36, azimuth about 268 to 271 degrees.
+  origin: source_text
+  ref: doc-bb-1967-02-27-grand-haven-michigan
+  pages: p. 4, p. 8
+  verification: verified
+- text: The witnesses went to look at Venus several nights later after a press statement by a Grand Rapids astronomer, and
+    said Venus looked smaller and much less bright than what they saw; all had seen plane landing lights before and said
+    this was nothing like them. The investigator's report records this and also records points that bear the other way
+    (that part of one witness's sighting may have been Venus, and that the later lights fit plane landing lights).
+  origin: source_text
+  ref: doc-bb-1967-02-27-grand-haven-michigan
+  pages: p. 20
+  verification: verified
+- text: 'The report has a hand-drawn map of the lines of sight from each position, labelled with times between 8:18 and 9:30,
+    and sketches by three witnesses. Handwritten notes on the sketches read "12-15 ft gives right size" and a ratio of 2.5
+    in to 180 in, 1/72, 1.25 degrees.'
+  origin: source_text
+  ref: doc-bb-1967-02-27-grand-haven-michigan
+  pages: p. 9, p. 10, p. 11, p. 13
+  verification: verified
+- text: 'The record card: 3 witnesses, 2 objects, course "Varied", ground-visual with binoculars, no photographs, no physical
+    evidence; conclusion "(1) UNIDENTIFIED (2) Astro (VENUS)"; the summary box says "SEE CASE FILE".'
+  as_written: (1) UNIDENTIFIED (2) Astro (VENUS)
+  origin: source_text
+  ref: doc-bb-1967-02-27-grand-haven-michigan
+  pages: p. 1
+  verification: verified
+summary: 'On the evening of 27 February 1967, from about 8:19 p.m., three county law-enforcement officers (and, by the report,
+  other callers) in the Holland-Grand Haven area of Ottawa County, Michigan, reported a very bright white light low in the
+  west and north-west, with blue-green and red patches at its lower edge. Over about 70 minutes they described it jumping
+  sideways, shooting across the road, dimming and brightening and dropping out of sight; at about 9:00 and 9:30 two further
+  lights were reported. A one-day investigation on 3 March 1967, for the Dearborn Observatory, interviewed the three men and
+  measured sight lines. The record card gives the conclusion as Unidentified, with Venus given as a second entry.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names are blacked out in places on the copy; the witnesses are left unnamed here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 50, February 1967 list, entry 30
-  verification: verified_ocr
-  as_written: Multiple
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

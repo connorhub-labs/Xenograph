@@ -2,9 +2,13 @@ id: bluebook-1967-03-26-new-winchester-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 58, March 1967 list, entry 12
+  document: doc-bb-1967-03-26-new-winchester-ohio
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 58, March 1967 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 416
     item: file 11559
@@ -13,58 +17,179 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-70
     item: file 11559
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11559 New Winchester, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, one observer's questionnaire and letter, Air Force letters of 1967
+    and 1968 and a weather-data exchange).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for March 1967)
-    value: '1967-03-26'
-    precision: day
+    as_written: 26 Mar 67 26/2100Z (record card); about 4 P.M. (observer's letter); 4 o'clock PM Eastern (questionnaire)
+    value: 1967-03-26T16:00-05:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 58, March 1967 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 1, p. 14, p. 15
+    verification: verified
+    note: 2100Z is 4:00 p.m. Eastern Standard; the 1968 Air Force letter also says approximately 4 pm EST. Daylight, with the
+      sun to the observer's left.
+  duration:
+    as_written: 30 minutes (record card); approximately 1/2 hr (questionnaire); 20 to 30 minutes (narrative); approximately
+      forty minutes (1968 Air Force letter)
+    value: 20-40 min
+    precision: range
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    candidates:
+    - as_written: 30 minutes
+      value: 30 min
+      origin: source_text
+      ref: doc-bb-1967-03-26-new-winchester-ohio
+      pages: p. 1
+    - as_written: approximately 1/2 hr, "certain"
+      value: 30 min
+      origin: source_text
+      ref: doc-bb-1967-03-26-new-winchester-ohio
+      pages: p. 15
+    - as_written: which I would judge as 20 to 30 minutes
+      value: 20-30 min
+      origin: source_text
+      ref: doc-bb-1967-03-26-new-winchester-ohio
+      pages: p. 7
+    - as_written: observed for approximately forty minutes
+      value: 40 min
+      origin: source_text
+      ref: doc-bb-1967-03-26-new-winchester-ohio
+      pages: p. 8
 location:
-  as_written: New Winchester, Ohio
+  as_written: County Road 294 near the southern border of Crawford County, between New Winchester and County Road 100, Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 58, March 1967 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1967-03-26-new-winchester-ohio
+  note: The observers lived at Galion, Ohio; the record card and the case listing give New Winchester.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 5
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 58, March 1967 list, entry 12
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 14
+    verification: verified
+    note: The letter says five saw it - a woman of about 60 who drove, a man of about 75 with her, and three youths of about
+      18 to 20 in another car. The count on the card is hard to read. Only the woman's account is in the file.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 March 1967 at New Winchester, Ohio, Blue Book file
-  11559. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 1, p. 6
+    verification: verified
+  shape:
+  - term: oval
+    as_written: oval in shape; an oval platter moving away
+    detail: She wrote that it seemed to tilt about 15 to 20 degrees each way from the horizontal axis and was going in a "very
+      much tumbling fashion". From the road it looked about 2 1/2 ft long, which she thought meant it was much larger and
+      about 3 miles high.
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 1, p. 4, p. 14
+    verification: verified
+  light:
+  - color: golden
+    as_written: the color of copper or brass; metal with sun shining on it
+    detail: Not a light; the card says metal with bright sun shining on it, and she said it was not the colour of aluminium
+      like planes.
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 1, p. 2, p. 4, p. 14
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight line from south-east to north-west in a tumbling fashion; at about airplane speed
+    detail: No change of direction is marked on her motion sketch; she put the speed at about that of a small private aeroplane.
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 1, p. 4, p. 6, p. 14
+    verification: verified
+  - term: tumbling
+    as_written: tumbling fashion
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 1, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: none
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 4, p. 14
+    verification: verified
+  size:
+    as_written: better than one-half of a match head at arm's length (questionnaire); about 2 1/2 ft long from the distance
+      (letter)
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 4, p. 14
+    verification: verified
+  altitude:
+    as_written: about 3 miles high (letter); last mark about 48 degrees elevation (questionnaire sketch)
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-26-new-winchester-ohio
+    pages: p. 6, p. 14
+    verification: verified
+    note: The questionnaire's elevation sketch is annotated "conflicting" in another hand.
+details:
+- text: 'She was driving east at about 25 mph with a passenger; a car with three youths was stopped by the road watching the
+    sky. She stopped, got out, lost it for a while, and watched it again after the cars had moved on. Distance estimate:
+    "not exactly" but about 10 miles. She wore eyeglasses and put the sun to her left; sky clear and dry.'
+  origin: source_text
+  ref: doc-bb-1967-03-26-new-winchester-ohio
+  pages: p. 3, p. 5, p. 7, p. 15
+  verification: verified
+- text: She wrote to Project Blue Book on 10 April 1967 after reading an article in the April 1967 issue of a magazine published
+    by an insurance company, with a copy to an astronomy professor (the Blue Book consultant). The Foreign Technology Division
+    replied on 14 April 1967, asking for Form 164; it was completed on 17 April 1967.
+  origin: source_text
+  ref: doc-bb-1967-03-26-new-winchester-ohio
+  pages: p. 7, p. 13, p. 14
+  verification: verified
+- text: 'In May 1968 the Aerial Phenomena Office wrote to a police department about the report and asked whether any other
+    unusual objects had been reported that date, asked again for the woman''s account (AF Form 117), and requested wind data.
+    The weather office replied on 31 May 1968 with a sounding for 1500 local on 26 March 1967: surface wind 210 degrees at
+    10 knots, 6,000 ft 210/22, 10,000 ft 220/29, 16,000 ft 230/20. The page also holds unrelated rows of January 1968 surface
+    data.'
+  origin: source_text
+  ref: doc-bb-1967-03-26-new-winchester-ohio
+  pages: p. 8, p. 9, p. 10, p. 11, p. 12
+  verification: verified
+- text: 'The record card carries a handwritten "Copy for Hynek". Its conclusion box has a struck-out entry and then "UNIDENTIFIED";
+    the Foreign Technology Division letter of 14 April 1967 is annotated by hand "Other (Conflicting data)". The two annotations
+    are on different pages and are not reconciled in the file.'
+  as_written: UNIDENTIFIED / Other (Conflicting data)
+  origin: source_text
+  ref: doc-bb-1967-03-26-new-winchester-ohio
+  pages: p. 1, p. 13
+  verification: verified
+summary: 'At about 4 p.m. on 26 March 1967, in daylight, a woman of about 60 driving east on a country road in Crawford County,
+  Ohio, with a man of about 75, stopped behind a car of three youths watching the sky, and saw one oval object the colour
+  of copper or brass, as if sunlit metal, moving from the south-east to the north-west in a tumbling, tilting way, silently,
+  at about aeroplane speed. She put the sighting at 20 to 40 minutes. The card gives the conclusion Unidentified; a hand note
+  on a letter reads "Other (Conflicting data)".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names and addresses are blacked out on the copy; the observers are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 58, March 1967 list, entry 12
-  verification: verified_ocr
-  as_written: Multiple
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
