@@ -2,9 +2,13 @@ id: bluebook-1954-02-26-newburyport-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 99, February 1954 list, entry 23
+  document: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+  pages: p. 1; p. 7; p. 9-10; p. 13
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 99, February 1954 list, entry 23
+    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 108
     item: file 2913
@@ -13,58 +17,167 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2913
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+      named in the main reference. File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2913 Newburyport, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Force intelligence report, sworn statement).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for February 1954)
-    value: '1954-02-26'
-    precision: day
+    as_written: 26 Feb 54/1930Z (card); Monday April 26th, 1954, 3:30-4:00 P.M. (sworn statement)
+    status: conflicting
+    candidates:
+    - value: 1954-02-26T19:30+00:00
+      as_written: 1930Z 26 Feb 54
+      origin: source_text
+      ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+      pages: p. 1, p. 9, p. 10
+      verification: verified
+      note: Record card and the time entries in the AF Form 112 interviews.
+    - value: 1954-04-26T15:30-05:00
+      as_written: Monday April 26th, 1954 - between 3:30 & 4:00 P.M.
+      origin: source_text
+      ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+      pages: p. 13
+      verification: verified
+      note: Sworn statement of the first observer, sworn 28 April 1954. The report is dated 29 April 1954 with date of information
+        28 April 1954 (p. 7); the weather tables show 1430 and 1530 observations (p. 5, read at small size). 26 April 1954
+        was a Monday; 26 February 1954 was a Friday.
+    note: The sources disagree on the month. Nothing is picked.
+  duration:
+    as_written: 30 sec - 1 min
+    value: 30-60 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 99, February 1954 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 1, p. 10, p. 13
+    verification: verified
+    note: Card; one observer says 30 seconds, another about one minute.
 location:
   as_written: Newburyport, Massachusetts
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 99, February 1954 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+  note: 'Observers were in the parking lot or yard behind Newburyport High School. (Pages: p. 1, p. 7.)'
 witnesses:
   count:
-    as_written: Multi
-    value: 2
-    precision: lower_bound
+    as_written: 4 witnesses
+    value: 4
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 99, February 1954 list, entry 23
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 1
+    verification: verified
+    note: Card. The AF Form 112 lists four interviews; the fourth person heard the engine sound but did not see the object
+      (read at small size, p. 12).
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 26 February 1954 at Newburyport, Massachusetts, Blue
-  Book file 2913. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: Four people at Newburyport, Massachusetts, one of them an architect, saw one silver-white disc or ring with a dark
+  centre, descending with a white or smoky trail, hesitating and rising again, over about 30 seconds to a minute, accompanied
+  by a loud jet-like roar. The record card and report forms date it 26 February 1954 (1930Z); the sworn statements and the
+  report's own dates give Monday 26 April 1954, 3:30-4:00 p.m. The card is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names, addresses and ages of private witnesses are blacked out on the copy; they stay unnamed here. A child in one
+    household is not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multi Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 99, February 1954 list, entry 23
-  verification: verified_ocr
-  as_written: Multi Civilian
+- text: 'The card says: ''Disc type silver object, white trail - loud and intense roar like jet'', ''Reliable observers. Possible
+    a/c. no aircraft reported'', and marks the conclusion UNIDENTIFIED.'
+  origin: source_text
+  ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: The sworn statement of the first observer (an architect) says he was talking with a couple behind the school when
+    he heard a noise like a powerful motor that accelerated and died down, saw a bright bluish-white ring with a dark centre
+    moving down with a smoky trail, then up at a 45-60 degree angle, fading to a pale solid disc; the sound lasted about five
+    seconds and the object was visible about 30 seconds. He says it was unquestionably at very high altitude and brighter
+    than the scattered high clouds, and that a child in his household heard the noise at home.
+  origin: source_text
+  ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+  pages: p. 13
+  verification: verified
+- text: The report says weather was clear with scattered clouds, that no air traffic was reported, that the nearest weather
+    observation point was the Portsmouth Harbor lifeboat station, and that the reporting officer left the cause of the sighting
+    undetermined (read at small size).
+  origin: source_text
+  ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+  pages: p. 10, p. 12
+  verification: verified
+- text: The Air Force intelligence report was prepared at Hanscom Field by the 6520th Test Support Wing, dated 29 April 1954
+    (date of information 28 April 1954), and sent on 3 May 1954 to the Director of Intelligence with an information copy to
+    the Air Technical Intelligence Center. The first observer's reliability is rated 'very good' by the local Civil Defense
+    Director.
+  origin: source_text
+  ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+  pages: p. 7, p. 8, p. 10
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 1, p. 7
+    verification: verified
+  shape:
+  - term: disc
+    as_written: Disc type silver object
+    detail: Interview I describes a ring with a dark centre and a protrusion inside the ring near the top; the others say
+      a plain round disc.
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 1
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver white ring with center dark
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 7
+    verification: verified
+    detail: Colour of the object; other witnesses say grayish white.
+  motion:
+  - term: descending
+    as_written: descended East by Northeast
+    detail: Then hesitated and rose East by Southeast at about 45 degrees to the observers' line of sight (Interview I); another
+      says it dropped to the southeast at about 60 degrees.
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 7
+    verification: verified
+  - term: ascending
+    as_written: ascended East by Southeast
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 7
+    verification: verified
+  sound:
+  - term: roar
+    as_written: a distinct roar similar to a jet engine noise, however extremely loud and intense
+    detail: About 5 seconds; another witness says a high droning sound that got louder on descent.
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 7
+    verification: verified
+  size:
+    as_written: size of a silver dollar at about arms length
+    value: apparent size of a silver dollar at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-02-26-newburyport-massachusetts-file-2913
+    pages: p. 7
+    verification: verified
+    note: One witness. Others say larger than a basketball and about the size of a weather balloon (pp. 9-10). Apparent sizes,
+      not measured.

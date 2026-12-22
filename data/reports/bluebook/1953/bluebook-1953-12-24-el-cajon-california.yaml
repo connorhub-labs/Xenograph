@@ -2,9 +2,13 @@ id: bluebook-1953-12-24-el-cajon-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 97, December 1953 list, entry 23
+  document: doc-bb-1953-12-24-el-cajon-california-file-2840
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 97, December 1953 list, entry 23
+    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 106
     item: file 2840
@@ -13,50 +17,150 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2840
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+      named in the main reference. File number read in NARA's margin and confirmed by counting case entries between two numbered
+      cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2840 El Cajon, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, covering letter, spot report pages 1 and 2).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for December 1953)
-    value: '1953-12-24'
-    precision: day
+    as_written: 24 Dec 53 24/1604Z
+    value: 1953-12-24T16:04+00:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 97, December 1953 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 1
+    verification: verified
+    note: Card time group. 1604Z is 0804 Pacific Standard Time; the margin of p. 2 carries 24/0804, and the spot report names
+      local time.
+  duration:
+    as_written: FIVE MINS
+    value: 5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: El Cajon, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 97, December 1953 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+  note: 'The pilots were orbiting over El Cajon on a southerly heading awaiting use of Brown Field; the objects were to the
+    east. (Pages: p. 1, p. 3.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two U.S. Navy pilots
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 3
+    verification: verified
+    note: Both attached to a Navy fighter squadron at NAS Miramar, flying F9F-2 jets; names blacked out.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 December 1953 at El Cajon, California, Blue Book
-  file 2840. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: 'On 24 December 1953, at about 0804 Pacific time (card: 1604Z), two U.S. Navy pilots in F9F-2 jets at 20,000 ft over
+  El Cajon, California, waiting to land at Brown Field, saw ten oval, silvery objects in formation to the east for about five
+  minutes. The report gives no trails, no known means of drive, a speed over 400 knots and an altitude over 50,000
+  ft, and says the objects disappeared in level flight. The case card is marked Unidentified. It reached Blue Book through
+  a Navy intelligence letter and an Air Force OSI spot report.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilots' names are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 97, December 1953 list, entry 23
-  verification: verified_ocr
-  as_written: Military
+- text: The card gives the speed as greater than 400 knots and nothing visible that drove the objects; the spot report says there were no
+    trails and that how they were driven is unknown.
+  origin: source_text
+  ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+  pages: p. 1, p. 3
+  verification: verified
+- text: Weather clear, ceiling and visibility unlimited, little or no wind; the report says no meteorological condition would
+    account for the sighting, that interception was impossible because of the objects' greater speed, and that other traffic
+    at Brown Field made no reports.
+  origin: source_text
+  ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+  pages: p. 4
+  verification: verified
+- text: The commanding officer of the squadron is quoted as feeling both pilots were reliable up to then; each had over two
+    and a half years of flying experience.
+  origin: source_text
+  ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+  pages: p. 3
+  verification: verified
+- text: The report reached the Air Force by a letter of 21 January 1954 from the Eleventh Naval District's intelligence officer,
+    which the Air Force OSI district office turned into a spot report on 8 April 1954 and forwarded to the Air Technical Intelligence
+    Center on 30 April 1954.
+  origin: source_text
+  ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+  pages: p. 2, p. 3
+  verification: verified
+- text: The record card conclusion box reads UNIDENTIFIED; the card form is the later 'FTD' printing, so the card was made
+    out afterwards.
+  origin: source_text
+  ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+features:
+  object_count:
+    as_written: ten
+    value: 10
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: oval
+    as_written: oval (slightly indefinable)
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: silvery in color
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 3
+    verification: verified
+    detail: Colour of the objects, not a light.
+  motion:
+  - term: formation
+    as_written: flying in formation
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 1, p. 3
+    verification: verified
+  - term: fast_steady
+    as_written: speed greater than 400 knots
+    detail: Easterly heading; the objects disappeared in level flight.
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 1, p. 3
+    verification: verified
+  altitude:
+    as_written: altitude greater than 50,000 feet
+    value: '>50,000 ft'
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-12-24-el-cajon-california-file-2840
+    pages: p. 3
+    verification: verified
+    note: Estimated altitude of the objects at an undetermined distance; the observers' own plane was at 20,000 ft and 350
+      knots.

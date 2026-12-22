@@ -2,9 +2,13 @@ id: bluebook-1954-04-08-chicago-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 101, April 1954 list, entry 12
+  document: doc-bb-1954-04-08-chicago-illinois-file-2962
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 101, April 1954 list, entry 12
+    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 110
     item: file 2962
@@ -13,46 +17,151 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2962
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+      named in the main reference. File number read in NARA's margin and confirmed by counting case entries between two numbered
+      cases in the Gross list.
+  note: Case file read on the page images; the Army summary pages are faint negatives.
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for April 1954)
-    value: '1954-04-08'
-    precision: day
+    as_written: 8 Apr 54/2203Z
+    value: 1954-04-08T22:03+00:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 101, April 1954 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 1
+    verification: verified
+    note: Card. The Army summary has the observer coming home from the library about 1630 and telephoning the Coast Guard
+      at 1645 (local time); 2203Z would be 1603 Central standard time, so the card's group and the summary's clock times do
+      not line up (as written, not reconciled).
+  duration:
+    as_written: 30 minutes
+    value: 30 min
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 1
+    verification: verified
 location:
   as_written: Chicago, Illinois
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 101, April 1954 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+  note: 'The summary places it on the Chicago lakefront near the Belmont Yacht Club (3200 north) with the figure coming down
+    on the shore at about 3050-3100 north. (Pages: p. 1, p. 5.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: a lady (private)
+    value: 1
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 1, p. 5
+    verification: verified
+    note: Two neighbours are said to have confirmed what she saw for five minutes; an interview with one neighbour (p. 4)
+      says they did not clearly see it. Coast Guard men searched by boat and found nothing (p. 5).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 April 1954 at Chicago, Illinois, Blue Book file 2962.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: A Chicago woman reported on 8 April 1954 that from her lakefront apartment, in the late afternoon, she saw a brilliant
+  white parachute-like or saucer-shaped object with a suspended human-like form hover over Lake Michigan, then come down on
+  the shore, where a short figure in a green suit walked about before it left, over about 30 minutes. Coast Guard men searched
+  by boat without result. The Air Force file holds an Army counter-intelligence summary of the report and the record card,
+  which is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The listing names a private observer; the name is left out. Names in the typed text are not repeated.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 101, April 1954 list, entry 12
-  verification: verified_ocr
+- text: 'The card says: ''See Case File. Lady observed a saucer. Saucer landed and little green man got out, walked around
+    and climbed back into his saucer and took off.'' Conclusion UNIDENTIFIED.'
+  origin: source_text
+  ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: The Fifth Army summary of 16 April 1954 reports that she notified the Coast Guard at 1645, that guardsmen searched
+    by boat about half a mile offshore without result, and that she telephoned the next day to ask whether anything had been
+    learned.
+  origin: source_text
+  ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+  pages: p. 5
+  verification: verified
+- text: In the summary the woman says the form was short, of natural stature, dressed in a green one-piece suit with a tight
+    head and chin covering; she compared it to illustrations in a flying-saucer book her son had given her, and says she had
+    not believed in 'saucers' before.
+  origin: source_text
+  ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+  pages: p. 5
+  verification: verified
+- text: Another interview in the summary says the neighbour was called to a window about 1630 and made no observation of his
+    own, and describes an attitude of the observer; the pages are faint.
+  origin: source_text
+  ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+  pages: p. 4
+  verification: verified
+- text: The Fifth Army forwarded the summary on 26 April 1954; the Air Force district OSI sent a photostat to the Air Technical
+    Intelligence Center on 26 May 1954 with the note that it came from another service and its dissemination was restricted.
+  origin: source_text
+  ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+  pages: p. 2, p. 6
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: figure_reported
+    as_written: suspended human-like form
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 5
+    verification: verified
+  - term: not_stated
+    as_written: very brilliant white parachute-like object
+    detail: The summary's wording for the object; the card says saucer.
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 5
+    verification: verified
+  light:
+  - color: white
+    as_written: very brilliant white
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 5
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering over the water
+    detail: Moved in all directions at an altitude level with her window, about 3,000 ft away.
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 5
+    verification: verified
+  - term: landing_reported
+    as_written: landed on the shore
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 1, p. 5
+    verification: verified
+  - term: departure_reported
+    as_written: climbed back into his saucer and took off
+    detail: Card wording; the summary page read says the human-like form walked up and down behind a low stone wall and 'blended
+      with the grasses'.
+    origin: source_text
+    ref: doc-bb-1954-04-08-chicago-illinois-file-2962
+    pages: p. 1
+    verification: verified
