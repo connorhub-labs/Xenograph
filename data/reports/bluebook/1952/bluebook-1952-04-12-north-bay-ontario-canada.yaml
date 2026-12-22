@@ -2,9 +2,13 @@ id: bluebook-1952-04-12-north-bay-ontario-canada
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 21
+  document: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 1-23 (RCAF sighting report p. 4-6)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 38, April 1952 list, entry 21
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 48
     item: file 1108
@@ -13,50 +17,186 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1108
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number (roll table in the 1976 index); read through the Internet Archive
+      copy of the file, not the roll. The file's own card and reports match the listing's date and place.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1108 North Bay, Ontario
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, U.S. Air Attache report with the RCAF sighting report, airgrams,
+    status report extracts, embassy despatch and Canadian newspaper clippings).
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for April 1952)
-    value: '1952-04-12'
-    precision: day
+    status: conflicting
+    note: 'Three clock times for the same Saturday evening, 12 April 1952, appear in the file. The RCAF''s own sighting report
+      and the record card say 2130; the Air Attache''s airgram and the two status report extracts say 2230; two newspaper
+      clippings say about 8:30 p.m. The airgram says its information, except the weather, came from local newspaper reports.'
+    candidates:
+    - as_written: Time - 2130 hours
+      value: 1952-04-12T21:30-05:00
+      origin: source_text
+      ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+      pages: p. 1, p. 4
+      verification: verified
+    - as_written: sighted at 2230 (local time at North Bay, Ontario) on Saturday, 12 April 1952
+      value: 1952-04-12T22:30-05:00
+      origin: source_text
+      ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+      pages: p. 12, p. 17, p. 18
+      verification: verified
+    - as_written: last Saturday about 8:30 p.m.
+      value: 1952-04-12T20:30-05:00
+      origin: press
+      ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+      pages: p. 10, p. 16
+      verification: verified
+  duration:
+    as_written: Approximately two minutes, not more
+    value: 120 s
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 38, April 1952 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 1, p. 5
+    verification: verified
+    note: The two status report extracts say the length was not reported or unknown; one newspaper says several minutes.
 location:
-  as_written: North Bay, Ontario, Canada
+  as_written: RCAF Station North Bay, Ontario, Canada
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 38, April 1952 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  note: The observers were in a car driving from the married quarters area of the air station into the city, as the airgram
+    and a newspaper say.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 4, p. 5
+    verification: verified
+    note: Two Royal Canadian Air Force non-commissioned officers (a warrant officer and a flight sergeant, aged 40 and 39, each
+      with 13 years' service). The sighting report answers "Yes" to whether anyone else saw the object and names one more
+      airman at the station; his account is not in the file.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 April 1952 at North Bay, Ontario, Canada, Blue Book
-  file 1108. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: round
+    as_written: Apparently round with no changes in shape observed
+    detail: The record card says round with no tail; the status reports and a newspaper call it a disc. Apparent diameter
+      given as about a quarter of an inch (as read, faint).
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 1, p. 5
+    verification: verified
+  light:
+  - color: orange
+    as_written: Amber with no change. Comparable to an amber traffic light.
+    detail: The vocabulary term nearest to amber is used for the colour; the source word is amber.
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 1, p. 5
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: skidded to a stop, reversed direction and disappeared on a course 30 degrees above its approach
+    detail: 'First seen due west; approached mainly southerly and slightly east; speed given as comparable to twice that
+      of an F-86 seen at a lower level and seemed greater on reversal. Last seen disappearing to the north. The airgram and
+      a newspaper say it came from the south-west, crossed the airfield, stopped, reversed and climbed at 30 degrees; one
+      newspaper says it hovered briefly.'
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 1, p. 4, p. 5, p. 16, p. 18
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Description of noise, if any. Nil
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 5
+    verification: verified
+  size:
+    as_written: Approximate diameter 1/4" with no change
+    value: apparent diameter about 1/4 in. (as read)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 5
+    verification: verified
+    note: The figure is faint on the page image. It is an apparent size, with no reference distance given.
+  altitude:
+    as_written: Unable to estimate (height); 35 degrees above the horizon (angle of sight)
+    status: not_stated
+    note: The report gives only an angle of sight of about 35 degrees; no height or distance could be estimated.
+    origin: source_text
+    ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+    pages: p. 4, p. 5
+    verification: verified
+details:
+- text: 'Weather as reported: clear, no clouds, a clear starlit night, stars visible, moon not observed. The airgram carries
+    a teletype weather sequence, faint on the page image, that appears to give thin scattered cloud with an overcast above;
+    the sighting report itself says clear.'
+  origin: source_text
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 5, p. 18, p. 19
+  verification: verified
+- text: The RCAF intelligence officer who forwarded the sighting report said the object seemed to travel straight and level,
+    unlike a falling star, and that the abrupt reversal made it "most strange and worthwhile reporting". He wrote that the
+    two non-commissioned officers were obviously sincere, of average temperament and not subject to hallucinations. Neither
+    had seen flying objects before.
+  origin: source_text
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 4, p. 6
+  verification: verified
+- text: The U.S. Air Attache's report (7 May 1952, evaluation "A-1") says RCAF intelligence officers told him they did not
+    consider the sighting significant or marked by unusual qualities not met in similar sightings in the past few years.
+    The U.S. Embassy despatch of 18 April 1952 likewise says the RCAF attached no particular importance to it.
+  as_written: A-1
+  origin: source_text
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 2, p. 3, p. 7
+  verification: verified
+- text: The Air Attache's airgram of 18 April 1952 (received 24 April) gave no physical evidence and no action taken, and said
+    most of its information came from local newspapers. A follow-up of 1 May 1952 says the ten-day report was delayed because
+    RCAF intelligence had not finished its inquiry.
+  origin: source_text
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 18, p. 19, p. 23
+  verification: verified
+- text: 'Two Ottawa evening paper items (about 16 April 1952) and a Toronto paper item (dated 16 April by hand) report the
+    sighting, with comments from Canadian scientists quoted as saying such reports could not be ignored. A newspaper also
+    reports a separate sighting at the same station on 1 January 1952 by two other airmen (about 8 minutes 43 seconds);
+    that is a different case and is not recorded here.'
+  origin: press
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 10, p. 11, p. 13, p. 14, p. 15, p. 16
+  verification: verified
+- text: The record card has the conclusion box marked Unknown; the status report extracts say pending additional information.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-12-north-bay-ontario-file-1108
+  pages: p. 1, p. 12, p. 17
+  verification: verified
+summary: 'On the evening of 12 April 1952 two Royal Canadian Air Force non-commissioned officers driving from the married quarters
+  at RCAF Station North Bay, Ontario, saw one round amber light, comparable to an amber traffic light, with no tail, trail
+  or sound. It approached mainly from the south, skidded to a stop, reversed and left on a course 30 degrees above its approach
+  at a speed they compared to twice that of an F-86 seen lower down. They watched about two minutes. The file gives the time
+  as 2130, 2230 or about 8:30 p.m. depending on the paper.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observers' names are blacked out in the official papers; they are left out here although two newspaper clippings
+    print them.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 21
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

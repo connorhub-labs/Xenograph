@@ -2,9 +2,13 @@ id: bluebook-1952-04-05-miami-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 10
+  document: doc-bb-1952-04-05-miami-florida-file-1097
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 38, April 1952 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 48
     item: file 1097
@@ -13,50 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1097
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number (roll table in the 1976 index); read through the Internet Archive
+      copy of the file, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1097 Miami, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, status report extract, Air Intelligence Information Report parts
+    I and II, observer's sketch). Four further pages in the scan belong to an Okinawa case and are not used.
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for April 1952)
-    value: '1952-04-05'
-    precision: day
+    as_written: 5 April 1952 at 2115 EST (record card GMT 0215)
+    value: 1952-04-05T21:15-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 38, April 1952 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: The observer's sketch carries a handwritten "9:15".
+  duration:
+    as_written: 1 second (for the object that crossed the moon's face)
+    value: 1 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 1, p. 3
+    verification: verified
+    note: The status report extract says length not reported.
 location:
-  as_written: Miami, Florida
+  as_written: Miami, Florida (yard of the observer's home)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 38, April 1952 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1952-04-05-miami-florida-file-1097
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 3
+    verification: verified
+    note: An adult amateur astronomer and his young son. The son saw one object as irregular rather than circular; the
+      status report extract says "civilians".
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 April 1952 at Miami, Florida, Blue Book file 1097.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 1, p. 3
+    verification: verified
+    note: Only one was seen in full across the moon; three were seen partly, at the lower or upper edge.
+  shape:
+  - term: round
+    as_written: circular, dark, completely opaque, and invisible except when outlined against the moon
+    detail: A fuzzy corona was drawn around about 300 degrees of the outline; the leading edge was sharply defined.
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: they appeared to be flying in formation
+    detail: Moved from west to east; the status report extract gives a heading of 90 degrees.
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 2, p. 3, p. 4
+    verification: verified
+  - term: transit
+    as_written: passed directly across the face of the moon
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No light nor noise emanated from the objects
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: its diameter was about half the moon's diameter
+    value: about half the apparent diameter of the moon
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-miami-florida-file-1097
+    pages: p. 1, p. 3
+    verification: verified
+  altitude:
+    status: not_stated
+    note: The report says there was no method of judging altitude, with no clouds or reference points.
+details:
+- text: The observer and his son, aged nine, lay in hammocks in their yard; he is an amateur astronomer with a small telescope
+    but was not using it. There was haze heavy enough to make a large ring round the moon, which was almost full, and no
+    clouds.
+  origin: source_text
+  ref: doc-bb-1952-04-05-miami-florida-file-1097
+  pages: p. 3
+  verification: verified
+- text: 'The observer said he had watched the sky for three or four years hoping to see "flying saucers" and was disappointed
+    that they were less spectacular than he had expected; he said they seemed almost a natural manifestation except for the
+    perfectly circular shape and the formation. After the sighting he searched with his telescope and saw nothing else.'
+  origin: source_text
+  ref: doc-bb-1952-04-05-miami-florida-file-1097
+  pages: p. 4
+  verification: verified
+- text: The wing intelligence officer who interviewed him wrote that there was no reason to think his observations inaccurate,
+    and described him as level-headed and a competent artist. No other person was reported to have seen the objects. The
+    observer telephoned the base the next day.
+  origin: source_text
+  ref: doc-bb-1952-04-05-miami-florida-file-1097
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The Air Intelligence Information Report is dated 16 April 1952, from a troop carrier wing, headed "Sighting of unconventional
+    aircraft", with evaluation "C3" as read on the page image. On the record card the conclusion boxes are hard to tell apart:
+    "Insufficient Data for Evaluation" appears marked and "Unidentified" is written by hand beside "Other".'
+  as_written: C3
+  origin: source_text
+  ref: doc-bb-1952-04-05-miami-florida-file-1097
+  pages: p. 1, p. 3
+  verification: verified
+summary: 'At 2115 EST on 5 April 1952 an amateur astronomer and his young son, lying in hammocks in their yard at Miami, Florida,
+  saw four dark circular shapes cross the lower edge, upper edge and (for the fourth) the face of a nearly full moon, moving
+  west to east. The one across the face took about a second and blocked out about half the moon''s span; it was opaque with
+  a sharp leading edge and a fuzzy corona. No light or sound was reported, and no altitude could be judged. The boy saw one
+  as irregular in shape. No other witness was found.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out on most of the copy and left out here; his son is not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 10
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
