@@ -2,9 +2,13 @@ id: bluebook-1951-10-02-columbus-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 33, October 1951 list, entry 2
+  document: doc-bb-1951-10-02-columbus-file-980
+  pages: scan p. 1
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 33, October 1951 list, entry 2
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 43
     item: file 980
@@ -13,50 +17,114 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 980
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (one page, the record card).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 980 Columbus, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page image; it consists of the record card only.
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for October 1951)
-    value: '1951-10-02'
-    precision: day
+    as_written: 2 October 1951, local 1800, GMT 02/2300Z (record card)
+    value: '1951-10-02T18:00-05:00'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 33, October 1951 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+    note: The card gives 1800 local and 2300 GMT, which agree if the local zone is five hours behind GMT.
+  duration:
+    as_written: 1 Minute
+    value: about 1 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
 location:
   as_written: Columbus, Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 33, October 1951 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1951-10-02-columbus-file-980
+  note: Record card, scan p. 1. No more precise place is given on the card.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The card gives the source as Civilian and says nothing on how many saw it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 October 1951 at Columbus, Ohio, Blue Book file 980.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: Glowing object
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+  light:
+  - color: orange
+    as_written: Appeared to orange as increased distance from observer
+    detail: The card's wording is garbled; it reads as the object looking orange as it moved farther away.
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+  motion:
+  - term: departure_reported
+    as_written: Faded and dimished in size as though going away from observer
+    detail: Course given as W on the card.
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+  size:
+    as_written: Size was slightly less than DC-3 Fuselage
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-10-02-columbus-file-980
+    pages: scan p. 1
+    verification: verified
+    note: A comparison given by the observer; no distance is stated.
+details:
+- text: 'The card says the observer saw a flash and that the first impression was that the flash was from a balloon. This is the observer''s
+    impression as recorded; the card does not say what the object was.'
+  origin: source_text
+  ref: doc-bb-1951-10-02-columbus-file-980
+  pages: scan p. 1
+  verification: verified
+- text: 'Air Force wording in the file (attributed, not findings here): the conclusions box has the typed word UNIDENTIFIED beside Other
+    (partly overstruck) and the comments box repeats UNIDENTIFIED. The card gives no reasons.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-10-02-columbus-file-980
+  pages: scan p. 1
+  verification: verified
+summary: 'At about 1800 local time on 2 October 1951 a civilian at Columbus, Ohio, saw for about a minute a single glowing object that
+  looked orange as it receded, silent, about the size of a little less than a DC-3 fuselage; there was a flash first, which the
+  observer took at first for a balloon. It faded and shrank as if going away to the west. Blue Book carried it as "UNIDENTIFIED"; the file is the record card alone.'
 privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
+  names_removed: false
+  note: The card names no one.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 33, October 1951 list, entry 2
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page image on 2026-12-21

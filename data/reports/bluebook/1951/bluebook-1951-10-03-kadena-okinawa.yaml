@@ -2,9 +2,13 @@ id: bluebook-1951-10-03-kadena-okinawa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 33, October 1951 list, entry 6
+  document: doc-bb-1951-10-03-kadena-file-984
+  pages: scan p. 1, 12, 53-68
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 33, October 1951 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified; observer column ground radar.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 43
     item: file 984
@@ -13,58 +17,124 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 984
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy (91 pages, mostly radar diagrams).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 984 Kadena, Okinawa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, disposition form, eleven-page intelligence report). The chart and diagram pages were not transcribed.
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for October 1951)
-    value: '1951-10-03'
-    precision: day
+    as_written: 1327 Z, 2227 I LCL, 3 October 1951 (report of the station, scan p. 54); GMT 03/1327Z (record card)
+    value: '1951-10-03T13:27Z'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 33, October 1951 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 1, p. 54, p. 55
+    verification: verified
+    note: The first plot is timed 1327:00 on the plot table; 2227 is the local (Japan standard) time on the same form.
+  duration:
+    as_written: N/A (record card length of observation)
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 55
+    verification: verified
+    note: The card gives length of observation as N/A. The high-beam plots run 1327:00 to about 1328:00; the times of the low-beam rows are not legible. Treat as not stated.
 location:
-  as_written: Kadena, Okinawa
+  as_written: radar tracking from Site 51, a ground-controlled-intercept station a few miles north of Kadena Air Force Base, Okinawa (26 deg 24' 55" N, 127 deg 47' 49" E)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 33, October 1951 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1951-10-03-kadena-file-984
+  note: Scan p. 53 and p. 57. The object itself was tracked from 90 to 247 statute miles north to north-north-west of the station, over the sea. The station's longitude is typed as 127 deg 27' on scan p. 54 and 127 deg 47' 49" on scan p. 57.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 57, p. 58, p. 60
+    verification: verified
+    note: Two radar operators (a sergeant on the high beam and a private on the low beam) and a senior radar mechanic (a sergeant) who watched the same scopes. Names are blacked out or partly obscured; none recorded. No visual sighting.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 3 October 1951 at Kadena, Okinawa, Blue Book file 984.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 33, October 1951 list, entry 6
-  verification: verified_ocr
-  as_written: Military (RADAR)
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 54
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: blip sausage shaped and straight; length twice its width (high beam); 6 to 8 miles long and 2.5 to 3 miles wide (low beam)
+    detail: The long axis of the radar echo was always at 90 degrees to the direction of movement. These are dimensions of the radar display as the operators described it, not of an observed shape.
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 57, p. 58
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: Extremely Maneuverable; heading West (record of the station); 340 degrees then 355 degrees as the track runs on the plot
+    detail: 'Plot table: bearing 014 at 90 miles (1327:00) moving to 339 at 95 miles, then 340 at 152 miles on the high beam; picked up on the low beam at 355 deg, 200 miles, and last seen at 355 deg, 247 statute miles, where the echo disappeared into the second transmitted pulse. The operator said the direction changed between two sweeps, within 15 seconds, so the turn itself was not seen.'
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 54, p. 55, p. 57, p. 58
+    verification: verified
+  altitude:
+    as_written: Altitude Unknown (station report); object left the high beam at about 49,000 ft and entered the low beam at about 45,000 ft (analyst's calculation from an assumed lobe pattern)
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 54, p. 63
+    verification: verified
+    note: The calculated heights depend on a lobe pattern the analyst himself said was uncertain; they are not a measurement.
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: AN/CPS-1 search radar, Site 51 (high beam 2860 megacycles, low beam 2700, pulse repetition frequency 350, antenna at 4 rpm, antenna 750 ft above sea level). The object was on the high beam for six plots and on the low beam for four echoes; it was not seen on the short-range low-beam scope, on the height finder, or at two other radar sites closer to its path. No photographs of the scopes were taken.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 33, October 1951 list, entry 6
-    verification: verified_ocr
+  - ref: doc-bb-1951-10-03-kadena-file-984
+    pages: scan p. 54-55, p. 57-58, p. 60
+    verification: verified
+details:
+- text: 'Speed estimates in the file differ and none is picked: about 4,800 mph during the first minute (station report; it rests on five plots pencilled on the scope face with no written times), 2,520 mph on the high beam (analyst: 63 miles in 1.5 minutes) and about 3,000 mph on the low beam (analyst: 50 miles in a minute; the digit is read from a partly faint line).'
+  as_written: estimated at 4,800 miles per hour during the first minute
+  origin: source_text
+  ref: doc-bb-1951-10-03-kadena-file-984
+  pages: scan p. 58, p. 62, p. 63
+  verification: verified
+- text: 'Conditions recorded in the report: radar in good condition and normal operation; no weather echoes; no other targets on the operator''s scope; at 3/10 altocumulus at 10,000 ft with 15 miles visibility at the nearby base; heavy code interference on 5850 kilocycles from 1350Z and on the Kadena-Itazuke net, so the station could not pass the report on at the time; no interception attempted; no one was found among local people who had seen anything unusual.'
+  origin: source_text
+  ref: doc-bb-1951-10-03-kadena-file-984
+  pages: scan p. 54, p. 55, p. 56, p. 63, p. 64
+  verification: verified
+- text: 'Other effects noted by the senior radar mechanic: at about the time of the detection the permanent echoes on the low-beam short-range scope, such as the island of Yoron Jima, brightened, and part of Okino Erabu Shima appeared shortly after the object left the scopes. The scopes had been checked and oriented to true north earlier that evening.'
+  origin: source_text
+  ref: doc-bb-1951-10-03-kadena-file-984
+  pages: scan p. 58
+  verification: verified
+- text: 'Analyses inside the file, each attributed and none a finding here. (1) A Far East Air Forces analyst''s preliminary analysis, scan p. 62-65: the width of the display could be accounted for "only" as a wide target formed by possibly several objects in a wide formation; the turn was gradual, not square; he questioned the station''s lobe calibration; and he notes a supplementary report suggesting a beacon on the object, which he finds hard to justify because the station''s beacon equipment was not tied to the scopes used for plotting. He also notes a check the next day found the coordination of the high and low beams off by several degrees, so the apparent bearing shift is not a true picture. (2) The 20th Air Force indorsement of 9 October 1951, scan p. 64: its analysis attempted to support theories that the object was the track of a natural object rather than an aeroplane or missile; the analysis needed a special calibration of the radar and was not complete. (3) A study by a contractor''s technical representative, scan p. 65-68: he disagreed with a natural-object theory because of near-constant velocity, a heading change of about 90 degrees within 15 seconds, a change of echo aspect with heading, no fluctuation and no detection at two closer sites; he concluded the signal was probably emitted by the target, which in his view was probably a man-made missile with a transponder-type beacon, while stating that these were assumptions that warranted further study. (4) Air Technical Intelligence Center, 1 October 1952, scan p. 12: given that two radar experts had advanced conflicting explanations, further theorizing would be "pure conjecture"; an earlier comment of 19 September 1952 had described the report as extremely detailed and "interesting as a possible unidentified aerial object".'
+  origin: source_text
+  ref: doc-bb-1951-10-03-kadena-file-984
+  pages: scan p. 12, p. 62-68
+  verification: verified
+- text: 'Air Force wording in the file: the report is rated B-2 and the operators were called extremely reliable (two) and reliable (one) in their specialty. The record card has the typed word UNIDENTIFIED beside Other and in the comments box, and its summary box reads "See case file".'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-10-03-kadena-file-984
+  pages: scan p. 1, p. 53, p. 60
+  verification: verified
+summary: 'At 1327 GMT (2227 local) on 3 October 1951 a radar operator at a ground-controlled-intercept station a few miles north of Kadena Air Base, Okinawa, followed a single large, sausage-shaped echo on the high beam from 90 to 152 miles, then an operator on the low beam picked up an echo on 355 degrees from 200 to 247 miles. The station estimated its speed at about 4,800 mph; later analysts in the file computed 2,520-3,000 mph. Nothing was seen visually and two nearby radar sites had no echo. The file holds conflicting analyses (a wide formation of objects, a natural object, a missile with a beacon) and a 1952 note that further theorizing would be conjecture. Blue Book carried it as "UNIDENTIFIED".'
+privacy:
+  names_removed: true
+  note: The airmen's names are blacked out or partly obscured on the copy; they stay unnamed, and so do the officers and the contractor's representative in the file (they are cited by role).
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-09
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
