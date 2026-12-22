@@ -2,9 +2,13 @@ id: bluebook-1966-11-08-saginaw-minnesota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 40, November 1966 list, entry 24
+  document: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 40, November 1966 list, entry 24
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 398
     item: file 11135
@@ -13,50 +17,161 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-67
     item: file 11135
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11135 Saginaw, Minnesota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, follow-up letter, five-page message, area drawing).
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for November 1966)
-    value: '1966-11-08'
-    precision: day
+    as_written: 8 Nov 66, 9/0600Z (card); near midnight, Tuesday 8 November 1966 (letter)
+    value: 1966-11-08T23:59-06:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 40, November 1966 list, entry 24
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: 0600Z on 9 November is midnight Central Standard Time; the letter says near midnight on the night of Tuesday 8 November.
+  duration:
+    as_written: 5 minutes (card); less than five minutes (message)
+    value: <5 min
+    precision: upper_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 4
+    verification: verified
 location:
-  as_written: Saginaw, Minnesota
+  as_written: about twenty miles west of Duluth, Minnesota, off Highway 33 (country road by the parents' house)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 40, November 1966 list, entry 24).
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  note: (Pages p. 2, p. 4.) Seen from a car heading west over a hill, looking down at the object in a shallow gully about 100 ft away; the object
+    was about 1,000 ft east of the home (message). The map on p. 9 shows the road, forest and ravines.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+    note: The card says one witness. The letter and message add that several neighbours say they saw the same light on earlier
+      occasions in recent weeks; the intelligence officer spoke to a neighbouring couple and another woman, who gave "a few
+      weeks ago" and "a few nights ago" as their times.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 November 1966 at Saginaw, Minnesota, Blue Book file
-  11135. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: group of lights
+    detail: A group of lights, about 10 or 15 feet across; no solid outline described.
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: white, yellow, orange, blue-white
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  - behavior: flashing
+    as_written: flashing and changing colors
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Stationary. One witness said it seemed to recede at times.
+    detail: Seen from the car on the road ahead, almost touching the road.
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 4
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: abruptly vanished
+    detail: The card says the lights vanished abruptly when the observer got closer.
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: other
+    as_written: heard nothing when he saw the object, but later that night was kept awake by a whirring sound which no one else heard
+    origin: source_text
+    ref: doc-bb-1966-11-08-saginaw-case-file
+    pages: p. 8
+    verification: verified
+details:
+- text: The record card is marked Unidentified. Its summary says the description could fall in the category of unusual atmospheric
+    phenomena such as ball lightning, and that the object could well have been attributed to a similar phenomenon but there
+    is a lack of data to substantiate such an evaluation.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 1
+  verification: verified
+- text: 'The message''s weather and surroundings: cold, dark and snowing; cloud scattered at 200 ft, sky overcast ("complete"),
+    visibility 2 miles, surface temperature 21 F; the message says the inversion was well above the clouds and could not account
+    for the sighting.'
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 5, p. 6
+  verification: verified
+- text: 'The intelligence officer''s remarks: a bright light on a post in the front yard goes off automatically at sunrise and
+    also went off when the object was sighted; a power line crosses the road just west of the house. Refraction of the porch
+    light or discharge from the power line is called possible but improbable (distance, low hills, heavy snow); reflection
+    or headlights possible but unlikely to have misled so many people; the message closes that it is possibly some as yet
+    unknown atmospheric phenomenon similar to ball lightning.'
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 6, p. 7
+  verification: verified
+- text: The follow-up letter records a site visit on 9 November - forest of birch and fir, a few inches of snow, hills and trees
+    blocking the house from the sighting point, no other houses, cars or lights. The light is said to leave no trace on the
+    road or snow and did not melt the snow. The witnesses were judged not to be "saucer cultists".
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 2, p. 8
+  verification: verified
+- text: A hand note on the letter says a copy went to a named researcher, with a date written as 14 Oct 66, which cannot be right
+    for a letter of 10 November (read as written).
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 2
+  verification: verified
+- text: The area drawing (attachment 1) shows the road, buildings, forest and ravines with distances of 1,000 and 100 feet and
+    a symbol for the object on the road beside a car; some labels are unreadable.
+  origin: source_text
+  ref: doc-bb-1966-11-08-saginaw-case-file
+  pages: p. 9
+  verification: verified
+summary: 'Near midnight on 8 November 1966 a young man driving home about 20 miles west of Duluth, Minnesota, came over a hill
+  and saw a group of very bright lights, white, yellow, orange and blue-white, flashing and changing colour, almost touching
+  the road ahead of him, about 100 ft away in a gully. They stayed in place, appeared to recede at times, and vanished abruptly
+  when he came closer, in under five minutes. Neighbours said they had seen the same light on earlier nights. The record card
+  is marked Unidentified and mentions ball lightning as a category the description could fall in.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The letter and message name the witness, his parents and neighbours (mostly blacked out); all names and the home address
+    are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 40, November 1966 list, entry 24
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

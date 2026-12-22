@@ -2,9 +2,13 @@ id: bluebook-1966-12-25-monroe-oregon
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 43, December 1966 list, entry 17
+  document: doc-bb-1966-12-25-monroe-case-file
+  pages: p. 1-13
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 43, December 1966 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 402
     item: file 11239
@@ -13,58 +17,192 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-67
     item: file 11239
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11239 Monroe, Oregon
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, four-page teletype, seven-page Form 164 with narrative, one letter).
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for December 1966)
-    value: '1966-12-25'
-    precision: day
+    as_written: 25 Dec 66, 1100Z (card, message); 3:00 AM Pacific Standard (witness form)
+    value: 1966-12-25T03:00-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 43, December 1966 list, entry 17
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 1, p. 4, p. 6
+    verification: verified
+    note: 1100Z is 03:00 Pacific Standard Time. The sighting began as the witness and his wife drove north about four miles south
+      of Monroe.
+  duration:
+    as_written: 90 minutes (card); 1 1/2 hours (message, form)
+    value: 90 min
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 1, p. 3, p. 6
+    verification: verified
+    note: The witness says he watched from the kitchen window until 4:30 a.m. and that the objects were still in place.
 location:
-  as_written: Monroe, Oregon
+  as_written: 44:32N 123:34W, about four miles south of Monroe, Oregon (Benton County)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 43, December 1966 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1966-12-25-monroe-case-file
+  note: (Pages p. 4, p. 6, p. 11.) The form notes Monroe is in Benton County and about three miles south of the county line. The witness later watched
+    from his house about four miles away. Reported on 25 December 1966 to the Benton County deputy sheriff.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
+    value: 5
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 43, December 1966 list, entry 17
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 3, p. 4, p. 11
+    verification: verified
+    note: The witness, his wife and, per the message, three children ("two or more" in a second line) saw the objects; a son
+      in the Army is also mentioned. The card says civilian and military.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 December 1966 at Monroe, Oregon, Blue Book file 11239.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 1, p. 2, p. 10
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: cigar-shaped (message and card); each about the size of an automobile (card, form)
+    detail: The witness's form says he could see only three reddish-orange lights in the dark; the card and message give the
+      cigar shape and car size.
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 1, p. 2, p. 8
+    verification: verified
+  light:
+  - color: orange
+    as_written: reddish-orange; "reddish yellow" when hovering over him (form)
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 1, p. 2, p. 8
+    verification: verified
+  - behavior: flashing
+    as_written: bright flash like a large flash bulb; exhaust trail (message)
+    detail: The witness's sketch label reads "big flash as a large flash bulb"; the message mentions an exhaust trail the size
+      of an orange held at arm's length.
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 3, p. 8
+    verification: verified
+  motion:
+  - term: formation
+    as_written: single file, north to south; one stopped and the two others circled and lined up N and S in a perfect row
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 2, p. 10, p. 12
+    verification: verified
+  - term: hovering
+    as_written: objects hovered in single file; seemed to remain over the same spot
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 3, p. 12
+    verification: verified
+  - term: pacing_reported
+    as_written: they followed us about 1 1/2 miles then they stopped
+    detail: After he drove off, the objects followed his car about a mile and a half, then stopped; his wife watched them from
+      the car.
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 12
+    verification: verified
+  sound:
+  - term: bang
+    as_written: explosion sounding like dynamite blast; big blast and screaming
+    detail: The message says an explosion came as the objects lifted off the ground, and they screamed and whined as they climbed
+      to about a quarter mile, then the noise stopped. The witness's form compares the sound to a screaming diesel ten times
+      as loud.
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 3, p. 8, p. 12
+    verification: verified
+  - term: whine
+    as_written: screamed and whined
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: each about the size of an automobile; size of a car, not held at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 2, p. 8
+    verification: verified
+  altitude:
+    as_written: 3-4 feet up to 5-10 feet above ground; up in the air about 300 to 400 feet (form, hard to read)
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-12-25-monroe-case-file
+    pages: p. 3, p. 9
+    verification: verified
+    note: The form's altitude and distance answers are small handwriting and are only partly legible.
+details:
+- text: The record card is marked Unidentified. Its summary (faint in places) says the observers watched three cigar-shaped objects
+    for about 90 minutes; when the objects stopped they shut off their motors and appeared as three bright reddish-orange lights;
+    at the start there was a blast and one witness was pushed back against his car; after getting home they woke the children
+    and all watched for about an hour; the objects were still there when the witness stopped watching.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-12-25-monroe-case-file
+  pages: p. 1
+  verification: verified
+- text: 'The teletype''s preparing officer (assistant staff intelligence officer) says the report was delayed because the observer
+    was unavailable for questioning and had been interviewed by local press and television; no preliminary analysis for a
+    possible cause is offered; reliability rating F-6 (read). Weather: cloud 3/10, visibility 15 n.m., surface wind 290 degrees
+    at 10 knots (Corvallis).'
+  origin: source_text
+  ref: doc-bb-1966-12-25-monroe-case-file
+  pages: p. 4, p. 5
+  verification: verified
+- text: The witness describes in his narrative that his wife felt unwell, he stopped, and as she stepped out there was a blast
+    and everything went bright; he and his wife were pushed back against the car; three streaks went across east to west, one
+    stopped and the two others circled and lined up in a row. He heard his wife scream, drove off, and the objects followed
+    about a mile and a half and stopped; at home he woke the children, watched about ten minutes with them, then watched alone
+    from the kitchen window until 4:30 a.m. (Some words of the handwriting cannot be read with confidence.)
+  origin: source_text
+  ref: doc-bb-1966-12-25-monroe-case-file
+  pages: p. 12
+  verification: verified
+- text: The witness was a man of 45; the message describes his occupation as writer and says he flew 13 overseas missions in
+    World War II as radioman and radar man, while his form lists Navy air-force service, civil service work, electrical work
+    and ministry. He said this was the first time he had seen such a thing and that no moon was visible; it was cloudy and
+    hazy.
+  origin: source_text
+  ref: doc-bb-1966-12-25-monroe-case-file
+  pages: p. 4, p. 7, p. 11
+  verification: verified
+- text: Foreign Technology Division letter of 5 January 1967 (Col. J. C. Manatt) asks the witness and his wife to complete Form
+    164. A hand date on the letter reads 25 December 1967, apparently an error.
+  origin: source_text
+  ref: doc-bb-1966-12-25-monroe-case-file
+  pages: p. 13
+  verification: verified
+summary: 'About 3:00 a.m. on 25 December 1966 a man and his wife, driving north about four miles south of Monroe, Oregon, stopped
+  by the road and reported three cigar-shaped objects, each about the size of a car, in single file, shown as reddish-orange
+  lights. They reported a blast at the start, a screaming noise like a diesel as the objects lifted and climbed, hovering,
+  circling into a north-south row, and following the car for about a mile and a half; the family then watched them for about
+  90 minutes from home. The record card is marked Unidentified.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The teletype and form name the witness, his wife, children, a son and a hometown; the copy blacks out the main names. All
+    names and addresses are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 43, December 1966 list, entry 17
-  verification: verified_ocr
-  as_written: Multiple
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

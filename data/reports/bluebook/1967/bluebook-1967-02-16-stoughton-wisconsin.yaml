@@ -2,9 +2,13 @@ id: bluebook-1967-02-16-stoughton-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 48, February 1967 list, entry 30
+  document: doc-bb-1967-02-16-stoughton-case-file
+  pages: p. 1-13
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 48, February 1967 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 407
     item: file 11383
@@ -13,50 +17,173 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-69
     item: file 11383
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11383 Stoughton, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, clipping, message, letter, seven-page Form 164 with narrative).
+category: aerial
 observed:
   start:
-    as_written: 16 (under the heading for February 1967)
-    value: '1967-02-16'
-    precision: day
+    as_written: 16 Feb 67, 17/0311Z (card); Thursday Feb 16, 1967, about 9:00 p.m. Central (witness form, minutes partly illegible)
+    value: 1967-02-16T21:11-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 48, February 1967 list, entry 30
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 1, p. 7
+    verification: verified
+    note: 0311Z on 17 February is 9:11 p.m. Central Standard Time on 16 February. The message's own time group is faint and is
+      not used.
+  duration:
+    as_written: 5-6 minutes (card, form); 7-8 minutes (message)
+    value: 5-8 min
+    precision: range
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: 5-6 min
+      origin: source_text
+      ref: doc-bb-1967-02-16-stoughton-case-file
+      pages: p. 1, p. 7
+      verification: verified
+    - value: 7-8 min
+      origin: source_text
+      ref: doc-bb-1967-02-16-stoughton-case-file
+      pages: p. 4
+      verification: verified
+    note: On the form the time was worked out from how long it takes to drive home from the point.
 location:
-  as_written: Stoughton, Wisconsin
+  as_written: 1 mile north of Stoughton, Wisconsin (Route 1, Dane County, per the form)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 48, February 1967 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1967-02-16-stoughton-case-file
+  note: (Pages p. 4, p. 7.) The witness was driving north on a country road near the County Trunk B intersection (clipping); the later sighting
+    was from an upstairs window at home.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 1, p. 12
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 16 February 1967 at Stoughton, Wisconsin, Blue Book
-  file 11383. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: oval
+    as_written: oval, a little larger than a car (message); no actual definite shape, just a light (card); no shape, just a bright light (form)
+    detail: Edges faded and blended into the surroundings; about the size of her car and two stories off the ground, 50-75
+      ft away.
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 1, p. 3, p. 8, p. 9, p. 10
+    verification: verified
+  light:
+  - color: white
+    as_written: white, brighter in some spots (message); white (bright) (form); "as a light reflected from a shiny wall"
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 3, p. 8, p. 9, p. 10
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: kept pace with the car; "I was going about 80(+) and it had no trouble keeping up with me"
+    detail: Per the message, the object approached the car from the east as the driver headed north, stopped as she turned west,
+      went ahead of the car about 50 ft away, came up on the left (west) side when the car turned north again, and paced the
+      car until it went down a hill; the form says it "had no definite path, just followed me".
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 4, p. 10, p. 11
+    verification: verified
+  - term: stationary
+    as_written: stopped as the car turned; hovering near a farmhouse about 1.25 miles south (message)
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 4
+    verification: verified
+  sound:
+  - term: other
+    as_written: none - it just fuzzed my radio frequency
+    detail: The clipping says the car radio began buzzing and she could not get a station.
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 2, p. 9
+    verification: verified
+  size:
+    as_written: about the size of her car (card); very little of the match head, because only about 50-75 ft away (form)
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 1, p. 9
+    verification: verified
+  altitude:
+    as_written: about 50 ft above ground (message); about two stories off the ground (form)
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-16-stoughton-case-file
+    pages: p. 3, p. 4, p. 9
+    verification: verified
+details:
+- text: The record card is marked UNIDENTIFIED. Its summary says there was no actual definite shape, just a light; edges faded
+    and blended; the light source had an erratic motion and appeared to follow the observer.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1967-02-16-stoughton-case-file
+  pages: p. 1
+  verification: verified
+- text: The message from the 20th Air Division at Truax Field says the observer was a 17-year-old student; sky clear, surface
+    wind calm, winds aloft listed, a strong gradient to 4,000 feet; no unusual activity, no intercept, no record at the Madison/Truax
+    control tower; the intelligence officer's "no analysis". The witness's form says the sky was scattered cloud with snow
+    on the ground, a few stars, and a bright night sky.
+  origin: source_text
+  ref: doc-bb-1967-02-16-stoughton-case-file
+  pages: p. 4, p. 5, p. 8
+  verification: verified
+- text: On the form the witness answered that the object stood still and sped up; other answers on that page are partly struck
+    out and cannot be read with certainty. She stopped her car when she realised it was not a car, and looked through the windshield.
+  origin: source_text
+  ref: doc-bb-1967-02-16-stoughton-case-file
+  pages: p. 8, p. 10
+  verification: verified
+- text: In her narrative on the form the witness encloses the newspaper clipping, which she and her family regret; she calls it
+    exaggerated but fairly correct as to the truth, with one main incorrect fact - she did see the object again that night, from
+    an upstairs window to the south, about a quarter mile away over a neighbour's farm, the same size as beside the car; her
+    parents came to the window but it was gone. She says she is absolutely positive it was not a plane, had checked all possibilities,
+    and heard of the other Madison sightings only the next morning.
+  origin: source_text
+  ref: doc-bb-1967-02-16-stoughton-case-file
+  pages: p. 13
+  verification: verified
+- text: The clipping (Thursday, 23 February, paper not named on the copy; partly cut and faint) says that the witness, coming
+    home from a 4-H meeting, saw a single bright light about the size of a car approach at about house-top height, hover,
+    follow her car across a railroad crossing and cut across a field; the family reported it to a Truax officer and the report
+    went to the University of Colorado UFO investigation centre in Boulder; a Madison radio station was also mentioned. The
+    witness told two teachers and her parents on 17 February.
+  origin: source_text
+  ref: doc-bb-1967-02-16-stoughton-case-file
+  pages: p. 2, p. 12
+  verification: verified
+summary: 'About 9 p.m. on 16 February 1967 a 17-year-old girl driving north near Stoughton, Wisconsin, reported a single oval
+  white light about the size of her car, 50-75 ft away and about two stories high, with no definite shape and faded edges,
+  that stopped when she turned, then paced her car at 70-85 mph until it dropped behind a hill; her car radio buzzed. She
+  says she saw it again from an upstairs window over a farm about a quarter mile off, but her parents arrived too late. The
+  record card is marked Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a minor; the form, message, letter and clipping name her and her family, and none of those names appears here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 48, February 1967 list, entry 30
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
