@@ -2,9 +2,13 @@ id: bluebook-1952-07-23-pottstown-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 3
+  document: doc-bb-1952-07-23-pottstown-file-1554
+  pages: frames 0513-0515 (card and two-page teletype)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1554
@@ -13,50 +17,155 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1554
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this microfilm roll (frames 0513-0515), read on the page images. The pages carry no file number;
+      the match rests on date, place and position between neighbouring cases.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1554 Pottstown, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the two teletype pages). The teletype text continues past the last
+    page found.
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for July 1952)
+    as_written: 23 Jul 52 (record card; the hour on the card cannot be read)
     value: '1952-07-23'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0513, frame 0515
+    verification: verified
+    note: The teletype gives a Zulu hour with a handwritten correction above it whose digits cannot be read with confidence,
+      so no clock time is recorded.
+  duration:
+    as_written: 1-4 min on the card (small circling object); 35-40 minutes for the large object per the teletype
+    status: conflicting
+    candidates:
+    - as_written: 1-4 min
+      value: 1-4 min
+      precision: range
+      origin: source_text
+      ref: doc-bb-1952-07-23-pottstown-file-1554
+      pages: frame 0513
+      verification: verified
+      note: Record card duration box; the teletype ties 1-4 minutes to the small circling object.
+    - as_written: three five to four zero minutes
+      value: 35-40 min
+      precision: range
+      origin: source_text
+      ref: doc-bb-1952-07-23-pottstown-file-1554
+      pages: frame 0515
+      verification: verified
+      note: Teletype, time the large object was observed; the card figure may refer only to the small object.
 location:
-  as_written: Pottstown, Pennsylvania
+  as_written: between Pottstown and York, Pennsylvania (observing planes); card gives POTTSTOWN, Pa.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1952-07-23-pottstown-file-1554
+  note: Read on the page images (frame 0513, frame 0515).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0515
+    verification: verified
+    note: Four pilots and two radar observers, all USAF officers, in three F-94 planes of the 2nd Fighter Interceptor Squadron,
+      each crew questioned separately.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 July 1952 at Pottstown, Pennsylvania, Blue Book file
-  1554. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+features:
+  object_count:
+    as_written: 3 or 4 (card); one large object with two or three smaller ones plus one more circling (teletype)
+    value: 4
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0513, frame 0514
+    verification: verified
+    note: The card's second digit is lost; the teletype describes a large object with two or three smaller ones, and a separate
+      smaller object circling.
+  shape:
+  - term: pear_shaped
+    as_written: pear-shaped to elongated
+    detail: The large object; the smaller objects hung beneath it, described as square in shape. One observer said they were
+      suspended on long cables. The circling object was described as delta or swept-wing; one observer said it looked like
+      an airplane, and from another angle round, like the fuselage of a big plane seen from the front.
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0514, frame 0515
+    verification: verified
+  light:
+  - color: silver
+    as_written: white to silver
+    detail: The large object white to silver; the smaller ones considerably darker.
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0514
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moved west at 150-180 knots ground speed
+    detail: The large object; a separate object circled it at an estimated 1,000 to 1,500 knots. Figures read from a faint
+      teletype copy.
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0514
+    verification: verified
+  size:
+    as_written: longest overall dimension from 50 to 300 feet
+    value: 50-300 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0514
+    verification: verified
+    note: Estimates varied between observers.
+  altitude:
+    as_written: large object estimated at 55,000 to 65,000 ft
+    value: 55,000-65,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-pottstown-file-1554
+    pages: frame 0515
+    verification: verified
+    note: The observing planes first flew at 21,000 ft and climbed to about 45,000 ft. One observer put the small object 10,000
+      ft above the large one, another level with it.
+details:
+- text: The observers were on local training missions, not under ground-controlled interception, on a heading of about 200
+    degrees; they watched for about 25-30 minutes and manoeuvred below and to the side of the objects.
+  origin: source_text
+  ref: doc-bb-1952-07-23-pottstown-file-1554
+  pages: frame 0515
+  verification: verified
+- text: The squadron commander's message says the six crew members were interrogated separately before they could talk to
+    each other and that each report was very similar. Winds at 60,000 ft were given as 60 knots from 280 degrees.
+  origin: source_text
+  ref: doc-bb-1952-07-23-pottstown-file-1554
+  pages: frame 0515
+  verification: verified
+- text: No Air Force evaluation can be read on the faint record card; the listing's evaluation is kept as a separate analysis.
+  origin: source_text
+  ref: doc-bb-1952-07-23-pottstown-file-1554
+  pages: frame 0513
+  verification: verified
+summary: 'On 23 July 1952 the crews of three F-94 planes of the 2nd Fighter Interceptor Squadron (McGuire AFB), four pilots and
+  two radar observers, all officers, saw between Pottstown and York, Pennsylvania, one large white-to-silver pear-shaped or
+  elongated object with two or three smaller, darker square-shaped objects hanging beneath it, moving west at an estimated
+  150-180 knots, with another object circling it much faster. The large object was watched for about 35-40 minutes; its estimated
+  size varied from 50 to 300 ft and its height from 55,000 to 65,000 ft. Blue Book file 1554. The text of the teletype stops
+  at the foot of the last page found.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: No individual is named in the pages read.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 3
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

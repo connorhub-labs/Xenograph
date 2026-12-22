@@ -15,7 +15,12 @@ source_ref:
     item: file 1624
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
       from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  - ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+    note: 'A Washington folder on roll 12 (about frames 1160-1400, stamp 7-3712-41) compiles material on the Washington sightings
+      of 19/20 and 26/27 July 1952; part of it was read (frames 1232-1238, 1256, 1262). No page read carries this entry''s
+      file number, so the folder is linked by subject and date, and which of the pages belong to file 1624 is not settled.'
+    verification: verified
+  note: Index entry (FOLDER) linked to the Washington folder on roll 12, of which only part was read.
 category: not_stated
 observed:
   start:
@@ -48,16 +53,38 @@ witnesses:
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
   - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 July 1952 at Washington, D. C. (FOLDER), Blue Book
-  file 1624. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: Blue Book's case listing has a case dated 26 July 1952 at Washington, D. C. (FOLDER), Blue Book file 1624. A Washington
+  folder on microfilm roll 12 compiles material on the 19/20 and 26/27 July 1952 sightings; only part of it was read and no
+  case card or witness account for this entry was identified, so no observation details are recorded here. The Air Force
+  evaluation is kept as a separate analysis.
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; folder pages added from page images on 2026-12-22
 details:
+- text: 'A typed Air Force summary in the folder, "Washington, D C Sightings 19/20 and 26/27 July 1952", says the sightings were
+    visual and on radar, mostly between midnight and dawn; that the objects were described as changing from orange to green and
+    back to red, one to six in number, with no set formation, three leaving trails, and motion mostly erratic; that jet intercepts
+    were unsuccessfully attempted; and that radar speeds on the order of 7,500 mph were reported. Weather data exist only for 26
+    July (temperature inversions at 800 ft and 4,000 ft). It then gives the Air Force Technical Division''s conclusion that the
+    radar returns were probably anomalous propagation and the visual sightings probably mirage effects of a double inversion.
+    This is the Air Force''s own interpretation, recorded as such; its author and date are not on the page.'
+  origin: source_text
+  ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  pages: frame 1234
+  verification: verified
+- text: 'An Air Technical Intelligence Center disposition form of 22 September 1952 transmits a carbon copy of conclusions on the sighting
+    of unidentified aerial objects at Washington National Airport on 20 and 26 July 1952; a separate electronics-branch discussion
+    of the Washington radar sightings of 20 and 26-27 July, with the 2200 EST weather table for the 26th, is in the same folder.
+    The page shows the Air Force''s radar-propagation reasoning, signed by the chief of the electronics branch in his role.'
+  origin: source_text
+  ref: doc-nara-rg341-bluebook-washington-dc-area-1952-07
+  pages: frames 1235, 1237, 1238
+  verification: verified
 - text: 'Observer column: Multiple.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958

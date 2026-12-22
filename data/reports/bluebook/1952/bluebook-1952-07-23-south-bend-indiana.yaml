@@ -2,9 +2,13 @@ id: bluebook-1952-07-23-south-bend-indiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 27
+  document: doc-bb-1952-07-23-south-bend-file-1578
+  pages: frames 0687-0690 (card, indorsement, two-page letter report)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 27
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1578
@@ -13,50 +17,138 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1578
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this microfilm roll (frames 0687-0690), read on the page images. The pages carry no file number;
+      the match with file 1578 rests on date, place and position between neighbouring cases.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1578 South Bend, Indiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, indorsement, letter report of the observing officer).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for July 1952)
-    value: '1952-07-23'
-    precision: day
+    as_written: 11:35 PM Central Daylight-Saving Time 23 Jul 1952
+    value: 1952-07-23T23:35-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 27
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0689 (para 2); frame 0687 (card "23/2335 CDT")
+    verification: verified
+  duration:
+    as_written: observed approximately nine minutes
+    value: 9 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0689 (para 2); frame 0687
+    verification: verified
 location:
-  as_written: South Bend, Indiana
+  as_written: South Bend, Indiana (observer about two miles north-east of the centre of the city)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1952-07-23-south-bend-file-1578
+  note: Read on the page images (frames 0687, 0690 (para 4)).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frames 0689-0690
+    verification: verified
+    note: One observer made the report. A second report, from the Cairo, Indiana observer of the South Bend filter center,
+      is mentioned as coming about an hour later; it is described as two similar objects and is not in these pages.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 July 1952 at South Bend, Indiana, Blue Book file
-  1578. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frames 0687, 0689
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: two objects ... bright blue-white light
+    detail: Each described as a light equal to a first-magnitude star but about half the apparent diameter; no shape is given.
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0689
+    verification: verified
+  light:
+  - color: blue
+    as_written: bright blue-white light
+    detail: Intensity varied, not at equal intervals as aircraft running lights would; the lights seemed to waver, which the
+      writer put down to moderate atmospheric interference.
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0689
+    verification: verified
+  motion:
+  - term: formation
+    as_written: same altitude and course south; too far apart to be connected
+    detail: The two objects kept the same separation until, shortly before contact was lost, the rear one appeared to swerve
+      west. Apparent speed slow.
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0689-0690
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no noise heard
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0690 (para 4)
+    verification: verified
+  altitude:
+    as_written: about 15 degrees above the horizon
+    value: elevation about 15 deg
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-south-bend-file-1578
+    pages: frame 0690
+    verification: verified
+    note: An angle of elevation, not a height; distance was not determined.
+details:
+- text: The first sighting was due west; the objects crossed an arc of about 50 degrees to the south. Followed with the naked
+    eye about five minutes, then through 6x35 binoculars for the remaining four.
+  origin: source_text
+  ref: doc-bb-1952-07-23-south-bend-file-1578
+  pages: frames 0689-0690
+  verification: verified
+- text: The observer was a captain, Regional Air Provost Marshal, rated pilot since 1943 with over 2,000 hours, and wrote the
+    report himself. Weather clear. One aircraft was seen eastbound when the objects were first seen; at a quick glance
+    the objects could be taken for stars, the only difference being steady movement south.
+  origin: source_text
+  ref: doc-bb-1952-07-23-south-bend-file-1578
+  pages: frame 0690
+  verification: verified
+- text: The writer says that about an hour later the Cairo, Indiana observer for the South Bend filter center reported two
+    similar objects.
+  origin: source_text
+  ref: doc-bb-1952-07-23-south-bend-file-1578
+  pages: frame 0690
+  verification: verified
+- text: The record card's conclusion boxes cannot be read on the faint copy. No evaluation appears on the pages that can be read.
+  origin: source_text
+  ref: doc-bb-1952-07-23-south-bend-file-1578
+  pages: frame 0687
+  verification: verified
+summary: 'At 11:35 pm CDT on 23 July 1952 one observer, an Air Force captain and rated pilot, about two miles north-east of
+  central South Bend saw two bright blue-white lights at the same altitude, moving south at apparently slow speed, for about
+  nine minutes (five by eye, four with 6x35 binoculars). They stayed the same distance apart until the rear one seemed to swerve
+  west shortly before they were lost. No sound; clear weather; one aircraft was seen at the start. The Air Force letter
+  of 24 July says a second observer at Cairo, Indiana, reported two similar objects about an hour later. Blue Book file 1578.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a named officer in the file; the name is left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 27
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
