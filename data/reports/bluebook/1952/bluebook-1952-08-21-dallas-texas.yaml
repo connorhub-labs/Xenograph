@@ -2,8 +2,8 @@ id: bluebook-1952-08-21-dallas-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 68, August 1952 list, entry 7
+  document: doc-bb-1952-08-21-dallas-file-1944
+  pages: scans n78-n83; day list n76
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 77
@@ -13,50 +13,145 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1944
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy
+      (matched by date, place and incident details; the pages carry no file number).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1944 Dallas, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case pages read on the page images (record card, letter report, analyst sheet) and the Air Force day list of 20-22
+    August 1952 sightings.
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for August 1952)
-    value: '1952-08-21'
-    precision: day
+    as_written: 2354C, 21 August 1952
+    value: 1952-08-21T23:54-06:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 68, August 1952 list, entry 7
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    pages: scans n78, n79
+    verification: verified
+    note: Central time; whether standard or daylight time is not stated.
+  duration:
+    as_written: 2-3 seconds
+    value: 2-3 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    pages: scans n78, n79
+    verification: verified
+    note: Each group of lights was seen for a few seconds; the lights appeared over some time.
 location:
-  as_written: Dallas, Texas
+  as_written: Dallas, Texas, near Lake Cliff Park (N 32 45, W 96 49 as read)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 68, August 1952 list, entry 7).
+  origin: source_text
+  ref: doc-bb-1952-08-21-dallas-file-1944
+  note: The objects were in the direction of the Little Dipper, about 45 degrees up and north-north-east, over the Trinity
+    Industrial District; the street address is blacked. Read on scan n79.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Salesman
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    pages: scans n78, n79
+    verification: verified
+    note: A telephone-company salesman, recently discharged, formerly in artillery reconnaissance (name blacked).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 August 1952 at Dallas, Texas, Blue Book file 1944.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    candidates:
+    - value: 3
+      as_written: '3'
+      origin: source_text
+      ref: doc-bb-1952-08-21-dallas-file-1944
+      pages: scan n78
+      verification: verified
+      note: Record card.
+    - value: 6
+      as_written: three lights, then a single light, then two more
+      origin: computed
+      ref: doc-bb-1952-08-21-dallas-file-1944
+      pages: scan n79
+      verification: verified
+      note: Sum of the groups the letter report describes.
+    note: The card counts the first group; the letter report describes later single lights as well.
+    verification: verified
+    pages: scans n78, n79
+  light:
+  - color: blue
+    as_written: Three blue-white lights in a close diagonal formation
+    detail: Blue-white; on the card "shape like lights".
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    pages: scans n78, n79
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: observed to hover about two or three seconds
+    detail: The three lights then started to move off together, apparently downward, and disappeared; about thirty seconds
+      later one light moved downward and disappeared, and two more did the same one at a time in the same area.
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    pages: scans n78, n79
+    verification: verified
+  - term: descending
+    as_written: descended after hovering
+    origin: source_text
+    ref: doc-bb-1952-08-21-dallas-file-1944
+    pages: scan n78
+    verification: verified
 details:
+- text: The report was sent in letter form (Report No. 12, 30 August 1952, signed by the commanding major) in place of AF
+    Form 112, whose supply was said to be exhausted; it was not sent by teletype because no other activity was reported from
+    the area. It records no physical evidence, no interception and no air traffic in the area at that time.
+  origin: source_text
+  ref: doc-bb-1952-08-21-dallas-file-1944
+  pages: scans n79, n80
+  verification: verified
+- text: The record card marks Unknown. Its comments read "Unreliable source. Jet air bases in area but no local aircraft reported.
+    Reporting agency using old AF letter for basis of report."
+  as_written: Unreliable source.
+  origin: source_text
+  ref: doc-bb-1952-08-21-dallas-file-1944
+  pages: scan n78
+  verification: verified
+- text: 'ATIC analyst sheet (Test Form 334): balloons released in the area (Waco, pibal, and Fort Worth/Carswell AFB, rawin);
+    source rated unreliable, details of report poor; final evaluation Unknown marked; no comment written.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-21-dallas-file-1944
+  pages: scan n82
+  verification: verified
+- text: The Air Force day list of 20-22 August 1952 sightings lists Dallas, 21 August, with the evaluation UNIDENTIFIED (observer
+    name blacked).
+  origin: source_text
+  ref: doc-bb-1952-08-21-dallas-file-1944
+  pages: scan n76
+  verification: verified
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 68, August 1952 list, entry 7
   verification: verified_ocr
+summary: At 2354 on 21 August 1952 a telephone-company salesman in Dallas, Texas, looking north-north-east towards the Little
+  Dipper near Lake Cliff Park, saw three blue-white lights in close diagonal formation hover for two or three seconds and
+  move off downward together; about thirty seconds later one light, and then two more one at a time, moved downward in the
+  same area. The record card and ATIC analyst sheet are marked Unknown; the card comment calls the source unreliable and says
+  no local aircraft were reported. The Air Force day list gives UNIDENTIFIED.
+privacy:
+  names_removed: true
+  note: The witness is described by occupation only; name and address are blacked on the copy.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

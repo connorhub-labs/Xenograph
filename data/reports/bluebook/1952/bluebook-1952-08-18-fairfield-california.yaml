@@ -2,8 +2,8 @@ id: bluebook-1952-08-18-fairfield-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 67, August 1952 list, entry 18
+  document: doc-bb-1952-08-18-fairfield-file-1920
+  pages: T1206 roll 14, frames 0680-0685
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 76
@@ -13,50 +13,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1920
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll (frames 0680-0685), read on the NARA page images, matched by date, place and the
+      file mark on the teletype.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1920 Fairfield, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case pages read on the NARA page images (record card, teletype pages 1-2, analyst sheet). Frame 0685 (weather sheet)
+    was only read coarsely.
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for August 1952)
-    value: '1952-08-18'
-    precision: day
+    as_written: 0050 PDT, 18 AUG 1952 until approximately 0120 PDT
+    value: 1952-08-18T00:50-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 67, August 1952 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frames 0680, 0681
+    verification: verified
+    note: The card local time is faint and reads as 00.0 PDT; the teletype gives 0050 and the hand note 0050 PDT / 2350 PST.
+  duration:
+    as_written: Total time observed, approximately 30 min
+    value: about 30 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frames 0680, 0681
+    verification: verified
 location:
-  as_written: Fairfield, California
+  as_written: Fairfield, California (observers at Fairfield; geographic reference PJ0515)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 67, August 1952 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1952-08-18-fairfield-file-1920
+  note: The teletype puts the object about 80 miles north-east of Travis AFB, travelling east. Read on frames 0680, 0681.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 3 Civilians
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frame 0680
+    verification: verified
+    note: The teletype lists the observers by name (blacked out on the copy); the Air Force case listing gives the observer
+      column as military.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 18 August 1952 at Fairfield, California, Blue Book file
-  1920. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    as_written: one object
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frames 0680, 0681
+    verification: verified
+  light:
+  - color: red
+    as_written: Red color changing like diamond (red-green-orange-blue)
+    detail: Changing among red, green, orange and blue; the object was too far to make out a shape.
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frames 0680, 0681
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: traveling slow
+    detail: Going sideways, then turning and going forward, while gaining altitude (card), heading east; altitude not estimated.
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frames 0680, 0681
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound to object
+    origin: source_text
+    ref: doc-bb-1952-08-18-fairfield-file-1920
+    pages: frame 0681
+    verification: verified
 details:
+- text: The teletype (28th OID 9274, sent 18/2130Z by the commanding general of the 28th Air Division, Hamilton AFB) gives
+    weather clear and answers items 7 to 10 (unusual activity, evidence, interception, air traffic) as none.
+  origin: source_text
+  ref: doc-bb-1952-08-18-fairfield-file-1920
+  pages: frames 0681, 0682
+  verification: verified
+- text: The record card marks Unknown, with the comment that the manoeuvres were "sideways" and then forward while gaining
+    altitude.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-18-fairfield-file-1920
+  pages: frame 0680
+  verification: verified
+- text: 'ATIC analyst sheet (Test Form 334, 13 Aug 52 form): details of report poor; balloons released in the area (last release
+    4 hours 50 minutes earlier, sites at Oakland, Moffett Field, Alameda and Santa Rosa); the final evaluation Unknown is
+    marked. The handwritten comment says, as read, that from the description it sounds like a balloon, but the last release
+    was at 0300Z about four hours earlier, which makes it improbable that the object came from the San Francisco Bay launch
+    sites; winds were not reported in the teletype; "however, probably midland" (the end of the comment is partly legible).
+    This is the analyst''s own reasoning, not a finding about the sighting.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-18-fairfield-file-1920
+  pages: frames 0683, 0684
+  verification: verified
 - text: 'Observer column: Militayr.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 67, August 1952 list, entry 18
   verification: verified_ocr
   as_written: Militayr
+summary: From about 0050 to 0120 PDT on 18 August 1952 three civilians at Fairfield, California, watched one slow object,
+  too far away to show a shape, whose colour changed among red, green, orange and blue. It moved sideways, then turned and
+  went forward while gaining altitude, travelling east, without sound. The 28th Air Division teletype puts it about 80 miles
+  north-east of Travis AFB. The record card and the ATIC analyst sheet are marked Unknown; the analyst's comment compares
+  the description to a balloon and says the release times argue against a local launch.
+privacy:
+  names_removed: true
+  note: The teletype names the observers; the names are blacked on the copy and left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
