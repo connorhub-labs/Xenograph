@@ -2,9 +2,13 @@ id: bluebook-1951-03-15-new-delhi-india
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 31, March 1951 list, entry 8
+  document: doc-bb-1951-03-15-new-delhi-file-908
+  pages: scan p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 31, March 1951 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 41
     item: file 908
@@ -13,50 +17,163 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 908
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 908 New Delhi, India
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images. The witness's own statement is faint and only partly legible.
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for March 1951)
-    value: '1951-03-15'
-    precision: day
+    as_written: 1020 local time, Thursday morning 15 March 1951 (report); local 1020, GMT 15/0450Z (record card)
+    value: '1951-03-15T10:20+05:30'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 31, March 1951 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 1, p. 4
+    verification: verified
+    note: The attache's cover page gives 16 March 1951 as the date of information; the report text and the card say 15 March.
+  duration:
+    as_written: observed for approximately seven minutes; 7 1/2 minutes; a little over 7 1/2 minutes
+    value: about 7.5 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 1, p. 4, p. 7
+    verification: verified
 location:
-  as_written: New Delhi, India
+  as_written: over Safdarjang Airdrome, New Delhi (28 02 51 N, 77 12 E), India
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 31, March 1951 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1951-03-15-new-delhi-file-908
+  note: Report IR-24-51 (scan p. 4). The statement says it was near the flying club hangar.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 25
+      as_written: about 25 witnesses; the stories of all twenty-five witnesses
+      precision: approx
+      origin: source_text
+      ref: doc-bb-1951-03-15-new-delhi-file-908
+      pages: scan p. 1, p. 4
+      verification: verified
+      note: Record card and attache's report (the engineer, two assistants and about twenty others).
+    - value: 20
+      as_written: about 17 to 20 people rushed out
+      precision: approx
+      origin: source_text
+      ref: doc-bb-1951-03-15-new-delhi-file-908
+      pages: scan p. 6
+      verification: verified
+      note: The engineer's statement, partly faint; counts the people who came out of the hangar after he called to them.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 March 1951 at New Delhi, India, Blue Book file 908.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 1, p. 4
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: shaped like a cigar with no outer visible control surfaces
+    detail: Described as about 100 ft long and as big around as a transport-plane fuselage, bare metal in colour; the statement adds a bullet-shaped nose, a tinge of crimson red at the nose end and a whitish tail about 100 ft long, and says it began as a whitish swirly cloud about 700 ft long.
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 1, p. 4, p. 6
+    verification: verified
+  light:
+  - color: red
+    as_written: a tinge of Crimson Red colour at the end of the nose
+    detail: Statement, faint; the words around it are partly unreadable.
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 6
+    verification: verified
+  motion:
+  - term: loop_reported
+    as_written: made one pass over the field to the south, then came back over the field in a very large loop
+    detail: It was out of sight at the top of the loop and in sight again in its dive, then left south-west at very high speed. The statement says it travelled south about 3 minutes before the loop.
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 4, p. 6
+    verification: verified
+  - term: erratic
+    as_written: varying speeds and alters its course; speed estimated about three times the cruising speed of a British Vampire; about 2,000 mph at top speed (the witness's estimate)
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 1, p. 4, p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 1, p. 6
+    verification: verified
+  size:
+    as_written: about one hundred feet long and as big around as a C-47 fuselage
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 4
+    verification: verified
+  altitude:
+    as_written: at about four to five thousand feet high
+    value: about 4,000-5,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-03-15-new-delhi-file-908
+    pages: scan p. 4
+    verification: verified
+    note: The card says 3-4,000 ft.
+details:
+- text: 'Trail: white exhaust that turned black when the speed increased and then became a whitish swirling cloud; the report says
+    the smoke stayed visible in the sky for over twenty minutes. At slow speed there was no smoke. The engineer said the
+    course and speed changes made it look as if it were under manual or wireless control.'
+  origin: source_text
+  ref: doc-bb-1951-03-15-new-delhi-file-908
+  pages: scan p. 4, p. 7
+  verification: verified
+- text: The observers were on a taxi strip working when it was sighted. Weather clear, sun shining, 30-mile visibility, surface wind from 300 degrees at 15 to 20 knots.
+  origin: source_text
+  ref: doc-bb-1951-03-15-new-delhi-file-908
+  pages: scan p. 4
+  verification: verified
+- text: 'The Assistant Air Attache''s report (evaluation C-3) says the interviews were done with a director of a civil aviation
+    research laboratory present, who recommended the principal witness as one of the best aerial engineers in India; the
+    witness, 40, held pilot and engineer licences since 1935. A passage on him is blacked out. The report says: "it is felt
+    that some object did come over New Delhi and that it was unconventional", and that the stories of all twenty-five witnesses
+    were the same. It notes that his enclosed statement was prepared with a newspaper reporter for a newspaper article.'
+  origin: source_text
+  ref: doc-bb-1951-03-15-new-delhi-file-908
+  pages: scan p. 3, p. 4
+  verification: verified
+- text: 'Blue Book''s record card comment (attributed, not a finding here): flight and manoeuvres consistent with analysis as a plane, but the many witnesses, all familiar with local planes, should have been able to identify some feature of one; "Case listed as UNIDENTIFIED". Its summary adds "Principal witness prone to exaggerate". A 21 May 1952 teletype in the file says an archive search found only this India report for the vicinity.'
+  as_written: Case listed as UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-03-15-new-delhi-file-908
+  pages: scan p. 1, p. 2
+  verification: verified
+summary: 'At 1020 local on 15 March 1951 the chief engineer of a flying club at Safdarjang airdrome, New Delhi, his assistants and some
+  twenty mechanics and helpers saw a cigar-shaped bare-metal object, estimated 100 ft long, at about 4,000-5,000 ft, silent,
+  which passed over the field to the south, looped back, was lost at the top of the loop and reappeared in its dive, then left
+  south-west at very high speed, over about seven and a half minutes, trailing white then black exhaust that stayed visible
+  over 20 minutes. The Assistant Air Attache reported it as unconventional; Blue Book''s card carries it as "UNIDENTIFIED".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out on the copy and stay unnamed. A named laboratory director who attended the interviews is
+    an official acting in role and is not named here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 31, March 1951 list, entry 8
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

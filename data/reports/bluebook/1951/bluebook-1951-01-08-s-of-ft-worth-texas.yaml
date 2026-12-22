@@ -2,9 +2,13 @@ id: bluebook-1951-01-08-s-of-ft-worth-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 30, January 1951 list, entry 4
+  document: doc-bb-1951-01-08-ft-worth-file-864
+  pages: scan p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 30, January 1951 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 40
     item: file 864
@@ -13,50 +17,163 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 864
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 864 South of Fort Worth, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, page 2 of a quoted witness statement, the district commander's closing
+    paragraph, a hand diagram and the Inspector General's cover letter). Page 1 of the quoted statement, with the witness
+    names, is not in the scan. The sixth scanned page belongs to a different case (Kentucky and Georgia, 11-12 January 1951).
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for January 1951)
-    value: '1951-01-08'
-    precision: day
+    as_written: 8 Jan 51 (record card); at 2345 hrs, 8 Jan. 1951 (diagram); GMT 09/0445Z (record card)
+    value: '1951-01-08T23:45-06:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 30, January 1951 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 4
+    verification: verified
+    note: Central Standard Time assumed from the 2345 hours on the diagram; the record card's local-time box is blank and its
+      GMT entry (9th, 0445Z) is partly overwritten.
+  duration:
+    as_written: 5 min; approximately five minutes
+    value: about 5 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2, p. 4
+    verification: verified
 location:
-  as_written: S of Ft Worth, Texas
+  as_written: S of Ft Worth, Texas; on U.S. Highway 81, 5 to 8 miles south of the intersection with the four-lane highway to Fort Worth
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 30, January 1951 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1951-01-08-ft-worth-file-864
+  note: Record card and diagram (scan p. 1, p. 4). The location phrase on the diagram is the witnesses' own sketch; the
+    statement says they were driving toward Waco.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Civilian couple and others
+    value: 3
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2, p. 4
+    verification: verified
+    note: The record card gives a civilian couple and others; the statement adds the driver of a second car, a member of the
+      National Guard on his way home from a meeting. Whether other groups of people saw the lights is stated only in the
+      card's summary.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 January 1951 at S of Ft Worth, Texas, Blue Book file
-  864. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: Several groups of three
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2
+    verification: verified
+    note: Three triangles of three lights over the highway, one group about 300-500 yards east and three to four groups
+      about 500-700 yards west of the main group, according to the statement.
+  shape:
+  - term: triangle
+    as_written: triangles of three lights
+    detail: Two green lights and one red light in each small triangle, 10 to 15 ft apart; three of the triangles made one
+      larger triangle over the highway.
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2, p. 4
+    verification: verified
+  light:
+  - color: red
+    as_written: Red and green lights
+    detail: One red light and two green in each triangle; they did not blink and resembled the lights on a water tower or radio antenna.
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2
+    verification: verified
+  - color: green
+    as_written: two green lights
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 2
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary at first
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 2
+    verification: verified
+  - term: transit
+    as_written: began moving north in the direction of Fort Worth
+    detail: The group over the highway moved north at an estimated 100 mph or less, the east group likewise, and the west
+      group at about twice that speed (about 200 mph on the diagram).
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 2, p. 4
+    verification: verified
+  sound:
+  - term: other
+    as_written: a sound resembling an outboard motor trolling in the distance
+    detail: Heard as the lights moved away.
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2
+    verification: verified
+  size:
+    as_written: Small
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1
+    verification: verified
+  altitude:
+    as_written: 1000' (est); appeared to be 1000 feet
+    value: about 1,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-08-ft-worth-file-864
+    pages: scan p. 1, p. 2
+    verification: verified
+details:
+- text: The record card says the lights hovered and then left the area; the quoted statement says they were stationary at
+    first and then moved north toward Fort Worth.
+  origin: source_text
+  ref: doc-bb-1951-01-08-ft-worth-file-864
+  pages: scan p. 1, p. 2
+  verification: verified
+- text: The witnesses did not identify themselves to the driver of the other car because several air fields were nearby; his
+    car was a 1946 or 1948 coupe with a National Guard plate, and he said he was returning from a Guard meeting.
+  origin: source_text
+  ref: doc-bb-1951-01-08-ft-worth-file-864
+  pages: scan p. 2
+  verification: verified
+- text: 'The record card carries the conclusion "Other UNIDENTIFIED" and the same word in the comments box. Further action: the
+    district commander states no further action was contemplated by his headquarters and sent Air Materiel Command a rough
+    diagram; the Inspector General''s Counter Intelligence Division forwarded the Spot Intelligence Report to the Directorate
+    of Intelligence under the heading "Unconventional Aircraft Special Inquiry".'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-01-08-ft-worth-file-864
+  pages: scan p. 1, p. 3, p. 5
+  verification: verified
+summary: 'At about 2345 on 8 January 1951 a civilian couple driving toward Waco on U.S. Highway 81, 5 to 8 miles south of Fort
+  Worth, Texas, and others saw groups of small red and green lights, each a triangle of two green lights and one red,
+  at an estimated 1,000 ft. The lights were stationary at first, then moved north toward Fort Worth at an estimated 100
+  mph or less (about twice that for a group to the west), and a sound like a distant outboard motor was heard. Observed
+  for about five minutes. Blue Book''s record card marks it "UNIDENTIFIED".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The names on the diagram and the statement are blacked out on the copy; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 30, January 1951 list, entry 4
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
