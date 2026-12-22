@@ -2,9 +2,13 @@ id: bluebook-1952-12-08-ladd-afb-alaska
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 79, December 1952 list, entry 13
+  document: doc-bb-1952-12-08-ladd-afb-file-2266
+  pages: p. 1-17
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 79, December 1952 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 88
     item: file 2266
@@ -13,50 +17,175 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2266
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: The case file is on this roll by the file number above; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2266 Ladd AFB, Alaska
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and continuation, message forms, Air Intelligence Information Report,
+    wing letter, observers' statement); the map and sketch pages were looked at but not transcribed.
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for December 1952)
-    value: '1952-12-08'
-    precision: day
+    as_written: local 8/2016 AST (9/0616Z)
+    value: 1952-12-08T20:16-10:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 79, December 1952 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 1, p. 5
+    verification: verified
+    note: The record card and report give 0616Z on 9 December (8 December local); the observers' signed statement gives
+      the time as 090606Z to 090626Z. The offset to Greenwich time of 10 hours is the card's own.
+  duration:
+    as_written: 10 Minutes
+    value: 10 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 1, p. 5
+    verification: verified
+    note: The report gives the sighting as 0616Z to 0626Z.
 location:
-  as_written: Ladd AFB, Alaska
+  as_written: Ladd Air Force Base, Alaska
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 79, December 1952 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1952-12-08-ladd-afb-file-2266
+  note: Report form and statement, p. 5 and p. 8 (verified on the page image). Seen first from a jet interceptor approaching to land, then from the ground after it landed. The night was clear
+    with a ground temperature of about minus 22 degrees F.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 6, p. 7, p. 8
+    verification: verified
+    note: The pilot and the radar observer of one F-94A, both described as reliable by the wing; after landing the light
+      was pointed out again to the pilot and two ground crew members.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 December 1952 at Ladd AFB, Alaska, Blue Book file
-  2266. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - military
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 1, p. 8
+    verification: verified
+  shape:
+  - term: oval
+    as_written: White oval shaped object (light)
+    detail: In the observers' statement, about the size of a large cabin light of a two-engine transport or a diffused light
+      of that nature; non-reflective; much more intense and larger than a star; no filament or directional beam.
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 1, p. 6, p. 8
+    verification: verified
+  light:
+  - color: white
+    as_written: white to red
+    detail: The light seemed to change from white to red as it gained altitude, and was noticeably redder as it neared
+      the ground. The observers wrote that it looked as if the atmosphere had an effect on it.
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 1, p. 2, p. 8
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: very erratic flight characteristics
+    detail: On a straight course heading about 240 degrees at about 2,000 ft, level with the F-94A and 200-1000 yards away
+      on the opposite heading (the plane was on 060 degrees), for about a minute; it then increased its speed noticeably,
+      and from the base-leg position seemed to climb at a "phenomenal rate". After the plane landed, the observers say it
+      moved on an erratic path for about three minutes, then took up a heading of about 160 degrees, gaining speed until it
+      looked like a falling star, descending and growing redder, and appeared to slow and settle to the ground as a helicopter
+      would. After landing the radar observer and the pilot watched it fly off to the south-west, dive toward the ground
+      and disappear behind buildings.
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 1, p. 2, p. 6, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Object not audible
+    detail: The observers add that nothing of a motor or engine nature was noticed on the ground, and that
+      at minus 22 degrees with no wind any noise could be heard at a very long distance.
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 2, p. 8
+    verification: verified
+  altitude:
+    as_written: 2,000 feet
+    value: about 2,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 6, p. 8
+    verification: verified
+    note: Level with the observers' F-94A when first seen; the report says the same altitude was held for about two minutes
+      on the 240-degree heading.
+sensors:
+- kind: radar
+  status: not_stated
+  detail: The wing letter says the object was not observed by anything other than visual means. The base was asked whether
+    its radar carried unknown tracks or targets before, during or after the sighting; no answer is in the file.
+  refs:
+  - ref: doc-bb-1952-12-08-ladd-afb-file-2266
+    pages: p. 3, p. 4, p. 6
+    verification: verified
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
+- text: 'Observer column of the case listing: two named private observers; names left out.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 79, December 1952 list, entry 13
   verification: verified_ocr
+- text: The wing letter of 12 December 1952 says there was no activity or condition, meteorological or otherwise, known that
+    might account for the sighting, that no physical evidence was developed, and that no interception or identification
+    action was taken. After landing the radar observer went to the operations office and called the Ladd tower and the
+    Crane control centre to ask whether any plane had been in the vicinity; the answer was negative in both cases.
+  origin: source_text
+  ref: doc-bb-1952-12-08-ladd-afb-file-2266
+  pages: p. 6, p. 7
+  verification: verified
+- text: 'A note on the record card page says that, because of conflicting statements in the original wire message, the comments
+    on the card were added after plotting the original data, which showed parts of the message to be inaccurate. The two
+    message forms ask the wing for a full report with a sketch of the paths, statements from all observers with azimuth
+    and elevation, apparent size against a known object at arm''s length, radar and balloon checks and winds aloft.'
+  origin: source_text
+  ref: doc-bb-1952-12-08-ladd-afb-file-2266
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: 'The Air Intelligence Information Report (Alaskan Air Command, report 11-52, dated 16 December 1952) covers this
+    sighting and a second one of 11 December in a single form; the form''s evaluation box reads A-1 and a handwritten margin
+    note says to file the second separately. The 11 December sighting is a different case file in the same scan item.'
+  as_written: A-1
+  origin: source_text
+  ref: doc-bb-1952-12-08-ladd-afb-file-2266
+  pages: p. 5
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box, with two comments:
+    "Too long for a meteor" and no planes reported in the area; the case listing gives the evaluation as Unidentified.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-12-08-ladd-afb-file-2266
+  pages: p. 1
+  verification: verified
+summary: 'At about 2016 local on 8 December 1952 (0616Z on the 9th) the pilot and radar observer of an F-94A on its base leg
+  to land at Ladd Air Force Base, Alaska, saw a white oval light level with them at about 2,000 ft on an opposite heading
+  of about 240 degrees. It speeded up and seemed to climb steeply, turning from white to red; after they landed it moved
+  erratically for about three minutes, then fell away on a heading of about 160 degrees, redder and slowing as it neared
+  the ground. It made no audible sound and was seen only by eye; the temperature was about minus 22 degrees F. The record
+  card has "Unknown" ticked, with comments that it lasted too long for a meteor and that no planes were reported in the area.'
+privacy:
+  names_removed: true
+  note: The pilot and radar observer are private persons whose names are typed on the pages; they are left out here. The
+    signing officers acted in role and are not named.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

@@ -2,9 +2,13 @@ id: bluebook-1952-12-09-madison-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 79, December 1952 list, entry 14
+  document: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 1-17
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 79, December 1952 list, entry 14
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 88
     item: file 2267
@@ -13,50 +17,183 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2267
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: The case file is on this roll by the file number above; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2267 Madison, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, eight-page questionnaire, description and conclusion page, Air Intelligence
+    Information Report, follow-up letter and reply, summary-data sheets).
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for December 1952)
-    value: '1952-12-09'
-    precision: day
+    as_written: 17:45CST on 9 Dec 1952
+    value: 1952-12-09T17:45-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 79, December 1952 list, entry 14
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 1, p. 10, p. 11, p. 17
+    verification: verified
+    note: The record card gives 9/1745 CST with Greenwich time 10 December 0045 (the handwritten Greenwich group reads
+      like 09/2345Z and cannot be read with certainty).
+  duration:
+    as_written: 10 min
+    value: 10 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 1, p. 2, p. 11
+    verification: verified
+    note: The report has the sighting from 17:45 to the break-away at 17:55.
 location:
-  as_written: Madison, Wisconsin
+  as_written: about 10 miles south of Madison, Wisc.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 79, December 1952 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  note: Report form and summary sheet, p. 11 and p. 17 (verified on the page image). The pilots were in a jet trainer out of Truax Field at about 8,000 ft, practising an instrument let-down on the Madison
+    outer marker when they noticed the lights.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 11, p. 13, p. 14
+    verification: verified
+    note: Two Air Force pilots in one T-33; the squadron intelligence officer says the second pilot's statements were identical
+      to the first's. A newspaper item (see details) mentions a separate observer.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 December 1952 at Madison, Wisconsin, Blue Book file
-  2267. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - military
+  - pilot
+features:
+  object_count:
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 1, p. 5, p. 11
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: four bright lights in diamond formation
+    detail: At no time was a silhouette visible, even against the lights of Milwaukee. The sketch on the questionnaire shows
+      four lights in a diamond arrangement.
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 4, p. 11
+    verification: verified
+  light:
+  - color: white
+    as_written: very bright white
+    detail: Steady lights that kept the same spacing from each other.
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 4, p. 13
+    verification: verified
+  motion:
+  - term: formation
+    as_written: four bright lights always remained the same distance apart in a diamond formation
+    detail: The lights flew straight and level, turning once from a south-east to an east heading. The pilots in the T-33
+      gained on them at about 450 mph, passed them on the right, then alongside on the left, went low and in front of them
+      at an estimated 1,000 ft, then dropped behind and followed until fuel ran low.
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 11, p. 13
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 4
+    verification: verified
+  altitude:
+    as_written: approximate altitude of 8000 feet
+    value: about 8,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 1, p. 10, p. 11
+    verification: verified
+    note: The report gives the altitude of the lights as about that of the T-33.
+sensors:
+- kind: radar
+  status: known
+  detail: The 755th control-and-warning radar squadron, called by radio, had radar and radio contact with the T-33 and
+    could show it clearly on the scope, but could not pick up the lights; it tried to find them for about twenty minutes
+    after the T-33 broke contact, with negative results.
+  refs:
+  - ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+    pages: p. 10, p. 11, p. 13
+    verification: verified
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
+- text: 'Observer column of the case listing: two named private observers; names left out.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 79, December 1952 list, entry 14
   verification: verified_ocr
+- text: Speed estimates differ by page. The report gives the lights as moving at an estimated 400 mph heading 130 degrees
+    with the T-33 at 450 mph; one pilot's questionnaire gives 375 mph for the lights and 400 mph for the T-33; a handwritten
+    margin note on the report, partly unreadable, appears to give a different speed figure.
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 6, p. 9, p. 11
+  verification: verified
+- text: 'One pilot''s questionnaire (completed 7 January 1953; he was 27) gives the opinion that the lights appeared to be
+    some type of formation lights; first seen to the south-west at 134 degrees true, last seen to the east (090 degrees)
+    at the horizon; distance at passing about 1,000 ft; the weather: no moon, clear, with a broken cloud deck at 25,000
+    ft and nearly unlimited visibility.'
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 4, p. 6, p. 9
+  verification: verified
+- text: 'The page headed Discussion of Incident says local radar carried the T-33 on its scope but had no return from the
+    unidentified object; that the speed was excessive for weather balloons; that the only possible explanation would centre
+    on planes in the area, which would have to be jets; that there was no record of local or transient planes; and that if
+    the unknown was a plane it would have been evident on the scope. Its conclusion line reads "Unknown".'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 10
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked; the report form''s evaluation box reads A-2
+    (partly overwritten); the case listing gives the evaluation as Unidentified.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 1, p. 11
+  verification: verified
+- text: The squadron intelligence officer's reply of 7 January 1953 to the Air Technical Intelligence Center (the letter is
+    typed "1952") adds that the Wisconsin State Journal of 10 December 1952 carried an item about four bright lights moving
+    in the sky seen by a farmer, a Second World War pilot, in the same general area and at about the same time. The item
+    itself is not in the file.
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 13, p. 14
+  verification: verified
+- text: The Air Technical Intelligence Center letter (reference to a letter of 29 December 1952 appears on the reply) asked
+    five follow-up questions, including whether the T-33 passed over, under or around the lights, their colour, whether
+    radar contact meant radio or radar, and whether the formation was kept; the reply answered each.
+  origin: source_text
+  ref: doc-bb-1952-12-09-madison-wisconsin-file-2267
+  pages: p. 12, p. 13
+  verification: verified
+summary: 'At 1745 CST on 9 December 1952 two Air Force pilots in a T-33 jet trainer about 10 miles south of Madison, Wisconsin,
+  at about 8,000 ft saw four steady, very bright white lights in a diamond formation, estimated at 400 mph on a south-east
+  heading, with no sound and no silhouette visible. They gained on the lights, passed them on both sides and in front at
+  an estimated 1,000 ft, and followed them east until low on fuel, breaking away about 10 miles west of Racine at 1755 and
+  landing at Truax Field at 1800. A radar squadron that held the T-33 on its scope picked up nothing else. The record card
+  has "Unknown" ticked and the one-page discussion concludes "Unknown".'
+privacy:
+  names_removed: true
+  note: The two pilots are private persons; their names are blacked out on the questionnaire and summary sheets and are left
+    out here. The squadron intelligence officer who signed the reports acted in role and is not named.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
