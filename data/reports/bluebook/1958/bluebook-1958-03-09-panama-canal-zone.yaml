@@ -2,9 +2,13 @@ id: bluebook-1958-03-09-panama-canal-zone
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 184, March 1958 list, entry 15
+  document: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  pages: pp. 1-17
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 184, March 1958 list, entry 15
+    note: Blue Book's case listing.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 194
     item: file 5705
@@ -13,63 +17,169 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-32
     item: file 5705
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org
+      copy, not the roll.
+  note: Case file read on the page images (record card, two intelligence reports with supplements, track sheets and Air Force
+    comments).
+category: aerial
 observed:
   start:
-    as_written: 9-11 (under the heading for March 1958)
-    value: '1958-03-09'
-    precision: range
+    as_written: 2003R, 9 March 1958 (radar tracking began); card date "9-10 Mar 58"
+    value: 1958-03-09T20:03-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 184, March 1958 list, entry 15
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 14, p. 1
+    verification: verified
+    note: Times marked R are given in the report as local Canal Zone time (taken as Eastern Standard Time). The tracking
+      ended at 0208R on 10 March. A second radar track ran from 1012R to 1415R on 10 March, and a Pan American crew
+      reported a further contact around 0400R-0900 on 11 March; see the details.
+  duration:
+    as_written: 2003R, 9 March 1958, to 0208R, 10 March 1958
+    value: about 6 h 5 min of radar observation
+    precision: approx_minute
+    status: known
+    origin: computed
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 14
+    verification: verified
 location:
-  as_written: Panama Canal Zone
+  as_written: Canal Zone, Republic of Panama (radar at Flamenco Island and Taboga Island; objects near Fort Kobbe)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 184, March 1958 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  note: Grid references are given in the report (for example LJ 2853 for the first track and KL 1646 for the second).
 witnesses:
   count:
-    as_written: Multi
     value: 2
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 184, March 1958 list, entry 15
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 13, p. 14
+    verification: verified
+    note: The reports speak of radar crews (search, track and gun-laying radar), personnel at the radar sites who saw lights,
+      and civil and military aircrews who looked and saw nothing; no head count is given. 2 is a lower bound.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 March 1958 at Panama Canal Zone, Blue Book file 5705.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multi RADAR.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 184, March 1958 list, entry 15
-  verification: verified_ocr
-  as_written: Multi RADAR
+  - military
+  - civilian
+features:
+  object_count:
+    as_written: Two, approximately one hundred yards apart (first track); one (second track)
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 14, p. 15
+    verification: verified
+  light:
+  - color: red
+    source_term: red and green
+    as_written: seeing red and green lights but no noise was associated with lights
+    detail: Reported by personnel at the radar sites; visible for only a short period; visibility was good.
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 13
+    verification: verified
+  - color: green
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 13
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: speed very erratic; triangular; from hovering to approximately one thousand miles per hour
+    detail: The report says the tracks were generally triangular and that movement appeared at times to be "evasive action".
+      On 9 March the first track made a steady slight circular path over the Fort Kobbe area at 2,000 to 10,000 ft; when
+      a searchlight reached the objects they went from 2,000 to 10,000 ft in 5 to 10 seconds, and the track radar lost
+      lock. On 10 March one radar target moved away from two approaching jets at about 1,000 mph.
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 13, p. 14, p. 15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no noise was associated with lights
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 13
+    verification: verified
+  altitude:
+    as_written: varied from two to ten thousand feet, average of seven thousand feet
+    value: 2,000-10,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 14
+    verification: verified
+    note: Radar altitude of the first track. For the 10 March track the report says altitude could not be determined with
+      the radar used.
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: Search radar, track radar on Flamenco Island and Taboga Island, a gun-laying radar and a Hawk radar. The record card
+    marks ground radar and air-intercept radar.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 184, March 1958 list, entry 15
-    verification: verified_ocr
+  - ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+    pages: p. 1, p. 13, p. 14, p. 15, p. 16
+    verification: verified
+details:
+- text: 'The Air Force reports list three radar events: 9-10 March (two tracks about 100 yards apart, 2003R to 0208R, tracked
+    by track radar on Flamenco Island and a second radar on Taboga Island); 10 March 1012R-1415R (one target west of the
+    canal, grid KL 1646, a T-33 from Howard Field sent to look, nothing seen; log extracts add that the blip reached 900
+    knots and then stopped for several minutes); and 11 March (a Pan American DC-6 pilot saw an object larger than his plane
+    about 12 degrees north near 0400R, while Hawk radar plotted a target moving north-west and then south-west from about
+    0508R to 0536R).'
+  origin: source_text
+  ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  pages: pp. 13-17
+  verification: verified
+- text: A separate report (IR-3-58) says that at 0900Z on 11 March a Pan American flight 509 DC-6B at 17,500 ft saw a radar
+    return first at 125 miles, about three times the return of a freighter and oblong, closing fast for about 50 miles; at
+    50 miles it looked exactly like a strong cumulus cell, and at 20 miles it dissipated although visibility was excellent
+    and nothing was sighted.
+  origin: source_text
+  ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  pages: p. 6
+  verification: verified
+- text: The log extracts record that an unidentified blip believed to be a weather balloon was picked up at 2045 on 9 March
+    between Albrook and Taboga, that a balloon had been released earlier that evening at about 1830R, and that a Braniff
+    flight sent to look at 0044 on 10 March reported negative sighting with radar showing it about 100 yards from the object.
+    The G-2 report says the weather-balloon idea was dropped after the Air Force said no balloons were in the air at that
+    time.
+  origin: source_text
+  ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  pages: p. 15, p. 17
+  verification: verified
+- text: 'Air Force comments in the file are attributed analyses: a disposition form of 24 March 1958 says data are too limited
+    but anomalous propagation is a strong possibility; a comment of 30 October 1958 says the first sighting suggests one
+    or more balloons, with a false target a very small possibility because a second radar locked on, and the second sighting
+    suggests a false target because of the erratic return and failed visual efforts. The scope operators in IR-4-58 said the
+    returns were easily distinguished from clouds.'
+  origin: source_text
+  ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  pages: p. 7, p. 11, p. 13
+  verification: verified
+- text: The record card has Probably Balloon ticked with Possibly Balloon crossed, a typed "FALSE TARGET" over the astronomical
+    boxes and a struck-through Other entry; its comment cites anomalous propagation and balloons. The card as copied does
+    not read as a plain "Unidentified"; Blue Book's case listing gives its own evaluation (see the analysis record).
+  origin: source_text
+  ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
+  pages: p. 1
+  verification: verified
+summary: 'From 2003 local on 9 March to 0208 on 10 March 1958 search and track radars in the Canal Zone followed two unidentified
+  targets about 100 yards apart over the Fort Kobbe area, at 2,000-10,000 ft, moving in a slow circle; radar crews reported
+  speeds from hovering to about 1,000 mph, site personnel briefly saw red and green lights, and plane sent to look saw
+  nothing. When a searchlight touched them the targets climbed from 2,000 to 10,000 ft in 5-10 seconds. A single target
+  was tracked on 10 March from 1012 to 1415, and a Pan American crew and Hawk radar had further contacts on 11 March. Air
+  Force comments in the file raise balloons, anomalous propagation and false targets.'
+privacy:
+  names_removed: true
+  note: Pilots and radar officers named on the reports are left out; only roles are given.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

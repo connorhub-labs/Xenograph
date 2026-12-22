@@ -2,9 +2,13 @@ id: bluebook-1957-11-30-new-orleans-louisiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 174, November 1957 list, entry 40
+  document: doc-bb-1957-11-30-new-orleans-file-5445
+  pages: frames 00331-00333
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 174, November 1957 list, entry 40
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 185
     item: file 5445
@@ -13,50 +17,169 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-31
     item: file 5445
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this microfilm roll at frames 00331-00333, read from the page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5445 New Orleans, Louisiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the NARA page images (record card and a two-page Coast Guard message with hand-written comments).
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for November 1957)
-    value: '1957-11-30'
-    precision: day
+    as_written: 2011S 30 NOV 57 (message); GMT 30/2011Z (card)
+    value: 1957-11-30T20:11-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+    note: The Coast Guard message uses the time zone letter S (six hours behind GMT) and a night sighting is described, so
+      20:11 local. The card's date-time group reads 30/2011Z, which would be 14:11 local; the card seems to have copied the
+      clock reading as Zulu.
+    candidates:
+    - value: 1957-11-30T20:11-06:00
+      as_written: 2011S 30 NOV 57
+      origin: source_text
+      ref: doc-bb-1957-11-30-new-orleans-file-5445
+      pages: frame 00333
+    - value: 1957-11-30T14:11-06:00
+      as_written: GMT 30/2011Z
+      origin: source_text
+      ref: doc-bb-1957-11-30-new-orleans-file-5445
+      pages: frame 00331
+  duration:
+    as_written: 20 min (message); 20 minutes (card); 12 min descending from 70 to 30 degrees
+    value: 20 min
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 174, November 1957 list, entry 40
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+    note: The card's comment gives the duration as 12 min; the message gives 12 min for the descent from 70 to 30 degrees
+      and 20 min for the whole observation.
 location:
-  as_written: New Orleans, Louisiana
+  as_written: from the Coast Guard station at South Pass West Jetty Range Front, 28-59N 89-09W; object bearing 270 degrees true at about 8 miles when it disappeared
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 174, November 1957 list, entry 40).
+  origin: source_text
+  ref: doc-bb-1957-11-30-new-orleans-file-5445
+  note: The card gives New Orleans, Louisiana. The report places the observers at the South Pass station at the mouth
+    of the Mississippi; a second station at Grand Isle (29-14N 90-00W) reported a red ball of fire at about 1,000 ft, bearing
+    250 degrees, at 2015S.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00333
+    verification: verified
+    note: The message lists three Coast Guard personnel at South Pass (names blacked out; ratings EN3, EN1 and one more not
+      read) and an independent report from a man at Grand Isle station. Names are left out.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 30 November 1957 at New Orleans, Louisiana, Blue Book
-  file 5445. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 3
+    as_written: one object that separated into three pieces
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+    note: One object at first; three pieces after it brightened and separated.
+  shape:
+  - term: round
+    as_written: round white object, est 8 inches diameter; largest piece 3 ft long, oblong; others round, 1.5 ft diameter
+    detail: A hand-written margin note on the message points out that a whole object of 8 inches could not break into a piece
+      3 ft long; the note is marked "inconsistent info".
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  light:
+  - color: white
+    source_term: white, then gold, then red, then orange
+    as_written: brilliant round white ... changing to gold then to red ... from white to orange
+    detail: Changing to gold and then red between 30 and 10 degrees altitude; dimmed at 10 degrees, then became brilliant
+      and separated.
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  - color: golden
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  - color: red
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  - color: orange
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  - behavior: color_change
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  motion:
+  - term: descending
+    as_written: gradually descending from 70 degrees altitude to 30 degrees alt in 12 min
+    detail: It was last seen at 8 degrees altitude, about 8 miles away. First sighting was at about 4,000 ft altitude, 4 to
+      5 miles away, bearing 255 degrees true.
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00333
+    verification: verified
+  - term: splitting_reported
+    as_written: separated into 3 pieces
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00331, frame 00333
+    verification: verified
+  size:
+    as_written: est 8 inches diameter (whole object); largest piece about 3 ft long
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-30-new-orleans-file-5445
+    pages: frame 00333
+    verification: verified
+    note: Apparent size estimates by the observers.
+details:
+- text: 'Weather at the station: clear, visibility 20 miles, wind north-north-west at 25 knots, temperature 46. The message
+    lists the observation as visual by Coast Guard personnel.'
+  origin: source_text
+  ref: doc-bb-1957-11-30-new-orleans-file-5445
+  pages: frame 00333
+  verification: verified
+- text: 'Hand-written Air Force comments (unsigned) on the message: at 255 degrees from South Pass the line of sight would
+    point almost directly at the lighthouse at Southwest Pass, so the light may have been the lighthouse or something else;
+    the whole object being 8 inches, two parts of it cannot be 1.5 ft across; except for the very long duration (12 min)
+    the object has all the descriptions and characteristics of a bolide. The card repeats the bolide remark, adds that
+    no check was made at the time of the report on duration or other data, and says "Analysis is unidentified".'
+  as_written: Analysis is unidentified
+  origin: source_text
+  ref: doc-bb-1957-11-30-new-orleans-file-5445
+  pages: frame 00331, frame 00333
+  verification: verified
+summary: 'About 20:11 local on 30 November 1957 Coast Guard personnel at the South Pass station, at the mouth of the Mississippi
+  south of New Orleans, watched a brilliant round white object, estimated 8 inches across, descend gradually from 70 to 30
+  degrees altitude over 12 minutes, turn gold and then red, dim, brighten and separate into three pieces (one oblong about
+  3 ft long, two round about 1.5 ft) before it vanished at 8 degrees about 8 miles away. A station at Grand Isle reported
+  a red ball of fire at 2015. The Air Force card notes that apart from its long duration the description fits a bolide and
+  lists the case as unidentified; margin notes flag inconsistent size figures and a possible lighthouse in line.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Coast Guard personnel named on the message are blacked out or left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 174, November 1957 list, entry 40
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the NARA case file page images on 2026-12-22

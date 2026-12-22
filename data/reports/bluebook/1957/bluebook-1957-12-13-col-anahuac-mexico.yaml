@@ -2,9 +2,13 @@ id: bluebook-1957-12-13-col-anahuac-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 177, December 1957 list, entry 19
+  document: doc-bb-1957-12-13-col-anahuac-file-5545
+  pages: pp. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 177, December 1957 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 189
     item: file 5545
@@ -13,50 +17,168 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-31
     item: file 5545
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org
+      copy, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5545 Col Anahuac, Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, questionnaire, Air Force reply, sketches and covering letter).
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for December 1957)
-    value: '1957-12-13'
-    precision: day
+    as_written: 9.35 A.M to 9.55 (questionnaire); 0940 to 0955 (covering letter); GMT 13/1535Z (card)
+    value: 1957-12-13T09:35-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 1, p. 3, p. 5, p. 7
+    verification: verified
+    note: The questionnaire and the first sketch say 0935, a second sketch and the letter say 0940; all end at 0955. The
+      card's GMT group 1535Z fits 0935 at six hours behind GMT (Mexican time assumed).
+    candidates:
+    - value: 1957-12-13T09:35-06:00
+      as_written: 9.35 A.M to 9.55
+      origin: source_text
+      ref: doc-bb-1957-12-13-col-anahuac-file-5545
+      pages: p. 3
+    - value: 1957-12-13T09:40-06:00
+      as_written: 0940 to 0955
+      origin: source_text
+      ref: doc-bb-1957-12-13-col-anahuac-file-5545
+      pages: p. 6, p. 7
+  duration:
+    as_written: 20-Minuts observation
+    value: 20 min
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 177, December 1957 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 1, p. 3
+    verification: verified
+    note: The covering letter's 0940-0955 would be 15 minutes; the observer and the card both say 20.
 location:
-  as_written: Col Anahuac, Mexico
+  as_written: Central Airport of Mexico City (observer's address in Col. Anahuac, Mexico D.F.)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 177, December 1957 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1957-12-13-col-anahuac-file-5545
+  note: The sketches give the airport's elevation as 7,340 ft and a position of 19-25-42 N, 99-05-19 W. A sketch note places
+    the objects over the airport tower.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: One observer wrote the report. The card says multiple witnesses; a margin note on the questionnaire and the covering
+      letter say others at the airport saw it too and that the Mexican Air Force saw it, with no number given.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 December 1957 at Col Anahuac, Mexico, Blue Book file
-  5545. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: from 15 to 20 aircrafts in various colors
+    value: 15-20
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: from the bottom, they were round
+    detail: The observer drew stacked ellipses and says they looked oblique (sideways, like spindles) and round from below.
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 3, pp. 5-6
+    verification: verified
+  - term: oval
+    as_written: oblique shape (sideways)
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 3, p. 6
+    verification: verified
+  light:
+  - behavior: glow
+    source_term: various colours, fluorescent
+    as_written: Various colors, fluorescent; like glass, very bright
+    detail: The observer says they were like objects with lights inside.
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 3, p. 6
+    verification: verified
+  motion:
+  - term: formation
+    as_written: random motion without apparent order
+    detail: Card wording; the observer drew them in stacked groups.
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 1, pp. 5-6
+    verification: verified
+  - term: slow_steady
+    as_written: moving very slowly, from West to East
+    detail: The sketch notes mention right turns and banking of about 45 degrees, and that in the last sketch the objects
+      gathered and disappeared in about a second, going straight up from the tower.
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 3, p. 6
+    verification: verified
+  sound: []
+  size:
+    as_written: 1/2" diameter (apparent); supposed to be 80 meters in diameter
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 3, p. 6
+    verification: verified
+    note: The first is an apparent size; the 80 metres is the observer's belief and is not measured.
+  altitude:
+    as_written: over 50,000 to 100,000 feet
+    value: 50,000-100,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-13-col-anahuac-file-5545
+    pages: p. 1, p. 3
+    verification: verified
+    note: The observer's estimate.
+details:
+- text: Clear sky, unlimited visibility, calm wind; seen with the naked eye over a busy airport in daylight. The observer
+    says nothing about it appeared in the press, radio or television.
+  origin: source_text
+  ref: doc-bb-1957-12-13-col-anahuac-file-5545
+  pages: p. 3
+  verification: verified
+- text: The observer wrote from Mexico City to the Pentagon on 14 December 1957 with sketches. The Air Force replied on 15
+    January 1958 that it had no notice of anything unusual from radar, flight or military units in the area at that time.
+  origin: source_text
+  ref: doc-bb-1957-12-13-col-anahuac-file-5545
+  pages: p. 4, p. 7
+  verification: verified
+- text: 'An unsigned handwritten note at the foot of the Air Force routing sheet gives an identification hypothesis: probably
+    misinterpretation of conventional phenomena such as swirling cloud or wind dust devils, with the colours due to the
+    interplay of light from the early morning sun. A different hand on a sketch sheet asks whether coloured balloons were
+    released for a Mexican holiday.'
+  origin: source_text
+  ref: doc-bb-1957-12-13-col-anahuac-file-5545
+  pages: p. 4, p. 6
+  verification: verified
+- text: The record card is typed "UNIDENTIFIED" under Other and the Unknown box is ticked; its comment says the case is listed
+    as unidentified.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1957-12-13-col-anahuac-file-5545
+  pages: p. 1
+  verification: verified
+summary: 'Between about 9:35 and 9:55 on the morning of 13 December 1957 a private observer near Mexico City''s central airport
+  watched 15 to 20 brightly coloured, oblique or round objects, drawn as stacked ellipses, for about 20 minutes in a clear
+  sky. The observer put them at 50,000-100,000 ft, moving slowly west to east, banking, and at the end gathering and vanishing
+  upward over the tower; others, including the Mexican Air Force, were said to have seen them. The Air Force replied that
+  it had no other notice of them. A handwritten file note suggests cloud or dust devils lit by the early sun; the card is
+  marked UNIDENTIFIED.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name and address are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 177, December 1957 list, entry 19
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

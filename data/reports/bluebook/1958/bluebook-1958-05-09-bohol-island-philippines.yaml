@@ -2,9 +2,13 @@ id: bluebook-1958-05-09-bohol-island-philippines
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 187, May 1958 list, entry 6
+  document: doc-bb-1958-05-09-bohol-island-file-5800
+  pages: pp. 1-2
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 187, May 1958 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 197
     item: file 5800
@@ -13,50 +17,119 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-32
     item: file 5800
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org
+      copy, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5800 Bohol Island, Philippines
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (CIRVIS teletype, record card and analyst's hand-written notes).
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for May 1958)
-    value: '1958-05-09'
-    precision: day
+    as_written: GMT 09/0305Z (card); CIRVIS report at 0305Z
+    value: 1958-05-09T11:05+08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 187, May 1958 list, entry 6
-    verification: verified_ocr
+    origin: computed
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 1, p. 2
+    verification: verified
+    note: Converted from the Zulu group to Philippine time (eight hours ahead of GMT). The teletype's own group is partly
+      illegible.
+  duration:
+    as_written: 90 seconds (card); "falling for 9?" seconds (teletype, last digit illegible); a margin note says 1 1/2 minutes
+    value: 90 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Bohol Island, Philippines
+  as_written: Bohol Island, Philippines (in the direction of and over Bohol Island)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 187, May 1958 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1958-05-09-bohol-island-file-5800
+  note: Seen from an airliner in flight; the pilot's own position is not given.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 2
+    verification: verified
+    note: A pilot on a Philippine Air Lines flight. A hand-written note on the first page reads "Witness" but gives no number.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 9 May 1958 at Bohol Island, Philippines, Blue Book file
-  5800. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 1
+    verification: verified
+  light:
+  - behavior: glint
+    source_term: bright metallic reflection
+    as_written: because of what appeared to be the reflection of the sun brightness from a metallic surface
+    origin: source_text
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: descending
+    as_written: falling from sky; spinning
+    detail: Already falling when first seen; fell for about 90 seconds and entered a thick cloud layer, after which the pilot
+      lost sight of it. It left a trail of smoke behind. The pilot could not identify it definitely as an plane.
+    origin: source_text
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 1, p. 2
+    verification: verified
+  altitude:
+    as_written: approximately 1?,??? feet or less
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 2
+    verification: verified
+    note: The digits of the altitude are partly illegible on the page image (first digit read as 1); the pilot's estimate
+      of the object's altitude when first seen.
+details:
+- text: The teletype says local investigation failed to disclose any missing plane and that the Weather Bureau knew of
+    no balloon or other equipment of theirs that might have been involved; the Civil Aeronautics Administration was notified.
+    It was passed to Air Defense Command and USAF as of possible interest.
+  origin: source_text
+  ref: doc-bb-1958-05-09-bohol-island-file-5800
+  pages: p. 2
+  verification: verified
+- text: 'Hand-written analyst notes in the file (unsigned) say very little is available to go on; the report was not made
+    according to the prescribed regulation (AFR 200-2, para. 15); it gives no azimuths, elevations, directions or bearings
+    of the object, and no heading or speed of the pilot''s plane; there are no reports from radar, military, civil or
+    other sources in the area; and "Insuff Data". Another note says that if the duration was 1 1/2 minutes the rate of descent
+    tends to rule out a balloon and astronomical objects, and that a reflection from a metallic surface and slow speed suggest
+    an plane, "as borne out by many similar reports". The end of the last line is faint.'
+  origin: source_text
+  ref: doc-bb-1958-05-09-bohol-island-file-5800
+  pages: p. 2
+  verification: verified
+- text: The record card is typed "UNIDENTIFIED" under Other and in the comment, and the Unknown box is ticked.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1958-05-09-bohol-island-file-5800
+  pages: p. 1
+  verification: verified
+summary: 'Around 0305Z on 9 May 1958 (about 11 a.m. Philippine time) a pilot on a Philippine Air Lines flight saw an object
+  falling from the sky over Bohol Island, spinning and trailing smoke; it looked like the sun reflecting from a metal surface
+  and went into a thick cloud layer after about 90 seconds. Local checks found no missing plane or Weather Bureau balloon.
+  Hand-written Air Force notes call the data insufficient, and the card is marked UNIDENTIFIED.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilot is not named in the copy.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military Air/Vis.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 187, May 1958 list, entry 6
-  verification: verified_ocr
-  as_written: Military Air/Vis
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
