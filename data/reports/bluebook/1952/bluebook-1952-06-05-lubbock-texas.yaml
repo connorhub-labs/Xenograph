@@ -2,9 +2,13 @@ id: bluebook-1952-06-05-lubbock-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 14
+  document: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frames 00556-00563 (case file pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 14
+    note: 'Blue Book''s case listing: date, place and evaluation (Unidentified).'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1255
@@ -13,50 +17,193 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1255
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll; opened and read on the page images (see the case-file document). File number read
+      in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1255 Lubbock, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (frames 00556-00563 of roll 10): record card, Air Intelligence Information Report
+    IR-3-52, teletype, sketch.'
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for June 1952)
-    value: '1952-06-05'
-    precision: day
+    as_written: 2300 hours CST, 5 June 1952 (report) / 2330 hrs (teletype)
+    value: 1952-06-05T23:00-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00558, 00562
+    verification: verified
+    candidates:
+    - as_written: 2300 hours to 2345 hours CST
+      value: 1952-06-05T23:00-06:00
+      origin: source_text
+      ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+      pages: frame 00558 (report para. 1)
+      verification: verified
+    - as_written: 2330 HRS 5 JUN 52
+      value: 1952-06-05T23:30-06:00
+      origin: source_text
+      ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+      pages: frame 00562 (teletype)
+      verification: verified
+    note: The report gives a window of 2300 to 2345; the teletype gives 2330 as the time.
+  duration:
+    as_written: 1 1/2 to 3 minutes per object; objects seen over about 45 minutes
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 14
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00558, 00562
+    verification: verified
+    note: Each object crossed in 1.5 to 3 minutes (teletype and report); the report says the objects were seen over a period
+      of 45 minutes and one was held under observation for two minutes.
 location:
-  as_written: Lubbock, Texas
+  as_written: Lubbock, Texas (observation at 33 deg 34 N, 102 deg 48 W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  note: Seen from the observers' home in the city; objects first appeared due north of the observation point. (Read on frames
+    00558, 00561, 00562.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two observers
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00557, 00558
+    verification: verified
+    note: Two private civilians, interviewed by the wing intelligence officer; names blacked out on the copy.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 June 1952 at Lubbock, Texas, Blue Book file 1255.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'At 2300 to 2345 hours (the teletype says 2330) on 5 June 1952 two private civilians at Lubbock, Texas, saw eight
+  spherical objects, each about six inches across by comparison with a bright star and giving a steady yellow glow, cross
+  the sky in straight, level flight: seven from north to south and one from south to north, each in about 1.5 to 3 minutes,
+  two of them together in trail. They estimated 40,000 feet or more, heard no sound and used the naked eye and 7x35 binoculars.
+  The Reese AFB wing intelligence officer interviewed them; B-25 type planes and a C-47 type were in the area. The file''s
+  reporting rating is printed G-3, with ''Unk'' written in the margin.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The two observers are private persons named on the copies; the names are blacked out and are left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 14
-  verification: verified_ocr
+- text: Seen with the naked eye and through 7x35 binoculars; through the binoculars the objects looked the same as with the
+    naked eye.
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frame 00558
+  verification: verified
+- text: 'Weather at 2330 as reported: temperature 69, no ceiling, visibility 15 miles or more, scattered clouds at 12,000
+    and 25,000 ft, calm winds.'
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frame 00558
+  verification: verified
+- text: Before the sighting the observers had picked out two B-25 type planes and one DC-3 type plane at high altitude. The
+    report says Reese AFB operations showed B-25 type planes in the area at 1926, 2001, 2223 and 2231 hours CST, and that
+    a C-47 type plane left Reese at 2037 'which could have been mistaken for a DC-3'.
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frame 00558
+  verification: verified
+- text: The report says no known meteorological activity or condition accounted for the sighting, no physical evidence existed,
+    no interception was attempted, and one B-25 type plane landed at Reese at 2329 and another at 2341.
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frame 00559
+  verification: verified
+- text: 'Delay in reporting: one observer''s first report was a letter addressed to the base commander, who was on leave;
+    the wing intelligence officer interviewed both observers under AFL 200-5 of 29 April 1952. The report is dated 21 June
+    1952.'
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frames 00557, 00563
+  verification: verified
+- text: The preparing officer's comments call both observers well educated, of high mental ability in the officer's words,
+    and very sincere in their efforts to cooperate.
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frame 00559
+  verification: verified
+- text: The report's cover form carries the printed evaluation entry G-3 (as read; the form field is a source/information
+    rating) and a handwritten 'Unk' in the margin. Page 3 of a 1968 memorandum in the run discusses this case as 'unknown'
+    and says the estimate of six-inch objects at 40,000 feet was not followed up.
+  origin: source_text
+  ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+  pages: frames 00557, 00560
+  verification: verified
+  note: The memorandum page is a later review, attributed to its author; it is not part of the report.
+features:
+  object_count:
+    as_written: eight (8) unidentified flying objects
+    value: 8
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00557, 00558
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: spherical in shape with no apparent tail surfaces or exhaust
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00558, 00562
+    verification: verified
+  light:
+  - color: yellow
+    behavior: steady
+    as_written: constant yellow glow that was quite bright in color
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00558, 00562
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight and level flight
+    detail: Seven crossed from north to south, one from south to north; the last two veered sharply to the south-east; two
+      flew together in trail about 100 yards apart.
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00558, 00562, 00563
+    verification: verified
+  - term: formation
+    as_written: two which appeared together in a trail formation
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frame 00558
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound connected with any of the objects
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frame 00558
+    verification: verified
+  size:
+    as_written: approximately six inches in diameter
+    value: apparent size about 6 in across
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frame 00558
+    verification: verified
+    note: Apparent size by the observer's comparison with a very bright star such as Jupiter, 'a little bit larger'; not a
+      measured size.
+  altitude:
+    as_written: approximately 40,000 feet
+    value: about 40,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-05-lubbock-texas-file-1255
+    pages: frames 00558, 00562
+    verification: verified
+    note: Estimate by comparison with a B-36 type plane that often flies over Lubbock; the teletype says 'above 40,000 ft'.
