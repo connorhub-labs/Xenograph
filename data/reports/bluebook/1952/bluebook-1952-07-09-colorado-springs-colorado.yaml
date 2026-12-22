@@ -2,9 +2,13 @@ id: bluebook-1952-07-09-colorado-springs-colorado
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 47, July 1952 list, entry 38
+  document: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+  pages: frames 279-285
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 47, July 1952 list, entry 38
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 56
     item: file 1405
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1405
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll at frames 279-285; read on the page images. It is matched to the listing by place
+      and date, not by a file number written on the pages.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1405 Colorado Springs, Colorado
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (report summary, two observer reports, teletype). No record card was among the readable
+    frames.
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for July 1952)
-    value: '1952-07-09'
-    precision: day
+    as_written: 1245 MST, 9 July 1952 (approximately 1245)
+    value: 1952-07-09T12:45-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 47, July 1952 list, entry 38
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 279, 280, 282, 285
+    verification: verified
+  duration:
+    status: conflicting
+    as_written: 12 minutes (first observer and the summary page); 4 minutes (second observer's report)
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    verification: verified
+    candidates:
+    - value: 12 min
+      origin: source_text
+      ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+      note: First observer's report (frame 280), the teletype (frame 285) and the summary page (frame 279).
+    - value: 4 min
+      origin: source_text
+      ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+      note: 'Second observer''s report (frame 282): "Four (4) minutes".'
 location:
-  as_written: Colorado Springs, Colorado
+  as_written: about one mile north of Ent AFB, Colorado Springs, Colorado (38 52 N, 104 48 W), looking north-west
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 47, July 1952 list, entry 38).
+  origin: source_text
+  ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+  note: Frames 279, 280, 282, 285.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 279, 280, 282
+    verification: verified
+    note: Two Air Force majors, rated pilots, and the wife of one; the summary says the first major saw it first from his car
+      on the way to work, then the second major and his wife came out of their home and all viewed it through a four-power rifle scope.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 9 July 1952 at Colorado Springs, Colorado, Blue Book
-  file 1405. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 280, 282
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: first observer, "one-half of a conventional air foil with a thick leading edge and a chopped-off trailing edge"; second observer, "Possible rectangular"
+    detail: 'The two descriptions differ. First observer: luminous white, about half an inch long and three-sixteenths of an inch wide at arm''s length (as an object extended at arm''s length), no apparent wings, tail or means of control. Second observer: silver on one side and dark on the other, as large as a thumbnail at arm''s length, distance estimated at twenty miles.'
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 280, 282
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: Slow and erratic; Erratic as if the object were cork-screwing through the air
+    detail: First observer; at times it appeared as a black dot, which he took to mean it had veered away from his line of sight. It gradually disappeared. The second observer says it appeared to flutter, steadied while gaining altitude, then departed to the north at steady high speed, assuming high speed just before disappearing.
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 280, 282, 284, 285
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: 'Sound: None'
+    detail: No trail, exhaust or means of drive apparent in either account.
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 280, 282
+    verification: verified
+  altitude:
+    as_written: 'first observer: if the object were 100 feet in diameter, about 30,000 feet and 15 to 20 miles; second observer: greater than 20,000 feet'
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+    pages: frames 282, 284
+    verification: verified
+    candidates:
+    - value: about 30,000 ft (conditional on an assumed 100 ft diameter)
+      origin: source_text
+      ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+      note: First observer, frame 284.
+    - value: greater than 20,000 ft
+      origin: source_text
+      ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+      note: Second observer, frame 282.
 details:
-- text: 'Observer column: Military.'
+- text: Observed visually and through a four-power rifle scope.
+  origin: source_text
+  ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+  pages: frames 280, 282, 285
+  verification: verified
+- text: 'The first observer is described as a senior pilot on flying status with nine years'' flying experience and ten and
+    a half years in the Air Force, assigned to the Director of Budget, Air Defense Command; the second as a senior pilot assigned
+    to Personnel Services, Air Defense Command. Weather: 1/10 cloud with none behind the object, light variable winds up to
+    10,000 ft from about 200 degrees, westerly above 14,000 ft (from a Peterson Field weather forecaster); the second report
+    says clouds were estimated at 15,000 ft. No physical evidence; interception not applicable. A B-29 was flying east at about
+    12,000 ft shortly before the sighting.'
+  origin: source_text
+  ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+  pages: frames 281, 283, 285
+  verification: verified
+- text: The summary page (prepared by a major, 13 July 1952; source "Two Rated USAF Pilots"; evaluation box empty) lists two
+    exhibits, the statement of the first major and the statement of the second major and his wife.
+  origin: source_text
+  ref: doc-bb-1952-07-09-colorado-springs-colorado-file-1405
+  pages: frame 279
+  verification: verified
+- text: 'Observer column of the case listing: Military.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 47, July 1952 list, entry 38
   verification: verified_ocr
   as_written: Military
+summary: 'At about 12:45 p.m. MST on 9 July 1952, an Air Force major driving to work at Air Defense Command, Ent AFB, saw one
+  luminous white object that resembled half of an airfoil; a second major and his wife joined him and all watched through
+  a four-power rifle scope. The first major timed it at 12 minutes, slow and erratic as if corkscrewing, with no trail or
+  sound, gradually disappearing to the north-west at about 45 degrees elevation; the second major''s report calls it
+  rectangular, silver on one side and dark on the other, fluttering, then climbing and leaving north at high speed in
+  4 minutes.'
+privacy:
+  names_removed: true
+  note: The observers' names and the home address are blacked out on the copy or left out here; they stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
