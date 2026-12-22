@@ -2,8 +2,8 @@ id: bluebook-1952-06-19-goose-afb-labrador
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 25
+  document: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+  pages: frames 00933, 00934, 00936
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
@@ -13,46 +13,54 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1308
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
+      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
+      page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1308 Goose AFB, Labrador
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: the record card, report IR-25-52 and a page of notes with the
+    report retyped. Frame 00935 in the run is a different Goose Air Base case of 21 June and is not used here.'
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for June 1952)
-    value: '1952-06-19'
-    precision: day
+    as_written: 0607Z on 19 Jun 52
+    value: '1952-06-19T06:07:00+00:00'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 25
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00934, 00936
+    verification: verified
+    note: Greenwich time as given. The card's time group is faint and reads as ending 0670.
+  duration:
+    as_written: one minute
+    value: 1 min
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00933, 00934
+    verification: verified
 location:
-  as_written: Goose AFB, Labrador
+  as_written: Goose Air Base, Labrador; object about 5 miles east-north-east at 60 degrees, seen from 3 to 4 miles north of
+    the base facing south-east
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+  note: Read on frame 00934 of the case-file document.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00934, 00936
+    verification: verified
+    note: One visual observer, an Air Force second lieutenant; the radar operators of the ground controlled approach unit
+      are not counted.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 19 June 1952 at Goose AFB, Labrador, Blue Book file
-  1308. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
 - text: 'Observer column: Military (RADAR).'
   origin: extracted
@@ -60,11 +68,105 @@ details:
   pages: PDF p. 44, June 1952 list, entry 25
   verification: verified_ocr
   as_written: Military (RADAR)
+- text: The report (IR-25-52) is from the Directorate of Intelligence, North East Air Command, dated 25 June 1952 with 22
+    June as the date of information; the source is the commanding officer of Goose Air Base. Its Evaluation box reads "F-0"
+    as read (a rating of source and information). Weather and atmospheric conditions were not mentioned by the source.
+  as_written: F-0
+  origin: source_text
+  ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+  pages: frame 00934
+  verification: verified
+- text: The card's conclusion box has Unknown circled. Its comments say several planes were in the area but the blip was stationary,
+    and that the visual sighting could have been the sun reflecting off ice clouds. The report's own comment by the preparing
+    officer and the note page add suggestions; they are kept as a separate analysis.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+  pages: frames 00933, 00934, 00936
+  verification: verified
+- text: The summary table of 15-22 June 1952 sightings (frame 00738, in another file) lists Goose AFB, Labrador, observer
+    Military (RADAR), evaluation UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+  pages: frame 00738
+  verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: The ground controlled approach unit reported, in the east quadrant of its search scope, a target exactly 5 miles
+    away from about 0425 to 0618, which had to be below 4,000 ft because of the limits of the set. Planes were in the area
+    but this target stayed in the same place at all times; its blip was about the size of a C-54's and would momentarily enlarge
+    and then return to its original size. The record card marks ground-radar as well as ground-visual observation.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 25
-    verification: verified_ocr
+  - ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00933, 00934, 00936
+    verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00933, 00934
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: a red light
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frame 00934
+    verification: verified
+  light:
+  - color: red
+    as_written: One red light moving in a wobbly manner which turned white and disappeared
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00933, 00934
+    verification: verified
+  - color: white
+    as_written: turned white
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00933, 00934
+    verification: verified
+  - behavior: color_change
+    as_written: a red light ... which turned white
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frame 00934
+    verification: verified
+  motion:
+  - term: wobbling
+    as_written: moving in a wobbly manner
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frames 00933, 00934
+    verification: verified
+  - term: transit
+    as_written: traveling from NE to SW
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frame 00934
+    verification: verified
+  size:
+    as_written: comparable to the size of the planet Venus
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-19-goose-afb-labrador-file-1308
+    pages: frame 00934
+    verification: verified
+    note: The observer's own comparison; no dimension.
+summary: At 0607Z on 19 June 1952 an Air Force second lieutenant 3-4 miles north of Goose Air Base, Labrador, saw for about
+  a minute a red light, about the size of Venus, about 5 miles east-north-east, moving in a wobbly way from north-east to
+  south-west; it turned white and vanished. The ground controlled approach radar showed one target exactly 5 miles out below
+  4,000 ft from about 0425 to 0618 that stayed in place while its blip sometimes grew and shrank, with other planes in the
+  area. The record card has Unknown circled; the case listing evaluates it as Unidentified (radar).
+privacy:
+  names_removed: true
+  note: The observer is named in the report; the name is left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

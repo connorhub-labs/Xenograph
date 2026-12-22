@@ -2,8 +2,8 @@ id: bluebook-1952-06-18-columbus-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 19
+  document: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+  pages: frames 00886-00894
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
@@ -13,43 +13,131 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1302
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
+      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
+      page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1302 Columbus, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a faint record card, the squadron teletype, covering letter, and
+    the two-part Air Intelligence Information Report.'
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for June 1952)
-    value: '1952-06-18'
-    precision: day
+    as_written: approximately 9 A.M. CST, 18 June 1952
+    value: 1952-06-18T09:00-06:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00887, 00891, 00893
+    verification: verified
+  duration:
+    as_written: several seconds
+    value: several seconds
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00886, 00887, 00891
+    verification: verified
+    note: Stationary for several seconds, then moved up and north and vanished almost instantly.
 location:
-  as_written: Columbus, Wisconsin
+  as_written: Section 19, Township of Columbus, Columbus, Wisconsin; 89 degrees 4 minutes W, 43 degrees 28 minutes N
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+  note: Read on frames 00888, 00891, 00893 of the case-file document.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00891, 00893
+    verification: verified
+    note: One civilian observer; no knowledge of him, so his rating is 6-F.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 June 1952 at Columbus, Wisconsin, Blue Book file
-  1302. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00886, 00891
+    verification: verified
+  shape:
+  - term: crescent
+    as_written: crescent shaped object, resembling a new moon in size and shape
+    detail: The Part II report adds that it was not like conventional airplanes.
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00887, 00891, 00893
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: remain motionless for several seconds
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frame 00891
+    verification: verified
+  - term: rapid_departure
+    as_written: then move up and North, vanishing almost instantaneously
+    detail: The object moved north and was at a lower altitude than two jet planes flying in the vicinity.
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00891, 00893
+    verification: verified
+  altitude:
+    as_written: lower than two jet planes in the same vicinity
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+    pages: frames 00891, 00893
+    verification: verified
+    note: No figure is given.
+details:
+- text: No vapor trail was seen. The observer saw two jet-type planes in the same vicinity (to the south-south-west, he later
+    said) and reported that the object was lower.
+  origin: source_text
+  ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+  pages: frames 00891, 00894
+  verification: verified
+- text: 'The report reached the squadron only on 24 June 1952; no interception or identification action was taken because
+    of the delay. On 18 June jet planes of the unit were flying local and camera gunnery missions. Weather: clear sky, visibility
+    at least 15 miles, wind north-north-west at 18 mph, temperature in the high 70s; no meteorological or solar disturbance
+    accounted for it; no physical evidence.'
+  origin: source_text
+  ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+  pages: frames 00888, 00889, 00893, 00894
+  verification: verified
+- text: The Part I form was prepared by a first lieutenant of the squadron and dated 26 June 1952. Its header gives the date
+    of information as 13 June 1952 as read, while the summary, the teletype and Part II all say 18 June; the teletype also
+    carries a handwritten "Unk" and "18 June".
+  as_written: Unk
+  origin: source_text
+  ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+  pages: frames 00887, 00891
+  verification: verified
+- text: The record card's conclusion boxes cannot be read; the case listing evaluates the case as Unidentified (see the separate
+    analysis).
+  origin: source_text
+  ref: doc-bb-1952-06-18-columbus-wisconsin-file-1302
+  pages: frame 00886
+  verification: verified
+summary: At about 9 a.m. on 18 June 1952 a civilian at Columbus, Wisconsin, saw one crescent-shaped object, about the size
+  and shape of a new moon, hold still for several seconds and then move up and north and vanish almost at once. He saw two
+  jet planes nearby and said the object was lower and left no vapor trail. His report reached the 126th Fighter-Interceptor
+  Squadron at Truax Field only on 24 June, so nothing was done at the time; the squadron's jets had been on local and camera
+  gunnery flights that day. Blue Book's case listing evaluates it as Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer's name is blacked out on the copies and left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

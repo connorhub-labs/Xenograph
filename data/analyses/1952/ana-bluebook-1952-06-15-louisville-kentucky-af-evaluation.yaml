@@ -10,9 +10,10 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing. The reasoning, where the case file gives any, is
+  in the file's papers, which were read in part on page images (see the case-file document).
 evidence_docs:
+- doc-bb-1952-06-15-louisville-file-1285
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
@@ -32,10 +33,22 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: The wing intelligence report in the case file has "Unk?" written in the margin by its title; its Evaluation box reads
+    "F-6" as read, which rates the source and information rather than the sighting.
+  as_written: Unk?
+  evidence:
+  - ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  bearing: supports
+  verification: verified
+limitations: The listing gives the evaluation without reasons and was read by a model from page images. The case-file pages
+  cited were read on page images of a microfilm copy and are faint in places.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; points added from the case file page
+    images on 2026-12-21
+  updated: '2026-12-21'
