@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 73 | 43 | 119 | 341 |
+| [Books](#books) | 1 | 2 | 103 | 73 | 44 | 119 | 342 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 126 | 53 | 197 | **529** |
+| **All** | 2 | 6 | 145 | 126 | 54 | 197 | **530** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -91,6 +91,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Flying Saucers—Serious Business* (`doc-edwards-1966-flying-saucers-serious-business`) | Frank Edwards | 1966 | Pages or parts checked | [Campinas "silver rain", Brazil](events/campinas-1954.md); [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
 | *Incident at Exeter: The Story of Unidentified Flying Objects Over America Today* (`doc-fuller-1966-incident-at-exeter`) | John G. Fuller | 1966 | Pointer only | [Exeter, New Hampshire, 3 September 1965](events/exeter-1965.md) |  |
 | *Jacques Vallée, Challenge to Science* (`doc-vallee-1966-challenge-to-science`) | Jacques Vallée | 1966 | Known second-hand | [French wave of reports](events/france-wave-1954-autumn.md) |  |
+| *Olsen, The Reference for Outstanding UFO Reports (1966), section 3, p. 101: Norwich, New York* (`doc-olsen-1966-reference-outstanding-ufo-reports`) | Fred Olsen | 1966 | Known second-hand | [Norwich and Binghamton, New York, July-August 1964](events/norwich-binghamton-1964.md) |  |
 | *The Interrupted Journey* (`doc-fuller-1966-interrupted-journey`) | John G. Fuller | 1966 | Pointer only | [Betty and Barney Hill, New Hampshire, 19-20 September 1961: the Route 3 sighting and its retellings](events/hill-1961.md) |  |
 | *My Encounter with the UFO* (`doc-michalak-1967-my-encounter-with-the-ufo`) | Stefan Michalak | 1967 | Pointer only | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
 | *Problems of Journalism: Proceedings of the American Society of Newspaper Editors, 1967 (panel "The UFOs: What Goes on Here?", 22 April 1967)* (`doc-asne-1967-problems-of-journalism`) | American Society of Newspaper Editors | 1967 | Not located | American Society of Newspaper Editors UFO panel, 22 April 1967 (`evt-asne-ufo-panel-1967-04-22`); [Willow Grove, Pennsylvania, 21 May 1966: a pilot and passenger see a domed disc](events/willow-grove-pennsylvania-1966-05-21.md) |  |
