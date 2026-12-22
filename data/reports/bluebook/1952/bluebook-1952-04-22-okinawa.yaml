@@ -2,9 +2,13 @@ id: bluebook-1952-04-22-okinawa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 27
+  document: doc-bb-1952-04-22-okinawa-file-1144
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 27
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1144
@@ -13,50 +17,157 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1144
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1144 Okinawa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the relevant pages of Air Intelligence Information Report IR-131-52).
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for April 1952)
-    value: '1952-04-22'
-    precision: day
+    as_written: "Approximately 2100-2200 hours 22 April 1952 (record card: local 2100, GMT 22/1200)"
+    value: 1952-04-22T21:00+09:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 27
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 1, p. 3
+    verification: verified
+    note: Okinawa was on +9 hours; the card's GMT line (1200) is consistent. The report gives a one-hour window, the card
+      gives 2100.
+  duration:
+    as_written: 10 min (record card)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+    candidates:
+    - value: 10 min
+      as_written: 10 min
+      origin: source_text
+      ref: doc-bb-1952-04-22-okinawa-file-1144
+      pages: p. 1
+    - value: about 7 min
+      as_written: first object, then two more one minute later, then two more five minutes after that (computed from the report text)
+      origin: computed
+      ref: doc-bb-1952-04-22-okinawa-file-1144
+      pages: p. 3, p. 4
+    note: The report text gives no total duration for this observation; the 10 minutes in the report belong to a separate 5
+      April observation at Kadena on the same page.
 location:
-  as_written: Okinawa
+  as_written: near the MATS passenger terminal, Naha Air Force Base, Okinawa
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1952-04-22-okinawa-file-1144
+  note: Seen during a practice alert (blackout) by a bomber crew waiting for a flight home on rotation.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 3, p. 4
+    verification: verified
+    note: Four crew members were interrogated (a captain, a first lieutenant, an airman first class, a technical sergeant); three
+      other first lieutenants of the crew saw it but were transferred and not interrogated. Reported at the time to the officer
+      of the day by a first lieutenant of the crew.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 22 April 1952 at Okinawa, Blue Book file 1144. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 5
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+    candidates:
+    - value: 3
+      as_written: Number of objects 3 (record card)
+      origin: source_text
+      ref: doc-bb-1952-04-22-okinawa-file-1144
+      pages: p. 1
+    - value: 5
+      as_written: one object, then two, then two more (air intelligence report)
+      origin: source_text
+      ref: doc-bb-1952-04-22-okinawa-file-1144
+      pages: p. 3, p. 4
+  shape:
+  - term: ellipsoid
+    as_written: elliptical in shape, approximately 2-3 feet long
+    detail: An apparent size as judged from the ground.
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: white
+    as_written: brilliant white light that blinked at regular interval of one or two seconds
+    detail: Described as similar to the running lights of conventional aircraft.
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: transit
+    as_written: from East to West in approximately 5-10 seconds, estimated speed 1000 knots, straight and level
+    detail: The first object flew alone, two more in formation a minute later and two more five minutes after that, all on the
+      same course. The record card says course W and describes the objects as maneuvering erratically; the report says straight
+      and level and does not mention erratic movement for this observation.
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: noiseless; no trail of sparks or flame
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 4
+    verification: verified
+  altitude:
+    as_written: approximately 1000-1500 feet beneath overcast
+    value: 1,000-1,500 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-22-okinawa-file-1144
+    pages: p. 3
+    verification: verified
+details:
+- text: 'Weather: overcast of haze at 2,000 ft, light wind from the north-north-east.'
+  origin: source_text
+  ref: doc-bb-1952-04-22-okinawa-file-1144
+  pages: p. 3
+  verification: verified
+- text: 'The observation is one item in a debriefing report on a B-29 combat crew returned from the Korean theatre (Air Intelligence
+    Information Report IR-131-52, 66th Bombardment Squadron intelligence, report dated 22 August 1952, crew debriefed 1 August
+    1952, evaluation B-2 for the combat-crew information). The same debriefing records a separate observation at Kadena Air
+    Force Base on 5 April 1952 (about 2400 hours, one light at about 20,000 ft, erratic high-speed manoeuvres, 10 minutes,
+    by four crew members); that observation is not part of this report. Pages 5-7 of the scan are unrelated debriefing items.'
+  origin: source_text
+  ref: doc-bb-1952-04-22-okinawa-file-1144
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: The record card has the conclusion box "Unknown" ticked. The file gives no stated reasoning.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-22-okinawa-file-1144
+  pages: p. 1
+  verification: verified
+summary: 'Between about 9 and 10 p.m. on 22 April 1952 a B-29 crew waiting at Naha Air Force Base, Okinawa, for a flight home
+  saw, during a blackout practice alert, five elliptical objects about 2-3 ft long (apparent) cross from east to west one
+  after another (one, then two a minute later, then two five minutes later), each a blinking brilliant white light, noiseless,
+  straight and level at about 1,000-1,500 ft under a 2,000 ft overcast, each taking 5-10 seconds, at an estimated 1,000
+  knots. The record card says 3 objects, 10 minutes, erratic, and marks it Unknown. Blue Book file 1144.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The debriefing names the crew and the officer who reported it; the names are blacked out in part and are left out
+    here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 27
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
