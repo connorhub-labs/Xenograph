@@ -2,9 +2,13 @@ id: bluebook-1952-07-20-lavalotto-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 1
+  document: doc-bb-1952-07-20-lavallette-file-1504
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 53, July 1952 list, entry 1
+    note: Blue Book's own case listing (the original index entry).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 62
     item: file 1504
@@ -13,50 +17,133 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1504
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1504 Lavalette, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (report form, covering letter and the observer's two-page account). The listing
+    spells the place Lavalotto; the file says Lavalette.
+category: aerial
 observed:
   start:
-    as_written: 20 (under the heading for July 1952)
-    value: '1952-07-20'
-    precision: day
+    as_written: approx 12:20-12:25 a.m. [20 July 1952] (night of 19-20 July)
+    value: 1952-07-20T00:20-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified
+    note: Eastern Daylight Time assumed from the New Jersey location.
+  duration:
+    as_written: 5-6 min total
+    value: 5-6 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified
 location:
-  as_written: Lavalotto, New Jersey
+  as_written: from the boardwalk at Lavallette, New Jersey, looking out over the ocean
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 53, July 1952 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1952-07-20-lavallette-file-1504
+  note: The Part I form gives the area as Lavalette; the listing's Lavalotto reads as a mis-transcription of the same place.
+    Case file p. 1, p. 3.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 2
+    verification: verified
+    note: The observer and a companion.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 July 1952 at Lavalotto, New Jersey, Blue Book file
-  1504. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Shortly after midnight on 20 July 1952 a university chemistry professor and a companion on the boardwalk at Lavallette,
+  New Jersey, watched two round orange-yellow lights, silent, for 5-6 minutes. One moved north just offshore, both turned
+  west over the coast and circled, then circled tighter out to sea and faded; the second vanished over the shoreline, the
+  first in the west. The observer first compared them to balloons with lanterns but said the colour and circling did not fit.
+  The Eastern Air Defense Force forwarded the account on 5 August 1952.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out or private persons and are left out; officers are named only by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 1
-  verification: verified_ocr
+- text: The report form says the account came to the Eastern Air Defense Force through the aviation editor of a Newark newspaper;
+    the observer, a university chemistry professor, asked that his name be used only for the files. The form's summary says
+    the motion gave an impression of directed control and that the lights did not resemble any known plane.
+  origin: source_text
+  ref: doc-bb-1952-07-20-lavallette-file-1504
+  pages: p. 1, p. 2
+  verification: verified
+- text: The observer's note says the lights at first resembled pilot balloons carrying candle lanterns, but the reddish colour
+    and circular course did not fit that; the silent, rapid climb to high altitude did not resemble a known plane or dirigible.
+  origin: source_text
+  ref: doc-bb-1952-07-20-lavallette-file-1504
+  pages: p. 4
+  verification: verified
+- text: The evaluation box on the Part I form (p. 1) is too faint to read; Blue Book's listing carries the case among those
+    it left unidentified.
+  origin: source_text
+  ref: doc-bb-1952-07-20-lavallette-file-1504
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: round, orange-yellow lights
+    detail: Described as round lights with a dull red diffusion; about 5 times the apparent size of Venus or Jupiter and 2-3
+      times as bright.
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: orange-yellow with dull red diffusing
+    detail: Fainter and silvery once out over the sea.
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: moved north, one behind the other ... turned west over the coast, circled
+    detail: First just offshore to the south at 40 degrees elevation, moving north at an estimated under 100 mph; turned west
+      over the coast and circled, then circled tighter out to sea at 80 degrees elevation. The second vanished over the shoreline;
+      the first vanished in the west at 50 degrees.
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: silent
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3, p. 4
+    verification: verified
+  altitude:
+    as_written: ~5000 ft at 45 deg
+    value: about 5,000 ft (observer's estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-20-lavallette-file-1504
+    pages: p. 3
+    verification: verified

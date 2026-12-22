@@ -2,9 +2,13 @@ id: bluebook-1952-07-21-holyoke-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 21
+  document: doc-bb-1952-07-21-holyoke-file-1524
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 53, July 1952 list, entry 21
+    note: Blue Book's own case listing (the original index entry).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 62
     item: file 1524
@@ -13,50 +17,134 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1524
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1524 Holyoke, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (faint record card and a three-page Office of Special Investigations report).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for July 1952)
-    value: '1952-07-21'
-    precision: day
+    as_written: shortly after 2400 hours EDT on the night of 21-22 July 1952; again about 2300 hours on 22 July
+    value: 1952-07-22T00:00-04:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 2, p. 3
+    verification: verified
+    note: The report's heading says 2300-2400 hours, 21 July; the narrative says shortly after 2400, i.e. early on 22 July.
+      One witness reported a recurrence about 2300 on 22 July.
+  duration:
+    as_written: in view only long enough for the others' attention to be brought to the object
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 3
+    verification: verified
+    note: An instant; no figure given.
 location:
-  as_written: Holyoke, Massachusetts
+  as_written: Holyoke, Massachusetts (in a yard at the north end of an apartment building; object to the north-west)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 53, July 1952 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1952-07-21-holyoke-file-1524
+  note: Case file p. 3.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 2, p. 3
+    verification: verified
+    note: Three housewives aged 31, 29 and 29; one of them also reported a similar object on the following night.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 July 1952 at Holyoke, Massachusetts, Blue Book file
-  1524. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Shortly after midnight on 22 July 1952 three housewives sitting in a yard at Holyoke, Massachusetts, saw for an instant
+  a round orange-yellow object, about tea-cup size at arm's length, flash downward from west to north-west and vanish behind
+  buildings, with no sound. One of them reported a similar flash about 2300 on 22 July. An Office of Special Investigations
+  report of 31 July records their interviews, the weather, and a Tuesday-night fireworks display at a nearby amusement park,
+  which its synopsis says could account for the sighting.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Witness names are blacked out or private persons and are left out; officers are named only by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 21
-  verification: verified_ocr
+- text: The report was passed to the Office of Special Investigations by the public information officer of a nearby Air Force
+    base on 24 July 1952; the three women were interviewed that day. All said what they saw was no plane as they knew planes.
+  origin: source_text
+  ref: doc-bb-1952-07-21-holyoke-file-1524
+  pages: p. 2, p. 3
+  verification: verified
+- text: 'The report notes weather at the nearby base: 0020 EDT on 22 July, eight-tenths cloud at 1,500 ft, five miles visibility
+    with haze; 2323 EDT, clear sky, eight miles visibility.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-holyoke-file-1524
+  pages: p. 3
+  verification: verified
+- text: The synopsis says a fireworks display set off at Mountain Park, Holyoke, at 2230 on Tuesday 22 July could account
+    for the sighting (this is the OSI report's own statement, about the 22 July recurrence). The park's manager said fireworks
+    were set off every Tuesday in July at 2230, lasted about 20 minutes, and included aerial rocket displays in the shape
+    of a wheel with unpredictable motions. Mountain Park lies north-west of Holyoke.
+  origin: source_text
+  ref: doc-bb-1952-07-21-holyoke-file-1524
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: The report states that no physical evidence exists and no interception or identification action was taken; two copies
+    went to Air Materiel Command. A hand note on the report reads "unk".
+  as_written: unk
+  origin: source_text
+  ref: doc-bb-1952-07-21-holyoke-file-1524
+  pages: p. 2, p. 4
+  verification: verified
+- text: The record card (p. 1) summarises the case as a round yellow-orange object flashing downward, observed on two consecutive
+    nights by civilian observers; its conclusion boxes cannot be read.
+  origin: source_text
+  ref: doc-bb-1952-07-21-holyoke-file-1524
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: round, about the size of a tea cup held at arms length
+    detail: One witness; the other two described a burst of light with no fire trail.
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 3
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: orange-yellow
+    detail: On the second night, more orange.
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: rapid_departure
+    as_written: flashed downward ... disappeared from sight behind buildings
+    detail: Downward at an angle from west to north-west; on the second night the downward flash was more perpendicular.
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound was heard
+    origin: source_text
+    ref: doc-bb-1952-07-21-holyoke-file-1524
+    pages: p. 3
+    verification: verified
