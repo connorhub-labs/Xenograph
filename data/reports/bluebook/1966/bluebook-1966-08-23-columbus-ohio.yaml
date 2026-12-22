@@ -2,9 +2,13 @@ id: bluebook-1966-08-23-columbus-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 30, August 1966 list, entry 12
+  document: doc-bb-1966-08-23-columbus-file-10888
+  pages: scans n000-n010
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 30, August 1966 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 389
     item: file 10888
@@ -13,50 +17,137 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-65
     item: file 10888
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10888 Columbus, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, a letter from the Dearborn Observatory, one witness's questionnaire
+    and narrative).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for August 1966)
-    value: '1966-08-23'
-    precision: day
+    as_written: "7:00 P.M., 23rd August 1966 (card: 23 Aug 66, 2359Z)"
+    value: 1966-08-23T19:00-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 30, August 1966 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n003
+    verification: verified
+    note: The witness wrote that he went into the yard at about 7:00 p.m. after a television programme and the object was
+      already there; he circled Eastern and Standard time on the form. The card's 2359Z would be 6:59 p.m. on that basis.
+      The UTC-5 offset follows the form and may not match the clock in use in Columbus that evening.
+  duration:
+    as_written: 15 minutes (0 hours 15 minutes; disappeared at 7:15 by my watch)
+    value: 15 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n003
+    verification: verified
+    note: The Dearborn Observatory letter says the central object was watched for better than 10 minutes before it broke up.
 location:
-  as_written: Columbus, Ohio
+  as_written: Columbus, Ohio (backyard of a house)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 30, August 1966 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1966-08-23-columbus-file-10888
+  note: The street address is blacked out on the copy. Observed outdoors in a residential yard.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n001
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 August 1966 at Columbus, Ohio, Blue Book file 10888.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n009
+    verification: verified
+    note: One object, then five (card); the questionnaire narrative says five or six smaller objects.
+  shape:
+  - term: disc
+    as_written: seemed to be like a big star but appeared to have a definite disk to it
+    detail: The centre looked a little darker than the outside (letter, n002). After the break-up the smaller objects were
+      elliptical in shape in binoculars (n009).
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n002, n009
+    verification: verified
+  light:
+  - color: white
+    as_written: luminous white (card)
+    detail: The smaller objects were a silver metallic colour (letter, n001). The sky was almost twilight, the sun had set,
+      and no stars were out yet.
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n001, n003
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary for at least 15 minutes in an almost-overhead position
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n009
+    verification: verified
+  - term: splitting_reported
+    as_written: splitting up into five different objects
+    detail: The five fanned out uniformly from the central object toward the west at a considerable apparent speed and vanished
+      from sight within about five seconds; the witness said it was not an explosion or disintegration, and the original object
+      was gone when he turned the binoculars back.
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n000, n001, n002, n009
+    verification: verified
+  size:
+    as_written: about one-tenth of the field of the binoculars
+    value: about 1/10 of a binocular field (7-power)
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-23-columbus-file-10888
+    pages: n001
+    verification: verified
+    note: Apparent size only; no angular figure is given on the pages read.
+details:
+- text: One witness, a sixth-grade teacher (letter, n001; the questionnaire also gives wartime air service, read only in a small view), saw it
+    from a reclining chair and then with 7-power binoculars; the second witness, who lived in the same house, first called
+    his attention to it. Names are blacked out.
+  origin: source_text
+  ref: doc-bb-1966-08-23-columbus-file-10888
+  pages: n001, n009
+  verification: verified
+- text: The observatory letter of 3 November 1966 reports a visit to the two witnesses, finds their account matching the
+    questionnaire, calls them sensible people with no scientific training, and suggests asking Columbus newspapers for further
+    witnesses so as to triangulate a height.
+  origin: source_text
+  ref: doc-bb-1966-08-23-columbus-file-10888
+  pages: n001, n002
+  verification: verified
+- text: The record card says Hynek interviewed the witnesses, felt something unusual was observed, and recommended the case
+    be made unidentified. Photos No; physical evidence No. Conclusion "Unidentified".
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-08-23-columbus-file-10888
+  pages: n000
+  verification: verified
+summary: At about 7:00 p.m. on 23 August 1966, in late twilight, two people in a backyard in Columbus, Ohio, saw one luminous
+  white disc-like object, standing nearly overhead for about 15 minutes. One of them watched it in 7-power binoculars as
+  it gave off five (or six) smaller silver elliptical objects that fanned out west and vanished within seconds, after which
+  the original was gone. Blue Book's record card gives the conclusion as Unidentified after a visit by its consultant.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are private persons; names and address are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer/a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 30, August 1966 list, entry 12
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

@@ -2,9 +2,13 @@ id: bluebook-1966-09-06-suffolk-county-afb-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 31, September 1966 list, entry 22
+  document: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+  pages: frames 0802-0805
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 31, September 1966 list, entry 22
+    note: Blue Book case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 390
     item: file 10933
@@ -13,50 +17,154 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-65
     item: file 10933
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read on NARA's page images (frames 0802-0805).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10933 Suffolk County AFB, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read from NARA microfilm T1206 roll 65 page images (frames 0802-0805); the Air Force evaluation is kept as a separate analysis.
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for September 1966)
-    value: '1966-09-06'
-    precision: day
+    as_written: 2350Z, 6 Sep 66 (card 06/2350Z; message D. (1) 6 SEP 66, 2350Z (2) NIGHT)
+    value: '1966-09-06T23:50:00Z'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 31, September 1966 list, entry 22
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0802, 0803, 0804
+    verification: verified
+    note: Given in Zulu time only; the local clock time is not stated in the file.
+  duration:
+    as_written: 8 minutes (message T-8 mins; card 8 minutes)
+    value: 8 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0802, 0804
+    verification: verified
 location:
   as_written: Suffolk County AFB, New York
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 31, September 1966 list, entry 22).
+  origin: source_text
+  ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+  note: The observers were in the base control tower; the object was reported over a water tower 3 miles from the tower,
+    80 ft high, bearing 255 degrees azimuth. The location line on the card is faint.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0802, 0804
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 September 1966 at Suffolk County AFB, New York, Blue
-  Book file 10933. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0802
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: white cylinder of light
+    detail: The message adds the size as "quarter" (item A.2, as written; the unit is not stated) and "extreme white light
+      with halo surrounding it".
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0803
+    verification: verified
+  light:
+  - color: white
+    as_written: extreme white light with halo surrounding it
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0803
+    verification: verified
+  motion:
+  - term: rapid_departure
+    as_written: Object going at high speed. Object stopped dead.
+    detail: 'The object approached from the east at high speed (card: at high rate of speed), stopped dead, stayed apparently
+      stationary for about three minutes, then turned from a heading of 270 degrees azimuth to 360 degrees very slowly and
+      disappeared. The message adds a shallow right turn over a water tower, then slow movement to the north and loss
+      under a layer of haze.'
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0802, 0803, 0804
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: not mentioned
+    origin: source_text
+    ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+    pages: frames 0803, 0804
+    verification: verified
+    detail: Sound is not mentioned in the message pages.
+  altitude:
+    as_written: 10 degrees elevation; also "seen straight overhead"
+    status: conflicting
+    candidates:
+    - as_written: SEEN STRAIGHT OVERHEAD (item B.2)
+      origin: source_text
+      ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+      pages: frames 0804
+      verification: verified
+    - as_written: 10 DEGREES ELEVATION (item B.4)
+      origin: source_text
+      ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+      pages: frames 0804
+      verification: verified
+    note: Both entries are in the same message and are not reconciled there.
+sensors:
+- kind: other
+  status: known
+  detail: Observers used 7 x 50 field glasses; no radar track is mentioned. The intelligence officer cites the Morristown,
+    New Jersey, tracking station, wing operations and the base radar approach control as sources.
+details:
+- text: 'Observers: two members of a communications squadron on duty as control tower operators (a section leader and an airman);
+    the message rates reliability Good. Names are on the message and are left out here.'
+  origin: source_text
+  ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+  pages: frames 0802, 0804
+  verification: verified
+- text: 'Weather in the message: low broken clouds, visibility 8 miles, 3,000 ft scattered, high scattered 30,000 ft, a high
+    pressure area, 71 degrees on the surface; surface wind from 240 degrees at 6 knots, with a winds-aloft table up to 50,000
+    ft (WSW throughout).'
+  origin: source_text
+  ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+  pages: frames 0804, 0805
+  verification: verified
+- text: 'The assistant intelligence officer wrote that the available sources (Morristown, NJ, tracking station; wing operations;
+    base radar approach control) "indicate object was neither a local ACFT nor a satellite", that the experience of the
+    tower operators "should eliminate possibility that object was commonly seen ACFT", and that a plane manufacturer
+    at Calverton, NY, reported no activity.'
+  as_written: INDICATE OBJECT WAS NEITHER A LOCAL ACFT NOR A SATELLITE
+  origin: source_text
+  ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+  pages: frames 0805
+  verification: verified
+- text: Card entries - source Military; one object; photos No; physical evidence No; conclusion "Unidentified" (checkmarked,
+    with initials).
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1966-09-06-suffolk-county-afb-file-10933
+  pages: frames 0802
+  verification: verified
+summary: At 2350Z on 6 September 1966 two control tower operators at Suffolk County AFB, New York, watched through 7 x 50
+  field glasses a white cylinder of light with a halo come in from the east at high speed, stop dead, stay apparently
+  stationary for about three minutes over a water tower, turn very slowly from west to north, and disappear under a haze
+  layer, in about eight minutes. The base intelligence officer reported that the sources checked indicated neither a local
+  plane nor a satellite. Blue Book's record card concludes Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The two observers are named on the message; they are not named here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 31, September 1966 list, entry 22
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

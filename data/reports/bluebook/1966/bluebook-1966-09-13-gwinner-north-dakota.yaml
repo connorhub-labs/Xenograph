@@ -2,9 +2,13 @@ id: bluebook-1966-09-13-gwinner-north-dakota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 31, September 1966 list, entry 34
+  document: doc-bb-1966-09-13-gwinner-file-10944
+  pages: scans n000-n028
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 31, September 1966 list, entry 34
+    note: Blue Book case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 390
     item: file 10944
@@ -13,58 +17,196 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-65
     item: file 10944
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10944 Gwinner, North Dakota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air National Guard report, laboratory evaluation, investigator note, power-outage request, one questionnaire page); photographs and other pages looked at only.
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for September 1966)
-    value: '1966-09-13'
-    precision: day
+    as_written: "13 Sept 66 1315Z (report: 131315Z September 1966, day)"
+    value: 1966-09-13T07:15-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 31, September 1966 list, entry 34
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n006
+    verification: verified
+    note: 1315Z is 7:15 a.m. on Central Standard Time (UTC-6) or 8:15 a.m. on daylight time; the report does not give local time. The child was waiting for a school bus (report b.1).
+  duration:
+    as_written: 5 minutes
+    value: 5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n005
+    verification: verified
 location:
-  as_written: Gwinner, North Dakota
+  as_written: Ten (10) miles west, two (2) miles north of Gwinner, North Dakota
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 31, September 1966 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  note: Report para. e (n006). The object landed in a summer-fallowed field near the observer's farm home, about 300 yards
+    from where he stood. The child's home town is Gwinner.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n006
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 September 1966 at Gwinner, North Dakota, Blue Book
-  file 10944. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer (PHOTOS).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 31, September 1966 list, entry 34
-  verification: verified_ocr
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n005
+    verification: verified
+  shape:
+  - term: ellipsoid
+    as_written: Elliptical with glass bubble protruding from top
+    detail: 'About 36 ft in diameter, silvery-gray, with a retractable tripod (legs) on the bottom. The child''s drawing
+      shows an ellipse with a transparent dome, an aerial-type spike, legs, and lights.'
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n005, n025
+    verification: verified
+  light:
+  - color: red
+    as_written: five flashing lights visible - two red, two white, one green
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005
+    verification: verified
+  - color: white
+    as_written: two white
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005
+    verification: verified
+  - color: green
+    as_written: one green
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005
+    verification: verified
+  - color: blue
+    as_written: bluish glow at bottom on take-off
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering when first sighted about one mile from observer
+    detail: Elevation 10 degrees, azimuth 240 degrees.
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005
+    verification: verified
+  - term: landing_reported
+    as_written: moved to a position 280 degrees about 300 yards and made vertical landing in field
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n005
+    verification: verified
+  - term: rapid_departure
+    as_written: left with great rapidity near vertical but slightly to the north
+    detail: Angle 80 degrees, azimuth about 350 degrees on disappearing; the card gives the course as north-west.
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n000, n005
+    verification: verified
+  sound:
+  - term: whine
+    as_written: Very loud on take-off resembling low-pitched whine
+    detail: Otherwise silent (child's questionnaire).
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005, n025
+    verification: verified
+  size:
+    as_written: Approximately 36 feet in diameter
+    value: about 36 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-13-gwinner-file-10944
+    pages: n005
+    verification: verified
+    note: Estimate attributed to the observer by the Air National Guard report.
 sensors:
 - kind: photo
   status: known
-  detail: The observer column marks a photograph.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 31, September 1966 list, entry 34
-    verification: verified_ocr
+  value: 8 photographs of the site
+  note: Taken after the sighting; they show the ground impressions, not the object.
+- kind: drawing
+  status: known
+  value: observer's drawing
+  note: A child's questionnaire sketch and a separate drawing attached to the Air National Guard report.
+details:
+- text: The observer was a boy, 11, waiting for the school bus; he used a telescope mounted on a rifle. He told only his mother
+    at first; a local manufacturer's representative telephoned an Air National Guard squadron commander on 15 September
+    1966 and an investigating party reached the site that evening.
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  pages: n006, n007
+  verification: verified
+- text: 'Ground evidence reported by the investigators: three ball-shaped impressions about 10 in across and 7 in deep in a
+    summer-fallowed field, arranged as an isosceles triangle with sides about 26 ft, 21.5 ft and 21.5 ft; no digging, soil
+    compacted, about 1,500 lb estimated to be needed for each; pedestrian traffic but no wheel tracks entering the field;
+    no signs of heat or wind blast; radiation at the site insignificant (0.1 milliroentgen on a PDR-27); no power lines in the area.'
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  pages: n007
+  verification: verified
+- text: Weather as reported - overcast, good visibility; a cold front passed between 0900Z and 1000Z with some thunderstorm
+    activity; electrical power was off in the area for about four hours including the time of the sighting; surface winds
+    from three nearby stations ranged 5 to 32 knots.
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  pages: n006
+  verification: verified
+- text: 'A note of 21 October 1966 of a conversation with one investigator says the ground was compressed somewhat but not
+    solidly as first stated, the marks were three days old when the party arrived, and to him it looked as if someone had
+    jumped on a bowling ball several times. Blue Book asked the local electric company on 24 October 1966 for the cause of
+    the power outage; no reply was found on the pages read.'
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  pages: n010, n011
+  verification: verified
+- text: Eight photographs of the site (cover sheet "8 photos") show a man kneeling in a field and close views of holes in
+    the soil, one with a lens-like object beside it; duplicates are in the file. They were looked at, not described in detail.
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  pages: n014-n023
+  verification: verified
+- text: The record card says there was evidence in the form of depressions, no signs of heat and no wind blast, and quotes
+    an investigator's bowling-ball remark. Photos Yes; physical evidence Yes. Conclusion "Unidentified".
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-09-13-gwinner-file-10944
+  pages: n000
+  verification: verified
+summary: At about 7:15 a.m. (1315Z) on 13 September 1966 an 11-year-old boy waiting for a school bus on a farm near Gwinner,
+  North Dakota, watched for about five minutes an elliptical silvery-gray object with a glass-like dome and a tripod, about
+  36 ft across, hover about a mile off, move to about 300 yards, land in a field with five flashing lights, and leave near-vertically
+  with a loud low whine. Two days later an Air National Guard party found three ball-shaped impressions in a triangle in
+  the field. The Air Force Flight Dynamics Laboratory and the Air National Guard each assessed the impressions (see their
+  analyses). Blue Book's record card gives the conclusion as Unidentified.
+privacy:
+  names_removed: true
+  note: The observer is a minor and is not named; one name appears in typed text on the copy and is not recorded here. Others
+    who telephoned or investigated are described by role only.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-09
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
