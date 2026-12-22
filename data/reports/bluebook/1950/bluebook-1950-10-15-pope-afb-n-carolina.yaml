@@ -2,9 +2,13 @@ id: bluebook-1950-10-15-pope-afb-n-carolina
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, October 1950 list, entry 31
+  document: doc-bb-1950-10-15-pope-afb-file-821
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 28, October 1950 list, entry 31
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 38
     item: file 821
@@ -13,50 +17,177 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 821
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 821 Pope AFB, North Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two forwarding letters, a newspaper clipping and a Reserve officer's
+    letter).
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for October 1950)
-    value: '1950-10-15'
-    precision: day
+    as_written: 15 Oct 50, 1620 EST
+    value: 1950-10-15T16:20-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 28, October 1950 list, entry 31
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1
+    verification: verified
+    note: The record card gives 1620 EST. The newspaper says the flight left Raleigh at 4 p.m. and the objects were seen 20
+      minutes later. The Reserve officer's letter (p. 5) gives 1620 EST as the pilot's time.
+  duration:
+    as_written: not stated for the airline sighting; "pursued objects for period of time"
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 5, p. 6
+    verification: verified
+    note: The Reserve officer's letter assumes a pursuit of about 3 minutes and labels the figure a conjecture.
 location:
-  as_written: Pope AFB, N Carolina
+  as_written: Pope AFB, North Carolina
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 28, October 1950 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1950-10-15-pope-afb-file-821
+  note: The record card gives Pope AFB. The newspaper says the objects were sighted near Pope Air Force Base, Fort Bragg,
+    N.C., from a DC-4 that had left Raleigh for Miami.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 3
+    verification: verified
+    note: The airline captain and co-pilot named in the clipping. The record card gives the group as 4, which is the number
+      of objects (the card's "no. in group" column), not the number of witnesses. A third observer, an Army Reserve officer,
+      wrote a separate letter about a possibly related object (see details).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 October 1950 at Pope AFB, N Carolina, Blue Book file
-  821. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1, p. 3
+    verification: verified
+    note: Card and clipping agree on four objects.
+  shape:
+  - term: lens
+    as_written: thicker in the middle and tapered off, like two saucers fitted together
+    detail: The clipping gives the apparent size as about 100 feet in diameter; the record card gives 100' diameter and
+      leaves the shape line blank. The captain's first impression, in the same article, was that they looked like balloons.
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: shiny substance like aluminum or chrome
+    detail: The record card gives the colour as "Shiny".
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: in line about 25 feet apart
+    detail: About five miles away when first seen, according to the captain.
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 3
+    verification: verified
+  - term: descending
+    as_written: Descended slowly then took off in burst of speed
+    detail: The captain's account adds that the objects backed away as the DC-4 headed toward them.
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1, p. 3
+    verification: verified
+  - term: rapid_departure
+    as_written: took off in burst of speed
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: 100' Diameter
+    value: apparent size about 100 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1, p. 3
+    verification: verified
+    note: An estimate from an aircraft at about five miles' distance, as reported in the press; not a measured size.
+  altitude:
+    as_written: '-----'
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1950-10-15-pope-afb-file-821
+    pages: p. 1
+    verification: verified
+    note: Speed, altitude, course and length of time observed are all blank on the record card.
+details:
+- text: Two Miami Airlines flight crew (captain and co-pilot) of a DC-4 flying from Raleigh to Miami told the press they had
+    left Raleigh at 4 p.m. EST, saw the four objects about 20 minutes later, headed toward them and chased them. The
+    captain, with 12 years of flying, said he had never seen such objects and that they were not planes or balloons. He
+    reported the sighting to Civil Aeronautics Administration offices at Lumberton and Florence. The CAA office at Florence
+    said it had received similar reports, the latest about three weeks earlier. Press wording, Associated Press, Raleigh
+    News and Observer, 17 October 1950.
+  origin: press
+  ref: doc-bb-1950-10-15-pope-afb-file-821
+  pages: p. 3
+  verification: verified
+- text: The record card gives the source as an airline pilot, the observation as aerial, and is marked "UNIDENTIFIED" by hand.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1950-10-15-pope-afb-file-821
+  pages: p. 1
+  verification: verified
+- text: 'A separate letter, dated mid-October 1950 (the day is overwritten and cannot be read with certainty), from an Army
+    Reserve infantry captain to the Director of Intelligence, USAF, describes a related observation the same afternoon:
+    at 1625 EST he saw jet planes at 35,000-40,000 ft that were not visible but gave sound and a contrail, and at 1625:40
+    an oblate, spheroid object of aluminum-like appearance crossed the jets'' line of flight and continued north-west
+    in a straight line for 10-12 seconds, with no trail, speed unknown and altitude unknown. He wrote that his report was
+    thin, and that he thought it likely the same object, or one of the same objects, as the airline crew''s. This is a
+    separate observation by a private person; it is described here because it is filed in the same case.'
+  origin: source_text
+  ref: doc-bb-1950-10-15-pope-afb-file-821
+  pages: p. 5, p. 6
+  verification: verified
+- text: 'In the same letter the officer works out, "if certain assumptions are made", where the airline crew''s objects
+    would have been: a pursuit of about 3 minutes at an assumed 180 mph, broken off about 10 miles north of Pope AFB at
+    1623 EST; and 47 miles to Chapel Hill, N.C., which at 2 minutes 20 seconds gives roughly 1,200 mph. He called this
+    conjecture only a suggested method of evaluation. These are his assumptions, not findings of the Air Force.'
+  origin: source_text
+  ref: doc-bb-1950-10-15-pope-afb-file-821
+  pages: p. 6
+  verification: verified
+- text: 'Forwarding: Third Army headquarters (G-2) sent the clipping to the Air Materiel Command on 24 October 1950 with
+    the subject "Unconventional Aircraft"; the Air Force Directorate of Intelligence (Collection Control Branch) sent
+    the Reserve officer''s letter, via the Office of Special Investigations, to the Air Materiel Command the same day.
+    The letter opens by saying it is submitted "in spite of the termination of inquiry into this subject". Neither forwarding
+    paper adds an evaluation.'
+  origin: source_text
+  ref: doc-bb-1950-10-15-pope-afb-file-821
+  pages: p. 2, p. 4, p. 5
+  verification: verified
+summary: 'On 15 October 1950 at about 1620 EST the captain and co-pilot of a Miami Airlines DC-4, flying from Raleigh to
+  Miami near Pope AFB, North Carolina, reported four shiny, lens-shaped objects in a line about 25 feet apart, apparently
+  about 100 ft across, at about five miles distance. When the crew headed toward them the objects, the crew said, backed
+  away, descended slowly and left in a burst of speed. The record card is marked UNIDENTIFIED. The file also holds a letter
+  from an Army Reserve officer who saw an oblate object cross the path of jet planes at 1625 and thought it related, and
+  two forwarding papers of 24 October 1950.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The clipping names the two airline crew and the Reserve officer signs the letter (signature blacked out); they are
+    left unnamed here, as are the officers who signed the forwarding papers' cover pages.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Air Vis, a named private observer, Gd Vis, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, October 1950 list, entry 31
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images
+    on 2026-12-21
