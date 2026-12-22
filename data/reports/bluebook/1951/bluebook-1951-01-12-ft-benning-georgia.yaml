@@ -2,9 +2,13 @@ id: bluebook-1951-01-12-ft-benning-georgia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 30, January 1951 list, entry 8
+  document: doc-bb-1951-01-12-ft-benning-file
+  pages: scan p. 1, p. 3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 30, January 1951 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 40
     item: file 868
@@ -13,50 +17,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 868
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 868 Fort Benning, Georgia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the Third Army summary of information). Three further pages in the
+    scan belong to other cases and were not used (a Los Alamos extract, the cover of the Project Twinkle final report and
+    an Eastern Air Defense Force covering letter).
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for January 1951)
-    value: '1951-01-12'
-    precision: day
+    status: conflicting
+    candidates:
+    - as_written: 12 Jan 51, first sighted approximately 1101 hours
+      value: '1951-01-12T11:01-05:00'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-01-12-ft-benning-file
+      pages: scan p. 3
+      verification: verified
+      note: Third Army summary of 22 January 1951; local time zone (Eastern Standard) assumed.
+    - as_written: GMT 13/0401Z on the record card (local-time box blank)
+      value: '1951-01-13T04:01Z'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-01-12-ft-benning-file
+      pages: scan p. 1
+      verification: verified
+      note: 0401 GMT on the 13th is 2301 on the 12th Eastern Standard, about twelve hours from the summary's 1101 hours.
+        Neither is picked; the date 12 January is the same on both.
+  duration:
+    as_written: 20 Minutes; stationary approximately 20 minutes
+    value: about 20 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 30, January 1951 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 1, p. 3
+    verification: verified
 location:
-  as_written: Ft Benning, Georgia
+  as_written: Ft Benning Ga; over French Field, Fort Benning, Georgia (east of Fire Station No. 2)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 30, January 1951 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1951-01-12-ft-benning-file
+  note: Record card (scan p. 1) and Third Army summary (scan p. 3).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 9
+      as_written: 9 Civilians
+      origin: source_text
+      ref: doc-bb-1951-01-12-ft-benning-file
+      pages: scan p. 1
+      verification: verified
+      note: Record card.
+    - value: 10
+      as_written: seen by nine other people at the same time
+      precision: lower_bound
+      origin: source_text
+      ref: doc-bb-1951-01-12-ft-benning-file
+      pages: scan p. 3
+      verification: verified
+      note: The summary describes one soldier who gave the account plus nine others, ten in all.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 January 1951 at Ft Benning, Georgia, Blue Book file
-  868. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    as_written: one
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round w/fan shaped wake
+    detail: The soldier was not certain of the shape; it appeared round and could have been spherical or circular. The very
+      short, fan-shaped wake was thin and visible.
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 1, p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Remained stationary 20 min
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 1, p. 3
+    verification: verified
+  - term: rapid_departure
+    as_written: clearly moved directly south at a very high rate of speed
+    detail: The record card says it took off to the south-east; the summary says directly south. It travelled about six
+      times its own length and disappeared completely, leaving a thin visible wake.
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 1, p. 3
+    verification: verified
+  size:
+    as_written: that of an ordinary kitchen match held at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 3
+    verification: verified
+    note: Apparent size.
+  altitude:
+    as_written: well above the clouds which appeared to be about 1000 feet altitude
+    value: above about 1,000 ft
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-01-12-ft-benning-file
+    pages: scan p. 3
+    verification: verified
+    note: The soldier was not certain of the altitude.
+details:
+- text: At first sight the object looked like a very bright star; the sky was clear with a few thin scattered clouds moving
+    south-east. The summary says the Public Information Office asked the Muscogee County air force and Lawson Air Force
+    Base whether weather balloons had been sent up and received a negative reply.
+  origin: source_text
+  ref: doc-bb-1951-01-12-ft-benning-file
+  pages: scan p. 3
+  verification: verified
+- text: 'The record card comments say the object appeared to be a star, other astronomical object or balloon until it disappeared
+    at sudden speed, and the conclusion box is marked "Other UNIDENTIFIED".'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-01-12-ft-benning-file
+  pages: scan p. 1
+  verification: verified
+- text: The account was telephoned to the Third Army headquarters by a CIC detachment officer at Fort Benning on 19 January 1951
+    and written up on 22 January 1951; the witness was a soldier of an ordnance maintenance company doing fire maintenance
+    at the time. His name is blacked out on the copy.
+  origin: source_text
+  ref: doc-bb-1951-01-12-ft-benning-file
+  pages: scan p. 3
+  verification: verified
+summary: 'On 12 January 1951 a soldier at French Field, Fort Benning, Georgia, and nine others saw one very bright star-like
+  round object almost overhead, stationary for about 20 minutes with thin clouds passing, then moving off at very high speed
+  (south, or south-east on the record card) leaving a short fan-shaped wake. The time is given as about 1101 hours in the
+  Third Army summary and as 0401 GMT on the 13th on the record card. Blue Book''s record card marks it "UNIDENTIFIED".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The soldier's name is blacked out on the copy; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (a named private observer).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 30, January 1951 list, entry 8
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

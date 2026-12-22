@@ -2,9 +2,13 @@ id: bluebook-1951-02-26-ladd-afb-alaska
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 30, February 1951 list, entry 37
+  document: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 30, February 1951 list, entry 37
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 40
     item: file 897
@@ -13,50 +17,161 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 897
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 897 Ladd AFB, Alaska
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images. Page 2 of the Air Intelligence Information Report is largely unreadable (faint copy).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for February 1951)
-    value: '1951-02-26'
-    precision: day
+    as_written: 261710Z (message); at approximately 1710Z hours 26 February 1951 (investigation report)
+    value: '1951-02-26T17:10Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 30, February 1951 list, entry 37
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 5, p. 7
+    verification: verified
+    note: 1710 GMT is about 0710 Alaska time. The record card's GMT box reads 26/1701Z as best it can be read; the other papers give 1710Z.
+  duration:
+    as_written: Total time of observation approx one and one half minutes; hovered about 45 seconds
+    value: about 90 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 1, p. 5, p. 7
+    verification: verified
 location:
-  as_written: Ladd AFB, Alaska
+  as_written: Ladd AFB, Fairbanks, Alaska; over the runway
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 30, February 1951 list, entry 37).
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  note: Investigation report (scan p. 7, p. 8) and message (scan p. 5).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 7, p. 8
+    verification: verified
+    note: One airman on interior guard duty. The investigation report says the object was not reported by any other person.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 February 1951 at Ladd AFB, Alaska, Blue Book file
-  897. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 1
+    verification: verified
+  shape:
+  - term: ellipsoid
+    as_written: oblong in shape, without appendage; shaped like a flattened football, having no sharp edges
+    detail: The message and the record card say oblong; the investigation report's interview says flattened football.
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 5, p. 7
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering over the runway, with an oscillating motion similar to that of a coin dropped on a table
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 7
+    verification: verified
+  - term: rapid_departure
+    as_written: accelerated rapidly; proceeded towards South at great speed
+    detail: Direction differs between papers. The messages, the ATIC form and the record card say south; the interview text and the investigation synopsis say north (toward Birch Hill), after a single puff of white smoke that formed a ring.
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 1, p. 4, p. 5, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no trail, exhaust or sound; no odor
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 5, p. 7
+    verification: verified
+  size:
+    as_written: 10 to 12 feet thick and about 120 feet across (the witness's belief, judging the altitude at 18,000 feet)
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 7, p. 8
+    verification: verified
+    note: A figure derived from his own altitude estimate, not measured.
+  altitude:
+    as_written: 18,000 ft, approximately 80 degrees from the horizon
+    value: about 18,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-02-26-ladd-afb-file-897
+    pages: scan p. 5, p. 7
+    verification: verified
+    note: The witness's estimate; the estimated overcast was also 18,000 ft.
+details:
+- text: 'The message says the object was not recorded by radar; the investigation report says the 632d AC&W Squadron had no reported echoes between 1645Z and 1730Z.'
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 5, p. 7
+  verification: verified
+- text: The witness said he was on guard at a building, saw a large bird (probably a raven) fly up, and then saw the object, which
+    at first he thought was a weather balloon. It looked gray; there was not enough light to tell if it was metallic. The
+    message gives its colour as dull grey metallic.
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 5, p. 7
+  verification: verified
+- text: The investigation report says he saw a similar object in May 1950 which at least ten other people saw. It describes him as an
+    airman with two years' experience as a mechanic, 20/20 corrected vision, not fatigued, and considered reliable by his officers.
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 7
+  verification: verified
+- text: 'Checks recorded by the Office of Special Investigations: no planes in the air from 1700Z to about 1730Z, no weather
+    balloons released from Ladd or Fairbanks between 1600Z and 1715Z (a radiosonde balloon at 1435Z), no project work by the
+    cold-weather test units or the university geophysical laboratory, no test firing, and none of the AAA or infantry
+    units at Ladd and Eielson saw anything. Weather at Ladd: ceiling 500 ft, light snow, visibility one to two miles, calm
+    wind.'
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 5, p. 7, p. 9, p. 10
+  verification: verified
+- text: 'Air Force comments in the file (attributed, not findings here): the Alaskan Air Command message gives a preliminary
+    evaluation C-5 and the Air Intelligence Information Report says the truth of the report cannot be evaluated and no material
+    interpretation can be offered; page 3 of that report, partly legible, calls the source fairly reliable and the report
+    improbable and says no action was taken to intercept or identify the object. The record card''s later comment says the
+    sighting indicates the possibility of a weather balloon bursting or disappearing into the overcast, but that no balloon
+    was reported in the area and some data conflict.'
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 1, p. 2, p. 5, p. 11
+  verification: verified
+- text: The record card is marked "Other UNIDENTIFIED" in the conclusions box and states that the case carried an evaluation of
+    unidentified in 1951.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-02-26-ladd-afb-file-897
+  pages: scan p. 1
+  verification: verified
+summary: 'At about 1710 GMT (about 0710 local) on 26 February 1951 an airman on guard duty at Ladd Air Force Base, Fairbanks,
+  Alaska, saw a gray, oblong or flattened-football-shaped object at an estimated 18,000 ft about 80 degrees above the horizon,
+  hovering over the runway with an oscillating motion for about 45 seconds, after which a single puff of white smoke formed a
+  ring and it left at great speed, south in the messages and north in the interview, in about one and a half minutes in all,
+  with no sound. No radar echo, no balloon release and no other witness was found. Blue Book''s record card marks it "UNIDENTIFIED".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The airman's name is partly blacked out and partly typed on the copy; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Sgt a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 30, February 1951 list, entry 37
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
