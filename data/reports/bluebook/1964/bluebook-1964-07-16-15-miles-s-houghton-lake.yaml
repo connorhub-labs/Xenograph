@@ -2,61 +2,202 @@ id: bluebook-1964-07-16-15-miles-s-houghton-lake
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 106, July 1964 list, entry 33
+  document: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: images 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 106, July 1964 list, entry 33
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 312
     item: file 8924
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+      margin by a model; the case file on the archive.org copy matches this place and date.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-51
     item: file 8924
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file number 8924); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8924 15 miles south of Houghton Lake, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two-page Air Force message, a consultant's letter and telephone-call
+    note, and a civilian group's one-line item).
+category: aerial
 observed:
   start:
-    as_written: 16 (under the heading for July 1964)
-    value: '1964-07-16'
-    precision: day
+    status: conflicting
+    as_written: 16 July 64 17/0415Z (card); about 11 p.m. (pilot)
+    candidates:
+    - value: '1964-07-16'
+      as_written: 16 July 64
+      precision: day
+      origin: source_text
+      ref: doc-bb-1964-07-16-houghton-lake-file-8924
+      pages: image 1
+      verification: verified
+      note: Record card and the case listing. The card's date-time group is 17/0415Z, which is 12:15 a.m. Eastern Daylight
+        Time on 17 July.
+    - value: '1964-07-17T04:15:00Z'
+      as_written: 17/0415Z
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1964-07-16-houghton-lake-file-8924
+      pages: image 3
+      verification: verified
+      note: The Air Force message (night). The pilot's own recollection in 1965 was about 11 p.m. (image 5).
+    - value: '1964-07-12'
+      as_written: the night of 12 Jul 64
+      precision: day
+      origin: source_text
+      ref: doc-bb-1964-07-16-houghton-lake-file-8924
+      pages: image 4
+      verification: verified
+      note: The consultant's letter of 14 May 1965, with "12 Jul 64" also written at the top. The note of the call a day
+        earlier gives 17 Jul 64 (image 5).
+  duration:
+    as_written: 5 Minutes
+    value: 5 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 106, July 1964 list, entry 33
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: images 1, 3, 5
+    verification: verified
 location:
-  as_written: 15 Miles S Houghton Lake, Michigan
+  as_written: 15 Mi S Houghton Lake, Michigan
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 106, July 1964 list, entry 33).
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  note: In the 1965 telephone note the pilot says he was coming back from the Straits, south of a lake the typescript gives
+    as "Kulton Lake" (so spelled), heading 220 degrees at 4,500 ft.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: images 3, 5
+    verification: verified
+    note: One pilot, flying a plane with sleeping passengers (they were not woken). A civilian group's item (image 6) calls
+      him a 23-year-old flight instructor; the message gives a 23-year-old commercial pilot.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 16 July 1964 at 15 Miles S Houghton Lake, Michigan,
-  Blue Book file 8924. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: images 1, 3
+    verification: verified
+    note: Four lights at first, joined by two more. A civilian group's item says 6 or 7 (image 6).
+  shape:
+  - term: point_light
+    as_written: each light was larger than a star; circular and not fuzzy
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: image 5
+    verification: verified
+  light:
+  - color: white
+    as_written: white lights
+    detail: Brighter than stars; the two top lights dimmed before the lights faded.
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: images 1, 3, 5
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: four lights coming up rapidly; gained speed; came up fast
+    detail: The pilot expected them to pass him; they came up to about his 8 or 9 o'clock position and stayed there.
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: image 5
+    verification: verified
+  - term: pacing_reported
+    as_written: stayed on my wing; followed for about five minutes
+    detail: The pilot put the lights 200-300 feet away.
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: image 5
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: disappeared by fading
+    detail: Faded out behind the observer's plane on its heading; the pilot said they disappeared suddenly.
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: images 1, 3, 5
+    verification: verified
+  altitude:
+    as_written: altitude of 4500 ft (observer's plane)
+    value: 4,500 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-07-16-houghton-lake-file-8924
+    pages: image 5
+    verification: verified
+    note: Altitude of the observer's own plane, from the 1965 telephone note.
+details:
+- text: The lights were in a "stepped up echelon to left" (the message). In 1965 the pilot described two lights above
+    the line of his plane, two on it and two below, "like steps". The record card gives the observation as air-visual.
+  as_written: stepped up echelon to left
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: images 1, 3, 5
+  verification: verified
+- text: 'The pilot''s plane speed is given as 145 knots on the record card, 145 mph in the message, and 150 in the 1965 note.'
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: images 1, 3, 5
+  verification: verified
+- text: 'Weather in the message: ceiling unlimited, visibility ten miles, light haze. In 1965 the pilot said the moon and
+    stars were out and there was a thin haze layer.'
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: images 3, 5
+  verification: verified
+- text: 'The record card notes: no refueling in the area, a "Lazy Day" check negative, and no flying from the
+    Selfridge air base wing that controls the area (a major is named as the source). The message copy carries the same handwritten
+    note.'
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: images 1, 3
+  verification: verified
+- text: In the 1965 telephone call the pilot said the lights could have been attached to one another or could have been
+    separate planes in exact formation, that he did not think a jet could slow so fast, and that he thought they were flown
+    by someone. He had not wanted publicity and had contacted nobody. The consultant noted that the pilot was most impressed
+    by the rapid approach and sudden slowing, and that he had expected to have to avoid a collision.
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: image 5
+  verification: verified
+- text: A civilian UFO group's review (September 1964), filed in the case as information only, gives 16 July near Houghton
+    Lake and a 23-year-old flight instructor who reported a formation following his plane for 5 minutes, 6 or 7 lights
+    in front and behind.
+  origin: secondary
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: image 6
+  verification: verified
+- text: The record card's conclusion is "UNIDENTIFIED".
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-07-16-houghton-lake-file-8924
+  pages: image 1
+  verification: verified
+summary: 'On the night of 16-17 July 1964 (the file gives other dates too) a 23-year-old commercial pilot flying a small
+  passenger plane at about 4,500 ft, about 15 miles south of Houghton Lake, Michigan, saw four white lights come up quickly
+  from behind on his left, then two more, in a stepped line. They stayed near his wing, 200-300 ft away by his estimate, for
+  about five minutes, then dimmed and faded. The Air Force checked for refueling, a "Lazy Day" operation and air-base flights,
+  all negative. The record card gives the conclusion as unidentified. A Dearborn Observatory consultant telephoned the pilot
+  in May 1965.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The pilot's name, employer's address and telephone numbers are blacked out or left out; he is a private person and
+    stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 106, July 1964 list, entry 33
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
