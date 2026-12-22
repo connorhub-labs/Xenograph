@@ -2,9 +2,14 @@ id: bluebook-1952-08-02-lake-charles-louisianna
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 63, August 1952 list, entry 13
+  document: doc-bb-1952-08-02-lake-charles-file-1783
+  pages: scans n0, n32, n10, n21
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 63, August 1952 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified. The listing's observer column reads as a named private observer,
+      while the record card gives two Air Force officers as the source (see the note on the match below).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 72
     item: file 1783
@@ -13,50 +18,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1783
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy. The pages carry no file number; they were matched
+      by date and place.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1783 Lake Charles, Louisiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case pages read on the page images (record card and three teletype pages). The match of these pages to the listing
+    entry rests on the card date (2 Aug 52) and place, with no other Lake Charles entry for 1-2 August in the listing; the
+    observer column differs (private observer in the listing, two officers on the card). No AF Form 112 or evaluation sheet
+    for this case was found in the scan.'
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for August 1952)
-    value: '1952-08-02'
-    precision: day
+    as_written: 02/0300 CST (local); 02/0900Z (GMT)
+    value: 1952-08-02T03:00-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 63, August 1952 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n0, n10
+    verification: verified
+    note: The record card gives 02/0300 CST and 02/0900Z. Teletype page 2 gives the time as typed "TWO/ZERO THREE ZERO ZERO",
+      with hand marks across it, "Central Standard Time". The teletype's own transmission stamps are earlier than that
+      (see the details).
+  duration:
+    as_written: 3-4 sec
+    value: 3-4 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n0, n10
+    verification: verified
 location:
-  as_written: Lake Charles, Louisianna
+  as_written: east end of Lake Charles AFB, standing on a concrete taxiway; 30 12 N, 93 50 W
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 63, August 1952 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1952-08-02-lake-charles-file-1783
+  note: Teletype page 2 (scan n10). The listing and card give Lake Charles, La. The teletype gives the observers' position on the taxiway at the east
+    end of the base. Coordinates as typed (digits clear on the page).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n0, n32
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 August 1952 at Lake Charles, Louisianna, Blue Book
-  file 1783. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n0, n32
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: spherical, w/flame trailing
+    detail: Small; too dark to tell size. No aerodynamic features distinguished because of the dark.
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n32
+    verification: verified
+  light:
+  - color: red
+    as_written: color red w/flame of blue behind
+    detail: Red object with a blue flame trail behind it.
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n32, n0
+    verification: verified
+  - color: blue
+    as_written: blue flame trail
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n32
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight and lvl; speed extremely fast
+    detail: Moving south to north, east of the air base, straight and level; disappeared behind the rudder of a B-29 and was
+      not seen again.
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n10
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: none
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n10
+    verification: verified
+  altitude:
+    as_written: aprx five zero zero zero ft
+    value: about 5,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-02-lake-charles-file-1783
+    pages: scan n10
+    verification: verified
+details:
+- text: The object was "between two and three miles" from the observers, east of the air base (typed on teletype page 2).
+  origin: source_text
+  ref: doc-bb-1952-08-02-lake-charles-file-1783
+  pages: scan n10
+  verification: verified
+- text: 'The observers were a first lieutenant (a pilot and assistant operations officer) and an airman third class who was
+    dispatcher on duty. The teletype gives their names and service numbers; they are left out here. Their reliability is
+    given as average. The teletype says the object "resembled" a jet or rocket in what drove it, as typed (the word "or rocket" opens page 2).'
+  origin: source_text
+  ref: doc-bb-1952-08-02-lake-charles-file-1783
+  pages: scan n32, n10
+  verification: verified
+- text: 'Weather and winds aloft calm. Nothing known to the observers that might account for the sighting; no physical evidence;
+    no interception or identification action taken. One T-11 trainer was making a low approach behind the observers to the
+    west and south at the time. The written report under Air Force Letter 200-5 was being submitted on the same date.'
+  origin: source_text
+  ref: doc-bb-1952-08-02-lake-charles-file-1783
+  pages: scan n10, n21
+  verification: verified
+- text: 'Timing note: the teletype was sent from Lake Charles AFB as "011624Z" (page 1) and its closing line reads "01/1658Z"
+    with the month typed "JUL" and circled; received stamps on the pages read 1 August 1952 (11:43 and 15:01) and a hand note
+    reads "received 1 Aug" and "2 Aug". These stamps are earlier than 0900Z on 2 August, the sighting time on the card. The
+    file does not explain the difference.'
+  origin: source_text
+  ref: doc-bb-1952-08-02-lake-charles-file-1783
+  pages: scan n32, n21
+  verification: verified
+- text: The record card has the Unknown box ticked in the conclusions column; its comment reads "Written report being forwarded."
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-02-lake-charles-file-1783
+  pages: scan n0
+  verification: verified
+summary: 'At about 3 a.m. Central Standard Time on 2 August 1952, a first lieutenant and an airman third class standing on
+  a taxiway at the east end of Lake Charles AFB, Louisiana, saw one small spherical red object with a blue flame trail
+  move south to north, straight and level and very fast, at an estimated 5,000 ft and 2-3 miles away, for 3-4 seconds before
+  it passed behind a B-29 tail and was lost. No sound was noted. The record card is marked Unknown. The teletype carries
+  transmission stamps dated a day before the card''s sighting time.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The teletype names both observers and gives service numbers; they are not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 63, August 1952 list, entry 13
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
