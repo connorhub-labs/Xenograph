@@ -2,8 +2,8 @@ id: bluebook-1952-08-23-akron-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 69, August 1952 list, entry 3
+  document: doc-bb-1952-08-23-akron-ohio-file-1956
+  pages: p. 1-3
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 78
@@ -13,50 +13,151 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1956
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 1956, frames 1036-1038); read on the NARA page images, no Internet Archive copy
+      was found.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1956 Akron, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the NARA page images (frames 1036-1038: record card and Air Intelligence Information Report, both
+    parts).'
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for August 1952)
-    value: '1952-08-23'
-    precision: day
+    as_written: approximately 0410 EDST, 23 August 1952
+    value: 1952-08-23T04:10-04:00
+    precision: approx_minute
     status: known
-    origin: extracted
+    origin: source_text
     extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 69, August 1952 list, entry 3
-    verification: verified_ocr
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: Eastern Daylight time, as the report writes EDST; to 0417.
+  duration:
+    as_written: seven (7) minutes, 0410 to 0417 EDST
+    value: 7 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Akron, Ohio
+  as_written: on US 224 about five miles east of Atwater Station, Ohio, approximately twenty miles east of Akron; object 8
+    to 10 miles west-north-west of Atwater Station
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 69, August 1952 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1952-08-23-akron-ohio-file-1956
+  note: The listing and card give Akron; the report places the observers east of Akron, driving west.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 2, p. 3
+    verification: verified
+    note: An Air Force second lieutenant, a radar observer, driving with two sailors.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 August 1952 at Akron, Ohio, Blue Book file 1956.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round (Fireball Effect)
+    detail: About the size of a car headlamp turned on dim at night, seen from about a mile. The observer had the impression
+      of a faint halo bisecting the object parallel to the ground and presumed this could be an optical illusion.
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 3
+    verification: verified
+  light:
+  - color: orange
+    as_written: Amber orange, much like a street caution light
+    detail: Intensity changed in a constant cycle from very extreme brilliance to normal brilliance, never vanishing; the
+      observer compared the cycle to a sine wave.
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: approximately 200 knots plus or minus per hour indicated; very constant level flight
+    detail: Visible for seven minutes over an estimated course of 30 to 35 miles, at 3,000 to 5,000 ft, no manoeuvres, course
+      vector estimated at 120 degrees; it crossed the highway over Atwater Station and disappeared over a skyline of trees.
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: No trail or exhaust
+    detail: The report gives no entry for sound.
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: between 3,000 feet to 5,000 feet (very constant level flight)
+    value: 3,000-5,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-23-akron-ohio-file-1956
+    pages: p. 3
+    verification: verified
+    note: The observer's estimate.
+details:
+- text: The narrative says the observer at first took the light for a navigation light, then became convinced it was not an
+    airplane or airship; he stopped the car and all three got out and watched. He says each was convinced it was not an airplane,
+    with not even a remote resemblance to an aircraft's lighting behaviour, and that it was 'in the flying saucer category'.
+  origin: source_text
+  ref: doc-bb-1952-08-23-akron-ohio-file-1956
+  pages: p. 2
+  verification: verified
+- text: 'After the object disappeared at about 0417 the observer went to a gas station at Atwater, had a Youngstown AFB officer
+    asked to alert Greater Pittsburgh and the nearest ground-control-intercept station, told the two sailors to stay silent
+    about what they had seen because of its potential classification, and asked each to report to his own intelligence officer.
+    Weather: ceiling clear, visibility unlimited.'
+  origin: source_text
+  ref: doc-bb-1952-08-23-akron-ohio-file-1956
+  pages: p. 2, p. 3
+  verification: verified
+- text: The observers are listed as the Air Force second lieutenant (a qualified radar observer in the F-94B with the 148th
+    Fighter-Interceptor Squadron, Dover AFB), a Navy man at the Patuxent River air station (in-flight test; experience unknown),
+    and a sailor at the Naval Receiving Station in Washington (brig duty carpentry; experience unknown).
+  origin: source_text
+  ref: doc-bb-1952-08-23-akron-ohio-file-1956
+  pages: p. 3
+  verification: verified
+- text: The report (E.A.D.F., 26th Air Division, 27 August 1952) carries the evaluation A-2. The record card, headed Officer
+    as the source, summarises the sighting as 'Level flight.' for 7 minutes and marks Unknown. The file holds no worksheet
+    or weather sheet.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-23-akron-ohio-file-1956
+  pages: p. 1, p. 2
+  verification: verified
+summary: At about 0410 EDST on 23 August 1952 an Air Force second lieutenant, a radar observer, driving west on US 224 about
+  20 miles east of Akron, Ohio, with two sailors, watched one round, amber-orange light about the size of a dim headlamp seen
+  at a mile. It flew level at an estimated 3,000-5,000 ft and about 200 knots on a course of about 120 degrees, its brightness
+  varying in a steady cycle without ever going out, with a faint halo that the observer thought might be an illusion, and
+  no trail or exhaust. They watched it for seven minutes until it disappeared over trees at about 0417. All three said it
+  had no resemblance to an aircraft's lights. The Dover AFB report is evaluated A-2 and the record card marks Unknown.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers are named in part on the report and are left out here; two are enlisted men and the third an officer
+    reporting in his role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 69, August 1952 list, entry 3
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

@@ -2,8 +2,8 @@ id: bluebook-1952-08-25-pittsburg-kansas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 69, August 1952 list, entry 19
+  document: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  pages: frames 1186-1220
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 78
@@ -13,58 +13,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1972
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 1972, frames 1186-1220); read on the NARA page images, no Internet Archive copy
+      was found.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1972 Pittsburg, Kansas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the NARA page images (frames 1186-1220); the record card conclusion boxes and some faint sample
+    pages could not be read.
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for August 1952)
-    value: '1952-08-25'
-    precision: day
-    status: known
-    origin: extracted
+    as_written: approximately 0530 hours, CST, on 25 August 1952 (Office of Special Investigations report); '1735CST, 25 August
+      1952' (Air Force summary page)
+    value: 1952-08-25T05:30-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
     extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 69, August 1952 list, entry 19
-    verification: verified_ocr
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frames 1188, 1195
+    verification: verified
+    candidates:
+    - as_written: At approximately 0530 hours, CST, on 25 August 1952
+      value: 1952-08-25T05:30-06:00
+      origin: source_text
+      ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+      pages: frame 1188
+      verification: verified
+      note: The Office of Special Investigations report; it also says the sun was just rising.
+    - as_written: At 1735CST, 25 August 1952
+      value: 1952-08-25T17:35-06:00
+      origin: source_text
+      ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+      pages: frame 1195
+      verification: verified
+      note: An Air Force summary page headed Pittsburgh, Kansas Sighting.
 location:
-  as_written: Pittsburg, Kansas
+  as_written: a field about one-fourth mile from US Highway 160, off Yale Road, about eight to ten miles from Pittsburg, Kansas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 69, August 1952 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  note: A typed secondary extract on the last page places it near Frontenac and dates it 24 August; the report text says 25
+    August.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 1
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 69, August 1952 list, entry 19
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frame 1189
+    verification: verified
+    note: The report says only one object was seen and that to his knowledge the witness was the only person to view it; the
+      listing's Multiple column is not borne out by the report text.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 August 1952 at Pittsburg, Kansas, Blue Book file
-  1972. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frame 1189
+    verification: verified
+  shape:
+  - term: disc
+    as_written: platter shaped
+    detail: Described as two platters or bowls put together, one reversed over the other; estimated 75 ft long, 40 ft wide
+      and 15 ft through the mid-section (the Air Force summary page gives about 70 ft by 12 ft).
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frames 1188, 1195
+    verification: verified
+  light:
+  - color: blue
+    as_written: medium blue continuous light
+    detail: A light in the forward section; the mid-section windows showed a blue light that gradually changed to different
+      shades.
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frame 1188
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering or moving slightly up and down and to the side, or rocking slightly, about ten feet off the ground
+    detail: Seen for about half a minute; when the witness stepped out of his car it began a rapid vertical ascent, then accelerated
+      and went straight up through broken clouds.
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frame 1188
+    verification: verified
+  - term: ascending
+    as_written: rapid vertical ascent
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frame 1188
+    verification: verified
+  sound:
+  - term: hum
+    as_written: a deep throbbing sound; on ascent a sound like a large covey of quail starting to fly at one time
+    detail: No visible exhaust or odour was detected.
+    origin: source_text
+    ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+    pages: frame 1189
+    verification: verified
+details:
+- text: The witness reported a window in the front section with the head and shoulders of one man sitting motionless, several
+    windows in the mid-section with indistinct moving activity in the blue light, and a series of propellers about six to
+    seven inches across spaced closely along the outer edge and revolving in a horizontal plane (the Air Force summary page
+    says 12 inches and vertical). He saw no doors, portholes, vents or seams on the rear section or underside.
+  origin: source_text
+  ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  pages: frames 1188, 1189, 1195
+  verification: verified
+- text: The report says the witness thought it might be a new type of U.S. aircraft. Interviewed on 24 September 1952, he
+    gave his age as 36, said he had completed two years of high school and was sober, knew of no similar object and could
+    not explain it as a vision or illusion. An acquaintance who is a Signal Corps reserve second lieutenant and a radio-station
+    engineer took soil and vegetation samples about ten hours after the sighting and noted some vegetation lying down but
+    not broken, with no definite perimeter. The samples went to the Air Technical Intelligence Center about 4 September.
+  origin: source_text
+  ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  pages: frames 1188-1190
+  verification: verified
+- text: Office of Special Investigations report of investigation 24-132 (7 October 1952) was made at the request of the Air
+    Technical Intelligence Center. A note dated 22 October 1952 from an Aerial Phenomena Section officer says analysis of
+    three vegetation and soil samples found no evidence of radioactivity, burning or stress of any kind. A related report
+    of investigation 5D-24-178 (23 October 1952) is marked closed.
+  origin: source_text
+  ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  pages: frames 1187, 1200, 1202, 1216
+  verification: verified
+- text: The Air Intelligence Information Report from the 90th Strategic Reconnaissance Wing, Forbes AFB (3 September 1952),
+    forwarding the Kansas Military District's file, carries the evaluation F-6 and records an Air Technical Intelligence Center
+    call that it would contact the district about soil samples. The record card's conclusion boxes are too faint to read;
+    the Blue Book listing evaluation is kept as a separate analysis.
+  as_written: F-6
+  origin: source_text
+  ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  pages: frames 1186, 1219
+  verification: verified
+- text: The file also holds sketches of the object (frames 1204-1206), two clippings from a local newspaper of Monday 25 August
+    1952 (frames 1207-1208, not transcribed), and a typed secondary extract on the last page.
+  origin: source_text
+  ref: doc-bb-1952-08-25-pittsburg-kansas-file-1972
+  pages: frames 1204-1208, 1220
+  verification: verified
+summary: A radio-station musician driving from his farm to work near Pittsburg, Kansas, reported that at about 0530 CST on
+  25 August 1952 (an Air Force summary page says 1735) he saw one platter-shaped, dull aluminium object about 75 ft across
+  hovering and rocking about 10 ft above a field, 250 yards away. He described a window with a seated figure, blue lights,
+  small propellers around the edge and a throbbing sound. After about half a minute it rose vertically and sped away through
+  broken clouds with a sound like quail taking off. The Office of Special Investigations interviewed him on 24 September,
+  interviewed an acquaintance who had taken soil and vegetation samples (an Air Technical Intelligence Center officer's note
+  says analysis found no radioactivity, burning or stress). An Air Intelligence Information Report from the 90th Strategic
+  Reconnaissance Wing carries the evaluation F-6.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The witness and the people interviewed are named in the file (some names are blacked out); they are left out here
+    and referred to by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 69, August 1952 list, entry 19
-  verification: verified_ocr
-  as_written: Multiple
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
