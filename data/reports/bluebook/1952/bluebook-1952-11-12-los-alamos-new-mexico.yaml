@@ -2,9 +2,13 @@ id: bluebook-1952-11-12-los-alamos-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 18
+  document: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+  pages: frames 0599-0600 (record card; teletype)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 77, November 1952 list, entry 18
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 86
     item: file 2219
@@ -13,50 +17,150 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2219
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll that holds the case file, by file number (roll table in the 1976 index); the case file was read for this record
+      through the document cited above.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2219 Los Alamos, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images from the NARA microfilm roll (record card and teletype).
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for November 1952)
-    value: '1952-11-12'
-    precision: day
+    as_written: 2223 MST
+    value: 1952-11-12T22:23-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 77, November 1952 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0599, frame 0600
+    verification: verified
+    note: The card gives local 12/2223 MST, GMT 13/0523Z; a handwritten "12 Nov?" sits beside the time on the teletype, which
+      was sent on 13 November.
+  end:
+    as_written: 2239 MST
+    value: 1952-11-12T22:39-07:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0600
+    verification: verified
+  duration:
+    as_written: 15 Min.
+    value: 15 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0599
+    verification: verified
+    note: The card says 15 minutes; the teletype times (2223 to 2239) span 16 minutes.
 location:
-  as_written: Los Alamos, New Mexico
+  as_written: LOS ALAMOS, N. M. (prohibited area), approx 35 degrees 52 minutes N and 106 degrees 17 minutes W
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 77, November 1952 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+  lat: 35.8667
+  lon: -106.2833
+  precision: locality
+  note: 'The card says the object was over the prohibited area at Los Alamos. (Pages: frame 0599, frame 0600.)'
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0599
+    verification: verified
+    note: The source is given as the Security Inspector at Los Alamos; no number of observers is stated.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 November 1952 at Los Alamos, New Mexico, Blue Book
-  file 2219. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - official
+features:
+  object_count:
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0599, frame 0600
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: SHAPE CLN NEGATIVE
+    detail: The teletype answers the shape question with "negative"; only lights are described.
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0600
+    verification: verified
+  light:
+  - color: red
+    behavior: flashing
+    as_written: RED CMA GREEN CMA AND WHITE OR YELLOW LIGHTS WHICH APPEARED TO BLINK
+    detail: Four lights in red, green, and white or yellow.
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0599, frame 0600
+    verification: verified
+  - color: green
+    as_written: GREEN
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0600
+    verification: verified
+  - color: white
+    as_written: WHITE OR YELLOW
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0600
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: STATIONARY TO SLOW CMA MOVEMTNT TOWARD NORTH
+    detail: The card says the lights appeared stationary and moved slowly toward the north.
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0600
+    verification: verified
+  - term: slow_steady
+    as_written: moved slowly toward north
+    origin: source_text
+    ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+    pages: frame 0599
+    verification: verified
+details:
+- text: The teletype says the reliability of the observer was considered good, that ceiling and visibility were unlimited,
+    and that a fighter was put on readiness with no scope contact; the entries for other observers, physical evidence and
+    interception are "negative".
+  origin: source_text
+  ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+  pages: frame 0600
+  verification: verified
+- text: The card's comments say that the 0900 radiosonde from Albuquerque shows the general wind direction to be easterly,
+    and that the object appears to be moving too slowly to be a plane and a plane would not be over the prohibited area.
+  origin: source_text
+  ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+  pages: frame 0599
+  verification: verified
+- text: The project record card has its "Unknown" box marked in the conclusions column.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-11-12-los-alamos-new-mexico-file-2219
+  pages: frame 0599
+  verification: verified
+- text: 'ATIC''s table of 1-15 November 1952 sightings lists a 12 November Los Alamos case (observer: military) as Unidentified,
+    and a separate 11 November Los Alamos entry as "card missing".'
+  origin: source_text
+  ref: doc-atic-1952-11-01-15-sightings-table
+  pages: rows Los Alamos, New Mexico
+  verification: verified
+summary: At 2223 MST on 12 November 1952 the Security Inspector at Los Alamos, New Mexico, reported four red, green and white
+  or yellow blinking lights over the prohibited area, stationary and then moving slowly north until about 2239; visibility
+  was unlimited and a fighter put on readiness found no scope contact.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: No private person is named in the case file pages.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 18
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

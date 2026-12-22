@@ -2,9 +2,14 @@ id: bluebook-1952-11-03-laredo-afb-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 1
+  document: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+  pages: p. 1-28 (teletype p. 12; supervisor summary sheet p. 13; intelligence report pp. 15-16; statements pp. 17-18; charts
+    pp. 19-21; questionnaires pp. 2-11, 22-28)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 77, November 1952 list, entry 1
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 86
     item: file 2202
@@ -13,58 +18,174 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2202
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll that holds the case file, by file number (roll table in the 1976 index); the case file was read for this record
+      through the document cited above.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2202 Laredo AFB, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (teletype, supervisor statement, intelligence report); the questionnaires and sketches
+    were read only at reduced size.
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for November 1952)
-    value: '1952-11-03'
-    precision: day
+    as_written: 1829C 3 NOV 52
+    value: 1952-11-03T18:29-06:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 77, November 1952 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12, p. 13, p. 15
+    verification: verified
+    note: Central time, as marked with the letter C in the teletype.
+  duration:
+    as_written: three or four seconds (teletype); 2 or 3 seconds (statement)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: FOR THREE OR FOUR SECONDS
+      value: 3-4 s
+      precision: range
+      origin: source_text
+      ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+      pages: p. 12
+      verification: verified
+    - as_written: in sight 2 or 3 seconds
+      value: 2-3 s
+      precision: range
+      origin: source_text
+      ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+      pages: p. 13
+      verification: verified
+      note: The shift supervisor's statement; the intelligence report and the second airman's statement also give a few seconds.
 location:
-  as_written: Laredo AFB, Texas
+  as_written: southwest of, then south of, Laredo Air Force Base, Texas, seen from the control tower
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 77, November 1952 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+  note: 'The object approached the base from the southwest, paused south of it and went away to the south-east, per the teletype.
+    (Pages: p. 12, p. 13.)'
 witnesses:
   count:
-    as_written: Multiple
     value: 2
-    precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 77, November 1952 list, entry 1
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12, p. 15
+    verification: verified
+    note: The control-tower shift supervisor and a control-tower operator; the teletype describes them as reliable though
+      young airmen with about 2.5 years of service and 18 months of tower experience.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 November 1952 at Laredo AFB, Texas, Blue Book file
-  2202. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12
+    verification: verified
+  shape:
+  - term: oval
+    as_written: LONG ELLIPTICAL LIGHT COLORED WHITISH GRAY
+    detail: Both airmen describe a long elliptical object; one questionnaire sketch (p. 23) shows a flat elongated oval.
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12, p. 13
+    verification: verified
+  light:
+  - color: gray
+    as_written: whitish-grey object
+    detail: Seen as light-coloured against a dark cloud deck; no trail or exhaust was observed.
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12, p. 13
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: traveling at a very high speed
+    detail: Exact speed unknown; both say very high speed. It appeared in the southwest travelling east; for a moment a brace
+      between two tower windows blocked the view.
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 13
+    verification: verified
+  - term: rapid_departure
+    as_written: DISAPPEARED TO SE WITH INCREASE IN SPEED
+    detail: The teletype says it paused south of the base before going.
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO SOUND HEARD
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12
+    verification: verified
+  altitude:
+    as_written: ESTIMATED ALTITUDE OF OBJECT FOUR THOUSAND FEET
+    value: 4,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 12, p. 13
+    verification: verified
+    note: Distance from the base unknown.
+sensors:
+- kind: drawing
+  status: known
+  detail: A sketch with lines of sight and the object's path from the tower, an airfield chart and an aeronautical chart with
+    the path marked, and sketches on the two questionnaires.
+  refs:
+  - ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+    pages: p. 14, p. 19-21, p. 24
+    verification: verified
+details:
+- text: A T-33 jet had just turned on initial about 4 miles south of the field for runway 35 right; its pilot, asked afterwards
+    by the shift supervisor, said he had seen nothing. Known local traffic was one T-33 and about sixteen T-28 trainers, and
+    the supervisor says he did not confuse the object with them.
+  origin: source_text
+  ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+  pages: p. 12, p. 13
+  verification: verified
+- text: 'Weather in the teletype: 5,000 ft scattered, estimated 10,000 broken, visibility 12 miles, wind north-north-east
+    10 knots; no weather-balloon activity at the time; no physical evidence and no interception.'
+  origin: source_text
+  ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+  pages: p. 12
+  verification: verified
+- text: The teletype was received at ATIC on 5 November 1952 and an ATIC hand note of 6 November says a written letter with
+    a questionnaire was to be sent; the questionnaires and statements are dated 13-14 November.
+  origin: source_text
+  ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+  pages: p. 12, p. 13
+  verification: verified
+- text: The Air Communications Service intelligence report of 22 December 1952 (IR-921-52) is marked "unevaluated" because
+    the source gave no rating of the two airmen; an ATIC hand note on it says to put the sighting in a temporary incident
+    folder and file.
+  as_written: unevaluated
+  origin: source_text
+  ref: doc-bb-1952-11-03-laredo-afb-texas-file-2202
+  pages: p. 15
+  verification: verified
+- text: 'ATIC''s table of 1-15 November 1952 sightings lists this case as Unidentified (observer: multiple).'
+  origin: source_text
+  ref: doc-atic-1952-11-01-15-sightings-table
+  pages: row Laredo AFB, Texas
+  verification: verified
+summary: At 1829 Central time on 3 November 1952 the shift supervisor and an operator in the Laredo Air Force Base control
+  tower saw one long, elliptical, whitish-grey object at about 4,000 ft come in from the southwest, pass south of the base
+  and leave to the east or south-east at very high speed, in sight for 2 to 4 seconds, without sound. A T-33 on approach was
+  nearby; its pilot reported seeing nothing.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The two airmen are named on some pages; they are private persons and are not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 1
-  verification: verified_ocr
-  as_written: Multiple
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
