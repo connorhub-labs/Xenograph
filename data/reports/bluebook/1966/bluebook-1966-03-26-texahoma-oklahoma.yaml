@@ -2,9 +2,13 @@ id: bluebook-1966-03-26-texahoma-oklahoma
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 6, March 1966 list, entry 27
+  document: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frames 0788-0794
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 6, March 1966 list, entry 27
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 365
     item: file 10290
@@ -13,50 +17,173 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-60
     item: file 10290
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was opened; see the
+      case file document. File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10291 Texahoma, Oklahoma
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Seven microfilm frames of the file read at full size (Form 164 pp. 3-7 and two letters); the record card and Form
+    164 pp. 1-2 were not found.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for March 1966)
-    value: '1966-03-26'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 6, March 1966 list, entry 27
-    verification: verified_ocr
+    as_written: 26 March 1966 (case listing); 27 March 1966, 'early in the A.M. approx. 12:20' (Form 164); 27/0600Z (hand
+      header)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0791, frame 0794
+    verification: verified
+    candidates:
+    - as_written: 26 (under the heading for March 1966)
+      value: '1966-03-26'
+      origin: source_text
+      ref: doc-usaf-bb-case-listing-1966-1969
+      pages: PDF p. 6, March 1966 list, entry 27
+      verification: verified_ocr
+    - as_written: 27 March 1966, about 12:20 a.m.; 27/0600Z
+      value: 1966-03-27T00:20-06:00
+      origin: source_text
+      ref: doc-bb-1966-03-26-texahoma-file-10290
+      pages: frame 0791, frame 0794
+      verification: verified
+    note: The file's own header 27/0600Z is 12:00 a.m. Central on 27 March, which fits the witness's 12:20 a.m. and may be
+      the late evening of 26 March by the listing's reckoning.
+  duration:
+    status: not_stated
+    note: The record card and Form 164 pages 1-2, where the duration would be, were not found.
 location:
-  as_written: Texahoma, Oklahoma
+  as_written: near Texhoma, Oklahoma, on the highway toward Goodwell
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 6, March 1966 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  note: The witness was driving north-east toward Goodwell, Oklahoma, about 10.2 miles from Texhoma; the hand header reads
+    'Near Texhoma, Okla'. (Case file frame 0788, frame 0789, frame 0794.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: someone else with me, who saw it too
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0791, frame 0793, frame 0794
+    verification: verified
+    note: Two women from Liberal, Kansas, each received a letter.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 March 1966 at Texahoma, Oklahoma, Blue Book file
-  10290. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 12:20 a.m. on 27 March 1966 (the case listing says 26 March) two women driving north-east on the highway
+  toward Goodwell, Oklahoma, near Texhoma saw a large scarlet blinking light in a dome-like body dive toward their car from
+  a great distance, stop its drop at about 150 ft and glide round to the side of the car; no sound. One stopped the car and
+  leaned out to watch, then lost it in the rear-view mirror. The record card was not found.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are private persons; names and addresses are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 6, March 1966 list, entry 27
-  verification: verified_ocr
+- text: The witness was driving at about 55 mph and stopped the car, opened the passenger door and leaned out to watch.
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frame 0789
+  verification: verified
+- text: Her sketch puts first sight at about 45 degrees elevation to the north-east and the last at about 15 degrees toward
+    Texhoma, with the path drawn over the 10.2 miles to Goodwell.
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frame 0790
+  verification: verified
+- text: She reported it shortly afterwards, around 12:20 a.m. on 27 March, to a highway patrol; she was a woman of 28 and
+    had never seen anything like it.
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frame 0791
+  verification: verified
+- text: Her closing narrative (dated 12 April 1966) says the two women had been talking about objects from outer space about
+    twenty minutes earlier, were both afraid, and that she turned out the lights except the parking lights so it would not
+    see them.
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frame 0792
+  verification: verified
+- text: Letters of 4 April 1966 to both witnesses say the information received was not sufficient for evaluation and enclose
+    Form 164; one carries the hand header 'Near Texhoma, Okla 27 March'.
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frame 0793, frame 0794
+  verification: verified
+- text: The Air Force evaluation is not on the pages found; the case listing carries the case as unidentified.
+  origin: source_text
+  ref: doc-bb-1966-03-26-texahoma-file-10290
+  pages: frame 0788
+  verification: verified
+features:
+  shape:
+  - status: known
+    as_written: like the body of a helicopter with a huge blinking light enclosed in a glass dome
+    detail: The witness's first impression; she then judged it could not be a falling plane, helicopter or weather balloon
+      because of the huge red light.
+    term: dome_on_flat_base
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0789
+    verification: verified
+  light:
+  - color: red
+    behavior: flashing
+    as_written: scarlet red like a stop light
+    detail: The light was first seen in the shape of a flash, comparable to a Roman candle's after it returns to the ground.
+      A reader's hand note beside it reads 'A/c ? - tower light'.
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0788
+    verification: verified
+  motion:
+  - term: descending
+    as_written: very far away and with tremendous speed came closer, suddenly halted the drop
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0788
+    verification: verified
+  - term: approaching_reported
+    as_written: gliding towards the passenger side of the car
+    detail: She braked, thinking it would strike the windshield; it glided round to the side of the car, then she lost sight
+      of it in the rear-view mirror east of Texhoma.
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0788, frame 0789
+    verification: verified
+  - term: stationary
+    as_written: very easily maintained a steady altitude
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0788
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0788
+    verification: verified
+  altitude:
+    as_written: probably 150' up from the ground
+    value: about 150 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0789
+    verification: verified
+    note: 'Witness estimate: ''closer than an airplane can legally fly above the ground''.'
+  size:
+    as_written: a very small area; the match stick would have been too small to compare
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-26-texahoma-file-10290
+    pages: frame 0788
+    verification: verified
+    note: An angular estimate.

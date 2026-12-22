@@ -2,9 +2,13 @@ id: bluebook-1966-04-05-alto-tennessee
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 10, April 1966 list, entry 28
+  document: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 1-18
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 10, April 1966 list, entry 28
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 369
     item: file 10384
@@ -13,53 +17,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-61
     item: file 10384
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was opened; see the
+      case file document. File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10384 Alto, Tennessee
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, site photographs with overlay, Foreign Technology Division letter,
+    teletype report and two follow-up letters).
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for April 1966)
-    value: '1966-04-05'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 10, April 1966 list, entry 28
-    verification: verified_ocr
+    as_written: 5 April 66, 0555Z (card); '0555/5 Apr 66' (teletype); about 12 o'clock at night (witness letter)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15, p. 17
+    verification: verified
+    candidates:
+    - as_written: 5 April 66, 0555Z
+      value: 1966-04-05T05:55Z
+      origin: source_text
+      ref: doc-bb-1966-04-05-alto-file-10384
+      pages: p. 1
+      verification: verified
+    - as_written: driving about 12 o'clock at night (witness account in the 6 January 1967 letter)
+      origin: source_text
+      ref: doc-bb-1966-04-05-alto-file-10384
+      pages: p. 17
+      verification: verified
+    note: 0555Z is 11:55 p.m. Central on 4 April. The teletype also says a bright full moon was in the western sky and gives
+      the time without a Z; the file does not settle which clock the time is on.
+  duration:
+    as_written: 2 hours 30 minutes (card, teletype); 3 to 5 minutes (letter of 6 January 1967)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15, p. 17
+    verification: verified
+    candidates:
+    - as_written: 2 hours & 30 minutes
+      value: 2 h 30 min
+      origin: source_text
+      ref: doc-bb-1966-04-05-alto-file-10384
+      pages: p. 1, p. 12-15
+      verification: verified
+    - as_written: visible 3 to 5 minutes from initial sighting until after it turned south
+      value: 3-5 min
+      origin: source_text
+      ref: doc-bb-1966-04-05-alto-file-10384
+      pages: p. 17
+      verification: verified
 location:
-  as_written: Alto, Tennessee
+  as_written: 'Alto, Tennessee (teletype: observers on a road about 6.5 miles south-west of Pelham, Tennessee)'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 10, April 1966 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  note: (Case file p. 12-15.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 3 witnesses
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 April 1966 at Alto, Tennessee, Blue Book file 10384.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about midnight on 4-5 April 1966 (the file's time and duration entries differ) three people on a road near Alto,
+  Tennessee, watched an object that looked oval when stationary and cone shaped in motion, bright yellow-orange below with
+  a white streak, as large as a basketball at arm's length, hum audibly, move east parallel to power lines and turn south.
+  Animals in the area were reported disturbed. The Air Force card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The three witnesses are private persons; names are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer (ILLUSTRATED PHOTO).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 10, April 1966 list, entry 28
-  verification: verified_ocr
+- text: The investigating officer (Arnold Air Force Station) visited the scene, interviewed all three observers and used Geiger
+    counters, with negative results; the observers said livestock and other animals were very disturbed when it passed nearby.
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 12-15
+  verification: verified
+- text: 'Conditions: clear, about 28 F, calm, heavy frost, no fog, bright full moon in the western sky; the swamp lay on the
+    line of the first sighting.'
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 12-15
+  verification: verified
+- text: The teletype says no wind or fog 'makes it difficult to speculate on the cause or identity' and that 'there appears
+    to be no explanation for the sighting'.
+  as_written: There appears to be no explanation for the sighting
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 12-15
+  verification: verified
+- text: Follow-up letters (6 January and 13 February 1967) record an interview on 27 December 1966 with one observer, photographs
+    of the area, an illustrator's conception that a witness said matched what he saw, and reports by neighbours of animals
+    disturbed for several hours, with livestock breaking out of fenced lots.
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 16, p. 17, p. 18
+  verification: verified
+- text: A letter of 21 December 1966 from the Foreign Technology Division, after a telephone call between a scientific consultant
+    and the investigating office, asked for Forms 164 from each witness and attention to the livestock disturbance and the
+    closeness of the pass.
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 11
+  verification: verified
+- text: The record card gives the conclusion as Unidentified; a hand note says the file includes four 8x10 black-and-white
+    photographs, which are site views with an overlay of the object.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-04-05-alto-file-10384
+  pages: p. 1, p. 2
+  verification: verified
 sensors:
 - kind: photo
   status: known
@@ -68,3 +147,79 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 10, April 1966 list, entry 28
     verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: oval
+    as_written: oval when stationary
+    detail: Cone shaped when moving, with the point in line with the direction of travel; no tail, trail or exhaust.
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15
+    verification: verified
+  - term: cone
+    as_written: cone shaped when moving
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: bright yellow-orange lower portion
+    detail: The upper part was darker; a horizontal white streak ran through the middle. Colours seemed to fluctuate (letter
+      of 13 February 1967).
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 12-15
+    verification: verified
+  - color: white
+    as_written: horizontal white streak through the middle
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 12-15
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: moved steadily eastward slightly above the trees parallel with three high-voltage power lines about one mile
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 12-15
+    verification: verified
+  - term: course_change_reported
+    as_written: then turned south
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 12-15
+    verification: verified
+  sound:
+  - term: hum
+    as_written: high frequency noise
+    detail: A witness described it in January 1967 as a high-frequency hum, louder than power lines could make at that distance
+      (p. 16).
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15
+    verification: verified
+  size:
+    as_written: about the size of a basketball at arm's length; later 'covered by two fingers folded in half'
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 1, p. 12-15
+    verification: verified
+    note: Angular estimates by the witnesses.
+  altitude:
+    as_written: tree-top level at first sighting, then about 60 degrees elevation
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-alto-file-10384
+    pages: p. 12-15
+    verification: verified
+    note: Elevation and azimuth as given in the teletype.

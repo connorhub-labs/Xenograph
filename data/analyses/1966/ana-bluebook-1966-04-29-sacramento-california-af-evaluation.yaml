@@ -14,6 +14,7 @@ method: Blue Book's case evaluation as entered in its typed case listing. The re
   read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1966-1969
+- doc-bb-1966-04-29-sacramento-file-10500
 evaluation_as_written: 1. Astro (VENUS) | 2. UNIDENTIFIED
 points:
 - claim: Blue Book's case listing evaluates this entry as two or more evaluations, numbered in the listing.
@@ -24,10 +25,21 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: The record card evaluates the 29 April sighting as Astro (Venus, probable) and the 30 April sighting as unidentified;
+    a letter of 2 September 1966 repeats this.
+  as_written: 1. Astro (VENUS) 2. unidentified
+  evidence:
+  - ref: doc-bb-1966-04-29-sacramento-file-10500
+    pages: p. 1, p. 7
+    verification: verified
+  bearing: complicates
+  verification: verified
+limitations: The listing entry is for both mornings; the card splits them, giving Venus (probable) for 29 April and unidentified
+  for 30 April.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'
