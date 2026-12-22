@@ -2,52 +2,146 @@ id: bluebook-1954-09-04-butler-missouri
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 4
+  document: doc-bb-1954-09-04-butler-missouri
+  pages: pp. 1, 5-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 108, September 1954 list, entry 4
+    note: Blue Book's case listing; the evaluation is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 116
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the teletype or report pages of the archive.org copy of the NARA
+    microfilm).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for September 1954)
-    value: '1954-09-04'
-    precision: day
+    as_written: 04/0900Z (date-time group on the record card and teletype)
+    value: 1954-09-04T09:00Z
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 108, September 1954 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 1, p. 7
+    verification: verified
+    note: Given as Zulu time and described as night; 0900Z is about 0400 Central daylight time. The sources do not reconcile
+      this, and the teletype was sent at 1455Z.
+  duration:
+    as_written: 1 1/2 minutes
+    value: 90 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 1, p. 7
+    verification: verified
 location:
   as_written: Butler, Missouri
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 108, September 1954 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1954-09-04-butler-missouri
+  note: 'Teletype: GCI sites alerted west of the area; the observer was a civil airways communications specialist at Butler.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 reporting observer; 2 other civilians reportedly saw something on the previous evening
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    verification: verified
+    note: The number is not readable on the copy.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 September 1954 at Butler, Missouri. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 0900Z on 4 September 1954 (night) a civil airways communications specialist at Butler, Missouri, taking
+  a weather observation, saw 20 to 30 white lights in a string or formation pass overhead on a straight, level course towards
+  the south-west at an estimated 40,000-50,000 ft, silent, for about one and a half minutes. Radar checks by two ground-controlled-interception
+  sites were negative and no plane was found for the time. The observer said two other civilians had seen the same thing the
+  previous evening. The record card gives the conclusion as Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The teletype names a private observer on a line that is blacked out on the copy; the name is not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 4
-  verification: verified_ocr
+- text: Ground-visual, naked eye; the observer was taking a weather observation when the lights were seen.
+  origin: source_text
+  ref: doc-bb-1954-09-04-butler-missouri
+  pages: p. 6, p. 7
+  verification: verified
+- text: The ground-controlled-interception sites alerted west of the area reported no radar contact; the only known traffic
+    was eastbound. The record card says the radar check and the plane check were negative.
+  origin: source_text
+  ref: doc-bb-1954-09-04-butler-missouri
+  pages: p. 1, p. 5
+  verification: verified
+- text: The observer said two other civilians had seen an unidentified object of the same description on the previous evening;
+    the operations officer's comment on the teletype was 'no comment'.
+  origin: source_text
+  ref: doc-bb-1954-09-04-butler-missouri
+  pages: p. 5
+  verification: verified
+- text: The message is stamped as received at the Air Technical Intelligence Center (ATIC) on 7 September 1954; the record
+    card lists no photos and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1954-09-04-butler-missouri
+  pages: p. 6, p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: 20 to 30 lights together or in formation
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 1, p. 6
+    verification: verified
+    value: 20-30
+  shape:
+  - term: row_of_lights
+    as_written: string of lights
+    detail: A string of lights in formation; the observer held out a finger at arm's length and it obscured the object.
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 6
+    verification: verified
+  light:
+  - color: white
+    as_written: white lights
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 6
+    verification: verified
+  motion:
+  - term: transit
+    as_written: straight and level; disappeared in distance
+    detail: Overhead, heading about 240 degrees (south-west), estimated at 40,000 to 50,000 ft; one and a half minutes.
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 1, p. 7
+    verification: verified
+  - term: formation
+    as_written: 20 to 30 lights together or in formation
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: negative sound
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 6
+    verification: verified
+  altitude:
+    as_written: 40-50 thsd
+    value: 40,000-50,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-04-butler-missouri
+    pages: p. 1, p. 7
+    verification: verified
+    note: An estimate by the observer.

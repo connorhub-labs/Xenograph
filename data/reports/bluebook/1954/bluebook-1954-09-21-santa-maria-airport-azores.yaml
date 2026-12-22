@@ -2,9 +2,13 @@ id: bluebook-1954-09-21-santa-maria-airport-azores
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 32
+  document: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: pp. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 108, September 1954 list, entry 32
+    note: Blue Book's case listing; the evaluation is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 116
     item: file 3224
@@ -13,58 +17,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3224
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was read through
+      the archive.org copy (see the case-file document). File number counted from two numbered cases in the Gross list (the
+      NARA margin was read differently or not at all; check the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3224 Santa Maria Airport, Azores
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the teletype or report pages of the archive.org copy of the NARA
+    microfilm).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for September 1954)
-    value: '1954-09-21'
-    precision: day
+    as_written: 21 September 1954, 21/2345Z
+    value: 1954-09-21T23:45Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 108, September 1954 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 1
+    verification: verified
+    note: The date-time line of the Air Intelligence Information Report is partly unreadable on the copy; the card gives 21/2345Z.
+  duration:
+    as_written: 2 to 3 minutes
+    value: 120-180 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: Santa Maria Airport, Azores
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 108, September 1954 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  note: Santa Maria Airport, Santa Maria island, Azores (36 deg 56 min N, 25 deg 10 min W as given in the report); at a guard
+    post at a road intersection on the way to the island's town and port.
 witnesses:
   count:
-    as_written: Multi
-    value: 2
-    precision: lower_bound
+    as_written: 1 (an airport guard); a car with other occupants arrived at the end
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 108, September 1954 list, entry 32
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    verification: verified
+    value: 1
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 21 September 1954 at Santa Maria Airport, Azores, Blue
-  Book file 3224. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 2345Z on 21 September 1954 an airport guard at Santa Maria Airport, Azores, reportedly saw an oblong, pecan-shaped,
+  light-blue metallic object about 10 ft long land vertically about 30 ft from his post; a blond man about 5 ft 10 in got
+  out, spoke in a language he did not understand and returned; the object took off almost vertically after two to three minutes.
+  The report reached the Air Force at second hand through the airport commander. The record card gives the conclusion as Unidentified
+  (second-hand report).
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The guard, the airport commander and the airline employees are named in the report; they are private persons and are
+    not named here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multi Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 108, September 1954 list, entry 32
-  verification: verified_ocr
-  as_written: Multi Civilian
+- text: A blond-haired man about 5 ft 10 in tall reportedly got out of the object, walked to the guard, spoke in a language
+    the guard did not understand, patted the guard on the shoulder, climbed back in, fastened a safety belt and pushed a button;
+    the object took off. Headlights of a car approaching were said to have prompted the man's departure.
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: p. 1, p. 4
+  verification: verified
+- text: The object had four poles (two on each end) supporting two parallel aerials, according to the description in the report.
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: p. 3
+  verification: verified
+- text: 'The guard''s account reached the Air Force at second hand: the airport commander related it in a personal interview
+    with the Wing Intelligence Officer, who did not interview the guard. The commander said he had questioned the guard on
+    three days running and received the same story, had a folder of statements and drawings, and described the guard as a
+    steady, reliable young man with no police record; asked his own view he first said he did not believe it, then said he
+    did not know.'
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: p. 4
+  verification: verified
+- text: The reporting officer wrote that the commander cooperated fully and that, in his opinion, the guard either saw the
+    object as reported or invented the whole story, and that the facts so far supported the former. This is the officer's
+    comment, not a finding by Project Blue Book.
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: p. 5
+  verification: verified
+- text: A Pan American Airways employee said he had seen strange white lights above the island at about 2250Z the same evening,
+    and fishermen were said to have seen lights above the field; the PAA director said American employees had seen lights
+    above the airfield in the latter part of September.
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: p. 4, p. 5
+  verification: verified
+- text: A local newspaper article of 3 October 1954, translated and attached, says a Pan American DC-6B crew and passengers
+    saw 40 to 50 very bright lights over the ocean after leaving Santa Maria; the captain, when shown the article, said it
+    was essentially correct except for the altitude, which he gave as 15,000 ft, and that the lights were not vessels at sea.
+  origin: source_text
+  ref: doc-bb-1954-09-21-santa-maria-airport-azores
+  pages: p. 5
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 1, p. 3
+    verification: verified
+    value: 1
+  shape:
+  - term: ellipsoid
+    as_written: oblong (pecan shaped)
+    detail: Oblong, pecan-shaped; the guard called it a 'flying cigar'; plexiglass-type front part; no landing gear; a door
+      in the front section.
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 3, p. 4
+    verification: verified
+  light:
+  - color: orange
+    as_written: orange light in nose of object
+    detail: Light metallic blue body; blue front section.
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: landing_reported
+    as_written: approached and landed approximately 30 feet from guard post
+    detail: A slight nose-down approach, levelled off, hovered a few feet up and landed vertically; took off nose-up for a
+      short distance, levelled, and ascended almost vertically.
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 3
+    verification: verified
+  - term: approaching_reported
+    as_written: a blond-haired man got out and approached the guard
+    detail: The man reportedly spoke in a language the guard did not understand; the guard tried French without success.
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: hum
+    as_written: humming or whining noise
+    detail: Compared to wind over a wire, cable or telephone wires.
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: 10 ft in length, 5 ft in height
+    value: about 10 ft long and 5 ft high
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-09-21-santa-maria-airport-azores
+    pages: p. 1, p. 3
+    verification: verified
+    note: Estimated by the guard.
