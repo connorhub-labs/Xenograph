@@ -2,70 +2,206 @@ id: bluebook-1960-07-19-st-louis-missouri
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 24, July 1960 list, entry 10
+  document: doc-bb-1960-07-19-st-louis-file-6858
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 24, July 1960 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 231
     item: file 6858
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. The number matches the
+      file opened, which carries the St. Louis card and papers.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-39
     item: file 6858
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6858 St. Louis, Missouri
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the observer's letter and questionnaire, her account sheet and sky
+    sketch, and the Air Force reply).
+category: aerial
 observed:
   start:
-    as_written: 19,20,21 (under the heading for July 1960)
-    value: '1960-07-19'
-    precision: range
+    as_written: 9:50 P.M. on 20 July 1960 (the record card gives 19, 20, 21 Jul 60, night, various)
+    value: 1960-07-20T21:50-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 24, July 1960 list, entry 10
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 9, p. 11
+    verification: verified
+    note: Central daylight time as marked on the questionnaire. The observer's sky sketch gives about 9:53 P.M. for the first
+      mark. The record card lists three dates and says the object was seen on two nights (20 and 30 minutes); only the
+      evening of 20 July is described in the observer's own papers, though her letter says many people in the county
+      saw something the night before.
+  duration:
+    status: conflicting
+    candidates:
+    - as_written: 10 to 15 minutes
+      value: 10-15 min
+      origin: source_text
+      ref: doc-bb-1960-07-19-st-louis-file-6858
+      pages: p. 6, p. 11
+      verification: verified
+    - as_written: 20 min & 30 min (record card, two nights)
+      value: 20 min and 30 min
+      origin: source_text
+      ref: doc-bb-1960-07-19-st-louis-file-6858
+      pages: p. 1
+      verification: verified
+    - as_written: 9:50 P.M. to 10:03 P.M. (the observer's letter)
+      value: 13 min
+      origin: source_text
+      ref: doc-bb-1960-07-19-st-louis-file-6858
+      pages: p. 9
+      verification: verified
 location:
-  as_written: St Louis, Missouri
+  as_written: Ladue, Missouri (St. Louis County), in the observer's backyard
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 24, July 1960 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1960-07-19-st-louis-file-6858
+  note: Read on the page image (p. 4, p. 9, p. 11). The record card and the case listing say St. Louis, Missouri; the street address is blacked out on the copy.
 witnesses:
   count:
-    as_written: Multi
     value: 2
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 24, July 1960 list, entry 10
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 3, p. 5, p. 9
+    verification: verified
+    note: A housewife and her husband saw it together; the letter says many people in St. Louis County saw something the
+      night before.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 July 1960 at St Louis, Missouri, Blue Book file 6858.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: Like a bright star; a bright nucleus with a burning centre
+    detail: Edges marked as like a bright star. She drew it as a dot with six short spokes. She wrote that it was like a
+      flare but did not light the sky as a flare would; no change of shape.
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 6, p. 13, p. 14
+    verification: verified
+  light:
+  - color: red
+    as_written: Burning bright red
+    detail: Brilliant red throughout, much brighter than an automobile headlight; it pulsated and flickered, seeming to
+      get brighter and darker.
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 5, p. 12, p. 13
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: Travelling slowly from NE to NW
+    detail: 'Letter: moved slowly across the sky, rose sharply and disappeared. Account sheet: moved slowly until just above
+      a tree, then seemed to hover, then moved higher in the sky, became a small red light near the Big Dipper and went
+      out.'
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 5, p. 6, p. 9
+    verification: verified
+  - term: hovering
+    as_written: Appear to stand still at any time? Yes
+    detail: On the record card, stopped and hovered and "went backwards" once or twice; on the questionnaire she marked
+      that it stood still and did not suddenly speed up.
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 1, p. 12
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1960-07-19-st-louis-file-6858
+    pages: p. 13
+    verification: verified
+  size:
+    status: conflicting
+    candidates:
+    - as_written: Baseball, held at arm's length (not very sure; "could have been larger")
+      value: apparent size of a baseball at arm's length
+      origin: source_text
+      ref: doc-bb-1960-07-19-st-louis-file-6858
+      pages: p. 14
+      verification: verified
+    - as_written: size of quarter (record card)
+      value: apparent size of a quarter at arm's length
+      origin: source_text
+      ref: doc-bb-1960-07-19-st-louis-file-6858
+      pages: p. 1
+      verification: verified
+  altitude:
+    status: not_stated
+    note: She put the distance at perhaps half a mile or less (p. 4). The object ended up almost overhead and finally
+      higher in the north-west; no height is given.
 details:
-- text: 'Observer column: Multi a named private observer.'
+- text: 'Observer column of the case listing: Multi, a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 24, July 1960 list, entry 10
   verification: verified_ocr
+- text: She was watching television, noticed something bright red from the corner of her eye, ran outside and called her husband,
+    who is described as a college graduate and a combat officer. Her husband phoned the local police, who said they already
+    had a radio report from the county police.
+  origin: source_text
+  ref: doc-bb-1960-07-19-st-louis-file-6858
+  pages: p. 5, p. 15
+  verification: verified
+- text: She wrote that the object seemed very close and just above a tree, and that it went out suddenly "as you would turn
+    off an electric light". The first sighting direction is marked as north; the last as straight up but slightly north-west.
+  as_written: as you would turn off an electric light
+  origin: source_text
+  ref: doc-bb-1960-07-19-st-louis-file-6858
+  pages: p. 9, p. 14, p. 15
+  verification: verified
+- text: She marked a clear sky, many stars, no wind and a warm, dry night, and wrote that weather balloons and satellites
+    had been ruled out in her mind because it was too bright for a balloon and too low for a satellite. She said she and
+    her husband called the weather bureau, the FBI and an air field the same night. She had no idea what it was.
+  origin: source_text
+  ref: doc-bb-1960-07-19-st-louis-file-6858
+  pages: p. 3, p. 6, p. 8
+  verification: verified
+- text: Her letter of 20 July 1960 was addressed to the President and referred to the Air Force; it is stamped received on
+    27 July 1960. The Air Force Office of Information replied on 29 July 1960 that the letter had insufficient information
+    for a valid conclusion and enclosed a questionnaire for ATIC. She completed it on 1 August 1960.
+  origin: source_text
+  ref: doc-bb-1960-07-19-st-louis-file-6858
+  pages: p. 4, p. 9, p. 10
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card is marked Unknown (box ticked). Its comments call "high flying a/c"
+    the most probable cause, but say that if her statement that the object hovered is accepted that possibility must be ruled
+    out (other than helicopters), and class the case "Unidentified" for lack of data pointing conclusively to a solution.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1960-07-19-st-louis-file-6858
+  pages: p. 1
+  verification: verified
+summary: 'On the evening of 20 July 1960 (the Air Force card lists 19-21 July) a housewife and her husband in Ladue, Missouri,
+  reported one bright red light, like a burning star, first seen to the north. By her account it moved slowly, seemed to hover
+  just above a tree, pulsated and flickered, then climbed, shrank to a small red light near the Big Dipper and went out
+  suddenly, after 10 to 15 minutes, with no sound. The Air Force card says the most probable cause was high flying planes,
+  unless the hovering is accepted, and classes the case as Unidentified for lack of data.'
+privacy:
+  names_removed: true
+  note: The observer's and her husband's names, the street address and phone number are blacked out on the copy; both are
+    private persons and stay unnamed.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
