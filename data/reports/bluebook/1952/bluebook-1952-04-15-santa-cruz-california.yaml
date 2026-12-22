@@ -2,9 +2,13 @@ id: bluebook-1952-04-15-santa-cruz-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 28
+  document: doc-bb-1952-04-15-santa-cruz-california-file-1115
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 38, April 1952 list, entry 28
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 48
     item: file 1115
@@ -13,50 +17,151 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1115
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll, by file number (roll table in the 1976 index); read through the Internet Archive
+      copy of the file, not the roll. The file's own card and status report match the listing's date and place.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1115 Santa Cruz, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two forwarding letters, the witness's own letter and sketch, status
+    report extract).
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for April 1952)
-    value: '1952-04-15'
-    precision: day
+    as_written: '1940 PST, 15 April 1952 (letter: about 7:40 P.M., Tuesday evening, April 15)'
+    value: 1952-04-15T19:40-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 38, April 1952 list, entry 28
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 1, p. 5, p. 6
+    verification: verified
+    note: The card's GMT entry reads 16th, 0340. The witness wrote his letter the next day or the day after, from memory.
+  duration:
+    as_written: 6-8 seconds (card); 6 seconds (status report); "six or eight seconds" (letter)
+    value: 6-8 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 1, p. 4, p. 6
+    verification: verified
 location:
-  as_written: Santa Cruz, California
+  as_written: Santa Cruz, California (the witness's home, looking west over his garage roof)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 38, April 1952 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+  note: A handwritten note at the top of the wing's covering letter reads "15 Apr 52" and appears to say Las Vegas, Nevada
+    (partly legible). The witness's letter mentions a radio report of Air Force sightings near Las Vegas the day before
+    and places his own sighting at Santa Cruz.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 1, p. 3, p. 4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 April 1952 at Santa Cruz, California, Blue Book file
-  1115. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 1, p. 4, p. 6
+    verification: verified
+  shape:
+  - term: oval
+    as_written: two very faint ovoid objects
+    detail: The record card says circular. The witness compared the apparent size to a two-inch disc seen at fifty feet.
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: green
+    as_written: greenish grey, phosphorescent and barely discernible
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: approaching from the southwest at a terrific rate of speed; crossed the entire horizon in about six or eight
+      seconds
+    detail: The witness estimated 600 to 7(00) mph at 1,500-3,000 ft after later checks of star positions and distances;
+      the status report extract gives 600 mph and up, heading north-east (as read).
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 4, p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No roar. Complete silence.
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 4
+    verification: verified
+  size:
+    as_written: would approximate a two inch diameter at fifty feet, or slightly smaller
+    value: apparent size about 2 in. at 50 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 1, p. 4
+    verification: verified
+  altitude:
+    as_written: fifteen hundred to 3000 ft altitude
+    value: 1,500-3,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+    pages: p. 4, p. 6
+    verification: verified
+    note: An estimate the witness made afterwards, from assumed distance and angular size; not a measurement.
+details:
+- text: The witness was using a borrowed 20-power spotting scope on a tripod after sunset, in a very clear sky, and had been
+    watching two formations of Navy fighters from Monterey manoeuvre over Santa Cruz for about half an hour. He was looking
+    at stars near Taurus when the two objects crossed. He first took them for jets, saw no wing lights and heard no sound.
+  origin: source_text
+  ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+  pages: p. 4
+  verification: verified
+- text: 'The letter, to his brother, was sent on to the Air Force by the brother, a master sergeant of an Air Force composite
+    wing at Reno, Nevada; the wing''s adjutant described the writer as retired after many years as a fire department employee
+    and, in the brother''s words, a man of outstanding maturity and intelligence. The letter is dated April 1952 (day digit
+    unclear), the wing''s covering letter May 1952, and Strategic Air Command forwarded both to the Air Technical Intelligence
+    Center on 8 May 1952. The record card comment says the source appears to be very reliable.'
+  origin: source_text
+  ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+  pages: p. 1, p. 2, p. 3
+  verification: verified
+- text: The witness enclosed a rough sketch and instructions for reproducing the motion (swing the drawing across during a
+    count of six, held at about six inches above head height according to a handwritten margin note). The sketch is faint
+    and shows two light spots over a roof line.
+  origin: source_text
+  ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+  pages: p. 5
+  verification: verified
+- text: The record card has the conclusion box marked Unknown; the status report extract says "No conclusions".
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-15-santa-cruz-california-file-1115
+  pages: p. 1, p. 6
+  verification: verified
+summary: 'At about 1940 PST on 15 April 1952 a retired man at his home in Santa Cruz, California, watching the evening sky
+  through a borrowed 20-power spotting scope, saw two very faint, greenish-grey, oval objects approach from the south-west
+  and cross the whole horizon in six to eight seconds, without sound or wing lights. Later checks led him to put them at
+  about the apparent size of a two-inch disc at fifty feet and at 1,500-3,000 ft, 600-700 mph. He wrote to his brother,
+  an Air Force sergeant at a Nevada wing, who forwarded the letter and sketch.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness and his brother are private persons; names are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 28
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

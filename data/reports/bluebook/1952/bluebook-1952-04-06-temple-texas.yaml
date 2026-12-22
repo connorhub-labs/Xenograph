@@ -2,9 +2,13 @@ id: bluebook-1952-04-06-temple-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 12
+  document: doc-bb-1952-04-06-temple-texas-file-1099
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 38, April 1952 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 48
     item: file 1099
@@ -13,50 +17,173 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1099
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, by file number (roll table in the 1976 index); read through the Internet Archive
+      copy of the file, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1099 Temple, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, status report extract, Air Intelligence Information Report parts
+    I and II). The observer's statement and drawing, listed as enclosures, are not in the scan.
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for April 1952)
-    value: '1952-04-06'
-    precision: day
+    as_written: 6 Apr 52, 1459 local (2059 GMT)
+    value: 1952-04-06T14:59-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 38, April 1952 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: The report gives 1459 local and 2059 GMT; central time is taken as the local zone. The record card text beside
+      the time block reads as in the file.
+  duration:
+    as_written: '3 minutes and 30 seconds (card: 3 1/2 minutes)'
+    value: 210 s
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 1, p. 4
+    verification: verified
+    note: The status report extract gives a different, faint figure ("3-30 Min." as read).
 location:
-  as_written: Temple, Texas
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 38, April 1952 list, entry 12).
+  as_written: Miller-Graughan AFB, Temple, Texas
+  status: conflicting
+  origin: source_text
+  ref: doc-bb-1952-04-06-temple-texas-file-1099
+  candidates:
+  - as_written: Miller-Graughan AFB, Temple, Texas
+    value: Temple, Texas (observer at the air base)
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+  - as_written: Ft. Hood, Texas
+    value: Fort Hood, Texas
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 2
+    verification: verified
+  note: The record card and the Air Intelligence Information Report put the observer at the air base at Temple (coordinates
+    given as about 31 deg 08 min N, 97 deg 24 min 30 sec W); the status report extract names Fort Hood, with the same time,
+    count and description.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 3, p. 4
+    verification: verified
+    note: The report names one civilian observer (name blacked out on the copy) and mentions his drawing.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 April 1952 at Temple, Texas, Blue Book file 1099.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: 50 to 75
+    value: 50-75
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  shape:
+  - term: disc
+    as_written: disc-like in shape
+    detail: Grayish-white, described as metallic, in a circular formation.
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - behavior: flashing
+    as_written: flashing in exact unison
+    detail: Every 12 to 15 seconds each object tilted about a horizontal axis and flashed in unison, each flash or tilt lasting
+      about 2 seconds.
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: formation
+    as_written: in a circular formation, changing position constantly
+    detail: After about two minutes the cluster thinned at the centre and thickened at the rim; the group rose about 5 degrees
+      and moved 10-15 degrees horizontally, then faded from sight.
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 2, p. 4
+    verification: verified
+  - term: tilting_reported
+    as_written: seemed to tilt from one side to the other on a horizontal axis
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: There was no sound emitted
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 4
+    verification: verified
+  size:
+    as_written: whole formation covering an area comparable to the visual space of a "full moon"
+    value: formation about the apparent size of the full moon
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 4
+    verification: verified
+  altitude:
+    as_written: 30 to 40 degrees above the horizon
+    value: 30-40 deg elevation at first sighting
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-06-temple-texas-file-1099
+    pages: p. 2, p. 4
+    verification: verified
+    note: An angle of elevation, not a height. The report estimates the distance at 15 or 25 miles (the digit is hard to read).
+details:
+- text: First seen in the north-north-western sky; the record card gives an azimuth of 390 degrees (as written, which is not
+    a valid bearing) moving to 350 degrees at 5 degrees elevation.
+  origin: source_text
+  ref: doc-bb-1952-04-06-temple-texas-file-1099
+  pages: p. 1, p. 4
+  verification: verified
+- text: The report records no trail or exhaust, no speed estimate, clear sky, visibility 15 miles, wind 8 mph from the south-west,
+    temperature 85; it says there were no unusual meteorological conditions and no physical evidence other than the observer's
+    drawing.
+  origin: source_text
+  ref: doc-bb-1952-04-06-temple-texas-file-1099
+  pages: p. 4
+  verification: verified
+- text: The record card comment says a balloon launch was scheduled at 2100 but no known balloons were in the area, and the
+    report states that no identification action had been taken.
+  origin: source_text
+  ref: doc-bb-1952-04-06-temple-texas-file-1099
+  pages: p. 1, p. 4
+  verification: verified
+- text: 'The Air Intelligence Information Report is dated 7 April 1952, carries the evaluation "B-2", and was prepared by the
+    base intelligence office; the conclusion box on the record card is marked "Unknown".'
+  as_written: B-2
+  origin: source_text
+  ref: doc-bb-1952-04-06-temple-texas-file-1099
+  pages: p. 1, p. 3
+  verification: verified
+summary: 'At 1459 local on 6 April 1952 one civilian observer at Miller-Graughan AFB, Temple, Texas, saw a group of 50 to
+  75 grayish-white, disc-like objects in a circular formation about the apparent size of the full moon, 30-40 degrees above
+  the north-north-western horizon, for about 3 minutes 30 seconds. At intervals of 12-15 seconds all tilted and flashed in
+  unison; the group thinned at the centre, rose a few degrees and faded. No sound, trail or exhaust was reported. A status
+  report extract places the same sighting at Fort Hood.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out on the copy and left out here; he is a private person.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 12
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
