@@ -2,9 +2,13 @@ id: bluebook-1952-07-06-governors-island-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 47, July 1952 list, entry 30
+  document: doc-bb-1952-07-06-governors-island-new-york-file-1397
+  pages: frames 194-218
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 47, July 1952 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified; date given as 6-12 July.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 56
     item: file 1397
@@ -13,59 +17,110 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1397
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: The case file is on this roll at frames 194-218; read on the page images. It is matched to the listing by the date
+      range on the record card and the Governors Island source, not by a file number written on the pages.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1397 Governors Island, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, forwarding report, First Army summary, prints). The prints were seen
+    on a contact sheet only.
+category: aerial
 observed:
   start:
-    as_written: 6-12 (under the heading for July 1952)
-    value: '1952-07-06'
+    as_written: 6-12 Jul 52 on the card; local 06/2320 EST (GMT 07/0400 Z); "roughly set time of 2300 hours during the week of 6-12 July 1952" in the Army summary
+    value: 1952-07-06T23:20-05:00
     precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 47, July 1952 list, entry 30
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+    pages: frames 194, 196
+    verification: verified
+    note: The exposure date within 6-12 July is not fixed; the card's time group names 6 July at 2320. The pictures were
+      taken for the photographer's own purpose (to photograph the moon) and the objects were noticed only after development;
+      the Army summary dates the report 19 August 1952.
 location:
-  as_written: Governors Island, New York
+  as_written: New York, N.Y. (card); pictures taken from a roof in Elizabeth, New Jersey, camera pointed toward Staten Island, New York (Army summary)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 47, July 1952 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+  note: Frames 194, 196. The listing places the case at Governors Island, the First Army headquarters that wrote the summary.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+    pages: frame 196
+    verification: verified
+    note: One amateur photographer, who did not see the objects at the time.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 July 1952 at Governors Island, New York, Blue Book
-  file 1397. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+    pages: frame 196
+    verification: verified
+    note: The summary describes three spots with trailing lines in the first picture, three spots in the second, and a single
+      spot near the moon in the third and fourth; none was seen by eye.
+    candidates:
+    - value: 3
+      origin: source_text
+      ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+      note: First and second pictures.
+    - value: 1
+      origin: source_text
+      ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+      note: Third and fourth pictures (a spot between moon and tree tops; a spot under and near the moon).
 details:
-- text: 'Observer column: a named private observer (PHOTOS).'
+- text: 'The Army summary (First Army, Governors Island, 19 August 1952) says a photo-shop co-owner told the Army counter-intelligence
+    detachment at Newark that four pictures from a customer showed unidentified objects. The customer, a private person, had
+    taken them with a 35 mm single-frame camera on a tripod from the roof of his home, f/2.7, to photograph the moon. Shutter
+    open: about 10 minutes for the first, about 15 for the second, 20 for the third, 23-25 for the last; all within about an
+    hour. The objects were not seen until the film was developed.'
+  origin: source_text
+  ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+  pages: frame 196
+  verification: verified
+- text: 'The Eastern Air Defense Force cover report (IR-55-52E, signed by a major, assistant operational intelligence officer)
+    forwards the Army report and says the objects were not observed by the photographer at the time. Its evaluation box says
+    "See Inclosures".'
+  origin: source_text
+  ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+  pages: frame 195
+  verification: verified
+- text: 'Record card (ATIC Form 329): ground-visual, photographs yes, source civilian man; summary "Pictures belonging to
+    customer show unidentified objects appearing in sky. Each of the pictures shows spots"; comment: objects recorded on film,
+    not noticed by source until development. The conclusions box has the "Unknown" entry marked.'
+  origin: source_text
+  ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+  pages: frame 194
+  verification: verified
+- text: A hand-written note says the case holds three pieces of developed 35 mm film and twenty prints. The twenty prints
+    (frames 199-218) are dark and grainy copies of enlargements; they show white spots, in some with a bright blotch for the
+    moon above a tree line, and in others pairs of spots with curved light streaks.
+  origin: source_text
+  ref: doc-bb-1952-07-06-governors-island-new-york-file-1397
+  pages: frames 198-218
+  verification: verified
+- text: 'Observer column of the case listing: a named private observer (PHOTOS).'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 47, July 1952 list, entry 30
   verification: verified_ocr
-sensors:
-- kind: photo
-  status: known
-  detail: The observer column marks a photograph.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 47, July 1952 list, entry 30
-    verification: verified_ocr
+  as_written: a named private observer (PHOTOS)
+summary: 'An amateur photographer in Elizabeth, New Jersey, exposing 35 mm frames of the moon from his roof (about 2300 hours
+  during 6-12 July 1952), found after development that four pictures showed unidentified spots, in one or two frames with
+  trailing lines; he had not seen them. First Army at Governors Island took the account on 19 August 1952 and forwarded it
+  with the film and twenty prints. The record card carries the "Unknown" conclusion.'
+privacy:
+  names_removed: true
+  note: The photographer's name and address and the photo shop's name are blacked out or left out; he stays unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

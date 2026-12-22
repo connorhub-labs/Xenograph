@@ -2,9 +2,13 @@ id: bluebook-1952-07-03-selfridge-afb-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 47, July 1952 list, entry 13
+  document: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+  pages: frames 100-103
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 47, July 1952 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 56
     item: file 1380
@@ -13,50 +17,113 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1380
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: The case file is on this roll at frames 100-103; read on the page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1380 Selfridge AFB, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (a teletype in three views and a faint record card). The AF Form 112 the teletype
+    promised is not among the frames.
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for July 1952)
-    value: '1952-07-03'
-    precision: day
+    as_written: 0815Z 3 Jul 52
+    value: 1952-07-03T08:15Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 47, July 1952 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 102
+    verification: verified
+    note: The teletype gives the time with a Z suffix; the local clock time is not stated on the pages.
+  duration:
+    as_written: apprx 7 seconds
+    value: 7 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 102, 103
+    verification: verified
 location:
-  as_written: Selfridge AFB, Michigan
+  as_written: along Manitou Beach highway, toward Rome Center
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 47, July 1952 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+  note: Frames 101, 102. The teletype gives map coordinates that are too faint to read with certainty, so none is recorded. The listing
+    and the sending command give Selfridge AFB, Michigan.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: unknown
+    note: The teletype lists the witnesses part as negative and the observer's reliability as unknown; it describes one observer
+      driving on the highway.
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 102
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 3 July 1952 at Selfridge AFB, Michigan, Blue Book file
-  1380. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 103
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular shaped lights
+    detail: About 20 feet in diameter.
+    origin: source_text
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 103
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: travelling horizontally at tremendous rate of speed in easterly direction
+    detail: Objects south of the observer, 200 to 600 feet away, at 20 to 30 feet altitude; they disappeared from sight.
+    origin: source_text
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 102
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: negative sound
+    origin: source_text
+    ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+    pages: frames 101, 102
+    verification: verified
 details:
-- text: 'Observer column: Civilian.'
+- text: 'The teletype also says: no trail, no exhaust, means of drive unknown; observed visually by an observer driving on the
+    highway. Weather clear, visibility one half mile in ground fog, winds generally from 240 degrees averaging 33 knots.
+    The 661st control-and-warning squadron indicated no unusual radar observations, and no local planes were in
+    the vicinity at the time. The AF Form 112 report was "to follow".'
+  origin: source_text
+  ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+  pages: frames 100, 101, 102
+  verification: verified
+- text: 'Record card summary: observer driving on highway saw two circular shaped lights about 20 feet in diameter travel
+    horizontally at great rate of speed in an easterly direction; duration 7 seconds; two objects; comment "Ground fog". The
+    card is faint and its conclusion box could not be read.'
+  origin: source_text
+  ref: doc-bb-1952-07-03-selfridge-afb-michigan-file-1380
+  pages: frame 103
+  verification: verified
+- text: 'Observer column of the case listing: Civilian.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 47, July 1952 list, entry 13
   verification: verified_ocr
   as_written: Civilian
+summary: 'A teletype from the Selfridge AFB command reports that an observer driving on the Manitou Beach highway toward
+  Rome Center saw two circular lights about 20 feet across travel horizontally eastward, 200-600 feet south of him and 20-30
+  feet up, at a very high speed, for about 7 seconds (0815Z, 3 July 1952), with no sound, trail or exhaust. Clear weather
+  with ground fog; the local radar squadron noted nothing unusual.'
+privacy:
+  names_removed: true
+  note: The teletype names no observer.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

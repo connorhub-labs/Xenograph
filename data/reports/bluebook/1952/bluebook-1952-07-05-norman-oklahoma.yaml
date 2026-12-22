@@ -2,9 +2,13 @@ id: bluebook-1952-07-05-norman-oklahoma
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 47, July 1952 list, entry 23
+  document: doc-bb-1952-07-05-norman-oklahoma-file-1390
+  pages: frames 156-165
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 47, July 1952 list, entry 23
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 56
     item: file 1390
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1390
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: The case file is on this roll at frames 156-165; read on the page images. It is matched to the listing by place
+      and date, not by a file number written on the pages.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1390 Norman, Oklahoma
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (faint record card, Air Intelligence Information Report, observer's questionnaire
+    and added comments).
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for July 1952)
-    value: '1952-07-05'
-    precision: day
+    as_written: 5 July 1952, 1953 hours (local time) in the report; 7:48 P.M. Central Standard in the questionnaire
+    status: conflicting
+    origin: source_text
+    precision: approx_quarter_hour
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frames 157, 158
+    verification: verified
+    candidates:
+    - value: 1952-07-05T19:53-06:00
+      origin: source_text
+      ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+      note: The Air Intelligence Information Report (frame 157) says 1953 hours local; the last digit is partly overtyped and could read 1958.
+    - value: 1952-07-05T19:48-06:00
+      origin: source_text
+      ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+      note: The observer's questionnaire (frame 158) gives 7 hrs 48 min P.M., Central, standard time, marked certain. A hand note beside it reads "6 July Z time".
+  duration:
+    as_written: 15 seconds
+    value: 15 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 47, July 1952 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frame 161
+    verification: verified
 location:
-  as_written: Norman, Oklahoma
+  as_written: about 5 miles south and 1 mile east of Norman, Oklahoma (report); north-west of a point 5 miles south of Norman (questionnaire)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 47, July 1952 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+  note: Frames 157, 158. This is the observer's position in the air, flying on a heading of 345 degrees true north at 4,000 ft.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frames 157, 165
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 July 1952 at Norman, Oklahoma, Blue Book file 1390.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - pilot
+  - civilian
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frames 157, 161
+    verification: verified
+  shape:
+  - term: disc
+    as_written: disc shaped (as seen from edge)
+    detail: At first the observer took them for the wingspan of three B-36 planes, but saw no vertical fins.
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frames 157, 165
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: appearing to hang motionless
+    detail: In formation, three abreast, then they travelled north-west at a very high speed, diminishing in size as if moving rapidly away, and went over the top of cumulus clouds on the horizon.
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frames 157, 162, 165
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: I heard no sound
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frame 161
+    verification: verified
+  altitude:
+    as_written: 6,000 feet (questionnaire); 6,000 feet and 20 degrees left of heading at four to eight miles (report)
+    value: 6,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+    pages: frames 157, 162
+    verification: verified
+    note: The observer called distance and size "just a guess".
 details:
-- text: 'Observer column: a named private observer.'
+- text: The observer, an Oklahoma State Police trooper, was flying home toward Oklahoma City after working traffic from the
+    air, cruising at about 120 mph with the plane trimmed and the radio off. Scanning for other air traffic, he was drawn
+    by the unusual silhouette. The sun had set about ten minutes earlier but it was still daylight; he looked away, looked
+    back, then picked up 8x50 binoculars.
+  origin: source_text
+  ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+  pages: frames 156, 157, 159, 165
+  verification: verified
+- text: 'The objects looked solid and dark ("Black or a dark color"); he did not see them change direction, size, colour or
+    brightness, give off smoke or light. They remained motionless, then changed speed. Silhouetted against a thunderhead when
+    moving north-west, they blended with it when far off. He called the objects "just a guess" in size and distance.'
+  origin: source_text
+  ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+  pages: frames 161, 162, 165
+  verification: verified
+- text: 'He had a special FM frequency to the control station; he had the chief operator check with the Civil Aeronautics Administration
+    about jet flights nearby and the answer was no. He told his radio operator, the Assistant Commissioner of Public Safety
+    and a Major at Tinker Field. The report adds that the trooper spoke calmly, gave his information carefully and was certain
+    he had seen something.'
+  origin: source_text
+  ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+  pages: frames 157, 165
+  verification: verified
+- text: 'Record card summary (faint): a civilian pilot flying near Norman, Oklahoma, saw three disc shaped objects hanging in
+    air motionless; the objects diminished and moved away at high speed; observation with binoculars could be made before
+    they disappeared. Comment: sun set about 10 minutes before. The card''s conclusion box could not be read.'
+  origin: source_text
+  ref: doc-bb-1952-07-05-norman-oklahoma-file-1390
+  pages: frame 156
+  verification: verified
+- text: 'Observer column of the case listing: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 47, July 1952 list, entry 23
   verification: verified_ocr
+  as_written: a named private observer
+summary: 'At about 7:50 p.m. on 5 July 1952 an Oklahoma State Police trooper flying a plane at 4,000 ft on a heading of 345
+  degrees, 5 miles south of Norman, saw three dark, disc-shaped objects in a line abreast, four to eight miles away and about
+  6,000 ft, hanging motionless; when he lifted binoculars they shrank rapidly as if moving away to the north-west and went
+  out of sight over cumulus clouds, in about 15 seconds, silently. The Air Force report is dated 10 July 1952.'
+privacy:
+  names_removed: true
+  note: The observer's name, badge number and home address are blacked out on the copy; the record leaves him unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
