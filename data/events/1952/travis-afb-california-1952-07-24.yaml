@@ -1,0 +1,208 @@
+id: evt-travis-afb-california-1952-07-24
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Reddish glowing object seen by 13 men at Travis AFB, California, 24 July 1952
+category: uap
+region: Travis AFB and about 10 miles south-south-west, California
+period:
+  start: '1952-07-24'
+  end: '1952-07-24'
+  note: About 2215 PDST, about six minutes (case file frames 0759-0761).
+description: "At about 2215 PDST on 24 July 1952, thirteen men of the 1501st Maintenance Squadron at Travis AFB, California, saw a reddish-orange round glow with a halo, 5 to 20 degrees above the horizon to the south-south-west. It was stationary or drifting away for several minutes, then turned west and left at high speed; about six minutes in all, no sound, clear sky. Project Blue Book lists the case as Unidentified. The only detailed source is the six-page Blue Book case file, with two NICAP web pages and listings; no press, UFO-group investigation or skeptic discussion was found."
+write_up: docs/events/travis-afb-california-1952-07-24.md
+case_types:
+- lights
+duration:
+  as_written: entire length of time of observation approximately six minutes
+  approx_minutes: 6
+  source: doc-bb-1952-07-24-travis-afb-file-1588
+  note: Individual accounts vary; see cf-travis-1952-duration.
+witnesses_summary:
+- role: military
+  count: 13
+  note: Thirteen men of the 1501st Maintenance Squadron are named in the teletype; three servicemen gave statements and the rest are not described.
+  source: doc-bb-1952-07-24-travis-afb-file-1588
+- role: civilian
+  count: 1
+  note: A civilian electrician gave a statement; the file does not say whether he is one of the thirteen.
+  source: doc-bb-1952-07-24-travis-afb-file-1588
+objects_summary:
+  text: One reddish-orange round glow with a halo about three times the size of its core, stationary or drifting slowly away, then turning west at high speed, silent.
+  source: bluebook-1952-07-24-travis-afb-california
+explanation_families:
+- id: bluebook_unidentified
+  label: 'Blue Book: unidentified'
+members:
+  reports:
+  - bluebook-1952-07-24-travis-afb-california
+  documents:
+  - doc-bb-1952-07-24-travis-afb-file-1588
+  - doc-nara-t1206-roll-12
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-nicap-2006-03-13-travis-afb-1952-07-24
+  - doc-nicap-wns-washington-national-sightings-1
+  analyses:
+  - ana-bluebook-1952-07-24-travis-afb-california-af-evaluation
+  - ana-travis-1952-07-24-case-file-observer-statements
+timeline:
+  - when: "Undated"
+    start: "1952"
+    what: "Project Blue Book enters the case as Unidentified in its case listing."
+    records: [bluebook-1952-07-24-travis-afb-california]
+    sources: [{ref: doc-usaf-bb-case-listing-1947-1958, strength: verified_ocr_or_transcription}]
+  - when: "24 July 1952, about 2215 PDST"
+    start: "1952-07-24T22:15"
+    what: "Thirteen men of the 1501st Maintenance Squadron at Travis AFB see a reddish-orange round glow with a halo, stationary or drifting away for about 2-4 minutes, then turning west and leaving at high speed; total about six minutes, no sound."
+    records: [bluebook-1952-07-24-travis-afb-california]
+    sources: [{ref: doc-bb-1952-07-24-travis-afb-file-1588, strength: verified_primary}]
+  - when: "27 July 1952, message group 270500Z"
+    start: "1952-07-27"
+    what: "The commander of the 1501st Air Transport Group sends an emergency-priority teletype (item 021) reporting the sighting to the Directorate of Intelligence USAF, Air Defense Command, the Air Technical Intelligence Center, and Military Air Transport Service addressees; stamped 27/0550Z."
+    records: [bluebook-1952-07-24-travis-afb-california]
+    sources: [{ref: doc-bb-1952-07-24-travis-afb-file-1588, strength: verified_primary}]
+  - when: "30 July 1952"
+    start: "1952-07-30"
+    what: "Headquarters Pacific Division, MATS, issues Air Force Form 112 report IR-538-52, forwarding the group's spot report verbatim with four observer statements and a sketch."
+    records: [bluebook-1952-07-24-travis-afb-california]
+    sources: [{ref: doc-bb-1952-07-24-travis-afb-file-1588, strength: verified_primary}]
+  - when: "15 September 1952"
+    start: "1952-09-15"
+    what: "A hand-written routing note on the report reads \"ATISDIB 15 Sep 52\"; the file does not say what it means."
+    records: [bluebook-1952-07-24-travis-afb-california]
+    sources: [{ref: doc-bb-1952-07-24-travis-afb-file-1588, strength: verified_primary}]
+  - when: "13 March 2006"
+    start: "2006-03-13"
+    what: "A correspondent's digest of the case is posted on a NICAP page, citing Blue Book file 1588 and roll 12 frames 1417-1421."
+    records: [bluebook-1952-07-24-travis-afb-california]
+    sources: [{ref: doc-nicap-2006-03-13-travis-afb-1952-07-24, strength: secondary_only}]
+conflicts:
+- id: cf-travis-1952-duration
+  record: bluebook-1952-07-24-travis-afb-california
+  field: observed.duration
+  description: "How long the object was in view."
+  status: open
+  candidates:
+  - value: "about six minutes in total, about four stationary (teletype)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+  - value: "about 30 seconds before others were called, then 3-4 minutes hovering and about one minute after the turn (third observer)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+  - value: "2-3 minutes stationary before moving off (fourth observer)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+- id: cf-travis-1952-elevation
+  record: bluebook-1952-07-24-travis-afb-california
+  field: observed.location
+  description: "Height of the object above the horizon."
+  status: open
+  candidates:
+  - value: "about 5 degrees (first observer)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+  - value: "about 15 degrees (civilian observer and teletype)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+  - value: "15-20 degrees (third observer)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+- id: cf-travis-1952-speed-size
+  record: bluebook-1952-07-24-travis-afb-california
+  field: features.motion
+  description: "Speed and apparent size after the turn to the west."
+  status: open
+  candidates:
+  - value: "very fast, size decreased fairly rapidly (civilian and third observers)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+  - value: "speed not judged very fast, size did not seem to change (fourth observer)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+- id: cf-travis-1952-date
+  record: bluebook-1952-07-24-travis-afb-california
+  field: observed.start
+  description: "Date of the sighting."
+  status: open
+  candidates:
+  - value: "24 July 1952 (case file and Blue Book listing)"
+    refs:
+    - doc-bb-1952-07-24-travis-afb-file-1588
+    - doc-usaf-bb-case-listing-1947-1958
+  - value: "26 July (NICAP list of unknowns, as \"BBU 1588 - July 26\")"
+    refs:
+    - doc-nicap-wns-washington-national-sightings-1
+open_questions:
+- id: oq-travis-1952-others
+  question: "What did the other nine men of the 1501st Maintenance Squadron say? The report gives four statements only."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-reasoning
+  question: "Why was the case listed as Unidentified? The listing and file give no reasoning."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-evalbox
+  question: "What do the evaluation box entry F-6, the faint hand entry beside it and the note \"ATISDIB 15 Sep 52\" mean? The file does not say."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-tower
+  question: "Was the Travis control tower or any radar asked? The third observer says the call was not made; no check is in the file."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-press
+  question: "Did the press carry the sighting? No contemporary press was found; free newspaper archives were only partly searched."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-frames
+  question: "Why does the NICAP page cite frames 1417-1421 where the NARA roll scan has 0757-0762? Probably a different scan numbering; not checked."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-hour
+  question: "What hour is on the record card? The card is too faint to read."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-date
+  question: "Is the NICAP list date of 26 July an error? It may reflect the teletype date of 27 July; not established."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+- id: oq-travis-1952-adiv
+  question: "Which headquarters is meant by \"ADIV ONE FOUR\" in the teletype address line? Possibly the 14th Air Division; not established."
+  records:
+  - bluebook-1952-07-24-travis-afb-california
+claims_ledger:
+- claim: "Thirteen men of the 1501st Maintenance Squadron saw the object"
+  status_as_written: "Stated in the teletype; the report gives four statements."
+  refs:
+  - doc-bb-1952-07-24-travis-afb-file-1588
+- claim: "The object was unlike aircraft lights, flares, stars or planets and unlike anything the observers had seen"
+  status_as_written: "Written in all four observer statements."
+  refs:
+  - doc-bb-1952-07-24-travis-afb-file-1588
+- claim: "The case is unexplained"
+  status_as_written: "Listed as Unidentified in the Blue Book case listing and in a later list of unknowns; no reasoning in the file."
+  refs:
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+- topic: "Date"
+  earliest: "24 July 1952 (case file, teletype 27 July, report 30 July)."
+  later: "26 July (NICAP list of unknowns, undated page)."
+  refs:
+  - doc-bb-1952-07-24-travis-afb-file-1588
+  - doc-nicap-wns-washington-national-sightings-1
+- topic: "Detail given"
+  earliest: "Four statements: Aldis-lamp-like light, grapefruit or nickel size, halo, about six minutes (case file)."
+  later: "A three-sentence digest: round object, reddish centre, halo, stationary 5 degrees up, then west at high speed (NICAP, 13 March 2006); the civilian witness, the alert shack and the duration detail are not mentioned."
+  refs:
+  - doc-bb-1952-07-24-travis-afb-file-1588
+  - doc-nicap-2006-03-13-travis-afb-1952-07-24
+- topic: "Earlier print"
+  earliest: "No contemporary press found."
+  later: "First found in print: the Blue Book listing and NICAP pages above."
+  refs:
+  - doc-nicap-2006-03-13-travis-afb-1952-07-24
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude)
