@@ -2,9 +2,13 @@ id: bluebook-1967-03-09-onawa-iowa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 54, March 1967 list, entry 13
+  document: doc-bb-1967-03-09-onawa-iowa
+  pages: p. 1-20
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 54, March 1967 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 412
     item: file 11480
@@ -13,50 +17,172 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-70
     item: file 11480
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy (it carries the Onawa card and message, so the
+      file number is confirmed).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11480 Onawa, Iowa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Force incoming message, two Foreign Technology Division letters
+    and two completed FTD Form 164 questionnaires).
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for March 1967)
-    value: '1967-03-09'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 54, March 1967 list, entry 13
-    verification: verified_ocr
+    as_written: 9 Mar 67 10/0305Z (record card); 9:05-9:20 p.m. Central Standard (questionnaires); 9 MARCH 1967 2105Z (message)
+    value: 1967-03-09T21:05-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    candidates:
+    - as_written: 9 Mar 67 10/0305Z (record card), which is 9:05 p.m. Central Standard on 9 March
+      value: 1967-03-09T21:05-06:00
+      origin: source_text
+      ref: doc-bb-1967-03-09-onawa-iowa
+      pages: p. 1
+    - as_written: 9 MARCH 1967 2105Z (message)
+      value: 1967-03-09T21:05Z
+      origin: source_text
+      ref: doc-bb-1967-03-09-onawa-iowa
+      pages: p. 14
+    note: The message's time group reads as 21:05 Zulu, which would be mid-afternoon in Iowa; the observers and the card give
+      about 9:05 p.m. local. The card and questionnaires agree with each other.
+  duration:
+    as_written: 45-60 seconds (message, one questionnaire); 2 minutes, "just a guess" (record card correction, other questionnaire)
+    value: 45-120 s
+    precision: range
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    candidates:
+    - as_written: 45-60 seconds
+      value: 45-60 s
+      origin: source_text
+      ref: doc-bb-1967-03-09-onawa-iowa
+      pages: p. 5, p. 14, p. 18
+    - as_written: 2 minutes (a pencilled change on the card), marked "just a guess" on the typed questionnaire
+      value: 120 s
+      origin: source_text
+      ref: doc-bb-1967-03-09-onawa-iowa
+      pages: p. 1, p. 6
 location:
-  as_written: Onawa, Iowa
+  as_written: Onawa, Iowa, west of the Lark grade school (message); outdoors in the residential area of a small town, open
+    country to the east
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 54, March 1967 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1967-03-09-onawa-iowa
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 14
+    verification: verified
+    note: A woman (37), a man and their teenage son; the message gives reliability unknown. The son first saw it from a
+      bedroom window. Two of the family completed questionnaires.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 March 1967 at Onawa, Iowa, Blue Book file 11480. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 1, p. 4
+    verification: verified
+    note: Both questionnaires and the card give one object; they saw a separate, higher plane as well.
+  shape:
+  - term: round
+    as_written: curved half circle very bright, back half of object could not be seen; almost saucer shaped
+    detail: One adult wrote "somewhat plate shaped, with lighted area forward" as if from a semicircular bay window, with the
+      back half shadowy; the other, "circular object, such as a plate, lighted area to front, sides well defined, back indistinct".
+      Both drew an oval or round outline with a bright front.
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 1, p. 2, p. 9, p. 14
+    verification: verified
+  light:
+  - color: white
+    as_written: bright white; almost blue white light (narrative)
+    detail: Described as a bright front area, not a beam, much brighter than a lighted window; compared to an acetylene torch
+      or very bright lightning; the message adds perhaps a tiny white light at the rear.
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 1, p. 5, p. 14, p. 19
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: straight flight path at very fast speed; disappeared into the east instantaneously
+    detail: It crossed from the west, slightly north, passing over the house above the tree line. One adult wrote that it
+      made no noise, did not waver, and that a jet could be heard and seen higher and to its left before it vanished.
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 1, p. 5, p. 13, p. 14
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    detail: A separate jet was heard before the object was out of sight.
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 5, p. 8, p. 19
+    verification: verified
+  size:
+    as_written: as large as a commercial jet aircraft (message); less than 1/20th of a match head at arm's length; 1/10 or
+      less
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 7, p. 14, p. 19
+    verification: verified
+  altitude:
+    as_written: 75-90 degrees off horizon (message)
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-09-onawa-iowa
+    pages: p. 14
+    verification: verified
+    note: The elevation sketches on the questionnaires (pp. 3, 10) mark points lower in the sky than the message does.
+details:
+- text: One adult said the object was most striking for its lit area, which seemed to come from a convex window or windows;
+    at one point when it was straight overhead it looked distinctly outlined except for the rear third, which could or could
+    not have been concave, and no familiar plane lighting was seen. The other adult wrote that she had never seen anything
+    shaped like it or a plane that moved so fast, and "I honestly don't know what I saw".
+  origin: source_text
+  ref: doc-bb-1967-03-09-onawa-iowa
+  pages: p. 5, p. 13
+  verification: verified
+- text: The sighting was reported by the woman to the Onawa police and then to Sioux City Air Force Base; the man's form says
+    "Wife reported it, I did not". Both completed questionnaires in April 1967 (8 and 9 April) after Foreign Technology Division
+    letters whose printed date reads 6 March 1967, three days before the sighting.
+  origin: source_text
+  ref: doc-bb-1967-03-09-onawa-iowa
+  pages: p. 4, p. 11, p. 16, p. 17
+  verification: verified
+- text: 'Message weather: very clear; surface wind 120 degrees at 8 knots, 6,000 ft 240/20, 10,000 ft 270/25; no ceiling, 15
+    miles visibility; no plane or balloon location could be determined. The 30th Air Division intelligence officer made
+    no comment.'
+  origin: source_text
+  ref: doc-bb-1967-03-09-onawa-iowa
+  pages: p. 14, p. 15
+  verification: verified
+- text: The record card is marked "(UNIDENTIFIED)" with a tick, and the Foreign Technology Division letter copy carries a handwritten
+    "Unidentified".
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1967-03-09-onawa-iowa
+  pages: p. 1, p. 16
+  verification: verified
+summary: 'At about 9:05 p.m. on 9 March 1967 a family in Onawa, Iowa (a woman, a man and their teenage son) saw one very bright
+  white lit area, which they described as a half-circle or plate shape with a shadowy rear, cross the sky from west to east,
+  passing low over their house, in about 45 to 60 seconds (one form says 2 minutes). They heard no sound from it, although
+  a jet was seen and heard higher up. The record card marks the case Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names and addresses are blacked out on the copy; the observers are private persons and a minor, and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 54, March 1967 list, entry 13
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

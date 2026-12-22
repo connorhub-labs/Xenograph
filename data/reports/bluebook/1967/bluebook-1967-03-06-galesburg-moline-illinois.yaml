@@ -2,9 +2,13 @@ id: bluebook-1967-03-06-galesburg-moline-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 52, March 1967 list, entry 29
+  document: doc-bb-1967-03-06-galesburg-moline-illinois
+  pages: p. 1-94
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 52, March 1967 list, entry 29
+    note: Blue Book's case listing, evaluation Unidentified (with other evaluations listed).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 410
     item: file 11460
@@ -13,60 +17,189 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-69
     item: file 11460
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy (it carries the Galesburg-Moline card, so the file
+      number is confirmed).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11460 Galesburg, Moline, Illinois
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read in part on the page images (record card, Moline summary, one patrolman's report, one deputy sheriff's
+    statement and the investigators' comments); the rest was seen as thumbnails. See the document record.
+category: aerial
 observed:
   start:
-    as_written: 6-11 (under the heading for March 1967)
+    as_written: 6-11 Mar 67 (card, date group partly overwritten); 0425 CST 6 March 1967 (deputy sheriff's sighting); about
+      1:30 p.m. 9 March 1967 (Moline patrolman)
     value: '1967-03-06'
     precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 52, March 1967 list, entry 29
-    verification: verified_ocr
-    note: The listing gives more than one day; value is the first.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 1, p. 25, p. 29, p. 83
+    verification: verified
+    note: The file covers a series of separate sightings between 6 and 11 March 1967. The roster page lists ten witnesses
+      with dates running from 6 March to 11 March.
+  duration:
+    as_written: Varied
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 1
+    verification: verified
+    note: The patrolman's sighting lasted about 13 minutes (1:30 to 1:43 p.m., 9 March); the deputy followed his for one to three
+      minutes by binoculars.
 location:
-  as_written: Galesburg, Moline, Illinois
+  as_written: Galesburg, Moline, Illinois (Multiple); the deputy near Galesburg and Wataga (Knox County), the patrolman at Moline
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 52, March 1967 list, entry 29).
+  origin: source_text
+  ref: doc-bb-1967-03-06-galesburg-moline-illinois
+  note: Other sightings in the roster are in Henry County and other places around the Quad Cities; their places are in the
+    part of the file that was only skimmed.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 10
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 25
+    verification: verified
+    note: Ten witnesses are listed on the roster page, some by phone interview. Others are named in later pages.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 March 1967 at Galesburg, Moline, Illinois, Blue Book
-  file 11460. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - law_enforcement
+  - civilian
+features:
+  object_count:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 1, p. 29
+    verification: verified
+    note: The card says "Multiple". The patrolman reports one object and then an identical second one three minutes later.
+    candidates:
+    - as_written: Multiple
+      origin: source_text
+      ref: doc-bb-1967-03-06-galesburg-moline-illinois
+      pages: p. 1
+    - as_written: One at first, followed by a second one, identical to the first, three minutes later
+      value: 2
+      origin: source_text
+      ref: doc-bb-1967-03-06-galesburg-moline-illinois
+      pages: p. 29
+  shape:
+  - term: elongated_cylinder
+    as_written: an upturned pickle, slightly concave; U-shaped or pickle-shaped (patrolman, 9 March)
+    detail: He said it looked longer than a Piper Cub, first dark and shadowy, and rocked forward as it moved to the north-west;
+      the summary says he could see no propellers.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 12, p. 29
+    verification: verified
+  - term: dome_on_flat_base
+    as_written: a bottom part with a rim about five to six feet thick; an inverted bubble in the top (deputy, 6 March)
+    detail: His sketch shows a white dome with an inverted bubble, blue haze round it, and a red glow on the underside with slots
+      or stems. The top looked whitish and crystalline. He saw no fins, rudder or wing protrusion.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 35, p. 36, p. 38
+    verification: verified
+  light:
+  - color: white
+    as_written: a white beam of light came from the object
+    detail: About three feet wide, going straight to the ground and silhouetting the trees; compared by the deputy to a sunray
+      "quite a bit brighter" and not hazy.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 35
+    verification: verified
+  - color: red
+    as_written: kind of a pulsating red glow
+    detail: On the bottom rim, erratic, with no definite rhythm.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 35
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: from the southeast to the northwest in a direct straight line, no deviation (deputy); about 250 to 300 mph
+    detail: He estimated 2,500 to 3,000 ft altitude; the object passed directly over his patrol car and the right side seemed
+      to dip a little.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 35, p. 36
+    verification: verified
+  - term: hovering
+    as_written: seemed to slow down or hover several times (Moline summary)
+    detail: The patrolman's sighting, with a second object following the same path. He filmed it with an 8 mm camera.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 12, p. 29
+    verification: verified
+  sound:
+  - term: hiss
+    as_written: a kind of a hissing noise like air escaping from a tire only much louder
+    detail: Reported by the deputy when the object passed over his car. The patrolman reported no sound.
+    origin: source_text
+    ref: doc-bb-1967-03-06-galesburg-moline-illinois
+    pages: p. 29, p. 35
+    verification: verified
+details:
+- text: 'The record card (p. 1) lists four conclusions, each followed by a handwritten name in brackets: 1. Unidentified; 2.
+    Insufficient data for evaluation; 3. Unidentified; 4. a name blacked out, "Prob. Balloon". It marks photographs "Yes" (8
+    mm film) with a handwritten note about a copy of the film and no physical evidence. The summary box says "SEE CASE FILE".
+    The bracketed names are not identified on the card and are left out here.'
+  as_written: UNIDENTIFIED / INSUFFICIENT DATA FOR EVALUATION / UNIDENTIFIED / Prob. Balloon
+  origin: source_text
+  ref: doc-bb-1967-03-06-galesburg-moline-illinois
+  pages: p. 1
+  verification: verified
+- text: 'The investigators (two Air Force officers from Chanute Air Force Base) flew to the Quad City Airport after a telephone
+    call to the Air Force office at Wright-Patterson, because of numerous reported sightings and an 8 mm film of one of them.
+    They singled out three sightings as needing investigation: the film by a Moline traffic patrolman, a Galesburg sighting
+    by a Knox County deputy sheriff, and a Henry County sighting by a deputy; they noted that the area was affected by heavy
+    news coverage and calls.'
+  origin: source_text
+  ref: doc-bb-1967-03-06-galesburg-moline-illinois
+  pages: p. 83
+  verification: verified
+- text: 'The investigators'' comments: all the witnesses appeared reliable and saw an object, but news coverage had partly affected
+    them. The film (about two minutes, hand held, a white unclear object against blue sky, elevation above 60 degrees, a jerky
+    image with a strobe effect on the last three viewings) was run four times; the Moline summary says the sighting''s description,
+    duration and flight characteristics were similar to a balloon and that the film showed nothing to dispute that. For the
+    deputy''s sighting they list possibilities - a balloon (two plastic clothing-bag balloons were found near Monmouth and
+    the wind was from south to north), burning ammonia gas, a non-instrument plane on an airway, or the object as described
+    - and conclude it was "most likely a plastic clothing bag". Two nuns at a school each had a short sighting of a silvery
+    object, about 25 minutes apart.'
+  origin: source_text
+  ref: doc-bb-1967-03-06-galesburg-moline-illinois
+  pages: p. 12, p. 83, p. 84
+  verification: verified
+- text: The deputy said he flew for about three years, had ridden in helicopters and large and small planes, and said it was
+    definitely not an airplane, helicopter or balloon; he judged it was "definitely operated by some being or something".
+    The investigators describe him as very sincere and interested in science fiction.
+  origin: source_text
+  ref: doc-bb-1967-03-06-galesburg-moline-illinois
+  pages: p. 36, p. 83
+  verification: verified
+- text: The file also holds a police report on a plastic kite with battery lights found near Galesburg, plastic clothing bags
+    found near Monmouth, a memo for the record on contact with a University of Colorado project, a request for weather data,
+    plane-movement checks and about twenty newspaper pages. These were seen as thumbnails only; their contents are not
+    recorded here.
+  origin: source_text
+  ref: doc-bb-1967-03-06-galesburg-moline-illinois
+  pages: p. 7-22, p. 34, p. 77-80, p. 63-94
+  verification: verified
+summary: Between 6 and 11 March 1967 several people around Galesburg and Moline, Illinois (including a Moline traffic patrolman
+  who filmed an object on 9 March, and a Knox County deputy sheriff who reported an object passing over his patrol car at about
+  4:25 a.m. on 6 March, with a white beam and a red pulsating rim) reported unfamiliar objects in the sky. Two Air Force investigators
+  went to the area. The record card lists the conclusions Unidentified, Insufficient data for evaluation, Unidentified and
+  Probable balloon; the investigators' comments judged the deputy's object most likely a plastic clothing-bag balloon.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names are blacked out in most places on the copy; police officers, deputies and the other witnesses are left unnamed
+    here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer, a named private observer
-    (PHOTOS).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 52, March 1967 list, entry 29
-  verification: verified_ocr
-sensors:
-- kind: photo
-  status: known
-  detail: The observer column marks a photograph.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 52, March 1967 list, entry 29
-    verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
