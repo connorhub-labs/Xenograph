@@ -2,9 +2,13 @@ id: bluebook-1962-09-21-wsw-of-biloxi-mississippi
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 71, September 1962 list, entry 11
+  document: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 71, September 1962 list, entry 11
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 278
     item: file 8133
@@ -13,50 +17,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-46
     item: file 8133
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 8133); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8133 WSW of Biloxi, Mississippi
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record for which pages carry case text).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for September 1962)
-    value: '1962-09-21'
-    precision: day
+    as_written: 22/0134Z (card); 7:37 PM Eastern standard time (questionnaire)
+    status: conflicting
+    precision: approx_minute
+    candidates:
+    - value: '1962-09-22T01:34:00Z'
+      as_written: GMT 22/0134Z
+      origin: source_text
+      ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+      pages: p. 1, p. 4-5
+      verification: verified
+      note: Card and Coast Guard message; 8:34 pm Central daylight time on 21 September.
+    - value: 1962-09-21T19:37-05:00
+      as_written: 7:37 (written 1937) PM, Eastern standard
+      origin: source_text
+      ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+      pages: p. 7
+      verification: verified
+      note: Questionnaire, completed in 1963; the date is overwritten (21 over 22). Seven-thirty Eastern standard is 6:37
+        pm Central standard.
+  duration:
+    as_written: 13 minutes
+    value: 13 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 71, September 1962 list, entry 11
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+    pages: p. 1, p. 7
+    verification: verified
+    note: The questionnaire says 13 minutes by his clock, continuous; the Coast Guard message has the sighting from about
+      220134Z to 220150Z (16 minutes).
 location:
-  as_written: WSW of Biloxi, Mississippi
+  as_written: WSW of Biloxi
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 71, September 1962 list, entry 11).
+  origin: source_text
+  ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+  note: 'Seen from a fishing vessel at anchor (message) or under way at about 10 mph to the south-west (questionnaire). Full
+    wording on the page: WSW of Biloxi (card); off Pass Christian, Mississippi, Gulf of Mexico, travelling toward Lake Borgne
+    (message and questionnaire) Pages: p. 1, p. 4-5, p. 7.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: observer plus two others who also saw it
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+    pages: p. 2, p. 10
+    verification: verified
+    note: The operator and a deck hand are the two named in the questionnaire; a third person is mentioned as present. The
+      deck hand left the job about three months later and could not be traced.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 September 1962 at WSW of Biloxi, Mississippi, Blue
-  Book file 8133. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 0134Z on 22 September 1962 (8:34 pm local on the 21st by the message; 7:37 pm Eastern by the questionnaire),
+  the operator of a fishing vessel off Pass Christian, Mississippi, and two others saw, for about 13 minutes, a dull red object
+  about the size of the full moon, followed by a slightly smaller second one, travelling slowly from west to east on an arc;
+  the Coast Guard relayed it. The Air Force card remarks that Venus was in the initial position but did not account for the
+  movement east, and carries the case as Unidentified. Blue Book file 8133.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 71, September 1962 list, entry 11
-  verification: verified_ocr
+- text: The Coast Guard 8th District message says the owner and operator of the fishing vessel reported the object by marine
+    operator at New Orleans; it was too large and too low to be a star.
+  origin: source_text
+  ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+  pages: p. 4-5
+  verification: verified
+- text: The Foreign Technology Division wrote on 31 January 1963 that the data were insufficient for evaluation and enclosed
+    four questionnaires; the questionnaire answers (completed in 1963) are the only detailed account from the witness.
+  origin: source_text
+  ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+  pages: p. 6
+  verification: verified
+- text: The witness (a man, 50, of Gretna, Louisiana) said he had never seen anything like it, that he had good eyesight,
+    and that about a week after he put in at Bayou Caddy he heard of two men talking about having seen the same thing.
+  origin: source_text
+  ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+  pages: p. 2-3
+  verification: verified
+- text: 'Record card comment: "Venus in the initial position of sighting. No accounting for movement to the East. Additional
+    data from Form added no information for evaluation. Case carried as UNIDENTIFIED."'
+  as_written: Case carried as UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: one, two
+    status: conflicting
+    candidates:
+    - value: 1
+      as_written: obj size of full moon with smaller object trailing
+      origin: source_text
+      ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+      pages: p. 1
+      verification: verified
+      note: Card summary and message (one large object).
+    - value: 2
+      as_written: two ... a second one a little smaller
+      origin: source_text
+      ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+      pages: p. 8-11
+      verification: verified
+      note: 'Questionnaire: the second came over the horizon after a while.'
+  shape:
+  - term: round
+    as_written: about size of full moon
+    detail: The second object was a little smaller.
+    origin: source_text
+    ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+    pages: p. 1, p. 8-9
+    verification: verified
+  light:
+  - color: red
+    as_written: dull red
+    origin: source_text
+    ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+    pages: p. 1, p. 8
+    verification: verified
+    detail: The Coast Guard message describes red and black with orange streaks, occasionally flaming yellow, observed with
+      binoculars.
+  motion:
+  - term: transit
+    as_written: moved slowly to East
+    detail: West to east at about the same speed on an arc; the message says high speed toward Florida; not lost to view,
+      still flying at 220150Z.
+    origin: source_text
+    ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+    pages: p. 1, p. 4-5, p. 8-11
+    verification: verified
+  size:
+    as_written: size of full moon
+    value: apparent size of the full moon
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-09-21-wsw-of-biloxi-mississippi-file-8133
+    pages: p. 1, p. 10
+    verification: verified

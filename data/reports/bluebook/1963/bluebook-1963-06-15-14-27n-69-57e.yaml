@@ -2,9 +2,13 @@ id: bluebook-1963-06-15-14-27n-69-57e
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 81, June 1963 list, entry 18
+  document: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 81, June 1963 list, entry 18
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 288
     item: file 8388
@@ -19,49 +23,124 @@ source_ref:
     item: 8388 14'-17" N 69'57" E (Indian Ocean)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record for which pages carry case text).
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for June 1963)
-    value: '1963-06-15'
-    precision: day
+    as_written: 15/1539Z (card); At 151539Z (letter)
+    value: '1963-06-15T15:39:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 81, June 1963 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: The sketch marks first sighting at 151539 GMT and the object gone at 151543 GMT.
+  duration:
+    as_written: 3-4 minutes
+    value: 3-4 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: 14.27N 69.57E (Indian Ocean)
+  as_written: 14 27 N 69 57 E (Indian Ocean)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 81, June 1963 list, entry 18). Coordinates as given
-    in the listing (taken as degrees and minutes), converted by script.
-  lat: 14.45
-  lon: 69.95
-  precision: region
-  geocoder: tools/bluebook/generate.py (degrees-minutes conversion)
+  origin: source_text
+  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  note: 'The position is the vessel''s; the letter is a merchant vessel master''s letter written on a third mate''s observation.
+    Full wording on the page: 14 27 N 69 57 E (Indian Ocean); the vessel''s position at 1539 GMT, en route to Ras Tanura,
+    Saudi Arabia Pages: p. 1, p. 3.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Three men were on the bridge
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 3
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 June 1963 at 14.27N 69.57E (Indian Ocean), Blue Book
-  file 8388. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 1539Z on 15 June 1963, from the bridge of the S/S Thetis at 14 27 N 69 57 E in the Arabian Sea bound for Ras Tanura,
+  three men saw a luminous disc, about the apparent size of the moon, 30 degrees up toward the north-north-west, descend toward
+  the east for 3-4 minutes, passing close west of Polaris, appearing like a bright light behind a cloud and unchanged on crossing
+  a clear patch; the Echo satellite passed over about 30 minutes later. The master's letter went to the Navy, then to NASA.
+  The Air Force card is marked Unidentified. Blue Book file 8388.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the copy are blacked out or left out here; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 81, June 1963 list, entry 18
-  verification: verified_ocr
+- text: 'Witnesses: Officers on the bridge of a merchant vessel; the writer''s name is blacked out.'
+  origin: source_text
+  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  pages: p. 1-8
+  verification: verified
+- text: 'Weather at the vessel: barometer 29.73 in, air 84 F, sea 87 F, few scattered clouds, wind west-north-west 15-20 knots,
+    good visibility.'
+  origin: source_text
+  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  pages: p. 3
+  verification: verified
+- text: The letter was sent to the U.S. Navy Hydrographic Office; the Naval Oceanographic Office forwarded a copy to NASA
+    (Goddard) on 8 July 1963 under the heading "Possible satelite sighting", with a Goddard note dated 11 July 1963.
+  origin: source_text
+  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  pages: p. 2
+  verification: verified
+- text: The writer first thought the object was the Echo satellite behind a light filament of cloud but, seeing it cross a
+    cloudless area unchanged, called it an unidentified flying object; the satellite comparison is the writer's.
+  origin: source_text
+  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  pages: p. 3
+  verification: verified
+- text: 'The card comment reads "UNIDENTIFIED."; the card marks Other: Unidentified and Unknown.'
+  as_written: UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: disc
+    as_written: a luminous disk
+    detail: No clear outline; rims of the luminous area about equal to, or slightly smaller than, the area of the moon (sketch).
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: descending
+    as_written: descending traveling in an Easterly direction
+    detail: First seen about 30 degrees up at bearing about 325 true, close below Dubhe; passed close west of Polaris and
+      went below the horizon almost directly under Polaris; about half again as fast as the Echo satellite; Echo passed over
+      and vanished in nearly the same place about 30 minutes later.
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: area of moon or perhaps slightly smaller
+    value: apparent size about that of the moon
+    status: known
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 5
+    verification: verified
+    note: Sketch note on the luminous area's outside rims.
