@@ -2,61 +2,195 @@ id: bluebook-1958-10-02-stroudsburg-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 196, October 1958 list, entry 4
+  document: doc-bb-1958-10-02-stroudsburg-file-6089
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 196, October 1958 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 205
     item: file 6089
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. The file number is consistent
+      with the position of this case among its neighbours on roll 34.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-34
     item: file 6089
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll at frames 00350-00360 (found by sampling the roll and matching the record card).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6089 Stroudsburg, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Case file read on the microfilm page images (record card, McGuire teletype, information report, the observer's four-page
+    report).
 category: not_stated
 observed:
   start:
-    as_written: 2 (under the heading for October 1958)
-    value: '1958-10-02'
-    precision: day
+    status: conflicting
+    candidates:
+    - as_written: 1930 ZULU 2 OCTOBER 1958 (the teletype; a hand computation beside it reads 1930 - 5 = 1430, with a second line
+        that reads 1530 EDT), dusk
+      value: 1958-10-02T19:30+00:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1958-10-02-stroudsburg-file-6089
+      pages: p. 1, p. 3
+      verification: verified
+    - as_written: approx. 5:30 pm (the observer's own report; he had no watch, and says he got a call about 5:00 pm)
+      value: 1958-10-02T17:30-04:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1958-10-02-stroudsburg-file-6089
+      pages: p. 6
+      verification: verified
+    note: The record card gives the Greenwich group as 02/19xx (partly faint). The teletype calls it dusk; the observer says
+      the Sun was about 20 degrees south of the object and 20-25 degrees high. The two times differ by about two hours (1930Z
+      is 1530 EDT; 5:30 pm EDT is 2130Z).
+  duration:
+    as_written: 15 seconds (card and teletype); the observer counts about 15 seconds before both were out of the car and another
+      15 seconds watching, about 30 in all, then waited ten minutes
+    value: 15-30 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 196, October 1958 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 1, p. 3, p. 8
+    verification: verified
 location:
-  as_written: Stroudsburg, Pennsylvania
+  as_written: Stroudsburg, Pennsylvania (Air Force messages); seen from a ridge road in Warren County, New Jersey, looking west
+    to the Delaware Water Gap
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 196, October 1958 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1958-10-02-stroudsburg-file-6089
+  note: Pages 3 and 5 to 7 of the case file. The observer works out from the county map that the object was at least nine miles away, over, this side of, or beyond
+    Stroudsburg. The report gives no street addresses of use here and none is recorded.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 6, p. 7, p. 9
+    verification: verified
+    note: The observer and his wife, in a car; she is said to have been completely dumbfounded. The report is signed and witnessed
+      (names blacked out).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 October 1958 at Stroudsburg, Pennsylvania, Blue Book
-  file 6089. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: oval
+    as_written: very definite, solid-looking ovoid ellipse; shape of a pickle with a flat bottom (card and teletype)
+    detail: The observer says that at first it looked like a hollow, roughly circular puff of smoke, then like an ovoid ellipse
+      that seemed to flash on and off about three times a second. Later he saw it was a disc - full, half or a quarter face
+      lit when turned to the Sun, dark and solid with a precise edge when turned away - and at times edge-on, as a thin line.
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 1, p. 2, p. 6, p. 8
+    verification: verified
+  light:
+  - color: gray
+    as_written: dull gray (card); dull, leaden grey colour, exactly like an old and worn nickel, without markings
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 1, p. 2, p. 7
+    verification: verified
+  motion:
+  - term: disappearing_reappearing_reported
+    as_written: winked out, then appeared again in the same place; vanished completely only to reappear almost instantly
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 7, p. 8
+    verification: verified
+  - term: loop_reported
+    as_written: at least three up-to-left, down-to-right, and up-again loops, one of which went below the Pennsylvania mountains
+    detail: In the observer's account it also flipped in rapid, complicated flip-flops up and to the south, twice went down
+      behind the mountain ridge, and rose and tilted away until it became a hairline and disappeared into the stratus
+      cloud beyond; he likens it to a circular kite about 100 ft across on a 500 ft line in a 250 mph hurricane.
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 7, p. 8
+    verification: verified
+  - term: tumbling
+    as_written: odd motions; near-angle turns with sudden stops ("flipping")
+    detail: The teletype says it had "odd motions" and disappeared behind a hill at about seven degrees elevation, starting from
+      about ten degrees.
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 1, p. 3, p. 8
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound is mentioned
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 6, p. 7, p. 8
+    verification: verified
+  size:
+    as_written: filled one third of the top of the triangle of the Gap as seen from where we were; matched a 5 mm stone at arm's
+      length
+    value: apparent size; the observer's minimum distance is 9 miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 7
+    verification: verified
+    note: He had not worked out the real size and says it appeared enormous.
+  altitude:
+    as_written: initial observation at 10 deg elevation; 7 degrees above the horizon at disappearance
+    value: 10 degrees falling to 7 degrees (angular elevation)
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-10-02-stroudsburg-file-6089
+    pages: p. 1, p. 3
+    verification: verified
+    note: Angles, not heights. A Blue Book staff hand asks in what direction each angle was measured.
+details:
+- text: 'The observer''s own account (p. 6-9, dated 2 October 1958, to a research division of a New York organisation, with a
+    copy to the McGuire base information office): he and his wife were driving a back road on a ridge about 750 ft above sea
+    level to pick up a friend at a train stop, with a view west to the Kittatinny Mountains and the Delaware Water Gap. The
+    sky was clear except for far stratus; he thought he saw a puff of smoke rising in the Gap, looked again and saw the object.
+    They stopped, got out and watched. He picked a gravel stone to match its size, and he says he rang a friend who is a newspaper
+    reporter to ask a colleague at Stroudsburg whether local or state police had received reports, and reported to McGuire
+    Air Force Base.'
+  origin: source_text
+  ref: doc-bb-1958-10-02-stroudsburg-file-6089
+  pages: p. 6, p. 7, p. 8, p. 9
+  verification: verified
+- text: 'The McGuire teletype (p. 2-4) gives weather of one thousand scattered with high overcast, visibility 15 miles or more
+    and wind from the east at 5 knots, and says the observer reported two jet planes travelling north-eastwards in the same
+    vicinity. The base operations officer, a major, comments "No apparent cause factors."'
+  origin: source_text
+  ref: doc-bb-1958-10-02-stroudsburg-file-6089
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: 'Blue Book staff handwriting on the message pages queries the directions and says the observer gave no azimuth or direction
+    of travel so the object cannot be located (p. 4); another note remarks that the observer could tell the object moved only
+    three degrees yet gives no direction (p. 3). The record card (p. 1) has the Unknown box marked, "Other: Unidentified" typed
+    in, and the comment "UNIDENTIFIED."'
+  as_written: UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1958-10-02-stroudsburg-file-6089
+  pages: p. 1, p. 3, p. 4
+  verification: verified
+summary: 'Around dusk on 2 October 1958 a man and his wife in a car on a ridge road in Warren County, New Jersey, looking west
+  across the Delaware Water Gap toward Stroudsburg, Pennsylvania, saw one dull-gray, solid-looking disc or ovoid, apparently
+  at least nine miles away and filling a third of the Gap. It seemed to wink on and off and went through a series of loops
+  and flips, twice dropping behind the ridge, for about 15 to 30 seconds before tilting edge-on and vanishing. The record
+  card lists it as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The messages and the report name the observer and give an address and telephone; he is a private person and stays
+    unnamed, and no address or number is recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 196, October 1958 list, entry 4
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

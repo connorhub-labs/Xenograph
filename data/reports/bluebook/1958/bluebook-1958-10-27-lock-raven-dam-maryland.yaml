@@ -2,61 +2,239 @@ id: bluebook-1958-10-27-lock-raven-dam-maryland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 197, October 1958 list, entry 26
+  document: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 1-36
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 197, October 1958 list, entry 26
+    note: Blue Book's case listing (dated 27 October), evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 206
     item: file 6148
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. The title sheet of the file
+      itself reads "File 6148", which confirms the number.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-34
     item: file 6148
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file number from the roll table in the 1976 index); read through the archive.org
+      copies.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6148 Lock Raven Dam, Maryland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Case file read on the page images (record card, Air Intelligence Information Report and supplement, interview transcript,
+    teletypes, OSI letter, staff notes). The listing's date is 27 October; the file dates the sighting 26 October.
 category: not_stated
 observed:
   start:
-    as_written: 27 (under the heading for October 1958)
-    value: '1958-10-27'
-    precision: day
+    status: conflicting
+    candidates:
+    - as_written: 2230 EST (0330 Zulu), 26 October 1958
+      value: 1958-10-26T22:30-05:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+      pages: p. 1, p. 3, p. 16
+      verification: verified
+    - as_written: approx. 1030 (one of the two men's recorded account, riding along Loch Raven Boulevard)
+      value: 1958-10-26T22:30-05:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+      pages: p. 5
+      verification: verified
+    - as_written: around midnight on 26 October 1958 (OSI letter, from a county police corporal's call at 0050 on 27 October)
+      value: 1958-10-26T24:00-05:00
+      precision: approx_hour
+      origin: source_text
+      ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+      pages: p. 35, p. 36
+      verification: verified
+    note: The Blue Book listing dates the case 27 October (the Greenwich date on the card, 0330Z). The investigating officer's
+      summary accepts about 2230 EST. A separate Ground Observer Corps observer's form gives 1045 EST with a Zulu group of
+      270345Z (p. 13).
+  duration:
+    as_written: 1 minute (card); the men say they watched 30 to 45 seconds before the flash, and 5 to 10 seconds to vanish
+    value: about 1 min
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 197, October 1958 list, entry 26
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 1, p. 6, p. 12
+    verification: verified
+    note: The OSI letter says the object stayed in sight 35 to 40 seconds (p. 35).
 location:
-  as_written: Lock Raven Dam, Maryland
+  as_written: near Bridge No. 1 on Loch Raven Road, southwest of Lock (Loch) Raven Dam, about 8 miles north-north-east of
+    Baltimore, Maryland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 197, October 1958 list, entry 26).
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  note: Pages 31 and 36 of the case file. The spelling Loch Raven is used in the file's own text; the listing and title sheet say Lock Raven.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 3, p. 5
+    verification: verified
+    note: Two men in a car are the main witnesses. The file also reports a separate Ground Observer Corps trainee at Gardenville
+      (p. 13-14), and a restaurant manager, an employee, and a couple who saw a glowing light the following night (p. 15-16);
+      other employees heard a noise on the first night.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 October 1958 at Lock Raven Dam, Maryland, Blue Book
-  file 6148. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: egg
+    as_written: large, flat sort of egg-shaped object
+    detail: The file says it hung between 100 and 150 feet above the top of the bridge's superstructure; the 28 October
+      teletype and the OSI letter give 75 to 100 feet long (diameter not given).
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 1, p. 5, p. 12, p. 31, p. 35
+    verification: verified
+  light:
+  - color: white
+    as_written: irridescent white, whitish coloration, "like a moon glow"; fluorescent glow
+    detail: Not bright enough to hide the outline. At the end it gave a brilliant flash of white light and the edges became
+      diffuse as it rose. Both men felt heat on their faces at the flash, which one described as like ultraviolet light or radiation
+      and not like a burning object.
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 6, p. 7, p. 8, p. 12, p. 35
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering over the bridge
+    detail: The men say it hung over the bridge; one of them thought it might have moved a little as if caught in the wind.
+      Seen first about 300 yards away by their estimate, though the investigating officer judged the first sighting point
+      to be three-quarters of a mile to a mile away.
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 5, p. 9, p. 12, p. 16
+    verification: verified
+  - term: ascending
+    as_written: started to rise vertically
+    detail: It did not change position over the bridge while rising, took 5 to 10 seconds to vanish and left no trail
+      or exhaust that they noticed.
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 6, p. 7, p. 12
+    verification: verified
+  sound:
+  - term: bang
+    as_written: a loud noise interpreted as a dull explosion or thunder clap; between a rumble and an explosion
+    detail: Heard with the flash; one man compared it to a plane breaking the sound barrier. Employees at a restaurant across
+      the lake say they heard a "double boom" that evening.
+    origin: source_text
+    ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 12, p. 15, p. 35
+    verification: verified
+  size:
+    status: conflicting
+    candidates:
+    - as_written: approximately 75 to 100 feet long; about one-third the length of the bridge at the height reported
+      value: about 75-100 ft long (estimate)
+      origin: source_text
+      ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+      pages: p. 5, p. 10, p. 35
+      verification: verified
+    - as_written: approximately baseball (a separate observer, size compared with an object held at arm's length)
+      value: baseball at arm's length
+      origin: source_text
+      ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+      pages: p. 13
+      verification: verified
+    note: The second is the Gardenville observer's apparent size, from p. 13 of the file.
+details:
+- text: 'The car''s electrical system failed when it was within about 75 to 80 feet of the bridge - dash and head lights out,
+    engine dead, the ignition giving no response. They got out and stood behind the car (there was no other cover) and watched.
+    After the object went, the car started without trouble; they turned round and drove to a telephone booth at Loch Raven
+    Boulevard and Joppa Road, reached about 15 minutes later. One of them says that in turning the car round on the narrow
+    road they ran into an embankment.'
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 5, p. 6, p. 12
+  verification: verified
+- text: The men telephoned the Ground Observer Corps first (their account says the person answering mentioned Navy blimps
+    and hung up), then the Towson police, who sent two patrolmen. Both men noticed burning sensations and dry eyes; they were
+    seen at St. Joseph's Hospital in Baltimore, given a superficial examination and discharged. One had a slightly reddened
+    face; his face was redder the next day. The hospital kept no written record, but the desk nurse and two police officers
+    who advised them confirmed the visit by telephone to the investigating officer.
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 5, p. 6, p. 13, p. 14
+  verification: verified
+- text: 'In the transcript the men describe a visit by a civilian investigating committee (the transcript names the National
+    Investigation Committee on Aerial Phenomena) the following Saturday - Geiger counters, samples taken from white spots on
+    the car for spectroscopic analysis, readings of magnetization of the bridge''s top, and tape recordings. They say they
+    were told the group''s report would appear in its publication.'
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 9, p. 10
+  verification: verified
+- text: 'A Ground Observer Corps trainee (a student and member of a local astronomical society) at Clifton Park Observation
+    Center, Gardenville, reported a glowing white object of baseball size at about 85 degrees elevation, moving north-east
+    and vanishing instantly after about a minute, at 1045 EST (Zulu group 270345Z). The investigating officer judged it could
+    have been the same object on the grounds of colour and time, and rated the trainee above average. The Ground Observer Corps
+    logged nothing on 26 October.'
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 13, p. 14
+  verification: verified
+- text: 'A restaurant manager across the lake, and an employee he was driving home, reported a glowing light hovering over a
+    field between 2105 and 2115 EST on 27 October (the following night) that appeared and vanished within a minute; a couple
+    from the same staff also saw a glowing object hovering in a field. None of them reported it for fear of being thought
+    "crazy". The officer rated the manager as extremely reliable.'
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 15, p. 16
+  verification: verified
+- text: 'The investigating officer''s own findings: a visit to the bridge (double-arched steel frame, about 500 feet long and
+    40 feet high at each arch); weather clear, visibility 20 miles at Friendship Airport at 0100 EST on 27 October; he judged
+    the 150-foot height ruled out a plane, ruled out natural fluorescent gases because of the noise, and knew of no special
+    projects in the area. A handwritten staff note says Baltimore was overcast until it cleared between 2100 and 2200 EST,
+    with west-south-west winds at 9 knots.'
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 12, p. 16, p. 24
+  verification: verified
+- text: 'ATIC staff notes (p. 20, p. 22) say Naval Air Station Lakehurst was telephoned to ask about Navy blimps in the area,
+    with negative results, and that its assistant operations officer said two large advertising balloons with cables attached
+    had broken loose from the New York City area and been reported near Lakehurst, exact date not known.'
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 20, p. 22
+  verification: verified
+- text: 'The record card (p. 1) has the Unknown box marked, with the comment "Unknown pending further investigation." The
+    investigating officer''s summary (p. 16) says "this UFO remains unidentified", and the typed summary (p. 12) says no valid
+    conclusion could be reached and that the evidence does not indicate a threat to the security of the United States.'
+  as_written: Unknown pending further investigation.
+  origin: source_text
+  ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+  pages: p. 1, p. 12, p. 16
+  verification: verified
+summary: 'About 10:30 p.m. on 26 October 1958 (the file also says around midnight) two men driving near Loch Raven Dam, north
+  of Baltimore, saw a large, flat, egg-shaped glowing object hanging over a bridge. Their car''s lights and engine failed
+  about 75 to 80 feet from the bridge; after 30 to 45 seconds the object gave a brilliant white flash with a loud noise and
+  a feeling of heat on their faces, then rose vertically and was gone in 5 to 10 seconds. Their faces felt burned and one
+  was reddened; they were seen at a hospital. The Air Force investigation found other observers and an unrelated report of
+  two broken-loose advertising balloons near Lakehurst; the record card lists the case as unknown and the officer''s summary
+  as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The file names the two men, a trainee observer, a restaurant manager, employees, an intern and police officers, and
+    gives addresses and employers. The witnesses are private persons and stay unnamed, and no address is recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 197, October 1958 list, entry 26
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

@@ -2,9 +2,13 @@ id: bluebook-1958-08-17-warren-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 193, August 1958 list, entry 19
+  document: doc-bb-1958-08-17-warren-file-5999
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 193, August 1958 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 202
     item: file 5999
@@ -13,50 +17,176 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-33
     item: file 5999
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the roll table in the 1976 index); read through the archive.org
+      copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5999 Warren, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Case file read on the page images (record card and two Selfridge teletype reports of the same evening, with staff
+    annotations).
 category: not_stated
 observed:
   start:
-    as_written: 17 (under the heading for August 1958)
-    value: '1958-08-17'
-    precision: day
+    as_written: 0005Z to 0015Z, 18 August 1958 (17 August local)
+    value: 1958-08-18T00:05+00:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 193, August 1958 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 1, p. 4
+    verification: verified
+    note: The 1st Fighter Wing message gives 0005Z to 0015Z and says it was daylight with good visibility; the 661st squadron
+      message says about one hour before sunset and has a hand-altered time entry that cannot be read with confidence (p. 5).
+  duration:
+    status: conflicting
+    candidates:
+    - as_written: visible approximately ten minutes, however, it could have been there longer
+      value: about 10 min
+      origin: source_text
+      ref: doc-bb-1958-08-17-warren-file-5999
+      pages: p. 4
+      verification: verified
+    - as_written: 6 minutes
+      value: 6 min
+      origin: source_text
+      ref: doc-bb-1958-08-17-warren-file-5999
+      pages: p. 5
+      verification: verified
+    note: The record card gives 6-10 minutes (p. 1).
 location:
-  as_written: Warren, Michigan
+  as_written: Warren, Michigan (between Eight Mile and Nine Mile Roads, parallel to Ryan Road; about 7 miles north of Detroit,
+    as pencilled on the 661st squadron message)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 193, August 1958 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1958-08-17-warren-file-5999
+  note: Pages 4 and 5 of the case file.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The 1st Fighter Wing message names one civilian observer (business machine repair and sales). The 661st squadron
+      message lists observers at Warren including a typewriter mechanic aged 30 and others (lines partly blacked out) and
+      its summary says one object; the number of observers is not clear.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 August 1958 at Warren, Michigan, Blue Book file 5999.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 1, p. 7
+    verification: verified
+  shape:
+  - term: round
+    as_written: bright metallic circular object; ball shaped at first, then saucer shaped
+    detail: Through 8x30 field glasses, a gray-white circular body with a centred circular object and a surrounding ring.
+      The 661st squadron message says that when round it looked like Saturn, with the centre and ring brighter than the
+      band between, and when manoeuvring like a fried egg in a pan with a blister on the disk.
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 1, p. 2, p. 5, p. 7
+    verification: verified
+  light:
+  - color: white
+    as_written: white; extremely bright, brighter than Venus or other stars
+    detail: Gray and opaque through the field glasses, extremely bright to the naked eye.
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 2, p. 5, p. 7
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: motionless for full first five minutes
+    detail: The 1st Fighter Wing message gives about seven to eight minutes inactive before it became active.
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  - term: tumbling
+    as_written: flipped over, and sped toward 8 o'clock
+    detail: After the stationary period it moved toward 2 o'clock (north-north-east on the card) and away, flipped over,
+      then sped toward the west-south-west and disappeared within about 30 seconds, fading rapidly without a noticeable
+      change in size (the message's word is "vaporized").
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound; definitely no trail nor exhaust visible
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 2, p. 5
+    verification: verified
+  size:
+    status: conflicting
+    candidates:
+    - as_written: Size - pea or a little smaller
+      value: about the size of a pea held at arm's length
+      origin: source_text
+      ref: doc-bb-1958-08-17-warren-file-5999
+      pages: p. 1, p. 7
+      verification: verified
+    - as_written: the size of a dime at arm's length; about 60 feet in diameter judging from the glasses
+      value: dime at arm's length; about 60 ft across (estimate)
+      origin: source_text
+      ref: doc-bb-1958-08-17-warren-file-5999
+      pages: p. 2, p. 4
+      verification: verified
+    note: Both are apparent sizes from the observers' wording; the 661st squadron message also says the object gave an impression
+      of huge size at extreme range. A staff note on p. 7 works out that a pea-sized image seen through the binoculars would
+      be about 1/32 inch to the naked eye and doubts it could be seen unaided.
+  altitude:
+    as_written: altitude estimated at approximately 200 to 500 miles
+    value: 200-500 miles (as written)
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-08-17-warren-file-5999
+    pages: p. 4
+    verification: verified
+    note: The 1st Fighter Wing message's own figure for the object; four planes nearby were put at about two and a half miles.
+      The 661st squadron message gives 75 degrees elevation and west-north-west azimuth (estimates).
+details:
+- text: 'Four planes flying in formation directly north (the 661st squadron message compares them with B-25s at 15 miles) passed
+    between the observers and the object, according to both messages. The 1st Fighter Wing message says they were at extreme
+    altitude, progressing north.'
+  origin: source_text
+  ref: doc-bb-1958-08-17-warren-file-5999
+  pages: p. 3, p. 4, p. 6
+  verification: verified
+- text: 'Weather in the 661st squadron message: cloudless, winds from 330 degrees at 35 knots, visibility 15 miles plus, mild
+    temperature. The squadron''s senior director adds that the observer was extremely impressed by the object and that there
+    was no physical evidence.'
+  origin: source_text
+  ref: doc-bb-1958-08-17-warren-file-5999
+  pages: p. 6
+  verification: verified
+- text: Blue Book staff handwriting on the file marks the 661st squadron message "Inconsistent info" (p. 7) and comments that
+    the observer gives many details of the outline for an object that small (p. 7).
+  origin: source_text
+  ref: doc-bb-1958-08-17-warren-file-5999
+  pages: p. 7
+  verification: verified
+- text: 'The record card (p. 1) is typed "Unidentified." in its comments and has "UNIDENTIFIED" under Other in the conclusions.'
+  as_written: Unidentified.
+  origin: source_text
+  ref: doc-bb-1958-08-17-warren-file-5999
+  pages: p. 1
+  verification: verified
+summary: 'About 8 p.m. local time on 17 August 1958 (0005Z on the 18th) a civilian at Warren, Michigan, looking through 8x30
+  field glasses (the card says 8x50 binoculars), saw one bright white object, first ball-shaped then saucer-shaped, with a
+  centre and ring. It stood motionless for five to eight minutes, then moved off, flipped over and sped west-south-west,
+  gone in about 30 seconds; four planes in formation passed between him and it. Two teletype reports from Selfridge Air Force
+  Base differ on its size (pea-sized versus about 60 ft) and on timing; staff marked them "Inconsistent info", and the record
+  card lists the case as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The messages name the observers and give a street address; they are private persons and stay unnamed, and no address
+    is recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 193, August 1958 list, entry 19
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
