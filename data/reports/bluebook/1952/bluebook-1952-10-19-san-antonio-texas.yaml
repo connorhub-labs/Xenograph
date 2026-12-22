@@ -2,9 +2,13 @@ id: bluebook-1952-10-19-san-antonio-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 10
+  document: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n0-n14
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2177
@@ -13,50 +17,178 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2177
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2177, roll 16 frame 68 on); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2177 San Antonio, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for October 1952)
-    value: '1952-10-19'
-    precision: day
+    as_written: 19/1330 CST
+    value: 1952-10-19T13:30-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n10, n11
+    verification: verified
+    note: 'Card: local 19/1330 CST, GMT 19/1930Z; teletype 1330 hours CST; the statement says 1:30 PM.'
+  duration:
+    as_written: 3-4 min
+    value: 3-4 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n8, n10, n12
+    verification: verified
 location:
-  as_written: San Antonio, Texas
+  as_written: his residence, San Antonio, Texas (the Municipal Airport in view)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  note: 'The street address is on the copy and is not used. (Pages: n8, n10.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Civilian couple
+    value: 2
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n12
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 October 1952 at San Antonio, Texas, Blue Book file
-  2177. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 1330 CST on 19 October 1952 a man and his wife on their porch in San Antonio, Texas, saw three round, aluminum-like
+  objects in a V pattern pass from the north toward due south, straight and level, at an estimated 250 mph for 3-4 minutes.
+  The lower one, about twice the size of the others (tennis ball against half dollar at arm's length), seemed to flip over
+  slowly, showing an aluminum-like and an olive drab side; near overhead it stopped, hovered briefly, and shrank rapidly out
+  of sight; the other two had vanished. No sound. The card is marked Unknown.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer and his wife are named on the copy; the teletype also gives an address. All stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 10
-  verification: verified_ocr
+- text: The observer, who had been sitting on his porch about 25 minutes, first noticed a plane circle the Municipal Airport
+    and come in high for an approach, cut its engines and begin backfiring; he then saw the three objects. His statement calls
+    it a four-engined plane; the Air Force report says a twin-engined plane is noted in the statement.
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n8, n10
+  verification: verified
+  note: The two descriptions of the plane differ.
+- text: According to the Air Force report the man said he had served six years as an enlisted man on Air Force flight duty
+    and was familiar with ordinary planes. The reliability of the observer and his witness was given as unknown.
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n8
+  verification: verified
+- text: His wife also saw them and agreed substantially on size, shape and particulars; neighbours called out arrived too
+    late to see them.
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n12
+  verification: verified
+- text: The Air Force report found no weather, meteorological or other condition known to account for the sighting, no physical
+    evidence, and no interception action; fair weather prevailed.
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n8
+  verification: verified
+- text: The teletype (Kelly AFB, 21 October) states the sighting was a visual surface observation, no optical or electronic
+    equipment, reliability of observers unknown.
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n11
+  verification: verified
+- text: The record card's conclusions box is marked Unknown.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+  pages: n0
+  verification: verified
+features:
+  object_count:
+    as_written: '3'
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n8, n11
+    verification: verified
+  shape:
+  - term: round
+    as_written: Three round, aluminum-like objects
+    detail: The lower one, seen in more detail, flipped slowly and was said to show an oblong or disc-shaped body.
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n8, n10
+    verification: verified
+  light:
+  - color: silver
+    as_written: aluminum-like; olive drab on the other side of the lower object
+    detail: They seemed to be of aluminum but, unlike aluminum, gave no blinding reflection of the sun (Air Force report).
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n10
+    verification: verified
+  motion:
+  - term: formation
+    as_written: flew a rough V formation
+    detail: Straight and level, from the north sky heading due south.
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n8, n10, n11
+    verification: verified
+  - term: fast_steady
+    as_written: speed ... approximately two hundred fifty miles per hour
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n8, n10, n11
+    verification: verified
+  - term: hovering
+    as_written: hovered a very short time
+    detail: Near overhead the lower object stopped, hovered very briefly, then got smaller very rapidly until it disappeared.
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n8, n10
+    verification: verified
+  - term: tumbling
+    as_written: flipping over slowly
+    detail: The lower object seemed to flip over slowly, showing an aluminum-like surface and then an olive drab one.
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n8, n10, n11
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n8, n11
+    verification: verified
+  altitude:
+    as_written: fifteen thousand feet (lower), twenty thousand (the other two)
+    value: about 15,000 ft and 20,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n8, n10
+    verification: verified
+    note: The observer's estimate.
+  size:
+    as_written: tennis ball and half dollar at arm's length
+    value: 'apparent sizes: lower object a tennis ball, the others a half dollar, at arm''s length'
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-san-antonio-texas-file-2177
+    pages: n0, n8, n11
+    verification: verified

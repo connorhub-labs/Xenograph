@@ -2,9 +2,13 @@ id: bluebook-1952-10-07-alomogordo-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 9
+  document: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n0-n17
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 75, October 1952 list, entry 9
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 84
     item: file 2150
@@ -13,50 +17,158 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2150
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2150); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2150 Alamogordo, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for October 1952)
-    value: '1952-10-07'
-    precision: day
+    as_written: 07/2030 MST
+    value: 1952-10-07T20:30-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 75, October 1952 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n0, n7, n10
+    verification: verified
+    note: Record card gives local 07/2030 MST and GMT 08/0330Z; the Air Force report and the statement also give 2030.
+  duration:
+    as_written: four (4) to five (5) seconds
+    value: 4-5 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n7, n10
+    verification: verified
 location:
-  as_written: Alomogordo, New Mexico
+  as_written: Star-Lite Drive-In Theater, 2 miles south of Alamogordo, New Mexico, on highway 70
+  lat: 32.85
+  lon: -105.98
+  precision: site
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 75, October 1952 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  note: Coordinates as given in the Air Force report (32 degrees 51 minutes N, 105 degrees 59 minutes W). The case listing
+    spells the town Alomogordo; the record card has Alamogordo.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Lt and his wife
+    value: 2
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n0, n7
+    verification: verified
+    note: The observer, an Air Force second lieutenant, and his wife, who saw it through the same windshield pane.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 October 1952 at Alomogordo, New Mexico, Blue Book
-  file 2150. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: At 2030 MST on 7 October 1952 an Air Force second lieutenant and his wife, in a car at a drive-in theatre 2 miles
+  south of Alamogordo, New Mexico, saw one pale blue to whitish oval object, its long axis vertical, travel west to east in
+  a straight line about 20 degrees above the horizon for 4-5 seconds, then dim and fade out when near north of them. No sound;
+  clear, calm evening. The observer's own statement considers a searchlight and a windshield reflection. The record card is
+  marked Unknown.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is named on the copy (blacked out) and his wife is named in the questionnaire; both stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 9
-  verification: verified_ocr
+- text: The observer, an aeronautical engineer in the Plans Office who had been at the base about eight months, and his wife
+    watched from a car at a drive-in theatre; they saw it through the windshield.
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n0, n7, n10
+  verification: verified
+- text: Direction when first seen was 350 degrees; distance and altitude not estimated.
+  as_written: direction of object when first sighted was 350 degrees
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n10
+  verification: verified
+- text: The observer's statement says his first thought was a searchlight but he saw no beam; his second was a reflection
+    off the windshield, though he leaned close to the glass and did not notice that it was one. His wife and he saw it through
+    the same pane in about the same position. He added that the impression of the object turning on its vertical axis was
+    an after-impression and could have been imagination.
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n7
+  verification: verified
+- text: On the questionnaire (item 27) he wrote that it could have been a searchlight beam or a reflection in the windshield,
+    'quite possible the latter'.
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n4
+  verification: verified
+  note: Handwriting; read at contact-sheet size with some uncertainty.
+- text: 'Weather given in the Air Force report for 2030 on 7 October: clear, visibility 15 miles, temperature 57, wind calm,
+    relative humidity 33 percent; no balloons released by the base''s weather unit during the period.'
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n10
+  verification: verified
+- text: The Air Force Air Intelligence Information Report (Holloman AFB, 6580th Missile Test Wing, 8 October 1952) carries
+    no evaluation in its evaluation box; the record card's conclusions box is marked Unknown.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n0, n10
+  verification: verified
+- text: The file also holds a regional map (Roswell sheet) with danger areas and an air defense identification zone, and a
+    transmittal of 10 October 1952 to ATIC; neither adds to the description.
+  origin: source_text
+  ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+  pages: n8, n9, n14
+  verification: verified
+  note: The transmittal was seen at contact-sheet size only.
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n0, n10
+    verification: verified
+  shape:
+  - term: oval
+    as_written: oval
+    detail: Major axis nearly vertical; about a third of a thumb's length high at arm's length (the report says it covered
+      the thumb-nail).
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n0, n7, n10
+    verification: verified
+  light:
+  - color: blue
+    as_written: pale blue / whitish or pale blue
+    detail: Lighter on the right edge and top than in the centre and left side (statement); colour did not fluctuate (report).
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n0, n7, n10
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: traveled in a straight line at the same elevation
+    detail: West to east, about 20 degrees above the horizon, through about a 30-degree arc in 4-5 seconds; it then dimmed
+      and faded out when almost north of the observers.
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n0, n7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    detail: The questionnaire (p. 4) says none, adding a note that it might have been heard from inside a car.
+    origin: source_text
+    ref: doc-bb-1952-10-07-alamogordo-new-mexico-file-2150
+    pages: n10, n1
+    verification: verified

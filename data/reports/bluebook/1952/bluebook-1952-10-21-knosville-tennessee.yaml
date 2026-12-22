@@ -2,9 +2,13 @@ id: bluebook-1952-10-21-knosville-tennessee
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 12
+  document: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+  pages: n0-n1
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2179
@@ -13,50 +17,157 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2179
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2179); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2179 Knoxville, Tennessee
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for October 1952)
+    as_written: 21 Oct 52 (report dated October 21, 1952)
     value: '1952-10-21'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n0, n1
+    verification: verified
+    note: The card's local and GMT time entries are blank and the extract gives no time of day; whether 21 October is the
+      sighting date or only the report date is not stated beyond the card's date.
+  duration:
+    as_written: one and one-half to one and three-quarter minutes
+    value: 1.5-1.75 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified
+    note: The record card gives 1-2 min.
 location:
-  as_written: Knosville, Tennessee
+  as_written: Weather Bureau airport station, Knoxville, Tennessee
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+  note: '(Pages: n1.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Weather Observer
+    value: 1
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n0
+    verification: verified
+    note: The card names the source as a weather observer; the extract does not say how many people looked.
   kind:
-  - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 21 October 1952 at Knosville, Tennessee, Blue Book file
-  2179. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - official
+summary: A Weather Bureau observer at Knoxville, Tennessee, following a 100-gram pilot balloon with a theodolite on 21 October
+  1952 (the time of day is not given), saw six white or whitish round objects of about the balloon's apparent size in a very
+  loose formation, 57 minutes after release (computed altitude about 54,000 ft). For about 1.5 to 1.75 minutes a group seemed
+  to dive at the balloon, pass it and pull up at increased speed. The balloon was lost at 58,022 ft. The card is marked Unknown
+  and notes two similar observations in the files.
 privacy:
   names_removed: false
+  note: No names appear on these pages.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 12
-  verification: verified_ocr
-  as_written: Civilian
+- text: The extract's own heading calls it 'unexplained aerial phenomena' seen while following a 100-gram pibal balloon; the
+    balloon disappeared from view at 58,022 ft MSL and the extract adds 'could have burst'.
+  origin: source_text
+  ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+  pages: n1
+  verification: verified
+  note: The Weather Bureau's wording, quoted briefly.
+- text: The record card's comments say the objects were observed by theodolite and that two other observations very similar
+    to this one are in the Blue Book files.
+  origin: source_text
+  ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+  pages: n0
+  verification: verified
+  note: A Blue Book staff note on the card; the other observations are not identified there.
+- text: The record card's conclusions box is marked Unknown.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+  pages: n0
+  verification: verified
+features:
+  object_count:
+    as_written: '6'
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n0, n1
+    verification: verified
+  shape:
+  - term: round
+    as_written: appeared round, or nearly so
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified
+  light:
+  - color: white
+    as_written: white or whitish near the shade of the balloon
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n0, n1
+    verification: verified
+  motion:
+  - term: formation
+    as_written: very loose formation
+    detail: Formation of two, three, one.
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified
+  - term: approaching_reported
+    as_written: a long shallow dive at the rising balloon
+    detail: The extract says they appeared to dive at the balloon, as if to investigate it.
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified
+  - term: course_change_reported
+    as_written: pulled up at a sharper angle ... at increased speed
+    detail: They passed the balloon and pulled up at a sharper angle than the dive, at increased speed.
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified
+  altitude:
+    as_written: 16,565 meters, or 54,347 feet MSL
+    value: about 54,347 ft MSL (computed from the balloon's rise)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified
+    note: Computed in the report from 57 minutes after release; the balloon disappeared from view at 58,022 ft MSL.
+  size:
+    as_written: about the same size as the balloon at that altitude
+    value: apparent size as the balloon's
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n0, n1
+    verification: verified
+sensors:
+- kind: other
+  status: known
+  detail: Seen in the field of a standard Weather Bureau theodolite following a 100-gram pilot balloon; elevation angle 36.5
+    degrees, azimuth 267.6 degrees at first sighting.
+  refs:
+  - ref: doc-bb-1952-10-21-knoxville-tennessee-file-2179
+    pages: n1
+    verification: verified

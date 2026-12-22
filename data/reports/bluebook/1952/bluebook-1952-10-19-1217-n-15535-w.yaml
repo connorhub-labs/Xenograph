@@ -2,9 +2,13 @@ id: bluebook-1952-10-19-1217-n-15535-w
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 8
+  document: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+  pages: n0-n1
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2175
@@ -13,50 +17,140 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2175
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2175, roll 16 frame 64); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2175 12-17'N 155-35' W (Pacific)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for October 1952)
-    value: '1952-10-19'
-    precision: day
+    as_written: '190458Z October (card: GMT 19/0458? Z)'
+    value: 1952-10-19T04:58Z
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n0, n1
+    verification: verified
+    note: The last digit of the card's GMT entry is not clear; the teletype gives 190458Z. No local time is given.
+  duration:
+    as_written: 20 seconds
+    value: 20 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n0, n1
+    verification: verified
+    note: '''Estimated 20 seconds'' in the teletype.'
 location:
-  as_written: 12°17'N 155°35'W (Pacific)
+  as_written: position 1217 North, 15535 West, in the Pacific, in flight from Hickam AFB to Travis AFB
+  lat: 12.28
+  lon: -155.58
+  precision: locality
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+  note: 'The observers were in a C-50 plane at 9,000 ft; the position is the plane''s. (Pages: n0, n1.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: co-pilot and engineer
+    value: 2
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n1
+    verification: verified
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 19 October 1952 at 12°17'N 155°35'W (Pacific), Blue
-  Book file 2175. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At about 0458Z on 19 October 1952 the co-pilot and engineer of a C-50 flying at 9,000 ft from Hickam AFB toward Travis
+  AFB, at 12 17 N 155 35 W in the Pacific, saw one bright circular yellow light with a reddish glow round its edge, estimated
+  100 ft across, off the left wing. It made a track of about 230 degrees magnetic, toward Hawaii, at an estimated 300-400
+  knots for about 20 seconds, with no sound or trail. The card is marked Unknown.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The teletype names two crew members; they stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 8
-  verification: verified_ocr
-  as_written: Military
+- text: The plane was C-50 number 5527, en route from Hickam AFB to Travis AFB at 9,000 ft; visibility unlimited; wind 270
+    degrees at 10 knots.
+  origin: source_text
+  ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+  pages: n1
+  verification: verified
+- text: The observation was reported by the co-pilot and the engineer of an air transport squadron at Hickam; the message
+    is quoted by the 1501st Air Transport Wing at Travis AFB and relayed by HQ USAF to ATIC (sent 19/2145Z).
+  origin: source_text
+  ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+  pages: n1
+  verification: verified
+- text: The record card's conclusions box is marked Unknown.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+  pages: n0
+  verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n0
+    verification: verified
+  shape:
+  - term: round
+    as_written: BRIGHT CIRCULAR YELLOW LIGHT
+    detail: Estimated 100 feet in diameter by the crew.
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n1
+    verification: verified
+  light:
+  - color: yellow
+    as_written: yellow light with reddish glow around outside edge
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n0, n1
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: TRAVELLING BETWEEN 300 AND 400 KNOTS
+    detail: Seen off the left wing, making a track estimated at 230 degrees magnetic at 9,000 ft, in the direction of Hawaii.
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n0, n1
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO SOUND OR TRAIL
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n1
+    verification: verified
+  altitude:
+    as_written: 9000 feet
+    value: about 9,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n1
+    verification: verified
+    note: The object's track was estimated at the plane's altitude.
+  size:
+    as_written: ESTIMATED 100 FEET IN DIAMETER
+    value: about 100 ft across (estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-19-pacific-1217n-15535w-file-2175
+    pages: n1
+    verification: verified
