@@ -2,9 +2,13 @@ id: bluebook-1957-11-26-robins-afb-georgia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 174, November 1957 list, entry 15
+  document: doc-bb-1957-11-26-robins-afb-file-5419
+  pages: pp. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 174, November 1957 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 185
     item: file 5419
@@ -13,58 +17,149 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-31
     item: file 5419
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org
+      copy, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5419 Robins AFB, Georgia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and a five-page teletype report from the base).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for November 1957)
-    value: '1957-11-26'
-    precision: day
+    as_written: 261507Z (GMT), pencilled as 1007 local
+    value: 1957-11-26T10:07-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 174, November 1957 list, entry 15
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 1, p. 3
+    verification: verified
+    note: The teletype gives 261507Z; a handwritten note beside it converts this to 1007 local. Eastern Standard Time.
+  duration:
+    as_written: 8 minutes
+    value: 8 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 1, p. 3
+    verification: verified
+    note: Typed on the teletype (item 2F); faint on the card. A handwritten note beside the course items seems to say the
+      observers could not give azimuth and elevation although the object was in sight 8 minutes; that note is faint.
 location:
   as_written: Robins AFB, Georgia
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 174, November 1957 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1957-11-26-robins-afb-file-5419
+  note: The observers were in the base control tower; the object was seen in the south-east quadrant.
 witnesses:
   count:
-    as_written: Multi
-    value: 2
-    precision: lower_bound
+    as_written: four civilians and four military listed
+    value: 8
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 174, November 1957 list, entry 15
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: pp. 4-5
+    verification: verified
+    note: Four civilians (construction workers from Macon, Georgia; names blacked out on the copy) and four airmen (three
+      control tower operators and a weather observer). The report was made by one of the tower operators and says the others
+      agreed except as noted.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 November 1957 at Robins AFB, Georgia, Blue Book file
-  5419. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: cylinder shape, cigar
+    detail: Main report. Two civilians called it round and about half the size of a dime; a third civilian called it round
+      and the size of a half dollar; one airman said it had the shape of an H-19 helicopter.
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 2, p. 6
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary
+    detail: While watching an F-100 on a ground-controlled approach, the object appeared above and beyond it. One airman said
+      it moved level and straight a short way south and back north to its first position, three times, with no erratic
+      movement or excessive speed.
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 3, p. 6
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: suddenly vanished with no apparent maneuver
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: none
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 2
+    verification: verified
+    detail: The sound, trail and other-effects items are answered none or not applicable; no sound is described.
+  size:
+    as_written: size of a cigar; half the size of a dime; size of a half dollar
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-26-robins-afb-file-5419
+    pages: p. 1, p. 6
+    verification: verified
+    note: Apparent sizes as judged from the ground, not measured. Elevation, azimuth and altitude were not given.
+details:
+- text: Seen from the Robins control tower in clear weather with 7x50 binoculars; visibility 10 miles. The teletype records
+    a strong subsidence inversion with its top at about 4,000-5,000 ft and extremely dry air below.
+  origin: source_text
+  ref: doc-bb-1957-11-26-robins-afb-file-5419
+  pages: p. 3, pp. 5-6
+  verification: verified
+- text: The base listed plane on local flights at the time (two B-57, six F-100, one F-84, one B-25, one T-33).
+  origin: source_text
+  ref: doc-bb-1957-11-26-robins-afb-file-5419
+  pages: p. 6
+  verification: verified
+- text: A handwritten note beside the time says weather-balloon schedules show a balloon landing nearby at 1000 local. A
+    handwritten word at the top of the first teletype page may read "Prob balloon"; it is faint and not certain.
+  origin: source_text
+  ref: doc-bb-1957-11-26-robins-afb-file-5419
+  pages: p. 2, p. 3
+  verification: verified
+- text: The base's preparing officer (Chief, Flight Operations Division) gives the cause of the sighting as unknown. The
+    record card is marked UNIDENTIFIED and the Unknown box is ticked.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1957-11-26-robins-afb-file-5419
+  pages: p. 1, p. 6
+  verification: verified
+summary: 'About 10:07 local on 26 November 1957 eight people (four civilians and four airmen) at the control tower of Robins
+  AFB, Georgia, watching an F-100 on a ground-controlled approach, saw one silver object that the main account calls cylinder
+  or cigar shaped. It was stationary in the south-east, seen with 7x50 binoculars for 8 minutes, and then vanished without
+  an apparent maneuver. Other observers called it round, half the size of a dime or a half dollar; one compared it to an
+  H-19 helicopter and one said it moved back and forth three times. A margin note cites a weather-balloon landing nearby
+  at 1000 local. The base gave the cause as unknown.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Civilian names are blacked out on the copy; the airmen named on the teletype are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multi.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 174, November 1957 list, entry 15
-  verification: verified_ocr
-  as_written: Multi
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

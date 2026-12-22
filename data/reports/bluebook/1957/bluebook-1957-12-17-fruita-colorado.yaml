@@ -2,9 +2,13 @@ id: bluebook-1957-12-17-fruita-colorado
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 178, December 1957 list, entry 4
+  document: doc-bb-1957-12-17-fruita-file-5559
+  pages: pp. 1-2
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 178, December 1957 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 190
     item: file 5559
@@ -13,50 +17,145 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-31
     item: file 5559
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org
+      copy, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5559 Fruita, Colorado
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and UFOB report form).
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for December 1957)
-    value: '1957-12-17'
-    precision: day
+    as_written: 0220 Z 18 December 1957 (GMT 18/0220Z on the card)
+    value: 1957-12-17T19:20-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 178, December 1957 list, entry 4
-    verification: verified_ocr
+    origin: computed
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+    note: Converted from the Zulu group on the card and the form to Mountain Standard Time; no local time is given. The
+      card says the Sun had set and twilight had passed.
+  duration:
+    as_written: 45 minutes
+    value: 45 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Fruita, Colorado
+  as_written: Fruita, Colorado, near Grand Junction
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 178, December 1957 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1957-12-17-fruita-file-5559
+  note: The form gives a GEOREF grid reference for the observer's position (EJ MK 2909 as typed).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 2
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 December 1957 at Fruita, Colorado, Blue Book file
-  5559. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 2
+    verification: verified
+  light:
+  - color: yellow
+    source_term: yellow, white, green and red
+    as_written: Yellow, White, Green, Red
+    detail: What first drew the observer's attention was a large white light. The form notes a red tail.
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+  - color: white
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+  - color: green
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+  - color: red
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: Large white light moved forward - stopped - moved backwards
+    detail: First seen at 70 degrees elevation due south; it went south-west, straight up about 1,000 ft and due south,
+      and finally went up over the mountains and disappeared at eye level to the south-west. The card says it moved south-west
+      then south and "passed Venus".
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: of match
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-12-17-fruita-file-5559
+    pages: p. 2
+    verification: verified
+    note: Apparent size, probably as seen at arm's length; the form does not say.
+details:
+- text: The form describes a vapour trail twice the size of the object, the colour of rust, and a red tail.
+  origin: source_text
+  ref: doc-bb-1957-12-17-fruita-file-5559
+  pages: p. 2
+  verification: verified
+- text: The observer used binoculars; weather was clear to the south. The form says the Civil Aeronautics Administration
+    had no flight plans for the area and that a radar flight at Salt Lake City reported a B-52 in the general area heading
+    for Grand Junction.
+  origin: source_text
+  ref: doc-bb-1957-12-17-fruita-file-5559
+  pages: p. 2
+  verification: verified
+- text: 'The card comment says the Moon was down, the Sun had set and astronomical twilight had passed, so contrails would
+    not be visible, "indicating object possibly own light source". Conclusions: UNIDENTIFIED typed under Other, Unknown
+    ticked.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1957-12-17-fruita-file-5559
+  pages: p. 1
+  verification: verified
+summary: 'On the evening of 17 December 1957 (0220 Z on the 18th) a 17-year-old laborer near Fruita, Colorado, watched with
+  binoculars for 45 minutes one round object showing yellow, white, green and red, which first moved forward, stopped and
+  moved backwards, rose about 1,000 ft, trailed a rust-coloured vapour trail and went off over the mountains to the south-west.
+  The card notes that Moon, Sun and twilight were gone and evaluates the case as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer was 17; name, address and telephone number are not given. Names on the copy are blacked out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 178, December 1957 list, entry 4
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
