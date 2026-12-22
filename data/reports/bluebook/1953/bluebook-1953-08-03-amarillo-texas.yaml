@@ -2,9 +2,13 @@ id: bluebook-1953-08-03-amarillo-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 93, August 1953 list, entry 8
+  document: doc-bb-1953-08-03-amarillo-texas
+  pages: pp. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 93, August 1953 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 102
     item: file 2663
@@ -13,50 +17,172 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2663
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2663 Amarillo, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, intelligence report, tower statement, weather papers).
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for August 1953)
-    value: '1953-08-03'
-    precision: day
+    as_written: 1204 CST P.M.
+    value: '1953-08-03T12:04:00-06:00'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 93, August 1953 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: The statement and report give 1204 CST; the card's time group is 3/1804Z.
+  duration:
+    as_written: 45 minutes intermittent
+    value: 45 min, intermittent
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: First seen 1204 CST, last about 1300 CST (statement); the first appearance lasted about 7 seconds then 10 seconds
+      in a second position.
 location:
   as_written: Amarillo, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 93, August 1953 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  note: Over the control tower and field of the Amarillo Air Terminal, adjacent to Amarillo AFB.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 3
+    verification: verified
+    note: The writer of the statement and the assistant controller who was called to look; the report says "personnel employed
+      at Amarillo Control Tower".
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 August 1953 at Amarillo, Texas, Blue Book file 2663.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - official
+summary: At about 1204 CST on 3 August 1953 the chief airways operations specialist in the Amarillo Air Terminal control tower,
+  looking north from the tower cab, saw a round, sun-reflecting translucent object that stopped abruptly, then moved south
+  at high speed and stopped over the airfield; an assistant controller saw it and a second identical object. After about 10
+  seconds one went straight up and the other south, both gone in about 4 seconds. Objects were seen again near the sun, on
+  and off, until about 1300 CST. The card's conclusion is Unidentified; the intelligence report grades it B-6.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names of tower staff are blacked out on the copy and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Control Tower Operator.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 93, August 1953 list, entry 8
-  verification: verified_ocr
-  as_written: Control Tower Operator
+- text: The statement's writer, chief airways operations specialist at the tower, first took it for a balloon moving from
+    east to west at about 45 degrees above the horizon, then judged it was not a balloon because it did not rise and moved
+    faster than the wind could carry one.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 3
+  verification: verified
+- text: The writer says altitude and size could not be estimated because there was nothing to judge by; the sky was blue with
+    no clouds.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 3
+  verification: verified
+- text: The card's conclusion remarks (partly legible) say no UAR balloons were in the area, that planes are not capable of
+    such manoeuvres, and that the objects might be small air balloons close to the tower instead of large ones high up; the
+    last words cannot be read.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 1
+  verification: verified
+- text: The report (ATRC-IR-37-53, evaluation B-6, dated 1 October 1953) says the significance of the objects is unknown;
+    a comment says the delay in forwarding was due to the report having been forwarded earlier in erroneous form.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 2, p. 4
+  verification: verified
+- text: The 11th Weather Squadron detachment at Amarillo supplied hourly surface observations for 3 August and a sounding
+    for 1500Z and 2100Z.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 5
+  verification: verified
+- text: The record card marks no photographs and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 1
+  verification: verified
+- text: The tower staff are named or partly blacked out in the file; they are private persons and are not named here.
+  origin: source_text
+  ref: doc-bb-1953-08-03-amarillo-texas
+  pages: p. 3
+  verification: verified
+features:
+  object_count:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 1, p. 3
+    verification: verified
+    candidates:
+    - value: '2'
+      as_written: a second object stop behind the first
+      origin: source_text
+      ref: doc-bb-1953-08-03-amarillo-texas
+      pages: p. 3
+      verification: verified
+      note: 'Statement: two objects, identical in size, shape and appearance.'
+    - value: several
+      as_written: Several
+      origin: source_text
+      ref: doc-bb-1953-08-03-amarillo-texas
+      pages: p. 1
+      verification: verified
+      note: Record card, number of objects.
+  shape:
+  - term: round
+    as_written: round
+    detail: Reflecting the sun with a translucent appearance; no change of shape was seen.
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: came to an abrupt stop
+    detail: Held position about 7 seconds north of the tower, and later about 10 seconds over the field; the writer says it
+      did not slow but stopped abruptly.
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 3
+    verification: verified
+  - term: rapid_departure
+    as_written: disappearing at a rapid rate in approximately four seconds
+    detail: The first started straight up and the second went south.
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 3
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: visible for a few seconds then disappear, reappearing
+    detail: About 15 minutes later objects were seen near the sun appearing to circle, on and off for about 45 minutes, until
+      clouds moved over.
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no vapor trail or smoke observed
+    detail: No sound is mentioned.
+    origin: source_text
+    ref: doc-bb-1953-08-03-amarillo-texas
+    pages: p. 3
+    verification: verified
+sensors: []
