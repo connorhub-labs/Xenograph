@@ -2,9 +2,13 @@ id: bluebook-1960-02-27-rome-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 16, February 1960 list, entry 23
+  document: doc-bb-1960-02-27-rome-file-6663
+  pages: p. 1-4, p. 12, p. 23
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 16, February 1960 list, entry 23
+    note: Blue Book's case listing; the observer column reads Military.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 223
     item: file 6663
@@ -13,50 +17,144 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-37
     item: file 6663
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6663 Rome, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: The first pages of the case file were read on the page images; most of the 51-page scan is other material (see the
+    document record). The Air Force evaluation is kept as a separate analysis.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for February 1960)
-    value: '1960-02-27'
-    precision: day
+    as_written: 2327Z 27 Feb 60, night (message and card GMT line); the card's local line is blank
+    value: 1960-02-27T23:27:00Z
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 16, February 1960 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 1, p. 12
+    verification: verified
+    note: 2327Z corresponds to about 6:27 p.m. Eastern standard time; that conversion is computed here, not stated in the file.
+  duration:
+    as_written: 3-4 Minutes
+    value: 3-4 min
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 1, p. 2, p. 12
+    verification: verified
 location:
-  as_written: Rome, New York
+  as_written: Rome, New York (the message places the civilian at Lake Delta, Rome, and the military observers at Griffiss Air
+    Force Base)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 16, February 1960 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1960-02-27-rome-file-6663
+  note: Pages p. 1, p. 12.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 8
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 12, p. 23
+    verification: verified
+    note: 'The message lists one civilian at Lake Delta and seven military observers at Griffiss Air Force Base (one on the
+      primary runway, four in the control tower, one at base housing, one other); the card says one object. The second page
+      names five of them and has a line for an unidentified person; names are left out here.'
   kind:
+  - civilian
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 February 1960 at Rome, New York, Blue Book file 6663.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 1, p. 12
+    verification: verified
+  shape:
+  - term: round
+    as_written: round; head of large pin at arm's length (message - head of large pin at arm length; card - size of large head
+      of pin)
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 1, p. 12
+    verification: verified
+  light:
+  - color: white
+    as_written: bright point of light about magnitude of Sirius with a fan shaped streamer of orange or red light beneath it
+    detail: The card says it looked like a white fan trailing. One observer said it looked like a jet with afterburner moving
+      away.
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 1, p. 2, p. 12
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moving light passing between observer and Sirius; direction between 140 and 150 degrees; disappeared in cloud
+      cover
+    detail: 'Card: elevation 20 degrees, azimuth 170 degrees, moved to 150 degrees at disappearance behind a cloud bank, course
+      west. The message gives elevation and azimuth figures for the start and the end (as read: 20 elevation and 170 azimuth;
+      19 elevation and 180 azimuth, not certain from the copy) and says it appeared to be tracking 140-150. The card puts
+      Sirius at about 145 degrees azimuth.'
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 1, p. 2, p. 12
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 12
+    verification: verified
+sensors:
+- kind: other
+  status: known
+  detail: Observed by eye and with field glasses; elevation sightings taken with a clinometer. The tower staff also checked
+    with the radar approach control unit (RAPCON) after the sighting; the reply message does not report a radar result.
+  refs:
+  - ref: doc-bb-1960-02-27-rome-file-6663
+    pages: p. 2, p. 12
+    verification: verified
+details:
+- text: 'Conditions on the message: sky broken to scattered cloud (6/10), surface wind 300 degrees 18-24 knots, temperature
+    29 F, dew point 22 F, visibility 15 miles. The message records that the weather stations at Buffalo and Flint had upper-air
+    balloon releases scheduled at about 1800Z and that the air police officer saw the possibility of a leaking weather balloon
+    coming down shortly after dark.'
+  origin: source_text
+  ref: doc-bb-1960-02-27-rome-file-6663
+  pages: p. 23
+  verification: verified
+- text: 'The base''s 18 March 1960 reply to ATIC (signed by the provost marshal) says all observers agreed on the description,
+    that tower staff had time for clinometer readings, a call to the operations desk, a check with RAPCON and a radio call
+    to the airdrome officer on the primary runway, who verified the sighting before the object disappeared. A handwritten
+    note says the ATIC query went out on 11 March.'
+  origin: source_text
+  ref: doc-bb-1960-02-27-rome-file-6663
+  pages: p. 2
+  verification: verified
+- text: 'The record card''s comments say that Sirius was at about 145 degrees azimuth, the object''s speed was too slow for
+    an aircraft, the wind was at right angles to the object''s direction, the speed was too slow for a satellite and the
+    object was moving in the wrong direction, no balloon was released in the area, and the motion was too constant and the
+    object too distant for a mirage; the case is "listed as unidentified". The Unknown box on the card is marked with the
+    typed word "unidentified".'
+  as_written: Case listed as unidentified.
+  origin: source_text
+  ref: doc-bb-1960-02-27-rome-file-6663
+  pages: p. 1
+  verification: verified
+summary: 'At about 2327 GMT (about 6:27 p.m. local) on 27 February 1960 a civilian at Lake Delta, Rome, New York, and seven
+  military observers at Griffiss Air Force Base reported one bright moving point of light, about as bright as Sirius, with
+  a fan-shaped orange or red streamer beneath it, passing in front of Sirius on a heading of 140-150 degrees for 3-4 minutes
+  before it vanished into cloud. The card lists the case as unidentified, with a comment excluding aircraft, satellite, balloon
+  and mirage; the base message had raised a leaking weather balloon as a possibility.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The civilian and the Air Force observers named on the message are left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 16, February 1960 list, entry 23
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

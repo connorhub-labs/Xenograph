@@ -2,9 +2,13 @@ id: bluebook-1960-04-12-la-camp-louisiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 18, April 1960 list, entry 21
+  document: doc-bb-1960-04-12-la-camp-file-6711
+  pages: p. 1, p. 10-13, p. 19-26, p. 32, p. 42-45
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 18, April 1960 list, entry 21
+    note: Blue Book's case listing; the observer column reads PHYSICAL S.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 225
     item: file 6711
@@ -13,50 +17,189 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-38
     item: file 6711
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copies.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6711 La Camp, Louisiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: The case file was read on the page images in part (see the document record for which pages). The Air Force evaluation
+    is kept as a separate analysis.
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for April 1960)
-    value: '1960-04-12'
-    precision: day
+    as_written: 12 Apr 60 (record card date); GMT 130300Z Apr 60 (card and messages); 0300Z (2100) local on 13 April 1960
+      (ATIC memorandum)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: '1960-04-12'
+      as_written: 12 Apr 60
+      origin: source_text
+      ref: doc-bb-1960-04-12-la-camp-file-6711
+      pages: p. 1, p. 45
+      verification: verified
+    - value: 1960-04-12T21:00:00-06:00
+      as_written: 0300Z (2100) local on 13 April 1960
+      origin: source_text
+      ref: doc-bb-1960-04-12-la-camp-file-6711
+      pages: p. 42
+      verification: verified
+    note: 0300Z on 13 April corresponds to 9 p.m. on the evening of 12 April in a zone six hours behind GMT, which is the
+      date the card and the ATIC letter use. The ATIC memorandum writes 2100 local "on 13 April". Not reconciled here; both
+      are kept. The local offset is not stated in the pages read.
+  duration:
+    as_written: 2-3 sec (card); approximately three seconds (message and memorandum)
+    value: 3 s
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 18, April 1960 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 1, p. 20, p. 42
+    verification: verified
 location:
-  as_written: La Camp, Louisiana
+  as_written: La Camp, Louisiana (about 2.5 to 3 miles south-west of La Camp, 31 08' 00" N, 92 56' 24" W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 18, April 1960 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1960-04-12-la-camp-file-6711
+  note: Pages p. 1, p. 19, p. 32. The message says 2.5 miles and the Air Intelligence Information Report says approximately 3 miles south-west of La
+    Camp. The witness's home town and name are blacked out or left out here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 20, p. 42
+    verification: verified
+    note: One eye-witness, a farmer aged 72 per the message, who saw the object. A second farmer aged 50, about 100 yards
+      away, reported his television blacking out for about five seconds after a high whine and heard explosions; the ATIC memorandum
+      says the explosions were heard by many in the neighbourhood. Both unnamed.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 12 April 1960 at La Camp, Louisiana, Blue Book file
-  6711. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 1, p. 42
+    verification: verified
+  shape:
+  - term: disc
+    as_written: round disc or sphere
+    detail: Apparent size of a nickel at arm's length, fiery red.
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 1, p. 20, p. 42
+    verification: verified
+  light:
+  - color: red
+    as_written: firey red
+    detail: The message says the area was lit up very brightly for two to three seconds.
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 1, p. 20
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: approached on an angle of approximately 10 degrees elevation and an azimuth of approximately 165 degrees
+    detail: The message gives elevations of 10 to 15 degrees and azimuths of 165 and 240 degrees; the object travelled straight
+      "like a bullet".
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 20, p. 42
+    verification: verified
+  - term: landing_reported
+    as_written: Impacted and exploded four or five times
+    detail: The wing intelligence officer's search found marks at nine points on the ground, which he took to be places where
+      the object hit and skipped; the nearest listed points are about 17 feet apart and the overall line about 120 yards
+      (photograph captions, scan item of 23 pages).
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 1, p. 32, p. 42
+    verification: verified
+  - term: rapid_departure
+    as_written: disappeared instantly to the west
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 20, p. 42
+    verification: verified
+  sound:
+  - term: bang
+    as_written: loud rumbling noise followed by four or five loud explosions
+    detail: Heard by other people in the area per the card.
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 1, p. 20, p. 42
+    verification: verified
+sensors:
+- kind: radar
+  status: conflicting
+  candidates:
+  - as_written: picked up an unidentified radar target at about that time, about 800 knots (paragraph J, first message)
+    value: at about the time of the sighting
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 22
+    verification: verified
+  - as_written: picked up after 0545Z on 13 April, could not have been the object (supplement of 21 April)
+    value: about two and a half hours after the sighting
+    origin: source_text
+    ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 26
+    verification: verified
+  detail: The 1908th AACS unit's radar target is dated differently by the first message and the supplement.
+  refs:
+  - ref: doc-bb-1960-04-12-la-camp-file-6711
+    pages: p. 22, p. 26
+    verification: verified
+details:
+- text: 'Physical evidence: the 401st Tactical Fighter Wing intelligence office photographed the nine marks, took scrapings
+    of a foreign material it thought was paint, and found a scorched tree; a search on foot and by helicopter found no object.
+    The case file notes 18 small and 2 large photographs and 9 negatives, with the physical specimens in a separate folder
+    (artifact number 341-13-477 noted in handwriting, "located in artifact room").'
+  origin: source_text
+  ref: doc-bb-1960-04-12-la-camp-file-6711
+  pages: p. 12, p. 23, p. 32, p. 42
+  verification: verified
+- text: 'The wing intelligence officer expressed the opinion that a type of rocket hit the ground and ricocheted and thought
+    a wing-tip tank very improbable. The ATIC memorandum records a telephone answer that the wing''s F-100 aircraft carry
+    2.75-inch folding-fin rockets with dummy warheads sometimes painted powder blue, that no aircraft from the base or neighbouring
+    bases was aloft, that the nearest firing range is 25-30 miles away and not used at night, that aircraft were checked for
+    inadvertent firing with negative result, that no radiation reading was made for lack of equipment, and that the sheriff''s
+    office considered the eye-witness very reliable.'
+  origin: source_text
+  ref: doc-bb-1960-04-12-la-camp-file-6711
+  pages: p. 24, p. 42, p. 43
+  verification: verified
+- text: 'Laboratory letter of 27 June 1960 (an outside firm, named in a blacked-out letterhead) on five samples sent in by
+    an outside researcher: X-ray spectrographic study found iron with a trace of chromium (paint sample 1, a rocket-motor
+    unit), iron alone (sample 2, inert rocket head), iron, zinc and some chromium (sample 3, high-explosive rocket head),
+    and a dark smear from the ground with iron and a major amount of zinc but no chromium. The letter concludes that the
+    dark material apparently did not come from a source coated with paint 1, 2 or 3. Tree leaves and bark were not part of
+    the X-ray study.'
+  origin: source_text
+  ref: doc-bb-1960-04-12-la-camp-file-6711
+  pages: p. 10-13
+  verification: verified
+- text: 'The ATIC letter commending the investigation gives the date of the sighting as 12 April 1960 and asks that radiation
+    readings be taken where instruments are available. A newspaper clipping dated 16 April 1960 is in the file; it was not
+    read in detail.'
+  origin: source_text
+  ref: doc-bb-1960-04-12-la-camp-file-6711
+  pages: p. 45
+  verification: verified
+summary: 'About 9 p.m. local on 12 (or 13) April 1960 a farmer near La Camp, Louisiana, reported a fiery red round object the
+  size of a nickel at arm''s length that came in low from the south, struck the ground several times in about three seconds
+  with a loud rumbling and four or five explosions, lit the area, and vanished to the west. Wing intelligence staff found
+  marks at nine points and paint-like scrapings; the record card says the case is listed as "unidentified", with a comment
+  that it was an apparent rocket but that the paint samples did not match and nothing else was found.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses and the people who took part in the interviews are private persons; the observer's name and home town
+    are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer (PHYSICAL S).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 18, April 1960 list, entry 21
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
