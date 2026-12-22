@@ -2,9 +2,13 @@ id: bluebook-1959-10-04-philippines
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 11, October 1959 list, entry 5
+  document: doc-bb-1959-10-04-philippines-file-6538
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 11, October 1959 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 218
     item: file 6538
@@ -13,50 +17,134 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-37
     item: file 6538
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 6538); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6538 Philippines
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the notes on the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for October 1959)
-    value: '1959-10-04'
-    precision: day
+    as_written: 2125H 4 October 1959 (1325Z)
+    value: '1959-10-04T21:25:00+08:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 11, October 1959 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 2, p. 3
+    verification: verified
+    note: The report gives 2125 local, 1320Z or 1325Z (two forms of the group appear). The record card shows '04/1125-1145Z'
+      as local and '2125 - 2140' as GMT; its two lines look swapped.
+  duration:
+    as_written: 15 minutes
+    value: 15 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Philippines
+  as_written: Naval Radio Relay Facilities Transmitter Station, Bago Bontay, Quezon City, Philippines
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 11, October 1959 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1959-10-04-philippines-file-6538
+  note: 'Pages: p. 4.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 2, p. 4
+    verification: verified
+    note: A Navy lieutenant and a chief petty officer (names blacked out).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 4 October 1959 at Philippines, Blue Book file 6538.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At 2125 local time on 4 October 1959 two Navy men, a lieutenant and a chief petty officer, at a naval radio transmitter
+  station at Quezon City, Philippines, watched one round or oval red or orange-red object for 15 minutes, some of it through
+  a 30-power telescope. It looked egg-shaped with the point down and a bright spot near the base, and triangular through the
+  telescope. It moved from the west through the north towards the north-east at about 40 degrees elevation, shrinking from
+  volleyball to cigarette-head size. The record card is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Both observers are named on the copy by rank and are blacked out; names are not given here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 11, October 1959 list, entry 5
-  verification: verified_ocr
-  as_written: Military
+- text: The record card is marked UNIDENTIFIED and the 'Insufficient Data for Evaluation' box is also marked. Its comments
+    say the angular velocity indicates an aircraft of some type, but it was seen through a 30X telescope with no details apparent,
+    15 minutes is long for an aircraft and too short for a balloon, and no aircraft were reported in the vicinity; the case
+    is listed as unidentified.
+  origin: source_text
+  ref: doc-bb-1959-10-04-philippines-file-6538
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: The report's preparing officer (Chief of Operational Intelligence, Headquarters 13th Air Force) wrote that the observers
+    offered two possibilities, a hot air balloon with a fire in a suspended pan and the re-entry of a Soviet moon shot of
+    the same date, that none of them really believed adequate; neither seemed satisfactory and the office could offer no further
+    possibilities.
+  origin: source_text
+  ref: doc-bb-1959-10-04-philippines-file-6538
+  pages: p. 5
+  verification: verified
+- text: 'Weather: clear sky, stars visible; winds aloft at Cubi 1,000 ft 160 degrees 24 kt; low scattered to overcast cloud
+    and rain showers recorded at Sangley Point; no aircraft reported near the sighting; no interception; no physical evidence.'
+  origin: source_text
+  ref: doc-bb-1959-10-04-philippines-file-6538
+  pages: p. 4, p. 5
+  verification: verified
+features:
+  shape:
+  - origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 1, p. 3
+    verification: verified
+    term: egg
+    as_written: egg-shaped with point down
+    detail: With a bright spot near the base; triangular when seen through the 30-power telescope.
+  light:
+  - origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 1, p. 3
+    verification: verified
+    color: red
+    as_written: red or orange red
+    detail: Red or orange-red; the report's colour line does not separate the two.
+  motion:
+  - origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 3
+    verification: verified
+    term: transit
+    as_written: straight and level, gained slightly in altitude
+    detail: 2125H azimuth 270 degrees, elevation 40; 2130H azimuth 360, elevation 40; 2140H azimuth 030, elevation 40-45;
+      gradual to the north-east.
+  sound:
+  - origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 3
+    verification: verified
+    term: not_stated
+  size:
+    as_written: 'size of volley ball at arm''s length at 2125H; size of head of cigarette at 2130H (card: basketball)'
+    value: apparent size shrank from volleyball to cigarette head
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 1, p. 3
+    verification: verified
+    note: The card says basketball at arm's length; the report says volleyball.
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-04-philippines-file-6538
+    pages: p. 1, p. 3
+    verification: verified

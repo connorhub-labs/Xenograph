@@ -2,9 +2,13 @@ id: bluebook-1959-10-06-lincoln-nebraska
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 11, October 1959 list, entry 10
+  document: doc-bb-1959-10-06-lincoln-file-6543
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 11, October 1959 list, entry 10
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 218
     item: file 6543
@@ -13,50 +17,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-37
     item: file 6543
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 6543); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6543 Lincoln, Nebraska
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the notes on the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for October 1959)
-    value: '1959-10-06'
-    precision: day
+    as_written: 0215Z, 7 October 1959 (night); card date 6 Oct 59
+    value: '1959-10-07T02:15:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 11, October 1959 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: 0215Z on 7 October is the evening of 6 October at Lincoln (Central time).
+  duration:
+    as_written: 2 minutes
+    value: 2 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 1, p. 3, p. 7
+    verification: verified
 location:
-  as_written: Lincoln, Nebraska
+  as_written: south-east part of Lincoln, Nebraska
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 11, October 1959 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1959-10-06-lincoln-file-6543
+  note: 'Pages: p. 5.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 5, p. 7
+    verification: verified
+    note: An Army lieutenant colonel (Selective Service), his wife and their son, a student studying astronomy (names blacked
+      out).
   kind:
+  - civilian
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 6 October 1959 at Lincoln, Nebraska, Blue Book file
-  6543. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At 0215Z on 7 October 1959 (the evening of 6 October at Lincoln, Nebraska) a lieutenant colonel, his wife and their
+  student son watched one dime-sized, white to yellow round light for about two minutes. It moved at high, apparently constant
+  altitude, made two abrupt 90-degree turns near Lincoln AFB, appeared to stop briefly at each, dimmed and brightened several
+  times, and faded out to the south-east. The division's officer could give no explanation; the record card and an ATIC analysis
+  sheet classify it as unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observers are private persons; names are blacked out and not given here. A student son is not named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 11, October 1959 list, entry 10
-  verification: verified_ocr
-  as_written: Military
+- text: 'The record card is marked UNIDENTIFIED (the ''Unknown'' box is also marked). Its comment: in the absence of positive
+    evidence the sighting is placed in the unidentified category; the possibility exists that it was a high-flying aircraft
+    or a light reflection.'
+  origin: source_text
+  ref: doc-bb-1959-10-06-lincoln-file-6543
+  pages: p. 1
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: The handwritten analysis sheet (signed 'Friend', evidently ATIC) records satellites as ruled out, astronomical phenomena
+    as ruled out by the 90-degree turns, natural phenomena as ruled out by the reported speeds, and Lincoln AFB as reporting
+    no air traffic. It says the possibility exists that the witnesses saw the spot from a large searchlight, rates source
+    reliability as probably good, and concludes the only possibilities are a large light's spot or a high-flying aircraft;
+    it classes the case as unidentified in the absence of positive evidence.
+  origin: source_text
+  ref: doc-bb-1959-10-06-lincoln-file-6543
+  pages: p. 2
+  verification: verified
+- text: The 818th Air Division's operations intelligence officer wrote that the observers seemed sincere and gave a thorough
+    account; the son had been pointing out stars; the wife first noticed the object; they reported it to the Lincoln AFB control
+    tower only after it disappeared; no other reports were received; no controlled traffic was scheduled except radar-controlled
+    landings; and the description indicated a high-flying aircraft except for the abrupt, sharp turns. The officer could give
+    no explanation.
+  origin: source_text
+  ref: doc-bb-1959-10-06-lincoln-file-6543
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'Weather: clear, high scattered cloud, visibility 25 miles; winds aloft 310 degrees at 5 kt at 6,000 ft up to 250
+    degrees at 45 kt at 50,000 ft.'
+  origin: source_text
+  ref: doc-bb-1959-10-06-lincoln-file-6543
+  pages: p. 3, p. 4
+  verification: verified
+- text: The supplementary report (IR-2-59, 30 October 1959, evaluation F-2) says the observers could not estimate each leg's
+    time, the whole took about two minutes, the object stayed one size, stopped only a split second at the turns, and the
+    90-degree turns were very abrupt. Its diagram shows legs of about 12 nautical miles on 330 and 150 degrees and 5 nautical
+    miles on 360 degrees.
+  origin: source_text
+  ref: doc-bb-1959-10-06-lincoln-file-6543
+  pages: p. 6, p. 7, p. 9
+  verification: verified
+features:
+  shape:
+  - origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 1, p. 3
+    verification: verified
+    term: round
+    as_written: round, size of a dime
+    detail: Dime-sized at arm's length; no spikes or peaks.
+  light:
+  - origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 1, p. 3
+    verification: verified
+    color: white
+    as_written: between white and yellow
+  - origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 1, p. 4
+    verification: verified
+    behavior: pulsing
+    as_written: dimming and brightening
+    detail: Dimmed out and returned to bright several times on the 330 and 360 degree legs.
+  motion:
+  - origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 4
+    verification: verified
+    term: erratic
+    as_written: moving in an erratic pattern
+    detail: Moved on 330 degrees, then 360, to near Lincoln AFB, then an abrupt turn to 090, another abrupt turn to 180, then
+      a gradual curve to the left, fading in the south-east. It appeared to stop at both 90-degree turns (a split second,
+      per the later report).
+  - origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 4
+    verification: verified
+    term: fast_steady
+    as_written: speed was very high
+    detail: The observers said it was much faster than the jets they had watched at high altitude in the area; altitude seemed
+      constant and high.
+  sound:
+  - origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 3
+    verification: verified
+    term: not_stated
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 3
+    verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: A diagram of the turns and track of the object relative to Lincoln AFB, marked approximate.
+  refs:
+  - ref: doc-bb-1959-10-06-lincoln-file-6543
+    pages: p. 9
+    verification: verified

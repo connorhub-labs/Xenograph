@@ -2,9 +2,13 @@ id: bluebook-1959-08-10-goose-afb-labrador
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 9, August 1959 list, entry 7
+  document: doc-bb-1959-08-10-goose-afb-file-6462
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 9, August 1959 list, entry 7
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 216
     item: file 6462
@@ -13,50 +17,125 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-36
     item: file 6462
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 6462); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6462 Goose AFB, Labrador
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the notes on the case-file document).
+category: aerial
 observed:
   start:
-    as_written: 10 (under the heading for August 1959)
-    value: '1959-08-10'
-    precision: day
+    as_written: 10/0458Z August 1959 (night)
+    value: '1959-08-10T04:58:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 9, August 1959 list, entry 7
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 3, p. 4
+    verification: verified
+    note: Local time on the card is cut off. 0458Z on 10 August is the late evening of 9 August at Goose Bay.
+  duration:
+    as_written: 25 minutes
+    value: 25 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 4
+    verification: verified
 location:
-  as_written: Goose AFB, Labrador
+  as_written: Goose AFB, Labrador (53 deg 25 min N, 60-25W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 9, August 1959 list, entry 7).
+  origin: source_text
+  ref: doc-bb-1959-08-10-goose-afb-file-6462
+  note: 'Pages: p. 3, p. 4.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 4
+    verification: verified
+    note: One observer, a flight lieutenant of the Royal Canadian Air Force at Goose AFB, a rated pilot aged 30 (name in the
+      message, left out here).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 10 August 1959 at Goose AFB, Labrador, Blue Book file
-  6462. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At about 0458Z on 10 August 1959 (night) a Royal Canadian Air Force flight lieutenant, a rated pilot, at Goose AFB,
+  Labrador, watched one large, bright white star-like light with binoculars for 25 minutes. It was first seen on the horizon
+  at 240 degrees and was still in sight overhead, moving faster than a star. The sky was clear. The senior controller offered
+  'possible star'. The record card is marked Unidentified; the handwritten analysis classes the case insufficient evidence
+  as a one-witness report.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The message names the officer; the name is left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 9, August 1959 list, entry 7
-  verification: verified_ocr
-  as_written: Military
+- text: The record card is marked UNIDENTIFIED with the comment 'Unknown'; the handwritten analysis ends 'The cause for this
+    sighting is unknown, however in keeping with our policy concerning one-witness reports this case is classed insufficient
+    evidence'.
+  origin: source_text
+  ref: doc-bb-1959-08-10-goose-afb-file-6462
+  pages: p. 1, p. 7, p. 10
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: Observation was visual and through binoculars. The sky was clear with 20 miles visibility; winds aloft were calm to
+    20,000 ft, 290 degrees at 35 kt at 30,000 ft and 280 degrees at 35 kt at 50,000 and 80,000 ft. The senior controller,
+    a captain, offered 'possible star'.
+  origin: source_text
+  ref: doc-bb-1959-08-10-goose-afb-file-6462
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The handwritten analysis takes the explanations in turn and gives its reason for setting each aside: no star in the
+    south-west passes near the zenith; a balloon would need a speed above the winds and would carry red collision lights;
+    a 25-minute view rules out meteors, comets and satellites; no aurora was reported; the witness is an experienced pilot
+    who should know aircraft lights and Labrador air traffic is closely checked.'
+  origin: source_text
+  ref: doc-bb-1959-08-10-goose-afb-file-6462
+  pages: p. 2, p. 8, p. 10
+  verification: verified
+features:
+  shape:
+  - origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 3
+    verification: verified
+    term: point_light
+    as_written: appearance of a star; large star
+    detail: Reported as one large bright white star-like light.
+  light:
+  - origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 3
+    verification: verified
+    color: white
+    as_written: bright white
+  motion:
+  - origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 4
+    verification: verified
+    term: transit
+    as_written: moving faster than a star
+    detail: On the horizon at 240 degrees, then still in sight directly overhead, moving from 240 degrees to overhead over
+      25 minutes; direction of motion given on the card as northeast.
+  sound:
+  - origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 3
+    verification: verified
+    term: not_stated
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1959-08-10-goose-afb-file-6462
+    pages: p. 3
+    verification: verified
