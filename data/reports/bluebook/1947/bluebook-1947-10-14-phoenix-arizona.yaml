@@ -2,61 +2,158 @@ id: bluebook-1947-10-14-phoenix-arizona
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 4, October 1947 list, entry 24
+  document: doc-bb-1947-10-14-phoenix-incident-37
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 4, October 1947 list, entry 24
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 14
     item: file 95
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: NARA's copy of the same listing, with the Blue Book file number written in the margin.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-02
     item: file 95
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (Sign Incident 37); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 95 Phoenix, Arizona
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Sign check-list and remarks from an OSI interview, Grudge summary
+    and opinion, the astronomer's note and index).
+category: aerial
 observed:
   start:
-    as_written: 14 (under the heading for October 1947)
-    value: '1947-10-14'
-    precision: day
+    as_written: 14 October 1947, 1200
+    value: 1947-10-14T12:00-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 4, October 1947 list, entry 24
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: Arizona time (Mountain Standard) assumed.
+  duration:
+    as_written: 45 seconds to 1 minute
+    value: 45-60 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 5
+    verification: verified
 location:
-  as_written: Phoenix, Arizona
+  as_written: at a mine located approx. 11 miles north or northeast of Cave Creek, Arizona
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 4, October 1947 list, entry 24).
+  origin: source_text
+  ref: doc-bb-1947-10-14-phoenix-incident-37
+  note: Check-list p. 5; the Grudge summary (p. 3) says eleven miles north-north-east of Cave Creek. The record card and
+    the case listing give Phoenix, which is the observer's home town.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 3, p. 6
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 October 1947 at Phoenix, Arizona, Blue Book file
-  95. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 5
+    verification: verified
+  shape:
+  - term: wing_shaped
+    as_written: resembled a flying wing
+    detail: The Grudge summary says the second observer thought it resembled a flying wing but was not one; both said
+      no tail was visible.
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 3, p. 5, p. 6
+    verification: verified
+  light:
+  - color: red
+    as_written: Reddish cast when the object had a blue sky for background
+    detail: Black against a white cloud.
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 5
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: did not change elevation nor direction
+    detail: Straight line from north-west to south-east at an estimated 350 mph.
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 3, p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No noise
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 5
+    verification: verified
+  size:
+    as_written: about 3 feet in diameter
+    value: apparent size about 3 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 5
+    verification: verified
+    note: An apparent size as judged from the ground, not a measured one.
+  altitude:
+    as_written: 8/10,000 feet
+    value: 8,000-10,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1947-10-14-phoenix-incident-37
+    pages: p. 5
+    verification: verified
+details:
+- text: One man's attention was drawn to the object by his partner; from where they stood it was at about a 25 degree angle;
+    the ground wind was about 15 mph.
+  origin: source_text
+  ref: doc-bb-1947-10-14-phoenix-incident-37
+  pages: p. 5, p. 6
+  verification: verified
+- text: The OSI report, as summarised by Project Grudge, says one observer first thought it was a buzzard and then decided
+    it was not.
+  origin: source_text
+  ref: doc-bb-1947-10-14-phoenix-incident-37
+  pages: p. 3
+  verification: verified
+- text: Both men were mine owners and pilots; one had flown fighter-type planes in the Army Air Forces for about five years,
+    the other had been an Army Air Forces gunner for about two years. The interviewer found both level-headed and sincere.
+  origin: source_text
+  ref: doc-bb-1947-10-14-phoenix-incident-37
+  pages: p. 6
+  verification: verified
+- text: The record card gives the source as an ex-USAF pilot and is marked "UNIDENTIFIED" by hand.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1947-10-14-phoenix-incident-37
+  pages: p. 1
+  verification: verified
+summary: 'At noon on 14 October 1947 two mine owners, both pilots, at a mine about 11 miles north of Cave Creek, Arizona,
+  saw one object at an estimated 8,000-10,000 ft moving in a straight line from north-west to south-east at an estimated
+  350 mph for 45 seconds to a minute. It looked reddish against blue sky and black against a white cloud, appeared about
+  3 ft across, showed no tail, made no sound and resembled a flying wing. Sign Incident 37.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The check-list names are blacked out on the copy; both men are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 4, October 1947 list, entry 24
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
