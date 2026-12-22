@@ -2,9 +2,13 @@ id: bluebook-1966-03-30-ottawa-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 8, March 1966 list, entry 17
+  document: doc-bb-1966-03-30-ottawa-file-10329
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 8, March 1966 list, entry 17
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 367
     item: file 10329
@@ -13,50 +17,190 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-60
     item: file 10329
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was opened; see the
+      case file document. File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10329 Ottawa, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (two record cards, letter, envelope and Form 164 pp. 1-7).
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for March 1966)
-    value: '1966-03-30'
-    precision: day
+    as_written: 30 March 1966, 8:30 P.M. (Form 164, second card); 29 March (letter, first card)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 1, p. 4, p. 6, p. 7
+    verification: verified
+    candidates:
+    - as_written: 29 March 66, 0830Z (first card); letter dated March 29, 1966, 'tonight'
+      value: '1966-03-29'
+      origin: source_text
+      ref: doc-bb-1966-03-30-ottawa-file-10329
+      pages: p. 1, p. 4
+      verification: verified
+    - as_written: '30 March 66, 31/0130Z (second card); Form 164: Wednesday night 30 March, 8:30 P.M.'
+      value: 1966-03-30T20:30-05:00
+      origin: source_text
+      ref: doc-bb-1966-03-30-ottawa-file-10329
+      pages: p. 6, p. 7
+      verification: verified
+    note: The second card's 31/0130Z group is 8:30 P.M. Eastern Standard on 30 March; the letter and first card give 29 March.
+  duration:
+    as_written: 8 to 10 minutes
+    value: 8-10 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 8, March 1966 list, entry 17
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 6, p. 7
+    verification: verified
 location:
-  as_written: Ottawa, Ohio
+  as_written: Ottawa, Ohio (Putnam County), on the witnesses' farm
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 8, March 1966 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1966-03-30-ottawa-file-10329
+  note: (Case file p. 6, p. 7.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 4 witnesses
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 6
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 March 1966 at Ottawa, Ohio, Blue Book file 10329.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On the evening of 30 March 1966 (a letter and the first card say 29 March) a family on a farm at Ottawa, Ohio, watched
+  an oblong object with red, blue, green and yellow lights about 75-100 yards away at treetop level for 8-10 minutes; it hummed,
+  started slowly, and left fast to the north after a porch light was switched on. The second Air Force card is marked Unidentified;
+  the first read Insufficient Data.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are a private family including a minor; names and addresses are blacked out on the copy and left out
+    here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 8, March 1966 list, entry 17
-  verification: verified_ocr
+- text: The letter, postmarked 31 March 1966 and addressed to Air Force headquarters at Wright-Patterson, says the family
+    told the sheriff, who sent a deputy; a brother heard it hum.
+  origin: source_text
+  ref: doc-bb-1966-03-30-ottawa-file-10329
+  pages: p. 4
+  verification: verified
+- text: The object left when the mother turned on the back porch light.
+  origin: source_text
+  ref: doc-bb-1966-03-30-ottawa-file-10329
+  pages: p. 3, p. 4
+  verification: verified
+- text: The second record card says the description does not fit a conventional plane and that a plane of some kind may have
+    been seen, but that such a conclusion is not warranted on the information submitted; it is marked Unidentified. The first
+    card shows a struck-out entry and Insufficient Data For Evaluation.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-03-30-ottawa-file-10329
+  pages: p. 6
+  verification: verified
+- text: The Form 164 says the family reported it on 30 March 1966 to the Putnam County sheriff's office; the writer was a
+    teenage girl, and another family member saw it first.
+  origin: source_text
+  ref: doc-bb-1966-03-30-ottawa-file-10329
+  pages: p. 9
+  verification: verified
+- text: A closing remark on the Form 164 says that if she saw it again she would not report it.
+  origin: source_text
+  ref: doc-bb-1966-03-30-ottawa-file-10329
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 6
+    verification: verified
+  shape:
+  - term: football
+    as_written: oblong, but not round enough to yet like a football; more oblong
+    detail: Sketched as a flat oblong with arcs on either side, labelled a wobbling motion.
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 10, p. 11
+    verification: verified
+  light:
+  - color: red
+    as_written: luminous with red, blue, green, fire yellow lights
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 3, p. 4
+    verification: verified
+  - color: blue
+    as_written: powder blue
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 3, p. 4
+    verification: verified
+  - color: green
+    as_written: green
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 3, p. 4
+    verification: verified
+  - behavior: color_change
+    as_written: 'when it took off red turned to orange like a match; flash or flicker: yes'
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 4, p. 8
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: started up slow
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 6, p. 8
+    verification: verified
+  - term: rapid_departure
+    as_written: increased its speed very fast
+    detail: It left toward the north (card) after a porch light was turned on, passing over the house toward Leipsic according
+      to the Form 164.
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 6, p. 8
+    verification: verified
+  - term: wobbling
+    as_written: wobbling motion
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 11
+    verification: verified
+  sound:
+  - term: hum
+    as_written: a humming sound (loud)
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 3, p. 4
+    verification: verified
+  size:
+    as_written: as big as our house; about as large as a house
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 4, p. 6
+    verification: verified
+    note: A witness estimate.
+  altitude:
+    as_written: at tree top level
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-30-ottawa-file-10329
+    pages: p. 4, p. 10
+    verification: verified
+    note: A witness estimate; distance 75 to 100 yards.

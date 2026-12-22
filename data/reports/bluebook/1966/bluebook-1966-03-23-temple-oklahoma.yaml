@@ -2,9 +2,13 @@ id: bluebook-1966-03-23-temple-oklahoma
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 6, March 1966 list, entry 6
+  document: doc-bb-1966-03-23-temple-file
+  pages: p. 1-19
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 6, March 1966 list, entry 6
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 365
     item: file number not read
@@ -14,44 +18,169 @@ source_ref:
     item: 10270 Temple, Oklahoma
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, memo, sketch, Form 164 pp. 1-7, letter and typed summary);
+    three pages from search text only.
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for March 1966)
-    value: '1966-03-23'
-    precision: day
+    as_written: 23 March 66, 23/1105Z (card); 05:05 AM Central Standard (Form 164)
+    value: 1966-03-23T05:05-06:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 6, March 1966 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+    note: 1105Z is 0505 Central Standard; the teletype header reads 1100E/23 March and 'night time'.
+  duration:
+    as_written: 40 seconds
+    value: 40 s
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1, p. 5
+    verification: verified
+    note: The card says 40 seconds; the witness says 30 seconds on the road and 30 in flight in the teletype, so about a minute
+      in all.
 location:
-  as_written: Temple, Oklahoma
+  as_written: Temple, Oklahoma (Cotton County), on U.S. Highway 70
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 6, March 1966 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  note: The teletype puts the observer on Highway 70 about 25 miles north-east of Wichita Falls, Texas (the digits are faint).
+    (Case file p. 2, p. 5.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 witness
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1
+    verification: verified
+    note: A second person is mentioned in the file (lights over the Red River; a later contact), but no second observation
+      of the object is recorded.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 March 1966 at Temple, Oklahoma. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+summary: At about 0505 on 23 March 1966 a man driving on U.S. Highway 70 near Temple, Oklahoma, reported an object about 75
+  ft long parked on the road, resembling an airliner fuselage without wings or engines; a man in a baseball cap appeared to
+  climb into it by steps from below, and it rose about 50 ft and left to the south-east at an estimated 720 mph, with a drill-like
+  sound. About 40 seconds. Blue Book recorded it as Unidentified after finding no planes at nearby bases.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer and a second person are private; names are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 6, March 1966 list, entry 6
-  verification: verified_ocr
+- text: The observer put his distance at about 80 yards (measured) and said he looked through the windshield and, after getting
+    out, through his glasses.
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  pages: p. 8
+  verification: verified
+- text: The observer, a man in his mid-fifties, gave over 8,000 hours of flying and plane-mechanic and instructor experience
+    on the form; he is a private person and stays unnamed.
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  pages: p. 9
+  verification: verified
+- text: 'Blue Book''s follow-up (memo of 5 May 1966): the disaster control officer at Sheppard AFB had gone out and spoken
+    with the observer; Fort Sill, Altus AFB, Fort Walters, Sheppard AFB, Bell Helicopter and Ling-Temco-Vought reported nothing
+    in the air in the Temple area that morning.'
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  pages: p. 3
+  verification: verified
+- text: A second man, who had stopped on the road to watch lights over the Red River, is mentioned; a letter of 27 April 1966
+    asked another person, who had said an object followed him along Highway 70, to complete Form 164. The card says the second
+    observer had not returned the form.
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  pages: p. 9, p. 12
+  verification: verified
+- text: The record card carries the case as unidentified 'since after evaluation of all the available information, no concrete
+    explanation is possible'.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  pages: p. 1
+  verification: verified
+- text: Blue Book's typed summary comments that organizations contacted for experimental or conventional planes produced no
+    explanation and that the case 'is listed as unidentified by the Air Force'.
+  origin: source_text
+  ref: doc-bb-1966-03-23-temple-file
+  pages: p. 13
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: appearance of a conventional aircraft (C-124) without wings or motors
+    detail: No sharp edges; a plexiglas bubble on top like a B-26 canopy; supports about 3 ft long underneath. The teletype
+      says it 'resembled a fish (as stated by observer)'.
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1, p. 7, p. 13
+    verification: verified
+  - term: figure_reported
+    as_written: a man wearing a baseball cap entered the object by steps from the bottom
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 13, p. 17
+    verification: verified
+  light:
+  - behavior: steady
+    as_written: forward and aft lights were extremely high candle power
+    detail: The observer said one could read headlines at some distance by them; the fraction is faint on the copy.
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 6, p. 13
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: parked on highway in front of his car
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1, p. 17
+    verification: verified
+  - term: ascending
+    as_written: rose from the pavement vertically, about 50 ft
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1, p. 7, p. 17
+    verification: verified
+  - term: rapid_departure
+    as_written: sped southeasterly at approx 720 mph
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 7, p. 17
+    verification: verified
+  sound:
+  - term: other
+    as_written: High speed drill plus sound a welding rod makes when striking an arc
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 7, p. 13
+    verification: verified
+  size:
+    as_written: 75 feet long, nearly 8 feet top to bottom, about 12 feet wide
+    value: 75 x 8 x 12 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-23-temple-file
+    pages: p. 1, p. 7
+    verification: verified
+    note: The teletype says about 11 ft high, 12 ft thick and 75 ft long.

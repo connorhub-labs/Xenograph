@@ -2,9 +2,13 @@ id: bluebook-1966-03-22-houston-texas-2
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 5, March 1966 list, entry 6
+  document: doc-bb-1966-03-22-houston-file-10262
+  pages: p. 6-14
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 5, March 1966 list, entry 6
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 364
     item: file number not read
@@ -14,44 +18,152 @@ source_ref:
     item: 10262 Houston, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case-file pages matched by date and content within a scan that mixes several Houston files: record card, Form 164
+    pp. 1, 4 and 7 and the typed account read on the page image.'
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for March 1966)
-    value: '1966-03-22'
-    precision: day
+    as_written: 22 Mar 66 23/0730Z (card); 1:30, P.M. circled, 22 March 1966 (Form 164); about 1 A.M., 'about 1:30 at night'
+      (narratives)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 7, p. 13, p. 14
+    verification: verified
+    candidates:
+    - as_written: 22 Mar 66 23/0730Z
+      value: 1966-03-23T07:30Z
+      origin: source_text
+      ref: doc-bb-1966-03-22-houston-file-10262
+      pages: p. 6
+      verification: verified
+    - as_written: 22 March 1966, 1:30 (P.M. circled)
+      value: 1966-03-22T13:30-06:00
+      origin: source_text
+      ref: doc-bb-1966-03-22-houston-file-10262
+      pages: p. 7
+      verification: verified
+    - as_written: about 1 A.M.; about 1:30 at night
+      origin: source_text
+      ref: doc-bb-1966-03-22-houston-file-10262
+      pages: p. 13, p. 14
+      verification: verified
+    note: The card's 07:30Z group is 1:30 a.m. Central on 23 March, which agrees with the narratives; the questionnaire gives
+      22 March and circles P.M.
+  duration:
+    as_written: 4 minutes
+    value: 4 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 5, March 1966 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 7
+    verification: verified
+    note: Marked 'fairly certain'; not in sight continuously.
 location:
-  as_written: Houston, Texas
+  as_written: Houston, Texas (Harris County), seen from an upstairs apartment
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 5, March 1966 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1966-03-22-houston-file-10262
+  note: (Case file p. 6, p. 7.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 2 witnesses
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 22 March 1966 at Houston, Texas. The listing gives no
-  description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 1:30 a.m. on 22 or 23 March 1966 (the card and narratives say after midnight; the questionnaire circles
+  P.M.) a couple in an upstairs Houston apartment heard a 'yen, yen, yen' noise, saw white flashing lights light up the room
+  and an object, about two car-lengths or five feet across, hover about 30 feet away at their window in smoke; it rose straight
+  up. The Air Force card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are a private couple; names are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 5, March 1966 list, entry 6
-  verification: verified_ocr
+- text: The card puts the object about 30 feet away; the witness said he saw it through a screen window from inside the apartment
+    (residential area).
+  origin: source_text
+  ref: doc-bb-1966-03-22-houston-file-10262
+  pages: p. 6, p. 10
+  verification: verified
+- text: The object gave off a lot of smoke; by the time the witnesses dressed and got outside it was gone but the sky was
+    full of smoke, which cleared in a few minutes.
+  origin: source_text
+  ref: doc-bb-1966-03-22-houston-file-10262
+  pages: p. 6, p. 13, p. 14
+  verification: verified
+- text: The witness said he had hesitated to report until he read of the Michigan sightings of the week before; no one else
+    in the building saw or heard it. A hand note on the typed account says 'Send 164'.
+  as_written: Send 164
+  origin: source_text
+  ref: doc-bb-1966-03-22-houston-file-10262
+  pages: p. 14
+  verification: verified
+- text: The Form 164 was completed on 7 April 1966, about two weeks after the event.
+  origin: source_text
+  ref: doc-bb-1966-03-22-houston-file-10262
+  pages: p. 13
+  verification: verified
+- text: The record card gives the conclusion Unidentified; it records two witnesses and no photographs or physical evidence.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-03-22-houston-file-10262
+  pages: p. 6
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6
+    verification: verified
+  light:
+  - color: white
+    behavior: flashing
+    as_written: flashing and smoky white in color
+    detail: The brightness lit up the apartment 'so fast'.
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 14
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering just above our window
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 13, p. 14
+    verification: verified
+  - term: ascending
+    as_written: seemed to have gone straight up
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 13, p. 14
+    verification: verified
+  sound:
+  - term: other
+    as_written: not a howl but more like a yen, yen, yen
+    detail: The narrative also describes a spinning sound and a repeating sound different from a whirling helicopter.
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 14
+    verification: verified
+  size:
+    as_written: about as big as two cars (card); about five feet across and enveloped in smoke (note)
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-22-houston-file-10262
+    pages: p. 6, p. 14
+    verification: verified
+    note: The two estimates differ; both are witness guesses.

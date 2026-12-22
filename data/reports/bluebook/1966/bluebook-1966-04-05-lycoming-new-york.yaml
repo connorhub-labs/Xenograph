@@ -2,9 +2,13 @@ id: bluebook-1966-04-05-lycoming-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 10, April 1966 list, entry 29
+  document: doc-bb-1966-04-05-lycoming-file-10385
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 10, April 1966 list, entry 29
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 369
     item: file 10385
@@ -13,50 +17,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-61
     item: file 10385
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was opened; see the
+      case file document. File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10385 Lycoming, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Form 164 pp. 1-7 and narrative); one faint typed letter and two weather
+    sheets noted but not read in detail.
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for April 1966)
-    value: '1966-04-05'
-    precision: day
+    as_written: 5 April 66, 0800Z (card); 3 AM Eastern (Form 164)
+    value: 1966-04-05T03:00-05:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 10, April 1966 list, entry 29
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1, p. 6
+    verification: verified
+    note: 0800Z is 3:00 a.m. Eastern Standard.
+  duration:
+    as_written: 60 seconds
+    value: 60 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1, p. 6
+    verification: verified
+    note: Marked 'just a guess' on the form.
 location:
-  as_written: Lycoming, New York
+  as_written: Lycoming, New York (Oswego County), seen from the observer's kitchen window
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 10, April 1966 list, entry 29).
+  origin: source_text
+  ref: doc-bb-1966-04-05-lycoming-file-10385
+  note: (Case file p. 1, p. 6, p. 9.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one witness
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1, p. 11
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 April 1966 at Lycoming, New York, Blue Book file 10385.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 3 a.m. on 5 April 1966 a woman at her kitchen window in Lycoming, New York, saw for about a minute a whitish-grey
+  object about 20 feet away and 12-20 feet up, spinning counterclockwise with coloured, spark-like light around it; it dropped
+  a couple of feet, then streaked off with sparks into the ground. No sound. The Form 164 was written seven months later.
+  The Air Force card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; name is blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 10, April 1966 list, entry 29
-  verification: verified_ocr
+- text: The observer put her distance at about 20 feet, looking through a kitchen window screen in her back yard, in moonlight
+    with a clear sky.
+  origin: source_text
+  ref: doc-bb-1966-04-05-lycoming-file-10385
+  pages: p. 9
+  verification: verified
+- text: She said it then streaked off too fast to see, with sparks going into the ground over about 20 feet.
+  origin: source_text
+  ref: doc-bb-1966-04-05-lycoming-file-10385
+  pages: p. 2
+  verification: verified
+- text: The Form 164 was completed on 1 November 1966, seven months after the event; the witness added that for about a week
+    she felt watched and later saw a bright light in the bedroom window and two star-like objects moving south to north.
+  origin: source_text
+  ref: doc-bb-1966-04-05-lycoming-file-10385
+  pages: p. 2
+  verification: verified
+- text: The record card gives the conclusion Unidentified and says some type of plasma may have been observed but that 'such
+    an evaluation is not warranted' on the information submitted (second paragraph faint on the copy).
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-04-05-lycoming-file-10385
+  pages: p. 1
+  verification: verified
+- text: Two Air Weather Service data sheets (surface observation and upper-air sounding for 5 April 1966) are filed with the
+    case; their figures are not read here.
+  origin: source_text
+  ref: doc-bb-1966-04-05-lycoming-file-10385
+  pages: p. 4, p. 5
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: drawn as a circle with arrows
+    detail: Described as whitish grey with colours like static electricity around it; about 10 by 10 feet in depth per the
+      narrative.
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 8
+    verification: verified
+  light:
+  - behavior: glow
+    as_written: colors like static electricity around it
+    detail: The narrative adds what looked like sparks.
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 8
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering but going in a counter-clockwise spinning motion when first seen
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1, p. 8
+    verification: verified
+  - term: rotating_reported
+    as_written: spinning counterclockwise at enormous speed
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1, p. 2
+    verification: verified
+  - term: descending
+    as_written: came down a couple of feet, then jet-like exhaust went into the ground
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 8
+    verification: verified
+  altitude:
+    as_written: 12 to 20 feet off the ground
+    value: 12-20 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-04-05-lycoming-file-10385
+    pages: p. 2
+    verification: verified
+    note: Witness estimate from the Form 164 narrative.

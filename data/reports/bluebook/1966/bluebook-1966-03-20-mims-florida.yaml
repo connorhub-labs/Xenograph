@@ -2,9 +2,13 @@ id: bluebook-1966-03-20-mims-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 4, March 1966 list, entry 37
+  document: doc-bb-1966-03-20-mims-file-10247
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 4, March 1966 list, entry 37
+    note: Blue Book's case listing entry (date, place, evaluation).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 363
     item: file 10247
@@ -13,50 +17,159 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-60
     item: file 10247
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was opened; see the
+      case file document. File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10247 Mims, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: the record card and the observer''s two-page letter of 7 April 1966.'
+category: aerial
 observed:
   start:
-    as_written: 20 (under the heading for March 1966)
-    value: '1966-03-20'
-    precision: day
+    as_written: 20 March 66, 20/0515Z (card); night of 19 March, about 0015 hours 20 March (letter)
+    value: 1966-03-20T00:15-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 4, March 1966 list, entry 37
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1, p. 2
+    verification: verified
+    note: 0515Z is 0015 Eastern Standard; the card and the letter agree.
+  duration:
+    as_written: 5 minutes (card); episode 4 or 5 minutes (letter)
+    value: 4-5 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Mims, Florida
+  as_written: 'Mims, Florida (letter: 2 to 4 miles north of Mims on U.S. 1, driving north)'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 4, March 1966 list, entry 37).
+  origin: source_text
+  ref: doc-bb-1966-03-20-mims-file-10247
+  note: The card gives Mims; the letter places the observer on U.S. 1 north of the town. (Case file p. 1, p. 2.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 witness
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 March 1966 at Mims, Florida, Blue Book file 10247.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+summary: At about 0015 on 20 March 1966 one driver north of Mims, Florida, stopped on U.S. 1 and watched a pulsating light,
+  estimated at 3,000-4,000 ft, change between almost white and intense blue about 80-100 times a minute; it descended four
+  or five times, then accelerated north and was gone in 3-5 seconds. Episode 4-5 minutes. The Air Force record card is marked
+  Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person; name and address are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 4, March 1966 list, entry 37
-  verification: verified_ocr
+- text: The observer was driving at about 60 mph with the window open, stopped the car and got out; no cars were passing in
+    either direction.
+  origin: source_text
+  ref: doc-bb-1966-03-20-mims-file-10247
+  pages: p. 2
+  verification: verified
+- text: The letter is dated 7 April 1966, about 2.5 weeks after the sighting; a hand note on it reads 'Check with other Orlando
+    cases'.
+  as_written: Check with other Orlando cases
+  origin: source_text
+  ref: doc-bb-1966-03-20-mims-file-10247
+  pages: p. 2
+  verification: verified
+- text: The record card gives the Air Force conclusion as 'Unidentified'; it holds no reasoning beyond the summary.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-03-20-mims-file-10247
+  pages: p. 1
+  verification: verified
+- text: The observer wrote that he was a trained pilot and a reserve officer.
+  origin: source_text
+  ref: doc-bb-1966-03-20-mims-file-10247
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: pulsating light above and left front; a dark blob against the sky
+    detail: Covered by the tip of an index finger at arm's length, with lights on both sides, per the letter.
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 2
+    verification: verified
+  light:
+  - color: white
+    behavior: pulsing
+    as_written: almost white to intense blue
+    detail: Lights varied about 80 to 100 alternations a minute between almost white and intense blue; the card says colours
+      varied quite rapidly.
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1, p. 2
+    verification: verified
+  - color: blue
+    behavior: color_change
+    as_written: intense blue
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: motionless a moment
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1, p. 2
+    verification: verified
+  - term: descending
+    as_written: descended 4 or 5 times, about 500 ft each
+    detail: It stopped about half a minute after each descent and hesitated about a minute and a half at 1,000-1,500 ft.
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1, p. 2
+    verification: verified
+  - term: rapid_departure
+    as_written: accelerated very rapidly north parallel to the highway
+    detail: It disappeared in 3 to 5 seconds toward the north.
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 1, p. 2
+    verification: verified
+  altitude:
+    as_written: 3000-4000 ft (estimated)
+    value: 3,000-4,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 2
+    verification: verified
+    note: Estimate by the observer.
+  size:
+    as_written: covered by tip of index finger at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-03-20-mims-file-10247
+    pages: p. 2
+    verification: verified
+    note: An angular estimate, not a measured size.
