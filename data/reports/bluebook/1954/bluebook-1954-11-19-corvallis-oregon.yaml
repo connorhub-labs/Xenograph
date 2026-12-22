@@ -2,9 +2,13 @@ id: bluebook-1954-11-19-corvallis-oregon
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 111, November 1954 list, entry 34
+  document: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 111, November 1954 list, entry 34
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 119
     item: file 3331
@@ -19,44 +23,183 @@ source_ref:
     item: 3331 Corvallis, Oregon
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the AF Form 112 report, partly faint).
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for November 1954)
-    value: '1954-11-19'
-    precision: day
+    as_written: 19 NOV 54, GMT 20/0015Z
+    value: '1954-11-20T00:15:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 111, November 1954 list, entry 34
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 6
+    verification: verified
+    note: Greenwich time, equal to late afternoon on 19 November in Oregon; the report says the sky was dull daylight with
+      the sun low in front of the observer, below a cloud bank. The report went to headquarters about three weeks later.
+  duration:
+    as_written: approx 12 mins
+    value: about 12 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 5
+    verification: verified
+    note: '''Twelve minutes, as timed by watch''. The observer put eight minutes to the start of the bend and 3 to 3.5 minutes
+      to cross a 20 degree arc (p. 4).'
 location:
-  as_written: Corvallis, Oregon
+  as_written: CORVALLIS, OREGON
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 111, November 1954 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  note: 'Observed from an open window on the second floor of a building at Oregon State College, Corvallis. (Pages: p. 1,
+    p. 5.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 Witness
+    value: 1
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 5, p. 6
+    verification: verified
+    note: No one else was present.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 November 1954 at Corvallis, Oregon, Blue Book file
-  3331. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'At about 0015Z on 20 November 1954 (late afternoon, 19 November, local) a college faculty member at Oregon State
+  College, Corvallis, saw one illuminated, cigar-shaped object for about 12 minutes from a second-floor window: it hovered,
+  flickered, changed from white through pink to red, bent and reversed its ends, and moved slowly west to south-west through
+  a 20 degree arc in 3-3.5 minutes, silently. The record card says it ''sounds like Sun Dog'' except for the travel and evaluates
+  it Unidentified; the report''s officers'' comments (partly unreadable) mention optical illusion and a possible visual phenomenon.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out on the report; only the role is recorded.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 111, November 1954 list, entry 34
   verification: verified_ocr
+- text: Seen with the naked eye through an open window; it looked like automobile headlights several blocks away. The observer
+    could not estimate speed or distance and had never seen such an object.
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 5
+  verification: verified
+- text: 'Weather: low clouds drifting north and a solid cloud bank on the western horizon; slight breeze, cool, dry.'
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 5
+  verification: verified
+- text: The report was passed on by an officer (a lieutenant colonel, professor of air science at the college's Air Force
+    ROTC detachment), who interviewed the observer and described him as a conservative individual, perhaps a little reluctant
+    to report. The record card source line reads 'Civilian college professor'.
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 5
+  verification: verified
+- text: 'Record card comment: ''Sounds like Sun Dog except for travel through 20 deg arc. UNIDENTIFIED.'''
+  as_written: Sounds like Sun Dog except for travel through 20° arc. UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 1
+  verification: verified
+- text: 'Preparing officer''s comment (faint; partly read): the described motion does not fit any sighting that officer knew
+    of, and the unusual form could be an optical illusion caused by intense concentration on the object for a long period.
+    The approving officer (a colonel) wrote that the report was three weeks old on arrival at headquarters and did not merit
+    further investigation beyond completing a Form 164, and that the sighting may possibly be attributed to a visual phenomenon
+    (word faint). Both comments are partly unreadable.'
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 2
+  verification: verified
+- text: 'Four sketches of the object: first seen and moving slowly into a horizontal position; stationary horizontal; beginning
+    the turn by reversing ends; moving slowly south.'
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 3
+  verification: verified
+- text: A Form 164 questionnaire was mailed to the observer and, as read here, had not been returned when the report was sent.
+  origin: source_text
+  ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+  pages: p. 6
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 5
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: long and oval cigar
+    detail: Long thin line at first, then a shorter, fatter shape thicker in the middle than at the ends; a ripple or flutter
+      passed over it.
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: white
+    as_written: off-white to a distinct pink
+    detail: Changed from intense white to pink and finally red; flickered; looked solid and then transparent; edges like a
+      bright star.
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 4
+    verification: verified
+  - color: pink
+    as_written: pink
+    detail: A dark tip appeared on the original north end.
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 4
+    verification: verified
+  - color: red
+    as_written: finally to red
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: illuminated obj hovering in the sky
+    detail: Appeared to stand still, change brightness and flicker.
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 5
+    verification: verified
+  - term: course_change_reported
+    as_written: seemed to bend and change direction
+    detail: The north end bent down and the object reversed itself so the north end became the south end, taking 30 to 60
+      seconds, then moved slowly south.
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 1, p. 4
+    verification: verified
+  - term: transit
+    as_written: moving from west to southwest
+    detail: First seen at 270 degrees and 30 degrees above the horizon; passed behind a small wispy dark cloud, never in front
+      of a cloud.
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: did not give off smoke or make any sound
+    origin: source_text
+    ref: doc-bb-1954-11-19-corvallis-oregon-file-3331
+    pages: p. 5
+    verification: verified

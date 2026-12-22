@@ -2,9 +2,13 @@ id: bluebook-1954-12-07-cape-province-south-africa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 112, December 1954 list, entry 9
+  document: doc-bb-1954-12-07-cape-province-file-3356
+  pages: p. 1
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 112, December 1954 list, entry 9
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 120
     item: file 3356
@@ -19,40 +23,55 @@ source_ref:
     item: 3356 Cape Province, South Africa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file reduced to its record card (the card says no case is on file); read on the page image.
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for December 1954)
-    value: '1954-12-07'
-    precision: day
+    as_written: 7 December 1954, GMT 07/1115Z
+    value: '1954-12-07T11:15:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 112, December 1954 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
+    note: Greenwich time; daylight in South Africa.
+  duration:
+    as_written: 7 Minutes
+    value: 7 min
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
 location:
   as_written: Cape Province, South Africa
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 112, December 1954 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1954-12-07-cape-province-file-3356
+  note: '(Pages: p. 1.)'
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: One source, a civilian weather officer (singular 'Source' on the card).
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 7 December 1954 at Cape Province, South Africa, Blue
-  Book file 3356. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At 1115Z on 7 December 1954 a civilian weather officer in Cape Province, South Africa, tracking a weather balloon,
+  noticed reflected light from one white semicircular dome-topped object, about the diameter of the balloon, which moved slowly
+  west to east for 7 minutes then turned north, with no trail or sound; he followed it with a theodolite. The card, which
+  is all the file holds, evaluates it Unidentified.
 privacy:
   names_removed: false
+  note: No witness is named on the card.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: Civilian.'
   origin: extracted
@@ -66,3 +85,61 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 112, December 1954 list, entry 9
   verification: verified_ocr
+- text: The source was tracking a meteorological balloon when reflected light from the object attracted attention; he used
+    a theodolite on it.
+  origin: source_text
+  ref: doc-bb-1954-12-07-cape-province-file-3356
+  pages: p. 1
+  verification: verified
+- text: 'Record card comments: ''Extracted from ATIC 211023A, IR-42-55, 1 Feb 55. On file in ATIC Repository.'' The summary
+    ends ''No Case on File''.'
+  as_written: No Case on File.
+  origin: source_text
+  ref: doc-bb-1954-12-07-cape-province-file-3356
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: dome_on_flat_base
+    as_written: Semi-circular with dome top
+    detail: Same diameter as a weather balloon.
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
+  light:
+  - color: white
+    as_written: White
+    detail: Reflected light from the object drew the source's attention.
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: moved slowly from W - E
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
+  - term: course_change_reported
+    as_written: then turned N.
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No trail or sound
+    origin: source_text
+    ref: doc-bb-1954-12-07-cape-province-file-3356
+    pages: p. 1
+    verification: verified

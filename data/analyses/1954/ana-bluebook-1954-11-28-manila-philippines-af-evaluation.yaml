@@ -9,14 +9,31 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
+  note: The case listing is undated; the dates of the card and of the papers in the file are given in the file record.
 method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
   read.
 evidence_docs:
+- doc-bb-1954-11-28-manila-philippines-file-3341
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
+- claim: The record card in the case file gives the conclusion as Unknown (Unidentified).
+  as_written: UNIDENTIFIED
+  evidence:
+  - ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The preparing officer's analysis found no clue to the cause of the sighting.
+  as_written: no clue as to the causes of the sighting
+  evidence:
+  - ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 5
+    verification: verified
+  bearing: supports
+  verification: verified
 - claim: Blue Book's case listing evaluates this entry as unidentified.
   as_written: UNIDENTIFIED
   evidence:
@@ -32,10 +49,11 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: Faint report pages; the card carries no comment beyond the evaluation.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'

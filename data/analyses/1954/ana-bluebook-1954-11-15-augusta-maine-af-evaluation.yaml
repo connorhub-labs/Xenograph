@@ -9,14 +9,32 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
+  note: The case listing is undated; the dates of the card and of the papers in the file are given in the file record.
 method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
   read.
 evidence_docs:
+- doc-bb-1954-11-15-augusta-maine-file-3326
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
+- claim: Both record cards in the case file give the conclusion as Unknown (Unidentified); the second card shows a struck-through
+    'Insufficient data to merit an investigation' with 'UNIDENTIFIED' written in.
+  as_written: UNIDENTIFIED
+  evidence:
+  - ref: doc-bb-1954-11-15-augusta-maine-file-3326
+    pages: item A p. 1; item B p. 1
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card's comment says the light conditions allow anything from high-altitude planes to low-altitude birds.
+  as_written: it could have been anything from a flight of planes at high altitude to a flight of birds at low altitude
+  evidence:
+  - ref: doc-bb-1954-11-15-augusta-maine-file-3326
+    pages: item A p. 1
+    verification: verified
+  bearing: complicates
+  verification: verified
 - claim: Blue Book's case listing evaluates this entry as unidentified.
   as_written: UNIDENTIFIED
   evidence:
@@ -32,10 +50,12 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: One witness, and the comment is a few lines; the reasoning behind the final evaluation is not set out in the
+  file.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'

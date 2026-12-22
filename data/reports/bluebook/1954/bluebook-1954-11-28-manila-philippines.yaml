@@ -2,9 +2,13 @@ id: bluebook-1954-11-28-manila-philippines
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 111, November 1954 list, entry 44
+  document: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 111, November 1954 list, entry 44
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 119
     item: file 3341
@@ -19,40 +23,79 @@ source_ref:
     item: 3341 Manila, Philippines
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Intelligence Information Report IR-359-54 and two sketches).
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for November 1954)
-    value: '1954-11-28'
-    precision: day
+    as_written: 28 NOV 54, GMT 28/0250Z; 0250 Z, 28 November 1954, night
+    value: '1954-11-28T02:50:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 111, November 1954 list, entry 44
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 4
+    verification: verified
+    note: Greenwich time; night, new moon.
+  duration:
+    as_written: 4 min, 3 sec
+    value: 4 min 3 s
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 3
+    verification: verified
+    note: 'Approaching about three minutes, stationary one minute (as read: ''one minute''), departing three seconds; the
+      exhaust was seen one second longer.'
 location:
-  as_written: Manila, Philippines
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 111, November 1954 list, entry 44).
+  status: conflicting
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  candidates:
+  - as_written: 5 MILES E OF MANILA, PHILLIPPINES
+    value: 5 miles east of Manila
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1
+    verification: verified
+    note: Record card.
+  - as_written: five miles south east of Manila (14 33.3N/121 03.1E)
+    value: 5 miles south-east of Manila
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 2, p. 4, p. 7
+    verification: verified
+    note: Air Intelligence report; the observer's position is given as 14 33.3N, 121 03.1E.
+  note: 'The observer was a passenger travelling on Highway 54 south of Manila. The listing''s ''Manila, Philippines'' agrees
+    with both. (Pages: p. 1, p. 2.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one observer
+    value: 1
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 2, p. 5
+    verification: verified
+    note: The report says nobody else in Manila reported it. The observer's chauffeur, who understood little English, did
+      not see the object until two seconds before it vanished (p. 5).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 28 November 1954 at Manila, Philippines, Blue Book file
-  3341. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 0250Z on 28 November 1954 a 37-year-old physician, riding in his car on Highway 54 south of Manila, watched one
+  bright orange dome-shaped object with a flat base, 65-70 ft wide and 18-20 ft high by his estimate, with yellow discs along
+  its side, approach for three minutes, stop for about a minute, reverse and leave to the north in three seconds, leaving
+  an orange-yellow exhaust trail, in silence, 4 min 3 s in all. The Air Force report states no cause was found; the record
+  card evaluates it Unknown (Unidentified).
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observer's name and address are confidential on the report and not given; his chauffeur is unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: Medical Doctor.'
   origin: extracted
@@ -60,3 +103,126 @@ details:
   pages: PDF p. 111, November 1954 list, entry 44
   verification: verified_ocr
   as_written: Medical Doctor
+- text: An exhaust trail, bright orange-yellow, was visible when the object was in motion; its size relative to the object
+    is unknown.
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 3
+  verification: verified
+- text: The observer, riding in the back seat of his car, noticed the glow approaching, told the driver to stop and got out
+    to watch. No optical aids were used; no photographs or physical evidence.
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 5
+  verification: verified
+- text: The report calls the source a practising medical doctor in Manila, aged 37, with a physics degree and earlier artillery
+    and wartime medical service, 'fairly reliable'; name and address are confidential.
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 2
+  verification: verified
+- text: 'Weather: cool and clear with high scattered cloud, new moon, very little breeze; winds aloft 60 degrees at 20 kt
+    at 6,000 ft, 70/20 at 10,000, 100/10 at 16,000, 90/25 at 20,000 and 30,000 ft; visibility twenty miles.'
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 4
+  verification: verified
+- text: The preparing officer (a first lieutenant, intelligence officer) wrote that the preliminary analysis developed no
+    clue to the cause; he noted the observer was impressed that it took three minutes to approach and three seconds to leave.
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 5
+  verification: verified
+- text: The report says that, if true, it is significant as an airborne object that could not be identified in the Manila
+    area; it was approved by a lieutenant colonel and marked 27 Dec 54 for ATIC.
+  origin: source_text
+  ref: doc-bb-1954-11-28-manila-philippines-file-3341
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: dome_on_flat_base
+    as_written: Circular, dome shape with flat bottom
+    detail: Four evenly spaced bright yellow discs along the side and part of a fifth were visible (sketch, p. 6).
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 3, p. 6
+    verification: verified
+  light:
+  - color: orange
+    as_written: Bright orange with bright orange phosphorescent glow
+    detail: Sketch labels the body bright orange flecked with red streaks.
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 3
+    verification: verified
+  - color: yellow
+    as_written: bright yellow discs attached
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: Bright orange glow approaching
+    detail: Elevation about 30 degrees when first seen, 45 degrees when it stopped.
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 3
+    verification: verified
+  - term: stationary
+    as_written: stood still for one minute
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 3
+    verification: verified
+  - term: course_change_reported
+    as_written: stopped, reversed path, made 180 turn
+    detail: Moved due north, stopped, reversed and continued due north at constant altitude, disappearing in about three seconds
+      with the elevation falling to 30 degrees.
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 3
+    verification: verified
+  - term: departure_reported
+    as_written: disappeared traveling due north
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 3, p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound heard either when in flight or stationary
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: 65-70 feet in diameter, 18-20 feet in height
+    value: 65-70 ft x 18-20 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 3, p. 6
+    verification: verified
+    note: Estimated from a distance of about 8,000 ft (as read). The record card reads '65-60 ft', which appears to be a typing
+      slip for 65-70.
+  altitude:
+    as_written: constant altitude estimated at 8000 feet
+    value: about 8,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-11-28-manila-philippines-file-3341
+    pages: p. 3
+    verification: verified
+    note: As read on a faint line.

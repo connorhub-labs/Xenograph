@@ -2,9 +2,13 @@ id: bluebook-1954-12-03-gulfport-mississippi
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 112, December 1954 list, entry 5
+  document: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 112, December 1954 list, entry 5
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 120
     item: file 3352
@@ -19,44 +23,177 @@ source_ref:
     item: 3352 Gulfport, Mississippi
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (two cards and the Keesler AFB teletype report).
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for December 1954)
-    value: '1954-12-03'
-    precision: day
+    as_written: 3 December 1954, GMT 03/1812Z; 031812Z, day
+    value: '1954-12-03T18:12:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 112, December 1954 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+    note: Greenwich time; daylight (bright sun, clear), so about noon local.
+  duration:
+    as_written: 30 Seconds
+    value: 30 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 1, p. 2, p. 5
+    verification: verified
 location:
   as_written: Gulfport, Mississippi
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 112, December 1954 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  note: 'The observers were in a car on Highway 49 in Gulfport, at the corner of a company building (name partly unreadable).
+    (Pages: p. 1, p. 5.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: observer and wife
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 5
+    verification: verified
+    note: The observer's wife called his attention to the object while they were in the automobile; the cards say one observer.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 December 1954 at Gulfport, Mississippi, Blue Book
-  file 3352. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'At 1812Z on 3 December 1954 (daytime) a recently discharged Air Force navigator and his wife, riding in a car on
+  Highway 49 in Gulfport, Mississippi, saw one round, flat, gray, apparently translucent object, estimated 30-35 ft across,
+  rotating on a vertical axis, that bobbed up and down at 400-500 ft, hovered, and moved off east-south-east climbing at an
+  estimated 500-600 mph, lost behind trees in about 30 seconds. The file holds two cards: a record card reading Unidentified
+  and an index card reading ''Poss. wind vortex''; the teletype notes a meteorologist''s wind-vortex idea and then that the
+  weather did not support it.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observer's name and employer are blacked out on the copy; his wife is not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 112, December 1954 list, entry 5
   verification: verified_ocr
+- text: Initial azimuth about 90 degrees at a few degrees elevation; later azimuth about 45 degrees, elevation between 7 degrees
+    and below the line of sight (figures faint).
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 5
+  verification: verified
+- text: 'Weather: bright sun, clear, no clouds near; winds from the surface to 60,000 ft mostly from 310-330 degrees, 10 kt
+    at the surface rising above 60 kt aloft; visibility 12 miles (figures partly faint).'
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 3
+  verification: verified
+- text: 'The investigator''s note (a UFOB investigator, wing plans and programs): the observer is a recently discharged Air
+    Force navigator with about 2,000 flying hours, served in the second world war and in Korea, and left the Air Force on
+    22 July 1954; the investigator does not question his reliability, given his military experience and the effort he made
+    to explain the sighting. Discussion with the observer and the local meteorologist indicates the sighting could possibly
+    have been a small vortex of wind and dust, and the next page adds that weather conditions at the time did not support
+    that consideration.'
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 3
+  verification: verified
+- text: The second card, an AISOP Form 5 (15 Oct 54 edition), records the conclusion as 'Poss. wind vortex' (Other box) and
+    the comment 'Observer ex-Air Force navigator. Discussion with local meteorologist indicates the sighting could possibly
+    have been a small vortex of wind and dust.' It does not carry the teletype's later sentence that weather did not support
+    this.
+  as_written: POSS. WIND VORTEX
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 2
+  verification: verified
+- text: 'Course: the record card says E and the index card SE; the teletype says the object moved off to the east.'
+  as_written: E / SE
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 1, p. 2
+  verification: verified
+- text: The first card (Project 10073 record card) gives the conclusion as Unidentified, with no comment.
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 1
+  verification: verified
+- text: Routing page stamped IN 6 Dec 1954 and marked ATIA, ATIA-2 and file.
+  origin: source_text
+  ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+  pages: p. 7
+  verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 1, p. 6
+    verification: verified
+  shape:
+  - term: disc
+    as_written: Round, and flat object
+    detail: Seen reflecting sunlight, it looked 'as though two plates were placed together'; apparently translucent.
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  light:
+  - color: gray
+    as_written: Grey
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 1, p. 2, p. 6
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: Hovered, then sped away
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 1, p. 6
+    verification: verified
+  - term: rotating_reported
+    as_written: rotating on vertical axis at high rpm
+    detail: Also an initial up-and-down motion from about 400-500 ft down to behind trees.
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 6
+    verification: verified
+  - term: ascending
+    as_written: climbing at a 10-20 degree angle
+    detail: Moved off to the east, climbing, at an estimated 500-600 mph; lost behind trees after about 30 seconds.
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 5
+    verification: verified
+  size:
+    as_written: observer est size of object to be 30-35 ft in diameter
+    value: 30-35 ft diameter
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 6
+    verification: verified
+    note: Observer's estimate.
+  altitude:
+    as_written: from an altitude of 400-500 ft down to behind trees
+    value: 400-500 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-12-03-gulfport-mississippi-file-3352
+    pages: p. 6
+    verification: verified
