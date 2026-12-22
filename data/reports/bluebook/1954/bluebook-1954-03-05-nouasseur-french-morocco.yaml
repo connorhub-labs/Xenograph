@@ -2,9 +2,13 @@ id: bluebook-1954-03-05-nouasseur-french-morocco
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 100, March 1954 list, entry 7
+  document: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+  pages: card p. 1; p. 9; p. 2-16, 19-25
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 100, March 1954 list, entry 7
+    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 109
     item: file 2926
@@ -13,58 +17,164 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2926
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+      named in the main reference. File number read in NARA's margin and confirmed by counting case entries between two numbered
+      cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2926 Nouasseur, French Morocco
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record cards, OSI report); the base intelligence report and controller logs only
+    at contact-sheet size.
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for March 1954)
-    value: '1954-03-05'
-    precision: day
+    as_written: 5 March 1954 - 7 Mar 54, 05/2000Z
+    value: 1954-03-05T20:00+00:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 100, March 1954 list, entry 7
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1
+    verification: verified
+    note: Card time group. The controller's log shows visual reports at 1918Z, 1938Z, 1949Z and 2155Z on 5 March, and the
+      card says a radar site kept picking up a stationary target on 6 and 7 March.
+  duration:
+    as_written: Varies
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1
 location:
   as_written: Nouasseur, French Morocco
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 100, March 1954 list, entry 7).
+  origin: source_text
+  ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+  note: 'Nouasseur Air Depot; the OSI report places the pilots'' sightings on the downwind and base legs near the depot at
+    1,500-2,000 ft. (Pages: card, p. 1, p. 9.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: pilots from three (3) of five (5) aircraft
+    value: 3
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: p. 9
+    verification: verified
+    note: OSI report; the card names pilots of a KC-97, a C-47 and a C-54. Ground controllers and a radar site also reported.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 March 1954 at Nouasseur, French Morocco, Blue Book
-  file 2926. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: 'On the evening of 5 March 1954 pilots of a KC-97, a C-47 and a C-54 near Nouasseur Air Depot, French Morocco, reported
+  one or two lights making passes at them at 1,500-2,000 ft between about 1918Z and 2155Z; one radar site showed a stationary
+  target on its scope, still picked up on 6 and 7 March. The card''s conclusion has three parts: probable ground reflection
+  due to inversion for the radar returns, insufficient data for the visual report at 2155Z, and Unidentified for the 1918,
+  1938 and 1949Z reports. A Special Investigations report attributes the radar returns to atmospheric effects and the lights
+  to a landing light or two-aircraft formation.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names of airmen and officers are blacked out or left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Ground (RADAR) | Air Visual | Air Visual.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 100, March 1954 list, entry 7
-  verification: verified_ocr
-  as_written: Ground (RADAR) | Air Visual | Air Visual
+- text: 'The final card gives the conclusion in three parts: ''1. Radar - Ground Reflection; 2. Air Visual - Insufficient
+    Data (2155Z); 3. UNIDENTIFIED (1918, 1938, 1949)'', with the comments ''Probable ground reflection due to inversion (All
+    radar)'', ''Insufficient data for firm analysis'', ''UNIDENTIFIED''. An earlier typed card has only ''Probably ground
+    reflection due to inversion''.'
+  origin: source_text
+  ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+  pages: card, p. 1
+  verification: verified
+  as_written: 1. Radar - Ground Reflection | 2. Air Visual - Insufficient Data (2155Z) | 3. UNIDENTIFIED (1918, 1938, 1949)
+- text: 'The Office of Special Investigations report of 15 March 1954 (status closed) says the objects reported by Radar Site
+    #1 were ''believed to be due to atmospheric phenomena'', that GCA targets were identified as known, permanent targets,
+    that pilots of three of five aircraft reported one or two white lights approaching, which they took for a landing light
+    or a two-aircraft formation, that a fourth aircraft identified a previously reported object as a C-47, that a fifth searched
+    without result, and that the night was dark and moonless, clear, with visibility of 6-7 miles; the control tower operator''s
+    visual search found nothing. This is the investigators'' summary, attributed to them.'
+  origin: source_text
+  ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+  pages: p. 9
+  verification: verified
+- text: The Air Force intelligence report of 8 March 1954 (base intelligence office, Nouasseur) and its supplement hold the
+    controllers' log, pilots' statements and a sketch map of the airfield marking where white and amber lights were seen.
+  origin: source_text
+  ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+  pages: p. 3-8
+  verification: verified
+- text: The file was sent to the Air Technical Intelligence Center on 25 June 1954 by the 5th District OSI; cables of the
+    night ask that a message wrongly given emergency precedence be reduced to operational immediate.
+  origin: source_text
+  ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+  pages: p. 2, p. 19-20
+  verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: One radar site displayed a stationary target on the scope and kept picking it up on 6 and 7 March; the base's ground-controlled-approach
+    radar also reported targets. The OSI report says the GCA targets were identified as known, permanent targets.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 100, March 1954 list, entry 7
-    verification: verified_ocr
+  - ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1, p. 9
+    verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1
+    verification: verified
+    note: The OSI report says one or two white lights.
+  shape:
+  - term: point_light
+    as_written: Object described as lights
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1
+    verification: verified
+  light:
+  - color: white
+    as_written: one (1) or two (2) white lights
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: p. 9
+    verification: verified
+    detail: The light looked 'amber' to one navigator.
+  - color: orange_yellow
+    as_written: amber
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: p. 9
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: making passes at them
+    detail: The pilots said the lights approached their flight path at about their altitude while on the downwind leg.
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1
+    verification: verified
+  - term: stationary
+    as_written: stationary target on scope
+    detail: The radar target.
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: card, p. 1
+    verification: verified
+  altitude:
+    as_written: altitude 1500-2000 feet
+    value: 1,500-2,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-05-nouasseur-french-morocco-file-2926
+    pages: p. 9
+    verification: verified
+    note: Altitude of the observing aircraft when they saw the lights, under ground-controlled approach control.

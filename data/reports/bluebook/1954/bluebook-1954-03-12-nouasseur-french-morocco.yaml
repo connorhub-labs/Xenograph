@@ -2,9 +2,13 @@ id: bluebook-1954-03-12-nouasseur-french-morocco
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 100, March 1954 list, entry 18
+  document: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+  pages: p. 17-18
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 100, March 1954 list, entry 18
+    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 109
     item: file 2937
@@ -13,50 +17,132 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-20
     item: file 2937
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+      named in the main reference. File number read in NARA's margin and confirmed by counting case entries between two numbered
+      cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2937 Nouasseur, French Morocco
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and Air Force intelligence report).
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for March 1954)
-    value: '1954-03-12'
-    precision: day
+    as_written: 12 Mar 54, GMT 12/0935Z
+    value: 1954-03-12T09:35+00:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 100, March 1954 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 17, p. 18
+    verification: verified
+    note: Card and report; the pilot's flight was in daylight.
+  duration:
+    as_written: 30 seconds
+    value: 30 s
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 17, p. 18
+    verification: verified
 location:
-  as_written: Nouasseur, French Morocco
+  as_written: NOUASSEUR, French Morocco
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 100, March 1954 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+  note: 'The intelligence report puts the sighting at 33 degrees 31 minutes N, 07 degrees 11 minutes W, area ''Boulhaut''
+    (as written), at 30,000 ft. (Pages: p. 17, p. 18.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1st Lt. (name blacked out), 357th Fighter-Interceptor Squadron
+    value: 1
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 18
+    verification: verified
+    note: One pilot saw the object; the element leader of his flight searched the area afterwards without result.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 March 1954 at Nouasseur, French Morocco, Blue Book
-  file 2937. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At 0935Z on 12 March 1954 a first lieutenant of the 357th Fighter-Interceptor Squadron, flying an F-86 at 30,000
+  ft near Nouasseur, French Morocco, saw one object about 2,000 ft ahead on a heading of 010, about the size of a fighter
+  jet, without wing tanks or smoke trails. He sped up from about 370 to about 530 mph without overtaking it, and it disappeared
+  after about 30 seconds. His element leader searched the area and a radar site found nothing. The card is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilot's name is on the copy and not repeated here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 100, March 1954 list, entry 18
-  verification: verified_ocr
-  as_written: Military
+- text: 'The card gives the type as air visual, the course as north, and the comments as ''Attempted intercept - object disappeared.
+    No radar pickup''; the conclusion ''Other: UNIDENTIFIED''.'
+  origin: source_text
+  ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+  pages: p. 17
+  verification: verified
+  as_written: UNIDENTIFIED
+- text: The report says the pilot was flying an F-86 and following the object; the weather was clear above 22,000 ft; the
+    Medioum aircraft control and warning site was asked about radar targets for the period and the result was negative. The
+    report carries evaluation A-2 (a source and information rating, not a finding on the object).
+  origin: source_text
+  ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+  pages: p. 18
+  verification: verified
+  as_written: A-2
+- text: A second card for what looks like the same event (12 March 1954, 12/0935Z, 30 seconds, air visual, 'Similar to aircraft
+    - straight & level flight', conclusion 'Insufficient data') is filed as Blue Book file 2936 and is described in its own
+    record.
+  origin: source_text
+  ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+  pages: p. 17
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 17
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: speed faster than 530 mph
+    detail: Heading 010 degrees; the pilot raised his own speed from about 370 mph to about 530 mph and did not overtake the
+      object, which was about 2,000 ft ahead.
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 17, p. 18
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: simply disappeared from his sight after approximately thirty seconds
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 18
+    verification: verified
+  size:
+    as_written: size of jet acft
+    value: about the size of a fighter jet, no wing tanks or visible smoke trails
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 17, p. 18
+    verification: verified
+    note: 'The report''s wording: ''generally the same size of a fighter jet aircraft''.'
+  altitude:
+    as_written: 30,000 feet
+    value: 30,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-03-12-nouasseur-french-morocco-file-2937
+    pages: p. 18
+    verification: verified
+    note: Altitude of the sighting as stated in the report.
