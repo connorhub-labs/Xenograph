@@ -2,9 +2,13 @@ id: bluebook-1957-06-12-milan-italy
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 152, June 1957 list, entry 9
+  document: doc-bb-1957-06-12-milan-italy-case-file
+  pages: p. 1-p. 3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 152, June 1957 list, entry 9
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 166
     item: file 4760
@@ -13,50 +17,152 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-28
     item: file 4760
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4760 Milan, Italy
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on page images (record card and two-page letter).
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for June 1957)
-    value: '1957-06-12'
-    precision: day
+    as_written: 19:30 (Central European Time) on June 12, 1957; GMT 12/1830Z
+    value: '1957-06-12T19:30:00+01:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 152, June 1957 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: The letter says he noted 19:41 on his watch when the object stopped; 17 minutes later it left.
+  duration:
+    as_written: 17 minutes
+    value: 17 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
 location:
   as_written: Milan, Italy
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 152, June 1957 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1957-06-12-milan-italy-case-file
+  note: Over the city, seen from the writer's location in Milan. (Pages p. 1, p. 2.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one writer; the letter says "I did not tell anybody"
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 2
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 12 June 1957 at Milan, Italy, Blue Book file 4760. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 19:30 on 12 June 1957 a man in Milan, Italy, scanning the sky with field glasses after a storm, reported
+  one very bright green-yellow point that came from the east on a zigzag path at high speed, lowered over the city to the
+  apparent size of a hen's egg at an estimated 6,000 ft, and stopped, appearing to revolve on its axis. After 17 minutes it
+  moved off toward the upper atmosphere leaving two white-orange vapor trails. The record card says weather and background
+  were conducive to mirage but that the supporting data were not conclusive and the case is considered unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 152, June 1957 list, entry 9
-  verification: verified_ocr
+- text: Seen through field glasses (binoculars) by a man scanning the sky for the last low fast clouds after a heavy storm
+    with strong wind (7-8 Beaufort), hail and rain; the east part of the sky was exceptionally clear.
+  origin: source_text
+  ref: doc-bb-1957-06-12-milan-italy-case-file
+  pages: p. 1, p. 2
+  verification: verified
+- text: 'Observer: a 32-year-old man who says meteorology is his hobby; he wrote to the Washington office on 14 June 1957
+    by air mail and offered to answer questionnaires. Name, signature and address blacked out.'
+  origin: source_text
+  ref: doc-bb-1957-06-12-milan-italy-case-file
+  pages: p. 3
+  verification: verified
+- text: 'Record card comment: weather conditions and background conducive to mirage; supporting data for this evaluation not
+    conclusive, and the case is considered as unidentified. The Unknown box is marked. Its own copy of the weather: just after
+    a storm, sky particularly clear.'
+  as_written: case is considered as unidentified
+  origin: source_text
+  ref: doc-bb-1957-06-12-milan-italy-case-file
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1
+    verification: verified
+  light:
+  - color: green
+    as_written: Bright green yellow color
+    detail: Very bright; apparently revolving on its axis; two white-orange vapor trails as it left.
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - color: yellow
+    as_written: Bright green yellow color
+    detail: Yellow half of the green-yellow colour.
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: zigzag path at high speed for a few seconds
+    detail: Came from the east going west, lowered over the city.
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - term: stationary
+    as_written: stopped over the city
+    detail: For 17 minutes by the card, from 19:41.
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - term: rotating_reported
+    as_written: apparently revolving upon its axis
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - term: rapid_departure
+    as_written: zoomed off to upper atmosphere
+    detail: The letter says it swerved toward the upper atmosphere, leaving two white-orange trails of vapor.
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1
+    verification: verified
+  size:
+    as_written: size of hen's egg
+    value: apparent size of a hen's egg
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: Reached that size as it lowered over the city.
+  altitude:
+    as_written: estimated 6,000 feet
+    value: 6,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-06-12-milan-italy-case-file
+    pages: p. 1, p. 2
+    verification: verified

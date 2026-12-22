@@ -2,9 +2,13 @@ id: bluebook-1956-11-30-charleston-afb-south-carolina
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 145, November 1956 list, entry 25
+  document: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  pages: p. 1-p. 7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 145, November 1956 list, entry 25
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 159
     item: file 4543
@@ -13,58 +17,131 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-27
     item: file 4543
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4543 Charleston AFB, South Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on NARA page images, T1206 roll 27 frames 0007-0012 and 0014 (no archive.org item found).
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for November 1956)
-    value: '1956-11-30'
-    precision: day
+    as_written: 30 November 1956, about 1748Z; day
+    value: '1956-11-30T17:48:00+00:00'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 145, November 1956 list, entry 25
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: The record card enters 1748 Z in its local-time box. The message calls it day.
+  duration:
+    as_written: 10 minutes
+    value: 10 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Charleston AFB, South Carolina
+  as_written: Charleston AFB (card); 3227N 7901W, over water between the Smelt intersection and Charleston AFB
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 145, November 1956 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  note: The typed location on the card (an approximate position west of Savannah, Georgia) is struck out and replaced by hand
+    with Charleston AFB; the message gives the observer's position as latitude 32 27 N, longitude 79 01 W, and a handwritten
+    note on the HQ teletype copy reads about 180 miles east-south-east of Savannah. (Pages p. 1, p. 3.)
 witnesses:
   count:
-    as_written: Multi
-    value: 2
-    precision: lower_bound
+    as_written: '"1 Witness" (handwritten on the messages); card: AF pilot and navigator'
+    value: 1
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 145, November 1956 list, entry 25
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+    pages: p. 2, p. 7
+    verification: verified
+    note: Message item 6 lists a civilian entry N/A and a military major; the reporting person is the navigator of the aircraft,
+      with the pilot also named as an observer on the card.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 November 1956 at Charleston AFB, South Carolina,
-  Blue Book file 4543. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: At about 1748Z on 30 November 1956, in daylight, the crew of a C-119 flying from Bermuda to Charleston Air Force
+  Base at 8,000 ft reported through the navigator one dark object, seen from a window looking down, about 100 ft over the
+  water and about 10 miles off on a bearing of about 260 degrees, moving north-west parallel to their track at an estimated
+  170 knots for about 10 minutes, size, shape and colour undetermined, leaving no wake. The record card says the reporting
+  officer's belief that it was an aircraft has very little validity and carries the case as Unknown pending a reply from the
+  38th Air Division.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multi.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 145, November 1956 list, entry 25
-  verification: verified_ocr
-  as_written: Multi
+- text: 'Description: an indefinite dark object; size, shape and colour not determined; no wake; nothing else given.'
+  as_written: INDEFINITE DARK OBJECT
+  origin: source_text
+  ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  pages: p. 2, p. 5
+  verification: verified
+- text: The aircraft was C-119 AF37856 of the 314th Troop Carrier Group, Sewart Air Force Base, Tennessee, flying Bermuda
+    to Charleston; the sighting was reported by its navigator, a major. Item 10 says the crew had passed another aircraft
+    of unknown type heading east about 20 minutes before the sighting.
+  origin: source_text
+  ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  pages: p. 3, p. 4, p. 5, p. 6
+  verification: verified
+- text: 'Weather: clear, visibility 15 miles, no ceiling, no cloud, no thunderstorms; winds aloft listed from the surface
+    (300 degrees, 15 knots) to 50,000 ft (240 degrees, 100 knots).'
+  origin: source_text
+  ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  pages: p. 4
+  verification: verified
+- text: 'Record card comment: the reporting officer''s belief that the object was an aircraft has very little validity; it
+    is highly improbable that an aircraft 100 ft above the water could be seen from an aircraft at 9,000 ft [as read], and
+    since the two courses differed it is highly improbable an aircraft stayed in sight for 10 minutes at 170 knots; the nearest
+    air division (38th) was asked to follow up by teletype on 5 December 1956. Unknown box ticked, with "(pending reply from
+    38th Air Division)".'
+  as_written: pending reply fm 38th Air Division
+  origin: source_text
+  ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  pages: p. 1
+  verification: verified
+- text: The 35th Air Division was named in the message as an information addressee; the 38th Air Division's reply is not in
+    these frames.
+  origin: source_text
+  ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+  pages: p. 2, p. 4
+  verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: transit
+    as_written: steady north west course parallel to the sighting aircraft's track
+    detail: Seen looking down out of a window of a C-119 at 8,000 ft, heading north-west at 170 knots true airspeed; the object
+      was reported about 100 ft above the water, about 10 miles from the aircraft, bearing about 260 degrees, and left no
+      wake.
+    origin: source_text
+    ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: approximately one hundred feet over the water
+    value: about 100 ft (object); observing aircraft 8,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-30-charleston-afb-south-carolina-case-file
+    pages: p. 1, p. 3, p. 5
+    verification: verified

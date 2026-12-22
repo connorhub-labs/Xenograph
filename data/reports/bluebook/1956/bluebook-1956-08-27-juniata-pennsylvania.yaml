@@ -2,57 +2,161 @@ id: bluebook-1956-08-27-juniata-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-nara-1976-t1206-roll-1-index
-  pages: PDF p. 153, August 1956 list, entry 28
+  document: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 1-p. 4
   also:
+  - ref: doc-nara-1976-t1206-roll-1-index
+    pages: PDF p. 153, August 1956 list, entry 28
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4348
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4348 Juniata, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
-    for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
-category: not_stated
+  note: Case file read on page images from two archive.org items (record card; index card and two teletype pages).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for August 1956)
-    value: '1956-08-27'
-    precision: day
+    as_written: 27 August 1956; GMT 28/0255Z
+    value: '1956-08-28T02:55:00+00:00'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-08
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 153, August 1956 list, entry 28
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: The record card gives 27 August 1956 and the date-time group 28/0255Z; the index card writes 27-28 Aug 56. 0255Z
+      on the 28th falls in the evening of the 27th on a US clock.
+  duration:
+    as_written: three minutes
+    value: 3 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 2
+    verification: verified
 location:
   as_written: Juniata, Pennsylvania
   status: known
-  origin: extracted
-  ref: doc-nara-1976-t1206-roll-1-index
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 153, August 1956 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  note: Card location. The teletype was sent by the 772d Aircraft Control and Warning Squadron, Claysburg Air Force Station,
+    Pennsylvania (p. 3). (Pages p. 1, p. 2.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 Witness (handwritten on the message)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 3
+    verification: verified
+    note: Handwritten note at the top of message page two; the cards give source Civilian.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 August 1956 at Juniata, Pennsylvania, Blue Book file
-  4348. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Late on 27 August 1956 (date-time group 28/0255Z), one civilian observer at Juniata, Pennsylvania, reported one circular
+  object, 2-3 ft across, with a plastic dome on top and a very bright light that lit up the back yard. It was said to climb
+  vertically about 20,000 ft, then head north at high speed, and to fade from sight after three minutes. The teletype adds
+  a very cold breeze reported as coming from the object. The record card and the index card are marked Unidentified; the radar
+  station's message says its senior director could not determine a possible cause.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a private observer (name blacked out on this copy).'
-  origin: extracted
-  ref: doc-nara-1976-t1206-roll-1-index
-  pages: PDF p. 153, August 1956 list, entry 28
-  verification: verified_ocr
+- text: 'Light: a very bright light that lit up the observer''s back yard.'
+  as_written: very bright light which lit up the observer's back yard
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 1, p. 2
+  verification: verified
+- text: The teletype adds, under item G, that a very cold breeze originated by the object was reported.
+  as_written: VERY COLD BREEZE ORIGINATED BY OBJECT
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 3
+  verification: verified
+- text: 'Weather in the message: frontal passage, scattered thunderstorms to the east of the front over western Pennsylvania
+    (the hour is unreadable), visibility 1? miles (digit unreadable), cloud two to six tenths; the winds table is partly cut.'
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 4
+  verification: verified
+- text: 'The reporting station''s remark: the senior director was unable to determine a possible cause of the sighting.'
+  as_written: SENIOR DIRECTOR UNABLE TO DETERMINE POSSIBLE CAUSE OF SIGHTING
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 4
+  verification: verified
+- text: The record card marks the Unknown box and types "UNIDENTIFIED"; the index card carries a handwritten "Unidentified"
+    and notes that ATIC Form 164 was sent to the source on 4 September 1956, results to be shown in the monthly summary. The
+    result of that questionnaire is not in the scan.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 1, p. 2
+  verification: verified
+- text: 'Observer column of the listing: a private observer; the name does not appear on the pages read.'
+  origin: source_text
+  ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+  pages: p. 1-p. 4
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: dome_on_flat_base
+    as_written: circular object with a plastic dome protruding from the top
+    detail: The teletype adds a small sketch of a disc with a dome.
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: gained 20,000 feet of altitude by ascending vertically
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  - term: fast_steady
+    as_written: then headed north at a high rate of speed
+    detail: Disappeared by fading out of sight.
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  size:
+    as_written: 2-3 feet in diameter
+    value: apparent size 2-3 ft across
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  altitude:
+    as_written: gained 20,000 feet of altitude
+    value: 20,000 ft gained
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-08-27-juniata-pennsylvania-case-file
+    pages: p. 1
+    verification: verified
+    note: A height gained during the ascent, as the card words it.

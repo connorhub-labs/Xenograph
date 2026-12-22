@@ -2,9 +2,13 @@ id: bluebook-1956-11-01-60-mi-e-of-st
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 144, November 1956 list, entry 2
+  document: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 1-p. 5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 144, November 1956 list, entry 2
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 158
     item: file 4489
@@ -13,50 +17,169 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4489
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4489 60 miles east of St. Louis, Missouri
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on page images (record card, report cover, statement, report pages two and three).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for November 1956)
-    value: '1956-11-01'
-    precision: day
+    as_written: 1 November 1956, 2330Z; night
+    value: '1956-11-01T23:30:00+00:00'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 144, November 1956 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: 'Time zone: 2330Z, the report calls it night; on a US Central clock that is late afternoon, so the clock reading
+      is not reconciled here.'
+  duration:
+    as_written: 2 minutes (card and statement); approximately one minute (report item 2f)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 1, p. 3, p. 4
+    note: Sources differ.
+    candidates:
+    - as_written: 2 minutes
+      value: 2 min
+      origin: source_text
+      ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+      pages: p. 1, p. 3
+      verification: verified
+    - as_written: Approximately one minute
+      value: 1 min
+      origin: source_text
+      ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+      pages: p. 4
+      verification: verified
 location:
-  as_written: 60 Mi e of St Louis, Missouri
+  as_written: 60 miles east of St. Louis, Missouri (aircraft position)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 144, November 1956 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  note: Observed from a T-33 flying Springfield, Illinois, to Eglin Air Force Base; the statement places the sighting near
+    Mount Vernon. (Pages p. 2, p. 4.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two airmen (pilot and aerial weather reconnaissance officer); the cover is marked "Witness"
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 4
+    verification: verified
+    note: The report names the two crew members; the cover's handwritten note on the number is not clearly legible.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 November 1956 at 60 Mi e of St Louis, Missouri, Blue
-  Book file 4489. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: At about 2330Z on 1 November 1956 the pilot and the weather reconnaissance officer of a T-33 at 35,000 ft, 60 miles
+  east of St. Louis, saw one round light, about the size of an F-94 afterburner light, pale yellow in the report and orange
+  with a blue tinge in the statement, crossing the sky in a straight line at an estimated more than 1200 knots with no tail
+  and no sound, for one to two minutes. The pilot turned to follow it until it vanished in haze over St. Louis. The record
+  card is marked Unidentified (carried as unknown pending more data); the report's evaluation is B-2.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 144, November 1956 list, entry 2
-  verification: verified_ocr
+- text: No sound heard; the object disappeared in the light and haze over St. Louis.
+  as_written: No sound heard
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 4
+  verification: verified
+- text: 'Sky: CAVU, no clouds; winds at 35,000 ft from 290 degrees at 75 knots; statement adds unlimited ceiling, visibility
+    at least 60 miles and thin altostratus on the east and south-east horizon.'
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 1, p. 3, p. 4
+  verification: verified
+- text: 'Observers: the pilot, a lieutenant colonel with over 10,000 flying hours, current in supersonic aircraft and familiar
+    with afterburner appearance; the second observer a captain, an Air Force meteorologist. The pilot says it was definitely
+    not a meteor; the weather officer says it did not look like a jet exhaust, a meteor or another aircraft (no blinking lights)
+    and he could give no logical explanation.'
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 3, p. 4
+  verification: verified
+- text: The preparing officer describes the pilot as a serious, conscientious, experienced pilot who was a bit reluctant to
+    submit the report.
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 5
+  verification: verified
+- text: 'Record card: Unknown box marked and "UNIDENTIFIED" typed; comment: in view of the reliability of the observers this
+    sighting is carried as an unknown until further data become available. Report evaluation B-2.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 1, p. 2
+  verification: verified
+- text: 'Internal differences within the file: heading 165 degrees (report) against true course 140 degrees (statement); colour
+    very light yellow against orange with a blue tinge; duration one minute against two minutes.'
+  origin: source_text
+  ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+  pages: p. 3, p. 4
+  verification: verified
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 4
+    verification: verified
+  shape:
+  - term: round
+    as_written: A round light
+    detail: About the size of an F-94 afterburner light seen from a mile at night; no tail visible.
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 4
+    verification: verified
+  light:
+  - color: yellow
+    behavior: steady
+    as_written: A very light yellow
+    detail: Very light yellow in the report; the weather officer's statement says a steady orange light with a blue tinge.
+      No tail or exhaust discernible, constant intensity.
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moved across the sky in a straight course, estimated more than 1200 knots
+    detail: From about 10 o'clock a few degrees above the horizon to 12 o'clock about 35 degrees up, on to 3 o'clock; disappeared
+      about 10 degrees above the horizon on a course of about 280 degrees. The pilot turned to follow it.
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 4
+    verification: verified
+  size:
+    as_written: about that of a F-94 A/B light when seen from a distance of 1 mile at night
+    value: apparent size of an F-94 afterburner light at 1 mile
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 4
+    verification: verified
+  altitude:
+    as_written: observer aircraft at 35,000 feet
+    value: 35,000 ft (observer's altitude)
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-11-01-60-mi-e-of-st-louis-case-file
+    pages: p. 4
+    verification: verified
+    note: The object's own altitude or distance was not judged (statement).

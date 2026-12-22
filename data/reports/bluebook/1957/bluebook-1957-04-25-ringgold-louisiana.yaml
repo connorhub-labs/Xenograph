@@ -2,9 +2,13 @@ id: bluebook-1957-04-25-ringgold-louisiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 150, April 1957 list, entry 32
+  document: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 1-p. 11
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 150, April 1957 list, entry 32
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 164
     item: file 4706
@@ -13,50 +17,185 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-27
     item: file 4706
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4706 Ringgold, Louisiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on page images from an archive.org item (record card, index card, routing slip, indorsements, and the
+    investigation report).
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for April 1957)
-    value: '1957-04-25'
-    precision: day
+    as_written: 0230 hours, 25 April 1957; GMT given as 0830Z on the record card and 0730Z on the index card
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 1, p. 4, p. 8
+    note: The witness's own letter and the investigation report say 0230; 0830Z matches that on a US Central clock, the index
+      card's 0730Z does not.
+    candidates:
+    - as_written: 0230 local; GMT 25/0830Z
+      value: '1957-04-25T08:30:00+00:00'
+      origin: source_text
+      ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+      pages: p. 1, p. 8, p. 11
+      verification: verified
+    - as_written: 25/0730Z Apr 57
+      value: '1957-04-25T07:30:00+00:00'
+      origin: source_text
+      ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+      pages: p. 4
+      verification: verified
+  duration:
+    as_written: 25 minutes
+    value: 25 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 150, April 1957 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 1, p. 4, p. 11
+    verification: verified
 location:
-  as_written: Ringgold, Louisiana
+  as_written: Ringgold, La.; about six miles west of Ringgold on State Highway 154 (witness's letter and answers)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 150, April 1957 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  note: 'Distance differs inside the file: six miles west (the witness; p. 9, p. 11), four and one-half miles west by the
+    conservationist''s grid map (p. 2), five miles in the report''s title (p. 8). The object was said to settle in a grove
+    about half a mile off the road. (Pages p. 1, p. 9, p. 11.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '"1 Witness" (handwritten on the routing slip)'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 5
+    verification: verified
+    note: 'No second person saw it: the householder he woke refused to go out in the rain, looked from the house and saw nothing,
+      and the later search found no other witness.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 April 1957 at Ringgold, Louisiana, Blue Book file
-  4706. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 0230 on 25 April 1957 a civilian man, 42, driving about six miles west of Ringgold, Louisiana, in torrential
+  rain and lightning, reported one large red crescent-shaped object that he said came down slowly out of the sky at about
+  45 degrees and settled in a grove of trees about half a mile away, covering 12 to 15 of them, glowing red, silent and unaffected
+  by the lightning flashes, for about 25 minutes. Nobody else saw it. Air Force special investigators interviewed the witness
+  and local officials, took weather data, and flew an air search on 9 May with no result; the record card is marked Unidentified
+  while the index card suggests a tornado lit from inside by lightning as a possibility.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 150, April 1957 list, entry 32
-  verification: verified_ocr
+- text: Seen by a lone driver, a 42-year-old man, in torrential rain with lightning, as he drove up a hill about six miles
+    from Ringgold on the way back from fishing; he stopped, rolled the window down, saw it drift down into trees, roused a
+    nearby household and asked the man there to come; the man refused because of the rain. The man's wife told the investigator
+    her husband looked from the house and saw nothing.
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 2, p. 9, p. 10
+  verification: verified
+- text: The witness wrote to the Barksdale Air Force Base commander on 27 April 1957; the investigation was requested verbally
+    on 2 May and confirmed in writing on 6 May. He told the investigator on 3 May that it was the first time he had seen anything
+    of the kind, that he was positive it was real, and that he had told the radio operator at the marshal's office at Ringgold.
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 9, p. 10
+  verification: verified
+- text: 'Night city marshal: a man reported an unusual object on Highway 154 early on 25 April and no name was taken; the
+    marshal heard a jet fly over about 0130 that night and himself associated the report with the exhaust flare of that plane
+    (marshal''s own association as reported by the agent).'
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 2
+  verification: verified
+- text: 'Weather at Barksdale (25 miles west-north-west of Ringgold): moon at one-quarter rising 0100, overcast 9,500 ft,
+    scattered cloud 8,000 ft, visibility 10 miles, temperature 65, dewpoint 62, numerous thunderstorms in the area; a radiosonde
+    was released at 0234 and the run was normal. A base weather officer raised the possibility of a hydrogen balloon struck
+    by lightning; the Weather Bureau meteorologist said helium, not hydrogen, was in use.'
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 10
+  verification: verified
+- text: 'Follow-up: the base operations officer said it could not be attributed to air operations; an air search on 9 May
+    1957 found nothing on the ground connected with the report; the agent saw nothing unusual on the terrain from a rise near
+    the house (flooded ground, foot search not practical); a Soil Conservation Service officer who owned land nearby saw nothing
+    unusual after 25 April. Report of investigation 24-208 is marked CLOSED.'
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 2, p. 3, p. 8
+  verification: verified
+- text: 'Record card: "UNIDENTIFIED" with the Unknown box marked. UFOB index card AISS-UFOB-145-57 (a different form) ticks
+    Other, "See Comments below": contact with the climatology section of the 3rd Weather Group indicates the sighting was
+    possibly caused by a tornado illuminated from within by lightning and suspended from a slowly descending cumulonimbus;
+    attempts to obtain weather information to support that were without result because Ent weather stations keep records only
+    60 days.'
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 1, p. 4
+  verification: verified
+- text: 'Handwritten remarks on an Air Sciences Division routing slip, partly legible: given the thorough follow-up by Air
+    Force and civil authorities, the case should be considered an "unknown"; astronomical data show the moon at half-quarter
+    on 23 April, and a crescent moon could possibly explain it but it was not at that time; the second point asks that the
+    official report be made into the case file. Writer unsigned; several words are uncertain.'
+  origin: source_text
+  ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+  pages: p. 5
+  verification: verified
+features:
+  object_count:
+    as_written: One (1)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 11
+    verification: verified
+  shape:
+  - term: crescent
+    as_written: crescent shaped; shaped like a half moon
+    detail: Drawn in the witness's letter (the drawing itself is not legible in the scan).
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 1, p. 9, p. 11
+    verification: verified
+  light:
+  - color: red
+    behavior: steady
+    as_written: Bright red - scarlet
+    detail: Continued to glow on the ground; solid color not affected by lightning flashes; red like blood in the letter.
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 1, p. 9, p. 11
+    verification: verified
+  motion:
+  - term: descending
+    as_written: Steady but slow descent at about sixty degree angle
+    detail: Hung in the sky like a cradle and did not change position during descent; settled into a grove of trees about
+      half a mile away; first seen about 45 degrees up. Handwritten notes on the page (path to the north-west, winds from
+      the west) are only partly legible.
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 11
+    verification: verified
+  size:
+    as_written: Large as 4 or 5 room house, covered 12 or 15 trees
+    value: apparent size of a four or five room house; covered 12-15 trees
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 1, p. 11
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: 'Sound: None'
+    origin: source_text
+    ref: doc-bb-1957-04-25-ringgold-louisiana-case-file
+    pages: p. 11
+    verification: verified
