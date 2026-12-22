@@ -2,9 +2,13 @@ id: bluebook-1961-11-21-oldtown-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 55, November 1961 list, entry 34
+  document: doc-bb-1961-11-21-oldtown-file-7741
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 55, November 1961 list, entry 34
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 262
     item: file 7741
@@ -13,50 +17,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-44
     item: file 7741
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number as read in NARA's margin); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7741 Oldtown, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the radar squadron's message).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for November 1961)
-    value: '1961-11-21'
-    precision: day
+    as_written: 22/0030Z Nov 61 (night, clear, bright moonlight); record card GMT 220030Z
+    value: '1961-11-22T00:30:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 55, November 1961 list, entry 34
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 1, p. 3
+    verification: verified
+    note: Equal to 7:30 P.M. Eastern standard time on 21 November; the card's local-time line is blank.
+  duration:
+    as_written: 3 or 4 minutes
+    value: 3-4 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Oldtown, Florida
+  as_written: approximately 7 miles ENE of Oldtown, Florida (29 43 N, 83 W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 55, November 1961 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1961-11-21-oldtown-file-7741
+  note: The card spells the place "Odltown" and writes Oldtown above it. Read on p. 4.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '2'
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 November 1961 at Oldtown, Florida, Blue Book file
-  7741. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On the evening of 21 November 1961 (0030Z on the 22nd) two civilians about seven miles ENE of Oldtown, Florida, reported
+  one round reddish-orange object about the size of a car tyre at arm's length, seen just above the tree tops to the south,
+  which rose straight up for 3-4 minutes until it looked like a star, brightened and faded. The radar squadron reported it;
+  Blue Book's card carries it as unidentified and says more data might have allowed a cause to be found.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Both observers are named on the copy but blacked out; they stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 55, November 1961 list, entry 34
-  verification: verified_ocr
+- text: Two civilian observers, one with the State Road Department and one with a motor company; the message calls both "very
+    reliable".
+  origin: source_text
+  ref: doc-bb-1961-11-21-oldtown-file-7741
+  pages: p. 4
+  verification: verified
+- text: Winds aloft listed (surface 320 deg 10 kt; 30,000 ft 290 deg 40 kt); visibility and ceiling unlimited; no optical
+    aids used.
+  origin: source_text
+  ref: doc-bb-1961-11-21-oldtown-file-7741
+  pages: p. 3, p. 4
+  verification: verified
+- text: The radar squadron's radar maintenance and operations officer telephoned about 0100Z, went to the scene and interviewed
+    the observers; "this is the third time this particular phenomena has occurred according to local inquiries", but the first
+    time it was reported to the station.
+  origin: source_text
+  ref: doc-bb-1961-11-21-oldtown-file-7741
+  pages: p. 5
+  verification: verified
+- text: 'Record card, Air Force evaluation as stated: "Objt responsible for sighting is unidentified. It is probable that
+    if additional data had been provided with this report the cause for sighting could have been determined." "UNIDENTIFIED"
+    is written in the Other box.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1961-11-21-oldtown-file-7741
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: ROUND
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 3
+    verification: verified
+  light:
+  - color: orange
+    as_written: REDDISH ORANGE
+    detail: At extreme height it looked like a star, then "brightened considerably" and faded slowly.
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: MOVED STRIGHT UP, NO OTHER DIRECTION OF MOTION
+    detail: First seen just above the tree tops due south; it went straight up until it looked like a star, brightened, faded
+      and disappeared.
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: APPROX THE SIZE OF AN AUTO TIRE AT ARM'S LENGTH
+    value: apparent size of a car tyre at arm's length
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-11-21-oldtown-file-7741
+    pages: p. 1, p. 3
+    verification: verified
