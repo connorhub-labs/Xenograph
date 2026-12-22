@@ -2,9 +2,13 @@ id: bluebook-1952-07-18-patrick-afb-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 44
+  document: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  pages: frames 1259-1271, with 1272-1276 and 1286-1288 in part
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 51, July 1952 list, entry 44
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 59
     item: file 1485
@@ -13,58 +17,196 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1485
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll (frames 1259-1288), read on the page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1485 Patrick AFB, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images in part (record card, letter of appreciation, covering letter, weather detachment
+    memorandum with balloon track and winds, four observer statements, opening of a teletype, worksheet). The plotted sounding
+    charts were not read.
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for July 1952)
-    value: '1952-07-18'
-    precision: day
+    as_written: between the hours of 2145 and 2230, 18 July 1952
+    value: 1952-07-18T21:45-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 44
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1259, frame 1261, frame 1267, frame 1269
+    verification: verified
+    note: The base's covering letter and teletype give 2200 hours EST; one statement says about 2130 and several say about
+      2145; the base report of 24 July, quoted in the other Patrick file, gives 2145 to 2230. The record card's Zulu entry
+      (read as 0245 on 19 July) implies standard time, though Florida was on daylight time; the zone is as the papers
+      write it.
+  duration:
+    as_written: Recurring - 10 sec; about an hour
+    value: recurring 10 s sightings over about an hour
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1259
+    verification: verified
+    note: The card says one to five lights were seen over a period of about an hour, each pass lasting about ten seconds.
 location:
-  as_written: Patrick AFB, Florida
+  as_written: Patrick AFB, Florida (over and around the field, near Hangar 800)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 51, July 1952 list, entry 44).
+  origin: source_text
+  ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  note: Record card (frame 1259) and a statement (frame 1269).
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
+    as_written: four airmen and five additional personnel; seven airmen in the teletype
+    value: 9
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 44
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1259, frame 1275
+    verification: verified
+    note: The card says "varied military and civilians". The base summary (read in the other Patrick file, not in this
+      one) says four maintenance airmen plus five more (the airdrome officer on duty, the control tower operator, an aircraft
+      dispatcher and two transient pilots); the teletype of 19 July says seven airmen. A separate group of four in a staff
+      car saw a light at about 2130. The papers do not reconcile these figures.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 July 1952 at Patrick AFB, Florida, Blue Book file
-  1485. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+  - civilian
+features:
+  object_count:
+    as_written: one to five "lights"; four separate objects in the teletype
+    value: 4
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1259, frame 1275
+    verification: verified
+    note: The card gives 1-5. One statement counts a string of four or five closely spaced lights that resolved to one,
+      then two passing east to west and one that turned over the field.
+  light:
+  - color: orange_yellow
+    as_written: amber; amber-red; slightly orange or reddish; white and steady
+    detail: Most statements say amber or amber-red and no change of colour; one airman describes the lights as white and
+      steady and much brighter than a star; a staff member says it looked like light through frosted glass, three or four
+      times the size of a large star, and seemed to blink irregularly as if passing behind something.
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1266, frame 1267, frame 1269, frame 1270, frame 1271, frame 1275
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: standing stationary; stopped for 30 seconds to a minute before proceeding
+    detail: One light was seen west of the field at about 50 degrees above the horizon and then moved slowly north and south
+      with no apparent turns; the staff member estimated it never moved faster than about 40 mph over the Banana River.
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1266, frame 1267
+    verification: verified
+  - term: course_change_reported
+    as_written: reversed itself, heading South, with no apparent turn; made a 180 degree turn over the hangar
+    detail: Several statements describe a slow light that reversed direction without turning, then lights crossing east
+      to west at high speed 30 seconds apart, and a fourth that came from the west, turned through 180 degrees over the
+      field and went back west. One airman estimated six or seven hundred miles an hour; another said no sound was heard.
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1267, frame 1268, frame 1269, frame 1270, frame 1271
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: At no time during the phenomenon was there any sign of sound
+    origin: source_text
+    ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1269, frame 1270, frame 1271
+    verification: verified
+  altitude:
+    as_written: 5 to 6 thousand feet (staff member's estimate); 6000 foot altitude (teletype); beyond my power to estimate
+      (another statement)
+    value: 5,000-6,000 ft
+    precision: range
+    status: conflicting
+    candidates:
+    - value: 5,000-6,000 ft
+      origin: source_text
+      ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+      note: A staff member's estimate for the slow light over the Banana River.
+      pages: frame 1266
+      verification: verified
+    - value: not estimated
+      origin: source_text
+      ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+      note: The base operations airman said it was beyond his power to estimate the altitude as there was no outline at
+        all.
+      pages: frame 1268
+      verification: verified
+    origin: source_text
+sensors:
+- kind: radar
+  status: known
+  value: false
+  detail: The weather radar and the rawinsonde radar were turned on the objects with no success. Orlando airport and Pinecastle
+    AFB reported no aircraft of theirs in the area.
+  refs:
+  - ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+    pages: frame 1268
+    verification: verified
+details:
+- text: 'The base weather detachment wrote on 21 July that a single radiosonde balloon was released at 2200 EST on 18 July
+    from a building about two miles south of the base operations hangar. It rose at about 933 feet a minute, reached 5,385
+    ft at 2206 about 6,831 ft west-north-west of the release point, and burst at 69,636 ft at 2306. The memorandum describes
+    a white balloon whose train carried a foil reflector about 4 ft across, the radiosonde transmitter and a small six-volt
+    lamp. It notes a temperature inversion topping out at about 5,310 ft above the surface and a second near inversion at
+    about 19,000 ft. Surface winds were from the east at 8 to 12 knots. Sky was 1/10 cumulus at 2,500 ft until 2230, then clear,
+    visibility 10 miles.'
+  origin: source_text
+  ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  pages: frame 1262, frame 1263, frame 1264, frame 1265
+  verification: verified
+- text: The statements differ over the weather balloon. One airman in base operations was told by base weather that a balloon
+    had been released about 25 minutes earlier and was at 7,800 feet, and he went back outside satisfied that the first light
+    was a balloon; the lights that followed moved east to west at high speed. A later statement (read in part) gives the release
+    as about 2150 at about 7,400 ft when the second object appeared. The weather memorandum gives the release time as 2200
+    EST. The papers do not reconcile these times.
+  origin: source_text
+  ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  pages: frame 1262, frame 1267, frame 1272
+  verification: verified
+- text: The record card summary says the objects were thought to be weather balloons but manoeuvred erratically and appeared
+    in twos, threes and fours; the comments name the observers as including pilots, officers, airmen and weather observers.
+    The conclusion boxes on the card cannot be read.
+  origin: source_text
+  ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  pages: frame 1259
+  verification: verified
+- text: The base's 22 July covering letter to the Air Intelligence Center at Wright-Patterson says it encloses personal descriptions
+    from each observer and a weather report, and refers to a teletype of 19 July. That teletype (read only to its opening
+    lines) says seven airmen saw four separate objects, amber red with no particular shape, from standstill to extremely
+    high speed at about 6,000 ft, with no noise, one reversing its slow northward course.
+  origin: source_text
+  ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  pages: frame 1261, frame 1275
+  verification: verified
+- text: An Air Technical Intelligence Center letter in the file (October 1952, day partly illegible) thanks the base for
+    its report of 18 July 1952, calling it an exemplary model for its background data such as adiabatic charts and balloon
+    release schedules. It gives no finding on the sighting.
+  origin: source_text
+  ref: doc-bb-1952-07-18-patrick-afb-florida-file-1485
+  pages: frame 1260
+  verification: verified
+summary: 'On the night of 18 July 1952, from about 2130 to 2230, airmen, officers and others at Patrick AFB, Florida, saw
+  from one to five amber or white lights over the field, near Hangar 800. One moved slowly north and south and stopped,
+  reversing without an apparent turn; others crossed east to west at high speed about half a minute apart, and one came from
+  the west, turned through 180 degrees over the field and went back. No sound was reported and weather and rawinsonde radar
+  were turned on them without a contact. The base weather detachment released a lighted radiosonde balloon at 2200; the
+  statements and papers differ on its timing and on whether it accounts for the first light.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observers are enlisted personnel and staff members and are not named here; the observer statements carry names that
+    are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 44
-  verification: verified_ocr
-  as_written: Multiple
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
