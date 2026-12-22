@@ -2,9 +2,13 @@ id: bluebook-1966-02-06-nederland-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 3, February 1966 list, entry 6
+  document: doc-bb-casefile-1966-nederland
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 3, February 1966 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 362
     item: file 10196
@@ -13,50 +17,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-59
     item: file 10196
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10196 Nederland, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, information sheet, witness letter, Air Force field investigation
+    and the follow-up balloon and weather checks).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for February 1966)
-    value: '1966-02-06'
-    precision: day
+    as_written: 6 February 66 06/1145Z (card); 0545, 6 Feb 66 (information sheet and investigation)
+    value: '1966-02-06T05:45-06:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 3, February 1966 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+    note: 1145Z is 5:45 a.m. Central Standard Time. The sighting was a Sunday morning, in darkness.
+  duration:
+    as_written: 5 - 10 Minutes
+    value: 5-10 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 1, p. 2
+    verification: verified
 location:
   as_written: Nederland, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 3, February 1966 list, entry 6).
+  origin: source_text
+  ref: doc-bb-casefile-1966-nederland
+  note: Seen from the witness's bedroom window and front lawn, about a mile and a half east of the Jefferson County Airport.
+    Address not recorded.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 5
+    verification: verified
+    note: The husband and his wife; the investigation says both were bothered by a high-pitched sound. A boy of 11 woke them
+      but is not said to have seen the object. The card gives one object and source civilian.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 February 1966 at Nederland, Texas, Blue Book file
-  10196. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: teardrop
+    as_written: looked like a tadpole; about 8 feet in diameter with a tail about 6 feet long and 2 feet wide, a cone-shaped bulge on top
+    detail: He saw the outline only when the landing lights of a passing aeroplane reflected off the object; the information
+      sheet gives colour black or dark and size about 8 ft.
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 2, p. 5
+    verification: verified
+  light:
+  - color: red
+    as_written: lawn engulfed in a reddish glow which appeared to be pulsating, similar to a red flashing light on a police car
+    detail: Then yellowish-reddish lights, about eight, like neon tubes moving back and forth horizontally, seemed to come from
+      the tail of the object; they went out when the aeroplane approached.
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 5
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: as the aircraft approached the object it ceased to move, remaining in a hovering position
+    detail: First seen about 500 feet up and travelling about a mile and a half west toward the airport; stopped when an
+      plane took off from the airport and turned toward it.
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 5
+    verification: verified
+  - term: ascending
+    as_written: disappeared at about a 20 to 25 degree angle above the horizon travelling west at a slow rate of climb
+    detail: After the aeroplane passed over, the lights came on again three separate times, each time with the object moving
+      up and about 5 degrees to the left.
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 2, p. 5
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no apparent sound; both complained of a very high frequency pitch in their ears
+    detail: The information sheet answers "No" to any sound.
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 2, p. 5
+    verification: verified
+  altitude:
+    as_written: approximately 500 feet above the ground
+    value: 500 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1966-nederland
+    pages: p. 5
+    verification: verified
+details:
+- text: 'The street lights and the house lights went out first when the boy turned on the bathroom light. The witness later
+    learned from a local power-company man that a transformer near his house failed at about the time of the sighting
+    (investigation p. 5-6). He was unaware of other witnesses, telephoned the tower at Jefferson County Airport (which had
+    seen nothing), and wrote to the Air Force on 16 May 1966, wanting no publicity and anonymity. He told the investigator
+    he is not good at drawing; no drawing is in the file.'
+  origin: source_text
+  ref: doc-bb-casefile-1966-nederland
+  pages: p. 4, p. 5, p. 6
+  verification: verified
+- text: 'Air Force checks: the Ellington AFB officer''s preliminary report (22 June 1966) found no feasible explanation and
+    added a handwritten note on a possible balloon. After a call from Blue Book on 29 June he found that Ellington and the
+    Houston Weather Bureau released no balloons, but that Lake Charles, Louisiana (about 42 nautical miles from the sighting
+    on azimuth 245) released a large weather balloon at about 0500 on 6 February, which reached about 44,600 feet. On 6 July,
+    using an adiabatic chart and an assumed 1,000 ft per minute ascent, a weather officer''s flight-path table (290 to 070
+    degrees over five minutes, up to 5,000 ft) led the investigator to write that the balloon was eliminated as being in
+    the area of the sighting, and since there were no other local balloons, that possibility "must be eliminated".'
+  origin: source_text
+  ref: doc-bb-casefile-1966-nederland
+  pages: p. 6, p. 7, p. 8, p. 9
+  verification: verified
+- text: 'Record card (p. 1): date-time group 6 February 66 06/1145Z; one object; 5-10 minutes; ground-visual; course west; no
+    photos or physical evidence; conclusion UNIDENTIFIED; summary "SEE CASE FILE". The information sheet (p. 2) is
+    marked "Unidentified" in the corner by hand.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-casefile-1966-nederland
+  pages: p. 1, p. 2
+  verification: verified
+summary: 'About 5:45 a.m. on 6 February 1966, in darkness under high overcast, a man and his wife at Nederland, Texas, saw
+  their lawn lit by a pulsing red glow while the street and house lights were out, then a dark object about 500 ft up with
+  about eight yellowish-red lights, which moved west about a mile and a half toward the airport, hovered when an aeroplane
+  took off toward it and its lights went out, and which he described as tadpole-shaped, 8 ft across with a 6 ft tail, when
+  the aeroplane''s lights reflected on it. It left to the west at a 20-25 degree angle, slowly climbing. Both heard a
+  high-pitched sound. A local transformer failed at about that time. The Air Force card reads Unidentified; its balloon
+  checks are in the file.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are private persons and stay unnamed; the Air Force copy blacks out names, address and telephone number.
+    The son (11) is not named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 3, February 1966 list, entry 6
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

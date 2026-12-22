@@ -2,9 +2,13 @@ id: bluebook-1965-09-25-chisholm-minnesota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 150, September 1965 list, entry 22
+  document: doc-bb-casefile-1965-chisholm
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 150, September 1965 list, entry 22
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 355
     item: file 9970
@@ -13,50 +17,186 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-58
     item: file 9970
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9970 Chisholm, Minnesota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, witness questionnaire, two typed summaries, a letter to the witness and
+    the Duluth Air Defense Sector teletype).
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for September 1965)
-    value: '1965-09-25'
-    precision: day
+    as_written: 25 September 65 26/0155Z; questionnaire 7:55 P.M., Central, Standard
+    value: '1965-09-25T19:55-06:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 150, September 1965 list, entry 22
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 1, p. 14
+    verification: verified
+    note: The record card gives 26/0155Z; the witness's questionnaire gives 7:55 P.M., central standard time, which agrees. The
+      typed Blue Book summary on p. 7 writes "0755".
+  duration:
+    as_written: 10 seconds (just a guess); typed summary p. 7, about thirty seconds
+    status: conflicting
+    candidates:
+    - value: 10 s
+      as_written: 10 seconds, "just a guess"
+      origin: source_text
+      ref: doc-bb-casefile-1965-chisholm
+      pages: p. 1, p. 14
+      verification: verified
+    - value: 30 s
+      as_written: about thirty seconds
+      origin: source_text
+      ref: doc-bb-casefile-1965-chisholm
+      pages: p. 7
+      verification: verified
 location:
   as_written: Chisholm, Minnesota
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 150, September 1965 list, entry 22).
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  note: Outdoors in the residential section of a town (questionnaire p. 2-3). The teletype says the report reached the Duluth
+    Air Defense Sector through a radio station at Hibbing, Minnesota.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    precision: lower_bound
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 5
+    verification: verified
+    note: The questionnaire says someone else was with the witness and also saw the object; the names are blacked out and no
+      number is given. The Air Force card calls it a third-person report.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 September 1965 at Chisholm, Minnesota, Blue Book
-  file 9970. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    as_written: Four on the card and teletype; five on the questionnaire and typed summary
+    status: conflicting
+    candidates:
+    - value: 4
+      as_written: Four
+      origin: source_text
+      ref: doc-bb-casefile-1965-chisholm
+      pages: p. 1, p. 10
+      verification: verified
+    - value: 5
+      as_written: five orange colored objects
+      origin: source_text
+      ref: doc-bb-casefile-1965-chisholm
+      pages: p. 4, p. 7
+      verification: verified
+  shape:
+  - term: row_of_lights
+    as_written: four orange appearing lights; five in a line (witness sketch)
+    detail: The witness's sketch shows five small marks in a line moving north, with three then turning south-west.
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: orange
+    as_written: a little more orange than star light
+    detail: Brighter than the brightest stars; edges like a bright star; none of the red or green lights the witness knew from
+      distant planes.
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 2, p. 3, p. 7, p. 14, p. 15
+    verification: verified
+  motion:
+  - term: formation
+    as_written: five in a line heading north
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 4, p. 7
+    verification: verified
+  - term: course_change_reported
+    as_written: three of the objects made an abrupt turn toward the southwest
+    detail: The other two seemed to disappear; the witness does not know where they went. The questionnaire says they stayed
+      at the same height, and that nothing stopped, brightened or flickered. The card and teletype instead say north, then
+      south, then east.
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 1, p. 4, p. 7, p. 10, p. 15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: about 30 degrees elevation (typed summary); questionnaire sketch marks about 40 then 30 degrees
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1965-chisholm
+    pages: p. 4, p. 7
+    verification: verified
+    note: An angle above the horizon, not a height.
+details:
+- text: The witness said the lights moved much faster than a jet, which she had watched before; on the questionnaire she
+    answered "No" to being able to estimate speed or distance.
+  as_written: much faster than a jet
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  pages: p. 3, p. 7
+  verification: verified
+- text: 'Conditions on the questionnaire: clear sky, dry, many stars, bright night sky, moon not remembered, no instrument used.
+    The Air Defense Sector teletype lists no unusual activity and no air traffic in the area, and says the Duluth weather
+    office launched a weather balloon that evening.'
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  pages: p. 14, p. 15, p. 11-13
+  verification: verified
+- text: 'The teletype was prepared by the sector''s Chief of Intelligence; it says the report was second-hand (the witness
+    telephoned a Hibbing radio station, which passed it on), that sector weather staff said a weather balloon would have
+    been near Hibbing at that time, and that the report of orange lights in a row tended to point to a balloon. The page is
+    faint and some words cannot be read. A hand note on its first page reads "BALLOON?".'
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  pages: p. 10-13
+  verification: verified
+- text: 'Blue Book''s own typed comments (p. 7): the observation has characteristics of plane or a balloon, but a Duluth
+    weather balloon''s time aloft conflicts with the duration, and the witness insists the lights were far faster than an
+    plane with abrupt turns, so the case "must remain in the unidentified category". A later note (p. 8) records a
+    telephone call to the witness on 14 January 1966 and says it was "almost entirely possible" it was an plane, while
+    keeping it unidentified while the witness holds to her account.'
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  pages: p. 7, p. 8
+  verification: verified
+- text: 'Record card (p. 1): "Insufficient data" was struck out and "UNIDENTIFIED" written in by hand; the typed note beside it
+    says the form asking for more data had not been returned (letter of 1 October 1965, p. 9, from the Blue Book chief). A
+    handwritten line on the card, partly unreadable, says the report is consistent with something "in all respects except
+    for abrupt turn".'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  pages: p. 1, p. 9
+  verification: verified
+- text: The witness completed the questionnaire on 15 October 1965 (p. 6) and wrote that she had never seen objects travel so
+    fast, though she often watches jets.
+  origin: source_text
+  ref: doc-bb-casefile-1965-chisholm
+  pages: p. 6
+  verification: verified
+summary: 'About 7:55 p.m. central standard time on 25 September 1965 a woman, 32, outdoors in Chisholm, Minnesota, with
+  another person, saw four or five orange lights in a line moving north in a clear night sky for about 10 to 30 seconds. Three
+  turned abruptly to the south-west; the other two seemed to vanish behind tree tops or to go out. She heard no sound and saw
+  no red or green plane lights. The report reached the Air Force by telephone through a Hibbing radio station and the
+  Duluth Air Defense Sector, which noted a weather balloon launched at Duluth that evening. The Air Force card reads
+  Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness and companion are private persons and stay unnamed; their names are blacked out on the copy.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 150, September 1965 list, entry 22
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

@@ -2,9 +2,13 @@ id: bluebook-1965-09-25-rodio-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 150, September 1965 list, entry 23
+  document: doc-bb-casefile-1965-rodeo
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 150, September 1965 list, entry 23
+    note: Blue Book's case listing, evaluation Unidentified; it spells the place Rodio.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 355
     item: file 9971
@@ -13,50 +17,186 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-58
     item: file 9971
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9971 Rodio, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Force teletype, typed summary with comments, and two letters from
+    the Dearborn Observatory director after he interviewed the witnesses in January 1966). The place is spelled Rodeo in the file.
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for September 1965)
-    value: '1965-09-25'
-    precision: day
+    as_written: 25 September 65 26/0500Z (card); about 10:00 P.M. (interview letter); approximately 8:00 P.M. (typed summary)
+    status: conflicting
+    candidates:
+    - value: '1965-09-26T05:00Z'
+      as_written: SEPT 26/0500Z PLUS OR MINUS FIVE MINUTES (teletype); 26/0500Z (card)
+      origin: source_text
+      ref: doc-bb-casefile-1965-rodeo
+      pages: p. 1, p. 2, p. 12
+      verification: verified
+    - value: '1965-09-25T20:00-07:00'
+      as_written: approximately 8:00 P.M., 25 September 1965 (typed summary)
+      origin: source_text
+      ref: doc-bb-casefile-1965-rodeo
+      pages: p. 10
+      verification: verified
+    note: 0500Z is 10 p.m. the evening before in Mountain Standard Time, which matches the interview letter (about 10:00 P.M.,
+      pitch dark, no moon, p. 7); the typed summary's 8:00 P.M. matches neither. Nothing is picked here.
+  duration:
+    as_written: approximately 6 minutes
+    value: 6 min
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 150, September 1965 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Rodio, New Mexico
+  as_written: US Hwy 80 northbound, six miles north of Rodeo, New Mexico, one half mile north of the side road to Animas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 150, September 1965 list, entry 23).
+  origin: source_text
+  ref: doc-bb-casefile-1965-rodeo
+  note: The typed summary says the objects first appeared near the base of a 6,000-foot mountain nine and one-half miles north-east
+    of Rodeo. The witnesses were driving home to Deming from Douglas, Arizona (p. 6).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 2, p. 6
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 September 1965 at Rodio, New Mexico, Blue Book file
-  9971. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 11
+    verification: verified
+  shape:
+  - term: round
+    as_written: ROUND; size of a dime (at arm's length)
+    detail: Two objects side by side, at first one to two degrees apart, later ten to fifteen degrees apart.
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 11
+    verification: verified
+  light:
+  - color: white
+    as_written: WHITE; light changing from white to a light blue
+    detail: The change came as the objects began to drift to the rear of the car. The witnesses saw no running or anti-collision
+      lights.
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 2, p. 3, p. 12
+    verification: verified
+  - color: blue
+    as_written: light blue
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: remained at the same relative position when observer speeded up from 50 mph to 80 mph
+    detail: The pair stayed at the same bearing (60 degrees off the car's front), about 30-50 ft up and about a city block away,
+      for about two minutes.
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 12
+    verification: verified
+  - term: splitting_reported
+    as_written: separated, one moving South East and one moving East
+    detail: After about three minutes the lights fell back toward the rear (south) and faded from view, one going east or
+      north-east, the other south-east.
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 1, p. 2, p. 8, p. 10
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: heard no sound whatsoever with car windows open
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: about 30-50 feet above the terrain
+    value: 30-50 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-casefile-1965-rodeo
+    pages: p. 10, p. 12
+    verification: verified
+details:
+- text: 'Teletype (9580th Bombardment Wing, Biggs AFB, received 2 October 1965): the witnesses were a man of 51 and his wife,
+    47, restaurant owners at Deming, New Mexico; the husband holds a doctorate in physical chemistry and is a former chemistry
+    teacher. The Air Force officer who telephoned them found him reliable, with no hesitation. Names are blacked out on the
+    copy and are not recorded here.'
+  origin: source_text
+  ref: doc-bb-casefile-1965-rodeo
+  pages: p. 2
+  verification: verified
+- text: 'Weather in the teletype: still, quiet, clear, surface calm, unlimited visibility. The Chief of the Combat Intelligence
+    Branch wrote that a conventional plane is ruled out by the period of stability relative to the car and the later
+    separation; two helicopters would be a possible explanation, but no running or anti-collision lights were seen, no sound
+    was heard with the windows open, and the investigator could not identify any helicopter or other plane traffic in
+    the area.'
+  origin: source_text
+  ref: doc-bb-casefile-1965-rodeo
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The typed Blue Book comments (p. 10) name two helicopters as one possible explanation but note the missing lights
+    and sound and that a check found no plane in the area; they say the motion tends to rule out reflection or mirage
+    of ground lights and that the case "remains unidentified since no substantial evidence" offers an explanation. The
+    record card (p. 1) reads UNIDENTIFIED, with the same remark on reflection or mirage.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-casefile-1965-rodeo
+  pages: p. 1, p. 10
+  verification: verified
+- text: 'The witness told the interviewer that the lights first looked like truck lights coming down a side road and then
+    seemed slightly above the ground. He holds a pilot''s licence with 155 hours and deliberately looked for wing-tip lights
+    but saw none. He sped to 80 mph to get past the point where the lights seemed set to cross the road, but they kept pace
+    "sideways" at about right angles, lit up the inside of the car, and appeared to drift over it; his wife said they were
+    going to get them. After about a minute the lights fell back and separated. The lights never crossed the road. The witnesses
+    slowed for curves just as the objects disappeared. They said no other cars were on the road and that they had never seen
+    lights like these.'
+  origin: source_text
+  ref: doc-bb-casefile-1965-rodeo
+  pages: p. 7, p. 8
+  verification: verified
+- text: 'The interview report (p. 6-9, 19 January 1966, signed by the Dearborn Observatory director J. Allen Hynek, who also
+    wrote a short covering note of 13 January 1966 about the same trip) says the interviewer travelled to Holloman Air Force
+    Base and then to Deming, that the pair told a sequential story, and that the wife sometimes added comments or disagreed
+    on specifics. He writes that the story is either to be believed in the main or the two dismissed as deluded; that it
+    fits a familiar pattern of bright lights coming close without physical harm and disappearing rapidly, with the deviation
+    that the two lights separated; that the pair did not seem to be "UFO addicts"; and that a psychologist would be needed
+    to explain two people having virtually the same hallucination if there were no tangible lights. These are his
+    interpretations, recorded here as written, not findings about the sighting.'
+  origin: source_text
+  ref: doc-bb-casefile-1965-rodeo
+  pages: p. 5-9
+  verification: verified
+summary: 'On the night of 25 September 1965 (about 10 p.m. local on the card and interview letter; a typed summary says 8 p.m.)
+  a man and his wife driving north on US 80 near Rodeo, New Mexico, saw two round white lights, each about the size of
+  a dime at arm''s length, side by side, which looked first like truck lights and then to be 30-50 ft above the ground.
+  The driver sped from 50 to 80 mph and the pair held the same bearing for about two minutes, then dropped back toward the
+  rear while changing from white to light blue, and after about three minutes in all faded, one moving east, the other
+  south-east. The car windows were open and no sound was heard. The card reads Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Both witnesses are private persons and stay unnamed; their names are blacked out on the copy. The interview letter
+    uses their surname in two lines of body text, which is not repeated here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 150, September 1965 list, entry 23
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
