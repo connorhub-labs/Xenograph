@@ -2,9 +2,13 @@ id: bluebook-1953-02-04-yuma-arizona
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 83, February 1953 list, entry 13
+  document: doc-bb-1953-02-04-yuma-file-2388
+  pages: scans n000-n024
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 83, February 1953 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 92
     item: file 2388
@@ -13,51 +17,184 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-17
     item: file 2388
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2388); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2388 Yuma, Arizona
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record cards, the observer's questionnaire and typed statement, teletype and Air
+    Intelligence Information Report, Air Technical Intelligence Center summary, correspondence). The winds-aloft forms were not
+    transcribed.
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for February 1953)
-    value: '1953-02-04'
-    precision: day
+    as_written: 4 Feb 53, 4/1350 MST (4/2050Z)
+    value: 1953-02-04T13:50-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 92
-    verification: verified_ocr
-    note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n018, n021, n024
+    verification: verified
+    note: The record card gives local 1350 MST and 2050 GMT; the teletype gives 1350 to 1355 MST.
+  duration:
+    as_written: 5 min.
+    value: 5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n018, n021
+    verification: verified
 location:
-  as_written: Yuma, Arizona
+  as_written: Yuma County Airport, Yuma, Arizona
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 83, February 1953 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  note: The record cards say Yuma City, Ariz. The observer stood on the south side of the airport terminal building (elevation
+    given as 199 ft); theodolite coordinates given as 32 deg 40 min N, 114 deg 36 min W.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n007, n020, n021
+    verification: verified
+    note: One observer; the report says there were no other witnesses.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 February 1953 at Yuma, Arizona, Blue Book file 2388.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - official
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n002, n018
+    verification: verified
+  shape:
+  - term: oval
+    as_written: almost round, ... slightly oblong
+    detail: The observer's statement says almost round; the record cards and the summary say oblong. Each had a thin white mist
+      edging it.
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n003, n008, n011
+    verification: verified
+  light:
+  - color: white
+    as_written: solid, dull, pure white color, with a thin white mist completely edging each object
+    detail: The questionnaire adds no reflection and a dull rather than bright appearance; the report says no glimmer or reflection
+      from the sun.
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n002, n008, n020
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: appeared to be ascending straight up, then levelled off
+    detail: The first object was first seen at 157 deg azimuth, 53 deg elevation, going upward and curving west.
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n008, n011, n020
+    verification: verified
+  - term: formation
+    as_written: They tvl in formation, obj no 2 low and behind
+    detail: About 20 to 30 seconds after the first, a second object joined it; the second crossed above and below the first's
+      path three or four times in smooth sweeping turns, left the theodolite field twice and returned.
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n002, n008, n020, n021
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: lost momentarily when they passed near the sun; reappeared on the edge of the sun
+    detail: Both finally vanished together at 204.1 deg azimuth, 29.1 deg elevation, as cirrus cloud covered the field.
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n008, n020
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n002
+    verification: verified
+  size:
+    as_written: one minute of arc in size of theodolite field
+    value: apparent size about one minute of arc
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n003, n008
+    verification: verified
+    note: An angular size seen in the 32-power theodolite; the observer gave no distance.
+sensors:
+- kind: other
+  status: known
+  detail: Seen through a 32-power weather-station theodolite; no radar, photograph or physical evidence reported.
+  refs:
+  - ref: doc-bb-1953-02-04-yuma-file-2388
+    pages: n008, n021
+    verification: verified
+details:
+- text: The observer, a meteorological aid with the U.S. Weather Bureau with about ten years of balloon tracking and a private
+    pilot's licence, was following a pilot balloon (about 6,000 ft above sea level) with a theodolite, looked away for a few
+    seconds, and found the balloon out of the field; the objects were then in the field. He did not find the balloon.
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  pages: n008, n020
+  verification: verified
+- text: The observer wrote that the objects moved very fast, much faster than any balloon he had followed, and against the
+    winds aloft, which were from the west; surface wind from the north. He could not estimate distance or speed, said they
+    seemed high in the sky, and wrote that he was certain of what he saw.
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  pages: n007, n020
+  verification: verified
+- text: 'In answer to the questionnaire''s last question the observer wrote that the objects were either piloted or remote
+    controlled (his opinion, in his words; the line is faint on the copy).'
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  pages: n006
+  verification: verified
+- text: 'Weather as reported: clear sky at the start, cirrus at about 25,000 ft in the direction where the objects were lost
+    (south-west); dry and warm. Jet planes were in the vicinity and the observer said he was aware of them but they were
+    not in his immediate field of vision.'
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  pages: n006, n020, n021
+  verification: verified
+- text: He telephoned the base at the airport and then reported to Security Control at Los Angeles Air Traffic Control. The
+    base teletype went to Air Force headquarters, the Air Technical Intelligence Center and two air defense commands; the
+    Center wrote on 17 February 1953 asking him to complete a technical information sheet, which the base forwarded on 27
+    February.
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  pages: n019, n020, n022, n023
+  verification: verified
+- text: The Air Technical Intelligence Center's summary states that the objects could not have been balloons because they
+    moved against the wind, that the observer was aware of the planes and could not have confused them, that astronomical
+    activity must be ruled out because of the manoeuvres and time of day, and that the Center had not found an answer. Its
+    conclusion line reads "Unknown", and the record card has the Unknown box checked. This is the Air Force's own wording,
+    kept in the analysis record.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1953-02-04-yuma-file-2388
+  pages: n011, n018
+  verification: verified
+summary: 'At 1350 MST on 4 February 1953 a Weather Bureau meteorological aid at Yuma County Airport, Arizona, following a
+  balloon through a theodolite, saw two dull white, almost round or oblong objects, each edged with a thin white mist, each
+  about one minute of arc across, crossing from the south-south-east (157 deg, 53 deg elevation) toward the south-south-west
+  (204 deg, 29 deg elevation) over about five minutes. The second repeatedly crossed the first''s path; they passed near the
+  sun and were lost in cirrus cloud. He reported no sound and no other witness. The Air Force record card lists the conclusion
+  as Unknown.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name, address and telephone number are blacked out on the copy; he is a private person and stays unnamed.
+    His age is given on the questionnaire as 27.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 83, February 1953 list, entry 13
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

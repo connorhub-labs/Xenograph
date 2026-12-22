@@ -2,9 +2,13 @@ id: bluebook-1953-02-24-sherman-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 28
+  document: doc-bb-1953-02-24-sherman-file-2441
+  pages: T1206 roll 17, frames 1118-1121
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 84, February 1953 list, entry 28
+    note: Blue Book's case listing, observer column a named private observer.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 93
     item: file 2441
@@ -13,50 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-17
     item: file 2441
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 2441); the Perrin report pages are frames 1118-1121. The Blue Book letter of 26 March
+      1953 that mentions a Sherman, Texas, sighting confirms the case.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2441 Sherman, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Report pages read on the microfilm frames (statement, numbered report page, sketch page, wife's account). The record card and first page of the report were not found, so the evaluation is not seen on the file itself.
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for February 1953)
-    value: '1953-02-24'
-    precision: day
+    as_written: approximately 1940 hours, 24 February 1953 (husband); 1943 hours CST (report page 2); about twenty minutes to 8 p.m. (wife); approx. 1947 (sketch page)
+    value: 1953-02-24T19:43-06:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1118, 1119, 1120, 1121
+    verification: verified
+    note: The report page gives 1943 CST as the time of sighting; the pages differ by a few minutes. Candidates below.
+    candidates:
+    - value: 1953-02-24T19:40-06:00
+      origin: source_text
+      ref: doc-bb-1953-02-24-sherman-file-2441
+      pages: frame 1118
+      verification: verified
+    - value: 1953-02-24T19:43-06:00
+      origin: source_text
+      ref: doc-bb-1953-02-24-sherman-file-2441
+      pages: frame 1119
+      verification: verified
+    - value: 1953-02-24T19:47-06:00
+      origin: source_text
+      ref: doc-bb-1953-02-24-sherman-file-2441
+      pages: frame 1120
+      verification: verified
+  duration:
+    as_written: 3 to 7 seconds
+    value: 3-7 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 84, February 1953 list, entry 28
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1118, 1119, 1120
+    verification: verified
 location:
-  as_written: Sherman, Texas
+  as_written: Sherman, Texas (33 deg 38 min N, 96 deg 37 min W), at the observers' residence
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 84, February 1953 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1953-02-24-sherman-file-2441
+  note: The street address is not recorded here. Objects were about a 2 o'clock angle from the observers, altitude undetermined.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frame 1119
+    verification: verified
+    note: A husband, a chief warrant officer stationed at Perrin Air Force Base, and his wife. He saw one object; she saw two.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 February 1953 at Sherman, Texas, Blue Book file 2441.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1119, 1121
+    verification: verified
+    note: The wife saw two; the husband arrived when one had already gone and saw one.
+  shape:
+  - term: round
+    as_written: round in shape with a halo around each; the wife likened it to a soap bubble just before it leaves the pipe, slightly elongated at the top
+    detail: The husband had the impression of a slight protuberance on the top.
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1118, 1119, 1121
+    verification: verified
+  light:
+  - color: red
+    as_written: bright red, remained consistently so; halo about five times the width of the object
+    detail: Seen through a thin overcast with a ceiling of 1,400 ft; no other lights or colours, nothing resembling an exhaust.
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1118, 1119
+    verification: verified
+  motion:
+  - term: rotating_reported
+    as_written: appeared to be rotating in circles while remaining in one locality
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1118, 1119
+    verification: verified
+  - term: ascending
+    as_written: began ascending in an unestimated rate of speed while simultaneously fading away
+    detail: Each vanished like an electric light bulb switched off; one about two seconds before the other. The report says
+      both were abreast, one slightly ahead part of the time.
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frames 1118, 1119, 1121
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound of an aircraft engine at the time of the sighting or for five minutes following
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frame 1118
+    verification: verified
+  size:
+    as_written: apparent size approximately 3/16 inch at 2 1/2 feet from the eye
+    value: apparent size about 3/16 in at 2.5 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-02-24-sherman-file-2441
+    pages: frame 1120
+    verification: verified
+    note: Read from the sketch page's caption; the drawing itself was not examined in detail.
+details:
+- text: 'The report''s numbered answers: the observers had not previously seen an unidentified object and the warrant officer is
+    considered reliable; overcast at 1,400 ft, calm winds; no known meteorological or other condition to account for the sighting;
+    no fragments or photographs; the observers telephoned the base intelligence staff within the seven seconds'' observation
+    so no intercept was possible; an inquiry at Perrin Air Force Base found no planes or weather balloons known to be in
+    the area at the time.'
+  origin: source_text
+  ref: doc-bb-1953-02-24-sherman-file-2441
+  pages: frame 1119
+  verification: verified
+- text: 'A Blue Book letter of 26 March 1953 to the project''s astronomer consultant (a copy is also in another case''s scan) lists
+    "Sherman, Texas, 25 February" with a Shreveport sighting as being followed up by the standard questionnaires. It gives
+    the date as 25 February; the file pages give 24 February.'
+  origin: source_text
+  ref: doc-bb-1953-02-24-sherman-file-2441
+  pages: frame 1122
+  verification: verified
+summary: 'At about 1943 CST on 24 February 1953 a warrant officer from Perrin Air Force Base and his wife, leaving home in
+  Sherman, Texas, saw bright red round objects with a red halo, about five times the object''s width, through a thin overcast
+  (ceiling 1,400 ft). She saw two, one higher than the other, both seeming to climb; he saw one, which rotated slowly in small
+  circles, climbed slowly and vanished like a switched-off bulb. The second went about two seconds later. The sighting
+  lasted 3 to 7 seconds; there was no sound. Perrin reported no planes or balloons known in the area. The case''s evaluation
+  was not seen: the file''s record card was not found.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The names, rank line and address are blacked out on the copy; the couple stay unnamed (a warrant officer and his wife).
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 28
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the microfilm frames on 2026-12-22

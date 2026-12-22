@@ -2,9 +2,13 @@ id: bluebook-1953-03-21-elmire-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 87, March 1953 list, entry 3
+  document: doc-bb-1953-03-21-elmira-file-2511
+  pages: scans n000-n004
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 87, March 1953 list, entry 3
+    note: Blue Book's case listing (spelled Elmire), observer column 4 GOC Observers.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 96
     item: file 2511
@@ -13,50 +17,132 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2511
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2511); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2511 Elmira, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype report, Air Intelligence Information Report, Air Technical Intelligence Center message).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for March 1953)
-    value: '1953-03-21'
-    precision: day
+    as_written: 21 March 53 21/2005Z; 1505 EST
+    value: 1953-03-21T15:05-05:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 87, March 1953 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-03-21-elmira-file-2511
+    pages: n000, n002, n003
+    verification: verified
+    note: The squadron report says a ground observer post telephoned the station at about 1510 EST.
+  duration:
+    as_written: only several seconds
+    value: a few seconds
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-21-elmira-file-2511
+    pages: n000, n002, n003
+    verification: verified
 location:
-  as_written: Elmire, New York
+  as_written: Elmira, New York (Ground Observer Corps post at grid PN 0408)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 87, March 1953 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1953-03-21-elmira-file-2511
+  note: The listing spells the place Elmire; the file spells it Elmira. The objects were reported directly overhead.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    note: The case listing's observer column gives four Ground Observer Corps observers; the case file names two observers
+      at one post. Nothing is picked.
+    candidates:
+    - value: 4
+      origin: source_text
+      ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 87, March 1953 list, entry 3
+      verification: verified_ocr
+    - value: 2
+      origin: source_text
+      ref: doc-bb-1953-03-21-elmira-file-2511
+      pages: n002, n003, n004
+      verification: verified
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 21 March 1953 at Elmire, New York, Blue Book file 2511.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-21-elmira-file-2511
+    pages: n000, n002, n003
+    verification: verified
+  shape:
+  - term: disc
+    as_written: disc type objects
+    origin: source_text
+    ref: doc-bb-1953-03-21-elmira-file-2511
+    pages: n000, n002, n003
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moved rather fast toward north at a very high altitude
+    detail: No special formation other than being close together; directly overhead, seen with binoculars for several seconds.
+    origin: source_text
+    ref: doc-bb-1953-03-21-elmira-file-2511
+    pages: n002, n003
+    verification: verified
+sensors:
+- kind: radar
+  status: not_stated
+  detail: The squadron report says the objects were not picked up on radar at its site at any time.
+  refs:
+  - ref: doc-bb-1953-03-21-elmira-file-2511
+    pages: n003
+    verification: verified
+details:
+- text: The two observers at the Ground Observer Corps post telephoned the squadron's filter station, which wired the report
+    to Air Force headquarters, the Air Technical Intelligence Center and air defense commands (teletype received 23-24 March
+    1953; a handwritten note says to have a clerk ask for the report form). They saw it through binoculars. Weather was clear,
+    winds from the south (180 deg) at 10 knots.
+  origin: source_text
+  ref: doc-bb-1953-03-21-elmira-file-2511
+  pages: n001, n002, n003
+  verification: verified
+- text: Fighters in the general vicinity were ordered to investigate and, after orbiting the area for about 20 minutes, sighted
+    no unknown object (the report form says two planes were sent and "found no joy"). The squadron says the observers did
+    not report noticing those planes, that no planes were known to be in the area at the time of sighting, and that the
+    jets therefore could not have caused the report.
+  origin: source_text
+  ref: doc-bb-1953-03-21-elmira-file-2511
+  pages: n002, n003
+  verification: verified
+- text: 'The intelligence officer wrote that the authenticity of the report is unknown because the observation lasted only
+    several seconds. An unsigned handwritten note on the form suggests the possibility of balloons carried with the wind, or
+    paper (the writing is faint and the rest of the line cannot be read with certainty). The form''s evaluation box reads
+    Unknown; the record card reads Unidentified.'
+  as_written: UNKNOWN
+  origin: source_text
+  ref: doc-bb-1953-03-21-elmira-file-2511
+  pages: n000, n003
+  verification: verified
+- text: On 25 March 1953 the Air Technical Intelligence Center asked the squadron for a Form 112 with attention to whether
+    winds aloft were from 180 degrees, whether the observers noticed the jets sent to investigate, and whether jet planes
+    could have caused the report.
+  origin: source_text
+  ref: doc-bb-1953-03-21-elmira-file-2511
+  pages: n004
+  verification: verified
+summary: 'At 1505 EST on 21 March 1953 two Ground Observer Corps observers at a post in Elmira, New York, looking through binoculars,
+  saw six disc-type objects close together, directly overhead at very high altitude, moving fairly fast toward the north for
+  only several seconds. Weather was clear, winds from the south at 10 knots. Fighters sent to the area orbited about 20 minutes
+  and sighted nothing; the objects were not on radar. The record card lists Unidentified and the report form Unknown, and
+  a handwritten note on the form suggests balloons or paper carried by the wind.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The report names the two civilian volunteer observers; they stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: 4 GOC Observers.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 87, March 1953 list, entry 3
-  verification: verified_ocr
-  as_written: 4 GOC Observers
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
