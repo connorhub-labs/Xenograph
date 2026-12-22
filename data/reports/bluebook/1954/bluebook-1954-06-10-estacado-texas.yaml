@@ -2,9 +2,13 @@ id: bluebook-1954-06-10-estacado-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 104, June 1954 list, entry 19
+  document: doc-bb-1954-06-10-estacado-case-file-3042
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 104, June 1954 list, entry 19
+    note: 'Blue Book''s own case listing: evaluation Unidentified.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 112
     item: file 3042
@@ -13,50 +17,146 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3042
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3042 Estacado, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
   note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+category: aerial
 observed:
   start:
-    as_written: 10 (under the heading for June 1954)
-    value: '1954-06-10'
-    precision: day
+    as_written: 2109 CST (N); GMT 11/0309Z
+    value: 1954-06-10T21:09-06:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 104, June 1954 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 1, p. 3
+    verification: verified
+    note: Central standard time from the card GMT group.
+  duration:
+    as_written: 30 Seconds
+    value: 30 s
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 1, p. 4
+    verification: verified
 location:
-  as_written: Estacado, Texas
+  as_written: Estacado, Texas (WAC chart Estacado Plain)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 104, June 1954 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1954-06-10-estacado-case-file-3042
+  note: Observed from a plane on a west-to-east heading near Estacado; the message gives the WAC chart name.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 4
+    verification: verified
+    note: The message says "we" and "our"; the number of crew is not given on the pages read.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 10 June 1954 at Estacado, Texas, Blue Book file 3042.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At 2109 on 10 June 1954 the crew of a military plane from Reese AFB, Texas, flying west to east near Estacado saw
+  one white light come down from a very high altitude 45 degrees above them and reach very near the ground in about 30 seconds
+  at an estimated 500-600 knots, then slow abruptly, circle to the left in two full turns, blink and go out. The teletype
+  is partly illegible on its second page and ends mid-sentence. Blue Book listed it as unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: No crew member is named on the pages read.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 104, June 1954 list, entry 19
+- text: Estimated speed 500 to 600 "K" (the unit is as typed on the message).
+  as_written: 500 TO 600 K
+  origin: source_text
+  ref: doc-bb-1954-06-10-estacado-case-file-3042
+  pages: p. 1, p. 4
+  verification: verified
+- text: The light first appeared under the plane's left wing; the crew circled and kept it in view at all times. The message
+    gives the observation as air-visual from a plane of a flying training wing at Reese AFB, Texas.
+  origin: source_text
+  ref: doc-bb-1954-06-10-estacado-case-file-3042
+  pages: p. 4
+  verification: verified
+- text: The message is marked as a corrected copy of one sent earlier. A hand note on the routing page says a form 112 on
+    this report is on file in the ATIC repository under a number read as 184593.
+  origin: source_text
+  ref: doc-bb-1954-06-10-estacado-case-file-3042
+  pages: p. 2, p. 4
   verification: verified_ocr
-  as_written: Military
+- text: The record card is marked "UNIDENTIFIED" under Other and in the comments.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1954-06-10-estacado-case-file-3042
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: white light
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: white
+    as_written: white light
+    detail: Started to blink, then went out.
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 4
+    verification: verified
+  - behavior: flashing
+    as_written: light started to blink then went out
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: descending
+    as_written: coming down from an extremely high altitude 45 degrees above us
+    detail: Travelling west to east; in about 30 seconds it was under the plane, very near the ground.
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 4
+    verification: verified
+  - term: course_change_reported
+    as_written: slowed down abruptly circling to left making 2 360 degrees turns
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound
+    detail: 'Faint pencilled line, partly unreadable: "no sound as light began to ... toward the ground, it disappeared".'
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 3
+    verification: verified_ocr
+  altitude:
+    as_written: very near the ground, 100 FT ESTIMATION
+    value: about 100 ft at closest
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-10-estacado-case-file-3042
+    pages: p. 4
+    verification: verified
+    note: Estimated from the plane; it was first seen coming down from a very high altitude.

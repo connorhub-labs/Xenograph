@@ -2,9 +2,13 @@ id: bluebook-1954-06-08-texarkana-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 104, June 1954 list, entry 14
+  document: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 104, June 1954 list, entry 14
+    note: 'Blue Book''s own case listing: evaluation Unidentified.'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 112
     item: file 3037
@@ -13,46 +17,177 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3037
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (by file number in the 1976 index); read through the archive.org copy.
   note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for June 1954)
-    value: '1954-06-08'
-    precision: day
+    as_written: 'Local 0100; GMT 08/0700Z (card); statement: explosion at 2:36 A.M., object about two minutes before'
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    candidates:
+    - as_written: Local 0100, 8 June 1954
+      value: 1954-06-08T01:00-06:00
+      origin: source_text
+      ref: doc-bb-1954-06-08-texarkana-case-file-3037
+      pages: p. 1, p. 3
+      verification: verified
+      note: Record card and the arsenal extract of 11 June give 0100.
+    - as_written: about two minutes before the 2:36 A.M. explosion (checked the clock at 2:37 A.M.)
+      value: 1954-06-08T02:34-06:00
+      origin: computed
+      ref: doc-bb-1954-06-08-texarkana-case-file-3037
+      pages: p. 3, p. 5
+      verification: verified
+      note: Computed from the witness's own statement; he says he got up about 1:00 A.M. to take the children to the cellar.
+    note: Central time (standard) assumed from the card GMT group.
+  duration:
+    as_written: 2 Minutes
+    value: 2 min
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 104, June 1954 list, entry 14
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1
+    verification: verified
 location:
-  as_written: Texarkana, Texas
+  as_written: Texarkana, Texas (Red River Arsenal); the witness lived at Hooks, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 104, June 1954 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  note: Card gives Red River Arsenal, Texarkana; the extract and statement place the witness at his home in Hooks, Texas,
+    with the arsenal to the south-west.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one man (his wife saw only the light)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 3, p. 6
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 June 1954 at Texarkana, Texas, Blue Book file 3037.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On 8 June 1954 a civilian arsenal employee at Hooks, Texas, saw one bright golden-yellow round object about the size
+  of a wash tub, at an estimated 5,000-10,000 ft, come down from the north-east over his house toward the south-west with
+  a peculiar sound, for about two minutes. About two minutes later he heard an explosion toward Red River Arsenal, where fragmentation
+  cluster bombs had blown up at 0236. The card gives 0100; his statement puts the sighting about 0234. Blue Book listed it
+  as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness's name is blacked out on most pages and appears on the statement signature; he is a private person and
+    stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 104, June 1954 list, entry 14
-  verification: verified_ocr
+- text: The witness was an employee of the arsenal's General Supply Division, described by the arsenal's military intelligence
+    officer as reliable; he phoned the arsenal about 8:45 A.M. and gave a signed question-and-answer statement the same day.
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 3, p. 4, p. 5
+  verification: verified
+- text: He said he was watching a dark cloud in the north-east with lightning flashes when the light showed through below
+    the cloud; he had seen two comets fall and said this object had no comet-like tail and made a noise they had not.
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 5
+  verification: verified
+- text: 'Weather in his statement: cloudy overhead, a heavy dark cloud in the north-east that had passed north, with some
+    rain. The arsenal extract says a minor electrical storm was in progress.'
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 3, p. 6
+  verification: verified
+- text: 'Fragmentation cluster bombs exploded in an earthen revetment in a restricted ammunition area of Red River Arsenal
+    at 0236 on 8 June: two blasts in quick succession, sparks rising about 150 ft, a large hole, debris over about 500 yards
+    and small fires; a patrol-car driver 250 yards away was not harmed.'
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 3, p. 4
+  verification: verified
+- text: As of 9 June no cause of the explosion had been determined; the arsenal commander's opinion, as relayed, was that
+    a minor electrical storm might be blamed; a preliminary examination found no sign of sabotage.
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 3
+  verification: verified
+- text: The Fourth Army G-2 letter of 28 June 1954 forwarded extracts to the Air Materiel Command and drew attention to a
+    possible relation between the descending object and the explosion at about the same moment.
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 2
+  verification: verified
+- text: The witness told a co-worker who rode with him, a supervisor and a dispatcher; two of them thought the explosion was
+    lightning, one that war had begun. He says his wife saw only the light and was frightened by it and the explosion.
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 6
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" under Other and in the comments.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1954-06-08-texarkana-case-file-3037
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular object about the size of a wash tub
+    detail: 'Statement: between a No. 1 and a No. 2 washtub.'
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  light:
+  - color: golden
+    as_written: bright golden yellow
+    detail: First taken for a star; no tail following ("a blackout behind it").
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  motion:
+  - term: descending
+    as_written: moving downward at a rapid rate of speed from the NE to the SW
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1, p. 3
+    verification: verified
+  - term: passing_over_observer_reported
+    as_written: passed directly over my house
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 5
+    verification: verified
+  sound:
+  - term: other
+    as_written: peculiar sound
+    detail: 'Statement p. 6: like sky rockets going up, "Shh-hh", but more prominent with more buzz.'
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  altitude:
+    as_written: 5 - 10,000 ft
+    value: 5,000-10,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-06-08-texarkana-case-file-3037
+    pages: p. 1, p. 3
+    verification: verified
+    note: 'Statement: first sighted at 8 or 10 thousand feet, not more than 5 or 10,000 ft overhead. Estimate from the ground.'
