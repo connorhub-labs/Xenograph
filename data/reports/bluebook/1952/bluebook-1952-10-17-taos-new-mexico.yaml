@@ -2,9 +2,13 @@ id: bluebook-1952-10-17-taos-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 4
+  document: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n0-n9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2171
@@ -13,50 +17,188 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2171
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2171; a statement from it is at frame 44); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2171 Taos, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for October 1952)
-    value: '1952-10-17'
-    precision: day
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    candidates:
+    - value: 2115 MST
+      as_written: 17/2115 MST
+      origin: source_text
+      ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+      pages: n0 (record card)
+      verification: verified
+    - value: 2110 MST
+      as_written: 2110 MST, 17 October 1952
+      origin: source_text
+      ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+      pages: n5, n7 (Taos observer)
+      verification: verified
+    note: The Albuquerque observers' times in the same file are 2110-2115 (AF Form 112 part I) and about 2115 (n6, n9).
+    verification: verified
+    pages: n0 (record card); n5, n7 (Taos observer)
+  duration:
+    as_written: 2 or 3 seconds
+    value: 2-3 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n0, n5, n7
+    verification: verified
 location:
-  as_written: Taos, New Mexico
+  as_written: ten miles south of Taos, New Mexico, on highway 85
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  note: 'The same file also holds three observers at a stadium in Albuquerque (35 N, 106 35 W), who saw a similar object at
+    about 2115. (Pages: n5, n7.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: four officers
+    value: 4
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n4
+    verification: verified
+    note: One officer on the road south of Taos and three at an Albuquerque stadium; the Taos record is the one at Taos.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 October 1952 at Taos, New Mexico, Blue Book file
-  2171. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: At 2110 or 2115 MST on 17 October 1952 an Air Force major driving ten miles south of Taos, New Mexico, saw one round,
+  bright blue object about the size of a volley ball move north to north-east at about 45 degrees for 2-3 seconds and disappear
+  suddenly; he estimated about 2,500 mph. Three other officers at a football stadium in Albuquerque saw a bluish-green, meteor-like
+  object travel south-west to north-east and burn out. The base report says it could be a meteor and notes many other observers;
+  the record card is marked Unknown.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The four officers are named on the copy; they stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 4
-  verification: verified_ocr
+- text: Part I of the 34th Air Division report says four Kirtland AFB officers (a major and three lieutenants) sighted an
+    unusual aerial object north of Albuquerque from different places between 2110 and 2115 MST; the major's sighting was made
+    about 10 miles south of Taos, with the object appearing about 25 miles north-east of him at about 18,000 ft MSL. The other
+    three were watching the half-time at the local football stadium.
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n4
+  verification: verified
+- text: The Taos observer's sworn statement (21 October) says he was driving into Taos, saw a large blue object about the
+    size of a volley ball high in the sky, travelling north to north-east at about 45 degrees, and estimated about 2,500 mph
+    at about 10,000 ft above the ground for 2 or 3 seconds.
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n7
+  verification: verified
+- text: In the three Albuquerque statements the object was a large meteor-like bright blue or blue-green object, in view for
+    about 1-3 seconds, that appeared to burn itself out instead of falling from sight; one estimated over 2,000 mph at 30,000
+    ft.
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n1, n8, n9
+  verification: verified
+  note: n1 and n8 read at contact-sheet size; n9 read in full.
+- text: 'Comments in the 34th Air Division reports (IR-20-52 W): the preparing officer (assistant intelligence officer) wrote
+    that it was believed it could be a meteor; the approving officer (director of intelligence) wrote that after investigation
+    it could be accounted for by a meteor, that it was seen by many people not included in the report, and that local newspapers
+    carried many reports before the investigation began.'
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n5, n6
+  verification: verified
+  note: These are the base officers' statements, attributed; the record card's conclusions box is marked Unknown.
+- text: The observer's reliability was rated excellent for each observer; visibility unlimited; winds negative.
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n5, n6
+  verification: verified
+- text: The record card's conclusions box is marked Unknown.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+  pages: n0
+  verification: verified
+features:
+  object_count:
+    as_written: One
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n0, n5
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round
+    detail: 'Taos: about the size of a volley ball. Albuquerque: small, round.'
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n5, n6
+    verification: verified
+  light:
+  - color: blue
+    as_written: bright blue
+    detail: The Albuquerque observers described it as bluish-green (n6) and one saw a bright flash at the end (n1, read at
+      contact-sheet size).
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n0, n5, n7
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moved in straight line at speed of 2500 mph
+    detail: From north to north-east at about a 45 degree angle; the observer estimated about 2,500 mph. The Albuquerque observers
+      saw it travel south-west to north-east on a near vertical course and appear to burn itself out.
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n0, n5, n7
+    verification: verified
+  - term: departure_reported
+    as_written: Suddenly
+    detail: Disappeared suddenly (Taos); appeared to burn itself out (Albuquerque).
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n5, n6
+    verification: verified
+  altitude:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    candidates:
+    - value: about 10,000 ft above the ground
+      as_written: approximately 10,000 feet above the ground
+      origin: source_text
+      ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+      pages: n7
+      verification: verified
+    - value: about 18,000 ft MSL
+      as_written: approximately eighteen thousand (18,000) feet MSL
+      origin: source_text
+      ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+      pages: n4
+      verification: verified
+    note: The two figures use different baselines (above the ground, and mean sea level) and are not directly comparable.
+    verification: verified
+    pages: n7; n4
+  size:
+    as_written: about the size of a volley ball
+    value: apparent size of a volley ball
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-taos-new-mexico-file-2171
+    pages: n5, n7
+    verification: verified
+    note: An apparent size as seen from the ground, not a measured one.

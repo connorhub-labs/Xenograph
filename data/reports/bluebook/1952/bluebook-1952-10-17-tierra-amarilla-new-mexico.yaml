@@ -2,9 +2,13 @@ id: bluebook-1952-10-17-tierra-amarilla-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 6
+  document: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n14, n15, n1-n6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2173
@@ -13,50 +17,137 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2173
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 2173, frames 52-60); only the questionnaire was found; read through the archive.org
+      copy of the Killeen item and the NARA frames.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2173 Tierra Amarilla, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for October 1952)
-    value: '1952-10-17'
-    precision: day
+    as_written: 23 hrs (P.M.), Mountain Standard; handwritten (18/0600 Z)
+    value: 1952-10-17T23:00-07:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    pages: n14 (NARA frame 52)
+    verification: verified
+    note: The hour reads 23; the minutes are not clearly legible. The observer marked the time as fairly certain. The handwritten
+      GMT note 18/0600Z fits 2300 MST.
+  duration:
+    as_written: about 3 to 4 seconds (handwriting only partly legible)
+    value: 3-4 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    pages: n2
+    verification: verified
+    note: Read as '3 to 4 seconds'; the first figure is not certain.
 location:
-  as_written: Tierra Amarilla, New Mexico
+  as_written: near Tierra Amarilla, New Mexico
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  note: 'The observer was outdoors in open countryside. (Pages: n14.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: one questionnaire
+    value: 1
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    pages: n14-n15, n1-n6
+    verification: verified
+    note: Only one observer's questionnaire is in the file; the observer's occupation is not given.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 17 October 1952 at Tierra Amarilla, New Mexico, Blue
-  Book file 2173. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - not_stated
+summary: At about 2300 MST on 17 October 1952 an observer walking north in open country near Tierra Amarilla, New Mexico,
+  looking at the stars, saw an object pass through more than the normal field of view in about 3-4 seconds and vanish suddenly;
+  he held it at arm's length in size, heard nothing, and wrote that his first thought was a missile and that he had never
+  seen anything like it. Only his questionnaire survives in the file as read; no record card or Air Force report was found
+  for this case.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer's name, address and job are blank on the questionnaire.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 6
-  verification: verified_ocr
-  as_written: Military
+- text: The observer looked up at the stars while walking north, 'going down to check' the guards at a gate (handwriting only
+    partly legible), and did not stop.
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n15
+  verification: verified
+- text: 'The object answered no to any change of direction, size, colour or brightness, to flicker, smoke or breaking up;
+    whether it changed speed: don''t know. Whether it looked solid or transparent: a handwritten remark (partly legible) likens
+    it to a vapor trail.'
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n2
+  verification: verified
+  note: Handwriting partly illegible.
+- text: On the questionnaire the observer wrote that he had never seen anything like it, and, as his first thought, that it
+    was a missile (handwriting, read with some uncertainty).
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n5
+  verification: verified
+- text: The sketch pages (22-25) were left blank except a handwritten line saying it went through more than the normal angle
+    of vision.
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n4
+  verification: verified
+- text: No Air Force evaluation was found in the pages checked. The Air Force case listing carries the case as Unidentified.
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n14
+  verification: verified
+- text: A letter of 2 February 1953 from an ATIC captain to the Institute of Meteorites, University of New Mexico, follows
+    these pages on the microfilm roll. It reports that a sighting of 17 October 1952 'in the Albuquerque area', first taken
+    as a visual sighting tracked by radar, did not match the radar in time or direction, and says the radar return appeared
+    to be interference and the visual object 'a regular meteor'. The letter names no place besides Albuquerque; it is not
+    shown to concern this case.
+  origin: source_text
+  ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  pages: n7 of 1952-10-9169230-KILLEENTEX (NARA roll 16 frame 60)
+  verification: verified
+  note: Quoted briefly; the author's view, not a finding about this report.
+features:
+  object_count:
+    status: not_stated
+    note: Question 17 (more than one object) was left blank.
+  motion:
+  - term: fast_steady
+    as_written: went through more than normal angle of vision
+    detail: The observer, walking north and looking north, wrote that it went through more than the normal angle of vision;
+      the object did not change direction, size, colour or brightness and disappeared suddenly.
+    origin: source_text
+    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    pages: n4, n3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    pages: n2
+    verification: verified
+  size:
+    as_written: At arm's length (nothing circled)
+    value: not stated
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    pages: n3
+    verification: verified
+    note: 'Question 19: the observer wrote ''at arm''s length'' beside the list; no object was circled and no distance, height
+      or speed was given.'

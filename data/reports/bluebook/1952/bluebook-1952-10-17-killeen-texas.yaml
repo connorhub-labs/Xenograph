@@ -2,9 +2,13 @@ id: bluebook-1952-10-17-killeen-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 5
+  document: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n0, n8-n13
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2172
@@ -13,58 +17,180 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2172
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll group (file 2172, roll 16 frames 46-51); read through the archive.org copy and the
+      NARA frames.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2172 Killeen, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the document record for which pages.
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for October 1952)
-    value: '1952-10-17'
-    precision: day
+    as_written: 2215 CST
+    value: 1952-10-17T22:15-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n0, n10, n13
+    verification: verified
+    note: 'Card: local 17/2215 CST, GMT 18/0415Z. The statement says approximately 10:15 P.M.'
+  duration:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    candidates:
+    - value: about 5 s
+      as_written: approximately five seconds
+      origin: source_text
+      ref: doc-bb-1952-10-17-killeen-texas-file-2172
+      pages: n10 item 2; n13
+      verification: verified
+    - as_written: thought it was a longer period of time
+      origin: source_text
+      ref: doc-bb-1952-10-17-killeen-texas-file-2172
+      pages: n10 item 2
+      verification: verified
+      note: The second observer's estimate is not given in numbers.
+    note: The record card gives 5 sec.
+    verification: verified
+    pages: n10 item 2; n13; n10 item 2
 location:
-  as_written: Killeen, Texas
+  as_written: the yard of the Methodist parsonage, Killeen, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  note: '(Pages: n10, n13.)'
 witnesses:
   count:
-    as_written: Multiple
+    as_written: 2 Civilian men
     value: 2
-    precision: lower_bound
+    precision: exact
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 5
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n0, n10
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 October 1952 at Killeen, Texas, Blue Book file 2172.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 2215 CST on 17 October 1952 two Methodist clergymen standing in their yard in Killeen, Texas, saw a group
+  of about ten round, not well defined lights or blobs in a straight line move rapidly north to south, veering south-east,
+  in about 5 seconds across 100-plus degrees of sky. One saw separate objects holding formation, the other a rectangular streak;
+  the light looked reflected, with no sound or trail; they faded out suddenly. Their estimates of the length of the sighting
+  differ. Local checks found no other observers. The card is marked Unknown.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Both observers are named on the copy (blacked out) and stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 5
-  verification: verified_ocr
-  as_written: Multiple
+- text: The two observers were the pastor and the assistant pastor of a Methodist church; they stood in the yard of the house
+    they shared. Both said the objects could not have been planes; neither had experience in aviation.
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n10, n13
+  verification: verified
+- text: One observer's statement (21 October 1952) says his first impression was a group of ducks in flight, but the movement
+    was far too rapid and there was no sound, and he judged the city lights too weak to light objects at that height.
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n13
+  verification: verified
+  note: Page 1 of the statement only; the end is not on the scan.
+- text: A check with local authorities found no corroborating observation and no known use of spotlights or searchlights in
+    the city; no planes were reported nearby.
+  as_written: failed to reveal corroborating observations
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n10
+  verification: verified
+- text: Both observers agreed that the light seemed reflected from the objects rather than emitted; they did not glow and
+    left no exhaust trail or visible means of drive.
+  as_written: appeared as reflected light
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n10
+  verification: verified
+- text: The Gray AFB teletype of 21 October says signed statements could not be obtained before 21 or 22 October because the
+    observers were out of town.
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n8
+  verification: verified
+- text: The Gray AFB intelligence officer wrote, in the AF Form 112, that his headquarters was not qualified to evaluate the
+    report; that the observers' profession and letters show them mature and of unquestionable integrity, so the report was
+    the result of 'an illusion or phenomenon rather than imagination'; and that in a city of about 15,000 and nearby Fort
+    Hood (about 20,000 personnel) no further reports came in.
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n9
+  verification: verified
+  note: An attributed Air Force officer's comment, quoted briefly.
+- text: The record card's conclusions box is marked Unknown.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-17-killeen-texas-file-2172
+  pages: n0
+  verification: verified
+features:
+  object_count:
+    as_written: approx ten
+    value: 10
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n0, n13
+    verification: verified
+    note: One observer saw separate objects holding formation; the other saw a rectangular streak (n10).
+  shape:
+  - term: round
+    as_written: approximately ten round, not well defined, spots or blobs of light
+    detail: The other observer saw it as an elongated rectangle of light (Air Force report, n10).
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n13
+    verification: verified
+  motion:
+  - term: formation
+    as_written: single straight line
+    detail: Single equidistant line; one said it bobbed as in rough air.
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n0, n10, n13
+    verification: verified
+  - term: fast_steady
+    as_written: moving at jet like speed
+    detail: North to south, veering south-east; in sight about 5 seconds through an arc of a little over 100 degrees.
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n10, n13
+    verification: verified
+  - term: departure_reported
+    as_written: turned off rather than disappear
+    detail: They faded out suddenly; the card says they disappeared by suddenly going out.
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n0, n10, n13
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: soundless
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n10, n13
+    verification: verified
+  altitude:
+    as_written: about one thousand (1000) feet
+    value: about 1,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-17-killeen-texas-file-2172
+    pages: n10
+    verification: verified
+    note: An estimate from questioning, with no experience of aviation; observed at 50-60 degrees above the horizon.
