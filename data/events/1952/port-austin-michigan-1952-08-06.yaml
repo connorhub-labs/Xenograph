@@ -1,0 +1,218 @@
+id: evt-port-austin-michigan-1952-08-06
+record_type: event
+event_kind: encounter
+title: Port Austin, Michigan, radar returns, 6 August 1952
+category: uap
+region: Port Austin, Michigan, and Lake Huron to the north-east
+period:
+  start: '1952-08-06'
+  end: '1952-08-06'
+  note: Times are disputed (conflict cf-port-austin-time); the report gives 0719Z to about 0752Z.
+description: 'The 754th Aircraft Control and Warning Squadron radar station at Port Austin, Michigan, tracked several fast
+  returns to the north-east, toward Gore Bay, Canada, on 6 August 1952. Three station personnel watched them; the Air Force
+  report gives estimated speeds above 1200 knots and a height above 30,000 feet. No intercept was made and no visual sighting
+  was reported. The record card is marked Unknown, and Blue Book''s case listing gives UNIDENTIFIED yet also "CASE MISSING",
+  though the file is in the National Archives microfilm. The sources are thin: one official file and one UFO-research index
+  line, with no 1952 press, skeptic or academic account found so far.'
+write_up: docs/events/port-austin-michigan-1952-08-06.md
+case_types:
+  - government_release
+  - other
+duration:
+  as_written: first object 0719Z, last observation 0752 1/2 Z; five flights
+  approx_minutes: 33
+  source: bluebook-1952-08-06-port-austin-michigan
+  note: Time from first to last track in the Form 112; the five flights were seen at intervals and the file gives no duration
+    for each. The start time itself is disputed (cf-port-austin-time).
+witnesses_summary:
+  - role: military
+    count: 3
+    note: A first lieutenant senior controller, a control technician and a radar maintenance man of the 754th AC&W Squadron;
+      about two years of experience each. A maintenance shift chief also gave a statement.
+    source: bluebook-1952-08-06-port-austin-michigan
+objects_summary:
+  text: Several large radar returns, seen only on the scope, moving fast on 200 and 050 degree headings; the report says the
+    images looked like one plane about three miles by half a mile.
+  source: bluebook-1952-08-06-port-austin-michigan
+  note: No visual sighting is reported.
+explanation_families:
+  - id: not_identified
+    label: Not identified
+members:
+  reports:
+    - bluebook-1952-08-06-port-austin-michigan
+  documents:
+    - doc-bb-1952-08-06-port-austin-file-1845
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nara-t1206-roll-14
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nicap-casebook-1952-aug-dec
+  analyses:
+    - ana-bluebook-1952-08-06-port-austin-michigan-af-evaluation
+timeline:
+  - when: undated
+    start: '1952'
+    what: Blue Book's case listing gives the evaluation UNIDENTIFIED for this entry and marks it CASE MISSING.
+    records:
+      - ana-bluebook-1952-08-06-port-austin-michigan-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 6 August 1952, 0719Z
+    start: '1952-08-06T07:19:00+00:00'
+    what: 'First radar track: 024 degrees, 140 nautical miles, on a 200 degree heading. (The record card gives 1119 CST instead;
+      see the conflict on time.)'
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+  - when: 0723Z
+    start: '1952-08-06T07:23:00+00:00'
+    what: 'Second track: 025 degrees, 160 nautical miles, also on 200 degrees.'
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+  - when: 0747Z
+    start: '1952-08-06T07:47:00+00:00'
+    what: 'Third track: 046 degrees, 137 nautical miles, heading 050, followed to the 200-mile limit.'
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+  - when: 0748Z
+    start: '1952-08-06T07:48:00+00:00'
+    what: 'Fourth track: 050 degrees, 118 nautical miles, heading 050, followed to 200 miles.'
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+  - when: about 0752Z
+    start: '1952-08-06T07:52:30+00:00'
+    what: Last observation (0752 1/2Z).
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+  - when: 0754Z
+    start: '1952-08-06T07:54:00+00:00'
+    what: A Trans-Canada Airlines DC-4 (flight 9), the only air traffic given, is plotted heading north-west for Sault Ste.
+      Marie.
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+  - when: 9 August 1952
+    start: '1952-08-09'
+    what: The 754th AC&W Squadron sends the AF Form 112 and cover letter to the 30th Air Division, rated B-3.
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    sources:
+      - ref: doc-bb-1952-08-06-port-austin-file-1845
+        strength: verified_primary
+conflicts:
+  - id: cf-port-austin-time
+    record: bluebook-1952-08-06-port-austin-michigan
+    field: observed.start
+    description: Time of the first track.
+    status: open
+    candidates:
+      - value: 06/1119 CST (GMT 1719Z), record card
+        refs:
+          - doc-bb-1952-08-06-port-austin-file-1845
+      - value: 0719Z, AF Form 112 and the maintenance chief
+        refs:
+          - doc-bb-1952-08-06-port-austin-file-1845
+      - value: about 0220 EST, one statement (equals 0720Z)
+        refs:
+          - doc-bb-1952-08-06-port-austin-file-1845
+  - id: cf-port-austin-count
+    record: bluebook-1952-08-06-port-austin-michigan
+    field: features.object_count
+    description: How many objects.
+    status: open
+    candidates:
+      - value: The images appeared to be one aircraft
+        refs:
+          - doc-bb-1952-08-06-port-austin-file-1845
+      - value: Five flights were seen; four tracks are described
+        refs:
+          - doc-bb-1952-08-06-port-austin-file-1845
+  - id: cf-port-austin-listing
+    record: ana-bluebook-1952-08-06-port-austin-michigan-af-evaluation
+    field: availability
+    description: Whether the case file survives.
+    status: open
+    candidates:
+      - value: CASE MISSING (Blue Book case listing; NICAP index says missing from official files)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-casebook-1952-aug-dec
+      - value: Card, report and statements are present in the microfilm scan
+        refs:
+          - doc-bb-1952-08-06-port-austin-file-1845
+    related_analyses:
+      - ana-bluebook-1952-08-06-port-austin-michigan-af-evaluation
+open_questions:
+  - id: oq-port-austin-time
+    question: 'Which time basis is right: the card''s 1119 CST, 0719Z, or about 0220 EST?'
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    next_sources:
+      - doc-bb-1952-08-06-port-austin-file-1845
+  - id: oq-port-austin-listing
+    question: Why does the listing say CASE MISSING when the file is in the microfilm?
+    records:
+      - ana-bluebook-1952-08-06-port-austin-michigan-af-evaluation
+    next_sources:
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-port-austin-propagation
+    question: Were the weather or radar propagation, or interference, examined? The file holds a weather extract and the personnel's
+      opinion that interference was unlikely, but no ATIC discussion in the pages read.
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+    next_sources:
+      - doc-bb-1952-08-06-port-austin-file-1845
+  - id: oq-port-austin-other-radar
+    question: Did any other station (Canadian or nearby U.S.) see the returns? None is mentioned in the pages read.
+    records:
+      - bluebook-1952-08-06-port-austin-michigan
+claims_ledger:
+  - claim: Several very large objects moved at over 1200 knots near Gore Bay
+    status_as_written: Stated on the record card and in the Form 112; speeds are estimates from the scope.
+    refs:
+      - doc-bb-1952-08-06-port-austin-file-1845
+  - claim: The returns were not interference
+    status_as_written: The personnel's opinion in their statements; the maintenance chief gives his reasons.
+    refs:
+      - doc-bb-1952-08-06-port-austin-file-1845
+  - claim: The case file is missing
+    status_as_written: Stated by the Blue Book listing and the NICAP page; the file is in the microfilm scan.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-casebook-1952-aug-dec
+      - doc-bb-1952-08-06-port-austin-file-1845
+narrative_drift:
+  - topic: Status of the file
+    earliest: A record card marked Unknown with a report, statements and a weather extract (1952).
+    later: Listed CASE MISSING in Blue Book's typed listing; NICAP says the case is missing from official files.
+    refs:
+      - doc-bb-1952-08-06-port-austin-file-1845
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-casebook-1952-aug-dec
+  - topic: Time of the sighting
+    earliest: 'Card: 06/1119 CST, GMT 1719Z; report: 0719Z (August 1952).'
+    later: The listing gives no time; no later account found.
+    refs:
+      - doc-bb-1952-08-06-port-austin-file-1845
+      - doc-usaf-bb-case-listing-1947-1958
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude)
