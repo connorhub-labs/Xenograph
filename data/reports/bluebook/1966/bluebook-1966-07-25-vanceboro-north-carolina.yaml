@@ -2,9 +2,13 @@ id: bluebook-1966-07-25-vanceboro-north-carolina
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 26, July 1966 list, entry 23
+  document: doc-bb-1966-07-25-vanceboro-file-10781
+  pages: p. 1-14
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 26, July 1966 list, entry 23
+    note: Blue Book's case listing.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 385
     item: file 10781
@@ -13,50 +17,145 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-64
     item: file 10781
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, frames 150-163.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10781 Vanceboro, North Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witness's letter and questionnaire, Blue Book letter).
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for July 1966)
-    value: '1966-07-25'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 26, July 1966 list, entry 23
-    verification: verified_ocr
+    status: conflicting
+    as_written: Card "25 July 66 25/0600Z"; letter "night of July 24 ... about 2:00 A.M. on the morning of the 25th"; questionnaire
+      hour written over ("1:00" / "2:00") A.M. Eastern Standard
+    precision: approx_hour
+    origin: source_text
+    candidates:
+    - as_written: 25/0600Z (card); 0600Z is 1:00 a.m. Eastern Standard Time
+      value: 1966-07-25T01:00-05:00
+      origin: source_text
+      ref: doc-bb-1966-07-25-vanceboro-file-10781
+      pages: p. 1
+      verification: verified
+    - as_written: about 2:00 A.M. on the morning of the 25th (letter of 27 July 1966)
+      value: 1966-07-25T02:00-05:00
+      origin: source_text
+      ref: doc-bb-1966-07-25-vanceboro-file-10781
+      pages: p. 11
+      verification: verified
+    - as_written: Hour field overwritten, "1:00" and "2:00" both visible, A.M., Eastern, Standard
+      origin: source_text
+      ref: doc-bb-1966-07-25-vanceboro-file-10781
+      pages: p. 2
+      verification: verified
+  duration:
+    status: conflicting
+    as_written: 1 hour (card, questionnaire); hovered about 2 minutes (letter); visible about 10 minutes at close range
+      (margin note)
+    origin: source_text
+    candidates:
+    - as_written: 1 hour, certain, timed by wrist watch, "after actually seeing the object, not its glare"
+      value: 1 h
+      origin: source_text
+      ref: doc-bb-1966-07-25-vanceboro-file-10781
+      pages: p. 1, p. 2
+      verification: verified
+    - as_written: hovered at close range for about 2 minutes (letter); margin note on the summary page, visible for about
+        10 minutes at close range
+      origin: source_text
+      ref: doc-bb-1966-07-25-vanceboro-file-10781
+      pages: p. 9, p. 11
+      verification: verified
 location:
-  as_written: Vanceboro, North Carolina
+  as_written: On the road between Greenville and Vanceboro, North Carolina (about six miles east of Greenville)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 26, July 1966 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1966-07-25-vanceboro-file-10781
+  note: (File p. 1, p. 2, p. 10, p. 11.) The questionnaire gives Vanceboro; the writer says closest house is uncertain because the writer had not been back.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-07-25-vanceboro-file-10781
+    pages: p. 1
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 July 1966 at Vanceboro, North Carolina, Blue Book
-  file 10781. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-07-25-vanceboro-file-10781
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: disc
+    as_written: large glowing disk-shaped object; dome-shaped top; spherical with a meshy type of glow
+    detail: The letter gives about 100 feet in diameter, and the glow "like a neon light behind a mosquito net". It was
+      first noticed as a glow from a wooded area and then as a light in the rear-view mirror.
+    origin: source_text
+    ref: doc-bb-1966-07-25-vanceboro-file-10781
+    pages: p. 10, p. 11
+    verification: verified
+  light:
+  - color: orange
+    as_written: bright glowing orange-red; changed colours in a pulsating manner, from orange to red to blue to green
+    origin: source_text
+    ref: doc-bb-1966-07-25-vanceboro-file-10781
+    pages: p. 10, p. 11
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: stopped and hovered over the car; wobbled on its axis; approached to about 100 feet; rose and vanished among
+      the stars in less than 5 seconds
+    detail: The writer drove at 90 and then 120 mph for about ten miles with the glow following at constant distance, then
+      stopped in 300 to 400 feet; the object stopped about 50 feet above the road and about 100 yards behind, and the writer
+      hid under the rear of the car. The card gives the course as straight up.
+    origin: source_text
+    ref: doc-bb-1966-07-25-vanceboro-file-10781
+    pages: p. 1, p. 9, p. 10, p. 11
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: absolutely no sound; no heat, no sound whatsoever
+    origin: source_text
+    ref: doc-bb-1966-07-25-vanceboro-file-10781
+    pages: p. 9, p. 11
+    verification: verified
+details:
+- text: 'Air Force evaluation as stated on the record card: conclusion "Unidentified", with a handwritten initial, photos No,
+    physical evidence No.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-07-25-vanceboro-file-10781
+  pages: p. 1
+  verification: verified
+- text: The writer, aged 22 and a college student, wrote to Project Blue Book on 27 July 1966 that the event was no plane,
+    helicopter, satellite or natural happening and asked for a reply at once. Blue Book replied on 29 July 1966 that the
+    letter was not sufficient for evaluation and asked for the questionnaire, which was completed later. The reply copy
+    is marked "Copy for JAH".
+  origin: source_text
+  ref: doc-bb-1966-07-25-vanceboro-file-10781
+  pages: p. 11, p. 12, p. 14
+  verification: verified
+- text: In the narrative the writer says that, too frightened to tell anyone, the sighting was kept quiet except for the letter.
+  origin: source_text
+  ref: doc-bb-1966-07-25-vanceboro-file-10781
+  pages: p. 9
+  verification: verified
+summary: 'In the early hours of 25 July 1966 (card 0600Z, about 1:00 or 2:00 a.m. Eastern), a 22-year-old driver on the road
+  between Greenville and Vanceboro, North Carolina, reported a red-orange glow in woods that later followed his car in the
+  mirror, then stopped and hovered, changed colour in a pulsating way, made no sound, approached to about 100 feet and rose
+  out of sight in under five seconds. He reported it for up to an hour. Blue Book card: one witness, one object, evaluation
+  Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The writer is a private person; the name is blacked out in the file and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 26, July 1966 list, entry 23
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

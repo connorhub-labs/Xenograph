@@ -2,9 +2,13 @@ id: bluebook-1966-07-31-presque-isle-state-park-pa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 26, July 1966 list, entry 40
+  document: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 1-120
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 26, July 1966 list, entry 40
+    note: Blue Book's case listing; the evaluation cell is wholly or partly illegible on the copy read.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 385
     item: file 10798
@@ -13,64 +17,199 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-64
     item: file 10798
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the two archive.org copies.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10798 Presque Isle State Park, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images in part (record card, the Youngstown report, the Flight Dynamics Laboratory
+    evaluation, the conclusions released to the Office of Information) and from checked text elsewhere (Niagara Falls
+    statements). The handwritten statements and clippings were looked at but not transcribed.
+category: aerial
 observed:
   start:
-    as_written: 31 (under the heading for July 1966)
-    value: '1966-07-31'
-    precision: day
+    status: conflicting
+    precision: approx_quarter_hour
+    candidates:
+    - value: 1966-07-31T22:25-04:00
+      as_written: 31 July 66 1/0225Z (record card); 10:25 to 10:30 sighting (Youngstown report)
+      origin: source_text
+      ref: doc-bb-1966-07-31-presque-isle-file-10798
+      pages: p. 1, p. 66
+      verification: verified
+      note: 0225Z on 1 August is 10:25 pm Eastern daylight time on 31 July, matching the Air Force report's sighting time.
+    - value: 1966-07-30
+      as_written: a UFO sighting that occurred on July 30, 1966
+      origin: source_text
+      ref: doc-bb-1966-07-31-presque-isle-file-10798
+      pages: p. 76
+      verification: verified
+      note: The Flight Dynamics Laboratory memorandum of 8 August 1966 gives 30 July, probably a slip; every other page gives
+        31 July.
+  duration:
+    as_written: 5 minutes (card); free-fall 3 to 5 seconds (Youngstown report)
+    value: 5 min
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 26, July 1966 list, entry 40
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 1, p. 44
+    verification: verified
+    note: The card's 5 minutes covers the lights; the fall to the beach is put at 3 to 5 seconds.
 location:
-  as_written: Presque Isle State Park, Pa(FOLDER)
+  as_written: Presque Isle State Park, Pennsylvania (3 witnesses)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 26, July 1966 list, entry 40).
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  note: (File p. 1, p. 44, p. 66.) On the beach at the Presque Isle peninsula near Erie; the sighting was at a picnic area where the witnesses' car had
+    stuck in the sand.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 3
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 26, July 1966 list, entry 40
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 1, p. 44
+    verification: verified
+    note: The card says 3 witnesses; the Youngstown report says all three adult occupants of the car felt a vibration. Two
+      police patrolmen arrived during the event, and the group in the car included a teenager reported in the press.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 31 July 1966 at Presque Isle State Park, Pa(FOLDER),
-  Blue Book file 10798. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate
-  analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 1
+    verification: verified
+    note: The card says two objects, the Youngstown report says one; the second is probably the dark shape that was not
+      related to the lights.
+  shape:
+  - term: hexagonal
+    as_written: Square or hexagonal in air-tumbling; cube or hexagon with edges visible as lights or reflections
+    detail: Apparent size compared to a half dollar just before touchdown or a little bigger. A circle of spotlights was
+      seen at the top once it was on the ground.
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 44
+    verification: verified
+  light:
+  - color: red
+    as_written: Red light blinked on, then off; several strong small spot lights
+    detail: A bright star-like light first; a red light blinked; then several small spotlights in a circle around the top,
+      estimated 10-15 feet above the ground, moving around as individual beams on sand and trees with sharp edges. All the
+      lights went out when a police car with its blinker on arrived.
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 44
+    verification: verified
+  motion:
+  - term: descending
+    as_written: appeared to be "Free-Falling"; stopped suddenly 5 to 10 feet above the beach
+    detail: Seen 45 degrees above the horizon, north of the observer, falling nearly straight down from left to right
+      (north to south), tumbling, in 3 to 5 seconds; stopped suddenly behind bushes, then "settled heavily" to the beach with
+      no sound of hitting the sand, and the occupants felt a vibration.
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 44
+    verification: verified
+  - term: landing_reported
+    as_written: settled heavily to beach
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 44
+    verification: verified
+  sound:
+  - term: hum
+    as_written: Soft buzz or hum heard for about three seconds; later described as groan or turbine sound
+    detail: Decreasing in speed and pitch; stopped abruptly as the object settled to the sand. Witnesses also described
+      scratching sounds earlier in the evening, according to the police and the Air Force report.
+    origin: source_text
+    ref: doc-bb-1966-07-31-presque-isle-file-10798
+    pages: p. 44, p. 66
+    verification: verified
+details:
+- text: 'Chain of events in the Youngstown report, from police statements: the group arrived about 8:15 pm; one adult went
+    for help about 9:30 pm; police found the car about 10 pm and said they would return in about 45 minutes; the sighting was
+    at 10:25 to 10:30; the police returned at 10:35, were told "Something wierd is going on up there", and walked about
+    300 yards up the beach with one of the men.'
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 66
+  verification: verified
+- text: A young woman in the car reported hearing rustling in bushes and seeing a "dull black shape", bigger than a man, with
+    a big head and shoulders and arm-like appendages, no hands and no face visible, in front of the car; when she blew the
+    horn it "lumbered into the bushes". More food was missing from the picnic table and a cake had a gouged hole about 5
+    inches across. The Air Force record card treats this as a probable animal and not related to the lights or the marks.
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 1, p. 66
+  verification: verified
+- text: At 06:30 on 1 August two park patrolmen found marks in the sand that they considered unusual and that coincided with
+    the area the witness had named as the landing place, according to the Youngstown report. The Flight Dynamics Laboratory
+    memorandum of 8 August says the location of the depressions, per the investigators, did not correspond to the place
+    where the witness said the object alighted. The record card lists the indentations as not related to the sighting.
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 1, p. 66, p. 76
+  verification: verified
+- text: 'Flight Dynamics Laboratory evaluation of the depressions (8 August 1966, to Major Quintanilla): the sand was compressed
+    under load, not excavated; if made by an applied load, about 750 to 1000 pounds acted on each of the two larger depressions;
+    no information on the smaller third; the shape resembles the outrigger pads of some large construction equipment, but
+    no tracks were seen; the layout of three marks showed no symmetry; it is not likely they were ground-contact points of
+    a support. Its recommendations ask that investigators stay objective and record layouts with a baseline (the
+    orientation of the two larger marks was distorted on the investigating officer''s sketch).'
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 75, p. 76
+  verification: verified
+- text: 'Conclusions released to the Air Force Office of Information on 8 August 1966: no correlation between the three facets
+    (light and indentations, indentations and "monster", "monster" and light); no evidence of a landing; chemical analysis of
+    soil samples found nothing unusual except urine; no evidence of a black monster, with missing food and scratching sounds
+    indicating some animal; no explanation yet of the lights; a meteor was considered, the Smithsonian had no information of
+    a meteor, and the park police and the nearby Coast Guard base reported no unusual lights.'
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 91
+  verification: verified
+- text: 'Attributed Air Force opinions in the file. The Youngstown report''s writer says he had no reasonable explanation for
+    the UFO but suggests the dark shape could be a raccoon or its shadow cast from the picnic table. A Niagara Falls captain
+    who interviewed the witnesses on 2-3 August 1966 wrote that it "could very well be a hoax" and listed points (no mention
+    of the full moon, a television programme about monsters the week before); a Niagara Falls staff sergeant suggested a
+    large black bear. A check with Lockport Air Force Station, relayed on 4 August, found its radar was computerised and
+    would report unidentified blips under AFR 200-2.'
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 36, p. 37, p. 38, p. 66
+  verification: verified
+- text: 'The file holds press clippings of 1-5 August 1966 about the Erie-area reports (Washington, Dayton and Chicago newspapers
+    and an Erie paper) and about a pentagon-shaped light photographed by two Erie newsmen on the night of 2-3 August, together
+    with a Blue Book list of 1-11 August 1966 sightings. Foreign Technology Division photographs of the sand marks, with
+    coins as scale, and a diagram of the marks dated 1 August 1966 are on pp. 3-12, 25 and 104-120 and in the second archive.org
+    item. These other observations are not part of this report.'
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 3-25, p. 104-120
+  verification: verified
+- text: 'The record card carries three conclusions: 1. lights - Unidentified; 2. indentations - not related to the above sighting;
+    3. monster - probable animal - not related to 1 and 2. Brief summary: "SEE CASE FILES". Photos: No.'
+  as_written: lights - Unidentified
+  origin: source_text
+  ref: doc-bb-1966-07-31-presque-isle-file-10798
+  pages: p. 1
+  verification: verified
+summary: 'At about 10:25 pm on 31 July 1966, at Presque Isle State Park near Erie, Pennsylvania, three people in a car stuck
+  in beach sand reported a tumbling square or hexagonal object falling from the north, stopping low behind bushes, a red
+  light blinking, then a circle of small spotlights; they heard a soft hum and felt a vibration; the lights went out when
+  a police car arrived. They also reported a dark man-sized shape in the bushes. Next morning patrolmen found marks in the
+  sand. Project Blue Book 10073 card: lights Unidentified; indentations not related; "monster" probable animal.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The file names the witnesses, police and Air Force personnel; the witnesses include a teenager and are left unnamed
+    here, as are the private adults and the police.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 26, July 1966 list, entry 40
-  verification: verified_ocr
-  as_written: Multiple
-- text: The evaluation cell is wholly or partly illegible on the copy read.
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 26, July 1966 list, entry 40
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

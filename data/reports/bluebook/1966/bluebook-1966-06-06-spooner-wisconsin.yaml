@@ -2,9 +2,13 @@ id: bluebook-1966-06-06-spooner-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 20, June 1966 list, entry 23
+  document: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 1-19
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 20, June 1966 list, entry 23
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 379
     item: file 10626
@@ -13,50 +17,173 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-63
     item: file 10626
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (frames 22 onward); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10626 Spooner, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Force correspondence, radar inquiries, the witness's handwritten
+    account, a letter from her husband and the completed eight-page USAF questionnaire).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for June 1966)
-    value: '1966-06-06'
-    precision: day
+    as_written: 6 June 66 07/0320Z on the record card; 9:20 PM (questionnaire); approx 9:25 P.M. (handwritten account)
+    value: 1966-06-06T21:20-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 20, June 1966 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 1, p. 7, p. 12
+    verification: verified
+    note: Central Standard Time is circled on the questionnaire; 9:20 pm CST is 0320Z on 7 June, matching the card. The
+      handwritten account gives about 9:25 pm.
+  duration:
+    as_written: 25 Seconds
+    value: 25 s
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 1, p. 12
+    verification: verified
+    note: The questionnaire gives 25 seconds, with the time estimated by discussion of meteors and shooting stars.
 location:
-  as_written: Spooner, Wisconsin
+  as_written: Spooner, Wisconsin (1 Witness); Potato Lake, about 12 miles east of Spooner on road 70
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 20, June 1966 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  note: (File p. 1, p. 7, p. 12.) The card says Spooner; the witness's account and the questionnaire place her on Potato Lake, 12 miles east of Spooner
+    (the Air Force letter p. 4 also says 10 miles east).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 1
+      as_written: (1 Witness)
+      origin: source_text
+      ref: doc-bb-1966-06-06-spooner-file-10626
+      pages: p. 1
+      verification: verified
+      note: The card's location line, and its summary says the objects were only seen by the wife.
+    - value: 2
+      as_written: my wife and I were fishing
+      origin: source_text
+      ref: doc-bb-1966-06-06-spooner-file-10626
+      pages: p. 8-9
+      verification: verified
+      note: Two people were on the lake; the husband's letter says he arrived too late to see the objects, so one saw them.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 June 1966 at Spooner, Wisconsin, Blue Book file 10626.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 1, p. 16
+    verification: verified
+  shape:
+  - term: disc
+    as_written: disc shaped, superstructure being plainly visible
+    detail: On the questionnaire the witness describes an inverted dish or pie with an inverted bowl on top, a spinning top
+      inverted, with square windows in the upper part and a checkered or turtle-shell lower surface. Her sketches show a
+      round top view with an inner circle.
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 1, p. 14, p. 15, p. 18, p. 19
+    verification: verified
+  light:
+  - color: orange
+    as_written: very bright orange light most noticeable in superstructure
+    detail: A bright orange glow from the square windows, a row of sparkle-like lights across the lower body, and revolving
+      lights of different colours on the main bodies.
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 7, p. 18
+    verification: verified
+  motion:
+  - term: rotating_reported
+    as_written: Both definitely revolving, not necessarily wobbling
+    detail: Heading in a line between Stone Lake and Hayward, mainly north-east; one object just behind and slightly above
+      the other; on the questionnaire the path is straight, not zigzag, and they moved across the sky until hidden by tree
+      tops at an estimated 30 mph.
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 1, p. 7, p. 13, p. 14, p. 16
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound noticeable
+    detail: The card says no sound was reported "such as sonic boom"; the account says absolutely no sound from the objects.
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 1, p. 7, p. 14
+    verification: verified
+  size:
+    as_written: 1/4 or 1/3 (match-head answer, partly legible)
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1966-06-06-spooner-file-10626
+    pages: p. 14
+    verification: verified
+    note: The angular-size answer on the questionnaire is only partly legible and is not turned into a value.
+details:
+- text: The record card says the sighting was preceded by strange behaviour of the water in the lake; the account compares
+    it with the gentle rocking of a fish bowl, with no sound of boat motors.
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 1, p. 7, p. 9
+  verification: verified
+- text: The witness's husband wrote that he arrived too late to see the objects or hear any sound. His wife first described
+    the objects in terms he does not repeat; he wrote that she had never read about such things, and described the objects as unlike an airplane or helicopter.
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 8-11
+  verification: verified
+- text: The account adds that a very bright satellite-like point crossed the sky from the north-north-west to the south-south-east
+    about 25 to 30 degrees from the zenith, slowly, taking about 30 minutes across the sky, at around 9:40 pm.
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 7
+  verification: verified
+- text: Radar inquiries. The Air Force asked the Federal Aviation Agency at Duluth about radar contact at 0320Z on 7 June,
+    about 70 miles from the airport on azimuth 165 degrees; the reply of 11 July 1966 says its radar (normal range 30
+    miles, maximum raw range 60 miles) could not reflect a target there. A note of 8 September 1966 records contact with
+    Osceola Air Force Station, Wisconsin, and no radar contact with an unidentified object that day.
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 2-4
+  verification: verified
+- text: The witness reported the sighting on 7 June 1966 at about 10 pm to the Wisconsin State Patrol (District 5) and wrote
+    to the Governor of Wisconsin (the last words of the answer are cut off). She wrote that weather balloons, reflections,
+    clouds and gas must be ruled out in her view, and that she had never seen anything like it. The Air Force wrote to
+    her on 24 June 1966 that her first letter was not sufficient and asked for the questionnaire; she dated it 21 June 1966.
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 5, p. 17, p. 18
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" and carries a handwritten initial beside it. The questionnaire's Q31 answer
+    is "No" to anyone being with her, while her husband's letter and the card both describe the two of them on the lake.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 1, p. 17
+  verification: verified
+- text: 'A stray page in the file: an auto-service receipt from Anderson, Indiana (April 1966), unrelated to the sighting.'
+  origin: source_text
+  ref: doc-bb-1966-06-06-spooner-file-10626
+  pages: p. 6
+  verification: verified
+summary: 'At about 9:20-9:25 pm on 6 June 1966 a woman (about 24) fishing with her husband on Potato Lake, about 12 miles
+  east of Spooner, Wisconsin, saw two disc-shaped, brightly lit objects, one behind and slightly above the other, revolving
+  and moving north-east for about 25 seconds. She described a bright orange glow in square windows of an upper structure,
+  a row of sparkle-like lights on a checkered lower body, and no sound. The lake surface had been behaving oddly beforehand.
+  Her husband did not see the objects in time. Project Blue Book 10073 record card: 1 witness, two objects.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names and addresses are blacked out on the copy; the witness is a private person and stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 20, June 1966 list, entry 23
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

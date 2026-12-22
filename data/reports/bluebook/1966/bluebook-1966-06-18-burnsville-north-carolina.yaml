@@ -2,9 +2,13 @@ id: bluebook-1966-06-18-burnsville-north-carolina
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 22, June 1966 list, entry 15
+  document: doc-bb-1966-06-18-burnsville-file-10663
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 22, June 1966 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 381
     item: file 10663
@@ -13,50 +17,158 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-63
     item: file 10663
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll, frames 362-376 (NARA catalog title "[Illegible], June 1966"); the file before it
+      is the Goodfellow case of 15 June 1966 (file 10657).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10663 Burnsville, North Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (faint record card, a scout's letter, Blue Book letters, a 1967 memorandum for
+    the record). The questionnaire pages are largely illegible.
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for June 1966)
-    value: '1966-06-18'
+    status: conflicting
     precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 22, June 1966 list, entry 15
-    verification: verified_ocr
+    candidates:
+    - value: '1966-06-18'
+      as_written: 18 June 66 (hour group read as ?/0630Z)
+      origin: source_text
+      ref: doc-bb-1966-06-18-burnsville-file-10663
+      pages: p. 1
+      verification: verified
+      note: Date on the record card and in the Blue Book listing; the hour digit before 0630Z is not legible.
+    - value: '1966-06-19'
+      as_written: At about twelve o'clock that night ... at about five o'clock on June 19 the sun arose
+      origin: source_text
+      ref: doc-bb-1966-06-18-burnsville-file-10663
+      pages: p. 2, p. 3
+      verification: verified
+      note: The scout's letter says the camping trip began on 18 June and the lights appeared about midnight that night,
+        which falls on 19 June, and lasted until sunrise.
+  duration:
+    status: conflicting
+    candidates:
+    - value: 5 h
+      as_written: 5 hours
+      origin: source_text
+      ref: doc-bb-1966-06-18-burnsville-file-10663
+      pages: p. 1, p. 2
+      verification: verified
+      note: The card and the letter (marked by the Air Force as conflicting with the questionnaire) say the object stayed where
+        it was for about five hours.
+    - value: 20 min
+      as_written: was there for about 20 minutes before settling to the ground
+      origin: source_text
+      ref: doc-bb-1966-06-18-burnsville-file-10663
+      pages: p. 15
+      verification: verified
+      note: The 1967 memorandum has the object hovering about 20 minutes, settling, and the seven objects then gathering
+        for about 15 minutes; the observers slept about an hour.
 location:
-  as_written: Burnsville, North Carolina
+  as_written: Burnsville, North Carolina; a mountain near Mount Mitchell, North Carolina
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 22, June 1966 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1966-06-18-burnsville-file-10663
+  note: (File p. 1, p. 2.) The card gives Burnsville (partly illegible); the letter says a mountain near Mount Mitchell.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-18-burnsville-file-10663
+    pages: p. 1, p. 2, p. 15
+    verification: verified
+    note: Four Boy Scouts on the mountain saw it. The party was a Scoutmaster and six scouts; two scouts and the Scoutmaster
+      had gone down to shelter and came back about 9 am, and were then shown the marks.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 June 1966 at Burnsville, North Carolina, Blue Book
-  file 10663. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 7
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-06-18-burnsville-file-10663
+    pages: p. 1, p. 2
+    verification: verified
+    note: The card says seven objects; the letter describes the first object and then six others around a larger one.
+  shape:
+  - term: bell
+    as_written: bell shaped object; looked like a red bell
+    detail: First seen as three red lights in the shape of a triangle; through 7 x 50 binoculars it looked like a red bell.
+      The six others formed two equilateral triangles beside the larger one, then a circle round it, then a straight
+      line.
+    origin: source_text
+    ref: doc-bb-1966-06-18-burnsville-file-10663
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: red
+    as_written: three red pulsating lights in the shape of a triangle
+    detail: Two side lights blinked on and off about every five seconds; the top light blinked rapidly and every fifth time
+      turned white. The 1967 memorandum says three red lights at first and later only one.
+    origin: source_text
+    ref: doc-bb-1966-06-18-burnsville-file-10663
+    pages: p. 1, p. 2, p. 15
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering above the trail; remained where it was for about five hours
+    detail: About 200 yards from camp according to the letter (3 or 4 blocks according to the memorandum); at sunrise it
+      rose above the trees, hovered about 20 minutes, met six other objects, and the seven left in a line behind a
+      mountain at very rapid speed, the biggest last. The card says the course was northward.
+    origin: source_text
+    ref: doc-bb-1966-06-18-burnsville-file-10663
+    pages: p. 1, p. 2, p. 15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: A nearby brook prevented hearing any sound
+    detail: The 1967 memorandum says that a nearby brook prevented the observers from hearing any sound.
+    origin: source_text
+    ref: doc-bb-1966-06-18-burnsville-file-10663
+    pages: p. 15
+    verification: verified
+details:
+- text: 'Marks on the ground. The next morning, about 60 feet from camp, the scouts found trees with broken branches and crushed
+    undergrowth and three holes in an equilateral triangle about five feet apart, three inches deep and about an inch wide.
+    The 1967 memorandum says the three holes were in a mound of dirt beside the trail, with the crushed undergrowth right
+    behind them. The card says physical evidence Yes and that the holes and crushed undergrowth are felt not to be related
+    to the sighting, with no definite correlation.'
+  origin: source_text
+  ref: doc-bb-1966-06-18-burnsville-file-10663
+  pages: p. 1, p. 2, p. 15
+  verification: verified
+- text: The record card is marked "Unidentified" with a handwritten mark beside it; photos No. A pencilled "conflicting with
+    164" on the letter marks the difference between the five hours in the letter and the questionnaire.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-06-18-burnsville-file-10663
+  pages: p. 1, p. 2
+  verification: verified
+- text: The letter of 20 June 1966 comes from a scout of the troop, which belonged to a Charlotte, North Carolina, Methodist-sponsored
+    troop. Blue Book wrote to the Charlotte addressees on 6 July 1966 asking for questionnaires. A memorandum of 28 January
+    1967 records a telephone contact with one witness (name blacked out).
+  origin: source_text
+  ref: doc-bb-1966-06-18-burnsville-file-10663
+  pages: p. 2, p. 5-7, p. 15
+  verification: verified
+- text: The questionnaire was returned (pages 1-7, filmed in reverse order) but is too faint to read, apart from a few
+    answers (binoculars Yes; outdoors, on a mountain; the object went behind a mountain).
+  origin: source_text
+  ref: doc-bb-1966-06-18-burnsville-file-10663
+  pages: p. 8-14
+  verification: verified
+summary: 'Four Boy Scouts camping near Mount Mitchell, North Carolina, reported that about midnight on the night of 18-19
+  June 1966 three red pulsating lights in a triangle came toward them and hovered above the trail for hours; at sunrise the
+  object rose, looked like a red bell through binoculars, and met six similar objects over a mountain, after which all seven
+  left in a line. Next morning they found three holes in a triangle and crushed undergrowth nearby. Blue Book card: seven
+  objects, 5 hours, physical evidence Yes.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are Boy Scouts and minors, and everyone stays unnamed; names are blacked out on the copy anyway.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 22, June 1966 list, entry 15
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
