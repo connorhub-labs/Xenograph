@@ -2,9 +2,13 @@ id: bluebook-1952-09-14-santa-barbara-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 27
+  document: doc-bb-1952-09-14-santa-barbara-file-2086
+  pages: scans n0-n1 (whole file)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 73, September 1952 list, entry 27
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 82
     item: file 2086
@@ -13,50 +17,132 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2086
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2086 Santa Barbara, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and teletype report).
+category: aerial
 observed:
   start:
-    as_written: 14 (under the heading for September 1952)
-    value: '1952-09-14'
-    precision: day
+    as_written: 2040 hours (record card dated 14 Sep 52)
+    value: 1952-09-14T20:40-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 73, September 1952 list, entry 27
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n0, n1
+    verification: verified
+    note: The teletype gives the time only, no date; the date is from the record card. Pacific daylight time assumed. The
+      teletype's date-time group and stamp are faint (read as 14 September) and were not used to fix the date.
+  duration:
+    as_written: thirty seconds only
+    value: 30 s
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n0, n1
+    verification: verified
 location:
-  as_written: Santa Barbara, California
+  as_written: six miles southeast of Santa Barbara, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 73, September 1952 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1952-09-14-santa-barbara-file-2086
+  note: Read on page n1. The position of the aircraft from which it was seen is not given beyond this.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n1
+    verification: verified
+    note: The teletype names one observer, the pilot; whether others aboard saw it is not stated.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 14 September 1952 at Santa Barbara, California, Blue
-  Book file 2086. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n0, n1
+    verification: verified
+  shape:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n1
+    verification: verified
+  light:
+  - color: blue
+    as_written: blue white
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n0, n1
+    verification: verified
+  - color: white
+    as_written: blue white
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n0, n1
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: high rate of speed; flat trajectory
+    detail: The teletype adds that it "went up just before it disappeared".
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n0, n1
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n1
+    verification: verified
+  altitude:
+    as_written: ALTITUDE 3000 FEET (first digit unclear, 3 or 8)
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-09-14-santa-barbara-file-2086
+    pages: n1
+    verification: verified
+    note: The digit cannot be read with certainty, and the teletype does not say whether this is the plane's altitude or the
+      object's.
+details:
+- text: The observation was air-visual, made by the pilot of a USAF C-54 air evacuation plane (number 9093), which the
+    teletype says was due at Biggs AFB, Texas, at 0041 hours. The pilot's rank is given as unknown and the name is blacked
+    out.
+  origin: source_text
+  ref: doc-bb-1952-09-14-santa-barbara-file-2086
+  pages: n1
+  verification: verified
+- text: 'Weather at the point of sighting at 2030 hours is given as clear with winds aloft listed for three levels (40,000,
+    30,000 and 20,000 ft); the figures are partly too faint to read. Items 7 to 9 of the report (physical evidence, interception,
+    air traffic) are each answered "negative".'
+  origin: source_text
+  ref: doc-bb-1952-09-14-santa-barbara-file-2086
+  pages: n1
+  verification: verified
+- text: The message went from an Air Division headquarters at March AFB, California (read as "COADIV 12 March AFB"), to the
+    Director of Intelligence USAF, ATIC, and commands at Ent AFB and Offutt AFB, marked for ATIAA2C. The record card is marked
+    Unknown.
+  origin: source_text
+  ref: doc-bb-1952-09-14-santa-barbara-file-2086
+  pages: n0, n1
+  verification: verified
+summary: 'The pilot of a USAF C-54 air evacuation plane reported a blue-white light about six miles south-east of Santa
+  Barbara, California, at 2040 hours on 14 September 1952 (record card date). It moved at high speed on a flat trajectory,
+  went up just before it disappeared, and was in view for about 30 seconds.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilot's name is blacked out on the copy and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 27
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

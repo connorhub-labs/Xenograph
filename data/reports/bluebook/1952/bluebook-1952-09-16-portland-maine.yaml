@@ -2,9 +2,13 @@ id: bluebook-1952-09-16-portland-maine
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 40
+  document: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: scans n0-n7, n11, n19, n22, n24, n25, n28, n29, n42, n45 (see the document for what was read)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 73, September 1952 list, entry 40
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 82
     item: file 2099
@@ -13,50 +17,214 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2099
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read in part through the archive.org
+      copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2099 Portland, Maine
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read in part on the page images (record card, worksheet, balloon and evaluation sheet, teletypes and
+    messages, a Navy radar track note, a Navy question-and-answer sheet and a crew member's sketch); the remaining pages were
+    only looked over.
+category: aerial
 observed:
   start:
-    as_written: 16 (under the heading for September 1952)
-    value: '1952-09-16'
-    precision: day
+    as_written: first radar contact 2352Z (n19); Air Force messages give visual contact from 162345Z to 170001Z Sep 52
+    value: 1952-09-16T19:45-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 73, September 1952 list, entry 40
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n19, n24, n29
+    verification: verified
+    note: 'Zulu converted to EDT by subtracting four hours. The crew''s own time statements differ: the first teletype says
+      the pilot gave about 1950 EDT for the sightings and the break-off at 1915 EDT, the co-pilot about 2000 EDT (n2, n3);
+      the first digits of the sighting time in the intelligence officer''s narrative are unclear (n3); the record card gives
+      a local time that reads 1822 EDT, which matches the take-off time in the teletype (n0, n1). The teletype itself marks a
+      discrepancy in reported time.'
+  duration:
+    as_written: 20 minutes (record card); followed for 26 min (co-pilot) or 15 min (pilot) per the teletype; visual contact from
+      162345Z to 170001Z per later messages
+    value: 15-36 min
+    precision: range
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n0, n2, n3, n29
+    verification: verified
+    candidates:
+    - value: 20 min
+      origin: source_text
+      ref: doc-bb-1952-09-16-portland-maine-file-2099
+      pages: n0
+      verification: verified
+      note: Record card.
+    - value: 15 min
+      origin: source_text
+      ref: doc-bb-1952-09-16-portland-maine-file-2099
+      pages: n3
+      verification: verified
+      note: The pilot's figure as relayed in the teletype.
+    - value: 26 min
+      origin: source_text
+      ref: doc-bb-1952-09-16-portland-maine-file-2099
+      pages: n2
+      verification: verified
+      note: The co-pilot's figure as relayed in the teletype (digit slightly unclear).
 location:
-  as_written: Portland, Maine
+  as_written: in vicinity of Portland, Maine, 4340N 07320W (as typed), followed toward Portsmouth, New Hampshire
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 73, September 1952 list, entry 40).
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  note: 'Read on pages n1, n2, n22 and n24. A Navy P2V from Brunswick NAS, Maine, was on a local flight. One Air Force message gives the track followed as 4345N
+    07015W to 4300N 07115W, on a course heading of about 220 degrees for over 70 nautical miles. The longitude typed in
+    the first message (07320W) does not agree with the later track; as typed.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n1, n2, n3
+    verification: verified
+    note: The pilot and co-pilot are named in the file; whether others of the crew saw the objects is not stated in the pages
+      read.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 16 September 1952 at Portland, Maine, Blue Book file
-  2099. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+  - pilot
+sensors:
+- kind: radar
+  status: known
+  detail: The Navy P2V's APS-31 radar is said to have verified the visual sighting. The first teletype's sentence on how the
+    target showed (as a line rather than two pips) is struck through on the copy. A handwritten track note gives first contact
+    2352Z, final contact 2400Z, intermittent, first range 3 mi and final range 5 mi.
+  refs:
+  - ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n2, n19
+    verification: verified
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n0, n2
+    verification: verified
+    note: The crew likened the pair to a towing or refuelling formation, one above and ahead of the other.
+  shape:
+  - term: not_stated
+    as_written: no definite description as to shapes due to darkness
+    detail: The upper object was dark and large, with no visible lights; the crew could not make out a size or shape for the lit
+      one. A crew member's sketch (n45) shows a dark object with a cluster of at least five very bright white or yellowish-white
+      lights about three of the dark object's widths away, which he put at between 15 and 30 feet.
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n2, n3, n45
+    verification: verified
+  light:
+  - color: white
+    as_written: very bright white and/or yellowish-white lights
+    detail: 'Four or five lights arranged in a circle on the lower object (n2); five in the sketch (n45).'
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n2, n3, n45
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: course heading of approximately 220 degrees for over 70 nautical miles
+    detail: 'The first teletype says the objects at times accelerated to about 300 knots and decelerated rapidly, and that
+      when the pilot tried to get into a better position the teletype says they took action to avoid him without breaking formation;
+      the co-pilot could not say that definitely (n2, n3). Near Portsmouth one object turned toward the plane, which broke off
+      north; the objects then turned south-west and flew out of sight. The pilot''s radar track note describes the object
+      closing fast on a collision course and a turn by the plane at about 2405Z (n19).'
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n2, n3, n19, n24
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n2
+    verification: verified
+  altitude:
+    as_written: ALT OF OBJ WAS 4000 FT
+    value: 4,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-16-portland-maine-file-2099
+    pages: n2, n42
+    verification: verified
+    note: The question-and-answer sheet gives the plane at 4,000 ft plus or minus 400 ft, varied to see the objects against the
+      remaining sunset light, with the objects as far as could be judged at 4,000 ft.
+details:
+- text: The crew's report reached the squadron intelligence officer at the morning briefing on 17 September 1952 and went by
+    teletype from the 654th AC&W Squadron via the 32nd Air Division to Air Defense Command and ATIC. The intelligence officer
+    called both pilots dependable and about 30 years old with much flying experience, and suggested that Air Force personnel
+    interview the crew.
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n1, n3
+  verification: verified
+- text: A Navy question-and-answer sheet (signed by a USAF intelligence officer, with the Navy pilots interviewed on 23 September
+    1952) gives the weather as a clear night with no moon and a few clouds on the horizon, and the plane's altitude as 4,000 ft.
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n42
+  verification: verified
+- text: A crew member's handwritten statement says the appearance of the object did not accurately fit anything he had seen or
+    heard of that is flyable, and gives about 1,000 hours in the air and five years of combat sea duty working with naval
+    aircraft.
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n45
+  verification: verified
+- text: The sighting was recorded as light on the sky at sunset afterglow, with the objects seen at ranges of about 3 to 6 miles.
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n45
+  verification: verified
+- text: On 22 September 1952 ATIC asked Strategic Air Command whether any air-refuelling activity had taken place near Portland
+    at those times; the message states the report indicated the possibility of an air-to-air refuelling operation. SAC replied
+    (n11) that two KC-97 aircraft were over Portland at about 1617 (as read; 2117Z written beside it) at 7,000 ft on a heading
+    of 036 degrees. ATIC's follow-up of October 1952 says the P2V crew's description indicates a strong possibility they saw
+    a refuelling operation but that the KC-97 time and course are at variance with the Navy report, and asks SAC to verify.
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n22, n11, n24, n25
+  verification: verified
+- text: 'On 12 November 1952 the 801st Air Division, after checking the navigation logs and questioning the two KC-97 aircraft
+    commanders, replied that one KC-97 passed over Portland at 2117Z on 16 September on a true course of 242 degrees toward
+    Concord, New Hampshire, then went on toward Montauk Point, and that the two aircraft practised a rendezvous near Montauk
+    Point and Providence from about 0019Z on 17 September. The message says they did not at any time fly a refuelling or
+    formation mission together, were separated by at least two miles, and did not observe any aircraft following them; it
+    states that it supersedes and corrects any previous message. A handwritten ATIC note on the file marks the 17 September
+    message as applying to 16 September, Portland, Maine.'
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n28, n4, n29
+  verification: verified
+- text: 'The ATIC evaluation sheet has the source rated good and the details of the report fair; the final evaluation Unknown
+    is ticked. The handwritten comment reads, as read, "Possibilities: SAC refuelling operation. Unfortunately, no!". The
+    balloon data note a weather balloon release 82 or 440 minutes earlier and a lighted radiosonde at Portland.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-09-16-portland-maine-file-2099
+  pages: n6
+  verification: verified
+summary: 'The crew of a Navy radar-equipped P2V on a local flight from Brunswick NAS, Maine, reported on the evening of 16
+  September 1952 two objects near Portland, one above and ahead of the other like a towing or refuelling pair. The upper one
+  was large and dark; the lower had four or five white lights in a circle. They were followed for 15 to 36 minutes on a
+  heading of about 220 degrees toward Portsmouth, New Hampshire, with the radar said to confirm the sighting. Air Force
+  messages record a possible refuelling explanation, then a later reply from the 801st Air Division that two KC-97 aircraft
+  nearby did not fly together; the record card is marked Unknown.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Navy and Air Force aircrew named in the messages are left unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 40
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
