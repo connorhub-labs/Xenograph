@@ -2,9 +2,13 @@ id: bluebook-1964-05-26-cambridge-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 101, May 1964 list, entry 39
+  document: doc-bb-1964-05-26-cambridge-massachusetts-file
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 101, May 1964 list, entry 39
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 307
     item: file 8836
@@ -13,25 +17,43 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-50
     item: file 8836
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8836 Cambridge, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card at full size, letters at contact-sheet size).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for May 1964)
-    value: '1964-05-26'
-    precision: day
+    status: conflicting
+    candidates:
+    - value: 1964-05-26T19:43-04:00
+      as_written: 'Time: 19:43 hrs (witness''s letter)'
+      origin: source_text
+      ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+      pages: p. 6
+      verification: verified
+      note: The witness says he checked his watch against a radio time signal at 20:11 after the sighting.
+    - value: 1964-05-26T15:43-04:00
+      as_written: 26 May 64   26/1943Z (card); 'it was actually 3:43 P.M. Eastern Daylight Saving Time' (Hynek)
+      origin: source_text
+      ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+      pages: p. 1, p. 4
+      verification: verified
+    note: Hynek's letter of 5 January 1965 says the witness's 1943 was Z time; the witness's own letter reads like local time.
+  duration:
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 1, p. 4
+    verification: verified
+    as_written: 3 - 4 Seconds
+    value: 3-4 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 101, May 1964 list, entry 39
-    verification: verified_ocr
+    note: The witness's own letter says the object was tracked for 35 to 40 degrees of arc; Hynek writes that his first angular-speed
+      figure was a gross miscalculation.
 location:
   as_written: Cambridge, Massachusetts
   status: known
@@ -40,23 +62,117 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 101, May 1964 list, entry 39).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 3, p. 4
+    verification: verified
+    value: 1
+    status: known
+    note: 'Hynek: there was one witness; the observer''s two-year-old son was in the car and did not see it.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 May 1964 at Cambridge, Massachusetts, Blue Book file
-  8836. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At 3:43 or 7:43 p.m. (the file gives both) on 26 May 1964 an observer in a store car park in Cambridge, Massachusetts,
+  saw one very thin white ellipsoid, about 3.5 times as long as wide and a third to a half of the moon's diameter, cross the
+  sky above scattered cumulus for 3 to 4 seconds, without sound or trail, and go behind a roof. The card marks it Unidentified
+  (Blue Book); Hynek wrote after a telephone call that it was another unidentified and that the observer's training counted.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; his name, employer and telephone are in the file and are not recorded; his two-year-old
+    son is mentioned only as 'a child'.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 101, May 1964 list, entry 39
-  verification: verified_ocr
+- text: 'Record card (form 0-329): civilian, one object, 3-4 seconds, ground-visual, course N/A, no photos or physical evidence;
+    conclusion UNIDENTIFIED; summary ''See Case File''.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+  pages: p. 1
+  verification: verified
+- text: 'The witness''s letter of 29 May 1964 to the Hanscom Field base commander, written from notes made at once, places
+    him in a store car park on Massachusetts Avenue, Cambridge, with about half the sky covered by cumulus (base about 2,500
+    ft); the object was above the cloud, dead white, and disappeared behind cloud; he gives the course as ''estimated ENE''.
+    A paper plate in a thermal and a gull in a thermal came to mind and were rejected: the outline kept its orientation and
+    its course ran along its long axis. He lists his qualifications as a former pilot, an observer with three and a half years
+    of satellite tracking with a camera, and 20-20 eyesight.'
+  origin: source_text
+  ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+  pages: p. 6, p. 8
+  verification: verified
+- text: J. Allen Hynek (5 January 1965, to the Foreign Technology Division) says that, after a long telephone call, the account
+    matches the original letter in its main points; he gives the track as from about ten degrees above the north-east horizon
+    to about forty degrees above the south-west horizon, three to four seconds, no contrail and no sound, the colour of a
+    metallic surface reflecting cumulus cloud, and an ellipsoid of about 3.5 to 1; and he records the witness's own dismissal
+    of a paper plate and a gull. He writes 'another unidentified' of the pattern of rapidly flying discs on straight paths
+    and says weight must be given to the observer's training.
+  origin: source_text
+  ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+  pages: p. 3, p. 4, p. 5
+  verification: verified
+- text: 'Records differ on direction: the witness''s letter gives a course ''estimated ENE''; Hynek''s letter gives a track
+    toward the south-west. They are not reconciled here.'
+  origin: source_text
+  ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+  pages: p. 4, p. 6
+  verification: verified
+- text: 'Handling: a Foreign Technology Division routing slip of 3 June 1964 forwards the witness''s letter of 29 May; a Foreign
+    Technology Division letter of 17 June 1964 (a colonel) sends it to Hynek ''for evaluation'' and says the Air Force is
+    unable to determine the cause; a note of 24 June 1964 from a technical sergeant to Hynek lists the sighting as ''25 May''
+    where the card and the witness say 26 May; an Office of Information letter of 20 July 1964 tells the witness it was forwarded
+    to Hynek.'
+  origin: source_text
+  ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+  pages: p. 2, p. 7, p. 9, p. 10
+  verification: verified
+features:
+  object_count:
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 1, p. 6
+    verification: verified
+    value: 1
+    status: known
+  shape:
+  - term: ellipsoid
+    as_written: Very thin ellipsoid as seen, major to minor diameter ratio approximately 3.5:1
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 6
+    verification: verified
+  light:
+  - color: white
+    as_written: dead white, indicating reflection of cloud upper boundry
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 6
+    verification: verified
+  motion:
+  - term: transit
+    as_written: Appeared equivalent to 200 mph at 1,000 ft
+    detail: The witness also says 1000 to 3000 seconds of arc per second; Hynek says the latter figure is wrong. It passed
+      behind cumulus cloud and later behind the roof of a store.
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 4, p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: nor did I hear any unusual sound
+    detail: He heard planes in the distance.
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 8
+    verification: verified
+  size:
+    origin: source_text
+    ref: doc-bb-1964-05-26-cambridge-massachusetts-file
+    pages: p. 6
+    verification: verified
+    as_written: length of major axis between 1/3 and 1/2 full-moon diameter
+    value: 1/3 to 1/2 full-moon diameter along the long axis
+    status: known
+    note: A memory comparison; he did not see the moon at the time.

@@ -2,9 +2,13 @@ id: bluebook-1964-04-11-homer-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 98, April 1964 list, entry 14
+  document: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 1-25
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 98, April 1964 list, entry 14
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 304
     item: file 8739
@@ -13,25 +17,42 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-50
     item: file 8739
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8739 Homer, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witness's letter, the sketch summary and Hynek's letter); sketches
+    viewed at contact-sheet size.
+category: aerial
 observed:
   start:
-    as_written: 11 (under the heading for April 1964)
-    value: '1964-04-11'
-    precision: day
+    status: conflicting
+    candidates:
+    - value: 1964-04-11T17:30-05:00
+      as_written: 11 April 64   11/2230Z
+      origin: source_text
+      ref: doc-bb-1964-04-11-homer-new-york-file-8739
+      pages: p. 1
+      verification: verified
+    - value: 1964-04-11T18:30-05:00
+      as_written: 6:30 p.m. (letter); 6:30 P.M., apparently Eastern Standard Time (Hynek)
+      origin: source_text
+      ref: doc-bb-1964-04-11-homer-new-york-file-8739
+      pages: p. 16, p. 14
+      verification: verified
+    note: The card's group time converts to 5:30 p.m. Eastern Standard Time; the witness and Hynek give 6:30 p.m.
+  duration:
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 1, p. 15
+    verification: verified
+    as_written: 30 Minutes - 45 Minutes
+    value: 30-45 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 98, April 1964 list, entry 14
-    verification: verified_ocr
+    note: The witness's letter says the whole episode took about forty-five minutes.
 location:
   as_written: Homer, New York
   status: known
@@ -40,23 +61,150 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 98, April 1964 list, entry 14).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 15, p. 16
+    verification: verified
+    value: 4
+    status: known
+    note: The witness, his wife and two children; Hynek says there were no other witnesses.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 11 April 1964 at Homer, New York, Blue Book file 8739.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 6:30 p.m. on 11 April 1964 a man, his wife and their two children, on a hill about ten miles north-west
+  of Homer, New York, saw a very wide white trail with a black spiral end that moved, darkened and then looked like a smoking
+  plane in a banana shape before sinking into cloud; a pencil-shaped object then appeared, moved sharply forward and back,
+  became saucer-shaped and divided into parts that faded. The whole episode lasted 30 to 45 minutes. The Blue Book card marks
+  it Unidentified (Blue Book file 8739); Hynek told the Foreign Technology Division he feared it was another unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person whose name, address and occupation line are blacked out or not recorded here; his
+    two children are not named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 98, April 1964 list, entry 14
-  verification: verified_ocr
+- text: 'Record card (form 0-329): civilian, multiple objects, 30-45 minutes, ground-visual, course drifting, no photos or
+    physical evidence; conclusion UNIDENTIFIED; summary ''Letter to Dr Hynek of unusual observation. See Case File.'''
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 1
+  verification: verified
+- text: The witness's letter of 15 May 1964 to J. Allen Hynek says he, his wife and two children were having a picnic supper
+    on a hill about ten miles north-west of Homer, with a clear sky and a few stratus clouds in the west. At about 6:30 p.m.
+    he saw what he took for a very large jet trail from north-east to south-west with a break and a black spiral formation
+    about a mile long; after about ten minutes it had moved and darkened; with 6x25 binoculars he saw wisps of smoke 'almost
+    boiling out'. The black cloud turned vertical, took a banana shape, stopped for two or three minutes and sank into the
+    clouds. Three minutes later his daughter saw 'another one', a horizontal pencil shape that shot forward after a flash,
+    stopped, shot back, shortened to a saucer shape, became round and divided in two, the parts dividing again and fading.
+    All four observed with the naked eye.
+  origin: source_text
+  ref: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 16, p. 17
+  verification: verified
+- text: The witness says he was a pilot in the Army Air Forces in World War II and never before saw anything unusual in the
+    sky; the covering page 3 says the episode took about forty-five minutes and ended just before dusk, and that press clippings
+    about reports in Newark Valley, about fifty miles south, led him to write.
+  origin: source_text
+  ref: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 2, p. 16, p. 17
+  verification: verified
+- text: The witness's handwritten summary of the seven prints notes disagreement inside the family on whether the vapour drifted
+    north (daughter) or south (witness) as it dissipated, that the first object's dark end 'definitely' looked like material
+    substance and not just a cloud, and that the object shot forward about two inches (second print) and about seven inches
+    (third to fourth) on a ruler held at arm's length.
+  origin: source_text
+  ref: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 10
+  verification: verified
+- text: Hynek, in a letter of 12 January 1965 to the Foreign Technology Division, says the witness reported to him rather
+    than the Air Force, that a long telephone conversation changed none of the facts, that the location was at the south end
+    of one of the Finger Lakes, that the witness did not mind having his name in the official files, and that Hynek has no
+    doubt of the witness's basic reliability. Hynek writes that the only logical explanation he can see is aerial gunnery
+    against a balloon target, but doubts it over a populated area near Rome Air Force Base, and that he is 'afraid that this
+    is another unidentified'. Parts of the pages are faint.
+  as_written: unidentified
+  origin: source_text
+  ref: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 14, p. 15
+  verification: verified
+- text: Hynek's letters of 18 and 26 February 1965 (read at contact-sheet size) ask the witness for the sketches he had promised
+    and carry the witness's reply enclosing seven prints; a note on page 11 says the case includes seven 8 x 10 colour prints
+    of sketches and duplicate slides.
+  origin: source_text
+  ref: doc-bb-1964-04-11-homer-new-york-file-8739
+  pages: p. 11, p. 12, p. 13
+  verification: verified
+features:
+  object_count:
+    status: known
+    value: multiple
+    as_written: Multiple
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 1
+    verification: verified
+    note: A black spiral cloud, then a horizontal pencil-shaped object that divided into parts; the witness's sketches number
+      up to five objects.
+  shape:
+  - term: crescent
+    as_written: a shape not unlike a banana
+    detail: The first object, a black spiral formation at the end of a white trail.
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  - term: elongated_cylinder
+    as_written: a horizontal pencil shaped object
+    detail: Possibly as large as a submarine, in the witness's words; later the witness says the pencil shape could be a disc
+      seen from the side.
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  - term: disc
+    as_written: saucer shaped, fat in the middle
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  light:
+  - color: white
+    as_written: a flash of white light from the rear of it
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: apparently hovering
+    detail: Hung in place two or three minutes, then sank into the clouds (first object); the pencil shape stopped and hovered
+      after shooting forward about five times its length.
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  - term: splitting_reported
+    as_written: slowly divided into two parts, one above the other, very much as a single cell does
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  - term: descending
+    as_written: headed downward at a 45 degree angle
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 17
+    verification: verified
+  size:
+    origin: source_text
+    ref: doc-bb-1964-04-11-homer-new-york-file-8739
+    pages: p. 10
+    verification: verified
+    as_written: at arm's length I could cover the sight of the object with my two forefingers
+    value: about two finger-widths at arm's length (third print)
+    status: known
+    note: An apparent size as judged by the witness, not a measured one.

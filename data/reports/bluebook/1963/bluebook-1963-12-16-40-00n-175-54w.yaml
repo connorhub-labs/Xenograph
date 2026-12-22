@@ -2,9 +2,13 @@ id: bluebook-1963-12-16-40-00n-175-54w
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 94, December 1963 list, entry 18
+  document: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 94, December 1963 list, entry 18
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 300
     item: file 8654
@@ -13,55 +17,123 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-49
     item: file 8654
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+      File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8654 40'-00" N 175'54" W (Pacific)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the two-page CIRVIS message).
+category: aerial
 observed:
   start:
-    as_written: 16 (under the heading for December 1963)
-    value: '1963-12-16'
-    precision: day
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 1, p. 3
+    verification: verified
+    as_written: '16 Dec 1963; GMT 17/0505Z (message: 170505Z)'
+    value: 1963-12-17T05:05Z
+    precision: approx_minute
     status: known
+    note: The card's calendar date is 16 December (local at about 175 degrees west); the group time is 5:05 UTC on 17 December.
+  duration:
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 1, p. 3
+    verification: verified
+    as_written: 15 seconds (card); visually held approx 15 seconds (message)
+    value: 15 s
+    precision: approx
+    status: known
+location:
+  status: conflicting
+  candidates:
+  - value: 40.00N 175.54W (Pacific)
+    as_written: 40.00N 175.54W (Pacific)
     origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 94, December 1963 list, entry 18
     verification: verified_ocr
-location:
-  as_written: 40.00N 175.54W (Pacific)
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 94, December 1963 list, entry 18). Coordinates as
-    given in the listing (taken as degrees and minutes), converted by script.
-  lat: 40.0
-  lon: -175.9
-  precision: region
-  geocoder: tools/bluebook/generate.py (degrees-minutes conversion)
+  - value: 40.00N 174.54W (Pacific)
+    as_written: 40.00N 174.54W (Pacific); 40-00N 174-54W
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 1, p. 3
+    verification: verified
+  note: Blue Book's case listing and this record's identifier have 175.54W; the case card and the message both read 174.54W.
+    Not resolved here; degrees and minutes of longitude, as written.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The message does not say how many people saw it; the card says it was under observation from a military plane.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 16 December 1963 at 40.00N 175.54W (Pacific), Blue Book
-  file 8654. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: A CIRVIS message of 17 December 1963 reports a white light blinking two to three times a second, crossing the sky
+  from west to east in a very rapid transit, visually held for about 15 seconds, at 40-00N 174-54W in the Pacific, altitude
+  unknown. A military plane was the observing platform. The Blue Book card marks it Unidentified (Blue Book file 8654); the
+  case listing gives the longitude as 175.54W.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Item 2 of the message carries an identifying number (probably the reporting plane's); it is not needed here and is
+    not recorded.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 94, December 1963 list, entry 18
-  verification: verified_ocr
-  as_written: Military
+- text: 'Record card: air-visual, military source, one object, course East; comments say the light was under observation from
+    a military plane. The Other box reads UNIDENTIFIED and the Unknown box is also marked.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+  pages: p. 1
+  verification: verified
+- text: The card's analysis says reports of this kind that list the object as unknown are read to mean the object was at a
+    considerable height or distance above the reporting plane; intensity and manner of disappearance are left out of the CIRVIS
+    format; with them there is a slight possibility an evaluation could be made, but a light blinking a few times a second
+    for 15 seconds, crossing a considerable part of the sky, does not fall into any known category of sightings, and the case
+    is listed as Unidentified.
+  origin: source_text
+  ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+  pages: p. 1
+  verification: verified
+- text: The message (reference JANAP 146D, CIRVIS report, received 17 December 1963) comes from the Pacific Air Forces command
+    to sea-frontier, air and defense addressees; its closing note says an advance copy went to three offices (XOPX, NIN and
+    DIA) and that it was transmitted to the CIA.
+  origin: source_text
+  ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+  pages: p. 2, p. 3
+  verification: verified
+features:
+  object_count:
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 1
+    verification: verified
+    value: 1
+    status: known
+  light:
+  - color: white
+    behavior: flashing
+    as_written: WHITE LIGHT BLINKING TWO TO THREE TIMES PER SECOND
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: transit
+    as_written: VERY RAPID TRANSIT ACROSS SKY
+    detail: West to east; the card adds that the statement indicates the object traveled through a considerable arc.
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 1, p. 3
+    verification: verified
+  altitude:
+    status: unknown
+    as_written: ALTITUDE UNKNOWN
+    origin: source_text
+    ref: doc-bb-1963-12-16-pacific-40n-174-54w-file-8654
+    pages: p. 3
+    verification: verified
