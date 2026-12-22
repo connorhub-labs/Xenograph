@@ -2,9 +2,13 @@ id: bluebook-1952-05-28-saigon-indo-china
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 35
+  document: doc-bb-1952-05-28-saigon-indo-china
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 42, May 1952 list, entry 35
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 52
     item: file 1232
@@ -13,58 +17,184 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1232
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number counted from two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1232 Saigon, Indochina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, air attache's cover report, the translated newspaper account and
+    the reporting officer's comments).
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for May 1952)
-    value: '1952-05-28'
-    precision: day
+    as_written: 28 May 1952, 1030 local
+    value: 1952-05-28T10:30+07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 42, May 1952 list, entry 35
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+    note: The record card gives 1030 local and 0230 GMT, and the officer's details give 0230 zebra; a 1030 local time would
+      be 0330 GMT at +7, so the offset is not settled by the card. The newspaper says between 10:00 and 11:00 local, and
+      one witness account says exactly 10:30. The +07:00 offset is assumed.
+  duration:
+    as_written: approximately two minutes
+    value: ~2 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 1, p. 4
+    verification: verified
+    note: The record card says 2 min; the second witness's account in the newspaper speaks of several seconds in clear view.
 location:
-  as_written: Saigon, Indo China
+  as_written: Saigon, Indo-China, at the intersection of Rue Lefebvre and Rue George Guynemer
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 42, May 1952 list, entry 35).
+  origin: source_text
+  ref: doc-bb-1952-05-28-saigon-indo-china
+  note: Pages p. 3 and p. 4. Observer position given with coordinates by the attache's office (10 deg 46 min N, 106 deg 41 min E, read from the
+    page; the seconds are hard to read). The object was seen to the south.
 witnesses:
   count:
-    as_written: Multiple
+    as_written: a large number of people
     value: 2
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 42, May 1952 list, entry 35
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 3
+    verification: verified
+    note: The newspaper says many people watched, including two named businessmen; the reporting officer could not find
+      further observers and noted that the quoted observer's reliability and experience are unknown. The record card says
+      one object and source civilian.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 28 May 1952 at Saigon, Indo China, Blue Book file 1232.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: disc
+    as_written: white disk; absolutely round
+    detail: The record card gives the shape as disk. The newspaper account says round and smooth.
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: white-silver in color, and brilliant as metal shining in sun light
+    detail: The record card gives the colour as white-silver. Seen in daylight against a blue sky; no trail and no halo
+      were noted by the second witness.
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moving in a straight line at a very great speed
+    detail: The first witness saw it come out of a cloud and move toward another; the second says it moved in a perfectly
+      straight line at about the speed of a jet or a meteor and disappeared behind a cloud. The attache's office made
+      a marginal estimate from the angle and altitude (hand-worked, unsigned) that gives roughly 90 mph; it is not part
+      of the typed report.
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 3, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: it did not make any noise
+    origin: source_text
+    ref: doc-bb-1952-05-28-saigon-indo-china
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: circumference as big as that of a B-29 fuselage (first witness); about the size of a small metal chip, 2 or 3 centimetres in diameter (second witness)
+    status: conflicting
+    candidates:
+    - value: apparent size comparable to a B-29 fuselage cross-section, at an estimated 3,500 m
+      origin: source_text
+      ref: doc-bb-1952-05-28-saigon-indo-china
+      pages: p. 3
+      verification: verified
+    - value: apparent size of a 2-3 cm chip held at arm's length
+      origin: source_text
+      ref: doc-bb-1952-05-28-saigon-indo-china
+      pages: p. 3
+      verification: verified
+    note: The two witnesses use different comparisons (a real size at a distance, and an apparent size); they are not
+      directly comparable and nothing is picked.
+  altitude:
+    as_written: 3,500 metres (newspaper); 7,000 - 8,000 feet (air attache's estimate)
+    status: conflicting
+    candidates:
+    - value: 3,500 m
+      origin: press
+      ref: doc-bb-1952-05-28-saigon-indo-china
+      pages: p. 3
+      verification: verified
+    - value: 7,000-8,000 ft
+      origin: source_text
+      ref: doc-bb-1952-05-28-saigon-indo-china
+      pages: p. 4
+      verification: verified
+details:
+- text: 'The source of the file is a Saigon newspaper article (12 June 1952 edition, in French) forwarded in translation by
+    the acting air attache in an Air Intelligence Information Report. The report is dated about two weeks after the sighting;
+    it says no reason is given for the delay, and that contact with the individuals named in the article produced no further
+    details. Evaluation block on the form: F-3.'
+  origin: source_text
+  ref: doc-bb-1952-05-28-saigon-indo-china
+  pages: p. 2
+  verification: verified
+- text: 'Per the newspaper: a ceremony was under way at the port, streets were blocked, and the first witness, driving, noticed
+    groups of people looking at the sky; he first thought of a helicopter and heard nothing. A second stop, 20 metres from
+    a shipping office, showed him a white disc coming out of a cloud. He said he first took it for a weather balloon but
+    could not account for the clouds staying where they were.'
+  origin: press
+  ref: doc-bb-1952-05-28-saigon-indo-china
+  pages: p. 3
+  verification: verified
+- text: 'Per the newspaper: the weather service said no sounding balloon was released between 10 and 11 a.m.; a balloon was
+    released at 8:00 a.m. and burst after about 50 minutes (the altitude figure is faint; one digit cannot be read). The
+    sky was blue with a few clouds and no wind.'
+  origin: press
+  ref: doc-bb-1952-05-28-saigon-indo-china
+  pages: p. 3
+  verification: verified
+- text: 'Reporting officer''s comments: the first reported sighting of this kind in Indo-China known to the office; the newspaper
+    account appears factual in its details; he was unable to find further observers, particularly military or air force
+    staff; he passed the area at about 10:15 and did not see the object, from outside the port about an eighth of a mile
+    away. No unusual meteorological activity, no physical evidence or photographs, no interception or anti-aircraft firing.'
+  origin: source_text
+  ref: doc-bb-1952-05-28-saigon-indo-china
+  pages: p. 4
+  verification: verified
+- text: The record card has "Unknown" ticked in the conclusions box and the comments box is blank. The cover page carries
+    a handwritten "Unid" in the margin.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-05-28-saigon-indo-china
+  pages: p. 1, p. 2
+  verification: verified
+summary: 'Between 10:00 and 11:00 on 28 May 1952 many people in central Saigon, including two businessmen quoted by a local
+  newspaper, saw one round white-silver object in a blue sky. One said it came out of a cloud, moved in a straight line
+  at high speed without sound and went behind another cloud, in view for roughly two minutes; it was put at 3,500 m in the
+  article and at 7,000-8,000 ft by the air attache. The U.S. air attache''s office forwarded the article, could not find
+  other observers, and noted that the reliability of the quoted observer was unknown. The case file says no balloon was
+  sent up at that time according to the weather service.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The two businessmen named in the newspaper are private persons and stay unnamed. The reporting officer is named
+    on the form and is not named here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 42, May 1952 list, entry 35
-  verification: verified_ocr
-  as_written: Multiple
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
