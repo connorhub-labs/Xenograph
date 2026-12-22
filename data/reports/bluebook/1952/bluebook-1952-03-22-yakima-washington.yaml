@@ -2,9 +2,13 @@ id: bluebook-1952-03-22-yakima-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 13
+  document: doc-bb-1952-03-22-yakima-file-1076
+  pages: frames 0545-0551 (7 pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 37, March 1952 list, entry 13
+    note: Blue Book's case listing, observer column "Military(RADAR)".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 47
     item: file 1076
@@ -13,58 +17,155 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1076
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the film page images at frames 0545-0551.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1076 Yakima, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, cover letter, intelligence report in two parts, track sketch, status-report extract).
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for March 1952)
-    value: '1952-03-22'
+    as_written: 23 Mar 52, local 1805, GMT 0205 (record card); date of information 23 Mar 52 (intelligence report); 22 (case listing)
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+    - value: '1952-03-22T18:05-08:00'
+      as_written: 1805 local (Pacific), 0205 GMT, ground radar pick-up
+      precision: approx_minute
+      origin: computed
+      ref: doc-bb-1952-03-22-yakima-file-1076
+      pages: record card (frame 0545); report IR-4704-52 (frame 0547)
+      verification: verified
+      note: 0205 GMT on 23 March is 1805 Pacific time on 22 March, the date in the case listing. The report says the radar track began at 0205Z.
+    - value: '1952-03-23T02:05:00+00:00'
+      as_written: 23 Mar 52, GMT 0205
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1952-03-22-yakima-file-1076
+      pages: frames 0545, 0547, 0551
+      verification: verified
+      note: The card, the report and the status extract date the event by the Greenwich date. The card's local date box also reads 23 Mar 52 beside local 1805.
+    note: Both candidates describe the same moment; the file mixes Greenwich and local dates. The fighter's visual sightings were
+      later, at about 0256Z and 0316Z by the pilot's estimate (he made no record of the times).
+  duration:
+    as_written: about 45 seconds each time (visual); radar track 0205Z to 0213Z
+    value: 45 s per sighting
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 37, March 1952 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0547, 0548, 0550
+    verification: verified
 location:
-  as_written: Yakima, Washington
+  as_written: Yakima, Washington; the fighter was about 20 miles south of Yakima
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 37, March 1952 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1952-03-22-yakima-file-1076
+  note: Frames 0545, 0547, 0548. The ground radar position is plotted on a sketch map (frame 0550); no coordinates are legible on the card.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0547, 0548, 0551
+    verification: verified
+    note: The source is given as an F-94 pilot and a ground radar operator; the radar observer in the F-94 was under the hood and did not see the object visually or on his scope. The numbers of ground radar staff are not stated.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 22 March 1952 at Yakima, Washington, Blue Book file
-  1076. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military(RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 13
-  verification: verified_ocr
-  as_written: Military(RADAR)
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0548
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: indefinite shape; indefinite size
+    detail: The card says "Flash shape"; the report says it resembled a large ball of fire that built up and faded.
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0548
+    verification: verified
+  light:
+  - color: red
+    as_written: red color; fiery color
+    detail: A flash or brilliance building up and fading out, about 45 seconds each time, twice.
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0548
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: no visible forward speed (visual); computed speed 78 knots on the radar track; course varied
+    detail: The radar track speed and direction are given in the report as coinciding with the winds aloft; the sketch shows the computed speed as 78 knots.
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0548, 0550
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: Sound - Unknown
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frame 0551
+    verification: verified
+  altitude:
+    as_written: ground radar altitude about 35,000 ft; the fighter was at 22,500 ft and 25,000 ft when it saw the flash, about 10 degrees above a level line of sight
+    value: about 35,000 ft (radar)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0547, 0551
+    verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: Ground radar picked up a track at 0205Z that faded at 0213Z; the F-94 was scrambled at 0233Z. The fighter's radar observer could not pick the object up (he was under the hood). The card says no ground radar pick-up after 1813 PST.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 37, March 1952 list, entry 13
-    verification: verified_ocr
+  - ref: doc-bb-1952-03-22-yakima-file-1076
+    pages: frames 0545, 0547, 0548, 0550
+    verification: verified
+details:
+- text: 'The F-94 (call sign Pronto Red One) was scrambled on tracks H-70 and H-75; twice the pilot saw the flash and turned toward it, first at 22,500 ft on a heading of 30 degrees, then at 25,000 ft on 180 degrees. The report notes that no activity, meteorological or otherwise, that might account for the sightings was reported, no physical evidence was obtained, no local plane could have accounted for it, and the source is "usually reliable".'
+  origin: source_text
+  ref: doc-bb-1952-03-22-yakima-file-1076
+  pages: frames 0547, 0548
+  verification: verified
+- text: 'Weather: 20,000 ft scattered, 25,000 ft scattered, visibility 30 miles. Winds aloft: 28,000-30,000 ft from 315 degrees at 80 knots; 18,000 ft from 315 degrees at 80-100 knots (jet stream); 10,000 ft from 315 degrees at 40 knots.'
+  origin: source_text
+  ref: doc-bb-1952-03-22-yakima-file-1076
+  pages: frame 0548
+  verification: verified
+- text: 'The preparing officer''s comment (the wing intelligence officer, in his role) says the track''s speed and direction coincided with the prevailing wind; the only time the fighter was south of Yakima was 0300Z; no weather balloon was released from McChord AFB at that position, but installations releasing balloons in the area could not be contacted; it "appears" the object was drifting with the wind rather than being propelled. The record card comment says a balloon launch was at 2100 and 0300 and that only a balloon in the area could be a possible source, and that the sun would be low and could cause a flash of light. The card also records that the plot showed the object drifting with the wind.'
+  as_written: appears that the unidentified object was drifting with the wind, however, rather than being propelled
+  origin: source_text
+  ref: doc-bb-1952-03-22-yakima-file-1076
+  pages: frames 0545, 0548, 0549
+  verification: verified
+- text: 'The report is graded B-6 (evaluation box on the Part I form). The record card''s conclusion area carries a handwritten "UNIDENTIFIED" and the words "Radar - Visual"; the status-report extract says "No conclusion". The case listing evaluates this entry as Unidentified (see the separate analysis record). The cover letter from the Western Air Defense Force, stamped 2 May 1952, says the report was delayed by rerouting at subordinate units.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1952-03-22-yakima-file-1076
+  pages: frames 0545, 0546, 0547, 0551
+  verification: verified
+- text: 'A sketch on a WAC chart shows the ground radar track at 0205Z-0213Z, the winds aloft, the fighter''s track with times from 0243Z to 0322Z, and the estimated position at 0300Z if the object were drifting at 80 knots.'
+  origin: source_text
+  ref: doc-bb-1952-03-22-yakima-file-1076
+  pages: frame 0550
+  verification: verified
+summary: 'On the evening of 22 March 1952 (23 March by Greenwich date), a ground radar near Yakima, Washington, tracked a target from about 1805 to 1813 Pacific time, computed at about 78 knots. An F-94 night-fighter, scrambled after the track faded, saw twice a flash of red light that built up and faded over about 45 seconds, about 20 miles south of Yakima at 22,500 and 25,000 ft; its radar observer could not find it on the scope. The wing intelligence report says the target moved with the wind and that no balloon release could be checked; the record card is marked unidentified by hand and the report is graded B-6.'
+privacy:
+  names_removed: true
+  note: The wing intelligence officer and the report's source are Air Force officers reporting in their roles and are left unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

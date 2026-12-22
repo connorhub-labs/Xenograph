@@ -2,9 +2,13 @@ id: bluebook-1952-04-05-duncanville-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 8
+  document: doc-bb-1952-04-05-duncanville-file-1095
+  pages: frames 0735-0736 (2 pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 38, April 1952 list, entry 8
+    note: Blue Book's case listing, observer column "Military (RADAR)", marked "CARDS MISSING".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 48
     item: file 1095
@@ -13,64 +17,92 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1095
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the film page images at frames 0735-0736.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1095 Duncanville, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (a record card and a one-page intelligence report). Parts of both are faint.
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for April 1952)
+    as_written: 5 April 1952, about 0130 (the letter after the time is faint)
     value: '1952-04-05'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 38, April 1952 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-05-duncanville-file-1095
+    pages: frames 0735, 0736
+    verification: verified
+    note: The time zone of the 0130 entry cannot be read, so no clock time is given. The report says the men told their section officer on 7 April, and the report is dated 7 April 1952.
 location:
-  as_written: Duncanville, Texas
+  as_written: Duncanville, Texas, area
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 38, April 1952 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1952-04-05-duncanville-file-1095
+  note: Frames 0735 and 0736. The target was on a bearing of 310-315 degrees, about 70 nautical miles from the radar station, and was followed out to 260 nautical miles; the station is not otherwise named on the pages read.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-duncanville-file-1095
+    pages: frame 0736
+    verification: verified
+    note: Two airmen of a radar squadron's maintenance section, a corporal and one other (names blacked out), watching the No. 3 scope in the operations room.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 5 April 1952 at Duncanville, Texas, Blue Book file 1095.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 8
-  verification: verified_ocr
-  as_written: Military (RADAR)
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 38, April 1952 list, entry 8
-  verification: verified_ocr
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-duncanville-file-1095
+    pages: frames 0735, 0736
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: speed estimated at six nautical miles per sweep, antenna revolving at six rpm, giving an estimated speed of 2160 mph
+    detail: A radar return only; no visual appearance. The target was tracked using range delay, maximum expansion and off-centering to a maximum range of 260 nautical miles.
+    origin: source_text
+    ref: doc-bb-1952-04-05-duncanville-file-1095
+    pages: frame 0736
+    verification: verified
+  altitude:
+    as_written: no height reading was taken; minimum altitude at the 260 nautical mile range would have to be about 41,000 ft (last digits faint)
+    value: at least about 41,000 ft (computed in the report)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-05-duncanville-file-1095
+    pages: frame 0736
+    verification: verified
+    note: The report's own computation from range; the last digits are faint.
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: A target on the No. 3 scope at 310-315 degrees and about 70 nautical miles, followed with range delay, maximum expansion and off-centering to 260 nautical miles; no IFF reading was taken.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 38, April 1952 list, entry 8
-    verification: verified_ocr
+  - ref: doc-bb-1952-04-05-duncanville-file-1095
+    pages: frame 0736
+    verification: verified
+details:
+- text: The airmen did not pass the information to the control staff on duty; they told their section officer, a captain, on 7 April 1952, and the report's message was dispatched at 1730 on 7 April. The report cites a flash report (No. 2) from the air defense force.
+  origin: source_text
+  ref: doc-bb-1952-04-05-duncanville-file-1095
+  pages: frame 0736
+  verification: verified
+- text: The record card gives one object, no photographs, and the comment "Observed by radar maintenance mechanic"; its summary box is blank and its conclusion boxes are unreadable or unmarked. The report's evaluation box is faint (B-6 or similar). No Part II, comment or evaluation text is in the file pages found. The case listing evaluates this entry as Unidentified (see the separate analysis record).
+  origin: source_text
+  ref: doc-bb-1952-04-05-duncanville-file-1095
+  pages: frames 0735, 0736
+  verification: verified
+summary: 'On 5 April 1952 (about 0130) two airmen of a radar squadron''s maintenance section at a station near Duncanville, Texas, saw on the No. 3 operations scope a target at 310-315 degrees, about 70 nautical miles away, and tracked it to 260 nautical miles; the report estimates its speed at about 2,160 mph from the sweep rate and gives no height. They told no one on duty until 7 April, when they reported to their section officer. The record card says the observation was by a radar maintenance mechanic; the intelligence report is dated 7 April 1952.'
+privacy:
+  names_removed: true
+  note: The airmen and the intelligence officers are named on the page but blacked out in part; they appear by role.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

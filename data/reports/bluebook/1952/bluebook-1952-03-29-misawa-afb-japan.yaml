@@ -2,9 +2,13 @@ id: bluebook-1952-03-29-misawa-afb-japan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 19
+  document: doc-bb-1952-03-29-misawa-file-1082
+  pages: frames 0616-0624 (9 pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 37, March 1952 list, entry 19
+    note: Blue Book's case listing, observer column "Military", marked "CARDS MISSING".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 47
     item: file 1082
@@ -13,56 +17,150 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1082
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the film page images at frames 0616-0624.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1082 Misawa AFB, Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (intelligence report pages, typed summary, news-service teletype, headquarters teletype). No record card was found, as the listing's "CARDS MISSING" note says.
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for March 1952)
-    value: '1952-03-29'
-    precision: day
+    as_written: 1120 hours, 29 March 1952
+    value: 1952-03-29T11:20+09:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 37, March 1952 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0619, 0620
+    verification: verified
+    note: Local (Japan) time assumed; the teletype of the news-service text gives 11.20 hours.
+  duration:
+    as_written: approximately 10 seconds
+    value: 10 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frame 0617
+    verification: verified
 location:
-  as_written: Misawa AFB, Japan
+  as_written: approximately 20 miles north of Misawa AB, Japan, over the coast
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 37, March 1952 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1952-03-29-misawa-file-1082
+  note: Frames 0617 and 0619.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0619, 0620
+    verification: verified
+    note: The pilot of a T-6 saw the object; the pilot of the F-84 it appeared to approach "didn't observe" it, and a ground control (GCI) station was running an intercept on the T-6 with the two F-84s. The F-84 pilots' views are not in the file.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 29 March 1952 at Misawa AFB, Japan, Blue Book file 1082.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0619
+    verification: verified
+  shape:
+  - term: disc
+    as_written: small, shiny disc-shaped object; round, flat, metallic, about 8 inches in diameter, extremely thin
+    detail: The pilot says it resembled a round piece of shiny sheet metal and had no apparent projections.
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0620
+    verification: verified
+  light:
+  - color: silver
+    as_written: as shiny as polished chromium; flash of reflected sunshine
+    detail: The pilot first noticed it by a flash of reflected sunlight.
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0620
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: made a pass on the F-84 at 30-40 mph over its airspeed, closed rapidly, decelerated almost instantaneously to the F-84's speed just before flying into its fuselage
+    detail: The typed summary gives 40 to 50 mph over the F-84's speed; the pilot's statement gives 30 to 40 mph over, which he estimated at 150-160 mph.
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0619
+    verification: verified
+  - term: tilting_reported
+    as_written: flipped up on its edge at an approximate 90-degree bank; fluttered within 20 feet of the F-84's fuselage for two or three seconds; flipped once in the slipstream behind the wingtip tank
+    detail: The teletype text says "two feet" where the pilot's statement says 20 feet.
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0620
+    verification: verified
+  - term: rapid_departure
+    as_written: crossed in front, pulled up abruptly, appeared to accelerate and shot out of sight in a steep, almost vertical climb
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frame 0617
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: left no exhaust trails or vapor trails
+    detail: Sound is not mentioned.
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frame 0617
+    verification: verified
+  size:
+    as_written: about 8 inches in diameter, very thin
+    value: about 8 in across
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frame 0617
+    verification: verified
+    note: An estimate by a pilot of a thing seen close to an F-84; no range is given.
+  altitude:
+    as_written: the T-6 was at about 6,000 ft
+    value: about 6,000 ft (observer's plane)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-03-29-misawa-file-1082
+    pages: frames 0617, 0619
+    verification: verified
+details:
+- text: 'The pilot was climbing at about 130 mph indicated on a heading of about 0 degrees when the two F-84s (call signs Frosty Mike 3 and 4) closed on him; one passed on the starboard side at about 100 ft and 10 ft below him, and as it pulled abreast he saw the flash. Weather very good, no clouds he remembered. An OSI detachment was asked to make a full investigation.'
+  origin: source_text
+  ref: doc-bb-1952-03-29-misawa-file-1082
+  pages: frames 0617, 0620
+  verification: verified
+- text: 'The Far East Air Forces intelligence office gives its comment as: no explanation of the sighting can be proposed other than possible reflection and refraction of light through haze, exhaust gases, air currents or the canopy of the observer''s plane, with evaluation C-6. The typed summary page carries the comment "no explanation ... other than the possible reflection and refraction of light through the canopy" and the typed conclusion "UNSOLVED". The case listing evaluates this entry as Unidentified (see the separate analysis record).'
+  as_written: UNSOLVED
+  origin: source_text
+  ref: doc-bb-1952-03-29-misawa-file-1082
+  pages: frames 0618, 0619
+  verification: verified
+- text: 'A news-service teletype (marked with a book-reference line for a 1953 book) carries the pilot''s account, and a Far East Air Forces headquarters teletype of about 29 April 1952 reports that a news-service correspondent had picked up the story in informal conversations during a visit to Misawa, that no Air Force press release confirmed the sighting, and that the pilot''s report had been taken as an official report to his intelligence officer. A handwritten marginal note on the last teletype page asks "Balloon?" and answers "No!". The lower parts of the teletype pages are faint.'
+  origin: source_text
+  ref: doc-bb-1952-03-29-misawa-file-1082
+  pages: frames 0620, 0621, 0622, 0623, 0624
+  verification: verified
+- text: 'Frame 0616, page 3 of the same intelligence report, describes another observation (four dull lights in a square at 7,000 ft seen by a B-26 crew, graded B-3) and carries a handwritten marginal note with 29 March and Misawa; it is a separate observation filed here.'
+  origin: source_text
+  ref: doc-bb-1952-03-29-misawa-file-1082
+  pages: frame 0616
+  verification: verified
+summary: 'At about 1120 on 29 March 1952 a T-6 pilot climbing at 6,000 ft about 20 miles north of Misawa AB, Japan, while ground control ran an intercept on him with two F-84s, saw a flash of sunlight and then a small, very thin, shiny disc-shaped object, about 8 inches across, make a pass at one F-84, slow to its speed, flip on edge, flutter within feet of it, flip once in its slipstream, cross in front and climb out of sight steeply, in about 10 seconds. The F-84 pilot did not see it. Far East Air Forces intelligence graded the report C-6 and said no explanation could be proposed other than reflection or refraction of light through haze, exhaust, air currents or the canopy; a typed summary ends "UNSOLVED".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilot's name is partly visible in the teletype and is left out; the pilot and intelligence officers appear by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 19
-  verification: verified_ocr
-  as_written: Military
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 37, March 1952 list, entry 19
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
