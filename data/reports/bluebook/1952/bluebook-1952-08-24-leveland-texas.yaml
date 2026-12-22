@@ -2,8 +2,8 @@ id: bluebook-1952-08-24-leveland-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 69, August 1952 list, entry 16
+  document: doc-bb-1952-08-24-levelland-texas-file-1969
+  pages: p. 1-10
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 78
@@ -13,58 +13,181 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1969
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 1969); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1969 Leveland, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Reese AFB teletype, Air Intelligence Information Report IR-67-52,
+    worksheet, evaluation sheet and a handwritten note on an F-51 flight).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for August 1952)
-    value: '1952-08-24'
-    precision: day
+    as_written: 2130 (local), 24 August 1952; report says between 2130 and 2400
+    value: 1952-08-24T21:30-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
+    origin: source_text
     extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 69, August 1952 list, entry 16
-    verification: verified_ocr
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+    note: Central Standard Time assumed (the record card gives GMT 0330). The record card says the exact time is in doubt
+      because of a garbled message; the teletype says the first object was sighted 'for one hours'.
+  duration:
+    as_written: first object hovered about twenty minutes; the second appeared about an hour later
+    value: about 20 min per object, over about 1.5 h
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+    note: The teletype gives one hour for the first object; the report gives 2130 to 2400 for the whole sighting.
 location:
-  as_written: Leveland, Texas
+  as_written: the city of Levelland, Texas; objects appeared north-north-west at about four to five miles
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 69, August 1952 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1952-08-24-levelland-texas-file-1969
+  note: The record card spells it Leveland. The report gives a grid reference that cannot be read.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 5
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 69, August 1952 list, entry 16
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 3
+    verification: verified
+    note: 'Counted from the source block: two married couples and one woman, all of Levelland, names blacked out. The teletype
+      says the observers were named residents; the report says the observers agreed on the main points.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 August 1952 at Leveland, Texas, Blue Book file 1969.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 1, p. 7, p. 10
+    verification: verified
+    note: Seen one after the other, about an hour apart, per the report; the teletype calls them identical in shape and size.
+  shape:
+  - term: sphere
+    as_written: spherical in shape and tapered off at bottom forming an object resembling a top and revolving very rapidly
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+  light:
+  - color: yellow
+    as_written: constant glow changing from a red to yellow and then blue
+    detail: The teletype gives a constant yellow, red, blue glow; the objects seemed at first to be in a mist that cleared
+      after about a minute.
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+  - color: red
+    as_written: red
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+  - color: blue
+    as_written: blue
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovered in mid-air for approximately twenty (20) minutes
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7
+    verification: verified
+  - term: ascending
+    as_written: veered upward and continued to gain altitude until out of sight
+    detail: After the hover it started a straight and level flight north-north-west, taking about three minutes to disappear;
+      the objects were said to fade out and reappear, sometimes together at about the same altitude. The teletype gives a
+      course from south-west to north-north-west.
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+  sound:
+  - term: whistle
+    as_written: a shrill sound such as whistling
+    detail: Reported by one couple, who also thought the base of the object had holes for steam or vapor to escape and described
+      a tail of fire following it.
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7
+    verification: verified
+  size:
+    as_written: three (3) feet in diameter
+    value: apparent size about 3 ft across
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+    note: An estimate by the observers; no estimate of thickness was made.
+  altitude:
+    as_written: estimated altitude of 5000 feet
+    value: about 5,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-24-levelland-texas-file-1969
+    pages: p. 7, p. 10
+    verification: verified
+details:
+- text: 'The report says the objects were viewed with the naked eye, that the only feasible landmark was a water tower about
+    six blocks west of the observation point, and that the observers'' reliability and experience could not be judged but
+    they were very sincere in trying to help. Weather at 2130: clear, 68 degrees, visibility 15 miles, wind south-south-east
+    at 16 knots. No physical evidence, no interception and no evidence of air traffic are recorded.'
+  origin: source_text
+  ref: doc-bb-1952-08-24-levelland-texas-file-1969
+  pages: p. 7
+  verification: verified
+- text: The station released a weather balloon at 2100 hours that went south-south-east to 16,000 ft. The evaluation sheet
+    records 30 minutes since the scheduled balloon release and lists a pilot-balloon launch site at Lubbock (Reese AFB).
+  origin: source_text
+  ref: doc-bb-1952-08-24-levelland-texas-file-1969
+  pages: p. 5, p. 7, p. 10
+  verification: verified
+- text: A handwritten note dated early September 1952 says a Headquarters USAF lieutenant colonel stated he was flying an
+    F-51 under visual flight rules north of Levelland at 2100 CST on 24 August at 7,000 ft, heading north-east; he did not
+    see the object, but said F-51 exhaust might account for the observation. The note comments that the time of the sighting
+    was not clear in the message (read as one hour), that an hour-long sighting would rule the F-51 out, and that a garbled
+    time might leave it possible, and suggests asking the originator for the time.
+  origin: source_text
+  ref: doc-bb-1952-08-24-levelland-texas-file-1969
+  pages: p. 8
+  verification: verified
+- text: 'The record card comments repeat this: possibly an F-51 flown by a colonel, conclusion pending return of a questionnaire
+    sent to one of the observers, exact time in doubt due to a garbled message. The card marks the conclusion Unknown; the
+    evaluation sheet marks the final evaluation Unknown with the handwritten comment that final evaluation is pending exact
+    time of sighting, rates the source Fair and the details Fair.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-24-levelland-texas-file-1969
+  pages: p. 1, p. 5
+  verification: verified
+summary: On the evening of 24 August 1952 (2130 local, with the exact time in doubt) a group of residents of Levelland, Texas,
+  saw two spherical objects, one after the other about an hour apart, about four to five miles north-north-west at an estimated
+  5,000 ft. Each hovered for about 20 minutes, glowed red, yellow and blue (at first in what looked like a mist), and was
+  estimated at about 3 ft across; one couple reported a whistling sound and a tail of fire. Each then flew off north-north-west
+  and climbed out of sight. The Reese AFB report (IR-67-52) notes a balloon released at 2100 and an Air Force officer's F-51
+  flight in the area, and its evaluation is shown as Unknown pending the exact time.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observers are private persons; their names are blacked out on the copy and left out here. Two officers named on
+    the cover sheet and the note are not named in this record.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 69, August 1952 list, entry 16
-  verification: verified_ocr
-  as_written: Multiple
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
