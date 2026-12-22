@@ -1,33 +1,54 @@
 id: ana-bluebook-1954-06-08-texarkana-texas-af-evaluation
 record_type: analysis
 kind: other
-title: 'Project Blue Book evaluation in its case listing: 8 June 1954 at Texarkana, Texas'
+title: 'Project Blue Book evaluation of the 8 June 1954 Texarkana, Texas report: Unidentified'
 about:
-- bluebook-1954-06-08-texarkana-texas
+  - bluebook-1954-06-08-texarkana-texas
+  - evt-texarkana-red-river-arsenal-1954
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The record card is undated on the copy read; the case listing is undated.
+method: Blue Book's own evaluation, marked on the project record card (Project 10073) and repeated in its typed case listing.
+  The card gives no reasons beyond the word.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
+  - doc-bb-1954-06-08-texarkana-case-file-3037
+  - doc-usaf-bb-case-listing-1947-1958
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 104, June 1954 list, entry 14
+  - claim: Blue Book's record card marks the report UNIDENTIFIED, in the Other box and the comments.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-bb-1954-06-08-texarkana-case-file-3037
+        pages: p. 1
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: The case listing repeats the evaluation as Unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 104, June 1954 list, entry 14
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+  - claim: The card's time of 0100 does not match the witness statement filed with it, which puts the sighting about two minutes
+      before an explosion logged at 2:36 A.M.; the card shows no step that settles the difference.
+    evidence:
+      - ref: doc-bb-1954-06-08-texarkana-case-file-3037
+        pages: p. 1, p. 3, p. 5
+        verification: verified
+    bearing: complicates
+    verification: verified
+limitations: The file holds no Blue Book reasoning, only the evaluation word and the Army papers; the date of the evaluation
+  is not on the copy read. The card was read from page images; its OCR text is garbled.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'
+family: unidentified_per_blue_book
