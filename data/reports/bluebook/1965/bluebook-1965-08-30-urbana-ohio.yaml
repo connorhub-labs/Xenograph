@@ -2,9 +2,13 @@ id: bluebook-1965-08-30-urbana-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 146, August 1965 list, entry 29
+  document: doc-bb-1965-08-30-urbana-ohio-case-file
+  pages: p. 33-43
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 146, August 1965 list, entry 29
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 352
     item: file 9864
@@ -13,50 +17,162 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-57
     item: file 9864
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9864 Urbana, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, sheriff's question-and-answer statement, typed summary, letters).
+    The same archive.org item also holds the separate Urbana case of 13-17 August 1965 (bluebook-1965-08-13-urbana-ohio),
+    which this report does not use.
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for August 1965)
-    value: '1965-08-30'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 146, August 1965 list, entry 29
-    verification: verified_ocr
+    status: conflicting
+    as_written: 30 August 65, time group 31/0315Z (card); 2215-2230 hrs (typed summary); 10:15 or 10:30 PM (witness statement)
+    precision: approx_quarter_hour
+    origin: source_text
+    note: The card's Zulu group and the local times in the summary and statement are not reconciled in the file. Nothing
+      is picked here, and no time-zone conversion is made.
+    candidates:
+    - as_written: 2215-2230 hrs
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      pages: p. 43
+      verification: verified
+      note: Typed summary; the statement on p. 38 says "10:15 or 10:30 PM".
+    - as_written: 31/0315Z
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      pages: p. 33
+      verification: verified
+      note: Time group on the record card.
+  duration:
+    status: conflicting
+    as_written: 3-4 seconds (driver); about 30 seconds or maybe a minute (another witness)
+    precision: range
+    origin: source_text
+    note: The typed comments say the conflicting lengths of observation cause some concern.
+    candidates:
+    - as_written: 3 or 4 seconds
+      precision: range
+      origin: source_text
+      ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      pages: p. 33, p. 39, p. 43
+      verification: verified
+    - as_written: About 30 seconds or maybe a min.
+      precision: range
+      origin: source_text
+      ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      pages: p. 40, p. 43
+      verification: verified
 location:
-  as_written: Urbana, Ohio
+  as_written: Urbana, Ohio (on the road toward State Route 54 near the fairgrounds)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 146, August 1965 list, entry 29).
+  origin: source_text
+  ref: doc-bb-1965-08-30-urbana-ohio-case-file
+  note: (p. 33, p. 38, p. 41, p. 43) The deputy's summing-up places it about a quarter mile west of Route 54 on a straight road with no hills. No street
+    address is recorded here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-08-30-urbana-ohio-case-file
+    pages: p. 38, p. 43
+    verification: verified
+    note: Three boys in a car; the one interviewed first was 16. They are not named.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 August 1965 at Urbana, Ohio, Blue Book file 9864.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-08-30-urbana-ohio-case-file
+    pages: p. 33
+    verification: verified
+  shape:
+  - term: disc
+    as_written: looked more like a disc, about 8 ft
+    detail: Second witness. The driver and the typed summary describe a round solid ball about 5 ft across.
+    origin: source_text
+    ref: doc-bb-1965-08-30-urbana-ohio-case-file
+    pages: p. 41, p. 43
+    verification: verified
+  light:
+  - color: white
+    as_written: a big white ball of light; same colour as a star only brighter; did not give off light
+    origin: source_text
+    ref: doc-bb-1965-08-30-urbana-ohio-case-file
+    pages: p. 33, p. 39, p. 43
+    verification: verified
+  motion:
+  - term: transit
+    as_written: came straight down and hit the road and bounced back up; then going south above and following 54
+    detail: The driver braked as it came down ahead of the car, saw it rise again, and later saw it going south at about
+      100 feet, about as fast as an airplane, with no change of direction or up-and-down movement. A streak of light 1.5-2
+      feet long followed it. Another witness did not see it touch the road and saw it going up.
+    origin: source_text
+    ref: doc-bb-1965-08-30-urbana-ohio-case-file
+    pages: p. 39, p. 40, p. 43
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No.
+    origin: source_text
+    ref: doc-bb-1965-08-30-urbana-ohio-case-file
+    pages: p. 39, p. 43
+    verification: verified
+details:
+- text: 'Size: the driver said about 5 ft across and, when it was going south, about as big as a basketball; the card gives
+    5-8 ft. It had no projections and appeared solid. No sparks or mark was left where it was said to hit the road. There
+    was no lightning and no odour.'
+  origin: source_text
+  ref: doc-bb-1965-08-30-urbana-ohio-case-file
+  pages: p. 33, p. 39, p. 40
+  verification: verified
+- text: The chief deputy sheriff borrowed a survey meter for gamma and beta radiation and checked the road area; the result
+    was negative. He notes the road is straight with no hills. The boys offered to take a polygraph examination, and one
+    mentioned a newspaper item about a flying object near Lake Erie.
+  origin: source_text
+  ref: doc-bb-1965-08-30-urbana-ohio-case-file
+  pages: p. 40, p. 41
+  verification: verified
+- text: The Foreign Technology Division wrote to the witnesses on 13 September 1965 that the sighting had not been identified
+    and that the report had been sent to the consultant astronomer, who would review it after returning from Europe in October.
+  origin: source_text
+  ref: doc-bb-1965-08-30-urbana-ohio-case-file
+  pages: p. 35, p. 36, p. 37
+  verification: verified
+- text: 'The typed comments say the first part of the sighting has meteor characteristics, but that travel south along Route
+    54 tends to obliterate that, that the conflicting lengths of observation cause some concern, and that no concrete explanation
+    is available. The case is "carried as unidentified" (Blue Book evaluation, kept in its own analysis record).'
+  as_written: carried as unidentified
+  origin: source_text
+  ref: doc-bb-1965-08-30-urbana-ohio-case-file
+  pages: p. 43
+  verification: verified
+- text: A questionnaire page in the file (p. 34, read at reduced size) shows ticked answers on sky conditions and brightness,
+    and a note that the colour varied. It is not transcribed, and page 1 of that questionnaire is not in the item.
+  origin: source_text
+  ref: doc-bb-1965-08-30-urbana-ohio-case-file
+  pages: p. 34
+  verification: verified
+summary: 'About 2215-2230 on 30 August 1965 three boys in a car on a road near the fairgrounds at Urbana, Ohio, saw a white
+  round object, said to be about 5 ft across by the driver and about 8 ft by another witness, come down ahead of the car,
+  appear to hit the road and rise again, then go south along State Route 54 at about 100 ft, followed by a short streak of
+  light, with no sound. Observation times are given as 3-4 seconds and about 30 seconds. A survey-meter check of the road
+  was negative. Blue Book evaluation: Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are boys, one aged 16, and are not named; names are blacked out or left out here, and no street address
+    is recorded.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 146, August 1965 list, entry 29
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

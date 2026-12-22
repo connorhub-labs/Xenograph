@@ -2,9 +2,13 @@ id: bluebook-1965-07-25-castalia-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 134, July 1965 list, entry 20
+  document: doc-bb-1965-07-25-castalia-ohio-case-file
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 134, July 1965 list, entry 20
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 339
     item: file 9550
@@ -13,50 +17,165 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-55
     item: file 9550
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9550 Castalia, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, FTD form 164, typed summary, the witness's letter, figures and outline,
+    and the astronomer's letter).
+category: aerial
 observed:
   start:
-    as_written: 25 (under the heading for July 1965)
-    value: '1965-07-25'
-    precision: day
+    status: conflicting
+    as_written: 25 July 65 (card, summary, letter); 24 July 1965 (questionnaire); about 9:16 p.m.
+    precision: approx_quarter_hour
+    origin: source_text
+    note: The date is 25 July on the card (26/0215Z), the typed summary and the witness's letter ("Sunday, July 25, 1965");
+      the questionnaire gives 24 July, 9:16 p.m., with Eastern and Standard time circled. 0215Z on 26 July is 9:15 p.m.
+      Eastern Standard Time on 25 July. The witness gives his times as EST; nothing is picked here.
+    candidates:
+    - value: 1965-07-25T21:16-05:00
+      as_written: At 2116 ... 9:16 PM EST (typed summary and letter)
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-07-25-castalia-ohio-case-file
+      pages: p. 1, p. 7, p. 9
+      verification: verified
+      note: Read as Eastern Standard Time as written; the card's 26/0215Z is the same moment.
+    - value: 1965-07-24T21:16-05:00
+      as_written: 24 July 1965, 9 hr 16 min P.M.
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-07-25-castalia-ohio-case-file
+      pages: p. 14
+      verification: verified
+      note: The date on page 1 of the questionnaire; the witness filled in the rest of that form with the same time.
+  duration:
+    as_written: 10 1/2 - 15 Seconds (card); about 10 secs (letter, summary, questionnaire)
+    value: 10-15 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 134, July 1965 list, entry 20
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 1, p. 7, p. 9, p. 14
+    verification: verified
 location:
   as_written: Castalia, Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 134, July 1965 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1965-07-25-castalia-ohio-case-file
+  note: (p. 1, p. 14) Outdoors in open countryside, making astronomical observations; no one else with him.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 5
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 25 July 1965 at Castalia, Ohio, Blue Book file 9550.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 1, p. 12
+    verification: verified
+  shape:
+  - term: disc
+    as_written: a shining disk
+    detail: The witness's letter says it "had a definite shape" and refers to a figure showing its true diameter and shape
+      with glow; the figure is too faint to read. His questionnaire sketch is a small oval with an arrow, and he described
+      it as appearing as a light with sharply outlined edges.
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 2, p. 9, p. 11, p. 15
+    verification: verified
+  light:
+  - color: blue
+    as_written: Bright blue light; Color - blue-white (outline); Bright white (questionnaire)
+    detail: Brighter than Vega but not as bright as Venus; on the questionnaire, brighter than the brightest stars but not
+      quite as bright as the moon; the typed card adds that the object glowed.
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 1, p. 2, p. 12, p. 15
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moving in a S.S.E. direction
+    detail: First seen near Deneb, passing between Lyra and Vulpecula and through Aquila to Sagittarius, covering more than
+      90 degrees of arc; the star-field figure marks the first and last positions. It was faster than an airplane in the
+      witness's outline.
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 1, p. 7, p. 11, p. 12
+    verification: verified
+  - term: stationary
+    as_written: it stopped, grew dimmer and disappeared suddenly
+    detail: The questionnaire says the object stopped, started to fade, got brighter and then disappeared; it answers that
+      the object appeared to stand still and changed brightness.
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 2, p. 7, p. 15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: It made no noise at all
+    detail: The witness said it was very quiet in the neighbourhood at that time.
+    origin: source_text
+    ref: doc-bb-1965-07-25-castalia-ohio-case-file
+    pages: p. 2, p. 7, p. 9
+    verification: verified
+details:
+- text: The witness, an amateur astronomer who gave five years' experience, was observing Venus until it set at about 8:45-9:00,
+    then the globular cluster M13, Antares and M4. He first saw a moving light cross from the northwest to the southeast
+    which he took to be the Echo satellite; he then returned to his targets before the shining disk caught his eye. His age
+    is not legible on the copy.
+  origin: source_text
+  ref: doc-bb-1965-07-25-castalia-ohio-case-file
+  pages: p. 5, p. 9
+  verification: verified
+- text: Conditions as he recorded them. Sky clear and dry, a few stars, no moonlight and pitch dark on the questionnaire; no
+    clouds and no wind on his outline, with a few dust particles shown by limited twinkling of the stars. No optical aid was
+    used. He wrote that it was not a reflection, since no cars were on the road and the house lights were not on his side
+    (part of that line is faint), and that he thought it was not a plane or jet, meteor or balloon.
+  origin: source_text
+  ref: doc-bb-1965-07-25-castalia-ohio-case-file
+  pages: p. 3, p. 9, p. 12, p. 15
+  verification: verified
+- text: The witness wrote to Project Blue Book at the Pentagon on 26 July 1965 and sent a hand-drawn outline. The consultant
+    astronomer telephoned him on 24 August and sent two copies of FTD form 164 the same day for return to Evanston and to
+    Wright-Patterson AFB; the completed form, with August 1965 in its date box (the day is not legible), is in the file.
+  origin: source_text
+  ref: doc-bb-1965-07-25-castalia-ohio-case-file
+  pages: p. 1, p. 6, p. 8, p. 9, p. 13
+  verification: verified
+- text: 'The record card notes that after the telephone call the astronomer judged the object not likely to be a meteor and
+    regarded the case as not presently explainable in terms of a meteor; the case is "UNIDENTIFIED pending further data and
+    consideration". The typed comments say a meteor would be a logical explanation although the duration exceeds the 5-8
+    seconds normally reported and no trail or tail was reported, and that the case is being listed as unidentified.'
+  as_written: being listed as unidentified
+  origin: source_text
+  ref: doc-bb-1965-07-25-castalia-ohio-case-file
+  pages: p. 1, p. 7
+  verification: verified
+summary: 'At about 9:16 p.m. on 25 July 1965 (the questionnaire says 24 July), an amateur astronomer observing outdoors near
+  Castalia, Ohio, saw a bright blue-white light, brighter than Vega but dimmer than Venus, move south-southeast from near
+  Deneb through Lyra, Vulpecula and Aquila to Sagittarius, where it stopped, faded and disappeared suddenly, in about 10 to
+  15 seconds and without sound. He had just seen the Echo satellite cross. The file includes his letter, star-field sketch
+  and questionnaire. Blue Book evaluation: Unidentified; the typed comments say a meteor would be a logical explanation but
+  the duration is longer than usual and no trail was reported.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person, and his age is not legible; he is not named. Name, address and telephone number
+    are blacked out in the file.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 134, July 1965 list, entry 20
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

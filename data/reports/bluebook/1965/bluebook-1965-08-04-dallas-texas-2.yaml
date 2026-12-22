@@ -2,9 +2,13 @@ id: bluebook-1965-08-04-dallas-texas-2
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 138, August 1965 list, entry 9
+  document: doc-bb-1965-08-04-dallas-texas-case-file
+  pages: p. 9-22, 24, 28-29 (p. 2-8 are a first copy of the questionnaire)
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 138, August 1965 list, entry 9
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 344
     item: file 9675
@@ -13,50 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-56
     item: file 9675
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+      File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9675 Dallas, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witness's letter, FTD letters, the questionnaire and the typed
+    summary). The scan also holds the papers of a second Dallas case of the same date, which is a separate report in this
+    archive, bluebook-1965-08-04-dallas-texas, and is not described here.
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for August 1965)
-    value: '1965-08-04'
-    precision: day
+    status: conflicting
+    as_written: 4 August 1965, about 9:25 p.m. (letter, summary); 9:30 p.m. (questionnaire)
+    precision: approx_quarter_hour
+    origin: source_text
+    note: The witness's letter says about 9:25 p.m. and the typed summary says approximately 2125 hours; the questionnaire
+      gives 9:30 p.m., with Central and Standard time circled. The card's time group is handwritten and was not read reliably.
+      The date is 4 August in each. Nothing is picked here.
+    candidates:
+    - value: 1965-08-04T21:25-05:00
+      as_written: about 9:25 P.M. (letter); approximately 2125 hours (summary)
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-08-04-dallas-texas-case-file
+      pages: p. 18, p. 22
+      verification: verified
+      note: Read as local time; the letter was written that night.
+    - value: 1965-08-04T21:30-06:00
+      as_written: 9 hour 30 minutes P.M., Central, Standard
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1965-08-04-dallas-texas-case-file
+      pages: p. 10
+      verification: verified
+      note: The questionnaire, completed on 6 September 1965; the zone as circled is read here at face value.
+  duration:
+    as_written: 12 Seconds (card); 10-15 seconds (questionnaire, summary)
+    value: 10-15 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 138, August 1965 list, entry 9
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 9, p. 10, p. 17, p. 22
+    verification: verified
 location:
   as_written: Dallas, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 138, August 1965 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1965-08-04-dallas-texas-case-file
+  note: (p. 9, p. 10) Seen outdoors from a back porch in a residential part of the city; the witness was looking for unidentified objects
+    because of a run of local reports.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 18, p. 22
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 August 1965 at Dallas, Texas, Blue Book file 9675.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 9
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: a tiny white button; about the size of a bright star
+    detail: The witness said it was so small that its edges were hard to describe, though he circled "sharply outlined".
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 11, p. 14, p. 22
+    verification: verified
+  light:
+  - color: red
+    as_written: dim red object
+    detail: Card, letter and typed summary say dim red; the questionnaire gives the colour as white (light) and the object
+      as a small white object. About magnitude -1, as bright as the brightest satellite, and not bright enough to be seen
+      clearly.
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 9, p. 11, p. 13, p. 18, p. 19, p. 22
+    verification: verified
+  motion:
+  - term: transit
+    as_written: moving due south, straight overhead
+    detail: A straight line from due south to overhead, across half of the visible sky in 10 to 15 seconds (the card says
+      12), faster than any plane the witness had seen and, he thought, much higher. The card gives the course as east. It
+      "just disappeared by speeding out of sight" or faded because it was not bright enough.
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 9, p. 13, p. 14, p. 17, p. 19, p. 22
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound none
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 13, p. 22
+    verification: verified
+details:
+- text: The witness wrote to the Air Force the same night. He said he had written a school theme on UFOs, called many
+    local reports a farce, had earlier reported a satellite that suddenly vanished, and was now reporting something he could not account for. He asked for a reply saying what it probably was.
+  origin: source_text
+  ref: doc-bb-1965-08-04-dallas-texas-case-file
+  pages: p. 18, p. 19
+  verification: verified
+- text: 'Conditions on the questionnaire: night, bright and clear sky, dry, a few stars, no moonlight; he wore eyeglasses and
+    used no other optical aid; the object did not stand still, change brightness, flash or reappear, and passed neither
+    behind nor in front of anything. The questionnaire gives age 19 and Dallas; the witness is not named.'
+  origin: source_text
+  ref: doc-bb-1965-08-04-dallas-texas-case-file
+  pages: p. 10, p. 11, p. 13, p. 14
+  verification: verified
+- text: The Foreign Technology Division wrote to him on 2 September 1965 that the information in his letter was not sufficient
+    and asked him to complete Form 164; he did so on 6 September, adding that the object moved across the horizon in about
+    12 seconds at an angle of about 15 degrees. A second request dated 17 January 1966 is in the file.
+  origin: source_text
+  ref: doc-bb-1965-08-04-dallas-texas-case-file
+  pages: p. 17, p. 21, p. 25
+  verification: verified
+- text: 'The card comments say it sounds like a meteor but no tail or trail was reported and the description is not complete,
+    that it was evaluated as a meteor on a tentative basis, then that the duration and the degrees of arc rule out satellites,
+    planes, astronomical bodies and balloons, and that it is regarded as unidentified. The typed comments say the data
+    are characteristic of a meteor but no trail was reported, that duration and arc discount satellite, balloon or plane,
+    that the observer has reported two other sightings, and that the case is considered as unidentified by the Air Force.'
+  as_written: Regarded as UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1965-08-04-dallas-texas-case-file
+  pages: p. 9, p. 22
+  verification: verified
+summary: 'At about 9:25-9:30 p.m. on 4 August 1965 a Dallas man looking at the sky from his back porch saw one small, dim
+  red (on the questionnaire, white) point of light, about as bright as a bright satellite, travel in a straight line from
+  due south through overhead, across half the sky in 10 to 15 seconds, faster than any plane he knew, and vanish or fade.
+  No sound. The file includes his letter, the completed questionnaire and a typed summary. Blue Book evaluation: Unidentified;
+  the comments note that the data are characteristic of a meteor except that no trail was reported.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person and stays unnamed; name and address are blacked out in the file.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 138, August 1965 list, entry 9
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

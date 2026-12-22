@@ -2,9 +2,13 @@ id: bluebook-1965-04-04-keesler-afb-mississippi
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 126, April 1965 list, entry 6
+  document: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 126, April 1965 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 332
     item: file 9345
@@ -13,50 +17,165 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-54
     item: file 9345
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 9345 Keesler AFB, Mississippi
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, typed summaries, teletype, a Foreign Technology Division reply and
+    the astronomer's conversation with the observer).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for April 1965)
-    value: '1965-04-04'
-    precision: day
+    as_written: 4 April 65, about 0405 CST (04/1005Z)
+    value: 1965-04-04T04:05-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 126, April 1965 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 1, p. 2, p. 6
+    verification: verified
+    note: The record card and the teletype give 1005Z; the typed summaries give about 0405 CST, the same moment.
+  duration:
+    as_written: 15 seconds
+    value: 15-20 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 1, p. 5, p. 8
+    verification: verified
+    note: The observer first estimated five to ten seconds; when he re-enacted the sighting for the astronomer it took seventeen
+      seconds, and the typed summary says 15-20 seconds.
 location:
   as_written: Keesler AFB, Mississippi
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 126, April 1965 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  note: (p. 1, p. 6) Seen from the base weather observation tower.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 5, p. 8
+    verification: verified
+    note: The observer called a colleague, but the object was gone before the colleague arrived.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 April 1965 at Keesler AFB, Mississippi, Blue Book
-  file 9345. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: oval
+    as_written: a black oval object estimated to be 40 ft. long ... the shape of a football
+    detail: Four lights were seen first; as the object came closer it looked like a dark oval, darker than the cloud background.
+      The outline was darker than the clouds.
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 2, p. 8
+    verification: verified
+  light:
+  - color: white
+    as_written: four lights evenly spaced from one end to the other on the underside
+    detail: All white and of high intensity, the same intensity as satellites or a street light 120 yards away; they did not
+      twinkle. One light at each end and two in the middle. The record card says unevenly spaced; the teletype and typed summaries
+      say evenly spaced.
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 1, p. 2, p. 5, p. 8
+    verification: verified
+  motion:
+  - term: passing_over_observer_reported
+    as_written: passed overhead and headed northeast
+    detail: First seen at about 45 degrees elevation, azimuth 200-230, in the southwest; passed just north of the zenith; faded
+      into the clouds at 30-45 degrees elevation, azimuth 050, a run of about 90 degrees. Level flight, below a cloud layer
+      at 1,200 ft, at times in and out of the cloud bases. The observer gave no speed but said it was fast. In the astronomer's
+      conversation he added that it went almost north near the end, faded into cloud and came back.
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 2, p. 5, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound, trail or exhaust observed
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: estimated to be 40 ft. long
+    value: about 40 ft long
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-04-04-keesler-afb-case-file
+    pages: p. 2
+    verification: verified
+    note: The observer's estimate.
+details:
+- text: Seen with the naked eye from the ground at night, scattered cloud; wind from 180 degrees; moonlight at times. The
+    card marks no photographs and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 1, p. 3, p. 8
+  verification: verified
+- text: The observer was an airman second class, weather observer of a weather squadron detachment at Keesler. He first thought
+    the object was a plane and called the FAA, which reported no plane in the area; Keesler has no flying at night.
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 5, p. 8
+  verification: verified
+- text: The observer asked about searchlights said he had never seen four searchlights like that; a searchlight at a hotel
+    four miles away and a water tower light a quarter mile away were mentioned in the file, and he said neither had caused
+    bright reflections.
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 8
+  verification: verified
+- text: The teletype notes a check with the Naval Air Station Pensacola, which reported two naval air cadets seeing a ball of
+    flame about 16 ft long, from which two objects seemed to emerge, at about 0930Z; and Brookley AFB reporting a UFO report
+    at 0200Z that was classified. The observer was not aware of the cadets' report, about half an hour earlier.
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 5, p. 6, p. 8
+  verification: verified
+- text: The same teletype carries a separate report numbered 1, of a light-red oval seen near Wiggins, Mississippi, by a student
+    at a junior college, with a darker red trailing light; it is a different sighting and is not part of this record.
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 3, p. 4, p. 7
+  verification: verified
+- text: The Foreign Technology Division, in a message to Keesler (signed for the Chief, Aerial Phenomena Branch), said the
+    objects resembled possible observations of planes and asked for compliance with paragraphs 14k and 16 of AFR 200-2.
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 7
+  verification: verified
+- text: The typed comments say a balloon was ruled out because the wind was from 180 degrees and the object moved across the
+    wind, a satellite did not fit because the object was too low and had four lights, and that reflection of searchlights
+    from the clouds was considered; they end that the case is carried as unidentified.
+  as_written: carried as UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1965-04-04-keesler-afb-case-file
+  pages: p. 2, p. 9, p. 10
+  verification: verified
+summary: 'About 4:05 a.m. on 4 April 1965 a weather observer on the base tower at Keesler AFB, Mississippi, saw four white
+  lights in a line, then a dark oval about 40 ft long like a football, come in from the southwest below a 1,200 ft cloud
+  layer, pass overhead and go northeast, fading into the cloud 15-20 seconds after it was first seen. He heard no sound.
+  A colleague he called did not see it. The file includes the astronomer''s conversation with him and a teletype that carries
+  a separate Wiggins report. Blue Book evaluation: Unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person and stays unnamed; names on the teletype are blacked out or left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 126, April 1965 list, entry 6
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
