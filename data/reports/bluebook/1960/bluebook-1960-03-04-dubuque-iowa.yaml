@@ -2,9 +2,13 @@ id: bluebook-1960-03-04-dubuque-iowa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 17, March 1960 list, entry 3
+  document: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 1-22
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 17, March 1960 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 224
     item: file 6667
@@ -13,58 +17,217 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-37
     item: file 6667
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6667 Dubuque, Iowa
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images in full (22 pages).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for March 1960)
-    value: '1960-03-04'
-    precision: day
+    as_written: 4 March 1960; card and analysis sheet 1755 local; witness letter approximately 5:55 P.M.; CUFOR report cover
+      approximately 1750
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: 1960-03-04T17:55:00-06:00
+      as_written: Local 1755
+      origin: source_text
+      ref: doc-bb-1960-03-04-dubuque-file-6667
+      pages: p. 1, p. 16
+      verification: verified
+    - value: 1960-03-04T17:55:00-06:00
+      as_written: approximately 5:55 P.M.
+      origin: source_text
+      ref: doc-bb-1960-03-04-dubuque-file-6667
+      pages: p. 18
+      verification: verified
+    - value: 1960-03-04T17:50:00-06:00
+      as_written: Approximately 1750 hours (5:50 p.m.)
+      origin: source_text
+      ref: doc-bb-1960-03-04-dubuque-file-6667
+      pages: p. 6
+      verification: verified
+    note: 'The CUFOR report also lists 5:50 (second and third witnesses) and about 6:00 (a fourth) as the witnesses'' own estimated
+      times (p. 11). Central time assumed. The Air Force card and the film maker''s letter agree on 1755; nothing is picked.'
+  duration:
+    as_written: 4 minutes (card, analysis sheet, film maker's letter); almost ten minutes (second witness, in CUFOR report)
+    value: 4 min (card)
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 17, March 1960 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 1, p. 7, p. 18
+    verification: verified
 location:
   as_written: Dubuque, Iowa
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 17, March 1960 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  note: Pages p. 1, p. 18. The film maker's home was about 3 miles from Dubuque and 3 miles from the Mississippi River, with the objects seen
+    across the river, to the east and north-north-east (his sketch, p. 18).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 5
+    status: known
+    origin: secondary
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 8
+    verification: verified
+    note: Count from the CUFOR report ("five witnesses with five slightly different accounts"), a civilian group's study
+      copied into the Air Force file. The Air Force card and analysis sheet describe only the film maker's account (plus his
+      wife, who watched with him per his letter).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 March 1960 at Dubuque, Iowa, Blue Book file 6667.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-09'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer (PHOTO).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 17, March 1960 list, entry 3
-  verification: verified_ocr
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 1, p. 18
+    verification: verified
+    note: Three in all the accounts.
+  shape:
+  - term: oval
+    as_written: Elliptical objects, size of a quarter at arm's length
+    detail: The film maker's letter gives about 200 ft long and 60 ft thick as a guess, in line, with a sketch of three flat
+      ovals. He told a newspaper they looked like two platters face to face. Other accounts in the CUFOR report describe
+      bright metallic objects and, with binoculars, aircraft-like shapes with tails and windows.
+    origin: source_text
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 1, p. 7, p. 8, p. 10, p. 18
+    verification: verified
+  light:
+  - color: white
+    as_written: bright like a star; between the brightness of the moon and of Venus
+    detail: Sharply outlined, no change of brightness, shape or colour; a UPI clipping says silver.
+    origin: source_text
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 1, p. 7, p. 13, p. 18
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: travelling at approximately 200 mph at a distance of 5 miles. Climbing slightly
+    detail: Course NNE; the second witness in the CUFOR report said they travelled very slowly, almost floating, towards
+      the north-west, and that the middle one gave a flash or white glow with a puff of white smoke from its back. The film
+      maker said none dropped anything, trailed vapor, sped up or stopped.
+    origin: source_text
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 1, p. 7, p. 18
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 1
+    verification: verified
+    as_written: silent (a newspaper quote in the CUFOR report has the film maker describing them as silent)
+  altitude:
+    as_written: 2,000 feet (film maker, a guess); 20,000 feet (UPI clipping); 40,000 feet or above (a fourth witness)
+    status: conflicting
+    candidates:
+    - value: about 2,000 ft
+      as_written: approximately 2,000 feet
+      origin: source_text
+      ref: doc-bb-1960-03-04-dubuque-file-6667
+      pages: p. 7
+    - value: about 20,000 ft
+      as_written: about 20,000 feet up
+      origin: press
+      ref: doc-bb-1960-03-04-dubuque-file-6667
+      pages: p. 13
+    - value: 40,000 ft or above
+      as_written: 40,000 feet or above
+      origin: source_text
+      ref: doc-bb-1960-03-04-dubuque-file-6667
+      pages: p. 8, p. 11
+    note: The 2,000 ft figure in the film maker's letter is the height of the stunt plane he was watching, not of the objects;
+      the CUFOR report itself says altitudes of the objects can only be guessed.
 sensors:
 - kind: photo
   status: known
-  detail: The observer column marks a photograph.
+  detail: 8 mm colour film, about 6 ft (the film maker first thought 19 ft). The Air Technical Intelligence Center examined
+    it and reported nothing unusual and nothing such as described in any frame; it was returned to him in May 1960.
   refs:
-  - ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 17, March 1960 list, entry 3
-    verification: verified_ocr
+  - ref: doc-bb-1960-03-04-dubuque-file-6667
+    pages: p. 12, p. 18, p. 20, p. 21
+    verification: verified
+details:
+- text: 'Weather: Dubuque airport observations for 1700, 1800 and 1900 local give a clear sky, visibility 20-25 miles, temperature
+    14, 11 and 9 F, wind from the north-west at 14, 12 and 11 knots. The analysis sheet gives clear, plus 14 F, visibility 25
+    miles, north-west 14 knots.'
+  origin: source_text
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 4, p. 16
+  verification: verified
+- text: 'The CUFOR report (Chicago, issued 9 August 1960, study 28 March to 7 August) records five accounts: the film maker
+    (a commercial pilot, 5,000 hours), a woman who watched with her husband and son, a man with 7x50 binoculars who saw three
+    large aircraft in line on three occasions in 15-20 days at the same time and place, a man with 10x50 binoculars who saw a
+    loose formation with a tail like a B-52 at about 40,000 ft and 75 degrees, and a fifth who saw contrails. CUFOR''s own
+    conclusion (p. 8): most of the data tends to show three aircraft, possibly of Strategic Air Command, without ruling out
+    that the film maker''s and the second witness''s objects were of unknown origin. It lists points against light, bird,
+    cloud, balloon, astronomical and psychological explanations, and says it cannot discount a trained pilot.'
+  origin: secondary
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 6-11
+  verification: verified
+- text: 'CUFOR''s queries to companies, as quoted in its report: the airport manager knew of no aircraft in the area; Boeing
+    said its records showed no formation of three 707s over Dubuque on 4 March nor in the following 15-20 days; Convair said
+    it knew of no 880s over Dubuque; a letter to Douglas was unanswered. A Strategic Air Command information director replied
+    to CUFOR that SAC had 2-cell and 3-cell flights over Dubuque in a 25-hour period including 5:50 p.m. on 4 March and
+    that it was "highly possible" the sighting was of KC-135s or B-52s. CUFOR also notes the Air Force carried the case as
+    "Insufficient Evidence" in July 1960.'
+  origin: secondary
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 10, p. 11
+  verification: verified
+- text: 'Air Force checks, in order: radar stations and Waverly Air Force Station, Iowa, reported no record of B-52s around
+    Dubuque on 4 or 10 March (p. 3, 11 March note; p. 5, 22 August 1960 memo, which adds that it was not understood how SAC
+    flights could be made without the Chicago Air Defense Sector''s knowledge); on 2 September 1960 the Air Technical Intelligence
+    Center asked SAC for details (p. 22); on 29 September 1960 SAC replied that three B-52s, flying in route-cell formation
+    at 31,000-32,000 ft, went from a point 145 nautical miles south-south-east of Dubuque to a point 60 nautical miles north-north-east
+    of it, with three time windows listed (1842Z-1914Z, 2327Z-2358Z and 0508Z-0540Z; the middle one spans the time of the
+    sighting, 2355Z), and that no other SAC planes were in the Dubuque area (p. 2). The letter does not say whether the three
+    windows are three flights; the file draws no stated conclusion from it.'
+  origin: source_text
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 2, p. 3, p. 5, p. 22
+  verification: verified
+- text: The film maker's letter to the Air Technical Intelligence Center (3 April 1960) says he and his wife, watching a T-6
+    trainer at about 2,000 ft from their home, saw three brightly coloured solid objects in line. In 1961 a private correspondent
+    wrote to the Air Force asking about the film; the Air Force UFO project officer replied on 13 September 1961 that it
+    did not know where the film was and had not received it, and that its position was the same as that of the scientific
+    consultant, who would like to see it.
+  origin: source_text
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 14, p. 15, p. 18
+  verification: verified
+- text: 'Record card (as written): "Unknown" box marked, UNIDENTIFIED typed beside it; photos box "Yes". Comments: film given a
+    thorough examination, nothing unusual or as described appeared on any frame; a check for B-52s found none in the area
+    at the time; the witness was three miles from a large river with a highway between; possible that he saw a mirage but that
+    would have appeared on the film. The analysis sheet rules out satellite, astronomical, natural and aircraft explanations
+    ("Ruled out") and gives its conclusion in the same words as the card (p. 16). The sheet and card do not mention the later
+    SAC letter.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1960-03-04-dubuque-file-6667
+  pages: p. 1, p. 16
+  verification: verified
+summary: 'At about 5:55 p.m. on 4 March 1960 an airplane instructor and his wife at their home near Dubuque, Iowa, saw three
+  elliptical, star-bright objects in line moving north-north-east at about 200 mph and climbing slightly for about four
+  minutes; he filmed them, and the Air Force found nothing unusual on the film. Four other witnesses gave different accounts
+  (some saw aircraft shapes with contrails). Strategic Air Command later reported three B-52s on a pass through the Dubuque
+  area that evening; earlier Air Force checks had found none. The Air Force card lists the case as unidentified.'
+privacy:
+  names_removed: true
+  note: The film maker and other witnesses are private persons, named in the CUFOR report and a press clipping but blacked
+    out in much of the Air Force copy; they are left unnamed here. Company and unit officials are cited by role.
+record_meta:
+  created: '2026-12-09'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
+  extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

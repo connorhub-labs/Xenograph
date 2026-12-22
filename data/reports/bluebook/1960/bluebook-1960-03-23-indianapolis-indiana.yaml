@@ -2,9 +2,13 @@ id: bluebook-1960-03-23-indianapolis-indiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 17, March 1960 list, entry 17
+  document: doc-bb-1960-03-23-indianapolis-file-6681
+  pages: p. 1-21
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 17, March 1960 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 224
     item: file 6681
@@ -13,50 +17,173 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-38
     item: file 6681
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6691 Indianapolis, Indiana
-    note: Listed among the cases Blue Book left unexplained (cross-check).
+    note: Listed among the cases Blue Book left unexplained (cross-check). That list gives 6691; NARA's margin gives 6681.
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images in full (21 pages).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for March 1960)
-    value: '1960-03-23'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 17, March 1960 list, entry 17
-    verification: verified_ocr
+    as_written: 23 Mar 60, local 0335 & 0345; the woman's form says 3:35 A.M. and the man's 3:45 A.M.; the 24 March letter says "quarter
+      to four"
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: 1960-03-23T03:35:00-05:00
+      as_written: 3:35 A.M. (the woman's questionnaire; central time, daylight saving circled)
+      origin: source_text
+      ref: doc-bb-1960-03-23-indianapolis-file-6681
+      pages: p. 1, p. 6, p. 17
+      verification: verified
+    - value: 1960-03-23T03:45:00-05:00
+      as_written: 3:45 A.M. (the man's questionnaire)
+      origin: source_text
+      ref: doc-bb-1960-03-23-indianapolis-file-6681
+      pages: p. 19
+      verification: verified
+    note: The card and analysis sheet carry both times. The two times fit the woman watching alone for some minutes before
+      waking her husband (p. 18) but the file does not say so in as many words. The offset is as the form gives it (central,
+      daylight saving circled), which for Indianapolis in March 1960 is not checked here.
+  duration:
+    as_written: 3/4 min (card; man's form and his statement); 15 min approx. in all, 5-6 min before her husband was woken (woman's handwritten answers)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: 45 s
+      as_written: 3/4 min
+      origin: source_text
+      ref: doc-bb-1960-03-23-indianapolis-file-6681
+      pages: p. 1, p. 17, p. 19
+      verification: verified
+    - value: about 15 min
+      as_written: 15 in all approx.
+      origin: source_text
+      ref: doc-bb-1960-03-23-indianapolis-file-6681
+      pages: p. 18
+      verification: verified
+    note: The woman's statement in the typed summary (p. 17) says they both watched about a minute. Her questionnaire entry
+      for length of observation is handwritten and only partly legible.
 location:
-  as_written: Indianapolis, Indiana
+  as_written: Indianapolis, Indiana (a bedroom window facing north in a suburban residential area)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5+claude-sonnet-5-5@2026-12-09 (PDF p. 17, March 1960 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1960-03-23-indianapolis-file-6681
+  note: Pages p. 1, p. 10, p. 18. Seen from inside the house through a double window (window glass noted on the woman's form); short trees and no houses
+    between observers and object (p. 18). Address blacked out.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 11, p. 17
+    verification: verified
+    note: A married couple (a woman of 47, a housewife, and her husband of 52, a metallurgist). Both unnamed.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 March 1960 at Indianapolis, Indiana, Blue Book file
-  6681. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 1, p. 17
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: comet-shaped; looked like a series of balls; like an old fashioned kite with bars instead of solid
+    detail: Size of a lima bean at arm's length (the man); the analysis sheet describes it as shaped like the cross-sticks
+      of an old-fashioned kite, the sticks being a series of connected balls. The woman said a lot of things metalled together,
+      kind of a comet shape; the man saw no exhaust or tail. The man's sketch shows small ovals in a cross-like cluster.
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 1, p. 14, p. 17, p. 21
+    verification: verified
+  light:
+  - color: yellow
+    as_written: bright yellow glow to white (the woman); about the same as a star, more gold than blue (the man's statement)
+    detail: The man's questionnaire says orange. The light would blink on and off (the woman - more than eight times, on her
+      sketch). Edges "brighter than star" (woman) or fuzzy (man).
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 1, p. 8, p. 17, p. 18, p. 21
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: flew back and forth; went west, turned and went east, going up and down
+    detail: 'The woman first saw it in the west-north-west going west, about 50 degrees up, thought it a star going under
+      a cloud. The man (looking north) saw it swing through an arc of about 90 degrees just above the horizon in a few seconds,
+      move horizontally then vertically, reverse through about 30 degrees, track right to left through about 90 degrees and
+      suddenly stop. His questionnaire diagram has "arc 90 deg, 1 sec", "30 deg, 1 sec", starting at 15 degrees elevation.'
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 17, p. 21
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: disappeared for a few seconds and then went back into the direction that it had come; it just blanked out
+    detail: The man's diagram says it appeared again at its original spot; both questionnaires say it disappeared by turning
+      light out (man) or seeming to fade with distance, possibly (woman).
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 2, p. 9, p. 17, p. 21
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No (in a closed room)
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 8, p. 21
+    verification: verified
+  size:
+    as_written: 75 feet, taller than wide (man's questionnaire, a guess); a little larger than a morning star (woman)
+    value: apparent size of a lima bean or a little larger than a morning star
+    status: known
+    origin: source_text
+    ref: doc-bb-1960-03-23-indianapolis-file-6681
+    pages: p. 2, p. 9, p. 17
+    verification: verified
+    note: The man also put its distance at 5-10 miles and its speed at 1,000 mph (p. 4, p. 5); the woman wrote "as far as
+      Sputnik" for distance and a speed word that cannot be read (p. 13). Those figures are the witnesses' own estimates.
+details:
+- text: 'Conditions: clear, cool or cold, no wind, no moonlight, stars visible; Weather Bureau figures obtained on 24 March
+    give 3:00 a.m. clear, visibility 12 miles, 18 F, humidity 84 percent; 4:00 a.m. clear, visibility 10 miles, 17 F (p. 15).'
+  origin: source_text
+  ref: doc-bb-1960-03-23-indianapolis-file-6681
+  pages: p. 3, p. 7, p. 10, p. 15
+  verification: verified
+- text: The woman, awake with a sore throat and gargling, saw it out of the window and woke her husband, who had been asleep;
+    she describes herself as more inclined to believe in such objects and him as a sceptic until then. The man said there
+    was no reflection on the glass. The Air Force's reporting unit, the 2658th Air Reserve Center, took the statements on
+    24 March and sent them to the 305th Bomb Wing at Bunker Hill Air Force Base, which forwarded them to the Air Technical
+    Intelligence Center on 11 April 1960 with the suggestion that Bakalar Air Force Base be contacted if more was needed.
+  origin: source_text
+  ref: doc-bb-1960-03-23-indianapolis-file-6681
+  pages: p. 12, p. 16, p. 17
+  verification: verified
+- text: 'The UFO analysis sheet (handwritten) says a satellite is ruled out because of the direction of motion; that the motion
+    rules out an aircraft and the light source could possibly have been a balloon; source reliability unknown; and concludes:
+    it is quite probable the witnesses observed a reflected or refracted light further disturbed by a window screen, but
+    for lack of more positive information the case is categorized "unidentified". The card repeats this text and marks the
+    "Unknown" box.'
+  as_written: unidentified
+  origin: source_text
+  ref: doc-bb-1960-03-23-indianapolis-file-6681
+  pages: p. 1, p. 14
+  verification: verified
+summary: 'About 3:35-3:45 a.m. on 23 March 1960 a couple at their north-facing bedroom window in Indianapolis saw one golden
+  or orange blinking light, looking to them like a kite-shaped cluster of balls, move through arcs of about 90 degrees, stop,
+  reverse and vanish, then reappear at its starting spot; they put the viewing at about three-quarters of a minute (the wife
+  later said about 15 minutes in all). The Air Force card suggests reflected or refracted light distorted by a window screen
+  but lists the case as unidentified for want of information.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Both witnesses are private persons; their names, address, telephone numbers and employer are blacked out or left
+    out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 17, March 1960 list, entry 17
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
