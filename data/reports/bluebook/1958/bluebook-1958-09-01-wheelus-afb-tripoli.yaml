@@ -2,9 +2,13 @@ id: bluebook-1958-09-01-wheelus-afb-tripoli
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 194, September 1958 list, entry 4
+  document: doc-bb-1958-09-01-wheelus-file-6027
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 194, September 1958 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 203
     item: file 6027
@@ -13,50 +17,159 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-33
     item: file 6027
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the roll table in the 1976 index); read through the archive.org
+      copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 6027 Wheelus AFB, Tripoli
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Case file read on the page images (record card and two teletype reports from the 7272d Air Base Wing, one per observer).
 category: not_stated
 observed:
   start:
-    as_written: 1 (under the heading for September 1958)
-    value: '1958-09-01'
-    precision: day
+    as_written: 2215Z, 1 September 1958, moonlit night
+    value: 1958-09-01T22:15+00:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 194, September 1958 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: Both messages give 2215Z; that is about 0015 on 2 September in Libya (local offset not stated in the file).
+  duration:
+    status: conflicting
+    candidates:
+    - as_written: 60 secs (first observer; the card lists 1. 2 mins, 2. 60 secs for the two observers)
+      value: about 60 s
+      origin: source_text
+      ref: doc-bb-1958-09-01-wheelus-file-6027
+      pages: p. 1, p. 3
+      verification: verified
+    - as_written: two minutes (second observer)
+      value: about 2 min
+      origin: source_text
+      ref: doc-bb-1958-09-01-wheelus-file-6027
+      pages: p. 1, p. 5
+      verification: verified
+    note: The two durations belong to two observers at different places, not to disagreement over one count; the digits of
+      the first are partly faint on p. 3.
 location:
-  as_written: Wheelus AFB, Tripoli
+  as_written: Wheelus Air Base, Tripoli, Libya (first observer 32 deg 54 min N, 013 deg 17 min E; second observer in Tripoli,
+    32 deg 53 min N, 13 deg 10 min E)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 194, September 1958 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1958-09-01-wheelus-file-6027
+  note: Pages 3 and 5 of the case file. The first message says the second observer was about five miles away.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 3, p. 5, p. 7
+    verification: verified
+    note: Two separate reports - a civilian technical representative of a company, aged 35, and a special investigator of
+      an Army district - from locations about five miles apart. The first also says his wife had seen the same thing two weeks
+      earlier.
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 1 September 1958 at Wheelus AFB, Tripoli, Blue Book
-  file 6027. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - official
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  shape:
+  - term: round
+    as_written: round; bluish-white (first observer), reddish (second)
+    detail: The first observer says it was first the size of a large star, grew to the size of a baseball and then shrank
+      back to its original size and disappeared. The second says it was about the size of a baseball.
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  light:
+  - color: white
+    as_written: bluish-white
+    detail: First observer.
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 1, p. 2
+    verification: verified
+  - color: red
+    as_written: reddish
+    detail: Second observer; he first thought it a light on a kite, but kite lights he had seen flickered and this one did not.
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 5, p. 6
+    verification: verified
+  motion:
+  - term: transit
+    as_written: from northwest to southeast at speeds varying from very fast to very slow, at which time the object appeared to
+      hover motionless
+    detail: The first observer says it appeared at high altitude, came down to about 2,000-3,000 ft as it passed him, climbed
+      again, and faded out to the south-east. The second says it followed a straight path parallel to the horizon at a fairly
+      uniform, slow speed, and disappeared into cloud.
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 1, p. 2, p. 3, p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: it made no sound
+    detail: First observer; no sound entry for the second.
+    origin: source_text
+    ref: doc-bb-1958-09-01-wheelus-file-6027
+    pages: p. 7
+    verification: verified
+details:
+- text: 'First observer (a civilian technical representative aged 35, name blacked out on part of the copy): he said the object
+    could not have been any type of plane known to him because its speed varied so greatly, it had no navigation lights and
+    it made no sound. He said it was the second time he had seen it, the first about two weeks earlier, when his wife also
+    saw it. The preparing officer, the base intelligence officer, wrote that the observer seemed sober and clear-headed;
+    the message adds that ground-control radar, though operating, reported no unusual activity.'
+  origin: source_text
+  ref: doc-bb-1958-09-01-wheelus-file-6027
+  pages: p. 3, p. 7
+  verification: verified
+- text: 'Second observer (a special investigator of an Army district, shown as "8th District CSI" on the copy, whom the message
+    rates completely reliable; the message calls him a highly trained, experienced investigator): saw it from the roof of
+    a three-story building. He first thought the light was on a kite, but decided it was not as it crossed several miles
+    of horizon; no known helicopters, planes, ceilometers or weather balloons were in the area.'
+  origin: source_text
+  ref: doc-bb-1958-09-01-wheelus-file-6027
+  pages: p. 5, p. 6
+  verification: verified
+- text: 'Conditions in the first message: moonlit night, light east wind, ten-tenths cloud, solid overcast at 14,000 ft, visibility
+    10 miles, and a significant temperature inversion from the surface to 1,000 ft (surface temperature 24 C; the second figure
+    is typed as 5.6 C). The second message gives five-tenths cloud. No intercept action was taken and no known air traffic
+    was in the area.'
+  origin: source_text
+  ref: doc-bb-1958-09-01-wheelus-file-6027
+  pages: p. 3, p. 5, p. 6
+  verification: verified
+- text: 'The record card (p. 1) gives two sightings from the same area, ceiling 14,000 ft, and the object appearing at high altitude,
+    descending to 2,000-3,000 ft, rising again and disappearing into clouds. Comments: "UNIDENTIFIED." Blue Book staff added
+    pencilled questions on p. 2 and p. 3 (for example, how the altitude was determined).'
+  as_written: UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1958-09-01-wheelus-file-6027
+  pages: p. 1, p. 2, p. 3
+  verification: verified
+summary: 'At 2215Z on 1 September 1958 (after midnight local time) two observers about five miles apart at Wheelus Air Base
+  and Tripoli, Libya, a civilian technical representative and an Army district special investigator, each reported one round
+  light under a moonlit overcast. The first described it as bluish-white, growing from a large star to a baseball size and
+  back, moving north-west to south-east at speeds from very fast to apparently motionless and dipping to 2,000-3,000 ft; the
+  second as a reddish, baseball-sized light on a slow straight path into cloud. The first said he and his wife had seen it
+  about two weeks before. The record card lists the case as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The messages give the observers' names, employers, ages and a unit address. They are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military (a named private observer).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 194, September 1958 list, entry 4
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

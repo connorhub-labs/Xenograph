@@ -2,9 +2,13 @@ id: bluebook-1958-06-14-pueblo-colorado
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 188, June 1958 list, entry 18
+  document: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 1-19
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 188, June 1958 list, entry 18
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 198
     item: file 5852
@@ -13,50 +17,171 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-33
     item: file 5852
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the roll table in the 1976 index); read through the archive.org
+      copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5852 Pueblo, Colorado
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Case file read on the page images (record card, observer's information sheet and questionnaire, staff notes, Weather
+    Bureau report and letters, ATIC reply).
 category: not_stated
 observed:
   start:
-    as_written: 14 (under the heading for June 1958)
-    value: '1958-06-14'
-    precision: day
+    as_written: 1046 MST, 14 Jun 58
+    value: 1958-06-14T10:46-07:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 188, June 1958 list, entry 18
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 1, p. 7
+    verification: verified
+    note: The information sheet gives 1746 GMT for the same moment.
+  duration:
+    as_written: 5 mins (plus or minus 1 minute)
+    value: 5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 1, p. 7
+    verification: verified
+    note: Counted from the buzzer used for balloon observations; the observer says the count could be a minute out.
 location:
-  as_written: Pueblo, Colorado
+  as_written: Pueblo, Colorado (observed from the Weather Bureau airport station)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 188, June 1958 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  note: Pages 1 and 3 of the case file. The questionnaire gives the place as an open-sky balloon observation station at the airport.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 5
+    verification: verified
+    note: Question 36 answered no (no one else with the observer).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 June 1958 at Pueblo, Colorado, Blue Book file 5852.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - official
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: dome_on_flat_base
+    as_written: circular in shape with an apparently flat ring around the object and a rounded dome in the middle
+    detail: The observer says it looked much like a picture of Saturn with its rings, except that he saw no rounded part
+      below the ring. The outline was not clear at first and became clear as it passed at a high angle.
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 1, p. 7
+    verification: verified
+  light:
+  - color: white
+    as_written: white or silvery white
+    detail: No metallic lustre was noted.
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 7
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moving too fast to make any theodolite readings during its traverse across the sky
+    detail: Followed from the north-east at 24.2 degrees elevation (azimuth 67 degrees true north) over the northern sky
+      to an estimated high point of about 50 degrees, and out of sight in haze in the south-west at 8.1 degrees (azimuth
+      about 123 degrees true north). The observer gives a speed of above 500 mph on the assumption of 30,000 ft.
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 2, p. 3, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: There was no noise or smoke or exhaust visible, and no vapor trails were seen
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 7
+    verification: verified
+  size:
+    as_written: 30 feet at least; possibly metal painted white, about 30 feet in diameter
+    value: at least about 30 ft across (estimate)
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 2
+    verification: verified
+    note: The estimate rests on an assumed height of 30,000 ft; the observer says size, distance and speed would all be larger
+      if it were higher.
+  altitude:
+    as_written: higher than cirrus clouds, estimated at 30,000 ft
+    value: not less than 30,000 ft (estimate)
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1958-06-14-pueblo-file-5852
+    pages: p. 7, p. 8
+    verification: verified
+    note: Based on the object passing above a few wisps of cirrus; the observer cites 28 years' experience estimating cloud heights.
+details:
+- text: The observer, a Weather Bureau meteorologist aged 51, was taking a pilot-balloon observation with a theodolite when
+    the object entered the field of view. He says he handles balloons as part of his regular duties and that it was not
+    a balloon, and that high-altitude balloons he had seen through the theodolite did not look like this.
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 3, p. 5, p. 8
+  verification: verified
+- text: Conditions given on the questionnaire - scattered clouds, slight breeze from the south-south-west, dry, 84.4 F. Upper
+    winds were from the south-west, opposite to the object's motion.
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 5, p. 8
+  verification: verified
+- text: The observer says a local astronomer was asked about satellites; he was told none was moving in that direction and
+    none had the shape of a known satellite. A Blue Book staff note of 4 August 1958 says none of the then-current satellites
+    moved north-east to south-west and a theodolite would be too low in power to resolve one.
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 8, p. 11
+  verification: verified
+- text: The Weather Bureau sent the station report to Air Force headquarters on 24 June 1958 (p. 15); ARDC passed it to ATIC
+    on 30 June (p. 16). ATIC's reply of 14 July 1958 (p. 17) says routine checks found an upper-atmosphere balloon flight tracked
+    west of Pueblo on 14-15 June (flight number not read), says the Center has many similar sightings that proved to be high-altitude
+    balloons, and asks for the full questionnaire, which the observer completed on 24 July.
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 14-17
+  verification: verified
+- text: 'A routing slip from the case officer (p. 10) says checks of military and civil flight schedules, radar units, tests
+    and operations were all negative, asks for a last check against the satellites, and says that if there is no resolution
+    it will go in the category "UNKNOWN". A handwritten "Analyst''s Conclusions" page of 2 August 1958 (author''s initials not read)
+    says that if the observer saw a physical object and is reliable, and the image is not an optical flaw, it must be concluded
+    to be a valid unknown.'
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 10, p. 12
+  verification: verified
+- text: 'The record card (p. 1) has the Unknown box marked, "UNIDENTIFIED" typed under Other, and the comment "Placed in category
+    unidentified."'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1958-06-14-pueblo-file-5852
+  pages: p. 1
+  verification: verified
+summary: At 10:46 a.m. MST on 14 June 1958 a Weather Bureau meteorologist at the Pueblo airport station, taking a pilot-balloon
+  observation with a theodolite, followed one white or silvery-white round object with a flat ring and a central dome for
+  about 5 minutes from the north-east, over the northern sky, to the south-west, above cirrus cloud (estimated 30,000 ft),
+  without noise or trail. He judged it not a balloon. The file holds his questionnaire, Blue Book staff notes and ATIC's reply;
+  the record card places it in the Unidentified category.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name and address are blacked out on the copy; he is a private person and stays unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 188, June 1958 list, entry 18
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
