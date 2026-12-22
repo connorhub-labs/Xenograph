@@ -2,9 +2,13 @@ id: bluebook-1949-05-27-southern-oregon
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 16, May 1949 list, entry 15
+  document: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 1-39
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 16, May 1949 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 026
     item: file 404
@@ -13,58 +17,165 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-05
     item: file 404
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (Sign Incident 392); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 404 Southern Oregon
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, OSI reports of 8 July, 24 October and 4 November 1949, the Navy intelligence
+    report, the check-list, the Grudge routing sheets and the Air Force laboratory letter). Many pages are repeat copies.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for May 1949)
-    value: '1949-05-27'
-    precision: day
+    as_written: 27 May 1949, 1425
+    value: 1949-05-27T14:25-08:00
+    precision: approx_quarter_hour
+    origin: source_text
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 16, May 1949 list, entry 15
-    verification: verified_ocr
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 1, p. 5, p. 32
+    verification: verified
+    note: Pacific Standard Time per the OSI report (p. 5); the record card's time group is read as 27/1425.
 location:
-  as_written: Southern, Oregon
+  as_written: Between 42 27' North 120 W and 42 41' North 119 49' West, Southern Oregon
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 16, May 1949 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  note: Check-list p. 32 and OSI report p. 7; the OSI file title says the Hart Mountain area near Lakeview. The observer was
+    in the air, flying from Red Bluff, California, to Burns, Oregon.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 1
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 16, May 1949 list, entry 15
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 5, p. 14
+    verification: verified
+    note: One observer, a private pilot flying alone, per the OSI and Navy reports. The case listing's 'Multiple' refers to
+      the objects, not observers.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 May 1949 at Southern, Oregon, Blue Book file 404.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    as_written: 5 to 8
+    value: 5-8
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 1, p. 6, p. 32
+    verification: verified
+    note: The observer said there were no fewer than five and no more than eight; the first OSI report says six or seven.
+  shape:
+  - term: oval
+    as_written: Elongated oval or round, length to width ratio 2:1
+    detail: Length to thickness about 5:1; the observer said they could have been egg-shaped or perfectly oval, with no break
+      in the outline.
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 1, p. 5, p. 32
+    verification: verified
+  light:
+  - color: silver
+    as_written: Like unpainted metal
+    detail: Seen by reflected sunlight; the reflection of the sun is what drew the observer's attention.
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 1, p. 7, p. 32
+    verification: verified
+  motion:
+  - term: formation
+    as_written: in file formation
+    detail: One behind another, SSW (opposite to the observer's course), at least 230 mph (probably 190-260 mph), no change
+      in altitude, steady level flight, passing out of visual range into the distance. The gaps between them looked constant
+      and the observer thought they might have been under tow by the leading object.
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 1, p. 6, p. 7, p. 32
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No trail of smoke or exhaust was observed
+    detail: The check-list entry for sound and odour is blank; the check-list trail entry says none noticed.
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 6, p. 32
+    verification: verified
+  size:
+    as_written: Considerably smaller than a fighter plane, probably less than 20' in length
+    value: under 20 ft long
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 5, p. 32
+    verification: verified
+  altitude:
+    as_written: 7500-8000' MSL, 3500 above terrain
+    value: 7,500-8,000 ft above sea level
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-27-southern-oregon-incident-392
+    pages: p. 32
+    verification: verified
+    note: The observer was at 9,000 ft; he put the objects 1,000-1,500 ft below him at 5.5 to 7.5 miles distance, to the north-east
+      when first seen.
+details:
+- text: The observer was an inactive Naval Reserve officer and private pilot, flying a privately owned SNJ-type plane from
+    Red Bluff, California, to Burns, Oregon, at 9,000 ft with a 15-18 mph tail wind and 212 mph airspeed. The interviewer
+    found him conservative, sincere and reliable. His name and employer are blacked out on the copy and he stays unnamed.
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 5, p. 8, p. 33
+  verification: verified
+- text: 'The OSI report gives the spacing: the first gap was three to four times an object''s length, the others between half
+    and two-thirds of a length, which the observer worked out at 60-80 ft and 10-17 ft. He saw terrain between the objects
+    and could tell they were separate. Visibility was exceptionally good and there were scattered clouds at 14,000-18,000
+    ft.'
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 6, p. 7
+  verification: verified
+- text: The Navy report (23 June 1949, San Diego) carries the evaluation B-3 and comments that conventional aircraft, balloons,
+    astronomical phenomena and auto-hypnosis can be eliminated as accounts of what the observer saw; the comment ends
+    by calling the nature of the objects a question mark.
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 14-17
+  verification: verified
+- text: Follow-up enquiries at Lakeview, Flush, Portland and the Hart Mountain antelope range turned up no one who had seen
+    or heard of aircraft in the area; the Seattle air route traffic control records for the day had been destroyed after 90
+    days. The Weather Bureau gave surface and upper winds for the time (p. 39).
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 2, p. 3, p. 12, p. 38, p. 39
+  verification: verified
+- text: 'A letter of 3 August 1949 from an Air Force research laboratory passes on its terrestrial science chief''s comments:
+    a chain of meteorological balloons was the only possible explanation, which he called very far fetched, and he could offer
+    no logical explanation but believed something real was seen. The Air Materiel Command Grudge sheet of 1 August 1949 weighs
+    natural, conventional and non-conventional categories and draws no conclusion about the objects.'
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 27, p. 35, p. 36, p. 37
+  verification: verified
+- text: The record card is marked 'UNIDENTIFIED'.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1949-05-27-southern-oregon-incident-392
+  pages: p. 1
+  verification: verified
+summary: At 1425 Pacific Standard Time on 27 May 1949 a private pilot, an inactive Naval Reserve officer flying alone at 9,000
+  ft from Red Bluff, California, to Burns, Oregon, saw sunlight reflecting off a group of five to eight objects 5.5 to 7.5
+  miles to the north-east. They flew in single file, SSW, at an estimated 190-260 mph, level, and passed out of sight; each
+  looked like unpainted metal, elongated oval and under 20 ft long. No trail was seen. Later OSI enquiries on the ground found
+  nobody else who saw them. Sign Incident 392.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The reports name the observer and his employer; names are blacked out on the copy and left out here as a private person.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 16, May 1949 list, entry 15
-  verification: verified_ocr
-  as_written: Multiple
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

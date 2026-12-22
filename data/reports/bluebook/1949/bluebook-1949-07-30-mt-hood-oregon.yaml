@@ -2,9 +2,13 @@ id: bluebook-1949-07-30-mt-hood-oregon
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 18, July 1949 list, entry 44
+  document: doc-bb-1949-07-30-mt-hood-incident-416
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 18, July 1949 list, entry 44
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 028
     item: file 496
@@ -13,50 +17,167 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-06
     item: file 496
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (Sign Incident 416); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 496 Mount Hood, Oregon
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, check-list and narrative, the McChord Flight Service Center report
+    and the 25th Air Defense Division letter). The card and two incoming messages are partly illegible.
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for July 1949)
-    value: '1949-07-30'
-    precision: day
+    as_written: 30 July 1949, 2100P-2130P
+    value: 1949-07-30T21:00-08:00
+    precision: approx_quarter_hour
+    origin: source_text
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 18, July 1949 list, entry 44
-    verification: verified_ocr
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: Pacific time is marked by the P suffix; whether daylight saving time applied is not stated, so the offset is assumed.
+  duration:
+    as_written: thirty (30) minutes
+    value: 30 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 1, p. 5, p. 9
+    verification: verified
 location:
-  as_written: Mt Hood, Oregon
+  as_written: In the vicinity of Portland, Oregon, Troutdale, Oregon, and Mount Hood, Oregon
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 18, July 1949 list, entry 44).
+  origin: source_text
+  ref: doc-bb-1949-07-30-mt-hood-incident-416
+  note: McChord report p. 9. The narrative (p. 6) places the object just south of the Columbia River where the Bonneville
+    power lines cross it; the airline pilot saw it about 5 miles west of Stevenson, Washington, and the 25th Air Defense Division
+    letter (p. 3) puts the lights between Stevenson and Troutdale.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 8
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 3, p. 9
+    verification: verified
+    note: Four witnesses are listed by occupation (an airline pilot, two Civil Aeronautics Administration tower operators
+      and a civil flight instructor) and the report says four other airline pilots also saw the object; an airline co-pilot
+      is mentioned in the 25th Air Defense Division letter. Names are blacked out.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 July 1949 at Mt Hood, Oregon, Blue Book file 496.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+  - official
+  - civilian
+features:
+  object_count:
+    status: conflicting
+    note: The card, check-list and McChord report give one object; the 25th Air Defense Division letter says the airline pilot
+      thought it could have been two or three planes in very close formation.
+    candidates:
+    - as_written: '1'
+      value: 1
+      origin: source_text
+      ref: doc-bb-1949-07-30-mt-hood-incident-416
+      pages: p. 1, p. 5, p. 9
+      verification: verified
+    - as_written: two or three planes flying in very close formation
+      value: 2-3
+      origin: source_text
+      ref: doc-bb-1949-07-30-mt-hood-incident-416
+      pages: p. 3
+      verification: verified
+  shape:
+  - term: not_stated
+    as_written: Undetermined
+    detail: The McChord report gives shape and size as undetermined; the Air Defense Division letter says darkness prevented
+      adequate observation. No sketch was made.
+    origin: source_text
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 4, p. 9, p. 10, p. 12
+    verification: verified
+  light:
+  - color: red
+    as_written: Object displayed two red lights and one white light
+    detail: The airline pilot noted the lighting was non-standard; the red lights were on the wrong side for an aircraft.
+      The 25th Air Defense Division letter says the red lights were steady and the white light on occasion. The tower said
+      the object dropped two white flares.
+    origin: source_text
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 3, p. 5, p. 6, p. 10
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: Object maneuvered and hovered in the vicinity of Portland and Troutdale
+    detail: It hovered for about 30 minutes just south of the Columbia River, seemed to ease closer to Portland, then disappeared
+      to the east. The airline pilot turned 180 degrees at an indicated 210 mph to intercept it; it turned to the southeast
+      and pulled away easily. Speed given as from zero to over 210 mph; the 25th Air Defense Division letter says about 200
+      mph, heading 240 degrees when first seen and 50 degrees when last seen over Troutdale.
+    origin: source_text
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 1, p. 3, p. 4, p. 6, p. 9, p. 10
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: Not reported
+    detail: The Air Defense Division letter says no sound was observed; other sounds in the observer's plane would have obscured
+      sounds. No exhaust trail was observed.
+    origin: source_text
+    ref: doc-bb-1949-07-30-mt-hood-incident-416
+    pages: p. 4, p. 10, p. 12
+    verification: verified
+  altitude:
+    status: conflicting
+    note: The card, check-list and McChord report say 2,000-6,000 ft; the 9 August letter (p. 4) and the 4 August extract
+      of a Navy report (p. 12) read 6,000-8,000 ft. The airline pilot was at about 6,000 ft and the civil instructor, at about
+      1,300 ft, put the object 500-800 ft above him.
+    candidates:
+    - as_written: 2,000-6,000 feet
+      value: 2,000-6,000 ft
+      origin: source_text
+      ref: doc-bb-1949-07-30-mt-hood-incident-416
+      pages: p. 1, p. 5, p. 10
+      verification: verified
+    - as_written: 6000 - 8000 feet
+      value: 6,000-8,000 ft
+      origin: source_text
+      ref: doc-bb-1949-07-30-mt-hood-incident-416
+      pages: p. 12
+      verification: verified
+details:
+- text: The report was first made by the Portland control tower to the Flight Service Center. Believing the object might be
+    an aircraft in trouble, the tower stacked four incoming airliners over the airport; the airline pilots saw the object.
+    One tower operator turned a spotlight on it, thinking it a helicopter.
+  origin: source_text
+  ref: doc-bb-1949-07-30-mt-hood-incident-416
+  pages: p. 4, p. 6, p. 9
+  verification: verified
+- text: The only Air Force plane known in the area was a B-29 over Portland at about 2130 at 7,500 ft; its pilot, questioned,
+    said he dropped no flares, did not circle over Portland and saw nothing unusual. Weather was clear with unlimited visibility.
+  origin: source_text
+  ref: doc-bb-1949-07-30-mt-hood-incident-416
+  pages: p. 5, p. 6, p. 10
+  verification: verified
+- text: The record card says the object was comparable to a helicopter and is marked 'Unidentified' by hand. The file has
+    no sketches, no photographs and no Grudge analysis.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1949-07-30-mt-hood-incident-416
+  pages: p. 1, p. 9, p. 10
+  verification: verified
+summary: At about 2100 on 30 July 1949 the Portland, Oregon, control tower reported to Flight Service an object with two red
+  lights and one white light hovering just south of the Columbia River near the Bonneville power lines, which seemed to drop
+  two white flares. It stayed about 30 minutes before leaving to the east. An airline pilot approaching from the east at about
+  6,000 ft turned 180 degrees at an indicated 210 mph to intercept it and said it turned southeast and pulled away easily.
+  A civil instructor pilot at Troutdale, tower operators and four other airline pilots also saw it. The card gives it as comparable
+  to a helicopter. Sign Incident 416.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The reports name the pilots and tower operators and give addresses; names are blacked out on the copy and left out
+    here as private persons.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer, a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 18, July 1949 list, entry 44
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
