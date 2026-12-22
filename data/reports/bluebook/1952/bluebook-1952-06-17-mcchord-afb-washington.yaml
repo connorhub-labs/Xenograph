@@ -2,8 +2,8 @@ id: bluebook-1952-06-17-mcchord-afb-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 15
+  document: doc-bb-1952-06-17-mcchord-afb-file-1298
+  pages: frames 00866-00871
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
@@ -13,54 +13,76 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1298
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
+      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
+      page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1298 McChord AFB, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: the 325th Fighter Wing teletype, the end of an acknowledgement
+    teletype and the four-page memorandum for record of 2 July 1952 on a visit to McChord and Fairchild AFBs. The record card
+    is not in the scan run.'
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for June 1952)
-    value: '1952-06-17'
-    precision: day
+    status: conflicting
+    as_written: evening of 17 June 1952, between about 1930 and 2230 PST (teletype) or about 2050-2110 PST (memorandum)
+    candidates:
+    - value: 1952-06-17T19:30-08:00
+      as_written: from 1930 PST to ... PST, 17 Jun 52
+      origin: source_text
+      ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+      pages: frame 00868
+      verification: verified
+      note: The teletype gives reports from 1930 PST to a closing time whose last digits are faint (read as about 2230); fairly
+        reliable observers reported similar sightings at both extremes.
+    - value: 1952-06-17T20:50-08:00
+      as_written: 2050 PST to 2110 PST
+      origin: source_text
+      ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+      pages: frame 00866
+      verification: verified
+      note: The 2 July memorandum, which covers the sightings of 17, 19 and 23 June together and says most were recorded around
+        2100 PST.
+  duration:
+    as_written: observed by any one observer for a maximum of 15 minutes
+    value: 15 min
+    precision: upper_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 15
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
 location:
-  as_written: McChord AFB, Washington
+  as_written: within a 10-mile radius of McChord AFB, Washington (many points)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+  note: The teletype says a 10-mile radius with extreme variation in reports of distance, direction and altitude; the memorandum
+    says an area with a radius of 20 miles around the base. Read on frames 00866, 00868 of the case-file document.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 15
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    status: conflicting
+    candidates:
+    - value: 23
+      as_written: more than 23 persons
+      origin: source_text
+      ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+      pages: frame 00868
+      verification: verified
+      note: 'The teletype: more than 23 persons at various places, reporting independently, including two control tower operators,
+        an Air Force officer of the 25th Air Division, a Marine lieutenant and a number of apparently very reliable civilians.'
+    - value: 30-40
+      as_written: from 30 to 40 observers
+      origin: source_text
+      ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+      pages: frame 00866
+      verification: verified
+      note: The memorandum, for the sightings of 17, 19 and 23 June together.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 June 1952 at McChord AFB, Washington, Blue Book file
-  1298. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - military
+  - civilian
 details:
 - text: 'Observer column: Multiple.'
   origin: extracted
@@ -68,3 +90,132 @@ details:
   pages: PDF p. 44, June 1952 list, entry 15
   verification: verified_ocr
   as_written: Multiple
+- text: 'Two F-94 planes were scrambled on earlier reports with negative results; F-94s on night flying near the end of the
+    period were seen at the same time as the objects. No other local air traffic above 5,000 ft; the Navy had one transport-type
+    plane in the area. Weather: 22,000 ft thin broken, winds aloft 290 degrees at 61 knots at 33,000 ft, high cirrus resembling
+    contrails running east-west, thin haze in places. No physical evidence and no known activity that might account for the
+    sightings.'
+  origin: source_text
+  ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+  pages: frames 00867, 00868
+  verification: verified
+- text: Direction of movement generally reported east-south-east to east-north-east; one reliable observer said the object
+    covered 33 to 40 degrees of sky in 15 minutes and disappeared in haze. At least two observers used 7x50 binoculars; the
+    others used no optical aid.
+  origin: source_text
+  ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+  pages: frame 00868
+  verification: verified
+- text: The 2 July 1952 memorandum was written after an Air Technical Intelligence Center officer visited McChord on 27 June
+    and interviewed a wing intelligence officer and two principal sources; it also records that an airline reservation delay
+    prevented contact with every source, that the light's size was compared with an automobile headlight, and, separately,
+    that a base medical officer's lectures in the Spokane area about visitors from space may have lain behind some Spokane-area
+    reports.
+  origin: source_text
+  ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+  pages: frames 00866, 00867, 00869
+  verification: verified
+- text: The teletype says an AF Form 112 would follow. It is not in the run, and no record-card conclusion is available; the
+    case listing evaluates the case as Unidentified (see the separate analysis).
+  origin: source_text
+  ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+  pages: frame 00868
+  verification: verified
+features:
+  object_count:
+    as_written: from 1 to 5
+    value: 1-5
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frames 00866, 00868
+    verification: verified
+    note: The number varied from report to report.
+  shape:
+  - term: point_light
+    as_written: lights of varying brightness, and star like objects
+    detail: Size reported as that of jet fighter lights; the memorandum says up to 15 times the size of an airplane landing
+      light and always described as just a light.
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver and as white lights by different observers
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
+  - color: white
+    as_written: white lights
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
+  motion:
+  - term: formation
+    as_written: triangle, stepped down, and 2 to 4 objects oscillating around a larger and brighter object
+    detail: The memorandum adds a V formation and one central object with smaller ones orbiting it.
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frames 00866, 00868
+    verification: verified
+  - term: stationary
+    as_written: drifting, speed of light plane, and dead stop
+    detail: Speed was variously reported; the objects seemed to stop, start and go in level flight.
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
+  sound:
+  - term: other
+    as_written: OBSRS DISAGREED ON SOUND
+    detail: Those who reported sound said it was like jet plane noise; the most reliable observers said there was none, although
+      noise was heard from two F-94 planes with afterburners attempting an interception.
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
+  size:
+    as_written: size of jet fighter lights
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00868
+    verification: verified
+    note: Comparison in words only.
+  altitude:
+    as_written: low altitude
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frame 00866
+    verification: verified
+    note: The teletype says altitude varied extremely between reports; the memorandum says low.
+sensors:
+- kind: radar
+  status: known
+  detail: The teletype says the objects could not be picked up by local radar. The memorandum says the 25th Air Division,
+    which controls the radar in the area, was checked, keeps no permanent plot of air traffic, and that the fighters' own
+    radar picked up nothing that corresponded to the objects.
+  refs:
+  - ref: doc-bb-1952-06-17-mcchord-afb-file-1298
+    pages: frames 00867, 00868
+    verification: verified
+summary: On the evening of 17 June 1952 more than 23 people at points within about 10 miles of McChord Air Force Base, Washington,
+  among them tower operators, an Air Force officer, a Marine lieutenant and civilians, reported one to five silver or white
+  lights, the size of jet fighter lights or brighter, some in a triangle or stepped formation or with small ones circling
+  a larger one, drifting slowly or stopped, for up to 15 minutes. Reports of sound differed. Two F-94 planes were scrambled
+  earlier without contact and local radar showed nothing. The case listing evaluates it as Unidentified; a 2 July memorandum
+  by an Air Technical Intelligence Center officer reviews this and the 19 and 23 June sightings.
+privacy:
+  names_removed: true
+  note: Civilian witnesses are blacked out on the copies and left out; officers named in the file are not named here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

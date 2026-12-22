@@ -2,8 +2,8 @@ id: bluebook-1952-06-13-middletown-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 35
+  document: doc-bb-1952-06-13-middletown-file-1273
+  pages: frames 00677-00682
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
@@ -13,50 +13,177 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1273
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number counted from two numbered
+      cases in the Gross list (the NARA margin was read differently or not at all; check the page). The case file was read
+      on the roll's page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1273 Middletown, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images of NARA roll 10 (Olmsted AFB report, the observer's own statement, the base teletype,
+    and one page of a 1968 review memorandum). The record card is too faint to read, so no card evaluation is available.
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for June 1952)
-    value: '1952-06-13'
-    precision: day
+    status: conflicting
+    as_written: about 2030 to 2045, 13 June 1952
+    candidates:
+    - value: 1952-06-13T20:30
+      as_written: approx 2030
+      origin: source_text
+      ref: doc-bb-1952-06-13-middletown-file-1273
+      pages: frame 00680
+      verification: verified
+      note: The observer's own statement of 29 June 1952. The time zone is not stated; the other papers say EST.
+    - value: 1952-06-13T20:45
+      as_written: 2045E / 2045Z (as typed)
+      origin: source_text
+      ref: doc-bb-1952-06-13-middletown-file-1273
+      pages: frame 00681
+      verification: verified
+      note: The base teletype; the letter after the digits is read as E or Z and is not clear. The Part I report (frame 00679)
+        gives the time as 20?5 hours EST, with the third digit unclear.
+  duration:
+    as_written: about ten minutes
+    value: 10 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 35
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00680, 00681
+    verification: verified
+    note: All three papers give about ten minutes.
 location:
-  as_written: Middletown, Pennsylvania
+  as_written: Middletown, Pennsylvania (observer's home yard, back porch)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 35).
+  origin: source_text
+  ref: doc-bb-1952-06-13-middletown-file-1273
+  note: The teletype gives a street position and coordinates (typed as latitude 42 degrees 12 minutes north, 76 degrees 41
+    minutes west); the latitude as typed does not fit Middletown, Pennsylvania, and is quoted only as typed. The street address
+    is left out. Read on frames 00679, 00680, 00681 of the case-file document.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00680, 00681
+    verification: verified
+    note: One observer. His statement says his wife thought it a falling star, came to the back door and did not come out;
+      he did not believe she saw it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 June 1952 at Middletown, Pennsylvania, Blue Book
-  file 1273. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 43, June 1952 list, entry 35
   verification: verified_ocr
+- text: 'No exhaust or tail was seen. Weather in the teletype: 25,000 ft thin broken cloud, visibility 15 miles, winds calm
+    on the ground and aloft at 1,000 ft, north-west at 18 mph from 7,500 to 14,500 ft; items 7 to 10 (activity that might
+    account for it, physical evidence, interception, other air traffic) are answered none.'
+  origin: source_text
+  ref: doc-bb-1952-06-13-middletown-file-1273
+  pages: frames 00680, 00681, 00682
+  verification: verified
+- text: The observer, a civilian employee of the base flight operations office who had worked about four years as a control
+    tower operator and in flight service, says he had some knowledge of astrology and first took the object for an "explorer
+    star"; that is why he did not report it until about two weeks later.
+  as_written: explorer star
+  origin: source_text
+  ref: doc-bb-1952-06-13-middletown-file-1273
+  pages: frames 00679, 00680, 00682
+  verification: verified
+- text: The Part I report was prepared by a second lieutenant of the Olmsted AFB intelligence office and dated 30 June 1952,
+    with 28 June given as the date of information. Its Evaluation box has no entry that can be read on the page image. The
+    record card's conclusion boxes cannot be read.
+  origin: source_text
+  ref: doc-bb-1952-06-13-middletown-file-1273
+  pages: frames 00677, 00679
+  verification: verified
+- text: A page numbered 4 of a memorandum dated 4 June 1968 (author and addressee are on pages not in the run) takes up this
+    case as item 7 of a list of 1952 reports; it is recorded as a separate analysis.
+  origin: source_text
+  ref: doc-bb-1952-06-13-middletown-file-1273
+  pages: frame 00678
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00681
+    verification: verified
+  shape:
+  - term: round
+    as_written: round in shape
+    detail: The observer gives the size as that of a dime and, held against a penny at arm's length, slightly smaller than
+      the penny.
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00681
+    verification: verified
+  light:
+  - color: orange
+    as_written: bright orange color
+    detail: Very bright, with a brilliant glow like that of a star.
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00680, 00681
+    verification: verified
+  motion:
+  - term: descending
+    as_written: moved in a down direction
+    detail: Seen to the south at what looked a very high altitude; it fell slowly, stopped about a second, moved east, stopped
+      again for about a second, then went down behind the horizon (teletype) or behind tree tops and a house roof (statement).
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00680, 00681
+    verification: verified
+  - term: course_change_reported
+    as_written: moved to the east
+    detail: Two pauses of about a second, each followed by a change of direction.
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00680, 00681
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: I did not observe any sound
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00680, 00681
+    verification: verified
+  size:
+    as_written: size of a dime
+    value: apparent size of a dime
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00680, 00681
+    verification: verified
+    note: Apparent size at arm's length; no distance was estimated.
+  altitude:
+    as_written: a very high altitude
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-13-middletown-file-1273
+    pages: frames 00679, 00680
+    verification: verified
+    note: Described only as very high; no figure is given.
+summary: At about 2030-2045 on 13 June 1952 a civilian employee of the Olmsted Air Force Base flight operations office, a
+  former control tower operator, watching from his back porch in Middletown, Pennsylvania, saw for about ten minutes one round,
+  bright orange object, apparently very high to the south and about the size of a dime at arm's length. It moved slowly downward,
+  paused about a second, moved east, paused again and went down behind the tree tops. No sound or exhaust was noticed and
+  no one else saw it. He first took it for a star and reported it about two weeks later. The case card's conclusion cannot
+  be read; Blue Book's case listing evaluates it as Unidentified.
+privacy:
+  names_removed: true
+  note: The observer's name and street address are blacked out or left out; he is a private person.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

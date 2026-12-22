@@ -2,8 +2,8 @@ id: bluebook-1952-06-17-cape-cod-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 16
+  document: doc-bb-1952-06-17-cape-cod-file-1299
+  pages: frames 00872-00875
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
@@ -13,46 +13,55 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1299
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
+      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
+      page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1299 Cape Cod, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a pilot''s message sent by the 58th Fighter-Interceptor Squadron,
+    in teletype and Army message-form copies. The record card is not in the scan run.'
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for June 1952)
-    value: '1952-06-17'
-    precision: day
+    as_written: 0128 EDT, 17 June 1952
+    value: 1952-06-17T01:28-04:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 16
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+  duration:
+    as_written: approx 15 seconds
+    value: 15 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
 location:
-  as_written: Cape Cod, Massachusetts
+  as_written: off Cape Cod, Massachusetts; 41 degrees 55 N 70 degrees 30 E (as typed), seen from an F-94B flying heading 180
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1952-06-17-cape-cod-file-1299
+  note: The longitude is typed E on both copies; the sighting is off Cape Cod, so it is quoted as typed. The report came from
+    Otis AFB, Massachusetts. A hand note on the teletype copy reads Cape Cod, Mass. Read on frames 00873, 00874 of the case-file
+    document.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+    note: The pilot who wrote the message; no other observer is named.
   kind:
+  - pilot
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 17 June 1952 at Cape Cod, Massachusetts, Blue Book file
-  1299. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +69,88 @@ details:
   pages: PDF p. 44, June 1952 list, entry 16
   verification: verified_ocr
   as_written: Military
+- text: 'The pilot is described as having about 1,500 flying hours and about nine years of experience. Weather: 20,000 ft
+    broken, clear above, visibility excellent, winds aloft 320 degrees at 75 knots; several thunderstorms were building in
+    the vicinity of Providence, Rhode Island, and Boston with occasional lightning flashes.'
+  origin: source_text
+  ref: doc-bb-1952-06-17-cape-cod-file-1299
+  pages: frames 00873, 00874
+  verification: verified
+- text: 'The message answers its numbered items: 8, negative report; 9, no action taken; 10, no known traffic in area at the
+    time. It was addressed to the Secretary of Defense, Air Defense Command and Eastern Air Defense Force headquarters and
+    relayed to the Air Technical Intelligence Center (frame 00872 cover page marked Duplicate).'
+  as_written: NEGATIVE REPORT
+  origin: source_text
+  ref: doc-bb-1952-06-17-cape-cod-file-1299
+  pages: frames 00872, 00873, 00874
+  verification: verified
+- text: The case listing evaluates the case as Unidentified; the record card is not in the run (see the separate analysis).
+    The summary table of 15-22 June 1952 sightings (frame 00738, in another file) gives Cape Cod as Military, UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1952-06-17-cape-cod-file-1299
+  pages: frame 00738
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: a light
+    detail: It appeared in size as a planet compared to a star; no comparison in size could be made, so the distance is unknown.
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+  light:
+  - behavior: glow
+    as_written: a light the same color as the stars but much brighter
+    detail: No exhaust or trail could be observed.
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+  motion:
+  - term: transit
+    as_written: crossed port to starboard parallel with horizon
+    detail: First seen about 25 degrees off the port side of the nose and about 30 degrees high; it disappeared 10 to 15 degrees
+      on the starboard side, still 30 degrees high, fading from view into the Milky Way constellation. No manoeuvres could
+      be observed.
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+  size:
+    as_written: size of a planet compared to a star
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+    note: Apparent size by comparison only.
+  altitude:
+    as_written: not stated for the object
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-17-cape-cod-file-1299
+    pages: frames 00873, 00874
+    verification: verified
+    note: The pilot gives his own altitude, 40,700 ft at an indicated air speed of 210; the distance to the object is given
+      as unknown.
+summary: At 0128 EDT on 17 June 1952 the pilot of an F-94B of the 58th Fighter-Interceptor Squadron, at 40,700 ft off Cape
+  Cod, saw for about 15 seconds a light the colour of the stars but much brighter, about the size of a planet against a star.
+  It crossed from port to starboard parallel to the horizon, left no exhaust or trail, made no manoeuvres that could be seen
+  and faded from view into the Milky Way. The squadron sent a message to the Air Force; the case listing evaluates it as Unidentified.
+privacy:
+  names_removed: true
+  note: The pilot is not named on the message.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

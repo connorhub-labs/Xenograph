@@ -2,8 +2,8 @@ id: bluebook-1952-06-16-walker-afb-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 12
+  document: doc-bb-1952-06-16-walker-afb-file-1295
+  pages: frame 00858
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
@@ -13,14 +13,16 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1295
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
+      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
+      page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1295 Walker AFB, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Only the Project 10073 record card (one page) belongs to this file in the scan; it is faint and the date, time group,
+    length of observation and course cannot be read. No description beyond the card's entries is available.
+category: aerial
 observed:
   start:
     as_written: 16 (under the heading for June 1952)
@@ -32,27 +34,20 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 44, June 1952 list, entry 12
     verification: verified_ocr
+    note: The date line of the record card cannot be read; the date is the one in the case listing.
 location:
   as_written: Walker AFB, New Mexico
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1952-06-16-walker-afb-file-1295
+  note: The location line of the card reads Walker AFB, New Mexico, with some letters faint. Read on frame 00858 of the case-file
+    document.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The card gives a source and a number of objects, not a number of witnesses.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 16 June 1952 at Walker AFB, New Mexico, Blue Book file
-  1295. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +55,48 @@ details:
   pages: PDF p. 44, June 1952 list, entry 12
   verification: verified_ocr
   as_written: Military
+- text: The card's source line is faint and reads as an Air Force non-commissioned officer (read as "S/Sgt, USAF"; uncertain).
+    The type-of-observation box shows ground-visual ticked. The comments box reads "Speed - 500-600 mph" (digits faint).
+  as_written: Speed - 500-600 mph
+  origin: source_text
+  ref: doc-bb-1952-06-16-walker-afb-file-1295
+  pages: frame 00858
+  verification: verified
+- text: In the conclusion box the Unknown line is marked with an X. A hand-drawn loop and arrow also point at the Balloon
+    lines of the box, with handwriting at the side that reads "What?! Balloon?" as read; the hand and the date of these marks
+    are not known.
+  as_written: What?! Balloon?
+  origin: source_text
+  ref: doc-bb-1952-06-16-walker-afb-file-1295
+  pages: frame 00858
+  verification: verified
+- text: Date, time group, length of observation and course on the card are illegible on the page image. The Blue Book summary
+    table of 15-22 June 1952 sightings (frame 00738, in another file) lists Walker AFB, New Mexico, observer Military, evaluation
+    UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1952-06-16-walker-afb-file-1295
+  pages: frames 00858, 00738
+  verification: verified
+features:
+  object_count:
+    as_written: 5-6
+    value: 5-6
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-16-walker-afb-file-1295
+    pages: frame 00858
+    verification: verified
+    note: Number of objects on the card; the digits are slightly faint.
+summary: A Blue Book record card for a case at Walker Air Force Base, New Mexico, dated 16 June 1952 by the case listing,
+  gives 5-6 objects seen from the ground by an Air Force source, a speed of 500-600 mph (digits faint), the Unknown box marked,
+  and hand-drawn marks and writing around the Balloon box. The date, time, duration and course cannot be read, and no report,
+  statement or teletype for the sighting is in the scan.
+privacy:
+  names_removed: true
+  note: The card has no names; the source is unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

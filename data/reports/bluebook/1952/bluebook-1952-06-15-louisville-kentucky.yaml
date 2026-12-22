@@ -2,8 +2,8 @@ id: bluebook-1952-06-15-louisville-kentucky
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 2
+  document: doc-bb-1952-06-15-louisville-file-1285
+  pages: frames 00743-00745
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
@@ -13,50 +13,167 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1285
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
+      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
+      page images (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1285 Louisville, Kentucky
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images of NARA roll 10: a faint record card and the two-page Air Intelligence Information
+    Report from the 1086th Fighter-Bomber Wing intelligence section.'
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for June 1952)
-    value: '1952-06-15'
-    precision: day
+    as_written: 2350 hours Sunday, 15 June 1952 to 0005 hours Monday, 16 June 1952
+    value: 1952-06-15T23:50
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frames 00743, 00744
+    verification: verified
+    note: Local time; the zone is not stated.
+  duration:
+    as_written: fifteen minutes
+    value: 15 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
 location:
-  as_written: Louisville, Kentucky
+  as_written: Louisville, Kentucky; seen from Standiford Field, the object about 1/4 mile SSW of the field
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1952-06-15-louisville-file-1285
+  note: The record card's location line reads Louisville (Standiford Field), Kentucky. Read on frames 00743, 00744, 00745
+    of the case-file document.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00745
+    verification: verified
+    note: The observer and his wife; the report says one witness, Mrs. (wife), at the same address.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 June 1952 at Louisville, Kentucky, Blue Book file
-  1285. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 44, June 1952 list, entry 2
   verification: verified_ocr
+- text: The observer is described as a former U.S. Navy radar technician experienced in tracking planes, submarines and surface
+    vessels and in aerial observation; the reporting officer says he appears reliable and wants no publicity. The name and
+    street address printed on the report are left out.
+  origin: source_text
+  ref: doc-bb-1952-06-15-louisville-file-1285
+  pages: frame 00745
+  verification: verified
+- text: Sky 10,000 ft scattered, visibility 12 miles, wind south at 4; Terre Haute, Cincinnati and Indianapolis were reporting
+    thunderstorms. No physical evidence. The sighting was first reported to the 2236th Reserve Training Center at Standiford
+    Field. No AF Form 112 was available at the reporting station.
+  origin: source_text
+  ref: doc-bb-1952-06-15-louisville-file-1285
+  pages: frames 00744, 00745
+  verification: verified
+- text: The report is dated 17 June 1952 and signed by the wing intelligence officer. Its Evaluation box reads "F-6" as read
+    (the box rates source and information, not the sighting), with "Unk?" written beside the title in the margin.
+  as_written: F-6
+  origin: source_text
+  ref: doc-bb-1952-06-15-louisville-file-1285
+  pages: frame 00744
+  verification: verified
+- text: The record card (frame 00743) is too faint to read its summary and conclusion boxes; the case listing gives the evaluation
+    as Unidentified (see the separate analysis).
+  origin: source_text
+  ref: doc-bb-1952-06-15-louisville-file-1285
+  pages: frame 00743
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: Cigar-shaped object
+    detail: Size of a large airplane fuselage, blunt at the front end.
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  light:
+  - color: red
+    as_written: had a reddish hue on the stern end
+    detail: The report says it appeared to be lighted on both sides.
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: maneuvered leisurely in area for fifteen minutes
+    detail: Estimated speed 400 to 500 mph; "No spectacular maneuvers sighted".
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  - term: course_change_reported
+    as_written: turned due West, then South and then disappeared to the Northeast
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  - term: descending
+    as_written: dropped to approximately 2500 feet before disappearing
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound audible
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+  size:
+    as_written: size of large aircraft fuselage
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frame 00744
+    verification: verified
+    note: Comparison given in words only; no dimension.
+  altitude:
+    as_written: approximately 5000 feet, dropping to approximately 2500 feet
+    value: 5,000 ft falling to 2,500 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-15-louisville-file-1285
+    pages: frames 00744, 00745
+    verification: verified
+    note: Estimates by the observer.
+summary: From 2350 on 15 June to about 0005 on 16 June 1952 a former Navy radar technician and his wife at Standiford Field,
+  Louisville, Kentucky, watched one cigar-shaped object, about the size of a large airplane fuselage, blunt at the front,
+  lit on both sides and reddish at the rear. It moved slowly, at an estimated 400-500 mph, for about fifteen minutes from
+  about 5,000 down to about 2,500 ft, turned west, then south, and went off to the north-east. No sound was heard. The wing
+  intelligence report is dated 17 June; Blue Book's case listing evaluates the case as Unidentified.
+privacy:
+  names_removed: true
+  note: The report prints the observer's name and street address; both are left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
