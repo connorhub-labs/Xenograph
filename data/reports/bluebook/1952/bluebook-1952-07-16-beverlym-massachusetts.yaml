@@ -2,56 +2,228 @@ id: bluebook-1952-07-16-beverlym-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 14
+  document: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: images n0-n27
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 51, July 1952 list, entry 14
+    note: Blue Book's case listing (the listing spells the place "Beverlym"; the observer column reads Military).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 59
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
+  - ref: doc-nara-t1206-roll-11
+    item: file 1501
+    note: The case file is on this roll; read through the archive.org copy (file number as given by the Gross list and by the item's own
+      title series, not read on the card).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1501 Beverly, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Force photo-analysis papers, teletype, Coast Guard and Air Force
+    Office of Special Investigations reports and statements, clippings). The case is also known as the Salem Coast Guard Air
+    Station photograph; the station is at Salem and the card and listing give Beverly.
+category: aerial
 observed:
   start:
-    as_written: 16 (under the heading for July 1952)
-    value: '1952-07-16'
-    precision: day
+    as_written: approximately 0935 hours, 16 July 1952
+    value: 1952-07-16T09:35-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 14
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n25 (synopsis), n26 (para c), n23 (photographer's statement)
+    verification: verified
+    note: Eastern daylight time assumed. Press clippings in the file also give 9:35 a.m. (n14, n15); a Scripps-Howard clipping
+      of 30 July says about 10 a.m. (n16). The record card's time line is too faint to read.
+  duration:
+    as_written: approximately 25 - 30 seconds
+    value: 25-30 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n26 (para c)
+    verification: verified
+    note: The record card gives 20-30 sec (n0); the photographer's own statement says he watched for 5 or 6 seconds before turning
+      to the camera (n23).
 location:
-  as_written: Beverlym, Massachusetts (FOLDER)
+  as_written: west of the station, U.S. Coast Guard Air Station, Salem, Massachusetts
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 51, July 1952 list, entry 14).
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  note: 'Synopsis n25; seen from the station''s photo office window. The Air Force record card and the case listing give "Beverly,
+    Mass."; the Air Force teletype quotes the station''s cable as "apparently over Beverly Massachusetts" (n10). The second
+    witness looked north-west (n24).'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n0, n22, n25
+    verification: verified
+    note: Two Coast Guard men are named as the only eye-witnesses (n22). The second man's statement says he saw a quick flash
+      and could not say it was anything (n24).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 16 July 1952 at Beverlym, Massachusetts (FOLDER). The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    status: conflicting
+    note: The photograph, the card and the Air Force spot report say four; the photographer told the investigator that he noted
+      a difference in numbers between the photograph and what he had observed; the spot report gives three for his observation.
+    candidates:
+    - value: 4
+      origin: source_text
+      ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+      pages: n0, n10, n25
+      verification: verified
+      note: Record card, the Coast Guard cable quoted in the teletype, and the spot report synopsis; this is the number of lights on the print.
+    - value: 3
+      origin: source_text
+      ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+      pages: n26 (para b)
+      verification: verified
+      note: Objects as observed by the photographer, per the spot report.
+    - value: 5
+      origin: press
+      ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+      pages: n16
+      verification: verified
+      note: Scripps-Howard clipping of 30 July 1952 (headline and first paragraph say five).
+  shape:
+  - term: round
+    as_written: four round objects
+    detail: Press wording of 1 August; the Coast Guard cable says circular in shape, in V formation. The photograph shows four
+      whitish oval patches in the upper right of the frame, each with the same outline.
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n10, n14, n5
+    verification: verified
+  light:
+  - color: white
+    as_written: extremely brilliant and white
+    detail: The photographer wrote that the color temperature was a high number of Kelvin degrees; the spot report says the
+      objects glowed bright, then dimmed like a light on a rheostat, and appeared to waver slightly.
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n23, n26
+    verification: verified
+  motion:
+  - term: formation
+    as_written: in V formation
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n10
+    verification: verified
+    detail: From the Coast Guard cable. The spot report says the observers could not tell whether the objects were moving.
+  sound:
+  - term: none_reported
+    as_written: did not hear any sound
+    origin: source_text
+    ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n26 (para b)
+    verification: verified
+sensors:
+- kind: photo
+  status: known
+  detail: One 4x5 negative taken through the photo office window with a press camera (f/4.7, about 1/50 s); prints and the
+    laboratory's test series are in the file. The negative was returned to the Coast Guard at its request.
+  refs:
+  - ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+    pages: n3-n9, n12, n23, n26
+    verification: verified
+details:
+- text: The photographer was in the station's photo office filing negatives when he noticed something bright outside, slightly
+    to the starboard side of the power-plant smoke stacks. He watched for 5 or 6 seconds, picked up a camera that was on the
+    desk, set the focus roughly to infinity, and found the lights much dimmed when he pulled the slide. He fetched a second
+    man; when they came back the lights were bright again, he took the photograph, and a moment later there was a flash and
+    the lights were gone.
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n23
+  verification: verified
+- text: In the same statement the photographer called the day extremely hot, thought refraction or ground reflection possible
+    but improbable, noted that the lens and the window screen were dirty, and said he could not in honesty say he saw objects
+    or planes, "merely some manner of lights".
+  as_written: merely some manner of lights
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n23
+  verification: verified
+- text: The second man (a hospital corpsman, per the investigator's report) wrote that he looked out to the north-west and saw
+    what seemed a quick flash; he could not say it was anything and thought it could have been reflections from passing cars
+    or from the ocean. The spot report adds that he gave the opinion that it was a reflection of a plane or of light off a
+    car windshield.
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n24, n26
+  verification: verified
+- text: 'Weather for 0923 hours from the station''s office: thin broken clouds at 28,000 ft, visibility 6 miles, wind south-west
+    8 knots, temperature 84 F. The teletype quoting the station''s cable gives the weather as clear with thin broken cloud at
+    28,000 ft.'
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n10, n26
+  verification: verified
+- text: The sighting was reported to the station commander 15 to 30 minutes after it happened; no intercept or identification
+    action was taken. The spot report says no activity or condition known would account for the sighting; the Coast Guard investigator
+    records that all persons questioned were told the information was secret.
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n22, n25, n26
+  verification: verified
+- text: 'The Air Force record card carries a comment that the Photo Reconnaissance Laboratory analysed the photographs as
+    "open to doubt because there are no reflections" of the objects on nearby parked cars. The conclusion boxes on the card cannot
+    be read.'
+  as_written: open to doubt because there are no reflections
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n0
+  verification: verified
+- text: 'Air Force Photo Reconnaissance Laboratory memorandum of 28 August 1952 (Disposition Form comment 2): the four objects
+    are as bright as sun reflections in the chrome of the cars yet cast no highlights on them; a test with a photoflood lamp
+    over parked cars showed a highlight that the photograph lacks; test prints of a street lamp in multiple exposure showed
+    how such an effect can be made; the memorandum concludes that the authenticity of the picture is "open to serious doubt".'
+  as_written: open to serious doubt
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n1-n2
+  verification: verified
+  note: This is an attributed laboratory opinion, signed by a colonel of the Photo Reconnaissance Laboratory; it is not a finding recorded by the archive.
+- text: A later Air Force memorandum on the case (undated in the pages read; it refers to the 1 August 1952 analysis and to a re-examination
+    made in October 1963) says the earlier analysis took the photograph to be a double exposure, and proposes instead that
+    the photograph shows reflections on the window glass of interior lights, with the camera focused on infinity and the
+    window frame, the lights and the outside scene at different sharpness. It states there was no indication of an attempt
+    to deceive.
+  origin: source_text
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n11, n21
+  verification: verified
+  note: Attributed Air Force analysis; the date of the memorandum was not read.
+- text: Coast Guard headquarters released the print to the press on 1 August 1952, saying it had no opinion on the cause of
+    the objects and was not sponsoring the reality of flying saucers. Clippings in the file (New York Herald Tribune, 2 August;
+    an unnamed paper, 1 August; New York World-Telegram and Sun, 30 July) are included. The Herald Tribune clipping says officials
+    stated the negative had not been tampered with and that the four objects looked like a salvo burst of shells; it also reports
+    that a white rock in a parking lot looked more like a saucer than the photographed lights did.
+  origin: press
+  ref: doc-bb-1952-07-16-beverly-salem-coast-guard-file-1501
+  pages: n14-n16
+  verification: verified
+summary: 'At about 9:35 a.m. on 16 July 1952 a Coast Guard station photographer at the Salem Coast Guard Air Station (card
+  and listing: Beverly), Massachusetts, saw several very bright white lights west of the station through the photo office
+  window for a few seconds and took one negative, which shows four whitish oval patches against a light sky above parked cars
+  and a power plant. A second man saw only a quick flash. The Air Force card records two Coast Guardsmen, four objects and
+  20-30 seconds. The Photo Reconnaissance Laboratory called the photograph''s authenticity open to serious doubt in August
+  1952; a later Air Force memorandum proposed reflections of interior lights on the window. Blue Book file 1501.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Both men are named in the press clippings and blacked out in the file copy; they are left unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 14
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

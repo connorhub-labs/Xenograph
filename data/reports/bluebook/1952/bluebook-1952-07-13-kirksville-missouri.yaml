@@ -2,9 +2,13 @@ id: bluebook-1952-07-13-kirksville-missouri
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 49, July 1952 list, entry 2
+  document: doc-bb-1952-07-13-kirksville-file-1436
+  pages: images n0-n2
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 49, July 1952 list, entry 2
+    note: Blue Book's case listing; the observer column reads Military (radar) and scope photos.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 58
     item: file 1436
@@ -13,65 +17,78 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1436
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number; read through the archive.org copy, whose label page reads "File 1436".
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1436 Kirksville, Missouri
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: The scanned file holds only a typed label and seven radar scope photographs; it was read on the page images. No text
+    describing what the scope showed is in the scan.
 category: not_stated
 observed:
   start:
-    as_written: 13 (under the heading for July 1952)
+    as_written: July 13, 1952
     value: '1952-07-13'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 49, July 1952 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-13-kirksville-file-1436
+    pages: n0
+    verification: verified
+    note: No time of day appears in the scanned pages.
 location:
   as_written: Kirksville, Missouri
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 49, July 1952 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1952-07-13-kirksville-file-1436
+  note: Typed on the file's label page (image n0).
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The scanned pages name no observer; the listing's observer column reads Military (radar).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 13 July 1952 at Kirksville, Missouri, Blue Book file
-  1436. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+sensors:
+- kind: radar
+  status: known
+  detail: Seven photographs of a radar scope (circular range rings, radial bearing lines, a bright central clutter area and
+    scattered bright spots). The scanned pages give no times, ranges, scale, station or caption, so what the bright spots
+    represent is not stated there.
+  refs:
+  - ref: doc-bb-1952-07-13-kirksville-file-1436
+    pages: n1-n2
+    verification: verified
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 49, July 1952 list, entry 2
+    verification: verified_ocr
+- kind: photo
+  status: known
+  detail: The label says 7 photos; seven scope photographs are on the two image pages.
+  refs:
+  - ref: doc-bb-1952-07-13-kirksville-file-1436
+    pages: n0-n2
+    verification: verified
+details:
+- text: 'The typed label on the first page reads "File 1436 / July 13, 1952 / Kirksville, Missouri / 7 photos". The next two pages
+    show four and then three photographs of a radar display, with no writing on them.'
+  origin: source_text
+  ref: doc-bb-1952-07-13-kirksville-file-1436
+  pages: n0-n2
+  verification: verified
+- text: 'Observer column in the case listing: Military(RADAR) & ? (SCOPE PHOTOS).'
+  origin: extracted
+  ref: doc-usaf-bb-case-listing-1947-1958
+  pages: PDF p. 49, July 1952 list, entry 2
+  verification: verified_ocr
+  as_written: Military(RADAR) & ? (SCOPE PHOTOS)
+summary: A Blue Book file for Kirksville, Missouri, dated 13 July 1952, consists in the archive scan of a label and seven photographs
+  of a radar scope with no captions, times or text; the case listing marks it as a radar case with scope photographs. What
+  was seen, by whom and at what time is not in the scanned pages. Blue Book file 1436.
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military(RADAR) & ? (SCOPE PHOTOS).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 49, July 1952 list, entry 2
-  verification: verified_ocr
-  as_written: Military(RADAR) & ? (SCOPE PHOTOS)
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 49, July 1952 list, entry 2
-    verification: verified_ocr
-- kind: photo
-  status: known
-  detail: The observer column marks a photograph.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 49, July 1952 list, entry 2
-    verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

@@ -2,9 +2,13 @@ id: bluebook-1952-07-15-west-palm-beach-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 2
+  document: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+  pages: frames 1036-1053
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 51, July 1952 list, entry 2
+    note: Blue Book's case listing; it names private observers, left out here.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 59
     item: file 1451
@@ -13,50 +17,161 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1451
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll. The NARA file unit "Palm Beach" (NAID 28944423) opens with a card for West Palm Beach and
+      is matched by place and date (15 July 1952); the file number was not read on the pages.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1451 West Palm Beach, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, report); the questionnaire and witness statements were seen at reduced size only.
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for July 1952)
-    value: '1952-07-15'
-    precision: day
+    as_written: approximately 1013E hrs, 15 July 1952
+    value: 1952-07-15T10:13-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frame 1047; frame 1045 (teletype)
+    verification: verified
+    note: The "E" is read as Eastern time; Florida did not use daylight time in 1952, so EST is assumed. The record card's time line cannot be read.
+  duration:
+    as_written: Approximately 1-1/2 minutes
+    value: 1-1.5 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frame 1047; teletype 1045 says 1 to 1.5 min
+    verification: verified
 location:
-  as_written: West Palm Beach, Florida
+  as_written: near West Palm Beach, Florida, 26 deg 42' N, 80 deg 03' W (observer in front of a motor company's premises)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 51, July 1952 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+  note: Teletype and report, frames 1046-1047. The observer's street position is blacked out in part. The report puts it 2 3/4 miles by map from the east edge of the east-west runway at Palm Beach International Airport.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    note: The card and the teletype describe one observer on the ground; the report says it attaches written statements of four observers.
+    candidates:
+    - value: 3
+      origin: source_text
+      ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+      pages: frame 1036
+      verification: verified
+      note: Record card, source "3 Civilian men".
+    - value: 4
+      origin: source_text
+      ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+      pages: frame 1047
+      verification: verified
+      note: Report IR-408-52 attaches statements of "the four observers" (they include the two Air Force pilots of the plane in the teletype account).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 July 1952 at West Palm Beach, Florida, Blue Book
-  file 1451. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frames 1036, 1045
+    verification: verified
+  shape:
+  - term: round
+    as_written: flattened out doughnut w/out hole
+    detail: The teletype gives the object as greyish, sometimes yellowish, with an upper edge of wavy ridges that seemed to move as the object changed position.
+    origin: source_text
+    ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frame 1045
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: slowed to hover over acft
+    detail: According to the teletype the object approached very fast from above and north-east of a local SA-16 flying south, hovered over it for 1 to 1.5 minutes, then its right front lifted and it sped ahead of the plane and out of sight very fast.
+    origin: source_text
+    ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frame 1045
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound
+    origin: source_text
+    ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frame 1045
+    verification: verified
+  altitude:
+    status: conflicting
+    note: Estimates for the object follow the observer's estimate of the SA-16's altitude, which differs from the pilots'.
+    candidates:
+    - as_written: approx 2000 ft above SA-16 acft; SA-16 approx 4000 ft
+      value: object 2,000 ft above a plane at 4,000 ft
+      origin: source_text
+      ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+      pages: frame 1046
+      verification: verified
+      note: Observer's estimate in the teletype (object about 2,000 ft above a plane at about 4,000 ft).
+    - as_written: flying at 5000' altitude
+      value: plane at about 5,000 ft
+      origin: source_text
+      ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+      pages: frame 1047
+      verification: verified
+      note: The report gives the SA-16 pilots' own figure for the plane; it gives none for the object.
+sensors:
+- kind: other
+  status: known
+  detail: Visual observation from the ground; no optical or electronic equipment was used (teletype).
+  refs:
+  - ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+    pages: frame 1046
+    verification: verified
+details:
+- text: 'The observer is described in the teletype as a private pilot and instructor who worked as a civilian in the flight-test
+    section at Morrison Field in the Second World War and "seemed very reliable"; the officer sending the report says he gave
+    the feeling he knew what he was talking about. His name is blacked out.'
+  as_written: seemed very reliable
+  origin: source_text
+  ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+  pages: frame 1046
+  verification: verified
+  note: An Air Force officer's impression, quoted as wording.
+- text: 'The report says the plane in the witnesses'' statements was an SA-16 flown by two Air Force officers of the 12th Air Rescue
+    Squadron at Palm Beach International Airport. They stated they were flying at 5,000 ft heading south at 160 knots at about
+    1013, held heading and altitude until the east side of the field and then made a slow right turn, and saw no object or anything
+    unusual. The teletype adds that local traffic was two SA-16s on local flights and a flight of three Navy fighters whose position was unknown
+    but in the general area.'
+  origin: source_text
+  ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+  pages: frames 1046, 1047
+  verification: verified
+- text: 'Weather at the time: scattered cloud at 2,500 ft, overcast at 25,000 ft, visibility 15 miles, surface wind from the east-south-east
+    at 15 mph, altimeter 30.08, breaks in the overcast. The teletype records no activity or condition that might account for
+    the sighting and no physical evidence.'
+  origin: source_text
+  ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+  pages: frames 1046, 1047
+  verification: verified
+- text: 'Air Force card summary (faint, some letters lost): a doughnut-like object seemed to hover over low military planes taking off
+    from Palm Beach International Airport; pilots of the planes said there was no unusual object. The conclusion boxes
+    cannot be read. Report IR-408-52 is dated 21 July 1952, from the Intelligence Officer, "CNTLD, MATS" (as typed), at Kelly Air Force Base, San Antonio; the evaluation entry reads "C-2" (faint).'
+  origin: source_text
+  ref: doc-bb-1952-07-15-west-palm-beach-ir-408-52
+  pages: frames 1036, 1047
+  verification: verified
+summary: 'At about 10:13 a.m. on 15 July 1952 a man outside a motor company in West Palm Beach, Florida, a private pilot
+  and flight instructor, saw for 1 to 1.5 minutes a greyish, sometimes yellowish object like a flattened doughnut without
+  a hole with wavy ridges on its upper edge. It came fast from above and north-east of a local SA-16 flying south, hovered
+  over it, then lifted its right front and sped out of sight, silently. The SA-16''s two Air Force pilots reported seeing
+  nothing unusual. The card names three civilian men; the report attaches four statements. Blue Book file 1451 (as read in NARA''s margin).'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers are private persons; names are blacked out in the file copy and left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 2
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
