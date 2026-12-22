@@ -2,57 +2,222 @@ id: bluebook-1947-07-08-muroc-afb-california-2
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 3, July 1947 list, entry 27
+  document: doc-bb-1947-07-08-muroc-incident-1
+  pages: frames 0972-0981
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 13
-    item: file 51
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-01
-    item: file 51
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 3, July 1947 list, entry 27
+      note: Blue Book's case listing, evaluation Balloon.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 13
+      item: file 51
+      note: 'NARA''s copy of the same listing, with the Blue Book file number in the margin. The frames settle the numbering:
+        0972-0981 is Sign Incident 1 (listing entry 27, file 51).'
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-01
+      item: file 51
+      note: The case file is on this roll at frames 0972-0981 (Sign Incidents 1, 1c, 1d, 1e).
+    - ref: doc-amc-1949-08-project-grudge-report
+      pages: as reproduced in file 51, frame 0974
+      note: The Incident No. 1 text and AMC Opinion are a page of the Project Grudge report, read here only as it appears
+        in the case file.
+  note: Case file read on the page images (record card, Grudge report pages, astronomer's note, check-lists and statements).
+    Several pages are overexposed and only partly legible.
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for July 1947)
-    value: '1947-07-08'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 3, July 1947 list, entry 27
-    verification: verified_ocr
+    status: conflicting
+    as_written: about 0930 to 1000, 8 July 1947
+    candidates:
+      - value: 1947-07-08T09:30-07:00
+        as_written: 0930
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frames 0974, 0978
+        verification: verified
+        note: Grudge text and the lieutenant's check-list.
+      - value: 1947-07-08T09:45-07:00
+        as_written: 0945
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frames 0976, 0979
+        verification: verified
+        note: The 1c check-list and the lieutenant's own statement.
+      - value: 1947-07-08T10:00-07:00
+        as_written: '10:00'
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frame 0980
+        verification: verified
+        note: Incident 1e check-list.
+    precision: approx_hour
+    note: Time zone assumed Pacific Standard Time; the file does not say. The Grudge report assumes at least half an hour
+      in sight. A Project 1947 page (summary-read) gives up to 10:10 for one sphere.
 location:
-  as_written: Muroc AFB, California
+  as_written: Muroc Army Air Field (Air Force Base in the Grudge text), Muroc, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 3, July 1947 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1947-07-08-muroc-incident-1
+  note: Grudge text, frame 0974.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1947-07-08-muroc-incident-1
+    pages: frame 0974
+    verification: verified
+    note: The Grudge text says four witnesses. A statement on frame 0977 says five of seven personnel at the field saw a third
+      object.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 July 1947 at Muroc AFB, California, Blue Book file
-  51. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - military
+summary: On the morning of 8 July 1947 several people at Muroc Army Air Field, most of them from the billeting office, watched
+  two silver disc-like or spherical objects move north-west toward Mojave, then a third that flew a tight circle over the
+  north end of the field. Times given run from 0930 to 1000, altitudes from about 6000 to 8000 ft and speeds from 300 to 400
+  mph. The Air Materiel Command's Project Grudge opinion reads it as probably research balloons and suggestion; the astronomer's
+  note finds the circling hard to square with ordinary planes. Blue Book's listing says Balloon. Sign Incidents 1, 1c, 1d
+  and 1e.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The check-lists name the witnesses, some partly blacked out; the record describes them by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 3, July 1947 list, entry 27
-  verification: verified_ocr
+  - text: 'Speeds given differ: 300 mph (frame 0978), 350-400 mph (frames 0976, 0979) and 300-400 mph (frames 0974, 0980);
+      the Grudge text computes a mean of 175 mph from an assumed half hour in sight.'
+    origin: source_text
+    ref: doc-bb-1947-07-08-muroc-incident-1
+    pages: frames 0974-0980
+    verification: verified
+  - text: 'Incident 1: a first lieutenant, the billeting officer, saw two silver saucer-shaped objects flying north-west after
+      a technical sergeant asked him to look up, returning from the Post Exchange. He said he was of sound mind. The check-list
+      evaluation line reads "Confirmed by other sources".'
+    origin: source_text
+    ref: doc-bb-1947-07-08-muroc-incident-1
+    pages: frames 0978-0979
+    verification: verified
+  - text: 'Incident 1c: an NCO in charge of the billeting office called two other sergeants and another person; all agreed
+      on the direction toward Mojave. Medical officers fetched arrived after the first two objects had gone.'
+    origin: source_text
+    ref: doc-bb-1947-07-08-muroc-incident-1
+    pages: frames 0976-0977
+    verification: verified
+  - text: 'Incident 1e: a woman who worked in the billeting office saw two objects one behind the other, and 3 to 4 minutes
+      later another that flew a tight circle at about 6000 ft. The observer''s name is blacked out.'
+    origin: source_text
+    ref: doc-bb-1947-07-08-muroc-incident-1
+    pages: frames 0980-0981
+    verification: verified
+  - text: No separate Incident 1d check-list was seen, and the heading of frame 0976 is faint.
+    origin: source_text
+    ref: doc-bb-1947-07-08-muroc-incident-1
+    pages: frame 0976
+    verification: verified
+features:
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 2
+        as_written: two
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frame 0974
+        verification: verified
+        note: Grudge text.
+      - value: 2
+        as_written: two at first, one later
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frame 0978
+        verification: verified
+        note: Lieutenant's check-list (two, then one).
+      - value: 3
+        as_written: two, then a third
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frames 0977, 0980
+        verification: verified
+        note: 'Statements and the 1e check-list: a third object circled.'
+  shape:
+    - term: disc
+      as_written: disc-like or spherical; saucer shaped
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frames 0974, 0976, 0978
+      origin: source_text
+      verification: verified
+    - term: sphere
+      as_written: disc-like or spherical
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frame 0974
+      origin: source_text
+      verification: verified
+  light:
+    - color: silver
+      as_written: silver; apparently metallic
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frames 0976, 0978, 0980
+      origin: source_text
+      verification: verified
+    - color: silver
+      behavior: glint
+      as_written: reflected sun
+      detail: One witness cites sun reflection as showing they were not birds.
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frame 0981
+      origin: source_text
+      verification: verified
+  motion:
+    - term: slow_steady
+      as_written: flying north-west, straight and level
+      detail: First two objects, toward Mojave.
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frames 0978, 0980
+      origin: source_text
+      verification: verified
+    - term: loop_reported
+      as_written: performed a tight circle
+      detail: The third object circled over the north end of the field.
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frames 0977, 0978, 0980, 0981
+      origin: source_text
+      verification: verified
+    - term: disappearing_reappearing_reported
+      as_written: looked away and back and found them again
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frame 0981
+      origin: source_text
+      verification: verified
+  sound:
+    - term: none_reported
+      as_written: no motor; no drone
+      ref: doc-bb-1947-07-08-muroc-incident-1
+      pages: frames 0979, 0980
+      origin: source_text
+      verification: verified
+  altitude:
+    status: conflicting
+    candidates:
+      - value: 7500-8000 ft
+        as_written: 7500-8000 ft
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frames 0976, 0979
+        verification: verified
+      - value: about 8000 ft
+        as_written: ~8000 ft
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frames 0978, 0980
+        verification: verified
+      - value: about 6000 ft
+        as_written: 6000 ft
+        origin: source_text
+        ref: doc-bb-1947-07-08-muroc-incident-1
+        pages: frame 0981
+        verification: verified
+        note: The tight-circle object, in the 1e statement.
