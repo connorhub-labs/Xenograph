@@ -2,9 +2,13 @@ id: bluebook-1952-07-18-miami-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 42
+  document: doc-bb-1952-07-18-miami-florida-file-1483
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 51, July 1952 list, entry 42
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 59
     item: file 1483
@@ -13,50 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1483
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the Internet Archive
+      copy of the file, not the roll.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1483 Miami, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Intelligence Information Report, worksheet parts I-V, blank
+    weather sheet).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for July 1952)
-    value: '1952-07-18'
-    precision: day
+    as_written: about 1100 hours, 18 July 1952 (worksheet local 1100; record card dated 18 Jul 52)
+    value: 1952-07-18T11:00-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 42
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: The card labels its time lines EST and the preparing officer's balloon comment says 1045 EDT; the worksheet's
+      Zulu entry is faint. Daylight time (UTC-4) is assumed. The time lines on the card are partly illegible.
+  duration:
+    as_written: about ten seconds
+    value: 10 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 1, p. 2, p. 3
+    verification: verified
 location:
-  as_written: Miami, Florida
+  as_written: Miami, Florida (yard of the observer's home)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 51, July 1952 list, entry 42).
+  origin: source_text
+  ref: doc-bb-1952-07-18-miami-florida-file-1483
+  note: Card and report, p. 1 and p. 2.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 1, p. 2
+    verification: verified
+    note: An adult man, a post office employee, and a girl of eleven whom he called to look. The card says "mail clerk and
+      young daughter"; the report says stepdaughter aged eleven.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 July 1952 at Miami, Florida, Blue Book file 1483.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: a spherical transparent bubble about five (5) feet in diameter; later opaque, silvery in color and much larger
+    detail: At first the observer took it for a transparent bubble, then judged it opaque and silvery; he saw no physical
+      features and thought it perfectly spherical. The card calls it an "opaque, silvery bubble".
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: moved smoothly through sky at high speed
+    detail: Moved west to east across the sky south of him, from south to almost east through an arc of about 75 degrees,
+      at about 45 degrees elevation, and went into or behind a cloud, appeared briefly and disappeared behind a large cloud
+      without reappearing. The observer estimated over 1,000 mph.
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound or visible exhaust
+    detail: The observer first heard the noise of an aircraft and looked up; the report then says the object itself moved
+      with no sound.
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: about five (5) feet in diameter at first; later judged 50 to 200 feet in diameter
+    value: apparent 5 ft, judged 50-200 ft across at about 2 miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 2
+    verification: verified
+    note: The observer's own estimate after reconsidering the object's performance; not a measurement.
+  altitude:
+    status: not_stated
+    note: The report gives an elevation angle (about 45 degrees) and an estimated distance of about two miles, not an altitude.
+sensors:
+- kind: radar
+  status: known
+  value: false
+  detail: The worksheet marks no ground radar observation.
+  refs:
+  - ref: doc-bb-1952-07-18-miami-florida-file-1483
+    pages: p. 3
+    verification: verified
+details:
+- text: The observer, a post office employee and former FAA employee, was in the yard of his home. He called his stepdaughter's
+    attention to the object and she called it a "flying saucer". Cloud cover was 3/8 cumulus from 2,000 to 6,500 feet.
+  origin: source_text
+  ref: doc-bb-1952-07-18-miami-florida-file-1483
+  pages: p. 2
+  verification: verified
+- text: The Air Intelligence Information Report (435th Troop Carrier Wing intelligence office, Miami International Airport,
+    prepared by the wing intelligence officer, a major) says the object could very well have been a weather balloon released
+    at Miami International Airport at about 1045, except that the winds were about 25 mph consistently from east and east-southeast
+    from the surface to 40,000 feet, the balloon was released at least five miles north of the observer, the object moved
+    across the direction the clouds were moving, and a balloon could not have covered such a distance in a few seconds. The
+    officer called the observer normal and reliable, accustomed to the look of aircraft in flight, and wrote that his description
+    was probably accurate.
+  origin: source_text
+  ref: doc-bb-1952-07-18-miami-florida-file-1483
+  pages: p. 2
+  verification: verified
+- text: 'The worksheet (ATIC Form 334) records a balloon released in the area 15 minutes before the sighting (launch site Miami,
+    Weather Bureau; the agency entry is partly legible). It marks source "Fair", details of report "Good" and final evaluation
+    "Unknown", with the handwritten comment that the weather balloon released from Miami at 1045 EDT drifted in the opposite
+    direction to the object (west to east).'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-07-18-miami-florida-file-1483
+  pages: p. 4
+  verification: verified
+- text: The record card's own conclusion boxes cannot be read on the copy.
+  origin: source_text
+  ref: doc-bb-1952-07-18-miami-florida-file-1483
+  pages: p. 1
+  verification: verified
+summary: 'At about 1100 on 18 July 1952 a post office employee in the yard of his home at Miami, Florida, saw one spherical
+  object, first taken for a transparent bubble about 5 ft across and then judged opaque and silvery, move west to east across
+  the sky to the south at about 45 degrees elevation for about ten seconds before it went into cloud. His young stepdaughter
+  also saw it. No sound or exhaust was reported. The wing intelligence officer discussed a weather balloon released at 1045 and
+  gave reasons why the winds and the speed did not fit; the worksheet marks the evaluation Unknown.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out on the copy and left out here; his stepdaughter is not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 42
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

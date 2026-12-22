@@ -2,9 +2,13 @@ id: bluebook-1952-07-19-williston-north-dakota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 50, July 1952 list, entry 4
+  document: doc-bb-1952-07-19-williston-north-dakota-file-1492
+  pages: frames 1329-1331
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 50, July 1952 list, entry 4
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 60
     item: file 1492
@@ -13,50 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1492
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll (frames 1329-1331), read on the page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1492 Williston, North Dakota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the two pages of the squadron's teletype message).
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for July 1952)
-    value: '1952-07-19'
-    precision: day
+    as_written: 0255 hrs CST, 19 Jul 52
+    value: 1952-07-19T02:55-06:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 50, July 1952 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1331
+    verification: verified
+    note: The message says it remained in sight until 0300 CST. The record card's time lines are partly illegible; the
+      zone is as the message writes it.
+  duration:
+    as_written: 5 min (record card); in sight from 0255 to 0300 hrs (message)
+    value: 5 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1329, frame 1331
+    verification: verified
 location:
-  as_written: Williston, North Dakota
+  as_written: one mile north of Williston, and on US Highway 85
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 50, July 1952 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+  note: Message page two, frame 1331.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1329, frame 1330
+    verification: verified
+    note: The card gives the source as a civilian pilot; the message says the observer is an experienced pilot and that
+      his reliability is unknown.
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 19 July 1952 at Williston, North Dakota, Blue Book file
-  1492. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1329, frame 1330
+    verification: verified
+  shape:
+  - term: round
+    as_written: perfectly round and elliptical in shape with a fringe of light around edges
+    detail: The message says the fringe of light resembled an eclipse of the sun. It does not say how an object can be both
+      round and elliptical; the wording is the squadron's summary of the observer's account.
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1330
+    verification: verified
+  motion:
+  - term: descending
+    as_written: object was losing altitude rapidly
+    detail: First seen to the north-east moving towards the observer at an estimated 40 to 50 miles and 30,000 to 40,000
+      ft; at about 15 miles it was at an estimated altitude whose figure is illegible on the frame.
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1330, frame 1331
+    verification: verified
+  - term: course_change_reported
+    as_written: did a 360 degree turn followed by a 180 degree turn and disappeared in a north-easterly direction
+    detail: The message also says the object was travelling south-west and gives an estimated speed of 3,000 mph by the
+      observer. The card says it approached on a downward plane, manoeuvred and "rose out of sight".
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1329, frame 1330, frame 1331
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no evidence of exhaust or sound
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1330, frame 1331
+    verification: verified
+  altitude:
+    as_written: 30,000 to 40,000 ft (estimated, when first seen)
+    value: 30,000-40,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1330, frame 1331
+    verification: verified
+    note: The observer's estimate at an estimated distance of 40 to 50 miles; the altitude later in the sighting is illegible.
+sensors:
+- kind: radar
+  status: known
+  value: false
+  detail: The message says observation was by visual means with no electronic sighting by the squadron.
+  refs:
+  - ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+    pages: frame 1331
+    verification: verified
+details:
+- text: The observer reported that light from the object was reflected on a cloud bank to the north. There was no surface
+    wind; the cloud bank lay to the north and the sky was clear overhead.
+  origin: source_text
+  ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+  pages: frame 1331
+  verification: verified
+- text: The message, from the commanding officer of the 780th Aircraft Control and Warning Squadron, was sent in the form
+    required by Air Force Letter 200-5 and answers its numbered items; items 7 to 10 are answered "unknown", "negative", "negative"
+    and "none". It was copied to the air defence force and air division headquarters at Hamilton AFB, California.
+  origin: source_text
+  ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+  pages: frame 1330, frame 1331
+  verification: verified
+- text: On the record card the conclusion boxes cannot be read.
+  origin: source_text
+  ref: doc-bb-1952-07-19-williston-north-dakota-file-1492
+  pages: frame 1329
+  verification: verified
+summary: 'At 0255 CST on 19 July 1952 an experienced pilot, one mile north of Williston, North Dakota, on US Highway 85,
+  saw one round or elliptical object with a fringe of light around its edges, first about 40 to 50 miles to the north-east
+  at an estimated 30,000 to 40,000 ft, coming towards him and losing height rapidly. At about 15 miles it made a 360-degree
+  turn and then a 180-degree turn and went off to the north-east; he put its speed at about 3,000 mph. It was in sight about
+  five minutes, with no exhaust or sound reported and no radar track by the squadron that sent the report.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer is not named in the papers read.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 50, July 1952 list, entry 4
-  verification: verified_ocr
-  as_written: Civilian
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
