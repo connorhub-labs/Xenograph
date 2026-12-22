@@ -2,9 +2,13 @@ id: bluebook-1954-08-24-lagarfjot-river-iceland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 107, August 1954 list, entry 37
+  document: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 107, August 1954 list, entry 37
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 115
     item: file 3180
@@ -13,58 +17,176 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3180
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy (see the
+      document record). File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3180 Lagarfiot River, Iceland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the reports and messages in the file).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for August 1954)
-    value: '1954-08-24'
-    precision: day
+    as_written: 2030 local; GMT 24/2130Z (card); about 2030 hours, 24 August 1954 (summary)
+    value: '1954-08-24T21:30:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 107, August 1954 list, entry 37
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+    note: Information reached the Iceland Defense Force on 1 September 1954; the object was seen on 24 August.
+  duration:
+    as_written: blank on the card
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1
+    verification: verified
 location:
   as_written: Lagarfjot River, Iceland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 107, August 1954 list, entry 37).
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  note: Vicinity of Egilsstadir in north-eastern Iceland; the object reportedly fell into a sandbar in the Lagarfljot River
+    (about 65 04 N, 14 30 W as read on the dark copy). (p. 2, p. 4)
 witnesses:
   count:
-    as_written: Multi
-    value: 2
-    precision: lower_bound
+    value: 1
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 107, August 1954 list, entry 37
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 4
+    verification: verified
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 24 August 1954 at Lagarfjot River, Iceland, Blue Book
-  file 3180. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 2030 local time on 24 August 1954 a farmer near Egilsstadir in north-eastern Iceland, about 5,000 ft from
+  its path, saw one dark grey cylindrical object, roughly 2 to 2.5 ft long and 4 to 5 inches across, cross the sky from the
+  north-west to the south-east on a level course with a loud whizzing sound, then lose speed and fall into a sandbar in the
+  Lagarfljot River. The sighting reached the Iceland Defense Force on 1 September; a search with a mine detector on 11 September
+  found nothing, the river having risen over the sandbar twice. The counter-intelligence summary lists a loon, a meteor or
+  a plane tip-tank as possible identities and also concludes that some object of unknown nature landed there. The Air Force
+  record card marks the case Unknown / UNIDENTIFIED.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names and addresses are blacked out or left out of this record; the observers are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
+- text: The eyewitness (a farmer) was about 5,000 ft from the line of flight. He did not mark the impact area until 30 August;
+    the river rose twice and washed over the sandbar in between, changing its size and shape.
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 4
+  verification: verified
+- text: After several unsuccessful attempts to reach the site, an Iceland Defense Force team searched an area of about 250
+    x 250 ft on 11 September with a mine detector set (effective to about 18-22 inches), with negative results; much of the
+    area was under water and the lava-sand soil made any result erratic.
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 4
+  verification: verified
+- text: The 468th Counter Intelligence Corps Detachment's summary says the witness and those reported as having heard the
+    sound were investigated and considered reliable and of good reputation in the community. It lists as possible identities
+    of the reported object a bird such as a loon, a meteor, or the tip-tank of a plane, and says there were no Defense Force
+    aircraft in the vicinity.
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 4
+  verification: verified
+- text: 'The summary''s conclusion: it is the command''s opinion that some object, nature unknown, did land in the vicinity;
+    the two possibilities were to dig up the whole area (disregarded for expense) or to obtain a device that could detect
+    substances 5 to 6 ft below the surface, which the command did not have. Enclosures (to CINCLANT only) included a pilotage
+    chart, a beach-sector report and photographs of the impact area and the mine detector.'
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 5
+  verification: verified
+- text: The Office of Naval Intelligence report (date of information 1 September 1954, report 13 October 1954, from the Commander
+    Iceland Defense Force) forwards the summary and says that, owing to the uncertainty as to what was actually seen and the
+    doubt about the precise location, it recommends that no further action be taken to locate the object.
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 3
+  verification: verified
+- text: The Air Force OSI district commander's cover letter of 8 December 1954 sends the Navy report, without enclosures,
+    to the Air Technical Intelligence Center; the information came from sources other than the Air Force and is not to be
+    passed outside Air Force channels without OSI approval.
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 2
+  verification: verified
+- text: 'Record card: ground-visual, source civilian, course ''NW-SW'' (the summary says north-west to south-east), no photographs;
+    its comments box says recovery attempts by the Air Defense Command failed because two weeks passed between the report
+    and the attempt and the river had altered the sandbar. Unknown ticked, UNIDENTIFIED under Other.'
+  origin: source_text
+  ref: doc-bb-1954-08-24-lagarfljot-file-3180
+  pages: p. 1
+  verification: verified
 - text: 'Observer column: Multi Civilian.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 107, August 1954 list, entry 37
   verification: verified_ocr
   as_written: Multi Civilian
+features:
+  shape:
+  - term: elongated_cylinder
+    as_written: Cylindrical in shape
+    detail: About the length of a man's arm (2 to 2.5 ft) and 4 to 5 inches in diameter, dark grey.
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+  light:
+  - color: gray
+    as_written: dark grey in color
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: Level flt at rapid rate of speed
+    detail: Crossed the sky from the north-west toward the south-east on a level course, then lost speed and fell into a sandbar.
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+  - term: landing_reported
+    as_written: fell in sandbar
+    detail: Reported falling into a sandbar in the river; the impact area was not marked until 30 August.
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: other
+    as_written: Loud whizzing sound
+    detail: Reported as a loud whizzing sound.
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+  size:
+    as_written: 2 1/2 ft long. 4 to 5 inches in diameter
+    value: about 2-2.5 ft long, 4-5 in diameter
+    precision: approx
+    note: The eyewitness, about 5,000 ft from the line of flight, compared it with the length of a man's arm.
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-24-lagarfljot-file-3180
+    pages: p. 1, p. 4
+    verification: verified

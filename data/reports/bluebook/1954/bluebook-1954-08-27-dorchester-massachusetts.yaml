@@ -2,9 +2,13 @@ id: bluebook-1954-08-27-dorchester-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 107, August 1954 list, entry 42
+  document: doc-bb-1954-08-27-dorchester-file-3185
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 107, August 1954 list, entry 42
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 115
     item: file 3185
@@ -13,50 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3185
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy (see the
+      document record). File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3185 Dorchester, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the reports and messages in the file).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for August 1954)
-    value: '1954-08-27'
-    precision: day
+    as_written: 1300 local (card); 1300 Eastern Daylight Saving Time, 27 Aug (message); GMT 27/1800Z (card)
+    value: '1954-08-27T13:00:00-04:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 107, August 1954 list, entry 42
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified
+    note: The card's GMT 1800Z is an hour later than 1300 EDT (1700Z) would give; the message says 1300 EDT.
+  duration:
+    as_written: 2 min
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified
+    value: 2 min
+    precision: approx_minute
 location:
   as_written: Dorchester, Massachusetts
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 107, August 1954 list, entry 42).
+  origin: source_text
+  ref: doc-bb-1954-08-27-dorchester-file-3185
+  note: Observer's position about 42 degrees 18 minutes N, 71 degrees 57 minutes W (some digits unclear on the copy); objects
+    east of the observer at a 45-degree angle up. (p. 3)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 3
+    verification: verified
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 August 1954 at Dorchester, Massachusetts, Blue Book
-  file 3185. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 1300 on 27 August 1954 two men on the ground in Dorchester, Massachusetts, one wearing polaroid glasses,
+  saw for about two minutes some seven white teardrop-shaped objects, each about as large as a high-flying bomber, in a line
+  with a leader in front, east of them at 45 degrees elevation. The objects turned blue as they sped up and disappeared toward
+  the north-west, with no exhaust or trail. The Naval Air Station South Weymouth sent the report, noting a high-altitude weather
+  balloon in the air and two station planes much lower. The Air Force record card marks the case Unknown / UNIDENTIFIED.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names and addresses are blacked out or left out of this record; the observers are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
+- text: Two observers on the ground together, one of them wearing polaroid glasses; the teletype says the witness stated the
+    sighting was reliable, claimed 20-20 vision and said he had been in service during the Second World War.
+  origin: source_text
+  ref: doc-bb-1954-08-27-dorchester-file-3185
+  pages: p. 3
+  verification: verified
+- text: 'Weather in the message: 5,000 ft scattered, visibility 15 plus, temperature 69, dew point 50, winds at 40,000 ft
+    from 290 degrees at 86 knots; a high-altitude aerological balloon was in the air at the time and was also observed by
+    the witness; the observer saw two planes attached to the station in the general area, much lower, at the time of the sighting.
+    These are statements in the message, not an evaluation by it.'
+  origin: source_text
+  ref: doc-bb-1954-08-27-dorchester-file-3185
+  pages: p. 4
+  verification: verified
+- text: The message came from the Naval Air Station South Weymouth to the Director of Intelligence USAF, the Air Technical
+    Intelligence Center (ATIAA-2C), Air Defense Command, Eastern Air Defense Force and Navy addressees; it is stamped as received
+    on 30 August 1954 and annotated '27/1300 EST Dorchester Mass'.
+  origin: source_text
+  ref: doc-bb-1954-08-27-dorchester-file-3185
+  pages: p. 2
+  verification: verified
+- text: 'Record card: ground-visual, source military, course NW, no photographs. Unknown is ticked; a second box in the middle
+    group of conclusions also looks marked or overprinted on the copy and cannot be read with certainty; UNIDENTIFIED is typed
+    in the comments box.'
+  origin: source_text
+  ref: doc-bb-1954-08-27-dorchester-file-3185
+  pages: p. 1
+  verification: verified
 - text: 'Observer column: Military.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 107, August 1954 list, entry 42
   verification: verified_ocr
   as_written: Military
+features:
+  shape:
+  - term: teardrop
+    as_written: TEAR DROP SHAPE LARGE AS HIGH FLYING BOMBERS
+    detail: 'Teletype: about seven objects in line formation with a leader in front.'
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: WHITE COLOR CHANGING TO BLUE AS THEY DISAPPEARED
+    detail: No exhaust or trail observed.
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified
+  - color: blue
+    behavior: color_change
+    as_written: CHANGING TO BLUE
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: ABOUT SEVEN OBJECTS IN LINE FORMATION WITH LEADER IN FRONT
+    detail: Seven objects in a line, slow at first and then faster, disappearing toward the north-west.
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified
+  - term: departure_reported
+    as_written: DISAPPEARED TOWARD THE NW
+    detail: Speed increased as the objects disappeared.
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: large as bomber / LARGE AS HIGH FLYING BOMBERS
+    value: comparable to a high-flying bomber
+    note: A comparison, not a measurement.
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified
+  object_count:
+    value: 7
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-27-dorchester-file-3185
+    pages: p. 1, p. 3
+    verification: verified

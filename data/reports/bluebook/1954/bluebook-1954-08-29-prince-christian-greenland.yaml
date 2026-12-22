@@ -2,9 +2,13 @@ id: bluebook-1954-08-29-prince-christian-greenland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 107, August 1954 list, entry 46
+  document: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 107, August 1954 list, entry 46
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 115
     item: file 3189
@@ -13,50 +17,171 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3189
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy (see the
+      document record). File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3189 Prince Christian, Greenland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the reports and messages in the file).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for August 1954)
-    value: '1954-08-29'
-    precision: day
+    as_written: GMT 29/1405 (card); 29/1415Z (first message); 29/14 05Z (amplifying message, partly unreadable)
+    value: '1954-08-29T14:05:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 107, August 1954 list, entry 46
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 1, p. 3, p. 6
+    verification: verified
+    note: The card and the amplifying message give about 1405Z; the first message says 1415Z.
+  duration:
+    as_written: 10 Minutes (card); in sight for 10 minutes (correction); five to six minutes (amplifying message)
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 1, p. 4, p. 6
+    verification: verified
+    value: 5-10 min
+    precision: range
+    note: The correction message gives ten minutes; the amplifying message's duration line reads five to six minutes.
 location:
   as_written: Prince Christian, Greenland
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 107, August 1954 list, entry 46).
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  note: About 50 miles south or south-west of Prince Christian (the southern tip of Greenland), as seen from a Royal Dutch
+    Airlines DC-4 flying from Europe toward Canada at a heading of 267 magnetic between cloud layers. (p. 3, p. 6)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 6
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 August 1954 at Prince Christian, Greenland, Blue
-  Book file 3189. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+  - civilian
+summary: On 29 August 1954, at about 1405-1415 GMT, the crew of a Royal Dutch Airlines DC-4 flying west between layers of
+  cloud about 50 miles south or south-west of the southern tip of Greenland saw a black or dark object that at first looked
+  like one lenticular body and was later taken for three or four large black oval shapes in formation, 20-30 miles away to
+  the north of their track and on a parallel course. They watched for five to ten minutes (the messages differ); the objects
+  were gone when the plane came out of half a minute in cloud. No contrails, smoke or sound were noted, and there was no radar
+  contact or intercept. The 64th Air Division (Defense) sent an emergency-precedence report after the crew were interviewed
+  at Gander and called the source very reliable. The Air Force record card marks the case Unknown / UNIDENTIFIED.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names and addresses are blacked out or left out of this record; the observers are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
+- text: The two observers were the co-pilot, who was at the controls (29 years old, 12 years' experience, RAF-trained, 20/20
+    vision, three hours at the controls after rest), and the second engineer; the plane commander, an ex-US Navy pilot, certified
+    their reliability. The co-pilot had also been involved in a 1952 sighting in Java. There was no navigator aboard; the
+    position is accurate to within about six minutes.
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 6
+  verification: verified
+- text: 'First message (Northeast Air Command, ADCAC 323, 29/1545Z): a few unidentified objects sighted visually south-west
+    of Prince Christian, heading west, size unknown, speed estimated at about 180 knots (digits unclear), between layers;
+    no intercept attempted, no GCI or GCA contact; the plane''s track passed about 2 miles north of the objects (''south''
+    in this message, corrected in the next); request check of flight plans for possible correlation.'
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 3
+  verification: verified
+- text: 'Correction (ADCAC 324): the KLM pilot had the objects in sight for 10 minutes and they were two miles NORTH, not
+    south, of the plane''s track.'
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 4
+  verification: verified
+- text: 'Amplifying message (ADCAC 326, 64th Air Division (Defense), Pepperrell AFB, Newfoundland, 29/2315Z, EMERGENCY precedence,
+    to the Secretary of Defense and many commands): the report was taken at Gander (CYQX) for further interrogation of the
+    crew.'
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 6
+  verification: verified
+- text: 'Weather in the amplifying message: clear; the plane on top of cloud at a height partly unreadable between stratus
+    layers with the second layer at an estimated 10,000-13,000 ft; visibility 30-40 miles; the objects were first seen from
+    the co-pilot''s seat at about 2:30 position north of the track at 20-30 miles.'
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 8
+  verification: verified
+- text: The last page of the amplifying message calls the source 'very reliable' (message time 292334Z).
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 9
+  verification: verified
+- text: 'Record card: air-visual, source ''Dutch airline pilot'', course ''Maneuvered'', no photographs; Unknown ticked, UNIDENTIFIED
+    under Other and in the comments box. The card summary says ''Objects 2 mi N of a/c track'', following the correction.'
+  origin: source_text
+  ref: doc-bb-1954-08-29-prince-christian-file-3189
+  pages: p. 1
+  verification: verified
 - text: 'Observer column: a named private observer, a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 107, August 1954 list, entry 46
   verification: verified_ocr
+features:
+  shape:
+  - term: oval
+    as_written: large black oval shapes
+    detail: Described by the pilot as a formation of large black oval shapes; first one black or dark body of lenticular shape,
+      later believed to be three or four objects in formation.
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 1, p. 3, p. 6
+    verification: verified
+  motion:
+  - term: formation
+    as_written: 3 or 4 objects in formation on parallel course
+    detail: Three or four objects on a course parallel to the plane's, some distance north of its track; positions within
+      the formation seemed to change.
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 1, p. 6
+    verification: verified
+  - term: pacing_reported
+    as_written: Flight parallel to a/c
+    detail: Level with the plane's track between the cloud layers; they had disappeared when the plane emerged from a half-minute
+      in cloud.
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 1, p. 6, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no contrails, smoke or noise
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 8
+    verification: verified
+  size:
+    as_written: measured approx 1-1/2 inch on wind shield from seated position
+    value: about 1.5 in on the windscreen as judged from the seat
+    precision: approx
+    note: Apparent size; the crew thought the objects too large to be a single one. The first message gave size as unknown.
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 8
+    verification: verified
+  object_count:
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-29-prince-christian-file-3189
+    pages: p. 1, p. 6
+    verification: verified

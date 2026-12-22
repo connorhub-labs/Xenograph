@@ -2,9 +2,13 @@ id: bluebook-1954-08-06-san-antonio-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 107, August 1954 list, entry 12
+  document: doc-bb-1954-08-06-san-antonio-file-3155
+  pages: p. 1, p. 11-14
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 107, August 1954 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 115
     item: file 3155
@@ -13,50 +17,160 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3155
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy (see the
+      document record). File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+      in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3155 San Antonio, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the reports and messages in the file).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for August 1954)
-    value: '1954-08-06'
-    precision: day
+    as_written: 06/2400Z (card); 062400 August 1954 (Form 112)
+    value: '1954-08-07T00:00:00Z'
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 107, August 1954 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 1, p. 13, p. 14
+    verification: verified
+    note: 2400Z on the 6th is midnight at the end of 6 August GMT, about 1900 local daylight-saving time; Form 112 says light
+      conditions were day. Part I of the Form 112 gives the date of information as 9 August 1954, which differs from every
+      other date in the file.
+  duration:
+    as_written: 5 minutes
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 1, p. 14
+    verification: verified
+    value: 5 min
+    precision: approx_minute
 location:
   as_written: San Antonio, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 107, August 1954 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1954-08-06-san-antonio-file-3155
+  note: Observer in his own car at a street corner in San Antonio (street names blacked or omitted here). (p. 14)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 14
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 August 1954 at San Antonio, Texas, Blue Book file
-  3155. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On the evening of 6 August 1954 (card GMT 06/2400Z) a 32-year-old engineer driving in San Antonio stopped his car
+  to watch one small elliptical object, about the size of a pea at arm's length, at about 45 degrees elevation. For about
+  five minutes it shone intense white, then yellow, orange and pink, in four or five cycles of brightening and fading, moved
+  about 15 degrees sideways and disappeared as if burnt out, without sound. Kelly Air Force Base forwarded an AF Form 112
+  on 10 August; its security division suggested a possible cause in sunlight reflected from a weather balloon released earlier
+  that day. The Air Force record card marks the case Unknown / UNIDENTIFIED.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names and addresses are blacked out or left out of this record; the observers are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
+- text: The observer was driving home, stopped his car to look at the object, and was a 32-year-old licensed mechanical engineer;
+    the form gives his reliability as unknown.
+  origin: source_text
+  ref: doc-bb-1954-08-06-san-antonio-file-3155
+  pages: p. 14
+  verification: verified
+- text: 'Weather in the form: clear and calm in the observer''s account; Kelly AFB weather data for 2100 hours on 6 August
+    gave a clear sky, 15 miles visibility, no thunderstorms; no other unusual activity, no physical evidence, no interception,
+    no local air traffic reported.'
+  origin: source_text
+  ref: doc-bb-1954-08-06-san-antonio-file-3155
+  pages: p. 12
+  verification: verified
+- text: Item 12 of the form, prepared by the Chief of the Base Security Division, Kelly AFB, says a possible cause of the
+    sighting could have been reflection of sunlight from a weather balloon released from the weather station at the municipal
+    airport at about 1500 hours CST on 6 August 1954. That remark is the base's own, and is recorded as a separate analysis.
+  origin: source_text
+  ref: doc-bb-1954-08-06-san-antonio-file-3155
+  pages: p. 12
+  verification: verified
+- text: AF Form 112 Part I gives the evaluation as 'Unevaluated' and the source as an eye witness; the card, by contrast,
+    marks the case Unknown / UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1954-08-06-san-antonio-file-3155
+  pages: p. 13
+  verification: verified
+- text: The 10 August 1954 cover letter, from the San Antonio Air Materiel Area, Kelly AFB, forwards the form to the Air Materiel
+    Command and the Director of Intelligence, USAF, with a copy to the Air Technical Intelligence Center; a handwritten note
+    says the duplicate copy of the enclosure was destroyed on 26 November 1955.
+  origin: source_text
+  ref: doc-bb-1954-08-06-san-antonio-file-3155
+  pages: p. 11
+  verification: verified
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 107, August 1954 list, entry 12
   verification: verified_ocr
+features:
+  shape:
+  - term: ellipsoid
+    as_written: Elliptical
+    detail: Size compared with a pea held at arm's length.
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 13, p. 14
+    verification: verified
+  light:
+  - color: white
+    as_written: intense white light
+    detail: Changed to a pure yellow, then orange, then pink, finally dark pink.
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 1, p. 14
+    verification: verified
+  - behavior: color_change
+    as_written: varying in color to yellow, orange and finally pink
+    detail: Four or five cycles of growing in intensity to a peak and then subsiding to a dull colour.
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 1, p. 14
+    verification: verified
+  motion:
+  - term: transit
+    as_written: Observation at 45 Deg elev traveling 15 deg laterally
+    detail: Straight and level path, about 45 degrees elevation at first sight and at disappearance, about 15 degrees of lateral
+      travel; the observer felt it had 'consumed itself' as it disappeared.
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 1, p. 14
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound heard
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 14
+    verification: verified
+  size:
+    as_written: pea held in the hand at about arm's length
+    value: apparent size of a pea at arm's length
+    note: Apparent size only.
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 14
+    verification: verified
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-08-06-san-antonio-file-3155
+    pages: p. 1, p. 14
+    verification: verified
