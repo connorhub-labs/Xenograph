@@ -10,9 +10,10 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing and, for the pages read, on the record card and summary
+  sheets of the case file.
 evidence_docs:
+- doc-bb-1953-01-01-craig-montana-file-2315
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
@@ -32,10 +33,22 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: The record card in the case file enters the conclusion as Unidentified and carries a typed note that a 10-second
+    observation is possibly a meteor based on duration and speed, but that the observable characteristics are not in the record
+    with that evaluation.
+  as_written: possibly Meteor
+  evidence:
+  - ref: doc-bb-1953-01-01-craig-montana-file-2315
+    pages: p. 1
+    verification: verified
+  bearing: complicates
+  verification: verified
+limitations: The listing gives the evaluation without reasons; the case file (pages cited on each point) shows the card's
+  own wording and notes. Pages were read by a model from page images.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'
