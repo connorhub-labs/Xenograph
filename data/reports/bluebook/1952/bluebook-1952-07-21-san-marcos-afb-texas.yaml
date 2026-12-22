@@ -2,9 +2,13 @@ id: bluebook-1952-07-21-san-marcos-afb-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 13
+  document: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  pages: p. 1-15
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 53, July 1952 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 62
     item: file 1516
@@ -13,50 +17,171 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1516
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1516 San Marcos AFB, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, six witness statements, the base intelligence officer's report,
+    the Project 10073 worksheet and weather sheet, and the covering letter).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for July 1952)
-    value: '1952-07-21'
-    precision: day
+    as_written: approximately 2240 hours CST, 21 July 1952
+    value: 1952-07-21T22:40-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 2-8, p. 14
+    verification: verified
+    note: Five statements give 2240 and one (the fence guard) 2245. The worksheet gives local 2240, Zulu 0440 (22 July).
+  duration:
+    as_written: approximately sixty seconds
+    value: ~60 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 8, p. 11, p. 14
+    verification: verified
+    note: One airman's statement says the light was in the air only 7 to 10 seconds, and another speaks of a light seen for
+      a second or two; the report's figure is a summary of all.
 location:
-  as_written: San Marcos AFB, Texas
+  as_written: San Marcos AFB, Texas (observers at 29 deg 52 min N, 97 deg 43 min W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 53, July 1952 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  note: One staff sergeant and his wife saw the object at Maxwell, Texas, while driving from Lockhart to San Marcos. The
+    coordinates are on p. 8 and p. 14 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 1, p. 8-10
+    verification: verified
+    note: Six military personnel gave statements; one of them also mentions his wife as a second observer, who gave none.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 21 July 1952 at San Marcos AFB, Texas, Blue Book file
-  1516. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 8
+    verification: verified
+    note: The report calls it "a single object".
+  shape:
+  - term: round
+    as_written: a single object in the shape of a perfect circle
+    detail: One officer called it a solid white circle of light like a full moon; a staff sergeant identified it as round
+      once it stopped. The worksheet marks no tail.
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 2, p. 4, p. 8, p. 10
+    verification: verified
+  light:
+  - color: blue_green
+    as_written: bluish-green
+    detail: Three airmen and a sergeant gave bluish-green or blue-green; the report summarises a brilliant blue-white light
+      with a following trail of blue light. The officer saw a white light with no other colour; the sergeant who saw it descend
+      reported a red flame and a blue flame, then white, then very light yellow; the fence guard saw a reddish-yellow object.
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 2-8
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: rose at an extremely high rate of speed at an angle of 60-75 degrees
+    detail: One officer, from about 1,000 ft up to a stated 15,000-20,000 ft, where it levelled off and the light went out.
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 2, p. 9
+    verification: verified
+  - term: descending
+    as_written: started to descend with a following blue flame
+    detail: A staff sergeant's account, down to an estimated 5,000 ft, then stopped and moved off south, "quite fast".
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 3, p. 10
+    verification: verified
+  - term: course_change_reported
+    as_written: changed directions of flight rapidly
+    detail: The report gives the speed as varying from a hover to speeds approaching sonic; the worksheet marks a violent
+      change of direction and a downward arch.
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 8, p. 11
+    verification: verified
+  - term: slow_steady
+    as_written: seemed to be traveling very slow
+    detail: The fence guard, at about 2245, estimated 75 mph and said the object passed over the base about four times.
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 7, p. 10
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound was audible
+    detail: The fence guard heard a low roaring noise far away but nothing when the object was overhead.
+    origin: source_text
+    ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+    pages: p. 5, p. 7, p. 8, p. 10
+    verification: verified
+details:
+- text: The report says the object was observed visually without optical or electronic instruments. The worksheet marks naked
+    eye, no ground radar, not seen from the air, and no planes scrambled.
+  origin: source_text
+  ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  pages: p. 8, p. 11
+  verification: verified
+- text: 'The six statements differ. An officer (the Officer of the Day, a personnel services officer) saw a white circle rise
+    steeply and go out. A staff sergeant and his wife driving home saw a red flame and a blue flame descend and the object
+    stop and turn yellow. A staff sergeant and two airmen on the air police squadron saw a bluish-green light that arched
+    across the sky, ascended and descended, or fell like a star in 7 to 10 seconds. A fence guard saw a slow reddish-yellow
+    object pass over the base about four times.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  pages: p. 2-7, p. 9-10
+  verification: verified
+- text: 'The base report says the observers were not rated and not qualified as observers and that the conflicting statements
+    make analysis difficult. It records weather at 2230 CST of 2,500 ft scattered cloud, 10 miles visibility, 78 F with a
+    74 F dewpoint, and says there was no known air traffic, no physical evidence and no interception, and no meteorological
+    or other activity that would account for the sighting.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  pages: p. 8, p. 12, p. 14-15
+  verification: verified
+- text: 'The Project 10073 worksheet notes that balloons had been released in the area: a lighted (white) balloon from San
+    Antonio about an hour after a scheduled release (the figure for the time since release is not fully legible). Its final
+    evaluation box is "Unknown"; source is marked Fair and details of the report Good. The comments box is empty.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  pages: p. 12
+  verification: verified
+- text: 'The report form carries the evaluation F-6 (an Air Intelligence source/information rating entered by the base) and
+    was addressed to the Director of Intelligence, USAF, through the Flying Training Air Force at Waco, with a copy to the
+    Air Technical Intelligence Center.'
+  origin: source_text
+  ref: doc-bb-1952-07-21-san-marcos-afb-file-1516
+  pages: p. 8, p. 14
+  verification: verified
+summary: 'About 2240 CST on 21 July 1952 six military personnel at or near San Marcos AFB, Texas (an officer, two staff sergeants
+  and three airmen) described a single bright light seen for about a minute. Their statements differ: a white circle that
+  rose steeply and went out, a red and blue flame that descended and stopped, a bluish-green light that arched, fell or climbed
+  and dropped within seconds, and a slow reddish-yellow object that passed over the base about four times. The base report
+  calls it a perfect circle with a blue-white light and a blue trail, speed from a hover to near sonic, with no sound. The
+  Project 10073 worksheet marks the final evaluation Unknown.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The statements and the report name six service members and the intelligence officer; as private persons they are
+    left unnamed here and described by rank group. One witness's wife is mentioned and was not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 13
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
