@@ -2,9 +2,13 @@ id: bluebook-1953-06-21-naha-kadena-okinawa
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 90, June 1953 list, entry 20
+  document: doc-bb-1953-06-21-naha-kadena-file-2599
+  pages: p. 1-31
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 90, June 1953 list, entry 20
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 99
     item: file 2599
@@ -13,46 +17,151 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2599
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
+  note: Case file read on the page images (record card, AF Form 112 and sketch, teletype and messages, astronomer's letter).
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for June 1953)
-    value: '1953-06-21'
-    precision: day
+    as_written: 21 June 1953, about 1900 I to 1920 I (card 21/1000Z)
+    value: 1953-06-21T19:00+09:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 90, June 1953 list, entry 20
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 1, p. 28
+    verification: verified
+    note: Okinawa time (nine hours ahead of Zulu); the Zulu group on the card matches. Headquarters was not told until 23
+      June.
+  duration:
+    as_written: 20 minutes
+    value: 20 min
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 1, p. 28
+    verification: verified
 location:
-  as_written: Naha & Kadena, Okinawa
+  as_written: 'Okinawa: Naha (Ryukyus Weather Service Station, 26 13 N 127 42 E) and Kadena AB (26 21 N 127 46 E)'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 90, June 1953 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1953-06-21-naha-kadena-file-2599
+  note: (Case file p. 28.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 9
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 28
+    verification: verified
+    note: Nine Japanese or Okinawan weather observers, 6 to 30 years' experience; three saw it by eye, six by eye and theodolite;
+      one of the nine, at Kadena, saw it about two minutes. No U.S. military personnel reported seeing it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 21 June 1953 at Naha & Kadena, Okinawa, Blue Book file
-  2599. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Between about 1900 and 1920 local time on Sunday 21 June 1953, nine Japanese and Okinawan weather observers at Naha,
+  and one at Kadena Air Base who was alerted by telephone, saw one spherical to star-shaped, silvery object, described as
+  the size of a star, a ping-pong ball or (through a theodolite) a baseball. It moved without sound or manoeuvres in a straight
+  line from overhead toward the northwest at an estimated 20-45 mph and about 20,000 ft before cirrostratus cloud hid it.
+  The Ryukyus headquarters was told only on 23 June. The record card gives two conclusions: aircraft, for the Kadena observer,
+  and unidentified for the Naha object (''no astro body in this location''); the card also notes a radiosonde balloon released
+  about an hour earlier that drifted east.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names on the case-file pages are blacked out; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Ground Visual.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 90, June 1953 list, entry 20
-  verification: verified_ocr
-  as_written: Ground Visual
+- text: 'Record card: ''Kadena observer looking WSW probably observed a/c; Naha observers looking NW in that area; this object
+    carried as unidentified (no astro body in this location), winds to East''. A balloon was released at 1800 I, 60 minutes
+    before the sighting, and went east; two F-80 aircraft were doing acrobatics 15 miles WSW. ''All observers are of the opinion
+    that object was not an aircraft.'''
+  origin: source_text
+  ref: doc-bb-1953-06-21-naha-kadena-file-2599
+  pages: p. 1
+  verification: verified
+- text: 'AF Form 112 IR 1-53 (20th Air Force, 27 June 1953; evaluation C-3, prepared by a captain, approved by a major): air
+    traffic control logs showed no aircraft above 5,000 ft; early-warning radar logs showed no unidentified tracks; surface
+    wind SSW 15 mph; winds aloft 5,000 ft 240 degrees 18 knots, 10,000 ft 270/16, 20,000 ft 290/12, 25,000 ft 320/11, 30,000
+    ft 300/19.'
+  origin: source_text
+  ref: doc-bb-1953-06-21-naha-kadena-file-2599
+  pages: p. 27-28
+  verification: verified
+- text: 'Preparing officer''s comments (AF Form 112): validity appears doubtful because radar sites reported no track, friendly
+    pilots at high altitude may have been mistaken for the object, and the radiosonde balloon, while moving east, was subject
+    to light winds at altitude; but the sincerity and experience of so many skilled indigenous personnel require that the
+    sighting not be discounted. The approving officer adds that a February 1953 report from the area described an object tracked
+    on radar and seen by a U.S. jet crew.'
+  origin: source_text
+  ref: doc-bb-1953-06-21-naha-kadena-file-2599
+  pages: p. 28-29
+  verification: verified
+- text: Air Technical Intelligence Center query of 2 July 1953 asked for theodolite azimuth and elevation readings, which
+    observatory was used, how many observers at each place and whether helicopter activity could account for it; the reply
+    of 9 July said no triangulation was possible as no angles of elevation were taken, and that no helicopters were airborne
+    at the time (read on a reduced contact sheet).
+  origin: source_text
+  ref: doc-bb-1953-06-21-naha-kadena-file-2599
+  pages: p. 23-25
+  verification: verified
+- text: 'Letter of 23 July 1953 from the consulting astronomer to the Air Technical Intelligence Center (read on a reduced
+    contact sheet): of the Okinawa and Goose AFB cases he wrote that the Okinawa one may prove to be a balloon, though the
+    evidence against it was noted (an object going against the wind and slowly disappearing into cloud at a relatively slow
+    speed).'
+  origin: source_text
+  ref: doc-bb-1953-06-21-naha-kadena-file-2599
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 1, p. 28
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: spherical to star-shaped
+    detail: Size estimated as an average star, a ping-pong ball or a baseball (through the theodolite).
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 1, p. 28
+    verification: verified
+  light:
+  - color: silver
+    as_written: silvery or metallic coloured, no exhaust trail
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 28
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: straight line, no manoeuvres
+    detail: From overhead toward the northwest (Naha observers; one Kadena observer said west-southwest), estimated at 20
+      mph by eye and 45 mph by theodolite relative to cloud movement, about 20,000 ft, obscured by cirrostratus.
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 28
+    verification: verified
+  sound:
+  - term: none_reported
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 28
+    verification: verified
+  altitude:
+    as_written: about 20,000 ft (observers' estimate)
+    value: 20,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-06-21-naha-kadena-file-2599
+    pages: p. 28
+    verification: verified
+    note: No angles of elevation were taken with the theodolite.

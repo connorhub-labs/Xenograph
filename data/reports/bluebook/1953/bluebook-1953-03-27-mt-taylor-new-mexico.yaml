@@ -2,9 +2,13 @@ id: bluebook-1953-03-27-mt-taylor-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 87, March 1953 list, entry 16
+  document: doc-bb-1953-03-27-mt-taylor-file-2524
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 87, March 1953 list, entry 16
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 96
     item: file 2524
@@ -13,50 +17,127 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2524
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2524 Mount Taylor, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and two teletype pages).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for March 1953)
-    value: '1953-03-27'
-    precision: day
+    as_written: '27 March 1953, 1925 MST (card: 28/0225Z)'
+    value: 1953-03-27T19:25-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 87, March 1953 list, entry 16
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-2
+    verification: verified
+    note: Mountain Standard Time; the card's Zulu group (28/0225Z) matches.
+  duration:
+    as_written: 4 minutes
+    value: 4 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-2
+    verification: verified
 location:
-  as_written: Mt Taylor, New Mexico
+  as_written: Mt Taylor, New Mexico (F-86 about one mile east of Mt Taylor, heading about 340 degrees)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 87, March 1953 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1953-03-27-mt-taylor-file-2524
+  note: The teletype gives the point of observation as an airborne F-86 one mile east of Mt Taylor and the last sighting about
+    60 miles from a radar site; the exact track is not given. (Case file p. 3.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 3
+    verification: verified
+    note: One pilot; the teletype remarks add a second pilot who reported a possibly similar object about five minutes later.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 March 1953 at Mt Taylor, New Mexico, Blue Book file
-  2524. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At about 1925 MST on 27 March 1953 an Air Force pilot flying an F-86 about a mile east of Mt Taylor, New Mexico,
+  saw one bright orange round object, the size of a pea held two feet away, which stayed unchanged for about four minutes,
+  made three fast rolls and went out of sight in a descent from about 28,000 to 20,000 ft. The pilot followed at about 600
+  knots; the object was estimated at 800 knots. He did not think it a balloon. The teletype adds that a second pilot reported
+  a possibly similar object about five minutes later. Blue Book file 2524; the record card is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names on the case-file pages are blacked out; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military Air.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 87, March 1953 list, entry 16
-  verification: verified_ocr
-  as_written: Military Air
+- text: 'The record card''s remark reads: sighting similar to a/c, ''however the speed indicated not in accord with this analysis''.'
+  origin: source_text
+  ref: doc-bb-1953-03-27-mt-taylor-file-2524
+  pages: p. 1
+  verification: verified
+- text: 'Teletype (30 March 1953): observer an Air Force pilot of extensive experience, reliability considered excellent;
+    weather clear, visibility 60 miles; a weather balloon was released at 1400 MST and the pilot was sure the object was not
+    a balloon; all traffic in the area identifiable; no radar contact stated.'
+  origin: source_text
+  ref: doc-bb-1953-03-27-mt-taylor-file-2524
+  pages: p. 2-3
+  verification: verified
+- text: 'Teletype remarks: a second pilot sighted what may have been the same object about 1930 MST, pursued it on a course
+    of about 170 degrees for about 160 miles without closing, and reported a change of colour from orange to green.'
+  origin: source_text
+  ref: doc-bb-1953-03-27-mt-taylor-file-2524
+  pages: p. 3
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-2
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular, size of a pea at two feet
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-2
+    verification: verified
+  light:
+  - color: orange
+    as_written: bright orange, did not change or fade
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-2
+    verification: verified
+  motion:
+  - term: rapid_departure
+    as_written: three fast rolls and disappeared from sight descending from 28 angels to 20 angels
+    detail: The pilot descended at about 600 knots; the object was estimated at 800 knots, and he could not close on it.
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-3
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-3
+    verification: verified
+  altitude:
+    as_written: 28,000 ft down to 20,000 ft (28 to 20 'angels')
+    value: 28,000-20,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-27-mt-taylor-file-2524
+    pages: p. 1-2
+    verification: verified
