@@ -2,9 +2,13 @@ id: bluebook-1954-10-29-azores
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 110, October 1954 list, entry 47
+  document: doc-bb-1954-10-29-azores-file-3287
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 110, October 1954 list, entry 47
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 117
     item: file 3287
@@ -13,54 +17,70 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3287
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file is on this microfilm roll, by file number (roll table in the 1976 index). The frames were not located;
+      the file was read through the archive.org copy instead.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3287 Azores
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the two-page Air Intelligence Information Report).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for October 1954)
-    value: '1954-10-29'
-    precision: day
+    as_written: 29 OCT 54, 29/2300Z; approximately 2300Z/29/10/54
+    value: '1954-10-29T23:00:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 110, October 1954 list, entry 47
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
+    note: Greenwich time, night. The cover page seems to give the date of information as 30 October (faint, not relied on).
+  duration:
+    as_written: 4 - 5 MINUTES
+    value: 4-5 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Azores
+  as_written: ISLAND OF TERCEIRA, AZORES
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 110, October 1954 list, entry 47).
+  origin: source_text
+  ref: doc-bb-1954-10-29-azores-file-3287
+  note: 'The report places the observers on the beach area about halfway between Praia da Vitoria and Cabo da Praia; the object
+    hovered over one observer''s front yard. (Pages: p. 1, p. 3.)'
 witnesses:
   count:
-    as_written: Multi
-    value: 2
+    as_written: statements made by a man, his wife and others
+    value: 3
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 110, October 1954 list, entry 47
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 2
+    verification: verified
+    note: The cover page names a man, his wife and at least one more man (names blacked out); the observer list on page 3
+      is partly blacked out, so the exact number cannot be read. All were Portuguese nationals; occupations include a laborer
+      and a bus company employee.
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 29 October 1954 at Azores, Blue Book file 3287. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 2300Z on 29 October 1954 a group of Portuguese civilians on the beach on Terceira, Azores, reported one
+  gray object about 3 m long and 1 m high, shaped like a stovepipe with a central bulge and short wings, that approached from
+  the south with yellow light spots on the ground, hovered over a front yard for 4-5 minutes making a faint gargling noise,
+  and disappeared as landing lights of a plane touched it. An Air Force intelligence report was sent to ATIC; the record card
+  evaluates it Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observer names are blacked out on the copy and are not recorded.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: Civ - Multi.'
   origin: extracted
@@ -68,3 +88,83 @@ details:
   pages: PDF p. 110, October 1954 list, entry 47
   verification: verified_ocr
   as_written: Civ - Multi
+- text: The report says the object disappeared as landing lights of a plane struck it.
+  origin: source_text
+  ref: doc-bb-1954-10-29-azores-file-3287
+  pages: p. 3
+  verification: verified
+- text: 'Weather as reported by the 29th Weather Squadron, Terceira: clear, good visibility; surface wind from 010 degrees
+    at 12 kt; visibility 12 miles; the cloud lines are faint (cloud cover possibly 6/10).'
+  origin: source_text
+  ref: doc-bb-1954-10-29-azores-file-3287
+  pages: p. 3
+  verification: verified
+- text: The report is signed by the wing intelligence officer (a first lieutenant) and approved by the station commander (a
+    brigadier general); it follows the format of AFR 200-2 of 12 August 1954 and was sent to ATIC, CINCNELM(?) and others
+    (distribution line faint).
+  origin: source_text
+  ref: doc-bb-1954-10-29-azores-file-3287
+  pages: p. 2
+  verification: verified
+- text: No photographs and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1954-10-29-azores-file-3287
+  pages: p. 3
+  verification: verified
+features:
+  object_count:
+    as_written: ONE
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: stove pipe with a bulge in the center and short wings
+    detail: About 3 m long and 1 m high, wings about 1 m long; the end appeared darker than the rest; wing tips not rounded
+      but concave.
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: gray
+    as_written: Gray
+    detail: Yellow light spots appeared on the ground as the object approached.
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: Approached from south
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 3
+    verification: verified
+  - term: hovering
+    as_written: While hovering over observer's front yard
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: other
+    as_written: similar to gargling
+    detail: Barely audible; its loudness was compared to the ticking of a clock at night.
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: Approx 3 meters long/1 meter in height
+    value: about 3 m x 1 m
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-29-azores-file-3287
+    pages: p. 1, p. 3
+    verification: verified
+    note: Size as estimated by the observers.

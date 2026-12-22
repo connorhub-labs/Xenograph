@@ -2,9 +2,13 @@ id: bluebook-1954-10-28-miho-ab-japan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 110, October 1954 list, entry 41
+  document: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 110, October 1954 list, entry 41
+    note: Blue Book's case listing; evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 117
     item: file 3281
@@ -13,46 +17,69 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-21
     item: file 3281
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file is on this microfilm roll, by file number (roll table in the 1976 index). The frames were not located;
+      the file was read through the archive.org copy instead.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3281 Miho AB, Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, routing page, three-page teletype report).
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for October 1954)
-    value: '1954-10-28'
-    precision: day
+    as_written: 28 OCT 54, 28/0832Z
+    value: '1954-10-28T08:32:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 110, October 1954 list, entry 41
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 4
+    verification: verified
+    note: Greenwich time. The message gives sunset as 0823Z, so the sighting began about nine minutes after sunset; the observers
+      watched the cloud until darkness.
+  duration:
+    as_written: 45 SECONDS
+    value: 45 s
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 4
+    verification: verified
+    note: Time from first sighting to the right-angle turn; the object was then watched behind a cloud until dark.
 location:
-  as_written: Miho AB, Japan
+  as_written: MIHO AB, JAPAN
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 110, October 1954 list, entry 41).
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  note: 'Observers were on runway control duty at the east side of the runway at Miho Air Base. (Pages: p. 1, p. 3.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two observers
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 4
+    verification: verified
+    note: Two pilots, one from each of two bomb squadrons, both judged very reliable by the preparing officer.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 28 October 1954 at Miho AB, Japan, Blue Book file 3281.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At 0832Z on 28 October 1954 (just after sunset) two Air Force pilots on runway control duty at Miho Air Base, Japan,
+  watched one brilliant white round-to-oval light climb from 12-15 to 20-25 degrees elevation in the south-west over 45 seconds,
+  grow slightly larger and brighter, then turn through about 90 degrees to the north and vanish behind cloud, without sound
+  or trail. The Air Force record card evaluates it Unidentified, with a comment that moving cloud in front of the object could
+  account for the motion if the case were not as presented.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The teletype names the two officers; as military pilots they are given by role only here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +87,102 @@ details:
   pages: PDF p. 110, October 1954 list, entry 41
   verification: verified_ocr
   as_written: Military
+- text: Observed with the naked eye and, by one observer for about two seconds before it vanished, with 7x50 binoculars.
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 4
+  verification: verified
+- text: The object did not emerge from behind the cloud; the observers watched the cloud move until darkness and did not see
+    the object again.
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 4
+  verification: verified
+- text: 'Weather as sent: scattered high cloud, broken to overcast in the area; winds from 270 degrees at 9 kt at the surface,
+    19 kt at 6,000 ft, 30 kt at 10,000 ft and, from 280 degrees, 50 kt at 16,000 ft; visibility 12 miles; cloud broken at
+    2,000 and 4,000 ft with overcast at 21,000 ft (figures partly faint).'
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 5
+  verification: verified
+- text: Ground-controlled-intercept radar was contacted about one hour and fifteen minutes after the sighting and reported
+    no unusual returns; ground-controlled-approach radar was not operating. Crews of three B-26 planes in the area were contacted
+    and reported nothing unusual.
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 5
+  verification: verified
+- text: The preparing officer (the wing's assistant group intelligence officer) wrote that both observers were reliable and
+    conscientious and positive that the object was seen as reported and did move; he added that the object appearing below
+    clouds seemed to eliminate a star. The sentence on balloon releases is cut off at the page edge.
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 5
+  verification: verified
+- text: 'The record card''s comments: clouds visible behind the object eliminate star or planet; motion of moving clouds in
+    front of the object could account for its motion if the case were not as presented; ''Therefore, UNIDENTIFIED''.'
+  as_written: Therefore, UNIDENTIFIED.
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 1
+  verification: verified
+- text: The routing page is stamped IN ACTION 1 Nov 1954 08 24 and marked for ATIC sections; the addressee list is faint.
+  origin: source_text
+  ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    as_written: ONE
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: oval
+    as_written: Round to oval
+    detail: Size of a pinhead and a pea held at arm's length.
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: Brilliant white
+    detail: Grew slightly larger and brighter as it climbed.
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: ascending
+    as_written: climbing at same ax
+    detail: Rose from 12-15 degrees elevation (south-south-west) to 20-25 degrees (south-west) on one azimuth, passing in
+      front of a cirrus layer estimated at 21,000 ft.
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 4
+    verification: verified
+  - term: approaching_reported
+    as_written: observers got impression object was moving toward them
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 4
+    verification: verified
+  - term: course_change_reported
+    as_written: right angle turn to North
+    detail: After 45 seconds it turned about 90 degrees to a northerly heading and moved laterally, disappearing behind cloud
+      estimated at 4,000 ft; the observers said it was moving laterally relative to the ground.
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound or trail
+    origin: source_text
+    ref: doc-bb-1954-10-28-miho-ab-japan-file-3281
+    pages: p. 1
+    verification: verified
