@@ -2,9 +2,13 @@ id: bluebook-1964-05-26-pleasantview-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 101, May 1964 list, entry 42
+  document: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: images 1-14
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 101, May 1964 list, entry 42
+    note: Blue Book's case listing; evaluation Unidentified. It spells the place Pleasantview; the case file gives Pleasantville.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 307
     item: file 8839
@@ -13,50 +17,188 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-50
     item: file 8839
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number 8839); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 8839 Pleasantview, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, witness letters, a telephone-call report, correspondence with a Congressman
+    and the Blue Book reply).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for May 1964)
-    value: '1964-05-26'
-    precision: day
+    as_written: about 11:00 p.m., May 26 (letters); card gives 26 May 1964, 27/0400Z
+    value: 1964-05-26T23:00:00-04:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 101, May 1964 list, entry 42
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 1, 14
+    verification: verified
+    note: Eastern Daylight Time assumed. The record card's date-time group 27/0400Z is midnight Eastern Daylight Time, an
+      hour after the time in the witness letters. A newspaper article in the file (image 2) says the night was 26 or 27 May.
+  duration:
+    as_written: Varied (card); three phases (letters)
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 1, 7, 8, 14
+    verification: verified
+    note: The letters give about 3-4 seconds for the first light, 12-15 seconds for the second (the Blue Book telephone report
+      says it must have been longer) and about two minutes watching the third before it rose and left in about 5 seconds.
 location:
-  as_written: Pleasantview, Pennsylvania
+  as_written: Pleasantville, Pennsylvania
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 101, May 1964 list, entry 42).
+  origin: source_text
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  note: Record card and letters say Pleasantville. The case listing spells it Pleasantview. The observers were driving west
+    on Routes 36 and 27, and the last phase was in a field between Pleasantville and Titusville (images 7, 8, 12, 14).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 7, 12, 14
+    verification: verified
+    note: Two men in one car. A neighbour told the Blue Book caller she saw a bright light in the sky but pulled down her
+      shade (image 9).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 May 1964 at Pleasantview, Pennsylvania, Blue Book
-  file 8839. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: image 1
+    verification: verified
+    note: The record card says one. The observer's letter says it was not certain the first bright light and the later
+      ball of light were the same thing, "or two of the same" (image 4).
+  shape:
+  - term: sphere
+    as_written: a perfect circle of yellow-orange light; a ball of silver-white light about the size of a large moon or basketball
+    detail: Described as a globe or ball; the third phase as a circle of yellow-orange light, 4 to 6 feet across in the
+      field by one letter (image 12).
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 1, 12, 14
+    verification: verified
+  light:
+  - color: white
+    as_written: brilliant white light, intensity like that of a flash bulb
+    detail: First phase, in a dark field to the south, 150-200 yards off by one letter.
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 1, 12, 14
+    verification: verified
+  - color: silver
+    as_written: silver-white light
+    detail: Second phase, above the treetops, not as intense as the first.
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 7, 12, 14
+    verification: verified
+  - color: orange_yellow
+    as_written: yellow-orange gaseous bottom of a ball which seemed streaked with blue
+    detail: Third phase; a glimpse of the underside of a ball going west, then a stationary circle of yellow-orange light
+      over a field.
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 1, 12, 14
+    verification: verified
+  motion:
+  - term: disappearing_reappearing_reported
+    as_written: Disappeared and reappeared again
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: image 1
+    verification: verified
+  - term: stationary
+    as_written: standing still; appeared to "hover" for perhaps two minutes
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 1, 12, 14
+    verification: verified
+  - term: rapid_departure
+    as_written: shot away from us like a bullet; disappeared within 5 seconds
+    detail: Left west in a straight line after rising about 25 feet off the field.
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 8, 12, 14
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: At no time did either of us hear any sound
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: images 4, 8
+    verification: verified
+  altitude:
+    as_written: Object was approx 25 deg off the ground
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-05-26-pleasantview-file-8839
+    pages: image 1
+    verification: verified
+    note: The card says 25 degrees; the letters say the sphere rose perhaps 25 feet off the ground. The wording on the
+      card may be a slip for feet.
+details:
+- text: The first light went out; a minute or so later a silver-white ball appeared above the treetops about half a mile
+    further west and went out after 12-15 seconds, with the car's windows down; one observer got out and saw the moon elsewhere
+    in a clear sky.
+  origin: source_text
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: images 7, 14
+  verification: verified
+- text: One observer drove about two miles west, around a road block where the road was under repair, and saw a stationary
+    circle of yellow-orange light low over a field, about 500-550 yards away. They watched about two minutes; as he began
+    to turn onto a dirt road the light rose and went west.
+  origin: source_text
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: images 8, 14
+  verification: verified
+- text: In a telephone conversation of 10 May 1965 the observer said he felt frightened, turned off his headlights, and
+    thought "the thing was looking at us". The Blue Book caller wrote that the observer was precise about roads and distances
+    but vague about the light's motion, and called his account of the second phase's duration "inconsistant".
+  origin: source_text
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: images 7, 8, 9
+  verification: verified
+- text: 'A local newspaper article of 17 October 1964, reprinted in a NICAP publication, describes the same event as reported
+    by two borough residents: a bright white light, a reappearance across the street, a halt near a hill for a few minutes,
+    then a fast departure west.'
+  origin: press
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: image 2
+  verification: verified
+  note: The article is a press account kept in the case file; it names the observers, who are not named here.
+- text: 'Blue Book''s reply of 20 January 1965 (chief of Project Blue Book) to the observer said the report was "interesting"
+    and "somewhat confusing to us also", that it was forwarded to the Dearborn Observatory director (consultant to the Air
+    Force), and that Blue Book was unable to offer an explanation for the series of lights.'
+  origin: source_text
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: image 5
+  verification: verified
+- text: The record card's conclusion is "UNIDENTIFIED", with the note that the case was "not resolved as conventional object
+    or phenomena".
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1964-05-26-pleasantview-file-8839
+  pages: image 1
+  verification: verified
+summary: 'About 11 p.m. on 26 May 1964 two men driving west on Routes 36 and 27 near Pleasantville, Pennsylvania, saw
+  a brilliant white light in a dark field that went out, a silver-white ball of light above the treetops that went out
+  after 12-15 seconds, and a yellow-orange ball with a gaseous, blue-streaked underside that passed quickly west. About
+  two miles on, they watched a stationary circle of yellow-orange light low over a field for about two minutes before it
+  rose some 25 feet and left west in a few seconds. No sound. The file holds the observers'' letters, a Blue Book telephone
+  report and a Congressman''s referral. The record card gives the Air Force evaluation as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names, addresses and telephone numbers are blacked out on the copy; the observers also appear by name in a newspaper
+    article in the file. They are private persons and stay unnamed here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 101, May 1964 list, entry 42
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
