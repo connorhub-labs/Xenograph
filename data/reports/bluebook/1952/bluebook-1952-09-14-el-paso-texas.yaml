@@ -2,9 +2,13 @@ id: bluebook-1952-09-14-el-paso-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 33
+  document: doc-bb-1952-09-14-el-paso-texas-file-2092
+  pages: scans n0, n6, n7-n8, n20-n24
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 73, September 1952 list, entry 33
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 82
     item: file 2092
@@ -13,58 +17,170 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2092
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number, roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2092 El Paso, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, Air Intelligence Information Reports IR-147-52 and IR-155-52,
+    the witness's typed account and its drawings). Several report pages are faded and parts are not readable.
+category: aerial
 observed:
   start:
-    as_written: 14 (under the heading for September 1952)
-    value: '1952-09-14'
-    precision: day
+    as_written: 14/2330 MST (card); 2330 MST 14 Sep 52 (report)
+    value: 1952-09-14T23:30-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 73, September 1952 list, entry 33
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n0, n6, n8
+    verification: verified
+    note: The card gives 15/0630 Z, which agrees. The last of the six groups was seen about 0120 MST on 15 September.
+  end:
+    as_written: 0120 MST 15 Sep 52
+    value: 1952-09-15T01:20-07:00
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n6, n8
+    verification: verified
+    note: End of the sixth group, as the report gives it.
 location:
   as_written: El Paso, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 73, September 1952 list, entry 33).
+  origin: source_text
+  ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+  note: The report places the observer near the Santa Fe Bridge between El Paso and Juarez; the witness's own account places
+    the first sighting in Ciudad Juarez, Chihuahua, Mexico, from a car in front of his wife's family home. The two places
+    are as written in the two documents (scans n6, n21).
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    as_written: source and three witnesses
+    value: 4
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 73, September 1952 list, entry 33
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n6, n21-n22
+    verification: verified
+    note: A consulting engineer (the source), his wife and his wife's parents. The report says the three companions corroborated
+      his observation; the witness's own account says the wife saw the first group and the parents joined for later groups.
+      All are named on the pages and none is named here.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 September 1952 at El Paso, Texas, Blue Book file
-  2092. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: From about 2330 MST on 14 September 1952 to about 0120 on 15 September a consulting engineer, his wife and her parents
+  saw six groups of ten to fifteen luminous, round white lights cross the sky over the El Paso-Juarez area from the east or
+  north-east to the south-west, in arcs, semicircles and an inverted-Y form. The report estimates 4,000 mph at 10 to 15 miles
+  up; motion was at times erratic or motionless. No sound; icy haze at 10,000-15,000 ft. The Air Force record card and evaluation
+  sheet are marked Unknown, with a comment of possible optical phenomena.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The witness and his family are named on the pages and are private persons; none is named here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 33
-  verification: verified_ocr
-  as_written: Multiple
+- text: 'All six groups were seen with the unaided eye. Biggs AFB weather: 1/10 cirro-stratus at 25,000 ft, calm, visibility
+    15 miles (partly read). The teletype adds icy haze at 10,000-15,000 ft with the objects visible through it at all times;
+    the record card comment reads "Icy haze at 10-15000 ft -- possible optical phenomena". Air traffic was at a minimum and
+    no known activity accounted for the sightings; no interception was attempted.'
+  origin: source_text
+  ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+  pages: scans n0, n6, n8
+  verification: verified
+- text: 'The witness''s typed account gives the times of the groups: first about 11:30 p.m. Mountain time, then groups at
+    about 12:00, 12:15, 12:30 and 12:45 a.m. and later at about 1:00 and 1:20 a.m. on 15 September. At 12:45 a.m. one group
+    took an inverted-Y form with a long leg trailing, which he compared to the nose of a jet with a string of lights. He saw
+    no connection or colour between the lights and says the sight was repeated for about a minute with each group.'
+  origin: source_text
+  ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+  pages: scans n21-n24, n1, n2
+  verification: verified
+- text: The witness proposes in his closing pages that army and navy posts keep a constant watch for such displays; he says
+    he makes no suggestion about what the lights were. The Air Force forwarded his account on 24 September 1952 (IR-155-52)
+    without evaluation or comment.
+  origin: source_text
+  ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+  pages: scans n4, n20
+  verification: verified
+- text: 'Blue Book forms: the record card and the evaluation sheet have the Unknown box ticked; the evaluation sheet records
+    balloon releases at El Paso and Las Cruces. The report is IR-147-52 of the 97th Bombardment Wing, dated 18 September 1952,
+    with its evaluation line reading F-6.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+  pages: scans n0, n3, n18
+  verification: verified
+features:
+  object_count:
+    as_written: 10-12 (card); groups of ten or twelve (teletype)
+    value: 10-12 per group
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n0, n7-n8
+    verification: verified
+    note: Six groups; the witness's own account puts at least twelve to fifteen spheres in the first group. No single total
+      is given.
+  shape:
+  - term: sphere
+    as_written: luminous spherical or disc-shaped objects (or lights)
+    detail: The witness describes round spheres with the look of frosted electric light globes, all of equal size.
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n0, n6, n8
+    verification: verified
+  light:
+  - color: white
+    as_written: No color other than white light was ascribed to objects
+    detail: The witness reports no colours and no corona effect.
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n6, n22
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: Erratic at times, sometimes motionless, and at other times, extremely high speed rectilinear flight
+    detail: The witness's account says each group crossed from the east or north-east to the south-west at very high speed
+      without veering and vanished without reaching the horizon, while the lights inside two of the groups moved against each
+      other.
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n0, n6
+    verification: verified
+  - term: fast_steady
+    as_written: very high rate of speed
+    detail: The report gives an estimated speed of 4,000 mph; the witness does not state a speed in the pages read.
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n6, n21
+    verification: verified
+  - term: formation
+    as_written: formations ranging from arcs to inverted Y
+    detail: Arc, semicircle and inverted-Y forms; the witness drew them on celestial charts (scans n9-n17).
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n0, n6, n8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No identifiable ... noise
+    detail: The teletype says no sound or apparent means of motion.
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scan n6
+    verification: verified
+  altitude:
+    as_written: altitude between 10 and 15 miles
+    value: 10-15 mi
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-14-el-paso-texas-file-2092
+    pages: scans n6, n8
+    verification: verified
+    note: The record card says 10-12 miles. The estimate is the source's.

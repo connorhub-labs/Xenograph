@@ -19,7 +19,15 @@ source_ref:
     item: 2052 San Antonio, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  - ref: doc-bb-1952-09-07-san-antonio-texas-file-2049
+    pages: scans n0, n2-n6 of the seven-image item; n2-n39 of the larger scan
+    note: A San Antonio, Texas file of 7 September 1952 (Kelly AFB report; about 22:30 CST, an orange bean-shaped object seen
+      motionless 15-20 seconds) was read in the archive.org scans. The listing has three San Antonio entries for that date
+      with the same observer surname, and the file pages carry no file number and no legible observer name, so the file is
+      not tied to this entry.
+    verification: verified
+  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened. A San Antonio file
+    for the same date is described under the case-file document; which listing entry it belongs to is not established.
 category: not_stated
 observed:
   start:
@@ -54,9 +62,17 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 72, September 1952 list, entry 33
   verification: verified_ocr
+- text: 'Cross-reference only: the case-file document doc-bb-1952-09-07-san-antonio-texas-file-2049 describes one San Antonio
+    sighting of about 22:30 on 7 September 1952 (Kelly AFB report); it is not assigned to this entry because the listing has
+    three San Antonio entries that day with the same observer surname and the file does not say which it is.'
+  origin: source_text
+  ref: doc-bb-1952-09-07-san-antonio-texas-file-2049
+  pages: scans n0, n2-n6
+  verification: verified

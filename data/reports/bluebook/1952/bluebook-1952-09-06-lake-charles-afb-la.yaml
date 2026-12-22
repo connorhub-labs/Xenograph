@@ -2,9 +2,13 @@ id: bluebook-1952-09-06-lake-charles-afb-la
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 72, September 1952 list, entry 25
+  document: doc-bb-1952-09-06-lake-charles-afb-file-2045
+  pages: scans n0, n2, n11, n12, n14-n15
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 72, September 1952 list, entry 25
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 81
     item: file 2045
@@ -13,58 +17,146 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2045
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number, roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2045 Lake Charles AFB, Louisiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Strategic Air Command cover letter, Air Intelligence Information Report
+    IR-144-52, worksheet, evaluation sheet and the teletype in two copies).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for September 1952)
-    value: '1952-09-06'
-    precision: day
+    as_written: 0130 hrs, 6 Sep 52
+    value: 1952-09-06T01:30-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 72, September 1952 list, entry 25
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n0, n11, n14-n15
+    verification: verified
+    note: Central time assumed (the worksheet marks the local time as Central; the teletype gives "approximately 0130"). The
+      same or a like object was seen again at about 0230 on 7 September 1952.
+  duration:
+    as_written: APRX 1 HR (first night); APRX 2 HRS (second night)
+    value: about 1 h, then about 2 h the next night
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n0, n11, n15
+    verification: verified
+    note: The record card says 2 hours and the worksheet ticks over 10 minutes; the teletype separates the first night (about
+      1 hour) from the second (about 2 hours).
 location:
-  as_written: Lake Charles, AFB, La.
+  as_written: LAKE CHARLES AFB LA
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 72, September 1952 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+  note: 'Teletype p. 2 (scan n15): observers in the barracks area outside the building and from a barracks window at 29 deg
+    30 min N, 93 deg 30 min W; the object was to the north-east, about 60 miles away.'
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    as_written: 3 airmen
+    value: 3
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 72, September 1952 list, entry 25
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n0, n2, n15
+    verification: verified
+    note: A technical sergeant and two airmen of the 44th Aircraft and Engine Maintenance Squadron; names are blacked out.
+      Only the sergeant saw the object on the second night.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 September 1952 at Lake Charles, AFB, La., Blue Book
-  file 2045. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: At about 0130 on 6 September 1952 three airmen at Lake Charles AFB, Louisiana, saw a round, glowing white, blinking
+  object like a bright star to the north-east, about 60 miles away. Over about an hour it moved in circles in one area, rose
+  and dropped, and sometimes moved very fast to one side before settling again; it did not disappear, the sergeant stopped
+  watching to sleep. At about 0230 on 7 September the sergeant saw the same or a like object in about the same place for about
+  two hours; it moved faster and over a larger area. Sky clear, no wind, no sound. The record card and evaluation sheet are
+  marked Unknown.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The airmen are blacked out on the copy and unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 72, September 1952 list, entry 25
-  verification: verified_ocr
-  as_written: Multiple
+- text: 'On the second night, at about 0230 on 7 September 1952, the same or a like object was seen in about the same area;
+    it appeared to move faster and cover a larger area. The object never disappeared: the sergeant stopped watching by going
+    to sleep.'
+  origin: source_text
+  ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+  pages: scans n2, n15
+  verification: verified
+- text: Sky clear, no wind, "beautiful night"; no activity or condition known to the observers that might account for it;
+    no physical evidence; no interception or identification action; no air traffic noted. The worksheet ticks no tail, no
+    disintegration and no aircraft; the weather sheet carries only "Beautiful night".
+  origin: source_text
+  ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+  pages: scans n11, n13, n15
+  verification: verified
+- text: The report was prepared by the director of intelligence of the 806th Air Division from interviews with the observers;
+    its source reliability line reads D-4 as written. The Strategic Air Command forwarded it to the Air Technical Intelligence
+    Center on 9 October 1952.
+  origin: source_text
+  ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+  pages: scans n1, n2, n15
+  verification: verified
+- text: 'Blue Book forms: the record card and the evaluation sheet have the Unknown box ticked; the evaluation sheet rates
+    the source Fair and the details of the report Fair.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+  pages: scans n0, n12
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n0, n14
+    verification: verified
+    note: The teletype says only one object was sighted.
+  shape:
+  - term: round
+    as_written: ROUND
+    detail: Size could not be told because of distance.
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n0, n2, n14
+    verification: verified
+  light:
+  - color: white
+    as_written: GLOWING WHITE AND BLINKING
+    detail: The report summary compares it to a bright star but brighter; the worksheet ticks blinking.
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n2, n11, n14
+    verification: verified
+  - behavior: flashing
+    as_written: blinking
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n11, n14
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: rise and drop ... move very fast to the left or to the right not always in a straight line
+    detail: Moved in circular motion in one area, then suddenly changed to another area and repeated the motion; it seemed
+      to change altitude at no particular time. The worksheet says the change of direction was "erratic". The teletype gives
+      a speed figure beginning with 1000 mph; the first part of that line is cut off between the two teletype pages.
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scans n2, n15
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: 'SOUND: NONE APPARENT'
+    origin: source_text
+    ref: doc-bb-1952-09-06-lake-charles-afb-file-2045
+    pages: scan n15
+    verification: verified
