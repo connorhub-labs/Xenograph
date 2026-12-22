@@ -10,7 +10,7 @@ Reports say what was reported. The ground-light, Mercury, Venus and operated-obj
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 1 Project Blue Book, 4 from other documents |
-| Documents | 16 | 9 verified, 4 located, 2 verified_ocr, 1 known_unlocated |
+| Documents | 17 | 9 verified, 5 located, 2 verified_ocr, 1 known_unlocated |
 | People | 8 | 6 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |

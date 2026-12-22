@@ -1,29 +1,29 @@
 # PURSUE (war.gov/UFO), 2026
 
-The Department of War's continuing publication of UAP files from several agencies: eight releases between 8 May and 20 November 2026 so far, with more expected (section 2, "Next release"). Record: `col-pursue`. Narrative: [pursue-narrative.md](pursue-narrative.md).
+The Department of War's continuing publication of UAP files from several agencies: nine releases between 8 May and 11 December 2026 so far, with more expected (section 2, "Next release"). Record: `col-pursue`. Narrative: [pursue-narrative.md](pursue-narrative.md).
 
 <!-- xenograph:counts col-pursue -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Releases | 8 | 521 files in the publisher's counts |
-| Documents | 553 | 345 located, 126 verified, 82 verified_ocr |
-| Events | 137 | 15 stubs, 122 compiled |
+| Releases | 9 | 602 files in the publisher's counts |
+| Documents | 640 | 428 located, 130 verified, 82 verified_ocr |
+| Events | 179 | 52 stubs, 127 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
-| Conflicts | 3 | 3 open |
+| Conflicts | 4 | 4 open |
 | Open questions | 4 |  |
-| Timeline entries | 15 |  |
+| Timeline entries | 17 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. What it is
 
-PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); every file is downloaded: the 338 PDFs (text-extracted) and 30 images, the 152 distinct video and audio files from DVIDS (153 catalog entries; two share one DVIDS file; about 18 GB), each with size and SHA-256 in an index. The records point at both the site and the copies.
+PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters, per `doc-debrief-2026-05-08-pursue-launch`) is a website, war.gov/UFO, and a catalog of files from the Department of War, the FBI, NASA, the CIA, the State Department, the Department of Energy, the FAA, the National Archives, local police and others. Each catalog entry gives a title, release date, agency, incident date and place, a short description written for the site, and a link (`doc-pursue-catalog-2026`). The archive holds one document record per entry (IDs beginning doc-pursue-, then the file's catalog code); every file is downloaded: the 338 PDFs (text-extracted) and 30 images, the 152 distinct video and audio files from DVIDS (153 catalog entries; two share one DVIDS file; about 18 GB), each with size and SHA-256 in an index. Release 9 (81 entries) added 78 PDFs, all downloaded from archived copies of the war.gov files because the site refused direct requests, with size and SHA-256 on each record; its three audio files (press-conference recordings published on DVIDS as video files of 150 to 281 MB) were not downloaded and are listed on their records. The records point at both the site and the copies.
 
 ## 2. The releases (a continuing series)
 
-The collection's document members are the 521 files plus the catalog itself and 31 news and commentary articles about the release, so the counts table shows more documents than files.
+The collection's document members are the 602 files plus the catalog itself and 37 news and commentary articles and statements about the releases, so the counts table shows more documents than files.
 
 
 | Release | Date | Catalog entries | Coverage counts |
@@ -36,6 +36,7 @@ The collection's document members are the 521 files plus the catalog itself and 
 | R06 | 18 September | 75 | 72 (EarthSky), 71 (ClearanceJobs): `cf-pursue-r06-count` |
 | R07 | 23 October | 28 (all PDF) | 28; one outlet says 10 |
 | R08 | 20 November | 43 (40 PDF, 3 video) | 43 (Fox 5 NY) |
+| R09 | 11 December | 81 (78 PDF, 3 audio) | 81, 58 of them on 1952 Washington (EarthSky) |
 
 Each release has its own section below, generated from the record; a new release added to `col-pursue` gets a section on the next `python build/tidy.py`, and the "Next release" section says when the site was last checked.
 
@@ -51,7 +52,7 @@ Catalog count; by type: 116 PDF, 27 video, 14 image, 1 audio; largest agencies: 
 - A NASA copy of the 1999 French COMETA report. (`doc-cometa-1999-ufos-and-defense`)
 
 - **Records listed (files and documents about the release):** 158 (94 located, 34 verified, 30 verified_ocr)
-- **Events with files in this release (49):** `evt-roswell-1947`, `evt-savannah-river-plant-1952`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-azerbaijan-russell-1955-10-04`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-gulf-of-aden-2024-07-14` and 24 more
+- **Events with files in this release (51):** `evt-roswell-1947`, `evt-savannah-river-plant-1952`, `evt-western-us-event-2023-10`, `evt-senior-usic-official-facility-2025`, `evt-fbi-september-2023-sighting`, `evt-sweden-ghost-rockets-1946`, `evt-azerbaijan-russell-1955-10-04`, `evt-gemini-7-1965`, `evt-apollo-11-1969`, `evt-apollo-12-1969`, `evt-apollo-17-1972`, `evt-skylab-1973`, `evt-aegean-sea-2023-10-27`, `evt-aegean-sea-2023-10-29`, `evt-arabian-gulf-2023-10-31`, `evt-arabian-gulf-2020-05-14`, `evt-arabian-gulf-2020-07-16`, `evt-arabian-gulf-2020-08-27`, `evt-arabian-gulf-2020-08-08`, `evt-arabian-sea-2020-10-15`, `evt-arabian-sea-2020-08-24`, `evt-djibouti-2025`, `evt-east-china-sea-2024`, `evt-georgia-2001`, `evt-gulf-of-aden-2024-07-14` and 26 more
 - **Coverage:** `doc-debrief-2026-05-08-pursue-launch`, `doc-ap-2026-05-08-pentagon-ufo-files`, `doc-twz-2026-05-08-shrugging`, `doc-tnw-2026-05-08-pursue-redacted`, `doc-aljazeera-2026-05-08-make-up-own-minds`, `doc-thewrap-2026-05-08-pursue-statements`, `doc-burlison-2026-05-08-press-release`, `doc-engadget-2026-05-08-ufo-website`, `doc-sciam-2026-05-08-skeptics`, `doc-abqjournal-2026-05-10-new-mexico`, `doc-blackvault-2026-05-11-pursue-archive`, `doc-defensescoop-2026-05-14-first-pursue-drop`, `doc-theweek-2026-05-18-dud-disclosure`
 - **Where sources disagree:** `cf-pursue-r01-count`
 
@@ -129,35 +130,53 @@ Catalog count; by type: 40 PDF, 3 video; largest agencies: Department of War 37,
 - The same day five House members asked the DIA for six withheld files. (`doc-ibtimes-2026-11-dia-six-files`)
 
 - **Records listed (files and documents about the release):** 43 (22 located, 18 verified_ocr, 3 verified)
-- **Events with files in this release (24):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-white-sands-1957-11-03`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`
+- **Events with files in this release (26):** `evt-california-1966-11-30`, `evt-california-1957-12-01`, `evt-california-1953-12-16`, `evt-california-1955-03-15`, `evt-california-1949-06-17`, `evt-california-1956-08-21`, `evt-california-1956-08-22`, `evt-california-1965-08-08`, `evt-canada-1957-09-05`, `evt-iran-1957-10-23`, `evt-iran-1957`, `evt-japan-1957-10-02`, `evt-japan-1956-12-17`, `evt-massachusetts-1957-10-12`, `evt-michigan-1957-10-13`, `evt-nebraska-1957-11-05`, `evt-white-sands-1957-11-03`, `evt-new-mexico-1957-11-13`, `evt-new-mexico-1957-11-04`, `evt-peru-1957-10-28`, `evt-peru-1957-11-08`, `evt-virginia-1957-10-13`, `evt-virginia-1957-11-06`, `evt-washington-1957-10-19`, `evt-washington-dc-1952-07` and 1 more
 - **Coverage:** `doc-fox5ny-2026-11-20-release-8`, `doc-earthsky-2026-11-22-release-8`, `doc-ibtimes-2026-11-dia-six-files`
 
-### Next release (R09 and later)
+### R09, 2026-12-11 (81 files in the publisher's count)
 
-Not published as of 2026-12-06, when the publisher was last checked. The collection is treated as ongoing: DNI Gabbard called the launch the first of an ongoing joint declassification effort (doc-debrief-2026-05-08-pursue-launch), releases have come every two to six weeks, and no source read so far announces an end.
+Catalog count; by type: 78 PDF, 3 audio; agencies: Department of War 67, Federal Aviation Administration 12, National Archives and Records Administration 2 (the first FAA and National Archives entries in the series); 19 marked redacted. EarthSky also counted 81 (78 PDF, 3 audio). The catalog was read from an archived copy of 20 December 2026, war.gov refusing direct requests.
 
-- **Pace so far:** eight releases from 8 May to 20 November 2026, 14 to 42 days apart (median 28); 28 to 158 files each
-- **Next expected:** not announced (no date announced as of the last check; at the pace so far, mid-December 2026 to early January 2027 would fit, which is our arithmetic, not an announcement)
+- 58 of the 81 files are on the July-August 1952 reports over Washington, Virginia and Maryland (EarthSky's count; 58 catalog titles carry the year 1952): Air Intelligence Information Reports, Flying Object Report messages, Blue Book case files and two July 1952 Blue Book folders, among them the 19-20 and 26-27 July Washington radar nights and the 26 July Newport News / Langley reports. (`evt-washington-dc-1952-07`, `evt-langley-virginia-1952-07-27`, `doc-earthsky-2026-12-16-release-9`)
+- The 29 July 1952 Air Force press conference (Generals Samford and Ramey) as a transcript and as audio in three parts. (`evt-samford-press-conference-1952-07-29`, `doc-pursue-dow-uap-d267`)
+- A 2026 AARO memorandum on a silent, smoke-like object at a sensitive national security site, which AARO says warrants further investigation; the catalog's incident date reads 7/18/05 and coverage called it a 2005 object. (`doc-pursue-dow-uap-d276`, `doc-tnnd-2026-12-11-smoke-object`)
+- Seven Navy hazard reports from warning area W-72 off Virginia, June 2013 to April 2014 (the same span as the seven released under FOIA in 2019-2020 that the Virginia Beach record describes), and four FAA SkyWatch reports from the same area, November 2015 to February 2016. (`evt-virginia-beach-2014`, `evt-atlantic-w72-2015-11`)
+- Two George W. Bush Presidential Library emails: a second-hand account of a body recovered near Minot AFB in the mid-1960s, and Dan Wilmot's July 1947 Roswell sighting. (`evt-minot-north-dakota-1960s`, `evt-roswell-1947`)
+
+- **Records listed (files and documents about the release):** 81 (81 located)
+- **Events with files in this release (43):** `evt-roswell-1947`, `evt-washington-dc-1952-07`, `evt-langley-virginia-1952-07-27`, `evt-newport-news-virginia-1952-07-14`, `evt-samford-press-conference-1952-07-29`, `evt-virginia-beach-2014`, `evt-quantico-virginia-1952-07-10`, `evt-round-bay-maryland-1952-07-12`, `evt-southwest-of-washington-1952-07-13`, `evt-washington-dc-1952-07-18`, `evt-fairfax-virginia-1952-07-19`, `evt-baltimore-maryland-1952-07-21`, `evt-alexandria-virginia-1952-07-23`, `evt-washington-dc-1952-07-23`, `evt-washington-dc-1952-07-24`, `evt-manassas-virginia-1952-07-25`, `evt-langley-virginia-1952-07-25`, `evt-virginia-1952-07-27`, `evt-maryland-1952-07-27`, `evt-virginia-1952-07-28`, `evt-baltimore-maryland-1952-07-28`, `evt-maryland-1952-07-29`, `evt-annandale-virginia-1952-07-29`, `evt-washington-dc-1952-07-31`, `evt-washington-dc-1952-08-01` and 18 more
+- **Coverage:** `doc-aa-2026-12-11-release-9`, `doc-tnnd-2026-12-11-smoke-object`, `doc-intereng-2026-12-11-pursue-r09-1952-sightings`, `doc-komonews-2026-12-11-pentagon-new-ufo-videos`, `doc-militaryspot-2026-12-14-dow-statement-release-9`, `doc-earthsky-2026-12-16-release-9`
+- **Where sources disagree:** `cf-pursue-r09-d276-date`
+
+### Next release (R10 and later)
+
+Not published as of 2026-12-21, when the publisher was last checked. The collection is treated as ongoing: DNI Gabbard called the launch the first of an ongoing joint declassification effort (doc-debrief-2026-05-08-pursue-launch), releases have come every two to six weeks, and no source read so far announces an end.
+
+- **Pace so far:** nine releases from 8 May to 11 December 2026, 14 to 42 days apart (median 28); 28 to 158 files each
+- **Next expected:** not announced (no date announced as of 21 December 2026; the department said it is working on the next release and posts files on a rolling basis every few weeks (doc-militaryspot-2026-12-14-dow-statement-release-9, doc-aa-2026-12-11-release-9); at the pace so far, early to mid-January 2027 would fit, which is our arithmetic, not an announcement)
 - **How a new release is caught:** a scheduled check (Mondays and Thursdays) downloads the site's catalog (uap-data.csv) and, when a release date appears that is not recorded, keeps a dated copy of the catalog, puts a NEW RELEASE item at the top of the event queue and logs a hub timeline event; the release then gets its own entry here (id, date, count, refs, highlights, coverage), its files become documents, places and dates get stubs, and tidy adds its section to the write-up
-- **Sources:** `doc-debrief-2026-05-08-pursue-launch`, `doc-pursue-catalog-2026`
+- **Sources:** `doc-debrief-2026-05-08-pursue-launch`, `doc-pursue-catalog-2026`, `doc-militaryspot-2026-12-14-dow-statement-release-9`
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:releases -->
 
 ### All releases together
 
-By agency (catalog): Department of War 319, FBI 105, NASA 40, CIA 29, State 9, local law enforcement 8, Energy 5, others 6. The catalog marks 285 entries as redacted. The catalog itself has errors: incident dates that disagree with the year in the entry's own title, 84 entries with no place, misspellings (`ana-xenograph-2026-pursue-catalog-quality`, `oq-pursue-incident-dates`).
+By agency (catalog, nine releases): Department of War 386, FBI 105, NASA 40, CIA 29, FAA 12, State 9, local law enforcement 8, Energy 5, National Archives 2, others 6. The catalog marks 304 entries as redacted. The catalog itself has errors: incident dates that disagree with the year in the entry's own title, 84 entries with no place, misspellings (`ana-xenograph-2026-pursue-catalog-quality`, `oq-pursue-incident-dates`).
 
 ## 3. What the files cover
 
 - **Roswell, 1947** (`evt-roswell-1947`): the FBI's 62-HQ-83894 file, whose copy of the 8 July 1947 Dallas teletype names the Eighth Air Force caller that the FBI Vault copy blacks out (`doc-fbi-1947-07-08-dallas-teletype`, `oq-rw-curtan`); the 2008 BAASS plan carrying Walter Haut's 2002 affidavit (`doc-baass-2008-12-02-project-management-plan`); a NASA copy of the 1999 COMETA report (`doc-cometa-1999-ufos-and-defense`).
 - **1940s-1960s Air Force, FBI, CIA and State files:** 1957 air intelligence reports from many states and countries, Catalina Island reports 1949-1955, the Tremonton film (`evt-tremonton-film-1952-07-02`), the 'ghost rockets' review (`evt-sweden-ghost-rockets-1946`), Sandia Base (`evt-sandia-base-1948`), the Russell party's 1955 sighting near Baku (`evt-azerbaijan-russell-1955-10-04`), Bahia 1963 (`evt-bahia-brazil-1963-11`), the 1952 CIA briefings.
+- **The 1952 Washington-area reports (release 9):** 58 files on July-August 1952 sightings over Washington, Virginia and Maryland: the 19-20 and 26-27 July radar nights (`evt-washington-dc-1952-07`), the Newport News / Langley reports of 26 July (`evt-langley-virginia-1952-07-27`), the Pan American crew of 14 July (`evt-newport-news-virginia-1952-07-14`), the 29 July Samford press conference as transcript and audio (`evt-samford-press-conference-1952-07-29`), dozens of single reports from civilians, aircrews and military personnel (one stub per date and place, section 7), two July 1952 Blue Book folders and two Air Force flying-disc files (1948-1952).
 - **NASA:** Mercury, Gemini, Apollo, Skylab and STS-80 transcripts, audio and images, one stub per mission (e.g. `evt-apollo-17-1972`).
 - **The AAWSAP/BAASS program, 2008-2011:** contracts, 37 DIRD research papers (public before through DIA FOIA, `ana-public-before-2026-pursue`), BAASS reports.
 - **Military reports, 2016-2026:** mission reports, range-fouler debriefs and videos from Iraq, Syria, the Arabian Gulf and the Gulf of Oman (e.g. `evt-gulf-of-oman-2021-09-08`), the Aegean, the East China and Yellow Seas, the Lake Huron shoot-down (`evt-lake-huron-shootdown-2023-02-12`).
-- **FBI and law-enforcement reports, 2021-2026:** the October 2023 western U.S. event (`evt-western-us-event-2023-10`), Colorado Springs (`evt-colorado-springs-2022-02`), northeastern U.S. orbs, a senior intelligence official's 2025 account (`evt-senior-usic-official-facility-2025`), Colorado law-enforcement reports.
+- **FBI and law-enforcement reports, 2021-2026:** the October 2023 western U.S. event (`evt-western-us-event-2023-10`), Colorado Springs (`evt-colorado-springs-2022-02`), northeastern U.S. orbs, a senior intelligence official's 2025 account (`evt-senior-usic-official-facility-2025`), Colorado law-enforcement reports, and a 2026 AARO memorandum on a smoke-like object at a sensitive site (`doc-pursue-dow-uap-d276`).
+- **Navy hazard and FAA SkyWatch reports, 2013-2024 (release 9):** seven Navy hazard reports from warning area W-72 off Virginia, 2013-2014 (`evt-virginia-beach-2014`), a 2019 report of a balloon in W-386, and twelve FAA SkyWatch reports from 2015 to 2024, four of them from W-72 (`evt-atlantic-w72-2015-11`).
+- **Presidential library emails (release 9):** two George W. Bush Library emails, one passing on a second-hand mid-1960s Minot AFB recovery account (`evt-minot-north-dakota-1960s`), one retelling Dan Wilmot's 1947 Roswell sighting (`evt-roswell-1947`).
 
-Every encounter with a specific place and date has an event record (130 in all; each began as a stub and some have since been compiled), listed on the collection page. Entries placed only by a military command or region ("CENTCOM", "Middle East", "Western United States") stay as documents of the collection without a stub.
+Every encounter with a specific place and date has an event record (167 in all; each began as a stub and some have since been compiled), listed on the collection page. Entries placed only by a military command or region ("CENTCOM", "Middle East", "Western United States", "National Security Site") stay as documents of the collection without a stub, as do release 9's administrative files (two flying-disc files, a CIRVIS evaluation with no place, a 1952-53 slag specimen inquiry). In release 9, several reports of the same date and state are grouped in one stub (for example `evt-maryland-1952-07-27`); the grouping is by date and place only.
 
 ## 4. How it was received
 
@@ -181,13 +200,15 @@ The launch itself is recorded as a proceeding (`evt-pursue-launch-2026-05-08`): 
 - `cf-pursue-r01-count`: 158 catalog entries against 162 files reported at launch.
 - `cf-pursue-r06-count`: 75, 72 or 71 files.
 - `cf-pursue-mandate`: a social media post (NPR) or an executive order (CBS).
+- `cf-pursue-r09-d276-date`: the AARO smoke-object memorandum dates the sighting to 2026 in title and description, but the catalog's incident date reads 7/18/05, which coverage followed.
 
 ## 6. Still open
 
 - `oq-pursue-incident-dates`, `oq-pursue-new-vs-public`, `oq-pursue-dia-six-files`, `oq-pursue-luna-46`.
-- Reading the files themselves: so far only the Roswell items are read; the rest are recorded from the catalog.
+- Reading the files themselves: so far only the Roswell items and some release-8 files are read; the rest, including all of release 9, are recorded from the catalog.
+- Release 9's three press-conference audio files were not downloaded (150 to 281 MB each); its 78 PDFs are downloaded but not read.
 
-## 7. Events added as stubs (130)
+## 7. Events added as stubs (167)
 
 One per incident with a specific place and date, in date order; each needs compiling from its files.
 
@@ -316,3 +337,45 @@ One per incident with a specific place and date, in date order; each needs compi
 - Djibouti, 2025 (unresolved UAP report) (`evt-djibouti-2025`)
 - East China Sea, 2025 (unresolved UAP report) (`evt-east-china-sea-2025`)
 - Yellow Sea, 2025 (unresolved UAP report) (`evt-yellow-sea-2025`)
+
+### Added with release 9 (37)
+
+Known only from the catalog descriptions; reports of the same date and state are grouped.
+
+- Second-hand account of a body recovered near Minot AFB, North Dakota, mid-1960s (2006 email) (`evt-minot-north-dakota-1960s`)
+- South of Quantico, Virginia, 10 July 1952 (National Airlines Flight 42 crew) (`evt-quantico-virginia-1952-07-10`)
+- Round Bay, Maryland, 12 July 1952 (`evt-round-bay-maryland-1952-07-12`)
+- Southwest of Washington, D.C., 13 July 1952 (National Airlines Flight 611 crew) (`evt-southwest-of-washington-1952-07-13`)
+- Northwest Washington, D.C., 18 July 1952 (`evt-washington-dc-1952-07-18`)
+- Fairfax County, Virginia, 19 July 1952 (`evt-fairfax-virginia-1952-07-19`)
+- Baltimore, Maryland, 21 July 1952 (`evt-baltimore-maryland-1952-07-21`)
+- West of Alexandria, Virginia, 23 July 1952 (`evt-alexandria-virginia-1952-07-23`)
+- McLean Gardens, Washington, D.C., 23 July 1952 (`evt-washington-dc-1952-07-23`)
+- Washington, D.C., 24 July 1952 (`evt-washington-dc-1952-07-24`)
+- Manassas, Virginia, 25 July 1952 (647th AC&W Squadron, F-94 scramble) (`evt-manassas-virginia-1952-07-25`)
+- Near Langley AFB, Virginia, 25 July 1952 (`evt-langley-virginia-1952-07-25`)
+- Virginia, 27 July 1952 (`evt-virginia-1952-07-27`)
+- Maryland, 27 July 1952: four reports (`evt-maryland-1952-07-27`)
+- Virginia, 27-28 July 1952: the Pentagon and Herndon (`evt-virginia-1952-07-28`)
+- Northwest Baltimore, Maryland, 28 July 1952 (`evt-baltimore-maryland-1952-07-28`)
+- Maryland, 29 July 1952: Silver Spring and Negro Mountain (`evt-maryland-1952-07-29`)
+- Annandale, Virginia, 29 July 1952 (`evt-annandale-virginia-1952-07-29`)
+- South of Bolling AFB, Washington, D.C., July 1952 (day from the catalog only) (`evt-washington-dc-1952-07-31`)
+- Washington, D.C., 1 August 1952 (`evt-washington-dc-1952-08-01`)
+- Virginia, 5 August 1952: Manassas and Norfolk (`evt-virginia-1952-08-05`)
+- Southeast Washington, D.C., 5 August 1952 (`evt-washington-dc-1952-08-05`)
+- Southeast Washington, D.C., 6 August 1952 (`evt-washington-dc-1952-08-06`)
+- Northwest Washington, D.C., 7 August 1952 (`evt-washington-dc-1952-08-07`)
+- Virginia, 11 August 1952: Hampton, Hopewell and Arlington (`evt-virginia-1952-08-11`)
+- Suffolk, Virginia, 13 August 1952 (`evt-suffolk-virginia-1952-08-13`)
+- Washington, D.C. area, 12 September 1952: eleven reports (`evt-washington-dc-1952-09-12`)
+- Warning area W-72 off Virginia, November 2015 to February 2016 (FAA SkyWatch) (`evt-atlantic-w72-2015-11`)
+- Warning area W-386, Atlantic Ocean, 13 February 2019 (`evt-atlantic-w386-2019-02-13`)
+- Western North Atlantic, 19 June 2020 (`evt-atlantic-2020-06-19`)
+- Northeast of Klickitat, Washington, 9 March 2022 (`evt-washington-state-2022-03-09`)
+- Virginia, 2 February 2023 (`evt-virginia-2023-02-02`)
+- Southeast of Burlington, Vermont, 16 February 2023 (`evt-vermont-2023-02-16`)
+- West of Luke AFB, Arizona, 8 March 2023 (`evt-arizona-2023-03-08`)
+- California, 20 March 2023 (`evt-california-2023-03-20`)
+- South of Destin-Fort Walton Beach Airport, Florida, 29 January 2024 (`evt-florida-2024-01-29`)
+- Southeast of Avenal, California, 17 September 2024 (`evt-california-2024-09-17`)

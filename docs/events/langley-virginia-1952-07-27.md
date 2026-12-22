@@ -1,6 +1,6 @@
 # Langley AFB / Newport News lights and F-94 lock-ons, night of 26-27 July 1952
 
-Ruppelt (1956) writes that while the Washington targets were off the scopes on the night of 26-27 July 1952, people near Langley AFB phoned the tower about rotating, colour-changing lights; the tower saw a light and vectored an F-94 to it; the light went out and the crew got three brief radar lock-ons (`rpt-1952-07-26-langley-tower-light-f94`). NICAP carries the same account. A Blue Book index entry for Langley AFB dated 29 July 1952 (`bluebook-1952-07-29-langley-afb-virginia`, file 1732, evaluated UNIDENTIFIED) may or may not be the same episode. Press coverage of the ninth PURSUE release (11 December 2026) describes a 26 July 1952 Newport News / Langley item with two F-94s and four objects in a V (`doc-pursue-r09-newport-news-langley-1952-07-26`); that file was not read. Record: `evt-langley-virginia-1952-07-27` (promoted from a stub). Narrative: [langley-virginia-1952-07-27-narrative.md](langley-virginia-1952-07-27-narrative.md).
+Ruppelt (1956) writes that while the Washington targets were off the scopes on the night of 26-27 July 1952, people near Langley AFB phoned the tower about rotating, colour-changing lights; the tower saw a light and vectored an F-94 to it; the light went out and the crew got three brief radar lock-ons (`rpt-1952-07-26-langley-tower-light-f94`). NICAP carries the same account. A Blue Book index entry for Langley AFB dated 29 July 1952 (`bluebook-1952-07-29-langley-afb-virginia`, file 1732, evaluated UNIDENTIFIED) may or may not be the same episode. The ninth PURSUE release (11 December 2026) holds three files on 26 July 1952 at Newport News and Langley (`doc-pursue-dow-uap-d250`, `doc-pursue-dow-uap-d221`, `doc-pursue-dow-uap-d222`); by their catalog descriptions they cover a colour-changing light over the James River Bridge, two F-94s with radar contact on four objects in a V, a light seen from the Langley tower and two fast radar targets that afternoon. The files are downloaded but not yet read. Record: `evt-langley-virginia-1952-07-27` (promoted from a stub). Narrative: [langley-virginia-1952-07-27-narrative.md](langley-virginia-1952-07-27-narrative.md).
 
 **Source mix.** Official: thin (a Blue Book index row; the PURSUE file unseen). Press: no 1952 item found; only 2026 summaries of the PURSUE release. UFO-research and proponent: thin (NICAP's page, which cites Keyhoe's 1953 book; Ruppelt's 1956 book). Skeptic: none found on this episode. Academic: none. The account rests on one retelling.
 
@@ -10,7 +10,7 @@ Reports say what was reported; the Blue Book evaluation is an attributed analysi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 10 | 3 verified_ocr, 3 located, 2 verified, 1 secondary_only, 1 known_unlocated |
+| Documents | 12 | 6 located, 3 verified_ocr, 2 verified, 1 secondary_only |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
@@ -41,7 +41,7 @@ Neighbours, not the same event: `bluebook-1952-07-25-hampton-virginia` (Langley 
 - `doc-nicap-washington-national-sightings`: NICAP page, secondary; says it is edited from Keyhoe.
 - `doc-keyhoe-1953-flying-saucers-from-outer-space`: pointer only; the p. 68 attribution is NICAP's and was not checked.
 - `doc-usaf-bb-case-listing-1947-1958`, `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-13`, `doc-patrickgross-2015-bluebook-unknowns-list`: index-level entries; the case file was not opened.
-- `doc-pursue-r09-newport-news-langley-1952-07-26` (known_unlocated), `doc-intereng-2026-12-11-pursue-r09-1952-sightings` and `doc-komonews-2026-12-11-pentagon-new-ufo-videos` (located): press summaries only.
+- `doc-pursue-dow-uap-d250`, `doc-pursue-dow-uap-d221`, `doc-pursue-dow-uap-d222` (located: downloaded, known here only from the catalog descriptions); `doc-intereng-2026-12-11-pursue-r09-1952-sightings` and `doc-komonews-2026-12-11-pentagon-new-ufo-videos` (located): press summaries.
 
 ## 4. Analyses
 

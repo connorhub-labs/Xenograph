@@ -6,7 +6,7 @@ This record is a proceeding (`evt-samford-press-conference-1952-07-29`, type `pr
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 8 | 5 verified_ocr, 2 verified, 1 located |
+| Documents | 12 | 5 located, 5 verified_ocr, 2 verified |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
