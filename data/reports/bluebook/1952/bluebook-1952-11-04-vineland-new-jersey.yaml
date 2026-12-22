@@ -2,9 +2,13 @@ id: bluebook-1952-11-04-vineland-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 5
+  document: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+  pages: p. 1-9 (record card p. 1; questionnaire pp. 2-9)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 77, November 1952 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 86
     item: file 2206
@@ -13,50 +17,138 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2206
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll that holds the case file, by file number (roll table in the 1976 index); the case file was read for this record
+      through the document cited above.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2206 Vineland, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the witness's questionnaire).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for November 1952)
-    value: '1952-11-04'
-    precision: day
+    as_written: local 04/17?0EST (card; digits partly unclear); "about 5:40 P.M." Eastern (questionnaire)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: Local 04/17?0EST, GMT 04/2210Z
+      value: 1952-11-04T17:10-05:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+      pages: p. 1
+      verification: verified
+      note: The local digits on the card are partly unclear; the GMT entry 2210Z corresponds to 1710 EST.
+    - as_written: 5 (about) 40 P.M., Eastern, 4 November 1952
+      value: 1952-11-04T17:40-05:00
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+      pages: p. 2
+      verification: verified
+      note: The witness's answer on the questionnaire; an ATIC hand note beside it reads 1730 and 2230Z.
+  duration:
+    as_written: 30 seconds
+    value: 30 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 77, November 1952 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 1, p. 4
+    verification: verified
 location:
-  as_written: Vineland, New Jersey
+  as_written: Vineland, New Jersey; the witness was standing on an open porch
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 77, November 1952 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+  note: 'She was in the residential section of the town, waiting for a daughter and talking with a friend inside the house.
+    (Pages: p. 1, p. 2.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 1, p. 8
+    verification: verified
+    note: A woman; she says no one else saw it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 November 1952 at Vineland, New Jersey, Blue Book file
-  2206. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 1
+    verification: verified
+    note: The card says two groups of objects; her sketches show clusters of circles.
+  shape:
+  - term: round
+    as_written: Two groups of objects, or "whirling discs of light"
+    detail: The card's wording; her sketch shows small groups of circles, and she calls them "like whirling disks of light".
+    origin: source_text
+    ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 1, p. 7
+    verification: verified
+  motion:
+  - term: rotating_reported
+    as_written: whirling discs of light
+    detail: Seen toward the south-east, moving; her sketch marks a start and an end of path.
+    origin: source_text
+    ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 1, p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Could hear none
+    origin: source_text
+    ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 5
+    verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: The witness's sketches of the objects and of their path across the sky (questionnaire pp. 6-7).
+  refs:
+  - ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+    pages: p. 6-7
+    verification: verified
+details:
+- text: The card's comment reads "Unusual cloud formations present". The witness's added comments describe a long low cloud
+    bank near the horizon, then a clear wide space half way up the sky and a lighter hazy area; the whirling discs appeared
+    in the clear middle space.
+  as_written: Unusual cloud formations present
+  origin: source_text
+  ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+  pages: p. 1, p. 9
+  verification: verified
+- text: She noticed the object because of the unusual cloud formation, which she says she always watches; she wore glasses
+    and saw it through an open sky, not through glass; no report to an official had been made.
+  origin: source_text
+  ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+  pages: p. 3, p. 4
+  verification: verified
+- text: The project record card has its "Unknown" box marked in the conclusions column.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-11-04-vineland-new-jersey-file-2206
+  pages: p. 1
+  verification: verified
+- text: ATIC's table of 1-15 November 1952 sightings lists this case as Unidentified.
+  origin: source_text
+  ref: doc-atic-1952-11-01-15-sightings-table
+  pages: row Vineland, New Jersey
+  verification: verified
+summary: At about 5:10 to 5:40 p.m. on 4 November 1952 a woman standing on a porch in Vineland, New Jersey, saw for about
+  30 seconds two groups of "whirling discs of light" to the south-east, in an unusual cloud formation, with no sound. The
+  case-file card notes the cloud formations.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; name and address are blacked out on the copy.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 5
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

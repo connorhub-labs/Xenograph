@@ -2,9 +2,14 @@ id: bluebook-1952-11-13-clasgow-opheim-montana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 19
+  document: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frames 0601-0609 and 0611-0612 (card 0601; letter 0602-0603; radar data sheet 0606-0607; teletypes 0605, 0608, 0609;
+    maps 0611-0612)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 77, November 1952 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 86
     item: file 2220
@@ -13,50 +18,218 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2220
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Roll that holds the case file, by file number (roll table in the 1976 index); the case file was read for this record
+      through the document cited above.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2220 Clasgow and Opheim, Montana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images from the NARA microfilm roll (card, squadron letter, radar data sheet, teletypes,
+    maps).
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for November 1952)
-    value: '1952-11-13'
-    precision: day
+    as_written: 0220 MST (radar track first picked up); sighted visually at 0243 MST Thursday 13 Nov 52
+    value: 1952-11-13T02:20-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 77, November 1952 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0601, frame 0605, frame 0609
+    verification: verified
+    note: The card gives 0220 MST and 0920Z; the visual sighting at Glasgow was at 0243 MST, 23 minutes later.
+  duration:
+    as_written: 20 secs. & 1 hr & 10 Min.
+    value: 20 s (visual); 1 h 10 min (radar contact)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0601, frame 0609
+    verification: verified
+    note: The teletype says the visual observation lasted 20 seconds; the card says radar contact was kept for 1 hour 10 minutes.
+      The teletype's track entry gives 0220 MST for the first pick-up and 0348 MST for the fade, which is a longer span.
 location:
-  as_written: Clasgow & Opheim, Montana
+  as_written: Glasgow & Opheim, Mont.; observer on the roof of a bank building in Glasgow, lat 48 deg 12 min N, long 106 deg
+    39 min W
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 77, November 1952 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  lat: 48.2
+  lon: -106.65
+  precision: city
+  note: 'The radar was the 779th Aircraft Control and Warning Squadron station at Opheim; the visual sighting was from Glasgow.
+    (Pages: frame 0601, frame 0609.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602, frame 0609
+    verification: verified
+    note: One visual observer, a U.S. Weather Bureau observer taking a winds-aloft reading with a balloon and theodolite;
+      "no known witnesses". The radar target was followed on the Opheim scope by its operators.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 November 1952 at Clasgow & Opheim, Montana, Blue
-  Book file 2220. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - official
+features:
+  object_count:
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602, frame 0609
+    verification: verified
+    note: Five objects seen visually; the radar target is described as one object, and the card says "1 to 5".
+  shape:
+  - term: oval
+    as_written: five (5) oval-shaped objects traveling in a V formation
+    detail: In the observer's words, the light was the glow from what appeared to be five oval-shaped objects; he first saw
+      a faint bluish-white light coming toward him from the north-west.
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602, frame 0609
+    verification: verified
+  light:
+  - color: white
+    behavior: glow
+    as_written: faint bluish-white light
+    detail: The teletype says lights all around the objects.
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602
+    verification: verified
+  motion:
+  - term: formation
+    as_written: flying in V formation
+    detail: Each object seemed to change position vertically by climbing and diving slightly, as though having trouble holding
+      formation (teletype); the two outside objects seemed to bank and move out of formation a little (letter).
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602, frame 0609
+    verification: verified
+  - term: fast_steady
+    as_written: speed "that of fast jets"
+    detail: Very fast; they came from the north-west straight over the centre of the town.
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602, frame 0609
+    verification: verified
+  - term: course_change_reported
+    as_written: a sharp turn to the right (approximately 90 degrees) and continued in a southwest direction
+    detail: The teletype says they then went straight south-west and disappeared.
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: He heard no noise whatsoever
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602
+    verification: verified
+  size:
+    as_written: 30 to 50 feet in diameter (letter); 20 to 30 feet (teletype)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: about 30 to 50 feet in diameter
+      value: 30-50 ft
+      precision: range
+      origin: source_text
+      ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+      pages: frame 0602
+      verification: verified
+      note: Squadron letter of 4 December 1952.
+    - as_written: TWO ZERO TO THREE ZERO FT DIAMETER
+      value: 20-30 ft
+      precision: range
+      origin: source_text
+      ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+      pages: frame 0609
+      verification: verified
+      note: Teletype of 15 November 1952.
+  altitude:
+    as_written: from two to three thousand feet
+    value: 2,000-3,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0602, frame 0609
+    verification: verified
+    note: The visual observer's estimate; closest distance about one mile. The radar altitude is under sensors.
+sensors:
+- kind: radar
+  status: known
+  detail: 'The Opheim station''s radar data as recorded: an FPS/3 set (PPI indicator, 3.3 rpm, 1300 MC), no maintenance difficulty.
+    The track "No D2" was first picked up at 0220 MST and flew straight east-south-east; the target looked the same as conventional
+    plane targets, of consistent size and constant speed, not fuzzy, and was not seen by other radars. One plane in the area
+    was determined friendly by the 29th Air Division identification section. No interception was attempted. Range 85 nautical
+    miles, 0920Z, "E15 Angels", flying east, per the data sheet.'
+  refs:
+  - ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+    pages: frame 0601, frames 0605-0607
+    verification: verified
+details:
+- text: The Opheim station's speed and altitude figures for the radar target differ between the card (250 knots; "158,000
+    ft"), the teletype (210 knots; altitude typed "158 ,030") and the data sheet ("E15 Angels"); none of the digits could
+    be confirmed on these copies.
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frame 0601, frame 0605, frame 0607
+  verification: verified
+- text: The squadron's letter of 4 December 1952 says there was a thin overcast; the observer said the light could possibly
+    be light reflecting off the clouds, but he "would swear" it was something different. It also says inquiry around Glasgow
+    supported his integrity, and that the squadron did not feel the visual sighting and the radar pick-up were connected.
+  as_written: would swear
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frame 0602-0603
+  verification: verified
+- text: The observer first saw the light after looking away from the theodolite, coming toward him from the direction in which
+    the weather balloon had disappeared (teletype of 15 November).
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frame 0605, frame 0609
+  verification: verified
+- text: The card's comments say there is a possible relation between the two sightings (23 minutes apart) and that temperature
+    and dew-point readings are needed, as a possible inversion layer may bear on the altitude read on the radar. An ATIC hand
+    note on the teletype reads "Not Same object", and another beside the second page refers to the 21 October Knoxville theodolite
+    sighting.
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frame 0601, frame 0605, frame 0609
+  verification: verified
+- text: A teletype of 18 November 1952 says the written report required by AFL 200-5 was delayed for lack of AF Form 112 and
+    would follow.
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frame 0608
+  verification: verified
+- text: The project record card has its "Unknown" box marked in the conclusions column.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-11-13-glasgow-opheim-montana-file-2220
+  pages: frame 0601
+  verification: verified
+- text: ATIC's table of 1-15 November 1952 sightings lists Glasgow and Opheim, Montana, on 13 November as Unidentified.
+  origin: source_text
+  ref: doc-atic-1952-11-01-15-sightings-table
+  pages: row Glasgow & Opheim, Montana
+  verification: verified
+summary: At about 0243 MST on 13 November 1952 a Weather Bureau observer on a roof in Glasgow, Montana, taking a winds-aloft
+  reading, saw five oval, glowing objects in a V formation pass from the north-west over the town at very high speed, turn
+  about 90 degrees and leave to the south-west in about 20 seconds, without sound. The Opheim radar station reported a separate
+  target from 0220 MST, followed for about an hour.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The Weather Bureau observer is named on the squadron letter and teletype; he is a private person and is not recorded
+    here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 77, November 1952 list, entry 19
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

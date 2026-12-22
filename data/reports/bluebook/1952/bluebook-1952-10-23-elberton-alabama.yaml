@@ -2,9 +2,13 @@ id: bluebook-1952-10-23-elberton-alabama
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 17
+  document: doc-bb-1952-10-24-elberton-alabama-file-2184
+  pages: p. 1-11 (record card p. 1; intelligence report pp. 4-6; teletype pp. 7-9; drawing p. 10; statement p. 11)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 76, October 1952 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 85
     item: file 2184
@@ -13,46 +17,170 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-16
     item: file 2184
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Roll that holds the case file, by file number (roll table in the 1976 index); the case file was read for this record
+      through the document cited above.
+  note: Case file read on the page images (record card, intelligence report, teletype copy, drawing and observer statement).
+    The listing and the card differ on the day.
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for October 1952)
-    value: '1952-10-23'
-    precision: day
+    as_written: 23 (listing, under October 1952) / 24 Oct 52, local 24/2026CST (case file)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: 23 (under the heading for October 1952)
+      value: '1952-10-23'
+      precision: day
+      origin: extracted
+      ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 76, October 1952 list, entry 17
+      verification: verified_ocr
+      note: Blue Book's own case listing.
+    - as_written: 24/2026CST
+      value: 1952-10-24T20:26-06:00
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+      pages: p. 1, p. 4, p. 11
+      verification: verified
+      note: Record card (GMT 25/0226Z), the intelligence report and the observer statement all give 24 October, 2026 CST.
+  duration:
+    as_written: Approximately 5 seconds
+    value: 5 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 76, October 1952 list, entry 17
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 1, p. 5
+    verification: verified
 location:
   as_written: Elberton, Alabama
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 76, October 1952 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+  note: 'The object was seen from a T-11 trainer plane flying at 7,500 ft; the report places the sighting near Elberton. The
+    coordinates in the report are not transcribed (small print). (Pages: p. 1, p. 4.)'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 1, p. 5
+    verification: verified
+    note: The record card says 2 AF pilots; the report names a navigator as the observer and a captain, a second airman in
+      the same plane, as witness.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 23 October 1952 at Elberton, Alabama, Blue Book file
-  2184. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 1, p. 5
+    verification: verified
+  shape:
+  - term: oval
+    as_written: Back part oval; appeared to be stretched out. Resembled plate standing on end
+    detail: The report describes the object as moving in the direction of its concave side; the observer's drawing (p. 10)
+      is labelled with a "definite line" and brighter and less bright areas.
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 4, p. 5
+    verification: verified
+  light:
+  - color: orange
+    behavior: glow
+    as_written: Deeper orange than parachute flare when observed from 10 miles. Very brilliant
+    detail: Not, in the observer's words, a hazy ball of light such as is seen from the tail of a jet. The record card says
+      "orange and black".
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 5
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: Traveled extremely fast, much faster than [a jet fighter type, F-80 or F-86; the digit was not read with certainty]
+      when viewed from ground
+    detail: Constant course and a constant state of acceleration, in a straight line, with a climb of about 5 degrees; it
+      disappeared into the distance as a streak of light.
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 4, p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: 'Sound: None'
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 5
+    verification: verified
+  size:
+    as_written: Much larger than star when viewing star from ground, and smaller than the moon
+    value: between a star and the moon in apparent size
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 5
+    verification: verified
+    note: Apparent size only, as judged by the observer.
+sensors:
+- kind: drawing
+  status: known
+  detail: The observer's drawing of the object (p. 10), with a tail marked as possibly an illusion due to speed.
+  refs:
+  - ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+    pages: p. 10
+    verification: verified
+details:
+- text: The report places the observers in a T-11 flying at 165 mph on a heading of 075 degrees at 7,500 ft, on a flight out
+    of Lake Charles Air Force Base, Louisiana. The object first came into view 10 to 15 degrees above the horizontal plane,
+    about 15 degrees away from the line at right angles to the plane's heading, and went out of sight about 20 degrees above
+    it.
+  origin: source_text
+  ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+  pages: p. 4, p. 5
+  verification: verified
+- text: The report says the object appeared to have a tail, "such as a comet"; the observer's statement says a tail appeared
+    behind it that he believed to be an illusion caused by speed.
+  as_written: such as a comet
+  origin: source_text
+  ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+  pages: p. 5, p. 11
+  verification: verified
+- text: 'Weather in the report: clear, visibility unlimited at 7,500 ft with smoke haze up to 7,000 ft and visibility about
+    3 miles in the haze; winds not over 8 knots; the moon was out of the line of sight and the cockpit lights were out. No
+    physical evidence, no interception and no other air traffic reported.'
+  origin: source_text
+  ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+  pages: p. 5, p. 6
+  verification: verified
+- text: The observer, a navigator, is described as having about 700 hours of flying time and about 250 hours of combat time
+    over Korea, most of it at night, and as reliable; the report's evaluation box reads "B-2" (an evaluation code of the form,
+    not a finding on the object).
+  as_written: B-2
+  origin: source_text
+  ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+  pages: p. 4, p. 5
+  verification: verified
+- text: The project record card has its "Unknown" box marked in the conclusions column.
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-10-24-elberton-alabama-file-2184
+  pages: p. 1
+  verification: verified
+summary: At 2026 CST on 24 October 1952 (the case listing gives 23 October) the crew of a T-11 trainer flying at 7,500 ft
+  near Elberton, Alabama, saw one very bright deep-orange object, oval and stretched out, "like a plate standing on end",
+  with a comet-like tail, cross their line of flight at great speed for about 5 seconds and vanish as a streak of light. The
+  report and teletype are from the 806th Air Division.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The case file names the observers; they are not recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 76, October 1952 list, entry 17
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
