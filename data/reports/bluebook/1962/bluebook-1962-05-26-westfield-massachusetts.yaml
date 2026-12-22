@@ -2,9 +2,13 @@ id: bluebook-1962-05-26-westfield-massachusetts
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 63, May 1962 list, entry 15
+  document: doc-bb-1962-05-26-westfield-file-7930
+  pages: p. 1, p. 12, p. 23, p. 29-31
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 63, May 1962 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 270
     item: file 7930
@@ -13,58 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7930
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7930); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7930 Westfield, Massachusetts
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype report and covering letter read in full; handwritten witness
+    forms read only in part).
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for May 1962)
-    value: '1962-05-26'
-    precision: day
+    as_written: 0345Z 27 May 1962 (night); 26 May local
+    value: 1962-05-26T23:45-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 63, May 1962 list, entry 15
-    verification: verified_ocr
+    origin: computed
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 1, p. 29
+    verification: verified
+    note: The card and message give 0345Z on 27 May; converted to Eastern Daylight time (about 11:45 p.m. on 26 May). No local
+      clock time was read from the questionnaires.
+  duration:
+    as_written: 3 to 10 minutes
+    value: 3-10 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 1, p. 23
+    verification: verified
 location:
-  as_written: Westfield, Massachusetts
+  as_written: approximately 3/4 miles west on Mass Route 23 from junction with Route 20 [Westfield, Mass.]
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 63, May 1962 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1962-05-26-westfield-file-7930
+  note: Observed from a car travelling about 2 miles along Route 23; the message gives the position as 42 deg 10'N 72 deg
+    50'E, apparently a slip for W. Cited at p. 29 of the case file.
 witnesses:
   count:
-    as_written: Multi
-    value: 2
-    precision: lower_bound
+    value: 4
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 63, May 1962 list, entry 15
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 29
+    verification: verified
+    note: Four people were interviewed (ages 19, 18, 15 and 16); three other girls in the group were not interviewed. The
+      message says the group was returning from a DeMolay event.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 May 1962 at Westfield, Massachusetts, Blue Book file
-  7930. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 10:45 p.m. on 26 May 1962 four young people in a car on Massachusetts Route 23 near Westfield, with three
+  more passengers who were not interviewed, saw one round, slightly oval, bright red object about the size of a half dollar
+  at arm's length, with a lighter yellowish-white centre and, in one account, sparks from top to bottom. It descended slowly
+  from 30-45 degrees to 10 degrees elevation and disappeared behind trees on hills to the south; they drove about two miles,
+  turned back and kept it in view for 3-10 minutes in all. The Air Force interrogator found their accounts consistent and
+  offered no explanation; the card lists the case as Unidentified and mentions a hot-air balloon as a suggestion. Blue Book
+  file 7930.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Two of the witnesses are 15 and 16; no names are given. Witness names are blacked out on the copy.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Multi.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 63, May 1962 list, entry 15
-  verification: verified_ocr
-  as_written: Multi
+- text: 'Record card conclusion: ''UNIDENTIFIED'' under Other (the Unknown box is also marked). Comments: possibility suggested
+    is a hot air balloon as indicated by the slow descent and sparks; there is not enough information for a valid conclusion
+    and the case is listed as unidentified.'
+  origin: source_text
+  ref: doc-bb-1962-05-26-westfield-file-7930
+  pages: p. 1
+  verification: verified
+  as_written: not enough info for valid conclusion & the case is listed as unidentified
+- text: The interrogating sergeant (99th Bomb Wing, Westover AFB) says the report rests largely on the interview with one
+    witness because the other three described it so closely; he drove the route, found the terrain and directions check out,
+    noted no factories or large towns to the south and south-west, and discounted window reflections because the weather was
+    good and the windows open.
+  origin: source_text
+  ref: doc-bb-1962-05-26-westfield-file-7930
+  pages: p. 29, p. 30
+  verification: verified
+- text: The message says both young women admitted to being terrified, that the group's ages and the event they were returning
+    from discount inebriation, that some exaggeration may be involved because a documentary film about UFOs had been shown
+    on local television that week (not established whether they saw it), and that no logical explanation of the sighting is
+    offered.
+  origin: source_text
+  ref: doc-bb-1962-05-26-westfield-file-7930
+  pages: p. 30, p. 31
+  verification: verified
+- text: On 22 October 1962 the Air Force's Deputy for Science and Components wrote to a witness that the files held insufficient
+    information on the sighting of 26 May 1962 and enclosed four AF Form 164 questionnaires, one for the witness and the others
+    for additional witnesses. The completed forms in the file are dated October 1962.
+  origin: source_text
+  ref: doc-bb-1962-05-26-westfield-file-7930
+  pages: p. 12
+  verification: verified
+- text: In one student's questionnaire the object is described as round and red hot like the sun, falling down from the sky
+    as if heading toward the earth, and after a few minutes appearing back in the sky about where it started; the form gives
+    the car's speed as 45-50 mph and the witness's opinion as 'I have no idea'. This account differs in places from the teletype
+    report, which says the object descended steadily behind trees.
+  origin: source_text
+  ref: doc-bb-1962-05-26-westfield-file-7930
+  pages: p. 2-9
+  verification: verified
+  as_written: have no idea
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 1, p. 23
+    verification: verified
+  shape:
+  - term: round
+    as_written: ROUND - SLIGHTLY OVAL
+    detail: Size of a half dollar at arm's length; the interviews say all four agreed on its large apparent size.
+    origin: source_text
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 23
+    verification: verified
+  light:
+  - color: red
+    as_written: BRIGHT RED
+    detail: The centre was lighter, described as yellowish to white; one witness spoke of sparks coming from top to bottom.
+    origin: source_text
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 23
+    verification: verified
+  motion:
+  - term: descending
+    as_written: SLOWLY DESCENDING
+    detail: From 30-45 degrees elevation at 220 degrees azimuth to 10 degrees at 210 degrees, where it went behind trees on
+      hills to the south; the car was driven about two miles, then back-tracked and kept the object at the same elevation
+      until it descended behind trees.
+    origin: source_text
+    ref: doc-bb-1962-05-26-westfield-file-7930
+    pages: p. 23, p. 30
+    verification: verified

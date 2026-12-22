@@ -2,9 +2,13 @@ id: bluebook-1962-04-04-wurtland-kentucky
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 60, April 1962 list, entry 8
+  document: doc-bb-1962-04-04-wurtland-file-7851
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 60, April 1962 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 267
     item: file 7851
@@ -13,50 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7851
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7851); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7851 Wurtland, Kentucky
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and three-page questionnaire).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for April 1962)
-    value: '1962-04-04'
-    precision: day
+    as_written: 4 April 1962, 8:50 P.M. Eastern (GMT 05/0150Z)
+    value: 1962-04-04T20:50-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 60, April 1962 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 1, p. 2
+    verification: verified
+    note: Time of day and zone from the questionnaire; the card's GMT entry 05/0150Z agrees.
+  duration:
+    as_written: 6 mins
+    value: 6 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: Wurtland, Kentucky
+  as_written: Wurtland, Ky.; outdoors, open countryside
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 60, April 1962 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1962-04-04-wurtland-file-7851
+  note: Street address blacked out. Looking toward the south-east at about 105 degrees; the object was in the constellation
+    Virgo near Gamma Virginis. Cited at p. 2, p. 3 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 1, p. 3
+    verification: verified
+    note: The questionnaire says one other person (named, private) also saw the object; his companion's telescope showed little.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 April 1962 at Wurtland, Kentucky, Blue Book file 7851.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 8:50 p.m. on 4 April 1962 a boy of 15 studying the constellation Virgo with a 117-power telescope near Wurtland,
+  Kentucky, saw one stationary orange-and-yellow object, about 2 by 7 degrees across, with fuzzy edges, haze around it and
+  a tail he thought pointed toward the sun. Its brightness varied between about magnitude -2.5 and the 5th or 6th; it appeared
+  to give off smoke, went behind a cloud and faded after about six minutes. A second person was with him. The Air Force card
+  lists the case as Unidentified while its typed comment says the sighting appears to be astronomical. Blue Book file 7851.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The principal witness is a minor and, with the companion, stays unnamed; the form's names are blacked out on the copy.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 60, April 1962 list, entry 8
-  verification: verified_ocr
+- text: 'Source on the card: Civilian; object viewed through a telescope on a night with many stars and no moon. Record card
+    conclusion: ''UNIDENTIFIED'' stamped under Other. The typed comments say the appearance is similar to a comet except that
+    the tail points toward the sun, that there is sufficient information for evaluation, that the sighting appears to be astronomical,
+    and that no threat to the security of the U.S. is indicated.'
+  origin: source_text
+  ref: doc-bb-1962-04-04-wurtland-file-7851
+  pages: p. 1
+  verification: verified
+  as_written: Sighting appears to be astronomical.
+- text: 'The witness''s opinion on the form: first nearly sure it was a comet; after studying it he noticed the tail was not
+    pointed away from the sun; there seemed to be smoke surrounding the object although the sky was clear; he said it was
+    not a plane because he had seen many plane exhausts at night and it was in one place much too long.'
+  origin: source_text
+  ref: doc-bb-1962-04-04-wurtland-file-7851
+  pages: p. 4
+  verification: verified
+- text: The witness was a boy of 15 with no job; the form was completed on 28 June 1962 and sent to the Chief of Staff, U.S.
+    Air Force, with a handwritten note asking the Air Force to write about the results of its investigation (partly illegible).
+  origin: source_text
+  ref: doc-bb-1962-04-04-wurtland-file-7851
+  pages: p. 4
+  verification: verified
+- text: The form says the sighting was not reported to any official before the questionnaire, and that it was the first time
+    the witness had seen an object like it.
+  origin: source_text
+  ref: doc-bb-1962-04-04-wurtland-file-7851
+  pages: p. 3
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: similar appearance as a comet
+    detail: Described as about 2 degrees wide and 7 degrees long, fuzzy and blurred at the edges, with something like haze
+      around it and a tail the witness thought pointed toward the sun; a small sketch is on the form.
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 3, p. 4
+    verification: verified
+  light:
+  - color: orange_yellow
+    as_written: Orange & Yellow
+    detail: Brightness fluctuated from about magnitude -2.5 to the 5th or 6th magnitude; brighter than the sky background
+      and, in the witness's words, as bright as a car headlight a block away.
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary
+    detail: The witness says the object appeared to stand still, changed brightness, gave off smoke, moved behind a cloud
+      (a cloud moved over it) and faded at the end of six minutes and was not seen again.
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound- None
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: about 2 degrees wide and 7 degrees long
+    value: about 2 x 7 degrees (angular)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-04-04-wurtland-file-7851
+    pages: p. 1, p. 3
+    verification: verified

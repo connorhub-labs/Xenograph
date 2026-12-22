@@ -2,9 +2,13 @@ id: bluebook-1962-06-21-indianapolis-indiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 64, June 1962 list, entry 20
+  document: doc-bb-1962-06-21-indianapolis-file-7957
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 64, June 1962 list, entry 20
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 271
     item: file 7957
@@ -13,50 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7957
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7957); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7957 Indianapolis, Indiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, memo for record, faint teletype message). Some figures cannot be read.
+category: aerial
 observed:
   start:
-    as_written: 21 (under the heading for June 1962)
-    value: '1962-06-21'
-    precision: day
+    as_written: about 4 AM; GMT 21/0900Z
+    value: 1962-06-21T04:00-05:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 64, June 1962 list, entry 20
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 1, p. 2
+    verification: verified
+    note: The memo for record says the time was verified at about 4 a.m.; the card's GMT entry reads 21/0900Z (faint); the
+      card's local entry is illegible and the message's time group is not legible. Eastern Standard time assumed.
+  duration:
+    as_written: 3 mins; 20 TO 30 SECONDS for the first object
+    value: 3-4 min total
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 1, p. 2
+    verification: verified
+    note: The card gives 3 mins; the memo gives about 3 or 4 minutes in all, the first object about 3 minutes (the message
+      says 20 to 30 seconds for it).
 location:
-  as_written: Indianapolis, Indiana
+  as_written: '[bearing illegible] DEG/42NM FROM INDIANAPOLIS VORTAC'
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 64, June 1962 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1962-06-21-indianapolis-file-7957
+  note: Observed from an plane in flight; the case is filed under Indianapolis. The bearing digits and part of the distance
+    are not legible. Cited at p. 4 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 2, p. 4
+    verification: verified
+    note: The pilot in command (a Lt Col) saw all three objects and the tail gunner saw the first; the co-pilot and navigator
+      saw none.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 21 June 1962 at Indianapolis, Indiana, Blue Book file
-  7957. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: 'At about 4 a.m. on 21 June 1962 the pilot in command of a B-52 at about 35,000 ft, some 42 nautical miles from the
+  Indianapolis VORTAC and heading 133 degrees, saw three white star-like points, each about the size and brightness of a first-magnitude
+  star: first one that descended toward the horizon and went behind cirrus over about 3 minutes, then two in trail 10 seconds
+  apart that moved on different paths and were held for about 3 minutes. The tail gunner saw the first object; the co-pilot
+  and navigator saw none. The Air Force card lists the case as Unidentified; the file has a reviewer''s list of unanswered
+  questions. Blue Book file 7957.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The message names the crew and the unit's officers; names are left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 64, June 1962 list, entry 20
-  verification: verified_ocr
-  as_written: Military
+- text: 'Record card: source Military, three objects, course descending; conclusion entered as Other ''Unidentified'' (the
+    Unknown box is also marked); comments: ''Unidentified. See case file.'''
+  origin: source_text
+  ref: doc-bb-1962-06-21-indianapolis-file-7957
+  pages: p. 1
+  verification: verified
+  as_written: Unidentified See case file.
+- text: 'Memo for record of 11 July 1962 after a call to the pilot: the sun was up and no stars were visible; the navigator
+    did not see the objects; the observer was sure it was not a meteor, said the motion was in the wrong direction for satellites,
+    and said the nearest comparison was a missile separation with bodies in trail, but without flame.'
+  origin: source_text
+  ref: doc-bb-1962-06-21-indianapolis-file-7957
+  pages: p. 2
+  verification: verified
+  as_written: the flame was absent
+- text: The message says the pilot was looking for stars for his navigator when he saw the first object through the overhead
+    window and checked other windows to rule out reflections; the unit's intelligence entry offers no estimate of the probable
+    identity of the objects. The plane was a B-52 of the 99th Bomb Wing from Westover AFB and the pilot had 17 years as a
+    military pilot, rated of excellent reliability.
+  origin: source_text
+  ref: doc-bb-1962-06-21-indianapolis-file-7957
+  pages: p. 4
+  verification: verified
+- text: 'A handwritten sheet in the file (by an unnamed reviewer, partly illegible) lists queries: contradictions about stars
+    being visible and the sun being up; the number of seconds between objects; whether all objects were equally bright; how
+    the motion compared with Echo or a meteor; whether the navigator saw the objects visually; whether they seemed to separate
+    from a general part of the sky; and the paths of each object.'
+  origin: source_text
+  ref: doc-bb-1962-06-21-indianapolis-file-7957
+  pages: p. 5
+  verification: verified
+features:
+  object_count:
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 1, p. 3
+    verification: verified
+    note: 'Three objects: one, then two, the second pair in trail.'
+  shape:
+  - term: point_light
+    as_written: LIKE STAR, SIZE AND BRILLIANCE OF FIRST MAGNITUDE STAR; PIN HEAD
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: WHITE
+    detail: First object about the brightness of a second-magnitude star in the memo; the later two were equal and dimmer;
+      no change in brightness at any time.
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: descending
+    as_written: STRAIGHT, DESCENDING TOWARDS HORIZON
+    detail: First object from about 60-75 degrees elevation to 10 degrees, then behind clouds; a second and third came in
+      trail from the 9:30 position along a horizontal path and were lost behind clouds at the 6 o'clock position; heading
+      of the plane 133 degrees.
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 2, p. 3
+    verification: verified
+  - term: formation
+    as_written: IN TRAIL FORMATION
+    detail: The pilot said he could see all three at once moving in opposite directions; the second two were 10 seconds apart.
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 4
+    verification: verified
+  sound: []
+  altitude:
+    as_written: 35,000 FT
+    value: plane altitude about 35,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-06-21-indianapolis-file-7957
+    pages: p. 3
+    verification: verified
+    note: Altitude of the observing B-52, not of the objects.
