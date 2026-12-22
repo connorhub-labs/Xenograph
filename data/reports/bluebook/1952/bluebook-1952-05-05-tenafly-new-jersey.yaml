@@ -2,9 +2,13 @@ id: bluebook-1952-05-05-tenafly-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 41, May 1952 list, entry 10
+  document: doc-bb-1952-05-05-tenafly-file-1183
+  pages: frames 1346-1353 (8 pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 41, May 1952 list, entry 10
+    note: Blue Book's case listing; the observer column names a private observer, and the entry is marked "CARDS MISSING".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 51
     item: file 1183
@@ -13,56 +17,130 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1183
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the film page images at frames 1346-1353.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1183 Tenafly, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; it holds only the observer's eight-page questionnaire (no Air Force card, evaluation or letter).
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for May 1952)
-    value: '1952-05-05'
-    precision: day
+    as_written: 5 May 1952, 10:45 P.M., Eastern, daylight saving time (certain)
+    value: 1952-05-05T22:45-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 41, May 1952 list, entry 10
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1346 (page 1)
+    verification: verified
+    note: The observer's own entry. Her last page says a young girl and her mother saw the same lights at 9:15 that night.
+  duration:
+    as_written: 4 to 5 minutes (fairly sure)
+    value: 4-5 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frames 1348, 1349
+    verification: verified
 location:
-  as_written: Tenafly, New Jersey
+  as_written: at a school in Tenafly, N.J.; observed from a car, then standing outside on open ground east of the school, edge of a town
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 41, May 1952 list, entry 10).
+  origin: source_text
+  ref: doc-bb-1952-05-05-tenafly-file-1183
+  note: Frames 1346 and 1348.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1352 (question 29)
+    verification: verified
+    note: The questionnaire is by one observer, who was alone. She adds that four teachers from a night school noticed the phenomenon, that a young girl and her mother saw the lights at 9:15 that night, and that friends saw other phenomena on 7 and 8 May; none of those accounts is in the file.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 May 1952 at Tenafly, New Jersey, Blue Book file 1183.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 7
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1349 (question 17), frame 1351
+    verification: verified
+    note: Written as "6 or 7"; the value is the upper figure. One object circled in an ellipse and five or six others moved in and out without going beyond it.
+  shape:
+  - term: oval
+    as_written: like a shortened oval basketball, not round
+    detail: The observer also describes translucent bodies and brilliant, sharp "dumbbell" lights that came from the first group, three pairs of them; she compares the size to a basketball.
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frames 1349, 1350, 1351
+    verification: verified
+  light:
+  - color: yellow
+    as_written: cream-yellowish light; "pale sunlight perhaps"; translucent
+    detail: The observer ticked that the object gave off a light and wrote that it looked translucent.
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1349
+    verification: verified
+  motion:
+  - term: loop_reported
+    as_written: moved in an ellipse, long way north to south, short way west to east and east to west
+    detail: One object flew the ellipse; the others moved in and out of it. It "melted away" while still flying the ellipse, after the accompanying ones had disappeared more quickly.
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frames 1349, 1351
+    verification: verified
+  - term: formation
+    as_written: 6 or 7 objects, one circling with 5 or 6 moving in and out
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1349
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1349
+    verification: verified
+  size:
+    as_written: 'about the size of a basketball (certain); height, distance and speed: "can''t even guess"'
+    value: apparent size of a basketball
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-05-05-tenafly-file-1183
+    pages: frame 1350
+    verification: verified
+    note: An apparent size; the observer gives no distance.
+details:
+- text: 'She noticed it when unusual lights flashed inside her car as she drove home at about 30 mph from an annual dinner (she writes that dinner was at 7, speeches until 10:30, no drinks); she stopped, got out and watched, looking west, wearing her glasses. Weather: moonlight, scattered clouds, dry, no wind, warm. The object moved behind and in front of an occasional cloud and disappeared gradually. She thinks all the phenomena she and her friends saw were near the moon.'
+  origin: source_text
+  ref: doc-bb-1952-05-05-tenafly-file-1183
+  pages: frames 1347, 1348, 1349, 1350, 1353
+  verification: verified
+- text: 'To the question what it was and what might have caused it she answers "not the faintest idea"; she says it was the first time she had seen such an object. She says she reported it to an official about 25 August (the year digit is faint). She compares it with the "Florida affair" in the news at the time, but says in her case the dumbbell balls of fire went south at great speed.'
+  as_written: not the faintest idea
+  origin: source_text
+  ref: doc-bb-1952-05-05-tenafly-file-1183
+  pages: frames 1347, 1352, 1353
+  verification: verified
+- text: 'The first page carries a faint handwritten word that reads "unidentified". No record card, intelligence report or evaluation is in the pages found, so the case listing''s evaluation (Unidentified; see the separate analysis record) is not confirmed from the file.'
+  as_written: unidentified
+  origin: source_text
+  ref: doc-bb-1952-05-05-tenafly-file-1183
+  pages: frame 1346
+  verification: verified
+summary: 'At 10:45 p.m. on 5 May 1952 a woman driving home from a dinner in Tenafly, New Jersey, saw unusual lights flash in her car, stopped beside a school and watched for 4 to 5 minutes six or seven cream-yellowish, translucent, basketball-sized oval bodies near the moon, one flying an ellipse while the others moved in and out of it, with brilliant "dumbbell" lights coming from the first group; they melted away gradually, silent, behind occasional clouds. The case file holds only her questionnaire, which says a mother and daughter saw dumbbell lights at 9:15 the same night and that she had no idea what it was.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer is a private person; her name, address and age, and the names and addresses of others in the questionnaire, are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 41, May 1952 list, entry 10
-  verification: verified_ocr
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 41, May 1952 list, entry 10
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
