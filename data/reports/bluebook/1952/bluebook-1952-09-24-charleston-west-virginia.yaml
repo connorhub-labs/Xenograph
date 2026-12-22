@@ -2,9 +2,13 @@ id: bluebook-1952-09-24-charleston-west-virginia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 22
+  document: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 74, September 1952 list, entry 22
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 83
     item: file 2124
@@ -13,50 +17,117 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2124
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2124 Charleston, West Virginia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the two pages of the Military Air Transport Service report).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for September 1952)
-    value: '1952-09-24'
-    precision: day
+    as_written: 24 September 1952, 1530 EST (GMT 2030 Z)
+    value: 1952-09-24T15:30-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 74, September 1952 list, entry 22
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 1, p. 2
+    verification: verified
+    note: The report's time line reads "1530E". The card gives local 24/1530 EST and GMT 24/2030 Z.
+  duration:
+    as_written: observed for a distance of 50 miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 2
+    verification: verified
+    note: The report gives a distance flown (about 50 miles at 190 knots indicated), not a time. The card leaves length of observation blank.
 location:
-  as_written: Charleston, West Virginia
+  as_written: 50 miles due south of Charleston, West Virginia
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 74, September 1952 list, entry 22).
+  origin: source_text
+  ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+  note: Seen from a B-29 flying on a track of 350 degrees toward Charleston at 19,000 ft indicated. The report says it began about 100 miles south of the city and ended about 50 miles south of it.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 2
+    verification: verified
+    note: The report says all crew members saw it but gives no number. A handwritten margin query ("how many?") is on the page. The names, number and home station of the plane were not in the report as forwarded.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 September 1952 at Charleston, West Virginia, Blue
-  Book file 2124. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    status: not_stated
+    as_written: Many
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 1
+    verification: verified
+    note: The card gives "Many". The report describes many particles and streaks passing the plane.
+  light:
+  - color: white
+    as_written: a bright, white light and no spectrum was observed at any time
+    detail: Bright, metallic-appearing particles; agreed by the crew to be streaks of bright white light.
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: flowed smoothly past the plane
+    detail: Pencil-point in width and from a tiny flash to a streak over three feet long, seen approaching from a considerable distance and passing 80 to 100 feet to the sides; scanners saw them in the slipstream and to the rear. Nothing was seen to hit wing edges, windshields, propellers or the plane's surface.
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: Indicated Altitude 19,000 feet
+    value: 19,000 ft (plane's indicated altitude)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+    pages: p. 2
+    verification: verified
+    note: This is the observing plane's altitude, not the altitude of the particles.
+details:
+- text: 'Plane data given: B-29, altimeter setting 30.26 inches, indicated airspeed 190 knots. Free-air temperature -10.0 C, corrected for altitude to -6.0 C; no clouds met, but cirrus was visible about 10 to 15 miles east and west of the flight path at an estimated 22,000 ft.'
+  origin: source_text
+  ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+  pages: p. 2
+  verification: verified
+- text: About an hour earlier (1430E) the same plane had flown the same path outbound from Charleston on a track of 170 degrees and the phenomenon was not observed.
+  origin: source_text
+  ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+  pages: p. 2
+  verification: verified
+- text: 'The report was received by Detachment 7, 4th Weather Group, Griffiss AFB, passed to Air Weather Service headquarters and then to Military Air Transport Service intelligence. The detachment commander and forecaster interviewed the pilot, the engineer and a tail-section crew member; the report says no satisfactory explanation or conclusion was reached. It says the pilot stated emphatically that the particles were not ice crystals and not like chaff dropped to disrupt radar.'
+  origin: source_text
+  ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+  pages: p. 2, p. 3
+  verification: verified
+- text: 'Air Weather Service (Directorate of Scientific Services) reviewed the report and, as the report puts it, could offer no explanation; it recommended the matter be brought to the attention of Project Blue Book. The report carries the approval signature of the Chief, Intelligence Division, Military Air Transport Service. A handwritten "Unk" is at the top right of the first page of the report; the record card has the "Unknown" conclusion box marked.'
+  as_written: Unk
+  origin: source_text
+  ref: doc-bb-1952-09-24-charleston-west-virginia-file-2124
+  pages: p. 1, p. 2, p. 3
+  verification: verified
+summary: 'At about 1530 on 24 September 1952 the crew of a B-29 flying north at 19,000 ft, about 100 miles south of Charleston, West Virginia, saw many bright, metallic-appearing particles, pencil-point wide and from a flash to a streak over three feet long, flow past the plane for about 50 miles, visible from every position on board and passing 80 to 100 ft to the sides. Nothing struck the plane; there was no turbulence and no contrail. The pilot said they were neither ice crystals nor chaff. Weather-service staff who interviewed the crew reached no explanation. The card marks the conclusion "Unknown".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The report names the reporting and approving officers; the crew are not named in it.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 74, September 1952 list, entry 22
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

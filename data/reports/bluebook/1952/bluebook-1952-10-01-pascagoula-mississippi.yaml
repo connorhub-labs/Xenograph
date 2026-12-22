@@ -2,9 +2,13 @@ id: bluebook-1952-10-01-pascagoula-mississippi
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 2
+  document: doc-bb-1952-10-01-pascagoula-file-2143
+  pages: p. 1-26
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 75, October 1952 list, entry 2
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 84
     item: file 2143
@@ -13,58 +17,142 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2143
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2143 Pascagoula, Mississippi
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (all 26 pages).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for October 1952)
-    value: '1952-10-01'
-    precision: day
+    as_written: 1 October 1952, about 1940 CST (GMT 0140 Z, 2 October)
+    value: 1952-10-01T19:40-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 75, October 1952 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 4, p. 13, p. 15
+    verification: verified
+    note: Card, questionnaire (7:40 pm, central standard) and report agree. One individual statement (p. 19) gives about 1930 to 2000 hours, driving at the time.
+  duration:
+    as_written: 22 min (card, report, questionnaires); two to three minutes (one individual statement)
+    status: conflicting
+    origin: source_text
+    precision: approx
+    candidates:
+    - value: 22 min
+      as_written: approximately twenty-two (22) minutes
+      origin: source_text
+      ref: doc-bb-1952-10-01-pascagoula-file-2143
+      pages: p. 1, p. 7, p. 13, p. 18, p. 22
+      verification: verified
+    - value: 2-3 min
+      as_written: approximately two (2) to three (3) minutes
+      origin: source_text
+      ref: doc-bb-1952-10-01-pascagoula-file-2143
+      pages: p. 19
+      verification: verified
+      note: The statement of a man who was driving, who was called to look at the object after it had changed to an oblong shape.
+    note: The report and the joint statement give 22 minutes; the file does not comment on the shorter figure.
 location:
-  as_written: Pascagoula, Mississippi
+  as_written: Pascagoula, Mississippi (observers also at Moss Point)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 75, October 1952 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1952-10-01-pascagoula-file-2143
+  note: The report gives a street address for the main observer (not recorded here). Seen outdoors in a residential part of town. The object was first seen west (the questionnaires say south-west) and was last seen to the north-east.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
-    precision: lower_bound
+    value: 4
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 75, October 1952 list, entry 2
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 13, p. 15, p. 16, p. 18
+    verification: verified
+    note: The card says 4 civilians. The report lists a housewife as the source and three witnesses (a second housewife and two men); a joint statement has three signatures and a fourth person gave an individual statement.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 October 1952 at Pascagoula, Mississippi, Blue Book
-  file 2143. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 14, p. 7, p. 23
+    verification: verified
+  shape:
+  - term: round
+    as_written: round, milky-white object ... changing to an oblong shape
+    detail: The report says the object was round, then oblong. The joint statement calls it "powder-puff-shaped"; the individual statement says it was small and oblong when pointed out to the driver, who was told it had been circular. The card gives the size as that of a basketball at arm's length; the report says somewhat larger than a standard basketball held at arm's length (an apparent size). Both questionnaires circle basketball as the closest actual size.
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 13, p. 14, p. 18, p. 19
+    verification: verified
+  light:
+  - color: white
+    as_written: milky-white (card, report, joint statement); dazzling white / extremely white (questionnaires)
+    detail: The questionnaires say the object gave off a white light, was solid, changed in size and brightness, did not change colour and did not flicker. One individual statement describes it as grayish-smoke in colour.
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 7, p. 13, p. 18, p. 19, p. 23
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: remained at stationary position for 5-10 minutes
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 13, p. 18
+    verification: verified
+  - term: fast_steady
+    as_written: moved across sky in smooth circular path at "extremely fast" speed
+    detail: West-southwest (card) to north-east; changed from circular to oblong while moving; faded from sight gradually. The questionnaires say it passed in front of stars and planets, did not change direction or speed, and did not blend with the background. No speed figure was given; one answer on speed, distance and height is not legible, and another says "very high".
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 1, p. 7, p. 8, p. 13, p. 14, p. 15, p. 18
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound none / no sound
+    detail: The object made no sound; a loud blast heard just before (see details) is reported separately by the observers.
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 7, p. 14, p. 19, p. 23
+    verification: verified
+  altitude:
+    as_written: very high
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-01-pascagoula-file-2143
+    pages: p. 15, p. 18
+    verification: verified
+    note: No figure was given; the joint statement says altitude and distance were not known but believed very high.
+details:
+- text: The observers say they were drawn outdoors by a loud blast or explosion at about 1940 while at or just after a meal. One questionnaire says the explosion was later determined to have been at a county fair; the second says the same. The wing intelligence officer's comments in the report say the "loud blast" was caused by a human-cannonball act at a local county fair. These comments concern the blast, not the object, and the report does not say what the object was ("Activity or condition which might account for sighting - Unknown").
+  origin: source_text
+  ref: doc-bb-1952-10-01-pascagoula-file-2143
+  pages: p. 5, p. 14, p. 16, p. 21
+  verification: verified
+- text: 'The report (IR-73-52, date of information 1 October, date of report 11 October, evaluation entry that reads F-2 on the copy) says the observer was not contacted until 3 October, "the excessive time lapse" being the reporting agency''s. It rates the observer as well above average in intelligence, serious and cooperative; one witness as taking the sighting rather lightly. No physical evidence, no interception, air traffic unknown. A winds-aloft note enclosed with it is headed 1 October 1951 (the year as typed) and gives a 60-knot west-south-west flow at about 45,800 ft from a low over Hudson Bay.'
+  origin: source_text
+  ref: doc-bb-1952-10-01-pascagoula-file-2143
+  pages: p. 13, p. 15, p. 16, p. 17
+  verification: verified
+- text: 'Weather in the questionnaires: clear sky, slight breeze, dry, cool. A first respondent adds that the whole visible sky was crystal clear with no cloud and that the object and the moon were the two brightest things in the sky; another handwritten comment (page 8, not tied to a respondent) says the writer does not think it was a cloud as some people have said, because at its altitude and speed it would have broken up. Opinions asked for by the questionnaire (p. 10, p. 26) are the witnesses'' own: the first respondent says he does not know what it was but had never seen anything like it; the second says she does not think it was anything the United States or anyone on this planet has.'
+  origin: source_text
+  ref: doc-bb-1952-10-01-pascagoula-file-2143
+  pages: p. 2, p. 6, p. 10, p. 11, p. 22, p. 26
+  verification: verified
+- text: The record card has the "Unknown" conclusion box marked. The Air Technical Intelligence Center letters of 27 October 1952 are form letters sending each resident a questionnaire; a handwritten note on one says the copy was received in error by another person and "cannot locate".
+  origin: source_text
+  ref: doc-bb-1952-10-01-pascagoula-file-2143
+  pages: p. 1, p. 3, p. 12
+  verification: verified
+summary: 'At about 1940 on 1 October 1952 four residents of Pascagoula, Mississippi, drawn outside by a loud blast, saw one milky-white round object west or south-west of them, apparently somewhat larger than a basketball at arm''s length, stationary for 5 to 10 minutes. It then moved in a smooth curved path, changing to an oblong shape, at "extremely fast" speed, and faded gradually to the north-east after about 22 minutes. There was no sound, trail or exhaust from it, and the sky was clear. The Air Force report attributes the blast to a county-fair act and gives no explanation for the object; the card marks the conclusion "Unknown".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The report, statements and questionnaires name the observers and give addresses and a workplace; none of this is recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 2
-  verification: verified_ocr
-  as_written: Multiple
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

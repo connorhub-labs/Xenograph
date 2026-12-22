@@ -2,57 +2,157 @@ id: bluebook-1952-10-01-shaw-afb-s-c
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 1
+  document: doc-bb-1952-10-01-shaw-afb-file-2142
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 75, October 1952 list, entry 1
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 84
     item: file 2142
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+      margin by a model; the file's place between the Denver and Pascagoula files on the roll agrees with it.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2142
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy.
+  - ref: doc-patrickgross-2015-bluebook-unknowns-list
+    item: 2142 Shaw AFB, S. C.
+    note: Listed among the cases Blue Book left unexplained (cross-check).
+    verification: secondary_only
+  note: Case file read on the page images (all seven pages).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for October 1952)
-    value: '1952-10-01'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 75, October 1952 list, entry 1
-    verification: verified_ocr
+    as_written: 1 October 1952, 1657 EST (card) / 1857 EST (worksheet); GMT 2357 Z
+    status: conflicting
+    origin: source_text
+    precision: approx_quarter_hour
+    candidates:
+    - value: 1952-10-01T16:57-05:00
+      as_written: Local 01/1657 EST
+      origin: source_text
+      ref: doc-bb-1952-10-01-shaw-afb-file-2142
+      pages: p. 1, p. 2
+      verification: verified
+      note: Record card; the report letter reads "1.57 hours" with a digit that is not clear on the scan. The card's GMT line (2357 Z) does not fit 1657 EST, which would be 2157 Z.
+    - value: 1952-10-01T18:57-05:00
+      as_written: Local 1857 EST, Zebra 2357
+      origin: source_text
+      ref: doc-bb-1952-10-01-shaw-afb-file-2142
+      pages: p. 5
+      verification: verified
+      note: Worksheet. A handwritten "2357 Z" is also on the report letter, and 1857 EST is 2357 Z. The letter says visual contact lasted until about 1920 EST, which gives the card's 23 minutes only from 1857.
+    note: The file does not say which local time was intended. The worksheet marks the sighting as at night; the report says the weather was clear with a full moon.
+  duration:
+    as_written: 23 min (card); 25 minutes (worksheet); 1657-1920 (letter)
+    status: conflicting
+    origin: source_text
+    precision: approx
+    candidates:
+    - value: 23 min
+      as_written: 23 min
+      origin: source_text
+      ref: doc-bb-1952-10-01-shaw-afb-file-2142
+      pages: p. 1
+      verification: verified
+    - value: 25 min
+      as_written: 25 minutes
+      origin: source_text
+      ref: doc-bb-1952-10-01-shaw-afb-file-2142
+      pages: p. 5
+      verification: verified
+      note: Handwritten beside the "over 10 minutes" box on the worksheet.
+    note: The letter gives a start and an end time (the start is unclear, see the start field).
 location:
-  as_written: Shaw AFB, S.C.
+  as_written: Shaw AFB, S.C. (airborne at 34 degrees 08 minutes N, 80 degrees 34 minutes W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 75, October 1952 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1952-10-01-shaw-afb-file-2142
+  note: The sighting plane was on a heading of 060 degrees at that position, which the report gives as its position at the start. The card and listing give the base.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 3
+    verification: verified
+    note: The report says there were no known witnesses or other observers.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 October 1952 at Shaw AFB, S.C., Blue Book file 2142.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular in shape, and comparative size approximately one (1) inch in diameter
+    detail: Apparent size (comparative, held against the sky), not a measured one. The report says no discernible aerodynamic features, trail, exhaust or sound.
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 2
+    verification: verified
+  light:
+  - color: white
+    as_written: A brilliant white light, three times as intense as the stars, of sharp contrast, brilliance not diminishing toward edges, with no halo or radiation
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 2, p. 5
+    verification: verified
+  - behavior: steady
+    as_written: Steady, brilliant white
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 5
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: Horizontal flight, vertical flight, still flight, gentle turns, abrupt turn and dive
+    detail: 'The object appeared left of the nose of the sighting plane at an unknown distance, passed in front of the nose at the 2 o''clock position, came to what looked like a complete stop, then resumed in the opposite direction passing in front of the plane and stopping at the 10 o''clock position. It stayed slightly below the plane''s altitude throughout. Speed was undetermined but "considerably greater" than the sighting plane''s. The worksheet marks a normal change of direction.'
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No discernible ... sound
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: slightly below altitude of sighting aircraft (22,000 ft MSL at first, 16,000 ft MSL at the end)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-10-01-shaw-afb-file-2142
+    pages: p. 2
+    verification: verified
+    note: The altitudes are the observing plane's (an RF-80 at 270 mph indicated, then 370 mph indicated). The object's altitude is given only relative to the plane.
+details:
+- text: 'The sighting plane lost contact with the object while manoeuvring to avoid another plane. The pilot cut across the object''s path and raised power to 100 percent but could not close on it (report item h; worksheet: interception attempted, no planes scrambled). He also tried to alert a ground radar unit and was unsuccessful; the worksheet''s ground-radar question has "No" ticked and also a tick at "By Three Sets", so that copy is ambiguous. The report describes the pilot as a rated pilot with about four years and 1,100 hours, a Korean War combat veteran, additionally the assistant squadron intelligence officer, "a highly qualified reconnaissance pilot and a sober and reliable officer"; he is not named here.'
+  origin: source_text
+  ref: doc-bb-1952-10-01-shaw-afb-file-2142
+  pages: p. 3, p. 5
+  verification: verified
+- text: 'Weather: the base forecaster''s certified extract for 1900 local gives clear sky, visibility 8 statute miles; the report says clear with a full moon. The worksheet says no astronomical activity was noted, no balloons were released in the area (a scheduled-release interval of about 3 hours 57 minutes is written in), a lighted balloon entry for Shaw AFB with a question mark for type, evaluation of source "Excellent", details of report "Poor", final evaluation "Unknown". The record card marks the conclusion "Unknown" and bears an archive stamp asking for return to Maxwell AFB.'
+  origin: source_text
+  ref: doc-bb-1952-10-01-shaw-afb-file-2142
+  pages: p. 1, p. 3, p. 4, p. 5, p. 6, p. 7
+  verification: verified
+summary: 'On the evening of 1 October 1952 a pilot flying an RF-80 north-east at 22,000 ft near Shaw AFB, South Carolina, saw one brilliant white light, about three times as intense as the stars and an apparent inch across, for about 23 minutes. It passed in front of the nose, stopped, reversed, stopped again and made gentle and abrupt turns, a dive and vertical and horizontal flight, staying slightly below the plane. He could not close on it at full power and failed to reach ground radar. The time of day is given as 1657 on the card and 1857 on the worksheet. The report calls him a reliable officer; the card marks the conclusion "Unknown".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The report names the pilot and the forecaster; neither is recorded here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 75, October 1952 list, entry 1
-  verification: verified_ocr
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
