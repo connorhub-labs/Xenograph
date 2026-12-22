@@ -2,9 +2,13 @@ id: bluebook-1952-09-09-rabat-french-morocco
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 3
+  document: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+  pages: scans n0-n7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 73, September 1952 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 82
     item: file 2062
@@ -13,50 +17,127 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2062
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number, roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2062 Rabat, French Morocco
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype in two copies, Air Intelligence Information Report parts
+    I and II and two sketch pages). Parts of the report are dark and some lines could not be read.
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for September 1952)
-    value: '1952-09-09'
-    precision: day
+    as_written: 9 Sep 52; between 2100 and 2110Z (report); GMT 2100 (card)
+    value: 1952-09-09T21:00Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 73, September 1952 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n0, n2, n5
+    verification: verified
+    note: Given in Greenwich time. The teletype's second time reads like 2140 (the figures are blurred); the report part II
+      reads 2110Z. Local Moroccan time is not stated.
+  duration:
+    as_written: 5 seconds
+    value: 5 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n0, n2, n5
+    verification: verified
 location:
   as_written: Rabat, French Morocco
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 73, September 1952 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+  note: Seen from the source's residence in Rabat (scan n5); the teletype and report give the coordinates of Rabat as 34 deg
+    02 min N, 06 deg 52 min W (partly read).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: the source
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n2, n5
+    verification: verified
+    note: One civilian employee of the Air Force at Headquarters, 5th Air Division, interviewed at 0830 on 10 September 1952.
+      Name blacked out on the report; the teletype spells it out and it is not recorded here.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 September 1952 at Rabat, French Morocco, Blue Book
-  file 2062. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Between about 2100 and 2110 Greenwich time on 9 September 1952 a civilian Air Force employee at his home in Rabat,
+  French Morocco, saw for about five seconds a soundless disc-shaped object heading north-west and turning west to south-west.
+  It showed eight evenly spaced white lights in an unbroken line, looking as if seen through mist; its speed was judged at
+  twice that of a T-33 jet trainer. French civil air control reported no aircraft in the area. The record card has Unknown
+  ticked.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The source is blacked out on the report; his name and address are not recorded.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  extractor: claude-sonnet-5-5@2026-12-22
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 73, September 1952 list, entry 3
-  verification: verified_ocr
+- text: French civil air control reported no known air activity in the area; weather 3/8 alto cumulus to 9,000 ft, surface
+    wind south-south-east 2 to 5 knots, visibility very good to 20 km. The source had 3.5 years of auxiliary work on naval
+    aircraft (directing aircraft to parking areas on a carrier).
+  origin: source_text
+  ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+  pages: scans n2, n4
+  verification: verified
+- text: The report, dated 10 September 1952, was prepared by a first lieutenant of the 5th Air Division Directorate of Intelligence;
+    its evaluation line reads F-6 and it encloses two illustrations (a sketch of the lights and a map of the area, with the
+    position of the observer, first sighting and line of flight). The sketches are dark and could be read only in outline.
+  origin: source_text
+  ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+  pages: scans n4, n6, n7
+  verification: verified
+- text: The record card has the Unknown box ticked; its summary reads "Disc shaped."; the conclusion boxes are faint. No worksheet
+    or evaluation sheet was found in the scan.
+  as_written: Disc shaped.
+  origin: source_text
+  ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+  pages: scan n0
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n0, n2, n5
+    verification: verified
+    note: One disc-shaped object carrying eight lights.
+  shape:
+  - term: disc
+    as_written: DISC-SHAPED SOUNDLESS AERIAL OBJ
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n0, n2, n5
+    verification: verified
+  light:
+  - color: white
+    as_written: FORMATION OF 8 WHITE LIGHTS EVENLY SPACED
+    detail: The lights appeared as lights in fog or enveloped in mist or fog, with no break in formation during the sighting.
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n2, n5
+    verification: verified
+  motion:
+  - term: transit
+    as_written: HEADING NORTHWEST TURNING WEST TO SOUTHWEST
+    detail: Speed estimated at twice the apparent speed of a T-33; altitude undeterminable.
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n2, n5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: SOUNDLESS
+    origin: source_text
+    ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    pages: scans n2, n5
+    verification: verified
