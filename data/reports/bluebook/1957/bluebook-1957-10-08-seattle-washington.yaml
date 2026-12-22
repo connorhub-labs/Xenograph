@@ -2,9 +2,13 @@ id: bluebook-1957-10-08-seattle-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 159, October 1957 list, entry 17
+  document: doc-bb-1957-10-08-seattle-file-5003
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 159, October 1957 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 173
     item: file 5003
@@ -13,51 +17,153 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-29
     item: file 5003
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy
+      of the file. File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5003 Seattle, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record). Replaces the index-only note.
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for October 1957)
-    value: '1957-10-08'
-    precision: day
+    as_written: 08/1717Z Oct 1957 (day, bright daylight)
+    value: 1957-10-08T17:17Z
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 173
-    verification: verified_ocr
-    note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 1, p. 3
+    verification: verified
+    note: A handwritten calculation on p. 8 gives 1717 minus 8 hours = 0917 local; that is Pacific standard time.
+  duration:
+    as_written: 25 to 30 seconds
+    value: 25-30 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 1, p. 3, p. 8
+    verification: verified
 location:
-  as_written: Seattle, Washington
+  as_written: Seattle, Washington (about 45 miles north-west of Seattle, per the Air Technical Intelligence Center request;
+    observers at a Nike battery at Fort Ward)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 159, October 1957 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1957-10-08-seattle-file-5003
+  note: The card says Seattle; the later request says the incident was about 45 miles north-west of the city. Both are the
+    file's wording; the file does not reconcile them.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two observers named in the first message; one interviewed (a second not interviewed); handwritten note '1
+      Witness' on p. 2
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 2, p. 3, p. 7
+    verification: verified
+    note: Two Nike battery non-commissioned officers are named in the message; the follow-up says one was not interviewed
+      because he was at a service school. A handwritten note reads '1 Witness'.
+    candidates:
+    - value: 2
+      origin: source_text
+      ref: doc-bb-1957-10-08-seattle-file-5003
+      pages: p. 3
+      verification: verified
+    - value: 1
+      origin: source_text
+      ref: doc-bb-1957-10-08-seattle-file-5003
+      pages: p. 2
+      verification: verified
+      note: handwritten note
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 8 October 1957 at Seattle, Washington, Blue Book file
-  5003. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At about 9:17 a.m. (1717Z) on 8 October 1957, in bright daylight and excellent visibility, two non-commissioned officers
+  of a Nike missile battery near Seattle saw two flat-white round objects, about dime size at arm's length, flying in line
+  astern below and behind a commercial airliner for 25-30 seconds. They looked like two white parachutes, followed an irregular
+  course with frequent banking, and faded out like a plane going away to the north-west. The battery commander called the
+  cause open to conjecture; the later follow-up and reviewers' notes raise a balloon.
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 159, October 1957 list, entry 17
-  verification: verified_ocr
-  as_written: Military
+- text: To the observers the objects looked at first like two white parachutes below and behind a commercial airliner on approach
+    to Seattle-Tacoma airport.
+  origin: source_text
+  ref: doc-bb-1957-10-08-seattle-file-5003
+  pages: p. 3, p. 7
+  verification: verified
+- text: The battery's commanding officer (a captain, acting in role) wrote that the observers' reliability together with the
+    clear visibility indicated that the objects were observed, and that the probable cause 'opens itself only to conjecture'
+    with no logical explanation based on the facts at hand.
+  origin: source_text
+  ref: doc-bb-1957-10-08-seattle-file-5003
+  pages: p. 4, p. 5
+  verification: verified
+- text: The Air Technical Intelligence Center asked on 10 October for a limited follow-up inquiry; the detachment answered
+    on 21 October that one observer had been interviewed by telephone (flying grounded by weather). Its NCOIC wrote 'possible
+    balloon'. A handwritten note says no civil or military plane reported anything unusual.
+  origin: source_text
+  ref: doc-bb-1957-10-08-seattle-file-5003
+  pages: p. 6, p. 7, p. 8
+  verification: verified
+- text: Winds aloft at 6,000 ft from 130 degrees at 14 kt (follow-up) or 120 degrees at 25 kt (first message); weather balloons
+    were released at Seattle-Tacoma at 0600, 1200 and 1800Z on 7 October and 1200Z on 8 October.
+  origin: source_text
+  ref: doc-bb-1957-10-08-seattle-file-5003
+  pages: p. 4, p. 8
+  verification: verified
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 1, p. 6, p. 8
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular, about the size of a dime at arm's length (card; follow-up) or half a US penny (first message)
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 1, p. 2, p. 7
+    verification: verified
+  light:
+  - color: white
+    as_written: flat white; clear colour, outline, circular shape
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: formation
+    as_written: two objects in line astern at all times, below and to the rear of an airliner moving north-west to south-east
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 1, p. 2, p. 8
+    verification: verified
+  - term: erratic
+    as_written: irregular path with frequent banks, appeared from the north-west, banked to the south-west, flew a short crossing
+      course and banked away to the north-west
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: disappeared in a bank, 'as an airplane fading from sight on going away'
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 3, p. 8
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: none stated
+    origin: source_text
+    ref: doc-bb-1957-10-08-seattle-file-5003
+    pages: p. 2
+    verification: verified

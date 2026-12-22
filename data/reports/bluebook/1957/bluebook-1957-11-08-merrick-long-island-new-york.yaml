@@ -2,9 +2,13 @@ id: bluebook-1957-11-08-merrick-long-island-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 167, November 1957 list, entry 38
+  document: doc-bb-1957-11-08-merrick-file-5254
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 167, November 1957 list, entry 38
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 179
     item: file 5254
@@ -13,39 +17,56 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-30
     item: file 5254
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy
+      of the file. File number read in NARA's margin and confirmed by counting case entries between two numbered cases in
+      the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 5254 Merrick, Long Island, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record). Replaces the index-only note.
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for November 1957)
-    value: '1957-11-08'
-    precision: day
+    as_written: 08/1510Z Nov 57, day (handwritten 1510-5 = 1010)
+    value: 1957-11-08T10:10-05:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 167, November 1957 list, entry 38
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 1, p. 4
+    verification: verified
+    note: Handwritten conversion 1010 Eastern standard time; the interviewer calls it 'a heavily dusk day'.
+  duration:
+    as_written: instantaneous
+    value: instantaneous
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 2, p. 4
+    verification: verified
+    note: A reviewer's note asks how long the light was seen.
 location:
-  as_written: Merrick, Long Island, New York
+  as_written: Merrick, Long Island, New York (in the living room of the observer's home)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 167, November 1957 list, entry 38).
+  origin: source_text
+  ref: doc-bb-1957-11-08-merrick-file-5254
+  note: House address blacked out and not kept.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 2, p. 4
+    verification: verified
+    note: One woman in her living room; she said a neighbour was with her. Name blacked out.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 November 1957 at Merrick, Long Island, New York, Blue
-  Book file 5254. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 10:10 a.m. (1510Z) on 8 November 1957 a woman in her living room at Merrick, Long Island, saw and heard,
+  through shut windows, an instantaneous blue flash that she described as a bluish bar about three and a half feet long, with
+  a swishing noise, passing in at the back window and out of the front. No bulb was out and no window was broken. The Air
+  Defense interviewer suggested a photo flash lamp; the project record card nevertheless reads Unknown / Unidentified.
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -53,10 +74,61 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 167, November 1957 list, entry 38
-  verification: verified_ocr
+- text: The interviewing sergeant reports the woman first thought it was the lights (a bad socket), but no bulb was burned
+    out and the lights stayed on; no window was broken; she said she had not been drinking and a neighbour was with her.
+  origin: source_text
+  ref: doc-bb-1957-11-08-merrick-file-5254
+  pages: p. 5
+  verification: verified
+- text: He suggested a photo flash lamp in a neighbouring house or outdoors on a heavily dusk day; a reviewer's handwritten
+    note concurs ('a flash lamp will look very bright on a heavily dusky day') and marks the file 'Other (Prob Photo Flash)'.
+  origin: source_text
+  ref: doc-bb-1957-11-08-merrick-file-5254
+  pages: p. 5
+  verification: verified
+- text: 'Weather from Mitchel Air Force Base at 1500Z: 2,000 ft scattered, 7,000 ft broken, 7 miles, cloud 6/8.'
+  origin: source_text
+  ref: doc-bb-1957-11-08-merrick-file-5254
+  pages: p. 4, p. 5
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 2, p. 4
+    verification: verified
+  shape:
+  - term: elongated_cylinder
+    as_written: a long bar, 3 1/2 feet long, bluish
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: blue
+    behavior: flashing
+    as_written: blue flash; 'instantaneous blue flash'
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 1, p. 4
+    verification: verified
+  motion:
+  - term: transit
+    as_written: seen 'in the back window and out of the front window' (windows shut), instantaneous; no elevation, azimuth
+      or flight path given
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 4
+    verification: verified
+  sound:
+  - term: other
+    as_written: a swishing noise
+    origin: source_text
+    ref: doc-bb-1957-11-08-merrick-file-5254
+    pages: p. 1, p. 3
+    verification: verified

@@ -2,9 +2,13 @@ id: bluebook-1957-07-27-longmont-colorado
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 154, July 1957 list, entry 20
+  document: doc-bb-1957-07-27-longmont-file-4841
+  pages: p. 1-19
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 154, July 1957 list, entry 20
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 168
     item: file 4841
@@ -13,39 +17,84 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-28
     item: file 4841
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy
+      of the file. File number read in NARA's margin and confirmed by counting case entries between two numbered cases in
+      the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4841 Longmont, Colorado
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (see the document record). Replaces the index-only note.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for July 1957)
-    value: '1957-07-27'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 154, July 1957 list, entry 20
-    verification: verified_ocr
+    as_written: 27 or 29 Jul 57, sun just rising
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 1, p. 2, p. 12
+    verification: verified
+    note: 'The record card and the witness''s letter say 27 or 29 July; the questionnaire gives 29 July. Time of day: early
+      morning, sun just risen (card; letter). The questionnaire time line is written 4:17 [sic] a.m., Mountain standard time,
+      and cannot be reconciled with sunrise.'
+    candidates:
+    - value: '1957-07-27'
+      origin: source_text
+      ref: doc-bb-1957-07-27-longmont-file-4841
+      pages: p. 1, p. 12
+      verification: verified
+      note: 'Card: ''27 or 29 Jul 57''; letter: ''either the 27th or the 29th''.'
+    - value: '1957-07-29'
+      origin: source_text
+      ref: doc-bb-1957-07-27-longmont-file-4841
+      pages: p. 2
+      verification: verified
+      note: Questionnaire question 1, written by the witness in 1960.
+  duration:
+    as_written: 10 Minutes (card, letter); 20 minutes (questionnaire)
+    value: 10-20 min
+    precision: range
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 1, p. 2, p. 12
+    verification: verified
+    note: 'Card and letter: about ten minutes. Questionnaire q. 5: 20 minutes, ''fairly certain''.'
+    candidates:
+    - value: 10 min
+      origin: source_text
+      ref: doc-bb-1957-07-27-longmont-file-4841
+      pages: p. 1, p. 12
+      verification: verified
+    - value: 20 min
+      origin: source_text
+      ref: doc-bb-1957-07-27-longmont-file-4841
+      pages: p. 2
+      verification: verified
 location:
-  as_written: Longmont, Colorado
+  as_written: Longmont, Colorado (about six miles west of the town, in a hay field at the witness's ranch)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 154, July 1957 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1957-07-27-longmont-file-4841
+  note: The witness names the place as his ranch, about six miles west of Longmont. Street address blacked out and not kept.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 1, p. 12
+    verification: verified
+    note: A man of about 33 who worked on a dairy farm (questionnaire, p. 10); he was alone and says he never reported it
+      to an official until the 1964 letter (p. 9).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 July 1957 at Longmont, Colorado, Blue Book file 4841.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Early on a morning in late July 1957 (27 or 29 July; the file gives both) a dairyman raking hay on his ranch about
+  six miles west of Longmont saw, by his later account, one disc-like object come in high from the south-south-east and stop
+  in mid-air about half a mile away, rocking slowly for roughly ten minutes. He described a shiny surface with a honeycomb
+  pattern on top and a darker scalloped band, then rose several hundred feet, tilted and left to the south-south-west at high
+  speed. He says he reported it to no one until a 1964 letter to an astronomer; the Air Force card and questionnaire date
+  from 1960 and later. A second sighting about two weeks later is mentioned in the letter only.
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -53,10 +102,106 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 154, July 1957 list, entry 20
-  verification: verified_ocr
+- text: The witness first reported the sighting in a letter of 14 October 1964 to an astronomer at Northwestern University
+    who had asked him about it; the case card says the letter was sent in 1965 and that the report came after an eight-year
+    delay.
+  origin: source_text
+  ref: doc-bb-1957-07-27-longmont-file-4841
+  pages: p. 1, p. 12
+  verification: verified
+- text: The witness reports a second, shorter sighting about two weeks later, leaving in the same south-south-west direction.
+  origin: source_text
+  ref: doc-bb-1957-07-27-longmont-file-4841
+  pages: p. 13
+  verification: verified
+- text: In the questionnaire he wrote 'I don't know' to the question what he thought it was; in the letter he says he is sure
+    it was of a manufactured nature and not natural, and that he assumed it was piloted by the Air Force. He saw no figures
+    and no trails or smoke.
+  origin: source_text
+  ref: doc-bb-1957-07-27-longmont-file-4841
+  pages: p. 9, p. 12
+  verification: verified
+- text: 'Weather given on the questionnaire: clear sky, slight breeze, dry, cool for summer; sun to the right of the witness.'
+  origin: source_text
+  ref: doc-bb-1957-07-27-longmont-file-4841
+  pages: p. 2, p. 9
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 1, p. 12
+    verification: verified
+  shape:
+  - term: lens
+    as_written: oval object like a solid silver dollar; top with hexagonal honeycomb cells, scalloped band at the middle,
+      three or four kidney-shaped darker marks underneath
+    detail: Described in the 1964 letter and drawn in six sketches (pp. 14-19). Size estimated 150-200 ft across and one-fifth
+      as thick, at about half a mile (letter); the questionnaire gives a size figure that cannot be read and a distance of
+      about two miles.
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 4, p. 13, pp. 14-19
+    verification: verified
+  light:
+  - color: silver
+    as_written: very shiny material ... like blue glacier ice; colour 'from electric arc to glass'
+    detail: Brighter than the sky; the witness compared it to an electric arc while welding.
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 3, p. 4, p. 13
+    verification: verified
+  - behavior: pulsing
+    as_written: 'flicker, throb or pulsate: yes; change brightness: yes'
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: came in high from the south-south-east, thought at first a meteor
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 12
+    verification: verified
+  - term: stationary
+    as_written: stopped abruptly in mid-air, rocking like a falling leaf, about ten minutes
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 12
+    verification: verified
+  - term: tilting_reported
+    as_written: tilted, rose vertically several hundred feet
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 13
+    verification: verified
+  - term: rapid_departure
+    as_written: 'accelerated ''at a tremendous rate'' in an arc to the south-south-west; sketch note: 120 degrees covered
+      in about 4 seconds'
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 8, p. 13
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: none
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 4, p. 12
+    verification: verified
+  altitude:
+    as_written: 400 feet above my position, perhaps less
+    value: about 400 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-07-27-longmont-file-4841
+    pages: p. 13
+    verification: verified
+    note: Letter. The questionnaire gives a distance of about two miles; the two accounts differ.
