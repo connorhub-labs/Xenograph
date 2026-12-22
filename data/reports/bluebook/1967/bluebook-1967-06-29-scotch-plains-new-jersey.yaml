@@ -2,9 +2,13 @@ id: bluebook-1967-06-29-scotch-plains-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 69, June 1967 list, entry 12
+  document: doc-bb-1967-06-29-scotch-plains-file-11831
+  pages: frames 1-8 (record card, review page, letters, investigating officer's report)
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 69, June 1967 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 428
     item: file 11831
@@ -13,50 +17,131 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-73
     item: file 11831
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this roll (frames 0383-0390), read on the page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11831 Scotch Plain, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images. The record card is a faint copy and parts of it cannot be read.
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for June 1967)
-    value: '1967-06-29'
-    precision: day
+    as_written: 0530Z 29 Jun 67 (record card and message); "about 0130 hours" in the Air Force letter to the Newark tower
+    value: 1967-06-29T01:30:00-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 69, June 1967 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frames 1, 3, 5
+    verification: verified
+    note: 0530Z is 0130 Eastern daylight time, so the card and the letter agree.
+  duration:
+    as_written: visible 8-10 minutes (message); card gives a figure that is only partly legible
+    value: 8-10 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frame 5
+    verification: verified
 location:
-  as_written: Scotch Plains, New Jersey
+  as_written: Scotch Plains, New Jersey ("just off Route 22")
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 69, June 1967 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1967-06-29-scotch-plains-file-11831
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frames 1, 6, 7
+    note: The investigating officer's report says "many witnesses" and "many corroborating witnesses"; the figure on the
+      record card cannot be read. A later review page refers to more than one witness who could not be traced.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 June 1967 at Scotch Plains, New Jersey, Blue Book
-  file 11831. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frames 1, 4
+    verification: verified
+  shape:
+  - term: cone
+    as_written: cone-shaped at first from a distance, later at about 100 feet oyster-shaped
+    detail: Described as at least 200 feet wide, and (as typed) 25-30 inches thick; the investigating officer's report notes
+      the observer's colour could not be told at night.
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frame 4
+    verification: verified
+  light:
+  - color: red
+    as_written: one huge red light at each end, and a similar red light on the bottom
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frames 1, 3, 4
+    verification: verified
+  - color: blue
+    as_written: at close range a row of blue lights
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frames 1, 3
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: could hover or move at rapid speeds in any direction; instantaneous direction changes; forward, backward, up and down
+    detail: It first drew attention by its movement relative to an aircraft landing at Newark and was described as circling
+      the aircraft. Low down it followed an automobile at about 20 mph for about 500 feet, then veered south and left at
+      great speed.
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frames 1, 3, 4, 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no tail or sound
+    origin: source_text
+    ref: doc-bb-1967-06-29-scotch-plains-file-11831
+    pages: frame 4
+    verification: verified
+details:
+- text: First seen about 30 degrees above the horizon; about 5-10 degrees when it disappeared. Ground-visual, naked eye, clear night.
+  origin: source_text
+  ref: doc-bb-1967-06-29-scotch-plains-file-11831
+  pages: frames 4, 5
+  verification: verified
+- text: The investigating officer's report (Stewart AFB) found no interception, no air traffic or balloons, no physical evidence,
+    and no cause from preliminary analysis; surface weather was ceiling unlimited or broken above 20,000 feet, visibility 8 miles.
+  origin: source_text
+  ref: doc-bb-1967-06-29-scotch-plains-file-11831
+  pages: frames 6, 7
+  verification: verified
+- text: The Newark airport traffic control log had no report of unusual activity on 29 June 1967, and the Newark control tower
+    replied on 22 August 1967 that no aircraft were operating in the Scotch Plains area at about 0130 EDT.
+  origin: source_text
+  ref: doc-bb-1967-06-29-scotch-plains-file-11831
+  pages: frames 7, 8
+  verification: verified
+- text: A page of a 4 June 1968 review for the Blue Book chief (item 30) says the witnesses could not be traced, rates the
+    case's strangeness 4 and its reliability as relatively low, notes an inconsistency between a 100-foot distance and the
+    object circling an aircraft, and recommends "insufficient information, possible unknown".
+  origin: source_text
+  ref: doc-bb-1967-06-29-scotch-plains-file-11831
+  pages: frame 2
+  verification: verified
+summary: 'About 1:30 am Eastern daylight time on 29 June 1967 an observer near Route 22, Scotch Plains, New Jersey, reported
+  an object first cone-shaped and later oyster-shaped, with a huge red light at each end and a row of blue lights at close
+  range. It was said to circle an aircraft landing at Newark, hover and move rapidly in any direction, and to follow an
+  automobile at low level for about 500 feet before leaving at speed after 8-10 minutes. The Air Force investigating officer
+  noted many witnesses; the card is marked Unidentified, "investigation did not reveal any possible explanation".'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The file names private observers; the names are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 69, June 1967 list, entry 12
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

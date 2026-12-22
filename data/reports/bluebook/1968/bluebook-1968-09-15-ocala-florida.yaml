@@ -2,9 +2,13 @@ id: bluebook-1968-09-15-ocala-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 102, September 1968 list, entry 16
+  document: doc-bb-1968-09-15-ocala-file-12498
+  pages: p. 1, p. 44, p. 46
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 102, September 1968 list, entry 16
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 460
     item: file 12498
@@ -13,50 +17,170 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-81
     item: file 12498
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 12498 Ocala, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, cover letter, two Air Force letters and the start of one pilot
+    transcript). The other transcript pages and the questionnaires only looked through.
+category: aerial
 observed:
   start:
-    as_written: 15 (under the heading for September 1968)
-    value: '1968-09-15'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 102, September 1968 list, entry 16
-    verification: verified_ocr
+    as_written: card 15 September 1968 9:30 - 10:15 PM, EDT; first sighting 0031Z 16 September, 25 miles SE of Cross City
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1, p. 44, p. 46
+    verification: verified
+    candidates:
+    - value: 1968-09-15T21:30-04:00
+      as_written: 15 September 1968, 9:30 - 10:15 PM, EDT
+      origin: source_text
+      ref: doc-bb-1968-09-15-ocala-file-12498
+      pages: p. 1
+    - value: 1968-09-15T20:31-04:00
+      as_written: reported UFO contact at 0031Z, 16 September 1968
+      origin: source_text
+      ref: doc-bb-1968-09-15-ocala-file-12498
+      pages: p. 44, p. 46
+    note: 0031Z on the 16th is 8:31 pm EDT on the 15th, an hour before the card's 9:30 pm. The 32d Air Division letter's
+      subject line gives 0031Z - 0210Z. Not resolved. The McCoy letter gives the aircraft number as N36H where the 32d
+      Air Division letter says N63H.
+  duration:
+    as_written: 15 minutes (card); letter subject 0031Z - 0210Z
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1, p. 46
+    verification: verified
+    candidates:
+    - value: 15 min
+      as_written: 15 minutes
+      origin: source_text
+      ref: doc-bb-1968-09-15-ocala-file-12498
+      pages: p. 1
+    - value: 0031Z-0210Z
+      as_written: UFO 0031Z - 0210Z, 16 September 1968
+      origin: source_text
+      ref: doc-bb-1968-09-15-ocala-file-12498
+      pages: p. 46
 location:
-  as_written: Ocala, Florida
+  as_written: near Ocala, Florida; first sighting 25 miles SE of Cross City, last sighting 22 miles north of Palm Beach
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 102, September 1968 list, entry 16).
+  origin: source_text
+  ref: doc-bb-1968-09-15-ocala-file-12498
+  note: The pilots were in a twin-engine plane flying from the Florida panhandle toward the Florida east coast, heading
+    about 120 degrees at about 9,500 feet, per the pilot's telephone account. The card and listing give Ocala.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1, p. 46
+    verification: verified
+    note: A pilot and a co-pilot; the card gives the source as civilian pilots. Air traffic controllers took part by radio.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 15 September 1968 at Ocala, Florida, Blue Book file
-  12498. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1, p. 46
+    verification: verified
+    note: Two lights in sequence; one went straight up and was not seen again.
+  light:
+  - color: green
+    as_written: a pale green flashing light; large, pale green light with no apparent shape or size
+    detail: The pilot described it in a telephone talk as flashing a little slower than an aircraft's red rotating beacon,
+      like a landing light seen at five to eight miles but with a green tint.
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 10, p. 46
+    verification: verified
+  - color: white
+    as_written: a second but white light was seen under the haze above Ocala
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: doing acrobatics, changing altitudes rapidly, making 90 degree turns and staying stationary for short periods
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1, p. 46
+    verification: verified
+  - term: approaching_reported
+    as_written: rapidly came toward them on collision course and pilots thought it was a sidewinder
+    detail: The white light made a sharp 90 degree turn and disappeared.
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 1
+    verification: verified
+  - term: ascending
+    as_written: at approximately 1000 feet, climbing at a high rate of speed, veered off to the left, descended rapidly toward the ground and disappeared
+    detail: Seen on the approach to Palm Beach at 3,500 feet after the controller asked for a 360 degree turn.
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 46
+    verification: verified
+  altitude:
+    as_written: pilots' own altitude about 9,500 feet near Ocala; 3,500 feet on approach to Palm Beach
+    status: known
+    origin: source_text
+    ref: doc-bb-1968-09-15-ocala-file-12498
+    pages: p. 10, p. 46
+    verification: verified
+    note: These are the plane's altitudes, not the object's.
+details:
+- text: 'Radar: the card says "visual, possibly radar" and that a controller reported radar contact; the McCoy AFB letter says
+    Miami and Jacksonville Centers reported no radar pickup. Both accounts are in the file.'
+  origin: source_text
+  ref: doc-bb-1968-09-15-ocala-file-12498
+  pages: p. 1, p. 44
+  verification: verified
+- text: 'The card says the pilots would probably not have reported the whole incident had it not been for the apparent near
+    collision with the light.'
+  origin: source_text
+  ref: doc-bb-1968-09-15-ocala-file-12498
+  pages: p. 1
+  verification: verified
+- text: Jacksonville Center's watch supervisor phoned the 32d Air Division senior director at 0056Z; the McCoy AFB wing UFO
+    officer was told at about 0055Z and was patched in to Miami Center, which relayed at about 0105Z that the light was
+    no longer in sight.
+  origin: source_text
+  ref: doc-bb-1968-09-15-ocala-file-12498
+  pages: p. 44, p. 46
+  verification: verified
+- text: 'The McCoy AFB deputy commander for operations wrote "Presence of sighted object is not explainable by this office";
+    a copy went to the University of Colorado project.'
+  origin: source_text
+  ref: doc-bb-1968-09-15-ocala-file-12498
+  pages: p. 44
+  verification: verified
+- text: The Ocala police department replied in October 1968 that it had no record of an unidentified flying object on the
+    evening of 15 September.
+  origin: source_text
+  ref: doc-bb-1968-09-15-ocala-file-12498
+  pages: p. 42
+  verification: verified
+summary: 'On the evening of 15 September 1968 (0031Z on the 16th) two civilian pilots in a twin-engine plane flying south-east
+  over north Florida saw a large pale green flashing light that appeared to make sharp turns and altitude changes and
+  stay still at times; a second white light came toward them under haze near Ocala as if on a collision course and turned
+  sharply away. Later, on approach to Palm Beach, a controller reported a radar contact following them and asked for a
+  360 degree turn; the pilot saw a light climbing, veering left and dropping. The card lists two objects, 15 minutes, and
+  evaluates it Unidentified. Miami and Jacksonville Centers reported no radar pickup of their own.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The pilots are private persons and are named in the file; the names and home addresses are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 102, September 1968 list, entry 16
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
